@@ -1,0 +1,57 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:46.45,0:00:49.80,Default,,0,0,0,karaoke,{\k56}Ah{\k268}~ 
+Comment: 1,0:01:00.10,0:01:03.46,Default,,0,0,0,karaoke,{\k56}Ah{\k268}~ 
+Comment: 1,0:01:14.32,0:01:17.96,Default,,0,0,0,karaoke,{\k56}Do {\k28}do {\k56}do {\k28}do {\k28}do {\k28}do {\k56}do {\k28}do {\k42}do 
+Comment: 1,0:01:18.00,0:01:24.12,Default,,0,0,0,karaoke,{\k28}Do {\k28}do {\k14}do {\k21}do {\k509}do 
+Comment: 1,0:01:28.47,0:01:33.74,Default,,0,0,0,karaoke,{\k28}Don’t {\k28}you {\k28}won{\k28}der {\k35}some{\k63}times{\k14}~{\k21}~{\k56}~{\k14}~{\k56}~{\k21}~{\k120}~ 
+Comment: 1,0:01:33.92,0:01:37.28,Default,,0,0,0,karaoke,{\k28}’Bout {\k42}sound {\k14}and {\k14}vi{\k226}sion 
+Comment: 1,0:01:48.28,0:01:50.51,Default,,0,0,0,karaoke,{\k56}Blue, {\k42}blue, {\k14}e{\k28}lec{\k28}tric {\k42}blue 
+Comment: 1,0:01:50.55,0:01:52.77,Default,,0,0,0,karaoke,{\k28}That’s {\k28}the {\k14}co{\k42}lour {\k28}of {\k28}my {\k42}room 
+Comment: 1,0:01:52.81,0:01:54.96,Default,,0,0,0,karaoke,{\k28}Where {\k28}I {\k28}will {\k120}live 
+Comment: 1,0:01:56.85,0:01:59.00,Default,,0,0,0,karaoke,{\k56}Blue, {\k148}blue 
+Comment: 1,0:02:01.87,0:02:04.02,Default,,0,0,0,karaoke,{\k56}Pale {\k56}blinds {\k28}drawn {\k28}all {\k35}day 
+Comment: 1,0:02:04.06,0:02:08.20,Default,,0,0,0,karaoke,{\k14}Noth{\k14}ing {\k35}to {\k49}read, {\k14}noth{\k14}ing {\k35}to {\k226}say 
+Comment: 1,0:02:10.36,0:02:12.44,Default,,0,0,0,karaoke,{\k56}Blue, {\k141}blue 
+Comment: 1,0:02:15.31,0:02:17.54,Default,,0,0,0,karaoke,{\k56}I {\k56}will {\k28}sit {\k28}right {\k42}down 
+Comment: 1,0:02:17.58,0:02:21.36,Default,,0,0,0,karaoke,{\k28}Wait{\k28}ing {\k35}for {\k14}the {\k28}gift {\k28}of {\k28}sound {\k35}and {\k14}vi{\k127}sion 
+Comment: 1,0:02:24.02,0:02:26.45,Default,,0,0,0,karaoke,{\k28}And {\k56}I {\k56}will {\k91}sing 
+Comment: 1,0:02:26.56,0:02:30.27,Default,,0,0,0,karaoke,{\k28}Wait{\k28}ing {\k28}for {\k14}the {\k35}gift {\k28}of {\k28}sound {\k28}and {\k14}vi{\k127}sion 
+Comment: 1,0:02:32.15,0:02:35.79,Default,,0,0,0,karaoke,{\k42}Drif{\k42}ting {\k28}in{\k56}to {\k28}my {\k14}so{\k28}li{\k113}tude 
+Comment: 1,0:02:36.61,0:02:38.27,Default,,0,0,0,karaoke,{\k28}O{\k28}ver {\k56}my {\k42}head 
+Comment: 1,0:02:38.31,0:02:43.50,Default,,0,0,0,karaoke,{\k28}Don’t {\k28}you {\k28}won{\k35}der {\k28}some{\k56}times{\k21}~{\k21}~{\k63}~{\k28}~{\k28}~{\k28}~{\k113}~ 
+Comment: 1,0:02:43.69,0:02:45.06,Default,,0,0,0,karaoke,{\k28}’Bout {\k28}sound {\k28}and {\k14}vi{\k28}sion. 
+Dialogue: 1,0:00:45.55,0:00:49.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Ah{\k268}~ 
+Dialogue: 1,0:00:59.20,0:01:03.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Ah{\k268}~ 
+Dialogue: 1,0:01:13.42,0:01:17.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Do {\k28}do {\k56}do {\k28}do {\k28}do {\k28}do {\k56}do {\k28}do {\k42}do 
+Dialogue: 1,0:01:17.10,0:01:24.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Do {\k28}do {\k14}do {\k21}do {\k509}do 
+Dialogue: 1,0:01:27.57,0:01:33.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Don’t {\k28}you {\k28}won{\k28}der {\k35}some{\k63}times{\k14}~{\k21}~{\k56}~{\k14}~{\k56}~{\k21}~{\k120}~ 
+Dialogue: 1,0:01:33.02,0:01:37.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}’Bout {\k42}sound {\k14}and {\k14}vi{\k226}sion 
+Dialogue: 1,0:01:47.38,0:01:50.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Blue, {\k42}blue, {\k14}e{\k28}lec{\k28}tric {\k42}blue 
+Dialogue: 1,0:01:49.65,0:01:52.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}That’s {\k28}the {\k14}co{\k42}lour {\k28}of {\k28}my {\k42}room 
+Dialogue: 1,0:01:51.91,0:01:54.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Where {\k28}I {\k28}will {\k120}live 
+Dialogue: 1,0:01:55.95,0:01:59.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Blue, {\k148}blue 
+Dialogue: 1,0:02:00.97,0:02:04.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Pale {\k56}blinds {\k28}drawn {\k28}all {\k35}day 
+Dialogue: 1,0:02:03.16,0:02:08.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Noth{\k14}ing {\k35}to {\k49}read, {\k14}noth{\k14}ing {\k35}to {\k226}say 
+Dialogue: 1,0:02:09.46,0:02:12.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Blue, {\k141}blue 
+Dialogue: 1,0:02:14.41,0:02:17.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}I {\k56}will {\k28}sit {\k28}right {\k42}down 
+Dialogue: 1,0:02:16.68,0:02:21.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Wait{\k28}ing {\k35}for {\k14}the {\k28}gift {\k28}of {\k28}sound {\k35}and {\k14}vi{\k127}sion 
+Dialogue: 1,0:02:23.12,0:02:26.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k56}I {\k56}will {\k91}sing 
+Dialogue: 1,0:02:25.66,0:02:30.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Wait{\k28}ing {\k28}for {\k14}the {\k35}gift {\k28}of {\k28}sound {\k28}and {\k14}vi{\k127}sion 
+Dialogue: 1,0:02:31.25,0:02:35.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Drif{\k42}ting {\k28}in{\k56}to {\k28}my {\k14}so{\k28}li{\k113}tude 
+Dialogue: 1,0:02:35.71,0:02:38.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}O{\k28}ver {\k56}my {\k42}head 
+Dialogue: 1,0:02:37.41,0:02:43.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Don’t {\k28}you {\k28}won{\k35}der {\k28}some{\k56}times{\k21}~{\k21}~{\k63}~{\k28}~{\k28}~{\k28}~{\k113}~ 
+Dialogue: 1,0:02:42.79,0:02:45.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}’Bout {\k28}sound {\k28}and {\k14}vi{\k28}sion. 

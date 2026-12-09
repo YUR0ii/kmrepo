@@ -1,0 +1,79 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.49,0:00:16.21,Default,,0,0,0,karaoke,{\k24}E{\k24}mi{\k30}ly {\k84}tries 
+Comment: 1,0:00:16.23,0:00:18.85,Default,,0,0,0,karaoke,{\k24}But {\k24}mis{\k36}un{\k36}der{\k132}stands 
+Comment: 1,0:00:18.93,0:00:21.07,Default,,0,0,0,karaoke,{\k48}Ah {\k156}ooh 
+Comment: 1,0:00:21.09,0:00:23.29,Default,,0,0,0,karaoke,{\k24}She’s {\k24}of{\k24}ten {\k30}in{\k48}clined {\k24}to {\k24}bor{\k12}row 
+Comment: 1,0:00:23.31,0:00:27.01,Default,,0,0,0,karaoke,{\k30}Some{\k18}bo{\k30}dy’s {\k66}dreams {\k36}till {\k12}to{\k24}mor{\k144}row 
+Comment: 1,0:00:27.76,0:00:30.98,Default,,0,0,0,karaoke,{\k48}There {\k48}is {\k48}no {\k24}ot{\k30}her {\k114}day 
+Comment: 1,0:00:31.66,0:00:34.88,Default,,0,0,0,karaoke,{\k54}Let’s {\k48}try {\k48}it {\k24}’no{\k30}ther {\k108}way 
+Comment: 1,0:00:35.62,0:00:39.08,Default,,0,0,0,karaoke,{\k48}You’ll {\k48}lose {\k24}your {\k42}mind{\k24}~ {\k30}and {\k120}play 
+Comment: 1,0:00:39.46,0:00:43.23,Default,,0,0,0,karaoke,{\k144}Free {\k30}games{\k42}~ {\k30}for {\k120}May 
+Comment: 1,0:00:43.37,0:00:49.77,Default,,0,0,0,karaoke,{\k24}See{\k24}~{\k24}~{\k24}~{\k24}~{\k24}~ {\k24}E{\k24}mi{\k24}ly {\k414}play 
+Comment: 1,0:00:55.62,0:00:57.46,Default,,0,0,0,karaoke,{\k24}Soon {\k24}af{\k30}ter {\k96}dark 
+Comment: 1,0:00:57.60,0:01:00.04,Default,,0,0,0,karaoke,{\k24}E{\k24}mi{\k48}ly {\k138}cries 
+Comment: 1,0:01:00.06,0:01:02.44,Default,,0,0,0,karaoke,{\k48}Ah {\k180}ooh 
+Comment: 1,0:01:02.46,0:01:04.42,Default,,0,0,0,karaoke,{\k24}Ga{\k24}zing {\k30}through {\k48}trees {\k24}in {\k24}sor{\k12}row 
+Comment: 1,0:01:04.44,0:01:08.15,Default,,0,0,0,karaoke,{\k30}Har{\k18}dly {\k30}a {\k36}sound{\k30}~ {\k30}till {\k12}to{\k30}mor{\k144}row 
+Comment: 1,0:01:08.77,0:01:11.99,Default,,0,0,0,karaoke,{\k48}There {\k48}is {\k48}no {\k24}ot{\k30}her {\k114}day 
+Comment: 1,0:01:12.61,0:01:15.83,Default,,0,0,0,karaoke,{\k48}Let’s {\k48}try {\k48}it {\k24}’no{\k24}ther {\k120}way 
+Comment: 1,0:01:16.45,0:01:20.22,Default,,0,0,0,karaoke,{\k48}You’ll {\k48}lose {\k30}your {\k42}mind{\k24}~ {\k30}and {\k144}play 
+Comment: 1,0:01:20.36,0:01:24.18,Default,,0,0,0,karaoke,{\k144}Free {\k30}games{\k42}~ {\k30}for {\k126}May 
+Comment: 1,0:01:24.26,0:01:30.73,Default,,0,0,0,karaoke,{\k24}See{\k24}~{\k24}~{\k24}~{\k24}~{\k24}~ {\k24}E{\k24}mi{\k30}ly {\k414}play 
+Comment: 1,0:02:03.05,0:02:04.71,Default,,0,0,0,karaoke,{\k24}Put {\k24}on {\k30}a {\k78}gown 
+Comment: 1,0:02:04.73,0:02:07.36,Default,,0,0,0,karaoke,{\k30}That {\k30}touch{\k36}es {\k30}the {\k126}ground 
+Comment: 1,0:02:07.44,0:02:09.82,Default,,0,0,0,karaoke,{\k48}Ah {\k180}ooh 
+Comment: 1,0:02:09.84,0:02:11.50,Default,,0,0,0,karaoke,{\k24}Float {\k24}on {\k24}a {\k48}ri{\k36}ver 
+Comment: 1,0:02:11.52,0:02:13.72,Default,,0,0,0,karaoke,{\k24}Fo{\k24}re{\k24}ver {\k30}and {\k48}e{\k60}ver 
+Comment: 1,0:02:13.74,0:02:16.06,Default,,0,0,0,karaoke,{\k24}E{\k24}mi{\k174}ly 
+Comment: 1,0:02:16.14,0:02:19.36,Default,,0,0,0,karaoke,{\k48}There {\k48}is {\k48}no {\k24}ot{\k30}her {\k114}day 
+Comment: 1,0:02:19.99,0:02:23.15,Default,,0,0,0,karaoke,{\k48}Let’s {\k48}try {\k48}it {\k24}’no{\k30}ther {\k108}way 
+Comment: 1,0:02:23.83,0:02:27.23,Default,,0,0,0,karaoke,{\k48}You’ll {\k48}lose {\k30}your {\k42}mind{\k24}~ {\k30}and {\k108}play 
+Comment: 1,0:02:27.61,0:02:31.37,Default,,0,0,0,karaoke,{\k144}Free {\k30}games{\k42}~ {\k30}for {\k120}May 
+Comment: 1,0:02:31.45,0:02:33.66,Default,,0,0,0,karaoke,{\k24}See{\k24}~{\k24}~{\k24}~{\k24}~{\k24}~ {\k24}E{\k24}mi{\k18}ly 
+Comment: 1,0:02:33.68,0:02:40.92,Default,,0,0,0,karaoke,{\k426}Play{\k192}~{\k96}~. 
+Dialogue: 1,0:00:13.59,0:00:16.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}E{\k24}mi{\k30}ly {\k84}tries 
+Dialogue: 1,0:00:15.33,0:00:18.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}mis{\k36}un{\k36}der{\k132}stands 
+Dialogue: 1,0:00:18.03,0:00:21.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Ah {\k156}ooh 
+Dialogue: 1,0:00:20.19,0:00:23.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}of{\k24}ten {\k30}in{\k48}clined {\k24}to {\k24}bor{\k12}row 
+Dialogue: 1,0:00:22.41,0:00:27.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Some{\k18}bo{\k30}dy’s {\k66}dreams {\k36}till {\k12}to{\k24}mor{\k144}row 
+Dialogue: 1,0:00:26.86,0:00:30.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}There {\k48}is {\k48}no {\k24}ot{\k30}her {\k114}day 
+Dialogue: 1,0:00:30.76,0:00:34.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Let’s {\k48}try {\k48}it {\k24}’no{\k30}ther {\k108}way 
+Dialogue: 1,0:00:34.72,0:00:39.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}You’ll {\k48}lose {\k24}your {\k42}mind{\k24}~ {\k30}and {\k120}play 
+Dialogue: 1,0:00:38.56,0:00:43.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k144}Free {\k30}games{\k42}~ {\k30}for {\k120}May 
+Dialogue: 1,0:00:42.47,0:00:49.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}See{\k24}~{\k24}~{\k24}~{\k24}~{\k24}~ {\k24}E{\k24}mi{\k24}ly {\k414}play 
+Dialogue: 1,0:00:54.72,0:00:57.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Soon {\k24}af{\k30}ter {\k96}dark 
+Dialogue: 1,0:00:56.70,0:01:00.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}E{\k24}mi{\k48}ly {\k138}cries 
+Dialogue: 1,0:00:59.16,0:01:02.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Ah {\k180}ooh 
+Dialogue: 1,0:01:01.56,0:01:04.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ga{\k24}zing {\k30}through {\k48}trees {\k24}in {\k24}sor{\k12}row 
+Dialogue: 1,0:01:03.54,0:01:08.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Har{\k18}dly {\k30}a {\k36}sound{\k30}~ {\k30}till {\k12}to{\k30}mor{\k144}row 
+Dialogue: 1,0:01:07.87,0:01:11.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}There {\k48}is {\k48}no {\k24}ot{\k30}her {\k114}day 
+Dialogue: 1,0:01:11.71,0:01:15.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Let’s {\k48}try {\k48}it {\k24}’no{\k24}ther {\k120}way 
+Dialogue: 1,0:01:15.55,0:01:20.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}You’ll {\k48}lose {\k30}your {\k42}mind{\k24}~ {\k30}and {\k144}play 
+Dialogue: 1,0:01:19.46,0:01:24.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k144}Free {\k30}games{\k42}~ {\k30}for {\k126}May 
+Dialogue: 1,0:01:23.36,0:01:30.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}See{\k24}~{\k24}~{\k24}~{\k24}~{\k24}~ {\k24}E{\k24}mi{\k30}ly {\k414}play 
+Dialogue: 1,0:02:02.15,0:02:04.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Put {\k24}on {\k30}a {\k78}gown 
+Dialogue: 1,0:02:03.83,0:02:07.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}That {\k30}touch{\k36}es {\k30}the {\k126}ground 
+Dialogue: 1,0:02:06.54,0:02:09.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Ah {\k180}ooh 
+Dialogue: 1,0:02:08.94,0:02:11.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Float {\k24}on {\k24}a {\k48}ri{\k36}ver 
+Dialogue: 1,0:02:10.62,0:02:13.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Fo{\k24}re{\k24}ver {\k30}and {\k48}e{\k60}ver 
+Dialogue: 1,0:02:12.84,0:02:16.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}E{\k24}mi{\k174}ly 
+Dialogue: 1,0:02:15.24,0:02:19.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}There {\k48}is {\k48}no {\k24}ot{\k30}her {\k114}day 
+Dialogue: 1,0:02:19.09,0:02:23.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Let’s {\k48}try {\k48}it {\k24}’no{\k30}ther {\k108}way 
+Dialogue: 1,0:02:22.93,0:02:27.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}You’ll {\k48}lose {\k30}your {\k42}mind{\k24}~ {\k30}and {\k108}play 
+Dialogue: 1,0:02:26.71,0:02:31.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k144}Free {\k30}games{\k42}~ {\k30}for {\k120}May 
+Dialogue: 1,0:02:30.55,0:02:33.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}See{\k24}~{\k24}~{\k24}~{\k24}~{\k24}~ {\k24}E{\k24}mi{\k18}ly 
+Dialogue: 1,0:02:32.78,0:02:40.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k426}Play{\k192}~{\k96}~. 

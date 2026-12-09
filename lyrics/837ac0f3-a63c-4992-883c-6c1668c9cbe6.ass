@@ -1,0 +1,45 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.68,0:00:17.08,Default,,0,0,0,karaoke,{\k35}I {\k11}go {\k35}out {\k11}to {\k29}work {\k17}on {\k23}Mon{\k17}day {\k41}mor{\k106}ning 
+Comment: 1,0:00:17.16,0:00:20.74,Default,,0,0,0,karaoke,{\k23}Tue{\k29}~s{\k11}day {\k29}I {\k11}go {\k35}off {\k11}to {\k11}ho{\k17}ney{\k165}moon 
+Comment: 1,0:00:20.76,0:00:22.15,Default,,0,0,0,karaoke,{\k17}I{\k35}~’ll {\k11}be {\k17}back {\k11}a{\k17}gai{\k17}~n 
+Comment: 1,0:00:22.17,0:00:24.16,Default,,0,0,0,karaoke,{\k11}Be{\k17}fore {\k29}it’s {\k35}time {\k11}for {\k11}sun{\k17}ny {\k53}down 
+Comment: 1,0:00:24.18,0:00:28.12,Default,,0,0,0,karaoke,{\k29}I’ll {\k17}be {\k29}la{\k11}zing {\k29}on {\k17}a {\k23}Sun{\k17}day {\k11}a{\k23}~f{\k11}ter{\k159}noon 
+Comment: 1,0:00:28.25,0:00:31.89,Default,,0,0,0,karaoke,{\k35}Bi{\k11}cy{\k29}cling {\k17}on {\k29}eve{\k17}ry {\k29}Wednes{\k17}day {\k47}eve{\k118}ning 
+Comment: 1,0:00:31.91,0:00:35.73,Default,,0,0,0,karaoke,{\k29}Thurs{\k11}day {\k35}I {\k17}go {\k35}walt{\k35}zing {\k11}to {\k17}the {\k177}zoo 
+Comment: 1,0:00:35.75,0:00:38.91,Default,,0,0,0,karaoke,{\k47}I {\k47}come {\k35}from {\k23}Lon{\k29}don {\k35}town {\k29}I’m {\k59}just 
+Comment: 1,0:00:38.99,0:00:42.22,Default,,0,0,0,karaoke,{\k29}An {\k23}o{\k17}~r{\k17}di{\k17}na{\k23}ry {\k182}guy 
+Comment: 1,0:00:42.24,0:00:47.83,Default,,0,0,0,karaoke,{\k23}Fri{\k29}days {\k41}I {\k23}go {\k41}pain{\k23}ting {\k47}in {\k11}the{\k17}~ {\k129}Lou{\k159}~vre 
+Comment: 1,0:00:47.84,0:00:50.19,Default,,0,0,0,karaoke,{\k53}I’m {\k29}bound {\k17}to {\k23}be {\k23}pro{\k29}po{\k11}sing {\k29}on {\k5}a 
+Comment: 1,0:00:50.20,0:00:51.72,Default,,0,0,0,karaoke,{\k29}Sa{\k11}tur{\k17}day{\k11}~ {\k70}night 
+Comment: 1,0:00:51.74,0:00:53.90,Default,,0,0,0,karaoke,{\k11}’Cause {\k17}I’ll {\k29}la{\k17}zing {\k23}on {\k23}a {\k23}Sun{\k59}day 
+Comment: 1,0:00:53.92,0:00:55.67,Default,,0,0,0,karaoke,{\k23}La{\k17}zing {\k29}on {\k17}a {\k23}Sun{\k53}day 
+Comment: 1,0:00:55.69,0:00:58.45,Default,,0,0,0,karaoke,{\k29}La{\k11}zing {\k29}on {\k23}a {\k23}Sun{\k29}day {\k17}af{\k11}ter{\k88}noon 
+Dialogue: 1,0:00:12.78,0:00:17.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I {\k11}go {\k35}out {\k11}to {\k29}work {\k17}on {\k23}Mon{\k17}day {\k41}mor{\k106}ning 
+Dialogue: 1,0:00:16.26,0:00:20.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Tue{\k29}~s{\k11}day {\k29}I {\k11}go {\k35}off {\k11}to {\k11}ho{\k17}ney{\k165}moon 
+Dialogue: 1,0:00:19.86,0:00:22.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I{\k35}~’ll {\k11}be {\k17}back {\k11}a{\k17}gai{\k17}~n 
+Dialogue: 1,0:00:21.27,0:00:24.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Be{\k17}fore {\k29}it’s {\k35}time {\k11}for {\k11}sun{\k17}ny {\k53}down 
+Dialogue: 1,0:00:23.28,0:00:28.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’ll {\k17}be {\k29}la{\k11}zing {\k29}on {\k17}a {\k23}Sun{\k17}day {\k11}a{\k23}~f{\k11}ter{\k159}noon 
+Dialogue: 1,0:00:27.35,0:00:31.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Bi{\k11}cy{\k29}cling {\k17}on {\k29}eve{\k17}ry {\k29}Wednes{\k17}day {\k47}eve{\k118}ning 
+Dialogue: 1,0:00:31.01,0:00:35.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Thurs{\k11}day {\k35}I {\k17}go {\k35}walt{\k35}zing {\k11}to {\k17}the {\k177}zoo 
+Dialogue: 1,0:00:34.85,0:00:38.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I {\k47}come {\k35}from {\k23}Lon{\k29}don {\k35}town {\k29}I’m {\k59}just 
+Dialogue: 1,0:00:38.09,0:00:42.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}An {\k23}o{\k17}~r{\k17}di{\k17}na{\k23}ry {\k182}guy 
+Dialogue: 1,0:00:41.34,0:00:47.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Fri{\k29}days {\k41}I {\k23}go {\k41}pain{\k23}ting {\k47}in {\k11}the{\k17}~ {\k129}Lou{\k159}~vre 
+Dialogue: 1,0:00:46.94,0:00:50.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I’m {\k29}bound {\k17}to {\k23}be {\k23}pro{\k29}po{\k11}sing {\k29}on {\k5}a 
+Dialogue: 1,0:00:49.30,0:00:51.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Sa{\k11}tur{\k17}day{\k11}~ {\k70}night 
+Dialogue: 1,0:00:50.84,0:00:53.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Cause {\k17}I’ll {\k29}la{\k17}zing {\k23}on {\k23}a {\k23}Sun{\k59}day 
+Dialogue: 1,0:00:53.02,0:00:55.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}La{\k17}zing {\k29}on {\k17}a {\k23}Sun{\k53}day 
+Dialogue: 1,0:00:54.79,0:00:58.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}La{\k11}zing {\k29}on {\k23}a {\k23}Sun{\k29}day {\k17}af{\k11}ter{\k88}noon 

@@ -1,0 +1,140 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:30.26,0:00:33.46,Default,,0,0,0,karaoke,{\k24}Lis{\k29}ten {\k19}to {\k14}the {\k39}wind {\k182}blow 
+Comment: 1,0:00:30.26,0:00:33.41,Default2,,0,0,0,karaoke,{\k14}Lis{\k19}ten {\k19}to {\k19}the {\k44}wind {\k187}blow 
+Comment: 1,0:00:33.46,0:00:39.53,Default,,0,0,0,karaoke,{\k54}Watch {\k54}the {\k93}sun {\k54}ri{\k24}~{\k315}~se 
+Comment: 1,0:00:33.46,0:00:39.38,Default2,,0,0,0,karaoke,{\k54}Watch {\k44}the {\k88}sun {\k64}ri{\k29}~{\k300}~se 
+Comment: 1,0:00:42.89,0:00:45.70,Default,,0,0,0,karaoke,{\k29}Run {\k34}in {\k14}the {\k59}sha{\k133}dows 
+Comment: 1,0:00:42.89,0:00:45.70,Default2,,0,0,0,karaoke,{\k29}Run {\k24}in {\k19}the {\k54}sha{\k143}dows 
+Comment: 1,0:00:45.70,0:00:50.34,Default,,0,0,0,karaoke,{\k39}Damn {\k19}your {\k59}love {\k39}damn {\k24}your {\k29}lie{\k19}~{\k222}~s 
+Comment: 1,0:00:45.70,0:00:50.88,Default2,,0,0,0,karaoke,{\k39}Damn {\k19}your {\k59}love {\k39}damn {\k14}your {\k39}lie{\k19}~{\k276}~s 
+Comment: 1,0:00:53.20,0:00:56.41,Default,,0,0,0,karaoke,{\k29}And {\k54}if {\k29}you {\k54}don’t {\k39}love {\k24}me {\k78}now 
+Comment: 1,0:00:56.51,0:00:59.52,Default,,0,0,0,karaoke,{\k29}You {\k39}will {\k29}ne{\k39}ver {\k54}love {\k24}me {\k14}a{\k59}gain 
+Comment: 1,0:00:59.51,0:01:02.87,Default,,0,0,0,karaoke,{\k29}I {\k54}can {\k93}still {\k34}hear {\k34}you {\k39}say{\k39}in’ 
+Comment: 1,0:00:59.51,0:01:03.46,Default2,,0,0,0,karaoke,{\k14}I {\k49}can {\k98}still {\k39}hear {\k24}you {\k39}say{\k118}in’ 
+Comment: 1,0:01:02.82,0:01:06.03,Default,,0,0,0,karaoke,{\k24}You {\k49}would {\k19}ne{\k64}ver {\k44}break {\k14}the {\k93}chain 
+Comment: 1,0:01:05.04,0:01:07.66,Default2,,0,0,0,karaoke,{\k19}Ne{\k64}ver {\k39}break {\k19}the {\k108}chain 
+Comment: 1,0:01:06.03,0:01:08.99,Default,,0,0,0,karaoke,{\k24}And {\k39}if {\k29}you {\k59}don’t {\k44}love {\k14}me {\k74}now 
+Comment: 1,0:01:08.20,0:01:11.16,Default2,,0,0,0,karaoke,{\k24}You {\k59}don’t {\k29}lo{\k14}~ve {\k19}me {\k138}now 
+Comment: 1,0:01:09.04,0:01:12.35,Default,,0,0,0,karaoke,{\k34}You {\k54}will {\k24}ne{\k39}ver {\k59}love {\k19}me {\k14}a{\k74}gain 
+Comment: 1,0:01:12.20,0:01:16.14,Default2,,0,0,0,karaoke,{\k14}I {\k49}can {\k98}still {\k39}hear {\k24}you {\k39}say{\k118}in’ 
+Comment: 1,0:01:12.34,0:01:15.55,Default,,0,0,0,karaoke,{\k19}I {\k49}can {\k93}still {\k29}hear {\k29}you {\k49}say{\k39}in’ 
+Comment: 1,0:01:15.55,0:01:20.39,Default,,0,0,0,karaoke,{\k34}You {\k39}would {\k19}ne{\k54}ver {\k44}break {\k19}the {\k261}chain 
+Comment: 1,0:01:17.52,0:01:21.67,Default2,,0,0,0,karaoke,{\k39}Ne{\k59}ver {\k34}break {\k19}the {\k251}chain 
+Comment: 1,0:01:33.56,0:01:36.82,Default,,0,0,0,karaoke,{\k24}Lis{\k24}ten {\k19}to {\k19}the {\k49}wind {\k177}blow 
+Comment: 1,0:01:33.61,0:01:36.67,Default2,,0,0,0,karaoke,{\k9}Lis{\k19}ten {\k19}to {\k24}the {\k39}wind {\k182}blow 
+Comment: 1,0:01:36.72,0:01:41.51,Default2,,0,0,0,karaoke,{\k49}Do{\k74}~wn {\k74}comes {\k19}the {\k251}night 
+Comment: 1,0:01:36.82,0:01:41.65,Default,,0,0,0,karaoke,{\k19}Do{\k93}~wn {\k88}comes {\k19}the {\k251}night 
+Comment: 1,0:01:46.14,0:01:49.06,Default2,,0,0,0,karaoke,{\k39}Run {\k29}in {\k19}the {\k49}sha{\k143}dows 
+Comment: 1,0:01:46.29,0:01:49.15,Default,,0,0,0,karaoke,{\k24}Run {\k39}in {\k14}the {\k59}sha{\k138}dows 
+Comment: 1,0:01:49.05,0:01:54.58,Default2,,0,0,0,karaoke,{\k39}Damn {\k19}your {\k59}love, {\k34}damn {\k19}your {\k39}lie{\k19}~{\k310}~s 
+Comment: 1,0:01:49.10,0:01:54.88,Default,,0,0,0,karaoke,{\k39}Damn {\k24}your {\k54}love {\k44}damn {\k19}your {\k29}lie{\k19}~{\k335}~s 
+Comment: 1,0:01:58.97,0:02:01.64,Default2,,0,0,0,karaoke,{\k39}Break {\k14}the {\k64}si{\k138}lence 
+Comment: 1,0:01:59.07,0:02:01.79,Default,,0,0,0,karaoke,{\k29}Break {\k19}the {\k74}si{\k138}lence 
+Comment: 1,0:02:01.64,0:02:07.02,Default2,,0,0,0,karaoke,{\k44}Damn {\k24}the {\k59}dark, {\k39}damn {\k14}the {\k44}li{\k19}~{\k281}~ght 
+Comment: 1,0:02:01.74,0:02:06.57,Default,,0,0,0,karaoke,{\k39}Damn {\k29}the {\k49}dark {\k44}damn {\k19}the {\k49}li{\k19}~{\k222}~ght 
+Comment: 1,0:02:09.43,0:02:12.35,Default,,0,0,0,karaoke,{\k24}And {\k44}if {\k29}you {\k49}don’t {\k44}love {\k29}me {\k59}now 
+Comment: 1,0:02:12.34,0:02:15.65,Default,,0,0,0,karaoke,{\k39}You {\k59}will {\k14}ne{\k44}ver {\k59}love {\k29}me {\k9}a{\k64}gain 
+Comment: 1,0:02:15.60,0:02:19.55,Default2,,0,0,0,karaoke,{\k14}I {\k49}can {\k98}still {\k39}hear {\k24}you {\k39}say{\k118}in’ 
+Comment: 1,0:02:15.65,0:02:18.96,Default,,0,0,0,karaoke,{\k29}I {\k49}can {\k98}still {\k29}hear {\k19}you {\k64}say{\k29}in’ 
+Comment: 1,0:02:18.96,0:02:22.02,Default,,0,0,0,karaoke,{\k29}You {\k44}would {\k19}ne{\k59}ver {\k39}break {\k9}the {\k93}chain 
+Comment: 1,0:02:21.18,0:02:23.45,Default2,,0,0,0,karaoke,{\k9}Ne{\k54}ver {\k54}break {\k14}the {\k83}chain 
+Comment: 1,0:02:22.06,0:02:24.98,Default,,0,0,0,karaoke,{\k24}And {\k34}if {\k34}you {\k59}don’t {\k39}love {\k24}me {\k64}now 
+Comment: 1,0:02:24.28,0:02:27.25,Default2,,0,0,0,karaoke,{\k24}You {\k54}don’t {\k24}lo{\k14}~ve {\k19}me {\k148}now 
+Comment: 1,0:02:24.98,0:02:28.23,Default,,0,0,0,karaoke,{\k39}You {\k59}will {\k24}ne{\k34}ver {\k54}love {\k34}me {\k14}a{\k54}gain 
+Comment: 1,0:02:28.23,0:02:31.59,Default,,0,0,0,karaoke,{\k34}I {\k44}can {\k88}still {\k39}hear {\k39}you {\k44}say{\k34}in’ 
+Comment: 1,0:02:28.23,0:02:32.18,Default2,,0,0,0,karaoke,{\k14}I {\k49}can {\k98}still {\k39}hear {\k24}you {\k39}say{\k118}in’ 
+Comment: 1,0:02:31.54,0:02:34.89,Default,,0,0,0,karaoke,{\k19}You {\k59}would {\k19}ne{\k64}ver {\k34}break {\k19}the {\k108}chain 
+Comment: 1,0:02:33.76,0:02:36.18,Default2,,0,0,0,karaoke,{\k19}Ne{\k54}ver {\k49}break {\k14}the {\k93}chain 
+Comment: 1,0:02:34.99,0:02:37.86,Default,,0,0,0,karaoke,{\k24}And {\k34}if {\k19}you {\k49}don’t {\k39}love {\k24}me {\k83}now 
+Comment: 1,0:02:36.92,0:02:39.93,Default2,,0,0,0,karaoke,{\k24}You {\k49}don’t {\k34}lo{\k14}~ve {\k19}me {\k148}now 
+Comment: 1,0:02:37.90,0:02:41.06,Default,,0,0,0,karaoke,{\k29}You {\k49}will {\k24}ne{\k59}ver {\k24}love {\k29}me {\k14}a{\k74}gain 
+Comment: 1,0:02:41.06,0:02:44.32,Default,,0,0,0,karaoke,{\k24}I {\k49}can {\k88}still {\k34}hear {\k34}you {\k44}say{\k39}in’ 
+Comment: 1,0:02:41.06,0:02:45.01,Default2,,0,0,0,karaoke,{\k14}I {\k49}can {\k98}still {\k39}hear {\k24}you {\k39}say{\k118}in’ 
+Comment: 1,0:02:44.27,0:02:49.35,Default,,0,0,0,karaoke,{\k24}You {\k49}would {\k19}ne{\k64}ver {\k39}break {\k14}the {\k286}chain 
+Comment: 1,0:02:46.39,0:02:50.39,Default2,,0,0,0,karaoke,{\k19}Ne{\k64}ver {\k44}break {\k14}the {\k246}chain 
+Comment: 1,0:03:53.99,0:03:58.92,Default2,,0,0,0,karaoke,{\k236}Chain {\k29}keep {\k24}us {\k29}to{\k34}ge{\k128}ther 
+Comment: 1,0:03:58.68,0:04:02.62,Default,,0,0,0,karaoke,{\k59}Run {\k34}in {\k19}the {\k78}sha{\k192}dows 
+Comment: 1,0:04:00.16,0:04:05.14,Default2,,0,0,0,karaoke,{\k236}Chain {\k29}keep {\k29}us {\k29}to{\k34}ge{\k128}ther 
+Comment: 1,0:04:04.99,0:04:08.94,Default,,0,0,0,karaoke,{\k19}Run{\k39}nin’ {\k34}in {\k19}the {\k78}sha{\k192}dows 
+Comment: 1,0:04:06.37,0:04:11.36,Default2,,0,0,0,karaoke,{\k236}Chain {\k29}keep {\k24}us {\k29}to{\k34}ge{\k133}ther 
+Comment: 1,0:04:11.06,0:04:15.01,Default,,0,0,0,karaoke,{\k24}Run{\k34}nin’ {\k34}in {\k19}the {\k78}sha{\k192}dows 
+Comment: 1,0:04:12.59,0:04:17.48,Default2,,0,0,0,karaoke,{\k236}Chain {\k24}keep {\k29}us {\k24}to{\k34}ge{\k128}ther 
+Comment: 1,0:04:17.33,0:04:19.99,Default,,0,0,0,karaoke,{\k24}Run{\k29}nin’ {\k29}in {\k24}the {\k64}sha{\k83}dows 
+Comment: 1,0:04:18.91,0:04:20.44,Default2,,0,0,0,karaoke,{\k143}Chain 
+Dialogue: 1,0:00:29.36,0:00:33.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Lis{\k29}ten {\k19}to {\k14}the {\k39}wind {\k182}blow 
+Dialogue: 1,0:00:29.36,0:00:33.41,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Lis{\k19}ten {\k19}to {\k19}the {\k44}wind {\k187}blow 
+Dialogue: 1,0:00:32.56,0:00:39.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Watch {\k54}the {\k93}sun {\k54}ri{\k24}~{\k315}~se 
+Dialogue: 1,0:00:32.56,0:00:39.38,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Watch {\k44}the {\k88}sun {\k64}ri{\k29}~{\k300}~se 
+Dialogue: 1,0:00:41.99,0:00:45.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Run {\k34}in {\k14}the {\k59}sha{\k133}dows 
+Dialogue: 1,0:00:41.99,0:00:45.70,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Run {\k24}in {\k19}the {\k54}sha{\k143}dows 
+Dialogue: 1,0:00:44.80,0:00:50.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Damn {\k19}your {\k59}love {\k39}damn {\k24}your {\k29}lie{\k19}~{\k222}~s 
+Dialogue: 1,0:00:44.80,0:00:50.88,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Damn {\k19}your {\k59}love {\k39}damn {\k14}your {\k39}lie{\k19}~{\k276}~s 
+Dialogue: 1,0:00:52.30,0:00:56.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k54}if {\k29}you {\k54}don’t {\k39}love {\k24}me {\k78}now 
+Dialogue: 1,0:00:55.61,0:00:59.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You {\k39}will {\k29}ne{\k39}ver {\k54}love {\k24}me {\k14}a{\k59}gain 
+Dialogue: 1,0:00:58.61,0:01:02.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k54}can {\k93}still {\k34}hear {\k34}you {\k39}say{\k39}in’ 
+Dialogue: 1,0:00:58.61,0:01:03.46,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k49}can {\k98}still {\k39}hear {\k24}you {\k39}say{\k118}in’ 
+Dialogue: 1,0:01:01.92,0:01:06.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k49}would {\k19}ne{\k64}ver {\k44}break {\k14}the {\k93}chain 
+Dialogue: 1,0:01:04.14,0:01:07.66,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ne{\k64}ver {\k39}break {\k19}the {\k108}chain 
+Dialogue: 1,0:01:05.13,0:01:08.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k39}if {\k29}you {\k59}don’t {\k44}love {\k14}me {\k74}now 
+Dialogue: 1,0:01:07.30,0:01:11.16,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k59}don’t {\k29}lo{\k14}~ve {\k19}me {\k138}now 
+Dialogue: 1,0:01:08.14,0:01:12.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You {\k54}will {\k24}ne{\k39}ver {\k59}love {\k19}me {\k14}a{\k74}gain 
+Dialogue: 1,0:01:11.30,0:01:16.14,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k49}can {\k98}still {\k39}hear {\k24}you {\k39}say{\k118}in’ 
+Dialogue: 1,0:01:11.44,0:01:15.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k49}can {\k93}still {\k29}hear {\k29}you {\k49}say{\k39}in’ 
+Dialogue: 1,0:01:14.65,0:01:20.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You {\k39}would {\k19}ne{\k54}ver {\k44}break {\k19}the {\k261}chain 
+Dialogue: 1,0:01:16.62,0:01:21.67,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Ne{\k59}ver {\k34}break {\k19}the {\k251}chain 
+Dialogue: 1,0:01:32.66,0:01:36.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Lis{\k24}ten {\k19}to {\k19}the {\k49}wind {\k177}blow 
+Dialogue: 1,0:01:32.71,0:01:36.67,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Lis{\k19}ten {\k19}to {\k24}the {\k39}wind {\k182}blow 
+Dialogue: 1,0:01:35.82,0:01:41.51,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Do{\k74}~wn {\k74}comes {\k19}the {\k251}night 
+Dialogue: 1,0:01:35.92,0:01:41.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Do{\k93}~wn {\k88}comes {\k19}the {\k251}night 
+Dialogue: 1,0:01:45.24,0:01:49.06,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Run {\k29}in {\k19}the {\k49}sha{\k143}dows 
+Dialogue: 1,0:01:45.39,0:01:49.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Run {\k39}in {\k14}the {\k59}sha{\k138}dows 
+Dialogue: 1,0:01:48.15,0:01:54.58,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Damn {\k19}your {\k59}love, {\k34}damn {\k19}your {\k39}lie{\k19}~{\k310}~s 
+Dialogue: 1,0:01:48.20,0:01:54.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Damn {\k24}your {\k54}love {\k44}damn {\k19}your {\k29}lie{\k19}~{\k335}~s 
+Dialogue: 1,0:01:58.07,0:02:01.64,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Break {\k14}the {\k64}si{\k138}lence 
+Dialogue: 1,0:01:58.17,0:02:01.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Break {\k19}the {\k74}si{\k138}lence 
+Dialogue: 1,0:02:00.74,0:02:07.02,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Damn {\k24}the {\k59}dark, {\k39}damn {\k14}the {\k44}li{\k19}~{\k281}~ght 
+Dialogue: 1,0:02:00.84,0:02:06.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Damn {\k29}the {\k49}dark {\k44}damn {\k19}the {\k49}li{\k19}~{\k222}~ght 
+Dialogue: 1,0:02:08.53,0:02:12.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k44}if {\k29}you {\k49}don’t {\k44}love {\k29}me {\k59}now 
+Dialogue: 1,0:02:11.44,0:02:15.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}You {\k59}will {\k14}ne{\k44}ver {\k59}love {\k29}me {\k9}a{\k64}gain 
+Dialogue: 1,0:02:14.70,0:02:19.55,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k49}can {\k98}still {\k39}hear {\k24}you {\k39}say{\k118}in’ 
+Dialogue: 1,0:02:14.75,0:02:18.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k49}can {\k98}still {\k29}hear {\k19}you {\k64}say{\k29}in’ 
+Dialogue: 1,0:02:18.06,0:02:22.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You {\k44}would {\k19}ne{\k59}ver {\k39}break {\k9}the {\k93}chain 
+Dialogue: 1,0:02:20.28,0:02:23.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Ne{\k54}ver {\k54}break {\k14}the {\k83}chain 
+Dialogue: 1,0:02:21.16,0:02:24.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k34}if {\k34}you {\k59}don’t {\k39}love {\k24}me {\k64}now 
+Dialogue: 1,0:02:23.38,0:02:27.25,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k54}don’t {\k24}lo{\k14}~ve {\k19}me {\k148}now 
+Dialogue: 1,0:02:24.08,0:02:28.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}You {\k59}will {\k24}ne{\k34}ver {\k54}love {\k34}me {\k14}a{\k54}gain 
+Dialogue: 1,0:02:27.33,0:02:31.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k44}can {\k88}still {\k39}hear {\k39}you {\k44}say{\k34}in’ 
+Dialogue: 1,0:02:27.33,0:02:32.18,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k49}can {\k98}still {\k39}hear {\k24}you {\k39}say{\k118}in’ 
+Dialogue: 1,0:02:30.64,0:02:34.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k59}would {\k19}ne{\k64}ver {\k34}break {\k19}the {\k108}chain 
+Dialogue: 1,0:02:32.86,0:02:36.18,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ne{\k54}ver {\k49}break {\k14}the {\k93}chain 
+Dialogue: 1,0:02:34.09,0:02:37.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k34}if {\k19}you {\k49}don’t {\k39}love {\k24}me {\k83}now 
+Dialogue: 1,0:02:36.02,0:02:39.93,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k49}don’t {\k34}lo{\k14}~ve {\k19}me {\k148}now 
+Dialogue: 1,0:02:37.00,0:02:41.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You {\k49}will {\k24}ne{\k59}ver {\k24}love {\k29}me {\k14}a{\k74}gain 
+Dialogue: 1,0:02:40.16,0:02:44.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k49}can {\k88}still {\k34}hear {\k34}you {\k44}say{\k39}in’ 
+Dialogue: 1,0:02:40.16,0:02:45.01,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k49}can {\k98}still {\k39}hear {\k24}you {\k39}say{\k118}in’ 
+Dialogue: 1,0:02:43.37,0:02:49.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k49}would {\k19}ne{\k64}ver {\k39}break {\k14}the {\k286}chain 
+Dialogue: 1,0:02:45.49,0:02:50.39,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ne{\k64}ver {\k44}break {\k14}the {\k246}chain 
+Dialogue: 1,0:03:53.09,0:03:58.92,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k236}Chain {\k29}keep {\k24}us {\k29}to{\k34}ge{\k128}ther 
+Dialogue: 1,0:03:57.78,0:04:02.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Run {\k34}in {\k19}the {\k78}sha{\k192}dows 
+Dialogue: 1,0:03:59.26,0:04:05.14,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k236}Chain {\k29}keep {\k29}us {\k29}to{\k34}ge{\k128}ther 
+Dialogue: 1,0:04:04.09,0:04:08.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Run{\k39}nin’ {\k34}in {\k19}the {\k78}sha{\k192}dows 
+Dialogue: 1,0:04:05.47,0:04:11.36,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k236}Chain {\k29}keep {\k24}us {\k29}to{\k34}ge{\k133}ther 
+Dialogue: 1,0:04:10.16,0:04:15.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Run{\k34}nin’ {\k34}in {\k19}the {\k78}sha{\k192}dows 
+Dialogue: 1,0:04:11.69,0:04:17.48,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k236}Chain {\k24}keep {\k29}us {\k24}to{\k34}ge{\k128}ther 
+Dialogue: 1,0:04:16.43,0:04:19.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Run{\k29}nin’ {\k29}in {\k24}the {\k64}sha{\k83}dows 
+Dialogue: 1,0:04:18.01,0:04:20.44,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k143}Chain 

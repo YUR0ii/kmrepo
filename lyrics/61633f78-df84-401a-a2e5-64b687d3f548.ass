@@ -1,0 +1,101 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:45.50,0:00:48.77,Default,,0,0,0,karaoke,{\k22}Be{\k45}gin {\k18}the {\k11}day{\k30}~ {\k22}with {\k22}a {\k45}friend{\k18}ly{\k18}~ {\k30}voice{\k30}~ 
+Comment: 1,0:00:48.75,0:00:51.91,Default,,0,0,0,karaoke,{\k22}A {\k18}com{\k11}pan{\k30}~{\k26}ion {\k45}un{\k41}ob{\k18}tru{\k26}~{\k64}sive 
+Comment: 1,0:00:52.72,0:00:55.84,Default,,0,0,0,karaoke,{\k45}Plays {\k41}that {\k22}song{\k26}~ {\k41}that’s {\k45}so {\k18}e{\k45}lu{\k15}sive 
+Comment: 1,0:00:55.82,0:00:57.55,Default,,0,0,0,karaoke,{\k18}And {\k22}the {\k41}ma{\k22}gic {\k18}mu{\k26}~{\k11}sic 
+Comment: 1,0:00:57.52,0:01:01.10,Default,,0,0,0,karaoke,{\k26}Makes {\k15}your{\k26}~ {\k22}mor{\k22}ning {\k234}mood 
+Comment: 1,0:01:06.79,0:01:10.03,Default,,0,0,0,karaoke,{\k34}Off {\k26}on {\k22}your {\k11}way{\k30}~, {\k26}hit {\k18}the {\k41}o{\k18}pen{\k22}~ {\k60}road 
+Comment: 1,0:01:10.00,0:01:13.02,Default,,0,0,0,karaoke,{\k18}There {\k22}is {\k22}ma{\k45}gic {\k37}at {\k49}your {\k18}fin{\k75}gers 
+Comment: 1,0:01:14.16,0:01:17.02,Default,,0,0,0,karaoke,{\k18}For {\k26}the {\k11}spi{\k30}~{\k18}rit{\k45}~ {\k22}e{\k41}ver {\k18}lin{\k26}~{\k15}gers 
+Comment: 1,0:01:17.00,0:01:18.76,Default,,0,0,0,karaoke,{\k22}Un{\k22}de{\k37}man{\k26}ding {\k18}con{\k18}~{\k18}tact 
+Comment: 1,0:01:18.74,0:01:22.92,Default,,0,0,0,karaoke,{\k18}In {\k22}your {\k41}hap{\k26}py {\k22}so{\k15}li{\k15}tude{\k245}~ 
+Comment: 1,0:01:35.12,0:01:37.15,Default,,0,0,0,karaoke,{\k22}In{\k22}vi{\k22}si{\k22}ble {\k45}air{\k56}waves 
+Comment: 1,0:01:37.16,0:01:38.62,Default,,0,0,0,karaoke,{\k26}Cra{\k18}ckle {\k22}with {\k68}life 
+Comment: 1,0:01:39.01,0:01:43.61,Default,,0,0,0,karaoke,{\k45}Bright {\k22}an{\k45}ten{\k18}nae{\k26}~ {\k22}bri{\k22}~{\k22}stle {\k22}with {\k22}the {\k22}e{\k22}ner{\k132}gy 
+Comment: 1,0:01:46.01,0:01:47.77,Default,,0,0,0,karaoke,{\k26}E{\k22}mo{\k18}tio{\k26}nal {\k45}feed{\k26}back 
+Comment: 1,0:01:47.75,0:01:49.89,Default,,0,0,0,karaoke,{\k11}On {\k22}a {\k26}time{\k41}less {\k11}wave{\k11}~{\k26}~{\k52}length 
+Comment: 1,0:01:49.90,0:01:52.39,Default,,0,0,0,karaoke,{\k22}Bear{\k22}ing {\k22}a {\k45}gift {\k22}be{\k18}yond{\k26}~ {\k56}price 
+Comment: 1,0:01:52.40,0:01:55.04,Default,,0,0,0,karaoke,{\k45}Al{\k18}most{\k49}~ {\k139}free 
+Comment: 1,0:01:57.13,0:02:00.52,Default,,0,0,0,karaoke,{\k22}All {\k22}this {\k26}ma{\k11}chi{\k30}~{\k22}ne{\k41}ry {\k22}mak{\k22}ing {\k22}mo{\k22}dern {\k11}mu{\k34}~{\k15}sic 
+Comment: 1,0:02:00.50,0:02:03.47,Default,,0,0,0,karaoke,{\k22}Can {\k11}still{\k30}~ {\k22}be {\k41}o{\k45}pen-{\k22}heart{\k22}~{\k68}ed 
+Comment: 1,0:02:04.01,0:02:05.63,Default,,0,0,0,karaoke,{\k22}I’m {\k22}not {\k26}so {\k18}cold{\k22}ly {\k26}char{\k11}ted 
+Comment: 1,0:02:05.60,0:02:07.40,Default,,0,0,0,karaoke,{\k22}It’s {\k41}real{\k22}ly {\k22}just {\k18}a {\k26}ques{\k15}tion 
+Comment: 1,0:02:07.38,0:02:08.92,Default,,0,0,0,karaoke,{\k22}Of {\k18}your {\k26}ho{\k22}nes{\k15}ty{\k37}~ 
+Comment: 1,0:02:08.93,0:02:10.92,Default,,0,0,0,karaoke,{\k45}Yeah, {\k18}your {\k26}ho{\k26}nes{\k11}ty{\k60}~ 
+Comment: 1,0:02:11.84,0:02:13.68,Default,,0,0,0,karaoke,{\k22}One {\k45}likes {\k26}to {\k18}be{\k15}lieve{\k45}~ 
+Comment: 1,0:02:13.66,0:02:16.48,Default,,0,0,0,karaoke,{\k22}In {\k22}the {\k22}free{\k22}dom {\k18}of {\k18}mu{\k22}~{\k121}sic 
+Comment: 1,0:02:18.27,0:02:19.96,Default,,0,0,0,karaoke,{\k22}But {\k22}glit{\k30}te{\k18}ring {\k11}pri{\k34}~{\k18}zes 
+Comment: 1,0:02:19.94,0:02:22.12,Default,,0,0,0,karaoke,{\k22}And {\k41}end{\k22}less {\k18}com{\k22}pro{\k22}mi{\k56}ses 
+Comment: 1,0:02:22.13,0:02:27.52,Default,,0,0,0,karaoke,{\k22}Shat{\k26}ter {\k22}the {\k22}il{\k22}lu{\k22}sion {\k18}of {\k26}in{\k22}te{\k41}gri{\k49}ty, {\k230}yeah 
+Comment: 1,0:02:40.02,0:02:42.09,Default,,0,0,0,karaoke,{\k26}In{\k22}vi{\k26}si{\k22}ble {\k41}air{\k56}waves 
+Comment: 1,0:02:42.10,0:02:43.52,Default,,0,0,0,karaoke,{\k22}Cra{\k22}ckle {\k22}with {\k64}life 
+Comment: 1,0:02:43.91,0:02:48.59,Default,,0,0,0,karaoke,{\k45}Bright {\k22}an{\k49}ten{\k22}nae{\k22}~ {\k45}bri{\k22}stle {\k22}with {\k18}the {\k26}e{\k18}ner{\k139}gy 
+Comment: 1,0:02:50.95,0:02:52.75,Default,,0,0,0,karaoke,{\k22}E{\k26}mo{\k18}tio{\k26}nal {\k45}feed{\k30}back 
+Comment: 1,0:02:52.73,0:02:54.83,Default,,0,0,0,karaoke,{\k11}On {\k18}a {\k26}time{\k37}less {\k11}wave{\k11}~{\k26}~{\k56}length 
+Comment: 1,0:02:54.84,0:02:57.29,Default,,0,0,0,karaoke,{\k22}Bear{\k18}ing {\k22}a {\k45}gift {\k22}be{\k22}yond{\k22}~ {\k56}price 
+Comment: 1,0:02:57.30,0:03:00.92,Default,,0,0,0,karaoke,{\k49}Al{\k15}most{\k52}~ {\k234}free 
+Comment: 1,0:03:58.88,0:04:00.56,Default,,0,0,0,karaoke,{\k22}For {\k18}the {\k41}words {\k18}on {\k18}the {\k22}pro{\k15}phets 
+Comment: 1,0:04:00.54,0:04:03.33,Default,,0,0,0,karaoke,{\k11}Were{\k26}~ {\k18}writ{\k22}ten {\k15}on {\k22}the {\k22}stu{\k18}di{\k18}o {\k90}wall 
+Comment: 1,0:04:04.78,0:04:08.13,Default,,0,0,0,karaoke,{\k18}A {\k26}con{\k11}cert{\k26}~ {\k242}hall 
+Comment: 1,0:04:14.95,0:04:16.30,Default,,0,0,0,karaoke,{\k22}And {\k18}e{\k83}choes 
+Comment: 1,0:04:16.35,0:04:17.92,Default,,0,0,0,karaoke,{\k22}With {\k18}the {\k11}sound{\k94}~ 
+Comment: 1,0:04:17.98,0:04:19.89,Default,,0,0,0,karaoke,{\k22}Of {\k18}sales{\k26}~{\k113}men 
+Comment: 1,0:04:20.85,0:04:22.46,Default,,0,0,0,karaoke,{\k37}Of {\k37}sales{\k11}men{\k64}~ 
+Comment: 1,0:04:23.01,0:04:25.75,Default,,0,0,0,karaoke,{\k26}Of{\k22}~{\k49}~{\k26}~ {\k41}sales{\k18}~{\k34}men{\k45}~ 
+Dialogue: 1,0:00:44.60,0:00:48.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be{\k45}gin {\k18}the {\k11}day{\k30}~ {\k22}with {\k22}a {\k45}friend{\k18}ly{\k18}~ {\k30}voice{\k30}~ 
+Dialogue: 1,0:00:47.85,0:00:51.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k18}com{\k11}pan{\k30}~{\k26}ion {\k45}un{\k41}ob{\k18}tru{\k26}~{\k64}sive 
+Dialogue: 1,0:00:51.82,0:00:55.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Plays {\k41}that {\k22}song{\k26}~ {\k41}that’s {\k45}so {\k18}e{\k45}lu{\k15}sive 
+Dialogue: 1,0:00:54.92,0:00:57.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k22}the {\k41}ma{\k22}gic {\k18}mu{\k26}~{\k11}sic 
+Dialogue: 1,0:00:56.62,0:01:01.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Makes {\k15}your{\k26}~ {\k22}mor{\k22}ning {\k234}mood 
+Dialogue: 1,0:01:05.89,0:01:10.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Off {\k26}on {\k22}your {\k11}way{\k30}~, {\k26}hit {\k18}the {\k41}o{\k18}pen{\k22}~ {\k60}road 
+Dialogue: 1,0:01:09.10,0:01:13.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}There {\k22}is {\k22}ma{\k45}gic {\k37}at {\k49}your {\k18}fin{\k75}gers 
+Dialogue: 1,0:01:13.26,0:01:17.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}For {\k26}the {\k11}spi{\k30}~{\k18}rit{\k45}~ {\k22}e{\k41}ver {\k18}lin{\k26}~{\k15}gers 
+Dialogue: 1,0:01:16.10,0:01:18.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Un{\k22}de{\k37}man{\k26}ding {\k18}con{\k18}~{\k18}tact 
+Dialogue: 1,0:01:17.84,0:01:22.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k22}your {\k41}hap{\k26}py {\k22}so{\k15}li{\k15}tude{\k245}~ 
+Dialogue: 1,0:01:34.22,0:01:37.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}In{\k22}vi{\k22}si{\k22}ble {\k45}air{\k56}waves 
+Dialogue: 1,0:01:36.26,0:01:38.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Cra{\k18}ckle {\k22}with {\k68}life 
+Dialogue: 1,0:01:38.11,0:01:43.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Bright {\k22}an{\k45}ten{\k18}nae{\k26}~ {\k22}bri{\k22}~{\k22}stle {\k22}with {\k22}the {\k22}e{\k22}ner{\k132}gy 
+Dialogue: 1,0:01:45.11,0:01:47.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}E{\k22}mo{\k18}tio{\k26}nal {\k45}feed{\k26}back 
+Dialogue: 1,0:01:46.85,0:01:49.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}On {\k22}a {\k26}time{\k41}less {\k11}wave{\k11}~{\k26}~{\k52}length 
+Dialogue: 1,0:01:49.00,0:01:52.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Bear{\k22}ing {\k22}a {\k45}gift {\k22}be{\k18}yond{\k26}~ {\k56}price 
+Dialogue: 1,0:01:51.50,0:01:55.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Al{\k18}most{\k49}~ {\k139}free 
+Dialogue: 1,0:01:56.23,0:02:00.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}All {\k22}this {\k26}ma{\k11}chi{\k30}~{\k22}ne{\k41}ry {\k22}mak{\k22}ing {\k22}mo{\k22}dern {\k11}mu{\k34}~{\k15}sic 
+Dialogue: 1,0:01:59.60,0:02:03.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Can {\k11}still{\k30}~ {\k22}be {\k41}o{\k45}pen-{\k22}heart{\k22}~{\k68}ed 
+Dialogue: 1,0:02:03.11,0:02:05.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}not {\k26}so {\k18}cold{\k22}ly {\k26}char{\k11}ted 
+Dialogue: 1,0:02:04.70,0:02:07.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It’s {\k41}real{\k22}ly {\k22}just {\k18}a {\k26}ques{\k15}tion 
+Dialogue: 1,0:02:06.48,0:02:08.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Of {\k18}your {\k26}ho{\k22}nes{\k15}ty{\k37}~ 
+Dialogue: 1,0:02:08.03,0:02:10.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yeah, {\k18}your {\k26}ho{\k26}nes{\k11}ty{\k60}~ 
+Dialogue: 1,0:02:10.94,0:02:13.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}One {\k45}likes {\k26}to {\k18}be{\k15}lieve{\k45}~ 
+Dialogue: 1,0:02:12.76,0:02:16.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}In {\k22}the {\k22}free{\k22}dom {\k18}of {\k18}mu{\k22}~{\k121}sic 
+Dialogue: 1,0:02:17.37,0:02:19.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}glit{\k30}te{\k18}ring {\k11}pri{\k34}~{\k18}zes 
+Dialogue: 1,0:02:19.04,0:02:22.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k41}end{\k22}less {\k18}com{\k22}pro{\k22}mi{\k56}ses 
+Dialogue: 1,0:02:21.23,0:02:27.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Shat{\k26}ter {\k22}the {\k22}il{\k22}lu{\k22}sion {\k18}of {\k26}in{\k22}te{\k41}gri{\k49}ty, {\k230}yeah 
+Dialogue: 1,0:02:39.12,0:02:42.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}In{\k22}vi{\k26}si{\k22}ble {\k41}air{\k56}waves 
+Dialogue: 1,0:02:41.20,0:02:43.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Cra{\k22}ckle {\k22}with {\k64}life 
+Dialogue: 1,0:02:43.01,0:02:48.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Bright {\k22}an{\k49}ten{\k22}nae{\k22}~ {\k45}bri{\k22}stle {\k22}with {\k18}the {\k26}e{\k18}ner{\k139}gy 
+Dialogue: 1,0:02:50.05,0:02:52.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}E{\k26}mo{\k18}tio{\k26}nal {\k45}feed{\k30}back 
+Dialogue: 1,0:02:51.83,0:02:54.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}On {\k18}a {\k26}time{\k37}less {\k11}wave{\k11}~{\k26}~{\k56}length 
+Dialogue: 1,0:02:53.94,0:02:57.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Bear{\k18}ing {\k22}a {\k45}gift {\k22}be{\k22}yond{\k22}~ {\k56}price 
+Dialogue: 1,0:02:56.40,0:03:00.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Al{\k15}most{\k52}~ {\k234}free 
+Dialogue: 1,0:03:57.98,0:04:00.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}For {\k18}the {\k41}words {\k18}on {\k18}the {\k22}pro{\k15}phets 
+Dialogue: 1,0:03:59.64,0:04:03.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Were{\k26}~ {\k18}writ{\k22}ten {\k15}on {\k22}the {\k22}stu{\k18}di{\k18}o {\k90}wall 
+Dialogue: 1,0:04:03.88,0:04:08.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k26}con{\k11}cert{\k26}~ {\k242}hall 
+Dialogue: 1,0:04:14.05,0:04:16.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k18}e{\k83}choes 
+Dialogue: 1,0:04:15.45,0:04:17.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}With {\k18}the {\k11}sound{\k94}~ 
+Dialogue: 1,0:04:17.08,0:04:19.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Of {\k18}sales{\k26}~{\k113}men 
+Dialogue: 1,0:04:19.95,0:04:22.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Of {\k37}sales{\k11}men{\k64}~ 
+Dialogue: 1,0:04:22.11,0:04:25.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Of{\k22}~{\k49}~{\k26}~ {\k41}sales{\k18}~{\k34}men{\k45}~ 

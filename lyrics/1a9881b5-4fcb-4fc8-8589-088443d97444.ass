@@ -1,0 +1,260 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.67,0:00:02.45,Default2,,0,0,0,karaoke,{\k16}Yeah, {\k16}nig{\k36}ga 
+Comment: 1,0:00:02.47,0:00:03.97,Default2,,0,0,0,karaoke,{\k12}We’re {\k36}still {\k12}fuc{\k12}kin’ {\k16}wit’ {\k52}you 
+Comment: 1,0:00:04.31,0:00:06.02,Default2,,0,0,0,karaoke,{\k32}Still {\k20}wa{\k20}ters {\k24}run {\k64}deep 
+Comment: 1,0:00:06.40,0:00:08.26,Default2,,0,0,0,karaoke,{\k32}Still {\k24}Snoop {\k24}Dogg {\k16}and {\k16}D.{\k16}R.{\k48}E. 
+Comment: 1,0:00:08.80,0:00:10.63,Default2,,0,0,0,karaoke,{\k24}Nine-{\k32}nine, {\k12}nig{\k104}ga 
+Comment: 1,0:00:09.77,0:00:12.71,Default,,0,0,0,karaoke,{\k32}Guess {\k32}who’s {\k220}back 
+Comment: 1,0:00:12.73,0:00:16.20,Default2,,0,0,0,karaoke,{\k160}Still, {\k40}still {\k8}do{\k12}in’ {\k8}that {\k24}shit, {\k20}huh {\k64}Dre? 
+Comment: 1,0:00:15.86,0:00:17.09,Default,,0,0,0,karaoke,{\k16}Oh {\k16}for {\k80}sho’ 
+Comment: 1,0:00:17.15,0:00:19.45,Default2,,0,0,0,karaoke,{\k220}Yeah 
+Comment: 1,0:00:18.43,0:00:19.73,Default,,0,0,0,karaoke,{\k28}Check {\k20}me {\k72}out 
+Comment: 1,0:00:20.84,0:00:23.70,Default,,0,0,0,karaoke,{\k16}It’s {\k40}still {\k40}Dre {\k32}Day {\k16}nig{\k40}ga, {\k32}A.{\k32}K. {\k16}nig{\k12}ga 
+Comment: 1,0:00:23.64,0:00:26.23,Default,,0,0,0,karaoke,{\k16}Be{\k16}fore {\k16}I {\k32}chrome {\k16}the {\k24}lot, {\k16}can’t {\k16}keep {\k16}it {\k24}home {\k16}a {\k40}lot 
+Comment: 1,0:00:26.21,0:00:28.72,Default,,0,0,0,karaoke,{\k16}’Cause {\k8}when {\k16}I {\k20}fre{\k24}quent {\k12}the {\k36}spots {\k12}that {\k16}I’m {\k24}known {\k16}to {\k40}rock 
+Comment: 1,0:00:28.70,0:00:31.36,Default,,0,0,0,karaoke,{\k16}You {\k8}hear {\k16}the {\k32}bass {\k16}from {\k16}the {\k32}trunk {\k16}when {\k16}I’m {\k24}on {\k16}the {\k48}block 
+Comment: 1,0:00:31.34,0:00:34.41,Default,,0,0,0,karaoke,{\k24}La{\k24}dies, {\k24}they {\k16}pay {\k32}ho{\k24}mage, {\k16}but {\k16}ha{\k24}ters {\k24}say {\k32}Dre {\k24}fell {\k16}off 
+Comment: 1,0:00:34.39,0:00:34.73,Default,,0,0,0,karaoke,{\k24}How? 
+Comment: 1,0:00:34.71,0:00:36.98,Default,,0,0,0,karaoke,{\k12}Nig{\k12}ga, {\k16}my {\k40}last {\k12}al{\k20}bum {\k16}was {\k16}“The {\k28}Chro{\k44}nic” 
+Comment: 1,0:00:36.48,0:00:38.82,Default2,,0,0,0,karaoke,{\k16}Nig{\k208}ga 
+Comment: 1,0:00:36.96,0:00:38.82,Default,,0,0,0,karaoke,{\k20}They {\k12}wan{\k16}na {\k24}know {\k16}if {\k16}he {\k36}still {\k24}got {\k12}it 
+Comment: 1,0:00:38.80,0:00:40.19,Default,,0,0,0,karaoke,{\k24}They {\k24}say {\k40}rap’s {\k40}changed 
+Comment: 1,0:00:40.17,0:00:42.99,Default,,0,0,0,karaoke,{\k24}They {\k12}wan{\k16}na {\k24}know {\k20}how {\k16}I {\k20}feel {\k12}a{\k24}bout {\k104}it 
+Comment: 1,0:00:41.61,0:00:45.92,Default2,,0,0,0,karaoke,{\k32}If {\k40}you {\k24}ain’t {\k24}up {\k40}on {\k260}thangs 
+Comment: 1,0:00:44.02,0:00:46.77,Default,,0,0,0,karaoke,{\k28}Dr.{\k20}~ {\k40}Dre {\k16}is {\k16}the {\k32}name, {\k16}I’m {\k8}a{\k16}head {\k16}of {\k16}my {\k40}game 
+Comment: 1,0:00:46.75,0:00:49.73,Default,,0,0,0,karaoke,{\k56}Still, {\k16}puf{\k16}fin’ {\k16}my {\k32}leaves, {\k32}still {\k24}fuck {\k12}with {\k12}the {\k72}beats 
+Comment: 1,0:00:49.79,0:00:51.54,Default,,0,0,0,karaoke,{\k32}Still {\k24}not {\k16}lo{\k20}vin’ {\k16}po{\k56}lice 
+Comment: 1,0:00:51.08,0:00:52.54,Default2,,0,0,0,karaoke,{\k20}Huh-{\k116}uh 
+Comment: 1,0:00:51.56,0:00:54.06,Default,,0,0,0,karaoke,{\k32}Still {\k24}rock {\k16}my {\k16}kha{\k20}kis {\k12}with {\k16}a {\k16}cuff {\k12}and {\k12}a {\k64}crease 
+Comment: 1,0:00:53.64,0:00:54.99,Default2,,0,0,0,karaoke,{\k8}For {\k116}sho’ 
+Comment: 1,0:00:54.12,0:00:57.15,Default,,0,0,0,karaoke,{\k32}Still {\k48}got {\k24}love {\k12}for {\k12}the {\k32}streets, {\k20}rep{\k20}pin’ {\k20}2{\k28}1{\k44}3 
+Comment: 1,0:00:56.85,0:00:59.24,Default2,,0,0,0,karaoke,{\k16}For {\k212}life 
+Comment: 1,0:00:57.17,0:00:59.76,Default,,0,0,0,karaoke,{\k40}Still {\k16}the {\k32}beat {\k32}bangs, {\k32}still {\k12}do{\k12}in’ {\k16}my {\k56}thang 
+Comment: 1,0:00:59.74,0:01:02.89,Default,,0,0,0,karaoke,{\k16}Since {\k16}I {\k32}left, {\k24}ain’t {\k16}too {\k24}much {\k48}changed, {\k128}still 
+Comment: 1,0:01:01.99,0:01:04.97,Default2,,0,0,0,karaoke,{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Comment: 1,0:01:04.63,0:01:06.02,Default,,0,0,0,karaoke,{\k128}Still 
+Comment: 1,0:01:05.19,0:01:09.18,Default2,,0,0,0,karaoke,{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Comment: 1,0:01:07.12,0:01:09.95,Default,,0,0,0,karaoke,{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k48}beat 
+Comment: 1,0:01:09.93,0:01:13.96,Default,,0,0,0,karaoke,{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k120}E. 
+Comment: 1,0:01:12.33,0:01:15.40,Default2,,0,0,0,karaoke,{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k72}world 
+Comment: 1,0:01:14.90,0:01:16.36,Default,,0,0,0,karaoke,{\k136}Still 
+Comment: 1,0:01:15.46,0:01:19.45,Default2,,0,0,0,karaoke,{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Comment: 1,0:01:17.39,0:01:20.21,Default,,0,0,0,karaoke,{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k48}beat 
+Comment: 1,0:01:20.19,0:01:22.86,Default,,0,0,0,karaoke,{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k4}R.{\k8}E. 
+Comment: 1,0:01:22.84,0:01:25.35,Default,,0,0,0,karaoke,{\k8}Since {\k8}the {\k40}last {\k16}time {\k16}you {\k16}heard {\k16}from {\k16}me {\k16}I {\k24}lost {\k16}some {\k48}friends 
+Comment: 1,0:01:25.33,0:01:27.99,Default,,0,0,0,karaoke,{\k40}Well, {\k56}hell, {\k16}me {\k8}and {\k32}Snoop, {\k16}we {\k16}dip{\k16}pin’ {\k12}a{\k44}gain 
+Comment: 1,0:01:27.98,0:01:30.72,Default,,0,0,0,karaoke,{\k16}Kept {\k16}my {\k24}ear {\k16}to {\k16}the {\k72}streets, {\k32}signed {\k8}E{\k16}mi{\k48}nem 
+Comment: 1,0:01:30.70,0:01:32.89,Default,,0,0,0,karaoke,{\k32}He’s {\k24}tri{\k24}ple {\k16}plat’{\k16}num, {\k12}do{\k12}in’ {\k16}fif{\k16}ty {\k16}a {\k24}week 
+Comment: 1,0:01:32.87,0:01:35.13,Default,,0,0,0,karaoke,{\k56}Still, {\k16}I {\k32}stay {\k40}close {\k16}to {\k16}the {\k40}heat 
+Comment: 1,0:01:35.11,0:01:37.06,Default,,0,0,0,karaoke,{\k24}And {\k8}e{\k16}ven {\k16}when {\k16}I {\k16}was {\k32}close {\k16}to {\k16}de{\k24}feat 
+Comment: 1,0:01:37.04,0:01:38.34,Default,,0,0,0,karaoke,{\k24}I {\k24}rose {\k16}to {\k16}my {\k40}feet 
+Comment: 1,0:01:38.32,0:01:40.67,Default,,0,0,0,karaoke,{\k16}My {\k32}life’s {\k12}like {\k12}a {\k32}sound{\k32}track {\k16}I {\k24}wrote {\k16}to {\k16}the {\k16}beat 
+Comment: 1,0:01:40.65,0:01:42.19,Default,,0,0,0,karaoke,{\k32}Treat {\k32}rap {\k32}like {\k16}Ca{\k16}li {\k16}weed 
+Comment: 1,0:01:42.17,0:01:43.56,Default,,0,0,0,karaoke,{\k12}I {\k36}smoke {\k16}till {\k16}I {\k48}sleep 
+Comment: 1,0:01:43.54,0:01:46.20,Default,,0,0,0,karaoke,{\k24}Wake {\k16}up {\k16}in {\k16}the {\k24}A.{\k24}M., {\k20}com{\k32}pose {\k12}a {\k72}beat 
+Comment: 1,0:01:46.26,0:01:48.85,Default,,0,0,0,karaoke,{\k16}I {\k24}bring {\k24}the {\k12}fi{\k12}re {\k16}till {\k16}you’re {\k20}soa{\k20}kin’ {\k16}in {\k16}your {\k56}seat 
+Comment: 1,0:01:48.83,0:01:50.98,Default,,0,0,0,karaoke,{\k24}It’s {\k16}not {\k16}a {\k32}fluke, {\k16}it’s {\k16}been {\k32}tried, {\k16}I’m {\k16}the {\k20}truth 
+Comment: 1,0:01:50.92,0:01:51.98,Default,,0,0,0,karaoke,{\k24}Since {\k20}“Turn {\k12}Out {\k16}the {\k24}Lights” 
+Comment: 1,0:01:51.96,0:01:54.02,Default,,0,0,0,karaoke,{\k24}From {\k16}the {\k24}World {\k40}Class {\k16}Wrec{\k16}kin’ {\k60}Cru 
+Comment: 1,0:01:54.04,0:01:56.79,Default,,0,0,0,karaoke,{\k16}I’m {\k40}still {\k16}at {\k32}it, {\k24}af{\k16}ter {\k24}ma{\k16}the{\k16}ma{\k64}tics 
+Comment: 1,0:01:56.85,0:01:59.28,Default,,0,0,0,karaoke,{\k16}In {\k16}the {\k16}home {\k16}of {\k32}drive-{\k40}bys {\k16}and {\k24}ak-{\k24}ma{\k32}tics 
+Comment: 1,0:01:59.26,0:02:01.85,Default,,0,0,0,karaoke,{\k40}Swap {\k40}meets, {\k20}stic{\k20}ky {\k32}green, {\k24}and {\k24}bad {\k24}traf{\k24}fic 
+Comment: 1,0:02:01.83,0:02:05.29,Default,,0,0,0,karaoke,{\k16}I {\k24}dip {\k32}through {\k16}then {\k16}I {\k24}give {\k40}you {\k24}D.{\k24}R.{\k120}E. 
+Comment: 1,0:02:03.59,0:02:06.58,Default2,,0,0,0,karaoke,{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Comment: 1,0:02:06.24,0:02:07.62,Default,,0,0,0,karaoke,{\k128}Still 
+Comment: 1,0:02:06.80,0:02:10.79,Default2,,0,0,0,karaoke,{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Comment: 1,0:02:08.80,0:02:11.55,Default,,0,0,0,karaoke,{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k40}beat 
+Comment: 1,0:02:11.53,0:02:15.56,Default,,0,0,0,karaoke,{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k120}E. 
+Comment: 1,0:02:13.90,0:02:16.89,Default2,,0,0,0,karaoke,{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Comment: 1,0:02:16.50,0:02:17.89,Default,,0,0,0,karaoke,{\k128}Still 
+Comment: 1,0:02:17.15,0:02:21.14,Default2,,0,0,0,karaoke,{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Comment: 1,0:02:19.07,0:02:21.82,Default,,0,0,0,karaoke,{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k40}beat 
+Comment: 1,0:02:21.80,0:02:24.95,Default,,0,0,0,karaoke,{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k32}E. 
+Comment: 1,0:02:24.93,0:02:26.95,Default,,0,0,0,karaoke,{\k16}It {\k32}ain’t {\k12}no{\k28}thin’ {\k16}but {\k24}more {\k24}hot {\k40}shit 
+Comment: 1,0:02:26.93,0:02:29.52,Default,,0,0,0,karaoke,{\k8}A{\k12}no{\k16}ther {\k20}clas{\k16}sic {\k32}C{\k24}D {\k16}for {\k32}y’all {\k8}to {\k48}vibe {\k16}with 
+Comment: 1,0:02:29.50,0:02:32.33,Default,,0,0,0,karaoke,{\k12}Whe{\k12}ther {\k16}you’re {\k16}coo{\k20}lin’ {\k12}on {\k16}a {\k24}cor{\k16}ner {\k24}wit’ {\k24}your {\k32}fly {\k48}bitch 
+Comment: 1,0:02:32.03,0:02:32.37,Default2,,0,0,0,karaoke,{\k16}Bi{\k8}atch 
+Comment: 1,0:02:32.31,0:02:34.49,Default,,0,0,0,karaoke,{\k24}Laid {\k24}back {\k12}in {\k12}the {\k64}shack, {\k24}play {\k24}this {\k24}track 
+Comment: 1,0:02:32.31,0:02:35.45,Default2,,0,0,0,karaoke,{\k24}Laid {\k24}back {\k12}in {\k12}the {\k64}shack, {\k24}play {\k24}this {\k120}track 
+Comment: 1,0:02:34.47,0:02:37.10,Default,,0,0,0,karaoke,{\k16}I’m {\k16}re{\k12}pre{\k20}sen{\k16}tin’ {\k16}for {\k16}the {\k24}gangs{\k16}ters {\k12}all {\k8}a{\k36}cross {\k16}the {\k28}world 
+Comment: 1,0:02:37.04,0:02:38.42,Default,,0,0,0,karaoke,{\k128}Still 
+Comment: 1,0:02:37.68,0:02:41.67,Default2,,0,0,0,karaoke,{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Comment: 1,0:02:39.53,0:02:40.67,Default,,0,0,0,karaoke,{\k16}I’ll {\k32}break {\k16}your {\k40}neck 
+Comment: 1,0:02:40.65,0:02:42.35,Default,,0,0,0,karaoke,{\k24}Damn {\k16}near {\k16}put {\k16}your {\k32}face {\k16}in {\k16}your {\k24}lap 
+Comment: 1,0:02:42.33,0:02:45.72,Default,,0,0,0,karaoke,{\k32}Niggas {\k16}try {\k16}to {\k16}be {\k16}the {\k32}king, {\k16}but {\k16}the {\k32}ace {\k16}is {\k120}back 
+Comment: 1,0:02:44.82,0:02:47.45,Default2,,0,0,0,karaoke,{\k32}So {\k24}if {\k24}you {\k24}ain’t {\k32}up {\k24}on {\k92}thangs 
+Comment: 1,0:02:47.31,0:02:49.97,Default,,0,0,0,karaoke,{\k24}Dr.{\k24}~{\k32}Dre {\k24}be {\k16}the {\k24}name {\k32}still {\k20}run{\k20}nin’ {\k16}the {\k24}game 
+Comment: 1,0:02:48.67,0:02:51.06,Default2,,0,0,0,karaoke,{\k228}What? 
+Comment: 1,0:02:49.95,0:02:52.30,Default,,0,0,0,karaoke,{\k72}Still {\k24}got {\k16}it {\k24}wrapped {\k24}like {\k16}a {\k16}mum{\k32}my 
+Comment: 1,0:02:52.28,0:02:55.19,Default,,0,0,0,karaoke,{\k32}Still {\k24}ain’t {\k24}trip{\k16}pin’ {\k24}love {\k16}to {\k24}see {\k40}young {\k32}blacks {\k24}get {\k16}mo{\k8}ney 
+Comment: 1,0:02:55.17,0:02:56.47,Default,,0,0,0,karaoke,{\k32}Spend {\k40}time {\k16}out {\k16}the {\k16}hood 
+Comment: 1,0:02:56.45,0:02:57.79,Default,,0,0,0,karaoke,{\k24}Take {\k24}they {\k32}moms {\k16}out {\k16}the {\k12}hood 
+Comment: 1,0:02:57.73,0:02:59.28,Default,,0,0,0,karaoke,{\k24}Hit {\k16}my {\k24}boys {\k24}off {\k24}with {\k32}jobs 
+Comment: 1,0:02:59.26,0:03:00.40,Default,,0,0,0,karaoke,{\k24}No {\k24}more {\k12}li{\k20}vin’ {\k24}hard 
+Comment: 1,0:03:00.38,0:03:01.89,Default,,0,0,0,karaoke,{\k16}Bar{\k16}be{\k32}cues {\k16}eve{\k16}ry {\k44}day 
+Comment: 1,0:03:01.91,0:03:03.61,Default,,0,0,0,karaoke,{\k24}Dri{\k16}vin’ {\k28}fan{\k20}cy {\k72}cars 
+Comment: 1,0:03:02.55,0:03:03.61,Default2,,0,0,0,karaoke,{\k32}Hey, {\k64}hey 
+Comment: 1,0:03:03.59,0:03:06.66,Default,,0,0,0,karaoke,{\k40}Still {\k8}gon{\k16}na {\k24}get {\k32}mine {\k24}re{\k32}gard{\k120}less 
+Comment: 1,0:03:04.71,0:03:05.29,Default2,,0,0,0,karaoke,{\k48}Still 
+Comment: 1,0:03:05.27,0:03:08.26,Default2,,0,0,0,karaoke,{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Comment: 1,0:03:07.92,0:03:09.31,Default,,0,0,0,karaoke,{\k128}Still 
+Comment: 1,0:03:08.52,0:03:12.51,Default2,,0,0,0,karaoke,{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Comment: 1,0:03:10.49,0:03:13.24,Default,,0,0,0,karaoke,{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k40}beat 
+Comment: 1,0:03:13.22,0:03:17.25,Default,,0,0,0,karaoke,{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k120}E. 
+Comment: 1,0:03:15.62,0:03:18.61,Default2,,0,0,0,karaoke,{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Comment: 1,0:03:18.19,0:03:19.57,Default,,0,0,0,karaoke,{\k128}Still 
+Comment: 1,0:03:18.83,0:03:22.82,Default2,,0,0,0,karaoke,{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Comment: 1,0:03:20.76,0:03:23.50,Default,,0,0,0,karaoke,{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k40}beat 
+Comment: 1,0:03:23.48,0:03:27.51,Default,,0,0,0,karaoke,{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k120}E. 
+Comment: 1,0:03:25.81,0:03:28.80,Default2,,0,0,0,karaoke,{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Comment: 1,0:03:28.46,0:03:29.84,Default,,0,0,0,karaoke,{\k128}Still 
+Comment: 1,0:03:29.02,0:03:33.01,Default2,,0,0,0,karaoke,{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Comment: 1,0:03:31.02,0:03:33.77,Default,,0,0,0,karaoke,{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k40}beat 
+Comment: 1,0:03:33.75,0:03:36.82,Default,,0,0,0,karaoke,{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k24}E. 
+Comment: 1,0:03:37.28,0:03:40.11,Default2,,0,0,0,karaoke,{\k40}Right {\k24}back {\k24}up {\k16}in {\k24}ya {\k16}mo{\k16}tha{\k16}fuc{\k24}kin’ {\k72}ass 
+Comment: 1,0:03:40.17,0:03:41.95,Default2,,0,0,0,karaoke,{\k16}9-{\k32}5 {\k24}plus {\k24}four {\k16}pen{\k56}nies 
+Comment: 1,0:03:42.01,0:03:43.20,Default2,,0,0,0,karaoke,{\k24}Add {\k16}that {\k24}shit {\k44}up 
+Comment: 1,0:03:43.22,0:03:46.36,Default2,,0,0,0,karaoke,{\k24}D.{\k24}R.{\k72}E. {\k16}right {\k32}back {\k24}on {\k16}top {\k24}of {\k72}thangs 
+Comment: 1,0:03:46.42,0:03:48.05,Default2,,0,0,0,karaoke,{\k32}Smoke {\k20}some {\k12}wit’ {\k16}your {\k72}dog 
+Comment: 1,0:03:48.35,0:03:51.58,Default2,,0,0,0,karaoke,{\k24}No {\k48}stress, {\k24}no {\k48}seeds, {\k24}no {\k40}stems, {\k24}no {\k80}sticks! 
+Comment: 1,0:03:52.04,0:03:54.18,Default2,,0,0,0,karaoke,{\k20}Some {\k8}of {\k20}that {\k32}real {\k24}stic{\k16}ky-{\k12}ic{\k12}ky-{\k12}ic{\k48}ky 
+Comment: 1,0:03:54.53,0:03:55.59,Default2,,0,0,0,karaoke,{\k32}Ooh {\k64}wee! 
+Comment: 1,0:03:55.81,0:03:57.19,Default2,,0,0,0,karaoke,{\k16}Put {\k16}it {\k20}in {\k12}the {\k64}air 
+Comment: 1,0:03:57.98,0:03:59.08,Default2,,0,0,0,karaoke,{\k16}Well, {\k12}you’s {\k12}a {\k24}fool, {\k16}D.{\k20}R. 
+Dialogue: 1,0:00:00.77,0:00:02.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Yeah, {\k16}nig{\k36}ga 
+Dialogue: 1,0:00:01.57,0:00:03.97,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k36}still {\k12}fuc{\k12}kin’ {\k16}wit’ {\k52}you 
+Dialogue: 1,0:00:03.41,0:00:06.02,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Still {\k20}wa{\k20}ters {\k24}run {\k64}deep 
+Dialogue: 1,0:00:05.50,0:00:08.26,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Still {\k24}Snoop {\k24}Dogg {\k16}and {\k16}D.{\k16}R.{\k48}E. 
+Dialogue: 1,0:00:07.90,0:00:10.63,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Nine-{\k32}nine, {\k12}nig{\k104}ga 
+Dialogue: 1,0:00:08.87,0:00:12.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Guess {\k32}who’s {\k220}back 
+Dialogue: 1,0:00:11.83,0:00:16.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k160}Still, {\k40}still {\k8}do{\k12}in’ {\k8}that {\k24}shit, {\k20}huh {\k64}Dre? 
+Dialogue: 1,0:00:14.96,0:00:17.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Oh {\k16}for {\k80}sho’ 
+Dialogue: 1,0:00:16.25,0:00:19.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k220}Yeah 
+Dialogue: 1,0:00:17.53,0:00:19.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Check {\k20}me {\k72}out 
+Dialogue: 1,0:00:19.94,0:00:23.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k40}still {\k40}Dre {\k32}Day {\k16}nig{\k40}ga, {\k32}A.{\k32}K. {\k16}nig{\k12}ga 
+Dialogue: 1,0:00:22.74,0:00:26.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Be{\k16}fore {\k16}I {\k32}chrome {\k16}the {\k24}lot, {\k16}can’t {\k16}keep {\k16}it {\k24}home {\k16}a {\k40}lot 
+Dialogue: 1,0:00:25.31,0:00:28.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k8}when {\k16}I {\k20}fre{\k24}quent {\k12}the {\k36}spots {\k12}that {\k16}I’m {\k24}known {\k16}to {\k40}rock 
+Dialogue: 1,0:00:27.80,0:00:31.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k8}hear {\k16}the {\k32}bass {\k16}from {\k16}the {\k32}trunk {\k16}when {\k16}I’m {\k24}on {\k16}the {\k48}block 
+Dialogue: 1,0:00:30.44,0:00:34.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}La{\k24}dies, {\k24}they {\k16}pay {\k32}ho{\k24}mage, {\k16}but {\k16}ha{\k24}ters {\k24}say {\k32}Dre {\k24}fell {\k16}off 
+Dialogue: 1,0:00:33.49,0:00:34.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}How? 
+Dialogue: 1,0:00:33.81,0:00:36.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Nig{\k12}ga, {\k16}my {\k40}last {\k12}al{\k20}bum {\k16}was {\k16}“The {\k28}Chro{\k44}nic” 
+Dialogue: 1,0:00:35.58,0:00:38.82,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Nig{\k208}ga 
+Dialogue: 1,0:00:36.06,0:00:38.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}They {\k12}wan{\k16}na {\k24}know {\k16}if {\k16}he {\k36}still {\k24}got {\k12}it 
+Dialogue: 1,0:00:37.90,0:00:40.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}They {\k24}say {\k40}rap’s {\k40}changed 
+Dialogue: 1,0:00:39.27,0:00:42.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}They {\k12}wan{\k16}na {\k24}know {\k20}how {\k16}I {\k20}feel {\k12}a{\k24}bout {\k104}it 
+Dialogue: 1,0:00:40.71,0:00:45.92,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}If {\k40}you {\k24}ain’t {\k24}up {\k40}on {\k260}thangs 
+Dialogue: 1,0:00:43.12,0:00:46.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Dr.{\k20}~ {\k40}Dre {\k16}is {\k16}the {\k32}name, {\k16}I’m {\k8}a{\k16}head {\k16}of {\k16}my {\k40}game 
+Dialogue: 1,0:00:45.85,0:00:49.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Still, {\k16}puf{\k16}fin’ {\k16}my {\k32}leaves, {\k32}still {\k24}fuck {\k12}with {\k12}the {\k72}beats 
+Dialogue: 1,0:00:48.89,0:00:51.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Still {\k24}not {\k16}lo{\k20}vin’ {\k16}po{\k56}lice 
+Dialogue: 1,0:00:50.18,0:00:52.54,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Huh-{\k116}uh 
+Dialogue: 1,0:00:50.66,0:00:54.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Still {\k24}rock {\k16}my {\k16}kha{\k20}kis {\k12}with {\k16}a {\k16}cuff {\k12}and {\k12}a {\k64}crease 
+Dialogue: 1,0:00:52.74,0:00:54.99,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k8}For {\k116}sho’ 
+Dialogue: 1,0:00:53.22,0:00:57.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Still {\k48}got {\k24}love {\k12}for {\k12}the {\k32}streets, {\k20}rep{\k20}pin’ {\k20}2{\k28}1{\k44}3 
+Dialogue: 1,0:00:55.95,0:00:59.24,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}For {\k212}life 
+Dialogue: 1,0:00:56.27,0:00:59.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Still {\k16}the {\k32}beat {\k32}bangs, {\k32}still {\k12}do{\k12}in’ {\k16}my {\k56}thang 
+Dialogue: 1,0:00:58.84,0:01:02.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Since {\k16}I {\k32}left, {\k24}ain’t {\k16}too {\k24}much {\k48}changed, {\k128}still 
+Dialogue: 1,0:01:01.09,0:01:04.97,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Dialogue: 1,0:01:03.73,0:01:06.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Still 
+Dialogue: 1,0:01:04.29,0:01:09.18,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Dialogue: 1,0:01:06.22,0:01:09.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k48}beat 
+Dialogue: 1,0:01:09.03,0:01:13.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k120}E. 
+Dialogue: 1,0:01:11.43,0:01:15.40,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k72}world 
+Dialogue: 1,0:01:14.00,0:01:16.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k136}Still 
+Dialogue: 1,0:01:14.56,0:01:19.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Dialogue: 1,0:01:16.49,0:01:20.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k48}beat 
+Dialogue: 1,0:01:19.29,0:01:22.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k4}R.{\k8}E. 
+Dialogue: 1,0:01:21.94,0:01:25.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}Since {\k8}the {\k40}last {\k16}time {\k16}you {\k16}heard {\k16}from {\k16}me {\k16}I {\k24}lost {\k16}some {\k48}friends 
+Dialogue: 1,0:01:24.43,0:01:27.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Well, {\k56}hell, {\k16}me {\k8}and {\k32}Snoop, {\k16}we {\k16}dip{\k16}pin’ {\k12}a{\k44}gain 
+Dialogue: 1,0:01:27.08,0:01:30.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Kept {\k16}my {\k24}ear {\k16}to {\k16}the {\k72}streets, {\k32}signed {\k8}E{\k16}mi{\k48}nem 
+Dialogue: 1,0:01:29.80,0:01:32.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}He’s {\k24}tri{\k24}ple {\k16}plat’{\k16}num, {\k12}do{\k12}in’ {\k16}fif{\k16}ty {\k16}a {\k24}week 
+Dialogue: 1,0:01:31.97,0:01:35.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Still, {\k16}I {\k32}stay {\k40}close {\k16}to {\k16}the {\k40}heat 
+Dialogue: 1,0:01:34.21,0:01:37.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k8}e{\k16}ven {\k16}when {\k16}I {\k16}was {\k32}close {\k16}to {\k16}de{\k24}feat 
+Dialogue: 1,0:01:36.14,0:01:38.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}rose {\k16}to {\k16}my {\k40}feet 
+Dialogue: 1,0:01:37.42,0:01:40.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}My {\k32}life’s {\k12}like {\k12}a {\k32}sound{\k32}track {\k16}I {\k24}wrote {\k16}to {\k16}the {\k16}beat 
+Dialogue: 1,0:01:39.75,0:01:42.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Treat {\k32}rap {\k32}like {\k16}Ca{\k16}li {\k16}weed 
+Dialogue: 1,0:01:41.27,0:01:43.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k36}smoke {\k16}till {\k16}I {\k48}sleep 
+Dialogue: 1,0:01:42.64,0:01:46.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wake {\k16}up {\k16}in {\k16}the {\k24}A.{\k24}M., {\k20}com{\k32}pose {\k12}a {\k72}beat 
+Dialogue: 1,0:01:45.36,0:01:48.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k24}bring {\k24}the {\k12}fi{\k12}re {\k16}till {\k16}you’re {\k20}soa{\k20}kin’ {\k16}in {\k16}your {\k56}seat 
+Dialogue: 1,0:01:47.93,0:01:50.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}It’s {\k16}not {\k16}a {\k32}fluke, {\k16}it’s {\k16}been {\k32}tried, {\k16}I’m {\k16}the {\k20}truth 
+Dialogue: 1,0:01:50.02,0:01:51.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Since {\k20}“Turn {\k12}Out {\k16}the {\k24}Lights” 
+Dialogue: 1,0:01:51.06,0:01:54.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}From {\k16}the {\k24}World {\k40}Class {\k16}Wrec{\k16}kin’ {\k60}Cru 
+Dialogue: 1,0:01:53.14,0:01:56.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’m {\k40}still {\k16}at {\k32}it, {\k24}af{\k16}ter {\k24}ma{\k16}the{\k16}ma{\k64}tics 
+Dialogue: 1,0:01:55.95,0:01:59.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}the {\k16}home {\k16}of {\k32}drive-{\k40}bys {\k16}and {\k24}ak-{\k24}ma{\k32}tics 
+Dialogue: 1,0:01:58.36,0:02:01.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Swap {\k40}meets, {\k20}stic{\k20}ky {\k32}green, {\k24}and {\k24}bad {\k24}traf{\k24}fic 
+Dialogue: 1,0:02:00.93,0:02:05.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k24}dip {\k32}through {\k16}then {\k16}I {\k24}give {\k40}you {\k24}D.{\k24}R.{\k120}E. 
+Dialogue: 1,0:02:02.69,0:02:06.58,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Dialogue: 1,0:02:05.34,0:02:07.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Still 
+Dialogue: 1,0:02:05.90,0:02:10.79,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Dialogue: 1,0:02:07.90,0:02:11.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k40}beat 
+Dialogue: 1,0:02:10.63,0:02:15.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k120}E. 
+Dialogue: 1,0:02:13.00,0:02:16.89,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Dialogue: 1,0:02:15.60,0:02:17.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Still 
+Dialogue: 1,0:02:16.25,0:02:21.14,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Dialogue: 1,0:02:18.17,0:02:21.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k40}beat 
+Dialogue: 1,0:02:20.90,0:02:24.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k32}E. 
+Dialogue: 1,0:02:24.03,0:02:26.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It {\k32}ain’t {\k12}no{\k28}thin’ {\k16}but {\k24}more {\k24}hot {\k40}shit 
+Dialogue: 1,0:02:26.03,0:02:29.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}A{\k12}no{\k16}ther {\k20}clas{\k16}sic {\k32}C{\k24}D {\k16}for {\k32}y’all {\k8}to {\k48}vibe {\k16}with 
+Dialogue: 1,0:02:28.60,0:02:32.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Whe{\k12}ther {\k16}you’re {\k16}coo{\k20}lin’ {\k12}on {\k16}a {\k24}cor{\k16}ner {\k24}wit’ {\k24}your {\k32}fly {\k48}bitch 
+Dialogue: 1,0:02:31.13,0:02:32.37,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Bi{\k8}atch 
+Dialogue: 1,0:02:31.41,0:02:34.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Laid {\k24}back {\k12}in {\k12}the {\k64}shack, {\k24}play {\k24}this {\k24}track 
+Dialogue: 1,0:02:31.41,0:02:35.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Laid {\k24}back {\k12}in {\k12}the {\k64}shack, {\k24}play {\k24}this {\k120}track 
+Dialogue: 1,0:02:33.57,0:02:37.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’m {\k16}re{\k12}pre{\k20}sen{\k16}tin’ {\k16}for {\k16}the {\k24}gangs{\k16}ters {\k12}all {\k8}a{\k36}cross {\k16}the {\k28}world 
+Dialogue: 1,0:02:36.14,0:02:38.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Still 
+Dialogue: 1,0:02:36.78,0:02:41.67,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Dialogue: 1,0:02:38.63,0:02:40.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’ll {\k32}break {\k16}your {\k40}neck 
+Dialogue: 1,0:02:39.75,0:02:42.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Damn {\k16}near {\k16}put {\k16}your {\k32}face {\k16}in {\k16}your {\k24}lap 
+Dialogue: 1,0:02:41.43,0:02:45.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Niggas {\k16}try {\k16}to {\k16}be {\k16}the {\k32}king, {\k16}but {\k16}the {\k32}ace {\k16}is {\k120}back 
+Dialogue: 1,0:02:43.92,0:02:47.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}So {\k24}if {\k24}you {\k24}ain’t {\k32}up {\k24}on {\k92}thangs 
+Dialogue: 1,0:02:46.41,0:02:49.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Dr.{\k24}~{\k32}Dre {\k24}be {\k16}the {\k24}name {\k32}still {\k20}run{\k20}nin’ {\k16}the {\k24}game 
+Dialogue: 1,0:02:47.77,0:02:51.06,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k228}What? 
+Dialogue: 1,0:02:49.05,0:02:52.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Still {\k24}got {\k16}it {\k24}wrapped {\k24}like {\k16}a {\k16}mum{\k32}my 
+Dialogue: 1,0:02:51.38,0:02:55.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Still {\k24}ain’t {\k24}trip{\k16}pin’ {\k24}love {\k16}to {\k24}see {\k40}young {\k32}blacks {\k24}get {\k16}mo{\k8}ney 
+Dialogue: 1,0:02:54.27,0:02:56.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Spend {\k40}time {\k16}out {\k16}the {\k16}hood 
+Dialogue: 1,0:02:55.55,0:02:57.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Take {\k24}they {\k32}moms {\k16}out {\k16}the {\k12}hood 
+Dialogue: 1,0:02:56.83,0:02:59.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Hit {\k16}my {\k24}boys {\k24}off {\k24}with {\k32}jobs 
+Dialogue: 1,0:02:58.36,0:03:00.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No {\k24}more {\k12}li{\k20}vin’ {\k24}hard 
+Dialogue: 1,0:02:59.48,0:03:01.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Bar{\k16}be{\k32}cues {\k16}eve{\k16}ry {\k44}day 
+Dialogue: 1,0:03:01.01,0:03:03.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Dri{\k16}vin’ {\k28}fan{\k20}cy {\k72}cars 
+Dialogue: 1,0:03:01.65,0:03:03.61,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Hey, {\k64}hey 
+Dialogue: 1,0:03:02.69,0:03:06.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Still {\k8}gon{\k16}na {\k24}get {\k32}mine {\k24}re{\k32}gard{\k120}less 
+Dialogue: 1,0:03:03.81,0:03:05.29,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Still 
+Dialogue: 1,0:03:04.37,0:03:08.26,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Dialogue: 1,0:03:07.02,0:03:09.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Still 
+Dialogue: 1,0:03:07.62,0:03:12.51,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Dialogue: 1,0:03:09.59,0:03:13.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k40}beat 
+Dialogue: 1,0:03:12.32,0:03:17.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k120}E. 
+Dialogue: 1,0:03:14.72,0:03:18.61,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Dialogue: 1,0:03:17.29,0:03:19.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Still 
+Dialogue: 1,0:03:17.93,0:03:22.82,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Dialogue: 1,0:03:19.86,0:03:23.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k40}beat 
+Dialogue: 1,0:03:22.58,0:03:27.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k120}E. 
+Dialogue: 1,0:03:24.91,0:03:28.80,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’m {\k16}re{\k16}pre{\k16}sen{\k16}tin’ {\k16}for {\k16}the {\k20}gangs{\k20}ters {\k16}all {\k12}a{\k28}cross {\k16}the {\k64}world 
+Dialogue: 1,0:03:27.56,0:03:29.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Still 
+Dialogue: 1,0:03:28.12,0:03:33.01,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Hit{\k12}tin’ {\k16}them {\k20}cor{\k20}ners {\k12}in {\k16}them {\k16}low-{\k32}low’s, {\k228}girl 
+Dialogue: 1,0:03:30.12,0:03:33.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Still {\k16}ta{\k16}kin’ {\k16}my {\k32}time {\k16}to {\k16}per{\k32}fect {\k16}the {\k40}beat 
+Dialogue: 1,0:03:32.85,0:03:36.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I {\k40}still {\k24}got {\k24}love {\k8}for {\k12}the {\k52}streets, {\k24}it’s {\k16}the {\k20}D.{\k28}R.{\k24}E. 
+Dialogue: 1,0:03:36.38,0:03:40.11,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Right {\k24}back {\k24}up {\k16}in {\k24}ya {\k16}mo{\k16}tha{\k16}fuc{\k24}kin’ {\k72}ass 
+Dialogue: 1,0:03:39.27,0:03:41.95,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}9-{\k32}5 {\k24}plus {\k24}four {\k16}pen{\k56}nies 
+Dialogue: 1,0:03:41.11,0:03:43.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Add {\k16}that {\k24}shit {\k44}up 
+Dialogue: 1,0:03:42.32,0:03:46.36,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}D.{\k24}R.{\k72}E. {\k16}right {\k32}back {\k24}on {\k16}top {\k24}of {\k72}thangs 
+Dialogue: 1,0:03:45.52,0:03:48.05,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Smoke {\k20}some {\k12}wit’ {\k16}your {\k72}dog 
+Dialogue: 1,0:03:47.45,0:03:51.58,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No {\k48}stress, {\k24}no {\k48}seeds, {\k24}no {\k40}stems, {\k24}no {\k80}sticks! 
+Dialogue: 1,0:03:51.14,0:03:54.18,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Some {\k8}of {\k20}that {\k32}real {\k24}stic{\k16}ky-{\k12}ic{\k12}ky-{\k12}ic{\k48}ky 
+Dialogue: 1,0:03:53.63,0:03:55.59,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Ooh {\k64}wee! 
+Dialogue: 1,0:03:54.91,0:03:57.19,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Put {\k16}it {\k20}in {\k12}the {\k64}air 
+Dialogue: 1,0:03:57.08,0:03:59.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Well, {\k12}you’s {\k12}a {\k24}fool, {\k16}D.{\k20}R. 

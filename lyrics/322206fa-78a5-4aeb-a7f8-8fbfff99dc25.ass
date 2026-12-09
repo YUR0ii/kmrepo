@@ -1,0 +1,147 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:29.56,0:00:30.68,Default,,0,0,0,karaoke,{\k22}Good {\k45}and {\k34}bad 
+Comment: 1,0:00:30.70,0:00:32.74,Default,,0,0,0,karaoke,{\k45}I {\k45}swear {\k45}I’ve {\k57}had 
+Comment: 1,0:00:32.75,0:00:35.70,Default,,0,0,0,karaoke,{\k22}Them {\k68}both {\k22}are {\k45}ov{\k45}er{\k45}rat{\k34}ed 
+Comment: 1,0:00:35.72,0:00:38.16,Default,,0,0,0,karaoke,{\k22}But {\k22}is{\k45}n’t {\k142}fun 
+Comment: 1,0:00:39.37,0:00:42.72,Default,,0,0,0,karaoke,{\k22}When {\k22}you {\k45}get {\k68}hold {\k22}of {\k142}one 
+Comment: 1,0:00:44.16,0:00:45.29,Default,,0,0,0,karaoke,{\k22}Some {\k45}go {\k34}bad 
+Comment: 1,0:00:45.30,0:00:47.34,Default,,0,0,0,karaoke,{\k45}And {\k45}some {\k45}come {\k57}back 
+Comment: 1,0:00:47.36,0:00:50.31,Default,,0,0,0,karaoke,{\k22}The {\k45}good {\k45}ones {\k45}all {\k45}get {\k45}tak{\k34}en 
+Comment: 1,0:00:50.32,0:00:52.76,Default,,0,0,0,karaoke,{\k22}I’m {\k22}call{\k22}ing {\k22}your {\k142}bluff 
+Comment: 1,0:00:53.97,0:00:57.33,Default,,0,0,0,karaoke,{\k22}And {\k22}you {\k45}ain’t {\k68}strong {\k22}e{\k142}nough 
+Comment: 1,0:00:58.77,0:01:02.18,Default,,0,0,0,karaoke,{\k45}Wait {\k22}and {\k45}pray {\k45}you’ll {\k22}pick {\k22}~ {\k45}on {\k45}me {\k34}the 
+Comment: 1,0:01:02.19,0:01:05.60,Default,,0,0,0,karaoke,{\k45}Day {\k45}I {\k45}raise {\k45}my {\k22}hand {\k22}~ {\k102}~ 
+Comment: 1,0:01:06.07,0:01:09.48,Default,,0,0,0,karaoke,{\k45}Guess {\k22}that {\k45}I’ve {\k45}been {\k45}blessed {\k45}but {\k45}I’ll {\k34}be 
+Comment: 1,0:01:09.49,0:01:13.25,Default,,0,0,0,karaoke,{\k182}Damned {\k182}~ 
+Comment: 1,0:01:13.37,0:01:17.13,Default,,0,0,0,karaoke,{\k182}Ha{\k182}lo 
+Comment: 1,0:01:17.25,0:01:20.32,Default,,0,0,0,karaoke,{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Comment: 1,0:01:20.68,0:01:22.03,Default,,0,0,0,karaoke,{\k45}Ride {\k22}be{\k57}hind 
+Comment: 1,0:01:22.05,0:01:27.68,Default,,0,0,0,karaoke,{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k45}~ {\k119}~ 
+Comment: 1,0:01:27.98,0:01:31.73,Default,,0,0,0,karaoke,{\k182}Ha{\k182}lo 
+Comment: 1,0:01:31.86,0:01:34.93,Default,,0,0,0,karaoke,{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Comment: 1,0:01:35.28,0:01:36.64,Default,,0,0,0,karaoke,{\k45}Ride {\k22}be{\k57}hind 
+Comment: 1,0:01:36.65,0:01:44.91,Default,,0,0,0,karaoke,{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k182}~ {\k245}~ 
+Comment: 1,0:01:49.89,0:01:51.02,Default,,0,0,0,karaoke,{\k22}Say {\k45}your {\k34}prayers 
+Comment: 1,0:01:51.03,0:01:53.07,Default,,0,0,0,karaoke,{\k45}When {\k45}you {\k45}get {\k57}scared 
+Comment: 1,0:01:53.08,0:01:56.04,Default,,0,0,0,karaoke,{\k22}And {\k45}pray {\k45}you’re {\k45}gon{\k45}na {\k45}make {\k34}it 
+Comment: 1,0:01:56.05,0:01:58.49,Default,,0,0,0,karaoke,{\k22}And {\k22}then {\k45}we’re {\k142}done 
+Comment: 1,0:01:59.93,0:02:03.06,Default,,0,0,0,karaoke,{\k22}You {\k45}keep {\k68}fuck{\k22}ing {\k142}up 
+Comment: 1,0:02:04.50,0:02:05.62,Default,,0,0,0,karaoke,{\k22}One {\k45}day {\k34}soon 
+Comment: 1,0:02:05.64,0:02:07.68,Default,,0,0,0,karaoke,{\k45}I’ll {\k45}dis{\k45}a{\k57}ppear 
+Comment: 1,0:02:07.69,0:02:10.87,Default,,0,0,0,karaoke,{\k22}And {\k45}if {\k45}you’ll {\k45}come {\k45}I’ll {\k45}take {\k57}you 
+Comment: 1,0:02:10.89,0:02:13.10,Default,,0,0,0,karaoke,{\k22}Some{\k22}where {\k22}to {\k142}go 
+Comment: 1,0:02:14.31,0:02:17.66,Default,,0,0,0,karaoke,{\k22}To {\k22}keep {\k45}from {\k68}grow{\k22}ing {\k142}old 
+Comment: 1,0:02:19.10,0:02:22.51,Default,,0,0,0,karaoke,{\k45}Wait {\k22}and {\k45}pray {\k45}you’ll {\k22}pick {\k22}~ {\k45}on {\k45}me {\k34}the 
+Comment: 1,0:02:22.53,0:02:25.93,Default,,0,0,0,karaoke,{\k45}Day {\k45}I {\k45}raise {\k45}my {\k22}hand {\k22}~ {\k102}~ 
+Comment: 1,0:02:26.41,0:02:29.81,Default,,0,0,0,karaoke,{\k45}Guess {\k22}that {\k45}I’ve {\k45}been {\k45}blessed {\k45}but {\k45}I’ll {\k34}be 
+Comment: 1,0:02:29.83,0:02:33.58,Default,,0,0,0,karaoke,{\k182}Damned {\k182}~ 
+Comment: 1,0:02:33.71,0:02:37.46,Default,,0,0,0,karaoke,{\k182}Ha{\k182}lo 
+Comment: 1,0:02:37.59,0:02:40.66,Default,,0,0,0,karaoke,{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Comment: 1,0:02:41.01,0:02:42.37,Default,,0,0,0,karaoke,{\k45}Ride {\k22}be{\k57}hind 
+Comment: 1,0:02:42.38,0:02:48.02,Default,,0,0,0,karaoke,{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k45}~ {\k119}~ 
+Comment: 1,0:02:48.31,0:02:52.07,Default,,0,0,0,karaoke,{\k182}Ha{\k182}lo 
+Comment: 1,0:02:52.19,0:02:55.26,Default,,0,0,0,karaoke,{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Comment: 1,0:02:55.62,0:02:56.97,Default,,0,0,0,karaoke,{\k45}Ride {\k22}be{\k57}hind 
+Comment: 1,0:02:56.99,0:03:02.22,Default,,0,0,0,karaoke,{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k125}~ 
+Comment: 1,0:03:02.69,0:03:05.87,Default,,0,0,0,karaoke,{\k22}Oh {\k159}~ {\k125}~ 
+Comment: 1,0:03:06.34,0:03:09.53,Default,,0,0,0,karaoke,{\k22}Oh {\k159}~ {\k125}~ 
+Comment: 1,0:03:10.00,0:03:13.18,Default,,0,0,0,karaoke,{\k22}Oh {\k159}~ {\k125}~ 
+Comment: 1,0:03:13.88,0:03:15.23,Default,,0,0,0,karaoke,{\k22}Dis{\k45}a{\k57}ppear 
+Comment: 1,0:03:15.25,0:03:17.51,Default,,0,0,0,karaoke,{\k22}The {\k45}light {\k45}is {\k45}fad{\k57}ing 
+Comment: 1,0:03:17.53,0:03:18.65,Default,,0,0,0,karaoke,{\k22}Dis{\k45}a{\k34}ppear 
+Comment: 1,0:03:18.67,0:03:21.11,Default,,0,0,0,karaoke,{\k45}Out{\k45}side {\k45}the {\k22}rage {\k74}~ 
+Comment: 1,0:03:21.18,0:03:22.53,Default,,0,0,0,karaoke,{\k22}Dis{\k45}a{\k57}ppear 
+Comment: 1,0:03:22.55,0:03:24.82,Default,,0,0,0,karaoke,{\k22}I’m {\k45}tired {\k45}of {\k45}wait{\k57}ing 
+Comment: 1,0:03:24.83,0:03:26.19,Default,,0,0,0,karaoke,{\k22}Dis{\k45}a{\k57}ppear 
+Comment: 1,0:03:26.20,0:03:35.83,Default,,0,0,0,karaoke,{\k22}Be{\k68}fore {\k22}we {\k68}get {\k22}a{\k205}way {\k182}~ {\k359}~ 
+Comment: 1,0:03:57.69,0:04:01.45,Default,,0,0,0,karaoke,{\k182}Ha{\k182}lo 
+Comment: 1,0:04:01.57,0:04:04.64,Default,,0,0,0,karaoke,{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Comment: 1,0:04:05.00,0:04:06.35,Default,,0,0,0,karaoke,{\k45}Ride {\k22}be{\k57}hind 
+Comment: 1,0:04:06.37,0:04:12.00,Default,,0,0,0,karaoke,{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k45}~ {\k119}~ 
+Comment: 1,0:04:12.30,0:04:16.05,Default,,0,0,0,karaoke,{\k182}Ha{\k182}lo 
+Comment: 1,0:04:16.18,0:04:19.25,Default,,0,0,0,karaoke,{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Comment: 1,0:04:19.60,0:04:20.96,Default,,0,0,0,karaoke,{\k45}Ride {\k22}be{\k57}hind 
+Comment: 1,0:04:20.97,0:04:26.21,Default,,0,0,0,karaoke,{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k125}~ 
+Comment: 1,0:04:26.68,0:04:29.86,Default,,0,0,0,karaoke,{\k22}Oh {\k159}~ {\k125}~ 
+Comment: 1,0:04:30.33,0:04:33.51,Default,,0,0,0,karaoke,{\k22}Oh {\k159}~ {\k125}~ 
+Comment: 1,0:04:33.98,0:04:38.42,Default,,0,0,0,karaoke,{\k22}Oh {\k159}~ {\k182}~ {\k68}~ 
+Dialogue: 1,0:00:28.66,0:00:30.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Good {\k45}and {\k34}bad 
+Dialogue: 1,0:00:29.80,0:00:32.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I {\k45}swear {\k45}I’ve {\k57}had 
+Dialogue: 1,0:00:31.85,0:00:35.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Them {\k68}both {\k22}are {\k45}ov{\k45}er{\k45}rat{\k34}ed 
+Dialogue: 1,0:00:34.82,0:00:38.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}is{\k45}n’t {\k142}fun 
+Dialogue: 1,0:00:38.47,0:00:42.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k22}you {\k45}get {\k68}hold {\k22}of {\k142}one 
+Dialogue: 1,0:00:43.26,0:00:45.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Some {\k45}go {\k34}bad 
+Dialogue: 1,0:00:44.40,0:00:47.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}And {\k45}some {\k45}come {\k57}back 
+Dialogue: 1,0:00:46.46,0:00:50.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k45}good {\k45}ones {\k45}all {\k45}get {\k45}tak{\k34}en 
+Dialogue: 1,0:00:49.42,0:00:52.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}call{\k22}ing {\k22}your {\k142}bluff 
+Dialogue: 1,0:00:53.07,0:00:57.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}you {\k45}ain’t {\k68}strong {\k22}e{\k142}nough 
+Dialogue: 1,0:00:57.87,0:01:02.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Wait {\k22}and {\k45}pray {\k45}you’ll {\k22}pick {\k22}~ {\k45}on {\k45}me {\k34}the 
+Dialogue: 1,0:01:01.29,0:01:05.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Day {\k45}I {\k45}raise {\k45}my {\k22}hand {\k22}~ {\k102}~ 
+Dialogue: 1,0:01:05.17,0:01:09.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Guess {\k22}that {\k45}I’ve {\k45}been {\k45}blessed {\k45}but {\k45}I’ll {\k34}be 
+Dialogue: 1,0:01:08.59,0:01:13.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}Damned {\k182}~ 
+Dialogue: 1,0:01:12.47,0:01:17.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}Ha{\k182}lo 
+Dialogue: 1,0:01:16.35,0:01:20.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Dialogue: 1,0:01:19.78,0:01:22.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ride {\k22}be{\k57}hind 
+Dialogue: 1,0:01:21.15,0:01:27.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k45}~ {\k119}~ 
+Dialogue: 1,0:01:27.08,0:01:31.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}Ha{\k182}lo 
+Dialogue: 1,0:01:30.96,0:01:34.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Dialogue: 1,0:01:34.38,0:01:36.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ride {\k22}be{\k57}hind 
+Dialogue: 1,0:01:35.75,0:01:44.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k182}~ {\k245}~ 
+Dialogue: 1,0:01:48.99,0:01:51.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Say {\k45}your {\k34}prayers 
+Dialogue: 1,0:01:50.13,0:01:53.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}When {\k45}you {\k45}get {\k57}scared 
+Dialogue: 1,0:01:52.18,0:01:56.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k45}pray {\k45}you’re {\k45}gon{\k45}na {\k45}make {\k34}it 
+Dialogue: 1,0:01:55.15,0:01:58.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}then {\k45}we’re {\k142}done 
+Dialogue: 1,0:01:59.03,0:02:03.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k45}keep {\k68}fuck{\k22}ing {\k142}up 
+Dialogue: 1,0:02:03.60,0:02:05.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}One {\k45}day {\k34}soon 
+Dialogue: 1,0:02:04.74,0:02:07.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I’ll {\k45}dis{\k45}a{\k57}ppear 
+Dialogue: 1,0:02:06.79,0:02:10.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k45}if {\k45}you’ll {\k45}come {\k45}I’ll {\k45}take {\k57}you 
+Dialogue: 1,0:02:09.99,0:02:13.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Some{\k22}where {\k22}to {\k142}go 
+Dialogue: 1,0:02:13.41,0:02:17.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k22}keep {\k45}from {\k68}grow{\k22}ing {\k142}old 
+Dialogue: 1,0:02:18.20,0:02:22.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Wait {\k22}and {\k45}pray {\k45}you’ll {\k22}pick {\k22}~ {\k45}on {\k45}me {\k34}the 
+Dialogue: 1,0:02:21.63,0:02:25.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Day {\k45}I {\k45}raise {\k45}my {\k22}hand {\k22}~ {\k102}~ 
+Dialogue: 1,0:02:25.51,0:02:29.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Guess {\k22}that {\k45}I’ve {\k45}been {\k45}blessed {\k45}but {\k45}I’ll {\k34}be 
+Dialogue: 1,0:02:28.93,0:02:33.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}Damned {\k182}~ 
+Dialogue: 1,0:02:32.81,0:02:37.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}Ha{\k182}lo 
+Dialogue: 1,0:02:36.69,0:02:40.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Dialogue: 1,0:02:40.11,0:02:42.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ride {\k22}be{\k57}hind 
+Dialogue: 1,0:02:41.48,0:02:48.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k45}~ {\k119}~ 
+Dialogue: 1,0:02:47.41,0:02:52.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}Ha{\k182}lo 
+Dialogue: 1,0:02:51.29,0:02:55.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Dialogue: 1,0:02:54.72,0:02:56.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ride {\k22}be{\k57}hind 
+Dialogue: 1,0:02:56.09,0:03:02.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k125}~ 
+Dialogue: 1,0:03:01.79,0:03:05.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh {\k159}~ {\k125}~ 
+Dialogue: 1,0:03:05.44,0:03:09.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh {\k159}~ {\k125}~ 
+Dialogue: 1,0:03:09.10,0:03:13.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh {\k159}~ {\k125}~ 
+Dialogue: 1,0:03:12.98,0:03:15.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Dis{\k45}a{\k57}ppear 
+Dialogue: 1,0:03:14.35,0:03:17.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k45}light {\k45}is {\k45}fad{\k57}ing 
+Dialogue: 1,0:03:16.63,0:03:18.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Dis{\k45}a{\k34}ppear 
+Dialogue: 1,0:03:17.77,0:03:21.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Out{\k45}side {\k45}the {\k22}rage {\k74}~ 
+Dialogue: 1,0:03:20.28,0:03:22.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Dis{\k45}a{\k57}ppear 
+Dialogue: 1,0:03:21.65,0:03:24.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k45}tired {\k45}of {\k45}wait{\k57}ing 
+Dialogue: 1,0:03:23.93,0:03:26.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Dis{\k45}a{\k57}ppear 
+Dialogue: 1,0:03:25.30,0:03:35.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be{\k68}fore {\k22}we {\k68}get {\k22}a{\k205}way {\k182}~ {\k359}~ 
+Dialogue: 1,0:03:56.79,0:04:01.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}Ha{\k182}lo 
+Dialogue: 1,0:04:00.67,0:04:04.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Dialogue: 1,0:04:04.10,0:04:06.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ride {\k22}be{\k57}hind 
+Dialogue: 1,0:04:05.47,0:04:12.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k45}~ {\k119}~ 
+Dialogue: 1,0:04:11.40,0:04:16.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}Ha{\k182}lo 
+Dialogue: 1,0:04:15.28,0:04:19.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}God {\k22}on{\k22}~{\k45}ly {\k45}knows {\k11}~ {\k102}~ 
+Dialogue: 1,0:04:18.70,0:04:20.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ride {\k22}be{\k57}hind 
+Dialogue: 1,0:04:20.07,0:04:26.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Me {\k68}ev{\k22}ery{\k45}where {\k45}I {\k22}go {\k159}~ {\k125}~ 
+Dialogue: 1,0:04:25.78,0:04:29.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh {\k159}~ {\k125}~ 
+Dialogue: 1,0:04:29.43,0:04:33.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh {\k159}~ {\k125}~ 
+Dialogue: 1,0:04:33.08,0:04:38.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh {\k159}~ {\k182}~ {\k68}~ 

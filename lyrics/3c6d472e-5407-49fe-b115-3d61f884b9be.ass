@@ -1,0 +1,55 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:06.29,0:01:13.26,Default,,0,0,0,karaoke,{\k87}There’s {\k75}no {\k87}time {\k87}to {\k87}keep {\k100}it {\k162}low 
+Comment: 1,0:01:13.29,0:01:19.76,Default,,0,0,0,karaoke,{\k87}I’ve {\k100}been {\k87}deaf {\k87}now {\k87}I {\k87}want {\k100}noise 
+Comment: 1,0:01:19.79,0:01:27.26,Default,,0,0,0,karaoke,{\k25}You {\k37}stay {\k300}down {\k25}But {\k37}I {\k62}won’t {\k87}be {\k162}quiet 
+Comment: 1,0:01:27.29,0:01:34.26,Default,,0,0,0,karaoke,{\k37}I’ll {\k100}ham{\k87}mer {\k100}on {\k75}un{\k75}til {\k75}you {\k137}fight 
+Comment: 1,0:01:34.29,0:01:40.26,Default,,0,0,0,karaoke,{\k25}Lo{\k37}ud {\k262}love {\k37}Lo{\k50}ud {\k175}love 
+Comment: 1,0:01:41.16,0:01:49.01,Default,,0,0,0,karaoke,{\k37}Lo{\k50}u{\k37}d {\k237}love {\k37}Lo{\k25}ud {\k350}love 
+Comment: 1,0:01:50.16,0:02:05.14,Default,,0,0,0,karaoke,{\k112}Ham{\k112}mer {\k275}on {\k37}Till {\k37}you {\k37}fi{\k325}ght{\k550}~ 
+Comment: 1,0:02:10.16,0:02:17.14,Default,,0,0,0,karaoke,{\k87}If {\k100}you’ve {\k75}got {\k87}some {\k100}time {\k87}to {\k150}kill 
+Comment: 1,0:02:17.16,0:02:23.76,Default,,0,0,0,karaoke,{\k100}Slow {\k87}re{\k87}sis{\k87}tance {\k112}wins {\k75}the {\k100}war 
+Comment: 1,0:02:23.79,0:02:26.64,Default,,0,0,0,karaoke,{\k25}Well {\k25}I {\k12}kn{\k212}ow 
+Comment: 1,0:02:26.79,0:02:31.26,Default,,0,0,0,karaoke,{\k50}Yea {\k50}but {\k75}that’s {\k112}nowayta{\k150}go 
+Comment: 1,0:02:31.29,0:02:38.39,Default,,0,0,0,karaoke,{\k50}You {\k137}can’t {\k37}re{\k137}sist {\k87}the {\k50}lou{\k50}der {\k150}pull 
+Comment: 1,0:02:38.41,0:02:44.14,Default,,0,0,0,karaoke,{\k37}Lo{\k25}ud {\k212}love {\k50}Yea {\k62}loud {\k175}love 
+Comment: 1,0:02:44.29,0:02:52.89,Default,,0,0,0,karaoke,{\k50}Lo{\k75}~{\k112}ud {\k200}love {\k62}Lo{\k50}ud {\k137}love {\k162}Yea 
+Comment: 1,0:02:54.16,0:03:09.89,Default,,0,0,0,karaoke,{\k112}Can’t {\k62}re{\k287}sist {\k37}lo{\k37}ud{\k50}er {\k275}pull{\k87}~{\k612}~ 
+Comment: 1,0:04:13.66,0:04:16.39,Default,,0,0,0,karaoke,{\k25}Well {\k37}that’s {\k25}ri{\k175}ght 
+Comment: 1,0:04:17.16,0:04:21.14,Default,,0,0,0,karaoke,{\k37}I {\k37}want {\k37}some{\k50}thin {\k37}to {\k50}ex{\k137}plode 
+Comment: 1,0:04:21.16,0:04:27.64,Default,,0,0,0,karaoke,{\k75}I’ve {\k75}been {\k100}deaf {\k87}now {\k100}I {\k75}want {\k125}noise 
+Comment: 1,0:04:27.66,0:04:33.70,Default,,0,0,0,karaoke,{\k87}Loud {\k62}lo{\k162}ve {\k62}Yea {\k37}lo{\k25}ud {\k156}love 
+Comment: 1,0:04:33.79,0:04:41.89,Default,,0,0,0,karaoke,{\k125}Loud {\k75}lo{\k37}v{\k137}e {\k37}Well {\k62}loud{\k162}love{\k100}~{\k62}~ 
+Dialogue: 1,0:01:05.39,0:01:13.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}There’s {\k75}no {\k87}time {\k87}to {\k87}keep {\k100}it {\k162}low 
+Dialogue: 1,0:01:12.39,0:01:19.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}I’ve {\k100}been {\k87}deaf {\k87}now {\k87}I {\k87}want {\k100}noise 
+Dialogue: 1,0:01:18.89,0:01:27.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k37}stay {\k300}down {\k25}But {\k37}I {\k62}won’t {\k87}be {\k162}quiet 
+Dialogue: 1,0:01:26.39,0:01:34.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I’ll {\k100}ham{\k87}mer {\k100}on {\k75}un{\k75}til {\k75}you {\k137}fight 
+Dialogue: 1,0:01:33.39,0:01:40.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Lo{\k37}ud {\k262}love {\k37}Lo{\k50}ud {\k175}love 
+Dialogue: 1,0:01:40.26,0:01:49.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Lo{\k50}u{\k37}d {\k237}love {\k37}Lo{\k25}ud {\k350}love 
+Dialogue: 1,0:01:49.26,0:02:05.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Ham{\k112}mer {\k275}on {\k37}Till {\k37}you {\k37}fi{\k325}ght{\k550}~ 
+Dialogue: 1,0:02:09.26,0:02:17.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}If {\k100}you’ve {\k75}got {\k87}some {\k100}time {\k87}to {\k150}kill 
+Dialogue: 1,0:02:16.26,0:02:23.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}Slow {\k87}re{\k87}sis{\k87}tance {\k112}wins {\k75}the {\k100}war 
+Dialogue: 1,0:02:22.89,0:02:26.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Well {\k25}I {\k12}kn{\k212}ow 
+Dialogue: 1,0:02:25.89,0:02:31.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Yea {\k50}but {\k75}that’s {\k112}nowayta{\k150}go 
+Dialogue: 1,0:02:30.39,0:02:38.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}You {\k137}can’t {\k37}re{\k137}sist {\k87}the {\k50}lou{\k50}der {\k150}pull 
+Dialogue: 1,0:02:37.51,0:02:44.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Lo{\k25}ud {\k212}love {\k50}Yea {\k62}loud {\k175}love 
+Dialogue: 1,0:02:43.39,0:02:52.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Lo{\k75}~{\k112}ud {\k200}love {\k62}Lo{\k50}ud {\k137}love {\k162}Yea 
+Dialogue: 1,0:02:53.26,0:03:09.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Can’t {\k62}re{\k287}sist {\k37}lo{\k37}ud{\k50}er {\k275}pull{\k87}~{\k612}~ 
+Dialogue: 1,0:04:12.76,0:04:16.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Well {\k37}that’s {\k25}ri{\k175}ght 
+Dialogue: 1,0:04:16.26,0:04:21.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}want {\k37}some{\k50}thin {\k37}to {\k50}ex{\k137}plode 
+Dialogue: 1,0:04:20.26,0:04:27.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}I’ve {\k75}been {\k100}deaf {\k87}now {\k100}I {\k75}want {\k125}noise 
+Dialogue: 1,0:04:26.76,0:04:33.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Loud {\k62}lo{\k162}ve {\k62}Yea {\k37}lo{\k25}ud {\k156}love 
+Dialogue: 1,0:04:32.89,0:04:41.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k125}Loud {\k75}lo{\k37}v{\k137}e {\k37}Well {\k62}loud{\k162}love{\k100}~{\k62}~ 

@@ -1,0 +1,89 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:10.10,0:00:14.65,Default,,0,0,0,karaoke,{\k15}Stand{\k15}ing {\k38}in {\k15}the {\k178}rain {\k15}with {\k26}his {\k34}head {\k34}hung {\k72}low 
+Comment: 1,0:00:15.84,0:00:19.98,Default,,0,0,0,karaoke,{\k19}Could{\k15}n’t {\k15}get {\k22}a {\k15}tick{\k137}et {\k15}it {\k15}was {\k19}a {\k30}sold {\k41}out {\k57}show 
+Comment: 1,0:00:20.98,0:00:25.73,Default,,0,0,0,karaoke,{\k19}Heard {\k11}the {\k41}roar {\k11}of {\k19}the {\k152}crowd {\k19}he {\k19}could {\k22}pic{\k22}ture {\k19}the {\k106}scene 
+Comment: 1,0:00:26.43,0:00:31.25,Default,,0,0,0,karaoke,{\k19}Put {\k15}his {\k30}ear {\k19}to {\k19}the {\k148}wall {\k15}then {\k15}like {\k22}a {\k30}dis{\k15}tant{\k22}~ {\k98}scream 
+Comment: 1,0:00:31.64,0:00:36.58,Default,,0,0,0,karaoke,{\k15}He {\k34}heard {\k34}one {\k19}gui{\k175}tar {\k41}just {\k34}blew {\k19}him {\k19}a{\k91}way 
+Comment: 1,0:00:37.13,0:00:42.10,Default,,0,0,0,karaoke,{\k11}He {\k34}saw {\k34}stars {\k19}in {\k15}his {\k167}eyes {\k19}and {\k15}the {\k19}ver{\k15}y {\k30}next {\k106}day 
+Comment: 1,0:00:42.61,0:00:47.62,Default,,0,0,0,karaoke,{\k19}Bought {\k15}a {\k19}beat {\k53}up {\k68}six {\k95}string {\k19}in {\k19}a {\k15}sec{\k19}ond{\k34}hand {\k114}store 
+Comment: 1,0:00:48.09,0:00:52.91,Default,,0,0,0,karaoke,{\k15}Did{\k19}n’t {\k30}know {\k19}how {\k19}to {\k19}play {\k137}it {\k11}but {\k15}he {\k34}knew{\k19}~{\k15}~ {\k19}for {\k98}sure 
+Comment: 1,0:00:53.50,0:00:58.66,Default,,0,0,0,karaoke,{\k34}That {\k34}one {\k19}gui{\k186}tar {\k38}felt {\k34}good {\k19}in {\k15}his {\k64}hands{\k60}~ 
+Comment: 1,0:00:59.28,0:01:03.68,Default,,0,0,0,karaoke,{\k30}Didn’t {\k34}take {\k175}long {\k15}to {\k26}un{\k22}~ {\k22}der{\k102}stand 
+Comment: 1,0:01:04.31,0:01:09.51,Default,,0,0,0,karaoke,{\k38}Just {\k34}one {\k15}gui{\k182}tar {\k34}slung {\k38}way{\k26}~ {\k41}down {\k98}low 
+Comment: 1,0:01:09.68,0:01:14.42,Default,,0,0,0,karaoke,{\k34}Was {\k34}one {\k38}way {\k19}tick{\k137}et {\k19}on{\k19}ly {\k26}one {\k19}way {\k19}to {\k98}go 
+Comment: 1,0:01:15.12,0:01:19.64,Default,,0,0,0,karaoke,{\k30}So {\k38}he {\k15}start{\k19}ed {\k22}rock{\k144}in’ {\k34}ain’t {\k19}nev{\k15}er {\k15}gon{\k19}na {\k68}stop 
+Comment: 1,0:01:20.45,0:01:26.07,Default,,0,0,0,karaoke,{\k11}Got{\k22}ta {\k30}keep {\k38}on {\k30}rock{\k129}in’ {\k34}some{\k15}day {\k19}he’s {\k19}gon{\k15}na {\k34}make {\k38}it {\k30}to {\k19}the {\k64}top 
+Comment: 1,0:01:26.28,0:01:30.37,Default,,0,0,0,karaoke,{\k19}And {\k11}be {\k19}a {\k72}juke {\k64}box {\k38}he{\k175}ro 
+Comment: 1,0:01:31.99,0:01:35.40,Default,,0,0,0,karaoke,{\k19}He’s {\k15}a {\k72}juke {\k68}box {\k38}he{\k118}ro 
+Comment: 1,0:01:36.71,0:01:39.74,Default,,0,0,0,karaoke,{\k19}He {\k34}took {\k34}one {\k19}gui{\k186}tar 
+Comment: 1,0:01:42.46,0:01:50.70,Default,,0,0,0,karaoke,{\k34}Juke {\k34}box {\k34}he{\k30}~ {\k144}ro {\k30}he’ll {\k22}come {\k15}a{\k140}live {\k19}to{\k308}night 
+Comment: 1,0:01:58.98,0:02:03.91,Default,,0,0,0,karaoke,{\k19}In {\k15}a {\k15}town {\k22}with{\k15}out {\k7}a {\k171}name {\k19}in {\k15}a {\k22}heav{\k15}y {\k38}down{\k53}pour{\k53}~ 
+Comment: 1,0:02:04.42,0:02:09.17,Default,,0,0,0,karaoke,{\k15}Thought {\k15}he {\k15}passed {\k11}his {\k45}own {\k19}shad{\k148}ow {\k15}by {\k19}the {\k34}back{\k38}stage {\k22}door{\k64}~ 
+Comment: 1,0:02:09.83,0:02:14.76,Default,,0,0,0,karaoke,{\k19}Like {\k15}a {\k34}trip {\k19}through {\k19}the {\k152}past {\k15}to {\k34}that {\k30}day {\k26}in {\k11}the {\k106}rain 
+Comment: 1,0:02:15.12,0:02:20.25,Default,,0,0,0,karaoke,{\k11}And {\k38}that {\k34}one {\k19}gui{\k186}tar {\k19}made {\k19}his {\k30}whole {\k34}life {\k110}change 
+Comment: 1,0:02:20.68,0:02:25.27,Default,,0,0,0,karaoke,{\k19}Now {\k19}he {\k15}needs {\k15}to {\k15}keep {\k15}on {\k26}rock{\k167}in’ {\k15}he {\k30}just {\k38}can’t {\k72}stop 
+Comment: 1,0:02:26.05,0:02:31.63,Default,,0,0,0,karaoke,{\k15}Got{\k22}ta {\k30}keep {\k34}on {\k30}rock{\k133}in’ {\k34}that {\k34}boy {\k34}has {\k34}got {\k34}to {\k22}stay {\k26}on {\k60}top 
+Comment: 1,0:02:31.87,0:02:35.93,Default,,0,0,0,karaoke,{\k15}And {\k15}be {\k15}a {\k72}juke {\k64}box {\k38}he{\k175}ro 
+Comment: 1,0:02:37.51,0:02:40.92,Default,,0,0,0,karaoke,{\k19}He’s {\k15}a {\k72}juke {\k64}box {\k38}he{\k121}ro 
+Comment: 1,0:02:42.38,0:02:46.40,Default,,0,0,0,karaoke,{\k102}Yeah {\k72}juke {\k64}box {\k34}he{\k118}ro 
+Comment: 1,0:02:47.79,0:02:56.79,Default,,0,0,0,karaoke,{\k15}With {\k34}that {\k30}one {\k15}gui{\k102}tar{\k91}~ {\k30}he’ll {\k19}come {\k19}a{\k201}live {\k22}come {\k15}a{\k38}live {\k15}to{\k19}night{\k220}~ 
+Comment: 1,0:03:24.22,0:03:29.65,Default,,0,0,0,karaoke,{\k110}Yeah {\k19}you {\k15}got{\k19}ta {\k19}keep {\k11}on {\k22}rock{\k163}in’ {\k11}he {\k34}just {\k38}can’t {\k68}stop 
+Comment: 1,0:03:30.50,0:03:36.12,Default,,0,0,0,karaoke,{\k15}Got{\k19}ta {\k30}keep {\k34}on {\k34}rock{\k129}in’ {\k34}that {\k34}boy {\k30}has {\k34}got {\k38}to {\k19}play {\k26}on {\k72}top 
+Comment: 1,0:03:36.17,0:03:40.46,Default,,0,0,0,karaoke,{\k19}And {\k15}be {\k19}a {\k68}juke {\k64}box {\k38}he{\k194}ro 
+Comment: 1,0:03:41.81,0:03:45.49,Default,,0,0,0,karaoke,{\k22}He’s {\k15}a {\k72}juke {\k64}box {\k38}he{\k144}ro 
+Comment: 1,0:03:46.64,0:03:52.64,Default,,0,0,0,karaoke,{\k34}Just {\k34}one {\k26}gui{\k98}tar{\k156}~ {\k41}put {\k68}stars {\k19}in {\k30}his {\k79}eyes 
+Comment: 1,0:03:52.62,0:03:56.98,Default,,0,0,0,karaoke,{\k19}Now {\k15}he’s {\k19}just {\k15}a {\k68}juke {\k72}box {\k30}he{\k186}ro 
+Comment: 1,0:03:58.79,0:04:06.05,Default,,0,0,0,karaoke,{\k72}Juke {\k72}box {\k34}he{\k274}ro {\k34}juke {\k34}box {\k38}he{\k45}~ {\k110}ro 
+Comment: 1,0:04:06.06,0:04:09.74,Default,,0,0,0,karaoke,{\k34}He’s {\k38}got {\k34}stars{\k30}~ {\k41}in {\k26}his {\k34}eyes{\k26}~{\k91}~ 
+Comment: 1,0:04:09.79,0:04:16.70,Default,,0,0,0,karaoke,{\k140}Stars {\k72}in {\k34}his{\k34}~ {\k399}eyes 
+Dialogue: 1,0:00:09.20,0:00:14.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Stand{\k15}ing {\k38}in {\k15}the {\k178}rain {\k15}with {\k26}his {\k34}head {\k34}hung {\k72}low 
+Dialogue: 1,0:00:14.94,0:00:19.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Could{\k15}n’t {\k15}get {\k22}a {\k15}tick{\k137}et {\k15}it {\k15}was {\k19}a {\k30}sold {\k41}out {\k57}show 
+Dialogue: 1,0:00:20.08,0:00:25.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Heard {\k11}the {\k41}roar {\k11}of {\k19}the {\k152}crowd {\k19}he {\k19}could {\k22}pic{\k22}ture {\k19}the {\k106}scene 
+Dialogue: 1,0:00:25.53,0:00:31.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Put {\k15}his {\k30}ear {\k19}to {\k19}the {\k148}wall {\k15}then {\k15}like {\k22}a {\k30}dis{\k15}tant{\k22}~ {\k98}scream 
+Dialogue: 1,0:00:30.74,0:00:36.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}He {\k34}heard {\k34}one {\k19}gui{\k175}tar {\k41}just {\k34}blew {\k19}him {\k19}a{\k91}way 
+Dialogue: 1,0:00:36.23,0:00:42.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}He {\k34}saw {\k34}stars {\k19}in {\k15}his {\k167}eyes {\k19}and {\k15}the {\k19}ver{\k15}y {\k30}next {\k106}day 
+Dialogue: 1,0:00:41.71,0:00:47.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Bought {\k15}a {\k19}beat {\k53}up {\k68}six {\k95}string {\k19}in {\k19}a {\k15}sec{\k19}ond{\k34}hand {\k114}store 
+Dialogue: 1,0:00:47.19,0:00:52.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Did{\k19}n’t {\k30}know {\k19}how {\k19}to {\k19}play {\k137}it {\k11}but {\k15}he {\k34}knew{\k19}~{\k15}~ {\k19}for {\k98}sure 
+Dialogue: 1,0:00:52.60,0:00:58.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}That {\k34}one {\k19}gui{\k186}tar {\k38}felt {\k34}good {\k19}in {\k15}his {\k64}hands{\k60}~ 
+Dialogue: 1,0:00:58.38,0:01:03.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Didn’t {\k34}take {\k175}long {\k15}to {\k26}un{\k22}~ {\k22}der{\k102}stand 
+Dialogue: 1,0:01:03.41,0:01:09.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Just {\k34}one {\k15}gui{\k182}tar {\k34}slung {\k38}way{\k26}~ {\k41}down {\k98}low 
+Dialogue: 1,0:01:08.78,0:01:14.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Was {\k34}one {\k38}way {\k19}tick{\k137}et {\k19}on{\k19}ly {\k26}one {\k19}way {\k19}to {\k98}go 
+Dialogue: 1,0:01:14.22,0:01:19.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}So {\k38}he {\k15}start{\k19}ed {\k22}rock{\k144}in’ {\k34}ain’t {\k19}nev{\k15}er {\k15}gon{\k19}na {\k68}stop 
+Dialogue: 1,0:01:19.55,0:01:26.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Got{\k22}ta {\k30}keep {\k38}on {\k30}rock{\k129}in’ {\k34}some{\k15}day {\k19}he’s {\k19}gon{\k15}na {\k34}make {\k38}it {\k30}to {\k19}the {\k64}top 
+Dialogue: 1,0:01:25.38,0:01:30.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k11}be {\k19}a {\k72}juke {\k64}box {\k38}he{\k175}ro 
+Dialogue: 1,0:01:31.09,0:01:35.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}He’s {\k15}a {\k72}juke {\k68}box {\k38}he{\k118}ro 
+Dialogue: 1,0:01:35.81,0:01:39.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}He {\k34}took {\k34}one {\k19}gui{\k186}tar 
+Dialogue: 1,0:01:41.56,0:01:50.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Juke {\k34}box {\k34}he{\k30}~ {\k144}ro {\k30}he’ll {\k22}come {\k15}a{\k140}live {\k19}to{\k308}night 
+Dialogue: 1,0:01:58.08,0:02:03.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}In {\k15}a {\k15}town {\k22}with{\k15}out {\k7}a {\k171}name {\k19}in {\k15}a {\k22}heav{\k15}y {\k38}down{\k53}pour{\k53}~ 
+Dialogue: 1,0:02:03.52,0:02:09.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Thought {\k15}he {\k15}passed {\k11}his {\k45}own {\k19}shad{\k148}ow {\k15}by {\k19}the {\k34}back{\k38}stage {\k22}door{\k64}~ 
+Dialogue: 1,0:02:08.93,0:02:14.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Like {\k15}a {\k34}trip {\k19}through {\k19}the {\k152}past {\k15}to {\k34}that {\k30}day {\k26}in {\k11}the {\k106}rain 
+Dialogue: 1,0:02:14.22,0:02:20.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k38}that {\k34}one {\k19}gui{\k186}tar {\k19}made {\k19}his {\k30}whole {\k34}life {\k110}change 
+Dialogue: 1,0:02:19.78,0:02:25.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Now {\k19}he {\k15}needs {\k15}to {\k15}keep {\k15}on {\k26}rock{\k167}in’ {\k15}he {\k30}just {\k38}can’t {\k72}stop 
+Dialogue: 1,0:02:25.15,0:02:31.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Got{\k22}ta {\k30}keep {\k34}on {\k30}rock{\k133}in’ {\k34}that {\k34}boy {\k34}has {\k34}got {\k34}to {\k22}stay {\k26}on {\k60}top 
+Dialogue: 1,0:02:30.97,0:02:35.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}be {\k15}a {\k72}juke {\k64}box {\k38}he{\k175}ro 
+Dialogue: 1,0:02:36.61,0:02:40.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}He’s {\k15}a {\k72}juke {\k64}box {\k38}he{\k121}ro 
+Dialogue: 1,0:02:41.48,0:02:46.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k102}Yeah {\k72}juke {\k64}box {\k34}he{\k118}ro 
+Dialogue: 1,0:02:46.89,0:02:56.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With {\k34}that {\k30}one {\k15}gui{\k102}tar{\k91}~ {\k30}he’ll {\k19}come {\k19}a{\k201}live {\k22}come {\k15}a{\k38}live {\k15}to{\k19}night{\k220}~ 
+Dialogue: 1,0:03:23.32,0:03:29.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k110}Yeah {\k19}you {\k15}got{\k19}ta {\k19}keep {\k11}on {\k22}rock{\k163}in’ {\k11}he {\k34}just {\k38}can’t {\k68}stop 
+Dialogue: 1,0:03:29.60,0:03:36.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Got{\k19}ta {\k30}keep {\k34}on {\k34}rock{\k129}in’ {\k34}that {\k34}boy {\k30}has {\k34}got {\k38}to {\k19}play {\k26}on {\k72}top 
+Dialogue: 1,0:03:35.27,0:03:40.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k15}be {\k19}a {\k68}juke {\k64}box {\k38}he{\k194}ro 
+Dialogue: 1,0:03:40.91,0:03:45.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}He’s {\k15}a {\k72}juke {\k64}box {\k38}he{\k144}ro 
+Dialogue: 1,0:03:45.74,0:03:52.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Just {\k34}one {\k26}gui{\k98}tar{\k156}~ {\k41}put {\k68}stars {\k19}in {\k30}his {\k79}eyes 
+Dialogue: 1,0:03:51.72,0:03:56.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Now {\k15}he’s {\k19}just {\k15}a {\k68}juke {\k72}box {\k30}he{\k186}ro 
+Dialogue: 1,0:03:57.89,0:04:06.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Juke {\k72}box {\k34}he{\k274}ro {\k34}juke {\k34}box {\k38}he{\k45}~ {\k110}ro 
+Dialogue: 1,0:04:05.16,0:04:09.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}He’s {\k38}got {\k34}stars{\k30}~ {\k41}in {\k26}his {\k34}eyes{\k26}~{\k91}~ 
+Dialogue: 1,0:04:08.89,0:04:16.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k140}Stars {\k72}in {\k34}his{\k34}~ {\k399}eyes 

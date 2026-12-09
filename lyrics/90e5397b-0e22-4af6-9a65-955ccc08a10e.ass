@@ -1,0 +1,177 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.09,0:00:03.77,Default,,0,0,0,karaoke,{\k22}Dum {\k14}da {\k14}da {\k7}dum 
+Comment: 1,0:00:03.75,0:00:04.66,Default,,0,0,0,karaoke,{\k14}Da {\k14}da {\k14}dum {\k14}da {\k14}da {\k7}dum 
+Comment: 1,0:00:04.63,0:00:06.42,Default,,0,0,0,karaoke,{\k14}Da {\k14}da {\k29}da {\k110}da 
+Comment: 1,0:00:06.47,0:00:07.16,Default,,0,0,0,karaoke,{\k22}Dum {\k14}da {\k14}da {\k7}dum 
+Comment: 1,0:00:07.13,0:00:08.04,Default,,0,0,0,karaoke,{\k14}Da {\k14}da {\k14}dum {\k14}da {\k14}da {\k7}dum 
+Comment: 1,0:00:08.01,0:00:11.72,Default,,0,0,0,karaoke,{\k14}Da {\k14}da {\k14}da {\k22}da {\k22}da {\k22}da {\k250}da 
+Comment: 1,0:00:28.53,0:00:30.76,Default,,0,0,0,karaoke,{\k14}Well {\k44}I {\k29}walk {\k14}in{\k22}to {\k22}the {\k66}room 
+Comment: 1,0:00:30.81,0:00:32.90,Default,,0,0,0,karaoke,{\k22}Pass{\k14}in’ {\k29}out {\k22}hun{\k22}dred {\k22}dol{\k22}lar {\k44}bills 
+Comment: 1,0:00:32.87,0:00:34.81,Default,,0,0,0,karaoke,{\k14}And {\k22}it {\k58}kills {\k14}and {\k22}it {\k51}thrills 
+Comment: 1,0:00:34.78,0:00:37.97,Default,,0,0,0,karaoke,{\k14}Like {\k22}the {\k44}horns {\k29}on {\k29}my {\k29}Sil{\k14}ve{\k29}ra{\k29}do {\k66}grill 
+Comment: 1,0:00:38.09,0:00:39.22,Default,,0,0,0,karaoke,{\k14}And {\k29}I {\k22}buy {\k14}the {\k22}bar 
+Comment: 1,0:00:39.20,0:00:40.62,Default,,0,0,0,karaoke,{\k22}A {\k14}doub{\k22}le {\k22}round {\k22}of {\k29}crown 
+Comment: 1,0:00:40.59,0:00:41.65,Default,,0,0,0,karaoke,{\k14}And {\k14}then {\k14}e{\k22}very{\k14}bo{\k14}dy’s 
+Comment: 1,0:00:41.70,0:00:44.00,Default,,0,0,0,karaoke,{\k14}Get{\k22}tin’ {\k36}down {\k14}in {\k36}this {\k95}town 
+Comment: 1,0:00:44.12,0:00:46.58,Default,,0,0,0,karaoke,{\k29}Ain’t {\k14}ne{\k14}ver {\k14}gon{\k14}na {\k29}be {\k14}the {\k102}same 
+Comment: 1,0:00:47.36,0:00:49.66,Default,,0,0,0,karaoke,{\k14}’Cause {\k44}I {\k29}sad{\k14}dle {\k29}up {\k29}my {\k58}horse 
+Comment: 1,0:00:49.71,0:00:52.24,Default,,0,0,0,karaoke,{\k14}And {\k44}I {\k29}ride {\k29}in{\k29}to {\k14}the {\k29}ci{\k51}ty 
+Comment: 1,0:00:52.29,0:00:54.37,Default,,0,0,0,karaoke,{\k36}I {\k22}make {\k14}a {\k22}lot {\k22}of {\k80}noise 
+Comment: 1,0:00:54.42,0:00:55.33,Default,,0,0,0,karaoke,{\k29}’Cause {\k14}the {\k36}girls 
+Comment: 1,0:00:55.30,0:00:57.24,Default,,0,0,0,karaoke,{\k14}They {\k29}are {\k44}so {\k14}pret{\k80}ty 
+Comment: 1,0:00:57.29,0:00:59.23,Default,,0,0,0,karaoke,{\k36}Ri{\k14}din’ {\k29}up {\k14}and {\k29}down {\k36}Broad{\k22}way 
+Comment: 1,0:00:59.27,0:01:01.21,Default,,0,0,0,karaoke,{\k14}On {\k29}my {\k44}old {\k29}stud {\k29}Le{\k36}roy 
+Comment: 1,0:01:01.18,0:01:02.53,Default,,0,0,0,karaoke,{\k14}And {\k14}the {\k29}girls {\k66}say 
+Comment: 1,0:01:02.58,0:01:05.77,Default,,0,0,0,karaoke,{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k29}cow{\k117}boy” 
+Comment: 1,0:01:05.82,0:01:07.24,Default,,0,0,0,karaoke,{\k58}Everybody {\k73}says 
+Comment: 1,0:01:07.29,0:01:10.70,Default,,0,0,0,karaoke,{\k29}“Save {\k14}a {\k73}horse {\k36}ride {\k14}a {\k29}cow{\k132}boy” 
+Comment: 1,0:01:10.89,0:01:13.13,Default,,0,0,0,karaoke,{\k14}Well {\k44}I {\k58}don’t {\k14}give {\k14}a {\k66}dang 
+Comment: 1,0:01:13.17,0:01:14.60,Default,,0,0,0,karaoke,{\k22}A{\k29}bout {\k29}noth{\k51}in’ 
+Comment: 1,0:01:14.57,0:01:16.73,Default,,0,0,0,karaoke,{\k36}I’m {\k22}sing{\k44}in’ {\k14}and {\k29}bling{\k29}bling{\k29}in’ 
+Comment: 1,0:01:16.70,0:01:18.71,Default,,0,0,0,karaoke,{\k29}While {\k14}the {\k44}girls {\k14}are {\k36}drink{\k14}in’{\k36}~ 
+Comment: 1,0:01:18.76,0:01:20.41,Default,,0,0,0,karaoke,{\k44}Long {\k44}necks {\k29}down{\k36}~ 
+Comment: 1,0:01:20.45,0:01:22.61,Default,,0,0,0,karaoke,{\k14}And {\k22}I {\k29}would{\k14}n’t {\k29}trade {\k29}ole {\k29}Le{\k36}roy 
+Comment: 1,0:01:22.66,0:01:23.94,Default,,0,0,0,karaoke,{\k14}Or {\k44}my {\k29}Chev{\k14}ro{\k14}let 
+Comment: 1,0:01:23.91,0:01:25.04,Default,,0,0,0,karaoke,{\k14}For {\k29}your {\k29}Es{\k14}ca{\k14}lade 
+Comment: 1,0:01:25.09,0:01:26.36,Default,,0,0,0,karaoke,{\k14}Or {\k29}your {\k29}freak {\k44}parade 
+Comment: 1,0:01:26.41,0:01:28.28,Default,,0,0,0,karaoke,{\k22}I’m {\k14}the {\k22}on{\k22}ly {\k44}John {\k51}Wayne 
+Comment: 1,0:01:28.25,0:01:29.67,Default,,0,0,0,karaoke,{\k29}Left {\k14}in {\k44}this {\k29}town{\k14}~ 
+Comment: 1,0:01:29.72,0:01:32.03,Default,,0,0,0,karaoke,{\k14}And {\k44}I {\k29}sad{\k14}dle {\k29}up {\k29}my {\k58}horse 
+Comment: 1,0:01:32.07,0:01:34.67,Default,,0,0,0,karaoke,{\k14}And {\k44}I {\k29}ride {\k29}in{\k29}to {\k14}the {\k29}ci{\k58}ty 
+Comment: 1,0:01:34.72,0:01:36.66,Default,,0,0,0,karaoke,{\k29}I {\k29}make {\k14}a {\k22}lot {\k22}of {\k66}noise 
+Comment: 1,0:01:36.71,0:01:37.69,Default,,0,0,0,karaoke,{\k36}’Cause {\k14}the {\k36}girls 
+Comment: 1,0:01:37.66,0:01:39.60,Default,,0,0,0,karaoke,{\k14}They {\k29}are {\k29}so {\k29}pret{\k80}ty 
+Comment: 1,0:01:39.65,0:01:41.59,Default,,0,0,0,karaoke,{\k29}Ri{\k14}din’ {\k29}up {\k14}and {\k29}down {\k44}Broad{\k22}way 
+Comment: 1,0:01:41.63,0:01:43.57,Default,,0,0,0,karaoke,{\k14}On {\k29}my {\k44}old {\k29}stud {\k29}Le{\k36}roy 
+Comment: 1,0:01:43.55,0:01:44.82,Default,,0,0,0,karaoke,{\k14}And {\k14}the {\k22}girls {\k66}say 
+Comment: 1,0:01:44.94,0:01:48.13,Default,,0,0,0,karaoke,{\k29}“Save {\k14}a {\k80}horse {\k29}ride {\k14}a {\k29}cow{\k110}boy” 
+Comment: 1,0:01:48.18,0:01:49.68,Default,,0,0,0,karaoke,{\k58}Everybody {\k80}says 
+Comment: 1,0:01:49.72,0:01:54.24,Default,,0,0,0,karaoke,{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k29}cow{\k250}boy” 
+Comment: 1,0:02:12.23,0:02:13.50,Default,,0,0,0,karaoke,{\k14}Well {\k14}I’m {\k29}a {\k36}thorough{\k22}bred 
+Comment: 1,0:02:13.55,0:02:14.61,Default,,0,0,0,karaoke,{\k29}That’s {\k29}what {\k22}she {\k14}said 
+Comment: 1,0:02:14.65,0:02:16.45,Default,,0,0,0,karaoke,{\k14}In {\k14}the {\k14}back {\k14}of {\k44}my {\k51}truck {\k14}bed 
+Comment: 1,0:02:16.49,0:02:19.46,Default,,0,0,0,karaoke,{\k14}As {\k22}I {\k29}was {\k80}gettin’ {\k51}buzzed {\k36}on {\k51}suds 
+Comment: 1,0:02:19.44,0:02:21.67,Default,,0,0,0,karaoke,{\k22}Out {\k29}on {\k29}some {\k36}back {\k44}country {\k51}road 
+Comment: 1,0:02:21.72,0:02:24.39,Default,,0,0,0,karaoke,{\k22}We {\k29}were {\k51}flyin’ {\k36}high {\k29}fine {\k22}as {\k66}wine 
+Comment: 1,0:02:24.44,0:02:26.74,Default,,0,0,0,karaoke,{\k22}Having {\k58}ourselves {\k29}a {\k14}big {\k22}and {\k44}rich {\k29}time 
+Comment: 1,0:02:26.72,0:02:28.21,Default,,0,0,0,karaoke,{\k14}And {\k14}I {\k14}was {\k51}goin’ {\k22}just {\k22}about 
+Comment: 1,0:02:28.19,0:02:30.93,Default,,0,0,0,karaoke,{\k29}As {\k29}far {\k29}as {\k22}she’d {\k29}let {\k29}me {\k95}go 
+Comment: 1,0:02:31.13,0:02:33.07,Default,,0,0,0,karaoke,{\k29}But {\k14}her {\k29}e{\k29}va{\k29}lu{\k29}a{\k22}tion 
+Comment: 1,0:02:33.04,0:02:35.49,Default,,0,0,0,karaoke,{\k36}Of {\k36}my {\k29}cow{\k29}boy {\k29}re{\k14}pu{\k36}ta{\k22}tion 
+Comment: 1,0:02:35.47,0:02:37.77,Default,,0,0,0,karaoke,{\k29}Had {\k36}me {\k14}beg{\k29}gin’ {\k29}for {\k29}sal{\k44}va{\k7}tion 
+Comment: 1,0:02:37.75,0:02:40.27,Default,,0,0,0,karaoke,{\k58}All {\k44}night {\k14}long{\k125}~ 
+Comment: 1,0:02:40.47,0:02:42.85,Default,,0,0,0,karaoke,{\k14}So {\k22}I {\k22}took {\k22}her {\k51}out {\k14}gig{\k29}gin’ {\k51}frogs 
+Comment: 1,0:02:42.90,0:02:45.35,Default,,0,0,0,karaoke,{\k14}In{\k14}tro{\k29}duced {\k22}her {\k22}to {\k22}my {\k36}old {\k36}bird {\k36}dog 
+Comment: 1,0:02:45.40,0:02:47.48,Default,,0,0,0,karaoke,{\k14}And {\k14}sang {\k14}her {\k29}every {\k44}Willie {\k51}Nelson {\k29}song 
+Comment: 1,0:02:47.46,0:02:48.36,Default,,0,0,0,karaoke,{\k22}I {\k22}could {\k22}think {\k14}of 
+Comment: 1,0:02:48.34,0:02:49.69,Default,,0,0,0,karaoke,{\k22}And {\k14}we {\k44}made {\k44}love 
+Comment: 1,0:02:49.74,0:02:51.97,Default,,0,0,0,karaoke,{\k14}And {\k36}I {\k29}sad{\k14}dle {\k29}up {\k29}my {\k58}horse 
+Comment: 1,0:02:52.02,0:02:54.62,Default,,0,0,0,karaoke,{\k14}And {\k44}I {\k29}ride {\k29}in{\k29}to {\k14}the {\k29}ci{\k58}ty 
+Comment: 1,0:02:54.66,0:02:56.67,Default,,0,0,0,karaoke,{\k29}I {\k29}make {\k14}a {\k22}lot {\k22}of {\k73}noise 
+Comment: 1,0:02:56.72,0:02:57.63,Default,,0,0,0,karaoke,{\k29}’Cause {\k14}the {\k36}girls 
+Comment: 1,0:02:57.60,0:02:59.62,Default,,0,0,0,karaoke,{\k14}They {\k29}are {\k29}so {\k29}pret{\k88}ty 
+Comment: 1,0:02:59.66,0:03:01.53,Default,,0,0,0,karaoke,{\k29}Ri{\k14}din’ {\k29}up {\k14}and {\k29}down {\k44}Broad{\k14}way 
+Comment: 1,0:03:01.58,0:03:03.51,Default,,0,0,0,karaoke,{\k14}On {\k29}my {\k44}old {\k29}stud {\k29}Le{\k36}roy 
+Comment: 1,0:03:03.49,0:03:04.84,Default,,0,0,0,karaoke,{\k14}And {\k14}the {\k29}girls {\k66}say 
+Comment: 1,0:03:04.96,0:03:08.15,Default,,0,0,0,karaoke,{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k29}cow{\k117}boy” 
+Comment: 1,0:03:08.19,0:03:09.62,Default,,0,0,0,karaoke,{\k58}Everybody {\k73}says 
+Comment: 1,0:03:09.67,0:03:12.85,Default,,0,0,0,karaoke,{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k29}cow{\k117}boy” 
+Comment: 1,0:03:12.90,0:03:14.33,Default,,0,0,0,karaoke,{\k58}What, {\k73}what 
+Comment: 1,0:03:14.37,0:03:17.56,Default,,0,0,0,karaoke,{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k29}cow{\k117}boy” 
+Comment: 1,0:03:17.61,0:03:19.03,Default,,0,0,0,karaoke,{\k58}Everybody {\k73}says 
+Comment: 1,0:03:19.08,0:03:21.97,Default,,0,0,0,karaoke,{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k44}cow{\k73}boy” 
+Dialogue: 1,0:00:02.19,0:00:03.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Dum {\k14}da {\k14}da {\k7}dum 
+Dialogue: 1,0:00:02.85,0:00:04.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Da {\k14}da {\k14}dum {\k14}da {\k14}da {\k7}dum 
+Dialogue: 1,0:00:03.73,0:00:06.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Da {\k14}da {\k29}da {\k110}da 
+Dialogue: 1,0:00:05.57,0:00:07.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Dum {\k14}da {\k14}da {\k7}dum 
+Dialogue: 1,0:00:06.23,0:00:08.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Da {\k14}da {\k14}dum {\k14}da {\k14}da {\k7}dum 
+Dialogue: 1,0:00:07.11,0:00:11.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Da {\k14}da {\k14}da {\k22}da {\k22}da {\k22}da {\k250}da 
+Dialogue: 1,0:00:27.63,0:00:30.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Well {\k44}I {\k29}walk {\k14}in{\k22}to {\k22}the {\k66}room 
+Dialogue: 1,0:00:29.91,0:00:32.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Pass{\k14}in’ {\k29}out {\k22}hun{\k22}dred {\k22}dol{\k22}lar {\k44}bills 
+Dialogue: 1,0:00:31.97,0:00:34.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k22}it {\k58}kills {\k14}and {\k22}it {\k51}thrills 
+Dialogue: 1,0:00:33.88,0:00:37.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Like {\k22}the {\k44}horns {\k29}on {\k29}my {\k29}Sil{\k14}ve{\k29}ra{\k29}do {\k66}grill 
+Dialogue: 1,0:00:37.19,0:00:39.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k29}I {\k22}buy {\k14}the {\k22}bar 
+Dialogue: 1,0:00:38.30,0:00:40.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k14}doub{\k22}le {\k22}round {\k22}of {\k29}crown 
+Dialogue: 1,0:00:39.69,0:00:41.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k14}then {\k14}e{\k22}very{\k14}bo{\k14}dy’s 
+Dialogue: 1,0:00:40.80,0:00:44.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Get{\k22}tin’ {\k36}down {\k14}in {\k36}this {\k95}town 
+Dialogue: 1,0:00:43.22,0:00:46.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Ain’t {\k14}ne{\k14}ver {\k14}gon{\k14}na {\k29}be {\k14}the {\k102}same 
+Dialogue: 1,0:00:46.46,0:00:49.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}’Cause {\k44}I {\k29}sad{\k14}dle {\k29}up {\k29}my {\k58}horse 
+Dialogue: 1,0:00:48.81,0:00:52.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k44}I {\k29}ride {\k29}in{\k29}to {\k14}the {\k29}ci{\k51}ty 
+Dialogue: 1,0:00:51.39,0:00:54.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I {\k22}make {\k14}a {\k22}lot {\k22}of {\k80}noise 
+Dialogue: 1,0:00:53.52,0:00:55.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}’Cause {\k14}the {\k36}girls 
+Dialogue: 1,0:00:54.40,0:00:57.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}They {\k29}are {\k44}so {\k14}pret{\k80}ty 
+Dialogue: 1,0:00:56.39,0:00:59.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Ri{\k14}din’ {\k29}up {\k14}and {\k29}down {\k36}Broad{\k22}way 
+Dialogue: 1,0:00:58.37,0:01:01.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}On {\k29}my {\k44}old {\k29}stud {\k29}Le{\k36}roy 
+Dialogue: 1,0:01:00.28,0:01:02.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k14}the {\k29}girls {\k66}say 
+Dialogue: 1,0:01:01.68,0:01:05.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k29}cow{\k117}boy” 
+Dialogue: 1,0:01:04.92,0:01:07.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Everybody {\k73}says 
+Dialogue: 1,0:01:06.39,0:01:10.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}“Save {\k14}a {\k73}horse {\k36}ride {\k14}a {\k29}cow{\k132}boy” 
+Dialogue: 1,0:01:09.99,0:01:13.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Well {\k44}I {\k58}don’t {\k14}give {\k14}a {\k66}dang 
+Dialogue: 1,0:01:12.27,0:01:14.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k29}bout {\k29}noth{\k51}in’ 
+Dialogue: 1,0:01:13.67,0:01:16.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’m {\k22}sing{\k44}in’ {\k14}and {\k29}bling{\k29}bling{\k29}in’ 
+Dialogue: 1,0:01:15.80,0:01:18.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}While {\k14}the {\k44}girls {\k14}are {\k36}drink{\k14}in’{\k36}~ 
+Dialogue: 1,0:01:17.86,0:01:20.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Long {\k44}necks {\k29}down{\k36}~ 
+Dialogue: 1,0:01:19.55,0:01:22.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k22}I {\k29}would{\k14}n’t {\k29}trade {\k29}ole {\k29}Le{\k36}roy 
+Dialogue: 1,0:01:21.76,0:01:23.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Or {\k44}my {\k29}Chev{\k14}ro{\k14}let 
+Dialogue: 1,0:01:23.01,0:01:25.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}For {\k29}your {\k29}Es{\k14}ca{\k14}lade 
+Dialogue: 1,0:01:24.19,0:01:26.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Or {\k29}your {\k29}freak {\k44}parade 
+Dialogue: 1,0:01:25.51,0:01:28.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k14}the {\k22}on{\k22}ly {\k44}John {\k51}Wayne 
+Dialogue: 1,0:01:27.35,0:01:29.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Left {\k14}in {\k44}this {\k29}town{\k14}~ 
+Dialogue: 1,0:01:28.82,0:01:32.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k44}I {\k29}sad{\k14}dle {\k29}up {\k29}my {\k58}horse 
+Dialogue: 1,0:01:31.17,0:01:34.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k44}I {\k29}ride {\k29}in{\k29}to {\k14}the {\k29}ci{\k58}ty 
+Dialogue: 1,0:01:33.82,0:01:36.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k29}make {\k14}a {\k22}lot {\k22}of {\k66}noise 
+Dialogue: 1,0:01:35.81,0:01:37.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}’Cause {\k14}the {\k36}girls 
+Dialogue: 1,0:01:36.76,0:01:39.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}They {\k29}are {\k29}so {\k29}pret{\k80}ty 
+Dialogue: 1,0:01:38.75,0:01:41.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Ri{\k14}din’ {\k29}up {\k14}and {\k29}down {\k44}Broad{\k22}way 
+Dialogue: 1,0:01:40.73,0:01:43.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}On {\k29}my {\k44}old {\k29}stud {\k29}Le{\k36}roy 
+Dialogue: 1,0:01:42.65,0:01:44.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k14}the {\k22}girls {\k66}say 
+Dialogue: 1,0:01:44.04,0:01:48.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}“Save {\k14}a {\k80}horse {\k29}ride {\k14}a {\k29}cow{\k110}boy” 
+Dialogue: 1,0:01:47.28,0:01:49.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Everybody {\k80}says 
+Dialogue: 1,0:01:48.82,0:01:54.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k29}cow{\k250}boy” 
+Dialogue: 1,0:02:11.33,0:02:13.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Well {\k14}I’m {\k29}a {\k36}thorough{\k22}bred 
+Dialogue: 1,0:02:12.65,0:02:14.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}That’s {\k29}what {\k22}she {\k14}said 
+Dialogue: 1,0:02:13.75,0:02:16.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}In {\k14}the {\k14}back {\k14}of {\k44}my {\k51}truck {\k14}bed 
+Dialogue: 1,0:02:15.59,0:02:19.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}As {\k22}I {\k29}was {\k80}gettin’ {\k51}buzzed {\k36}on {\k51}suds 
+Dialogue: 1,0:02:18.54,0:02:21.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Out {\k29}on {\k29}some {\k36}back {\k44}country {\k51}road 
+Dialogue: 1,0:02:20.82,0:02:24.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We {\k29}were {\k51}flyin’ {\k36}high {\k29}fine {\k22}as {\k66}wine 
+Dialogue: 1,0:02:23.54,0:02:26.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Having {\k58}ourselves {\k29}a {\k14}big {\k22}and {\k44}rich {\k29}time 
+Dialogue: 1,0:02:25.82,0:02:28.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k14}I {\k14}was {\k51}goin’ {\k22}just {\k22}about 
+Dialogue: 1,0:02:27.29,0:02:30.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}As {\k29}far {\k29}as {\k22}she’d {\k29}let {\k29}me {\k95}go 
+Dialogue: 1,0:02:30.23,0:02:33.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}But {\k14}her {\k29}e{\k29}va{\k29}lu{\k29}a{\k22}tion 
+Dialogue: 1,0:02:32.14,0:02:35.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Of {\k36}my {\k29}cow{\k29}boy {\k29}re{\k14}pu{\k36}ta{\k22}tion 
+Dialogue: 1,0:02:34.57,0:02:37.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Had {\k36}me {\k14}beg{\k29}gin’ {\k29}for {\k29}sal{\k44}va{\k7}tion 
+Dialogue: 1,0:02:36.85,0:02:40.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}All {\k44}night {\k14}long{\k125}~ 
+Dialogue: 1,0:02:39.57,0:02:42.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}So {\k22}I {\k22}took {\k22}her {\k51}out {\k14}gig{\k29}gin’ {\k51}frogs 
+Dialogue: 1,0:02:42.00,0:02:45.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}In{\k14}tro{\k29}duced {\k22}her {\k22}to {\k22}my {\k36}old {\k36}bird {\k36}dog 
+Dialogue: 1,0:02:44.50,0:02:47.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k14}sang {\k14}her {\k29}every {\k44}Willie {\k51}Nelson {\k29}song 
+Dialogue: 1,0:02:46.56,0:02:48.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}could {\k22}think {\k14}of 
+Dialogue: 1,0:02:47.44,0:02:49.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k14}we {\k44}made {\k44}love 
+Dialogue: 1,0:02:48.84,0:02:51.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k36}I {\k29}sad{\k14}dle {\k29}up {\k29}my {\k58}horse 
+Dialogue: 1,0:02:51.12,0:02:54.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k44}I {\k29}ride {\k29}in{\k29}to {\k14}the {\k29}ci{\k58}ty 
+Dialogue: 1,0:02:53.76,0:02:56.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k29}make {\k14}a {\k22}lot {\k22}of {\k73}noise 
+Dialogue: 1,0:02:55.82,0:02:57.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}’Cause {\k14}the {\k36}girls 
+Dialogue: 1,0:02:56.70,0:02:59.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}They {\k29}are {\k29}so {\k29}pret{\k88}ty 
+Dialogue: 1,0:02:58.76,0:03:01.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Ri{\k14}din’ {\k29}up {\k14}and {\k29}down {\k44}Broad{\k14}way 
+Dialogue: 1,0:03:00.68,0:03:03.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}On {\k29}my {\k44}old {\k29}stud {\k29}Le{\k36}roy 
+Dialogue: 1,0:03:02.59,0:03:04.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k14}the {\k29}girls {\k66}say 
+Dialogue: 1,0:03:04.06,0:03:08.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k29}cow{\k117}boy” 
+Dialogue: 1,0:03:07.29,0:03:09.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Everybody {\k73}says 
+Dialogue: 1,0:03:08.77,0:03:12.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k29}cow{\k117}boy” 
+Dialogue: 1,0:03:12.00,0:03:14.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}What, {\k73}what 
+Dialogue: 1,0:03:13.47,0:03:17.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k29}cow{\k117}boy” 
+Dialogue: 1,0:03:16.71,0:03:19.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Everybody {\k73}says 
+Dialogue: 1,0:03:18.18,0:03:21.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}“Save {\k14}a {\k73}horse {\k29}ride {\k14}a {\k44}cow{\k73}boy” 

@@ -1,0 +1,165 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:54.46,0:00:57.44,Default,,0,0,0,karaoke,{\k43}New {\k16}bloo{\k27}~d {\k48}joins {\k43}this {\k108}earth 
+Comment: 1,0:00:57.50,0:01:00.86,Default,,0,0,0,karaoke,{\k38}And {\k43}quick{\k43}ly {\k43}he’s {\k43}sub{\k114}dued 
+Comment: 1,0:01:00.92,0:01:04.12,Default,,0,0,0,karaoke,{\k43}Through {\k43}con{\k21}stant {\k54}pain {\k27}dis{\k21}gra{\k97}~ce 
+Comment: 1,0:01:04.40,0:01:07.82,Default,,0,0,0,karaoke,{\k27}The {\k32}young {\k21}boy{\k43}~ {\k43}learns {\k38}their {\k21}ru{\k103}~les 
+Comment: 1,0:01:07.88,0:01:11.13,Default,,0,0,0,karaoke,{\k38}With {\k38}time, {\k27}the {\k48}child {\k21}dra{\k38}~ws {\k38}i{\k65}~n 
+Comment: 1,0:01:11.19,0:01:14.66,Default,,0,0,0,karaoke,{\k43}This {\k27}whip{\k38}ping {\k27}boy{\k43}~ {\k43}done {\k114}wrong 
+Comment: 1,0:01:14.67,0:01:17.82,Default,,0,0,0,karaoke,{\k43}De{\k43}prived {\k21}of {\k43}all {\k21}hi{\k38}~s {\k92}thoughts 
+Comment: 1,0:01:18.10,0:01:20.32,Default,,0,0,0,karaoke,{\k27}The {\k38}young {\k21}ma{\k43}~n {\k21}strug{\k21}gle{\k21}~{\k16}~s 
+Comment: 1,0:01:20.27,0:01:22.76,Default,,0,0,0,karaoke,{\k38}On {\k43}and {\k21}o{\k21}~n {\k27}he’s {\k86}known 
+Comment: 1,0:01:22.82,0:01:26.73,Default,,0,0,0,karaoke,{\k43}Ooh, {\k43}a {\k43}vow {\k38}un{\k27}to {\k43}his {\k21}o{\k119}~wn 
+Comment: 1,0:01:26.85,0:01:29.88,Default,,0,0,0,karaoke,{\k27}That {\k16}ne{\k43}ver {\k21}fro{\k32}~m {\k32}this {\k16}day{\k103}~ 
+Comment: 1,0:01:30.16,0:01:36.02,Default,,0,0,0,karaoke,{\k38}His {\k43}will {\k38}they’ll {\k21}take {\k43}a{\k21}way{\k152}~{\k21}~{\k86}~{\k108}~ 
+Comment: 1,0:01:36.52,0:01:38.25,Default,,0,0,0,karaoke,{\k21}What {\k43}I’ve {\k21}fe{\k76}~lt 
+Comment: 1,0:01:38.31,0:01:39.94,Default,,0,0,0,karaoke,{\k21}What {\k38}I’ve {\k21}kno{\k70}~wn 
+Comment: 1,0:01:40.00,0:01:43.36,Default,,0,0,0,karaoke,{\k21}Ne{\k38}ver {\k21}shi{\k43}~ned {\k21}through {\k27}in {\k21}what {\k21}I{\k43}~’ve {\k65}shown 
+Comment: 1,0:01:43.37,0:01:45.10,Default,,0,0,0,karaoke,{\k27}Ne{\k43}ver {\k21}be{\k70}~ 
+Comment: 1,0:01:45.11,0:01:47.16,Default,,0,0,0,karaoke,{\k27}Ne{\k43}ver {\k125}see 
+Comment: 1,0:01:47.28,0:01:50.26,Default,,0,0,0,karaoke,{\k21}Wo{\k21}~n’t {\k48}see {\k38}what {\k27}might {\k16}ha{\k16}~{\k27}~ve {\k70}been 
+Comment: 1,0:01:50.27,0:01:52.06,Default,,0,0,0,karaoke,{\k27}What {\k43}I’ve {\k21}fe{\k76}~lt 
+Comment: 1,0:01:52.06,0:01:54.12,Default,,0,0,0,karaoke,{\k21}What {\k43}I’ve {\k21}kno{\k108}~wn 
+Comment: 1,0:01:54.18,0:01:57.22,Default,,0,0,0,karaoke,{\k21}Ne{\k21}ver {\k43}shined {\k21}through {\k21}in {\k21}what {\k43}I’ve {\k10}sho{\k10}~{\k76}~wn 
+Comment: 1,0:01:57.23,0:01:58.90,Default,,0,0,0,karaoke,{\k21}Ne{\k43}ver {\k21}free{\k70}~ 
+Comment: 1,0:01:58.91,0:02:00.75,Default,,0,0,0,karaoke,{\k21}Ne{\k32}ver {\k43}me{\k76}~ 
+Comment: 1,0:02:01.03,0:02:07.71,Default,,0,0,0,karaoke,{\k21}So {\k21}I {\k48}dub {\k43}thee {\k43}un{\k21}for{\k21}gi{\k434}ven 
+Comment: 1,0:02:09.73,0:02:13.03,Default,,0,0,0,karaoke,{\k43}They {\k43}de{\k43}di{\k43}cate {\k21}thei{\k21}~r {\k103}lives 
+Comment: 1,0:02:13.15,0:02:16.57,Default,,0,0,0,karaoke,{\k43}To {\k32}run{\k43}ning {\k21}a{\k38}~ll {\k43}of {\k108}his 
+Comment: 1,0:02:16.63,0:02:19.99,Default,,0,0,0,karaoke,{\k43}He {\k48}tries {\k27}to {\k38}please {\k48}them {\k21}a{\k97}~ll 
+Comment: 1,0:02:20.11,0:02:23.41,Default,,0,0,0,karaoke,{\k43}This {\k21}bit{\k48}ter {\k38}man {\k21}he{\k43}~ {\k103}is 
+Comment: 1,0:02:23.53,0:02:26.84,Default,,0,0,0,karaoke,{\k38}Through{\k48}out {\k43}his {\k43}life {\k27}the {\k119}same 
+Comment: 1,0:02:26.96,0:02:30.21,Default,,0,0,0,karaoke,{\k43}He’s {\k27}bat{\k43}tled {\k21}co{\k27}~n{\k38}stant{\k27}ly{\k86}~ 
+Comment: 1,0:02:30.49,0:02:33.58,Default,,0,0,0,karaoke,{\k43}This {\k43}fight {\k38}he {\k21}can{\k21}no{\k43}~t {\k86}win 
+Comment: 1,0:02:33.86,0:02:36.46,Default,,0,0,0,karaoke,{\k38}A {\k32}ti{\k38}red {\k38}man {\k21}they{\k48}~ {\k32}see 
+Comment: 1,0:02:36.47,0:02:39.07,Default,,0,0,0,karaoke,{\k43}No {\k38}lon{\k21}ger {\k43}ca{\k16}~{\k86}~res 
+Comment: 1,0:02:39.18,0:02:42.54,Default,,0,0,0,karaoke,{\k21}The {\k48}old {\k38}man {\k27}then {\k38}pre{\k21}pa{\k130}~res 
+Comment: 1,0:02:42.66,0:02:45.70,Default,,0,0,0,karaoke,{\k21}To {\k21}die{\k21}~ {\k38}re{\k48}gret{\k21}ful{\k119}ly 
+Comment: 1,0:02:46.09,0:02:51.62,Default,,0,0,0,karaoke,{\k21}That {\k43}old {\k38}man {\k21}here {\k43}i{\k21}~s {\k152}me{\k21}~{\k92}~{\k86}~ 
+Comment: 1,0:02:52.28,0:02:54.01,Default,,0,0,0,karaoke,{\k21}What {\k43}I’ve {\k21}fe{\k76}~lt 
+Comment: 1,0:02:54.02,0:02:55.70,Default,,0,0,0,karaoke,{\k21}What {\k43}I’ve {\k21}kno{\k70}~wn 
+Comment: 1,0:02:55.71,0:02:59.12,Default,,0,0,0,karaoke,{\k27}Ne{\k38}ver {\k21}shi{\k43}~ned {\k21}through {\k27}in {\k21}what {\k21}I{\k38}~’ve {\k70}shown 
+Comment: 1,0:02:59.13,0:03:00.86,Default,,0,0,0,karaoke,{\k27}Ne{\k43}ver {\k21}be{\k70}~ 
+Comment: 1,0:03:00.87,0:03:02.87,Default,,0,0,0,karaoke,{\k21}Ne{\k43}ver {\k21}see{\k103}~ 
+Comment: 1,0:03:02.99,0:03:03.85,Default,,0,0,0,karaoke,{\k43}Won’t {\k32}see 
+Comment: 1,0:03:03.86,0:03:06.08,Default,,0,0,0,karaoke,{\k38}What {\k38}might {\k16}ha{\k16}~{\k32}~ve {\k70}been 
+Comment: 1,0:03:06.09,0:03:07.82,Default,,0,0,0,karaoke,{\k21}What {\k43}I’ve {\k21}fe{\k76}~lt 
+Comment: 1,0:03:07.82,0:03:09.88,Default,,0,0,0,karaoke,{\k21}What {\k43}I’ve {\k21}kno{\k108}~wn 
+Comment: 1,0:03:09.94,0:03:12.98,Default,,0,0,0,karaoke,{\k21}Ne{\k27}ver {\k43}shined {\k21}through {\k21}in {\k21}what {\k38}I’ve {\k10}sho{\k10}~{\k76}~wn 
+Comment: 1,0:03:12.99,0:03:14.72,Default,,0,0,0,karaoke,{\k27}Ne{\k38}ver {\k21}free{\k76}~ 
+Comment: 1,0:03:14.73,0:03:16.57,Default,,0,0,0,karaoke,{\k21}Ne{\k27}ver {\k21}me{\k103}~ 
+Comment: 1,0:03:16.85,0:03:23.47,Default,,0,0,0,karaoke,{\k21}So {\k21}I {\k48}dub {\k43}thee {\k38}un{\k21}for{\k21}gi{\k434}ven 
+Comment: 1,0:04:32.12,0:04:33.79,Default,,0,0,0,karaoke,{\k21}What {\k43}I’ve {\k21}fe{\k70}~lt 
+Comment: 1,0:04:33.80,0:04:35.48,Default,,0,0,0,karaoke,{\k21}What {\k43}I’ve {\k21}kno{\k70}~wn 
+Comment: 1,0:04:35.54,0:04:39.01,Default,,0,0,0,karaoke,{\k21}Ne{\k38}ver {\k21}shi{\k43}~ned {\k21}through {\k27}in {\k21}what {\k21}I{\k38}~’ve {\k81}shown 
+Comment: 1,0:04:39.02,0:04:40.70,Default,,0,0,0,karaoke,{\k21}Ne{\k38}ver {\k21}be{\k76}~ 
+Comment: 1,0:04:40.71,0:04:42.71,Default,,0,0,0,karaoke,{\k21}Ne{\k43}ver {\k21}see{\k103}~ 
+Comment: 1,0:04:42.82,0:04:43.74,Default,,0,0,0,karaoke,{\k43}Won’t {\k38}see 
+Comment: 1,0:04:43.75,0:04:45.91,Default,,0,0,0,karaoke,{\k32}What {\k38}might {\k16}ha{\k16}~{\k32}~ve {\k70}been 
+Comment: 1,0:04:45.92,0:04:47.65,Default,,0,0,0,karaoke,{\k21}What {\k43}I’ve {\k21}fe{\k76}~lt 
+Comment: 1,0:04:47.66,0:04:49.72,Default,,0,0,0,karaoke,{\k21}What {\k43}I’ve {\k21}kno{\k108}~wn 
+Comment: 1,0:04:49.78,0:04:52.82,Default,,0,0,0,karaoke,{\k21}Ne{\k21}ver {\k48}shined {\k21}through {\k21}in {\k21}what {\k38}I’ve {\k10}sho{\k10}~{\k76}~wn 
+Comment: 1,0:04:52.82,0:04:54.56,Default,,0,0,0,karaoke,{\k21}Ne{\k43}ver {\k21}free{\k76}~ 
+Comment: 1,0:04:54.56,0:04:56.35,Default,,0,0,0,karaoke,{\k21}Ne{\k21}ver {\k125}me 
+Comment: 1,0:04:56.63,0:05:01.89,Default,,0,0,0,karaoke,{\k21}So {\k21}I {\k48}dub {\k48}thee {\k32}un{\k21}for{\k21}gi{\k173}ve{\k125}~n 
+Comment: 1,0:05:01.90,0:05:05.97,Default,,0,0,0,karaoke,{\k21}Whoa {\k21}ooh {\k353}oh 
+Comment: 1,0:05:13.48,0:05:15.26,Default,,0,0,0,karaoke,{\k21}Ne{\k43}ver {\k21}free{\k81}~ 
+Comment: 1,0:05:15.27,0:05:17.00,Default,,0,0,0,karaoke,{\k21}Ne{\k21}ver {\k119}me 
+Comment: 1,0:05:17.39,0:05:25.32,Default,,0,0,0,karaoke,{\k21}So {\k21}I {\k43}dub {\k43}thee {\k38}un{\k21}for{\k21}gi{\k173}ve{\k152}~{\k21}~{\k222}~n 
+Comment: 1,0:05:27.06,0:05:28.79,Default,,0,0,0,karaoke,{\k21}You {\k21}la{\k43}beled {\k21}me{\k54}~ 
+Comment: 1,0:05:28.80,0:05:30.75,Default,,0,0,0,karaoke,{\k21}I’ll {\k21}la{\k21}bel {\k21}you{\k97}~ 
+Comment: 1,0:05:31.19,0:05:39.23,Default,,0,0,0,karaoke,{\k21}So {\k21}I {\k43}dub {\k48}thee {\k38}un{\k21}for{\k21}gi{\k168}ve{\k146}~{\k21}~{\k239}~n 
+Comment: 1,0:05:41.09,0:05:42.82,Default,,0,0,0,karaoke,{\k21}Ne{\k43}ver {\k21}free{\k76}~ 
+Comment: 1,0:05:42.82,0:05:44.94,Default,,0,0,0,karaoke,{\k21}Ne{\k43}ver {\k21}me{\k21}~{\k92}~ 
+Comment: 1,0:05:45.00,0:05:52.92,Default,,0,0,0,karaoke,{\k21}So {\k21}I {\k43}dub {\k48}thee {\k38}un{\k21}for{\k21}gi{\k168}ve{\k152}~{\k21}~{\k222}~n 
+Comment: 1,0:05:54.67,0:05:56.40,Default,,0,0,0,karaoke,{\k21}You {\k21}la{\k43}beled {\k21}me{\k54}~ 
+Comment: 1,0:05:56.41,0:05:58.36,Default,,0,0,0,karaoke,{\k21}I’ll {\k21}la{\k21}bel {\k21}you{\k97}~ 
+Comment: 1,0:05:58.75,0:06:05.70,Default,,0,0,0,karaoke,{\k21}So {\k21}I {\k43}dub {\k48}thee {\k38}un{\k21}for{\k21}gi{\k168}ve{\k152}~{\k21}~{\k125}~n 
+Dialogue: 1,0:00:53.56,0:00:57.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}New {\k16}bloo{\k27}~d {\k48}joins {\k43}this {\k108}earth 
+Dialogue: 1,0:00:56.60,0:01:00.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}And {\k43}quick{\k43}ly {\k43}he’s {\k43}sub{\k114}dued 
+Dialogue: 1,0:01:00.02,0:01:04.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Through {\k43}con{\k21}stant {\k54}pain {\k27}dis{\k21}gra{\k97}~ce 
+Dialogue: 1,0:01:03.50,0:01:07.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k32}young {\k21}boy{\k43}~ {\k43}learns {\k38}their {\k21}ru{\k103}~les 
+Dialogue: 1,0:01:06.98,0:01:11.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}With {\k38}time, {\k27}the {\k48}child {\k21}dra{\k38}~ws {\k38}i{\k65}~n 
+Dialogue: 1,0:01:10.29,0:01:14.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}This {\k27}whip{\k38}ping {\k27}boy{\k43}~ {\k43}done {\k114}wrong 
+Dialogue: 1,0:01:13.77,0:01:17.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}De{\k43}prived {\k21}of {\k43}all {\k21}hi{\k38}~s {\k92}thoughts 
+Dialogue: 1,0:01:17.20,0:01:20.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k38}young {\k21}ma{\k43}~n {\k21}strug{\k21}gle{\k21}~{\k16}~s 
+Dialogue: 1,0:01:19.37,0:01:22.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}On {\k43}and {\k21}o{\k21}~n {\k27}he’s {\k86}known 
+Dialogue: 1,0:01:21.92,0:01:26.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Ooh, {\k43}a {\k43}vow {\k38}un{\k27}to {\k43}his {\k21}o{\k119}~wn 
+Dialogue: 1,0:01:25.95,0:01:29.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}That {\k16}ne{\k43}ver {\k21}fro{\k32}~m {\k32}this {\k16}day{\k103}~ 
+Dialogue: 1,0:01:29.26,0:01:36.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}His {\k43}will {\k38}they’ll {\k21}take {\k43}a{\k21}way{\k152}~{\k21}~{\k86}~{\k108}~ 
+Dialogue: 1,0:01:35.62,0:01:38.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k43}I’ve {\k21}fe{\k76}~lt 
+Dialogue: 1,0:01:37.41,0:01:39.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k38}I’ve {\k21}kno{\k70}~wn 
+Dialogue: 1,0:01:39.10,0:01:43.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k38}ver {\k21}shi{\k43}~ned {\k21}through {\k27}in {\k21}what {\k21}I{\k43}~’ve {\k65}shown 
+Dialogue: 1,0:01:42.47,0:01:45.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ne{\k43}ver {\k21}be{\k70}~ 
+Dialogue: 1,0:01:44.21,0:01:47.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ne{\k43}ver {\k125}see 
+Dialogue: 1,0:01:46.38,0:01:50.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Wo{\k21}~n’t {\k48}see {\k38}what {\k27}might {\k16}ha{\k16}~{\k27}~ve {\k70}been 
+Dialogue: 1,0:01:49.37,0:01:52.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What {\k43}I’ve {\k21}fe{\k76}~lt 
+Dialogue: 1,0:01:51.16,0:01:54.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k43}I’ve {\k21}kno{\k108}~wn 
+Dialogue: 1,0:01:53.28,0:01:57.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k21}ver {\k43}shined {\k21}through {\k21}in {\k21}what {\k43}I’ve {\k10}sho{\k10}~{\k76}~wn 
+Dialogue: 1,0:01:56.33,0:01:58.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k43}ver {\k21}free{\k70}~ 
+Dialogue: 1,0:01:58.01,0:02:00.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k32}ver {\k43}me{\k76}~ 
+Dialogue: 1,0:02:00.13,0:02:07.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}So {\k21}I {\k48}dub {\k43}thee {\k43}un{\k21}for{\k21}gi{\k434}ven 
+Dialogue: 1,0:02:08.83,0:02:13.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}They {\k43}de{\k43}di{\k43}cate {\k21}thei{\k21}~r {\k103}lives 
+Dialogue: 1,0:02:12.25,0:02:16.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}To {\k32}run{\k43}ning {\k21}a{\k38}~ll {\k43}of {\k108}his 
+Dialogue: 1,0:02:15.73,0:02:19.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}He {\k48}tries {\k27}to {\k38}please {\k48}them {\k21}a{\k97}~ll 
+Dialogue: 1,0:02:19.21,0:02:23.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}This {\k21}bit{\k48}ter {\k38}man {\k21}he{\k43}~ {\k103}is 
+Dialogue: 1,0:02:22.63,0:02:26.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Through{\k48}out {\k43}his {\k43}life {\k27}the {\k119}same 
+Dialogue: 1,0:02:26.06,0:02:30.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}He’s {\k27}bat{\k43}tled {\k21}co{\k27}~n{\k38}stant{\k27}ly{\k86}~ 
+Dialogue: 1,0:02:29.59,0:02:33.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}This {\k43}fight {\k38}he {\k21}can{\k21}no{\k43}~t {\k86}win 
+Dialogue: 1,0:02:32.96,0:02:36.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}A {\k32}ti{\k38}red {\k38}man {\k21}they{\k48}~ {\k32}see 
+Dialogue: 1,0:02:35.57,0:02:39.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k38}lon{\k21}ger {\k43}ca{\k16}~{\k86}~res 
+Dialogue: 1,0:02:38.28,0:02:42.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k48}old {\k38}man {\k27}then {\k38}pre{\k21}pa{\k130}~res 
+Dialogue: 1,0:02:41.76,0:02:45.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}To {\k21}die{\k21}~ {\k38}re{\k48}gret{\k21}ful{\k119}ly 
+Dialogue: 1,0:02:45.19,0:02:51.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}That {\k43}old {\k38}man {\k21}here {\k43}i{\k21}~s {\k152}me{\k21}~{\k92}~{\k86}~ 
+Dialogue: 1,0:02:51.38,0:02:54.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k43}I’ve {\k21}fe{\k76}~lt 
+Dialogue: 1,0:02:53.12,0:02:55.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k43}I’ve {\k21}kno{\k70}~wn 
+Dialogue: 1,0:02:54.81,0:02:59.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ne{\k38}ver {\k21}shi{\k43}~ned {\k21}through {\k27}in {\k21}what {\k21}I{\k38}~’ve {\k70}shown 
+Dialogue: 1,0:02:58.23,0:03:00.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ne{\k43}ver {\k21}be{\k70}~ 
+Dialogue: 1,0:02:59.97,0:03:02.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k43}ver {\k21}see{\k103}~ 
+Dialogue: 1,0:03:02.09,0:03:03.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Won’t {\k32}see 
+Dialogue: 1,0:03:02.96,0:03:06.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}What {\k38}might {\k16}ha{\k16}~{\k32}~ve {\k70}been 
+Dialogue: 1,0:03:05.19,0:03:07.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k43}I’ve {\k21}fe{\k76}~lt 
+Dialogue: 1,0:03:06.92,0:03:09.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k43}I’ve {\k21}kno{\k108}~wn 
+Dialogue: 1,0:03:09.04,0:03:12.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k27}ver {\k43}shined {\k21}through {\k21}in {\k21}what {\k38}I’ve {\k10}sho{\k10}~{\k76}~wn 
+Dialogue: 1,0:03:12.09,0:03:14.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ne{\k38}ver {\k21}free{\k76}~ 
+Dialogue: 1,0:03:13.83,0:03:16.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k27}ver {\k21}me{\k103}~ 
+Dialogue: 1,0:03:15.95,0:03:23.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}So {\k21}I {\k48}dub {\k43}thee {\k38}un{\k21}for{\k21}gi{\k434}ven 
+Dialogue: 1,0:04:31.22,0:04:33.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k43}I’ve {\k21}fe{\k70}~lt 
+Dialogue: 1,0:04:32.90,0:04:35.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k43}I’ve {\k21}kno{\k70}~wn 
+Dialogue: 1,0:04:34.64,0:04:39.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k38}ver {\k21}shi{\k43}~ned {\k21}through {\k27}in {\k21}what {\k21}I{\k38}~’ve {\k81}shown 
+Dialogue: 1,0:04:38.12,0:04:40.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k38}ver {\k21}be{\k76}~ 
+Dialogue: 1,0:04:39.81,0:04:42.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k43}ver {\k21}see{\k103}~ 
+Dialogue: 1,0:04:41.92,0:04:43.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Won’t {\k38}see 
+Dialogue: 1,0:04:42.85,0:04:45.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}What {\k38}might {\k16}ha{\k16}~{\k32}~ve {\k70}been 
+Dialogue: 1,0:04:45.02,0:04:47.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k43}I’ve {\k21}fe{\k76}~lt 
+Dialogue: 1,0:04:46.76,0:04:49.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k43}I’ve {\k21}kno{\k108}~wn 
+Dialogue: 1,0:04:48.88,0:04:52.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k21}ver {\k48}shined {\k21}through {\k21}in {\k21}what {\k38}I’ve {\k10}sho{\k10}~{\k76}~wn 
+Dialogue: 1,0:04:51.92,0:04:54.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k43}ver {\k21}free{\k76}~ 
+Dialogue: 1,0:04:53.66,0:04:56.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k21}ver {\k125}me 
+Dialogue: 1,0:04:55.73,0:05:01.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}So {\k21}I {\k48}dub {\k48}thee {\k32}un{\k21}for{\k21}gi{\k173}ve{\k125}~n 
+Dialogue: 1,0:05:01.00,0:05:05.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Whoa {\k21}ooh {\k353}oh 
+Dialogue: 1,0:05:12.58,0:05:15.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k43}ver {\k21}free{\k81}~ 
+Dialogue: 1,0:05:14.37,0:05:17.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k21}ver {\k119}me 
+Dialogue: 1,0:05:16.49,0:05:25.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}So {\k21}I {\k43}dub {\k43}thee {\k38}un{\k21}for{\k21}gi{\k173}ve{\k152}~{\k21}~{\k222}~n 
+Dialogue: 1,0:05:26.16,0:05:28.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}la{\k43}beled {\k21}me{\k54}~ 
+Dialogue: 1,0:05:27.90,0:05:30.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’ll {\k21}la{\k21}bel {\k21}you{\k97}~ 
+Dialogue: 1,0:05:30.29,0:05:39.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}So {\k21}I {\k43}dub {\k48}thee {\k38}un{\k21}for{\k21}gi{\k168}ve{\k146}~{\k21}~{\k239}~n 
+Dialogue: 1,0:05:40.19,0:05:42.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k43}ver {\k21}free{\k76}~ 
+Dialogue: 1,0:05:41.92,0:05:44.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k43}ver {\k21}me{\k21}~{\k92}~ 
+Dialogue: 1,0:05:44.10,0:05:52.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}So {\k21}I {\k43}dub {\k48}thee {\k38}un{\k21}for{\k21}gi{\k168}ve{\k152}~{\k21}~{\k222}~n 
+Dialogue: 1,0:05:53.77,0:05:56.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}la{\k43}beled {\k21}me{\k54}~ 
+Dialogue: 1,0:05:55.51,0:05:58.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’ll {\k21}la{\k21}bel {\k21}you{\k97}~ 
+Dialogue: 1,0:05:57.85,0:06:05.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}So {\k21}I {\k43}dub {\k48}thee {\k38}un{\k21}for{\k21}gi{\k168}ve{\k152}~{\k21}~{\k125}~n 

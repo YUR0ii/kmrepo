@@ -1,0 +1,61 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.22,0:00:17.79,Default,,0,0,0,karaoke,{\k92}Mon{\k138}day, {\k92}start {\k66}of {\k59}my {\k66}ho{\k19}li{\k112}day 
+Comment: 1,0:00:17.96,0:00:22.28,Default,,0,0,0,karaoke,{\k92}Free{\k66}dom {\k52}for {\k66}just {\k33}one {\k112}week 
+Comment: 1,0:00:22.38,0:00:26.65,Default,,0,0,0,karaoke,{\k79}Feels {\k72}good {\k52}to {\k66}get {\k26}a{\k52}wa{\k19}~{\k46}~y 
+Comment: 1,0:00:26.68,0:00:28.83,Default,,0,0,0,karaoke,{\k52}Ooh {\k33}oh {\k52}ooh {\k26}oh {\k39}oh 
+Comment: 1,0:00:28.86,0:00:35.24,Default,,0,0,0,karaoke,{\k79}Tues{\k132}day, {\k79}saw {\k85}her {\k52}down {\k59}on {\k26}the {\k112}beach 
+Comment: 1,0:00:35.27,0:00:39.27,Default,,0,0,0,karaoke,{\k79}I {\k85}stood {\k52}and {\k46}watched {\k26}a {\k99}while 
+Comment: 1,0:00:39.30,0:00:44.16,Default,,0,0,0,karaoke,{\k13}And {\k85}she {\k85}looked {\k39}and {\k59}smiled {\k26}at {\k165}me 
+Comment: 1,0:00:45.97,0:00:50.37,Default,,0,0,0,karaoke,{\k52}Wednes{\k112}day, {\k19}I {\k26}di{\k52}dn’t {\k52}see {\k112}her 
+Comment: 1,0:00:50.47,0:00:57.77,Default,,0,0,0,karaoke,{\k26}I {\k105}hoped {\k19}that {\k59}she’d {\k26}be {\k105}back {\k19}to{\k52}mor{\k303}row 
+Comment: 1,0:00:59.72,0:01:02.26,Default,,0,0,0,karaoke,{\k26}And {\k26}then {\k19}on {\k85}Thurs{\k85}day 
+Comment: 1,0:01:02.36,0:01:03.85,Default,,0,0,0,karaoke,{\k19}My {\k59}luck {\k19}had {\k39}changed 
+Comment: 1,0:01:03.88,0:01:06.03,Default,,0,0,0,karaoke,{\k19}She {\k33}stood {\k33}there {\k52}all {\k19}a{\k46}lone 
+Comment: 1,0:01:06.06,0:01:08.01,Default,,0,0,0,karaoke,{\k26}I {\k26}went {\k26}and {\k52}asked {\k19}her {\k33}name 
+Comment: 1,0:01:08.04,0:01:11.65,Default,,0,0,0,karaoke,{\k33}I {\k19}ne{\k26}ver {\k33}thought {\k26}that {\k19}this {\k26}could {\k26}hap{\k26}pen {\k26}to {\k85}me 
+Comment: 1,0:01:11.74,0:01:14.88,Default,,0,0,0,karaoke,{\k26}In {\k26}on{\k52}ly {\k46}se{\k59}ven {\k39}day{\k13}~{\k39}~s 
+Comment: 1,0:01:14.92,0:01:17.99,Default,,0,0,0,karaoke,{\k52}It {\k26}would {\k26}take {\k26}a {\k26}hun{\k26}dred {\k26}or {\k85}more 
+Comment: 1,0:01:18.02,0:01:23.01,Default,,0,0,0,karaoke,{\k19}For {\k26}me{\k52}mo{\k52}ries {\k52}to {\k52}fa{\k13}~{\k218}~de 
+Comment: 1,0:01:38.31,0:01:45.41,Default,,0,0,0,karaoke,{\k33}I {\k46}wish {\k79}Fri{\k132}day {\k79}would {\k79}last {\k52}for{\k79}e{\k118}ver 
+Comment: 1,0:01:45.44,0:01:49.24,Default,,0,0,0,karaoke,{\k72}I {\k79}held {\k52}her {\k52}close {\k26}to {\k85}me 
+Comment: 1,0:01:49.28,0:01:54.07,Default,,0,0,0,karaoke,{\k19}I {\k33}coul{\k46}dn’t {\k52}bear {\k79}to {\k46}leave {\k33}her {\k158}there 
+Comment: 1,0:01:55.62,0:02:00.15,Default,,0,0,0,karaoke,{\k26}Sa{\k19}tur{\k132}day, {\k26}just {\k33}twen{\k26}ty {\k19}four {\k46}hou{\k112}~rs 
+Comment: 1,0:02:00.25,0:02:07.42,Default,,0,0,0,karaoke,{\k26}Oh {\k105}no, {\k26}I’m {\k26}go{\k26}ing {\k52}back {\k52}home {\k39}on {\k39}Su{\k46}~n{\k264}day 
+Comment: 1,0:02:24.23,0:02:30.48,Default,,0,0,0,karaoke,{\k105}Ooh {\k92}so {\k52}sa{\k191}~d {\k33}a{\k138}lone 
+Dialogue: 1,0:00:10.32,0:00:17.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}Mon{\k138}day, {\k92}start {\k66}of {\k59}my {\k66}ho{\k19}li{\k112}day 
+Dialogue: 1,0:00:17.06,0:00:22.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}Free{\k66}dom {\k52}for {\k66}just {\k33}one {\k112}week 
+Dialogue: 1,0:00:21.48,0:00:26.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Feels {\k72}good {\k52}to {\k66}get {\k26}a{\k52}wa{\k19}~{\k46}~y 
+Dialogue: 1,0:00:25.78,0:00:28.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Ooh {\k33}oh {\k52}ooh {\k26}oh {\k39}oh 
+Dialogue: 1,0:00:27.96,0:00:35.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Tues{\k132}day, {\k79}saw {\k85}her {\k52}down {\k59}on {\k26}the {\k112}beach 
+Dialogue: 1,0:00:34.37,0:00:39.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}I {\k85}stood {\k52}and {\k46}watched {\k26}a {\k99}while 
+Dialogue: 1,0:00:38.40,0:00:44.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k85}she {\k85}looked {\k39}and {\k59}smiled {\k26}at {\k165}me 
+Dialogue: 1,0:00:45.07,0:00:50.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Wednes{\k112}day, {\k19}I {\k26}di{\k52}dn’t {\k52}see {\k112}her 
+Dialogue: 1,0:00:49.57,0:00:57.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k105}hoped {\k19}that {\k59}she’d {\k26}be {\k105}back {\k19}to{\k52}mor{\k303}row 
+Dialogue: 1,0:00:58.82,0:01:02.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}then {\k19}on {\k85}Thurs{\k85}day 
+Dialogue: 1,0:01:01.46,0:01:03.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k59}luck {\k19}had {\k39}changed 
+Dialogue: 1,0:01:02.98,0:01:06.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}She {\k33}stood {\k33}there {\k52}all {\k19}a{\k46}lone 
+Dialogue: 1,0:01:05.16,0:01:08.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}went {\k26}and {\k52}asked {\k19}her {\k33}name 
+Dialogue: 1,0:01:07.14,0:01:11.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k19}ne{\k26}ver {\k33}thought {\k26}that {\k19}this {\k26}could {\k26}hap{\k26}pen {\k26}to {\k85}me 
+Dialogue: 1,0:01:10.84,0:01:14.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}In {\k26}on{\k52}ly {\k46}se{\k59}ven {\k39}day{\k13}~{\k39}~s 
+Dialogue: 1,0:01:14.02,0:01:17.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}It {\k26}would {\k26}take {\k26}a {\k26}hun{\k26}dred {\k26}or {\k85}more 
+Dialogue: 1,0:01:17.12,0:01:23.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}For {\k26}me{\k52}mo{\k52}ries {\k52}to {\k52}fa{\k13}~{\k218}~de 
+Dialogue: 1,0:01:37.41,0:01:45.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k46}wish {\k79}Fri{\k132}day {\k79}would {\k79}last {\k52}for{\k79}e{\k118}ver 
+Dialogue: 1,0:01:44.54,0:01:49.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}I {\k79}held {\k52}her {\k52}close {\k26}to {\k85}me 
+Dialogue: 1,0:01:48.38,0:01:54.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k33}coul{\k46}dn’t {\k52}bear {\k79}to {\k46}leave {\k33}her {\k158}there 
+Dialogue: 1,0:01:54.72,0:02:00.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Sa{\k19}tur{\k132}day, {\k26}just {\k33}twen{\k26}ty {\k19}four {\k46}hou{\k112}~rs 
+Dialogue: 1,0:01:59.35,0:02:07.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Oh {\k105}no, {\k26}I’m {\k26}go{\k26}ing {\k52}back {\k52}home {\k39}on {\k39}Su{\k46}~n{\k264}day 
+Dialogue: 1,0:02:23.33,0:02:30.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}Ooh {\k92}so {\k52}sa{\k191}~d {\k33}a{\k138}lone 

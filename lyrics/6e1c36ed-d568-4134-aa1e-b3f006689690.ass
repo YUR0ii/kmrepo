@@ -1,0 +1,103 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.84,0:00:18.92,Default,,0,0,0,karaoke,{\k15}Su{\k18}gar {\k30}mag{\k33}no{\k56}lia {\k26}blos{\k41}som’s {\k26}bloom{\k49}ing 
+Comment: 1,0:00:18.93,0:00:21.97,Default,,0,0,0,karaoke,{\k26}Head’s {\k33}all {\k37}emp{\k18}ty {\k18}and {\k37}I {\k45}don’t {\k75}care 
+Comment: 1,0:00:22.02,0:00:25.44,Default,,0,0,0,karaoke,{\k33}Saw {\k41}my {\k37}ba{\k26}by {\k37}down {\k37}by {\k18}the {\k22}riv{\k15}er{\k60}~ 
+Comment: 1,0:00:25.50,0:00:29.07,Default,,0,0,0,karaoke,{\k22}Knew {\k11}she’d {\k30}have {\k15}to {\k22}come {\k37}up {\k15}soon{\k22}~ {\k15}for {\k18}air{\k135}~ 
+Comment: 1,0:00:31.27,0:00:34.35,Default,,0,0,0,karaoke,{\k30}Sweet {\k26}blos{\k26}som {\k22}come {\k60}on {\k18}un{\k15}der {\k18}the {\k30}wil{\k49}low 
+Comment: 1,0:00:34.36,0:00:37.18,Default,,0,0,0,karaoke,{\k22}We {\k15}can {\k26}have {\k11}high{\k26}~ {\k37}times {\k18}if {\k18}you’ll {\k22}a{\k71}bide 
+Comment: 1,0:00:37.46,0:00:40.54,Default,,0,0,0,karaoke,{\k18}We {\k22}can {\k41}dis{\k26}cov{\k30}er {\k18}the {\k30}won{\k22}ders {\k26}of {\k22}na{\k37}ture 
+Comment: 1,0:00:40.55,0:00:44.73,Default,,0,0,0,karaoke,{\k30}Roll{\k15}ing {\k18}in {\k18}the {\k26}rush{\k33}es {\k37}down {\k37}by {\k18}the {\k22}ri{\k15}ver{\k132}side 
+Comment: 1,0:00:46.82,0:00:49.97,Default,,0,0,0,karaoke,{\k41}She’s {\k37}got {\k41}ev{\k22}ery{\k52}thing {\k26}de{\k11}light{\k26}~ {\k45}ful 
+Comment: 1,0:00:49.99,0:00:53.03,Default,,0,0,0,karaoke,{\k33}She’s {\k41}got {\k18}ev{\k18}~ {\k22}ery{\k33}thing {\k22}I{\k37}~ {\k64}need 
+Comment: 1,0:00:53.08,0:00:56.16,Default,,0,0,0,karaoke,{\k37}Takes {\k22}the {\k37}wheel {\k18}when {\k22}I’m{\k33}~ {\k18}see{\k33}ing {\k18}dou{\k22}~ {\k30}ble 
+Comment: 1,0:00:56.14,0:01:02.20,Default,,0,0,0,karaoke,{\k41}Pays {\k41}my {\k18}tick{\k52}et {\k26}when {\k15}I{\k45}~ {\k354}speed 
+Comment: 1,0:01:18.40,0:01:21.26,Default,,0,0,0,karaoke,{\k18}She {\k26}come {\k15}skim{\k22}ming {\k11}through {\k37}rays{\k30}~ {\k18}of {\k37}vio{\k56}let 
+Comment: 1,0:01:21.53,0:01:24.20,Default,,0,0,0,karaoke,{\k18}She {\k18}can {\k30}wade {\k11}in {\k22}a {\k33}drop {\k18}of{\k22}~ {\k79}dew 
+Comment: 1,0:01:24.48,0:01:27.37,Default,,0,0,0,karaoke,{\k15}She {\k41}don’t {\k33}come {\k26}and {\k37}I {\k11}don’t{\k45}~ {\k22}fol{\k45}low 
+Comment: 1,0:01:27.34,0:01:31.18,Default,,0,0,0,karaoke,{\k41}Waits {\k41}back{\k37}stage {\k22}while {\k37}I {\k37}sing {\k15}to {\k18}you{\k120}~ 
+Comment: 1,0:01:33.76,0:01:36.77,Default,,0,0,0,karaoke,{\k22}Oh {\k18}she {\k18}can {\k22}dance{\k15}~ {\k18}a {\k41}Ca{\k41}jun{\k18}~ {\k22}rhy{\k49}thm 
+Comment: 1,0:01:36.74,0:01:39.78,Default,,0,0,0,karaoke,{\k18}Jump {\k18}like {\k22}a {\k18}Wil{\k37}lys {\k22}in {\k41}four {\k33}wheel {\k79}drive 
+Comment: 1,0:01:39.84,0:01:42.95,Default,,0,0,0,karaoke,{\k18}She’s {\k18}a {\k22}sum{\k18}mer {\k26}love {\k11}in {\k22}the {\k37}spring {\k37}fall {\k22}and {\k15}win{\k49}ter 
+Comment: 1,0:01:42.97,0:01:46.88,Default,,0,0,0,karaoke,{\k15}She {\k22}can {\k18}make {\k11}hap{\k26}~ {\k56}py {\k26}an{\k15}y {\k22}man {\k18}a{\k18}live{\k128}~ 
+Comment: 1,0:01:49.16,0:01:50.84,Default,,0,0,0,karaoke,{\k18}Su{\k18}gar {\k26}mag{\k11}no{\k26}~ {\k56}lia 
+Comment: 1,0:01:52.25,0:01:54.09,Default,,0,0,0,karaoke,{\k22}Ring{\k18}in’ {\k30}that {\k30}blue {\k71}bell 
+Comment: 1,0:01:55.38,0:01:57.18,Default,,0,0,0,karaoke,{\k18}Caught {\k15}up {\k26}in {\k37}sun{\k71}light 
+Comment: 1,0:01:58.48,0:02:01.75,Default,,0,0,0,karaoke,{\k15}Come {\k22}on {\k41}out {\k18}sing{\k18}ing {\k22}I’ll {\k33}walk {\k18}you {\k18}in {\k22}the {\k7}sun{\k30}~ {\k45}shine 
+Comment: 1,0:02:01.72,0:02:05.60,Default,,0,0,0,karaoke,{\k60}Ooh {\k18}come {\k18}on {\k22}hon{\k22}ey {\k18}come {\k15}a{\k26}long {\k15}with {\k158}me 
+Comment: 1,0:02:07.00,0:02:10.12,Default,,0,0,0,karaoke,{\k37}She’s {\k41}got {\k37}ev{\k22}ery{\k52}thing {\k26}de{\k7}light{\k30}~ {\k45}ful 
+Comment: 1,0:02:10.14,0:02:13.10,Default,,0,0,0,karaoke,{\k41}She’s {\k37}got {\k22}ev{\k15}~ {\k22}ery{\k41}thing {\k11}I{\k41}~ {\k52}need 
+Comment: 1,0:02:13.08,0:02:16.43,Default,,0,0,0,karaoke,{\k15}A {\k18}breeze {\k22}in {\k18}the {\k37}pines {\k18}in {\k22}the {\k37}sum{\k18}mer {\k45}night {\k11}moon{\k22}~ {\k33}light 
+Comment: 1,0:02:16.40,0:02:20.92,Default,,0,0,0,karaoke,{\k22}Cra{\k15}zy {\k18}in {\k22}the {\k11}sun{\k22}~ {\k41}light {\k18}yes {\k15}in{\k22}~ {\k230}deed 
+Comment: 1,0:02:22.93,0:02:25.78,Default,,0,0,0,karaoke,{\k26}Some{\k37}times {\k11}when {\k26}the {\k37}cuck{\k37}oo’s {\k41}cry{\k56}ing 
+Comment: 1,0:02:26.02,0:02:29.07,Default,,0,0,0,karaoke,{\k22}When {\k15}the {\k30}moon{\k11}~ {\k18}is {\k37}half{\k18}way{\k18}~{\k26}~ {\k22}down{\k71}~ 
+Comment: 1,0:02:29.12,0:02:32.05,Default,,0,0,0,karaoke,{\k26}Some{\k37}times {\k15}when {\k18}the {\k41}night {\k18}is{\k37}~ {\k18}dy{\k18}~{\k49}ing 
+Comment: 1,0:02:32.06,0:02:37.52,Default,,0,0,0,karaoke,{\k18}I {\k26}take {\k11}me {\k22}out{\k22}~ {\k18}and {\k18}I {\k37}wan{\k37}der {\k75}round{\k101}~{\k18}~{\k15}~{\k26}~{\k83}~ 
+Comment: 1,0:02:37.53,0:02:41.33,Default,,0,0,0,karaoke,{\k15}I {\k30}wan{\k15}der {\k22}round{\k15}~{\k271}~ 
+Comment: 1,0:02:44.48,0:02:46.73,Default,,0,0,0,karaoke,{\k37}Sun{\k22}shine{\k18}~ {\k41}day{\k15}dream{\k79}~ 
+Comment: 1,0:02:47.42,0:02:49.63,Default,,0,0,0,karaoke,{\k15}I’ll {\k26}walk {\k11}you {\k18}in {\k18}the {\k18}tall{\k22}~ {\k79}trees 
+Comment: 1,0:02:50.67,0:02:53.52,Default,,0,0,0,karaoke,{\k18}Go{\k22}ing {\k18}where {\k22}the {\k37}wind {\k18}goes{\k135}~ 
+Comment: 1,0:02:54.48,0:02:57.14,Default,,0,0,0,karaoke,{\k30}Bloom{\k15}ing {\k18}like {\k22}a {\k11}red{\k26}~ {\k132}rose 
+Comment: 1,0:02:57.65,0:03:00.16,Default,,0,0,0,karaoke,{\k18}Breath{\k18}ing {\k11}more{\k30}~ {\k37}free{\k15}ly{\k109}~ 
+Comment: 1,0:03:00.67,0:03:05.37,Default,,0,0,0,karaoke,{\k18}Light {\k41}out {\k33}sing{\k18}ing {\k22}I’ll {\k41}walk {\k15}you {\k22}in {\k11}the {\k26}mo{\k18}~r{\k22}ning {\k33}sun{\k15}shine{\k116}~ 
+Comment: 1,0:03:06.02,0:03:08.77,Default,,0,0,0,karaoke,{\k37}Sun{\k15}shine{\k26}~ {\k37}day{\k22}dream{\k124}~ 
+Comment: 1,0:03:08.97,0:03:11.48,Default,,0,0,0,karaoke,{\k33}Sun{\k18}shine{\k22}~ {\k41}day{\k11}dream{\k113}~ 
+Comment: 1,0:03:12.02,0:03:14.80,Default,,0,0,0,karaoke,{\k15}I’ll {\k26}walk {\k11}you {\k22}in {\k18}the {\k41}sun{\k132}shine 
+Comment: 1,0:03:15.08,0:03:17.22,Default,,0,0,0,karaoke,{\k37}Sun{\k18}shine{\k22}~ {\k41}day{\k15}dream{\k67}~ 
+Dialogue: 1,0:00:14.94,0:00:18.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Su{\k18}gar {\k30}mag{\k33}no{\k56}lia {\k26}blos{\k41}som’s {\k26}bloom{\k49}ing 
+Dialogue: 1,0:00:18.03,0:00:21.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Head’s {\k33}all {\k37}emp{\k18}ty {\k18}and {\k37}I {\k45}don’t {\k75}care 
+Dialogue: 1,0:00:21.12,0:00:25.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Saw {\k41}my {\k37}ba{\k26}by {\k37}down {\k37}by {\k18}the {\k22}riv{\k15}er{\k60}~ 
+Dialogue: 1,0:00:24.60,0:00:29.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Knew {\k11}she’d {\k30}have {\k15}to {\k22}come {\k37}up {\k15}soon{\k22}~ {\k15}for {\k18}air{\k135}~ 
+Dialogue: 1,0:00:30.37,0:00:34.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Sweet {\k26}blos{\k26}som {\k22}come {\k60}on {\k18}un{\k15}der {\k18}the {\k30}wil{\k49}low 
+Dialogue: 1,0:00:33.46,0:00:37.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We {\k15}can {\k26}have {\k11}high{\k26}~ {\k37}times {\k18}if {\k18}you’ll {\k22}a{\k71}bide 
+Dialogue: 1,0:00:36.56,0:00:40.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k22}can {\k41}dis{\k26}cov{\k30}er {\k18}the {\k30}won{\k22}ders {\k26}of {\k22}na{\k37}ture 
+Dialogue: 1,0:00:39.65,0:00:44.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Roll{\k15}ing {\k18}in {\k18}the {\k26}rush{\k33}es {\k37}down {\k37}by {\k18}the {\k22}ri{\k15}ver{\k132}side 
+Dialogue: 1,0:00:45.92,0:00:49.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}She’s {\k37}got {\k41}ev{\k22}ery{\k52}thing {\k26}de{\k11}light{\k26}~ {\k45}ful 
+Dialogue: 1,0:00:49.09,0:00:53.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}She’s {\k41}got {\k18}ev{\k18}~ {\k22}ery{\k33}thing {\k22}I{\k37}~ {\k64}need 
+Dialogue: 1,0:00:52.18,0:00:56.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Takes {\k22}the {\k37}wheel {\k18}when {\k22}I’m{\k33}~ {\k18}see{\k33}ing {\k18}dou{\k22}~ {\k30}ble 
+Dialogue: 1,0:00:55.24,0:01:02.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Pays {\k41}my {\k18}tick{\k52}et {\k26}when {\k15}I{\k45}~ {\k354}speed 
+Dialogue: 1,0:01:17.50,0:01:21.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k26}come {\k15}skim{\k22}ming {\k11}through {\k37}rays{\k30}~ {\k18}of {\k37}vio{\k56}let 
+Dialogue: 1,0:01:20.63,0:01:24.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k18}can {\k30}wade {\k11}in {\k22}a {\k33}drop {\k18}of{\k22}~ {\k79}dew 
+Dialogue: 1,0:01:23.58,0:01:27.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}She {\k41}don’t {\k33}come {\k26}and {\k37}I {\k11}don’t{\k45}~ {\k22}fol{\k45}low 
+Dialogue: 1,0:01:26.44,0:01:31.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Waits {\k41}back{\k37}stage {\k22}while {\k37}I {\k37}sing {\k15}to {\k18}you{\k120}~ 
+Dialogue: 1,0:01:32.86,0:01:36.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh {\k18}she {\k18}can {\k22}dance{\k15}~ {\k18}a {\k41}Ca{\k41}jun{\k18}~ {\k22}rhy{\k49}thm 
+Dialogue: 1,0:01:35.84,0:01:39.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Jump {\k18}like {\k22}a {\k18}Wil{\k37}lys {\k22}in {\k41}four {\k33}wheel {\k79}drive 
+Dialogue: 1,0:01:38.94,0:01:42.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She’s {\k18}a {\k22}sum{\k18}mer {\k26}love {\k11}in {\k22}the {\k37}spring {\k37}fall {\k22}and {\k15}win{\k49}ter 
+Dialogue: 1,0:01:42.07,0:01:46.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}She {\k22}can {\k18}make {\k11}hap{\k26}~ {\k56}py {\k26}an{\k15}y {\k22}man {\k18}a{\k18}live{\k128}~ 
+Dialogue: 1,0:01:48.26,0:01:50.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Su{\k18}gar {\k26}mag{\k11}no{\k26}~ {\k56}lia 
+Dialogue: 1,0:01:51.35,0:01:54.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ring{\k18}in’ {\k30}that {\k30}blue {\k71}bell 
+Dialogue: 1,0:01:54.48,0:01:57.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Caught {\k15}up {\k26}in {\k37}sun{\k71}light 
+Dialogue: 1,0:01:57.58,0:02:01.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Come {\k22}on {\k41}out {\k18}sing{\k18}ing {\k22}I’ll {\k33}walk {\k18}you {\k18}in {\k22}the {\k7}sun{\k30}~ {\k45}shine 
+Dialogue: 1,0:02:00.82,0:02:05.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ooh {\k18}come {\k18}on {\k22}hon{\k22}ey {\k18}come {\k15}a{\k26}long {\k15}with {\k158}me 
+Dialogue: 1,0:02:06.10,0:02:10.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}She’s {\k41}got {\k37}ev{\k22}ery{\k52}thing {\k26}de{\k7}light{\k30}~ {\k45}ful 
+Dialogue: 1,0:02:09.24,0:02:13.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}She’s {\k37}got {\k22}ev{\k15}~ {\k22}ery{\k41}thing {\k11}I{\k41}~ {\k52}need 
+Dialogue: 1,0:02:12.18,0:02:16.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A {\k18}breeze {\k22}in {\k18}the {\k37}pines {\k18}in {\k22}the {\k37}sum{\k18}mer {\k45}night {\k11}moon{\k22}~ {\k33}light 
+Dialogue: 1,0:02:15.50,0:02:20.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Cra{\k15}zy {\k18}in {\k22}the {\k11}sun{\k22}~ {\k41}light {\k18}yes {\k15}in{\k22}~ {\k230}deed 
+Dialogue: 1,0:02:22.03,0:02:25.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Some{\k37}times {\k11}when {\k26}the {\k37}cuck{\k37}oo’s {\k41}cry{\k56}ing 
+Dialogue: 1,0:02:25.12,0:02:29.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k15}the {\k30}moon{\k11}~ {\k18}is {\k37}half{\k18}way{\k18}~{\k26}~ {\k22}down{\k71}~ 
+Dialogue: 1,0:02:28.22,0:02:32.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Some{\k37}times {\k15}when {\k18}the {\k41}night {\k18}is{\k37}~ {\k18}dy{\k18}~{\k49}ing 
+Dialogue: 1,0:02:31.16,0:02:37.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k26}take {\k11}me {\k22}out{\k22}~ {\k18}and {\k18}I {\k37}wan{\k37}der {\k75}round{\k101}~{\k18}~{\k15}~{\k26}~{\k83}~ 
+Dialogue: 1,0:02:36.63,0:02:41.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k30}wan{\k15}der {\k22}round{\k15}~{\k271}~ 
+Dialogue: 1,0:02:43.58,0:02:46.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Sun{\k22}shine{\k18}~ {\k41}day{\k15}dream{\k79}~ 
+Dialogue: 1,0:02:46.52,0:02:49.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’ll {\k26}walk {\k11}you {\k18}in {\k18}the {\k18}tall{\k22}~ {\k79}trees 
+Dialogue: 1,0:02:49.77,0:02:53.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Go{\k22}ing {\k18}where {\k22}the {\k37}wind {\k18}goes{\k135}~ 
+Dialogue: 1,0:02:53.58,0:02:57.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Bloom{\k15}ing {\k18}like {\k22}a {\k11}red{\k26}~ {\k132}rose 
+Dialogue: 1,0:02:56.75,0:03:00.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Breath{\k18}ing {\k11}more{\k30}~ {\k37}free{\k15}ly{\k109}~ 
+Dialogue: 1,0:02:59.77,0:03:05.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Light {\k41}out {\k33}sing{\k18}ing {\k22}I’ll {\k41}walk {\k15}you {\k22}in {\k11}the {\k26}mo{\k18}~r{\k22}ning {\k33}sun{\k15}shine{\k116}~ 
+Dialogue: 1,0:03:05.12,0:03:08.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Sun{\k15}shine{\k26}~ {\k37}day{\k22}dream{\k124}~ 
+Dialogue: 1,0:03:08.07,0:03:11.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Sun{\k18}shine{\k22}~ {\k41}day{\k11}dream{\k113}~ 
+Dialogue: 1,0:03:11.12,0:03:14.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’ll {\k26}walk {\k11}you {\k22}in {\k18}the {\k41}sun{\k132}shine 
+Dialogue: 1,0:03:14.18,0:03:17.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Sun{\k18}shine{\k22}~ {\k41}day{\k15}dream{\k67}~ 

@@ -1,0 +1,109 @@
+name: proton
+description: 'Files synced to Proton Drive'
+homeURL: https://kara.dogro.se
+defaultCollections:
+  # Geek
+  c7db86a0-ff64-4044-9be4-66dd1ef1d1c1: true
+  # Asia
+  dbcf2c22-524d-4708-99bb-601703633927: true
+  # West
+  efe171c0-e8a1-4d03-98c0-60ecf741ad52: true
+  # Shitpost
+  2fa2fe3f-bb56-45ee-aa38-eae60e76f224: true
+rules:
+  karaFile:
+      maxParents: 2
+      maxParentDepth: 1
+      forbiddenParentTags:
+        - c0cc87b9-55b9-40f0-878a-fbb9e34c151e
+      requireLatinTitle: true
+      requireLatinTitleAsDefault: true
+      requiredTagTypes:
+        - 'langs'
+        - 'songtypes'
+        - 'collections'
+        - 'authors'
+      requiredTagTypesGroup:
+        - ['singers', 'singergroups', 'series']
+  videoFile:
+    containers:
+      mandatory: true
+      allowed:
+        - mp4
+        - mkv
+        - webm
+      default: mp4
+    resolution:
+      min:
+        height: 720
+        width: 960
+        mandatory: false
+      max:
+        height: 1080
+        width: 1920
+        mandatory: true
+    codecs:
+      video:
+        mandatory: false
+        allowed:
+          - h264
+          - hevc
+          - vp9
+          - av1
+        default: hevc
+      audio:
+        mandatory: true
+        allowed:
+          - aac
+          - vorbis
+          - opus
+          - mp3
+        default: opus
+    bitrate:
+      max: 8000
+    colorSpace:
+      allowed:
+        - yuv420p
+        - yuv420p10le
+      default: yuv420p10le
+      mandatory: true
+  audioFile:
+    containers:
+      mandatory: true
+      allowed:
+        - mp3
+        - aac
+        - m4a
+        - ogg
+        - opus
+        - mka
+      default: mp3
+    codecs:
+      allowed:
+        - aac
+        - vorbis
+        - opus
+        - mp3
+      default: mp3
+      mandatory: true
+      bitrate:
+        min: 128
+        max: 512
+        mandatory: true
+    coverArt:
+      mandatory: true
+  lyrics:
+    formats:
+      - kfn
+      - txt
+      - kar
+      - kbp
+      - ass
+    cleanup:
+      removeGarbage: true
+      removeHeaderComments: true
+      removeUnusedStyles: true
+      removeUnusedFonts: false
+      setTitle: true
+      setOriginalTiming: true
+      set0x0Resolution: false

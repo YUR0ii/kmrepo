@@ -1,0 +1,292 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:08.10,0:01:11.57,Default,,0,0,0,karaoke,{\k37}One, {\k37}two, {\k37}three, {\k225}uh! 
+Comment: 1,0:01:09.60,0:01:11.71,Default2,,0,0,0,karaoke,{\k42}My {\k14}ba{\k23}by {\k37}don’t {\k37}mess {\k18}a{\k28}round 
+Comment: 1,0:01:11.70,0:01:13.26,Default2,,0,0,0,karaoke,{\k14}Be{\k23}cause {\k14}she {\k42}loves {\k23}me {\k28}so 
+Comment: 1,0:01:13.25,0:01:16.68,Default2,,0,0,0,karaoke,{\k14}And {\k23}this {\k18}I {\k32}know {\k37}for {\k206}sho’ 
+Comment: 1,0:01:17.19,0:01:19.54,Default,,0,0,0,karaoke,{\k225}Uh! 
+Comment: 1,0:01:17.99,0:01:20.20,Default2,,0,0,0,karaoke,{\k32}But {\k18}doe{\k14}~{\k23}~s {\k18}she {\k37}real{\k18}ly {\k37}wan{\k9}na 
+Comment: 1,0:01:20.19,0:01:21.70,Default2,,0,0,0,karaoke,{\k18}But {\k14}they {\k42}stand {\k18}to {\k42}see {\k4}me 
+Comment: 1,0:01:21.69,0:01:25.16,Default2,,0,0,0,karaoke,{\k18}Wa{\k23}~lk {\k37}out {\k37}the {\k220}do’ 
+Comment: 1,0:01:26.24,0:01:28.49,Default2,,0,0,0,karaoke,{\k37}Don’t {\k14}try{\k18}~{\k23}~ {\k23}to {\k32}fight {\k18}the {\k37}fee{\k9}ling 
+Comment: 1,0:01:28.49,0:01:29.80,Default2,,0,0,0,karaoke,{\k18}’Cause {\k18}the {\k37}thought {\k14}a{\k32}lone 
+Comment: 1,0:01:29.80,0:01:33.55,Default2,,0,0,0,karaoke,{\k18}Is {\k18}kil{\k18}ling {\k37}me {\k37}right {\k234}now 
+Comment: 1,0:01:33.74,0:01:36.04,Default,,0,0,0,karaoke,{\k220}Uh! 
+Comment: 1,0:01:34.53,0:01:36.60,Default2,,0,0,0,karaoke,{\k37}Thank {\k18}Go{\k14}~{\k23}~d {\k18}for {\k37}mom {\k18}and {\k28}dad 
+Comment: 1,0:01:36.60,0:01:38.34,Default2,,0,0,0,karaoke,{\k14}For {\k23}stic{\k23}king {\k37}two {\k18}to{\k37}ge{\k9}ther 
+Comment: 1,0:01:38.33,0:01:41.48,Default2,,0,0,0,karaoke,{\k14}’Cause {\k23}we {\k32}don’t {\k37}know {\k196}how 
+Comment: 1,0:01:42.03,0:01:44.43,Default2,,0,0,0,karaoke,{\k229}C’mon! 
+Comment: 1,0:01:42.45,0:01:46.49,Default,,0,0,0,karaoke,{\k93}He{\k23}~{\k18}~{\k14}~y {\k243}Ya! 
+Comment: 1,0:01:47.00,0:01:50.29,Default,,0,0,0,karaoke,{\k37}He{\k32}~y {\k248}Ya! 
+Comment: 1,0:01:50.75,0:01:54.60,Default,,0,0,0,karaoke,{\k93}He{\k23}~{\k18}~{\k14}~y {\k225}Ya! 
+Comment: 1,0:01:55.30,0:01:58.26,Default,,0,0,0,karaoke,{\k46}He{\k18}~y {\k220}Ya! 
+Comment: 1,0:01:59.05,0:02:02.90,Default,,0,0,0,karaoke,{\k93}He{\k23}~{\k14}~{\k18}~y {\k225}Ya! 
+Comment: 1,0:02:03.60,0:02:06.93,Default,,0,0,0,karaoke,{\k46}He{\k28}~y {\k248}Ya! 
+Comment: 1,0:02:07.35,0:02:11.05,Default,,0,0,0,karaoke,{\k93}He{\k23}~{\k18}~{\k14}~y {\k210}Ya! 
+Comment: 1,0:02:11.89,0:02:16.49,Default,,0,0,0,karaoke,{\k42}He{\k28}~y {\k379}Ya! 
+Comment: 1,0:02:15.88,0:02:16.96,Default2,,0,0,0,karaoke,{\k18}You {\k18}think {\k18}you’ve {\k14}got {\k28}it 
+Comment: 1,0:02:16.95,0:02:18.51,Default2,,0,0,0,karaoke,{\k42}Oh, {\k14}you {\k23}think {\k18}you’ve {\k18}got {\k28}it 
+Comment: 1,0:02:18.50,0:02:19.82,Default2,,0,0,0,karaoke,{\k18}But {\k18}“got {\k18}it” {\k18}just {\k18}don’t {\k23}get {\k4}it 
+Comment: 1,0:02:19.81,0:02:20.95,Default2,,0,0,0,karaoke,{\k18}’Til {\k18}there’s {\k23}no{\k18}thing {\k23}at 
+Comment: 1,0:02:20.94,0:02:24.18,Default2,,0,0,0,karaoke,{\k37}A{\k23}~{\k51}~{\k28}~{\k46}~{\k23}~{\k32}~{\k18}~{\k18}~{\k32}~ll 
+Comment: 1,0:02:23.56,0:02:25.87,Default,,0,0,0,karaoke,{\k220}Uh! 
+Comment: 1,0:02:24.17,0:02:25.26,Default2,,0,0,0,karaoke,{\k18}We {\k14}get {\k23}to{\k18}ge{\k23}ther 
+Comment: 1,0:02:25.25,0:02:26.76,Default2,,0,0,0,karaoke,{\k42}Oh, {\k18}we {\k18}get {\k18}to{\k18}ge{\k23}ther 
+Comment: 1,0:02:26.75,0:02:28.12,Default2,,0,0,0,karaoke,{\k23}But {\k18}sepa{\k18}rate’s {\k18}al{\k18}ways {\k23}bet{\k4}ter 
+Comment: 1,0:02:28.11,0:02:28.87,Default2,,0,0,0,karaoke,{\k18}When {\k18}there’s {\k18}fee{\k9}lings 
+Comment: 1,0:02:28.86,0:02:32.48,Default2,,0,0,0,karaoke,{\k18}In{\k56}vo{\k28}~{\k46}~{\k28}~{\k46}~{\k23}~{\k37}~{\k23}~{\k14}~{\k28}~lved 
+Comment: 1,0:02:31.86,0:02:32.76,Default,,0,0,0,karaoke,{\k79}Ah! 
+Comment: 1,0:02:32.47,0:02:33.88,Default2,,0,0,0,karaoke,{\k14}If {\k18}what {\k18}they {\k23}say {\k56}is 
+Comment: 1,0:02:33.55,0:02:36.18,Default,,0,0,0,karaoke,{\k42}“No{\k18}thing {\k18}is {\k18}for{\k18}e{\k23}~{\k112}ver!” 
+Comment: 1,0:02:35.14,0:02:36.60,Default2,,0,0,0,karaoke,{\k18}Then {\k14}what {\k37}makes, {\k18}then {\k18}what {\k28}makes 
+Comment: 1,0:02:36.60,0:02:38.10,Default2,,0,0,0,karaoke,{\k18}Then {\k18}what {\k37}makes, {\k23}then {\k14}what {\k28}makes 
+Comment: 1,0:02:37.91,0:02:39.04,Default,,0,0,0,karaoke,{\k18}What {\k37}makes, {\k18}what {\k28}makes 
+Comment: 1,0:02:38.10,0:02:39.70,Default2,,0,0,0,karaoke,{\k18}Then {\k23}what {\k107}makes 
+Comment: 1,0:02:39.03,0:02:42.74,Default,,0,0,0,karaoke,{\k37}Love {\k18}the {\k23}ex{\k28}ce{\k32}~p{\k220}tion? 
+Comment: 1,0:02:40.77,0:02:41.90,Default2,,0,0,0,karaoke,{\k18}So {\k18}why {\k18}oh, {\k23}why {\k23}oh 
+Comment: 1,0:02:41.89,0:02:43.40,Default2,,0,0,0,karaoke,{\k37}Why {\k23}oh, {\k18}why {\k14}oh, {\k18}why {\k28}oh 
+Comment: 1,0:02:43.39,0:02:44.76,Default2,,0,0,0,karaoke,{\k18}Are {\k18}we {\k18}so {\k18}in {\k18}de{\k23}ni{\k9}al 
+Comment: 1,0:02:44.75,0:02:48.23,Default2,,0,0,0,karaoke,{\k14}When {\k18}we {\k18}know {\k18}we’re {\k37}not {\k23}hap{\k37}py {\k28}he{\k140}~re 
+Comment: 1,0:02:48.31,0:02:49.59,Default2,,0,0,0,karaoke,{\k42}Y’all {\k14}don’t {\k23}wan{\k14}na {\k18}hear {\k4}me 
+Comment: 1,0:02:48.88,0:02:52.59,Default,,0,0,0,karaoke,{\k93}He{\k23}~{\k18}~{\k14}~y {\k210}Ya! 
+Comment: 1,0:02:49.58,0:02:51.32,Default2,,0,0,0,karaoke,{\k18}You {\k23}just {\k18}wan{\k18}na {\k84}dance! 
+Comment: 1,0:02:51.41,0:02:53.20,Default2,,0,0,0,karaoke,{\k28}Uh {\k32}o{\k107}~h! 
+Comment: 1,0:02:53.42,0:02:56.62,Default,,0,0,0,karaoke,{\k51}He{\k23}~y {\k234}Ya! 
+Comment: 1,0:02:55.16,0:02:56.24,Default2,,0,0,0,karaoke,{\k37}Uh {\k32}o{\k28}~h! 
+Comment: 1,0:02:56.24,0:02:58.12,Default2,,0,0,0,karaoke,{\k18}Don’t {\k18}want {\k18}to {\k18}meet {\k23}your {\k18}dad{\k60}dy! 
+Comment: 1,0:02:57.22,0:03:01.16,Default,,0,0,0,karaoke,{\k93}He{\k23}~{\k18}~{\k14}~y {\k234}Ya! 
+Comment: 1,0:02:58.16,0:02:59.24,Default2,,0,0,0,karaoke,{\k37}Uh {\k51}o{\k9}~h! 
+Comment: 1,0:02:59.24,0:03:01.07,Default2,,0,0,0,karaoke,{\k18}Just {\k18}want {\k18}you {\k18}in {\k18}my {\k23}cad{\k56}dy! 
+Comment: 1,0:03:01.16,0:03:02.80,Default2,,0,0,0,karaoke,{\k42}Uh {\k112}oh! 
+Comment: 1,0:03:01.67,0:03:04.91,Default,,0,0,0,karaoke,{\k51}He{\k28}~y {\k234}Ya! 
+Comment: 1,0:03:03.41,0:03:04.54,Default2,,0,0,0,karaoke,{\k32}Uh {\k56}o{\k14}~h! 
+Comment: 1,0:03:04.53,0:03:06.41,Default2,,0,0,0,karaoke,{\k18}Don’t {\k18}want {\k14}to {\k23}meet {\k18}your {\k23}mo{\k60}ther! 
+Comment: 1,0:03:05.52,0:03:09.27,Default,,0,0,0,karaoke,{\k98}He{\k23}~{\k18}~{\k14}~y {\k210}Ya! 
+Comment: 1,0:03:06.50,0:03:07.54,Default2,,0,0,0,karaoke,{\k37}Uh {\k51}o{\k4}~h! 
+Comment: 1,0:03:07.53,0:03:08.95,Default2,,0,0,0,karaoke,{\k18}Just {\k18}want {\k18}to {\k18}make {\k56}you … 
+Comment: 1,0:03:09.50,0:03:10.45,Default2,,0,0,0,karaoke,{\k32}Uh {\k32}o{\k18}~h! 
+Comment: 1,0:03:09.97,0:03:13.21,Default,,0,0,0,karaoke,{\k51}He{\k23}~y {\k239}Ya! 
+Comment: 1,0:03:10.44,0:03:11.34,Default2,,0,0,0,karaoke,{\k18}I{\k60}~’m 
+Comment: 1,0:03:11.80,0:03:14.20,Default2,,0,0,0,karaoke,{\k32}Uh {\k56}oh, {\k14}I{\k42}~’m, {\k37}uh {\k46}oh, 
+Comment: 1,0:03:13.77,0:03:17.48,Default,,0,0,0,karaoke,{\k93}He{\k23}~{\k14}~{\k18}~y {\k210}Ya! 
+Comment: 1,0:03:14.19,0:03:16.16,Default2,,0,0,0,karaoke,{\k14}I{\k37}~’m {\k23}just {\k18}be{\k18}ing {\k18}ho{\k56}nest 
+Comment: 1,0:03:16.25,0:03:17.20,Default2,,0,0,0,karaoke,{\k37}Uh {\k46}oh! 
+Comment: 1,0:03:17.19,0:03:18.79,Default2,,0,0,0,karaoke,{\k23}I{\k32}~’m {\k18}just {\k18}be{\k18}ing {\k23}ho{\k14}nest 
+Comment: 1,0:03:18.31,0:03:21.98,Default,,0,0,0,karaoke,{\k46}He{\k23}~y {\k285}Ya! 
+Comment: 1,0:03:18.78,0:03:19.68,Default2,,0,0,0,karaoke,{\k79}Hey! 
+Comment: 1,0:03:19.95,0:03:21.23,Default2,,0,0,0,karaoke,{\k14}All {\k23}right {\k79}now! 
+Comment: 1,0:03:21.55,0:03:23.48,Default2,,0,0,0,karaoke,{\k14}All {\k18}right {\k18}now, {\k23}fel{\k107}las! 
+Comment: 1,0:03:23.05,0:03:24.84,Default,,0,0,0,karaoke,{\k168}Yeah! 
+Comment: 1,0:03:24.50,0:03:27.04,Default2,,0,0,0,karaoke,{\k14}Now, {\k23}what’s {\k14}coo{\k46}ler {\k14}than {\k9}be{\k28}in’ {\k93}cool? 
+Comment: 1,0:03:26.61,0:03:28.82,Default,,0,0,0,karaoke,{\k51}Ice {\k159}cold! 
+Comment: 1,0:03:27.88,0:03:29.10,Default2,,0,0,0,karaoke,{\k18}I {\k23}can’t {\k23}hear {\k46}ya! 
+Comment: 1,0:03:29.14,0:03:31.82,Default2,,0,0,0,karaoke,{\k14}I {\k23}say {\k32}what’s, {\k18}what’s {\k18}coo{\k9}ler {\k14}than {\k14}be{\k18}in’ {\k93}cool? 
+Comment: 1,0:03:31.44,0:03:34.45,Default,,0,0,0,karaoke,{\k37}Ice {\k253}cold! 
+Comment: 1,0:03:32.85,0:03:34.40,Default2,,0,0,0,karaoke,{\k18}Al{\k18}right, {\k18}al{\k23}right, {\k14}al{\k23}right, {\k14}al{\k14}right, 
+Comment: 1,0:03:34.39,0:03:35.85,Default2,,0,0,0,karaoke,{\k18}Al{\k18}right, {\k18}al{\k18}right, {\k14}al{\k18}right, {\k18}al{\k9}right, 
+Comment: 1,0:03:35.85,0:03:37.40,Default2,,0,0,0,karaoke,{\k18}Al{\k18}right, {\k23}al{\k18}right, {\k14}al{\k23}right, {\k18}al{\k9}right, 
+Comment: 1,0:03:37.39,0:03:38.15,Default2,,0,0,0,karaoke,{\k14}Al{\k18}right, {\k23}al{\k9}right 
+Comment: 1,0:03:38.14,0:03:40.21,Default2,,0,0,0,karaoke,{\k18}O{\k18}kay {\k18}now, {\k28}la{\k112}dies? 
+Comment: 1,0:03:39.78,0:03:42.32,Default,,0,0,0,karaoke,{\k243}Yeah! 
+Comment: 1,0:03:41.28,0:03:42.27,Default2,,0,0,0,karaoke,{\k9}We {\k14}gon’ {\k23}break {\k14}this {\k28}thing 
+Comment: 1,0:03:42.27,0:03:44.20,Default2,,0,0,0,karaoke,{\k28}Down {\k9}in {\k18}just {\k18}a {\k14}few {\k23}se{\k70}conds 
+Comment: 1,0:03:45.22,0:03:46.12,Default2,,0,0,0,karaoke,{\k9}Now {\k23}don’t {\k23}have {\k14}me {\k9}break 
+Comment: 1,0:03:46.11,0:03:48.04,Default2,,0,0,0,karaoke,{\k23}This {\k23}thing {\k23}down {\k23}for {\k23}no{\k65}thin’ 
+Comment: 1,0:03:48.27,0:03:49.45,Default2,,0,0,0,karaoke,{\k14}Now {\k9}I {\k9}wan{\k14}na {\k23}see {\k23}y’all {\k14}on 
+Comment: 1,0:03:49.44,0:03:51.41,Default2,,0,0,0,karaoke,{\k18}Your {\k37}bad{\k23}dest {\k9}be{\k32}ha{\k65}vior 
+Comment: 1,0:03:51.50,0:03:52.82,Default2,,0,0,0,karaoke,{\k23}Lend {\k14}me {\k18}some {\k23}su{\k42}gar 
+Comment: 1,0:03:52.86,0:03:54.37,Default2,,0,0,0,karaoke,{\k18}I {\k18}am {\k28}your {\k32}neigh{\k42}bour 
+Comment: 1,0:03:54.36,0:03:55.26,Default2,,0,0,0,karaoke,{\k32}Ah, {\k14}here {\k9}we {\k23}go! 
+Comment: 1,0:03:55.25,0:03:57.65,Default2,,0,0,0,karaoke,{\k23}Shake {\k32}it, {\k37}sh-{\k23}shake {\k37}it, {\k18}shake {\k56}it, 
+Comment: 1,0:03:57.41,0:03:59.20,Default,,0,0,0,karaoke,{\k32}Uh {\k135}oh! 
+Comment: 1,0:03:57.74,0:03:59.80,Default2,,0,0,0,karaoke,{\k18}Shake {\k37}it, {\k23}shake {\k32}it, {\k37}sh-{\k18}shake {\k28}it 
+Comment: 1,0:03:59.80,0:04:02.10,Default2,,0,0,0,karaoke,{\k23}Shake {\k51}it, {\k23}shake {\k32}it, {\k37}sh-{\k23}shake {\k28}it, 
+Comment: 1,0:04:01.16,0:04:02.99,Default,,0,0,0,karaoke,{\k32}Uh {\k140}oh! 
+Comment: 1,0:04:02.10,0:04:04.49,Default2,,0,0,0,karaoke,{\k18}Shake {\k18}it {\k18}like {\k14}a {\k23}Po{\k14}la{\k42}roid {\k37}pic{\k42}ture 
+Comment: 1,0:04:04.53,0:04:06.93,Default,,0,0,0,karaoke,{\k18}Hey {\k210}ya! 
+Comment: 1,0:04:04.53,0:04:06.60,Default2,,0,0,0,karaoke,{\k18}Shake {\k37}it, {\k18}shake {\k42}it, {\k32}sh-{\k23}shake {\k23}it, 
+Comment: 1,0:04:06.60,0:04:08.80,Default2,,0,0,0,karaoke,{\k18}Shake {\k32}it, {\k37}sh-{\k28}shake {\k32}it, {\k23}shake {\k37}it, 
+Comment: 1,0:04:08.85,0:04:10.35,Default2,,0,0,0,karaoke,{\k23}Shake {\k32}it, {\k18}shake {\k18}it, {\k23}su{\k23}gar! 
+Comment: 1,0:04:09.08,0:04:10.02,Default,,0,0,0,karaoke,{\k23}O{\k60}kay 
+Comment: 1,0:04:10.35,0:04:12.88,Default2,,0,0,0,karaoke,{\k23}Shake {\k14}it {\k23}like {\k18}a {\k18}Po{\k18}la{\k37}roid {\k37}pic{\k51}ture, 
+Comment: 1,0:04:11.33,0:04:12.93,Default,,0,0,0,karaoke,{\k23}Now, {\k23}all {\k14}Be{\k32}yon{\k56}cés 
+Comment: 1,0:04:12.88,0:04:14.90,Default2,,0,0,0,karaoke,{\k18}Shake {\k42}it, {\k14}shake {\k28}it, {\k42}sh-{\k23}shake {\k23}it, 
+Comment: 1,0:04:12.92,0:04:14.52,Default,,0,0,0,karaoke,{\k9}And {\k23}Lu{\k18}cy {\k98}Lius 
+Comment: 1,0:04:14.89,0:04:17.10,Default2,,0,0,0,karaoke,{\k18}Shake {\k37}it, {\k37}sh-{\k23}shake {\k32}it, {\k18}shake {\k42}it, 
+Comment: 1,0:04:15.08,0:04:16.63,Default,,0,0,0,karaoke,{\k23}And {\k14}ba{\k23}by {\k84}dolls 
+Comment: 1,0:04:16.67,0:04:18.09,Default,,0,0,0,karaoke,{\k14}Get {\k18}on {\k18}the {\k79}floor! 
+Comment: 1,0:04:17.14,0:04:18.70,Default2,,0,0,0,karaoke,{\k23}Shake {\k32}it, {\k37}sh-{\k23}shake {\k28}it, 
+Comment: 1,0:04:18.69,0:04:21.13,Default2,,0,0,0,karaoke,{\k18}Shake {\k18}it {\k18}like {\k18}a {\k18}Po{\k23}la{\k32}roid {\k42}pic{\k42}ture, 
+Comment: 1,0:04:19.49,0:04:21.60,Default,,0,0,0,karaoke,{\k14}You {\k18}know {\k18}what {\k14}to {\k135}do 
+Comment: 1,0:04:21.13,0:04:23.20,Default2,,0,0,0,karaoke,{\k23}Shake {\k32}it, {\k23}shake {\k32}it, {\k37}sh-{\k23}shake {\k23}it, 
+Comment: 1,0:04:22.53,0:04:26.10,Default,,0,0,0,karaoke,{\k14}You {\k14}know {\k23}what {\k9}to {\k285}do 
+Comment: 1,0:04:23.19,0:04:25.45,Default2,,0,0,0,karaoke,{\k18}Shake {\k37}it, {\k37}sh-{\k18}shake {\k37}it, {\k23}shake {\k42}it, 
+Comment: 1,0:04:25.49,0:04:26.99,Default2,,0,0,0,karaoke,{\k18}Shake {\k37}it, {\k32}sh-{\k23}shake {\k28}it 
+Comment: 1,0:04:26.99,0:04:30.04,Default2,,0,0,0,karaoke,{\k23}Shake {\k14}it {\k18}like {\k14}a {\k23}Po{\k18}la{\k37}roid {\k37}pic{\k107}ture 
+Comment: 1,0:04:28.53,0:04:32.38,Default,,0,0,0,karaoke,{\k93}He{\k23}~{\k18}~{\k18}~y {\k220}Ya! 
+Comment: 1,0:04:30.60,0:04:33.60,Default2,,0,0,0,karaoke,{\k42}Uh {\k42}o{\k206}~h! 
+Comment: 1,0:04:33.03,0:04:36.13,Default,,0,0,0,karaoke,{\k46}He{\k28}~y {\k225}Ya! 
+Comment: 1,0:04:35.89,0:04:37.77,Default2,,0,0,0,karaoke,{\k32}Uh {\k32}o{\k112}~h! 
+Comment: 1,0:04:36.78,0:04:40.59,Default,,0,0,0,karaoke,{\k103}He{\k18}~{\k14}~{\k18}~y {\k215}Ya! 
+Comment: 1,0:04:38.85,0:04:41.76,Default2,,0,0,0,karaoke,{\k37}Uh {\k243}oh! 
+Comment: 1,0:04:41.38,0:04:44.43,Default,,0,0,0,karaoke,{\k46}He{\k23}~y {\k225}Ya! 
+Comment: 1,0:04:44.52,0:04:46.02,Default2,,0,0,0,karaoke,{\k23}Hey {\k117}Ya! 
+Comment: 1,0:04:45.13,0:04:48.93,Default,,0,0,0,karaoke,{\k93}He{\k18}~{\k18}~{\k18}~y {\k220}Ya! 
+Comment: 1,0:04:47.24,0:04:50.15,Default2,,0,0,0,karaoke,{\k37}Uh {\k243}oh! 
+Comment: 1,0:04:49.63,0:04:52.63,Default,,0,0,0,karaoke,{\k46}He{\k28}~y {\k215}Ya! 
+Comment: 1,0:04:52.53,0:04:54.41,Default2,,0,0,0,karaoke,{\k32}Uh {\k32}o{\k112}~h! 
+Comment: 1,0:04:53.42,0:04:57.18,Default,,0,0,0,karaoke,{\k93}He{\k18}~{\k23}~{\k14}~y {\k215}Ya! 
+Comment: 1,0:04:55.53,0:04:56.43,Default2,,0,0,0,karaoke,{\k37}Uh {\k42}oh! 
+Comment: 1,0:04:57.97,0:05:00.65,Default,,0,0,0,karaoke,{\k46}He{\k23}~y {\k187}Ya! 
+Dialogue: 1,0:01:07.20,0:01:11.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}One, {\k37}two, {\k37}three, {\k225}uh! 
+Dialogue: 1,0:01:08.70,0:01:11.71,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}My {\k14}ba{\k23}by {\k37}don’t {\k37}mess {\k18}a{\k28}round 
+Dialogue: 1,0:01:10.80,0:01:13.26,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Be{\k23}cause {\k14}she {\k42}loves {\k23}me {\k28}so 
+Dialogue: 1,0:01:12.35,0:01:16.68,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k23}this {\k18}I {\k32}know {\k37}for {\k206}sho’ 
+Dialogue: 1,0:01:16.29,0:01:19.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k225}Uh! 
+Dialogue: 1,0:01:17.09,0:01:20.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}But {\k18}doe{\k14}~{\k23}~s {\k18}she {\k37}real{\k18}ly {\k37}wan{\k9}na 
+Dialogue: 1,0:01:19.29,0:01:21.70,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k14}they {\k42}stand {\k18}to {\k42}see {\k4}me 
+Dialogue: 1,0:01:20.79,0:01:25.16,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Wa{\k23}~lk {\k37}out {\k37}the {\k220}do’ 
+Dialogue: 1,0:01:25.34,0:01:28.49,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Don’t {\k14}try{\k18}~{\k23}~ {\k23}to {\k32}fight {\k18}the {\k37}fee{\k9}ling 
+Dialogue: 1,0:01:27.59,0:01:29.80,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}’Cause {\k18}the {\k37}thought {\k14}a{\k32}lone 
+Dialogue: 1,0:01:28.90,0:01:33.55,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Is {\k18}kil{\k18}ling {\k37}me {\k37}right {\k234}now 
+Dialogue: 1,0:01:32.84,0:01:36.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k220}Uh! 
+Dialogue: 1,0:01:33.63,0:01:36.60,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Thank {\k18}Go{\k14}~{\k23}~d {\k18}for {\k37}mom {\k18}and {\k28}dad 
+Dialogue: 1,0:01:35.70,0:01:38.34,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}For {\k23}stic{\k23}king {\k37}two {\k18}to{\k37}ge{\k9}ther 
+Dialogue: 1,0:01:37.43,0:01:41.48,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}’Cause {\k23}we {\k32}don’t {\k37}know {\k196}how 
+Dialogue: 1,0:01:41.13,0:01:44.43,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k229}C’mon! 
+Dialogue: 1,0:01:41.55,0:01:46.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}He{\k23}~{\k18}~{\k14}~y {\k243}Ya! 
+Dialogue: 1,0:01:46.10,0:01:50.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}He{\k32}~y {\k248}Ya! 
+Dialogue: 1,0:01:49.85,0:01:54.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}He{\k23}~{\k18}~{\k14}~y {\k225}Ya! 
+Dialogue: 1,0:01:54.40,0:01:58.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}He{\k18}~y {\k220}Ya! 
+Dialogue: 1,0:01:58.15,0:02:02.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}He{\k23}~{\k14}~{\k18}~y {\k225}Ya! 
+Dialogue: 1,0:02:02.70,0:02:06.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}He{\k28}~y {\k248}Ya! 
+Dialogue: 1,0:02:06.45,0:02:11.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}He{\k23}~{\k18}~{\k14}~y {\k210}Ya! 
+Dialogue: 1,0:02:10.99,0:02:16.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}He{\k28}~y {\k379}Ya! 
+Dialogue: 1,0:02:14.98,0:02:16.96,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k18}think {\k18}you’ve {\k14}got {\k28}it 
+Dialogue: 1,0:02:16.05,0:02:18.51,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Oh, {\k14}you {\k23}think {\k18}you’ve {\k18}got {\k28}it 
+Dialogue: 1,0:02:17.60,0:02:19.82,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k18}“got {\k18}it” {\k18}just {\k18}don’t {\k23}get {\k4}it 
+Dialogue: 1,0:02:18.91,0:02:20.95,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}’Til {\k18}there’s {\k23}no{\k18}thing {\k23}at 
+Dialogue: 1,0:02:20.04,0:02:24.18,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k37}A{\k23}~{\k51}~{\k28}~{\k46}~{\k23}~{\k32}~{\k18}~{\k18}~{\k32}~ll 
+Dialogue: 1,0:02:22.66,0:02:25.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k220}Uh! 
+Dialogue: 1,0:02:23.27,0:02:25.26,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k14}get {\k23}to{\k18}ge{\k23}ther 
+Dialogue: 1,0:02:24.35,0:02:26.76,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Oh, {\k18}we {\k18}get {\k18}to{\k18}ge{\k23}ther 
+Dialogue: 1,0:02:25.85,0:02:28.12,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k18}sepa{\k18}rate’s {\k18}al{\k18}ways {\k23}bet{\k4}ter 
+Dialogue: 1,0:02:27.21,0:02:28.87,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}When {\k18}there’s {\k18}fee{\k9}lings 
+Dialogue: 1,0:02:27.96,0:02:32.48,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In{\k56}vo{\k28}~{\k46}~{\k28}~{\k46}~{\k23}~{\k37}~{\k23}~{\k14}~{\k28}~lved 
+Dialogue: 1,0:02:30.96,0:02:32.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Ah! 
+Dialogue: 1,0:02:31.57,0:02:33.88,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}If {\k18}what {\k18}they {\k23}say {\k56}is 
+Dialogue: 1,0:02:32.65,0:02:36.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}“No{\k18}thing {\k18}is {\k18}for{\k18}e{\k23}~{\k112}ver!” 
+Dialogue: 1,0:02:34.24,0:02:36.60,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Then {\k14}what {\k37}makes, {\k18}then {\k18}what {\k28}makes 
+Dialogue: 1,0:02:35.70,0:02:38.10,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Then {\k18}what {\k37}makes, {\k23}then {\k14}what {\k28}makes 
+Dialogue: 1,0:02:37.01,0:02:39.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}What {\k37}makes, {\k18}what {\k28}makes 
+Dialogue: 1,0:02:37.20,0:02:39.70,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Then {\k23}what {\k107}makes 
+Dialogue: 1,0:02:38.13,0:02:42.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Love {\k18}the {\k23}ex{\k28}ce{\k32}~p{\k220}tion? 
+Dialogue: 1,0:02:39.87,0:02:41.90,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}So {\k18}why {\k18}oh, {\k23}why {\k23}oh 
+Dialogue: 1,0:02:40.99,0:02:43.40,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Why {\k23}oh, {\k18}why {\k14}oh, {\k18}why {\k28}oh 
+Dialogue: 1,0:02:42.49,0:02:44.76,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Are {\k18}we {\k18}so {\k18}in {\k18}de{\k23}ni{\k9}al 
+Dialogue: 1,0:02:43.85,0:02:48.23,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}When {\k18}we {\k18}know {\k18}we’re {\k37}not {\k23}hap{\k37}py {\k28}he{\k140}~re 
+Dialogue: 1,0:02:47.41,0:02:49.59,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Y’all {\k14}don’t {\k23}wan{\k14}na {\k18}hear {\k4}me 
+Dialogue: 1,0:02:47.98,0:02:52.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}He{\k23}~{\k18}~{\k14}~y {\k210}Ya! 
+Dialogue: 1,0:02:48.68,0:02:51.32,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k23}just {\k18}wan{\k18}na {\k84}dance! 
+Dialogue: 1,0:02:50.51,0:02:53.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Uh {\k32}o{\k107}~h! 
+Dialogue: 1,0:02:52.52,0:02:56.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}He{\k23}~y {\k234}Ya! 
+Dialogue: 1,0:02:54.26,0:02:56.24,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Uh {\k32}o{\k28}~h! 
+Dialogue: 1,0:02:55.34,0:02:58.12,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Don’t {\k18}want {\k18}to {\k18}meet {\k23}your {\k18}dad{\k60}dy! 
+Dialogue: 1,0:02:56.32,0:03:01.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}He{\k23}~{\k18}~{\k14}~y {\k234}Ya! 
+Dialogue: 1,0:02:57.26,0:02:59.24,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Uh {\k51}o{\k9}~h! 
+Dialogue: 1,0:02:58.34,0:03:01.07,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Just {\k18}want {\k18}you {\k18}in {\k18}my {\k23}cad{\k56}dy! 
+Dialogue: 1,0:03:00.26,0:03:02.80,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Uh {\k112}oh! 
+Dialogue: 1,0:03:00.77,0:03:04.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}He{\k28}~y {\k234}Ya! 
+Dialogue: 1,0:03:02.51,0:03:04.54,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Uh {\k56}o{\k14}~h! 
+Dialogue: 1,0:03:03.63,0:03:06.41,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Don’t {\k18}want {\k14}to {\k23}meet {\k18}your {\k23}mo{\k60}ther! 
+Dialogue: 1,0:03:04.62,0:03:09.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k98}He{\k23}~{\k18}~{\k14}~y {\k210}Ya! 
+Dialogue: 1,0:03:05.60,0:03:07.54,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Uh {\k51}o{\k4}~h! 
+Dialogue: 1,0:03:06.63,0:03:08.95,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Just {\k18}want {\k18}to {\k18}make {\k56}you … 
+Dialogue: 1,0:03:08.60,0:03:10.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Uh {\k32}o{\k18}~h! 
+Dialogue: 1,0:03:09.07,0:03:13.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}He{\k23}~y {\k239}Ya! 
+Dialogue: 1,0:03:09.54,0:03:11.34,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I{\k60}~’m 
+Dialogue: 1,0:03:10.90,0:03:14.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Uh {\k56}oh, {\k14}I{\k42}~’m, {\k37}uh {\k46}oh, 
+Dialogue: 1,0:03:12.87,0:03:17.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}He{\k23}~{\k14}~{\k18}~y {\k210}Ya! 
+Dialogue: 1,0:03:13.29,0:03:16.16,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I{\k37}~’m {\k23}just {\k18}be{\k18}ing {\k18}ho{\k56}nest 
+Dialogue: 1,0:03:15.35,0:03:17.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Uh {\k46}oh! 
+Dialogue: 1,0:03:16.29,0:03:18.79,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I{\k32}~’m {\k18}just {\k18}be{\k18}ing {\k23}ho{\k14}nest 
+Dialogue: 1,0:03:17.41,0:03:21.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}He{\k23}~y {\k285}Ya! 
+Dialogue: 1,0:03:17.88,0:03:19.68,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Hey! 
+Dialogue: 1,0:03:19.05,0:03:21.23,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}All {\k23}right {\k79}now! 
+Dialogue: 1,0:03:20.65,0:03:23.48,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}All {\k18}right {\k18}now, {\k23}fel{\k107}las! 
+Dialogue: 1,0:03:22.15,0:03:24.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k168}Yeah! 
+Dialogue: 1,0:03:23.60,0:03:27.04,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Now, {\k23}what’s {\k14}coo{\k46}ler {\k14}than {\k9}be{\k28}in’ {\k93}cool? 
+Dialogue: 1,0:03:25.71,0:03:28.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Ice {\k159}cold! 
+Dialogue: 1,0:03:26.98,0:03:29.10,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k23}can’t {\k23}hear {\k46}ya! 
+Dialogue: 1,0:03:28.24,0:03:31.82,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k23}say {\k32}what’s, {\k18}what’s {\k18}coo{\k9}ler {\k14}than {\k14}be{\k18}in’ {\k93}cool? 
+Dialogue: 1,0:03:30.54,0:03:34.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Ice {\k253}cold! 
+Dialogue: 1,0:03:31.95,0:03:34.40,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Al{\k18}right, {\k18}al{\k23}right, {\k14}al{\k23}right, {\k14}al{\k14}right, 
+Dialogue: 1,0:03:33.49,0:03:35.85,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Al{\k18}right, {\k18}al{\k18}right, {\k14}al{\k18}right, {\k18}al{\k9}right, 
+Dialogue: 1,0:03:34.95,0:03:37.40,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Al{\k18}right, {\k23}al{\k18}right, {\k14}al{\k23}right, {\k18}al{\k9}right, 
+Dialogue: 1,0:03:36.49,0:03:38.15,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Al{\k18}right, {\k23}al{\k9}right 
+Dialogue: 1,0:03:37.24,0:03:40.21,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}O{\k18}kay {\k18}now, {\k28}la{\k112}dies? 
+Dialogue: 1,0:03:38.88,0:03:42.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k243}Yeah! 
+Dialogue: 1,0:03:40.38,0:03:42.27,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k9}We {\k14}gon’ {\k23}break {\k14}this {\k28}thing 
+Dialogue: 1,0:03:41.37,0:03:44.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Down {\k9}in {\k18}just {\k18}a {\k14}few {\k23}se{\k70}conds 
+Dialogue: 1,0:03:44.32,0:03:46.12,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Now {\k23}don’t {\k23}have {\k14}me {\k9}break 
+Dialogue: 1,0:03:45.21,0:03:48.04,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}This {\k23}thing {\k23}down {\k23}for {\k23}no{\k65}thin’ 
+Dialogue: 1,0:03:47.37,0:03:49.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Now {\k9}I {\k9}wan{\k14}na {\k23}see {\k23}y’all {\k14}on 
+Dialogue: 1,0:03:48.54,0:03:51.41,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Your {\k37}bad{\k23}dest {\k9}be{\k32}ha{\k65}vior 
+Dialogue: 1,0:03:50.60,0:03:52.82,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Lend {\k14}me {\k18}some {\k23}su{\k42}gar 
+Dialogue: 1,0:03:51.96,0:03:54.37,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}am {\k28}your {\k32}neigh{\k42}bour 
+Dialogue: 1,0:03:53.46,0:03:55.26,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Ah, {\k14}here {\k9}we {\k23}go! 
+Dialogue: 1,0:03:54.35,0:03:57.65,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Shake {\k32}it, {\k37}sh-{\k23}shake {\k37}it, {\k18}shake {\k56}it, 
+Dialogue: 1,0:03:56.51,0:03:59.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Uh {\k135}oh! 
+Dialogue: 1,0:03:56.84,0:03:59.80,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shake {\k37}it, {\k23}shake {\k32}it, {\k37}sh-{\k18}shake {\k28}it 
+Dialogue: 1,0:03:58.90,0:04:02.10,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Shake {\k51}it, {\k23}shake {\k32}it, {\k37}sh-{\k23}shake {\k28}it, 
+Dialogue: 1,0:04:00.26,0:04:02.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Uh {\k140}oh! 
+Dialogue: 1,0:04:01.20,0:04:04.49,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shake {\k18}it {\k18}like {\k14}a {\k23}Po{\k14}la{\k42}roid {\k37}pic{\k42}ture 
+Dialogue: 1,0:04:03.63,0:04:06.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hey {\k210}ya! 
+Dialogue: 1,0:04:03.63,0:04:06.60,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shake {\k37}it, {\k18}shake {\k42}it, {\k32}sh-{\k23}shake {\k23}it, 
+Dialogue: 1,0:04:05.70,0:04:08.80,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shake {\k32}it, {\k37}sh-{\k28}shake {\k32}it, {\k23}shake {\k37}it, 
+Dialogue: 1,0:04:07.95,0:04:10.35,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Shake {\k32}it, {\k18}shake {\k18}it, {\k23}su{\k23}gar! 
+Dialogue: 1,0:04:08.18,0:04:10.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}O{\k60}kay 
+Dialogue: 1,0:04:09.45,0:04:12.88,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Shake {\k14}it {\k23}like {\k18}a {\k18}Po{\k18}la{\k37}roid {\k37}pic{\k51}ture, 
+Dialogue: 1,0:04:10.43,0:04:12.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Now, {\k23}all {\k14}Be{\k32}yon{\k56}cés 
+Dialogue: 1,0:04:11.98,0:04:14.90,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shake {\k42}it, {\k14}shake {\k28}it, {\k42}sh-{\k23}shake {\k23}it, 
+Dialogue: 1,0:04:12.02,0:04:14.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}And {\k23}Lu{\k18}cy {\k98}Lius 
+Dialogue: 1,0:04:13.99,0:04:17.10,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shake {\k37}it, {\k37}sh-{\k23}shake {\k32}it, {\k18}shake {\k42}it, 
+Dialogue: 1,0:04:14.18,0:04:16.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k14}ba{\k23}by {\k84}dolls 
+Dialogue: 1,0:04:15.77,0:04:18.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Get {\k18}on {\k18}the {\k79}floor! 
+Dialogue: 1,0:04:16.24,0:04:18.70,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Shake {\k32}it, {\k37}sh-{\k23}shake {\k28}it, 
+Dialogue: 1,0:04:17.79,0:04:21.13,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shake {\k18}it {\k18}like {\k18}a {\k18}Po{\k23}la{\k32}roid {\k42}pic{\k42}ture, 
+Dialogue: 1,0:04:18.59,0:04:21.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}You {\k18}know {\k18}what {\k14}to {\k135}do 
+Dialogue: 1,0:04:20.23,0:04:23.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Shake {\k32}it, {\k23}shake {\k32}it, {\k37}sh-{\k23}shake {\k23}it, 
+Dialogue: 1,0:04:21.63,0:04:26.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}You {\k14}know {\k23}what {\k9}to {\k285}do 
+Dialogue: 1,0:04:22.29,0:04:25.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shake {\k37}it, {\k37}sh-{\k18}shake {\k37}it, {\k23}shake {\k42}it, 
+Dialogue: 1,0:04:24.59,0:04:26.99,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shake {\k37}it, {\k32}sh-{\k23}shake {\k28}it 
+Dialogue: 1,0:04:26.09,0:04:30.04,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Shake {\k14}it {\k18}like {\k14}a {\k23}Po{\k18}la{\k37}roid {\k37}pic{\k107}ture 
+Dialogue: 1,0:04:27.63,0:04:32.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}He{\k23}~{\k18}~{\k18}~y {\k220}Ya! 
+Dialogue: 1,0:04:29.70,0:04:33.60,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Uh {\k42}o{\k206}~h! 
+Dialogue: 1,0:04:32.13,0:04:36.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}He{\k28}~y {\k225}Ya! 
+Dialogue: 1,0:04:34.99,0:04:37.77,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Uh {\k32}o{\k112}~h! 
+Dialogue: 1,0:04:35.88,0:04:40.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}He{\k18}~{\k14}~{\k18}~y {\k215}Ya! 
+Dialogue: 1,0:04:37.95,0:04:41.76,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Uh {\k243}oh! 
+Dialogue: 1,0:04:40.48,0:04:44.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}He{\k23}~y {\k225}Ya! 
+Dialogue: 1,0:04:43.62,0:04:46.02,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hey {\k117}Ya! 
+Dialogue: 1,0:04:44.23,0:04:48.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}He{\k18}~{\k18}~{\k18}~y {\k220}Ya! 
+Dialogue: 1,0:04:46.34,0:04:50.15,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Uh {\k243}oh! 
+Dialogue: 1,0:04:48.73,0:04:52.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}He{\k28}~y {\k215}Ya! 
+Dialogue: 1,0:04:51.63,0:04:54.41,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Uh {\k32}o{\k112}~h! 
+Dialogue: 1,0:04:52.52,0:04:57.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}He{\k18}~{\k23}~{\k14}~y {\k215}Ya! 
+Dialogue: 1,0:04:54.63,0:04:56.43,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Uh {\k42}oh! 
+Dialogue: 1,0:04:57.07,0:05:00.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}He{\k23}~y {\k187}Ya! 

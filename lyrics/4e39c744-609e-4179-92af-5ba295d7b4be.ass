@@ -1,0 +1,63 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.37,0:00:04.33,Default,,0,0,0,karaoke,{\k18}She {\k28}came {\k28}in {\k14}through{\k42}~ {\k18}the {\k37}bath{\k32}room {\k14}win{\k23}~{\k127}dow 
+Comment: 1,0:00:06.30,0:00:10.13,Default,,0,0,0,karaoke,{\k14}Pro{\k37}te{\k37}cted {\k28}by {\k28}a {\k23}si{\k32}~{\k23}lver {\k14}spoon{\k18}~{\k113}~ 
+Comment: 1,0:00:12.15,0:00:15.74,Default,,0,0,0,karaoke,{\k18}But {\k37}now {\k23}she {\k32}sucks {\k32}her {\k23}thumb{\k28}~ {\k14}and {\k14}won{\k32}~{\k89}ders 
+Comment: 1,0:00:16.82,0:00:18.19,Default,,0,0,0,karaoke,{\k32}By {\k18}the {\k14}banks{\k61}~ 
+Comment: 1,0:00:18.23,0:00:20.78,Default,,0,0,0,karaoke,{\k37}Of {\k18}her {\k28}own{\k28}~ {\k18}la{\k14}goon{\k23}~{\k75}~ 
+Comment: 1,0:00:20.87,0:00:25.07,Default,,0,0,0,karaoke,{\k18}Did{\k18}n’t {\k37}a{\k37}ny{\k70}bo{\k32}dy {\k47}tell{\k28}~ {\k117}her? 
+Comment: 1,0:00:26.76,0:00:30.68,Default,,0,0,0,karaoke,{\k18}Did{\k18}n’t {\k37}a{\k32}ny{\k75}bo{\k32}dy {\k18}see{\k146}~? 
+Comment: 1,0:00:32.23,0:00:37.09,Default,,0,0,0,karaoke,{\k37}Sun{\k37}day’s {\k37}on {\k42}the {\k75}phone {\k32}to {\k75}Mon{\k14}day{\k122}~ 
+Comment: 1,0:00:38.17,0:00:41.90,Default,,0,0,0,karaoke,{\k37}Tues{\k37}day’s {\k37}on {\k37}the {\k14}phone{\k61}~ {\k32}to {\k37}me{\k65}~ 
+Comment: 1,0:00:43.31,0:00:47.09,Default,,0,0,0,karaoke,{\k18}She {\k32}said {\k18}she’d {\k18}al{\k18}~{\k51}ways {\k14}been{\k18}~ {\k14}a {\k42}dan{\k117}cer 
+Comment: 1,0:00:49.11,0:00:53.07,Default,,0,0,0,karaoke,{\k18}She {\k37}worked {\k23}at {\k32}fi{\k56}fteen {\k37}clubs {\k18}a {\k14}day{\k18}~{\k127}~ 
+Comment: 1,0:00:55.09,0:00:58.45,Default,,0,0,0,karaoke,{\k14}And {\k42}though {\k18}she {\k18}thought{\k18}~ {\k32}I {\k56}knew {\k14}the {\k42}an{\k65}swer 
+Comment: 1,0:00:59.76,0:01:01.13,Default,,0,0,0,karaoke,{\k18}Well {\k32}I {\k75}knew 
+Comment: 1,0:01:01.22,0:01:03.92,Default,,0,0,0,karaoke,{\k18}What {\k37}I {\k37}could {\k32}not {\k14}say{\k32}~{\k84}~ 
+Comment: 1,0:01:04.00,0:01:07.97,Default,,0,0,0,karaoke,{\k23}And {\k14}so {\k37}I {\k18}quit{\k28}~ {\k23}the {\k14}po{\k9}lice{\k28}~ {\k23}de{\k32}part{\k131}ment 
+Comment: 1,0:01:09.90,0:01:14.10,Default,,0,0,0,karaoke,{\k18}And {\k42}got {\k37}my{\k14}self{\k23}~ {\k32}a {\k23}stea{\k9}dy{\k23}~ {\k37}job{\k146}~ 
+Comment: 1,0:01:15.88,0:01:19.52,Default,,0,0,0,karaoke,{\k18}And {\k32}though {\k23}she {\k18}tried{\k32}~ {\k18}her {\k23}best{\k28}~ {\k23}to {\k32}help {\k98}me 
+Comment: 1,0:01:20.50,0:01:21.97,Default,,0,0,0,karaoke,{\k18}She {\k32}could {\k37}steal{\k47}~ 
+Comment: 1,0:01:22.01,0:01:24.56,Default,,0,0,0,karaoke,{\k37}But {\k18}she {\k37}could {\k37}not {\k14}rob{\k18}~{\k80}~ 
+Comment: 1,0:01:24.60,0:01:28.90,Default,,0,0,0,karaoke,{\k23}Did{\k14}n’t {\k37}a{\k37}ny{\k75}bo{\k32}dy {\k9}tell{\k47}~{\k18}~ {\k122}her? 
+Comment: 1,0:01:30.59,0:01:34.56,Default,,0,0,0,karaoke,{\k18}Did{\k18}n’t {\k37}a{\k32}ny{\k80}bo{\k32}dy {\k28}see{\k136}~? 
+Comment: 1,0:01:36.15,0:01:40.97,Default,,0,0,0,karaoke,{\k37}Sun{\k37}day’s {\k37}on {\k37}the {\k80}phone {\k32}to {\k75}Mon{\k14}day{\k117}~ 
+Comment: 1,0:01:42.14,0:01:45.82,Default,,0,0,0,karaoke,{\k37}Tues{\k37}day’s {\k37}on {\k32}the {\k80}phone {\k32}to {\k32}me{\k65}~ 
+Comment: 1,0:01:45.86,0:01:47.61,Default,,0,0,0,karaoke,{\k37}Oh {\k127}yeah 
+Dialogue: 1,0:00:00.00,0:00:04.33,Default,,0,0,0,fx,{\k53\fad(300,200)}{\k18}She {\k28}came {\k28}in {\k14}through{\k42}~ {\k18}the {\k37}bath{\k32}room {\k14}win{\k23}~{\k127}dow 
+Dialogue: 1,0:00:05.40,0:00:10.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Pro{\k37}te{\k37}cted {\k28}by {\k28}a {\k23}si{\k32}~{\k23}lver {\k14}spoon{\k18}~{\k113}~ 
+Dialogue: 1,0:00:11.25,0:00:15.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k37}now {\k23}she {\k32}sucks {\k32}her {\k23}thumb{\k28}~ {\k14}and {\k14}won{\k32}~{\k89}ders 
+Dialogue: 1,0:00:15.92,0:00:18.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}By {\k18}the {\k14}banks{\k61}~ 
+Dialogue: 1,0:00:17.33,0:00:20.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Of {\k18}her {\k28}own{\k28}~ {\k18}la{\k14}goon{\k23}~{\k75}~ 
+Dialogue: 1,0:00:19.97,0:00:25.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Did{\k18}n’t {\k37}a{\k37}ny{\k70}bo{\k32}dy {\k47}tell{\k28}~ {\k117}her? 
+Dialogue: 1,0:00:25.86,0:00:30.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Did{\k18}n’t {\k37}a{\k32}ny{\k75}bo{\k32}dy {\k18}see{\k146}~? 
+Dialogue: 1,0:00:31.33,0:00:37.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Sun{\k37}day’s {\k37}on {\k42}the {\k75}phone {\k32}to {\k75}Mon{\k14}day{\k122}~ 
+Dialogue: 1,0:00:37.27,0:00:41.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Tues{\k37}day’s {\k37}on {\k37}the {\k14}phone{\k61}~ {\k32}to {\k37}me{\k65}~ 
+Dialogue: 1,0:00:42.41,0:00:47.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k32}said {\k18}she’d {\k18}al{\k18}~{\k51}ways {\k14}been{\k18}~ {\k14}a {\k42}dan{\k117}cer 
+Dialogue: 1,0:00:48.21,0:00:53.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k37}worked {\k23}at {\k32}fi{\k56}fteen {\k37}clubs {\k18}a {\k14}day{\k18}~{\k127}~ 
+Dialogue: 1,0:00:54.19,0:00:58.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k42}though {\k18}she {\k18}thought{\k18}~ {\k32}I {\k56}knew {\k14}the {\k42}an{\k65}swer 
+Dialogue: 1,0:00:58.86,0:01:01.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Well {\k32}I {\k75}knew 
+Dialogue: 1,0:01:00.32,0:01:03.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}What {\k37}I {\k37}could {\k32}not {\k14}say{\k32}~{\k84}~ 
+Dialogue: 1,0:01:03.10,0:01:07.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k14}so {\k37}I {\k18}quit{\k28}~ {\k23}the {\k14}po{\k9}lice{\k28}~ {\k23}de{\k32}part{\k131}ment 
+Dialogue: 1,0:01:09.00,0:01:14.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k42}got {\k37}my{\k14}self{\k23}~ {\k32}a {\k23}stea{\k9}dy{\k23}~ {\k37}job{\k146}~ 
+Dialogue: 1,0:01:14.98,0:01:19.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k32}though {\k23}she {\k18}tried{\k32}~ {\k18}her {\k23}best{\k28}~ {\k23}to {\k32}help {\k98}me 
+Dialogue: 1,0:01:19.60,0:01:21.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k32}could {\k37}steal{\k47}~ 
+Dialogue: 1,0:01:21.11,0:01:24.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}But {\k18}she {\k37}could {\k37}not {\k14}rob{\k18}~{\k80}~ 
+Dialogue: 1,0:01:23.70,0:01:28.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Did{\k14}n’t {\k37}a{\k37}ny{\k75}bo{\k32}dy {\k9}tell{\k47}~{\k18}~ {\k122}her? 
+Dialogue: 1,0:01:29.69,0:01:34.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Did{\k18}n’t {\k37}a{\k32}ny{\k80}bo{\k32}dy {\k28}see{\k136}~? 
+Dialogue: 1,0:01:35.25,0:01:40.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Sun{\k37}day’s {\k37}on {\k37}the {\k80}phone {\k32}to {\k75}Mon{\k14}day{\k117}~ 
+Dialogue: 1,0:01:41.24,0:01:45.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Tues{\k37}day’s {\k37}on {\k32}the {\k80}phone {\k32}to {\k32}me{\k65}~ 
+Dialogue: 1,0:01:44.96,0:01:47.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Oh {\k127}yeah 

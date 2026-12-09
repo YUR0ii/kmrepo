@@ -1,0 +1,107 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.54,0:00:20.34,Default,,0,0,0,karaoke,{\k29}Heart {\k23}and {\k70}soul, {\k23}took {\k23}con{\k99}trol 
+Comment: 1,0:00:21.29,0:00:24.33,Default,,0,0,0,karaoke,{\k29}Took {\k17}con{\k52}trol {\k23}of {\k29}me{\k17}~{\k123}~ 
+Comment: 1,0:00:25.05,0:00:28.33,Default,,0,0,0,karaoke,{\k29}Paid {\k23}my {\k70}dues, {\k23}spread {\k17}the {\k152}news 
+Comment: 1,0:00:28.81,0:00:31.56,Default,,0,0,0,karaoke,{\k29}Hands {\k23}a {\k41}cross {\k29}the {\k140}sea 
+Comment: 1,0:00:32.57,0:00:35.61,Default,,0,0,0,karaoke,{\k29}Put {\k17}me {\k76}down, {\k23}turned {\k17}me {\k129}round 
+Comment: 1,0:00:36.33,0:00:39.20,Default,,0,0,0,karaoke,{\k29}Turned {\k17}me {\k46}’round {\k29}to {\k152}see 
+Comment: 1,0:00:40.09,0:00:43.13,Default,,0,0,0,karaoke,{\k29}Mar{\k23}ble {\k70}halls, {\k23}o{\k23}pen {\k123}doors 
+Comment: 1,0:00:43.91,0:00:46.42,Default,,0,0,0,karaoke,{\k23}Some{\k23}one {\k46}found {\k23}the {\k123}key 
+Comment: 1,0:00:46.44,0:00:50.30,Default,,0,0,0,karaoke,{\k29}’Cos {\k23}it’s {\k11}eas{\k35}~{\k46}i{\k46}er {\k41}to {\k140}try 
+Comment: 1,0:00:50.43,0:00:53.41,Default,,0,0,0,karaoke,{\k29}Than {\k23}to {\k23}prove {\k41}it {\k35}can’t {\k17}be {\k117}done 
+Comment: 1,0:00:53.96,0:00:57.88,Default,,0,0,0,karaoke,{\k23}And {\k29}it’s {\k11}eas{\k35}~{\k46}i{\k41}er {\k46}to {\k146}stay 
+Comment: 1,0:00:57.95,0:01:00.87,Default,,0,0,0,karaoke,{\k23}Than {\k23}to {\k52}turn {\k17}a{\k29}round {\k29}and {\k105}run 
+Comment: 1,0:01:01.48,0:01:05.57,Default,,0,0,0,karaoke,{\k29}It’s {\k23}a {\k11}blue{\k123}~{\k17}~{\k29}~ {\k58}world{\k105}~ 
+Comment: 1,0:01:05.71,0:01:09.69,Default,,0,0,0,karaoke,{\k23}It {\k46}takes {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}help{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k35}y 
+Comment: 1,0:01:09.70,0:01:12.74,Default,,0,0,0,karaoke,{\k11}Oh{\k105}~{\k23}~{\k23}~{\k129}~ 
+Comment: 1,0:01:12.76,0:01:16.50,Default,,0,0,0,karaoke,{\k23}It’s {\k23}a {\k17}blue{\k146}~{\k23}~ {\k129}world 
+Comment: 1,0:01:16.52,0:01:20.61,Default,,0,0,0,karaoke,{\k29}It’s {\k17}a {\k17}new{\k123}~{\k23}~{\k23}~ {\k164}world 
+Comment: 1,0:01:20.75,0:01:24.67,Default,,0,0,0,karaoke,{\k23}It {\k46}needs {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}love{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k29}y 
+Comment: 1,0:01:24.69,0:01:27.78,Default,,0,0,0,karaoke,{\k11}Oh{\k111}~{\k23}~{\k23}~{\k129}~ 
+Comment: 1,0:01:27.80,0:01:34.60,Default,,0,0,0,karaoke,{\k23}It’s {\k23}a {\k11}blue{\k170}~ {\k11}world{\k428}~ 
+Comment: 1,0:01:43.96,0:01:46.99,Default,,0,0,0,karaoke,{\k29}Un{\k23}der{\k76}ground {\k29}sight {\k17}and {\k117}sound 
+Comment: 1,0:01:47.77,0:01:50.93,Default,,0,0,0,karaoke,{\k23}Hu{\k29}man {\k41}sym{\k23}pho{\k35}ny{\k17}~{\k135}~ 
+Comment: 1,0:01:51.48,0:01:54.51,Default,,0,0,0,karaoke,{\k23}Heard {\k29}the {\k70}voice, {\k23}had {\k29}no {\k117}choice 
+Comment: 1,0:01:55.29,0:01:58.04,Default,,0,0,0,karaoke,{\k23}Need{\k23}ed {\k46}to {\k29}be {\k140}free 
+Comment: 1,0:01:59.05,0:02:02.09,Default,,0,0,0,karaoke,{\k23}Fly {\k23}me {\k70}high, {\k29}touch {\k23}the {\k123}sky 
+Comment: 1,0:02:02.81,0:02:05.32,Default,,0,0,0,karaoke,{\k23}Left {\k23}the {\k46}earth {\k23}be{\k123}low 
+Comment: 1,0:02:06.52,0:02:09.49,Default,,0,0,0,karaoke,{\k29}Heard {\k23}the {\k70}line, {\k29}saw {\k17}the {\k117}sign 
+Comment: 1,0:02:10.33,0:02:12.78,Default,,0,0,0,karaoke,{\k23}Knew {\k23}which {\k46}way {\k23}to {\k117}go 
+Comment: 1,0:02:12.92,0:02:16.78,Default,,0,0,0,karaoke,{\k29}’Cos {\k23}it’s {\k11}eas{\k35}~{\k46}i{\k46}er {\k41}to {\k140}try 
+Comment: 1,0:02:16.91,0:02:19.89,Default,,0,0,0,karaoke,{\k29}Than {\k23}to {\k23}prove {\k41}it {\k35}can’t {\k17}be {\k117}done 
+Comment: 1,0:02:20.44,0:02:24.36,Default,,0,0,0,karaoke,{\k23}And {\k29}it’s {\k11}eas{\k35}~{\k46}i{\k41}er {\k46}to {\k146}stay 
+Comment: 1,0:02:24.43,0:02:27.35,Default,,0,0,0,karaoke,{\k23}Than {\k23}to {\k52}turn {\k17}a{\k29}round {\k29}and {\k105}run 
+Comment: 1,0:02:27.96,0:02:32.05,Default,,0,0,0,karaoke,{\k29}It’s {\k23}a {\k11}blue{\k123}~{\k17}~{\k29}~ {\k93}world{\k70}~ 
+Comment: 1,0:02:32.19,0:02:36.17,Default,,0,0,0,karaoke,{\k23}It {\k46}takes {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}help{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k35}y 
+Comment: 1,0:02:36.18,0:02:39.22,Default,,0,0,0,karaoke,{\k11}Oh{\k105}~{\k23}~{\k23}~{\k129}~ 
+Comment: 1,0:02:39.24,0:02:42.98,Default,,0,0,0,karaoke,{\k23}It’s {\k23}a {\k17}blue{\k146}~{\k23}~ {\k129}world 
+Comment: 1,0:02:43.00,0:02:47.09,Default,,0,0,0,karaoke,{\k29}It’s {\k17}a {\k17}new{\k123}~{\k23}~{\k23}~ {\k164}world 
+Comment: 1,0:02:47.23,0:02:51.15,Default,,0,0,0,karaoke,{\k23}It {\k46}needs {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}love{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k29}y 
+Comment: 1,0:02:51.17,0:02:54.26,Default,,0,0,0,karaoke,{\k11}Oh{\k111}~{\k23}~{\k23}~{\k129}~ 
+Comment: 1,0:02:54.28,0:02:57.96,Default,,0,0,0,karaoke,{\k23}It’s {\k23}a {\k17}blue{\k146}~{\k23}~ {\k123}world 
+Comment: 1,0:02:57.98,0:03:02.08,Default,,0,0,0,karaoke,{\k29}It’s {\k17}a {\k17}blue{\k123}~{\k23}~{\k23}~ {\k164}world 
+Comment: 1,0:03:02.21,0:03:06.19,Default,,0,0,0,karaoke,{\k23}It {\k46}takes {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}help{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k35}y 
+Comment: 1,0:03:06.21,0:03:09.24,Default,,0,0,0,karaoke,{\k11}Oh{\k105}~{\k23}~{\k23}~{\k129}~ 
+Comment: 1,0:03:09.26,0:03:14.71,Default,,0,0,0,karaoke,{\k23}It’s {\k23}a {\k17}blue{\k146}~{\k23}~ {\k299}world 
+Comment: 1,0:03:28.06,0:03:32.16,Default,,0,0,0,karaoke,{\k29}It’s {\k17}a {\k17}blue{\k123}~{\k23}~{\k23}~ {\k164}world 
+Comment: 1,0:03:32.29,0:03:36.09,Default,,0,0,0,karaoke,{\k23}It {\k46}needs {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}love{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k17}y 
+Dialogue: 1,0:00:16.64,0:00:20.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Heart {\k23}and {\k70}soul, {\k23}took {\k23}con{\k99}trol 
+Dialogue: 1,0:00:20.39,0:00:24.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Took {\k17}con{\k52}trol {\k23}of {\k29}me{\k17}~{\k123}~ 
+Dialogue: 1,0:00:24.15,0:00:28.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Paid {\k23}my {\k70}dues, {\k23}spread {\k17}the {\k152}news 
+Dialogue: 1,0:00:27.91,0:00:31.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Hands {\k23}a {\k41}cross {\k29}the {\k140}sea 
+Dialogue: 1,0:00:31.67,0:00:35.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Put {\k17}me {\k76}down, {\k23}turned {\k17}me {\k129}round 
+Dialogue: 1,0:00:35.43,0:00:39.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Turned {\k17}me {\k46}’round {\k29}to {\k152}see 
+Dialogue: 1,0:00:39.19,0:00:43.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Mar{\k23}ble {\k70}halls, {\k23}o{\k23}pen {\k123}doors 
+Dialogue: 1,0:00:43.01,0:00:46.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Some{\k23}one {\k46}found {\k23}the {\k123}key 
+Dialogue: 1,0:00:45.54,0:00:50.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}’Cos {\k23}it’s {\k11}eas{\k35}~{\k46}i{\k46}er {\k41}to {\k140}try 
+Dialogue: 1,0:00:49.53,0:00:53.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Than {\k23}to {\k23}prove {\k41}it {\k35}can’t {\k17}be {\k117}done 
+Dialogue: 1,0:00:53.06,0:00:57.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k29}it’s {\k11}eas{\k35}~{\k46}i{\k41}er {\k46}to {\k146}stay 
+Dialogue: 1,0:00:57.05,0:01:00.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Than {\k23}to {\k52}turn {\k17}a{\k29}round {\k29}and {\k105}run 
+Dialogue: 1,0:01:00.58,0:01:05.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}It’s {\k23}a {\k11}blue{\k123}~{\k17}~{\k29}~ {\k58}world{\k105}~ 
+Dialogue: 1,0:01:04.81,0:01:09.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It {\k46}takes {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}help{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k35}y 
+Dialogue: 1,0:01:08.80,0:01:12.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k105}~{\k23}~{\k23}~{\k129}~ 
+Dialogue: 1,0:01:11.86,0:01:16.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}a {\k17}blue{\k146}~{\k23}~ {\k129}world 
+Dialogue: 1,0:01:15.62,0:01:20.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}It’s {\k17}a {\k17}new{\k123}~{\k23}~{\k23}~ {\k164}world 
+Dialogue: 1,0:01:19.85,0:01:24.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It {\k46}needs {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}love{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k29}y 
+Dialogue: 1,0:01:23.79,0:01:27.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k111}~{\k23}~{\k23}~{\k129}~ 
+Dialogue: 1,0:01:26.90,0:01:34.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}a {\k11}blue{\k170}~ {\k11}world{\k428}~ 
+Dialogue: 1,0:01:43.06,0:01:46.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Un{\k23}der{\k76}ground {\k29}sight {\k17}and {\k117}sound 
+Dialogue: 1,0:01:46.87,0:01:50.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hu{\k29}man {\k41}sym{\k23}pho{\k35}ny{\k17}~{\k135}~ 
+Dialogue: 1,0:01:50.58,0:01:54.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Heard {\k29}the {\k70}voice, {\k23}had {\k29}no {\k117}choice 
+Dialogue: 1,0:01:54.39,0:01:58.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Need{\k23}ed {\k46}to {\k29}be {\k140}free 
+Dialogue: 1,0:01:58.15,0:02:02.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Fly {\k23}me {\k70}high, {\k29}touch {\k23}the {\k123}sky 
+Dialogue: 1,0:02:01.91,0:02:05.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Left {\k23}the {\k46}earth {\k23}be{\k123}low 
+Dialogue: 1,0:02:05.62,0:02:09.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Heard {\k23}the {\k70}line, {\k29}saw {\k17}the {\k117}sign 
+Dialogue: 1,0:02:09.43,0:02:12.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Knew {\k23}which {\k46}way {\k23}to {\k117}go 
+Dialogue: 1,0:02:12.02,0:02:16.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}’Cos {\k23}it’s {\k11}eas{\k35}~{\k46}i{\k46}er {\k41}to {\k140}try 
+Dialogue: 1,0:02:16.01,0:02:19.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Than {\k23}to {\k23}prove {\k41}it {\k35}can’t {\k17}be {\k117}done 
+Dialogue: 1,0:02:19.54,0:02:24.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k29}it’s {\k11}eas{\k35}~{\k46}i{\k41}er {\k46}to {\k146}stay 
+Dialogue: 1,0:02:23.53,0:02:27.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Than {\k23}to {\k52}turn {\k17}a{\k29}round {\k29}and {\k105}run 
+Dialogue: 1,0:02:27.06,0:02:32.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}It’s {\k23}a {\k11}blue{\k123}~{\k17}~{\k29}~ {\k93}world{\k70}~ 
+Dialogue: 1,0:02:31.29,0:02:36.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It {\k46}takes {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}help{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k35}y 
+Dialogue: 1,0:02:35.28,0:02:39.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k105}~{\k23}~{\k23}~{\k129}~ 
+Dialogue: 1,0:02:38.34,0:02:42.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}a {\k17}blue{\k146}~{\k23}~ {\k129}world 
+Dialogue: 1,0:02:42.10,0:02:47.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}It’s {\k17}a {\k17}new{\k123}~{\k23}~{\k23}~ {\k164}world 
+Dialogue: 1,0:02:46.33,0:02:51.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It {\k46}needs {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}love{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k29}y 
+Dialogue: 1,0:02:50.27,0:02:54.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k111}~{\k23}~{\k23}~{\k129}~ 
+Dialogue: 1,0:02:53.38,0:02:57.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}a {\k17}blue{\k146}~{\k23}~ {\k123}world 
+Dialogue: 1,0:02:57.08,0:03:02.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}It’s {\k17}a {\k17}blue{\k123}~{\k23}~{\k23}~ {\k164}world 
+Dialogue: 1,0:03:01.31,0:03:06.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It {\k46}takes {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}help{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k35}y 
+Dialogue: 1,0:03:05.31,0:03:09.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k105}~{\k23}~{\k23}~{\k129}~ 
+Dialogue: 1,0:03:08.36,0:03:14.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}a {\k17}blue{\k146}~{\k23}~ {\k299}world 
+Dialogue: 1,0:03:27.16,0:03:32.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}It’s {\k17}a {\k17}blue{\k123}~{\k23}~{\k23}~ {\k164}world 
+Dialogue: 1,0:03:31.39,0:03:36.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It {\k46}needs {\k46}some{\k23}bod{\k23}y {\k23}to {\k11}love{\k58}~ {\k11}some{\k35}~{\k23}bod{\k23}~{\k17}y 

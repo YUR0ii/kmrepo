@@ -1,0 +1,87 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:22.12,0:00:24.22,Default,,0,0,0,karaoke,{\k28}Just {\k28}a {\k142}scar 
+Comment: 1,0:00:24.40,0:00:28.86,Default,,0,0,0,karaoke,{\k28}Some{\k28}where {\k85}down {\k28}in{\k85}side {\k28}of {\k150}me 
+Comment: 1,0:00:28.97,0:00:33.43,Default,,0,0,0,karaoke,{\k28}Some{\k28}thing {\k85}I {\k28}can {\k85}not {\k28}re{\k150}pair 
+Comment: 1,0:00:33.54,0:00:38.00,Default,,0,0,0,karaoke,{\k28}E{\k28}ven {\k57}though {\k28}it {\k28}will {\k85}al{\k28}ways {\k150}be 
+Comment: 1,0:00:38.12,0:00:42.57,Default,,0,0,0,karaoke,{\k28}I {\k28}pre{\k85}tend {\k28}it {\k85}is{\k28}n’t {\k150}there 
+Comment: 1,0:00:42.97,0:00:47.36,Default,,0,0,0,karaoke,{\k28}I’m {\k85}trapped {\k28}in {\k85}yes{\k28}ter{\k171}day 
+Comment: 1,0:00:47.54,0:00:51.64,Default,,0,0,0,karaoke,{\k28}Where {\k28}the {\k57}pain {\k28}is {\k85}all {\k28}I {\k142}know 
+Comment: 1,0:00:52.12,0:00:56.22,Default,,0,0,0,karaoke,{\k28}And {\k28}I’ll {\k57}ne{\k28}ver {\k85}break {\k28}a{\k142}way 
+Comment: 1,0:00:56.69,0:00:58.93,Default,,0,0,0,karaoke,{\k28}’Cause {\k28}when {\k57}I’m {\k28}a{\k71}lone 
+Comment: 1,0:00:58.97,0:01:04.07,Default,,0,0,0,karaoke,{\k57}I’m {\k142}lost {\k28}in {\k28}these {\k85}me{\k28}mo{\k128}ries 
+Comment: 1,0:01:04.12,0:01:08.64,Default,,0,0,0,karaoke,{\k28}Li{\k28}ving {\k28}be{\k85}hind {\k28}my {\k57}own {\k57}il{\k57}lu{\k71}sion 
+Comment: 1,0:01:08.69,0:01:13.14,Default,,0,0,0,karaoke,{\k142}Lost {\k28}all {\k28}my {\k85}dig{\k28}ni{\k121}ty 
+Comment: 1,0:01:13.26,0:01:20.93,Default,,0,0,0,karaoke,{\k28}Li{\k28}ving {\k28}in{\k85}side {\k28}my {\k57}own {\k57}con{\k57}fu{\k85}sion{\k300}~ 
+Comment: 1,0:01:21.54,0:01:23.64,Default,,0,0,0,karaoke,{\k28}But {\k28}I’m {\k142}tired, 
+Comment: 1,0:01:23.83,0:01:28.29,Default,,0,0,0,karaoke,{\k28}I {\k28}will {\k85}al{\k28}ways {\k85}be {\k28}a{\k150}fraid 
+Comment: 1,0:01:28.40,0:01:32.86,Default,,0,0,0,karaoke,{\k28}Of {\k28}the {\k85}da{\k28}mage {\k85}I’ve {\k28}re{\k150}ceived 
+Comment: 1,0:01:32.97,0:01:37.36,Default,,0,0,0,karaoke,{\k28}Bro{\k28}ken {\k85}pro{\k28}mi{\k85}ses {\k28}they {\k142}made 
+Comment: 1,0:01:37.54,0:01:41.93,Default,,0,0,0,karaoke,{\k28}And {\k28}how {\k85}blind{\k28}ly {\k85}I {\k28}be{\k142}lieved 
+Comment: 1,0:01:42.12,0:01:46.79,Default,,0,0,0,karaoke,{\k28}And {\k28}I {\k28}will {\k57}ne{\k28}ver {\k85}break {\k28}a{\k171}way 
+Comment: 1,0:01:46.97,0:01:49.22,Default,,0,0,0,karaoke,{\k28}’Cause {\k28}when {\k57}I’m {\k28}a{\k71}lone 
+Comment: 1,0:01:49.26,0:01:54.36,Default,,0,0,0,karaoke,{\k57}I’m {\k142}lost {\k28}in {\k28}these {\k85}me{\k28}mo{\k128}ries 
+Comment: 1,0:01:54.40,0:01:58.93,Default,,0,0,0,karaoke,{\k28}Li{\k28}ving {\k28}be{\k85}hind {\k28}my {\k57}own {\k57}il{\k57}lu{\k71}sion 
+Comment: 1,0:01:58.97,0:02:03.43,Default,,0,0,0,karaoke,{\k142}Lost {\k28}all {\k28}my {\k85}dig{\k28}ni{\k121}ty 
+Comment: 1,0:02:03.54,0:02:10.07,Default,,0,0,0,karaoke,{\k28}Li{\k28}ving {\k28}in{\k85}side {\k28}my {\k57}own {\k57}con{\k57}fu{\k85}sion{\k185}~ 
+Comment: 1,0:02:10.12,0:02:14.93,Default,,0,0,0,karaoke,{\k28}I {\k57}try {\k57}to {\k14}keep {\k42}this {\k114}pain {\k28}in{\k28}~{\k28}side{\k28}~, {\k42}but 
+Comment: 1,0:02:14.97,0:02:18.93,Default,,0,0,0,karaoke,{\k57}I {\k57}will {\k14}ne{\k42}ver {\k114}be {\k28}al{\k28}~{\k28}right{\k14}~ 
+Comment: 1,0:02:18.97,0:02:24.07,Default,,0,0,0,karaoke,{\k57}I {\k57}try {\k57}to {\k14}keep {\k42}this {\k114}pain {\k28}in{\k28}~{\k28}side{\k28}~, {\k42}but 
+Comment: 1,0:02:24.12,0:02:28.07,Default,,0,0,0,karaoke,{\k57}I {\k57}will {\k14}ne{\k42}ver {\k114}be {\k28}al{\k28}~{\k28}right{\k14}~ 
+Comment: 1,0:02:28.12,0:02:33.22,Default,,0,0,0,karaoke,{\k57}I {\k57}try {\k57}to {\k14}keep {\k42}this {\k114}pain {\k28}in{\k28}~{\k28}side{\k28}~, {\k42}but 
+Comment: 1,0:02:33.26,0:02:37.22,Default,,0,0,0,karaoke,{\k57}I {\k57}will {\k14}ne{\k42}ver {\k114}be {\k28}al{\k28}~{\k28}right{\k14}~ 
+Comment: 1,0:02:37.26,0:02:42.36,Default,,0,0,0,karaoke,{\k57}I {\k57}try {\k57}to {\k14}keep {\k42}this {\k114}pain {\k28}in{\k28}~{\k28}side{\k28}~, {\k42}but 
+Comment: 1,0:02:42.40,0:02:46.36,Default,,0,0,0,karaoke,{\k57}I {\k57}will {\k14}ne{\k42}ver {\k114}be {\k28}al{\k28}~{\k28}right{\k14}~ 
+Comment: 1,0:02:46.40,0:02:51.50,Default,,0,0,0,karaoke,{\k57}I’m {\k142}lost {\k28}in {\k28}these {\k85}me{\k28}mo{\k128}ries 
+Comment: 1,0:02:51.54,0:02:56.07,Default,,0,0,0,karaoke,{\k28}Li{\k28}ving {\k28}be{\k85}hind {\k28}my {\k57}own {\k57}il{\k57}lu{\k71}sion 
+Comment: 1,0:02:56.12,0:03:00.64,Default,,0,0,0,karaoke,{\k142}Lost {\k28}all {\k28}my {\k85}dig{\k28}ni{\k128}ty 
+Comment: 1,0:03:00.69,0:03:07.71,Default,,0,0,0,karaoke,{\k28}Li{\k28}ving {\k28}in{\k85}side {\k28}my {\k57}own {\k57}con{\k57}fu{\k321}sion 
+Dialogue: 1,0:00:21.22,0:00:24.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Just {\k28}a {\k142}scar 
+Dialogue: 1,0:00:23.50,0:00:28.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Some{\k28}where {\k85}down {\k28}in{\k85}side {\k28}of {\k150}me 
+Dialogue: 1,0:00:28.07,0:00:33.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Some{\k28}thing {\k85}I {\k28}can {\k85}not {\k28}re{\k150}pair 
+Dialogue: 1,0:00:32.64,0:00:38.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}E{\k28}ven {\k57}though {\k28}it {\k28}will {\k85}al{\k28}ways {\k150}be 
+Dialogue: 1,0:00:37.22,0:00:42.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}pre{\k85}tend {\k28}it {\k85}is{\k28}n’t {\k150}there 
+Dialogue: 1,0:00:42.07,0:00:47.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I’m {\k85}trapped {\k28}in {\k85}yes{\k28}ter{\k171}day 
+Dialogue: 1,0:00:46.64,0:00:51.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Where {\k28}the {\k57}pain {\k28}is {\k85}all {\k28}I {\k142}know 
+Dialogue: 1,0:00:51.22,0:00:56.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}I’ll {\k57}ne{\k28}ver {\k85}break {\k28}a{\k142}way 
+Dialogue: 1,0:00:55.79,0:00:58.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}’Cause {\k28}when {\k57}I’m {\k28}a{\k71}lone 
+Dialogue: 1,0:00:58.07,0:01:04.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I’m {\k142}lost {\k28}in {\k28}these {\k85}me{\k28}mo{\k128}ries 
+Dialogue: 1,0:01:03.22,0:01:08.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Li{\k28}ving {\k28}be{\k85}hind {\k28}my {\k57}own {\k57}il{\k57}lu{\k71}sion 
+Dialogue: 1,0:01:07.79,0:01:13.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k142}Lost {\k28}all {\k28}my {\k85}dig{\k28}ni{\k121}ty 
+Dialogue: 1,0:01:12.36,0:01:20.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Li{\k28}ving {\k28}in{\k85}side {\k28}my {\k57}own {\k57}con{\k57}fu{\k85}sion{\k300}~ 
+Dialogue: 1,0:01:20.64,0:01:23.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}But {\k28}I’m {\k142}tired, 
+Dialogue: 1,0:01:22.93,0:01:28.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}will {\k85}al{\k28}ways {\k85}be {\k28}a{\k150}fraid 
+Dialogue: 1,0:01:27.50,0:01:32.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Of {\k28}the {\k85}da{\k28}mage {\k85}I’ve {\k28}re{\k150}ceived 
+Dialogue: 1,0:01:32.07,0:01:37.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Bro{\k28}ken {\k85}pro{\k28}mi{\k85}ses {\k28}they {\k142}made 
+Dialogue: 1,0:01:36.64,0:01:41.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}how {\k85}blind{\k28}ly {\k85}I {\k28}be{\k142}lieved 
+Dialogue: 1,0:01:41.22,0:01:46.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}I {\k28}will {\k57}ne{\k28}ver {\k85}break {\k28}a{\k171}way 
+Dialogue: 1,0:01:46.07,0:01:49.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}’Cause {\k28}when {\k57}I’m {\k28}a{\k71}lone 
+Dialogue: 1,0:01:48.36,0:01:54.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I’m {\k142}lost {\k28}in {\k28}these {\k85}me{\k28}mo{\k128}ries 
+Dialogue: 1,0:01:53.50,0:01:58.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Li{\k28}ving {\k28}be{\k85}hind {\k28}my {\k57}own {\k57}il{\k57}lu{\k71}sion 
+Dialogue: 1,0:01:58.07,0:02:03.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k142}Lost {\k28}all {\k28}my {\k85}dig{\k28}ni{\k121}ty 
+Dialogue: 1,0:02:02.64,0:02:10.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Li{\k28}ving {\k28}in{\k85}side {\k28}my {\k57}own {\k57}con{\k57}fu{\k85}sion{\k185}~ 
+Dialogue: 1,0:02:09.22,0:02:14.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k57}try {\k57}to {\k14}keep {\k42}this {\k114}pain {\k28}in{\k28}~{\k28}side{\k28}~, {\k42}but 
+Dialogue: 1,0:02:14.07,0:02:18.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k57}will {\k14}ne{\k42}ver {\k114}be {\k28}al{\k28}~{\k28}right{\k14}~ 
+Dialogue: 1,0:02:18.07,0:02:24.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k57}try {\k57}to {\k14}keep {\k42}this {\k114}pain {\k28}in{\k28}~{\k28}side{\k28}~, {\k42}but 
+Dialogue: 1,0:02:23.22,0:02:28.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k57}will {\k14}ne{\k42}ver {\k114}be {\k28}al{\k28}~{\k28}right{\k14}~ 
+Dialogue: 1,0:02:27.22,0:02:33.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k57}try {\k57}to {\k14}keep {\k42}this {\k114}pain {\k28}in{\k28}~{\k28}side{\k28}~, {\k42}but 
+Dialogue: 1,0:02:32.36,0:02:37.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k57}will {\k14}ne{\k42}ver {\k114}be {\k28}al{\k28}~{\k28}right{\k14}~ 
+Dialogue: 1,0:02:36.36,0:02:42.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k57}try {\k57}to {\k14}keep {\k42}this {\k114}pain {\k28}in{\k28}~{\k28}side{\k28}~, {\k42}but 
+Dialogue: 1,0:02:41.50,0:02:46.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k57}will {\k14}ne{\k42}ver {\k114}be {\k28}al{\k28}~{\k28}right{\k14}~ 
+Dialogue: 1,0:02:45.50,0:02:51.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I’m {\k142}lost {\k28}in {\k28}these {\k85}me{\k28}mo{\k128}ries 
+Dialogue: 1,0:02:50.64,0:02:56.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Li{\k28}ving {\k28}be{\k85}hind {\k28}my {\k57}own {\k57}il{\k57}lu{\k71}sion 
+Dialogue: 1,0:02:55.22,0:03:00.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k142}Lost {\k28}all {\k28}my {\k85}dig{\k28}ni{\k128}ty 
+Dialogue: 1,0:02:59.79,0:03:07.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Li{\k28}ving {\k28}in{\k85}side {\k28}my {\k57}own {\k57}con{\k57}fu{\k321}sion 

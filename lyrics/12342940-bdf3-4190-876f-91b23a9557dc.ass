@@ -1,0 +1,63 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:16.30,0:00:19.40,Default,,0,0,0,karaoke,{\k19}I {\k19}am {\k26}bur{\k15}ied {\k38}up {\k42}to {\k30}my {\k23}neck{\k26}~ {\k57}in 
+Comment: 1,0:00:19.42,0:00:22.52,Default,,0,0,0,karaoke,{\k23}Con{\k15}tra{\k46}dic{\k23}tio{\k19}~{\k30}na{\k38}ry {\k23}flies{\k80}~ 
+Comment: 1,0:00:22.58,0:00:25.37,Default,,0,0,0,karaoke,{\k23}I {\k19}take {\k38}pride {\k23}as {\k15}the {\k42}king {\k19}of {\k19}il{\k19}lit{\k19}era{\k30}ture 
+Comment: 1,0:00:25.35,0:00:30.73,Default,,0,0,0,karaoke,{\k19}I’m {\k19}ve{\k23}ry {\k23}ape{\k50}~{\k19}~ {\k23}and {\k19}ve{\k19}ry {\k19}nice{\k57}~{\k235}~ 
+Comment: 1,0:00:35.17,0:00:38.32,Default,,0,0,0,karaoke,{\k23}If {\k19}you {\k15}e{\k19}ver {\k23}need{\k19}~ {\k19}a{\k15}ny{\k42}thing {\k15}please{\k26}~ {\k65}don’t 
+Comment: 1,0:00:38.33,0:00:41.44,Default,,0,0,0,karaoke,{\k19}Hes{\k15}i{\k23}tate {\k15}to {\k42}ask {\k23}some{\k19}one {\k42}else {\k11}first{\k88}~ 
+Comment: 1,0:00:41.49,0:00:44.29,Default,,0,0,0,karaoke,{\k19}I’m {\k19}too {\k15}bu{\k26}sy {\k15}act{\k19}ing {\k26}like {\k15}I’m {\k38}not {\k11}na{\k26}~{\k34}ive 
+Comment: 1,0:00:44.27,0:00:49.72,Default,,0,0,0,karaoke,{\k19}I’ve {\k23}seen {\k19}it {\k15}all{\k61}~{\k15}~ {\k23}I {\k19}was {\k23}here {\k19}first{\k53}~{\k242}~ 
+Comment: 1,0:00:55.82,0:00:58.74,Default,,0,0,0,karaoke,{\k34}Out {\k15}of {\k15}the {\k111}ground{\k104}~ 
+Comment: 1,0:00:59.02,0:01:01.78,Default,,0,0,0,karaoke,{\k23}In{\k11}to {\k23}the {\k84}sky{\k123}~ 
+Comment: 1,0:01:02.14,0:01:04.82,Default,,0,0,0,karaoke,{\k23}Out {\k15}of {\k15}the {\k96}sky{\k107}~ 
+Comment: 1,0:01:05.15,0:01:08.21,Default,,0,0,0,karaoke,{\k19}In{\k11}to {\k26}the {\k238}dirt 
+Comment: 1,0:01:12.62,0:01:15.77,Default,,0,0,0,karaoke,{\k30}If {\k19}you {\k11}e{\k19}ver {\k26}need{\k11}~ {\k19}a{\k23}ny{\k34}thing {\k26}please{\k19}~ {\k61}don’t 
+Comment: 1,0:01:15.82,0:01:18.81,Default,,0,0,0,karaoke,{\k15}Hes{\k19}i{\k23}tate {\k7}to {\k50}ask {\k19}some{\k23}one {\k38}else {\k19}first{\k73}~ 
+Comment: 1,0:01:18.98,0:01:21.70,Default,,0,0,0,karaoke,{\k15}I’m {\k19}too {\k19}bu{\k26}sy {\k15}act{\k15}ing {\k23}like {\k19}I’m {\k34}not {\k46}na{\k26}ive 
+Comment: 1,0:01:21.68,0:01:27.17,Default,,0,0,0,karaoke,{\k19}I’ve {\k30}seen {\k15}it {\k19}all{\k46}~{\k30}~ {\k23}I {\k23}was {\k15}here {\k15}first{\k61}~{\k238}~ 
+Comment: 1,0:01:33.27,0:01:35.95,Default,,0,0,0,karaoke,{\k34}Out {\k11}of {\k11}the {\k96}ground{\k104}~ 
+Comment: 1,0:01:36.36,0:01:39.04,Default,,0,0,0,karaoke,{\k23}In{\k15}to {\k19}the {\k111}sky{\k88}~ 
+Comment: 1,0:01:39.48,0:01:41.97,Default,,0,0,0,karaoke,{\k19}Out {\k11}of {\k23}the {\k107}sky{\k77}~ 
+Comment: 1,0:01:42.40,0:01:45.12,Default,,0,0,0,karaoke,{\k26}In{\k15}to {\k23}the {\k96}ground{\k100}~ 
+Comment: 1,0:01:45.56,0:01:48.05,Default,,0,0,0,karaoke,{\k19}Out {\k11}of {\k15}the {\k100}ground{\k92}~ 
+Comment: 1,0:01:48.53,0:01:51.13,Default,,0,0,0,karaoke,{\k26}In{\k11}to {\k23}the {\k100}sky{\k88}~ 
+Comment: 1,0:01:51.57,0:01:54.26,Default,,0,0,0,karaoke,{\k23}Out {\k11}of {\k26}the {\k96}sky{\k100}~ 
+Comment: 1,0:01:54.58,0:01:55.64,Default,,0,0,0,karaoke,{\k23}In{\k19}to {\k15}the {\k38}dirt 
+Dialogue: 1,0:00:15.40,0:00:19.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}am {\k26}bur{\k15}ied {\k38}up {\k42}to {\k30}my {\k23}neck{\k26}~ {\k57}in 
+Dialogue: 1,0:00:18.52,0:00:22.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Con{\k15}tra{\k46}dic{\k23}tio{\k19}~{\k30}na{\k38}ry {\k23}flies{\k80}~ 
+Dialogue: 1,0:00:21.68,0:00:25.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k19}take {\k38}pride {\k23}as {\k15}the {\k42}king {\k19}of {\k19}il{\k19}lit{\k19}era{\k30}ture 
+Dialogue: 1,0:00:24.45,0:00:30.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k19}ve{\k23}ry {\k23}ape{\k50}~{\k19}~ {\k23}and {\k19}ve{\k19}ry {\k19}nice{\k57}~{\k235}~ 
+Dialogue: 1,0:00:34.27,0:00:38.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k19}you {\k15}e{\k19}ver {\k23}need{\k19}~ {\k19}a{\k15}ny{\k42}thing {\k15}please{\k26}~ {\k65}don’t 
+Dialogue: 1,0:00:37.43,0:00:41.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Hes{\k15}i{\k23}tate {\k15}to {\k42}ask {\k23}some{\k19}one {\k42}else {\k11}first{\k88}~ 
+Dialogue: 1,0:00:40.59,0:00:44.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k19}too {\k15}bu{\k26}sy {\k15}act{\k19}ing {\k26}like {\k15}I’m {\k38}not {\k11}na{\k26}~{\k34}ive 
+Dialogue: 1,0:00:43.37,0:00:49.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’ve {\k23}seen {\k19}it {\k15}all{\k61}~{\k15}~ {\k23}I {\k19}was {\k23}here {\k19}first{\k53}~{\k242}~ 
+Dialogue: 1,0:00:54.92,0:00:58.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Out {\k15}of {\k15}the {\k111}ground{\k104}~ 
+Dialogue: 1,0:00:58.12,0:01:01.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In{\k11}to {\k23}the {\k84}sky{\k123}~ 
+Dialogue: 1,0:01:01.24,0:01:04.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Out {\k15}of {\k15}the {\k96}sky{\k107}~ 
+Dialogue: 1,0:01:04.25,0:01:08.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}In{\k11}to {\k26}the {\k238}dirt 
+Dialogue: 1,0:01:11.72,0:01:15.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}If {\k19}you {\k11}e{\k19}ver {\k26}need{\k11}~ {\k19}a{\k23}ny{\k34}thing {\k26}please{\k19}~ {\k61}don’t 
+Dialogue: 1,0:01:14.92,0:01:18.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hes{\k19}i{\k23}tate {\k7}to {\k50}ask {\k19}some{\k23}one {\k38}else {\k19}first{\k73}~ 
+Dialogue: 1,0:01:18.08,0:01:21.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k19}too {\k19}bu{\k26}sy {\k15}act{\k15}ing {\k23}like {\k19}I’m {\k34}not {\k46}na{\k26}ive 
+Dialogue: 1,0:01:20.78,0:01:27.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’ve {\k30}seen {\k15}it {\k19}all{\k46}~{\k30}~ {\k23}I {\k23}was {\k15}here {\k15}first{\k61}~{\k238}~ 
+Dialogue: 1,0:01:32.37,0:01:35.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Out {\k11}of {\k11}the {\k96}ground{\k104}~ 
+Dialogue: 1,0:01:35.46,0:01:39.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In{\k15}to {\k19}the {\k111}sky{\k88}~ 
+Dialogue: 1,0:01:38.58,0:01:41.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Out {\k11}of {\k23}the {\k107}sky{\k77}~ 
+Dialogue: 1,0:01:41.50,0:01:45.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}In{\k15}to {\k23}the {\k96}ground{\k100}~ 
+Dialogue: 1,0:01:44.66,0:01:48.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Out {\k11}of {\k15}the {\k100}ground{\k92}~ 
+Dialogue: 1,0:01:47.63,0:01:51.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}In{\k11}to {\k23}the {\k100}sky{\k88}~ 
+Dialogue: 1,0:01:50.67,0:01:54.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Out {\k11}of {\k26}the {\k96}sky{\k100}~ 
+Dialogue: 1,0:01:53.68,0:01:55.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In{\k19}to {\k15}the {\k38}dirt 

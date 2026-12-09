@@ -1,0 +1,107 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:19.24,0:00:22.17,Default,,0,0,0,karaoke,{\k36}I’m {\k18}sup{\k36}posed {\k18}to {\k36}be {\k18}run{\k54}~{\k64}ning, 
+Comment: 1,0:00:22.16,0:00:24.55,Default,,0,0,0,karaoke,{\k32}I’m {\k22}just {\k36}cat{\k18}ching {\k36}my {\k82}breath 
+Comment: 1,0:00:25.09,0:00:28.02,Default,,0,0,0,karaoke,{\k36}Say{\k18}ing {\k36}con{\k36}gra{\k18}tu{\k18}la{\k54}~{\k64}tions, 
+Comment: 1,0:00:28.02,0:00:30.49,Default,,0,0,0,karaoke,{\k36}Ter{\k18}ri{\k36}fied {\k18}of {\k36}what’s {\k91}next 
+Comment: 1,0:00:30.94,0:00:33.88,Default,,0,0,0,karaoke,{\k36}Eve{\k18}ry{\k32}thing {\k22}is {\k36}ex{\k73}plo{\k64}ding, 
+Comment: 1,0:00:33.87,0:00:36.39,Default,,0,0,0,karaoke,{\k36}Twen{\k18}ty {\k22}hou{\k32}~rs, {\k36}no {\k96}sleep 
+Comment: 1,0:00:36.80,0:00:39.73,Default,,0,0,0,karaoke,{\k36}Three {\k18}o’ {\k36}clock {\k18}in {\k36}the {\k13}mo{\k59}~r{\k64}ning, 
+Comment: 1,0:00:39.72,0:00:42.11,Default,,0,0,0,karaoke,{\k36}Ly{\k18}ing {\k36}there {\k18}in {\k36}the {\k82}street 
+Comment: 1,0:00:43.38,0:00:46.32,Default,,0,0,0,karaoke,{\k18}Brea{\k18}king {\k36}our {\k36}backs {\k18}for {\k18}a {\k18}pile{\k18}~ {\k36}of {\k64}sand 
+Comment: 1,0:00:46.31,0:00:49.20,Default,,0,0,0,karaoke,{\k18}Just {\k18}to {\k18}have {\k18}it {\k36}all {\k18}fal{\k18}ling {\k18}out {\k18}of {\k36}our {\k59}hands 
+Comment: 1,0:00:49.24,0:00:52.90,Default,,0,0,0,karaoke,{\k18}May{\k18}be {\k36}it {\k36}all {\k36}gets {\k36}lost {\k18}in {\k18}the {\k73}end {\k64}but 
+Comment: 1,0:00:52.89,0:00:57.75,Default,,0,0,0,karaoke,{\k182}I’ll {\k36}re{\k36}mem{\k18}ber {\k201}you 
+Comment: 1,0:00:57.79,0:01:03.69,Default,,0,0,0,karaoke,{\k22}No {\k18}mat{\k18}ter {\k18}where {\k18}our {\k178}ways {\k41}may {\k32}take {\k22}us {\k18}to{\k192}~ 
+Comment: 1,0:01:03.69,0:01:09.59,Default,,0,0,0,karaoke,{\k18}And {\k18}e{\k18}ven {\k18}when {\k18}the {\k178}me{\k36}mories {\k36}slip {\k22}a{\k18}way{\k196}~ 
+Comment: 1,0:01:10.45,0:01:17.96,Default,,0,0,0,karaoke,{\k73}Time {\k73}will {\k73}test {\k73}you, {\k73}I {\k73}won’t {\k73}let {\k50}you {\k178}fade 
+Comment: 1,0:01:20.70,0:01:23.63,Default,,0,0,0,karaoke,{\k32}This {\k22}is {\k36}supposed {\k18}to {\k36}feel {\k73}dif{\k64}ferent, 
+Comment: 1,0:01:23.63,0:01:26.10,Default,,0,0,0,karaoke,{\k32}Why {\k22}do {\k36}I {\k18}feel {\k36}the {\k91}same? 
+Comment: 1,0:01:26.55,0:01:29.49,Default,,0,0,0,karaoke,{\k36}Try{\k18}na {\k36}get {\k18}with {\k36}the {\k18}rhy{\k54}~{\k64}thm, 
+Comment: 1,0:01:29.48,0:01:32.00,Default,,0,0,0,karaoke,{\k32}I’m {\k22}all {\k32}o{\k22}ver {\k36}the {\k96}place 
+Comment: 1,0:01:32.04,0:01:33.51,Default,,0,0,0,karaoke,{\k18}And {\k18}the {\k18}voi{\k18}ces {\k18}in {\k18}my {\k27}head 
+Comment: 1,0:01:33.50,0:01:35.89,Default,,0,0,0,karaoke,{\k18}Say {\k18}that {\k13}what {\k22}was {\k36}next {\k18}might {\k18}just {\k18}be {\k18}the {\k45}last 
+Comment: 1,0:01:35.88,0:01:38.82,Default,,0,0,0,karaoke,{\k18}We {\k18}don’t {\k18}want {\k18}to {\k18}ad{\k18}mit {\k18}that {\k18}we {\k18}are {\k18}ne{\k18}ver {\k18}go{\k18}ing {\k45}back 
+Comment: 1,0:01:38.81,0:01:41.74,Default,,0,0,0,karaoke,{\k18}Re{\k18}vi{\k18}si{\k18}ting {\k18}the {\k18}dis{\k18}tance {\k18}from {\k18}the {\k18}pre{\k18}sent {\k13}to {\k22}the {\k45}past 
+Comment: 1,0:01:41.74,0:01:44.81,Default,,0,0,0,karaoke,{\k18}And {\k18}don’t {\k18}know {\k18}how {\k18}we {\k18}went {\k18}from {\k18}where {\k18}we {\k18}were {\k18}to {\k18}where {\k18}we’re {\k59}at 
+Comment: 1,0:01:44.84,0:01:47.78,Default,,0,0,0,karaoke,{\k18}Brea{\k18}king {\k32}our {\k41}backs {\k18}for {\k18}a {\k18}pile{\k18}~ {\k36}of {\k64}sand 
+Comment: 1,0:01:47.77,0:01:50.66,Default,,0,0,0,karaoke,{\k18}Just {\k18}to {\k18}have {\k18}it {\k36}all {\k18}fal{\k18}ling {\k18}out {\k18}of {\k36}our {\k59}hands 
+Comment: 1,0:01:50.70,0:01:54.37,Default,,0,0,0,karaoke,{\k18}May{\k18}be {\k36}it {\k36}all {\k32}gets {\k41}lost {\k18}in {\k18}the {\k73}end {\k64}but 
+Comment: 1,0:01:54.36,0:01:59.26,Default,,0,0,0,karaoke,{\k182}I’ll {\k36}re{\k36}mem{\k18}ber {\k18}you{\k187}~ 
+Comment: 1,0:01:59.30,0:02:05.16,Default,,0,0,0,karaoke,{\k18}No {\k18}mat{\k18}ter {\k18}where {\k18}our {\k178}ways {\k41}may {\k36}take {\k18}us {\k18}to{\k192}~ 
+Comment: 1,0:02:05.15,0:02:11.06,Default,,0,0,0,karaoke,{\k18}And {\k18}e{\k18}ven {\k18}when {\k18}the {\k182}me{\k36}mories {\k36}slip {\k18}a{\k18}way{\k196}~ 
+Comment: 1,0:02:11.92,0:02:14.85,Default,,0,0,0,karaoke,{\k18}Brea{\k18}king {\k36}our {\k36}backs {\k18}for {\k18}a {\k18}pile{\k18}~ {\k36}of {\k64}sand 
+Comment: 1,0:02:14.84,0:02:17.78,Default,,0,0,0,karaoke,{\k18}Just {\k18}to {\k18}have {\k18}it {\k36}all {\k18}fal{\k18}ling {\k18}out {\k18}of {\k36}our {\k64}hands 
+Comment: 1,0:02:17.77,0:02:20.71,Default,,0,0,0,karaoke,{\k18}May{\k18}be {\k36}it {\k36}all {\k36}gets {\k36}lost {\k18}in {\k18}the {\k64}end 
+Comment: 1,0:02:20.70,0:02:24.69,Default,,0,0,0,karaoke,{\k18}I {\k18}know {\k18}I’m {\k18}the {\k36}one {\k18}that {\k18}you {\k18}wan{\k22}na {\k13}for{\k22}~{\k36}get {\k128}but 
+Comment: 1,0:02:25.87,0:02:29.99,Default,,0,0,0,karaoke,{\k196}I’ll {\k18}re{\k54}mem{\k22}ber {\k18}you{\k91}~ 
+Comment: 1,0:02:31.13,0:02:36.03,Default,,0,0,0,karaoke,{\k18}No {\k18}mat{\k18}ter {\k18}where {\k27}our {\k18}way{\k173}~s {\k36}may {\k36}take {\k22}us {\k18}to{\k73}~ 
+Comment: 1,0:02:37.34,0:02:42.89,Default,,0,0,0,karaoke,{\k18}And {\k18}e{\k18}ven {\k18}when {\k18}the {\k182}me{\k18}mo{\k18}ries {\k50}slip {\k22}a{\k18}way{\k141}~ 
+Comment: 1,0:02:44.34,0:02:48.42,Default,,0,0,0,karaoke,{\k86}Time {\k73}will {\k77}test {\k160}you 
+Comment: 1,0:02:50.52,0:02:53.63,Default,,0,0,0,karaoke,{\k82}Time {\k73}will {\k82}test {\k64}you 
+Comment: 1,0:02:53.63,0:02:59.03,Default,,0,0,0,karaoke,{\k77}I {\k77}won’t {\k73}let {\k59}you {\k242}fade 
+Comment: 1,0:03:01.17,0:03:05.66,Default,,0,0,0,karaoke,{\k73}I {\k73}won’t {\k77}let {\k50}you {\k164}fade 
+Comment: 1,0:03:07.02,0:03:09.87,Default,,0,0,0,karaoke,{\k73}I {\k73}won’t {\k18}let{\k54}~ {\k54}you 
+Comment: 1,0:03:09.95,0:03:11.97,Default,,0,0,0,karaoke,{\k18}What {\k18}was {\k36}next {\k18}might {\k18}just {\k18}be {\k18}the {\k45}last 
+Comment: 1,0:03:11.96,0:03:14.90,Default,,0,0,0,karaoke,{\k18}We {\k18}don’t {\k18}want {\k18}to {\k18}ad{\k18}mit {\k18}that {\k18}we {\k18}are {\k18}ne{\k18}ver {\k18}go{\k18}ing {\k45}back 
+Comment: 1,0:03:14.89,0:03:17.83,Default,,0,0,0,karaoke,{\k18}Re{\k18}vi{\k18}si{\k18}ting {\k18}the {\k18}dis{\k18}tance {\k18}from {\k18}the {\k18}pre{\k18}sent {\k18}to {\k18}the {\k45}past 
+Comment: 1,0:03:17.82,0:03:20.43,Default,,0,0,0,karaoke,{\k18}And {\k18}don’t {\k18}know {\k18}how {\k18}we {\k18}went {\k18}from {\k18}where {\k18}we {\k18}were {\k18}to {\k18}where {\k18}we’re {\k13}at 
+Dialogue: 1,0:00:18.34,0:00:22.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’m {\k18}sup{\k36}posed {\k18}to {\k36}be {\k18}run{\k54}~{\k64}ning, 
+Dialogue: 1,0:00:21.26,0:00:24.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’m {\k22}just {\k36}cat{\k18}ching {\k36}my {\k82}breath 
+Dialogue: 1,0:00:24.19,0:00:28.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Say{\k18}ing {\k36}con{\k36}gra{\k18}tu{\k18}la{\k54}~{\k64}tions, 
+Dialogue: 1,0:00:27.12,0:00:30.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Ter{\k18}ri{\k36}fied {\k18}of {\k36}what’s {\k91}next 
+Dialogue: 1,0:00:30.04,0:00:33.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Eve{\k18}ry{\k32}thing {\k22}is {\k36}ex{\k73}plo{\k64}ding, 
+Dialogue: 1,0:00:32.97,0:00:36.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Twen{\k18}ty {\k22}hou{\k32}~rs, {\k36}no {\k96}sleep 
+Dialogue: 1,0:00:35.90,0:00:39.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Three {\k18}o’ {\k36}clock {\k18}in {\k36}the {\k13}mo{\k59}~r{\k64}ning, 
+Dialogue: 1,0:00:38.82,0:00:42.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Ly{\k18}ing {\k36}there {\k18}in {\k36}the {\k82}street 
+Dialogue: 1,0:00:42.48,0:00:46.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Brea{\k18}king {\k36}our {\k36}backs {\k18}for {\k18}a {\k18}pile{\k18}~ {\k36}of {\k64}sand 
+Dialogue: 1,0:00:45.41,0:00:49.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Just {\k18}to {\k18}have {\k18}it {\k36}all {\k18}fal{\k18}ling {\k18}out {\k18}of {\k36}our {\k59}hands 
+Dialogue: 1,0:00:48.34,0:00:52.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}May{\k18}be {\k36}it {\k36}all {\k36}gets {\k36}lost {\k18}in {\k18}the {\k73}end {\k64}but 
+Dialogue: 1,0:00:51.99,0:00:57.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}I’ll {\k36}re{\k36}mem{\k18}ber {\k201}you 
+Dialogue: 1,0:00:56.89,0:01:03.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}No {\k18}mat{\k18}ter {\k18}where {\k18}our {\k178}ways {\k41}may {\k32}take {\k22}us {\k18}to{\k192}~ 
+Dialogue: 1,0:01:02.79,0:01:09.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}e{\k18}ven {\k18}when {\k18}the {\k178}me{\k36}mories {\k36}slip {\k22}a{\k18}way{\k196}~ 
+Dialogue: 1,0:01:09.55,0:01:17.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Time {\k73}will {\k73}test {\k73}you, {\k73}I {\k73}won’t {\k73}let {\k50}you {\k178}fade 
+Dialogue: 1,0:01:19.80,0:01:23.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}This {\k22}is {\k36}supposed {\k18}to {\k36}feel {\k73}dif{\k64}ferent, 
+Dialogue: 1,0:01:22.73,0:01:26.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Why {\k22}do {\k36}I {\k18}feel {\k36}the {\k91}same? 
+Dialogue: 1,0:01:25.65,0:01:29.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Try{\k18}na {\k36}get {\k18}with {\k36}the {\k18}rhy{\k54}~{\k64}thm, 
+Dialogue: 1,0:01:28.58,0:01:32.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’m {\k22}all {\k32}o{\k22}ver {\k36}the {\k96}place 
+Dialogue: 1,0:01:31.14,0:01:33.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}the {\k18}voi{\k18}ces {\k18}in {\k18}my {\k27}head 
+Dialogue: 1,0:01:32.60,0:01:35.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Say {\k18}that {\k13}what {\k22}was {\k36}next {\k18}might {\k18}just {\k18}be {\k18}the {\k45}last 
+Dialogue: 1,0:01:34.98,0:01:38.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k18}don’t {\k18}want {\k18}to {\k18}ad{\k18}mit {\k18}that {\k18}we {\k18}are {\k18}ne{\k18}ver {\k18}go{\k18}ing {\k45}back 
+Dialogue: 1,0:01:37.91,0:01:41.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Re{\k18}vi{\k18}si{\k18}ting {\k18}the {\k18}dis{\k18}tance {\k18}from {\k18}the {\k18}pre{\k18}sent {\k13}to {\k22}the {\k45}past 
+Dialogue: 1,0:01:40.84,0:01:44.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}don’t {\k18}know {\k18}how {\k18}we {\k18}went {\k18}from {\k18}where {\k18}we {\k18}were {\k18}to {\k18}where {\k18}we’re {\k59}at 
+Dialogue: 1,0:01:43.94,0:01:47.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Brea{\k18}king {\k32}our {\k41}backs {\k18}for {\k18}a {\k18}pile{\k18}~ {\k36}of {\k64}sand 
+Dialogue: 1,0:01:46.87,0:01:50.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Just {\k18}to {\k18}have {\k18}it {\k36}all {\k18}fal{\k18}ling {\k18}out {\k18}of {\k36}our {\k59}hands 
+Dialogue: 1,0:01:49.80,0:01:54.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}May{\k18}be {\k36}it {\k36}all {\k32}gets {\k41}lost {\k18}in {\k18}the {\k73}end {\k64}but 
+Dialogue: 1,0:01:53.46,0:01:59.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}I’ll {\k36}re{\k36}mem{\k18}ber {\k18}you{\k187}~ 
+Dialogue: 1,0:01:58.40,0:02:05.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}No {\k18}mat{\k18}ter {\k18}where {\k18}our {\k178}ways {\k41}may {\k36}take {\k18}us {\k18}to{\k192}~ 
+Dialogue: 1,0:02:04.25,0:02:11.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}e{\k18}ven {\k18}when {\k18}the {\k182}me{\k36}mories {\k36}slip {\k18}a{\k18}way{\k196}~ 
+Dialogue: 1,0:02:11.02,0:02:14.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Brea{\k18}king {\k36}our {\k36}backs {\k18}for {\k18}a {\k18}pile{\k18}~ {\k36}of {\k64}sand 
+Dialogue: 1,0:02:13.94,0:02:17.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Just {\k18}to {\k18}have {\k18}it {\k36}all {\k18}fal{\k18}ling {\k18}out {\k18}of {\k36}our {\k64}hands 
+Dialogue: 1,0:02:16.87,0:02:20.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}May{\k18}be {\k36}it {\k36}all {\k36}gets {\k36}lost {\k18}in {\k18}the {\k64}end 
+Dialogue: 1,0:02:19.80,0:02:24.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}know {\k18}I’m {\k18}the {\k36}one {\k18}that {\k18}you {\k18}wan{\k22}na {\k13}for{\k22}~{\k36}get {\k128}but 
+Dialogue: 1,0:02:24.97,0:02:29.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k196}I’ll {\k18}re{\k54}mem{\k22}ber {\k18}you{\k91}~ 
+Dialogue: 1,0:02:30.23,0:02:36.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}No {\k18}mat{\k18}ter {\k18}where {\k27}our {\k18}way{\k173}~s {\k36}may {\k36}take {\k22}us {\k18}to{\k73}~ 
+Dialogue: 1,0:02:36.44,0:02:42.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}e{\k18}ven {\k18}when {\k18}the {\k182}me{\k18}mo{\k18}ries {\k50}slip {\k22}a{\k18}way{\k141}~ 
+Dialogue: 1,0:02:43.44,0:02:48.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}Time {\k73}will {\k77}test {\k160}you 
+Dialogue: 1,0:02:49.62,0:02:53.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Time {\k73}will {\k82}test {\k64}you 
+Dialogue: 1,0:02:52.73,0:02:59.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k77}I {\k77}won’t {\k73}let {\k59}you {\k242}fade 
+Dialogue: 1,0:03:00.27,0:03:05.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}I {\k73}won’t {\k77}let {\k50}you {\k164}fade 
+Dialogue: 1,0:03:06.12,0:03:09.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}I {\k73}won’t {\k18}let{\k54}~ {\k54}you 
+Dialogue: 1,0:03:09.05,0:03:11.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}What {\k18}was {\k36}next {\k18}might {\k18}just {\k18}be {\k18}the {\k45}last 
+Dialogue: 1,0:03:11.06,0:03:14.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k18}don’t {\k18}want {\k18}to {\k18}ad{\k18}mit {\k18}that {\k18}we {\k18}are {\k18}ne{\k18}ver {\k18}go{\k18}ing {\k45}back 
+Dialogue: 1,0:03:13.99,0:03:17.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Re{\k18}vi{\k18}si{\k18}ting {\k18}the {\k18}dis{\k18}tance {\k18}from {\k18}the {\k18}pre{\k18}sent {\k18}to {\k18}the {\k45}past 
+Dialogue: 1,0:03:16.92,0:03:20.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}don’t {\k18}know {\k18}how {\k18}we {\k18}went {\k18}from {\k18}where {\k18}we {\k18}were {\k18}to {\k18}where {\k18}we’re {\k13}at 

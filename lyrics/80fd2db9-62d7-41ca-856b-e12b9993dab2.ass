@@ -1,0 +1,111 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.78,0:00:13.78,Default,,0,0,0,karaoke,{\k34}Sam{\k34}my {\k34}was {\k86}low 
+Comment: 1,0:00:14.20,0:00:16.73,Default,,0,0,0,karaoke,{\k34}Just {\k34}wat{\k34}ching {\k34}the {\k104}show 
+Comment: 1,0:00:17.32,0:00:21.54,Default,,0,0,0,karaoke,{\k34}O{\k34}ver {\k34}and {\k43}o{\k60}ver {\k34}a{\k169}gain 
+Comment: 1,0:00:22.70,0:00:25.14,Default,,0,0,0,karaoke,{\k17}He {\k34}knew {\k34}it {\k34}was {\k112}time 
+Comment: 1,0:00:25.21,0:00:27.92,Default,,0,0,0,karaoke,{\k34}He’d {\k34}made {\k34}up {\k34}his {\k17}mi{\k17}~{\k86}~nd 
+Comment: 1,0:00:27.90,0:00:32.42,Default,,0,0,0,karaoke,{\k34}To {\k26}leave {\k34}his {\k60}dead {\k95}life {\k34}be{\k8}hi{\k17}~{\k130}~nd 
+Comment: 1,0:00:33.45,0:00:35.81,Default,,0,0,0,karaoke,{\k34}His {\k34}boss {\k34}said {\k34}to {\k86}him 
+Comment: 1,0:00:35.88,0:00:38.97,Default,,0,0,0,karaoke,{\k34}“Boy {\k34}you’d {\k34}bet{\k34}ter {\k34}be{\k17}gi{\k108}~n 
+Comment: 1,0:00:39.00,0:00:44.82,Default,,0,0,0,karaoke,{\k34}To {\k34}get {\k34}those {\k34}cra{\k34}zy {\k26}no{\k78}tions {\k34}right {\k34}out {\k34}of {\k34}your {\k156}head 
+Comment: 1,0:00:44.90,0:00:50.37,Default,,0,0,0,karaoke,{\k69}Sam{\k26}my {\k104}who {\k34}do {\k34}you {\k34}think {\k34}that {\k34}you {\k34}a{\k130}~re 
+Comment: 1,0:00:50.71,0:00:57.83,Default,,0,0,0,karaoke,{\k34}You {\k17}shoul{\k17}d’ve {\k34}been {\k69}swee{\k34}pi{\k104}~ng {\k34}up {\k34}the {\k34}E{\k34}me{\k69}rald {\k34}ba{\k147}~r” 
+Comment: 1,0:00:58.77,0:01:04.24,Default,,0,0,0,karaoke,{\k69}Spread {\k69}your {\k69}wings {\k69}and {\k69}fly {\k26}a{\k78}way{\k86}~ 
+Comment: 1,0:01:04.32,0:01:09.71,Default,,0,0,0,karaoke,{\k69}Fly {\k26}a{\k69}wa{\k104}y, {\k69}far {\k34}a{\k34}wa{\k121}~y 
+Comment: 1,0:01:09.78,0:01:15.17,Default,,0,0,0,karaoke,{\k34}Spread {\k34}your {\k34}lit{\k34}tle {\k69}wings {\k69}and {\k69}fly {\k34}a{\k78}wa{\k69}y 
+Comment: 1,0:01:15.24,0:01:20.81,Default,,0,0,0,karaoke,{\k78}Fly {\k34}a{\k69}way{\k104}~, {\k69}far {\k34}a{\k34}way{\k121}~ 
+Comment: 1,0:01:20.88,0:01:23.02,Default,,0,0,0,karaoke,{\k34}Pull {\k34}your{\k34}self {\k26}to{\k26}ge{\k47}ther 
+Comment: 1,0:01:22.96,0:01:26.61,Default,,0,0,0,karaoke,{\k34}’Cause {\k34}you {\k34}know {\k34}you {\k34}should {\k17}do {\k34}bet{\k34}te{\k17}~{\k78}~r 
+Comment: 1,0:01:27.12,0:01:33.81,Default,,0,0,0,karaoke,{\k34}That’s {\k17}be{\k52}cause {\k17}you{\k8}~{\k34}~’re {\k26}a {\k52}free {\k95}ma{\k17}~{\k17}~{\k286}~n 
+Comment: 1,0:01:36.23,0:01:39.36,Default,,0,0,0,karaoke,{\k43}He {\k34}spends {\k34}his {\k26}eve{\k34}nings {\k34}a{\k95}lone 
+Comment: 1,0:01:39.35,0:01:42.22,Default,,0,0,0,karaoke,{\k26}In {\k34}his {\k34}ho{\k69}tel {\k17}roo{\k95}~m 
+Comment: 1,0:01:42.73,0:01:45.60,Default,,0,0,0,karaoke,{\k34}Kee{\k34}ping {\k34}his {\k43}thoughts {\k17}to {\k34}him{\k78}self 
+Comment: 1,0:01:45.68,0:01:48.20,Default,,0,0,0,karaoke,{\k26}He’ll {\k17}be {\k17}lea{\k34}ving {\k17}soo{\k17}~{\k112}~n 
+Comment: 1,0:01:48.45,0:01:53.67,Default,,0,0,0,karaoke,{\k17}Wi{\k17}shing {\k17}he {\k52}was {\k95}miles {\k34}and {\k34}mi{\k34}~les {\k17}a{\k17}way{\k17}~{\k34}~{\k121}~ 
+Comment: 1,0:01:53.74,0:01:55.75,Default,,0,0,0,karaoke,{\k17}No{\k17}thing {\k17}in {\k17}this {\k60}world, {\k17}no{\k43}thing 
+Comment: 1,0:01:55.73,0:02:00.86,Default,,0,0,0,karaoke,{\k43}Would {\k34}make {\k34}him {\k17}sta{\k17}~{\k52}~{\k17}~{\k17}~{\k17}~{\k251}~y 
+Comment: 1,0:02:09.78,0:02:11.88,Default,,0,0,0,karaoke,{\k52}Since {\k34}he {\k34}was {\k78}small 
+Comment: 1,0:02:12.21,0:02:15.26,Default,,0,0,0,karaoke,{\k26}He {\k26}had {\k34}no {\k34}luck {\k34}at {\k17}a{\k17}~{\k104}~ll 
+Comment: 1,0:02:15.50,0:02:19.98,Default,,0,0,0,karaoke,{\k43}No{\k43}thing {\k26}came {\k78}ea{\k43}sy {\k26}to{\k34}~ {\k143}him 
+Comment: 1,0:02:21.05,0:02:23.41,Default,,0,0,0,karaoke,{\k34}Now {\k34}it {\k34}was {\k121}time 
+Comment: 1,0:02:23.48,0:02:26.79,Default,,0,0,0,karaoke,{\k26}He’d {\k78}made {\k17}up {\k26}his {\k17}mi{\k17}~{\k43}~{\k95}~nd 
+Comment: 1,0:02:27.21,0:02:30.60,Default,,0,0,0,karaoke,{\k43}This {\k43}could {\k34}be {\k34}my {\k43}last {\k130}chance 
+Comment: 1,0:02:31.63,0:02:33.68,Default,,0,0,0,karaoke,{\k34}His {\k34}boss {\k34}said {\k34}to {\k56}him 
+Comment: 1,0:02:33.62,0:02:35.03,Default,,0,0,0,karaoke,{\k26}“Now {\k26}lis{\k17}ten {\k17}boy{\k43}~ 
+Comment: 1,0:02:35.01,0:02:37.24,Default,,0,0,0,karaoke,{\k26}You’re {\k69}al{\k34}ways {\k17}drea{\k65}ming 
+Comment: 1,0:02:37.27,0:02:39.75,Default,,0,0,0,karaoke,{\k17}You’ve {\k34}got {\k34}no {\k34}real {\k34}am{\k17}bi{\k65}tion 
+Comment: 1,0:02:39.78,0:02:42.92,Default,,0,0,0,karaoke,{\k34}You {\k43}won’t {\k26}get {\k17}ve{\k26}ry {\k156}far 
+Comment: 1,0:02:42.90,0:02:48.12,Default,,0,0,0,karaoke,{\k69}Sam{\k34}my {\k95}boy, {\k43}don’t {\k34}you {\k34}know {\k34}who {\k34}you {\k34}a{\k95}~re 
+Comment: 1,0:02:48.10,0:02:51.85,Default,,0,0,0,karaoke,{\k34}Why {\k34}can’t {\k34}you {\k34}be {\k60}hap{\k17}py{\k17}~{\k8}~{\k17}~{\k17}~{\k86}~ 
+Comment: 1,0:02:51.92,0:02:55.57,Default,,0,0,0,karaoke,{\k26}At {\k34}the {\k34}E{\k34}me{\k69}rald {\k34}ba{\k121}~r?” 
+Comment: 1,0:02:55.56,0:03:02.03,Default,,0,0,0,karaoke,{\k34}So {\k34}ho{\k34}ney {\k69}spread {\k60}your {\k78}wings {\k69}and {\k69}fly {\k34}a{\k69}way{\k82}~ 
+Comment: 1,0:03:02.06,0:03:07.45,Default,,0,0,0,karaoke,{\k69}Fly {\k34}a{\k69}way{\k104}~, {\k60}far {\k43}a{\k34}way{\k112}~ 
+Comment: 1,0:03:07.53,0:03:13.09,Default,,0,0,0,karaoke,{\k43}Spread {\k34}your {\k34}lit{\k34}tle {\k69}wings {\k69}and {\k69}fly {\k34}a{\k60}way{\k95}~ 
+Comment: 1,0:03:13.16,0:03:18.51,Default,,0,0,0,karaoke,{\k60}Fly {\k34}a{\k69}wa{\k104}y, {\k69}far {\k34}a{\k34}way{\k117}~ 
+Comment: 1,0:03:18.54,0:03:20.72,Default,,0,0,0,karaoke,{\k34}Pull {\k34}your{\k34}self {\k26}to{\k26}ge{\k52}ther 
+Comment: 1,0:03:20.71,0:03:24.36,Default,,0,0,0,karaoke,{\k26}’Cause {\k34}you {\k34}know {\k34}you {\k34}should {\k17}do {\k34}bet{\k52}te{\k17}~{\k69}~r 
+Comment: 1,0:03:24.78,0:03:31.21,Default,,0,0,0,karaoke,{\k34}That’s {\k17}be{\k52}cause {\k17}you{\k17}~{\k34}~’re {\k34}a {\k17}free{\k26}~ {\k86}ma{\k17}~{\k8}~{\k268}~n 
+Comment: 1,0:03:33.71,0:03:35.29,Default,,0,0,0,karaoke,{\k17}Come {\k17}on {\k34}ho{\k78}ney 
+Comment: 1,0:03:36.23,0:03:37.19,Default,,0,0,0,karaoke,{\k34}Fly {\k17}with {\k34}me! 
+Dialogue: 1,0:00:10.88,0:00:13.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Sam{\k34}my {\k34}was {\k86}low 
+Dialogue: 1,0:00:13.30,0:00:16.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Just {\k34}wat{\k34}ching {\k34}the {\k104}show 
+Dialogue: 1,0:00:16.42,0:00:21.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}O{\k34}ver {\k34}and {\k43}o{\k60}ver {\k34}a{\k169}gain 
+Dialogue: 1,0:00:21.80,0:00:25.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}He {\k34}knew {\k34}it {\k34}was {\k112}time 
+Dialogue: 1,0:00:24.31,0:00:27.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}He’d {\k34}made {\k34}up {\k34}his {\k17}mi{\k17}~{\k86}~nd 
+Dialogue: 1,0:00:27.00,0:00:32.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}To {\k26}leave {\k34}his {\k60}dead {\k95}life {\k34}be{\k8}hi{\k17}~{\k130}~nd 
+Dialogue: 1,0:00:32.55,0:00:35.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}His {\k34}boss {\k34}said {\k34}to {\k86}him 
+Dialogue: 1,0:00:34.98,0:00:38.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}“Boy {\k34}you’d {\k34}bet{\k34}ter {\k34}be{\k17}gi{\k108}~n 
+Dialogue: 1,0:00:38.10,0:00:44.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}To {\k34}get {\k34}those {\k34}cra{\k34}zy {\k26}no{\k78}tions {\k34}right {\k34}out {\k34}of {\k34}your {\k156}head 
+Dialogue: 1,0:00:44.00,0:00:50.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Sam{\k26}my {\k104}who {\k34}do {\k34}you {\k34}think {\k34}that {\k34}you {\k34}a{\k130}~re 
+Dialogue: 1,0:00:49.81,0:00:57.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You {\k17}shoul{\k17}d’ve {\k34}been {\k69}swee{\k34}pi{\k104}~ng {\k34}up {\k34}the {\k34}E{\k34}me{\k69}rald {\k34}ba{\k147}~r” 
+Dialogue: 1,0:00:57.87,0:01:04.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Spread {\k69}your {\k69}wings {\k69}and {\k69}fly {\k26}a{\k78}way{\k86}~ 
+Dialogue: 1,0:01:03.42,0:01:09.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Fly {\k26}a{\k69}wa{\k104}y, {\k69}far {\k34}a{\k34}wa{\k121}~y 
+Dialogue: 1,0:01:08.88,0:01:15.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Spread {\k34}your {\k34}lit{\k34}tle {\k69}wings {\k69}and {\k69}fly {\k34}a{\k78}wa{\k69}y 
+Dialogue: 1,0:01:14.34,0:01:20.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Fly {\k34}a{\k69}way{\k104}~, {\k69}far {\k34}a{\k34}way{\k121}~ 
+Dialogue: 1,0:01:19.98,0:01:23.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Pull {\k34}your{\k34}self {\k26}to{\k26}ge{\k47}ther 
+Dialogue: 1,0:01:22.06,0:01:26.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Cause {\k34}you {\k34}know {\k34}you {\k34}should {\k17}do {\k34}bet{\k34}te{\k17}~{\k78}~r 
+Dialogue: 1,0:01:26.22,0:01:33.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}That’s {\k17}be{\k52}cause {\k17}you{\k8}~{\k34}~’re {\k26}a {\k52}free {\k95}ma{\k17}~{\k17}~{\k286}~n 
+Dialogue: 1,0:01:35.33,0:01:39.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}He {\k34}spends {\k34}his {\k26}eve{\k34}nings {\k34}a{\k95}lone 
+Dialogue: 1,0:01:38.45,0:01:42.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}In {\k34}his {\k34}ho{\k69}tel {\k17}roo{\k95}~m 
+Dialogue: 1,0:01:41.83,0:01:45.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Kee{\k34}ping {\k34}his {\k43}thoughts {\k17}to {\k34}him{\k78}self 
+Dialogue: 1,0:01:44.78,0:01:48.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}He’ll {\k17}be {\k17}lea{\k34}ving {\k17}soo{\k17}~{\k112}~n 
+Dialogue: 1,0:01:47.55,0:01:53.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Wi{\k17}shing {\k17}he {\k52}was {\k95}miles {\k34}and {\k34}mi{\k34}~les {\k17}a{\k17}way{\k17}~{\k34}~{\k121}~ 
+Dialogue: 1,0:01:52.84,0:01:55.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}No{\k17}thing {\k17}in {\k17}this {\k60}world, {\k17}no{\k43}thing 
+Dialogue: 1,0:01:54.83,0:02:00.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Would {\k34}make {\k34}him {\k17}sta{\k17}~{\k52}~{\k17}~{\k17}~{\k17}~{\k251}~y 
+Dialogue: 1,0:02:08.88,0:02:11.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Since {\k34}he {\k34}was {\k78}small 
+Dialogue: 1,0:02:11.31,0:02:15.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}He {\k26}had {\k34}no {\k34}luck {\k34}at {\k17}a{\k17}~{\k104}~ll 
+Dialogue: 1,0:02:14.60,0:02:19.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No{\k43}thing {\k26}came {\k78}ea{\k43}sy {\k26}to{\k34}~ {\k143}him 
+Dialogue: 1,0:02:20.15,0:02:23.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Now {\k34}it {\k34}was {\k121}time 
+Dialogue: 1,0:02:22.58,0:02:26.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}He’d {\k78}made {\k17}up {\k26}his {\k17}mi{\k17}~{\k43}~{\k95}~nd 
+Dialogue: 1,0:02:26.31,0:02:30.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}This {\k43}could {\k34}be {\k34}my {\k43}last {\k130}chance 
+Dialogue: 1,0:02:30.73,0:02:33.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}His {\k34}boss {\k34}said {\k34}to {\k56}him 
+Dialogue: 1,0:02:32.72,0:02:35.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}“Now {\k26}lis{\k17}ten {\k17}boy{\k43}~ 
+Dialogue: 1,0:02:34.11,0:02:37.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You’re {\k69}al{\k34}ways {\k17}drea{\k65}ming 
+Dialogue: 1,0:02:36.37,0:02:39.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You’ve {\k34}got {\k34}no {\k34}real {\k34}am{\k17}bi{\k65}tion 
+Dialogue: 1,0:02:38.88,0:02:42.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You {\k43}won’t {\k26}get {\k17}ve{\k26}ry {\k156}far 
+Dialogue: 1,0:02:42.00,0:02:48.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Sam{\k34}my {\k95}boy, {\k43}don’t {\k34}you {\k34}know {\k34}who {\k34}you {\k34}a{\k95}~re 
+Dialogue: 1,0:02:47.20,0:02:51.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Why {\k34}can’t {\k34}you {\k34}be {\k60}hap{\k17}py{\k17}~{\k8}~{\k17}~{\k17}~{\k86}~ 
+Dialogue: 1,0:02:51.02,0:02:55.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}At {\k34}the {\k34}E{\k34}me{\k69}rald {\k34}ba{\k121}~r?” 
+Dialogue: 1,0:02:54.66,0:03:02.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}So {\k34}ho{\k34}ney {\k69}spread {\k60}your {\k78}wings {\k69}and {\k69}fly {\k34}a{\k69}way{\k82}~ 
+Dialogue: 1,0:03:01.16,0:03:07.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Fly {\k34}a{\k69}way{\k104}~, {\k60}far {\k43}a{\k34}way{\k112}~ 
+Dialogue: 1,0:03:06.63,0:03:13.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Spread {\k34}your {\k34}lit{\k34}tle {\k69}wings {\k69}and {\k69}fly {\k34}a{\k60}way{\k95}~ 
+Dialogue: 1,0:03:12.26,0:03:18.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Fly {\k34}a{\k69}wa{\k104}y, {\k69}far {\k34}a{\k34}way{\k117}~ 
+Dialogue: 1,0:03:17.64,0:03:20.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Pull {\k34}your{\k34}self {\k26}to{\k26}ge{\k52}ther 
+Dialogue: 1,0:03:19.81,0:03:24.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Cause {\k34}you {\k34}know {\k34}you {\k34}should {\k17}do {\k34}bet{\k52}te{\k17}~{\k69}~r 
+Dialogue: 1,0:03:23.88,0:03:31.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}That’s {\k17}be{\k52}cause {\k17}you{\k17}~{\k34}~’re {\k34}a {\k17}free{\k26}~ {\k86}ma{\k17}~{\k8}~{\k268}~n 
+Dialogue: 1,0:03:32.81,0:03:35.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Come {\k17}on {\k34}ho{\k78}ney 
+Dialogue: 1,0:03:35.33,0:03:37.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fly {\k17}with {\k34}me! 

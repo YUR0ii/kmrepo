@@ -1,0 +1,75 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:09.72,0:00:12.81,Default,,0,0,0,karaoke,{\k46}That {\k252}boy 
+Comment: 1,0:00:13.78,0:00:18.80,Default,,0,0,0,karaoke,{\k53}Took {\k33}my {\k133}love {\k33}a{\k239}way 
+Comment: 1,0:00:20.03,0:00:22.46,Default,,0,0,0,karaoke,{\k33}Oh, {\k53}he’ll {\k33}re{\k46}gret {\k66}it 
+Comment: 1,0:00:22.56,0:00:25.66,Default,,0,0,0,karaoke,{\k33}Some{\k19}day{\k19}~{\k226}~ 
+Comment: 1,0:00:25.76,0:00:27.72,Default,,0,0,0,karaoke,{\k33}But {\k53}this {\k99}boy 
+Comment: 1,0:00:27.75,0:00:33.58,Default,,0,0,0,karaoke,{\k53}Wants {\k59}you {\k26}back {\k33}a{\k166}gain{\k232}~ 
+Comment: 1,0:00:36.08,0:00:39.17,Default,,0,0,0,karaoke,{\k46}That {\k252}boy 
+Comment: 1,0:00:40.14,0:00:45.63,Default,,0,0,0,karaoke,{\k46}Is{\k33}n’t {\k133}good {\k33}for {\k292}you 
+Comment: 1,0:00:46.33,0:00:48.76,Default,,0,0,0,karaoke,{\k39}Though {\k53}he {\k26}may {\k113}want 
+Comment: 1,0:00:48.86,0:00:52.28,Default,,0,0,0,karaoke,{\k33}You {\k26}too{\k19}~{\k86}~{\k26}~{\k19}~{\k19}~{\k99}~ 
+Comment: 1,0:00:52.45,0:00:53.95,Default,,0,0,0,karaoke,{\k46}This {\k93}boy 
+Comment: 1,0:00:54.05,0:00:55.15,Default,,0,0,0,karaoke,{\k46}Wants {\k53}you 
+Comment: 1,0:00:55.18,0:00:59.14,Default,,0,0,0,karaoke,{\k26}Back {\k33}a{\k159}gain{\k166}~ 
+Comment: 1,0:01:00.64,0:01:04.20,Default,,0,0,0,karaoke,{\k79}Oh, {\k19}and{\k19}~{\k39}~ {\k39}this {\k146}boy 
+Comment: 1,0:01:04.77,0:01:07.33,Default,,0,0,0,karaoke,{\k46}Would {\k26}be {\k33}hap{\k139}py 
+Comment: 1,0:01:07.96,0:01:10.66,Default,,0,0,0,karaoke,{\k53}Just {\k33}to {\k19}love{\k19}~ {\k133}you 
+Comment: 1,0:01:11.22,0:01:15.25,Default,,0,0,0,karaoke,{\k19}But, {\k59}oh {\k79}my{\k79}~{\k79}~{\k39}~{\k13}~{\k19}~ 
+Comment: 1,0:01:15.28,0:01:16.98,Default,,0,0,0,karaoke,{\k39}That {\k119}boy 
+Comment: 1,0:01:17.75,0:01:20.51,Default,,0,0,0,karaoke,{\k46}Won’t {\k33}be {\k33}hap{\k153}py 
+Comment: 1,0:01:21.81,0:01:24.97,Default,,0,0,0,karaoke,{\k133}Till {\k26}he’s {\k79}seen {\k66}you 
+Comment: 1,0:01:25.00,0:01:28.30,Default,,0,0,0,karaoke,{\k79}Cry{\k79}~{\k79}~{\k19}~{\k19}~{\k19}~{\k19}~ 
+Comment: 1,0:01:28.33,0:01:31.29,Default,,0,0,0,karaoke,{\k46}This {\k239}boy 
+Comment: 1,0:01:32.32,0:01:37.35,Default,,0,0,0,karaoke,{\k53}Would{\k26}n’t {\k133}mind {\k26}the {\k252}pain 
+Comment: 1,0:01:38.45,0:01:40.81,Default,,0,0,0,karaoke,{\k26}Would {\k53}al{\k33}ways {\k113}feel 
+Comment: 1,0:01:40.91,0:01:44.07,Default,,0,0,0,karaoke,{\k26}The {\k26}same{\k26}~{\k226}~ 
+Comment: 1,0:01:44.17,0:01:46.00,Default,,0,0,0,karaoke,{\k26}If {\k53}this {\k93}boy 
+Comment: 1,0:01:46.10,0:01:47.13,Default,,0,0,0,karaoke,{\k46}Gets {\k46}you 
+Comment: 1,0:01:47.17,0:01:52.06,Default,,0,0,0,karaoke,{\k33}Back {\k26}a{\k166}gain{\k252}~ 
+Comment: 1,0:01:54.22,0:01:57.92,Default,,0,0,0,karaoke,{\k53}This {\k306}boy 
+Comment: 1,0:02:00.75,0:02:03.18,Default,,0,0,0,karaoke,{\k46}This {\k186}boy. 
+Dialogue: 1,0:00:08.82,0:00:12.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}That {\k252}boy 
+Dialogue: 1,0:00:12.88,0:00:18.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Took {\k33}my {\k133}love {\k33}a{\k239}way 
+Dialogue: 1,0:00:19.13,0:00:22.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Oh, {\k53}he’ll {\k33}re{\k46}gret {\k66}it 
+Dialogue: 1,0:00:21.66,0:00:25.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Some{\k19}day{\k19}~{\k226}~ 
+Dialogue: 1,0:00:24.86,0:00:27.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}But {\k53}this {\k99}boy 
+Dialogue: 1,0:00:26.85,0:00:33.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Wants {\k59}you {\k26}back {\k33}a{\k166}gain{\k232}~ 
+Dialogue: 1,0:00:35.18,0:00:39.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}That {\k252}boy 
+Dialogue: 1,0:00:39.24,0:00:45.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Is{\k33}n’t {\k133}good {\k33}for {\k292}you 
+Dialogue: 1,0:00:45.43,0:00:48.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Though {\k53}he {\k26}may {\k113}want 
+Dialogue: 1,0:00:47.96,0:00:52.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}You {\k26}too{\k19}~{\k86}~{\k26}~{\k19}~{\k19}~{\k99}~ 
+Dialogue: 1,0:00:51.55,0:00:53.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}This {\k93}boy 
+Dialogue: 1,0:00:53.15,0:00:55.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Wants {\k53}you 
+Dialogue: 1,0:00:54.28,0:00:59.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Back {\k33}a{\k159}gain{\k166}~ 
+Dialogue: 1,0:00:59.74,0:01:04.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Oh, {\k19}and{\k19}~{\k39}~ {\k39}this {\k146}boy 
+Dialogue: 1,0:01:03.87,0:01:07.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Would {\k26}be {\k33}hap{\k139}py 
+Dialogue: 1,0:01:07.06,0:01:10.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Just {\k33}to {\k19}love{\k19}~ {\k133}you 
+Dialogue: 1,0:01:10.32,0:01:15.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}But, {\k59}oh {\k79}my{\k79}~{\k79}~{\k39}~{\k13}~{\k19}~ 
+Dialogue: 1,0:01:14.38,0:01:16.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}That {\k119}boy 
+Dialogue: 1,0:01:16.85,0:01:20.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Won’t {\k33}be {\k33}hap{\k153}py 
+Dialogue: 1,0:01:20.91,0:01:24.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Till {\k26}he’s {\k79}seen {\k66}you 
+Dialogue: 1,0:01:24.10,0:01:28.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Cry{\k79}~{\k79}~{\k19}~{\k19}~{\k19}~{\k19}~ 
+Dialogue: 1,0:01:27.43,0:01:31.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}This {\k239}boy 
+Dialogue: 1,0:01:31.42,0:01:37.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Would{\k26}n’t {\k133}mind {\k26}the {\k252}pain 
+Dialogue: 1,0:01:37.55,0:01:40.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Would {\k53}al{\k33}ways {\k113}feel 
+Dialogue: 1,0:01:40.01,0:01:44.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k26}same{\k26}~{\k226}~ 
+Dialogue: 1,0:01:43.27,0:01:46.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}If {\k53}this {\k93}boy 
+Dialogue: 1,0:01:45.20,0:01:47.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Gets {\k46}you 
+Dialogue: 1,0:01:46.27,0:01:52.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Back {\k26}a{\k166}gain{\k252}~ 
+Dialogue: 1,0:01:53.32,0:01:57.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}This {\k306}boy 
+Dialogue: 1,0:01:59.85,0:02:03.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}This {\k186}boy. 

@@ -1,0 +1,51 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:22.01,0:01:24.00,Default,,0,0,0,karaoke,{\k33}Trapped {\k25}in {\k16}pur{\k16}ga{\k16}tor{\k80}y 
+Comment: 1,0:01:24.03,0:01:26.40,Default,,0,0,0,karaoke,{\k16}A {\k16}life{\k33}less {\k25}ob{\k16}ject {\k16}a{\k101}live 
+Comment: 1,0:01:26.39,0:01:28.26,Default,,0,0,0,karaoke,{\k16}A{\k16}wait{\k16}ing {\k16}re{\k16}pri{\k92}sal 
+Comment: 1,0:01:28.58,0:01:30.62,Default,,0,0,0,karaoke,{\k16}Death {\k16}will {\k16}be {\k16}their {\k16}ac{\k16}quit{\k92}tance 
+Comment: 1,0:01:30.85,0:01:32.77,Default,,0,0,0,karaoke,{\k33}Sky {\k25}is {\k16}turn{\k8}ing {\k96}red, 
+Comment: 1,0:01:32.79,0:01:35.17,Default,,0,0,0,karaoke,{\k25}Re{\k16}turn {\k25}to {\k25}pow{\k16}er {\k25}draws {\k92}near 
+Comment: 1,0:01:35.24,0:01:37.32,Default,,0,0,0,karaoke,{\k25}Fall {\k8}in{\k16}to {\k25}me, {\k25}the {\k33}sky’s {\k16}crim{\k16}son {\k29}tears 
+Comment: 1,0:01:37.26,0:01:41.36,Default,,0,0,0,karaoke,{\k16}A{\k25}bol{\k8}ish {\k16}the {\k25}rules {\k8}made {\k16}of {\k282}stone 
+Comment: 1,0:01:49.98,0:01:51.09,Default,,0,0,0,karaoke,{\k25}Pierced {\k8}from {\k16}be{\k50}low, 
+Comment: 1,0:01:51.08,0:01:53.83,Default,,0,0,0,karaoke,{\k33}Souls {\k16}of {\k16}my {\k16}treach{\k33}erous {\k147}past 
+Comment: 1,0:01:55.04,0:01:56.15,Default,,0,0,0,karaoke,{\k16}Be{\k16}tray{\k8}ed {\k25}by {\k33}many 
+Comment: 1,0:01:56.13,0:02:00.57,Default,,0,0,0,karaoke,{\k33}Now {\k16}or{\k16}na{\k16}ments {\k33}drip{\k16}ping {\k16}a{\k282}bove 
+Comment: 1,0:02:06.16,0:02:08.62,Default,,0,0,0,karaoke,{\k25}A{\k16}wait{\k33}ing {\k16}the {\k33}hour {\k16}of {\k16}re{\k33}pri{\k42}sal 
+Comment: 1,0:02:08.61,0:02:14.73,Default,,0,0,0,karaoke,{\k33}Your {\k58}time {\k75}slips {\k67}a{\k366}way 
+Comment: 1,0:02:38.35,0:02:43.43,Default,,0,0,0,karaoke,{\k33}Rain{\k25}ing {\k219}blood {\k33}from {\k16}a {\k16}la{\k16}cer{\k8}at{\k8}ed {\k117}sky 
+Comment: 1,0:02:43.41,0:02:45.62,Default,,0,0,0,karaoke,{\k42}Bleed{\k16}ing {\k25}its {\k25}horr{\k101}or 
+Comment: 1,0:02:46.27,0:02:47.72,Default,,0,0,0,karaoke,{\k25}Creat{\k16}ing {\k16}my {\k33}struc{\k42}ture 
+Comment: 1,0:02:47.71,0:02:50.17,Default,,0,0,0,karaoke,{\k42}Now {\k25}I {\k33}shall {\k25}reign {\k16}in {\k16}bl{\k75}ood! 
+Dialogue: 1,0:01:21.11,0:01:24.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Trapped {\k25}in {\k16}pur{\k16}ga{\k16}tor{\k80}y 
+Dialogue: 1,0:01:23.13,0:01:26.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A {\k16}life{\k33}less {\k25}ob{\k16}ject {\k16}a{\k101}live 
+Dialogue: 1,0:01:25.49,0:01:28.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A{\k16}wait{\k16}ing {\k16}re{\k16}pri{\k92}sal 
+Dialogue: 1,0:01:27.68,0:01:30.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Death {\k16}will {\k16}be {\k16}their {\k16}ac{\k16}quit{\k92}tance 
+Dialogue: 1,0:01:29.95,0:01:32.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Sky {\k25}is {\k16}turn{\k8}ing {\k96}red, 
+Dialogue: 1,0:01:31.89,0:01:35.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Re{\k16}turn {\k25}to {\k25}pow{\k16}er {\k25}draws {\k92}near 
+Dialogue: 1,0:01:34.34,0:01:37.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Fall {\k8}in{\k16}to {\k25}me, {\k25}the {\k33}sky’s {\k16}crim{\k16}son {\k29}tears 
+Dialogue: 1,0:01:36.36,0:01:41.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A{\k25}bol{\k8}ish {\k16}the {\k25}rules {\k8}made {\k16}of {\k282}stone 
+Dialogue: 1,0:01:49.08,0:01:51.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Pierced {\k8}from {\k16}be{\k50}low, 
+Dialogue: 1,0:01:50.18,0:01:53.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Souls {\k16}of {\k16}my {\k16}treach{\k33}erous {\k147}past 
+Dialogue: 1,0:01:54.14,0:01:56.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Be{\k16}tray{\k8}ed {\k25}by {\k33}many 
+Dialogue: 1,0:01:55.23,0:02:00.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Now {\k16}or{\k16}na{\k16}ments {\k33}drip{\k16}ping {\k16}a{\k282}bove 
+Dialogue: 1,0:02:05.26,0:02:08.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A{\k16}wait{\k33}ing {\k16}the {\k33}hour {\k16}of {\k16}re{\k33}pri{\k42}sal 
+Dialogue: 1,0:02:07.71,0:02:14.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Your {\k58}time {\k75}slips {\k67}a{\k366}way 
+Dialogue: 1,0:02:37.45,0:02:43.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Rain{\k25}ing {\k219}blood {\k33}from {\k16}a {\k16}la{\k16}cer{\k8}at{\k8}ed {\k117}sky 
+Dialogue: 1,0:02:42.51,0:02:45.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Bleed{\k16}ing {\k25}its {\k25}horr{\k101}or 
+Dialogue: 1,0:02:45.37,0:02:47.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Creat{\k16}ing {\k16}my {\k33}struc{\k42}ture 
+Dialogue: 1,0:02:46.81,0:02:50.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Now {\k25}I {\k33}shall {\k25}reign {\k16}in {\k16}bl{\k75}ood! 

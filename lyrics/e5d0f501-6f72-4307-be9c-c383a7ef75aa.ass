@@ -1,0 +1,87 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:10.02,0:00:14.51,Default,,0,0,0,karaoke,{\k28}There {\k28}are {\k64}pla{\k57}ces {\k57}I {\k57}re{\k28}mem{\k115}ber 
+Comment: 1,0:00:14.70,0:00:17.25,Default,,0,0,0,karaoke,{\k28}All {\k28}my {\k86}life{\k14}~{\k14}~{\k72}~, 
+Comment: 1,0:00:17.30,0:00:19.27,Default,,0,0,0,karaoke,{\k36}Though {\k36}some {\k14}have{\k28}~ {\k72}changed 
+Comment: 1,0:00:19.32,0:00:23.82,Default,,0,0,0,karaoke,{\k36}Some {\k28}for{\k57}e{\k57}ver {\k57}not {\k57}for {\k28}bet{\k115}ter. 
+Comment: 1,0:00:24.01,0:00:26.56,Default,,0,0,0,karaoke,{\k28}Some {\k28}have {\k86}gone{\k14}~{\k14}~{\k72}~ 
+Comment: 1,0:00:26.60,0:00:28.65,Default,,0,0,0,karaoke,{\k36}And {\k50}some {\k28}re{\k79}main. 
+Comment: 1,0:00:28.69,0:00:30.38,Default,,0,0,0,karaoke,{\k28}All {\k28}these {\k28}pla{\k28}~{\k28}ces{\k14}~ 
+Comment: 1,0:00:30.42,0:00:33.12,Default,,0,0,0,karaoke,{\k28}Have{\k28}~ {\k28}their{\k28}~ {\k36}mo{\k108}ments, 
+Comment: 1,0:00:33.60,0:00:35.79,Default,,0,0,0,karaoke,{\k28}With {\k28}lo{\k21}vers {\k36}and {\k93}friends 
+Comment: 1,0:00:35.90,0:00:37.95,Default,,0,0,0,karaoke,{\k28}I {\k28}still {\k28}can {\k28}re{\k79}call. 
+Comment: 1,0:00:38.00,0:00:39.11,Default,,0,0,0,karaoke,{\k28}Some {\k28}are {\k28}dead{\k14}~ 
+Comment: 1,0:00:39.15,0:00:42.35,Default,,0,0,0,karaoke,{\k28}And{\k28}~ {\k28}some{\k28}~ {\k28}are{\k28}~ {\k28}liv{\k108}ing. 
+Comment: 1,0:00:42.83,0:00:45.09,Default,,0,0,0,karaoke,{\k28}In {\k28}my{\k57}~{\k14}~{\k21}~ {\k64}life 
+Comment: 1,0:00:45.14,0:00:48.70,Default,,0,0,0,karaoke,{\k36}I’ve {\k36}loved {\k43}them {\k230}all. 
+Comment: 1,0:00:51.84,0:00:56.34,Default,,0,0,0,karaoke,{\k28}But {\k28}of {\k57}all {\k57}these {\k57}friends {\k57}and {\k28}lo{\k21}vers{\k100}~ 
+Comment: 1,0:00:56.53,0:00:59.08,Default,,0,0,0,karaoke,{\k28}There {\k28}is {\k86}no{\k14}~{\k14}~ {\k72}one 
+Comment: 1,0:00:59.13,0:01:01.17,Default,,0,0,0,karaoke,{\k36}Com{\k57}pares {\k28}with {\k72}you 
+Comment: 1,0:01:01.29,0:01:05.72,Default,,0,0,0,karaoke,{\k28}And {\k28}these {\k57}me{\k57}mories {\k57}lose {\k57}their {\k28}mean{\k21}ing{\k93}~ 
+Comment: 1,0:01:05.90,0:01:08.53,Default,,0,0,0,karaoke,{\k28}When {\k28}I {\k79}think {\k21}of{\k21}~ {\k72}love 
+Comment: 1,0:01:08.57,0:01:10.62,Default,,0,0,0,karaoke,{\k28}As {\k43}some{\k43}thing {\k79}new 
+Comment: 1,0:01:10.66,0:01:15.09,Default,,0,0,0,karaoke,{\k28}Though {\k28}I {\k28}know{\k28}~ {\k28}I’ll{\k28}~ {\k28}ne{\k28}ver {\k28}lose {\k28}af{\k36}fec{\k108}tion 
+Comment: 1,0:01:15.57,0:01:17.76,Default,,0,0,0,karaoke,{\k28}For {\k28}peo{\k21}ple {\k28}and {\k100}things 
+Comment: 1,0:01:17.88,0:01:20.07,Default,,0,0,0,karaoke,{\k28}That {\k36}went {\k36}be{\k108}fore, 
+Comment: 1,0:01:20.18,0:01:21.87,Default,,0,0,0,karaoke,{\k28}I {\k28}know {\k28}I’ll {\k28}of{\k28}ten {\k14}stop 
+Comment: 1,0:01:21.91,0:01:24.39,Default,,0,0,0,karaoke,{\k28}And {\k28}think {\k28}a{\k43}bout {\k108}them. 
+Comment: 1,0:01:24.80,0:01:27.13,Default,,0,0,0,karaoke,{\k28}In {\k28}my{\k57}~{\k14}~{\k21}~ {\k72}life 
+Comment: 1,0:01:27.18,0:01:30.74,Default,,0,0,0,karaoke,{\k28}I {\k50}love {\k28}you {\k237}more. 
+Comment: 1,0:01:47.66,0:01:52.09,Default,,0,0,0,karaoke,{\k28}Though {\k28}I {\k28}know{\k28}~ {\k28}I’ll{\k28}~ {\k28}ne{\k28}ver {\k36}lose {\k28}af{\k36}fec{\k100}tion 
+Comment: 1,0:01:52.56,0:01:54.75,Default,,0,0,0,karaoke,{\k28}For {\k28}peo{\k21}ple {\k36}and {\k93}things 
+Comment: 1,0:01:54.87,0:01:57.06,Default,,0,0,0,karaoke,{\k28}That {\k43}went {\k43}be{\k93}fore 
+Comment: 1,0:01:57.18,0:01:58.87,Default,,0,0,0,karaoke,{\k28}I {\k28}know {\k28}I’ll {\k28}of{\k28}ten {\k14}stop 
+Comment: 1,0:01:58.91,0:02:01.39,Default,,0,0,0,karaoke,{\k28}And {\k28}think {\k28}a{\k43}bout {\k108}them. 
+Comment: 1,0:02:01.79,0:02:04.13,Default,,0,0,0,karaoke,{\k28}In {\k28}my{\k57}~{\k14}~{\k21}~ {\k72}life 
+Comment: 1,0:02:04.17,0:02:07.74,Default,,0,0,0,karaoke,{\k28}I {\k50}love {\k36}you {\k230}more 
+Comment: 1,0:02:11.02,0:02:13.94,Default,,0,0,0,karaoke,{\k28}In {\k28}my{\k79}~{\k21}~{\k21}~ {\k100}life 
+Comment: 1,0:02:14.13,0:02:16.68,Default,,0,0,0,karaoke,{\k43}I {\k79}love {\k72}you {\k50}more 
+Dialogue: 1,0:00:09.12,0:00:14.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}There {\k28}are {\k64}pla{\k57}ces {\k57}I {\k57}re{\k28}mem{\k115}ber 
+Dialogue: 1,0:00:13.80,0:00:17.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}All {\k28}my {\k86}life{\k14}~{\k14}~{\k72}~, 
+Dialogue: 1,0:00:16.40,0:00:19.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Though {\k36}some {\k14}have{\k28}~ {\k72}changed 
+Dialogue: 1,0:00:18.42,0:00:23.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Some {\k28}for{\k57}e{\k57}ver {\k57}not {\k57}for {\k28}bet{\k115}ter. 
+Dialogue: 1,0:00:23.11,0:00:26.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Some {\k28}have {\k86}gone{\k14}~{\k14}~{\k72}~ 
+Dialogue: 1,0:00:25.70,0:00:28.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k50}some {\k28}re{\k79}main. 
+Dialogue: 1,0:00:27.79,0:00:30.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}All {\k28}these {\k28}pla{\k28}~{\k28}ces{\k14}~ 
+Dialogue: 1,0:00:29.52,0:00:33.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Have{\k28}~ {\k28}their{\k28}~ {\k36}mo{\k108}ments, 
+Dialogue: 1,0:00:32.70,0:00:35.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}With {\k28}lo{\k21}vers {\k36}and {\k93}friends 
+Dialogue: 1,0:00:35.00,0:00:37.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}still {\k28}can {\k28}re{\k79}call. 
+Dialogue: 1,0:00:37.10,0:00:39.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Some {\k28}are {\k28}dead{\k14}~ 
+Dialogue: 1,0:00:38.25,0:00:42.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And{\k28}~ {\k28}some{\k28}~ {\k28}are{\k28}~ {\k28}liv{\k108}ing. 
+Dialogue: 1,0:00:41.93,0:00:45.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}In {\k28}my{\k57}~{\k14}~{\k21}~ {\k64}life 
+Dialogue: 1,0:00:44.24,0:00:48.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’ve {\k36}loved {\k43}them {\k230}all. 
+Dialogue: 1,0:00:50.94,0:00:56.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}But {\k28}of {\k57}all {\k57}these {\k57}friends {\k57}and {\k28}lo{\k21}vers{\k100}~ 
+Dialogue: 1,0:00:55.63,0:00:59.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}There {\k28}is {\k86}no{\k14}~{\k14}~ {\k72}one 
+Dialogue: 1,0:00:58.23,0:01:01.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Com{\k57}pares {\k28}with {\k72}you 
+Dialogue: 1,0:01:00.39,0:01:05.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}these {\k57}me{\k57}mories {\k57}lose {\k57}their {\k28}mean{\k21}ing{\k93}~ 
+Dialogue: 1,0:01:05.00,0:01:08.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}When {\k28}I {\k79}think {\k21}of{\k21}~ {\k72}love 
+Dialogue: 1,0:01:07.67,0:01:10.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}As {\k43}some{\k43}thing {\k79}new 
+Dialogue: 1,0:01:09.76,0:01:15.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Though {\k28}I {\k28}know{\k28}~ {\k28}I’ll{\k28}~ {\k28}ne{\k28}ver {\k28}lose {\k28}af{\k36}fec{\k108}tion 
+Dialogue: 1,0:01:14.67,0:01:17.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}For {\k28}peo{\k21}ple {\k28}and {\k100}things 
+Dialogue: 1,0:01:16.98,0:01:20.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}That {\k36}went {\k36}be{\k108}fore, 
+Dialogue: 1,0:01:19.28,0:01:21.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}know {\k28}I’ll {\k28}of{\k28}ten {\k14}stop 
+Dialogue: 1,0:01:21.01,0:01:24.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}think {\k28}a{\k43}bout {\k108}them. 
+Dialogue: 1,0:01:23.90,0:01:27.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}In {\k28}my{\k57}~{\k14}~{\k21}~ {\k72}life 
+Dialogue: 1,0:01:26.28,0:01:30.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k50}love {\k28}you {\k237}more. 
+Dialogue: 1,0:01:46.76,0:01:52.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Though {\k28}I {\k28}know{\k28}~ {\k28}I’ll{\k28}~ {\k28}ne{\k28}ver {\k36}lose {\k28}af{\k36}fec{\k100}tion 
+Dialogue: 1,0:01:51.66,0:01:54.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}For {\k28}peo{\k21}ple {\k36}and {\k93}things 
+Dialogue: 1,0:01:53.97,0:01:57.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}That {\k43}went {\k43}be{\k93}fore 
+Dialogue: 1,0:01:56.28,0:01:58.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}know {\k28}I’ll {\k28}of{\k28}ten {\k14}stop 
+Dialogue: 1,0:01:58.01,0:02:01.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}think {\k28}a{\k43}bout {\k108}them. 
+Dialogue: 1,0:02:00.89,0:02:04.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}In {\k28}my{\k57}~{\k14}~{\k21}~ {\k72}life 
+Dialogue: 1,0:02:03.27,0:02:07.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k50}love {\k36}you {\k230}more 
+Dialogue: 1,0:02:10.12,0:02:13.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}In {\k28}my{\k79}~{\k21}~{\k21}~ {\k100}life 
+Dialogue: 1,0:02:13.23,0:02:16.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k79}love {\k72}you {\k50}more 

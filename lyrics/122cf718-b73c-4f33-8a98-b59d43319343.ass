@@ -1,0 +1,89 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:48.67,0:00:49.40,Default,,0,0,0,karaoke,{\k36}No {\k27}more 
+Comment: 1,0:00:49.39,0:00:51.49,Default,,0,0,0,karaoke,{\k18}The {\k36}crap {\k18}rolls {\k18}out {\k18}your {\k18}mouth {\k18}a{\k54}gain 
+Comment: 1,0:00:51.48,0:00:54.40,Default,,0,0,0,karaoke,{\k18}Hav{\k18}en’t {\k18}chang{\k9}ed {\k18}your {\k36}brain {\k36}is {\k45}still {\k18}ge{\k63}latin 
+Comment: 1,0:00:54.39,0:00:56.95,Default,,0,0,0,karaoke,{\k18}Little {\k18}whis{\k36}pers {\k18}cir{\k36}cle {\k18}a{\k27}round {\k31}your {\k18}he{\k22}ad 
+Comment: 1,0:00:56.94,0:01:03.04,Default,,0,0,0,karaoke,{\k18}Why {\k18}don’t {\k18}you {\k22}wor{\k18}ry {\k13}a{\k22}bout {\k40}your{\k45}self {\k31}in{\k22}ste{\k36}ad{\k290}~ 
+Comment: 1,0:01:05.35,0:01:06.27,Default,,0,0,0,karaoke,{\k40}Who {\k18}are {\k13}you{\k9}~ 
+Comment: 1,0:01:06.21,0:01:07.08,Default,,0,0,0,karaoke,{\k40}Where {\k18}ya {\k18}been 
+Comment: 1,0:01:07.07,0:01:08.13,Default,,0,0,0,karaoke,{\k22}Where {\k18}ya {\k54}from 
+Comment: 1,0:01:08.12,0:01:10.95,Default,,0,0,0,karaoke,{\k22}Goss{\k18}ip {\k22}burn{\k31}ing {\k31}on {\k18}the {\k22}tip {\k27}of {\k27}your {\k50}tongue 
+Comment: 1,0:01:10.94,0:01:13.67,Default,,0,0,0,karaoke,{\k36}You {\k31}lie {\k18}so {\k36}much {\k18}you {\k18}be{\k36}lieve {\k18}your{\k50}self 
+Comment: 1,0:01:13.67,0:01:18.17,Default,,0,0,0,karaoke,{\k40}Judge {\k36}not {\k27}lest {\k31}ye {\k27}be {\k13}judg{\k27}ed {\k31}your{\k22}~{\k81}self{\k100}~ 
+Comment: 1,0:01:19.53,0:01:22.49,Default,,0,0,0,karaoke,{\k31}Ho{\k18}li{\k18}er {\k36}than {\k22}thou{\k159}~ 
+Comment: 1,0:01:22.71,0:01:23.99,Default,,0,0,0,karaoke,{\k22}You {\k95}are 
+Comment: 1,0:01:25.17,0:01:28.31,Default,,0,0,0,karaoke,{\k22}Ho{\k18}li{\k18}er {\k36}than {\k18}thou{\k113}~{\k77}~ 
+Comment: 1,0:01:28.30,0:01:29.58,Default,,0,0,0,karaoke,{\k22}You {\k95}are 
+Comment: 1,0:01:29.89,0:01:35.22,Default,,0,0,0,karaoke,{\k140}You {\k50}know{\k86}~ {\k245}not 
+Comment: 1,0:01:37.48,0:01:38.90,Default,,0,0,0,karaoke,{\k31}Be{\k18}fore {\k31}you {\k40}judge {\k9}me 
+Comment: 1,0:01:38.85,0:01:40.22,Default,,0,0,0,karaoke,{\k18}Take {\k18}a {\k18}look {\k18}at {\k54}you 
+Comment: 1,0:01:40.21,0:01:43.04,Default,,0,0,0,karaoke,{\k40}Can’t {\k18}you {\k36}find {\k36}some{\k18}thing {\k18}bet{\k36}ter {\k18}to {\k13}do{\k36}~ 
+Comment: 1,0:01:43.03,0:01:43.90,Default,,0,0,0,karaoke,{\k22}Point {\k18}the {\k18}fing{\k18}er 
+Comment: 1,0:01:43.89,0:01:45.86,Default,,0,0,0,karaoke,{\k36}Slow {\k36}to {\k36}un{\k18}der{\k59}stand 
+Comment: 1,0:01:45.85,0:01:47.45,Default,,0,0,0,karaoke,{\k22}Ar{\k18}ro{\k18}gance {\k27}and {\k22}ig{\k18}no{\k22}rance 
+Comment: 1,0:01:47.44,0:01:51.81,Default,,0,0,0,karaoke,{\k27}Go {\k18}hand {\k18}in {\k40}hand{\k54}~{\k50}~{\k218}~ 
+Comment: 1,0:01:54.21,0:01:56.95,Default,,0,0,0,karaoke,{\k36}It’s {\k22}not {\k13}who {\k18}you {\k36}are, {\k27}it’s {\k31}who {\k22}you {\k54}know 
+Comment: 1,0:01:56.94,0:01:59.67,Default,,0,0,0,karaoke,{\k27}Others’ {\k13}li{\k18}ves {\k22}are {\k18}the {\k27}bas{\k36}is {\k27}of {\k27}your {\k45}own 
+Comment: 1,0:01:59.67,0:02:00.95,Default,,0,0,0,karaoke,{\k22}Burn {\k18}your {\k18}bridg{\k18}es {\k18}and {\k22}build 
+Comment: 1,0:02:00.94,0:02:02.45,Default,,0,0,0,karaoke,{\k40}Them {\k31}back {\k18}with {\k50}wealth 
+Comment: 1,0:02:02.44,0:02:07.13,Default,,0,0,0,karaoke,{\k40}Judge {\k36}not {\k27}lest {\k22}ye {\k27}be {\k22}judg{\k27}ed {\k18}yo{\k18}ur{\k59}self{\k77}~{\k81}~ 
+Comment: 1,0:02:08.39,0:02:11.49,Default,,0,0,0,karaoke,{\k22}Ho{\k18}li{\k22}er {\k36}than {\k22}thou{\k177}~ 
+Comment: 1,0:02:11.57,0:02:12.86,Default,,0,0,0,karaoke,{\k22}You {\k95}are 
+Comment: 1,0:02:14.03,0:02:17.13,Default,,0,0,0,karaoke,{\k22}Ho{\k18}li{\k18}er {\k27}than {\k18}thou{\k113}~{\k81}~ 
+Comment: 1,0:02:17.12,0:02:18.40,Default,,0,0,0,karaoke,{\k22}You {\k95}are 
+Comment: 1,0:02:18.76,0:02:23.04,Default,,0,0,0,karaoke,{\k145}You {\k40}know{\k90}~ {\k140}not 
+Comment: 1,0:02:24.85,0:02:28.72,Default,,0,0,0,karaoke,{\k27}Who {\k18}the {\k22}hell {\k22}are {\k36}you{\k250}~ 
+Comment: 1,0:03:25.62,0:03:30.08,Default,,0,0,0,karaoke,{\k18}Ho{\k18}li{\k18}er {\k36}than {\k18}thou{\k22}~{\k186}~ {\k18}you {\k100}are 
+Comment: 1,0:03:31.26,0:03:34.17,Default,,0,0,0,karaoke,{\k18}Ho{\k18}li{\k18}er {\k36}than {\k18}thou{\k18}~{\k90}~{\k63}~ 
+Comment: 1,0:03:34.21,0:03:39.31,Default,,0,0,0,karaoke,{\k45}You {\k127}are {\k136}you {\k54}know{\k90}~ {\k45}not 
+Dialogue: 1,0:00:47.77,0:00:49.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}No {\k27}more 
+Dialogue: 1,0:00:48.49,0:00:51.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k36}crap {\k18}rolls {\k18}out {\k18}your {\k18}mouth {\k18}a{\k54}gain 
+Dialogue: 1,0:00:50.58,0:00:54.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hav{\k18}en’t {\k18}chang{\k9}ed {\k18}your {\k36}brain {\k36}is {\k45}still {\k18}ge{\k63}latin 
+Dialogue: 1,0:00:53.49,0:00:56.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Little {\k18}whis{\k36}pers {\k18}cir{\k36}cle {\k18}a{\k27}round {\k31}your {\k18}he{\k22}ad 
+Dialogue: 1,0:00:56.04,0:01:03.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Why {\k18}don’t {\k18}you {\k22}wor{\k18}ry {\k13}a{\k22}bout {\k40}your{\k45}self {\k31}in{\k22}ste{\k36}ad{\k290}~ 
+Dialogue: 1,0:01:04.45,0:01:06.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Who {\k18}are {\k13}you{\k9}~ 
+Dialogue: 1,0:01:05.31,0:01:07.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Where {\k18}ya {\k18}been 
+Dialogue: 1,0:01:06.17,0:01:08.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Where {\k18}ya {\k54}from 
+Dialogue: 1,0:01:07.22,0:01:10.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Goss{\k18}ip {\k22}burn{\k31}ing {\k31}on {\k18}the {\k22}tip {\k27}of {\k27}your {\k50}tongue 
+Dialogue: 1,0:01:10.04,0:01:13.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You {\k31}lie {\k18}so {\k36}much {\k18}you {\k18}be{\k36}lieve {\k18}your{\k50}self 
+Dialogue: 1,0:01:12.77,0:01:18.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Judge {\k36}not {\k27}lest {\k31}ye {\k27}be {\k13}judg{\k27}ed {\k31}your{\k22}~{\k81}self{\k100}~ 
+Dialogue: 1,0:01:18.63,0:01:22.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Ho{\k18}li{\k18}er {\k36}than {\k22}thou{\k159}~ 
+Dialogue: 1,0:01:21.81,0:01:23.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k95}are 
+Dialogue: 1,0:01:24.27,0:01:28.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ho{\k18}li{\k18}er {\k36}than {\k18}thou{\k113}~{\k77}~ 
+Dialogue: 1,0:01:27.40,0:01:29.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k95}are 
+Dialogue: 1,0:01:28.99,0:01:35.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k140}You {\k50}know{\k86}~ {\k245}not 
+Dialogue: 1,0:01:36.58,0:01:38.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Be{\k18}fore {\k31}you {\k40}judge {\k9}me 
+Dialogue: 1,0:01:37.95,0:01:40.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Take {\k18}a {\k18}look {\k18}at {\k54}you 
+Dialogue: 1,0:01:39.31,0:01:43.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Can’t {\k18}you {\k36}find {\k36}some{\k18}thing {\k18}bet{\k36}ter {\k18}to {\k13}do{\k36}~ 
+Dialogue: 1,0:01:42.13,0:01:43.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Point {\k18}the {\k18}fing{\k18}er 
+Dialogue: 1,0:01:42.99,0:01:45.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Slow {\k36}to {\k36}un{\k18}der{\k59}stand 
+Dialogue: 1,0:01:44.95,0:01:47.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ar{\k18}ro{\k18}gance {\k27}and {\k22}ig{\k18}no{\k22}rance 
+Dialogue: 1,0:01:46.54,0:01:51.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Go {\k18}hand {\k18}in {\k40}hand{\k54}~{\k50}~{\k218}~ 
+Dialogue: 1,0:01:53.31,0:01:56.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}It’s {\k22}not {\k13}who {\k18}you {\k36}are, {\k27}it’s {\k31}who {\k22}you {\k54}know 
+Dialogue: 1,0:01:56.04,0:01:59.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Others’ {\k13}li{\k18}ves {\k22}are {\k18}the {\k27}bas{\k36}is {\k27}of {\k27}your {\k45}own 
+Dialogue: 1,0:01:58.77,0:02:00.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Burn {\k18}your {\k18}bridg{\k18}es {\k18}and {\k22}build 
+Dialogue: 1,0:02:00.04,0:02:02.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Them {\k31}back {\k18}with {\k50}wealth 
+Dialogue: 1,0:02:01.54,0:02:07.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Judge {\k36}not {\k27}lest {\k22}ye {\k27}be {\k22}judg{\k27}ed {\k18}yo{\k18}ur{\k59}self{\k77}~{\k81}~ 
+Dialogue: 1,0:02:07.49,0:02:11.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ho{\k18}li{\k22}er {\k36}than {\k22}thou{\k177}~ 
+Dialogue: 1,0:02:10.67,0:02:12.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k95}are 
+Dialogue: 1,0:02:13.13,0:02:17.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ho{\k18}li{\k18}er {\k27}than {\k18}thou{\k113}~{\k81}~ 
+Dialogue: 1,0:02:16.22,0:02:18.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k95}are 
+Dialogue: 1,0:02:17.86,0:02:23.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k145}You {\k40}know{\k90}~ {\k140}not 
+Dialogue: 1,0:02:23.95,0:02:28.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Who {\k18}the {\k22}hell {\k22}are {\k36}you{\k250}~ 
+Dialogue: 1,0:03:24.72,0:03:30.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ho{\k18}li{\k18}er {\k36}than {\k18}thou{\k22}~{\k186}~ {\k18}you {\k100}are 
+Dialogue: 1,0:03:30.36,0:03:34.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ho{\k18}li{\k18}er {\k36}than {\k18}thou{\k18}~{\k90}~{\k63}~ 
+Dialogue: 1,0:03:33.31,0:03:39.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}You {\k127}are {\k136}you {\k54}know{\k90}~ {\k45}not 

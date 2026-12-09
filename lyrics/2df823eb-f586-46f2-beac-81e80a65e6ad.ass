@@ -1,0 +1,193 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:05.20,0:00:09.00,Default,,0,0,0,karaoke,{\k15}The {\k31}good {\k63}girl {\k63}in {\k63}your {\k131}dreams 
+Comment: 1,0:00:10.30,0:00:14.15,Default,,0,0,0,karaoke,{\k15}Is {\k31}mad {\k63}you’re {\k63}lov{\k63}in’ {\k15}me {\k47}~ {\k71}~ 
+Comment: 1,0:00:14.61,0:00:18.46,Default,,0,0,0,karaoke,{\k31}I {\k31}know {\k31}you {\k31}wish {\k63}that {\k63}she {\k63}was {\k55}me 
+Comment: 1,0:00:18.44,0:00:19.42,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:00:19.40,0:00:22.61,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k215}me? 
+Comment: 1,0:00:25.62,0:00:29.43,Default,,0,0,0,karaoke,{\k15}You’re {\k31}not {\k63}the {\k63}guy {\k63}that {\k131}cheats 
+Comment: 1,0:00:30.41,0:00:34.57,Default,,0,0,0,karaoke,{\k15}And {\k15}you’re {\k15}af{\k31}raid {\k63}that {\k63}she {\k63}might {\k15}leave {\k47}~ {\k71}~ 
+Comment: 1,0:00:35.03,0:00:38.88,Default,,0,0,0,karaoke,{\k31}’Cause {\k31}if {\k31}I {\k31}get {\k63}too {\k63}close, {\k31}she {\k31}might {\k55}scream 
+Comment: 1,0:00:38.86,0:00:39.84,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:00:39.82,0:00:43.03,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k215}me? 
+Comment: 1,0:00:46.36,0:00:49.09,Default,,0,0,0,karaoke,{\k15}’Cause {\k31}you {\k31}like {\k15}my {\k31}hair {\k15}and {\k31}my {\k23}ripped-{\k23}up {\k39}jeans 
+Comment: 1,0:00:49.07,0:00:51.65,Default,,0,0,0,karaoke,{\k23}You {\k23}like {\k31}the {\k31}bad {\k31}girl {\k15}I {\k31}got {\k31}in {\k23}me 
+Comment: 1,0:00:51.63,0:00:54.04,Default,,0,0,0,karaoke,{\k31}She’s {\k31}on {\k15}your {\k47}mind, {\k31}like, {\k31}all {\k15}the {\k23}time 
+Comment: 1,0:00:54.02,0:00:56.75,Default,,0,0,0,karaoke,{\k15}But {\k31}I {\k31}got {\k15}a {\k31}tat{\k31}too {\k15}for {\k31}us {\k31}last {\k23}week 
+Comment: 1,0:00:56.73,0:00:59.27,Default,,0,0,0,karaoke,{\k31}Ev{\k31}en {\k63}good {\k63}boys {\k51}bleed 
+Comment: 1,0:00:59.28,0:01:00.26,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:01:00.24,0:01:01.82,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Comment: 1,0:01:01.84,0:01:02.82,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:01:02.80,0:01:04.37,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Comment: 1,0:01:04.39,0:01:05.37,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:01:05.35,0:01:06.80,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k39}me? 
+Comment: 1,0:01:06.78,0:01:09.36,Default,,0,0,0,karaoke,{\k15}’Cause {\k31}you {\k31}hate {\k15}the {\k31}crash, {\k15}but {\k31}you {\k31}love {\k15}the {\k23}rush 
+Comment: 1,0:01:09.34,0:01:12.07,Default,,0,0,0,karaoke,{\k15}And {\k31}I’ll {\k31}make {\k15}your {\k31}heart {\k31}weak {\k31}ev{\k31}ery{\k39}time 
+Comment: 1,0:01:12.05,0:01:14.46,Default,,0,0,0,karaoke,{\k31}You {\k31}hear {\k15}my {\k31}name, {\k15}’Cause {\k31}she’s {\k31}in {\k15}your {\k23}brain 
+Comment: 1,0:01:14.44,0:01:17.18,Default,,0,0,0,karaoke,{\k15}And {\k31}I’m {\k31}here {\k15}to {\k31}kiss {\k31}you {\k31}in {\k31}real {\k39}life 
+Comment: 1,0:01:17.16,0:01:19.73,Default,,0,0,0,karaoke,{\k31}’Bout {\k31}to {\k31}cause {\k31}~ {\k63}a {\k31}scene {\k23}~ 
+Comment: 1,0:01:19.71,0:01:20.69,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:01:20.67,0:01:23.88,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k215}me? 
+Comment: 1,0:01:26.89,0:01:30.58,Default,,0,0,0,karaoke,{\k15}You {\k31}pan{\k63}ic {\k63}in {\k63}your {\k119}sleep 
+Comment: 1,0:01:31.83,0:01:35.84,Default,,0,0,0,karaoke,{\k15}And {\k15}you {\k31}feel {\k63}like {\k63}such {\k63}a {\k15}creep {\k47}~ {\k71}~ ~ 
+Comment: 1,0:01:36.30,0:01:40.15,Default,,0,0,0,karaoke,{\k31}’Cause {\k31}with {\k31}your {\k31}eyes {\k63}closed, {\k63}you {\k63}might {\k55}peak 
+Comment: 1,0:01:40.13,0:01:41.11,Default,,0,0,0,karaoke,{\k31}How {\k55}hot, 
+Comment: 1,0:01:41.09,0:01:44.30,Default,,0,0,0,karaoke,{\k31}Hot {\k15}that {\k15}you {\k31}can’t {\k215}speak 
+Comment: 1,0:01:46.99,0:01:51.48,Default,,0,0,0,karaoke,{\k15}You’re {\k31}so {\k31}fucked {\k63}up {\k63}with {\k63}your {\k31}crew {\k135}~ 
+Comment: 1,0:01:52.10,0:01:56.43,Default,,0,0,0,karaoke,{\k15}But {\k15}when {\k15}you’re {\k31}all {\k63}al{\k63}one, {\k63}it’s {\k31}true {\k119}~ 
+Comment: 1,0:01:56.73,0:02:00.58,Default,,0,0,0,karaoke,{\k31}You {\k31}know {\k31}ex{\k31}act{\k63}ly {\k63}what {\k63}we {\k31}do {\k23}~ 
+Comment: 1,0:02:00.56,0:02:01.53,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:02:01.51,0:02:04.88,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k231}to? 
+Comment: 1,0:02:08.05,0:02:10.79,Default,,0,0,0,karaoke,{\k15}’Cause {\k31}you {\k31}like {\k15}my {\k31}hair {\k15}and {\k31}my {\k23}ripped-{\k23}up {\k39}jeans 
+Comment: 1,0:02:10.77,0:02:13.34,Default,,0,0,0,karaoke,{\k23}You {\k23}like {\k31}the {\k31}bad {\k31}girl {\k15}I {\k31}got {\k31}in {\k23}me 
+Comment: 1,0:02:13.32,0:02:15.73,Default,,0,0,0,karaoke,{\k31}She’s {\k31}on {\k15}your {\k47}mind, {\k31}like, {\k31}all {\k15}the {\k23}time 
+Comment: 1,0:02:15.71,0:02:18.45,Default,,0,0,0,karaoke,{\k15}But {\k31}I {\k31}got {\k15}a {\k31}tat{\k31}too {\k15}for {\k31}us {\k31}last {\k23}week 
+Comment: 1,0:02:18.43,0:02:20.96,Default,,0,0,0,karaoke,{\k31}Ev{\k31}en {\k63}good {\k63}boys {\k51}bleed 
+Comment: 1,0:02:20.98,0:02:21.96,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:02:21.94,0:02:23.51,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Comment: 1,0:02:23.53,0:02:24.51,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:02:24.49,0:02:26.06,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Comment: 1,0:02:26.08,0:02:27.06,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:02:27.04,0:02:28.50,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k39}me? 
+Comment: 1,0:02:28.48,0:02:31.05,Default,,0,0,0,karaoke,{\k15}’Cause {\k31}you {\k31}hate {\k15}the {\k31}crash, {\k15}but {\k31}you {\k31}love {\k15}the {\k23}rush 
+Comment: 1,0:02:31.03,0:02:33.76,Default,,0,0,0,karaoke,{\k15}And {\k31}I’ll {\k31}make {\k15}your {\k31}heart {\k31}weak {\k31}ev{\k31}ery{\k39}time 
+Comment: 1,0:02:33.74,0:02:36.16,Default,,0,0,0,karaoke,{\k31}You {\k31}hear {\k15}my {\k31}name, {\k15}’Cause {\k31}she’s {\k31}in {\k15}your {\k23}brain 
+Comment: 1,0:02:36.14,0:02:38.87,Default,,0,0,0,karaoke,{\k15}And {\k31}I’m {\k31}here {\k15}to {\k31}kiss {\k31}you {\k31}in {\k31}real {\k39}life 
+Comment: 1,0:02:38.85,0:02:41.42,Default,,0,0,0,karaoke,{\k31}’Bout {\k31}to {\k31}cause {\k31}~ {\k63}a {\k31}scene {\k23}~ 
+Comment: 1,0:02:41.40,0:02:42.38,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:02:42.36,0:02:43.94,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Comment: 1,0:02:43.95,0:02:46.49,Default,,0,0,0,karaoke,{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}love {\k15}a {\k15}good {\k15}~ {\k51}girl 
+Comment: 1,0:02:46.51,0:02:49.08,Default,,0,0,0,karaoke,{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}love {\k15}a {\k15}good {\k15}~ {\k31}girl {\k23}bad 
+Comment: 1,0:02:49.06,0:02:51.59,Default,,0,0,0,karaoke,{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}make {\k15}a {\k15}bad {\k15}~ {\k51}girl 
+Comment: 1,0:02:51.61,0:02:54.19,Default,,0,0,0,karaoke,{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}make {\k15}a {\k15}bad {\k15}~ {\k31}girl {\k23}bad 
+Comment: 1,0:02:54.17,0:02:57.34,Default,,0,0,0,karaoke,{\k31}A {\k31}psy{\k31}chot{\k31}~{\k63}ic {\k63}love {\k51}theme 
+Comment: 1,0:02:57.36,0:02:59.25,Default,,0,0,0,karaoke,{\k31}How {\k31}bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Comment: 1,0:02:59.27,0:03:01.21,Default,,0,0,0,karaoke,{\k31}That {\k31}girl {\k15}in {\k15}your {\k23}head {\k23}ain’t {\k39}real 
+Comment: 1,0:03:01.19,0:03:03.12,Default,,0,0,0,karaoke,{\k31}How {\k31}bad {\k15}do {\k15}you {\k15}want {\k15}me {\k15}for {\k39}real? 
+Comment: 1,0:03:03.10,0:03:04.24,Default,,0,0,0,karaoke,{\k15}Oh {\k15}~ {\k15}~ {\k15}~ {\k39}~ 
+Comment: 1,0:03:04.22,0:03:06.95,Default,,0,0,0,karaoke,{\k15}’Cause {\k31}you {\k31}like {\k15}my {\k31}hair {\k15}and {\k31}my {\k23}ripped-{\k23}up {\k39}jeans 
+Comment: 1,0:03:06.93,0:03:09.50,Default,,0,0,0,karaoke,{\k23}You {\k23}like {\k31}the {\k31}bad {\k31}girl {\k15}I {\k31}got {\k31}in {\k23}me 
+Comment: 1,0:03:09.48,0:03:11.90,Default,,0,0,0,karaoke,{\k31}She’s {\k31}on {\k15}your {\k47}mind, {\k31}like, {\k31}all {\k15}the {\k23}time 
+Comment: 1,0:03:11.88,0:03:14.61,Default,,0,0,0,karaoke,{\k15}But {\k31}I {\k31}got {\k15}a {\k31}tat{\k31}too {\k15}for {\k31}us {\k31}last {\k23}week 
+Comment: 1,0:03:14.59,0:03:17.12,Default,,0,0,0,karaoke,{\k31}Ev{\k31}en {\k63}good {\k63}boys {\k51}bleed 
+Comment: 1,0:03:17.14,0:03:18.12,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:03:18.10,0:03:19.68,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Comment: 1,0:03:19.70,0:03:20.67,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:03:20.65,0:03:22.23,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Comment: 1,0:03:22.25,0:03:23.23,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:03:23.21,0:03:24.62,Default,,0,0,0,karaoke,{\k31}Tell {\k31}~ {\k15}me {\k51}~ 
+Comment: 1,0:03:24.64,0:03:27.22,Default,,0,0,0,karaoke,{\k15}’Cause {\k31}you {\k31}hate {\k15}the {\k31}crash, {\k15}but {\k31}you {\k31}love {\k15}the {\k23}rush 
+Comment: 1,0:03:27.19,0:03:29.93,Default,,0,0,0,karaoke,{\k15}And {\k31}I’ll {\k31}make {\k15}your {\k31}heart {\k31}weak {\k31}ev{\k31}ery{\k39}time 
+Comment: 1,0:03:29.91,0:03:32.32,Default,,0,0,0,karaoke,{\k31}You {\k31}hear {\k15}my {\k31}name, {\k15}’Cause {\k31}she’s {\k31}in {\k15}your {\k23}brain 
+Comment: 1,0:03:32.30,0:03:35.03,Default,,0,0,0,karaoke,{\k15}And {\k31}I’m {\k31}here {\k15}to {\k31}kiss {\k31}you {\k31}in {\k31}real {\k39}life 
+Comment: 1,0:03:35.01,0:03:37.59,Default,,0,0,0,karaoke,{\k31}’Bout {\k31}to {\k31}cause {\k31}~ {\k63}a {\k31}scene {\k23}~ 
+Comment: 1,0:03:37.57,0:03:38.54,Default,,0,0,0,karaoke,{\k31}How {\k55}bad, 
+Comment: 1,0:03:38.52,0:03:40.10,Default,,0,0,0,karaoke,{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Comment: 1,0:03:40.12,0:03:42.65,Default,,0,0,0,karaoke,{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}love {\k15}a {\k15}good {\k15}~ {\k51}girl 
+Comment: 1,0:03:42.67,0:03:45.25,Default,,0,0,0,karaoke,{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}love {\k15}a {\k15}good {\k15}~ {\k31}girl {\k23}bad 
+Comment: 1,0:03:45.22,0:03:47.76,Default,,0,0,0,karaoke,{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}make {\k15}a {\k15}bad {\k15}~ {\k51}girl 
+Comment: 1,0:03:47.78,0:03:50.35,Default,,0,0,0,karaoke,{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}make {\k15}a {\k15}bad {\k15}~ {\k31}girl {\k23}bad 
+Comment: 1,0:03:50.33,0:03:53.50,Default,,0,0,0,karaoke,{\k31}A {\k31}psy{\k31}chot{\k31}~{\k63}ic {\k63}love {\k51}theme 
+Comment: 1,0:03:53.52,0:03:55.22,Default,,0,0,0,karaoke,{\k31}How {\k31}bad {\k15}do {\k15}you {\k31}want {\k31}me? 
+Dialogue: 1,0:00:04.30,0:00:09.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k31}good {\k63}girl {\k63}in {\k63}your {\k131}dreams 
+Dialogue: 1,0:00:09.40,0:00:14.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Is {\k31}mad {\k63}you’re {\k63}lov{\k63}in’ {\k15}me {\k47}~ {\k71}~ 
+Dialogue: 1,0:00:13.71,0:00:18.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}know {\k31}you {\k31}wish {\k63}that {\k63}she {\k63}was {\k55}me 
+Dialogue: 1,0:00:17.54,0:00:19.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:00:18.50,0:00:22.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k215}me? 
+Dialogue: 1,0:00:24.72,0:00:29.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You’re {\k31}not {\k63}the {\k63}guy {\k63}that {\k131}cheats 
+Dialogue: 1,0:00:29.51,0:00:34.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}you’re {\k15}af{\k31}raid {\k63}that {\k63}she {\k63}might {\k15}leave {\k47}~ {\k71}~ 
+Dialogue: 1,0:00:34.13,0:00:38.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}’Cause {\k31}if {\k31}I {\k31}get {\k63}too {\k63}close, {\k31}she {\k31}might {\k55}scream 
+Dialogue: 1,0:00:37.96,0:00:39.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:00:38.92,0:00:43.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k215}me? 
+Dialogue: 1,0:00:45.46,0:00:49.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cause {\k31}you {\k31}like {\k15}my {\k31}hair {\k15}and {\k31}my {\k23}ripped-{\k23}up {\k39}jeans 
+Dialogue: 1,0:00:48.17,0:00:51.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k23}like {\k31}the {\k31}bad {\k31}girl {\k15}I {\k31}got {\k31}in {\k23}me 
+Dialogue: 1,0:00:50.73,0:00:54.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}She’s {\k31}on {\k15}your {\k47}mind, {\k31}like, {\k31}all {\k15}the {\k23}time 
+Dialogue: 1,0:00:53.12,0:00:56.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k31}I {\k31}got {\k15}a {\k31}tat{\k31}too {\k15}for {\k31}us {\k31}last {\k23}week 
+Dialogue: 1,0:00:55.83,0:00:59.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Ev{\k31}en {\k63}good {\k63}boys {\k51}bleed 
+Dialogue: 1,0:00:58.38,0:01:00.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:00:59.34,0:01:01.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Dialogue: 1,0:01:00.94,0:01:02.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:01:01.90,0:01:04.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Dialogue: 1,0:01:03.49,0:01:05.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:01:04.45,0:01:06.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k39}me? 
+Dialogue: 1,0:01:05.88,0:01:09.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cause {\k31}you {\k31}hate {\k15}the {\k31}crash, {\k15}but {\k31}you {\k31}love {\k15}the {\k23}rush 
+Dialogue: 1,0:01:08.44,0:01:12.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k31}I’ll {\k31}make {\k15}your {\k31}heart {\k31}weak {\k31}ev{\k31}ery{\k39}time 
+Dialogue: 1,0:01:11.15,0:01:14.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You {\k31}hear {\k15}my {\k31}name, {\k15}’Cause {\k31}she’s {\k31}in {\k15}your {\k23}brain 
+Dialogue: 1,0:01:13.54,0:01:17.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k31}I’m {\k31}here {\k15}to {\k31}kiss {\k31}you {\k31}in {\k31}real {\k39}life 
+Dialogue: 1,0:01:16.26,0:01:19.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}’Bout {\k31}to {\k31}cause {\k31}~ {\k63}a {\k31}scene {\k23}~ 
+Dialogue: 1,0:01:18.81,0:01:20.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:01:19.77,0:01:23.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k215}me? 
+Dialogue: 1,0:01:25.99,0:01:30.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k31}pan{\k63}ic {\k63}in {\k63}your {\k119}sleep 
+Dialogue: 1,0:01:30.93,0:01:35.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}you {\k31}feel {\k63}like {\k63}such {\k63}a {\k15}creep {\k47}~ {\k71}~ ~ 
+Dialogue: 1,0:01:35.40,0:01:40.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}’Cause {\k31}with {\k31}your {\k31}eyes {\k63}closed, {\k63}you {\k63}might {\k55}peak 
+Dialogue: 1,0:01:39.23,0:01:41.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}hot, 
+Dialogue: 1,0:01:40.19,0:01:44.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Hot {\k15}that {\k15}you {\k31}can’t {\k215}speak 
+Dialogue: 1,0:01:46.09,0:01:51.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You’re {\k31}so {\k31}fucked {\k63}up {\k63}with {\k63}your {\k31}crew {\k135}~ 
+Dialogue: 1,0:01:51.20,0:01:56.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}when {\k15}you’re {\k31}all {\k63}al{\k63}one, {\k63}it’s {\k31}true {\k119}~ 
+Dialogue: 1,0:01:55.83,0:02:00.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You {\k31}know {\k31}ex{\k31}act{\k63}ly {\k63}what {\k63}we {\k31}do {\k23}~ 
+Dialogue: 1,0:01:59.66,0:02:01.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:02:00.61,0:02:04.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k231}to? 
+Dialogue: 1,0:02:07.15,0:02:10.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cause {\k31}you {\k31}like {\k15}my {\k31}hair {\k15}and {\k31}my {\k23}ripped-{\k23}up {\k39}jeans 
+Dialogue: 1,0:02:09.87,0:02:13.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k23}like {\k31}the {\k31}bad {\k31}girl {\k15}I {\k31}got {\k31}in {\k23}me 
+Dialogue: 1,0:02:12.42,0:02:15.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}She’s {\k31}on {\k15}your {\k47}mind, {\k31}like, {\k31}all {\k15}the {\k23}time 
+Dialogue: 1,0:02:14.81,0:02:18.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k31}I {\k31}got {\k15}a {\k31}tat{\k31}too {\k15}for {\k31}us {\k31}last {\k23}week 
+Dialogue: 1,0:02:17.53,0:02:20.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Ev{\k31}en {\k63}good {\k63}boys {\k51}bleed 
+Dialogue: 1,0:02:20.08,0:02:21.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:02:21.04,0:02:23.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Dialogue: 1,0:02:22.63,0:02:24.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:02:23.59,0:02:26.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Dialogue: 1,0:02:25.18,0:02:27.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:02:26.14,0:02:28.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k39}me? 
+Dialogue: 1,0:02:27.58,0:02:31.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cause {\k31}you {\k31}hate {\k15}the {\k31}crash, {\k15}but {\k31}you {\k31}love {\k15}the {\k23}rush 
+Dialogue: 1,0:02:30.13,0:02:33.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k31}I’ll {\k31}make {\k15}your {\k31}heart {\k31}weak {\k31}ev{\k31}ery{\k39}time 
+Dialogue: 1,0:02:32.84,0:02:36.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You {\k31}hear {\k15}my {\k31}name, {\k15}’Cause {\k31}she’s {\k31}in {\k15}your {\k23}brain 
+Dialogue: 1,0:02:35.24,0:02:38.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k31}I’m {\k31}here {\k15}to {\k31}kiss {\k31}you {\k31}in {\k31}real {\k39}life 
+Dialogue: 1,0:02:37.95,0:02:41.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}’Bout {\k31}to {\k31}cause {\k31}~ {\k63}a {\k31}scene {\k23}~ 
+Dialogue: 1,0:02:40.50,0:02:42.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:02:41.46,0:02:43.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Dialogue: 1,0:02:43.05,0:02:46.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}love {\k15}a {\k15}good {\k15}~ {\k51}girl 
+Dialogue: 1,0:02:45.61,0:02:49.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}love {\k15}a {\k15}good {\k15}~ {\k31}girl {\k23}bad 
+Dialogue: 1,0:02:48.16,0:02:51.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}make {\k15}a {\k15}bad {\k15}~ {\k51}girl 
+Dialogue: 1,0:02:50.71,0:02:54.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}make {\k15}a {\k15}bad {\k15}~ {\k31}girl {\k23}bad 
+Dialogue: 1,0:02:53.27,0:02:57.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}A {\k31}psy{\k31}chot{\k31}~{\k63}ic {\k63}love {\k51}theme 
+Dialogue: 1,0:02:56.46,0:02:59.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k31}bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Dialogue: 1,0:02:58.37,0:03:01.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}That {\k31}girl {\k15}in {\k15}your {\k23}head {\k23}ain’t {\k39}real 
+Dialogue: 1,0:03:00.29,0:03:03.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k31}bad {\k15}do {\k15}you {\k15}want {\k15}me {\k15}for {\k39}real? 
+Dialogue: 1,0:03:02.20,0:03:04.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh {\k15}~ {\k15}~ {\k15}~ {\k39}~ 
+Dialogue: 1,0:03:03.32,0:03:06.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cause {\k31}you {\k31}like {\k15}my {\k31}hair {\k15}and {\k31}my {\k23}ripped-{\k23}up {\k39}jeans 
+Dialogue: 1,0:03:06.03,0:03:09.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k23}like {\k31}the {\k31}bad {\k31}girl {\k15}I {\k31}got {\k31}in {\k23}me 
+Dialogue: 1,0:03:08.58,0:03:11.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}She’s {\k31}on {\k15}your {\k47}mind, {\k31}like, {\k31}all {\k15}the {\k23}time 
+Dialogue: 1,0:03:10.98,0:03:14.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k31}I {\k31}got {\k15}a {\k31}tat{\k31}too {\k15}for {\k31}us {\k31}last {\k23}week 
+Dialogue: 1,0:03:13.69,0:03:17.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Ev{\k31}en {\k63}good {\k63}boys {\k51}bleed 
+Dialogue: 1,0:03:16.24,0:03:18.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:03:17.20,0:03:19.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Dialogue: 1,0:03:18.80,0:03:20.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:03:19.75,0:03:22.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Dialogue: 1,0:03:21.35,0:03:23.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:03:22.31,0:03:24.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Tell {\k31}~ {\k15}me {\k51}~ 
+Dialogue: 1,0:03:23.74,0:03:27.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cause {\k31}you {\k31}hate {\k15}the {\k31}crash, {\k15}but {\k31}you {\k31}love {\k15}the {\k23}rush 
+Dialogue: 1,0:03:26.29,0:03:29.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k31}I’ll {\k31}make {\k15}your {\k31}heart {\k31}weak {\k31}ev{\k31}ery{\k39}time 
+Dialogue: 1,0:03:29.01,0:03:32.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You {\k31}hear {\k15}my {\k31}name, {\k15}’Cause {\k31}she’s {\k31}in {\k15}your {\k23}brain 
+Dialogue: 1,0:03:31.40,0:03:35.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k31}I’m {\k31}here {\k15}to {\k31}kiss {\k31}you {\k31}in {\k31}real {\k39}life 
+Dialogue: 1,0:03:34.11,0:03:37.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}’Bout {\k31}to {\k31}cause {\k31}~ {\k63}a {\k31}scene {\k23}~ 
+Dialogue: 1,0:03:36.67,0:03:38.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k55}bad, 
+Dialogue: 1,0:03:37.62,0:03:40.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Bad {\k15}do {\k15}you {\k31}want {\k51}me? 
+Dialogue: 1,0:03:39.22,0:03:42.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}love {\k15}a {\k15}good {\k15}~ {\k51}girl 
+Dialogue: 1,0:03:41.77,0:03:45.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}love {\k15}a {\k15}good {\k15}~ {\k31}girl {\k23}bad 
+Dialogue: 1,0:03:44.32,0:03:47.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}make {\k15}a {\k15}bad {\k15}~ {\k51}girl 
+Dialogue: 1,0:03:46.88,0:03:50.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Uh-{\k47}oh, {\k31}oh, {\k15}you {\k15}make {\k15}a {\k15}bad {\k15}~ {\k31}girl {\k23}bad 
+Dialogue: 1,0:03:49.43,0:03:53.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}A {\k31}psy{\k31}chot{\k31}~{\k63}ic {\k63}love {\k51}theme 
+Dialogue: 1,0:03:52.62,0:03:55.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}How {\k31}bad {\k15}do {\k15}you {\k31}want {\k31}me? 

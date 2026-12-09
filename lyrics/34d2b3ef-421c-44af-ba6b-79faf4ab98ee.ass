@@ -1,0 +1,117 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.95,0:00:04.53,Default,,0,0,0,karaoke,{\k30}Oh{\k33}~ {\k26}Ma{\k37}ma {\k26}I’m {\k37}in {\k15}fear{\k52}~ {\k30}for {\k33}my {\k26}life 
+Comment: 1,0:00:04.51,0:00:10.12,Default,,0,0,0,karaoke,{\k33}From {\k33}the {\k101}long {\k15}arm{\k26}~{\k26}~ {\k33}of {\k67}the {\k22}law{\k191}~ 
+Comment: 1,0:00:11.48,0:00:15.48,Default,,0,0,0,karaoke,{\k45}Law{\k22}~{\k26}man {\k37}has {\k33}put {\k30}an {\k67}end {\k30}to {\k33}my {\k33}run{\k30}ning 
+Comment: 1,0:00:15.46,0:00:20.77,Default,,0,0,0,karaoke,{\k33}And {\k33}I’m {\k11}so{\k56}~ {\k37}far{\k30}~ {\k26}from {\k75}my {\k22}home{\k195}~ 
+Comment: 1,0:00:22.06,0:00:25.95,Default,,0,0,0,karaoke,{\k60}Oh {\k30}Ma{\k33}ma {\k33}I {\k26}can {\k18}hear{\k52}~ {\k30}you {\k33}a-{\k37}cry{\k22}ing 
+Comment: 1,0:00:25.88,0:00:30.86,Default,,0,0,0,karaoke,{\k30}You’re {\k33}so {\k15}scared{\k52}~ {\k15}and{\k48}~ {\k30}all {\k67}a{\k18}lone{\k176}~ 
+Comment: 1,0:00:32.22,0:00:36.11,Default,,0,0,0,karaoke,{\k45}Hang{\k22}~{\k30}man {\k33}is {\k33}com{\k33}ing {\k67}down {\k22}from {\k33}the {\k30}gal{\k26}lows 
+Comment: 1,0:00:36.09,0:00:40.27,Default,,0,0,0,karaoke,{\k30}And {\k30}I {\k15}don’t{\k52}~ {\k15}have{\k45}~ {\k30}ver{\k60}y {\k22}long{\k108}~ 
+Comment: 1,0:00:40.44,0:00:41.29,Default,,0,0,0,karaoke,{\k75}Yeah! 
+Comment: 1,0:00:41.26,0:00:42.41,Default,,0,0,0,karaoke,{\k33}The {\k26}jig {\k26}is {\k18}up 
+Comment: 1,0:00:42.39,0:00:43.57,Default,,0,0,0,karaoke,{\k30}The {\k30}news {\k11}is {\k37}out 
+Comment: 1,0:00:43.55,0:00:45.79,Default,,0,0,0,karaoke,{\k30}They {\k26}fi{\k15}nal{\k41}ly {\k7}found{\k41}~{\k15}~ {\k37}me 
+Comment: 1,0:00:45.80,0:00:46.99,Default,,0,0,0,karaoke,{\k30}The {\k30}re{\k11}ne{\k18}gade{\k18}~ 
+Comment: 1,0:00:46.96,0:00:48.11,Default,,0,0,0,karaoke,{\k26}Who {\k30}had {\k15}it {\k33}made 
+Comment: 1,0:00:48.09,0:00:50.81,Default,,0,0,0,karaoke,{\k30}Re{\k26}trieved {\k30}for {\k26}a {\k11}boun{\k26}~{\k22}~{\k90}ty 
+Comment: 1,0:00:50.98,0:00:53.25,Default,,0,0,0,karaoke,{\k15}Ne{\k15}ver {\k22}more {\k18}to {\k26}go {\k22}a{\k11}stray{\k86}~ 
+Comment: 1,0:00:53.26,0:00:55.01,Default,,0,0,0,karaoke,{\k15}This{\k11}’ll {\k30}be {\k15}the {\k26}end {\k15}to{\k15}day{\k37}~ 
+Comment: 1,0:00:54.99,0:00:58.31,Default,,0,0,0,karaoke,{\k11}For {\k15}the {\k11}want{\k45}~{\k26}ed {\k18}man{\k41}~{\k153}~ 
+Comment: 1,0:01:00.39,0:01:03.49,Default,,0,0,0,karaoke,{\k52}Oh {\k26}Ma{\k30}ma {\k30}I’ve {\k30}been {\k26}years {\k30}on {\k26}the {\k48}lam 
+Comment: 1,0:01:03.46,0:01:07.91,Default,,0,0,0,karaoke,{\k26}And {\k26}had {\k30}a {\k18}high{\k41}~ {\k11}price{\k45}~ {\k30}on {\k56}my {\k15}head{\k30}~{\k11}~{\k93}~ 
+Comment: 1,0:01:09.43,0:01:12.56,Default,,0,0,0,karaoke,{\k30}Law{\k22}~{\k30}man {\k26}said {\k30}get {\k30}him {\k33}dead {\k26}or {\k26}a{\k15}live{\k33}~ 
+Comment: 1,0:01:12.54,0:01:17.14,Default,,0,0,0,karaoke,{\k30}Now {\k30}it’s {\k30}for {\k11}sure{\k45}~ {\k11}he’ll{\k45}~ {\k30}see {\k56}me {\k18}dead{\k30}~{\k18}~{\k93}~ 
+Comment: 1,0:01:18.50,0:01:22.13,Default,,0,0,0,karaoke,{\k33}De{\k11}ar{\k15}~ {\k26}Ma{\k33}ma {\k22}I {\k33}can {\k11}hear{\k41}~ {\k30}you {\k15}cry{\k37}~{\k41}ing 
+Comment: 1,0:01:22.14,0:01:26.48,Default,,0,0,0,karaoke,{\k18}You’re {\k41}so{\k18}~ {\k60}scared {\k15}and {\k71}all {\k15}a{\k15}lone{\k33}~{\k18}~{\k15}~{\k11}~{\k90}~ 
+Comment: 1,0:01:27.73,0:01:31.28,Default,,0,0,0,karaoke,{\k37}Hang{\k22}~{\k33}man {\k22}is {\k11}com{\k18}ing {\k78}down {\k30}from {\k15}the {\k41}gal{\k33}lows 
+Comment: 1,0:01:31.25,0:01:35.55,Default,,0,0,0,karaoke,{\k11}And {\k22}I {\k11}don’t{\k63}~ {\k15}have{\k45}~ {\k60}ver{\k11}y{\k18}~ {\k11}long{\k33}~{\k11}~{\k105}~ 
+Comment: 1,0:01:36.09,0:01:37.20,Default,,0,0,0,karaoke,{\k30}The {\k26}jig {\k30}is {\k15}up 
+Comment: 1,0:01:37.18,0:01:38.44,Default,,0,0,0,karaoke,{\k33}The {\k30}news {\k15}is {\k37}out 
+Comment: 1,0:01:38.42,0:01:40.65,Default,,0,0,0,karaoke,{\k26}They {\k30}fi{\k15}nal{\k37}ly {\k11}found{\k41}~{\k11}~ {\k41}me 
+Comment: 1,0:01:40.67,0:01:41.86,Default,,0,0,0,karaoke,{\k30}The {\k30}re{\k15}ne{\k33}gade 
+Comment: 1,0:01:41.79,0:01:42.98,Default,,0,0,0,karaoke,{\k26}Who {\k33}had {\k15}it {\k33}made 
+Comment: 1,0:01:42.96,0:01:45.68,Default,,0,0,0,karaoke,{\k30}Re{\k26}trieved {\k33}for {\k22}a {\k11}boun{\k22}~{\k26}~{\k90}ty 
+Comment: 1,0:01:45.73,0:01:47.59,Default,,0,0,0,karaoke,{\k15}Ne{\k15}ver {\k26}more {\k15}to {\k30}go {\k18}a{\k15}stray{\k41}~ 
+Comment: 1,0:01:47.57,0:01:49.88,Default,,0,0,0,karaoke,{\k22}The {\k30}judge {\k30}will {\k26}have {\k15}re{\k33}venge {\k15}to{\k11}day{\k37}~ 
+Comment: 1,0:01:49.86,0:01:54.23,Default,,0,0,0,karaoke,{\k11}On {\k15}the {\k56}want{\k26}ed {\k18}man{\k37}~{\k262}~ 
+Comment: 1,0:02:53.54,0:02:56.71,Default,,0,0,0,karaoke,{\k33}Oh{\k22}~ {\k26}Ma{\k30}ma {\k30}I’m {\k33}in {\k11}fear{\k41}~ {\k26}for {\k30}my {\k22}life 
+Comment: 1,0:02:56.69,0:03:01.25,Default,,0,0,0,karaoke,{\k26}From {\k30}the {\k15}long{\k71}~ {\k11}arm{\k18}~{\k26}~ {\k30}of {\k56}the {\k18}law{\k142}~ 
+Comment: 1,0:03:02.65,0:03:06.20,Default,,0,0,0,karaoke,{\k41}Hang{\k18}~{\k30}man {\k26}is {\k33}com{\k26}ing {\k63}down {\k22}from {\k30}the {\k30}gal{\k22}lows 
+Comment: 1,0:03:06.18,0:03:09.84,Default,,0,0,0,karaoke,{\k26}And {\k26}I {\k15}don’t{\k41}~ {\k11}have{\k48}~ {\k26}ver{\k52}y {\k18}long{\k90}~ 
+Comment: 1,0:03:10.90,0:03:12.09,Default,,0,0,0,karaoke,{\k26}The {\k30}jig {\k30}is {\k22}up 
+Comment: 1,0:03:12.06,0:03:13.21,Default,,0,0,0,karaoke,{\k26}The {\k30}news {\k15}is {\k33}out 
+Comment: 1,0:03:13.19,0:03:15.39,Default,,0,0,0,karaoke,{\k26}They {\k30}fi{\k15}nal{\k37}ly {\k11}found{\k30}~{\k22}~ {\k37}me 
+Comment: 1,0:03:15.40,0:03:16.55,Default,,0,0,0,karaoke,{\k30}The {\k30}re{\k11}ne{\k18}gade{\k15}~ 
+Comment: 1,0:03:16.49,0:03:17.64,Default,,0,0,0,karaoke,{\k26}Who {\k30}had {\k15}it {\k33}made 
+Comment: 1,0:03:17.61,0:03:20.19,Default,,0,0,0,karaoke,{\k26}Re{\k30}trieved {\k30}for {\k26}a {\k11}boun{\k22}~{\k18}~{\k82}ty 
+Comment: 1,0:03:20.35,0:03:22.59,Default,,0,0,0,karaoke,{\k15}Ne{\k15}ver {\k26}more {\k15}to {\k30}go {\k18}a{\k11}stray{\k82}~ 
+Comment: 1,0:03:22.60,0:03:24.28,Default,,0,0,0,karaoke,{\k11}This{\k18}’ll {\k22}be {\k18}the {\k22}end {\k18}to{\k11}day{\k33}~ 
+Comment: 1,0:03:24.25,0:03:27.05,Default,,0,0,0,karaoke,{\k11}For {\k15}the {\k15}want{\k45}~{\k22}ed {\k18}man{\k41}~{\k101}~ 
+Comment: 1,0:03:27.29,0:03:37.33,Default,,0,0,0,karaoke,{\k30}The {\k33}want{\k56}~{\k18}ed {\k30}man{\k71}~{\k15}~{\k18}~{\k18}~{\k22}~{\k262}~{\k26}~{\k41}~{\k30}~{\k318}~ 
+Comment: 1,0:03:40.75,0:03:48.99,Default,,0,0,0,karaoke,{\k7}And {\k18}I {\k56}don’t {\k26}want {\k15}to {\k22}go{\k30}~{\k330}~ {\k22}no{\k26}~ {\k22}no{\k236}~ 
+Comment: 1,0:03:54.33,0:03:56.57,Default,,0,0,0,karaoke,{\k15}Ma{\k11}ma {\k26}don’t {\k26}let {\k15}him {\k15}take{\k26}~ {\k15}me{\k63}~ 
+Dialogue: 1,0:00:00.05,0:00:04.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Oh{\k33}~ {\k26}Ma{\k37}ma {\k26}I’m {\k37}in {\k15}fear{\k52}~ {\k30}for {\k33}my {\k26}life 
+Dialogue: 1,0:00:03.61,0:00:10.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}From {\k33}the {\k101}long {\k15}arm{\k26}~{\k26}~ {\k33}of {\k67}the {\k22}law{\k191}~ 
+Dialogue: 1,0:00:10.58,0:00:15.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Law{\k22}~{\k26}man {\k37}has {\k33}put {\k30}an {\k67}end {\k30}to {\k33}my {\k33}run{\k30}ning 
+Dialogue: 1,0:00:14.56,0:00:20.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k33}I’m {\k11}so{\k56}~ {\k37}far{\k30}~ {\k26}from {\k75}my {\k22}home{\k195}~ 
+Dialogue: 1,0:00:21.16,0:00:25.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Oh {\k30}Ma{\k33}ma {\k33}I {\k26}can {\k18}hear{\k52}~ {\k30}you {\k33}a-{\k37}cry{\k22}ing 
+Dialogue: 1,0:00:24.98,0:00:30.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}You’re {\k33}so {\k15}scared{\k52}~ {\k15}and{\k48}~ {\k30}all {\k67}a{\k18}lone{\k176}~ 
+Dialogue: 1,0:00:31.32,0:00:36.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Hang{\k22}~{\k30}man {\k33}is {\k33}com{\k33}ing {\k67}down {\k22}from {\k33}the {\k30}gal{\k26}lows 
+Dialogue: 1,0:00:35.19,0:00:40.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k30}I {\k15}don’t{\k52}~ {\k15}have{\k45}~ {\k30}ver{\k60}y {\k22}long{\k108}~ 
+Dialogue: 1,0:00:39.54,0:00:41.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Yeah! 
+Dialogue: 1,0:00:40.36,0:00:42.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k26}jig {\k26}is {\k18}up 
+Dialogue: 1,0:00:41.49,0:00:43.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k30}news {\k11}is {\k37}out 
+Dialogue: 1,0:00:42.65,0:00:45.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}They {\k26}fi{\k15}nal{\k41}ly {\k7}found{\k41}~{\k15}~ {\k37}me 
+Dialogue: 1,0:00:44.90,0:00:46.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k30}re{\k11}ne{\k18}gade{\k18}~ 
+Dialogue: 1,0:00:46.06,0:00:48.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Who {\k30}had {\k15}it {\k33}made 
+Dialogue: 1,0:00:47.19,0:00:50.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Re{\k26}trieved {\k30}for {\k26}a {\k11}boun{\k26}~{\k22}~{\k90}ty 
+Dialogue: 1,0:00:50.08,0:00:53.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ne{\k15}ver {\k22}more {\k18}to {\k26}go {\k22}a{\k11}stray{\k86}~ 
+Dialogue: 1,0:00:52.36,0:00:55.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This{\k11}’ll {\k30}be {\k15}the {\k26}end {\k15}to{\k15}day{\k37}~ 
+Dialogue: 1,0:00:54.09,0:00:58.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}For {\k15}the {\k11}want{\k45}~{\k26}ed {\k18}man{\k41}~{\k153}~ 
+Dialogue: 1,0:00:59.49,0:01:03.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Oh {\k26}Ma{\k30}ma {\k30}I’ve {\k30}been {\k26}years {\k30}on {\k26}the {\k48}lam 
+Dialogue: 1,0:01:02.56,0:01:07.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}had {\k30}a {\k18}high{\k41}~ {\k11}price{\k45}~ {\k30}on {\k56}my {\k15}head{\k30}~{\k11}~{\k93}~ 
+Dialogue: 1,0:01:08.53,0:01:12.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Law{\k22}~{\k30}man {\k26}said {\k30}get {\k30}him {\k33}dead {\k26}or {\k26}a{\k15}live{\k33}~ 
+Dialogue: 1,0:01:11.64,0:01:17.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Now {\k30}it’s {\k30}for {\k11}sure{\k45}~ {\k11}he’ll{\k45}~ {\k30}see {\k56}me {\k18}dead{\k30}~{\k18}~{\k93}~ 
+Dialogue: 1,0:01:17.60,0:01:22.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}De{\k11}ar{\k15}~ {\k26}Ma{\k33}ma {\k22}I {\k33}can {\k11}hear{\k41}~ {\k30}you {\k15}cry{\k37}~{\k41}ing 
+Dialogue: 1,0:01:21.24,0:01:26.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You’re {\k41}so{\k18}~ {\k60}scared {\k15}and {\k71}all {\k15}a{\k15}lone{\k33}~{\k18}~{\k15}~{\k11}~{\k90}~ 
+Dialogue: 1,0:01:26.83,0:01:31.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Hang{\k22}~{\k33}man {\k22}is {\k11}com{\k18}ing {\k78}down {\k30}from {\k15}the {\k41}gal{\k33}lows 
+Dialogue: 1,0:01:30.35,0:01:35.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k22}I {\k11}don’t{\k63}~ {\k15}have{\k45}~ {\k60}ver{\k11}y{\k18}~ {\k11}long{\k33}~{\k11}~{\k105}~ 
+Dialogue: 1,0:01:35.19,0:01:37.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k26}jig {\k30}is {\k15}up 
+Dialogue: 1,0:01:36.28,0:01:38.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k30}news {\k15}is {\k37}out 
+Dialogue: 1,0:01:37.52,0:01:40.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They {\k30}fi{\k15}nal{\k37}ly {\k11}found{\k41}~{\k11}~ {\k41}me 
+Dialogue: 1,0:01:39.77,0:01:41.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k30}re{\k15}ne{\k33}gade 
+Dialogue: 1,0:01:40.89,0:01:42.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Who {\k33}had {\k15}it {\k33}made 
+Dialogue: 1,0:01:42.06,0:01:45.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Re{\k26}trieved {\k33}for {\k22}a {\k11}boun{\k22}~{\k26}~{\k90}ty 
+Dialogue: 1,0:01:44.83,0:01:47.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ne{\k15}ver {\k26}more {\k15}to {\k30}go {\k18}a{\k15}stray{\k41}~ 
+Dialogue: 1,0:01:46.67,0:01:49.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k30}judge {\k30}will {\k26}have {\k15}re{\k33}venge {\k15}to{\k11}day{\k37}~ 
+Dialogue: 1,0:01:48.96,0:01:54.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}On {\k15}the {\k56}want{\k26}ed {\k18}man{\k37}~{\k262}~ 
+Dialogue: 1,0:02:52.64,0:02:56.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Oh{\k22}~ {\k26}Ma{\k30}ma {\k30}I’m {\k33}in {\k11}fear{\k41}~ {\k26}for {\k30}my {\k22}life 
+Dialogue: 1,0:02:55.79,0:03:01.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}From {\k30}the {\k15}long{\k71}~ {\k11}arm{\k18}~{\k26}~ {\k30}of {\k56}the {\k18}law{\k142}~ 
+Dialogue: 1,0:03:01.75,0:03:06.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Hang{\k18}~{\k30}man {\k26}is {\k33}com{\k26}ing {\k63}down {\k22}from {\k30}the {\k30}gal{\k22}lows 
+Dialogue: 1,0:03:05.28,0:03:09.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}I {\k15}don’t{\k41}~ {\k11}have{\k48}~ {\k26}ver{\k52}y {\k18}long{\k90}~ 
+Dialogue: 1,0:03:10.00,0:03:12.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k30}jig {\k30}is {\k22}up 
+Dialogue: 1,0:03:11.16,0:03:13.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k30}news {\k15}is {\k33}out 
+Dialogue: 1,0:03:12.29,0:03:15.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They {\k30}fi{\k15}nal{\k37}ly {\k11}found{\k30}~{\k22}~ {\k37}me 
+Dialogue: 1,0:03:14.50,0:03:16.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k30}re{\k11}ne{\k18}gade{\k15}~ 
+Dialogue: 1,0:03:15.59,0:03:17.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Who {\k30}had {\k15}it {\k33}made 
+Dialogue: 1,0:03:16.71,0:03:20.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Re{\k30}trieved {\k30}for {\k26}a {\k11}boun{\k22}~{\k18}~{\k82}ty 
+Dialogue: 1,0:03:19.45,0:03:22.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ne{\k15}ver {\k26}more {\k15}to {\k30}go {\k18}a{\k11}stray{\k82}~ 
+Dialogue: 1,0:03:21.70,0:03:24.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}This{\k18}’ll {\k22}be {\k18}the {\k22}end {\k18}to{\k11}day{\k33}~ 
+Dialogue: 1,0:03:23.35,0:03:27.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}For {\k15}the {\k15}want{\k45}~{\k22}ed {\k18}man{\k41}~{\k101}~ 
+Dialogue: 1,0:03:26.39,0:03:37.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k33}want{\k56}~{\k18}ed {\k30}man{\k71}~{\k15}~{\k18}~{\k18}~{\k22}~{\k262}~{\k26}~{\k41}~{\k30}~{\k318}~ 
+Dialogue: 1,0:03:39.85,0:03:48.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And {\k18}I {\k56}don’t {\k26}want {\k15}to {\k22}go{\k30}~{\k330}~ {\k22}no{\k26}~ {\k22}no{\k236}~ 
+Dialogue: 1,0:03:53.43,0:03:56.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ma{\k11}ma {\k26}don’t {\k26}let {\k15}him {\k15}take{\k26}~ {\k15}me{\k63}~ 

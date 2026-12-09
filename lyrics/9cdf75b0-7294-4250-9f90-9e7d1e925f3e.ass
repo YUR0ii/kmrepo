@@ -1,0 +1,456 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.10,0:00:08.40,Default,,0,0,0,karaoke,{\k12}When {\k30}I {\k21}wake {\k55}up 
+Comment: 1,0:00:08.90,0:00:10.50,Default,,0,0,0,karaoke,{\k17}Well {\k25}I {\k21}know {\k25}I’m {\k12}gon{\k12}na {\k34}be 
+Comment: 1,0:00:10.44,0:00:11.87,Default,,0,0,0,karaoke,{\k25}I’m {\k12}gon{\k17}na {\k30}be {\k12}the {\k34}man 
+Comment: 1,0:00:11.85,0:00:13.92,Default,,0,0,0,karaoke,{\k25}Who {\k21}wakes {\k21}up {\k21}next {\k25}to {\k81}you 
+Comment: 1,0:00:14.34,0:00:15.64,Default,,0,0,0,karaoke,{\k12}When {\k34}I {\k21}go {\k51}out 
+Comment: 1,0:00:16.14,0:00:17.78,Default,,0,0,0,karaoke,{\k21}Yeah {\k25}I {\k21}know {\k25}I’m {\k12}gon{\k12}na {\k34}be 
+Comment: 1,0:00:17.77,0:00:19.11,Default,,0,0,0,karaoke,{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k34}man 
+Comment: 1,0:00:19.10,0:00:21.17,Default,,0,0,0,karaoke,{\k21}Who {\k21}goes {\k12}a{\k38}long {\k21}with {\k81}you 
+Comment: 1,0:00:21.67,0:00:22.97,Default,,0,0,0,karaoke,{\k12}If {\k30}I {\k21}get {\k55}drunk 
+Comment: 1,0:00:22.10,0:00:22.97,Default2,,0,0,0,karaoke,{\k21}Get {\k55}drunk 
+Comment: 1,0:00:23.47,0:00:25.02,Default,,0,0,0,karaoke,{\k21}Well {\k21}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k30}be 
+Comment: 1,0:00:23.90,0:00:25.02,Default2,,0,0,0,karaoke,{\k21}Know {\k21}I’m {\k12}gon{\k17}na {\k30}be 
+Comment: 1,0:00:25.01,0:00:26.35,Default,,0,0,0,karaoke,{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k34}man 
+Comment: 1,0:00:25.01,0:00:26.57,Default2,,0,0,0,karaoke,{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k55}man 
+Comment: 1,0:00:26.34,0:00:28.32,Default,,0,0,0,karaoke,{\k25}Who {\k21}gets {\k25}drunk {\k21}next {\k21}to {\k72}you 
+Comment: 1,0:00:26.60,0:00:28.32,Default2,,0,0,0,karaoke,{\k21}Gets {\k25}drunk {\k42}next {\k72}you 
+Comment: 1,0:00:28.70,0:00:30.21,Default,,0,0,0,karaoke,{\k17}And {\k8}if {\k38}I {\k21}ha{\k55}ver 
+Comment: 1,0:00:29.34,0:00:30.21,Default2,,0,0,0,karaoke,{\k21}Ha{\k55}ver 
+Comment: 1,0:00:30.71,0:00:32.27,Default,,0,0,0,karaoke,{\k21}Yeah {\k21}I {\k21}know {\k25}I’m {\k12}gon{\k17}na {\k25}be 
+Comment: 1,0:00:31.14,0:00:32.27,Default2,,0,0,0,karaoke,{\k21}Know {\k25}I’m {\k12}gon{\k17}na {\k25}be 
+Comment: 1,0:00:32.25,0:00:33.68,Default,,0,0,0,karaoke,{\k21}I’m {\k17}gon{\k21}na {\k21}be {\k12}the {\k38}man 
+Comment: 1,0:00:32.25,0:00:33.68,Default2,,0,0,0,karaoke,{\k21}I’m {\k17}gon{\k21}na {\k21}be {\k12}the {\k38}man 
+Comment: 1,0:00:33.67,0:00:35.65,Default,,0,0,0,karaoke,{\k25}Who’s {\k21}ha{\k8}ve{\k38}rin’ {\k21}to {\k72}you 
+Comment: 1,0:00:33.67,0:00:35.65,Default2,,0,0,0,karaoke,{\k25}Who’s {\k21}ha{\k8}ve{\k38}rin’ {\k21}to {\k72}you 
+Comment: 1,0:00:36.37,0:00:38.01,Default,,0,0,0,karaoke,{\k30}But {\k42}I {\k42}would {\k38}walk 
+Comment: 1,0:00:36.37,0:00:38.01,Default2,,0,0,0,karaoke,{\k25}But {\k47}I {\k42}would {\k38}walk 
+Comment: 1,0:00:38.00,0:00:39.81,Default,,0,0,0,karaoke,{\k47}Five {\k42}hun{\k47}dred {\k34}miles 
+Comment: 1,0:00:38.00,0:00:39.81,Default2,,0,0,0,karaoke,{\k47}Five {\k42}hun{\k47}dred {\k34}miles 
+Comment: 1,0:00:39.80,0:00:41.65,Default,,0,0,0,karaoke,{\k30}And {\k21}I{\k38}~ {\k47}would {\k38}walk 
+Comment: 1,0:00:39.80,0:00:41.65,Default2,,0,0,0,karaoke,{\k30}And {\k21}I{\k38}~ {\k47}would {\k38}walk 
+Comment: 1,0:00:41.64,0:00:43.45,Default,,0,0,0,karaoke,{\k42}Five {\k47}hun{\k47}dred {\k34}more 
+Comment: 1,0:00:41.64,0:00:43.45,Default2,,0,0,0,karaoke,{\k42}Five {\k47}hun{\k47}dred {\k34}more 
+Comment: 1,0:00:43.44,0:00:45.55,Default,,0,0,0,karaoke,{\k21}Just {\k25}to {\k42}be {\k47}the {\k64}man 
+Comment: 1,0:00:43.44,0:00:45.64,Default2,,0,0,0,karaoke,{\k21}Just {\k25}to {\k42}be {\k47}the {\k72}man 
+Comment: 1,0:00:45.58,0:00:48.00,Default,,0,0,0,karaoke,{\k12}Who {\k47}walked {\k47}a {\k42}thou{\k47}sand {\k34}miles 
+Comment: 1,0:00:45.71,0:00:48.00,Default2,,0,0,0,karaoke,{\k47}Walked {\k47}a {\k42}thou{\k47}sand {\k34}miles 
+Comment: 1,0:00:47.98,0:00:50.78,Default,,0,0,0,karaoke,{\k47}To {\k12}fa{\k30}~ll {\k47}down {\k42}at {\k47}your {\k42}door 
+Comment: 1,0:00:47.98,0:00:51.21,Default2,,0,0,0,karaoke,{\k47}To {\k42}fall {\k12}do{\k34}~wn {\k42}at {\k47}your {\k85}door 
+Comment: 1,0:00:50.72,0:00:51.98,Default,,0,0,0,karaoke,{\k12}When {\k21}I’m {\k25}wor{\k55}kin’ 
+Comment: 1,0:00:52.52,0:00:54.17,Default,,0,0,0,karaoke,{\k21}Yes {\k25}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k34}be 
+Comment: 1,0:00:52.52,0:00:54.17,Default2,,0,0,0,karaoke,{\k21}Yes {\k25}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k34}be 
+Comment: 1,0:00:54.15,0:00:55.54,Default,,0,0,0,karaoke,{\k21}I’m {\k8}gon{\k17}na {\k30}be {\k12}the {\k38}man 
+Comment: 1,0:00:54.15,0:00:55.54,Default2,,0,0,0,karaoke,{\k21}I’m {\k8}gon{\k17}na {\k30}be {\k12}the {\k38}man 
+Comment: 1,0:00:55.52,0:00:57.47,Default,,0,0,0,karaoke,{\k21}Who’s {\k17}wor{\k25}kin’ {\k21}hard {\k25}for {\k72}you 
+Comment: 1,0:00:55.52,0:00:57.47,Default2,,0,0,0,karaoke,{\k21}Who’s {\k17}wor{\k25}kin’ {\k21}hard {\k25}for {\k72}you 
+Comment: 1,0:00:57.84,0:00:59.27,Default,,0,0,0,karaoke,{\k21}And {\k17}when {\k21}the {\k12}mo{\k60}ney 
+Comment: 1,0:00:58.44,0:00:59.27,Default2,,0,0,0,karaoke,{\k12}Mo{\k60}ney 
+Comment: 1,0:00:59.77,0:01:01.45,Default,,0,0,0,karaoke,{\k25}Comes {\k25}in {\k17}for {\k12}the {\k34}work {\k25}I {\k17}do 
+Comment: 1,0:00:59.77,0:01:01.45,Default2,,0,0,0,karaoke,{\k25}Comes {\k25}in {\k17}for {\k12}the {\k34}work {\k25}I {\k17}do 
+Comment: 1,0:01:01.39,0:01:03.04,Default,,0,0,0,karaoke,{\k42}I’ll {\k25}pass {\k25}al{\k21}most {\k25}eve{\k12}ry 
+Comment: 1,0:01:01.39,0:01:03.04,Default2,,0,0,0,karaoke,{\k42}I’ll {\k25}pass {\k25}al{\k21}most {\k25}eve{\k12}ry 
+Comment: 1,0:01:03.02,0:01:04.71,Default,,0,0,0,karaoke,{\k8}Pen{\k17}ny {\k42}on {\k21}to {\k68}you 
+Comment: 1,0:01:03.02,0:01:04.71,Default2,,0,0,0,karaoke,{\k8}Pen{\k17}ny {\k42}on {\k21}to {\k68}you 
+Comment: 1,0:01:05.04,0:01:06.81,Default,,0,0,0,karaoke,{\k25}When {\k38}I {\k25}come {\k77}home 
+Comment: 1,0:01:06.15,0:01:07.58,Default2,,0,0,0,karaoke,{\k12}When {\k17}I {\k38}come {\k64}home 
+Comment: 1,0:01:07.18,0:01:08.78,Default,,0,0,0,karaoke,{\k17}Oh {\k21}I {\k21}know {\k21}I’m {\k12}gon{\k12}na {\k42}be 
+Comment: 1,0:01:07.57,0:01:08.78,Default2,,0,0,0,karaoke,{\k21}Know {\k21}I’m {\k12}gon{\k12}na {\k42}be 
+Comment: 1,0:01:08.72,0:01:10.11,Default,,0,0,0,karaoke,{\k17}I’m {\k12}gon{\k17}na {\k30}be {\k12}the {\k38}man 
+Comment: 1,0:01:08.72,0:01:10.11,Default2,,0,0,0,karaoke,{\k17}I’m {\k12}gon{\k17}na {\k30}be {\k12}the {\k38}man 
+Comment: 1,0:01:10.05,0:01:12.04,Default,,0,0,0,karaoke,{\k21}Who {\k21}comes {\k25}back {\k21}home {\k21}to {\k77}you 
+Comment: 1,0:01:10.05,0:01:12.04,Default2,,0,0,0,karaoke,{\k21}Who {\k21}comes {\k25}back {\k21}home {\k21}to {\k77}you 
+Comment: 1,0:01:12.32,0:01:14.18,Default,,0,0,0,karaoke,{\k25}And {\k12}if {\k34}I {\k21}gro{\k8}~{\k12}~w {\k60}old 
+Comment: 1,0:01:13.05,0:01:14.18,Default2,,0,0,0,karaoke,{\k21}Gro{\k8}~{\k12}~w {\k60}old 
+Comment: 1,0:01:14.42,0:01:16.02,Default,,0,0,0,karaoke,{\k17}Well {\k25}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k34}be 
+Comment: 1,0:01:14.85,0:01:16.02,Default2,,0,0,0,karaoke,{\k21}Know {\k21}I’m {\k12}gon{\k17}na {\k34}be 
+Comment: 1,0:01:15.97,0:01:17.35,Default,,0,0,0,karaoke,{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k38}man 
+Comment: 1,0:01:15.97,0:01:17.35,Default2,,0,0,0,karaoke,{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k38}man 
+Comment: 1,0:01:17.30,0:01:19.32,Default,,0,0,0,karaoke,{\k30}Who’s {\k12}grow{\k12}in’ {\k38}old {\k25}with {\k72}you 
+Comment: 1,0:01:17.30,0:01:19.32,Default2,,0,0,0,karaoke,{\k30}Who’s {\k12}grow{\k12}in’ {\k38}old {\k25}with {\k72}you 
+Comment: 1,0:01:20.08,0:01:21.68,Default,,0,0,0,karaoke,{\k25}But {\k42}I {\k42}would {\k38}walk 
+Comment: 1,0:01:20.08,0:01:21.68,Default2,,0,0,0,karaoke,{\k25}But {\k42}I {\k42}would {\k38}walk 
+Comment: 1,0:01:21.67,0:01:23.44,Default,,0,0,0,karaoke,{\k47}Five {\k42}hun{\k42}dred {\k34}miles 
+Comment: 1,0:01:21.67,0:01:23.48,Default2,,0,0,0,karaoke,{\k47}Five {\k42}hun{\k42}dred {\k38}miles 
+Comment: 1,0:01:23.42,0:01:25.32,Default,,0,0,0,karaoke,{\k25}And {\k25}I{\k42}~ {\k47}would {\k38}walk 
+Comment: 1,0:01:23.47,0:01:25.32,Default2,,0,0,0,karaoke,{\k25}And {\k25}I{\k38}~ {\k47}would {\k38}walk 
+Comment: 1,0:01:25.31,0:01:27.12,Default,,0,0,0,karaoke,{\k42}Five {\k47}hun{\k42}dred {\k38}more 
+Comment: 1,0:01:25.31,0:01:27.47,Default2,,0,0,0,karaoke,{\k42}Five {\k47}hun{\k42}dred {\k72}more 
+Comment: 1,0:01:27.11,0:01:29.14,Default,,0,0,0,karaoke,{\k21}Just {\k21}to {\k17}be{\k30}~ {\k47}the {\k55}man 
+Comment: 1,0:01:27.54,0:01:28.45,Default2,,0,0,0,karaoke,{\k81}Be 
+Comment: 1,0:01:28.48,0:01:29.35,Default2,,0,0,0,karaoke,{\k77}Man 
+Comment: 1,0:01:29.17,0:01:31.67,Default,,0,0,0,karaoke,{\k21}Who {\k47}walks {\k42}a {\k47}thou{\k42}sand {\k38}miles 
+Comment: 1,0:01:29.38,0:01:31.67,Default2,,0,0,0,karaoke,{\k47}Walks {\k42}a {\k47}thou{\k42}sand {\k38}miles 
+Comment: 1,0:01:31.65,0:01:34.41,Default,,0,0,0,karaoke,{\k42}To {\k12}fa{\k34}~ll {\k47}down {\k42}at {\k47}your {\k38}door 
+Comment: 1,0:01:31.65,0:01:34.84,Default2,,0,0,0,karaoke,{\k42}To {\k47}fall {\k47}down {\k42}at {\k47}your {\k81}door 
+Comment: 1,0:01:34.40,0:01:35.82,Default,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k68}da 
+Comment: 1,0:01:35.30,0:01:36.72,Default2,,0,0,0,karaoke,{\k25}Da {\k47}lat {\k60}da 
+Comment: 1,0:01:36.24,0:01:37.71,Default,,0,0,0,karaoke,{\k25}Da {\k42}lat {\k68}da 
+Comment: 1,0:01:37.14,0:01:38.52,Default2,,0,0,0,karaoke,{\k25}Da {\k42}lat {\k60}da 
+Comment: 1,0:01:38.04,0:01:38.74,Default,,0,0,0,karaoke,{\k21}La {\k25}da {\k12}lan 
+Comment: 1,0:01:38.51,0:01:39.25,Default2,,0,0,0,karaoke,{\k21}Lan {\k12}did{\k12}dle {\k17}an 
+Comment: 1,0:01:38.72,0:01:39.25,Default,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k17}an 
+Comment: 1,0:01:39.20,0:01:39.64,Default,,0,0,0,karaoke,{\k12}Did{\k8}dle {\k12}an 
+Comment: 1,0:01:39.20,0:01:39.64,Default2,,0,0,0,karaoke,{\k12}Did{\k8}dle {\k12}an 
+Comment: 1,0:01:39.62,0:01:41.27,Default,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k21}ah {\k21}da {\k85}da 
+Comment: 1,0:01:39.62,0:01:41.27,Default2,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k21}ah {\k21}da {\k85}da 
+Comment: 1,0:01:41.68,0:01:43.11,Default,,0,0,0,karaoke,{\k25}Da {\k42}lat {\k64}da 
+Comment: 1,0:01:42.58,0:01:44.01,Default2,,0,0,0,karaoke,{\k25}Da {\k42}lat {\k64}da 
+Comment: 1,0:01:43.52,0:01:45.00,Default,,0,0,0,karaoke,{\k25}Da {\k42}lat {\k68}da 
+Comment: 1,0:01:44.42,0:01:45.81,Default2,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k64}da 
+Comment: 1,0:01:45.07,0:01:46.02,Default,,0,0,0,karaoke,{\k25}Da {\k21}la {\k25}da {\k12}lum 
+Comment: 1,0:01:45.80,0:01:46.50,Default2,,0,0,0,karaoke,{\k21}Lum {\k12}did{\k8}dle {\k17}um 
+Comment: 1,0:01:46.01,0:01:46.50,Default,,0,0,0,karaoke,{\k12}Did{\k8}dle {\k17}um 
+Comment: 1,0:01:46.48,0:01:46.97,Default,,0,0,0,karaoke,{\k12}Did{\k8}dle {\k17}um 
+Comment: 1,0:01:46.48,0:01:46.97,Default2,,0,0,0,karaoke,{\k12}Did{\k8}dle {\k17}um 
+Comment: 1,0:01:46.91,0:01:50.09,Default,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k21}ah {\k21}da {\k240}da 
+Comment: 1,0:01:46.91,0:01:50.09,Default2,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k21}ah {\k21}da {\k240}da 
+Comment: 1,0:01:52.61,0:01:54.04,Default,,0,0,0,karaoke,{\k17}When {\k30}I’m {\k21}lone{\k64}ly 
+Comment: 1,0:01:54.45,0:01:56.01,Default,,0,0,0,karaoke,{\k17}Well {\k25}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k30}be 
+Comment: 1,0:01:54.45,0:01:56.01,Default2,,0,0,0,karaoke,{\k17}Well {\k25}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k30}be 
+Comment: 1,0:01:55.99,0:01:57.38,Default,,0,0,0,karaoke,{\k21}I’m {\k17}gon{\k17}na {\k21}be {\k12}the {\k38}man 
+Comment: 1,0:01:55.99,0:01:57.38,Default2,,0,0,0,karaoke,{\k21}I’m {\k17}gon{\k17}na {\k21}be {\k12}the {\k38}man 
+Comment: 1,0:01:57.37,0:01:59.39,Default,,0,0,0,karaoke,{\k21}Who’s {\k21}lone{\k21}ly {\k21}with{\k25}out {\k81}you 
+Comment: 1,0:01:57.37,0:01:59.39,Default2,,0,0,0,karaoke,{\k21}Who’s {\k21}lone{\k21}ly {\k21}with{\k25}out {\k81}you 
+Comment: 1,0:01:59.64,0:02:01.19,Default,,0,0,0,karaoke,{\k21}And {\k12}when {\k34}I’m {\k21}drea{\k55}min’ 
+Comment: 1,0:02:00.32,0:02:01.19,Default2,,0,0,0,karaoke,{\k21}Drea{\k55}min’ 
+Comment: 1,0:02:01.69,0:02:03.34,Default,,0,0,0,karaoke,{\k17}Well {\k25}I {\k21}know {\k25}I’m {\k12}gon{\k17}na {\k34}dream 
+Comment: 1,0:02:01.69,0:02:03.34,Default2,,0,0,0,karaoke,{\k17}Well {\k25}I {\k21}know {\k25}I’m {\k12}gon{\k17}na {\k34}dream 
+Comment: 1,0:02:03.28,0:02:04.54,Default,,0,0,0,karaoke,{\k21}I’m {\k8}gon{\k21}na {\k30}dream {\k12}a{\k21}bout 
+Comment: 1,0:02:03.28,0:02:04.54,Default2,,0,0,0,karaoke,{\k21}I’m {\k8}gon{\k21}na {\k30}dream {\k12}a{\k21}bout 
+Comment: 1,0:02:04.52,0:02:06.72,Default,,0,0,0,karaoke,{\k17}The {\k34}time {\k17}when {\k34}I’m {\k25}with {\k81}you 
+Comment: 1,0:02:04.52,0:02:06.72,Default2,,0,0,0,karaoke,{\k17}The {\k34}time {\k17}when {\k34}I’m {\k25}with {\k81}you 
+Comment: 1,0:02:06.92,0:02:08.52,Default,,0,0,0,karaoke,{\k21}When {\k47}I {\k21}go {\k60}out 
+Comment: 1,0:02:08.08,0:02:09.51,Default2,,0,0,0,karaoke,{\k12}When {\k21}I {\k34}go {\k64}out 
+Comment: 1,0:02:08.98,0:02:10.62,Default,,0,0,0,karaoke,{\k17}Well {\k30}I {\k17}know {\k25}I’m {\k12}gon{\k17}na {\k34}be 
+Comment: 1,0:02:09.88,0:02:10.62,Default2,,0,0,0,karaoke,{\k12}Gon{\k17}na {\k34}be 
+Comment: 1,0:02:10.61,0:02:11.95,Default,,0,0,0,karaoke,{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k17}the {\k30}man 
+Comment: 1,0:02:10.61,0:02:11.95,Default2,,0,0,0,karaoke,{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k17}the {\k30}man 
+Comment: 1,0:02:11.94,0:02:13.97,Default,,0,0,0,karaoke,{\k25}Who {\k21}goes {\k8}a{\k34}long {\k25}with {\k77}you 
+Comment: 1,0:02:11.94,0:02:13.97,Default2,,0,0,0,karaoke,{\k25}Who {\k21}goes {\k8}a{\k34}long {\k25}with {\k77}you 
+Comment: 1,0:02:14.17,0:02:16.11,Default,,0,0,0,karaoke,{\k25}And {\k8}when {\k38}I {\k21}come {\k25}ho{\k64}~me 
+Comment: 1,0:02:15.37,0:02:16.71,Default2,,0,0,0,karaoke,{\k12}When {\k25}I {\k30}come {\k55}home 
+Comment: 1,0:02:16.31,0:02:17.87,Default,,0,0,0,karaoke,{\k17}Yes {\k21}I {\k21}know {\k25}I’m {\k12}gon{\k17}na {\k30}be 
+Comment: 1,0:02:16.70,0:02:17.87,Default2,,0,0,0,karaoke,{\k21}Know {\k25}I’m {\k12}gon{\k17}na {\k30}be 
+Comment: 1,0:02:17.85,0:02:19.20,Default,,0,0,0,karaoke,{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k34}man 
+Comment: 1,0:02:17.85,0:02:19.41,Default2,,0,0,0,karaoke,{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k55}man 
+Comment: 1,0:02:19.18,0:02:21.25,Default,,0,0,0,karaoke,{\k21}Who {\k25}comes {\k25}back {\k21}home {\k21}with {\k81}you 
+Comment: 1,0:02:19.40,0:02:21.81,Default2,,0,0,0,karaoke,{\k25}Comes {\k25}back {\k21}home {\k21}with {\k137}you 
+Comment: 1,0:02:21.50,0:02:22.92,Default,,0,0,0,karaoke,{\k21}I’m {\k21}gon{\k25}na {\k17}be {\k12}the {\k34}man 
+Comment: 1,0:02:22.87,0:02:24.60,Default,,0,0,0,karaoke,{\k25}Who’s {\k8}co{\k21}min’ {\k8}ho{\k98}~me 
+Comment: 1,0:02:23.42,0:02:26.22,Default2,,0,0,0,karaoke,{\k115}Home {\k30}with {\k124}you 
+Comment: 1,0:02:24.58,0:02:26.22,Default,,0,0,0,karaoke,{\k30}With {\k124}you 
+Comment: 1,0:02:28.35,0:02:29.91,Default,,0,0,0,karaoke,{\k21}But {\k42}I {\k47}would {\k34}walk 
+Comment: 1,0:02:28.35,0:02:29.91,Default2,,0,0,0,karaoke,{\k21}But {\k42}I {\k47}would {\k34}walk 
+Comment: 1,0:02:29.90,0:02:31.75,Default,,0,0,0,karaoke,{\k47}Five {\k42}hun{\k47}dred {\k38}miles 
+Comment: 1,0:02:29.90,0:02:31.75,Default2,,0,0,0,karaoke,{\k47}Five {\k42}hun{\k47}dred {\k38}miles 
+Comment: 1,0:02:31.74,0:02:33.55,Default,,0,0,0,karaoke,{\k21}And {\k25}I{\k42}~ {\k47}would {\k34}walk 
+Comment: 1,0:02:31.74,0:02:33.55,Default2,,0,0,0,karaoke,{\k21}And {\k25}I{\k42}~ {\k47}would {\k34}walk 
+Comment: 1,0:02:33.54,0:02:35.40,Default,,0,0,0,karaoke,{\k47}Five {\k42}hun{\k47}dred {\k38}more 
+Comment: 1,0:02:33.54,0:02:35.78,Default2,,0,0,0,karaoke,{\k47}Five {\k42}hun{\k47}dred {\k77}more 
+Comment: 1,0:02:35.38,0:02:37.41,Default,,0,0,0,karaoke,{\k25}Just {\k21}to {\k42}be {\k42}the {\k60}man 
+Comment: 1,0:02:35.85,0:02:37.58,Default2,,0,0,0,karaoke,{\k42}Be {\k42}the {\k77}man 
+Comment: 1,0:02:37.44,0:02:39.90,Default,,0,0,0,karaoke,{\k21}Who {\k42}walked {\k47}a {\k42}thou{\k47}sand {\k34}miles 
+Comment: 1,0:02:37.65,0:02:39.90,Default2,,0,0,0,karaoke,{\k42}Walked {\k47}a {\k42}thou{\k47}sand {\k34}miles 
+Comment: 1,0:02:39.88,0:02:42.68,Default,,0,0,0,karaoke,{\k47}To {\k42}fall {\k47}down {\k42}at {\k47}your {\k42}door 
+Comment: 1,0:02:39.88,0:02:42.98,Default2,,0,0,0,karaoke,{\k47}To {\k42}fall {\k47}down {\k42}at {\k47}your {\k72}door 
+Comment: 1,0:02:42.67,0:02:44.05,Default,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k64}da 
+Comment: 1,0:02:43.57,0:02:44.91,Default2,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k60}da 
+Comment: 1,0:02:44.47,0:02:45.90,Default,,0,0,0,karaoke,{\k25}Da {\k42}lat {\k64}da 
+Comment: 1,0:02:45.37,0:02:46.75,Default2,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k64}da 
+Comment: 1,0:02:46.10,0:02:47.01,Default,,0,0,0,karaoke,{\k25}Da {\k17}la {\k21}da {\k17}lan 
+Comment: 1,0:02:46.74,0:02:47.44,Default2,,0,0,0,karaoke,{\k21}Lan {\k12}did{\k8}dle {\k17}an 
+Comment: 1,0:02:46.95,0:02:47.44,Default,,0,0,0,karaoke,{\k12}Did{\k8}dle {\k17}an 
+Comment: 1,0:02:47.38,0:02:47.87,Default,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k12}an 
+Comment: 1,0:02:47.38,0:02:47.87,Default2,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k12}an 
+Comment: 1,0:02:47.85,0:02:49.62,Default,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k17}ah {\k25}da {\k98}da 
+Comment: 1,0:02:47.85,0:02:49.62,Default2,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k17}ah {\k25}da {\k98}da 
+Comment: 1,0:02:49.91,0:02:51.30,Default,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k64}da 
+Comment: 1,0:02:50.85,0:02:52.20,Default2,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k60}da 
+Comment: 1,0:02:51.80,0:02:53.22,Default,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k68}da 
+Comment: 1,0:02:52.65,0:02:54.04,Default2,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k64}da 
+Comment: 1,0:02:53.30,0:02:54.25,Default,,0,0,0,karaoke,{\k25}Da {\k21}la {\k25}da {\k12}lum 
+Comment: 1,0:02:54.02,0:02:54.68,Default2,,0,0,0,karaoke,{\k21}Lum {\k8}did{\k12}dle {\k12}um 
+Comment: 1,0:02:54.24,0:02:54.68,Default,,0,0,0,karaoke,{\k8}Did{\k12}dle {\k12}um 
+Comment: 1,0:02:54.67,0:02:55.15,Default,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k12}um 
+Comment: 1,0:02:54.67,0:02:55.15,Default2,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k12}um 
+Comment: 1,0:02:55.14,0:02:56.87,Default,,0,0,0,karaoke,{\k12}Did{\k8}dle {\k21}ah {\k25}da {\k94}da 
+Comment: 1,0:02:55.14,0:02:56.87,Default2,,0,0,0,karaoke,{\k12}Did{\k8}dle {\k21}ah {\k25}da {\k94}da 
+Comment: 1,0:02:57.24,0:02:58.58,Default,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k60}da 
+Comment: 1,0:02:58.14,0:02:59.48,Default2,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k60}da 
+Comment: 1,0:02:59.04,0:03:00.42,Default,,0,0,0,karaoke,{\k25}Da {\k42}lat {\k60}da 
+Comment: 1,0:02:59.94,0:03:01.32,Default2,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k64}da 
+Comment: 1,0:03:00.62,0:03:01.58,Default,,0,0,0,karaoke,{\k25}Da {\k21}la {\k21}da {\k17}lan 
+Comment: 1,0:03:01.31,0:03:02.01,Default2,,0,0,0,karaoke,{\k21}Lan {\k12}did{\k8}dle {\k17}an 
+Comment: 1,0:03:01.52,0:03:02.01,Default,,0,0,0,karaoke,{\k12}Did{\k8}dle {\k17}an 
+Comment: 1,0:03:01.95,0:03:02.44,Default,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k12}an 
+Comment: 1,0:03:01.95,0:03:02.44,Default2,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k12}an 
+Comment: 1,0:03:02.42,0:03:04.20,Default,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k17}ah {\k25}da {\k98}da 
+Comment: 1,0:03:02.42,0:03:04.20,Default2,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k17}ah {\k25}da {\k98}da 
+Comment: 1,0:03:04.48,0:03:05.87,Default,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k64}da 
+Comment: 1,0:03:05.42,0:03:06.77,Default2,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k60}da 
+Comment: 1,0:03:06.07,0:03:07.84,Default,,0,0,0,karaoke,{\k30}Da {\k25}da {\k38}lat {\k72}da 
+Comment: 1,0:03:07.22,0:03:08.61,Default2,,0,0,0,karaoke,{\k25}Da {\k38}lat {\k64}da 
+Comment: 1,0:03:07.91,0:03:08.82,Default,,0,0,0,karaoke,{\k21}Da {\k21}la {\k25}da {\k12}lum 
+Comment: 1,0:03:08.60,0:03:09.25,Default2,,0,0,0,karaoke,{\k21}Lum {\k8}did{\k12}dle {\k12}um 
+Comment: 1,0:03:08.81,0:03:09.25,Default,,0,0,0,karaoke,{\k8}Did{\k12}dle {\k12}um 
+Comment: 1,0:03:09.24,0:03:09.72,Default,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k12}um 
+Comment: 1,0:03:09.24,0:03:09.72,Default2,,0,0,0,karaoke,{\k12}Did{\k12}dle {\k12}um 
+Comment: 1,0:03:09.71,0:03:11.44,Default,,0,0,0,karaoke,{\k12}Did{\k8}dle {\k21}ah {\k25}da {\k94}da 
+Comment: 1,0:03:09.71,0:03:11.44,Default2,,0,0,0,karaoke,{\k12}Did{\k8}dle {\k21}ah {\k25}da {\k94}da 
+Comment: 1,0:03:11.98,0:03:13.62,Default2,,0,0,0,karaoke,{\k25}And {\k42}I {\k47}would {\k38}walk 
+Comment: 1,0:03:12.02,0:03:13.62,Default,,0,0,0,karaoke,{\k25}And {\k42}I {\k47}would {\k34}walk 
+Comment: 1,0:03:13.61,0:03:15.42,Default,,0,0,0,karaoke,{\k42}Five {\k47}hun{\k42}dred {\k38}miles 
+Comment: 1,0:03:13.61,0:03:14.44,Default2,,0,0,0,karaoke,{\k72}Five 
+Comment: 1,0:03:14.51,0:03:15.34,Default2,,0,0,0,karaoke,{\k72}-Dred 
+Comment: 1,0:03:15.41,0:03:17.22,Default,,0,0,0,karaoke,{\k21}And {\k25}I{\k42}~ {\k42}would {\k38}walk 
+Comment: 1,0:03:15.41,0:03:17.22,Default2,,0,0,0,karaoke,{\k21}And {\k25}I{\k42}~ {\k42}would {\k38}walk 
+Comment: 1,0:03:17.21,0:03:19.02,Default,,0,0,0,karaoke,{\k42}Five {\k47}hun{\k42}dred {\k38}more 
+Comment: 1,0:03:17.21,0:03:18.04,Default2,,0,0,0,karaoke,{\k72}Five 
+Comment: 1,0:03:18.11,0:03:18.94,Default2,,0,0,0,karaoke,{\k72}-Dred 
+Comment: 1,0:03:19.01,0:03:21.08,Default,,0,0,0,karaoke,{\k25}Just {\k21}to {\k21}be{\k21}~ {\k51}the {\k55}man 
+Comment: 1,0:03:19.01,0:03:19.88,Default2,,0,0,0,karaoke,{\k25}Just {\k51}to 
+Comment: 1,0:03:19.95,0:03:20.78,Default2,,0,0,0,karaoke,{\k72}The 
+Comment: 1,0:03:20.85,0:03:21.68,Default2,,0,0,0,karaoke,{\k72}Who 
+Comment: 1,0:03:21.11,0:03:23.57,Default,,0,0,0,karaoke,{\k21}Who {\k42}walked {\k47}a {\k42}thou{\k47}sand {\k34}miles 
+Comment: 1,0:03:21.75,0:03:22.58,Default2,,0,0,0,karaoke,{\k72}A 
+Comment: 1,0:03:22.65,0:03:23.52,Default2,,0,0,0,karaoke,{\k77}-Sand 
+Comment: 1,0:03:23.55,0:03:27.51,Default,,0,0,0,karaoke,{\k47}To {\k42}fall {\k47}down {\k42}at {\k47}your {\k47}doo{\k47}~{\k64}~r 
+Comment: 1,0:03:23.60,0:03:24.42,Default2,,0,0,0,karaoke,{\k72}To 
+Comment: 1,0:03:24.50,0:03:25.28,Default2,,0,0,0,karaoke,{\k68}Down 
+Comment: 1,0:03:25.35,0:03:27.51,Default2,,0,0,0,karaoke,{\k47}Your {\k47}doo{\k111}~r 
+Dialogue: 1,0:00:06.20,0:00:08.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}When {\k30}I {\k21}wake {\k55}up 
+Dialogue: 1,0:00:08.00,0:00:10.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Well {\k25}I {\k21}know {\k25}I’m {\k12}gon{\k12}na {\k34}be 
+Dialogue: 1,0:00:09.54,0:00:11.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k12}gon{\k17}na {\k30}be {\k12}the {\k34}man 
+Dialogue: 1,0:00:10.95,0:00:13.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who {\k21}wakes {\k21}up {\k21}next {\k25}to {\k81}you 
+Dialogue: 1,0:00:13.44,0:00:15.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}When {\k34}I {\k21}go {\k51}out 
+Dialogue: 1,0:00:15.24,0:00:17.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Yeah {\k25}I {\k21}know {\k25}I’m {\k12}gon{\k12}na {\k34}be 
+Dialogue: 1,0:00:16.87,0:00:19.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k34}man 
+Dialogue: 1,0:00:18.20,0:00:21.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who {\k21}goes {\k12}a{\k38}long {\k21}with {\k81}you 
+Dialogue: 1,0:00:20.77,0:00:22.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If {\k30}I {\k21}get {\k55}drunk 
+Dialogue: 1,0:00:21.20,0:00:22.97,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Get {\k55}drunk 
+Dialogue: 1,0:00:22.57,0:00:25.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Well {\k21}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k30}be 
+Dialogue: 1,0:00:23.00,0:00:25.02,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Know {\k21}I’m {\k12}gon{\k17}na {\k30}be 
+Dialogue: 1,0:00:24.11,0:00:26.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k34}man 
+Dialogue: 1,0:00:24.11,0:00:26.57,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k55}man 
+Dialogue: 1,0:00:25.44,0:00:28.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who {\k21}gets {\k25}drunk {\k21}next {\k21}to {\k72}you 
+Dialogue: 1,0:00:25.70,0:00:28.32,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Gets {\k25}drunk {\k42}next {\k72}you 
+Dialogue: 1,0:00:27.80,0:00:30.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k8}if {\k38}I {\k21}ha{\k55}ver 
+Dialogue: 1,0:00:28.44,0:00:30.21,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ha{\k55}ver 
+Dialogue: 1,0:00:29.81,0:00:32.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Yeah {\k21}I {\k21}know {\k25}I’m {\k12}gon{\k17}na {\k25}be 
+Dialogue: 1,0:00:30.24,0:00:32.27,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Know {\k25}I’m {\k12}gon{\k17}na {\k25}be 
+Dialogue: 1,0:00:31.35,0:00:33.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k17}gon{\k21}na {\k21}be {\k12}the {\k38}man 
+Dialogue: 1,0:00:31.35,0:00:33.68,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k17}gon{\k21}na {\k21}be {\k12}the {\k38}man 
+Dialogue: 1,0:00:32.77,0:00:35.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who’s {\k21}ha{\k8}ve{\k38}rin’ {\k21}to {\k72}you 
+Dialogue: 1,0:00:32.77,0:00:35.65,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who’s {\k21}ha{\k8}ve{\k38}rin’ {\k21}to {\k72}you 
+Dialogue: 1,0:00:35.47,0:00:38.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}But {\k42}I {\k42}would {\k38}walk 
+Dialogue: 1,0:00:35.47,0:00:38.01,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k47}I {\k42}would {\k38}walk 
+Dialogue: 1,0:00:37.10,0:00:39.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Five {\k42}hun{\k47}dred {\k34}miles 
+Dialogue: 1,0:00:37.10,0:00:39.81,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Five {\k42}hun{\k47}dred {\k34}miles 
+Dialogue: 1,0:00:38.90,0:00:41.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k21}I{\k38}~ {\k47}would {\k38}walk 
+Dialogue: 1,0:00:38.90,0:00:41.65,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k21}I{\k38}~ {\k47}would {\k38}walk 
+Dialogue: 1,0:00:40.74,0:00:43.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Five {\k47}hun{\k47}dred {\k34}more 
+Dialogue: 1,0:00:40.74,0:00:43.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Five {\k47}hun{\k47}dred {\k34}more 
+Dialogue: 1,0:00:42.54,0:00:45.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Just {\k25}to {\k42}be {\k47}the {\k64}man 
+Dialogue: 1,0:00:42.54,0:00:45.64,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Just {\k25}to {\k42}be {\k47}the {\k72}man 
+Dialogue: 1,0:00:44.68,0:00:48.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Who {\k47}walked {\k47}a {\k42}thou{\k47}sand {\k34}miles 
+Dialogue: 1,0:00:44.81,0:00:48.00,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Walked {\k47}a {\k42}thou{\k47}sand {\k34}miles 
+Dialogue: 1,0:00:47.08,0:00:50.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}To {\k12}fa{\k30}~ll {\k47}down {\k42}at {\k47}your {\k42}door 
+Dialogue: 1,0:00:47.08,0:00:51.21,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k47}To {\k42}fall {\k12}do{\k34}~wn {\k42}at {\k47}your {\k85}door 
+Dialogue: 1,0:00:49.82,0:00:51.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}When {\k21}I’m {\k25}wor{\k55}kin’ 
+Dialogue: 1,0:00:51.62,0:00:54.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Yes {\k25}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k34}be 
+Dialogue: 1,0:00:51.62,0:00:54.17,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Yes {\k25}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k34}be 
+Dialogue: 1,0:00:53.25,0:00:55.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k8}gon{\k17}na {\k30}be {\k12}the {\k38}man 
+Dialogue: 1,0:00:53.25,0:00:55.54,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k8}gon{\k17}na {\k30}be {\k12}the {\k38}man 
+Dialogue: 1,0:00:54.62,0:00:57.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who’s {\k17}wor{\k25}kin’ {\k21}hard {\k25}for {\k72}you 
+Dialogue: 1,0:00:54.62,0:00:57.47,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who’s {\k17}wor{\k25}kin’ {\k21}hard {\k25}for {\k72}you 
+Dialogue: 1,0:00:56.94,0:00:59.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k17}when {\k21}the {\k12}mo{\k60}ney 
+Dialogue: 1,0:00:57.54,0:00:59.27,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Mo{\k60}ney 
+Dialogue: 1,0:00:58.87,0:01:01.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Comes {\k25}in {\k17}for {\k12}the {\k34}work {\k25}I {\k17}do 
+Dialogue: 1,0:00:58.87,0:01:01.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Comes {\k25}in {\k17}for {\k12}the {\k34}work {\k25}I {\k17}do 
+Dialogue: 1,0:01:00.49,0:01:03.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I’ll {\k25}pass {\k25}al{\k21}most {\k25}eve{\k12}ry 
+Dialogue: 1,0:01:00.49,0:01:03.04,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I’ll {\k25}pass {\k25}al{\k21}most {\k25}eve{\k12}ry 
+Dialogue: 1,0:01:02.12,0:01:04.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}Pen{\k17}ny {\k42}on {\k21}to {\k68}you 
+Dialogue: 1,0:01:02.12,0:01:04.71,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k8}Pen{\k17}ny {\k42}on {\k21}to {\k68}you 
+Dialogue: 1,0:01:04.14,0:01:06.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}When {\k38}I {\k25}come {\k77}home 
+Dialogue: 1,0:01:05.25,0:01:07.58,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}When {\k17}I {\k38}come {\k64}home 
+Dialogue: 1,0:01:06.28,0:01:08.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Oh {\k21}I {\k21}know {\k21}I’m {\k12}gon{\k12}na {\k42}be 
+Dialogue: 1,0:01:06.67,0:01:08.78,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Know {\k21}I’m {\k12}gon{\k12}na {\k42}be 
+Dialogue: 1,0:01:07.82,0:01:10.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m {\k12}gon{\k17}na {\k30}be {\k12}the {\k38}man 
+Dialogue: 1,0:01:07.82,0:01:10.11,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m {\k12}gon{\k17}na {\k30}be {\k12}the {\k38}man 
+Dialogue: 1,0:01:09.15,0:01:12.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who {\k21}comes {\k25}back {\k21}home {\k21}to {\k77}you 
+Dialogue: 1,0:01:09.15,0:01:12.04,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who {\k21}comes {\k25}back {\k21}home {\k21}to {\k77}you 
+Dialogue: 1,0:01:11.42,0:01:14.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k12}if {\k34}I {\k21}gro{\k8}~{\k12}~w {\k60}old 
+Dialogue: 1,0:01:12.15,0:01:14.18,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Gro{\k8}~{\k12}~w {\k60}old 
+Dialogue: 1,0:01:13.52,0:01:16.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Well {\k25}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k34}be 
+Dialogue: 1,0:01:13.95,0:01:16.02,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Know {\k21}I’m {\k12}gon{\k17}na {\k34}be 
+Dialogue: 1,0:01:15.07,0:01:17.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k38}man 
+Dialogue: 1,0:01:15.07,0:01:17.35,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k38}man 
+Dialogue: 1,0:01:16.40,0:01:19.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Who’s {\k12}grow{\k12}in’ {\k38}old {\k25}with {\k72}you 
+Dialogue: 1,0:01:16.40,0:01:19.32,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Who’s {\k12}grow{\k12}in’ {\k38}old {\k25}with {\k72}you 
+Dialogue: 1,0:01:19.18,0:01:21.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k42}I {\k42}would {\k38}walk 
+Dialogue: 1,0:01:19.18,0:01:21.68,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k42}I {\k42}would {\k38}walk 
+Dialogue: 1,0:01:20.77,0:01:23.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Five {\k42}hun{\k42}dred {\k34}miles 
+Dialogue: 1,0:01:20.77,0:01:23.48,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Five {\k42}hun{\k42}dred {\k38}miles 
+Dialogue: 1,0:01:22.52,0:01:25.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}I{\k42}~ {\k47}would {\k38}walk 
+Dialogue: 1,0:01:22.57,0:01:25.32,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}I{\k38}~ {\k47}would {\k38}walk 
+Dialogue: 1,0:01:24.41,0:01:27.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Five {\k47}hun{\k42}dred {\k38}more 
+Dialogue: 1,0:01:24.41,0:01:27.47,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Five {\k47}hun{\k42}dred {\k72}more 
+Dialogue: 1,0:01:26.21,0:01:29.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Just {\k21}to {\k17}be{\k30}~ {\k47}the {\k55}man 
+Dialogue: 1,0:01:26.64,0:01:28.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k81}Be 
+Dialogue: 1,0:01:27.58,0:01:29.35,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k77}Man 
+Dialogue: 1,0:01:28.27,0:01:31.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who {\k47}walks {\k42}a {\k47}thou{\k42}sand {\k38}miles 
+Dialogue: 1,0:01:28.48,0:01:31.67,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Walks {\k42}a {\k47}thou{\k42}sand {\k38}miles 
+Dialogue: 1,0:01:30.75,0:01:34.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}To {\k12}fa{\k34}~ll {\k47}down {\k42}at {\k47}your {\k38}door 
+Dialogue: 1,0:01:30.75,0:01:34.84,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}To {\k47}fall {\k47}down {\k42}at {\k47}your {\k81}door 
+Dialogue: 1,0:01:33.50,0:01:35.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k68}da 
+Dialogue: 1,0:01:34.40,0:01:36.72,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k47}lat {\k60}da 
+Dialogue: 1,0:01:35.34,0:01:37.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k42}lat {\k68}da 
+Dialogue: 1,0:01:36.24,0:01:38.52,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k42}lat {\k60}da 
+Dialogue: 1,0:01:37.14,0:01:38.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}La {\k25}da {\k12}lan 
+Dialogue: 1,0:01:37.61,0:01:39.25,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Lan {\k12}did{\k12}dle {\k17}an 
+Dialogue: 1,0:01:37.82,0:01:39.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k17}an 
+Dialogue: 1,0:01:38.30,0:01:39.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k8}dle {\k12}an 
+Dialogue: 1,0:01:38.30,0:01:39.64,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k8}dle {\k12}an 
+Dialogue: 1,0:01:38.72,0:01:41.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k21}ah {\k21}da {\k85}da 
+Dialogue: 1,0:01:38.72,0:01:41.27,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k21}ah {\k21}da {\k85}da 
+Dialogue: 1,0:01:40.78,0:01:43.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k42}lat {\k64}da 
+Dialogue: 1,0:01:41.68,0:01:44.01,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k42}lat {\k64}da 
+Dialogue: 1,0:01:42.62,0:01:45.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k42}lat {\k68}da 
+Dialogue: 1,0:01:43.52,0:01:45.81,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k64}da 
+Dialogue: 1,0:01:44.17,0:01:46.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k21}la {\k25}da {\k12}lum 
+Dialogue: 1,0:01:44.90,0:01:46.50,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Lum {\k12}did{\k8}dle {\k17}um 
+Dialogue: 1,0:01:45.11,0:01:46.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k8}dle {\k17}um 
+Dialogue: 1,0:01:45.58,0:01:46.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k8}dle {\k17}um 
+Dialogue: 1,0:01:45.58,0:01:46.97,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k8}dle {\k17}um 
+Dialogue: 1,0:01:46.01,0:01:50.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k21}ah {\k21}da {\k240}da 
+Dialogue: 1,0:01:46.01,0:01:50.09,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k21}ah {\k21}da {\k240}da 
+Dialogue: 1,0:01:51.71,0:01:54.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k30}I’m {\k21}lone{\k64}ly 
+Dialogue: 1,0:01:53.55,0:01:56.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Well {\k25}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k30}be 
+Dialogue: 1,0:01:53.55,0:01:56.01,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Well {\k25}I {\k21}know {\k21}I’m {\k12}gon{\k17}na {\k30}be 
+Dialogue: 1,0:01:55.09,0:01:57.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k17}gon{\k17}na {\k21}be {\k12}the {\k38}man 
+Dialogue: 1,0:01:55.09,0:01:57.38,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k17}gon{\k17}na {\k21}be {\k12}the {\k38}man 
+Dialogue: 1,0:01:56.47,0:01:59.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who’s {\k21}lone{\k21}ly {\k21}with{\k25}out {\k81}you 
+Dialogue: 1,0:01:56.47,0:01:59.39,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who’s {\k21}lone{\k21}ly {\k21}with{\k25}out {\k81}you 
+Dialogue: 1,0:01:58.74,0:02:01.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k12}when {\k34}I’m {\k21}drea{\k55}min’ 
+Dialogue: 1,0:01:59.42,0:02:01.19,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Drea{\k55}min’ 
+Dialogue: 1,0:02:00.79,0:02:03.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Well {\k25}I {\k21}know {\k25}I’m {\k12}gon{\k17}na {\k34}dream 
+Dialogue: 1,0:02:00.79,0:02:03.34,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Well {\k25}I {\k21}know {\k25}I’m {\k12}gon{\k17}na {\k34}dream 
+Dialogue: 1,0:02:02.38,0:02:04.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k8}gon{\k21}na {\k30}dream {\k12}a{\k21}bout 
+Dialogue: 1,0:02:02.38,0:02:04.54,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k8}gon{\k21}na {\k30}dream {\k12}a{\k21}bout 
+Dialogue: 1,0:02:03.62,0:02:06.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The {\k34}time {\k17}when {\k34}I’m {\k25}with {\k81}you 
+Dialogue: 1,0:02:03.62,0:02:06.72,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The {\k34}time {\k17}when {\k34}I’m {\k25}with {\k81}you 
+Dialogue: 1,0:02:06.02,0:02:08.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}When {\k47}I {\k21}go {\k60}out 
+Dialogue: 1,0:02:07.18,0:02:09.51,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}When {\k21}I {\k34}go {\k64}out 
+Dialogue: 1,0:02:08.08,0:02:10.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Well {\k30}I {\k17}know {\k25}I’m {\k12}gon{\k17}na {\k34}be 
+Dialogue: 1,0:02:08.98,0:02:10.62,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k17}na {\k34}be 
+Dialogue: 1,0:02:09.71,0:02:11.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k17}the {\k30}man 
+Dialogue: 1,0:02:09.71,0:02:11.95,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k17}the {\k30}man 
+Dialogue: 1,0:02:11.04,0:02:13.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who {\k21}goes {\k8}a{\k34}long {\k25}with {\k77}you 
+Dialogue: 1,0:02:11.04,0:02:13.97,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who {\k21}goes {\k8}a{\k34}long {\k25}with {\k77}you 
+Dialogue: 1,0:02:13.27,0:02:16.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k8}when {\k38}I {\k21}come {\k25}ho{\k64}~me 
+Dialogue: 1,0:02:14.47,0:02:16.71,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}When {\k25}I {\k30}come {\k55}home 
+Dialogue: 1,0:02:15.41,0:02:17.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Yes {\k21}I {\k21}know {\k25}I’m {\k12}gon{\k17}na {\k30}be 
+Dialogue: 1,0:02:15.80,0:02:17.87,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Know {\k25}I’m {\k12}gon{\k17}na {\k30}be 
+Dialogue: 1,0:02:16.95,0:02:19.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k34}man 
+Dialogue: 1,0:02:16.95,0:02:19.41,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k12}gon{\k17}na {\k25}be {\k12}the {\k55}man 
+Dialogue: 1,0:02:18.28,0:02:21.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who {\k25}comes {\k25}back {\k21}home {\k21}with {\k81}you 
+Dialogue: 1,0:02:18.50,0:02:21.81,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Comes {\k25}back {\k21}home {\k21}with {\k137}you 
+Dialogue: 1,0:02:20.60,0:02:22.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k21}gon{\k25}na {\k17}be {\k12}the {\k34}man 
+Dialogue: 1,0:02:21.97,0:02:24.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who’s {\k8}co{\k21}min’ {\k8}ho{\k98}~me 
+Dialogue: 1,0:02:22.52,0:02:26.22,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k115}Home {\k30}with {\k124}you 
+Dialogue: 1,0:02:23.68,0:02:26.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}With {\k124}you 
+Dialogue: 1,0:02:27.45,0:02:29.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k42}I {\k47}would {\k34}walk 
+Dialogue: 1,0:02:27.45,0:02:29.91,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k42}I {\k47}would {\k34}walk 
+Dialogue: 1,0:02:29.00,0:02:31.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Five {\k42}hun{\k47}dred {\k38}miles 
+Dialogue: 1,0:02:29.00,0:02:31.75,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Five {\k42}hun{\k47}dred {\k38}miles 
+Dialogue: 1,0:02:30.84,0:02:33.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k25}I{\k42}~ {\k47}would {\k34}walk 
+Dialogue: 1,0:02:30.84,0:02:33.55,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k25}I{\k42}~ {\k47}would {\k34}walk 
+Dialogue: 1,0:02:32.64,0:02:35.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Five {\k42}hun{\k47}dred {\k38}more 
+Dialogue: 1,0:02:32.64,0:02:35.78,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Five {\k42}hun{\k47}dred {\k77}more 
+Dialogue: 1,0:02:34.48,0:02:37.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Just {\k21}to {\k42}be {\k42}the {\k60}man 
+Dialogue: 1,0:02:34.95,0:02:37.58,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Be {\k42}the {\k77}man 
+Dialogue: 1,0:02:36.54,0:02:39.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who {\k42}walked {\k47}a {\k42}thou{\k47}sand {\k34}miles 
+Dialogue: 1,0:02:36.75,0:02:39.90,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Walked {\k47}a {\k42}thou{\k47}sand {\k34}miles 
+Dialogue: 1,0:02:38.98,0:02:42.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}To {\k42}fall {\k47}down {\k42}at {\k47}your {\k42}door 
+Dialogue: 1,0:02:38.98,0:02:42.98,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k47}To {\k42}fall {\k47}down {\k42}at {\k47}your {\k72}door 
+Dialogue: 1,0:02:41.77,0:02:44.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k64}da 
+Dialogue: 1,0:02:42.67,0:02:44.91,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k60}da 
+Dialogue: 1,0:02:43.57,0:02:45.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k42}lat {\k64}da 
+Dialogue: 1,0:02:44.47,0:02:46.75,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k64}da 
+Dialogue: 1,0:02:45.20,0:02:47.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k17}la {\k21}da {\k17}lan 
+Dialogue: 1,0:02:45.84,0:02:47.44,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Lan {\k12}did{\k8}dle {\k17}an 
+Dialogue: 1,0:02:46.05,0:02:47.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k8}dle {\k17}an 
+Dialogue: 1,0:02:46.48,0:02:47.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k12}an 
+Dialogue: 1,0:02:46.48,0:02:47.87,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k12}an 
+Dialogue: 1,0:02:46.95,0:02:49.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k17}ah {\k25}da {\k98}da 
+Dialogue: 1,0:02:46.95,0:02:49.62,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k17}ah {\k25}da {\k98}da 
+Dialogue: 1,0:02:49.01,0:02:51.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k64}da 
+Dialogue: 1,0:02:49.95,0:02:52.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k60}da 
+Dialogue: 1,0:02:50.90,0:02:53.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k68}da 
+Dialogue: 1,0:02:51.75,0:02:54.04,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k64}da 
+Dialogue: 1,0:02:52.40,0:02:54.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k21}la {\k25}da {\k12}lum 
+Dialogue: 1,0:02:53.12,0:02:54.68,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Lum {\k8}did{\k12}dle {\k12}um 
+Dialogue: 1,0:02:53.34,0:02:54.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}Did{\k12}dle {\k12}um 
+Dialogue: 1,0:02:53.77,0:02:55.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k12}um 
+Dialogue: 1,0:02:53.77,0:02:55.15,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k12}um 
+Dialogue: 1,0:02:54.24,0:02:56.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k8}dle {\k21}ah {\k25}da {\k94}da 
+Dialogue: 1,0:02:54.24,0:02:56.87,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k8}dle {\k21}ah {\k25}da {\k94}da 
+Dialogue: 1,0:02:56.34,0:02:58.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k60}da 
+Dialogue: 1,0:02:57.24,0:02:59.48,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k60}da 
+Dialogue: 1,0:02:58.14,0:03:00.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k42}lat {\k60}da 
+Dialogue: 1,0:02:59.04,0:03:01.32,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k64}da 
+Dialogue: 1,0:02:59.72,0:03:01.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k21}la {\k21}da {\k17}lan 
+Dialogue: 1,0:03:00.41,0:03:02.01,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Lan {\k12}did{\k8}dle {\k17}an 
+Dialogue: 1,0:03:00.62,0:03:02.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k8}dle {\k17}an 
+Dialogue: 1,0:03:01.05,0:03:02.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k12}an 
+Dialogue: 1,0:03:01.05,0:03:02.44,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k12}an 
+Dialogue: 1,0:03:01.52,0:03:04.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k17}ah {\k25}da {\k98}da 
+Dialogue: 1,0:03:01.52,0:03:04.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k17}ah {\k25}da {\k98}da 
+Dialogue: 1,0:03:03.58,0:03:05.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k64}da 
+Dialogue: 1,0:03:04.52,0:03:06.77,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k60}da 
+Dialogue: 1,0:03:05.17,0:03:07.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Da {\k25}da {\k38}lat {\k72}da 
+Dialogue: 1,0:03:06.32,0:03:08.61,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k38}lat {\k64}da 
+Dialogue: 1,0:03:07.01,0:03:08.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Da {\k21}la {\k25}da {\k12}lum 
+Dialogue: 1,0:03:07.70,0:03:09.25,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Lum {\k8}did{\k12}dle {\k12}um 
+Dialogue: 1,0:03:07.91,0:03:09.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}Did{\k12}dle {\k12}um 
+Dialogue: 1,0:03:08.34,0:03:09.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k12}um 
+Dialogue: 1,0:03:08.34,0:03:09.72,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k12}dle {\k12}um 
+Dialogue: 1,0:03:08.81,0:03:11.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k8}dle {\k21}ah {\k25}da {\k94}da 
+Dialogue: 1,0:03:08.81,0:03:11.44,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did{\k8}dle {\k21}ah {\k25}da {\k94}da 
+Dialogue: 1,0:03:11.08,0:03:13.62,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k42}I {\k47}would {\k38}walk 
+Dialogue: 1,0:03:11.12,0:03:13.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k42}I {\k47}would {\k34}walk 
+Dialogue: 1,0:03:12.71,0:03:15.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Five {\k47}hun{\k42}dred {\k38}miles 
+Dialogue: 1,0:03:12.71,0:03:14.44,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Five 
+Dialogue: 1,0:03:13.61,0:03:15.34,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k72}-Dred 
+Dialogue: 1,0:03:14.51,0:03:17.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k25}I{\k42}~ {\k42}would {\k38}walk 
+Dialogue: 1,0:03:14.51,0:03:17.22,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k25}I{\k42}~ {\k42}would {\k38}walk 
+Dialogue: 1,0:03:16.31,0:03:19.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Five {\k47}hun{\k42}dred {\k38}more 
+Dialogue: 1,0:03:16.31,0:03:18.04,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Five 
+Dialogue: 1,0:03:17.21,0:03:18.94,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k72}-Dred 
+Dialogue: 1,0:03:18.11,0:03:21.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Just {\k21}to {\k21}be{\k21}~ {\k51}the {\k55}man 
+Dialogue: 1,0:03:18.11,0:03:19.88,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Just {\k51}to 
+Dialogue: 1,0:03:19.05,0:03:20.78,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k72}The 
+Dialogue: 1,0:03:19.95,0:03:21.68,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Who 
+Dialogue: 1,0:03:20.21,0:03:23.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who {\k42}walked {\k47}a {\k42}thou{\k47}sand {\k34}miles 
+Dialogue: 1,0:03:20.85,0:03:22.58,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k72}A 
+Dialogue: 1,0:03:21.75,0:03:23.52,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k77}-Sand 
+Dialogue: 1,0:03:22.65,0:03:27.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}To {\k42}fall {\k47}down {\k42}at {\k47}your {\k47}doo{\k47}~{\k64}~r 
+Dialogue: 1,0:03:22.70,0:03:24.42,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k72}To 
+Dialogue: 1,0:03:23.60,0:03:25.28,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Down 
+Dialogue: 1,0:03:24.45,0:03:27.51,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Your {\k47}doo{\k111}~r 

@@ -1,0 +1,83 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.76,0:00:06.74,Default,,0,0,0,karaoke,{\k288}Oh 
+Comment: 1,0:00:18.39,0:00:21.68,Default,,0,0,0,karaoke,{\k26}On {\k41}a {\k15}mis{\k30}~{\k26}sion {\k26}I {\k22}made{\k41}~ {\k22}my {\k22}de{\k22}ci{\k18}sion 
+Comment: 1,0:00:21.65,0:00:24.63,Default,,0,0,0,karaoke,{\k18}Lead {\k22}a {\k22}path {\k22}of {\k41}self-{\k26}de{\k49}struc{\k22}tion{\k60}~ 
+Comment: 1,0:00:25.44,0:00:29.03,Default,,0,0,0,karaoke,{\k30}A {\k22}slow {\k45}pro{\k11}gres{\k30}~{\k49}sion {\k26}kill{\k18}~{\k22}in’ {\k22}my {\k22}com{\k18}ple{\k26}xion 
+Comment: 1,0:00:29.01,0:00:32.33,Default,,0,0,0,karaoke,{\k15}And {\k22}it’s {\k15}rot{\k30}~{\k45}tin’ {\k26}out {\k45}my {\k26}teeth{\k94}~ 
+Comment: 1,0:00:33.10,0:00:34.91,Default,,0,0,0,karaoke,{\k22}I’m {\k22}on {\k22}a {\k102}roll 
+Comment: 1,0:00:34.96,0:00:36.58,Default,,0,0,0,karaoke,{\k18}No {\k22}self-{\k26}con{\k83}trol 
+Comment: 1,0:00:36.55,0:00:39.99,Default,,0,0,0,karaoke,{\k22}I’m {\k26}blow{\k18}in’ {\k26}off {\k41}steam {\k41}with {\k22}me{\k26}tham{\k26}phe{\k22}ta{\k56}mine 
+Comment: 1,0:00:39.96,0:00:41.77,Default,,0,0,0,karaoke,{\k22}Well {\k22}don’t {\k26}know {\k18}what {\k22}I {\k56}want 
+Comment: 1,0:00:41.75,0:00:43.63,Default,,0,0,0,karaoke,{\k26}And {\k22}that’s {\k22}all {\k22}that {\k22}I’ve {\k60}got 
+Comment: 1,0:00:43.60,0:00:49.01,Default,,0,0,0,karaoke,{\k22}And {\k26}I’m {\k18}pick{\k22}in’ {\k26}scabs {\k45}off {\k45}my {\k30}face{\k291}~ 
+Comment: 1,0:00:51.30,0:00:54.51,Default,,0,0,0,karaoke,{\k30}E{\k45}very {\k22}ho{\k18}~{\k22}ur {\k22}my {\k22}blood{\k22}~ {\k18}is {\k26}turn{\k18}in’ {\k22}so{\k15}ur 
+Comment: 1,0:00:54.49,0:00:57.58,Default,,0,0,0,karaoke,{\k22}And {\k22}my {\k22}pulse {\k22}is {\k18}beat{\k26}in’ {\k22}out {\k45}of {\k26}time{\k68}~ 
+Comment: 1,0:00:58.54,0:01:01.87,Default,,0,0,0,karaoke,{\k26}Found {\k45}a {\k22}trea{\k22}~{\k53}sure {\k18}filled{\k22}~ {\k22}with {\k37}sick {\k26}plea{\k22}sure 
+Comment: 1,0:01:01.84,0:01:05.35,Default,,0,0,0,karaoke,{\k18}And {\k22}it {\k22}sits {\k22}on {\k41}a {\k26}thin {\k45}white {\k26}line{\k113}~ 
+Comment: 1,0:01:05.94,0:01:07.74,Default,,0,0,0,karaoke,{\k22}I’m {\k22}on {\k26}a {\k98}roll 
+Comment: 1,0:01:07.76,0:01:09.41,Default,,0,0,0,karaoke,{\k26}No {\k18}self-{\k26}con{\k83}trol 
+Comment: 1,0:01:09.39,0:01:12.79,Default,,0,0,0,karaoke,{\k18}I’m {\k22}blow{\k26}in’ {\k26}off {\k41}steam {\k45}with {\k22}me{\k22}tham{\k22}phe{\k22}ta{\k56}mine 
+Comment: 1,0:01:12.76,0:01:14.64,Default,,0,0,0,karaoke,{\k22}Well {\k22}don’t {\k26}know {\k22}what {\k22}I {\k60}want 
+Comment: 1,0:01:14.66,0:01:16.50,Default,,0,0,0,karaoke,{\k22}And {\k22}that’s {\k26}all {\k18}that {\k22}I’ve {\k60}got 
+Comment: 1,0:01:16.48,0:01:22.68,Default,,0,0,0,karaoke,{\k22}And {\k22}I’m {\k22}pick{\k22}in’ {\k26}scabs {\k45}off {\k45}my {\k18}face{\k136}~ {\k246}huah! 
+Comment: 1,0:01:34.49,0:01:38.15,Default,,0,0,0,karaoke,{\k45}I’m {\k26}on {\k45}a {\k18}mis{\k26}~{\k18}sion {\k22}I {\k22}got{\k45}~ {\k22}no {\k22}de{\k22}ci{\k15}sion 
+Comment: 1,0:01:38.13,0:01:41.11,Default,,0,0,0,karaoke,{\k18}Like {\k26}a {\k18}crip{\k26}ple {\k18}run{\k22}ning {\k22}the {\k45}rat {\k22}race{\k64}~ 
+Comment: 1,0:01:41.92,0:01:45.36,Default,,0,0,0,karaoke,{\k26}A {\k22}wish {\k45}in {\k18}one{\k22}~ {\k45}hand {\k64}shit {\k26}in {\k26}the {\k18}o{\k15}ther 
+Comment: 1,0:01:45.33,0:01:48.62,Default,,0,0,0,karaoke,{\k41}And {\k26}see {\k22}which {\k45}one {\k26}gets {\k41}filled {\k26}first{\k87}~ 
+Comment: 1,0:01:49.47,0:01:51.20,Default,,0,0,0,karaoke,{\k18}I’m {\k26}on {\k18}a {\k98}roll 
+Comment: 1,0:01:51.25,0:01:52.83,Default,,0,0,0,karaoke,{\k22}No {\k22}self-{\k26}con{\k75}trol 
+Comment: 1,0:01:52.80,0:01:56.16,Default,,0,0,0,karaoke,{\k22}I’m {\k26}blow{\k18}in’ {\k26}off {\k41}steam {\k41}with {\k22}me{\k26}tham{\k22}phe{\k22}ta{\k53}mine 
+Comment: 1,0:01:56.14,0:01:58.02,Default,,0,0,0,karaoke,{\k22}Well {\k22}don’t {\k26}know {\k26}what {\k22}I {\k56}want 
+Comment: 1,0:01:58.00,0:01:59.88,Default,,0,0,0,karaoke,{\k22}And {\k26}that’s {\k26}all {\k18}that {\k26}I’ve {\k56}got 
+Comment: 1,0:01:59.85,0:02:06.10,Default,,0,0,0,karaoke,{\k22}And {\k22}I’m {\k22}pick{\k26}in’ {\k26}scabs {\k41}off {\k45}my {\k26}face{\k132}~ {\k246}huah! 
+Comment: 1,0:02:11.27,0:02:12.16,Default,,0,0,0,karaoke,{\k79}Geek 
+Comment: 1,0:02:13.09,0:02:14.02,Default,,0,0,0,karaoke,{\k83}Stink 
+Comment: 1,0:02:14.94,0:02:15.46,Default,,0,0,0,karaoke,{\k41}Breath 
+Dialogue: 1,0:00:02.86,0:00:06.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k288}Oh 
+Dialogue: 1,0:00:17.49,0:00:21.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}On {\k41}a {\k15}mis{\k30}~{\k26}sion {\k26}I {\k22}made{\k41}~ {\k22}my {\k22}de{\k22}ci{\k18}sion 
+Dialogue: 1,0:00:20.75,0:00:24.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Lead {\k22}a {\k22}path {\k22}of {\k41}self-{\k26}de{\k49}struc{\k22}tion{\k60}~ 
+Dialogue: 1,0:00:24.54,0:00:29.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A {\k22}slow {\k45}pro{\k11}gres{\k30}~{\k49}sion {\k26}kill{\k18}~{\k22}in’ {\k22}my {\k22}com{\k18}ple{\k26}xion 
+Dialogue: 1,0:00:28.11,0:00:32.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k22}it’s {\k15}rot{\k30}~{\k45}tin’ {\k26}out {\k45}my {\k26}teeth{\k94}~ 
+Dialogue: 1,0:00:32.20,0:00:34.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}on {\k22}a {\k102}roll 
+Dialogue: 1,0:00:34.06,0:00:36.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}No {\k22}self-{\k26}con{\k83}trol 
+Dialogue: 1,0:00:35.65,0:00:39.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k26}blow{\k18}in’ {\k26}off {\k41}steam {\k41}with {\k22}me{\k26}tham{\k26}phe{\k22}ta{\k56}mine 
+Dialogue: 1,0:00:39.06,0:00:41.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well {\k22}don’t {\k26}know {\k18}what {\k22}I {\k56}want 
+Dialogue: 1,0:00:40.85,0:00:43.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k22}that’s {\k22}all {\k22}that {\k22}I’ve {\k60}got 
+Dialogue: 1,0:00:42.70,0:00:49.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k26}I’m {\k18}pick{\k22}in’ {\k26}scabs {\k45}off {\k45}my {\k30}face{\k291}~ 
+Dialogue: 1,0:00:50.40,0:00:54.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}E{\k45}very {\k22}ho{\k18}~{\k22}ur {\k22}my {\k22}blood{\k22}~ {\k18}is {\k26}turn{\k18}in’ {\k22}so{\k15}ur 
+Dialogue: 1,0:00:53.59,0:00:57.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}my {\k22}pulse {\k22}is {\k18}beat{\k26}in’ {\k22}out {\k45}of {\k26}time{\k68}~ 
+Dialogue: 1,0:00:57.64,0:01:01.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Found {\k45}a {\k22}trea{\k22}~{\k53}sure {\k18}filled{\k22}~ {\k22}with {\k37}sick {\k26}plea{\k22}sure 
+Dialogue: 1,0:01:00.94,0:01:05.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k22}it {\k22}sits {\k22}on {\k41}a {\k26}thin {\k45}white {\k26}line{\k113}~ 
+Dialogue: 1,0:01:05.04,0:01:07.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}on {\k26}a {\k98}roll 
+Dialogue: 1,0:01:06.86,0:01:09.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}No {\k18}self-{\k26}con{\k83}trol 
+Dialogue: 1,0:01:08.49,0:01:12.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k22}blow{\k26}in’ {\k26}off {\k41}steam {\k45}with {\k22}me{\k22}tham{\k22}phe{\k22}ta{\k56}mine 
+Dialogue: 1,0:01:11.86,0:01:14.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well {\k22}don’t {\k26}know {\k22}what {\k22}I {\k60}want 
+Dialogue: 1,0:01:13.76,0:01:16.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}that’s {\k26}all {\k18}that {\k22}I’ve {\k60}got 
+Dialogue: 1,0:01:15.58,0:01:22.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}I’m {\k22}pick{\k22}in’ {\k26}scabs {\k45}off {\k45}my {\k18}face{\k136}~ {\k246}huah! 
+Dialogue: 1,0:01:33.59,0:01:38.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I’m {\k26}on {\k45}a {\k18}mis{\k26}~{\k18}sion {\k22}I {\k22}got{\k45}~ {\k22}no {\k22}de{\k22}ci{\k15}sion 
+Dialogue: 1,0:01:37.23,0:01:41.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Like {\k26}a {\k18}crip{\k26}ple {\k18}run{\k22}ning {\k22}the {\k45}rat {\k22}race{\k64}~ 
+Dialogue: 1,0:01:41.02,0:01:45.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A {\k22}wish {\k45}in {\k18}one{\k22}~ {\k45}hand {\k64}shit {\k26}in {\k26}the {\k18}o{\k15}ther 
+Dialogue: 1,0:01:44.43,0:01:48.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k26}see {\k22}which {\k45}one {\k26}gets {\k41}filled {\k26}first{\k87}~ 
+Dialogue: 1,0:01:48.57,0:01:51.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k26}on {\k18}a {\k98}roll 
+Dialogue: 1,0:01:50.35,0:01:52.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}No {\k22}self-{\k26}con{\k75}trol 
+Dialogue: 1,0:01:51.90,0:01:56.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k26}blow{\k18}in’ {\k26}off {\k41}steam {\k41}with {\k22}me{\k26}tham{\k22}phe{\k22}ta{\k53}mine 
+Dialogue: 1,0:01:55.24,0:01:58.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well {\k22}don’t {\k26}know {\k26}what {\k22}I {\k56}want 
+Dialogue: 1,0:01:57.10,0:01:59.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k26}that’s {\k26}all {\k18}that {\k26}I’ve {\k56}got 
+Dialogue: 1,0:01:58.95,0:02:06.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}I’m {\k22}pick{\k26}in’ {\k26}scabs {\k41}off {\k45}my {\k26}face{\k132}~ {\k246}huah! 
+Dialogue: 1,0:02:10.37,0:02:12.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Geek 
+Dialogue: 1,0:02:12.19,0:02:14.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}Stink 
+Dialogue: 1,0:02:14.04,0:02:15.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Breath 

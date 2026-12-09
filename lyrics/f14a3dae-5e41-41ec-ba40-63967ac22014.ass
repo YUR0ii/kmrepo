@@ -1,0 +1,69 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.92,0:00:19.87,Default,,0,0,0,karaoke,{\k75}Ow{\k79}~{\k64}~{\k98}~{\k75}~{\k56}~{\k91}~{\k75}~{\k166}~ 
+Comment: 1,0:00:20.95,0:00:29.02,Default,,0,0,0,karaoke,{\k83}Ow{\k87}~{\k53}~{\k87}~{\k87}~{\k53}~{\k87}~{\k83}~{\k174}~ 
+Comment: 1,0:00:29.98,0:00:36.83,Default,,0,0,0,karaoke,{\k170}I’m {\k26}the {\k174}man {\k26}in {\k30}the {\k246}box 
+Comment: 1,0:00:39.13,0:00:46.09,Default,,0,0,0,karaoke,{\k144}Bur{\k56}ied {\k201}in {\k56}my {\k227}pit 
+Comment: 1,0:00:48.27,0:00:52.70,Default,,0,0,0,karaoke,{\k185}Won’t{\k30}~ {\k216}you 
+Comment: 1,0:00:52.67,0:00:58.96,Default,,0,0,0,karaoke,{\k185}Come{\k30}~ {\k174}and {\k37}save{\k34}~ {\k155}me? 
+Comment: 1,0:01:01.17,0:01:04.42,Default,,0,0,0,karaoke,{\k34}Save{\k53}~ {\k37}me{\k189}~ 
+Comment: 1,0:01:06.03,0:01:12.70,Default,,0,0,0,karaoke,{\k163}Feed{\k22}~{\k37}~{\k18}~{\k34}~{\k18}~{\k49}~ {\k30}my{\k34}~ {\k246}eyes 
+Comment: 1,0:01:14.80,0:01:21.43,Default,,0,0,0,karaoke,{\k151}Je{\k30}~{\k34}~{\k22}~{\k34}~{\k22}~{\k45}~ {\k68}sus {\k242}Christ 
+Comment: 1,0:01:23.38,0:01:29.81,Default,,0,0,0,karaoke,{\k166}He{\k22}~{\k30}~{\k22}~{\k30}~{\k22}~{\k45}~ {\k26}who{\k37}~ {\k22}tries{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k72}~ 
+Comment: 1,0:01:31.19,0:01:39.11,Default,,0,0,0,karaoke,{\k22}Oh{\k22}~{\k15}~{\k22}~ {\k129}feed{\k26}~{\k26}~{\k26}~{\k34}~{\k49}~{\k37}~{\k26}~ {\k37}my {\k303}eyes 
+Comment: 1,0:01:40.64,0:01:48.60,Default,,0,0,0,karaoke,{\k75}Ow{\k83}~{\k53}~{\k91}~{\k75}~{\k60}~{\k87}~{\k83}~{\k174}~ 
+Comment: 1,0:01:49.64,0:01:56.53,Default,,0,0,0,karaoke,{\k166}I’m {\k22}the {\k178}dog {\k26}who {\k49}gets {\k235}beat 
+Comment: 1,0:01:58.63,0:02:05.56,Default,,0,0,0,karaoke,{\k148}Shove {\k45}my {\k30}nose{\k174}~ {\k49}in {\k235}spit 
+Comment: 1,0:02:07.66,0:02:12.05,Default,,0,0,0,karaoke,{\k220}Won’t {\k208}you 
+Comment: 1,0:02:12.03,0:02:18.39,Default,,0,0,0,karaoke,{\k174}Come{\k37}~ {\k174}and {\k30}save{\k41}~ {\k166}me? 
+Comment: 1,0:02:20.42,0:02:23.82,Default,,0,0,0,karaoke,{\k41}Save{\k45}~ {\k49}me{\k193}~ 
+Comment: 1,0:02:25.16,0:02:31.86,Default,,0,0,0,karaoke,{\k170}Feed{\k22}~{\k37}~{\k18}~{\k34}~{\k18}~{\k53}~ {\k30}my{\k34}~ {\k239}eyes 
+Comment: 1,0:02:33.96,0:02:40.63,Default,,0,0,0,karaoke,{\k155}Je{\k22}~{\k34}~{\k18}~{\k34}~{\k18}~{\k26}~{\k34}~ {\k49}sus {\k261}Christ 
+Comment: 1,0:02:42.50,0:02:48.90,Default,,0,0,0,karaoke,{\k155}He{\k26}~{\k30}~{\k22}~{\k30}~{\k22}~{\k56}~ {\k26}who{\k34}~ {\k22}tries{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k68}~ 
+Comment: 1,0:02:50.28,0:02:59.04,Default,,0,0,0,karaoke,{\k22}Oh{\k22}~{\k15}~{\k22}~ {\k129}feed{\k26}~{\k26}~{\k26}~{\k34}~{\k45}~{\k37}~{\k26}~ {\k41}my {\k387}eyes 
+Comment: 1,0:03:34.91,0:03:41.88,Default,,0,0,0,karaoke,{\k166}Feed{\k22}~{\k37}~{\k18}~{\k37}~{\k18}~{\k45}~ {\k30}my{\k26}~ {\k159}eyes{\k121}~ 
+Comment: 1,0:03:43.57,0:03:50.46,Default,,0,0,0,karaoke,{\k163}Je{\k22}~{\k34}~{\k18}~{\k34}~{\k18}~{\k26}~{\k30}~ {\k53}sus {\k277}Christ 
+Comment: 1,0:03:52.22,0:03:58.62,Default,,0,0,0,karaoke,{\k163}He{\k22}~{\k30}~{\k22}~{\k30}~{\k22}~{\k53}~ {\k26}who{\k30}~ {\k26}tries{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k68}~ 
+Comment: 1,0:03:59.96,0:04:07.76,Default,,0,0,0,karaoke,{\k22}Oh{\k22}~{\k15}~{\k22}~ {\k129}feed{\k26}~{\k26}~{\k26}~{\k34}~{\k45}~{\k37}~{\k26}~ {\k41}my {\k292}eyes 
+Comment: 1,0:04:09.33,0:04:17.21,Default,,0,0,0,karaoke,{\k79}Ow{\k72}~{\k64}~{\k79}~{\k87}~{\k53}~{\k83}~{\k91}~{\k166}~ 
+Comment: 1,0:04:18.29,0:04:25.87,Default,,0,0,0,karaoke,{\k79}Ow{\k91}~{\k53}~{\k87}~{\k83}~{\k60}~{\k79}~{\k83}~{\k129}~ 
+Dialogue: 1,0:00:11.02,0:00:19.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Ow{\k79}~{\k64}~{\k98}~{\k75}~{\k56}~{\k91}~{\k75}~{\k166}~ 
+Dialogue: 1,0:00:20.05,0:00:29.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}Ow{\k87}~{\k53}~{\k87}~{\k87}~{\k53}~{\k87}~{\k83}~{\k174}~ 
+Dialogue: 1,0:00:29.08,0:00:36.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k170}I’m {\k26}the {\k174}man {\k26}in {\k30}the {\k246}box 
+Dialogue: 1,0:00:38.23,0:00:46.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k144}Bur{\k56}ied {\k201}in {\k56}my {\k227}pit 
+Dialogue: 1,0:00:47.37,0:00:52.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k185}Won’t{\k30}~ {\k216}you 
+Dialogue: 1,0:00:51.77,0:00:58.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k185}Come{\k30}~ {\k174}and {\k37}save{\k34}~ {\k155}me? 
+Dialogue: 1,0:01:00.27,0:01:04.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Save{\k53}~ {\k37}me{\k189}~ 
+Dialogue: 1,0:01:05.13,0:01:12.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k163}Feed{\k22}~{\k37}~{\k18}~{\k34}~{\k18}~{\k49}~ {\k30}my{\k34}~ {\k246}eyes 
+Dialogue: 1,0:01:13.90,0:01:21.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k151}Je{\k30}~{\k34}~{\k22}~{\k34}~{\k22}~{\k45}~ {\k68}sus {\k242}Christ 
+Dialogue: 1,0:01:22.48,0:01:29.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k166}He{\k22}~{\k30}~{\k22}~{\k30}~{\k22}~{\k45}~ {\k26}who{\k37}~ {\k22}tries{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k72}~ 
+Dialogue: 1,0:01:30.29,0:01:39.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh{\k22}~{\k15}~{\k22}~ {\k129}feed{\k26}~{\k26}~{\k26}~{\k34}~{\k49}~{\k37}~{\k26}~ {\k37}my {\k303}eyes 
+Dialogue: 1,0:01:39.74,0:01:48.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Ow{\k83}~{\k53}~{\k91}~{\k75}~{\k60}~{\k87}~{\k83}~{\k174}~ 
+Dialogue: 1,0:01:48.74,0:01:56.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k166}I’m {\k22}the {\k178}dog {\k26}who {\k49}gets {\k235}beat 
+Dialogue: 1,0:01:57.73,0:02:05.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k148}Shove {\k45}my {\k30}nose{\k174}~ {\k49}in {\k235}spit 
+Dialogue: 1,0:02:06.76,0:02:12.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k220}Won’t {\k208}you 
+Dialogue: 1,0:02:11.13,0:02:18.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k174}Come{\k37}~ {\k174}and {\k30}save{\k41}~ {\k166}me? 
+Dialogue: 1,0:02:19.52,0:02:23.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Save{\k45}~ {\k49}me{\k193}~ 
+Dialogue: 1,0:02:24.26,0:02:31.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k170}Feed{\k22}~{\k37}~{\k18}~{\k34}~{\k18}~{\k53}~ {\k30}my{\k34}~ {\k239}eyes 
+Dialogue: 1,0:02:33.06,0:02:40.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k155}Je{\k22}~{\k34}~{\k18}~{\k34}~{\k18}~{\k26}~{\k34}~ {\k49}sus {\k261}Christ 
+Dialogue: 1,0:02:41.60,0:02:48.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k155}He{\k26}~{\k30}~{\k22}~{\k30}~{\k22}~{\k56}~ {\k26}who{\k34}~ {\k22}tries{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k68}~ 
+Dialogue: 1,0:02:49.38,0:02:59.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh{\k22}~{\k15}~{\k22}~ {\k129}feed{\k26}~{\k26}~{\k26}~{\k34}~{\k45}~{\k37}~{\k26}~ {\k41}my {\k387}eyes 
+Dialogue: 1,0:03:34.01,0:03:41.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k166}Feed{\k22}~{\k37}~{\k18}~{\k37}~{\k18}~{\k45}~ {\k30}my{\k26}~ {\k159}eyes{\k121}~ 
+Dialogue: 1,0:03:42.67,0:03:50.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k163}Je{\k22}~{\k34}~{\k18}~{\k34}~{\k18}~{\k26}~{\k30}~ {\k53}sus {\k277}Christ 
+Dialogue: 1,0:03:51.32,0:03:58.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k163}He{\k22}~{\k30}~{\k22}~{\k30}~{\k22}~{\k53}~ {\k26}who{\k30}~ {\k26}tries{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k18}~{\k68}~ 
+Dialogue: 1,0:03:59.06,0:04:07.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh{\k22}~{\k15}~{\k22}~ {\k129}feed{\k26}~{\k26}~{\k26}~{\k34}~{\k45}~{\k37}~{\k26}~ {\k41}my {\k292}eyes 
+Dialogue: 1,0:04:08.43,0:04:17.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Ow{\k72}~{\k64}~{\k79}~{\k87}~{\k53}~{\k83}~{\k91}~{\k166}~ 
+Dialogue: 1,0:04:17.39,0:04:25.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Ow{\k91}~{\k53}~{\k87}~{\k83}~{\k60}~{\k79}~{\k83}~{\k129}~ 

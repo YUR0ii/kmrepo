@@ -1,0 +1,85 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:20.36,0:00:23.61,Default,,0,0,0,karaoke,{\k26}I {\k22}have {\k22}a {\k26}choice {\k11}bet{\k30}ween {\k22}the {\k26}bat {\k22}or {\k22}the {\k79}belt 
+Comment: 1,0:00:24.12,0:00:25.55,Default,,0,0,0,karaoke,{\k22}Each {\k26}time {\k18}I {\k22}hear {\k15}a{\k26}bout 
+Comment: 1,0:00:25.52,0:00:27.33,Default,,0,0,0,karaoke,{\k22}The {\k26}hand {\k22}you’ve {\k18}been {\k79}dealt 
+Comment: 1,0:00:27.88,0:00:31.17,Default,,0,0,0,karaoke,{\k22}Spare {\k22}me {\k22}con{\k26}fes{\k22}sion {\k22}it’s {\k18}con{\k26}fes{\k18}sion {\k30}you {\k83}sell 
+Comment: 1,0:00:31.60,0:00:33.26,Default,,0,0,0,karaoke,{\k22}May{\k26}be {\k22}I’ll {\k22}fall {\k7}be{\k53}hind 
+Comment: 1,0:00:33.24,0:00:35.54,Default,,0,0,0,karaoke,{\k18}I {\k18}don’t {\k34}mind {\k22}’cause {\k18}I’ll {\k22}catch {\k83}up! 
+Comment: 1,0:00:35.55,0:00:38.20,Default,,0,0,0,karaoke,{\k26}Want {\k22}a {\k26}song {\k22}that’s {\k22}in{\k45}del{\k22}~{\k26}i{\k37}ble 
+Comment: 1,0:00:38.18,0:00:40.74,Default,,0,0,0,karaoke,{\k45}Like {\k26}Man{\k26}~{\k18}~{\k26}i{\k49}mal {\k53}I 
+Comment: 1,0:00:40.76,0:00:44.70,Default,,0,0,0,karaoke,{\k26}Hope {\k18}you {\k22}ne{\k26}ver {\k22}see {\k22}me {\k22}wind {\k220}up 
+Comment: 1,0:00:50.37,0:00:53.59,Default,,0,0,0,karaoke,{\k22}Will {\k26}I {\k18}be {\k26}hap{\k7}py {\k37}on {\k22}the {\k26}back {\k22}of {\k18}the {\k79}shelf? 
+Comment: 1,0:00:54.13,0:00:57.42,Default,,0,0,0,karaoke,{\k22}Will {\k26}you {\k18}be {\k26}hap{\k18}py {\k22}when {\k22}we’re {\k26}shar{\k22}ing {\k26}a {\k83}cell? 
+Comment: 1,0:00:57.86,0:00:59.06,Default,,0,0,0,karaoke,{\k22}Spare {\k22}me {\k22}your {\k26}ques{\k15}tions 
+Comment: 1,0:00:59.03,0:01:01.07,Default,,0,0,0,karaoke,{\k22}Since {\k22}you {\k26}know {\k22}me {\k22}so {\k75}well 
+Comment: 1,0:01:01.58,0:01:03.24,Default,,0,0,0,karaoke,{\k26}Some{\k22}day {\k26}you’ll {\k15}re{\k15}al{\k49}ize 
+Comment: 1,0:01:03.25,0:01:05.59,Default,,0,0,0,karaoke,{\k18}I {\k18}get {\k34}shy {\k18}and {\k26}I {\k22}choke {\k83}up! 
+Comment: 1,0:01:05.61,0:01:08.25,Default,,0,0,0,karaoke,{\k22}Want {\k22}a {\k30}song {\k18}that’s {\k26}in{\k41}del{\k22}~{\k26}i{\k41}ble 
+Comment: 1,0:01:08.23,0:01:10.76,Default,,0,0,0,karaoke,{\k41}Like {\k26}Man{\k26}~{\k18}~{\k22}i{\k49}mal {\k56}I 
+Comment: 1,0:01:10.78,0:01:13.04,Default,,0,0,0,karaoke,{\k22}Hope {\k22}you {\k22}ne{\k22}ver {\k22}see {\k26}me {\k22}wind {\k53}up 
+Comment: 1,0:01:13.09,0:01:15.74,Default,,0,0,0,karaoke,{\k22}What {\k26}is {\k26}wrong {\k18}with {\k22}this {\k45}an{\k26}~{\k22}i{\k41}mal? 
+Comment: 1,0:01:15.71,0:01:18.21,Default,,0,0,0,karaoke,{\k41}I’m {\k26}ter{\k26}~{\k18}~{\k26}ri{\k45}ble {\k53}I 
+Comment: 1,0:01:18.22,0:01:22.08,Default,,0,0,0,karaoke,{\k26}Hope {\k18}you {\k26}ne{\k22}ver {\k22}see {\k18}me {\k22}wind {\k216}up 
+Comment: 1,0:01:31.37,0:01:36.98,Default,,0,0,0,karaoke,{\k49}Fare{\k22}~{\k68}well {\k53}my {\k41}sweet{\k26}~ {\k60}pa{\k53}ra{\k11}ma{\k60}~{\k41}ni{\k60}a 
+Comment: 1,0:01:36.99,0:01:51.49,Default,,0,0,0,karaoke,{\k49}Fare{\k22}~{\k68}well {\k53}my {\k41}sweet{\k26}~ {\k64}pa{\k49}ra{\k45}ma{\k26}ni{\k991}a 
+Comment: 1,0:01:59.71,0:02:03.20,Default,,0,0,0,karaoke,{\k26}My {\k18}on{\k26}ly {\k22}pro{\k22}mise {\k18}is {\k22}that {\k26}I’ll {\k22}ne{\k22}ver {\k106}tell 
+Comment: 1,0:02:03.44,0:02:04.64,Default,,0,0,0,karaoke,{\k26}Keep {\k22}you {\k7}at {\k15}a {\k22}dis{\k15}tance 
+Comment: 1,0:02:04.62,0:02:06.88,Default,,0,0,0,karaoke,{\k26}From {\k22}the {\k22}things {\k22}that {\k22}I {\k98}felt 
+Comment: 1,0:02:07.20,0:02:10.07,Default,,0,0,0,karaoke,{\k22}I’ll {\k26}bite {\k22}the {\k18}bul{\k26}let {\k22}take {\k26}the {\k18}beat{\k22}ing {\k26}un{\k41}til 
+Comment: 1,0:02:10.05,0:02:12.69,Default,,0,0,0,karaoke,{\k22}I {\k22}take {\k18}it {\k49}all {\k49}back {\k22}a{\k30}ny{\k37}way 
+Comment: 1,0:02:12.67,0:02:14.94,Default,,0,0,0,karaoke,{\k18}What {\k22}was {\k22}I {\k22}sup{\k22}posed {\k22}to {\k83}say? 
+Comment: 1,0:02:14.95,0:02:17.60,Default,,0,0,0,karaoke,{\k26}Want {\k22}a {\k22}song {\k26}that’s {\k18}in{\k49}del{\k18}~{\k26}i{\k41}ble 
+Comment: 1,0:02:17.57,0:02:20.10,Default,,0,0,0,karaoke,{\k45}Like {\k22}Man{\k26}~{\k22}~{\k22}i{\k49}mal {\k53}I 
+Comment: 1,0:02:20.12,0:02:22.42,Default,,0,0,0,karaoke,{\k26}Hope {\k22}you {\k22}ne{\k22}ver {\k22}see {\k22}me {\k22}wind {\k56}up 
+Comment: 1,0:02:22.47,0:02:25.12,Default,,0,0,0,karaoke,{\k22}What {\k22}is {\k30}wrong {\k15}with {\k26}this {\k45}an{\k22}~{\k22}i{\k45}mal? 
+Comment: 1,0:02:25.10,0:02:27.59,Default,,0,0,0,karaoke,{\k41}I’m {\k22}ter{\k26}~{\k26}~{\k18}ri{\k49}ble {\k53}I 
+Comment: 1,0:02:27.60,0:02:29.53,Default,,0,0,0,karaoke,{\k26}Hope {\k22}you {\k22}ne{\k26}ver {\k18}see {\k22}me {\k18}wind {\k22}up 
+Dialogue: 1,0:00:19.46,0:00:23.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k22}have {\k22}a {\k26}choice {\k11}bet{\k30}ween {\k22}the {\k26}bat {\k22}or {\k22}the {\k79}belt 
+Dialogue: 1,0:00:23.22,0:00:25.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Each {\k26}time {\k18}I {\k22}hear {\k15}a{\k26}bout 
+Dialogue: 1,0:00:24.62,0:00:27.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k26}hand {\k22}you’ve {\k18}been {\k79}dealt 
+Dialogue: 1,0:00:26.98,0:00:31.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Spare {\k22}me {\k22}con{\k26}fes{\k22}sion {\k22}it’s {\k18}con{\k26}fes{\k18}sion {\k30}you {\k83}sell 
+Dialogue: 1,0:00:30.70,0:00:33.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}May{\k26}be {\k22}I’ll {\k22}fall {\k7}be{\k53}hind 
+Dialogue: 1,0:00:32.34,0:00:35.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}don’t {\k34}mind {\k22}’cause {\k18}I’ll {\k22}catch {\k83}up! 
+Dialogue: 1,0:00:34.65,0:00:38.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Want {\k22}a {\k26}song {\k22}that’s {\k22}in{\k45}del{\k22}~{\k26}i{\k37}ble 
+Dialogue: 1,0:00:37.28,0:00:40.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Like {\k26}Man{\k26}~{\k18}~{\k26}i{\k49}mal {\k53}I 
+Dialogue: 1,0:00:39.86,0:00:44.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hope {\k18}you {\k22}ne{\k26}ver {\k22}see {\k22}me {\k22}wind {\k220}up 
+Dialogue: 1,0:00:49.47,0:00:53.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Will {\k26}I {\k18}be {\k26}hap{\k7}py {\k37}on {\k22}the {\k26}back {\k22}of {\k18}the {\k79}shelf? 
+Dialogue: 1,0:00:53.23,0:00:57.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Will {\k26}you {\k18}be {\k26}hap{\k18}py {\k22}when {\k22}we’re {\k26}shar{\k22}ing {\k26}a {\k83}cell? 
+Dialogue: 1,0:00:56.96,0:00:59.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Spare {\k22}me {\k22}your {\k26}ques{\k15}tions 
+Dialogue: 1,0:00:58.13,0:01:01.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Since {\k22}you {\k26}know {\k22}me {\k22}so {\k75}well 
+Dialogue: 1,0:01:00.68,0:01:03.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Some{\k22}day {\k26}you’ll {\k15}re{\k15}al{\k49}ize 
+Dialogue: 1,0:01:02.35,0:01:05.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}get {\k34}shy {\k18}and {\k26}I {\k22}choke {\k83}up! 
+Dialogue: 1,0:01:04.71,0:01:08.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Want {\k22}a {\k30}song {\k18}that’s {\k26}in{\k41}del{\k22}~{\k26}i{\k41}ble 
+Dialogue: 1,0:01:07.33,0:01:10.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Like {\k26}Man{\k26}~{\k18}~{\k22}i{\k49}mal {\k56}I 
+Dialogue: 1,0:01:09.88,0:01:13.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hope {\k22}you {\k22}ne{\k22}ver {\k22}see {\k26}me {\k22}wind {\k53}up 
+Dialogue: 1,0:01:12.19,0:01:15.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What {\k26}is {\k26}wrong {\k18}with {\k22}this {\k45}an{\k26}~{\k22}i{\k41}mal? 
+Dialogue: 1,0:01:14.81,0:01:18.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’m {\k26}ter{\k26}~{\k18}~{\k26}ri{\k45}ble {\k53}I 
+Dialogue: 1,0:01:17.32,0:01:22.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hope {\k18}you {\k26}ne{\k22}ver {\k22}see {\k18}me {\k22}wind {\k216}up 
+Dialogue: 1,0:01:30.47,0:01:36.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Fare{\k22}~{\k68}well {\k53}my {\k41}sweet{\k26}~ {\k60}pa{\k53}ra{\k11}ma{\k60}~{\k41}ni{\k60}a 
+Dialogue: 1,0:01:36.09,0:01:51.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Fare{\k22}~{\k68}well {\k53}my {\k41}sweet{\k26}~ {\k64}pa{\k49}ra{\k45}ma{\k26}ni{\k991}a 
+Dialogue: 1,0:01:58.81,0:02:03.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}My {\k18}on{\k26}ly {\k22}pro{\k22}mise {\k18}is {\k22}that {\k26}I’ll {\k22}ne{\k22}ver {\k106}tell 
+Dialogue: 1,0:02:02.54,0:02:04.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Keep {\k22}you {\k7}at {\k15}a {\k22}dis{\k15}tance 
+Dialogue: 1,0:02:03.72,0:02:06.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}From {\k22}the {\k22}things {\k22}that {\k22}I {\k98}felt 
+Dialogue: 1,0:02:06.30,0:02:10.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ll {\k26}bite {\k22}the {\k18}bul{\k26}let {\k22}take {\k26}the {\k18}beat{\k22}ing {\k26}un{\k41}til 
+Dialogue: 1,0:02:09.15,0:02:12.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}take {\k18}it {\k49}all {\k49}back {\k22}a{\k30}ny{\k37}way 
+Dialogue: 1,0:02:11.77,0:02:14.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}What {\k22}was {\k22}I {\k22}sup{\k22}posed {\k22}to {\k83}say? 
+Dialogue: 1,0:02:14.05,0:02:17.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Want {\k22}a {\k22}song {\k26}that’s {\k18}in{\k49}del{\k18}~{\k26}i{\k41}ble 
+Dialogue: 1,0:02:16.67,0:02:20.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Like {\k22}Man{\k26}~{\k22}~{\k22}i{\k49}mal {\k53}I 
+Dialogue: 1,0:02:19.22,0:02:22.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hope {\k22}you {\k22}ne{\k22}ver {\k22}see {\k22}me {\k22}wind {\k56}up 
+Dialogue: 1,0:02:21.57,0:02:25.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What {\k22}is {\k30}wrong {\k15}with {\k26}this {\k45}an{\k22}~{\k22}i{\k45}mal? 
+Dialogue: 1,0:02:24.20,0:02:27.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’m {\k22}ter{\k26}~{\k26}~{\k18}ri{\k49}ble {\k53}I 
+Dialogue: 1,0:02:26.70,0:02:29.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hope {\k22}you {\k22}ne{\k26}ver {\k18}see {\k22}me {\k18}wind {\k22}up 

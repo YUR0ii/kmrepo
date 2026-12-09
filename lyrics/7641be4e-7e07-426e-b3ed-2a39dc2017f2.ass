@@ -1,0 +1,67 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.02,0:00:10.71,Default,,0,0,0,karaoke,{\k47}I {\k23}call{\k23}~ {\k23}your {\k141}name 
+Comment: 1,0:00:11.85,0:00:14.55,Default,,0,0,0,karaoke,{\k47}But {\k23}you’re {\k47}not {\k141}there 
+Comment: 1,0:00:15.63,0:00:18.51,Default,,0,0,0,karaoke,{\k47}Was {\k29}I {\k47}to {\k47}blame{\k106}~ 
+Comment: 1,0:00:19.47,0:00:23.47,Default,,0,0,0,karaoke,{\k47}For {\k23}be{\k23}ing {\k29}un{\k135}fair{\k23}~{\k23}~{\k23}~{\k59}~ 
+Comment: 1,0:00:23.54,0:00:26.42,Default,,0,0,0,karaoke,{\k23}Oh, {\k23}I{\k23}~ {\k47}can’t {\k29}sleep {\k47}at {\k82}night 
+Comment: 1,0:00:27.14,0:00:29.78,Default,,0,0,0,karaoke,{\k47}Since {\k23}you’ve {\k47}been {\k135}gone 
+Comment: 1,0:00:30.92,0:00:34.03,Default,,0,0,0,karaoke,{\k47}I {\k23}ne{\k23}ver{\k53}~ {\k23}weep {\k47}at {\k82}night 
+Comment: 1,0:00:34.76,0:00:37.22,Default,,0,0,0,karaoke,{\k47}I {\k29}can’t {\k41}go {\k118}on 
+Comment: 1,0:00:38.60,0:00:41.41,Default,,0,0,0,karaoke,{\k23}Don’t {\k23}you {\k23}know {\k23}I {\k47}can’t {\k23}take {\k106}it 
+Comment: 1,0:00:42.61,0:00:45.25,Default,,0,0,0,karaoke,{\k23}I {\k23}don’t {\k23}know {\k29}who {\k41}can{\k112}~ 
+Comment: 1,0:00:46.45,0:00:49.68,Default,,0,0,0,karaoke,{\k23}I’m {\k23}not {\k47}gon{\k23}na {\k23}make{\k23}~{\k23}~{\k23}~{\k29}~ {\k70}it 
+Comment: 1,0:00:49.99,0:00:53.99,Default,,0,0,0,karaoke,{\k23}I’m {\k29}not {\k23}that {\k23}kind {\k23}of {\k141}man{\k23}~{\k47}~{\k53}~ 
+Comment: 1,0:00:54.07,0:00:56.94,Default,,0,0,0,karaoke,{\k23}Oh, {\k23}I{\k23}~ {\k47}can’t {\k29}sleep {\k47}at {\k82}night 
+Comment: 1,0:00:57.67,0:01:00.37,Default,,0,0,0,karaoke,{\k47}But {\k23}just {\k47}the {\k141}same 
+Comment: 1,0:01:01.45,0:01:04.50,Default,,0,0,0,karaoke,{\k47}I {\k23}ne{\k23}ver{\k47}~ {\k23}weep {\k47}at {\k82}night 
+Comment: 1,0:01:05.23,0:01:08.81,Default,,0,0,0,karaoke,{\k47}I {\k23}call {\k47}your {\k230}name 
+Comment: 1,0:01:23.94,0:01:26.70,Default,,0,0,0,karaoke,{\k23}Don’t {\k23}you {\k17}know {\k23}I {\k47}can’t {\k23}take {\k106}it 
+Comment: 1,0:01:27.84,0:01:30.48,Default,,0,0,0,karaoke,{\k23}I {\k23}don’t {\k23}know {\k29}who {\k41}can{\k112}~ 
+Comment: 1,0:01:31.62,0:01:34.85,Default,,0,0,0,karaoke,{\k23}I’m {\k23}not {\k47}gon{\k23}na {\k23}make{\k23}~{\k23}~{\k23}~{\k29}~ {\k70}it 
+Comment: 1,0:01:34.92,0:01:39.10,Default,,0,0,0,karaoke,{\k35}I’m {\k29}not {\k35}that {\k35}kind {\k29}of {\k118}man{\k23}~{\k47}~{\k53}~ 
+Comment: 1,0:01:39.17,0:01:41.93,Default,,0,0,0,karaoke,{\k23}Oh, {\k23}I{\k23}~ {\k47}can’t {\k23}sleep {\k47}at {\k76}night 
+Comment: 1,0:01:42.78,0:01:45.53,Default,,0,0,0,karaoke,{\k23}But {\k23}a{\k23}-just {\k47}the {\k147}same 
+Comment: 1,0:01:46.55,0:01:49.67,Default,,0,0,0,karaoke,{\k53}I {\k23}ne{\k23}ver{\k47}~ {\k23}weep {\k47}at {\k82}night 
+Comment: 1,0:01:50.39,0:01:52.97,Default,,0,0,0,karaoke,{\k53}I {\k23}call {\k47}your {\k123}name 
+Comment: 1,0:01:54.29,0:01:56.99,Default,,0,0,0,karaoke,{\k47}I {\k23}call {\k47}your {\k23}name{\k118}~ 
+Comment: 1,0:01:58.07,0:01:59.82,Default,,0,0,0,karaoke,{\k47}I {\k23}call {\k47}your {\k23}name{\k23}~. 
+Dialogue: 1,0:00:07.12,0:00:10.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I {\k23}call{\k23}~ {\k23}your {\k141}name 
+Dialogue: 1,0:00:10.95,0:00:14.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}But {\k23}you’re {\k47}not {\k141}there 
+Dialogue: 1,0:00:14.73,0:00:18.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Was {\k29}I {\k47}to {\k47}blame{\k106}~ 
+Dialogue: 1,0:00:18.57,0:00:23.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}For {\k23}be{\k23}ing {\k29}un{\k135}fair{\k23}~{\k23}~{\k23}~{\k59}~ 
+Dialogue: 1,0:00:22.64,0:00:26.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Oh, {\k23}I{\k23}~ {\k47}can’t {\k29}sleep {\k47}at {\k82}night 
+Dialogue: 1,0:00:26.24,0:00:29.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Since {\k23}you’ve {\k47}been {\k135}gone 
+Dialogue: 1,0:00:30.02,0:00:34.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I {\k23}ne{\k23}ver{\k53}~ {\k23}weep {\k47}at {\k82}night 
+Dialogue: 1,0:00:33.86,0:00:37.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I {\k29}can’t {\k41}go {\k118}on 
+Dialogue: 1,0:00:37.70,0:00:41.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k23}you {\k23}know {\k23}I {\k47}can’t {\k23}take {\k106}it 
+Dialogue: 1,0:00:41.71,0:00:45.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}don’t {\k23}know {\k29}who {\k41}can{\k112}~ 
+Dialogue: 1,0:00:45.55,0:00:49.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}not {\k47}gon{\k23}na {\k23}make{\k23}~{\k23}~{\k23}~{\k29}~ {\k70}it 
+Dialogue: 1,0:00:49.09,0:00:53.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k29}not {\k23}that {\k23}kind {\k23}of {\k141}man{\k23}~{\k47}~{\k53}~ 
+Dialogue: 1,0:00:53.17,0:00:56.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Oh, {\k23}I{\k23}~ {\k47}can’t {\k29}sleep {\k47}at {\k82}night 
+Dialogue: 1,0:00:56.77,0:01:00.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}But {\k23}just {\k47}the {\k141}same 
+Dialogue: 1,0:01:00.55,0:01:04.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I {\k23}ne{\k23}ver{\k47}~ {\k23}weep {\k47}at {\k82}night 
+Dialogue: 1,0:01:04.33,0:01:08.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I {\k23}call {\k47}your {\k230}name 
+Dialogue: 1,0:01:23.04,0:01:26.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k23}you {\k17}know {\k23}I {\k47}can’t {\k23}take {\k106}it 
+Dialogue: 1,0:01:26.94,0:01:30.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}don’t {\k23}know {\k29}who {\k41}can{\k112}~ 
+Dialogue: 1,0:01:30.72,0:01:34.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}not {\k47}gon{\k23}na {\k23}make{\k23}~{\k23}~{\k23}~{\k29}~ {\k70}it 
+Dialogue: 1,0:01:34.02,0:01:39.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’m {\k29}not {\k35}that {\k35}kind {\k29}of {\k118}man{\k23}~{\k47}~{\k53}~ 
+Dialogue: 1,0:01:38.27,0:01:41.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Oh, {\k23}I{\k23}~ {\k47}can’t {\k23}sleep {\k47}at {\k76}night 
+Dialogue: 1,0:01:41.88,0:01:45.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k23}a{\k23}-just {\k47}the {\k147}same 
+Dialogue: 1,0:01:45.65,0:01:49.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I {\k23}ne{\k23}ver{\k47}~ {\k23}weep {\k47}at {\k82}night 
+Dialogue: 1,0:01:49.49,0:01:52.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I {\k23}call {\k47}your {\k123}name 
+Dialogue: 1,0:01:53.39,0:01:56.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I {\k23}call {\k47}your {\k23}name{\k118}~ 
+Dialogue: 1,0:01:57.17,0:01:59.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I {\k23}call {\k47}your {\k23}name{\k23}~. 

@@ -1,0 +1,47 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:04.95,0:00:07.58,Default,,0,0,0,karaoke,{\k22}Lit{\k22}tle {\k44}bo{\k44}xes {\k22}on {\k22}the {\k44}hill{\k33}side 
+Comment: 1,0:00:07.59,0:00:10.28,Default,,0,0,0,karaoke,{\k22}Lit{\k22}tle {\k44}bo{\k44}xes {\k22}made {\k22}of {\k22}tic{\k22}ky {\k33}tac{\k5}ky 
+Comment: 1,0:00:10.23,0:00:12.86,Default,,0,0,0,karaoke,{\k22}Lit{\k22}tle {\k38}bo{\k49}xes {\k22}on {\k27}the {\k33}hill{\k38}side 
+Comment: 1,0:00:12.88,0:00:15.40,Default,,0,0,0,karaoke,{\k22}Lit{\k22}tle {\k44}bo{\k27}xes {\k38}all {\k22}the {\k66}same. 
+Comment: 1,0:00:15.52,0:00:18.15,Default,,0,0,0,karaoke,{\k22}There’s {\k27}a {\k44}green {\k38}one {\k22}and {\k27}a {\k44}pink {\k27}one 
+Comment: 1,0:00:18.16,0:00:20.85,Default,,0,0,0,karaoke,{\k22}And {\k27}a {\k38}blue {\k44}one {\k22}and {\k27}a {\k22}yel{\k22}low {\k33}one 
+Comment: 1,0:00:20.86,0:00:23.44,Default,,0,0,0,karaoke,{\k16}And {\k27}they’re {\k44}all {\k38}made {\k22}out {\k22}of {\k22}tic{\k22}ky {\k22}tac{\k11}ky 
+Comment: 1,0:00:23.45,0:00:26.36,Default,,0,0,0,karaoke,{\k22}And {\k33}they {\k33}all {\k49}look {\k27}just {\k33}the {\k82}same. 
+Comment: 1,0:00:27.41,0:00:30.16,Default,,0,0,0,karaoke,{\k16}And {\k27}the {\k49}peo{\k38}ple {\k22}in {\k27}the {\k44}hou{\k38}ses 
+Comment: 1,0:00:30.17,0:00:32.97,Default,,0,0,0,karaoke,{\k38}All {\k38}went {\k22}to {\k27}the {\k22}u{\k16}ni{\k27}ver{\k22}si{\k55}ty 
+Comment: 1,0:00:33.03,0:00:35.44,Default,,0,0,0,karaoke,{\k22}And {\k38}they {\k38}will {\k27}put {\k27}in {\k33}bo{\k44}xes 
+Comment: 1,0:00:35.45,0:00:37.98,Default,,0,0,0,karaoke,{\k22}And {\k27}they {\k38}came {\k33}out {\k22}all {\k22}the {\k77}same. 
+Comment: 1,0:00:38.10,0:00:40.73,Default,,0,0,0,karaoke,{\k22}And {\k22}there’s {\k44}doc{\k44}ters {\k38}and {\k44}law{\k38}yers 
+Comment: 1,0:00:40.74,0:00:43.37,Default,,0,0,0,karaoke,{\k38}And {\k38}busi{\k44}ness {\k38}e{\k33}xe{\k16}cu{\k44}tives 
+Comment: 1,0:00:43.38,0:00:46.07,Default,,0,0,0,karaoke,{\k22}And {\k27}they’re {\k33}all {\k38}made {\k22}out {\k33}of {\k27}tic{\k22}ky {\k22}tac{\k11}ky 
+Comment: 1,0:00:46.08,0:00:49.16,Default,,0,0,0,karaoke,{\k22}And {\k22}they {\k44}all {\k66}look {\k49}just {\k44}the {\k49}same. 
+Dialogue: 1,0:00:04.05,0:00:07.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lit{\k22}tle {\k44}bo{\k44}xes {\k22}on {\k22}the {\k44}hill{\k33}side 
+Dialogue: 1,0:00:06.69,0:00:10.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lit{\k22}tle {\k44}bo{\k44}xes {\k22}made {\k22}of {\k22}tic{\k22}ky {\k33}tac{\k5}ky 
+Dialogue: 1,0:00:09.33,0:00:12.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lit{\k22}tle {\k38}bo{\k49}xes {\k22}on {\k27}the {\k33}hill{\k38}side 
+Dialogue: 1,0:00:11.98,0:00:15.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lit{\k22}tle {\k44}bo{\k27}xes {\k38}all {\k22}the {\k66}same. 
+Dialogue: 1,0:00:14.62,0:00:18.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}There’s {\k27}a {\k44}green {\k38}one {\k22}and {\k27}a {\k44}pink {\k27}one 
+Dialogue: 1,0:00:17.26,0:00:20.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k27}a {\k38}blue {\k44}one {\k22}and {\k27}a {\k22}yel{\k22}low {\k33}one 
+Dialogue: 1,0:00:19.96,0:00:23.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k27}they’re {\k44}all {\k38}made {\k22}out {\k22}of {\k22}tic{\k22}ky {\k22}tac{\k11}ky 
+Dialogue: 1,0:00:22.55,0:00:26.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k33}they {\k33}all {\k49}look {\k27}just {\k33}the {\k82}same. 
+Dialogue: 1,0:00:26.51,0:00:30.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k27}the {\k49}peo{\k38}ple {\k22}in {\k27}the {\k44}hou{\k38}ses 
+Dialogue: 1,0:00:29.27,0:00:32.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}All {\k38}went {\k22}to {\k27}the {\k22}u{\k16}ni{\k27}ver{\k22}si{\k55}ty 
+Dialogue: 1,0:00:32.13,0:00:35.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k38}they {\k38}will {\k27}put {\k27}in {\k33}bo{\k44}xes 
+Dialogue: 1,0:00:34.55,0:00:37.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k27}they {\k38}came {\k33}out {\k22}all {\k22}the {\k77}same. 
+Dialogue: 1,0:00:37.20,0:00:40.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}there’s {\k44}doc{\k44}ters {\k38}and {\k44}law{\k38}yers 
+Dialogue: 1,0:00:39.84,0:00:43.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}And {\k38}busi{\k44}ness {\k38}e{\k33}xe{\k16}cu{\k44}tives 
+Dialogue: 1,0:00:42.48,0:00:46.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k27}they’re {\k33}all {\k38}made {\k22}out {\k33}of {\k27}tic{\k22}ky {\k22}tac{\k11}ky 
+Dialogue: 1,0:00:45.18,0:00:49.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}they {\k44}all {\k66}look {\k49}just {\k44}the {\k49}same. 

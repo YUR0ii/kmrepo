@@ -1,0 +1,141 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:38.20,0:00:39.61,Default,,0,0,0,karaoke,{\k131}Whooo 
+Comment: 1,0:00:40.52,0:00:43.61,Default,,0,0,0,karaoke,{\k87}Umm {\k211}yeah... 
+Comment: 1,0:00:57.12,0:00:59.33,Default,,0,0,0,karaoke,{\k29}Life’s {\k29}like {\k14}a {\k29}road {\k14}that {\k14}you {\k29}tra{\k29}vel {\k14}on{\k7}~ 
+Comment: 1,0:00:59.30,0:01:01.73,Default,,0,0,0,karaoke,{\k14}When {\k29}there’s {\k14}one {\k29}day {\k29}here {\k14}and {\k14}the {\k29}next {\k29}day {\k29}gone 
+Comment: 1,0:01:01.78,0:01:04.06,Default,,0,0,0,karaoke,{\k29}Some{\k29}times {\k14}you {\k43}bend, {\k29}some{\k29}times {\k14}you {\k29}stand 
+Comment: 1,0:01:04.10,0:01:06.24,Default,,0,0,0,karaoke,{\k29}Some{\k29}times {\k14}you {\k29}turn {\k14}your {\k29}back {\k29}to {\k14}the {\k14}wind 
+Comment: 1,0:01:06.29,0:01:08.72,Default,,0,0,0,karaoke,{\k14}There’s {\k14}a {\k29}world {\k29}out{\k29}side {\k14}ev’{\k14}ry {\k29}dar{\k29}kened {\k29}door 
+Comment: 1,0:01:08.76,0:01:10.90,Default,,0,0,0,karaoke,{\k14}Where {\k29}blues {\k43}won’t {\k29}haunt {\k29}you {\k29}a{\k14}ny{\k14}more 
+Comment: 1,0:01:10.95,0:01:13.38,Default,,0,0,0,karaoke,{\k14}Where {\k14}the {\k29}braves {\k29}are {\k43}free {\k14}and {\k29}lo{\k29}vers {\k29}soar 
+Comment: 1,0:01:13.42,0:01:16.21,Default,,0,0,0,karaoke,{\k29}Come {\k29}ride {\k14}with {\k29}me {\k14}to {\k14}the {\k29}dis{\k29}tant {\k80}shore 
+Comment: 1,0:01:16.33,0:01:18.47,Default,,0,0,0,karaoke,{\k29}We {\k29}won’t {\k29}he{\k29}~{\k14}si{\k72}tate 
+Comment: 1,0:01:18.52,0:01:20.94,Default,,0,0,0,karaoke,{\k14}To {\k29}break {\k29}down {\k14}the {\k29}gar{\k29}den {\k87}gate 
+Comment: 1,0:01:20.99,0:01:25.24,Default,,0,0,0,karaoke,{\k29}There’s {\k29}not {\k29}much {\k29}time{\k29}~ {\k29}left {\k14}to{\k101}day{\k14}~{\k14}~{\k94}~ 
+Comment: 1,0:01:25.36,0:01:27.93,Default,,0,0,0,karaoke,{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k58}way{\k43}~ 
+Comment: 1,0:01:27.98,0:01:32.81,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Comment: 1,0:01:34.38,0:01:37.25,Default,,0,0,0,karaoke,{\k29}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k58}way{\k43}~ 
+Comment: 1,0:01:37.29,0:01:41.98,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k29}na {\k29}drive{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k109}~ 
+Comment: 1,0:01:43.70,0:01:45.98,Default,,0,0,0,karaoke,{\k14}Through {\k43}all {\k14}these {\k29}ci{\k14}ties {\k14}and {\k29}all {\k29}these {\k29}towns 
+Comment: 1,0:01:46.03,0:01:48.46,Default,,0,0,0,karaoke,{\k14}It’s {\k29}in {\k29}my {\k29}blood {\k14}and {\k29}it’s {\k29}all {\k14}a{\k43}round 
+Comment: 1,0:01:48.50,0:01:50.78,Default,,0,0,0,karaoke,{\k14}I {\k29}love {\k14}you {\k29}now {\k14}like {\k14}I {\k43}loved {\k14}you {\k43}then 
+Comment: 1,0:01:50.83,0:01:52.97,Default,,0,0,0,karaoke,{\k29}This {\k14}is {\k14}the {\k43}road {\k14}and {\k29}these {\k14}are {\k14}the {\k29}hands 
+Comment: 1,0:01:53.01,0:01:55.30,Default,,0,0,0,karaoke,{\k14}From {\k29}Mo{\k29}zam{\k29}bique {\k14}to {\k14}those {\k29}Mem{\k29}phis {\k29}nights 
+Comment: 1,0:01:55.34,0:01:57.92,Default,,0,0,0,karaoke,{\k29}The {\k14}Khy{\k29}ber {\k29}Pass {\k14}to {\k29}Van{\k29}cou{\k14}ver’s {\k58}lights 
+Comment: 1,0:01:57.96,0:02:00.10,Default,,0,0,0,karaoke,{\k29}Knock {\k14}me {\k29}down {\k14}get {\k14}back {\k43}up {\k14}a{\k43}gain 
+Comment: 1,0:02:00.15,0:02:00.97,Default,,0,0,0,karaoke,{\k14}You’re {\k29}in {\k14}my {\k14}blood 
+Comment: 1,0:02:01.02,0:02:02.79,Default,,0,0,0,karaoke,{\k14}I’m {\k14}not {\k14}a {\k29}lone{\k14}ly {\k80}man 
+Comment: 1,0:02:02.91,0:02:04.90,Default,,0,0,0,karaoke,{\k29}There’s {\k29}no {\k29}load {\k29}I {\k14}can’t {\k58}hold 
+Comment: 1,0:02:04.95,0:02:07.09,Default,,0,0,0,karaoke,{\k29}Road {\k14}so {\k29}rough{\k29}~ {\k29}this {\k29}I {\k43}know 
+Comment: 1,0:02:07.13,0:02:09.42,Default,,0,0,0,karaoke,{\k29}I’ll {\k29}be {\k29}there {\k14}when {\k14}the {\k29}light {\k29}comes {\k43}in 
+Comment: 1,0:02:09.46,0:02:11.89,Default,,0,0,0,karaoke,{\k14}Just {\k14}tell {\k29}’em {\k14}we’{\k29}re {\k14}sur{\k29}vi{\k87}vors 
+Comment: 1,0:02:11.94,0:02:14.51,Default,,0,0,0,karaoke,{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k58}way{\k43}~ 
+Comment: 1,0:02:14.56,0:02:19.39,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Comment: 1,0:02:20.96,0:02:23.83,Default,,0,0,0,karaoke,{\k29}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k58}way{\k43}~ 
+Comment: 1,0:02:23.87,0:02:28.27,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k29}na {\k29}drive{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k80}~ 
+Comment: 1,0:02:28.38,0:02:30.52,Default,,0,0,0,karaoke,{\k14}A {\k14}Gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k72}yeah 
+Comment: 1,0:02:30.57,0:02:33.14,Default,,0,0,0,karaoke,{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k43}way{\k14}~{\k43}~ 
+Comment: 1,0:02:33.19,0:02:38.02,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Comment: 1,0:02:39.74,0:02:42.46,Default,,0,0,0,karaoke,{\k14}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k43}way{\k14}~{\k43}~ 
+Comment: 1,0:02:42.50,0:02:48.21,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k14}na {\k14}drive{\k14}~{\k14}~{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k211}~ 
+Comment: 1,0:02:50.36,0:02:55.85,Default,,0,0,0,karaoke,{\k29}There {\k29}was {\k29}a {\k58}dis{\k58}tance {\k29}be{\k29}~{\k58}tween {\k29}you {\k29}and {\k160}I 
+Comment: 1,0:02:55.90,0:02:59.34,Default,,0,0,0,karaoke,{\k58}(Be{\k58}tween {\k58}you {\k58}and {\k43}I{\k14}~{\k43}~) 
+Comment: 1,0:02:59.39,0:03:02.55,Default,,0,0,0,karaoke,{\k29}A {\k29}mis{\k29}un{\k29}der{\k29}stan{\k29}~{\k29}ding{\k29}~ {\k72}once 
+Comment: 1,0:03:02.59,0:03:03.71,Default,,0,0,0,karaoke,{\k29}But {\k72}now 
+Comment: 1,0:03:03.76,0:03:07.49,Default,,0,0,0,karaoke,{\k29}We {\k29}look {\k29}it {\k29}in {\k29}the {\k218}eye 
+Comment: 1,0:03:07.54,0:03:12.66,Default,,0,0,0,karaoke,{\k101}O{\k29}o{\k43}o{\k58}o{\k29}...Yeah{\k240}~! 
+Comment: 1,0:03:28.50,0:03:31.08,Default,,0,0,0,karaoke,{\k14}There {\k29}ain’t {\k29}no {\k43}load {\k14}that {\k29}I {\k29}can’t {\k14}hold{\k43}~ 
+Comment: 1,0:03:31.12,0:03:33.26,Default,,0,0,0,karaoke,{\k29}Road {\k14}so {\k14}rough{\k43}~ {\k29}this {\k29}I {\k43}know 
+Comment: 1,0:03:33.30,0:03:35.73,Default,,0,0,0,karaoke,{\k29}I’ll {\k29}be {\k29}there {\k14}when {\k14}the {\k29}light {\k29}comes {\k58}in 
+Comment: 1,0:03:35.78,0:03:40.32,Default,,0,0,0,karaoke,{\k14}Tell {\k29}’em {\k14}we’{\k29}re {\k14}sur{\k29}vi{\k312}vors 
+Comment: 1,0:03:40.44,0:03:43.01,Default,,0,0,0,karaoke,{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k43}way{\k14}~{\k43}~ 
+Comment: 1,0:03:43.06,0:03:47.89,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Comment: 1,0:03:49.46,0:03:52.33,Default,,0,0,0,karaoke,{\k29}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k43}way{\k14}~{\k43}~ 
+Comment: 1,0:03:52.37,0:03:56.77,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k29}na {\k29}drive{\k29}~ {\k29}it {\k14}all{\k14}~{\k29}~ {\k58}night {\k43}long{\k14}~{\k80}~ 
+Comment: 1,0:03:56.88,0:03:59.02,Default,,0,0,0,karaoke,{\k14}A {\k14}Gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k29}me {\k14}A {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}yeah 
+Comment: 1,0:03:59.07,0:04:01.64,Default,,0,0,0,karaoke,{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k58}way{\k43}~ 
+Comment: 1,0:04:01.69,0:04:06.52,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Comment: 1,0:04:08.09,0:04:10.96,Default,,0,0,0,karaoke,{\k29}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k43}way{\k14}~{\k43}~ 
+Comment: 1,0:04:11.00,0:04:15.40,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k29}na {\k29}drive{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k80}~ 
+Comment: 1,0:04:15.52,0:04:17.65,Default,,0,0,0,karaoke,{\k14}A {\k14}Gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}yeah 
+Comment: 1,0:04:17.70,0:04:20.27,Default,,0,0,0,karaoke,{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k43}way{\k14}~{\k43}~ 
+Comment: 1,0:04:20.32,0:04:25.15,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Comment: 1,0:04:26.72,0:04:29.59,Default,,0,0,0,karaoke,{\k29}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k43}way{\k14}~{\k43}~ 
+Comment: 1,0:04:29.64,0:04:33.37,Default,,0,0,0,karaoke,{\k43}I {\k14}wan{\k29}na {\k29}drive{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k14}~ 
+Dialogue: 1,0:00:37.30,0:00:39.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k131}Whooo 
+Dialogue: 1,0:00:39.62,0:00:43.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Umm {\k211}yeah... 
+Dialogue: 1,0:00:56.22,0:00:59.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Life’s {\k29}like {\k14}a {\k29}road {\k14}that {\k14}you {\k29}tra{\k29}vel {\k14}on{\k7}~ 
+Dialogue: 1,0:00:58.40,0:01:01.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}When {\k29}there’s {\k14}one {\k29}day {\k29}here {\k14}and {\k14}the {\k29}next {\k29}day {\k29}gone 
+Dialogue: 1,0:01:00.88,0:01:04.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Some{\k29}times {\k14}you {\k43}bend, {\k29}some{\k29}times {\k14}you {\k29}stand 
+Dialogue: 1,0:01:03.20,0:01:06.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Some{\k29}times {\k14}you {\k29}turn {\k14}your {\k29}back {\k29}to {\k14}the {\k14}wind 
+Dialogue: 1,0:01:05.39,0:01:08.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}There’s {\k14}a {\k29}world {\k29}out{\k29}side {\k14}ev’{\k14}ry {\k29}dar{\k29}kened {\k29}door 
+Dialogue: 1,0:01:07.86,0:01:10.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Where {\k29}blues {\k43}won’t {\k29}haunt {\k29}you {\k29}a{\k14}ny{\k14}more 
+Dialogue: 1,0:01:10.05,0:01:13.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Where {\k14}the {\k29}braves {\k29}are {\k43}free {\k14}and {\k29}lo{\k29}vers {\k29}soar 
+Dialogue: 1,0:01:12.52,0:01:16.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Come {\k29}ride {\k14}with {\k29}me {\k14}to {\k14}the {\k29}dis{\k29}tant {\k80}shore 
+Dialogue: 1,0:01:15.43,0:01:18.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}We {\k29}won’t {\k29}he{\k29}~{\k14}si{\k72}tate 
+Dialogue: 1,0:01:17.62,0:01:20.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}To {\k29}break {\k29}down {\k14}the {\k29}gar{\k29}den {\k87}gate 
+Dialogue: 1,0:01:20.09,0:01:25.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}There’s {\k29}not {\k29}much {\k29}time{\k29}~ {\k29}left {\k14}to{\k101}day{\k14}~{\k14}~{\k94}~ 
+Dialogue: 1,0:01:24.46,0:01:27.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k58}way{\k43}~ 
+Dialogue: 1,0:01:27.08,0:01:32.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Dialogue: 1,0:01:33.48,0:01:37.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k58}way{\k43}~ 
+Dialogue: 1,0:01:36.39,0:01:41.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k29}na {\k29}drive{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k109}~ 
+Dialogue: 1,0:01:42.80,0:01:45.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Through {\k43}all {\k14}these {\k29}ci{\k14}ties {\k14}and {\k29}all {\k29}these {\k29}towns 
+Dialogue: 1,0:01:45.13,0:01:48.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}It’s {\k29}in {\k29}my {\k29}blood {\k14}and {\k29}it’s {\k29}all {\k14}a{\k43}round 
+Dialogue: 1,0:01:47.60,0:01:50.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k29}love {\k14}you {\k29}now {\k14}like {\k14}I {\k43}loved {\k14}you {\k43}then 
+Dialogue: 1,0:01:49.93,0:01:52.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}This {\k14}is {\k14}the {\k43}road {\k14}and {\k29}these {\k14}are {\k14}the {\k29}hands 
+Dialogue: 1,0:01:52.11,0:01:55.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}From {\k29}Mo{\k29}zam{\k29}bique {\k14}to {\k14}those {\k29}Mem{\k29}phis {\k29}nights 
+Dialogue: 1,0:01:54.44,0:01:57.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}The {\k14}Khy{\k29}ber {\k29}Pass {\k14}to {\k29}Van{\k29}cou{\k14}ver’s {\k58}lights 
+Dialogue: 1,0:01:57.06,0:02:00.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Knock {\k14}me {\k29}down {\k14}get {\k14}back {\k43}up {\k14}a{\k43}gain 
+Dialogue: 1,0:01:59.25,0:02:00.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}You’re {\k29}in {\k14}my {\k14}blood 
+Dialogue: 1,0:02:00.12,0:02:02.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I’m {\k14}not {\k14}a {\k29}lone{\k14}ly {\k80}man 
+Dialogue: 1,0:02:02.01,0:02:04.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}There’s {\k29}no {\k29}load {\k29}I {\k14}can’t {\k58}hold 
+Dialogue: 1,0:02:04.05,0:02:07.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Road {\k14}so {\k29}rough{\k29}~ {\k29}this {\k29}I {\k43}know 
+Dialogue: 1,0:02:06.23,0:02:09.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’ll {\k29}be {\k29}there {\k14}when {\k14}the {\k29}light {\k29}comes {\k43}in 
+Dialogue: 1,0:02:08.56,0:02:11.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Just {\k14}tell {\k29}’em {\k14}we’{\k29}re {\k14}sur{\k29}vi{\k87}vors 
+Dialogue: 1,0:02:11.04,0:02:14.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k58}way{\k43}~ 
+Dialogue: 1,0:02:13.66,0:02:19.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Dialogue: 1,0:02:20.06,0:02:23.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k58}way{\k43}~ 
+Dialogue: 1,0:02:22.97,0:02:28.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k29}na {\k29}drive{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k80}~ 
+Dialogue: 1,0:02:27.48,0:02:30.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}A {\k14}Gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k72}yeah 
+Dialogue: 1,0:02:29.67,0:02:33.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k43}way{\k14}~{\k43}~ 
+Dialogue: 1,0:02:32.29,0:02:38.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Dialogue: 1,0:02:38.84,0:02:42.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k43}way{\k14}~{\k43}~ 
+Dialogue: 1,0:02:41.60,0:02:48.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k14}na {\k14}drive{\k14}~{\k14}~{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k211}~ 
+Dialogue: 1,0:02:49.46,0:02:55.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}There {\k29}was {\k29}a {\k58}dis{\k58}tance {\k29}be{\k29}~{\k58}tween {\k29}you {\k29}and {\k160}I 
+Dialogue: 1,0:02:55.00,0:02:59.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}(Be{\k58}tween {\k58}you {\k58}and {\k43}I{\k14}~{\k43}~) 
+Dialogue: 1,0:02:58.49,0:03:02.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}A {\k29}mis{\k29}un{\k29}der{\k29}stan{\k29}~{\k29}ding{\k29}~ {\k72}once 
+Dialogue: 1,0:03:01.69,0:03:03.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}But {\k72}now 
+Dialogue: 1,0:03:02.86,0:03:07.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}We {\k29}look {\k29}it {\k29}in {\k29}the {\k218}eye 
+Dialogue: 1,0:03:06.64,0:03:12.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k101}O{\k29}o{\k43}o{\k58}o{\k29}...Yeah{\k240}~! 
+Dialogue: 1,0:03:27.60,0:03:31.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}There {\k29}ain’t {\k29}no {\k43}load {\k14}that {\k29}I {\k29}can’t {\k14}hold{\k43}~ 
+Dialogue: 1,0:03:30.22,0:03:33.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Road {\k14}so {\k14}rough{\k43}~ {\k29}this {\k29}I {\k43}know 
+Dialogue: 1,0:03:32.40,0:03:35.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’ll {\k29}be {\k29}there {\k14}when {\k14}the {\k29}light {\k29}comes {\k58}in 
+Dialogue: 1,0:03:34.88,0:03:40.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Tell {\k29}’em {\k14}we’{\k29}re {\k14}sur{\k29}vi{\k312}vors 
+Dialogue: 1,0:03:39.54,0:03:43.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k43}way{\k14}~{\k43}~ 
+Dialogue: 1,0:03:42.16,0:03:47.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Dialogue: 1,0:03:48.56,0:03:52.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k43}way{\k14}~{\k43}~ 
+Dialogue: 1,0:03:51.47,0:03:56.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k29}na {\k29}drive{\k29}~ {\k29}it {\k14}all{\k14}~{\k29}~ {\k58}night {\k43}long{\k14}~{\k80}~ 
+Dialogue: 1,0:03:55.98,0:03:59.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}A {\k14}Gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k29}me {\k14}A {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}yeah 
+Dialogue: 1,0:03:58.17,0:04:01.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k58}way{\k43}~ 
+Dialogue: 1,0:04:00.79,0:04:06.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Dialogue: 1,0:04:07.19,0:04:10.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k43}way{\k14}~{\k43}~ 
+Dialogue: 1,0:04:10.10,0:04:15.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k29}na {\k29}drive{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k80}~ 
+Dialogue: 1,0:04:14.62,0:04:17.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}A {\k14}Gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}gim{\k14}me {\k14}yeah 
+Dialogue: 1,0:04:16.80,0:04:20.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Life {\k29}is {\k29}a {\k29}high{\k14}~{\k14}~{\k43}way{\k14}~{\k43}~ 
+Dialogue: 1,0:04:19.42,0:04:25.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k29}na {\k29}ride{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k123}~ 
+Dialogue: 1,0:04:25.82,0:04:29.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}If {\k29}you’re {\k29}go{\k29}ing {\k29}my{\k14}~{\k14}~ {\k43}way{\k14}~{\k43}~ 
+Dialogue: 1,0:04:28.74,0:04:33.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k14}wan{\k29}na {\k29}drive{\k29}~ {\k29}it {\k58}all {\k58}night {\k58}long{\k14}~ 

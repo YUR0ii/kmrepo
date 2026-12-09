@@ -1,0 +1,163 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:36.81,0:00:38.03,Default,,0,0,0,karaoke,{\k112}Something 
+Comment: 1,0:00:38.01,0:00:39.41,Default,,0,0,0,karaoke,{\k43}Has {\k51}to {\k34}change, 
+Comment: 1,0:00:39.39,0:00:41.13,Default,,0,0,0,karaoke,{\k163}Undeniable 
+Comment: 1,0:00:41.12,0:00:42.34,Default,,0,0,0,karaoke,{\k112}Dilemma 
+Comment: 1,0:00:42.32,0:00:44.32,Default,,0,0,0,karaoke,{\k60}Boredom’s {\k51}not {\k43}a {\k34}burden 
+Comment: 1,0:00:44.31,0:00:45.53,Default,,0,0,0,karaoke,{\k112}Anyone 
+Comment: 1,0:00:45.51,0:00:46.65,Default,,0,0,0,karaoke,{\k43}Should {\k60}bear 
+Comment: 1,0:00:47.93,0:00:49.32,Default,,0,0,0,karaoke,{\k129}Constant 
+Comment: 1,0:00:49.31,0:00:52.42,Default,,0,0,0,karaoke,{\k301}Overstimulation 
+Comment: 1,0:00:52.41,0:00:53.46,Default,,0,0,0,karaoke,{\k34}Numbs {\k60}me 
+Comment: 1,0:00:53.53,0:00:55.70,Default,,0,0,0,karaoke,{\k17}But {\k51}I {\k43}would {\k43}not {\k34}want {\k17}you 
+Comment: 1,0:00:55.68,0:00:57.85,Default,,0,0,0,karaoke,{\k25}Any {\k120}other {\k60}way 
+Comment: 1,0:00:57.84,0:01:00.27,Default,,0,0,0,karaoke,{\k86}’Cause {\k34}it’s {\k34}not {\k77}enough, 
+Comment: 1,0:01:00.25,0:01:01.47,Default,,0,0,0,karaoke,{\k25}I {\k25}need {\k60}more 
+Comment: 1,0:01:01.46,0:01:03.46,Default,,0,0,0,karaoke,{\k60}Nothing {\k51}seems {\k25}to {\k51}satisfy 
+Comment: 1,0:01:03.44,0:01:04.06,Default,,0,0,0,karaoke,{\k17}I {\k34}said, 
+Comment: 1,0:01:04.05,0:01:05.53,Default,,0,0,0,karaoke,{\k25}I {\k34}don’t {\k25}want {\k51}it, 
+Comment: 1,0:01:05.60,0:01:06.99,Default,,0,0,0,karaoke,{\k17}I {\k25}just {\k34}need {\k51}it 
+Comment: 1,0:01:07.24,0:01:08.63,Default,,0,0,0,karaoke,{\k17}To {\k51}breathe, {\k17}to {\k43}feel, 
+Comment: 1,0:01:08.62,0:01:11.17,Default,,0,0,0,karaoke,{\k17}To {\k43}know {\k17}I’m {\k168}alive 
+Comment: 1,0:01:13.36,0:01:14.58,Default,,0,0,0,karaoke,{\k112}Finger 
+Comment: 1,0:01:14.56,0:01:16.82,Default,,0,0,0,karaoke,{\k34}Deep {\k34}within {\k25}the {\k120}borderline 
+Comment: 1,0:01:17.41,0:01:19.06,Default,,0,0,0,karaoke,{\k43}Show {\k25}me {\k17}that {\k17}you {\k25}love {\k25}me 
+Comment: 1,0:01:19.05,0:01:21.34,Default,,0,0,0,karaoke,{\k17}And {\k34}that {\k34}we {\k51}belong {\k81}together 
+Comment: 1,0:01:21.37,0:01:22.98,Default,,0,0,0,karaoke,{\k150}Relax, 
+Comment: 1,0:01:23.01,0:01:24.23,Default,,0,0,0,karaoke,{\k34}Turn {\k77}around 
+Comment: 1,0:01:24.22,0:01:29.23,Default,,0,0,0,karaoke,{\k60}And {\k103}take {\k43}my {\k284}hand 
+Comment: 1,0:01:36.98,0:01:39.32,Default,,0,0,0,karaoke,{\k155}I {\k68}can 
+Comment: 1,0:01:39.31,0:01:40.87,Default,,0,0,0,karaoke,{\k43}Help {\k17}you {\k86}change 
+Comment: 1,0:01:40.86,0:01:42.59,Default,,0,0,0,karaoke,{\k86}Tired {\k77}moments 
+Comment: 1,0:01:42.58,0:01:43.97,Default,,0,0,0,karaoke,{\k51}Into {\k77}pleasure 
+Comment: 1,0:01:43.96,0:01:46.04,Default,,0,0,0,karaoke,{\k25}Say {\k17}the {\k51}word {\k25}and {\k34}we’ll {\k43}be 
+Comment: 1,0:01:46.03,0:01:49.36,Default,,0,0,0,karaoke,{\k43}Well {\k60}upon {\k34}our {\k185}way 
+Comment: 1,0:01:49.39,0:01:50.91,Default,,0,0,0,karaoke,{\k60}Blend {\k81}and 
+Comment: 1,0:01:50.94,0:01:52.34,Default,,0,0,0,karaoke,{\k129}Balance 
+Comment: 1,0:01:52.41,0:01:53.72,Default,,0,0,0,karaoke,{\k43}Pain {\k17}and {\k60}comfort 
+Comment: 1,0:01:53.70,0:01:55.18,Default,,0,0,0,karaoke,{\k51}Deep {\k51}within {\k34}you 
+Comment: 1,0:01:55.17,0:01:56.56,Default,,0,0,0,karaoke,{\k43}Till {\k25}you {\k25}will {\k34}not 
+Comment: 1,0:01:56.55,0:01:59.71,Default,,0,0,0,karaoke,{\k43}Want {\k60}me {\k51}any {\k51}other {\k99}way 
+Comment: 1,0:01:59.74,0:02:01.99,Default,,0,0,0,karaoke,{\k51}But {\k34}it’s {\k34}not {\k94}enough, 
+Comment: 1,0:02:01.98,0:02:03.37,Default,,0,0,0,karaoke,{\k17}I {\k34}need {\k77}more 
+Comment: 1,0:02:03.36,0:02:05.27,Default,,0,0,0,karaoke,{\k43}Nothing {\k34}seems {\k25}to {\k77}satisfy 
+Comment: 1,0:02:05.25,0:02:07.29,Default,,0,0,0,karaoke,{\k17}I {\k43}said, {\k17}I {\k34}don’t {\k25}want {\k56}it, 
+Comment: 1,0:02:07.32,0:02:08.93,Default,,0,0,0,karaoke,{\k25}I {\k43}just {\k25}need {\k56}it 
+Comment: 1,0:02:08.96,0:02:10.61,Default,,0,0,0,karaoke,{\k25}To {\k68}breathe, {\k25}to {\k34}feel, 
+Comment: 1,0:02:10.60,0:02:13.24,Default,,0,0,0,karaoke,{\k25}To {\k43}know {\k34}I’m {\k150}alive 
+Comment: 1,0:02:15.43,0:02:16.39,Default,,0,0,0,karaoke,{\k86}Knuckle 
+Comment: 1,0:02:16.37,0:02:18.89,Default,,0,0,0,karaoke,{\k51}Deep {\k34}inside {\k25}the {\k129}borderline 
+Comment: 1,0:02:19.13,0:02:20.78,Default,,0,0,0,karaoke,{\k34}This {\k34}may {\k34}hurt {\k8}a {\k43}little, 
+Comment: 1,0:02:20.77,0:02:23.20,Default,,0,0,0,karaoke,{\k25}But {\k25}it’s {\k43}something {\k34}you’ll {\k25}get {\k43}used {\k34}to 
+Comment: 1,0:02:23.18,0:02:24.84,Default,,0,0,0,karaoke,{\k155}Relax, 
+Comment: 1,0:02:24.82,0:02:28.54,Default,,0,0,0,karaoke,{\k43}Slip {\k318}away 
+Comment: 1,0:03:50.60,0:03:54.15,Default,,0,0,0,karaoke,{\k77}There’s {\k60}something {\k43}kind {\k25}of {\k43}sad {\k94}about 
+Comment: 1,0:03:54.22,0:03:56.65,Default,,0,0,0,karaoke,{\k17}The {\k25}way {\k17}that {\k25}things {\k17}have {\k34}come {\k17}to {\k77}be 
+Comment: 1,0:03:56.72,0:03:57.94,Default,,0,0,0,karaoke,{\k112}Desensitized 
+Comment: 1,0:03:57.93,0:03:59.41,Default,,0,0,0,karaoke,{\k17}To {\k120}everything 
+Comment: 1,0:03:59.82,0:04:03.63,Default,,0,0,0,karaoke,{\k34}What {\k51}became {\k17}of {\k267}subtlety 
+Comment: 1,0:04:06.29,0:04:10.14,Default,,0,0,0,karaoke,{\k34}How {\k25}can {\k51}this {\k43}mean {\k77}anything {\k17}to {\k125}me 
+Comment: 1,0:04:12.24,0:04:14.23,Default,,0,0,0,karaoke,{\k34}If {\k51}I {\k60}really {\k43}don’t 
+Comment: 1,0:04:14.22,0:04:15.96,Default,,0,0,0,karaoke,{\k43}Feel {\k34}anything {\k17}at {\k68}all 
+Comment: 1,0:04:16.20,0:04:18.24,Default,,0,0,0,karaoke,{\k193}Yeah 
+Comment: 1,0:04:19.39,0:04:20.87,Default,,0,0,0,karaoke,{\k137}I’ll 
+Comment: 1,0:04:20.94,0:04:22.12,Default,,0,0,0,karaoke,{\k107}Keep 
+Comment: 1,0:04:22.15,0:04:24.10,Default,,0,0,0,karaoke,{\k185}Digging 
+Comment: 1,0:04:25.17,0:04:27.03,Default,,0,0,0,karaoke,{\k68}’Til {\k107}I 
+Comment: 1,0:04:27.06,0:04:28.46,Default,,0,0,0,karaoke,{\k129}Feel 
+Comment: 1,0:04:28.44,0:04:30.66,Default,,0,0,0,karaoke,{\k211}Something 
+Comment: 1,0:04:32.58,0:04:36.47,Default,,0,0,0,karaoke,{\k94}Elbow {\k60}deep {\k43}inside {\k34}the {\k146}borderline 
+Comment: 1,0:04:36.55,0:04:38.28,Default,,0,0,0,karaoke,{\k34}Show {\k25}me {\k43}that {\k17}you {\k34}love {\k8}me 
+Comment: 1,0:04:38.27,0:04:40.61,Default,,0,0,0,karaoke,{\k17}And {\k25}that {\k25}we {\k51}belong {\k103}together 
+Comment: 1,0:04:40.60,0:04:44.32,Default,,0,0,0,karaoke,{\k94}Shoulder {\k51}deep {\k51}within {\k25}the {\k137}borderline 
+Comment: 1,0:04:44.65,0:04:46.04,Default,,0,0,0,karaoke,{\k129}Relax, 
+Comment: 1,0:04:46.03,0:04:48.37,Default,,0,0,0,karaoke,{\k43}Turn {\k103}around {\k77}and 
+Comment: 1,0:04:48.44,0:04:50.09,Default,,0,0,0,karaoke,{\k43}Take {\k34}my {\k77}hand 
+Dialogue: 1,0:00:35.91,0:00:38.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Something 
+Dialogue: 1,0:00:37.11,0:00:39.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Has {\k51}to {\k34}change, 
+Dialogue: 1,0:00:38.49,0:00:41.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k163}Undeniable 
+Dialogue: 1,0:00:40.22,0:00:42.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Dilemma 
+Dialogue: 1,0:00:41.42,0:00:44.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Boredom’s {\k51}not {\k43}a {\k34}burden 
+Dialogue: 1,0:00:43.41,0:00:45.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Anyone 
+Dialogue: 1,0:00:44.61,0:00:46.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Should {\k60}bear 
+Dialogue: 1,0:00:47.03,0:00:49.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k129}Constant 
+Dialogue: 1,0:00:48.41,0:00:52.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k301}Overstimulation 
+Dialogue: 1,0:00:51.51,0:00:53.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Numbs {\k60}me 
+Dialogue: 1,0:00:52.63,0:00:55.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}But {\k51}I {\k43}would {\k43}not {\k34}want {\k17}you 
+Dialogue: 1,0:00:54.78,0:00:57.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Any {\k120}other {\k60}way 
+Dialogue: 1,0:00:56.94,0:01:00.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}’Cause {\k34}it’s {\k34}not {\k77}enough, 
+Dialogue: 1,0:00:59.35,0:01:01.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}need {\k60}more 
+Dialogue: 1,0:01:00.56,0:01:03.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Nothing {\k51}seems {\k25}to {\k51}satisfy 
+Dialogue: 1,0:01:02.54,0:01:04.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k34}said, 
+Dialogue: 1,0:01:03.15,0:01:05.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k34}don’t {\k25}want {\k51}it, 
+Dialogue: 1,0:01:04.70,0:01:06.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k25}just {\k34}need {\k51}it 
+Dialogue: 1,0:01:06.34,0:01:08.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}To {\k51}breathe, {\k17}to {\k43}feel, 
+Dialogue: 1,0:01:07.72,0:01:11.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}To {\k43}know {\k17}I’m {\k168}alive 
+Dialogue: 1,0:01:12.46,0:01:14.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Finger 
+Dialogue: 1,0:01:13.66,0:01:16.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Deep {\k34}within {\k25}the {\k120}borderline 
+Dialogue: 1,0:01:16.51,0:01:19.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Show {\k25}me {\k17}that {\k17}you {\k25}love {\k25}me 
+Dialogue: 1,0:01:18.15,0:01:21.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k34}that {\k34}we {\k51}belong {\k81}together 
+Dialogue: 1,0:01:20.47,0:01:22.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}Relax, 
+Dialogue: 1,0:01:22.11,0:01:24.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Turn {\k77}around 
+Dialogue: 1,0:01:23.32,0:01:29.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}And {\k103}take {\k43}my {\k284}hand 
+Dialogue: 1,0:01:36.08,0:01:39.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k155}I {\k68}can 
+Dialogue: 1,0:01:38.41,0:01:40.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Help {\k17}you {\k86}change 
+Dialogue: 1,0:01:39.96,0:01:42.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}Tired {\k77}moments 
+Dialogue: 1,0:01:41.68,0:01:43.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Into {\k77}pleasure 
+Dialogue: 1,0:01:43.06,0:01:46.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Say {\k17}the {\k51}word {\k25}and {\k34}we’ll {\k43}be 
+Dialogue: 1,0:01:45.13,0:01:49.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Well {\k60}upon {\k34}our {\k185}way 
+Dialogue: 1,0:01:48.49,0:01:50.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Blend {\k81}and 
+Dialogue: 1,0:01:50.04,0:01:52.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k129}Balance 
+Dialogue: 1,0:01:51.51,0:01:53.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Pain {\k17}and {\k60}comfort 
+Dialogue: 1,0:01:52.80,0:01:55.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Deep {\k51}within {\k34}you 
+Dialogue: 1,0:01:54.27,0:01:56.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Till {\k25}you {\k25}will {\k34}not 
+Dialogue: 1,0:01:55.65,0:01:59.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Want {\k60}me {\k51}any {\k51}other {\k99}way 
+Dialogue: 1,0:01:58.84,0:02:01.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}But {\k34}it’s {\k34}not {\k94}enough, 
+Dialogue: 1,0:02:01.08,0:02:03.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k34}need {\k77}more 
+Dialogue: 1,0:02:02.46,0:02:05.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Nothing {\k34}seems {\k25}to {\k77}satisfy 
+Dialogue: 1,0:02:04.35,0:02:07.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k43}said, {\k17}I {\k34}don’t {\k25}want {\k56}it, 
+Dialogue: 1,0:02:06.42,0:02:08.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k43}just {\k25}need {\k56}it 
+Dialogue: 1,0:02:08.06,0:02:10.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}To {\k68}breathe, {\k25}to {\k34}feel, 
+Dialogue: 1,0:02:09.70,0:02:13.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}To {\k43}know {\k34}I’m {\k150}alive 
+Dialogue: 1,0:02:14.53,0:02:16.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}Knuckle 
+Dialogue: 1,0:02:15.47,0:02:18.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Deep {\k34}inside {\k25}the {\k129}borderline 
+Dialogue: 1,0:02:18.23,0:02:20.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}This {\k34}may {\k34}hurt {\k8}a {\k43}little, 
+Dialogue: 1,0:02:19.87,0:02:23.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}it’s {\k43}something {\k34}you’ll {\k25}get {\k43}used {\k34}to 
+Dialogue: 1,0:02:22.28,0:02:24.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k155}Relax, 
+Dialogue: 1,0:02:23.92,0:02:28.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Slip {\k318}away 
+Dialogue: 1,0:03:49.70,0:03:54.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k77}There’s {\k60}something {\k43}kind {\k25}of {\k43}sad {\k94}about 
+Dialogue: 1,0:03:53.32,0:03:56.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The {\k25}way {\k17}that {\k25}things {\k17}have {\k34}come {\k17}to {\k77}be 
+Dialogue: 1,0:03:55.82,0:03:57.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Desensitized 
+Dialogue: 1,0:03:57.03,0:03:59.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}To {\k120}everything 
+Dialogue: 1,0:03:58.92,0:04:03.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}What {\k51}became {\k17}of {\k267}subtlety 
+Dialogue: 1,0:04:05.39,0:04:10.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}How {\k25}can {\k51}this {\k43}mean {\k77}anything {\k17}to {\k125}me 
+Dialogue: 1,0:04:11.34,0:04:14.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}If {\k51}I {\k60}really {\k43}don’t 
+Dialogue: 1,0:04:13.32,0:04:15.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Feel {\k34}anything {\k17}at {\k68}all 
+Dialogue: 1,0:04:15.30,0:04:18.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k193}Yeah 
+Dialogue: 1,0:04:18.49,0:04:20.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k137}I’ll 
+Dialogue: 1,0:04:20.04,0:04:22.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}Keep 
+Dialogue: 1,0:04:21.25,0:04:24.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k185}Digging 
+Dialogue: 1,0:04:24.27,0:04:27.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}’Til {\k107}I 
+Dialogue: 1,0:04:26.16,0:04:28.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k129}Feel 
+Dialogue: 1,0:04:27.54,0:04:30.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k211}Something 
+Dialogue: 1,0:04:31.68,0:04:36.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k94}Elbow {\k60}deep {\k43}inside {\k34}the {\k146}borderline 
+Dialogue: 1,0:04:35.65,0:04:38.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Show {\k25}me {\k43}that {\k17}you {\k34}love {\k8}me 
+Dialogue: 1,0:04:37.37,0:04:40.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k25}that {\k25}we {\k51}belong {\k103}together 
+Dialogue: 1,0:04:39.70,0:04:44.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k94}Shoulder {\k51}deep {\k51}within {\k25}the {\k137}borderline 
+Dialogue: 1,0:04:43.75,0:04:46.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k129}Relax, 
+Dialogue: 1,0:04:45.13,0:04:48.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Turn {\k103}around {\k77}and 
+Dialogue: 1,0:04:47.54,0:04:50.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Take {\k34}my {\k77}hand 

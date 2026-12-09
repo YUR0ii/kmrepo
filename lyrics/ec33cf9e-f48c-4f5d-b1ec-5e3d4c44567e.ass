@@ -1,0 +1,88 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.50,0:00:19.90,Default,,0,0,0,karaoke,{\k80}You {\k80}would {\k80}say {\k120}an{\k40}y{\k130}thing 
+Comment: 1,0:00:14.50,0:00:19.90,Default2,,0,0,0,karaoke,{\k80}You {\k70}would {\k90}say {\k120}an{\k40}y{\k130}thing 
+Comment: 1,0:00:20.30,0:00:26.10,Default,,0,0,0,karaoke,{\k40}And {\k100}you {\k80}would {\k80}try {\k120}an{\k40}y{\k110}thing 
+Comment: 1,0:00:20.50,0:00:26.30,Default2,,0,0,0,karaoke,{\k40}And {\k60}you {\k100}would {\k80}try {\k120}an{\k40}y{\k130}thing 
+Comment: 1,0:00:27.30,0:00:32.70,Default,,0,0,0,karaoke,{\k40}To {\k40}es{\k80}cape {\k80}your {\k120}mean{\k40}ing{\k130}less 
+Comment: 1,0:00:27.30,0:00:32.90,Default2,,0,0,0,karaoke,{\k40}To {\k40}es{\k80}cape {\k80}your {\k80}mean{\k40}~{\k40}ing{\k150}less 
+Comment: 1,0:00:33.30,0:00:39.30,Default,,0,0,0,karaoke,{\k40}And {\k60}your {\k80}in{\k80}sig{\k120}nif{\k40}i{\k170}cance 
+Comment: 1,0:00:33.30,0:00:40.80,Default2,,0,0,0,karaoke,{\k40}And {\k80}your {\k80}in{\k80}sig{\k120}nif{\k40}i{\k300}cance 
+Comment: 1,0:00:40.10,0:00:45.90,Default,,0,0,0,karaoke,{\k80}You’re {\k80}un{\k60}con{\k140}trol{\k60}la{\k150}ble 
+Comment: 1,0:00:46.30,0:00:51.90,Default,,0,0,0,karaoke,{\k80}And we {\k100}are {\k60}un{\k120}love{\k60}a{\k130}ble 
+Comment: 1,0:00:52.30,0:00:58.70,Default,,0,0,0,karaoke,{\k40}And {\k80}I {\k80}don’t {\k60}want {\k100}you {\k40}to {\k40}think {\k40}that {\k60}I {\k90}care 
+Comment: 1,0:00:59.10,0:01:06.60,Default,,0,0,0,karaoke,{\k20}I {\k20}nev{\k20}er {\k100}would {\k20}I {\k20}nev{\k20}er {\k280}could {\k20}a{\k220}gain 
+Comment: 1,0:01:08.10,0:01:13.30,Default,,0,0,0,karaoke,{\k120}Why {\k40}can’t {\k40}you {\k20}just {\k120}love{\k40}~ {\k130}her 
+Comment: 1,0:01:13.70,0:01:19.40,Default,,0,0,0,karaoke,{\k40}And {\k100}why {\k40}be {\k40}such {\k40}a {\k100}mon{\k40}~{\k160}ster 
+Comment: 1,0:01:19.50,0:01:25.40,Default,,0,0,0,karaoke,{\k40}You {\k120}bul{\k40}ly {\k40}from {\k20}a {\k160}dis{\k160}tance 
+Comment: 1,0:01:25.50,0:01:31.20,Default,,0,0,0,karaoke,{\k40}Your {\k100}brain {\k40}needs {\k40}some {\k40}as{\k140}sis{\k160}tance 
+Comment: 1,0:01:31.30,0:01:36.70,Default,,0,0,0,karaoke,{\k40}But {\k60}I’ll {\k80}still {\k80}take {\k60}all{\k40}~ {\k40}the {\k130}blame 
+Comment: 1,0:01:31.70,0:01:36.80,Default2,,0,0,0,karaoke,{\k70}You {\k70}would {\k80}say {\k60}an{\k40}~{\k40}y{\k140}thing 
+Comment: 1,0:01:37.10,0:01:42.30,Default,,0,0,0,karaoke,{\k40}Cause {\k40}you {\k40}and {\k30}me {\k30}are {\k80}both {\k80}one {\k20}and {\k40}the {\k110}same 
+Comment: 1,0:01:37.10,0:01:42.50,Default2,,0,0,0,karaoke,{\k40}And {\k60}you {\k80}would {\k80}try {\k100}an{\k40}y{\k130}thing 
+Comment: 1,0:01:42.90,0:01:48.60,Default,,0,0,0,karaoke,{\k40}And {\k60}it’s {\k40}driv{\k40}ing {\k60}me {\k160}mad{\k160}~ 
+Comment: 1,0:01:42.90,0:01:48.70,Default2,,0,0,0,karaoke,{\k40}To {\k60}es{\k80}cape {\k80}your {\k100}mean{\k40}ing{\k170}less 
+Comment: 1,0:01:48.70,0:01:54.20,Default,,0,0,0,karaoke,{\k40}And {\k60}it’s {\k40}driv{\k40}ing {\k80}me {\k140}mad{\k140}~ 
+Comment: 1,0:01:48.80,0:01:55.40,Default2,,0,0,0,karaoke,{\k30}And {\k60}your {\k80}in{\k80}sig{\k100}nif{\k20}i{\k280}cance 
+Comment: 1,0:01:54.50,0:02:00.30,Default,,0,0,0,karaoke,{\k80}I’ll {\k80}take {\k80}back {\k80}all {\k20}the {\k40}things {\k40}that {\k60}I {\k90}said 
+Comment: 1,0:02:00.70,0:02:05.30,Default,,0,0,0,karaoke,{\k20}I {\k20}didn’t {\k10}re{\k10}al{\k20}ise {\k20}I{\k20}was {\k20}talk{\k10}ing {\k20}to {\k40}the {\k90}liv{\k40}ing {\k110}dead 
+Comment: 1,0:02:05.70,0:02:11.70,Default,,0,0,0,karaoke,{\k40}And {\k80}I {\k70}don’t {\k70}want {\k80}you {\k30}to {\k30}think {\k40}that {\k60}I {\k90}care 
+Comment: 1,0:02:12.00,0:02:20.00,Default,,0,0,0,karaoke,{\k20}I {\k20}nev{\k30}er {\k80}would {\k20}I {\k20}nev{\k20}er {\k240}could {\k40}a{\k300}gain 
+Comment: 1,0:02:55.70,0:03:00.80,Default,,0,0,0,karaoke,{\k70}You {\k70}would {\k80}say {\k100}an{\k40}y{\k140}thing 
+Comment: 1,0:02:55.70,0:03:00.90,Default2,,0,0,0,karaoke,{\k60}You {\k80}would {\k80}say {\k100}an{\k40}y{\k150}thing 
+Comment: 1,0:03:01.25,0:03:07.00,Default,,0,0,0,karaoke,{\k35}And {\k80}you {\k80}would {\k70}try {\k120}an{\k40}y{\k140}thing 
+Comment: 1,0:03:01.30,0:03:07.10,Default2,,0,0,0,karaoke,{\k40}And {\k60}you {\k90}would {\k70}try {\k120}an{\k40}y{\k150}thing 
+Comment: 1,0:03:07.70,0:03:12.95,Default,,0,0,0,karaoke,{\k40}To {\k40}es{\k80}cape {\k80}your {\k75}mean{\k45}~{\k20}ing{\k135}less 
+Comment: 1,0:03:07.70,0:03:13.10,Default2,,0,0,0,karaoke,{\k30}To {\k50}es{\k80}cape {\k60}your {\k120}mean{\k40}ing{\k150}less 
+Comment: 1,0:03:13.50,0:03:18.90,Default,,0,0,0,karaoke,{\k40}And {\k80}your {\k70}in{\k70}sig{\k120}nif{\k40}i{\k110}cance 
+Comment: 1,0:03:13.50,0:03:19.00,Default2,,0,0,0,karaoke,{\k40}And {\k70}your {\k70}in{\k80}sig{\k120}nif{\k40}i{\k120}cance 
+Dialogue: 1,0:00:13.60,0:00:19.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}You {\k80}would {\k80}say {\k120}an{\k40}y{\k130}thing 
+Dialogue: 1,0:00:13.60,0:00:19.90,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k80}You {\k70}would {\k90}say {\k120}an{\k40}y{\k130}thing 
+Dialogue: 1,0:00:19.40,0:00:26.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k100}you {\k80}would {\k80}try {\k120}an{\k40}y{\k110}thing 
+Dialogue: 1,0:00:19.60,0:00:26.30,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k60}you {\k100}would {\k80}try {\k120}an{\k40}y{\k130}thing 
+Dialogue: 1,0:00:26.40,0:00:32.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}To {\k40}es{\k80}cape {\k80}your {\k120}mean{\k40}ing{\k130}less 
+Dialogue: 1,0:00:26.40,0:00:32.90,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k40}To {\k40}es{\k80}cape {\k80}your {\k80}mean{\k40}~{\k40}ing{\k150}less 
+Dialogue: 1,0:00:32.40,0:00:39.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k60}your {\k80}in{\k80}sig{\k120}nif{\k40}i{\k170}cance 
+Dialogue: 1,0:00:32.40,0:00:40.80,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k80}your {\k80}in{\k80}sig{\k120}nif{\k40}i{\k300}cance 
+Dialogue: 1,0:00:39.20,0:00:45.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}You’re {\k80}un{\k60}con{\k140}trol{\k60}la{\k150}ble 
+Dialogue: 1,0:00:45.40,0:00:51.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}And we {\k100}are {\k60}un{\k120}love{\k60}a{\k130}ble 
+Dialogue: 1,0:00:51.40,0:00:58.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k80}I {\k80}don’t {\k60}want {\k100}you {\k40}to {\k40}think {\k40}that {\k60}I {\k90}care 
+Dialogue: 1,0:00:58.20,0:01:06.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}nev{\k20}er {\k100}would {\k20}I {\k20}nev{\k20}er {\k280}could {\k20}a{\k220}gain 
+Dialogue: 1,0:01:07.20,0:01:13.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}Why {\k40}can’t {\k40}you {\k20}just {\k120}love{\k40}~ {\k130}her 
+Dialogue: 1,0:01:12.80,0:01:19.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k100}why {\k40}be {\k40}such {\k40}a {\k100}mon{\k40}~{\k160}ster 
+Dialogue: 1,0:01:18.60,0:01:25.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}You {\k120}bul{\k40}ly {\k40}from {\k20}a {\k160}dis{\k160}tance 
+Dialogue: 1,0:01:24.60,0:01:31.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Your {\k100}brain {\k40}needs {\k40}some {\k40}as{\k140}sis{\k160}tance 
+Dialogue: 1,0:01:30.40,0:01:36.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}But {\k60}I’ll {\k80}still {\k80}take {\k60}all{\k40}~ {\k40}the {\k130}blame 
+Dialogue: 1,0:01:30.80,0:01:36.80,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k70}You {\k70}would {\k80}say {\k60}an{\k40}~{\k40}y{\k140}thing 
+Dialogue: 1,0:01:36.20,0:01:42.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Cause {\k40}you {\k40}and {\k30}me {\k30}are {\k80}both {\k80}one {\k20}and {\k40}the {\k110}same 
+Dialogue: 1,0:01:36.20,0:01:42.50,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k60}you {\k80}would {\k80}try {\k100}an{\k40}y{\k130}thing 
+Dialogue: 1,0:01:42.00,0:01:48.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k60}it’s {\k40}driv{\k40}ing {\k60}me {\k160}mad{\k160}~ 
+Dialogue: 1,0:01:42.00,0:01:48.70,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k40}To {\k60}es{\k80}cape {\k80}your {\k100}mean{\k40}ing{\k170}less 
+Dialogue: 1,0:01:47.80,0:01:54.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k60}it’s {\k40}driv{\k40}ing {\k80}me {\k140}mad{\k140}~ 
+Dialogue: 1,0:01:47.90,0:01:55.40,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k60}your {\k80}in{\k80}sig{\k100}nif{\k20}i{\k280}cance 
+Dialogue: 1,0:01:53.60,0:02:00.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}I’ll {\k80}take {\k80}back {\k80}all {\k20}the {\k40}things {\k40}that {\k60}I {\k90}said 
+Dialogue: 1,0:01:59.80,0:02:05.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}didn’t {\k10}re{\k10}al{\k20}ise {\k20}I{\k20}was {\k20}talk{\k10}ing {\k20}to {\k40}the {\k90}liv{\k40}ing {\k110}dead 
+Dialogue: 1,0:02:04.80,0:02:11.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k80}I {\k70}don’t {\k70}want {\k80}you {\k30}to {\k30}think {\k40}that {\k60}I {\k90}care 
+Dialogue: 1,0:02:11.10,0:02:20.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}nev{\k30}er {\k80}would {\k20}I {\k20}nev{\k20}er {\k240}could {\k40}a{\k300}gain 
+Dialogue: 1,0:02:54.80,0:03:00.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}You {\k70}would {\k80}say {\k100}an{\k40}y{\k140}thing 
+Dialogue: 1,0:02:54.80,0:03:00.90,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k60}You {\k80}would {\k80}say {\k100}an{\k40}y{\k150}thing 
+Dialogue: 1,0:03:00.35,0:03:07.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}And {\k80}you {\k80}would {\k70}try {\k120}an{\k40}y{\k140}thing 
+Dialogue: 1,0:03:00.40,0:03:07.10,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k60}you {\k90}would {\k70}try {\k120}an{\k40}y{\k150}thing 
+Dialogue: 1,0:03:06.80,0:03:12.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}To {\k40}es{\k80}cape {\k80}your {\k75}mean{\k45}~{\k20}ing{\k135}less 
+Dialogue: 1,0:03:06.80,0:03:13.10,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k30}To {\k50}es{\k80}cape {\k60}your {\k120}mean{\k40}ing{\k150}less 
+Dialogue: 1,0:03:12.60,0:03:18.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k80}your {\k70}in{\k70}sig{\k120}nif{\k40}i{\k110}cance 
+Dialogue: 1,0:03:12.60,0:03:19.00,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k40}And {\k70}your {\k70}in{\k80}sig{\k120}nif{\k40}i{\k120}cance 

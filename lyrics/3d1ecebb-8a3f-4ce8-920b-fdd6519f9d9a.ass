@@ -1,0 +1,51 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:26.09,0:00:28.81,Default,,0,0,0,karaoke,{\k25}I {\k37}sneak {\k25}into {\k25}my {\k37}own {\k112}house 
+Comment: 1,0:00:28.96,0:00:31.56,Default,,0,0,0,karaoke,{\k37}Its {\k25}four {\k25}in {\k12}the {\k37}morn{\k112}ing 
+Comment: 1,0:00:31.71,0:00:34.19,Default,,0,0,0,karaoke,{\k25}I’ve {\k25}had {\k25}too {\k25}much {\k25}to {\k112}drink 
+Comment: 1,0:00:34.59,0:00:37.56,Default,,0,0,0,karaoke,{\k25}Said {\k12}I {\k25}was {\k25}out {\k12}with {\k12}the {\k175}boy’s 
+Comment: 1,0:00:37.71,0:00:40.19,Default,,0,0,0,karaoke,{\k25}I {\k37}creep {\k25}in {\k25}my {\k25}bed{\k100}room 
+Comment: 1,0:00:40.59,0:00:43.31,Default,,0,0,0,karaoke,{\k25}I {\k37}slip {\k25}in{\k25}to {\k150}bed 
+Comment: 1,0:00:43.46,0:00:47.44,Default,,0,0,0,karaoke,{\k37}I {\k25}know {\k25}if {\k25}I {\k25}wake {\k50}her {\k50}I’ll {\k37}wake {\k112}up 
+Comment: 1,0:00:48.21,0:00:51.19,Default,,0,0,0,karaoke,{\k287}Dead 
+Comment: 1,0:02:48.59,0:02:53.06,Default,,0,0,0,karaoke,{\k75}I {\k37}won{\k62}der {\k37}will {\k37}she {\k25}find {\k25}out{\k137}~ 
+Comment: 1,0:02:53.21,0:02:56.06,Default,,0,0,0,karaoke,{\k12}A{\k25}bout {\k25}the {\k25}oth{\k187}er 
+Comment: 1,0:02:56.21,0:02:58.94,Default,,0,0,0,karaoke,{\k25}Oth{\k25}er {\k37}lov{\k175}er 
+Comment: 1,0:02:59.34,0:03:02.56,Default,,0,0,0,karaoke,{\k37}Di{\k25}a{\k250}na 
+Comment: 1,0:03:45.96,0:03:48.00,Default,,0,0,0,karaoke,{\k25}Wake {\k25}up {\k25}de{\k12}~{\k106}ad 
+Comment: 1,0:03:48.09,0:03:50.06,Default,,0,0,0,karaoke,{\k100}You {\k87}die 
+Comment: 1,0:03:50.09,0:03:52.69,Default,,0,0,0,karaoke,{\k25}Wake {\k25}up {\k25}dead{\k12}~{\k12}~{\k12}~{\k12}~{\k12}~{\k112}~ 
+Comment: 1,0:03:54.34,0:03:56.25,Default,,0,0,0,karaoke,{\k12}Wake {\k25}up {\k25}de{\k12}~{\k106}ad 
+Comment: 1,0:03:56.34,0:03:58.44,Default,,0,0,0,karaoke,{\k100}You {\k100}die 
+Comment: 1,0:03:58.46,0:03:59.94,Default,,0,0,0,karaoke,{\k12}Wake {\k25}up {\k25}dead{\k75}~ 
+Dialogue: 1,0:00:25.19,0:00:28.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k37}sneak {\k25}into {\k25}my {\k37}own {\k112}house 
+Dialogue: 1,0:00:28.06,0:00:31.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Its {\k25}four {\k25}in {\k12}the {\k37}morn{\k112}ing 
+Dialogue: 1,0:00:30.81,0:00:34.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’ve {\k25}had {\k25}too {\k25}much {\k25}to {\k112}drink 
+Dialogue: 1,0:00:33.69,0:00:37.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Said {\k12}I {\k25}was {\k25}out {\k12}with {\k12}the {\k175}boy’s 
+Dialogue: 1,0:00:36.81,0:00:40.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k37}creep {\k25}in {\k25}my {\k25}bed{\k100}room 
+Dialogue: 1,0:00:39.69,0:00:43.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k37}slip {\k25}in{\k25}to {\k150}bed 
+Dialogue: 1,0:00:42.56,0:00:47.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k25}know {\k25}if {\k25}I {\k25}wake {\k50}her {\k50}I’ll {\k37}wake {\k112}up 
+Dialogue: 1,0:00:47.31,0:00:51.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k287}Dead 
+Dialogue: 1,0:02:47.69,0:02:53.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}I {\k37}won{\k62}der {\k37}will {\k37}she {\k25}find {\k25}out{\k137}~ 
+Dialogue: 1,0:02:52.31,0:02:56.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}A{\k25}bout {\k25}the {\k25}oth{\k187}er 
+Dialogue: 1,0:02:55.31,0:02:58.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Oth{\k25}er {\k37}lov{\k175}er 
+Dialogue: 1,0:02:58.44,0:03:02.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Di{\k25}a{\k250}na 
+Dialogue: 1,0:03:45.06,0:03:48.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Wake {\k25}up {\k25}de{\k12}~{\k106}ad 
+Dialogue: 1,0:03:47.19,0:03:50.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}You {\k87}die 
+Dialogue: 1,0:03:49.19,0:03:52.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Wake {\k25}up {\k25}dead{\k12}~{\k12}~{\k12}~{\k12}~{\k12}~{\k112}~ 
+Dialogue: 1,0:03:53.44,0:03:56.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Wake {\k25}up {\k25}de{\k12}~{\k106}ad 
+Dialogue: 1,0:03:55.44,0:03:58.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}You {\k100}die 
+Dialogue: 1,0:03:57.56,0:03:59.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Wake {\k25}up {\k25}dead{\k75}~ 

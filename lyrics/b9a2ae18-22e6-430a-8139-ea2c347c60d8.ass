@@ -1,0 +1,133 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:25.30,0:00:28.36,Default,,0,0,0,karaoke,{\k22}Can {\k18}you {\k18}hear {\k18}the {\k11}sound{\k26}~ {\k18}of {\k18}the {\k37}sta{\k11}tic{\k26}~ {\k18}noise{\k45}~ 
+Comment: 1,0:00:28.37,0:00:30.86,Default,,0,0,0,karaoke,{\k26}Blas{\k15}ting {\k18}out {\k22}in {\k49}ste{\k26}re{\k79}o? 
+Comment: 1,0:00:31.44,0:00:34.54,Default,,0,0,0,karaoke,{\k18}Ca{\k22}ter {\k15}to {\k22}the {\k7}class{\k30}~ {\k15}and {\k22}the {\k37}pa{\k15}ra{\k22}~{\k18}noid{\k49}~ 
+Comment: 1,0:00:34.55,0:00:37.27,Default,,0,0,0,karaoke,{\k18}Mu{\k18}sic {\k15}to {\k22}my {\k11}ner{\k22}~{\k41}vous {\k37}sy{\k72}stem 
+Comment: 1,0:00:37.59,0:00:40.65,Default,,0,0,0,karaoke,{\k18}Ad{\k18}ver{\k26}ti{\k15}sing {\k11}love{\k26}~ {\k37}and {\k37}re{\k11}li{\k30}~{\k15}gion{\k45}~ 
+Comment: 1,0:00:40.66,0:00:43.12,Default,,0,0,0,karaoke,{\k18}Mur{\k18}der {\k22}on {\k18}the {\k56}air{\k22}~{\k75}waves 
+Comment: 1,0:00:43.78,0:00:46.84,Default,,0,0,0,karaoke,{\k18}Slo{\k18}gans {\k22}on {\k18}the {\k11}brink{\k26}~ {\k37}of {\k34}cor{\k15}rup{\k30}~{\k15}tion{\k45}~ 
+Comment: 1,0:00:46.85,0:00:49.15,Default,,0,0,0,karaoke,{\k18}Vi{\k18}sions {\k11}of{\k30}~ {\k60}blas{\k15}phe{\k64}my 
+Comment: 1,0:00:49.16,0:00:50.67,Default,,0,0,0,karaoke,{\k53}War {\k22}and {\k64}peace 
+Comment: 1,0:00:50.68,0:00:51.96,Default,,0,0,0,karaoke,{\k11}Oh{\k30}~{\k75}~ 
+Comment: 1,0:00:52.24,0:00:54.12,Default,,0,0,0,karaoke,{\k37}Screa{\k15}ming{\k22}~ {\k41}at {\k60}you 
+Comment: 1,0:00:54.14,0:00:57.23,Default,,0,0,0,karaoke,{\k41}I {\k37}can’t {\k11}see {\k26}a {\k37}thing {\k18}in {\k18}the {\k18}vi{\k18}de{\k68}o 
+Comment: 1,0:00:57.25,0:01:00.27,Default,,0,0,0,karaoke,{\k37}I {\k34}can’t {\k15}hear {\k26}a {\k37}sound {\k18}on {\k18}the {\k22}ra{\k18}di{\k60}o 
+Comment: 1,0:01:00.28,0:01:06.46,Default,,0,0,0,karaoke,{\k15}In{\k22}~ {\k26}ste{\k15}re{\k37}o {\k37}in {\k11}the{\k30}~ {\k18}Sta{\k18}~{\k11}tic{\k26}~ {\k333}Age 
+Comment: 1,0:01:19.14,0:01:22.20,Default,,0,0,0,karaoke,{\k18}Bill{\k18}board {\k18}on {\k22}the {\k7}rise{\k34}~ {\k11}in {\k22}the {\k37}dawn’s {\k15}land{\k22}~{\k15}scape{\k49}~ 
+Comment: 1,0:01:22.18,0:01:24.67,Default,,0,0,0,karaoke,{\k22}Wor{\k22}king {\k15}your {\k22}in{\k53}sa{\k22}ni{\k79}ty 
+Comment: 1,0:01:25.29,0:01:28.35,Default,,0,0,0,karaoke,{\k22}Tra{\k15}gic {\k22}a {\k18}la {\k11}mad{\k30}~{\k34}ness {\k37}and {\k11}con{\k26}~{\k15}crete{\k49}~ 
+Comment: 1,0:01:28.37,0:01:31.12,Default,,0,0,0,karaoke,{\k18}Co{\k18}ca-{\k22}Co{\k18}la {\k37}e{\k37}xe{\k37}cu{\k72}tion 
+Comment: 1,0:01:31.44,0:01:34.54,Default,,0,0,0,karaoke,{\k18}Con{\k22}science {\k18}on {\k18}a {\k11}cross{\k26}~ {\k18}and {\k18}your {\k37}heart’s {\k18}in {\k22}a {\k18}vice{\k45}~ 
+Comment: 1,0:01:34.55,0:01:37.08,Default,,0,0,0,karaoke,{\k18}Sque{\k18}ezing {\k18}out {\k22}your {\k53}state {\k22}of {\k87}mind 
+Comment: 1,0:01:37.59,0:01:40.72,Default,,0,0,0,karaoke,{\k18}Are{\k18}~ {\k26}what {\k15}you {\k15}own{\k22}~ {\k18}that {\k22}you {\k34}can{\k15}not{\k22}~ {\k18}buy{\k53}~? 
+Comment: 1,0:01:40.70,0:01:41.41,Default,,0,0,0,karaoke,{\k15}What {\k45}a 
+Comment: 1,0:01:41.46,0:01:42.96,Default,,0,0,0,karaoke,{\k60}Tra{\k18}ge{\k60}dy 
+Comment: 1,0:01:42.98,0:01:44.52,Default,,0,0,0,karaoke,{\k60}Stra{\k18}te{\k64}gy 
+Comment: 1,0:01:44.53,0:01:45.81,Default,,0,0,0,karaoke,{\k11}Oh{\k26}~{\k79}~ 
+Comment: 1,0:01:46.05,0:01:47.97,Default,,0,0,0,karaoke,{\k41}Screa{\k11}ming{\k22}~ {\k41}at {\k64}you 
+Comment: 1,0:01:47.99,0:01:51.05,Default,,0,0,0,karaoke,{\k41}I {\k37}can’t {\k11}see {\k26}a {\k37}thing {\k18}in {\k18}the {\k18}vi{\k22}de{\k60}o 
+Comment: 1,0:01:51.06,0:01:54.16,Default,,0,0,0,karaoke,{\k41}I {\k34}can’t {\k11}hear {\k26}a {\k41}sound {\k18}on {\k18}the {\k18}ra{\k22}di{\k64}o 
+Comment: 1,0:01:54.17,0:01:59.28,Default,,0,0,0,karaoke,{\k11}In{\k26}~ {\k22}ste{\k18}re{\k34}o {\k11}in{\k30}~ {\k11}the{\k22}~ {\k18}Sta{\k22}~{\k11}tic{\k26}~ {\k231}Age 
+Comment: 1,0:02:00.28,0:02:03.38,Default,,0,0,0,karaoke,{\k41}I {\k37}can’t {\k11}see {\k26}a {\k37}thing {\k18}in {\k18}the {\k18}vi{\k22}de{\k64}o 
+Comment: 1,0:02:03.39,0:02:06.41,Default,,0,0,0,karaoke,{\k37}I {\k41}can’t {\k7}hear {\k26}a {\k37}sound {\k22}on {\k18}the {\k18}ra{\k18}di{\k60}o 
+Comment: 1,0:02:06.43,0:02:11.61,Default,,0,0,0,karaoke,{\k11}In{\k30}~ {\k18}ste{\k18}re{\k37}o {\k15}in{\k26}~ {\k15}the{\k22}~ {\k15}Sta{\k22}~{\k11}tic{\k26}~ {\k235}Age 
+Comment: 1,0:02:12.61,0:02:14.73,Default,,0,0,0,karaoke,{\k11}Hey{\k30}~ {\k37}hey {\k18}it’s {\k18}the {\k18}Sta{\k11}tic{\k26}~ {\k26}Age 
+Comment: 1,0:02:14.70,0:02:17.65,Default,,0,0,0,karaoke,{\k22}Well {\k18}this {\k18}is {\k41}how {\k34}the {\k37}West {\k22}was {\k87}won 
+Comment: 1,0:02:18.76,0:02:20.91,Default,,0,0,0,karaoke,{\k11}Hey{\k30}~ {\k34}hey {\k18}it’s {\k18}the {\k22}Sta{\k7}tic{\k26}~ {\k34}Age 
+Comment: 1,0:02:20.89,0:02:26.22,Default,,0,0,0,karaoke,{\k18}Mil{\k18}len{\k22}ni{\k91}um{\k22}~{\k41}~{\k307}~ 
+Comment: 1,0:02:54.51,0:02:57.61,Default,,0,0,0,karaoke,{\k22}All {\k18}I {\k18}wan{\k18}na {\k11}know{\k26}~ {\k18}is {\k22}a {\k34}god{\k15}damned{\k26}~ {\k18}thing{\k45}~ 
+Comment: 1,0:02:57.62,0:03:00.00,Default,,0,0,0,karaoke,{\k18}Not {\k18}what’s {\k18}in {\k18}the {\k11}me{\k45}~{\k18}di{\k75}cine 
+Comment: 1,0:03:00.66,0:03:03.79,Default,,0,0,0,karaoke,{\k18}All {\k22}I {\k18}wan{\k22}na {\k37}do {\k18}is {\k15}I {\k45}want {\k7}to{\k26}~ {\k15}breathe{\k53}~ 
+Comment: 1,0:03:03.81,0:03:06.53,Default,,0,0,0,karaoke,{\k18}Bat{\k15}te{\k22}ries {\k15}are {\k37}not {\k41}in{\k37}clu{\k72}ded 
+Comment: 1,0:03:06.80,0:03:09.94,Default,,0,0,0,karaoke,{\k22}What’s {\k22}the {\k18}lat{\k18}est {\k34}way {\k18}that {\k22}a {\k37}man {\k7}can{\k30}~ {\k15}die{\k53}~ 
+Comment: 1,0:03:09.92,0:03:12.45,Default,,0,0,0,karaoke,{\k18}Screm{\k18}ming {\k18}Hal{\k22}le{\k7}lu{\k37}~{\k30}~{\k87}jah? 
+Comment: 1,0:03:12.99,0:03:16.05,Default,,0,0,0,karaoke,{\k18}Sin{\k15}ging {\k22}out {\k18}the {\k11}dawn’s{\k34}~{\k34}~ {\k41}ear{\k7}ly{\k26}~ {\k18}light{\k45}~ 
+Comment: 1,0:03:16.06,0:03:19.88,Default,,0,0,0,karaoke,{\k18}Si{\k22}lence {\k18}of {\k18}the {\k45}rot{\k30}~{\k56}ten {\k18}for{\k11}got{\k41}~{\k26}~{\k60}ten 
+Comment: 1,0:03:19.90,0:03:21.17,Default,,0,0,0,karaoke,{\k41}Oh{\k75}~ 
+Comment: 1,0:03:21.45,0:03:23.34,Default,,0,0,0,karaoke,{\k41}Screa{\k15}ming{\k18}~ {\k41}at {\k60}you 
+Comment: 1,0:03:23.35,0:03:26.45,Default,,0,0,0,karaoke,{\k41}I {\k41}can’t {\k11}see {\k22}a {\k37}thing {\k18}in {\k22}the {\k18}vi{\k18}de{\k64}o 
+Comment: 1,0:03:26.46,0:03:29.52,Default,,0,0,0,karaoke,{\k15}I{\k22}~ {\k37}can’t {\k11}hear {\k26}a {\k37}sound {\k22}on {\k18}the {\k18}ra{\k18}di{\k64}o 
+Comment: 1,0:03:29.54,0:03:34.65,Default,,0,0,0,karaoke,{\k11}In{\k26}~ {\k18}ste{\k22}re{\k37}o {\k34}in {\k15}the{\k26}~ {\k15}Sta{\k26}~{\k11}tic{\k22}~ {\k231}Age 
+Comment: 1,0:03:35.65,0:03:38.74,Default,,0,0,0,karaoke,{\k41}I {\k41}can’t {\k11}see {\k26}a {\k37}thing {\k18}in {\k18}the {\k18}vi{\k18}de{\k64}o 
+Comment: 1,0:03:38.80,0:03:41.82,Default,,0,0,0,karaoke,{\k11}I{\k22}~ {\k37}can’t {\k15}hear {\k22}a {\k37}sound {\k22}on {\k18}the {\k22}ra{\k15}di{\k64}o 
+Comment: 1,0:03:41.83,0:03:46.94,Default,,0,0,0,karaoke,{\k11}In{\k26}~ {\k22}ste{\k22}re{\k37}o {\k34}in {\k11}the{\k26}~ {\k15}Sta{\k22}~{\k18}tic{\k18}~ {\k231}Age 
+Comment: 1,0:03:47.94,0:03:51.08,Default,,0,0,0,karaoke,{\k41}I {\k41}can’t {\k11}see {\k26}a {\k37}thing {\k18}in {\k18}the {\k18}vi{\k22}de{\k64}o 
+Comment: 1,0:03:51.09,0:03:54.11,Default,,0,0,0,karaoke,{\k15}I{\k22}~ {\k34}can’t {\k15}hear {\k26}a {\k34}sound {\k22}on {\k22}the {\k18}ra{\k15}di{\k64}o 
+Comment: 1,0:03:54.13,0:03:59.24,Default,,0,0,0,karaoke,{\k15}In{\k26}~ {\k18}ste{\k18}re{\k37}o {\k37}in {\k11}the{\k26}~ {\k18}Sta{\k22}~{\k15}tic{\k18}~ {\k231}Age 
+Comment: 1,0:04:00.27,0:04:03.37,Default,,0,0,0,karaoke,{\k41}I {\k37}can’t {\k15}see {\k22}a {\k37}thing {\k22}in {\k15}the {\k22}vi{\k18}de{\k64}o 
+Comment: 1,0:04:03.39,0:04:06.41,Default,,0,0,0,karaoke,{\k11}I{\k26}~ {\k37}can’t {\k11}hear {\k26}a {\k37}sound {\k18}on {\k22}the {\k18}ra{\k18}di{\k60}o 
+Comment: 1,0:04:06.42,0:04:10.96,Default,,0,0,0,karaoke,{\k15}In{\k26}~ {\k18}ste{\k22}re{\k34}o {\k37}in {\k15}the{\k26}~ {\k18}Sta{\k18}~{\k15}tic{\k22}~ {\k170}Age 
+Comment: 1,0:04:11.24,0:04:17.91,Default,,0,0,0,karaoke,{\k22}The {\k37}Sta{\k37}tic {\k155}Age{\k155}~{\k18}~{\k227}~ 
+Dialogue: 1,0:00:24.40,0:00:28.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Can {\k18}you {\k18}hear {\k18}the {\k11}sound{\k26}~ {\k18}of {\k18}the {\k37}sta{\k11}tic{\k26}~ {\k18}noise{\k45}~ 
+Dialogue: 1,0:00:27.47,0:00:30.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Blas{\k15}ting {\k18}out {\k22}in {\k49}ste{\k26}re{\k79}o? 
+Dialogue: 1,0:00:30.54,0:00:34.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ca{\k22}ter {\k15}to {\k22}the {\k7}class{\k30}~ {\k15}and {\k22}the {\k37}pa{\k15}ra{\k22}~{\k18}noid{\k49}~ 
+Dialogue: 1,0:00:33.65,0:00:37.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Mu{\k18}sic {\k15}to {\k22}my {\k11}ner{\k22}~{\k41}vous {\k37}sy{\k72}stem 
+Dialogue: 1,0:00:36.69,0:00:40.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ad{\k18}ver{\k26}ti{\k15}sing {\k11}love{\k26}~ {\k37}and {\k37}re{\k11}li{\k30}~{\k15}gion{\k45}~ 
+Dialogue: 1,0:00:39.76,0:00:43.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Mur{\k18}der {\k22}on {\k18}the {\k56}air{\k22}~{\k75}waves 
+Dialogue: 1,0:00:42.88,0:00:46.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Slo{\k18}gans {\k22}on {\k18}the {\k11}brink{\k26}~ {\k37}of {\k34}cor{\k15}rup{\k30}~{\k15}tion{\k45}~ 
+Dialogue: 1,0:00:45.95,0:00:49.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Vi{\k18}sions {\k11}of{\k30}~ {\k60}blas{\k15}phe{\k64}my 
+Dialogue: 1,0:00:48.26,0:00:50.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}War {\k22}and {\k64}peace 
+Dialogue: 1,0:00:49.78,0:00:51.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k30}~{\k75}~ 
+Dialogue: 1,0:00:51.34,0:00:54.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Screa{\k15}ming{\k22}~ {\k41}at {\k60}you 
+Dialogue: 1,0:00:53.24,0:00:57.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k37}can’t {\k11}see {\k26}a {\k37}thing {\k18}in {\k18}the {\k18}vi{\k18}de{\k68}o 
+Dialogue: 1,0:00:56.35,0:01:00.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k34}can’t {\k15}hear {\k26}a {\k37}sound {\k18}on {\k18}the {\k22}ra{\k18}di{\k60}o 
+Dialogue: 1,0:00:59.38,0:01:06.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In{\k22}~ {\k26}ste{\k15}re{\k37}o {\k37}in {\k11}the{\k30}~ {\k18}Sta{\k18}~{\k11}tic{\k26}~ {\k333}Age 
+Dialogue: 1,0:01:18.24,0:01:22.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Bill{\k18}board {\k18}on {\k22}the {\k7}rise{\k34}~ {\k11}in {\k22}the {\k37}dawn’s {\k15}land{\k22}~{\k15}scape{\k49}~ 
+Dialogue: 1,0:01:21.28,0:01:24.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Wor{\k22}king {\k15}your {\k22}in{\k53}sa{\k22}ni{\k79}ty 
+Dialogue: 1,0:01:24.39,0:01:28.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Tra{\k15}gic {\k22}a {\k18}la {\k11}mad{\k30}~{\k34}ness {\k37}and {\k11}con{\k26}~{\k15}crete{\k49}~ 
+Dialogue: 1,0:01:27.47,0:01:31.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Co{\k18}ca-{\k22}Co{\k18}la {\k37}e{\k37}xe{\k37}cu{\k72}tion 
+Dialogue: 1,0:01:30.54,0:01:34.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Con{\k22}science {\k18}on {\k18}a {\k11}cross{\k26}~ {\k18}and {\k18}your {\k37}heart’s {\k18}in {\k22}a {\k18}vice{\k45}~ 
+Dialogue: 1,0:01:33.65,0:01:37.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Sque{\k18}ezing {\k18}out {\k22}your {\k53}state {\k22}of {\k87}mind 
+Dialogue: 1,0:01:36.69,0:01:40.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Are{\k18}~ {\k26}what {\k15}you {\k15}own{\k22}~ {\k18}that {\k22}you {\k34}can{\k15}not{\k22}~ {\k18}buy{\k53}~? 
+Dialogue: 1,0:01:39.80,0:01:41.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}What {\k45}a 
+Dialogue: 1,0:01:40.56,0:01:42.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Tra{\k18}ge{\k60}dy 
+Dialogue: 1,0:01:42.08,0:01:44.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Stra{\k18}te{\k64}gy 
+Dialogue: 1,0:01:43.63,0:01:45.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k26}~{\k79}~ 
+Dialogue: 1,0:01:45.15,0:01:47.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Screa{\k11}ming{\k22}~ {\k41}at {\k64}you 
+Dialogue: 1,0:01:47.09,0:01:51.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k37}can’t {\k11}see {\k26}a {\k37}thing {\k18}in {\k18}the {\k18}vi{\k22}de{\k60}o 
+Dialogue: 1,0:01:50.16,0:01:54.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k34}can’t {\k11}hear {\k26}a {\k41}sound {\k18}on {\k18}the {\k18}ra{\k22}di{\k64}o 
+Dialogue: 1,0:01:53.27,0:01:59.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}In{\k26}~ {\k22}ste{\k18}re{\k34}o {\k11}in{\k30}~ {\k11}the{\k22}~ {\k18}Sta{\k22}~{\k11}tic{\k26}~ {\k231}Age 
+Dialogue: 1,0:01:59.38,0:02:03.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k37}can’t {\k11}see {\k26}a {\k37}thing {\k18}in {\k18}the {\k18}vi{\k22}de{\k64}o 
+Dialogue: 1,0:02:02.49,0:02:06.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k41}can’t {\k7}hear {\k26}a {\k37}sound {\k22}on {\k18}the {\k18}ra{\k18}di{\k60}o 
+Dialogue: 1,0:02:05.53,0:02:11.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}In{\k30}~ {\k18}ste{\k18}re{\k37}o {\k15}in{\k26}~ {\k15}the{\k22}~ {\k15}Sta{\k22}~{\k11}tic{\k26}~ {\k235}Age 
+Dialogue: 1,0:02:11.71,0:02:14.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Hey{\k30}~ {\k37}hey {\k18}it’s {\k18}the {\k18}Sta{\k11}tic{\k26}~ {\k26}Age 
+Dialogue: 1,0:02:13.80,0:02:17.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well {\k18}this {\k18}is {\k41}how {\k34}the {\k37}West {\k22}was {\k87}won 
+Dialogue: 1,0:02:17.86,0:02:20.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Hey{\k30}~ {\k34}hey {\k18}it’s {\k18}the {\k22}Sta{\k7}tic{\k26}~ {\k34}Age 
+Dialogue: 1,0:02:19.99,0:02:26.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Mil{\k18}len{\k22}ni{\k91}um{\k22}~{\k41}~{\k307}~ 
+Dialogue: 1,0:02:53.61,0:02:57.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}All {\k18}I {\k18}wan{\k18}na {\k11}know{\k26}~ {\k18}is {\k22}a {\k34}god{\k15}damned{\k26}~ {\k18}thing{\k45}~ 
+Dialogue: 1,0:02:56.72,0:03:00.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Not {\k18}what’s {\k18}in {\k18}the {\k11}me{\k45}~{\k18}di{\k75}cine 
+Dialogue: 1,0:02:59.76,0:03:03.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}All {\k22}I {\k18}wan{\k22}na {\k37}do {\k18}is {\k15}I {\k45}want {\k7}to{\k26}~ {\k15}breathe{\k53}~ 
+Dialogue: 1,0:03:02.91,0:03:06.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Bat{\k15}te{\k22}ries {\k15}are {\k37}not {\k41}in{\k37}clu{\k72}ded 
+Dialogue: 1,0:03:05.90,0:03:09.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What’s {\k22}the {\k18}lat{\k18}est {\k34}way {\k18}that {\k22}a {\k37}man {\k7}can{\k30}~ {\k15}die{\k53}~ 
+Dialogue: 1,0:03:09.02,0:03:12.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Screm{\k18}ming {\k18}Hal{\k22}le{\k7}lu{\k37}~{\k30}~{\k87}jah? 
+Dialogue: 1,0:03:12.09,0:03:16.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Sin{\k15}ging {\k22}out {\k18}the {\k11}dawn’s{\k34}~{\k34}~ {\k41}ear{\k7}ly{\k26}~ {\k18}light{\k45}~ 
+Dialogue: 1,0:03:15.16,0:03:19.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Si{\k22}lence {\k18}of {\k18}the {\k45}rot{\k30}~{\k56}ten {\k18}for{\k11}got{\k41}~{\k26}~{\k60}ten 
+Dialogue: 1,0:03:19.00,0:03:21.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Oh{\k75}~ 
+Dialogue: 1,0:03:20.55,0:03:23.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Screa{\k15}ming{\k18}~ {\k41}at {\k60}you 
+Dialogue: 1,0:03:22.45,0:03:26.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k41}can’t {\k11}see {\k22}a {\k37}thing {\k18}in {\k22}the {\k18}vi{\k18}de{\k64}o 
+Dialogue: 1,0:03:25.56,0:03:29.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I{\k22}~ {\k37}can’t {\k11}hear {\k26}a {\k37}sound {\k22}on {\k18}the {\k18}ra{\k18}di{\k64}o 
+Dialogue: 1,0:03:28.64,0:03:34.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}In{\k26}~ {\k18}ste{\k22}re{\k37}o {\k34}in {\k15}the{\k26}~ {\k15}Sta{\k26}~{\k11}tic{\k22}~ {\k231}Age 
+Dialogue: 1,0:03:34.75,0:03:38.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k41}can’t {\k11}see {\k26}a {\k37}thing {\k18}in {\k18}the {\k18}vi{\k18}de{\k64}o 
+Dialogue: 1,0:03:37.90,0:03:41.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k22}~ {\k37}can’t {\k15}hear {\k22}a {\k37}sound {\k22}on {\k18}the {\k22}ra{\k15}di{\k64}o 
+Dialogue: 1,0:03:40.93,0:03:46.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}In{\k26}~ {\k22}ste{\k22}re{\k37}o {\k34}in {\k11}the{\k26}~ {\k15}Sta{\k22}~{\k18}tic{\k18}~ {\k231}Age 
+Dialogue: 1,0:03:47.04,0:03:51.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k41}can’t {\k11}see {\k26}a {\k37}thing {\k18}in {\k18}the {\k18}vi{\k22}de{\k64}o 
+Dialogue: 1,0:03:50.19,0:03:54.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I{\k22}~ {\k34}can’t {\k15}hear {\k26}a {\k34}sound {\k22}on {\k22}the {\k18}ra{\k15}di{\k64}o 
+Dialogue: 1,0:03:53.23,0:03:59.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In{\k26}~ {\k18}ste{\k18}re{\k37}o {\k37}in {\k11}the{\k26}~ {\k18}Sta{\k22}~{\k15}tic{\k18}~ {\k231}Age 
+Dialogue: 1,0:03:59.37,0:04:03.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k37}can’t {\k15}see {\k22}a {\k37}thing {\k22}in {\k15}the {\k22}vi{\k18}de{\k64}o 
+Dialogue: 1,0:04:02.49,0:04:06.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k26}~ {\k37}can’t {\k11}hear {\k26}a {\k37}sound {\k18}on {\k22}the {\k18}ra{\k18}di{\k60}o 
+Dialogue: 1,0:04:05.52,0:04:10.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In{\k26}~ {\k18}ste{\k22}re{\k34}o {\k37}in {\k15}the{\k26}~ {\k18}Sta{\k18}~{\k15}tic{\k22}~ {\k170}Age 
+Dialogue: 1,0:04:10.34,0:04:17.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k37}Sta{\k37}tic {\k155}Age{\k155}~{\k18}~{\k227}~ 

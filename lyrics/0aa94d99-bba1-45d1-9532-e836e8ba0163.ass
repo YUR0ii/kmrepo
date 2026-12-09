@@ -1,0 +1,151 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:45.10,0:00:50.13,Default,,0,0,0,karaoke,{\k26}Well {\k60}you {\k45}ask {\k22}me {\k41}’bout {\k22}the {\k37}clothes {\k41}I {\k86}wear {\k109}huh 
+Comment: 1,0:00:51.87,0:00:56.45,Default,,0,0,0,karaoke,{\k26}And {\k64}you {\k41}ask {\k22}me {\k41}why {\k26}I {\k37}grow {\k18}my{\k22}~ {\k146}hair 
+Comment: 1,0:00:58.69,0:01:01.95,Default,,0,0,0,karaoke,{\k22}And {\k64}you {\k41}ask {\k22}me {\k45}why {\k18}I’m {\k15}in {\k22}a {\k64}band 
+Comment: 1,0:01:02.68,0:01:05.49,Default,,0,0,0,karaoke,{\k18}Ooh {\k26}I {\k18}dig{\k22}~ {\k22}do{\k41}in’ {\k26}one{\k18}~ {\k41}night {\k22}stands{\k11}~ 
+Comment: 1,0:01:05.46,0:01:09.18,Default,,0,0,0,karaoke,{\k22}And {\k60}you {\k45}ask {\k22}me {\k37}why {\k26}I {\k37}do {\k45}my {\k64}thing 
+Comment: 1,0:01:09.19,0:01:11.17,Default,,0,0,0,karaoke,{\k18}Ooh {\k18}all{\k15}~ {\k18}you {\k22}got{\k22}ta {\k26}do {\k45}is 
+Comment: 1,0:01:11.41,0:01:14.26,Default,,0,0,0,karaoke,{\k37}Plug {\k22}me {\k45}in{\k22}to {\k33}high{\k112}~ 
+Comment: 1,0:01:15.67,0:01:17.76,Default,,0,0,0,karaoke,{\k22}I {\k22}said {\k37}high{\k116}~ 
+Comment: 1,0:01:19.73,0:01:24.35,Default,,0,0,0,karaoke,{\k150}High {\k37}volt{\k45}age {\k18}a {\k45}rock {\k22}’n’ {\k131}roll 
+Comment: 1,0:01:26.55,0:01:31.17,Default,,0,0,0,karaoke,{\k150}High {\k33}volt{\k52}age {\k18}a {\k26}rock {\k33}’n’ {\k18}roll{\k116}~ 
+Comment: 1,0:01:32.72,0:01:35.84,Default,,0,0,0,karaoke,{\k22}A {\k18}gim{\k22}me {\k146}high {\k41}volt{\k48}age 
+Comment: 1,0:01:36.75,0:01:39.26,Default,,0,0,0,karaoke,{\k150}High {\k41}volt{\k48}age 
+Comment: 1,0:01:39.46,0:01:44.04,Default,,0,0,0,karaoke,{\k26}Well {\k18}gim{\k22}me {\k150}high {\k37}volt{\k60}age {\k26}rock {\k41}’n’ {\k64}roll 
+Comment: 1,0:01:45.38,0:01:47.85,Default,,0,0,0,karaoke,{\k11}Come {\k45}on {\k15}rock {\k15}’n’ {\k33}roll {\k116}yeah 
+Comment: 1,0:01:49.63,0:01:54.06,Default,,0,0,0,karaoke,{\k30}Well {\k56}you {\k45}ask {\k22}me {\k41}why {\k22}I {\k41}like {\k18}to{\k22}~ {\k131}dance 
+Comment: 1,0:01:56.44,0:02:00.91,Default,,0,0,0,karaoke,{\k22}And {\k64}you {\k45}ask {\k22}me {\k41}why {\k22}I {\k37}like {\k45}to {\k135}sing 
+Comment: 1,0:02:03.22,0:02:07.05,Default,,0,0,0,karaoke,{\k26}And {\k64}you {\k41}ask {\k22}him {\k45}why {\k18}he {\k41}like {\k15}to{\k26}~ {\k71}play 
+Comment: 1,0:02:07.10,0:02:10.55,Default,,0,0,0,karaoke,{\k22}Mmm {\k18}got {\k26}to{\k18}~ {\k45}get {\k22}his {\k18}a {\k41}kicks {\k41}some {\k79}way 
+Comment: 1,0:02:10.94,0:02:13.49,Default,,0,0,0,karaoke,{\k45}Ask {\k22}me {\k37}what {\k22}we’re {\k22}all {\k18}a{\k75}bout 
+Comment: 1,0:02:14.33,0:02:19.02,Default,,0,0,0,karaoke,{\k26}We {\k18}just {\k18}a {\k22}wan{\k37}na {\k26}hear{\k18}~ {\k45}you {\k105}shout {\k139}high 
+Comment: 1,0:02:20.28,0:02:22.41,Default,,0,0,0,karaoke,{\k30}Well {\k15}gim{\k22}me {\k135}high 
+Comment: 1,0:02:24.38,0:02:29.00,Default,,0,0,0,karaoke,{\k146}High {\k41}volt{\k45}age {\k18}a {\k26}rock {\k37}’n’ {\k135}roll 
+Comment: 1,0:02:31.16,0:02:35.06,Default,,0,0,0,karaoke,{\k150}High {\k22}volt{\k18}~ {\k45}age {\k15}a {\k30}rock {\k33}’n’ {\k15}roll{\k48}~ 
+Comment: 1,0:02:36.13,0:02:40.52,Default,,0,0,0,karaoke,{\k120}Cool {\k22}well {\k18}gim{\k22}me {\k154}high {\k41}volt{\k48}age 
+Comment: 1,0:02:41.44,0:02:43.91,Default,,0,0,0,karaoke,{\k150}High {\k37}volt{\k48}age 
+Comment: 1,0:02:44.38,0:02:49.29,Default,,0,0,0,karaoke,{\k18}Gim{\k26}me {\k146}high {\k41}volt{\k86}age {\k22}rock {\k15}’n’ {\k67}roll {\k56}yeah 
+Comment: 1,0:02:50.02,0:02:55.77,Default,,0,0,0,karaoke,{\k18}You {\k11}got{\k15}ta {\k11}gim{\k15}me {\k15}rock {\k15}’n’ {\k244}roll {\k218}woo 
+Comment: 1,0:03:12.91,0:03:14.78,Default,,0,0,0,karaoke,{\k33}Oh {\k143}yeah 
+Comment: 1,0:03:17.24,0:03:20.32,Default,,0,0,0,karaoke,{\k33}All {\k22}right {\k22}me {\k15}bon{\k18}nie {\k67}lads {\k116}yeah 
+Comment: 1,0:03:21.61,0:03:24.05,Default,,0,0,0,karaoke,{\k22}Well {\k15}gim{\k26}me {\k169}high! 
+Comment: 1,0:03:25.42,0:03:27.70,Default,,0,0,0,karaoke,{\k37}Oh {\k45}that’s {\k41}good {\k94}ah 
+Comment: 1,0:03:28.39,0:03:31.20,Default,,0,0,0,karaoke,{\k22}Well {\k18}gim{\k22}me {\k71}high!{\k135}~ 
+Comment: 1,0:03:32.53,0:03:38.09,Default,,0,0,0,karaoke,{\k60}Ohh {\k37}that’s {\k169}good {\k18}well {\k22}gim{\k22}me {\k15}high!{\k199}~ 
+Comment: 1,0:03:39.31,0:03:40.99,Default,,0,0,0,karaoke,{\k90}Ohh {\k67}ehh 
+Comment: 1,0:03:41.98,0:03:44.27,Default,,0,0,0,karaoke,{\k22}Well {\k18}gim{\k22}me {\k154}high! 
+Comment: 1,0:03:45.37,0:03:48.26,Default,,0,0,0,karaoke,{\k48}Oh {\k22}you {\k26}guys {\k18}are {\k45}good {\k22}heh {\k37}too {\k56}much 
+Comment: 1,0:03:48.76,0:03:50.67,Default,,0,0,0,karaoke,{\k26}Mmm {\k15}gim{\k26}me {\k112}high 
+Comment: 1,0:03:52.19,0:03:54.13,Default,,0,0,0,karaoke,{\k22}Mmm {\k18}gim{\k26}me {\k116}high 
+Comment: 1,0:03:55.57,0:03:57.63,Default,,0,0,0,karaoke,{\k18}Well {\k22}gim{\k22}me {\k131}high 
+Comment: 1,0:03:58.96,0:04:01.10,Default,,0,0,0,karaoke,{\k18}Well {\k22}gim{\k26}me {\k135}high! 
+Comment: 1,0:04:02.01,0:04:03.73,Default,,0,0,0,karaoke,{\k33}Oh {\k128}yeah! 
+Comment: 1,0:04:05.59,0:04:08.89,Default,,0,0,0,karaoke,{\k56}Ooh {\k45}yeah {\k218}yeah 
+Comment: 1,0:06:41.81,0:06:47.33,Default,,0,0,0,karaoke,{\k45}Mmm {\k184}hee{\k146}~ {\k165}yeah 
+Comment: 1,0:06:48.06,0:06:51.13,Default,,0,0,0,karaoke,{\k22}Now {\k30}that’s {\k11}what {\k30}I’m {\k30}talk{\k11}in’ {\k18}a{\k45}bout {\k22}ooh {\k75}yeah 
+Comment: 1,0:06:51.93,0:06:56.97,Default,,0,0,0,karaoke,{\k11}Gim{\k11}me {\k22}that {\k33}high {\k22}volt{\k30}age {\k15}rock {\k18}’n’ {\k176}roll {\k41}oh {\k109}ehh 
+Comment: 1,0:06:58.71,0:07:00.81,Default,,0,0,0,karaoke,{\k26}Mmm {\k18}gim{\k26}me {\k128}high 
+Comment: 1,0:07:02.29,0:07:04.16,Default,,0,0,0,karaoke,{\k22}Gim{\k26}me {\k128}high 
+Comment: 1,0:07:05.68,0:07:07.62,Default,,0,0,0,karaoke,{\k22}Gim{\k26}me {\k135}high 
+Comment: 1,0:07:08.84,0:07:10.97,Default,,0,0,0,karaoke,{\k22}Well {\k22}gim{\k22}me {\k135}high! 
+Comment: 1,0:07:12.38,0:07:14.78,Default,,0,0,0,karaoke,{\k112}Yeah {\k116}yes 
+Comment: 1,0:07:15.84,0:07:17.98,Default,,0,0,0,karaoke,{\k22}Gim{\k22}me {\k22}high {\k22}ee {\k18}ay {\k18}ee {\k75}ow! 
+Comment: 1,0:07:19.31,0:07:21.25,Default,,0,0,0,karaoke,{\k15}Ooh {\k41}high {\k22}ee {\k18}ay {\k18}ee {\k67}yeah! 
+Comment: 1,0:07:22.70,0:07:24.68,Default,,0,0,0,karaoke,{\k15}Ooh {\k33}high {\k30}ee {\k15}ay {\k22}ee {\k71}ow! 
+Comment: 1,0:07:26.01,0:07:30.40,Default,,0,0,0,karaoke,{\k18}Gim{\k22}me {\k169}high!{\k79}~{\k60}~ {\k79}Yeah 
+Comment: 1,0:07:31.88,0:07:35.07,Default,,0,0,0,karaoke,{\k11}Oh {\k22}ay {\k60}ay {\k214}yeah 
+Comment: 1,0:07:42.65,0:07:44.93,Default,,0,0,0,karaoke,{\k218}Woo! 
+Comment: 1,0:07:56.73,0:08:01.35,Default,,0,0,0,karaoke,{\k150}High {\k37}volt{\k67}age {\k41}rock {\k22}’n’ {\k131}roll 
+Comment: 1,0:08:03.55,0:08:08.17,Default,,0,0,0,karaoke,{\k150}High {\k37}volt{\k48}age {\k15}a {\k26}rock {\k37}’n’ {\k22}roll{\k112}~ 
+Comment: 1,0:08:09.65,0:08:12.76,Default,,0,0,0,karaoke,{\k26}Well {\k18}gim{\k22}me {\k150}high {\k37}volt{\k45}age 
+Comment: 1,0:08:13.26,0:08:16.03,Default,,0,0,0,karaoke,{\k22}Gim{\k22}me {\k146}high {\k41}volt{\k33}age 
+Comment: 1,0:08:16.05,0:08:21.57,Default,,0,0,0,karaoke,{\k18}Well {\k18}gim{\k22}me {\k18}gim{\k18}me {\k150}high {\k37}volt{\k45}age {\k15}a {\k26}rock {\k18}’n’ {\k22}a {\k128}roll 
+Comment: 1,0:08:22.56,0:08:26.13,Default,,0,0,0,karaoke,{\k15}Ooh {\k18}rock {\k15}’n’ {\k48}roll {\k37}yeah {\k94}yeah {\k11}come {\k37}on {\k67}sing 
+Comment: 1,0:08:27.08,0:08:31.51,Default,,0,0,0,karaoke,{\k146}High {\k41}volt{\k45}age {\k22}and {\k22}rock {\k37}’n’ {\k116}roll 
+Comment: 1,0:08:33.86,0:08:38.44,Default,,0,0,0,karaoke,{\k150}High {\k41}volt{\k64}age {\k41}rock {\k22}’n’ {\k128}roll 
+Comment: 1,0:08:39.96,0:08:43.07,Default,,0,0,0,karaoke,{\k26}Well {\k18}gim{\k22}me {\k146}high {\k37}volt{\k48}age 
+Comment: 1,0:08:43.99,0:08:46.42,Default,,0,0,0,karaoke,{\k146}High {\k37}volt{\k48}age 
+Comment: 1,0:08:46.70,0:08:51.31,Default,,0,0,0,karaoke,{\k22}Well {\k18}gim{\k22}me {\k146}high {\k37}volt{\k48}age {\k18}a {\k22}rock {\k37}’n’ {\k75}roll 
+Comment: 1,0:08:52.61,0:08:53.80,Default,,0,0,0,karaoke,{\k18}Gim{\k22}me {\k18}rock {\k18}’n’ {\k30}roll 
+Dialogue: 1,0:00:44.20,0:00:50.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Well {\k60}you {\k45}ask {\k22}me {\k41}’bout {\k22}the {\k37}clothes {\k41}I {\k86}wear {\k109}huh 
+Dialogue: 1,0:00:50.97,0:00:56.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k64}you {\k41}ask {\k22}me {\k41}why {\k26}I {\k37}grow {\k18}my{\k22}~ {\k146}hair 
+Dialogue: 1,0:00:57.79,0:01:01.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k64}you {\k41}ask {\k22}me {\k45}why {\k18}I’m {\k15}in {\k22}a {\k64}band 
+Dialogue: 1,0:01:01.78,0:01:05.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ooh {\k26}I {\k18}dig{\k22}~ {\k22}do{\k41}in’ {\k26}one{\k18}~ {\k41}night {\k22}stands{\k11}~ 
+Dialogue: 1,0:01:04.56,0:01:09.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k60}you {\k45}ask {\k22}me {\k37}why {\k26}I {\k37}do {\k45}my {\k64}thing 
+Dialogue: 1,0:01:08.29,0:01:11.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ooh {\k18}all{\k15}~ {\k18}you {\k22}got{\k22}ta {\k26}do {\k45}is 
+Dialogue: 1,0:01:10.51,0:01:14.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Plug {\k22}me {\k45}in{\k22}to {\k33}high{\k112}~ 
+Dialogue: 1,0:01:14.77,0:01:17.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}said {\k37}high{\k116}~ 
+Dialogue: 1,0:01:18.83,0:01:24.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}High {\k37}volt{\k45}age {\k18}a {\k45}rock {\k22}’n’ {\k131}roll 
+Dialogue: 1,0:01:25.65,0:01:31.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}High {\k33}volt{\k52}age {\k18}a {\k26}rock {\k33}’n’ {\k18}roll{\k116}~ 
+Dialogue: 1,0:01:31.82,0:01:35.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k18}gim{\k22}me {\k146}high {\k41}volt{\k48}age 
+Dialogue: 1,0:01:35.85,0:01:39.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}High {\k41}volt{\k48}age 
+Dialogue: 1,0:01:38.56,0:01:44.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Well {\k18}gim{\k22}me {\k150}high {\k37}volt{\k60}age {\k26}rock {\k41}’n’ {\k64}roll 
+Dialogue: 1,0:01:44.48,0:01:47.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Come {\k45}on {\k15}rock {\k15}’n’ {\k33}roll {\k116}yeah 
+Dialogue: 1,0:01:48.73,0:01:54.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well {\k56}you {\k45}ask {\k22}me {\k41}why {\k22}I {\k41}like {\k18}to{\k22}~ {\k131}dance 
+Dialogue: 1,0:01:55.54,0:02:00.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k64}you {\k45}ask {\k22}me {\k41}why {\k22}I {\k37}like {\k45}to {\k135}sing 
+Dialogue: 1,0:02:02.32,0:02:07.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k64}you {\k41}ask {\k22}him {\k45}why {\k18}he {\k41}like {\k15}to{\k26}~ {\k71}play 
+Dialogue: 1,0:02:06.20,0:02:10.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Mmm {\k18}got {\k26}to{\k18}~ {\k45}get {\k22}his {\k18}a {\k41}kicks {\k41}some {\k79}way 
+Dialogue: 1,0:02:10.04,0:02:13.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ask {\k22}me {\k37}what {\k22}we’re {\k22}all {\k18}a{\k75}bout 
+Dialogue: 1,0:02:13.43,0:02:19.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We {\k18}just {\k18}a {\k22}wan{\k37}na {\k26}hear{\k18}~ {\k45}you {\k105}shout {\k139}high 
+Dialogue: 1,0:02:19.38,0:02:22.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well {\k15}gim{\k22}me {\k135}high 
+Dialogue: 1,0:02:23.48,0:02:29.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k146}High {\k41}volt{\k45}age {\k18}a {\k26}rock {\k37}’n’ {\k135}roll 
+Dialogue: 1,0:02:30.26,0:02:35.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}High {\k22}volt{\k18}~ {\k45}age {\k15}a {\k30}rock {\k33}’n’ {\k15}roll{\k48}~ 
+Dialogue: 1,0:02:35.23,0:02:40.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}Cool {\k22}well {\k18}gim{\k22}me {\k154}high {\k41}volt{\k48}age 
+Dialogue: 1,0:02:40.54,0:02:43.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}High {\k37}volt{\k48}age 
+Dialogue: 1,0:02:43.48,0:02:49.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Gim{\k26}me {\k146}high {\k41}volt{\k86}age {\k22}rock {\k15}’n’ {\k67}roll {\k56}yeah 
+Dialogue: 1,0:02:49.12,0:02:55.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k11}got{\k15}ta {\k11}gim{\k15}me {\k15}rock {\k15}’n’ {\k244}roll {\k218}woo 
+Dialogue: 1,0:03:12.01,0:03:14.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Oh {\k143}yeah 
+Dialogue: 1,0:03:16.34,0:03:20.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}All {\k22}right {\k22}me {\k15}bon{\k18}nie {\k67}lads {\k116}yeah 
+Dialogue: 1,0:03:20.71,0:03:24.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well {\k15}gim{\k26}me {\k169}high! 
+Dialogue: 1,0:03:24.52,0:03:27.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Oh {\k45}that’s {\k41}good {\k94}ah 
+Dialogue: 1,0:03:27.49,0:03:31.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well {\k18}gim{\k22}me {\k71}high!{\k135}~ 
+Dialogue: 1,0:03:31.63,0:03:38.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ohh {\k37}that’s {\k169}good {\k18}well {\k22}gim{\k22}me {\k15}high!{\k199}~ 
+Dialogue: 1,0:03:38.41,0:03:40.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Ohh {\k67}ehh 
+Dialogue: 1,0:03:41.08,0:03:44.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well {\k18}gim{\k22}me {\k154}high! 
+Dialogue: 1,0:03:44.47,0:03:48.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Oh {\k22}you {\k26}guys {\k18}are {\k45}good {\k22}heh {\k37}too {\k56}much 
+Dialogue: 1,0:03:47.86,0:03:50.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Mmm {\k15}gim{\k26}me {\k112}high 
+Dialogue: 1,0:03:51.29,0:03:54.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Mmm {\k18}gim{\k26}me {\k116}high 
+Dialogue: 1,0:03:54.67,0:03:57.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Well {\k22}gim{\k22}me {\k131}high 
+Dialogue: 1,0:03:58.06,0:04:01.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Well {\k22}gim{\k26}me {\k135}high! 
+Dialogue: 1,0:04:01.11,0:04:03.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Oh {\k128}yeah! 
+Dialogue: 1,0:04:04.69,0:04:08.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Ooh {\k45}yeah {\k218}yeah 
+Dialogue: 1,0:06:40.91,0:06:47.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Mmm {\k184}hee{\k146}~ {\k165}yeah 
+Dialogue: 1,0:06:47.16,0:06:51.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Now {\k30}that’s {\k11}what {\k30}I’m {\k30}talk{\k11}in’ {\k18}a{\k45}bout {\k22}ooh {\k75}yeah 
+Dialogue: 1,0:06:51.03,0:06:56.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Gim{\k11}me {\k22}that {\k33}high {\k22}volt{\k30}age {\k15}rock {\k18}’n’ {\k176}roll {\k41}oh {\k109}ehh 
+Dialogue: 1,0:06:57.81,0:07:00.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Mmm {\k18}gim{\k26}me {\k128}high 
+Dialogue: 1,0:07:01.39,0:07:04.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Gim{\k26}me {\k128}high 
+Dialogue: 1,0:07:04.78,0:07:07.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Gim{\k26}me {\k135}high 
+Dialogue: 1,0:07:07.94,0:07:10.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well {\k22}gim{\k22}me {\k135}high! 
+Dialogue: 1,0:07:11.48,0:07:14.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Yeah {\k116}yes 
+Dialogue: 1,0:07:14.94,0:07:17.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Gim{\k22}me {\k22}high {\k22}ee {\k18}ay {\k18}ee {\k75}ow! 
+Dialogue: 1,0:07:18.41,0:07:21.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k41}high {\k22}ee {\k18}ay {\k18}ee {\k67}yeah! 
+Dialogue: 1,0:07:21.80,0:07:24.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k33}high {\k30}ee {\k15}ay {\k22}ee {\k71}ow! 
+Dialogue: 1,0:07:25.11,0:07:30.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Gim{\k22}me {\k169}high!{\k79}~{\k60}~ {\k79}Yeah 
+Dialogue: 1,0:07:30.98,0:07:35.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh {\k22}ay {\k60}ay {\k214}yeah 
+Dialogue: 1,0:07:41.75,0:07:44.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k218}Woo! 
+Dialogue: 1,0:07:55.83,0:08:01.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}High {\k37}volt{\k67}age {\k41}rock {\k22}’n’ {\k131}roll 
+Dialogue: 1,0:08:02.65,0:08:08.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}High {\k37}volt{\k48}age {\k15}a {\k26}rock {\k37}’n’ {\k22}roll{\k112}~ 
+Dialogue: 1,0:08:08.75,0:08:12.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Well {\k18}gim{\k22}me {\k150}high {\k37}volt{\k45}age 
+Dialogue: 1,0:08:12.36,0:08:16.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Gim{\k22}me {\k146}high {\k41}volt{\k33}age 
+Dialogue: 1,0:08:15.15,0:08:21.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Well {\k18}gim{\k22}me {\k18}gim{\k18}me {\k150}high {\k37}volt{\k45}age {\k15}a {\k26}rock {\k18}’n’ {\k22}a {\k128}roll 
+Dialogue: 1,0:08:21.66,0:08:26.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k18}rock {\k15}’n’ {\k48}roll {\k37}yeah {\k94}yeah {\k11}come {\k37}on {\k67}sing 
+Dialogue: 1,0:08:26.18,0:08:31.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k146}High {\k41}volt{\k45}age {\k22}and {\k22}rock {\k37}’n’ {\k116}roll 
+Dialogue: 1,0:08:32.96,0:08:38.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}High {\k41}volt{\k64}age {\k41}rock {\k22}’n’ {\k128}roll 
+Dialogue: 1,0:08:39.06,0:08:43.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Well {\k18}gim{\k22}me {\k146}high {\k37}volt{\k48}age 
+Dialogue: 1,0:08:43.09,0:08:46.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k146}High {\k37}volt{\k48}age 
+Dialogue: 1,0:08:45.80,0:08:51.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well {\k18}gim{\k22}me {\k146}high {\k37}volt{\k48}age {\k18}a {\k22}rock {\k37}’n’ {\k75}roll 
+Dialogue: 1,0:08:51.71,0:08:53.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Gim{\k22}me {\k18}rock {\k18}’n’ {\k30}roll 

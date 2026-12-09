@@ -1,0 +1,71 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:10.77,0:00:12.57,Default,,0,0,0,karaoke,{\k20}Fin{\k28}ished {\k28}with {\k28}my {\k28}wom{\k36}an 
+Comment: 1,0:00:12.55,0:00:14.55,Default,,0,0,0,karaoke,{\k24}’Cause {\k40}she {\k24}coul{\k32}dn’t {\k28}help {\k40}me 
+Comment: 1,0:00:14.54,0:00:15.85,Default,,0,0,0,karaoke,{\k24}With {\k28}my {\k68}mind. 
+Comment: 1,0:00:15.87,0:00:17.80,Default,,0,0,0,karaoke,{\k16}Pe{\k32}ople {\k32}think {\k32}I’m {\k24}in{\k44}sane, 
+Comment: 1,0:00:17.74,0:00:22.91,Default,,0,0,0,karaoke,{\k28}Be{\k36}cause {\k32}I {\k32}am {\k32}frow{\k40}ning {\k24}all {\k36}the {\k243}time. 
+Comment: 1,0:00:31.28,0:00:33.49,Default,,0,0,0,karaoke,{\k16}All {\k28}day {\k32}long {\k28}I {\k40}think {\k28}of {\k36}things, 
+Comment: 1,0:00:33.43,0:00:36.45,Default,,0,0,0,karaoke,{\k20}But {\k36}no{\k28}thing {\k40}seems {\k28}to {\k32}sa{\k36}tis{\k68}fy. 
+Comment: 1,0:00:36.47,0:00:38.72,Default,,0,0,0,karaoke,{\k20}Think {\k36}I’ll {\k32}lose {\k28}my {\k36}mind {\k32}if {\k28}I 
+Comment: 1,0:00:38.70,0:00:41.84,Default,,0,0,0,karaoke,{\k24}Don’t {\k32}find {\k36}some{\k28}thing {\k20}t{\k28}o {\k16}pa{\k40}ci{\k77}fy. 
+Comment: 1,0:00:42.95,0:00:44.64,Default,,0,0,0,karaoke,{\k16}Can {\k28}you {\k36}help {\k77}me? 
+Comment: 1,0:00:45.55,0:00:48.12,Default,,0,0,0,karaoke,{\k20}Oc{\k36}cu{\k24}py {\k40}my {\k32}br{\k24}a{\k68}in? 
+Comment: 1,0:00:48.79,0:00:52.22,Default,,0,0,0,karaoke,{\k40}Oh{\k16}-o{\k12}h {\k20}ye{\k243}ah! 
+Comment: 1,0:01:02.45,0:01:04.58,Default,,0,0,0,karaoke,{\k12}I {\k24}need {\k32}some{\k36}one {\k24}to {\k32}show {\k40}me 
+Comment: 1,0:01:04.56,0:01:05.96,Default,,0,0,0,karaoke,{\k28}The {\k48}things {\k32}in {\k20}life, 
+Comment: 1,0:01:05.90,0:01:07.42,Default,,0,0,0,karaoke,{\k28}That {\k28}I {\k40}can’t {\k44}find. 
+Comment: 1,0:01:07.40,0:01:09.61,Default,,0,0,0,karaoke,{\k16}I {\k32}can’t {\k32}see {\k28}the {\k44}things {\k24}that {\k32}make 
+Comment: 1,0:01:09.55,0:01:14.39,Default,,0,0,0,karaoke,{\k48}True {\k24}hap{\k28}pi{\k36}ness, {\k40}I {\k28}must {\k32}be {\k235}blind. 
+Comment: 1,0:01:43.36,0:01:44.31,Default,,0,0,0,karaoke,{\k28}Make {\k24}a {\k32}joke 
+Comment: 1,0:01:44.25,0:01:45.61,Default,,0,0,0,karaoke,{\k28}And {\k28}I {\k24}will {\k44}sigh, 
+Comment: 1,0:01:45.55,0:01:46.95,Default,,0,0,0,karaoke,{\k32}And {\k32}you {\k28}will {\k36}laugh, 
+Comment: 1,0:01:46.93,0:01:48.57,Default,,0,0,0,karaoke,{\k28}And {\k28}I {\k32}will {\k64}cry. 
+Comment: 1,0:01:48.55,0:01:50.76,Default,,0,0,0,karaoke,{\k16}Hap{\k32}pi{\k32}ness {\k32}I {\k32}can {\k32}not {\k32}feel, 
+Comment: 1,0:01:50.74,0:01:55.58,Default,,0,0,0,karaoke,{\k36}And {\k32}love {\k32}to {\k32}me {\k12}i{\k28}s {\k24}so {\k32}un{\k243}real. 
+Comment: 1,0:02:03.63,0:02:05.84,Default,,0,0,0,karaoke,{\k24}And {\k32}so {\k36}as {\k28}you {\k32}hear {\k32}these {\k24}words, 
+Comment: 1,0:02:05.78,0:02:08.84,Default,,0,0,0,karaoke,{\k24}Tel{\k32}ling {\k32}you {\k32}n{\k44}ow {\k36}of {\k32}my {\k60}state. 
+Comment: 1,0:02:08.82,0:02:11.07,Default,,0,0,0,karaoke,{\k16}I {\k32}tell {\k32}you {\k36}to {\k28}en{\k32}joy {\k36}life, 
+Comment: 1,0:02:11.05,0:02:12.41,Default,,0,0,0,karaoke,{\k28}I {\k40}wish {\k24}I {\k32}could, 
+Comment: 1,0:02:12.35,0:02:13.90,Default,,0,0,0,karaoke,{\k52}But {\k16}it’s {\k32}too {\k44}late. 
+Dialogue: 1,0:00:09.87,0:00:12.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Fin{\k28}ished {\k28}with {\k28}my {\k28}wom{\k36}an 
+Dialogue: 1,0:00:11.65,0:00:14.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}’Cause {\k40}she {\k24}coul{\k32}dn’t {\k28}help {\k40}me 
+Dialogue: 1,0:00:13.64,0:00:15.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}With {\k28}my {\k68}mind. 
+Dialogue: 1,0:00:14.97,0:00:17.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Pe{\k32}ople {\k32}think {\k32}I’m {\k24}in{\k44}sane, 
+Dialogue: 1,0:00:16.84,0:00:22.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Be{\k36}cause {\k32}I {\k32}am {\k32}frow{\k40}ning {\k24}all {\k36}the {\k243}time. 
+Dialogue: 1,0:00:30.38,0:00:33.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}All {\k28}day {\k32}long {\k28}I {\k40}think {\k28}of {\k36}things, 
+Dialogue: 1,0:00:32.53,0:00:36.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k36}no{\k28}thing {\k40}seems {\k28}to {\k32}sa{\k36}tis{\k68}fy. 
+Dialogue: 1,0:00:35.57,0:00:38.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Think {\k36}I’ll {\k32}lose {\k28}my {\k36}mind {\k32}if {\k28}I 
+Dialogue: 1,0:00:37.80,0:00:41.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k32}find {\k36}some{\k28}thing {\k20}t{\k28}o {\k16}pa{\k40}ci{\k77}fy. 
+Dialogue: 1,0:00:42.05,0:00:44.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Can {\k28}you {\k36}help {\k77}me? 
+Dialogue: 1,0:00:44.65,0:00:48.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Oc{\k36}cu{\k24}py {\k40}my {\k32}br{\k24}a{\k68}in? 
+Dialogue: 1,0:00:47.89,0:00:52.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Oh{\k16}-o{\k12}h {\k20}ye{\k243}ah! 
+Dialogue: 1,0:01:01.55,0:01:04.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k24}need {\k32}some{\k36}one {\k24}to {\k32}show {\k40}me 
+Dialogue: 1,0:01:03.66,0:01:05.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}The {\k48}things {\k32}in {\k20}life, 
+Dialogue: 1,0:01:05.00,0:01:07.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}That {\k28}I {\k40}can’t {\k44}find. 
+Dialogue: 1,0:01:06.50,0:01:09.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k32}can’t {\k32}see {\k28}the {\k44}things {\k24}that {\k32}make 
+Dialogue: 1,0:01:08.65,0:01:14.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}True {\k24}hap{\k28}pi{\k36}ness, {\k40}I {\k28}must {\k32}be {\k235}blind. 
+Dialogue: 1,0:01:42.46,0:01:44.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Make {\k24}a {\k32}joke 
+Dialogue: 1,0:01:43.35,0:01:45.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}I {\k24}will {\k44}sigh, 
+Dialogue: 1,0:01:44.65,0:01:46.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k32}you {\k28}will {\k36}laugh, 
+Dialogue: 1,0:01:46.03,0:01:48.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}I {\k32}will {\k64}cry. 
+Dialogue: 1,0:01:47.65,0:01:50.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Hap{\k32}pi{\k32}ness {\k32}I {\k32}can {\k32}not {\k32}feel, 
+Dialogue: 1,0:01:49.84,0:01:55.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k32}love {\k32}to {\k32}me {\k12}i{\k28}s {\k24}so {\k32}un{\k243}real. 
+Dialogue: 1,0:02:02.73,0:02:05.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k32}so {\k36}as {\k28}you {\k32}hear {\k32}these {\k24}words, 
+Dialogue: 1,0:02:04.88,0:02:08.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Tel{\k32}ling {\k32}you {\k32}n{\k44}ow {\k36}of {\k32}my {\k60}state. 
+Dialogue: 1,0:02:07.92,0:02:11.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k32}tell {\k32}you {\k36}to {\k28}en{\k32}joy {\k36}life, 
+Dialogue: 1,0:02:10.15,0:02:12.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k40}wish {\k24}I {\k32}could, 
+Dialogue: 1,0:02:11.45,0:02:13.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}But {\k16}it’s {\k32}too {\k44}late. 

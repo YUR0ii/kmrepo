@@ -1,0 +1,49 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:33.18,0:01:40.39,Default,,0,0,0,karaoke,{\k209}Sun{\k188}down {\k96}daz{\k117}zling {\k100}day 
+Comment: 1,0:01:41.00,0:01:46.24,Default,,0,0,0,karaoke,{\k200}Gold {\k92}through {\k104}my {\k117}eyes 
+Comment: 1,0:01:46.94,0:01:53.94,Default,,0,0,0,karaoke,{\k96}But {\k92}my {\k192}eyes {\k96}turned {\k100}with{\k112}in 
+Comment: 1,0:01:54.72,0:01:59.51,Default,,0,0,0,karaoke,{\k79}On{\k96}ly {\k171}see{\k46}~{\k75}~ 
+Comment: 1,0:02:00.49,0:02:04.07,Default,,0,0,0,karaoke,{\k83}Star{\k71}less {\k192}and 
+Comment: 1,0:02:05.43,0:02:11.89,Default,,0,0,0,karaoke,{\k50}Bi{\k71}ble {\k29}black{\k485}~ 
+Comment: 1,0:02:22.04,0:02:29.17,Default,,0,0,0,karaoke,{\k192}Ice {\k192}blue {\k96}sil{\k25}ver{\k87}~ {\k108}sky 
+Comment: 1,0:02:29.74,0:02:34.86,Default,,0,0,0,karaoke,{\k196}Fades {\k96}in{\k87}to {\k121}grey 
+Comment: 1,0:02:35.68,0:02:42.97,Default,,0,0,0,karaoke,{\k92}To {\k87}a {\k196}grey {\k104}hope {\k108}that {\k129}oh 
+Comment: 1,0:02:43.42,0:02:48.41,Default,,0,0,0,karaoke,{\k100}Yearns {\k100}to {\k167}be{\k33}~{\k87}~ 
+Comment: 1,0:02:49.28,0:02:52.85,Default,,0,0,0,karaoke,{\k83}Star{\k71}less {\k192}and 
+Comment: 1,0:02:54.21,0:03:00.67,Default,,0,0,0,karaoke,{\k50}Bi{\k71}ble {\k29}black{\k485}~ 
+Comment: 1,0:03:42.03,0:03:49.08,Default,,0,0,0,karaoke,{\k188}Old {\k196}friend {\k100}char{\k112}i{\k96}ty 
+Comment: 1,0:03:49.73,0:03:55.18,Default,,0,0,0,karaoke,{\k192}Cruel {\k108}twist{\k104}ed {\k129}smile 
+Comment: 1,0:03:55.71,0:04:04.39,Default,,0,0,0,karaoke,{\k92}And {\k83}the {\k196}smile {\k108}sig{\k104}nals {\k112}emp{\k41}ti{\k33}~{\k83}ness 
+Comment: 1,0:04:04.46,0:04:08.49,Default,,0,0,0,karaoke,{\k96}For {\k146}me{\k46}~{\k104}~ 
+Comment: 1,0:04:09.22,0:04:18.78,Default,,0,0,0,karaoke,{\k87}Star{\k66}less {\k338}and {\k50}bi{\k75}ble {\k25}black{\k301}~ 
+Dialogue: 1,0:01:32.28,0:01:40.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k209}Sun{\k188}down {\k96}daz{\k117}zling {\k100}day 
+Dialogue: 1,0:01:40.10,0:01:46.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k200}Gold {\k92}through {\k104}my {\k117}eyes 
+Dialogue: 1,0:01:46.04,0:01:53.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k96}But {\k92}my {\k192}eyes {\k96}turned {\k100}with{\k112}in 
+Dialogue: 1,0:01:53.82,0:01:59.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}On{\k96}ly {\k171}see{\k46}~{\k75}~ 
+Dialogue: 1,0:01:59.59,0:02:04.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}Star{\k71}less {\k192}and 
+Dialogue: 1,0:02:04.53,0:02:11.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Bi{\k71}ble {\k29}black{\k485}~ 
+Dialogue: 1,0:02:21.14,0:02:29.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k192}Ice {\k192}blue {\k96}sil{\k25}ver{\k87}~ {\k108}sky 
+Dialogue: 1,0:02:28.84,0:02:34.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k196}Fades {\k96}in{\k87}to {\k121}grey 
+Dialogue: 1,0:02:34.78,0:02:42.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}To {\k87}a {\k196}grey {\k104}hope {\k108}that {\k129}oh 
+Dialogue: 1,0:02:42.52,0:02:48.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}Yearns {\k100}to {\k167}be{\k33}~{\k87}~ 
+Dialogue: 1,0:02:48.38,0:02:52.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}Star{\k71}less {\k192}and 
+Dialogue: 1,0:02:53.31,0:03:00.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Bi{\k71}ble {\k29}black{\k485}~ 
+Dialogue: 1,0:03:41.13,0:03:49.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k188}Old {\k196}friend {\k100}char{\k112}i{\k96}ty 
+Dialogue: 1,0:03:48.83,0:03:55.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k192}Cruel {\k108}twist{\k104}ed {\k129}smile 
+Dialogue: 1,0:03:54.81,0:04:04.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}And {\k83}the {\k196}smile {\k108}sig{\k104}nals {\k112}emp{\k41}ti{\k33}~{\k83}ness 
+Dialogue: 1,0:04:03.56,0:04:08.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k96}For {\k146}me{\k46}~{\k104}~ 
+Dialogue: 1,0:04:08.32,0:04:18.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Star{\k66}less {\k338}and {\k50}bi{\k75}ble {\k25}black{\k301}~ 

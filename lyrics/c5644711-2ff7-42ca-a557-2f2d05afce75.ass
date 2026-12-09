@@ -1,0 +1,57 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:02.33,0:01:04.94,Default,,0,0,0,karaoke,{\k23}Wel{\k71}come {\k47}my {\k107}son, 
+Comment: 1,0:01:05.92,0:01:12.08,Default,,0,0,0,karaoke,{\k35}Wel{\k149}come {\k65}to {\k17}the {\k29}ma{\k23}chi{\k281}~ne 
+Comment: 1,0:01:16.90,0:01:19.27,Default,,0,0,0,karaoke,{\k23}Where {\k41}have {\k23}you {\k137}been? 
+Comment: 1,0:01:20.37,0:01:25.69,Default,,0,0,0,karaoke,{\k29}It’s {\k41}al{\k41}right {\k29}we {\k65}know {\k41}where {\k23}you’ve {\k245}been. 
+Comment: 1,0:01:30.87,0:01:33.07,Default,,0,0,0,karaoke,{\k23}You’ve {\k47}been {\k17}in {\k23}the {\k41}pipe{\k53}line, 
+Comment: 1,0:01:33.09,0:01:35.34,Default,,0,0,0,karaoke,{\k23}Fil{\k23}ling {\k23}in {\k143}time, 
+Comment: 1,0:01:38.06,0:01:42.84,Default,,0,0,0,karaoke,{\k23}Pro{\k47}vi{\k17}ded {\k29}with {\k71}toys {\k23}and {\k35}Scou{\k23}ting {\k23}for {\k167}Boys. 
+Comment: 1,0:01:45.38,0:01:47.28,Default,,0,0,0,karaoke,{\k23}You {\k41}bought {\k17}a {\k23}gui{\k71}tar 
+Comment: 1,0:01:47.30,0:01:49.73,Default,,0,0,0,karaoke,{\k23}To {\k23}pu{\k23}nish {\k23}your {\k137}ma, 
+Comment: 1,0:01:52.27,0:01:55.01,Default,,0,0,0,karaoke,{\k23}And {\k23}you {\k23}did{\k23}n’t {\k47}like {\k119}school, 
+Comment: 1,0:01:55.15,0:02:01.67,Default,,0,0,0,karaoke,{\k23}And {\k23}you {\k47}know {\k29}you’re {\k35}no{\k23}bo{\k23}dy’s {\k167}foo{\k95}~{\k167}~l, 
+Comment: 1,0:02:04.33,0:02:16.12,Default,,0,0,0,karaoke,{\k35}So {\k47}wel{\k539}come {\k65}to {\k23}the {\k29}ma{\k425}chine. 
+Comment: 1,0:03:57.11,0:03:59.73,Default,,0,0,0,karaoke,{\k23}Wel{\k71}come {\k47}my {\k107}son, 
+Comment: 1,0:04:00.65,0:04:06.81,Default,,0,0,0,karaoke,{\k35}Wel{\k149}come {\k59}to {\k23}the {\k29}ma{\k23}chi{\k281}~ne 
+Comment: 1,0:04:11.56,0:04:13.94,Default,,0,0,0,karaoke,{\k23}What {\k23}did {\k23}you {\k155}dream? 
+Comment: 1,0:04:15.16,0:04:20.60,Default,,0,0,0,karaoke,{\k23}It’s {\k41}al{\k41}right {\k23}we {\k41}told {\k23}you {\k29}what {\k29}to {\k275}dream. 
+Comment: 1,0:04:25.53,0:04:29.77,Default,,0,0,0,karaoke,{\k23}You {\k41}dreamed {\k23}of {\k23}a {\k47}big {\k41}sta{\k209}~r, 
+Comment: 1,0:04:32.79,0:04:37.27,Default,,0,0,0,karaoke,{\k23}He {\k59}played {\k23}a {\k65}mean {\k23}gui{\k239}tar, 
+Comment: 1,0:04:39.27,0:04:44.28,Default,,0,0,0,karaoke,{\k23}He {\k47}al{\k29}ways {\k41}ate {\k17}in {\k17}the {\k71}Steak {\k239}Bar. 
+Comment: 1,0:04:46.52,0:04:51.36,Default,,0,0,0,karaoke,{\k23}He {\k41}loved {\k23}to {\k41}drive {\k23}in {\k23}his {\k41}Ja{\k23}gu{\k227}ar. 
+Comment: 1,0:04:53.48,0:05:04.19,Default,,0,0,0,karaoke,{\k41}So {\k47}wel{\k539}come {\k59}to {\k29}the {\k29}ma{\k311}chine. 
+Dialogue: 1,0:01:01.43,0:01:04.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Wel{\k71}come {\k47}my {\k107}son, 
+Dialogue: 1,0:01:05.02,0:01:12.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Wel{\k149}come {\k65}to {\k17}the {\k29}ma{\k23}chi{\k281}~ne 
+Dialogue: 1,0:01:16.00,0:01:19.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Where {\k41}have {\k23}you {\k137}been? 
+Dialogue: 1,0:01:19.47,0:01:25.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}It’s {\k41}al{\k41}right {\k29}we {\k65}know {\k41}where {\k23}you’ve {\k245}been. 
+Dialogue: 1,0:01:29.97,0:01:33.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You’ve {\k47}been {\k17}in {\k23}the {\k41}pipe{\k53}line, 
+Dialogue: 1,0:01:32.19,0:01:35.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Fil{\k23}ling {\k23}in {\k143}time, 
+Dialogue: 1,0:01:37.16,0:01:42.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Pro{\k47}vi{\k17}ded {\k29}with {\k71}toys {\k23}and {\k35}Scou{\k23}ting {\k23}for {\k167}Boys. 
+Dialogue: 1,0:01:44.48,0:01:47.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k41}bought {\k17}a {\k23}gui{\k71}tar 
+Dialogue: 1,0:01:46.40,0:01:49.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k23}pu{\k23}nish {\k23}your {\k137}ma, 
+Dialogue: 1,0:01:51.37,0:01:55.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}you {\k23}did{\k23}n’t {\k47}like {\k119}school, 
+Dialogue: 1,0:01:54.25,0:02:01.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}you {\k47}know {\k29}you’re {\k35}no{\k23}bo{\k23}dy’s {\k167}foo{\k95}~{\k167}~l, 
+Dialogue: 1,0:02:03.43,0:02:16.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}So {\k47}wel{\k539}come {\k65}to {\k23}the {\k29}ma{\k425}chine. 
+Dialogue: 1,0:03:56.21,0:03:59.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Wel{\k71}come {\k47}my {\k107}son, 
+Dialogue: 1,0:03:59.75,0:04:06.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Wel{\k149}come {\k59}to {\k23}the {\k29}ma{\k23}chi{\k281}~ne 
+Dialogue: 1,0:04:10.66,0:04:13.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}What {\k23}did {\k23}you {\k155}dream? 
+Dialogue: 1,0:04:14.26,0:04:20.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k41}al{\k41}right {\k23}we {\k41}told {\k23}you {\k29}what {\k29}to {\k275}dream. 
+Dialogue: 1,0:04:24.63,0:04:29.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k41}dreamed {\k23}of {\k23}a {\k47}big {\k41}sta{\k209}~r, 
+Dialogue: 1,0:04:31.89,0:04:37.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}He {\k59}played {\k23}a {\k65}mean {\k23}gui{\k239}tar, 
+Dialogue: 1,0:04:38.37,0:04:44.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}He {\k47}al{\k29}ways {\k41}ate {\k17}in {\k17}the {\k71}Steak {\k239}Bar. 
+Dialogue: 1,0:04:45.62,0:04:51.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}He {\k41}loved {\k23}to {\k41}drive {\k23}in {\k23}his {\k41}Ja{\k23}gu{\k227}ar. 
+Dialogue: 1,0:04:52.58,0:05:04.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}So {\k47}wel{\k539}come {\k59}to {\k29}the {\k29}ma{\k311}chine. 

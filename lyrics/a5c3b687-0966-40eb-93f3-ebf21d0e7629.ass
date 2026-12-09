@@ -1,0 +1,85 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:29.97,0:00:33.64,Default,,0,0,0,karaoke,{\k15}It’s{\k22}~ {\k48}al{\k26}right{\k244}~ 
+Comment: 1,0:00:33.70,0:00:37.53,Default,,0,0,0,karaoke,{\k52}There {\k26}comes {\k22}a{\k26}~ {\k244}time 
+Comment: 1,0:00:38.33,0:00:42.69,Default,,0,0,0,karaoke,{\k26}Got {\k48}no {\k26}pa{\k75}~{\k101}tience {\k30}to {\k18}search{\k30}~ {\k26}for {\k41}peace 
+Comment: 1,0:00:42.66,0:00:45.85,Default,,0,0,0,karaoke,{\k26}Of{\k26}~ {\k26}mind{\k22}~{\k207}~ 
+Comment: 1,0:00:46.43,0:00:49.77,Default,,0,0,0,karaoke,{\k11}Lay{\k26}~{\k48}in’ {\k26}low{\k211}~ 
+Comment: 1,0:00:50.12,0:00:53.88,Default,,0,0,0,karaoke,{\k26}Wan{\k26}na {\k26}take {\k22}it{\k26}~ {\k237}slow 
+Comment: 1,0:00:54.65,0:00:58.89,Default,,0,0,0,karaoke,{\k11}No{\k26}~ {\k48}more {\k26}hid{\k79}~{\k48}ing {\k52}or {\k26}dis{\k11}guis{\k37}~{\k45}ing 
+Comment: 1,0:00:58.87,0:01:02.39,Default,,0,0,0,karaoke,{\k26}Truths {\k48}I’ve {\k26}sold{\k241}~ 
+Comment: 1,0:01:02.82,0:01:06.84,Default,,0,0,0,karaoke,{\k15}E{\k26}~{\k45}very{\k11}day{\k45}~ {\k48}it’s {\k52}some{\k37}thing {\k15}hits{\k48}~ {\k45}me 
+Comment: 1,0:01:06.82,0:01:09.55,Default,,0,0,0,karaoke,{\k48}All {\k52}so {\k162}cold 
+Comment: 1,0:01:09.83,0:01:13.62,Default,,0,0,0,karaoke,{\k26}You {\k52}find {\k48}me {\k26}sit{\k48}ting {\k52}by {\k48}my{\k64}self 
+Comment: 1,0:01:13.64,0:01:19.27,Default,,0,0,0,karaoke,{\k26}No {\k26}ex{\k52}cu{\k48}ses {\k22}that {\k52}I {\k324}know 
+Comment: 1,0:01:35.45,0:01:39.09,Default,,0,0,0,karaoke,{\k11}It’s{\k26}~ {\k48}o{\k26}kay{\k241}~ 
+Comment: 1,0:01:39.15,0:01:42.90,Default,,0,0,0,karaoke,{\k52}Had {\k22}a {\k26}bad{\k26}~ {\k237}day 
+Comment: 1,0:01:43.63,0:01:46.59,Default,,0,0,0,karaoke,{\k15}Hands{\k22}~ {\k52}are {\k22}bru{\k173}ised 
+Comment: 1,0:01:46.57,0:01:50.96,Default,,0,0,0,karaoke,{\k26}From {\k22}break{\k26}~{\k26}in’ {\k15}rocks{\k37}~ {\k11}all{\k37}~ {\k26}day{\k26}~{\k173}~ 
+Comment: 1,0:01:51.81,0:01:55.22,Default,,0,0,0,karaoke,{\k15}Drained{\k45}~ {\k26}and {\k26}blue{\k218}~ 
+Comment: 1,0:01:55.54,0:01:59.63,Default,,0,0,0,karaoke,{\k48}I’ll {\k26}bleed {\k26}for{\k26}~ {\k271}you 
+Comment: 1,0:01:59.94,0:02:02.49,Default,,0,0,0,karaoke,{\k26}You {\k22}think {\k52}it’s {\k22}fun{\k79}~{\k41}ny 
+Comment: 1,0:02:02.47,0:02:07.77,Default,,0,0,0,karaoke,{\k52}Well {\k22}you’re {\k52}drown{\k52}ing {\k26}in {\k48}it {\k263}too 
+Comment: 1,0:02:08.20,0:02:12.14,Default,,0,0,0,karaoke,{\k11}E{\k26}~{\k52}very{\k22}day{\k26}~ {\k52}it’s {\k48}some{\k41}thing {\k11}hits{\k45}~ {\k45}me 
+Comment: 1,0:02:12.12,0:02:14.82,Default,,0,0,0,karaoke,{\k56}All {\k41}so {\k162}cold 
+Comment: 1,0:02:15.09,0:02:18.85,Default,,0,0,0,karaoke,{\k26}You {\k48}find {\k52}me {\k22}sit{\k45}tin’ {\k11}by{\k45}~ {\k48}my{\k64}self 
+Comment: 1,0:02:18.86,0:02:24.24,Default,,0,0,0,karaoke,{\k26}No {\k22}ex{\k15}cu{\k37}~{\k48}ses {\k26}that {\k48}I {\k301}know 
+Comment: 1,0:02:56.50,0:03:00.03,Default,,0,0,0,karaoke,{\k11}Yeah{\k48}~, {\k26}it’s {\k22}fine{\k233}~ 
+Comment: 1,0:03:00.04,0:03:04.18,Default,,0,0,0,karaoke,{\k11}Walk{\k52}~ {\k48}down {\k26}the {\k263}line 
+Comment: 1,0:03:04.72,0:03:07.00,Default,,0,0,0,karaoke,{\k26}Leave {\k48}our {\k26}rain{\k116}~ 
+Comment: 1,0:03:06.98,0:03:11.79,Default,,0,0,0,karaoke,{\k26}A {\k48}cold {\k26}trade{\k26}~ {\k26}for {\k11}warm{\k37}~ {\k15}sun{\k37}~{\k22}shine{\k26}~{\k165}~ 
+Comment: 1,0:03:12.82,0:03:16.31,Default,,0,0,0,karaoke,{\k22}You {\k52}my {\k22}friend{\k241}~ 
+Comment: 1,0:03:16.36,0:03:20.27,Default,,0,0,0,karaoke,{\k48}I {\k33}will {\k18}de{\k22}~{\k256}fend 
+Comment: 1,0:03:20.69,0:03:28.52,Default,,0,0,0,karaoke,{\k22}And {\k26}if {\k45}we {\k11}change{\k146}~ {\k52}well {\k22}I’ll {\k15}love{\k37}~ {\k52}you {\k22}any{\k52}~{\k263}way 
+Comment: 1,0:03:28.91,0:03:32.81,Default,,0,0,0,karaoke,{\k11}E{\k26}~{\k48}very{\k26}day{\k22}~ {\k52}it’s {\k48}some{\k45}thing {\k11}hits{\k45}~ {\k41}me 
+Comment: 1,0:03:32.79,0:03:35.53,Default,,0,0,0,karaoke,{\k56}Oh, {\k45}so {\k162}cold 
+Comment: 1,0:03:35.80,0:03:39.56,Default,,0,0,0,karaoke,{\k26}You {\k48}find {\k52}me {\k22}sit{\k45}ting {\k11}by{\k45}~ {\k48}my{\k64}self 
+Comment: 1,0:03:39.57,0:03:42.65,Default,,0,0,0,karaoke,{\k22}No {\k26}ex{\k11}cu{\k41}~{\k48}ses {\k26}that {\k45}I {\k75}know 
+Dialogue: 1,0:00:29.07,0:00:33.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It’s{\k22}~ {\k48}al{\k26}right{\k244}~ 
+Dialogue: 1,0:00:32.80,0:00:37.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}There {\k26}comes {\k22}a{\k26}~ {\k244}time 
+Dialogue: 1,0:00:37.43,0:00:42.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Got {\k48}no {\k26}pa{\k75}~{\k101}tience {\k30}to {\k18}search{\k30}~ {\k26}for {\k41}peace 
+Dialogue: 1,0:00:41.76,0:00:45.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Of{\k26}~ {\k26}mind{\k22}~{\k207}~ 
+Dialogue: 1,0:00:45.53,0:00:49.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Lay{\k26}~{\k48}in’ {\k26}low{\k211}~ 
+Dialogue: 1,0:00:49.22,0:00:53.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Wan{\k26}na {\k26}take {\k22}it{\k26}~ {\k237}slow 
+Dialogue: 1,0:00:53.75,0:00:58.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}No{\k26}~ {\k48}more {\k26}hid{\k79}~{\k48}ing {\k52}or {\k26}dis{\k11}guis{\k37}~{\k45}ing 
+Dialogue: 1,0:00:57.97,0:01:02.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Truths {\k48}I’ve {\k26}sold{\k241}~ 
+Dialogue: 1,0:01:01.92,0:01:06.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}E{\k26}~{\k45}very{\k11}day{\k45}~ {\k48}it’s {\k52}some{\k37}thing {\k15}hits{\k48}~ {\k45}me 
+Dialogue: 1,0:01:05.92,0:01:09.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}All {\k52}so {\k162}cold 
+Dialogue: 1,0:01:08.93,0:01:13.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k52}find {\k48}me {\k26}sit{\k48}ting {\k52}by {\k48}my{\k64}self 
+Dialogue: 1,0:01:12.74,0:01:19.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}No {\k26}ex{\k52}cu{\k48}ses {\k22}that {\k52}I {\k324}know 
+Dialogue: 1,0:01:34.55,0:01:39.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It’s{\k26}~ {\k48}o{\k26}kay{\k241}~ 
+Dialogue: 1,0:01:38.25,0:01:42.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Had {\k22}a {\k26}bad{\k26}~ {\k237}day 
+Dialogue: 1,0:01:42.73,0:01:46.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hands{\k22}~ {\k52}are {\k22}bru{\k173}ised 
+Dialogue: 1,0:01:45.67,0:01:50.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}From {\k22}break{\k26}~{\k26}in’ {\k15}rocks{\k37}~ {\k11}all{\k37}~ {\k26}day{\k26}~{\k173}~ 
+Dialogue: 1,0:01:50.91,0:01:55.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Drained{\k45}~ {\k26}and {\k26}blue{\k218}~ 
+Dialogue: 1,0:01:54.64,0:01:59.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I’ll {\k26}bleed {\k26}for{\k26}~ {\k271}you 
+Dialogue: 1,0:01:59.04,0:02:02.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k22}think {\k52}it’s {\k22}fun{\k79}~{\k41}ny 
+Dialogue: 1,0:02:01.57,0:02:07.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Well {\k22}you’re {\k52}drown{\k52}ing {\k26}in {\k48}it {\k263}too 
+Dialogue: 1,0:02:07.30,0:02:12.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}E{\k26}~{\k52}very{\k22}day{\k26}~ {\k52}it’s {\k48}some{\k41}thing {\k11}hits{\k45}~ {\k45}me 
+Dialogue: 1,0:02:11.22,0:02:14.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}All {\k41}so {\k162}cold 
+Dialogue: 1,0:02:14.19,0:02:18.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k48}find {\k52}me {\k22}sit{\k45}tin’ {\k11}by{\k45}~ {\k48}my{\k64}self 
+Dialogue: 1,0:02:17.96,0:02:24.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}No {\k22}ex{\k15}cu{\k37}~{\k48}ses {\k26}that {\k48}I {\k301}know 
+Dialogue: 1,0:02:55.60,0:03:00.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Yeah{\k48}~, {\k26}it’s {\k22}fine{\k233}~ 
+Dialogue: 1,0:02:59.14,0:03:04.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Walk{\k52}~ {\k48}down {\k26}the {\k263}line 
+Dialogue: 1,0:03:03.82,0:03:07.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Leave {\k48}our {\k26}rain{\k116}~ 
+Dialogue: 1,0:03:06.08,0:03:11.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A {\k48}cold {\k26}trade{\k26}~ {\k26}for {\k11}warm{\k37}~ {\k15}sun{\k37}~{\k22}shine{\k26}~{\k165}~ 
+Dialogue: 1,0:03:11.92,0:03:16.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k52}my {\k22}friend{\k241}~ 
+Dialogue: 1,0:03:15.46,0:03:20.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k33}will {\k18}de{\k22}~{\k256}fend 
+Dialogue: 1,0:03:19.79,0:03:28.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k26}if {\k45}we {\k11}change{\k146}~ {\k52}well {\k22}I’ll {\k15}love{\k37}~ {\k52}you {\k22}any{\k52}~{\k263}way 
+Dialogue: 1,0:03:28.01,0:03:32.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}E{\k26}~{\k48}very{\k26}day{\k22}~ {\k52}it’s {\k48}some{\k45}thing {\k11}hits{\k45}~ {\k41}me 
+Dialogue: 1,0:03:31.89,0:03:35.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Oh, {\k45}so {\k162}cold 
+Dialogue: 1,0:03:34.90,0:03:39.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k48}find {\k52}me {\k22}sit{\k45}ting {\k11}by{\k45}~ {\k48}my{\k64}self 
+Dialogue: 1,0:03:38.67,0:03:42.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}No {\k26}ex{\k11}cu{\k41}~{\k48}ses {\k26}that {\k45}I {\k75}know 

@@ -1,0 +1,49 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:27.96,0:00:31.83,Default,,0,0,0,karaoke,{\k33}With{\k53}out {\k33}go{\k43}ing {\k43}out {\k38}of {\k43}my {\k87}door 
+Comment: 1,0:00:32.69,0:00:37.44,Default,,0,0,0,karaoke,{\k29}I {\k38}can {\k62}know {\k62}all {\k62}things {\k67}on {\k62}earth{\k77}~ 
+Comment: 1,0:00:38.01,0:00:42.42,Default,,0,0,0,karaoke,{\k33}With{\k58}out {\k33}look{\k38}ing {\k43}out {\k38}of {\k43}my {\k62}win{\k77}dow 
+Comment: 1,0:00:42.80,0:00:47.45,Default,,0,0,0,karaoke,{\k29}I {\k33}could {\k62}know {\k62}the {\k62}ways {\k62}of {\k62}hea{\k77}ven 
+Comment: 1,0:00:48.07,0:00:52.04,Default,,0,0,0,karaoke,{\k33}The {\k38}far{\k43}ther {\k43}one {\k62}tra{\k164}vels 
+Comment: 1,0:00:53.10,0:00:56.74,Default,,0,0,0,karaoke,{\k33}The {\k58}less {\k67}one {\k67}knows{\k125}~ 
+Comment: 1,0:00:58.13,0:01:04.76,Default,,0,0,0,karaoke,{\k33}The {\k62}less {\k67}one {\k67}real{\k67}ly {\k353}knows 
+Comment: 1,0:01:29.23,0:01:33.20,Default,,0,0,0,karaoke,{\k33}With{\k58}out {\k33}go{\k38}ing {\k48}out {\k43}of {\k43}your {\k87}door 
+Comment: 1,0:01:33.97,0:01:38.72,Default,,0,0,0,karaoke,{\k29}You {\k38}can {\k62}know {\k62}all {\k62}things {\k67}on {\k58}earth{\k82}~ 
+Comment: 1,0:01:39.29,0:01:43.70,Default,,0,0,0,karaoke,{\k33}With{\k58}out {\k33}look{\k38}ing {\k43}out {\k43}of {\k38}your {\k62}win{\k77}dow 
+Comment: 1,0:01:44.03,0:01:48.73,Default,,0,0,0,karaoke,{\k29}You {\k33}can {\k58}know {\k62}the {\k67}ways {\k67}of {\k62}hea{\k77}ven 
+Comment: 1,0:01:49.31,0:01:53.08,Default,,0,0,0,karaoke,{\k33}The {\k38}far{\k43}ther {\k43}one {\k62}tra{\k145}vels 
+Comment: 1,0:01:54.34,0:01:57.97,Default,,0,0,0,karaoke,{\k33}The {\k58}less {\k67}one {\k67}knows{\k125}~ 
+Comment: 1,0:01:59.37,0:02:06.48,Default,,0,0,0,karaoke,{\k38}The {\k62}less {\k62}one {\k67}real{\k62}ly {\k62}knows{\k343}~ 
+Comment: 1,0:02:09.38,0:02:13.78,Default,,0,0,0,karaoke,{\k29}Ar{\k53}rive {\k14}with{\k43}out {\k29}tra{\k24}vel{\k236}ling 
+Comment: 1,0:02:16.34,0:02:18.67,Default,,0,0,0,karaoke,{\k29}See {\k58}all {\k14}with{\k43}out {\k24}loo{\k19}~{\k33}king 
+Comment: 1,0:02:18.66,0:02:20.84,Default,,0,0,0,karaoke,{\k29}Do {\k58}all {\k14}with{\k43}out {\k24}do{\k19}~{\k19}ing. 
+Dialogue: 1,0:00:27.06,0:00:31.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}With{\k53}out {\k33}go{\k43}ing {\k43}out {\k38}of {\k43}my {\k87}door 
+Dialogue: 1,0:00:31.79,0:00:37.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k38}can {\k62}know {\k62}all {\k62}things {\k67}on {\k62}earth{\k77}~ 
+Dialogue: 1,0:00:37.11,0:00:42.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}With{\k58}out {\k33}look{\k38}ing {\k43}out {\k38}of {\k43}my {\k62}win{\k77}dow 
+Dialogue: 1,0:00:41.90,0:00:47.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k33}could {\k62}know {\k62}the {\k62}ways {\k62}of {\k62}hea{\k77}ven 
+Dialogue: 1,0:00:47.17,0:00:52.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k38}far{\k43}ther {\k43}one {\k62}tra{\k164}vels 
+Dialogue: 1,0:00:52.20,0:00:56.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k58}less {\k67}one {\k67}knows{\k125}~ 
+Dialogue: 1,0:00:57.23,0:01:04.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k62}less {\k67}one {\k67}real{\k67}ly {\k353}knows 
+Dialogue: 1,0:01:28.33,0:01:33.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}With{\k58}out {\k33}go{\k38}ing {\k48}out {\k43}of {\k43}your {\k87}door 
+Dialogue: 1,0:01:33.07,0:01:38.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You {\k38}can {\k62}know {\k62}all {\k62}things {\k67}on {\k58}earth{\k82}~ 
+Dialogue: 1,0:01:38.39,0:01:43.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}With{\k58}out {\k33}look{\k38}ing {\k43}out {\k43}of {\k38}your {\k62}win{\k77}dow 
+Dialogue: 1,0:01:43.13,0:01:48.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You {\k33}can {\k58}know {\k62}the {\k67}ways {\k67}of {\k62}hea{\k77}ven 
+Dialogue: 1,0:01:48.41,0:01:53.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k38}far{\k43}ther {\k43}one {\k62}tra{\k145}vels 
+Dialogue: 1,0:01:53.44,0:01:57.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k58}less {\k67}one {\k67}knows{\k125}~ 
+Dialogue: 1,0:01:58.47,0:02:06.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}The {\k62}less {\k62}one {\k67}real{\k62}ly {\k62}knows{\k343}~ 
+Dialogue: 1,0:02:08.48,0:02:13.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Ar{\k53}rive {\k14}with{\k43}out {\k29}tra{\k24}vel{\k236}ling 
+Dialogue: 1,0:02:15.44,0:02:18.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}See {\k58}all {\k14}with{\k43}out {\k24}loo{\k19}~{\k33}king 
+Dialogue: 1,0:02:17.76,0:02:20.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Do {\k58}all {\k14}with{\k43}out {\k24}do{\k19}~{\k19}ing. 

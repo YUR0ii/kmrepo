@@ -1,0 +1,61 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.25,0:00:03.38,Default,,0,0,0,karaoke,{\k21}There’s {\k21}a {\k16}hun{\k16}dred {\k21}and {\k33}four {\k37}days {\k21}of {\k16}sum{\k16}mer {\k21}va{\k29}ca{\k29}tion 
+Comment: 1,0:00:03.36,0:00:05.91,Default,,0,0,0,karaoke,{\k16}Then {\k16}school {\k16}comes {\k21}a{\k33}long {\k29}just {\k21}to {\k33}end {\k54}it 
+Comment: 1,0:00:05.89,0:00:08.98,Default,,0,0,0,karaoke,{\k25}So {\k16}the {\k16}an{\k16}nu{\k16}al {\k37}prob{\k37}lem {\k16}for {\k16}our {\k16}ge{\k16}ne{\k37}ra{\k25}tion 
+Comment: 1,0:00:08.97,0:00:12.23,Default,,0,0,0,karaoke,{\k16}Is {\k16}fin{\k16}ding {\k16}a {\k33}good {\k33}way {\k25}to {\k71}spend {\k84}it 
+Comment: 1,0:00:12.30,0:00:13.53,Default,,0,0,0,karaoke,{\k33}Like {\k33}may{\k46}be... 
+Comment: 1,0:00:13.52,0:00:14.50,Default,,0,0,0,karaoke,{\k12}Buil{\k16}ding {\k16}a {\k29}ro{\k12}cket 
+Comment: 1,0:00:14.49,0:00:15.85,Default,,0,0,0,karaoke,{\k16}Or {\k16}fight{\k16}ing {\k16}a {\k29}mum{\k29}my 
+Comment: 1,0:00:15.79,0:00:18.13,Default,,0,0,0,karaoke,{\k16}Or {\k16}clim{\k16}bing {\k16}up {\k16}the {\k16}Eif{\k29}fel {\k29}To{\k63}wer 
+Comment: 1,0:00:18.45,0:00:21.08,Default,,0,0,0,karaoke,{\k16}Dis{\k16}co{\k16}ve{\k16}ring {\k33}some{\k33}thing {\k16}that {\k16}does{\k16}n’t {\k16}e{\k50}xist 
+Comment: 1,0:00:21.10,0:00:23.60,Default,,0,0,0,karaoke,{\k16}Or {\k16}gi{\k16}ving {\k16}a {\k29}mon{\k16}key {\k33}a {\k29}sho{\k63}wer 
+Comment: 1,0:00:24.26,0:00:25.46,Default,,0,0,0,karaoke,{\k16}Sur{\k16}fing {\k16}ti{\k16}dal {\k42}waves 
+Comment: 1,0:00:25.44,0:00:26.51,Default,,0,0,0,karaoke,{\k16}Cre{\k16}a{\k16}ting {\k16}na{\k16}no{\k12}bots 
+Comment: 1,0:00:26.45,0:00:28.83,Default,,0,0,0,karaoke,{\k16}Or {\k16}lo{\k16}ca{\k16}ting {\k33}Fran{\k16}ken{\k33}stein’s {\k75}brain 
+Comment: 1,0:00:29.44,0:00:30.81,Default,,0,0,0,karaoke,{\k16}Fin{\k12}ding {\k16}a {\k16}do{\k16}do {\k46}bird 
+Comment: 1,0:00:30.83,0:00:31.82,Default,,0,0,0,karaoke,{\k12}Pain{\k16}ting {\k16}a {\k12}con{\k16}ti{\k12}nent 
+Comment: 1,0:00:31.76,0:00:34.05,Default,,0,0,0,karaoke,{\k12}Or {\k16}dri{\k21}ving {\k16}our {\k29}sis{\k21}ter {\k33}in{\k67}sane 
+Comment: 1,0:00:34.80,0:00:35.65,Default,,0,0,0,karaoke,{\k16}As {\k16}you {\k16}can {\k25}see 
+Comment: 1,0:00:35.64,0:00:37.17,Default,,0,0,0,karaoke,{\k16}There’s {\k16}a {\k16}whole {\k16}lot {\k16}of {\k29}stuff {\k16}to {\k12}do 
+Comment: 1,0:00:37.16,0:00:39.40,Default,,0,0,0,karaoke,{\k16}Be{\k33}fore {\k29}school {\k21}starts {\k29}this {\k84}fall 
+Comment: 1,0:00:40.10,0:00:40.92,Default,,0,0,0,karaoke,{\k16}So {\k16}stick {\k16}with {\k21}us 
+Comment: 1,0:00:40.91,0:00:45.01,Default,,0,0,0,karaoke,{\k33}’Cause {\k16}Phi{\k16}ne{\k21}as {\k16}and {\k29}Ferb {\k33}are {\k16}gon{\k50}na {\k16}do {\k50}it {\k96}all! 
+Comment: 1,0:00:45.41,0:00:46.27,Default,,0,0,0,karaoke,{\k16}So {\k16}stick {\k16}with {\k25}us 
+Comment: 1,0:00:46.26,0:00:50.02,Default,,0,0,0,karaoke,{\k33}’Cause {\k16}Phi{\k21}ne{\k16}as {\k16}and {\k33}Ferb {\k33}are {\k16}gon{\k46}na {\k16}do {\k46}it {\k67}all! 
+Dialogue: 1,0:00:00.00,0:00:03.38,Default,,0,0,0,fx,{\k65\fad(300,200)}{\k21}There’s {\k21}a {\k16}hun{\k16}dred {\k21}and {\k33}four {\k37}days {\k21}of {\k16}sum{\k16}mer {\k21}va{\k29}ca{\k29}tion 
+Dialogue: 1,0:00:02.46,0:00:05.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Then {\k16}school {\k16}comes {\k21}a{\k33}long {\k29}just {\k21}to {\k33}end {\k54}it 
+Dialogue: 1,0:00:04.99,0:00:08.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So {\k16}the {\k16}an{\k16}nu{\k16}al {\k37}prob{\k37}lem {\k16}for {\k16}our {\k16}ge{\k16}ne{\k37}ra{\k25}tion 
+Dialogue: 1,0:00:08.07,0:00:12.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Is {\k16}fin{\k16}ding {\k16}a {\k33}good {\k33}way {\k25}to {\k71}spend {\k84}it 
+Dialogue: 1,0:00:11.40,0:00:13.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Like {\k33}may{\k46}be... 
+Dialogue: 1,0:00:12.62,0:00:14.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Buil{\k16}ding {\k16}a {\k29}ro{\k12}cket 
+Dialogue: 1,0:00:13.59,0:00:15.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Or {\k16}fight{\k16}ing {\k16}a {\k29}mum{\k29}my 
+Dialogue: 1,0:00:14.89,0:00:18.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Or {\k16}clim{\k16}bing {\k16}up {\k16}the {\k16}Eif{\k29}fel {\k29}To{\k63}wer 
+Dialogue: 1,0:00:17.55,0:00:21.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Dis{\k16}co{\k16}ve{\k16}ring {\k33}some{\k33}thing {\k16}that {\k16}does{\k16}n’t {\k16}e{\k50}xist 
+Dialogue: 1,0:00:20.20,0:00:23.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Or {\k16}gi{\k16}ving {\k16}a {\k29}mon{\k16}key {\k33}a {\k29}sho{\k63}wer 
+Dialogue: 1,0:00:23.36,0:00:25.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Sur{\k16}fing {\k16}ti{\k16}dal {\k42}waves 
+Dialogue: 1,0:00:24.54,0:00:26.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Cre{\k16}a{\k16}ting {\k16}na{\k16}no{\k12}bots 
+Dialogue: 1,0:00:25.55,0:00:28.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Or {\k16}lo{\k16}ca{\k16}ting {\k33}Fran{\k16}ken{\k33}stein’s {\k75}brain 
+Dialogue: 1,0:00:28.54,0:00:30.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Fin{\k12}ding {\k16}a {\k16}do{\k16}do {\k46}bird 
+Dialogue: 1,0:00:29.93,0:00:31.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Pain{\k16}ting {\k16}a {\k12}con{\k16}ti{\k12}nent 
+Dialogue: 1,0:00:30.86,0:00:34.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Or {\k16}dri{\k21}ving {\k16}our {\k29}sis{\k21}ter {\k33}in{\k67}sane 
+Dialogue: 1,0:00:33.90,0:00:35.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}As {\k16}you {\k16}can {\k25}see 
+Dialogue: 1,0:00:34.74,0:00:37.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}There’s {\k16}a {\k16}whole {\k16}lot {\k16}of {\k29}stuff {\k16}to {\k12}do 
+Dialogue: 1,0:00:36.26,0:00:39.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Be{\k33}fore {\k29}school {\k21}starts {\k29}this {\k84}fall 
+Dialogue: 1,0:00:39.20,0:00:40.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}So {\k16}stick {\k16}with {\k21}us 
+Dialogue: 1,0:00:40.01,0:00:45.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}’Cause {\k16}Phi{\k16}ne{\k21}as {\k16}and {\k29}Ferb {\k33}are {\k16}gon{\k50}na {\k16}do {\k50}it {\k96}all! 
+Dialogue: 1,0:00:44.51,0:00:46.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}So {\k16}stick {\k16}with {\k25}us 
+Dialogue: 1,0:00:45.36,0:00:50.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}’Cause {\k16}Phi{\k21}ne{\k16}as {\k16}and {\k33}Ferb {\k33}are {\k16}gon{\k46}na {\k16}do {\k46}it {\k67}all! 

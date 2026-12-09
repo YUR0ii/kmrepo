@@ -1,0 +1,71 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.35,0:00:04.50,Default,,0,0,0,karaoke,{\k48}O{\k24}cean {\k97}man, {\k24}take {\k24}me {\k24}by {\k18}the {\k42}hand 
+Comment: 1,0:00:04.52,0:00:08.47,Default,,0,0,0,karaoke,{\k18}Lead {\k24}me {\k24}to {\k24}the {\k97}land {\k24}that {\k24}you {\k24}un{\k24}der{\k97}stand 
+Comment: 1,0:00:09.16,0:00:13.29,Default,,0,0,0,karaoke,{\k42}O{\k24}cean {\k73}man, {\k18}the {\k24}voy{\k30}age {\k24}to {\k24}the {\k24}cor{\k24}ner {\k24}of {\k24}the {\k42}globe 
+Comment: 1,0:00:13.31,0:00:15.67,Default,,0,0,0,karaoke,{\k18}Is {\k24}a {\k24}re{\k24}al {\k134}trip 
+Comment: 1,0:00:16.91,0:00:22.45,Default,,0,0,0,karaoke,{\k48}O{\k24}cean {\k18}man{\k54}~, {\k24}the {\k48}crust {\k24}of {\k24}a {\k42}tan {\k24}man {\k24}im{\k30}bibed {\k24}by {\k24}the {\k24}sand{\k79}~ 
+Comment: 1,0:00:22.53,0:00:24.95,Default,,0,0,0,karaoke,{\k24}Soa{\k24}king {\k24}up {\k24}the {\k48}thirst {\k24}of {\k24}the {\k36}land 
+Comment: 1,0:00:24.97,0:00:29.84,Default,,0,0,0,karaoke,{\k24}O{\k18}cean {\k103}man, {\k18}can {\k24}you {\k54}see {\k24}through {\k24}the {\k24}won{\k24}der {\k24}of {\k24}a{\k24}maze{\k61}ment 
+Comment: 1,0:00:29.86,0:00:31.91,Default,,0,0,0,karaoke,{\k24}At {\k24}the {\k24}o{\k24}ber{\k97}man 
+Comment: 1,0:00:32.55,0:00:37.59,Default,,0,0,0,karaoke,{\k42}O{\k30}cean {\k73}man, {\k24}the {\k48}crust {\k24}is {\k24}e{\k24}lu{\k24}sive {\k24}when {\k24}it {\k54}casts {\k73}forth 
+Comment: 1,0:00:37.67,0:00:39.97,Default,,0,0,0,karaoke,{\k24}To {\k24}the {\k36}child{\k36}like {\k97}man 
+Comment: 1,0:00:40.36,0:00:45.83,Default,,0,0,0,karaoke,{\k48}O{\k24}cean {\k24}man{\k42}~, {\k30}the {\k24}se{\k24}quence {\k24}of {\k24}a {\k48}life {\k48}form {\k24}braised {\k24}in {\k24}the {\k97}sand 
+Comment: 1,0:00:45.98,0:00:48.40,Default,,0,0,0,karaoke,{\k24}Soa{\k24}king {\k24}up {\k24}the {\k54}thirst {\k24}of {\k18}the {\k36}land 
+Comment: 1,0:00:48.42,0:00:51.33,Default,,0,0,0,karaoke,{\k24}O{\k24}cean {\k232}man 
+Comment: 1,0:00:55.93,0:00:59.02,Default,,0,0,0,karaoke,{\k48}O{\k24}cean {\k225}man 
+Comment: 1,0:01:03.81,0:01:06.90,Default,,0,0,0,karaoke,{\k42}O{\k30}cean {\k225}man 
+Comment: 1,0:01:11.87,0:01:14.84,Default,,0,0,0,karaoke,{\k24}O{\k24}cean {\k97}man, {\k24}take {\k24}me {\k24}by {\k30}the {\k36}hand 
+Comment: 1,0:01:14.86,0:01:18.93,Default,,0,0,0,karaoke,{\k24}Lead {\k24}me {\k24}to {\k24}the {\k97}land {\k24}that {\k24}you {\k24}un{\k24}der{\k103}stand 
+Comment: 1,0:01:19.56,0:01:23.81,Default,,0,0,0,karaoke,{\k48}O{\k30}cean {\k67}man, {\k24}the {\k30}voy{\k24}age {\k24}to {\k24}the {\k30}cor{\k24}ner {\k24}of {\k18}the {\k42}globe 
+Comment: 1,0:01:23.77,0:01:26.13,Default,,0,0,0,karaoke,{\k30}Is {\k24}a {\k18}re{\k24}al {\k128}trip 
+Comment: 1,0:01:27.50,0:01:32.97,Default,,0,0,0,karaoke,{\k48}O{\k24}cean {\k67}man, {\k24}the {\k54}crust {\k24}of {\k24}a {\k48}tan {\k30}man {\k18}im{\k24}bibed {\k24}by {\k24}the {\k24}sand{\k73}~ 
+Comment: 1,0:01:33.05,0:01:35.53,Default,,0,0,0,karaoke,{\k24}Soa{\k30}king {\k24}up {\k24}the {\k48}thirst {\k24}of {\k24}the {\k36}land 
+Comment: 1,0:01:35.56,0:01:40.42,Default,,0,0,0,karaoke,{\k24}O{\k24}cean {\k97}man, {\k24}can {\k24}you {\k54}see {\k24}through {\k24}the {\k24}won{\k24}der {\k18}of {\k24}a{\k30}maze{\k54}ment 
+Comment: 1,0:01:40.44,0:01:42.50,Default,,0,0,0,karaoke,{\k30}At {\k24}the {\k24}o{\k24}ber{\k91}man 
+Comment: 1,0:01:43.19,0:01:48.23,Default,,0,0,0,karaoke,{\k42}O{\k24}cean {\k73}man, {\k24}the {\k54}crust {\k18}is {\k24}e{\k24}lu{\k30}sive {\k24}when {\k18}it {\k54}casts {\k79}forth 
+Comment: 1,0:01:48.32,0:01:50.43,Default,,0,0,0,karaoke,{\k24}To {\k18}the {\k36}child{\k36}like {\k85}man 
+Comment: 1,0:01:50.94,0:01:56.36,Default,,0,0,0,karaoke,{\k42}O{\k30}cean {\k18}man{\k54}~, {\k24}the {\k24}se{\k24}quence {\k30}of {\k18}a {\k48}life {\k42}form {\k30}braised {\k24}in {\k24}the {\k91}sand 
+Comment: 1,0:01:56.50,0:01:58.98,Default,,0,0,0,karaoke,{\k24}Soa{\k30}king {\k24}up {\k24}the {\k48}thirst {\k24}of {\k24}the {\k36}land 
+Comment: 1,0:01:59.00,0:01:59.96,Default,,0,0,0,karaoke,{\k18}O{\k24}cean {\k42}Man 
+Dialogue: 1,0:00:00.45,0:00:04.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}O{\k24}cean {\k97}man, {\k24}take {\k24}me {\k24}by {\k18}the {\k42}hand 
+Dialogue: 1,0:00:03.62,0:00:08.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Lead {\k24}me {\k24}to {\k24}the {\k97}land {\k24}that {\k24}you {\k24}un{\k24}der{\k97}stand 
+Dialogue: 1,0:00:08.26,0:00:13.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}O{\k24}cean {\k73}man, {\k18}the {\k24}voy{\k30}age {\k24}to {\k24}the {\k24}cor{\k24}ner {\k24}of {\k24}the {\k42}globe 
+Dialogue: 1,0:00:12.41,0:00:15.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Is {\k24}a {\k24}re{\k24}al {\k134}trip 
+Dialogue: 1,0:00:16.01,0:00:22.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}O{\k24}cean {\k18}man{\k54}~, {\k24}the {\k48}crust {\k24}of {\k24}a {\k42}tan {\k24}man {\k24}im{\k30}bibed {\k24}by {\k24}the {\k24}sand{\k79}~ 
+Dialogue: 1,0:00:21.63,0:00:24.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Soa{\k24}king {\k24}up {\k24}the {\k48}thirst {\k24}of {\k24}the {\k36}land 
+Dialogue: 1,0:00:24.07,0:00:29.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}O{\k18}cean {\k103}man, {\k18}can {\k24}you {\k54}see {\k24}through {\k24}the {\k24}won{\k24}der {\k24}of {\k24}a{\k24}maze{\k61}ment 
+Dialogue: 1,0:00:28.96,0:00:31.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}At {\k24}the {\k24}o{\k24}ber{\k97}man 
+Dialogue: 1,0:00:31.65,0:00:37.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}O{\k30}cean {\k73}man, {\k24}the {\k48}crust {\k24}is {\k24}e{\k24}lu{\k24}sive {\k24}when {\k24}it {\k54}casts {\k73}forth 
+Dialogue: 1,0:00:36.77,0:00:39.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k24}the {\k36}child{\k36}like {\k97}man 
+Dialogue: 1,0:00:39.46,0:00:45.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}O{\k24}cean {\k24}man{\k42}~, {\k30}the {\k24}se{\k24}quence {\k24}of {\k24}a {\k48}life {\k48}form {\k24}braised {\k24}in {\k24}the {\k97}sand 
+Dialogue: 1,0:00:45.08,0:00:48.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Soa{\k24}king {\k24}up {\k24}the {\k54}thirst {\k24}of {\k18}the {\k36}land 
+Dialogue: 1,0:00:47.52,0:00:51.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}O{\k24}cean {\k232}man 
+Dialogue: 1,0:00:55.03,0:00:59.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}O{\k24}cean {\k225}man 
+Dialogue: 1,0:01:02.91,0:01:06.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}O{\k30}cean {\k225}man 
+Dialogue: 1,0:01:10.97,0:01:14.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}O{\k24}cean {\k97}man, {\k24}take {\k24}me {\k24}by {\k30}the {\k36}hand 
+Dialogue: 1,0:01:13.96,0:01:18.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Lead {\k24}me {\k24}to {\k24}the {\k97}land {\k24}that {\k24}you {\k24}un{\k24}der{\k103}stand 
+Dialogue: 1,0:01:18.66,0:01:23.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}O{\k30}cean {\k67}man, {\k24}the {\k30}voy{\k24}age {\k24}to {\k24}the {\k30}cor{\k24}ner {\k24}of {\k18}the {\k42}globe 
+Dialogue: 1,0:01:22.87,0:01:26.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Is {\k24}a {\k18}re{\k24}al {\k128}trip 
+Dialogue: 1,0:01:26.60,0:01:32.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}O{\k24}cean {\k67}man, {\k24}the {\k54}crust {\k24}of {\k24}a {\k48}tan {\k30}man {\k18}im{\k24}bibed {\k24}by {\k24}the {\k24}sand{\k73}~ 
+Dialogue: 1,0:01:32.15,0:01:35.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Soa{\k30}king {\k24}up {\k24}the {\k48}thirst {\k24}of {\k24}the {\k36}land 
+Dialogue: 1,0:01:34.66,0:01:40.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}O{\k24}cean {\k97}man, {\k24}can {\k24}you {\k54}see {\k24}through {\k24}the {\k24}won{\k24}der {\k18}of {\k24}a{\k30}maze{\k54}ment 
+Dialogue: 1,0:01:39.54,0:01:42.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}At {\k24}the {\k24}o{\k24}ber{\k91}man 
+Dialogue: 1,0:01:42.29,0:01:48.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}O{\k24}cean {\k73}man, {\k24}the {\k54}crust {\k18}is {\k24}e{\k24}lu{\k30}sive {\k24}when {\k18}it {\k54}casts {\k79}forth 
+Dialogue: 1,0:01:47.42,0:01:50.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k18}the {\k36}child{\k36}like {\k85}man 
+Dialogue: 1,0:01:50.04,0:01:56.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}O{\k30}cean {\k18}man{\k54}~, {\k24}the {\k24}se{\k24}quence {\k30}of {\k18}a {\k48}life {\k42}form {\k30}braised {\k24}in {\k24}the {\k91}sand 
+Dialogue: 1,0:01:55.60,0:01:58.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Soa{\k30}king {\k24}up {\k24}the {\k48}thirst {\k24}of {\k24}the {\k36}land 
+Dialogue: 1,0:01:58.10,0:01:59.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}O{\k24}cean {\k42}Man 

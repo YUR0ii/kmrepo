@@ -1,0 +1,151 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:28.40,0:00:33.80,Default,,0,0,0,karaoke,{\k64}Five! {\k85}Six! {\k42}Five! {\k42}Six! {\k53}Seven! {\k241}Eight! 
+Comment: 1,0:00:45.22,0:00:48.64,Default,,0,0,0,karaoke,{\k42}I {\k21}could {\k21}be {\k21}the {\k32}one {\k32}or {\k21}your {\k42}new {\k96}addiction 
+Comment: 1,0:00:48.65,0:00:52.07,Default,,0,0,0,karaoke,{\k42}It’s {\k21}all {\k21}in {\k21}my {\k42}head {\k21}but {\k21}I {\k42}want {\k42}non-{\k53}fiction 
+Comment: 1,0:00:52.07,0:00:55.50,Default,,0,0,0,karaoke,{\k42}I {\k21}don’t {\k21}want {\k21}the {\k42}world {\k21}but {\k21}I’ll {\k42}take {\k42}this {\k21}ci{\k32}ty 
+Comment: 1,0:00:55.50,0:00:58.92,Default,,0,0,0,karaoke,{\k42}Who {\k21}can {\k21}blame {\k21}a {\k42}girl, {\k21}call {\k21}me {\k42}hot, {\k32}not {\k32}pret{\k32}ty 
+Comment: 1,0:00:58.93,0:01:02.03,Default,,0,0,0,karaoke,{\k42}Ba{\k21}by, {\k21}do {\k21}you {\k42}like {\k42}this {\k107}beat? 
+Comment: 1,0:01:02.15,0:01:05.41,Default,,0,0,0,karaoke,{\k21}I {\k42}made {\k21}it {\k21}so {\k21}you’d {\k42}dance {\k42}with {\k64}me{\k37}~ 
+Comment: 1,0:01:05.36,0:01:08.94,Default,,0,0,0,karaoke,{\k21}It’s {\k21}like {\k21}a {\k21}hund{\k21}red {\k21}nine{\k21}ty {\k42}nine {\k42}deg{\k112}rees 
+Comment: 1,0:01:09.00,0:01:10.92,Default,,0,0,0,karaoke,{\k21}When {\k21}you’re {\k42}doing {\k21}it {\k42}with {\k32}me 
+Comment: 1,0:01:10.93,0:01:12.85,Default,,0,0,0,karaoke,{\k53}Doing {\k32}it {\k42}with {\k53}me 
+Comment: 1,0:01:12.86,0:01:14.46,Default,,0,0,0,karaoke,{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k21}O 
+Comment: 1,0:01:14.47,0:01:16.28,Default,,0,0,0,karaoke,{\k32}Snap {\k21}and {\k21}clap {\k21}and {\k32}touch {\k21}your {\k21}toes 
+Comment: 1,0:01:16.29,0:01:17.89,Default,,0,0,0,karaoke,{\k21}Raise {\k21}your {\k32}hands {\k21}now {\k53}bodyroll 
+Comment: 1,0:01:17.90,0:01:19.71,Default,,0,0,0,karaoke,{\k32}Dance {\k21}it {\k21}out {\k21}you’re {\k21}hot {\k21}to {\k32}go 
+Comment: 1,0:01:19.72,0:01:21.32,Default,,0,0,0,karaoke,{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k21}O 
+Comment: 1,0:01:21.32,0:01:23.14,Default,,0,0,0,karaoke,{\k32}Snap {\k21}and {\k21}clap {\k21}and {\k32}touch {\k21}your {\k21}toes 
+Comment: 1,0:01:23.15,0:01:24.75,Default,,0,0,0,karaoke,{\k21}Raise {\k21}your {\k32}hands {\k21}now {\k53}bodyroll 
+Comment: 1,0:01:24.75,0:01:26.57,Default,,0,0,0,karaoke,{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k42}O 
+Comment: 1,0:01:26.57,0:01:30.00,Default,,0,0,0,karaoke,{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Comment: 1,0:01:30.00,0:01:33.42,Default,,0,0,0,karaoke,{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k53}~ 
+Comment: 1,0:01:33.43,0:01:36.85,Default,,0,0,0,karaoke,{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Comment: 1,0:01:36.86,0:01:40.07,Default,,0,0,0,karaoke,{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k32}~ 
+Comment: 1,0:01:40.07,0:01:43.50,Default,,0,0,0,karaoke,{\k42}I {\k21}woke {\k21}up {\k53}alone {\k53}staring {\k42}at {\k42}my {\k53}ceiling 
+Comment: 1,0:01:43.50,0:01:46.92,Default,,0,0,0,karaoke,{\k42}I {\k21}try {\k21}not {\k21}to {\k42}care {\k21}but {\k21}it {\k42}hurts {\k42}my {\k53}feelings 
+Comment: 1,0:01:46.93,0:01:48.48,Default,,0,0,0,karaoke,{\k42}You {\k21}don’t {\k21}have {\k21}to {\k37}stare 
+Comment: 1,0:01:48.43,0:01:50.35,Default,,0,0,0,karaoke,{\k42}Come {\k42}here {\k42}get {\k21}with {\k32}it 
+Comment: 1,0:01:50.36,0:01:53.62,Default,,0,0,0,karaoke,{\k42}No {\k21}one’s {\k21}touched {\k21}me {\k42}there {\k21}in {\k21}a {\k42}dang {\k32}hot {\k32}minu{\k16}te 
+Comment: 1,0:01:53.57,0:01:56.89,Default,,0,0,0,karaoke,{\k21}And {\k42}ba{\k21}by, {\k21}do {\k21}you {\k42}like {\k42}this {\k107}beat? 
+Comment: 1,0:01:57.00,0:02:00.26,Default,,0,0,0,karaoke,{\k21}I {\k42}made {\k21}it {\k21}so {\k21}you’d {\k42}sleep {\k42}with {\k64}me{\k37}~ 
+Comment: 1,0:02:00.22,0:02:03.80,Default,,0,0,0,karaoke,{\k21}It’s {\k21}like {\k21}a {\k21}hund{\k21}red {\k21}nine{\k21}ty {\k42}nine {\k42}deg{\k112}rees 
+Comment: 1,0:02:03.86,0:02:05.78,Default,,0,0,0,karaoke,{\k21}When {\k21}you’re {\k42}doing {\k21}it {\k42}with {\k32}me 
+Comment: 1,0:02:05.79,0:02:07.71,Default,,0,0,0,karaoke,{\k53}Doing {\k32}it {\k42}with {\k53}me 
+Comment: 1,0:02:07.72,0:02:09.32,Default,,0,0,0,karaoke,{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k21}O 
+Comment: 1,0:02:09.32,0:02:11.14,Default,,0,0,0,karaoke,{\k32}Snap {\k21}and {\k21}clap {\k21}and {\k32}touch {\k21}your {\k21}toes 
+Comment: 1,0:02:11.15,0:02:12.75,Default,,0,0,0,karaoke,{\k21}Raise {\k21}your {\k32}hands {\k21}now {\k53}bodyroll 
+Comment: 1,0:02:12.75,0:02:14.57,Default,,0,0,0,karaoke,{\k32}Dance {\k21}it {\k21}out {\k21}you’re {\k21}hot {\k21}to {\k32}go 
+Comment: 1,0:02:14.57,0:02:16.17,Default,,0,0,0,karaoke,{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k21}O 
+Comment: 1,0:02:16.18,0:02:18.00,Default,,0,0,0,karaoke,{\k32}Snap {\k21}and {\k21}clap {\k21}and {\k32}touch {\k21}your {\k21}toes 
+Comment: 1,0:02:18.00,0:02:19.60,Default,,0,0,0,karaoke,{\k21}Raise {\k21}your {\k32}hands {\k21}now {\k53}bodyroll 
+Comment: 1,0:02:19.61,0:02:21.42,Default,,0,0,0,karaoke,{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k42}O 
+Comment: 1,0:02:21.43,0:02:24.85,Default,,0,0,0,karaoke,{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Comment: 1,0:02:24.86,0:02:28.28,Default,,0,0,0,karaoke,{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k53}~ 
+Comment: 1,0:02:28.29,0:02:31.71,Default,,0,0,0,karaoke,{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Comment: 1,0:02:31.72,0:02:35.25,Default,,0,0,0,karaoke,{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k64}~ 
+Comment: 1,0:02:35.25,0:02:37.07,Default,,0,0,0,karaoke,{\k21}What’s {\k21}it {\k10}take {\k21}to {\k21}get {\k32}your {\k42}number? 
+Comment: 1,0:02:37.07,0:02:38.78,Default,,0,0,0,karaoke,{\k21}What’s {\k10}it {\k21}take {\k21}to {\k21}bring {\k21}you {\k42}home? 
+Comment: 1,0:02:38.79,0:02:40.50,Default,,0,0,0,karaoke,{\k21}Hurry {\k21}up, {\k21}it’s {\k21}time {\k21}for {\k53}supper! 
+Comment: 1,0:02:40.50,0:02:42.10,Default,,0,0,0,karaoke,{\k32}Order {\k21}up, {\k21}I’m {\k21}hot {\k21}to {\k32}go! 
+Comment: 1,0:02:42.11,0:02:43.92,Default,,0,0,0,karaoke,{\k21}What’s {\k21}it {\k10}take {\k21}to {\k21}get {\k32}your {\k42}number? 
+Comment: 1,0:02:43.93,0:02:45.64,Default,,0,0,0,karaoke,{\k21}Hurry {\k21}up, {\k21}it’s {\k42}getting {\k53}cold! 
+Comment: 1,0:02:45.65,0:02:47.35,Default,,0,0,0,karaoke,{\k21}Hurry {\k21}up, {\k21}it’s {\k21}time {\k21}for {\k53}supper! 
+Comment: 1,0:02:47.36,0:02:48.96,Default,,0,0,0,karaoke,{\k32}Order {\k21}up, {\k21}I’m {\k42}hot {\k32}to 
+Comment: 1,0:02:48.97,0:02:52.28,Default,,0,0,0,karaoke,{\k32}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Comment: 1,0:02:52.29,0:02:55.71,Default,,0,0,0,karaoke,{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k53}~ 
+Comment: 1,0:02:55.72,0:02:59.14,Default,,0,0,0,karaoke,{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Comment: 1,0:02:59.15,0:03:02.57,Default,,0,0,0,karaoke,{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k53}~ 
+Comment: 1,0:03:02.57,0:03:06.00,Default,,0,0,0,karaoke,{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Comment: 1,0:03:06.00,0:03:09.42,Default,,0,0,0,karaoke,{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k53}~ 
+Comment: 1,0:03:09.43,0:03:12.85,Default,,0,0,0,karaoke,{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Comment: 1,0:03:12.86,0:03:16.82,Default,,0,0,0,karaoke,{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k107}~ 
+Comment: 1,0:03:17.90,0:03:18.96,Default,,0,0,0,karaoke,{\k96}Whoo! 
+Comment: 1,0:03:19.29,0:03:20.78,Default,,0,0,0,karaoke,{\k32}It’s {\k21}hot {\k10}in {\k75}here 
+Comment: 1,0:03:21.11,0:03:22.71,Default,,0,0,0,karaoke,{\k21}Is {\k21}anyone {\k32}else {\k75}hot 
+Comment: 1,0:03:23.15,0:03:23.78,Default,,0,0,0,karaoke,{\k53}Whoo 
+Comment: 1,0:03:23.79,0:03:25.60,Default,,0,0,0,karaoke,{\k21}You {\k21}comin’ {\k21}home {\k21}with {\k85}me? 
+Comment: 1,0:03:25.93,0:03:26.89,Default,,0,0,0,karaoke,{\k85}Okay! 
+Comment: 1,0:03:27.43,0:03:28.92,Default,,0,0,0,karaoke,{\k32}It’s {\k107}hot 
+Comment: 1,0:03:29.04,0:03:30.10,Default,,0,0,0,karaoke,{\k10}I’ll {\k21}call {\k21}the {\k42}cab 
+Dialogue: 1,0:00:27.50,0:00:33.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Five! {\k85}Six! {\k42}Five! {\k42}Six! {\k53}Seven! {\k241}Eight! 
+Dialogue: 1,0:00:44.32,0:00:48.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k21}could {\k21}be {\k21}the {\k32}one {\k32}or {\k21}your {\k42}new {\k96}addiction 
+Dialogue: 1,0:00:47.75,0:00:52.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}It’s {\k21}all {\k21}in {\k21}my {\k42}head {\k21}but {\k21}I {\k42}want {\k42}non-{\k53}fiction 
+Dialogue: 1,0:00:51.17,0:00:55.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k21}don’t {\k21}want {\k21}the {\k42}world {\k21}but {\k21}I’ll {\k42}take {\k42}this {\k21}ci{\k32}ty 
+Dialogue: 1,0:00:54.60,0:00:58.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Who {\k21}can {\k21}blame {\k21}a {\k42}girl, {\k21}call {\k21}me {\k42}hot, {\k32}not {\k32}pret{\k32}ty 
+Dialogue: 1,0:00:58.03,0:01:02.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Ba{\k21}by, {\k21}do {\k21}you {\k42}like {\k42}this {\k107}beat? 
+Dialogue: 1,0:01:01.25,0:01:05.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k42}made {\k21}it {\k21}so {\k21}you’d {\k42}dance {\k42}with {\k64}me{\k37}~ 
+Dialogue: 1,0:01:04.46,0:01:08.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}It’s {\k21}like {\k21}a {\k21}hund{\k21}red {\k21}nine{\k21}ty {\k42}nine {\k42}deg{\k112}rees 
+Dialogue: 1,0:01:08.10,0:01:10.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}When {\k21}you’re {\k42}doing {\k21}it {\k42}with {\k32}me 
+Dialogue: 1,0:01:10.03,0:01:12.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Doing {\k32}it {\k42}with {\k53}me 
+Dialogue: 1,0:01:11.96,0:01:14.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k21}O 
+Dialogue: 1,0:01:13.57,0:01:16.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Snap {\k21}and {\k21}clap {\k21}and {\k32}touch {\k21}your {\k21}toes 
+Dialogue: 1,0:01:15.39,0:01:17.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Raise {\k21}your {\k32}hands {\k21}now {\k53}bodyroll 
+Dialogue: 1,0:01:17.00,0:01:19.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Dance {\k21}it {\k21}out {\k21}you’re {\k21}hot {\k21}to {\k32}go 
+Dialogue: 1,0:01:18.82,0:01:21.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k21}O 
+Dialogue: 1,0:01:20.42,0:01:23.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Snap {\k21}and {\k21}clap {\k21}and {\k32}touch {\k21}your {\k21}toes 
+Dialogue: 1,0:01:22.25,0:01:24.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Raise {\k21}your {\k32}hands {\k21}now {\k53}bodyroll 
+Dialogue: 1,0:01:23.85,0:01:26.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k42}O 
+Dialogue: 1,0:01:25.67,0:01:30.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Dialogue: 1,0:01:29.10,0:01:33.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k53}~ 
+Dialogue: 1,0:01:32.53,0:01:36.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Dialogue: 1,0:01:35.96,0:01:40.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k32}~ 
+Dialogue: 1,0:01:39.17,0:01:43.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k21}woke {\k21}up {\k53}alone {\k53}staring {\k42}at {\k42}my {\k53}ceiling 
+Dialogue: 1,0:01:42.60,0:01:46.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k21}try {\k21}not {\k21}to {\k42}care {\k21}but {\k21}it {\k42}hurts {\k42}my {\k53}feelings 
+Dialogue: 1,0:01:46.03,0:01:48.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k21}don’t {\k21}have {\k21}to {\k37}stare 
+Dialogue: 1,0:01:47.53,0:01:50.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Come {\k42}here {\k42}get {\k21}with {\k32}it 
+Dialogue: 1,0:01:49.46,0:01:53.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}No {\k21}one’s {\k21}touched {\k21}me {\k42}there {\k21}in {\k21}a {\k42}dang {\k32}hot {\k32}minu{\k16}te 
+Dialogue: 1,0:01:52.67,0:01:56.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k42}ba{\k21}by, {\k21}do {\k21}you {\k42}like {\k42}this {\k107}beat? 
+Dialogue: 1,0:01:56.10,0:02:00.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k42}made {\k21}it {\k21}so {\k21}you’d {\k42}sleep {\k42}with {\k64}me{\k37}~ 
+Dialogue: 1,0:01:59.32,0:02:03.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}It’s {\k21}like {\k21}a {\k21}hund{\k21}red {\k21}nine{\k21}ty {\k42}nine {\k42}deg{\k112}rees 
+Dialogue: 1,0:02:02.96,0:02:05.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}When {\k21}you’re {\k42}doing {\k21}it {\k42}with {\k32}me 
+Dialogue: 1,0:02:04.89,0:02:07.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Doing {\k32}it {\k42}with {\k53}me 
+Dialogue: 1,0:02:06.82,0:02:09.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k21}O 
+Dialogue: 1,0:02:08.42,0:02:11.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Snap {\k21}and {\k21}clap {\k21}and {\k32}touch {\k21}your {\k21}toes 
+Dialogue: 1,0:02:10.25,0:02:12.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Raise {\k21}your {\k32}hands {\k21}now {\k53}bodyroll 
+Dialogue: 1,0:02:11.85,0:02:14.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Dance {\k21}it {\k21}out {\k21}you’re {\k21}hot {\k21}to {\k32}go 
+Dialogue: 1,0:02:13.67,0:02:16.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k21}O 
+Dialogue: 1,0:02:15.28,0:02:18.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Snap {\k21}and {\k21}clap {\k21}and {\k32}touch {\k21}your {\k21}toes 
+Dialogue: 1,0:02:17.10,0:02:19.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Raise {\k21}your {\k32}hands {\k21}now {\k53}bodyroll 
+Dialogue: 1,0:02:18.71,0:02:21.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}H-{\k21}O-{\k21}T-{\k21}T-{\k21}O-{\k21}G-{\k42}O 
+Dialogue: 1,0:02:20.53,0:02:24.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Dialogue: 1,0:02:23.96,0:02:28.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k53}~ 
+Dialogue: 1,0:02:27.39,0:02:31.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Dialogue: 1,0:02:30.82,0:02:35.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k64}~ 
+Dialogue: 1,0:02:34.35,0:02:37.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What’s {\k21}it {\k10}take {\k21}to {\k21}get {\k32}your {\k42}number? 
+Dialogue: 1,0:02:36.17,0:02:38.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What’s {\k10}it {\k21}take {\k21}to {\k21}bring {\k21}you {\k42}home? 
+Dialogue: 1,0:02:37.89,0:02:40.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Hurry {\k21}up, {\k21}it’s {\k21}time {\k21}for {\k53}supper! 
+Dialogue: 1,0:02:39.60,0:02:42.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Order {\k21}up, {\k21}I’m {\k21}hot {\k21}to {\k32}go! 
+Dialogue: 1,0:02:41.21,0:02:43.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What’s {\k21}it {\k10}take {\k21}to {\k21}get {\k32}your {\k42}number? 
+Dialogue: 1,0:02:43.03,0:02:45.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Hurry {\k21}up, {\k21}it’s {\k42}getting {\k53}cold! 
+Dialogue: 1,0:02:44.75,0:02:47.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Hurry {\k21}up, {\k21}it’s {\k21}time {\k21}for {\k53}supper! 
+Dialogue: 1,0:02:46.46,0:02:48.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Order {\k21}up, {\k21}I’m {\k42}hot {\k32}to 
+Dialogue: 1,0:02:48.07,0:02:52.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Dialogue: 1,0:02:51.39,0:02:55.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k53}~ 
+Dialogue: 1,0:02:54.82,0:02:59.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Dialogue: 1,0:02:58.25,0:03:02.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k53}~ 
+Dialogue: 1,0:03:01.67,0:03:06.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Dialogue: 1,0:03:05.10,0:03:09.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k53}~ 
+Dialogue: 1,0:03:08.53,0:03:12.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}H-{\k42}O-{\k42}T-{\k42}T-{\k53}O-{\k32}G-{\k21}O{\k53}~ 
+Dialogue: 1,0:03:11.96,0:03:16.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k42}can {\k42}take {\k42}me {\k64}hot {\k21}to {\k21}go{\k107}~ 
+Dialogue: 1,0:03:17.00,0:03:18.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k96}Whoo! 
+Dialogue: 1,0:03:18.39,0:03:20.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}It’s {\k21}hot {\k10}in {\k75}here 
+Dialogue: 1,0:03:20.21,0:03:22.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Is {\k21}anyone {\k32}else {\k75}hot 
+Dialogue: 1,0:03:22.25,0:03:23.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Whoo 
+Dialogue: 1,0:03:22.89,0:03:25.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}comin’ {\k21}home {\k21}with {\k85}me? 
+Dialogue: 1,0:03:25.03,0:03:26.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Okay! 
+Dialogue: 1,0:03:26.53,0:03:28.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}It’s {\k107}hot 
+Dialogue: 1,0:03:28.14,0:03:30.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I’ll {\k21}call {\k21}the {\k42}cab 

@@ -1,0 +1,169 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.30,0:00:16.79,Default,,0,0,0,karaoke,{\k239}Hmm 
+Comment: 1,0:00:21.81,0:00:23.90,Default,,0,0,0,karaoke,{\k27}Still {\k27}don’t {\k41}know {\k13}what {\k27}I {\k61}was 
+Comment: 1,0:00:24.00,0:00:25.26,Default,,0,0,0,karaoke,{\k13}Wai{\k34}ting {\k68}for 
+Comment: 1,0:00:25.37,0:00:28.34,Default,,0,0,0,karaoke,{\k13}And {\k27}my {\k82}time {\k75}was {\k13}run{\k20}ning {\k54}wild 
+Comment: 1,0:00:28.38,0:00:30.66,Default,,0,0,0,karaoke,{\k13}A {\k20}mil{\k27}lion {\k13}dead{\k34}end {\k41}streets {\k68}and 
+Comment: 1,0:00:30.70,0:00:32.65,Default,,0,0,0,karaoke,{\k13}Eve{\k20}ry {\k41}time {\k20}I {\k34}thought {\k54}I’d 
+Comment: 1,0:00:32.68,0:00:33.74,Default,,0,0,0,karaoke,{\k20}Got {\k27}it {\k47}made 
+Comment: 1,0:00:33.71,0:00:35.24,Default,,0,0,0,karaoke,{\k27}It {\k41}seemed {\k13}the {\k61}taste 
+Comment: 1,0:00:35.28,0:00:37.36,Default,,0,0,0,karaoke,{\k27}Was {\k41}not {\k41}so {\k88}sweet 
+Comment: 1,0:00:38.42,0:00:40.44,Default,,0,0,0,karaoke,{\k13}So {\k27}I {\k54}turned {\k54}my{\k41}self 
+Comment: 1,0:00:40.47,0:00:42.28,Default,,0,0,0,karaoke,{\k27}To {\k41}face {\k102}me 
+Comment: 1,0:00:42.80,0:00:43.72,Default,,0,0,0,karaoke,{\k20}But {\k61}I’ve 
+Comment: 1,0:00:43.76,0:00:45.77,Default,,0,0,0,karaoke,{\k13}Ne{\k20}ver {\k20}caught {\k20}a {\k116}glimpse 
+Comment: 1,0:00:47.10,0:00:48.37,Default,,0,0,0,karaoke,{\k20}How {\k20}the {\k27}o{\k47}thers 
+Comment: 1,0:00:48.40,0:00:50.96,Default,,0,0,0,karaoke,{\k27}Must {\k54}see {\k20}the {\k27}fa{\k116}ker 
+Comment: 1,0:00:51.14,0:00:52.54,Default,,0,0,0,karaoke,{\k27}I’m {\k27}much {\k27}too {\k47}fast 
+Comment: 1,0:00:52.57,0:00:54.31,Default,,0,0,0,karaoke,{\k27}To {\k34}take {\k34}that {\k68}test 
+Comment: 1,0:00:54.42,0:00:56.30,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k27}ch-{\k27}ch-{\k54}chan{\k13}ges 
+Comment: 1,0:00:56.33,0:00:58.76,Default,,0,0,0,karaoke,{\k82}Turn {\k27}and {\k47}face {\k27}the {\k47}strange 
+Comment: 1,0:00:58.72,0:01:01.22,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k54}chan{\k27}ge{\k102}~s 
+Comment: 1,0:01:01.39,0:01:03.88,Default,,0,0,0,karaoke,{\k20}Don’t {\k13}want {\k20}to {\k20}be {\k34}a {\k20}ri{\k20}cher {\k88}man 
+Comment: 1,0:01:03.99,0:01:05.86,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k27}ch-{\k27}ch-{\k54}chan{\k13}ges 
+Comment: 1,0:01:05.83,0:01:08.19,Default,,0,0,0,karaoke,{\k82}Turn {\k27}and {\k54}face {\k27}the {\k34}strange 
+Comment: 1,0:01:08.23,0:01:10.65,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k47}chan{\k27}ge{\k102}~s 
+Comment: 1,0:01:10.82,0:01:11.88,Default,,0,0,0,karaoke,{\k20}Just {\k13}gon{\k20}na {\k13}have {\k20}to {\k6}be 
+Comment: 1,0:01:11.85,0:01:13.18,Default,,0,0,0,karaoke,{\k20}A {\k20}diff{\k20}’rent {\k61}man 
+Comment: 1,0:01:13.22,0:01:16.05,Default,,0,0,0,karaoke,{\k54}Time {\k47}may {\k54}change {\k116}me 
+Comment: 1,0:01:16.15,0:01:21.04,Default,,0,0,0,karaoke,{\k27}But {\k54}I {\k54}can’t {\k54}trace {\k287}time 
+Comment: 1,0:01:25.31,0:01:28.49,Default,,0,0,0,karaoke,{\k68}Ooh {\k13}yeah{\k13}~{\k211}~ 
+Comment: 1,0:01:30.64,0:01:32.52,Default,,0,0,0,karaoke,{\k27}I {\k34}watch {\k20}the {\k27}rip{\k68}ples 
+Comment: 1,0:01:32.56,0:01:34.44,Default,,0,0,0,karaoke,{\k54}Change {\k27}their {\k95}size 
+Comment: 1,0:01:34.54,0:01:37.31,Default,,0,0,0,karaoke,{\k27}But {\k27}ne{\k82}ver {\k54}leave {\k27}the {\k47}stream 
+Comment: 1,0:01:37.34,0:01:39.49,Default,,0,0,0,karaoke,{\k20}Of {\k27}warm {\k20}im{\k27}per{\k13}ma{\k27}nence {\k68}and 
+Comment: 1,0:01:39.60,0:01:41.20,Default,,0,0,0,karaoke,{\k27}So {\k13}the {\k68}days {\k41}float 
+Comment: 1,0:01:41.24,0:01:42.84,Default,,0,0,0,karaoke,{\k41}Through {\k34}my {\k75}eyes 
+Comment: 1,0:01:42.88,0:01:44.62,Default,,0,0,0,karaoke,{\k41}But {\k61}still {\k13}the {\k47}days 
+Comment: 1,0:01:44.66,0:01:46.47,Default,,0,0,0,karaoke,{\k41}Seem {\k27}the {\k102}same 
+Comment: 1,0:01:47.39,0:01:49.34,Default,,0,0,0,karaoke,{\k13}And {\k27}these {\k47}child{\k95}ren 
+Comment: 1,0:01:49.31,0:01:50.98,Default,,0,0,0,karaoke,{\k34}That {\k61}you {\k20}spit {\k41}on 
+Comment: 1,0:01:51.01,0:01:52.21,Default,,0,0,0,karaoke,{\k41}As {\k68}they 
+Comment: 1,0:01:52.31,0:01:55.35,Default,,0,0,0,karaoke,{\k47}Try {\k27}to {\k82}change {\k27}their {\k109}worlds 
+Comment: 1,0:01:55.53,0:01:56.92,Default,,0,0,0,karaoke,{\k27}Are {\k34}im{\k68}mune 
+Comment: 1,0:01:56.96,0:01:59.86,Default,,0,0,0,karaoke,{\k27}To {\k41}your {\k34}con{\k34}sul{\k41}ta{\k47}tio{\k54}~ns 
+Comment: 1,0:01:59.90,0:02:01.16,Default,,0,0,0,karaoke,{\k27}They’re {\k20}quite {\k13}a{\k54}ware 
+Comment: 1,0:02:01.20,0:02:03.01,Default,,0,0,0,karaoke,{\k34}What {\k27}they’re {\k13}go{\k34}ing {\k61}through 
+Comment: 1,0:02:03.04,0:02:04.92,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k27}ch-{\k27}ch-{\k54}chan{\k13}ges 
+Comment: 1,0:02:04.96,0:02:07.38,Default,,0,0,0,karaoke,{\k82}Turn {\k27}and {\k47}face {\k27}the {\k47}strange 
+Comment: 1,0:02:07.35,0:02:09.36,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k54}chan{\k27}ge{\k54}~s 
+Comment: 1,0:02:09.40,0:02:10.87,Default,,0,0,0,karaoke,{\k27}Don’t {\k13}tell {\k27}them {\k20}to {\k34}grow {\k13}up 
+Comment: 1,0:02:10.90,0:02:12.51,Default,,0,0,0,karaoke,{\k41}And {\k20}out {\k20}of {\k68}it 
+Comment: 1,0:02:12.55,0:02:14.42,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k27}ch-{\k27}ch-{\k54}chan{\k13}ges 
+Comment: 1,0:02:14.39,0:02:16.81,Default,,0,0,0,karaoke,{\k82}Turn {\k27}and {\k54}face {\k27}the {\k41}strange 
+Comment: 1,0:02:16.78,0:02:18.59,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k47}chan{\k27}ge{\k41}~s 
+Comment: 1,0:02:18.63,0:02:19.34,Default,,0,0,0,karaoke,{\k27}Where’s {\k20}your {\k13}shame? 
+Comment: 1,0:02:19.38,0:02:20.23,Default,,0,0,0,karaoke,{\k13}You’ve {\k27}left {\k20}us {\k13}up 
+Comment: 1,0:02:20.27,0:02:21.74,Default,,0,0,0,karaoke,{\k13}To {\k27}our {\k27}necks {\k13}in {\k54}it 
+Comment: 1,0:02:21.77,0:02:24.61,Default,,0,0,0,karaoke,{\k54}Time {\k47}may {\k54}change {\k116}me 
+Comment: 1,0:02:24.78,0:02:27.96,Default,,0,0,0,karaoke,{\k13}But {\k54}you {\k54}can’t {\k68}trace {\k116}time 
+Comment: 1,0:02:28.74,0:02:32.40,Default,,0,0,0,karaoke,{\k82}Strange {\k82}fas{\k47}ci{\k82}na{\k61}tion 
+Comment: 1,0:02:32.44,0:02:35.27,Default,,0,0,0,karaoke,{\k47}Fas{\k27}c’na{\k47}ting {\k150}me 
+Comment: 1,0:02:36.54,0:02:37.05,Default,,0,0,0,karaoke,{\k41}Ah 
+Comment: 1,0:02:37.08,0:02:40.94,Default,,0,0,0,karaoke,{\k82}Chan{\k75}ges {\k61}are {\k68}ta{\k88}king 
+Comment: 1,0:02:40.98,0:02:43.47,Default,,0,0,0,karaoke,{\k27}The {\k47}pace {\k54}I’m {\k34}go{\k41}ing {\k34}through 
+Comment: 1,0:02:43.51,0:02:45.39,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k27}ch-{\k27}ch-{\k54}chan{\k13}ges 
+Comment: 1,0:02:45.35,0:02:47.78,Default,,0,0,0,karaoke,{\k75}Turn {\k27}and {\k54}face {\k27}the {\k47}strange 
+Comment: 1,0:02:47.75,0:02:49.76,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k47}chan{\k27}ge{\k61}~s 
+Comment: 1,0:02:49.80,0:02:50.79,Default,,0,0,0,karaoke,{\k27}Ooh {\k13}look {\k47}out 
+Comment: 1,0:02:50.82,0:02:52.77,Default,,0,0,0,karaoke,{\k20}You {\k13}rock {\k27}’n {\k20}rol{\k102}lers 
+Comment: 1,0:02:52.87,0:02:54.75,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k27}ch-{\k34}ch-{\k47}chan{\k13}ges 
+Comment: 1,0:02:54.72,0:02:57.07,Default,,0,0,0,karaoke,{\k75}Turn {\k27}and {\k54}face {\k27}the {\k41}strange 
+Comment: 1,0:02:57.04,0:02:58.85,Default,,0,0,0,karaoke,{\k27}Ch-{\k27}ch-{\k47}chan{\k27}ge{\k41}~s 
+Comment: 1,0:02:58.89,0:03:00.01,Default,,0,0,0,karaoke,{\k13}Pret{\k13}ty {\k34}soon {\k41}now 
+Comment: 1,0:02:59.98,0:03:01.86,Default,,0,0,0,karaoke,{\k13}You’re {\k27}gon{\k13}na {\k20}get {\k27}ol{\k75}der 
+Comment: 1,0:03:01.90,0:03:04.66,Default,,0,0,0,karaoke,{\k54}Time {\k54}may {\k54}change {\k102}me 
+Comment: 1,0:03:04.77,0:03:07.46,Default,,0,0,0,karaoke,{\k27}But {\k54}I {\k54}can’t {\k54}trace {\k68}time 
+Comment: 1,0:03:07.50,0:03:10.95,Default,,0,0,0,karaoke,{\k20}I {\k27}said {\k27}that {\k54}time {\k47}may {\k54}change {\k102}me 
+Comment: 1,0:03:11.06,0:03:15.32,Default,,0,0,0,karaoke,{\k27}But {\k61}I {\k54}can’t {\k54}trace {\k218}time 
+Dialogue: 1,0:00:13.40,0:00:16.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k239}Hmm 
+Dialogue: 1,0:00:20.91,0:00:23.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Still {\k27}don’t {\k41}know {\k13}what {\k27}I {\k61}was 
+Dialogue: 1,0:00:23.10,0:00:25.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Wai{\k34}ting {\k68}for 
+Dialogue: 1,0:00:24.47,0:00:28.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k27}my {\k82}time {\k75}was {\k13}run{\k20}ning {\k54}wild 
+Dialogue: 1,0:00:27.48,0:00:30.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}A {\k20}mil{\k27}lion {\k13}dead{\k34}end {\k41}streets {\k68}and 
+Dialogue: 1,0:00:29.80,0:00:32.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Eve{\k20}ry {\k41}time {\k20}I {\k34}thought {\k54}I’d 
+Dialogue: 1,0:00:31.78,0:00:33.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Got {\k27}it {\k47}made 
+Dialogue: 1,0:00:32.81,0:00:35.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}It {\k41}seemed {\k13}the {\k61}taste 
+Dialogue: 1,0:00:34.38,0:00:37.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Was {\k41}not {\k41}so {\k88}sweet 
+Dialogue: 1,0:00:37.52,0:00:40.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}So {\k27}I {\k54}turned {\k54}my{\k41}self 
+Dialogue: 1,0:00:39.57,0:00:42.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}To {\k41}face {\k102}me 
+Dialogue: 1,0:00:41.90,0:00:43.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k61}I’ve 
+Dialogue: 1,0:00:42.86,0:00:45.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ne{\k20}ver {\k20}caught {\k20}a {\k116}glimpse 
+Dialogue: 1,0:00:46.20,0:00:48.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}How {\k20}the {\k27}o{\k47}thers 
+Dialogue: 1,0:00:47.50,0:00:50.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Must {\k54}see {\k20}the {\k27}fa{\k116}ker 
+Dialogue: 1,0:00:50.24,0:00:52.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I’m {\k27}much {\k27}too {\k47}fast 
+Dialogue: 1,0:00:51.67,0:00:54.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}To {\k34}take {\k34}that {\k68}test 
+Dialogue: 1,0:00:53.52,0:00:56.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k27}ch-{\k27}ch-{\k54}chan{\k13}ges 
+Dialogue: 1,0:00:55.43,0:00:58.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Turn {\k27}and {\k47}face {\k27}the {\k47}strange 
+Dialogue: 1,0:00:57.82,0:01:01.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k54}chan{\k27}ge{\k102}~s 
+Dialogue: 1,0:01:00.49,0:01:03.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Don’t {\k13}want {\k20}to {\k20}be {\k34}a {\k20}ri{\k20}cher {\k88}man 
+Dialogue: 1,0:01:03.09,0:01:05.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k27}ch-{\k27}ch-{\k54}chan{\k13}ges 
+Dialogue: 1,0:01:04.93,0:01:08.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Turn {\k27}and {\k54}face {\k27}the {\k34}strange 
+Dialogue: 1,0:01:07.33,0:01:10.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k47}chan{\k27}ge{\k102}~s 
+Dialogue: 1,0:01:09.92,0:01:11.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Just {\k13}gon{\k20}na {\k13}have {\k20}to {\k6}be 
+Dialogue: 1,0:01:10.95,0:01:13.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A {\k20}diff{\k20}’rent {\k61}man 
+Dialogue: 1,0:01:12.32,0:01:16.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Time {\k47}may {\k54}change {\k116}me 
+Dialogue: 1,0:01:15.25,0:01:21.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k54}I {\k54}can’t {\k54}trace {\k287}time 
+Dialogue: 1,0:01:24.41,0:01:28.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Ooh {\k13}yeah{\k13}~{\k211}~ 
+Dialogue: 1,0:01:29.74,0:01:32.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k34}watch {\k20}the {\k27}rip{\k68}ples 
+Dialogue: 1,0:01:31.66,0:01:34.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Change {\k27}their {\k95}size 
+Dialogue: 1,0:01:33.64,0:01:37.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k27}ne{\k82}ver {\k54}leave {\k27}the {\k47}stream 
+Dialogue: 1,0:01:36.44,0:01:39.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Of {\k27}warm {\k20}im{\k27}per{\k13}ma{\k27}nence {\k68}and 
+Dialogue: 1,0:01:38.70,0:01:41.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}So {\k13}the {\k68}days {\k41}float 
+Dialogue: 1,0:01:40.34,0:01:42.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Through {\k34}my {\k75}eyes 
+Dialogue: 1,0:01:41.98,0:01:44.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}But {\k61}still {\k13}the {\k47}days 
+Dialogue: 1,0:01:43.76,0:01:46.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Seem {\k27}the {\k102}same 
+Dialogue: 1,0:01:46.49,0:01:49.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k27}these {\k47}child{\k95}ren 
+Dialogue: 1,0:01:48.41,0:01:50.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}That {\k61}you {\k20}spit {\k41}on 
+Dialogue: 1,0:01:50.11,0:01:52.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}As {\k68}they 
+Dialogue: 1,0:01:51.41,0:01:55.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Try {\k27}to {\k82}change {\k27}their {\k109}worlds 
+Dialogue: 1,0:01:54.63,0:01:56.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k34}im{\k68}mune 
+Dialogue: 1,0:01:56.06,0:01:59.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}To {\k41}your {\k34}con{\k34}sul{\k41}ta{\k47}tio{\k54}~ns 
+Dialogue: 1,0:01:59.00,0:02:01.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}They’re {\k20}quite {\k13}a{\k54}ware 
+Dialogue: 1,0:02:00.30,0:02:03.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}What {\k27}they’re {\k13}go{\k34}ing {\k61}through 
+Dialogue: 1,0:02:02.14,0:02:04.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k27}ch-{\k27}ch-{\k54}chan{\k13}ges 
+Dialogue: 1,0:02:04.06,0:02:07.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Turn {\k27}and {\k47}face {\k27}the {\k47}strange 
+Dialogue: 1,0:02:06.45,0:02:09.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k54}chan{\k27}ge{\k54}~s 
+Dialogue: 1,0:02:08.50,0:02:10.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Don’t {\k13}tell {\k27}them {\k20}to {\k34}grow {\k13}up 
+Dialogue: 1,0:02:10.00,0:02:12.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k20}out {\k20}of {\k68}it 
+Dialogue: 1,0:02:11.65,0:02:14.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k27}ch-{\k27}ch-{\k54}chan{\k13}ges 
+Dialogue: 1,0:02:13.49,0:02:16.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Turn {\k27}and {\k54}face {\k27}the {\k41}strange 
+Dialogue: 1,0:02:15.88,0:02:18.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k47}chan{\k27}ge{\k41}~s 
+Dialogue: 1,0:02:17.73,0:02:19.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where’s {\k20}your {\k13}shame? 
+Dialogue: 1,0:02:18.48,0:02:20.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}You’ve {\k27}left {\k20}us {\k13}up 
+Dialogue: 1,0:02:19.37,0:02:21.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}To {\k27}our {\k27}necks {\k13}in {\k54}it 
+Dialogue: 1,0:02:20.87,0:02:24.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Time {\k47}may {\k54}change {\k116}me 
+Dialogue: 1,0:02:23.88,0:02:27.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}But {\k54}you {\k54}can’t {\k68}trace {\k116}time 
+Dialogue: 1,0:02:27.84,0:02:32.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Strange {\k82}fas{\k47}ci{\k82}na{\k61}tion 
+Dialogue: 1,0:02:31.54,0:02:35.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Fas{\k27}c’na{\k47}ting {\k150}me 
+Dialogue: 1,0:02:35.64,0:02:37.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ah 
+Dialogue: 1,0:02:36.18,0:02:40.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Chan{\k75}ges {\k61}are {\k68}ta{\k88}king 
+Dialogue: 1,0:02:40.08,0:02:43.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k47}pace {\k54}I’m {\k34}go{\k41}ing {\k34}through 
+Dialogue: 1,0:02:42.61,0:02:45.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k27}ch-{\k27}ch-{\k54}chan{\k13}ges 
+Dialogue: 1,0:02:44.45,0:02:47.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Turn {\k27}and {\k54}face {\k27}the {\k47}strange 
+Dialogue: 1,0:02:46.85,0:02:49.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k47}chan{\k27}ge{\k61}~s 
+Dialogue: 1,0:02:48.90,0:02:50.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ooh {\k13}look {\k47}out 
+Dialogue: 1,0:02:49.92,0:02:52.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k13}rock {\k27}’n {\k20}rol{\k102}lers 
+Dialogue: 1,0:02:51.97,0:02:54.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k27}ch-{\k34}ch-{\k47}chan{\k13}ges 
+Dialogue: 1,0:02:53.82,0:02:57.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Turn {\k27}and {\k54}face {\k27}the {\k41}strange 
+Dialogue: 1,0:02:56.14,0:02:58.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ch-{\k27}ch-{\k47}chan{\k27}ge{\k41}~s 
+Dialogue: 1,0:02:57.99,0:03:00.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Pret{\k13}ty {\k34}soon {\k41}now 
+Dialogue: 1,0:02:59.08,0:03:01.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}You’re {\k27}gon{\k13}na {\k20}get {\k27}ol{\k75}der 
+Dialogue: 1,0:03:01.00,0:03:04.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Time {\k54}may {\k54}change {\k102}me 
+Dialogue: 1,0:03:03.87,0:03:07.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k54}I {\k54}can’t {\k54}trace {\k68}time 
+Dialogue: 1,0:03:06.60,0:03:10.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k27}said {\k27}that {\k54}time {\k47}may {\k54}change {\k102}me 
+Dialogue: 1,0:03:10.16,0:03:15.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k61}I {\k54}can’t {\k54}trace {\k218}time 

@@ -1,0 +1,87 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.66,0:00:08.80,Default,,0,0,0,karaoke,{\k104}Chains 
+Comment: 1,0:00:09.29,0:00:13.00,Default,,0,0,0,karaoke,{\k17}My {\k46}ba{\k46}by’s {\k46}got {\k46}me {\k29}locked {\k17}up {\k29}in {\k81}chains 
+Comment: 1,0:00:13.60,0:00:16.14,Default,,0,0,0,karaoke,{\k29}And {\k17}they {\k46}ain’t {\k46}the {\k29}kind{\k75}~ 
+Comment: 1,0:00:17.27,0:00:20.34,Default,,0,0,0,karaoke,{\k46}That {\k46}you {\k46}can {\k29}see{\k17}~{\k29}~{\k81}~ 
+Comment: 1,0:00:20.94,0:00:24.65,Default,,0,0,0,karaoke,{\k46}Oh{\k46}~, {\k46}these {\k46}chains {\k29}of{\k17}~ {\k46}love{\k29}~{\k52}~ 
+Comment: 1,0:00:24.67,0:00:28.61,Default,,0,0,0,karaoke,{\k29}Got {\k17}a {\k46}hold {\k46}on {\k29}me{\k64}~, {\k29}yeah{\k122}~ 
+Comment: 1,0:00:29.56,0:00:30.71,Default,,0,0,0,karaoke,{\k17}A {\k87}chains 
+Comment: 1,0:00:31.42,0:00:35.14,Default,,0,0,0,karaoke,{\k17}Well, {\k46}I {\k46}can’t {\k46}break {\k46}a{\k29}way {\k17}from {\k29}these {\k81}chains 
+Comment: 1,0:00:35.73,0:00:38.28,Default,,0,0,0,karaoke,{\k46}Can’t {\k46}run {\k46}a{\k29}round{\k75}~ 
+Comment: 1,0:00:39.41,0:00:42.48,Default,,0,0,0,karaoke,{\k46}’Cos {\k46}I’m {\k46}not {\k29}free{\k17}~{\k29}~{\k81}~ 
+Comment: 1,0:00:43.08,0:00:46.79,Default,,0,0,0,karaoke,{\k46}Oh{\k46}~, {\k46}these {\k46}chains {\k29}of{\k17}~ {\k46}love{\k29}~{\k52}~ 
+Comment: 1,0:00:46.80,0:00:50.69,Default,,0,0,0,karaoke,{\k46}Won’t {\k46}let {\k46}me {\k29}be{\k64}~, {\k29}yeah{\k116}~ 
+Comment: 1,0:00:52.16,0:00:55.64,Default,,0,0,0,karaoke,{\k17}I {\k29}wan{\k17}na {\k29}tell {\k17}you, {\k23}pret{\k46}ty {\k17}ba{\k34}~{\k104}by 
+Comment: 1,0:00:56.07,0:00:58.85,Default,,0,0,0,karaoke,{\k29}I{\k46}~ {\k23}think {\k46}you’re {\k29}fine{\k93}~ 
+Comment: 1,0:00:59.85,0:01:02.81,Default,,0,0,0,karaoke,{\k46}I’d {\k46}like {\k23}to{\k46}~ {\k17}love{\k34}~ {\k69}you 
+Comment: 1,0:01:02.88,0:01:05.84,Default,,0,0,0,karaoke,{\k17}But, {\k46}dar{\k46}ling, {\k46}I’m {\k46}im{\k46}pri{\k34}soned 
+Comment: 1,0:01:05.85,0:01:07.76,Default,,0,0,0,karaoke,{\k29}By{\k17}~ {\k46}these {\k87}chains 
+Comment: 1,0:01:08.42,0:01:12.13,Default,,0,0,0,karaoke,{\k17}My {\k46}ba{\k46}by’s {\k46}got {\k46}me {\k29}locked {\k17}up {\k29}in {\k81}chains 
+Comment: 1,0:01:12.79,0:01:15.39,Default,,0,0,0,karaoke,{\k29}And {\k17}they {\k46}ain’t {\k46}the {\k29}kind{\k81}~ 
+Comment: 1,0:01:16.51,0:01:19.53,Default,,0,0,0,karaoke,{\k46}That {\k46}you {\k46}can {\k29}see{\k17}~{\k29}~{\k75}~ 
+Comment: 1,0:01:20.18,0:01:23.90,Default,,0,0,0,karaoke,{\k46}Oh{\k46}~, {\k46}these {\k46}chains {\k29}of{\k17}~ {\k46}love{\k29}~{\k52}~ 
+Comment: 1,0:01:23.91,0:01:27.80,Default,,0,0,0,karaoke,{\k29}Got {\k17}a {\k46}hold {\k46}on {\k29}me{\k64}~, {\k29}yeah{\k116}~ 
+Comment: 1,0:01:29.45,0:01:33.04,Default,,0,0,0,karaoke,{\k29}Please, {\k17}be{\k29}lieve {\k17}me {\k29}when {\k40}I {\k17}tell{\k29}~ {\k139}you 
+Comment: 1,0:01:33.18,0:01:36.13,Default,,0,0,0,karaoke,{\k29}Your{\k46}~ {\k29}lips {\k46}are {\k29}sweet{\k104}~ 
+Comment: 1,0:01:36.90,0:01:39.92,Default,,0,0,0,karaoke,{\k46}I’d {\k52}like {\k23}to{\k46}~ {\k17}kiss{\k34}~ {\k69}’em 
+Comment: 1,0:01:39.99,0:01:42.48,Default,,0,0,0,karaoke,{\k17}But {\k46}I {\k46}can’t {\k46}break {\k29}a{\k17}~{\k34}way 
+Comment: 1,0:01:42.50,0:01:44.81,Default,,0,0,0,karaoke,{\k46}From {\k23}all {\k17}of {\k46}these {\k87}chains 
+Comment: 1,0:01:45.47,0:01:49.24,Default,,0,0,0,karaoke,{\k17}My {\k46}ba{\k46}by’s {\k46}got {\k46}me {\k29}locked {\k17}up {\k29}in {\k87}chains 
+Comment: 1,0:01:49.84,0:01:52.50,Default,,0,0,0,karaoke,{\k29}And {\k17}they {\k46}ain’t {\k46}the {\k29}kind{\k87}~ 
+Comment: 1,0:01:53.57,0:01:56.64,Default,,0,0,0,karaoke,{\k46}That {\k46}you {\k46}can {\k29}see{\k17}~{\k29}~{\k81}~ 
+Comment: 1,0:01:57.29,0:02:01.01,Default,,0,0,0,karaoke,{\k46}Oh{\k46}~, {\k46}these {\k46}chains {\k29}of{\k17}~ {\k46}love{\k29}~{\k52}~ 
+Comment: 1,0:02:01.02,0:02:04.62,Default,,0,0,0,karaoke,{\k23}Got {\k23}a {\k46}hold {\k46}on {\k29}me{\k64}~, {\k29}yeah{\k87}~ 
+Comment: 1,0:02:05.92,0:02:07.47,Default,,0,0,0,karaoke,{\k17}A {\k128}chains 
+Comment: 1,0:02:08.89,0:02:11.43,Default,,0,0,0,karaoke,{\k46}Chains {\k46}of {\k29}love{\k17}~{\k29}~{\k75}~ 
+Comment: 1,0:02:12.56,0:02:15.10,Default,,0,0,0,karaoke,{\k46}Chains {\k46}of {\k29}love{\k17}~{\k29}~{\k75}~ 
+Comment: 1,0:02:16.23,0:02:20.06,Default,,0,0,0,karaoke,{\k46}Chains {\k46}of {\k186}love{\k93}~. 
+Dialogue: 1,0:00:06.76,0:00:08.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k104}Chains 
+Dialogue: 1,0:00:08.39,0:00:13.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}My {\k46}ba{\k46}by’s {\k46}got {\k46}me {\k29}locked {\k17}up {\k29}in {\k81}chains 
+Dialogue: 1,0:00:12.70,0:00:16.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k17}they {\k46}ain’t {\k46}the {\k29}kind{\k75}~ 
+Dialogue: 1,0:00:16.37,0:00:20.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}That {\k46}you {\k46}can {\k29}see{\k17}~{\k29}~{\k81}~ 
+Dialogue: 1,0:00:20.04,0:00:24.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Oh{\k46}~, {\k46}these {\k46}chains {\k29}of{\k17}~ {\k46}love{\k29}~{\k52}~ 
+Dialogue: 1,0:00:23.77,0:00:28.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Got {\k17}a {\k46}hold {\k46}on {\k29}me{\k64}~, {\k29}yeah{\k122}~ 
+Dialogue: 1,0:00:28.66,0:00:30.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k87}chains 
+Dialogue: 1,0:00:30.52,0:00:35.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Well, {\k46}I {\k46}can’t {\k46}break {\k46}a{\k29}way {\k17}from {\k29}these {\k81}chains 
+Dialogue: 1,0:00:34.83,0:00:38.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Can’t {\k46}run {\k46}a{\k29}round{\k75}~ 
+Dialogue: 1,0:00:38.51,0:00:42.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}’Cos {\k46}I’m {\k46}not {\k29}free{\k17}~{\k29}~{\k81}~ 
+Dialogue: 1,0:00:42.18,0:00:46.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Oh{\k46}~, {\k46}these {\k46}chains {\k29}of{\k17}~ {\k46}love{\k29}~{\k52}~ 
+Dialogue: 1,0:00:45.90,0:00:50.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Won’t {\k46}let {\k46}me {\k29}be{\k64}~, {\k29}yeah{\k116}~ 
+Dialogue: 1,0:00:51.26,0:00:55.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k29}wan{\k17}na {\k29}tell {\k17}you, {\k23}pret{\k46}ty {\k17}ba{\k34}~{\k104}by 
+Dialogue: 1,0:00:55.17,0:00:58.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I{\k46}~ {\k23}think {\k46}you’re {\k29}fine{\k93}~ 
+Dialogue: 1,0:00:58.95,0:01:02.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’d {\k46}like {\k23}to{\k46}~ {\k17}love{\k34}~ {\k69}you 
+Dialogue: 1,0:01:01.98,0:01:05.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}But, {\k46}dar{\k46}ling, {\k46}I’m {\k46}im{\k46}pri{\k34}soned 
+Dialogue: 1,0:01:04.95,0:01:07.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}By{\k17}~ {\k46}these {\k87}chains 
+Dialogue: 1,0:01:07.52,0:01:12.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}My {\k46}ba{\k46}by’s {\k46}got {\k46}me {\k29}locked {\k17}up {\k29}in {\k81}chains 
+Dialogue: 1,0:01:11.89,0:01:15.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k17}they {\k46}ain’t {\k46}the {\k29}kind{\k81}~ 
+Dialogue: 1,0:01:15.61,0:01:19.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}That {\k46}you {\k46}can {\k29}see{\k17}~{\k29}~{\k75}~ 
+Dialogue: 1,0:01:19.28,0:01:23.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Oh{\k46}~, {\k46}these {\k46}chains {\k29}of{\k17}~ {\k46}love{\k29}~{\k52}~ 
+Dialogue: 1,0:01:23.01,0:01:27.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Got {\k17}a {\k46}hold {\k46}on {\k29}me{\k64}~, {\k29}yeah{\k116}~ 
+Dialogue: 1,0:01:28.55,0:01:33.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Please, {\k17}be{\k29}lieve {\k17}me {\k29}when {\k40}I {\k17}tell{\k29}~ {\k139}you 
+Dialogue: 1,0:01:32.28,0:01:36.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Your{\k46}~ {\k29}lips {\k46}are {\k29}sweet{\k104}~ 
+Dialogue: 1,0:01:36.00,0:01:39.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’d {\k52}like {\k23}to{\k46}~ {\k17}kiss{\k34}~ {\k69}’em 
+Dialogue: 1,0:01:39.09,0:01:42.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}But {\k46}I {\k46}can’t {\k46}break {\k29}a{\k17}~{\k34}way 
+Dialogue: 1,0:01:41.60,0:01:44.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}From {\k23}all {\k17}of {\k46}these {\k87}chains 
+Dialogue: 1,0:01:44.57,0:01:49.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}My {\k46}ba{\k46}by’s {\k46}got {\k46}me {\k29}locked {\k17}up {\k29}in {\k87}chains 
+Dialogue: 1,0:01:48.94,0:01:52.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k17}they {\k46}ain’t {\k46}the {\k29}kind{\k87}~ 
+Dialogue: 1,0:01:52.67,0:01:56.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}That {\k46}you {\k46}can {\k29}see{\k17}~{\k29}~{\k81}~ 
+Dialogue: 1,0:01:56.39,0:02:01.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Oh{\k46}~, {\k46}these {\k46}chains {\k29}of{\k17}~ {\k46}love{\k29}~{\k52}~ 
+Dialogue: 1,0:02:00.12,0:02:04.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Got {\k23}a {\k46}hold {\k46}on {\k29}me{\k64}~, {\k29}yeah{\k87}~ 
+Dialogue: 1,0:02:05.02,0:02:07.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k128}chains 
+Dialogue: 1,0:02:07.99,0:02:11.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Chains {\k46}of {\k29}love{\k17}~{\k29}~{\k75}~ 
+Dialogue: 1,0:02:11.66,0:02:15.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Chains {\k46}of {\k29}love{\k17}~{\k29}~{\k75}~ 
+Dialogue: 1,0:02:15.33,0:02:20.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Chains {\k46}of {\k186}love{\k93}~. 

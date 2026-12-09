@@ -1,0 +1,131 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.75,0:00:04.67,Default,,0,0,0,karaoke,{\k19}Ne{\k19}ver {\k19}fea{\k19}red{\k19}~ {\k19}for {\k19}a{\k19}ny{\k126}thing 
+Comment: 1,0:00:05.06,0:00:07.59,Default,,0,0,0,karaoke,{\k19}Ne{\k19}ver {\k38}shamed {\k19}but {\k19}ne{\k19}ver {\k107}free 
+Comment: 1,0:00:07.59,0:00:10.71,Default,,0,0,0,karaoke,{\k24}A {\k34}light {\k19}that {\k58}healed {\k19}a {\k58}bro{\k24}ken {\k63}heart 
+Comment: 1,0:00:10.71,0:00:14.41,Default,,0,0,0,karaoke,{\k19}With {\k38}all {\k38}that {\k38}it {\k77}could{\k53}~{\k92}~ 
+Comment: 1,0:00:14.41,0:00:17.19,Default,,0,0,0,karaoke,{\k24}Lived {\k19}a {\k34}life {\k19}so {\k29}end{\k29}less{\k112}ly 
+Comment: 1,0:00:17.52,0:00:20.16,Default,,0,0,0,karaoke,{\k19}Saw {\k24}be{\k34}yond {\k19}what {\k29}ot{\k29}hers {\k97}see 
+Comment: 1,0:00:20.15,0:00:23.27,Default,,0,0,0,karaoke,{\k24}I {\k34}tried {\k19}to {\k58}heal {\k19}your {\k58}bro{\k34}ken {\k53}heart 
+Comment: 1,0:00:23.27,0:00:26.73,Default,,0,0,0,karaoke,{\k19}With {\k38}all {\k43}that {\k43}I {\k63}could{\k48}~{\k77}~ 
+Comment: 1,0:00:26.73,0:00:29.75,Default,,0,0,0,karaoke,{\k34}Will {\k38}you {\k219}stay? 
+Comment: 1,0:00:29.80,0:00:32.92,Default,,0,0,0,karaoke,{\k38}Will {\k43}you {\k34}stay {\k19}a{\k77}way {\k29}for{\k14}e{\k43}ver? 
+Comment: 1,0:00:32.91,0:00:39.10,Default,,0,0,0,karaoke,{\k19}How {\k38}do {\k38}I {\k136}live {\k19}with{\k38}out {\k19}the {\k58}ones {\k38}I {\k199}love? 
+Comment: 1,0:00:39.15,0:00:40.51,Default,,0,0,0,karaoke,{\k43}Time {\k53}still {\k29}turns 
+Comment: 1,0:00:40.51,0:00:45.48,Default,,0,0,0,karaoke,{\k19}The {\k58}pa{\k38}ges {\k38}of {\k38}the {\k58}book {\k58}it’s {\k38}bur{\k136}ned 
+Comment: 1,0:00:45.58,0:00:48.50,Default,,0,0,0,karaoke,{\k38}Place {\k38}and {\k204}time 
+Comment: 1,0:00:48.55,0:00:51.72,Default,,0,0,0,karaoke,{\k14}Al{\k19}ways {\k38}on {\k29}my {\k204}mind 
+Comment: 1,0:00:51.81,0:00:58.63,Default,,0,0,0,karaoke,{\k19}I {\k38}have {\k19}so {\k58}much {\k19}to {\k58}say {\k38}but {\k38}you’re {\k38}so {\k58}far {\k58}a{\k29}way{\k194}~ 
+Comment: 1,0:00:58.63,0:01:01.75,Default,,0,0,0,karaoke,{\k24}Plans {\k14}of {\k38}what {\k19}our {\k19}fu{\k19}tures{\k19}~ {\k146}hold 
+Comment: 1,0:01:01.79,0:01:04.52,Default,,0,0,0,karaoke,{\k14}Foo{\k19}lish {\k38}lies {\k19}of {\k29}gro{\k29}wing {\k112}old 
+Comment: 1,0:01:04.52,0:01:07.40,Default,,0,0,0,karaoke,{\k14}It {\k38}seems {\k19}we’re {\k58}so {\k19}in{\k58}vin{\k19}ci{\k48}ble 
+Comment: 1,0:01:07.39,0:01:11.15,Default,,0,0,0,karaoke,{\k19}But {\k19}the {\k38}truth {\k38}is {\k38}so {\k29}cold{\k43}~{\k53}~{\k82}~ 
+Comment: 1,0:01:11.14,0:01:14.02,Default,,0,0,0,karaoke,{\k14}A {\k19}fi{\k19}nal {\k43}song, {\k14}a {\k38}last {\k29}re{\k97}quest 
+Comment: 1,0:01:14.26,0:01:17.14,Default,,0,0,0,karaoke,{\k19}A {\k19}per{\k19}fect {\k34}chap{\k19}ter {\k43}laid {\k14}to {\k107}rest 
+Comment: 1,0:01:17.23,0:01:23.37,Default,,0,0,0,karaoke,{\k29}Now {\k38}and {\k58}then {\k19}I {\k58}try {\k19}to {\k77}find {\k19}a {\k29}place {\k34}in {\k38}my {\k87}mind{\k92}~ 
+Comment: 1,0:01:23.37,0:01:26.49,Default,,0,0,0,karaoke,{\k29}Where {\k24}you {\k29}can {\k219}stay 
+Comment: 1,0:01:26.58,0:01:29.80,Default,,0,0,0,karaoke,{\k53}You {\k24}can {\k63}stay {\k19}a{\k68}wake {\k19}for{\k24}e{\k38}ver 
+Comment: 1,0:01:29.80,0:01:36.03,Default,,0,0,0,karaoke,{\k24}How {\k34}do {\k38}I {\k136}live {\k24}with{\k34}out {\k24}the {\k53}ones {\k38}I {\k204}love? 
+Comment: 1,0:01:36.03,0:01:37.40,Default,,0,0,0,karaoke,{\k38}Time {\k58}still {\k29}turns 
+Comment: 1,0:01:37.39,0:01:42.36,Default,,0,0,0,karaoke,{\k29}The {\k48}pa{\k38}ges {\k38}of {\k38}the {\k58}book {\k58}it’s {\k38}bur{\k136}ned 
+Comment: 1,0:01:42.46,0:01:45.38,Default,,0,0,0,karaoke,{\k38}Place {\k38}and {\k204}time 
+Comment: 1,0:01:45.43,0:01:48.70,Default,,0,0,0,karaoke,{\k14}Al{\k19}ways {\k38}on {\k29}my {\k214}mind 
+Comment: 1,0:01:48.69,0:01:55.17,Default,,0,0,0,karaoke,{\k19}I {\k29}have {\k29}so {\k58}much {\k19}to {\k58}say {\k48}but {\k29}you’re {\k38}so {\k58}far {\k58}a{\k189}way 
+Comment: 1,0:01:55.17,0:02:01.11,Default,,0,0,0,karaoke,{\k112}Sleep {\k82}tight, {\k73}I’m {\k77}not {\k19}a{\k219}fraid 
+Comment: 1,0:02:01.16,0:02:07.20,Default,,0,0,0,karaoke,{\k29}The {\k34}ones {\k34}that {\k38}we {\k38}love{\k38}~ {\k77}are {\k58}here {\k58}with {\k185}me 
+Comment: 1,0:02:07.59,0:02:13.58,Default,,0,0,0,karaoke,{\k97}Lay {\k38}a{\k77}way {\k77}a {\k58}place {\k38}for {\k199}me 
+Comment: 1,0:02:13.68,0:02:19.47,Default,,0,0,0,karaoke,{\k14}Cause {\k29}as {\k34}soon {\k34}as {\k38}I’m {\k77}done {\k38}I’ll {\k38}be {\k38}on {\k38}my {\k185}way 
+Comment: 1,0:02:19.47,0:02:23.76,Default,,0,0,0,karaoke,{\k43}To {\k34}live{\k97}~ {\k38}e{\k38}ter{\k38}nal{\k126}ly 
+Comment: 1,0:02:23.76,0:02:52.01,Default,,0,0,0,karaoke,{\k2814}*First Solo* 
+Comment: 1,0:02:52.00,0:02:58.05,Default,,0,0,0,karaoke,{\k19}How {\k19}do {\k38}I {\k155}live {\k19}with{\k38}out {\k19}the {\k38}ones {\k38}I {\k204}love? 
+Comment: 1,0:02:58.09,0:02:59.41,Default,,0,0,0,karaoke,{\k34}Time{\k19}~ {\k43}still {\k24}turns 
+Comment: 1,0:02:59.41,0:03:04.28,Default,,0,0,0,karaoke,{\k19}The {\k63}pa{\k48}ges {\k29}of {\k34}the {\k58}book {\k58}it’s {\k38}bur{\k126}ned 
+Comment: 1,0:03:04.72,0:03:07.40,Default,,0,0,0,karaoke,{\k34}Place {\k38}and {\k185}time 
+Comment: 1,0:03:07.39,0:03:10.32,Default,,0,0,0,karaoke,{\k19}Al{\k19}ways {\k38}on {\k38}my {\k165}mind 
+Comment: 1,0:03:10.37,0:03:12.07,Default,,0,0,0,karaoke,{\k14}And {\k29}the {\k48}light {\k19}you {\k48}left 
+Comment: 1,0:03:12.07,0:03:16.65,Default,,0,0,0,karaoke,{\k19}Re{\k48}mains {\k48}but {\k38}it’s {\k38}so {\k58}hard {\k58}to {\k136}stay 
+Comment: 1,0:03:16.65,0:03:19.09,Default,,0,0,0,karaoke,{\k29}When {\k19}I {\k43}have {\k34}so {\k38}much {\k19}to {\k48}say 
+Comment: 1,0:03:19.08,0:03:26.44,Default,,0,0,0,karaoke,{\k38}And {\k38}you’re {\k38}so {\k58}far {\k58}a{\k24}way{\k19}~{\k448}~ 
+Comment: 1,0:03:29.80,0:04:28.78,Default,,0,0,0,karaoke,{\k5887}*Second Solo* 
+Comment: 1,0:04:28.82,0:04:30.19,Default,,0,0,0,karaoke,{\k24}I {\k38}love {\k63}you 
+Comment: 1,0:04:30.19,0:04:31.94,Default,,0,0,0,karaoke,{\k14}You {\k24}were {\k38}rea{\k87}dy 
+Comment: 1,0:04:31.94,0:04:40.42,Default,,0,0,0,karaoke,{\k19}The {\k58}pain {\k24}is {\k73}strong {\k19}and {\k58}ur{\k19}ges {\k77}rise{\k116}~{\k97}~{\k19}~{\k38}~{\k214}~ 
+Comment: 1,0:04:41.68,0:04:44.99,Default,,0,0,0,karaoke,{\k24}But {\k14}I {\k38}see {\k77}you {\k19}when {\k19}it {\k38}lets {\k87}me 
+Comment: 1,0:04:44.99,0:04:46.55,Default,,0,0,0,karaoke,{\k19}Your {\k58}pain {\k19}is {\k48}gone, 
+Comment: 1,0:04:46.55,0:04:53.27,Default,,0,0,0,karaoke,{\k19}Your {\k58}hands {\k19}un{\k77}tied{\k116}~{\k116}~{\k19}~{\k19}~{\k214}~ 
+Comment: 1,0:04:54.29,0:05:00.77,Default,,0,0,0,karaoke,{\k160}So {\k97}far {\k38}a{\k340}way 
+Comment: 1,0:05:01.79,0:05:05.94,Default,,0,0,0,karaoke,{\k34}And {\k34}I {\k24}need{\k24}ed {\k19}to {\k53}know{\k214}~ 
+Comment: 1,0:05:07.25,0:05:13.83,Default,,0,0,0,karaoke,{\k170}So {\k97}far {\k38}a{\k19}way{\k19}~{\k301}~ 
+Comment: 1,0:05:14.85,0:05:16.31,Default,,0,0,0,karaoke,{\k34}And {\k19}I {\k38}need {\k19}you {\k24}to 
+Comment: 1,0:05:16.31,0:05:20.35,Default,,0,0,0,karaoke,{\k24}Need {\k38}you {\k38}to {\k48}know{\k243}~ 
+Dialogue: 1,0:00:00.85,0:00:04.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ne{\k19}ver {\k19}fea{\k19}red{\k19}~ {\k19}for {\k19}a{\k19}ny{\k126}thing 
+Dialogue: 1,0:00:04.16,0:00:07.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ne{\k19}ver {\k38}shamed {\k19}but {\k19}ne{\k19}ver {\k107}free 
+Dialogue: 1,0:00:06.69,0:00:10.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}A {\k34}light {\k19}that {\k58}healed {\k19}a {\k58}bro{\k24}ken {\k63}heart 
+Dialogue: 1,0:00:09.81,0:00:14.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}With {\k38}all {\k38}that {\k38}it {\k77}could{\k53}~{\k92}~ 
+Dialogue: 1,0:00:13.51,0:00:17.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Lived {\k19}a {\k34}life {\k19}so {\k29}end{\k29}less{\k112}ly 
+Dialogue: 1,0:00:16.62,0:00:20.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Saw {\k24}be{\k34}yond {\k19}what {\k29}ot{\k29}hers {\k97}see 
+Dialogue: 1,0:00:19.25,0:00:23.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k34}tried {\k19}to {\k58}heal {\k19}your {\k58}bro{\k34}ken {\k53}heart 
+Dialogue: 1,0:00:22.37,0:00:26.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}With {\k38}all {\k43}that {\k43}I {\k63}could{\k48}~{\k77}~ 
+Dialogue: 1,0:00:25.83,0:00:29.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Will {\k38}you {\k219}stay? 
+Dialogue: 1,0:00:28.90,0:00:32.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Will {\k43}you {\k34}stay {\k19}a{\k77}way {\k29}for{\k14}e{\k43}ver? 
+Dialogue: 1,0:00:32.01,0:00:39.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}How {\k38}do {\k38}I {\k136}live {\k19}with{\k38}out {\k19}the {\k58}ones {\k38}I {\k199}love? 
+Dialogue: 1,0:00:38.25,0:00:40.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Time {\k53}still {\k29}turns 
+Dialogue: 1,0:00:39.61,0:00:45.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k58}pa{\k38}ges {\k38}of {\k38}the {\k58}book {\k58}it’s {\k38}bur{\k136}ned 
+Dialogue: 1,0:00:44.68,0:00:48.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Place {\k38}and {\k204}time 
+Dialogue: 1,0:00:47.65,0:00:51.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Al{\k19}ways {\k38}on {\k29}my {\k204}mind 
+Dialogue: 1,0:00:50.91,0:00:58.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k38}have {\k19}so {\k58}much {\k19}to {\k58}say {\k38}but {\k38}you’re {\k38}so {\k58}far {\k58}a{\k29}way{\k194}~ 
+Dialogue: 1,0:00:57.73,0:01:01.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Plans {\k14}of {\k38}what {\k19}our {\k19}fu{\k19}tures{\k19}~ {\k146}hold 
+Dialogue: 1,0:01:00.89,0:01:04.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Foo{\k19}lish {\k38}lies {\k19}of {\k29}gro{\k29}wing {\k112}old 
+Dialogue: 1,0:01:03.62,0:01:07.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}It {\k38}seems {\k19}we’re {\k58}so {\k19}in{\k58}vin{\k19}ci{\k48}ble 
+Dialogue: 1,0:01:06.49,0:01:11.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}But {\k19}the {\k38}truth {\k38}is {\k38}so {\k29}cold{\k43}~{\k53}~{\k82}~ 
+Dialogue: 1,0:01:10.24,0:01:14.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}A {\k19}fi{\k19}nal {\k43}song, {\k14}a {\k38}last {\k29}re{\k97}quest 
+Dialogue: 1,0:01:13.36,0:01:17.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}A {\k19}per{\k19}fect {\k34}chap{\k19}ter {\k43}laid {\k14}to {\k107}rest 
+Dialogue: 1,0:01:16.33,0:01:23.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Now {\k38}and {\k58}then {\k19}I {\k58}try {\k19}to {\k77}find {\k19}a {\k29}place {\k34}in {\k38}my {\k87}mind{\k92}~ 
+Dialogue: 1,0:01:22.47,0:01:26.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Where {\k24}you {\k29}can {\k219}stay 
+Dialogue: 1,0:01:25.68,0:01:29.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}You {\k24}can {\k63}stay {\k19}a{\k68}wake {\k19}for{\k24}e{\k38}ver 
+Dialogue: 1,0:01:28.90,0:01:36.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}How {\k34}do {\k38}I {\k136}live {\k24}with{\k34}out {\k24}the {\k53}ones {\k38}I {\k204}love? 
+Dialogue: 1,0:01:35.13,0:01:37.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Time {\k58}still {\k29}turns 
+Dialogue: 1,0:01:36.49,0:01:42.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}The {\k48}pa{\k38}ges {\k38}of {\k38}the {\k58}book {\k58}it’s {\k38}bur{\k136}ned 
+Dialogue: 1,0:01:41.56,0:01:45.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Place {\k38}and {\k204}time 
+Dialogue: 1,0:01:44.53,0:01:48.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Al{\k19}ways {\k38}on {\k29}my {\k214}mind 
+Dialogue: 1,0:01:47.79,0:01:55.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k29}have {\k29}so {\k58}much {\k19}to {\k58}say {\k48}but {\k29}you’re {\k38}so {\k58}far {\k58}a{\k189}way 
+Dialogue: 1,0:01:54.27,0:02:01.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Sleep {\k82}tight, {\k73}I’m {\k77}not {\k19}a{\k219}fraid 
+Dialogue: 1,0:02:00.26,0:02:07.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}The {\k34}ones {\k34}that {\k38}we {\k38}love{\k38}~ {\k77}are {\k58}here {\k58}with {\k185}me 
+Dialogue: 1,0:02:06.69,0:02:13.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k97}Lay {\k38}a{\k77}way {\k77}a {\k58}place {\k38}for {\k199}me 
+Dialogue: 1,0:02:12.78,0:02:19.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Cause {\k29}as {\k34}soon {\k34}as {\k38}I’m {\k77}done {\k38}I’ll {\k38}be {\k38}on {\k38}my {\k185}way 
+Dialogue: 1,0:02:18.57,0:02:23.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}To {\k34}live{\k97}~ {\k38}e{\k38}ter{\k38}nal{\k126}ly 
+Dialogue: 1,0:02:22.86,0:02:52.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k2814}*First Solo* 
+Dialogue: 1,0:02:51.10,0:02:58.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}How {\k19}do {\k38}I {\k155}live {\k19}with{\k38}out {\k19}the {\k38}ones {\k38}I {\k204}love? 
+Dialogue: 1,0:02:57.19,0:02:59.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Time{\k19}~ {\k43}still {\k24}turns 
+Dialogue: 1,0:02:58.51,0:03:04.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k63}pa{\k48}ges {\k29}of {\k34}the {\k58}book {\k58}it’s {\k38}bur{\k126}ned 
+Dialogue: 1,0:03:03.82,0:03:07.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Place {\k38}and {\k185}time 
+Dialogue: 1,0:03:06.49,0:03:10.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Al{\k19}ways {\k38}on {\k38}my {\k165}mind 
+Dialogue: 1,0:03:09.47,0:03:12.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k29}the {\k48}light {\k19}you {\k48}left 
+Dialogue: 1,0:03:11.17,0:03:16.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Re{\k48}mains {\k48}but {\k38}it’s {\k38}so {\k58}hard {\k58}to {\k136}stay 
+Dialogue: 1,0:03:15.75,0:03:19.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}When {\k19}I {\k43}have {\k34}so {\k38}much {\k19}to {\k48}say 
+Dialogue: 1,0:03:18.18,0:03:26.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}And {\k38}you’re {\k38}so {\k58}far {\k58}a{\k24}way{\k19}~{\k448}~ 
+Dialogue: 1,0:03:28.90,0:04:28.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k5887}*Second Solo* 
+Dialogue: 1,0:04:27.92,0:04:30.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k38}love {\k63}you 
+Dialogue: 1,0:04:29.29,0:04:31.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}You {\k24}were {\k38}rea{\k87}dy 
+Dialogue: 1,0:04:31.04,0:04:40.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k58}pain {\k24}is {\k73}strong {\k19}and {\k58}ur{\k19}ges {\k77}rise{\k116}~{\k97}~{\k19}~{\k38}~{\k214}~ 
+Dialogue: 1,0:04:40.78,0:04:44.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k14}I {\k38}see {\k77}you {\k19}when {\k19}it {\k38}lets {\k87}me 
+Dialogue: 1,0:04:44.09,0:04:46.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Your {\k58}pain {\k19}is {\k48}gone, 
+Dialogue: 1,0:04:45.65,0:04:53.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Your {\k58}hands {\k19}un{\k77}tied{\k116}~{\k116}~{\k19}~{\k19}~{\k214}~ 
+Dialogue: 1,0:04:53.39,0:05:00.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k160}So {\k97}far {\k38}a{\k340}way 
+Dialogue: 1,0:05:00.89,0:05:05.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k34}I {\k24}need{\k24}ed {\k19}to {\k53}know{\k214}~ 
+Dialogue: 1,0:05:06.35,0:05:13.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k170}So {\k97}far {\k38}a{\k19}way{\k19}~{\k301}~ 
+Dialogue: 1,0:05:13.95,0:05:16.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k19}I {\k38}need {\k19}you {\k24}to 
+Dialogue: 1,0:05:15.41,0:05:20.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Need {\k38}you {\k38}to {\k48}know{\k243}~ 

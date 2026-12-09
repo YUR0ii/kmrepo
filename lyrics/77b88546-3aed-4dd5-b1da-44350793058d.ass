@@ -1,0 +1,221 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.22,0:00:02.68,Default,,0,0,0,karaoke,{\k34}To{\k29}ni{\k72}~ght 
+Comment: 1,0:00:02.67,0:00:05.74,Default,,0,0,0,karaoke,{\k24}I’m {\k24}gon{\k29}na {\k34}have {\k38}my{\k145}self 
+Comment: 1,0:00:05.73,0:00:08.21,Default,,0,0,0,karaoke,{\k29}A {\k38}real {\k53}good {\k116}time 
+Comment: 1,0:00:08.21,0:00:13.36,Default,,0,0,0,karaoke,{\k43}I{\k24}~ {\k9}feel {\k19}a{\k68}li{\k24}~{\k58}~{\k63}~{\k194}~ve 
+Comment: 1,0:00:13.41,0:00:16.13,Default,,0,0,0,karaoke,{\k34}And {\k19}the {\k208}world 
+Comment: 1,0:00:16.13,0:00:20.94,Default,,0,0,0,karaoke,{\k29}I’m {\k58}tur{\k34}ning {\k63}in{\k19}si{\k43}~de {\k116}out {\k106}yeah 
+Comment: 1,0:00:21.03,0:00:23.42,Default,,0,0,0,karaoke,{\k19}I’m {\k34}floa{\k29}ting {\k34}a{\k111}round 
+Comment: 1,0:00:23.41,0:00:25.51,Default,,0,0,0,karaoke,{\k34}In {\k43}ecs{\k43}ta{\k77}sy 
+Comment: 1,0:00:25.50,0:00:30.12,Default,,0,0,0,karaoke,{\k58}So {\k87}don’t {\k58}stop {\k58}me {\k189}now 
+Comment: 1,0:00:30.75,0:00:32.94,Default,,0,0,0,karaoke,{\k87}Don’t {\k48}stop {\k34}me {\k24}’cause {\k14}I’m 
+Comment: 1,0:00:32.93,0:00:34.54,Default,,0,0,0,karaoke,{\k24}Ha{\k19}vin’ {\k14}a {\k43}good {\k48}time 
+Comment: 1,0:00:34.54,0:00:35.71,Default,,0,0,0,karaoke,{\k19}Ha{\k19}vin’ {\k19}a {\k38}good {\k9}time 
+Comment: 1,0:00:35.70,0:00:36.87,Default,,0,0,0,karaoke,{\k19}I’m {\k19}a {\k19}shoo{\k19}tin’ {\k29}star 
+Comment: 1,0:00:36.87,0:00:38.62,Default,,0,0,0,karaoke,{\k19}Lea{\k19}ping {\k19}through {\k19}the {\k87}sky 
+Comment: 1,0:00:38.62,0:00:39.74,Default,,0,0,0,karaoke,{\k19}Like {\k14}a {\k43}ti{\k24}ger 
+Comment: 1,0:00:39.74,0:00:40.37,Default,,0,0,0,karaoke,{\k19}De{\k19}fy{\k14}ing 
+Comment: 1,0:00:40.32,0:00:43.38,Default,,0,0,0,karaoke,{\k19}The {\k38}laws {\k38}of {\k19}gra{\k19}~{\k38}vi{\k121}ty 
+Comment: 1,0:00:43.38,0:00:44.79,Default,,0,0,0,karaoke,{\k19}I’m {\k19}a {\k24}ra{\k19}cing {\k48}car 
+Comment: 1,0:00:44.79,0:00:45.91,Default,,0,0,0,karaoke,{\k19}Pas{\k19}sing {\k63}by 
+Comment: 1,0:00:45.90,0:00:47.80,Default,,0,0,0,karaoke,{\k19}Like {\k14}La{\k19}dy {\k19}Go{\k43}di{\k63}va 
+Comment: 1,0:00:47.80,0:00:50.13,Default,,0,0,0,karaoke,{\k24}I’m {\k14}gon{\k24}na {\k58}go, {\k53}go, {\k48}go 
+Comment: 1,0:00:50.13,0:00:52.85,Default,,0,0,0,karaoke,{\k38}There’s {\k19}no {\k19}stop{\k38}pin’ {\k14}me{\k131}~ 
+Comment: 1,0:00:52.85,0:00:55.86,Default,,0,0,0,karaoke,{\k14}I’m {\k38}bur{\k24}nin’ {\k34}through {\k34}the {\k82}sky {\k63}yeah 
+Comment: 1,0:00:55.86,0:00:57.03,Default,,0,0,0,karaoke,{\k19}Two {\k19}hun{\k19}dred {\k24}de{\k24}grees 
+Comment: 1,0:00:57.03,0:00:58.00,Default,,0,0,0,karaoke,{\k19}That’s {\k19}why {\k19}they {\k19}call {\k9}me 
+Comment: 1,0:00:58.00,0:01:00.48,Default,,0,0,0,karaoke,{\k19}Mis{\k19}ter {\k19}Fah{\k38}ren{\k19}hei{\k121}~t 
+Comment: 1,0:01:00.48,0:01:01.50,Default,,0,0,0,karaoke,{\k19}I’m {\k19}tra{\k19}velling {\k19}at {\k14}the 
+Comment: 1,0:01:01.45,0:01:02.81,Default,,0,0,0,karaoke,{\k19}Speed {\k38}of {\k68}light 
+Comment: 1,0:01:02.81,0:01:03.73,Default,,0,0,0,karaoke,{\k19}I {\k14}wan{\k19}na {\k19}make {\k9}a 
+Comment: 1,0:01:03.73,0:01:04.75,Default,,0,0,0,karaoke,{\k19}Su{\k19}per{\k19}so{\k19}nic {\k14}man 
+Comment: 1,0:01:04.70,0:01:06.65,Default,,0,0,0,karaoke,{\k14}Out{\k19}ta {\k19}you{\k131}~ 
+Comment: 1,0:01:06.74,0:01:08.88,Default,,0,0,0,karaoke,{\k63}Don’t {\k38}stop {\k34}me {\k68}now 
+Comment: 1,0:01:08.88,0:01:11.17,Default,,0,0,0,karaoke,{\k19}I’m {\k14}ha{\k19}vin’ {\k19}such {\k24}a {\k34}good {\k87}time 
+Comment: 1,0:01:11.16,0:01:12.87,Default,,0,0,0,karaoke,{\k19}I’m {\k19}ha{\k19}vin’ {\k19}a {\k82}ball 
+Comment: 1,0:01:12.86,0:01:15.15,Default,,0,0,0,karaoke,{\k58}Don’t {\k38}stop {\k34}me {\k43}now {\k29}if {\k14}you 
+Comment: 1,0:01:15.15,0:01:17.19,Default,,0,0,0,karaoke,{\k19}Wan{\k19}na {\k14}have {\k24}a {\k34}good {\k82}time 
+Comment: 1,0:01:17.19,0:01:18.89,Default,,0,0,0,karaoke,{\k19}Just {\k19}give {\k19}me {\k19}a {\k48}ca{\k34}~ll 
+Comment: 1,0:01:18.89,0:01:20.44,Default,,0,0,0,karaoke,{\k63}Don’t {\k38}stop {\k14}me {\k19}’cause {\k9}I’m 
+Comment: 1,0:01:20.44,0:01:21.95,Default,,0,0,0,karaoke,{\k19}Ha{\k19}vin’ {\k19}a {\k38}good {\k43}time 
+Comment: 1,0:01:21.95,0:01:23.50,Default,,0,0,0,karaoke,{\k58}Don’t {\k38}stop {\k14}me {\k24}yes {\k9}I’m 
+Comment: 1,0:01:23.50,0:01:24.86,Default,,0,0,0,karaoke,{\k19}Ha{\k19}vin’ {\k19}a {\k38}good {\k29}time 
+Comment: 1,0:01:24.86,0:01:26.03,Default,,0,0,0,karaoke,{\k19}I {\k38}don’t {\k14}wan{\k19}na {\k14}stop 
+Comment: 1,0:01:26.03,0:01:29.24,Default,,0,0,0,karaoke,{\k34}At {\k247}all {\k29}yeah 
+Comment: 1,0:01:29.23,0:01:30.40,Default,,0,0,0,karaoke,{\k19}I’m {\k19}a {\k19}roc{\k19}ket {\k29}ship 
+Comment: 1,0:01:30.40,0:01:32.15,Default,,0,0,0,karaoke,{\k19}On {\k14}my {\k24}way {\k14}to {\k92}Mars 
+Comment: 1,0:01:32.15,0:01:33.70,Default,,0,0,0,karaoke,{\k19}On {\k14}a {\k19}col{\k19}li{\k19}sion {\k53}course 
+Comment: 1,0:01:33.70,0:01:35.55,Default,,0,0,0,karaoke,{\k14}I {\k19}am {\k24}a {\k14}sa{\k19}tel{\k82}lite 
+Comment: 1,0:01:35.55,0:01:36.77,Default,,0,0,0,karaoke,{\k19}I’m {\k19}out {\k19}of {\k24}con{\k29}trol 
+Comment: 1,0:01:36.76,0:01:38.03,Default,,0,0,0,karaoke,{\k34}I’m {\k19}a {\k19}sex {\k19}ma{\k24}chine 
+Comment: 1,0:01:38.03,0:01:39.83,Default,,0,0,0,karaoke,{\k19}Rea{\k19}dy {\k19}to {\k19}re{\k92}load 
+Comment: 1,0:01:39.82,0:01:41.28,Default,,0,0,0,karaoke,{\k29}Like {\k24}an {\k14}a{\k24}tom {\k43}bomb 
+Comment: 1,0:01:41.28,0:01:41.87,Default,,0,0,0,karaoke,{\k19}A{\k14}bout {\k14}to 
+Comment: 1,0:01:41.86,0:01:45.95,Default,,0,0,0,karaoke,{\k58}Oh{\k53}~{\k58}~{\k58}~{\k19}~ {\k38}ex{\k111}plode 
+Comment: 1,0:01:45.89,0:01:47.26,Default,,0,0,0,karaoke,{\k58}I’m {\k34}bur{\k34}ning 
+Comment: 1,0:01:47.25,0:01:49.25,Default,,0,0,0,karaoke,{\k38}Through {\k14}the {\k82}sky {\k53}yeah 
+Comment: 1,0:01:49.25,0:01:50.41,Default,,0,0,0,karaoke,{\k24}Two {\k14}hun{\k19}dred {\k19}de{\k29}grees 
+Comment: 1,0:01:50.41,0:01:51.39,Default,,0,0,0,karaoke,{\k19}That’s {\k19}why {\k19}they {\k14}call {\k14}me 
+Comment: 1,0:01:51.38,0:01:53.86,Default,,0,0,0,karaoke,{\k14}Mis{\k24}ter {\k24}Fah{\k29}ren{\k43}hei{\k102}~t 
+Comment: 1,0:01:53.86,0:01:54.84,Default,,0,0,0,karaoke,{\k19}I’m {\k9}tra{\k9}vel{\k19}ling {\k19}at {\k9}the 
+Comment: 1,0:01:54.83,0:01:56.24,Default,,0,0,0,karaoke,{\k19}Speed {\k38}of {\k72}light 
+Comment: 1,0:01:56.19,0:01:57.17,Default,,0,0,0,karaoke,{\k14}I {\k19}wan{\k19}na {\k19}make {\k14}a 
+Comment: 1,0:01:57.16,0:01:57.85,Default,,0,0,0,karaoke,{\k14}Su{\k14}per{\k14}so{\k14}nic 
+Comment: 1,0:01:57.84,0:01:59.74,Default,,0,0,0,karaoke,{\k19}Wo{\k19}man {\k19}of {\k121}you 
+Comment: 1,0:02:01.49,0:02:02.27,Default,,0,0,0,karaoke,{\k19}Don’t {\k19}stop {\k29}me 
+Comment: 1,0:02:02.26,0:02:03.04,Default,,0,0,0,karaoke,{\k19}Don’t {\k19}stop {\k29}me 
+Comment: 1,0:02:03.04,0:02:03.68,Default,,0,0,0,karaoke,{\k19}Don’t {\k19}stop {\k14}me 
+Comment: 1,0:02:03.67,0:02:04.60,Default,,0,0,0,karaoke,{\k29}Hey, {\k29}hey, {\k24}hey 
+Comment: 1,0:02:04.60,0:02:05.28,Default,,0,0,0,karaoke,{\k19}Don’t {\k14}stop {\k24}me 
+Comment: 1,0:02:05.28,0:02:06.06,Default,,0,0,0,karaoke,{\k19}Don’t {\k19}stop {\k29}me 
+Comment: 1,0:02:06.05,0:02:07.61,Default,,0,0,0,karaoke,{\k34}Ooh, {\k38}ooh, {\k72}ooh 
+Comment: 1,0:02:07.61,0:02:08.39,Default,,0,0,0,karaoke,{\k19}Don’t {\k19}stop {\k29}me 
+Comment: 1,0:02:08.38,0:02:08.97,Default,,0,0,0,karaoke,{\k19}Don’t {\k19}stop {\k9}me 
+Comment: 1,0:02:08.97,0:02:10.67,Default,,0,0,0,karaoke,{\k14}Have {\k19}a {\k38}good {\k38}time, {\k38}good {\k9}time 
+Comment: 1,0:02:10.67,0:02:11.35,Default,,0,0,0,karaoke,{\k19}Don’t {\k19}stop {\k19}me 
+Comment: 1,0:02:11.35,0:02:12.08,Default,,0,0,0,karaoke,{\k19}Don’t {\k19}stop {\k24}me 
+Comment: 1,0:02:12.08,0:02:15.33,Default,,0,0,0,karaoke,{\k38}Ah{\k14}~{\k9}~{\k9}~{\k9}~{\k9}~{\k9}~{\k9}~{\k9}~{\k9}~{\k19}~{\k14}~{\k150}~ 
+Comment: 1,0:02:16.45,0:02:19.07,Default,,0,0,0,karaoke,{\k24}Al{\k228}right 
+Comment: 1,0:02:29.47,0:02:30.59,Default,,0,0,0,karaoke,{\k102}Oh 
+Comment: 1,0:02:30.58,0:02:33.45,Default,,0,0,0,karaoke,{\k38}Bur{\k19}ning {\k43}through {\k34}the {\k77}sky {\k63}yeah 
+Comment: 1,0:02:33.45,0:02:34.62,Default,,0,0,0,karaoke,{\k19}Two {\k19}hun{\k19}dred {\k19}de{\k29}grees 
+Comment: 1,0:02:34.62,0:02:35.59,Default,,0,0,0,karaoke,{\k19}That’s {\k19}why {\k19}they {\k19}call {\k9}me 
+Comment: 1,0:02:35.59,0:02:37.82,Default,,0,0,0,karaoke,{\k19}Mis{\k19}ter {\k19}Fah{\k34}ren{\k38}hei{\k82}~t 
+Comment: 1,0:02:37.82,0:02:38.99,Default,,0,0,0,karaoke,{\k38}Hey {\k9}tra{\k9}vel{\k19}ling {\k19}at {\k9}the 
+Comment: 1,0:02:38.99,0:02:40.45,Default,,0,0,0,karaoke,{\k19}Speed {\k43}of {\k72}light 
+Comment: 1,0:02:40.40,0:02:41.32,Default,,0,0,0,karaoke,{\k19}I {\k19}wan{\k14}na {\k19}make {\k9}a 
+Comment: 1,0:02:41.32,0:02:42.10,Default,,0,0,0,karaoke,{\k19}Su{\k19}per{\k19}so{\k9}nic 
+Comment: 1,0:02:42.10,0:02:44.14,Default,,0,0,0,karaoke,{\k19}Man {\k19}out{\k19}ta {\k19}you{\k38}~ {\k77}hey 
+Comment: 1,0:02:44.38,0:02:46.47,Default,,0,0,0,karaoke,{\k53}Don’t {\k38}stop {\k38}me {\k68}now 
+Comment: 1,0:02:46.47,0:02:48.75,Default,,0,0,0,karaoke,{\k19}I’m {\k14}ha{\k19}ving {\k19}such {\k19}a {\k38}good {\k87}time 
+Comment: 1,0:02:48.75,0:02:50.45,Default,,0,0,0,karaoke,{\k19}I’m {\k19}ha{\k19}vin’ {\k19}a {\k82}ball 
+Comment: 1,0:02:50.45,0:02:52.79,Default,,0,0,0,karaoke,{\k58}Don’t {\k38}stop {\k38}me {\k34}now {\k38}if {\k14}you 
+Comment: 1,0:02:52.78,0:02:54.87,Default,,0,0,0,karaoke,{\k14}Wan{\k19}na {\k14}have {\k24}a {\k38}good {\k87}time 
+Comment: 1,0:02:54.87,0:02:56.53,Default,,0,0,0,karaoke,{\k14}Just {\k19}give {\k19}me {\k19}a {\k53}ca{\k29}~ll 
+Comment: 1,0:02:56.52,0:02:58.08,Default,,0,0,0,karaoke,{\k58}Don’t {\k38}stop {\k19}me {\k19}’cause {\k9}I’m 
+Comment: 1,0:02:58.08,0:02:59.54,Default,,0,0,0,karaoke,{\k19}Ha{\k19}vin’ {\k19}a {\k38}good {\k38}time 
+Comment: 1,0:02:59.53,0:03:01.14,Default,,0,0,0,karaoke,{\k63}Don’t {\k34}stop {\k24}me {\k19}yes {\k9}I’m 
+Comment: 1,0:03:01.14,0:03:02.50,Default,,0,0,0,karaoke,{\k14}Ha{\k19}ving {\k24}a {\k34}good {\k34}time 
+Comment: 1,0:03:02.45,0:03:04.10,Default,,0,0,0,karaoke,{\k19}I {\k38}don’t {\k19}wan{\k14}na {\k19}stop {\k43}at 
+Comment: 1,0:03:04.05,0:03:08.57,Default,,0,0,0,karaoke,{\k9}A{\k9}~{\k422}~ll 
+Comment: 1,0:03:08.57,0:03:11.44,Default,,0,0,0,karaoke,{\k34}La {\k29}da {\k34}da {\k34}da {\k19}da{\k126}~ 
+Comment: 1,0:03:11.44,0:03:14.06,Default,,0,0,0,karaoke,{\k34}Da {\k24}da {\k9}da{\k9}~ {\k38}da {\k136}ha 
+Comment: 1,0:03:14.11,0:03:19.06,Default,,0,0,0,karaoke,{\k38}Ha{\k29}~ {\k14}da {\k87}da{\k63}~{\k58}~{\k194}~ 
+Comment: 1,0:03:19.06,0:03:21.88,Default,,0,0,0,karaoke,{\k48}Ha {\k14}da {\k208}da 
+Dialogue: 1,0:00:00.32,0:00:02.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}To{\k29}ni{\k72}~ght 
+Dialogue: 1,0:00:01.77,0:00:05.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}gon{\k29}na {\k34}have {\k38}my{\k145}self 
+Dialogue: 1,0:00:04.83,0:00:08.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}A {\k38}real {\k53}good {\k116}time 
+Dialogue: 1,0:00:07.31,0:00:13.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I{\k24}~ {\k9}feel {\k19}a{\k68}li{\k24}~{\k58}~{\k63}~{\k194}~ve 
+Dialogue: 1,0:00:12.51,0:00:16.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k19}the {\k208}world 
+Dialogue: 1,0:00:15.23,0:00:20.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’m {\k58}tur{\k34}ning {\k63}in{\k19}si{\k43}~de {\k116}out {\k106}yeah 
+Dialogue: 1,0:00:20.13,0:00:23.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k34}floa{\k29}ting {\k34}a{\k111}round 
+Dialogue: 1,0:00:22.51,0:00:25.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}In {\k43}ecs{\k43}ta{\k77}sy 
+Dialogue: 1,0:00:24.60,0:00:30.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}So {\k87}don’t {\k58}stop {\k58}me {\k189}now 
+Dialogue: 1,0:00:29.85,0:00:32.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Don’t {\k48}stop {\k34}me {\k24}’cause {\k14}I’m 
+Dialogue: 1,0:00:32.03,0:00:34.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ha{\k19}vin’ {\k14}a {\k43}good {\k48}time 
+Dialogue: 1,0:00:33.64,0:00:35.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ha{\k19}vin’ {\k19}a {\k38}good {\k9}time 
+Dialogue: 1,0:00:34.80,0:00:36.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k19}a {\k19}shoo{\k19}tin’ {\k29}star 
+Dialogue: 1,0:00:35.97,0:00:38.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Lea{\k19}ping {\k19}through {\k19}the {\k87}sky 
+Dialogue: 1,0:00:37.72,0:00:39.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Like {\k14}a {\k43}ti{\k24}ger 
+Dialogue: 1,0:00:38.84,0:00:40.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}De{\k19}fy{\k14}ing 
+Dialogue: 1,0:00:39.42,0:00:43.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k38}laws {\k38}of {\k19}gra{\k19}~{\k38}vi{\k121}ty 
+Dialogue: 1,0:00:42.48,0:00:44.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k19}a {\k24}ra{\k19}cing {\k48}car 
+Dialogue: 1,0:00:43.89,0:00:45.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Pas{\k19}sing {\k63}by 
+Dialogue: 1,0:00:45.00,0:00:47.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Like {\k14}La{\k19}dy {\k19}Go{\k43}di{\k63}va 
+Dialogue: 1,0:00:46.90,0:00:50.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k14}gon{\k24}na {\k58}go, {\k53}go, {\k48}go 
+Dialogue: 1,0:00:49.23,0:00:52.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}There’s {\k19}no {\k19}stop{\k38}pin’ {\k14}me{\k131}~ 
+Dialogue: 1,0:00:51.95,0:00:55.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I’m {\k38}bur{\k24}nin’ {\k34}through {\k34}the {\k82}sky {\k63}yeah 
+Dialogue: 1,0:00:54.96,0:00:57.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Two {\k19}hun{\k19}dred {\k24}de{\k24}grees 
+Dialogue: 1,0:00:56.13,0:00:58.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}That’s {\k19}why {\k19}they {\k19}call {\k9}me 
+Dialogue: 1,0:00:57.10,0:01:00.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Mis{\k19}ter {\k19}Fah{\k38}ren{\k19}hei{\k121}~t 
+Dialogue: 1,0:00:59.58,0:01:01.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k19}tra{\k19}velling {\k19}at {\k14}the 
+Dialogue: 1,0:01:00.55,0:01:02.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Speed {\k38}of {\k68}light 
+Dialogue: 1,0:01:01.91,0:01:03.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k14}wan{\k19}na {\k19}make {\k9}a 
+Dialogue: 1,0:01:02.83,0:01:04.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Su{\k19}per{\k19}so{\k19}nic {\k14}man 
+Dialogue: 1,0:01:03.80,0:01:06.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Out{\k19}ta {\k19}you{\k131}~ 
+Dialogue: 1,0:01:05.84,0:01:08.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Don’t {\k38}stop {\k34}me {\k68}now 
+Dialogue: 1,0:01:07.98,0:01:11.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k14}ha{\k19}vin’ {\k19}such {\k24}a {\k34}good {\k87}time 
+Dialogue: 1,0:01:10.26,0:01:12.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k19}ha{\k19}vin’ {\k19}a {\k82}ball 
+Dialogue: 1,0:01:11.96,0:01:15.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Don’t {\k38}stop {\k34}me {\k43}now {\k29}if {\k14}you 
+Dialogue: 1,0:01:14.25,0:01:17.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Wan{\k19}na {\k14}have {\k24}a {\k34}good {\k82}time 
+Dialogue: 1,0:01:16.29,0:01:18.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Just {\k19}give {\k19}me {\k19}a {\k48}ca{\k34}~ll 
+Dialogue: 1,0:01:17.99,0:01:20.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Don’t {\k38}stop {\k14}me {\k19}’cause {\k9}I’m 
+Dialogue: 1,0:01:19.54,0:01:21.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ha{\k19}vin’ {\k19}a {\k38}good {\k43}time 
+Dialogue: 1,0:01:21.05,0:01:23.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Don’t {\k38}stop {\k14}me {\k24}yes {\k9}I’m 
+Dialogue: 1,0:01:22.60,0:01:24.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ha{\k19}vin’ {\k19}a {\k38}good {\k29}time 
+Dialogue: 1,0:01:23.96,0:01:26.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k38}don’t {\k14}wan{\k19}na {\k14}stop 
+Dialogue: 1,0:01:25.13,0:01:29.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}At {\k247}all {\k29}yeah 
+Dialogue: 1,0:01:28.33,0:01:30.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k19}a {\k19}roc{\k19}ket {\k29}ship 
+Dialogue: 1,0:01:29.50,0:01:32.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}On {\k14}my {\k24}way {\k14}to {\k92}Mars 
+Dialogue: 1,0:01:31.25,0:01:33.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}On {\k14}a {\k19}col{\k19}li{\k19}sion {\k53}course 
+Dialogue: 1,0:01:32.80,0:01:35.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k19}am {\k24}a {\k14}sa{\k19}tel{\k82}lite 
+Dialogue: 1,0:01:34.65,0:01:36.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k19}out {\k19}of {\k24}con{\k29}trol 
+Dialogue: 1,0:01:35.86,0:01:38.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I’m {\k19}a {\k19}sex {\k19}ma{\k24}chine 
+Dialogue: 1,0:01:37.13,0:01:39.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Rea{\k19}dy {\k19}to {\k19}re{\k92}load 
+Dialogue: 1,0:01:38.92,0:01:41.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Like {\k24}an {\k14}a{\k24}tom {\k43}bomb 
+Dialogue: 1,0:01:40.38,0:01:41.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}A{\k14}bout {\k14}to 
+Dialogue: 1,0:01:40.96,0:01:45.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Oh{\k53}~{\k58}~{\k58}~{\k19}~ {\k38}ex{\k111}plode 
+Dialogue: 1,0:01:44.99,0:01:47.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}I’m {\k34}bur{\k34}ning 
+Dialogue: 1,0:01:46.35,0:01:49.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Through {\k14}the {\k82}sky {\k53}yeah 
+Dialogue: 1,0:01:48.35,0:01:50.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Two {\k14}hun{\k19}dred {\k19}de{\k29}grees 
+Dialogue: 1,0:01:49.51,0:01:51.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}That’s {\k19}why {\k19}they {\k14}call {\k14}me 
+Dialogue: 1,0:01:50.48,0:01:53.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Mis{\k24}ter {\k24}Fah{\k29}ren{\k43}hei{\k102}~t 
+Dialogue: 1,0:01:52.96,0:01:54.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k9}tra{\k9}vel{\k19}ling {\k19}at {\k9}the 
+Dialogue: 1,0:01:53.93,0:01:56.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Speed {\k38}of {\k72}light 
+Dialogue: 1,0:01:55.29,0:01:57.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k19}wan{\k19}na {\k19}make {\k14}a 
+Dialogue: 1,0:01:56.26,0:01:57.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Su{\k14}per{\k14}so{\k14}nic 
+Dialogue: 1,0:01:56.94,0:01:59.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Wo{\k19}man {\k19}of {\k121}you 
+Dialogue: 1,0:02:00.59,0:02:02.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Don’t {\k19}stop {\k29}me 
+Dialogue: 1,0:02:01.36,0:02:03.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Don’t {\k19}stop {\k29}me 
+Dialogue: 1,0:02:02.14,0:02:03.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Don’t {\k19}stop {\k14}me 
+Dialogue: 1,0:02:02.77,0:02:04.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Hey, {\k29}hey, {\k24}hey 
+Dialogue: 1,0:02:03.70,0:02:05.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Don’t {\k14}stop {\k24}me 
+Dialogue: 1,0:02:04.38,0:02:06.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Don’t {\k19}stop {\k29}me 
+Dialogue: 1,0:02:05.15,0:02:07.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ooh, {\k38}ooh, {\k72}ooh 
+Dialogue: 1,0:02:06.71,0:02:08.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Don’t {\k19}stop {\k29}me 
+Dialogue: 1,0:02:07.48,0:02:08.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Don’t {\k19}stop {\k9}me 
+Dialogue: 1,0:02:08.07,0:02:10.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Have {\k19}a {\k38}good {\k38}time, {\k38}good {\k9}time 
+Dialogue: 1,0:02:09.77,0:02:11.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Don’t {\k19}stop {\k19}me 
+Dialogue: 1,0:02:10.45,0:02:12.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Don’t {\k19}stop {\k24}me 
+Dialogue: 1,0:02:11.18,0:02:15.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Ah{\k14}~{\k9}~{\k9}~{\k9}~{\k9}~{\k9}~{\k9}~{\k9}~{\k9}~{\k19}~{\k14}~{\k150}~ 
+Dialogue: 1,0:02:15.55,0:02:19.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Al{\k228}right 
+Dialogue: 1,0:02:28.57,0:02:30.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k102}Oh 
+Dialogue: 1,0:02:29.68,0:02:33.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bur{\k19}ning {\k43}through {\k34}the {\k77}sky {\k63}yeah 
+Dialogue: 1,0:02:32.55,0:02:34.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Two {\k19}hun{\k19}dred {\k19}de{\k29}grees 
+Dialogue: 1,0:02:33.72,0:02:35.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}That’s {\k19}why {\k19}they {\k19}call {\k9}me 
+Dialogue: 1,0:02:34.69,0:02:37.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Mis{\k19}ter {\k19}Fah{\k34}ren{\k38}hei{\k82}~t 
+Dialogue: 1,0:02:36.92,0:02:38.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Hey {\k9}tra{\k9}vel{\k19}ling {\k19}at {\k9}the 
+Dialogue: 1,0:02:38.09,0:02:40.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Speed {\k43}of {\k72}light 
+Dialogue: 1,0:02:39.50,0:02:41.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}wan{\k14}na {\k19}make {\k9}a 
+Dialogue: 1,0:02:40.42,0:02:42.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Su{\k19}per{\k19}so{\k9}nic 
+Dialogue: 1,0:02:41.20,0:02:44.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Man {\k19}out{\k19}ta {\k19}you{\k38}~ {\k77}hey 
+Dialogue: 1,0:02:43.48,0:02:46.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Don’t {\k38}stop {\k38}me {\k68}now 
+Dialogue: 1,0:02:45.57,0:02:48.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k14}ha{\k19}ving {\k19}such {\k19}a {\k38}good {\k87}time 
+Dialogue: 1,0:02:47.85,0:02:50.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k19}ha{\k19}vin’ {\k19}a {\k82}ball 
+Dialogue: 1,0:02:49.55,0:02:52.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Don’t {\k38}stop {\k38}me {\k34}now {\k38}if {\k14}you 
+Dialogue: 1,0:02:51.88,0:02:54.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Wan{\k19}na {\k14}have {\k24}a {\k38}good {\k87}time 
+Dialogue: 1,0:02:53.97,0:02:56.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Just {\k19}give {\k19}me {\k19}a {\k53}ca{\k29}~ll 
+Dialogue: 1,0:02:55.62,0:02:58.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Don’t {\k38}stop {\k19}me {\k19}’cause {\k9}I’m 
+Dialogue: 1,0:02:57.18,0:02:59.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ha{\k19}vin’ {\k19}a {\k38}good {\k38}time 
+Dialogue: 1,0:02:58.63,0:03:01.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Don’t {\k34}stop {\k24}me {\k19}yes {\k9}I’m 
+Dialogue: 1,0:03:00.24,0:03:02.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ha{\k19}ving {\k24}a {\k34}good {\k34}time 
+Dialogue: 1,0:03:01.55,0:03:04.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k38}don’t {\k19}wan{\k14}na {\k19}stop {\k43}at 
+Dialogue: 1,0:03:03.15,0:03:08.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}A{\k9}~{\k422}~ll 
+Dialogue: 1,0:03:07.67,0:03:11.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}La {\k29}da {\k34}da {\k34}da {\k19}da{\k126}~ 
+Dialogue: 1,0:03:10.54,0:03:14.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Da {\k24}da {\k9}da{\k9}~ {\k38}da {\k136}ha 
+Dialogue: 1,0:03:13.21,0:03:19.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Ha{\k29}~ {\k14}da {\k87}da{\k63}~{\k58}~{\k194}~ 
+Dialogue: 1,0:03:18.16,0:03:21.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Ha {\k14}da {\k208}da 

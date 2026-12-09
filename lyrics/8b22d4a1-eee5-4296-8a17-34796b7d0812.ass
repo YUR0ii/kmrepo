@@ -1,0 +1,272 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:20.00,0:01:22.18,Default,,0,0,0,karaoke,{\k27}They {\k27}come {\k27}from {\k27}eve{\k13}ry {\k27}state {\k13}to {\k41}find 
+Comment: 1,0:01:22.22,0:01:24.40,Default,,0,0,0,karaoke,{\k27}Some {\k27}dreams {\k27}were {\k27}meant {\k13}to {\k27}be {\k13}de{\k41}clined 
+Comment: 1,0:01:24.44,0:01:26.62,Default,,0,0,0,karaoke,{\k20}Tell {\k13}the {\k20}man {\k27}what {\k27}did {\k13}you {\k27}have {\k13}in {\k41}mind 
+Comment: 1,0:01:26.66,0:01:28.85,Default,,0,0,0,karaoke,{\k27}What {\k27}have {\k27}you {\k27}come {\k27}to {\k69}do 
+Comment: 1,0:01:28.88,0:01:31.14,Default,,0,0,0,karaoke,{\k27}No {\k34}tur{\k20}ning {\k27}wa{\k20}ter {\k27}in{\k13}to {\k41}wine 
+Comment: 1,0:01:31.18,0:01:33.36,Default,,0,0,0,karaoke,{\k27}No {\k27}lear{\k27}ning {\k27}while {\k13}you’re {\k27}in {\k13}the {\k41}line 
+Comment: 1,0:01:33.40,0:01:35.58,Default,,0,0,0,karaoke,{\k27}I’ll {\k27}take {\k27}you {\k27}to {\k13}the {\k27}bro{\k13}ken {\k41}sign 
+Comment: 1,0:01:35.62,0:01:37.80,Default,,0,0,0,karaoke,{\k27}You {\k27}see {\k27}these {\k27}lights {\k27}are {\k69}blue 
+Comment: 1,0:01:37.91,0:01:38.57,Default,,0,0,0,karaoke,{\k13}Come {\k13}and {\k13}get {\k13}it 
+Comment: 1,0:01:38.61,0:01:40.10,Default,,0,0,0,karaoke,{\k27}Lost {\k13}it {\k13}at {\k13}the {\k13}ci{\k13}ty {\k13}li{\k27}mit 
+Comment: 1,0:01:40.13,0:01:40.58,Default,,0,0,0,karaoke,{\k13}Say {\k13}good{\k6}bye 
+Comment: 1,0:01:40.55,0:01:42.32,Default,,0,0,0,karaoke,{\k27}’Cause {\k27}they {\k13}will {\k13}find {\k13}a {\k13}way {\k13}to {\k13}trim {\k27}it 
+Comment: 1,0:01:42.36,0:01:43.08,Default,,0,0,0,karaoke,{\k13}Eve{\k13}ry{\k13}bo{\k20}dy 
+Comment: 1,0:01:43.05,0:01:44.33,Default,,0,0,0,karaoke,{\k20}Loo{\k20}kin’ {\k13}for {\k13}a {\k13}sil{\k13}ly {\k13}gim{\k6}mick 
+Comment: 1,0:01:44.30,0:01:45.16,Default,,0,0,0,karaoke,{\k13}Got{\k13}ta {\k13}get {\k13}a{\k20}way 
+Comment: 1,0:01:45.13,0:01:46.69,Default,,0,0,0,karaoke,{\k27}Can’t {\k13}take {\k13}it {\k13}for {\k13}a{\k13}no{\k13}ther {\k13}mi{\k20}nute 
+Comment: 1,0:01:46.73,0:01:48.91,Default,,0,0,0,karaoke,{\k27}This {\k27}town {\k27}is {\k27}made {\k13}of {\k27}ma{\k13}ny {\k41}things 
+Comment: 1,0:01:48.95,0:01:51.14,Default,,0,0,0,karaoke,{\k27}Just {\k27}look {\k27}at {\k27}what {\k13}the {\k27}cur{\k13}rent {\k41}brings 
+Comment: 1,0:01:51.18,0:01:53.36,Default,,0,0,0,karaoke,{\k27}So {\k27}high {\k27}it’s {\k27}on{\k13}ly {\k27}pro{\k13}mi{\k41}sing 
+Comment: 1,0:01:53.40,0:01:55.79,Default,,0,0,0,karaoke,{\k27}This {\k27}place {\k27}was {\k27}made {\k27}on {\k90}you 
+Comment: 1,0:01:55.90,0:02:00.23,Default,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}ba{\k111}by {\k27}what’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Comment: 1,0:02:00.34,0:02:01.76,Default,,0,0,0,karaoke,{\k27}Where {\k27}you {\k55}come {\k20}from 
+Comment: 1,0:02:01.73,0:02:04.68,Default,,0,0,0,karaoke,{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Comment: 1,0:02:04.79,0:02:08.91,Default,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}lo{\k111}ver {\k27}are {\k27}you {\k55}lone{\k69}ly 
+Comment: 1,0:02:08.95,0:02:10.93,Default,,0,0,0,karaoke,{\k27}The {\k27}thing {\k27}we {\k55}need {\k48}is 
+Comment: 1,0:02:10.90,0:02:13.57,Default,,0,0,0,karaoke,{\k27}Ne{\k27}ver {\k27}all {\k27}that {\k27}hard {\k27}to {\k27}find {\k62}oh 
+Comment: 1,0:02:13.68,0:02:15.79,Default,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}ba{\k90}by 
+Comment: 1,0:02:13.68,0:02:15.79,Default2,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}ba{\k27}by{\k62}~ 
+Comment: 1,0:02:15.90,0:02:17.80,Default,,0,0,0,karaoke,{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k69}ry 
+Comment: 1,0:02:15.90,0:02:17.80,Default2,,0,0,0,karaoke,{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k69}ry 
+Comment: 1,0:02:17.84,0:02:19.61,Default,,0,0,0,karaoke,{\k27}Where {\k27}do {\k27}you {\k55}come {\k27}from 
+Comment: 1,0:02:17.84,0:02:19.61,Default2,,0,0,0,karaoke,{\k27}Where {\k27}do {\k27}you {\k55}come {\k27}from 
+Comment: 1,0:02:19.58,0:02:22.53,Default,,0,0,0,karaoke,{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Comment: 1,0:02:19.58,0:02:22.53,Default2,,0,0,0,karaoke,{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Comment: 1,0:02:22.63,0:02:24.75,Default,,0,0,0,karaoke,{\k27}You’re {\k27}so {\k55}love{\k90}ly 
+Comment: 1,0:02:22.63,0:02:24.75,Default2,,0,0,0,karaoke,{\k27}You’re {\k27}so {\k55}love{\k27}ly{\k62}~ 
+Comment: 1,0:02:24.86,0:02:26.76,Default,,0,0,0,karaoke,{\k27}Are {\k27}you {\k55}lone{\k69}ly 
+Comment: 1,0:02:24.86,0:02:26.97,Default2,,0,0,0,karaoke,{\k27}Are {\k27}you {\k55}lone{\k90}ly 
+Comment: 1,0:02:26.80,0:02:28.78,Default,,0,0,0,karaoke,{\k27}Or {\k27}gi{\k27}ving {\k55}up {\k27}on {\k20}the 
+Comment: 1,0:02:27.08,0:02:28.50,Default2,,0,0,0,karaoke,{\k27}Gi{\k27}ving {\k55}up {\k20}on 
+Comment: 1,0:02:28.47,0:02:33.85,Default2,,0,0,0,karaoke,{\k236}The{\k20}~{\k27}~{\k243}~ 
+Comment: 1,0:02:28.75,0:02:32.60,Default,,0,0,0,karaoke,{\k27}In{\k20}no{\k27}cence {\k27}you {\k27}left {\k27}be{\k215}hind 
+Comment: 1,0:02:42.22,0:02:44.47,Default,,0,0,0,karaoke,{\k27}Some {\k34}claim {\k27}to {\k27}have {\k13}the {\k27}for{\k13}ti{\k41}tude 
+Comment: 1,0:02:44.51,0:02:46.69,Default,,0,0,0,karaoke,{\k27}Too {\k27}shrewd {\k27}to {\k27}blow {\k13}the {\k27}in{\k13}ter{\k41}lude 
+Comment: 1,0:02:46.73,0:02:48.98,Default,,0,0,0,karaoke,{\k27}Sus{\k27}tai{\k27}ning {\k27}pain {\k20}to {\k27}set {\k13}a {\k41}mood 
+Comment: 1,0:02:49.02,0:02:51.14,Default,,0,0,0,karaoke,{\k27}Step {\k27}out {\k27}to {\k27}be {\k27}re{\k62}newed 
+Comment: 1,0:02:51.18,0:02:53.36,Default,,0,0,0,karaoke,{\k27}I’ll {\k27}move {\k27}you {\k27}like {\k13}a {\k27}ba{\k13}ri{\k41}tone 
+Comment: 1,0:02:53.40,0:02:55.65,Default,,0,0,0,karaoke,{\k13}Jun{\k13}gle {\k34}Bro{\k27}thers {\k27}on {\k13}the {\k27}mi{\k13}cro{\k41}phone 
+Comment: 1,0:02:55.69,0:02:57.87,Default,,0,0,0,karaoke,{\k13}Get{\k13}ting {\k27}o{\k27}ver {\k27}with {\k13}an {\k27}un{\k13}der{\k41}tone 
+Comment: 1,0:02:57.91,0:02:59.82,Default,,0,0,0,karaoke,{\k27}It’s {\k27}time {\k27}to {\k27}turn {\k27}to {\k41}stone 
+Comment: 1,0:02:59.86,0:03:00.72,Default,,0,0,0,karaoke,{\k13}Chit{\k13}ty {\k13}chit{\k13}ty {\k13}ba{\k6}by 
+Comment: 1,0:03:00.69,0:03:02.11,Default,,0,0,0,karaoke,{\k13}When {\k13}your {\k13}nose {\k13}is {\k13}in {\k13}the {\k13}nit{\k13}ty {\k13}grit{\k6}ty 
+Comment: 1,0:03:02.08,0:03:03.08,Default,,0,0,0,karaoke,{\k13}Life {\k13}could {\k13}be {\k13}a {\k13}lit{\k13}tle {\k6}sweet 
+Comment: 1,0:03:03.05,0:03:04.05,Default,,0,0,0,karaoke,{\k13}But {\k13}life {\k13}could {\k13}be {\k13}a {\k13}lit{\k6}tle … 
+Comment: 1,0:03:04.02,0:03:04.54,Default,,0,0,0,karaoke,{\k13}Kit{\k27}ty 
+Comment: 1,0:03:04.58,0:03:05.30,Default,,0,0,0,karaoke,{\k13}What {\k13}a {\k13}pi{\k20}ty 
+Comment: 1,0:03:05.27,0:03:06.55,Default,,0,0,0,karaoke,{\k27}Bos{\k13}ton {\k13}and {\k13}a {\k13}Kan{\k13}sas {\k13}ci{\k6}ty 
+Comment: 1,0:03:06.52,0:03:07.39,Default,,0,0,0,karaoke,{\k13}Loo{\k13}king {\k13}for {\k13}a {\k13}hun{\k6}dred 
+Comment: 1,0:03:07.36,0:03:08.98,Default,,0,0,0,karaoke,{\k13}But {\k13}you {\k13}on{\k13}ly {\k13}e{\k13}ver {\k13}found {\k13}a {\k13}fif{\k27}ty 
+Comment: 1,0:03:09.02,0:03:11.21,Default,,0,0,0,karaoke,{\k27}Three {\k27}fin{\k27}gers {\k27}in {\k13}the {\k27}ho{\k13}ney{\k41}comb 
+Comment: 1,0:03:11.25,0:03:13.43,Default,,0,0,0,karaoke,{\k27}You {\k27}ring {\k27}just {\k27}like {\k13}a {\k27}xy{\k13}lo{\k41}phone 
+Comment: 1,0:03:13.47,0:03:15.65,Default,,0,0,0,karaoke,{\k27}De{\k27}vo{\k27}ted {\k27}to {\k13}the {\k27}chro{\k13}mo{\k41}some 
+Comment: 1,0:03:15.69,0:03:18.08,Default,,0,0,0,karaoke,{\k27}The {\k27}day {\k27}that {\k27}you {\k27}left {\k90}home 
+Comment: 1,0:03:18.19,0:03:22.53,Default,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}ba{\k111}by {\k27}what’s {\k27}your {\k34}sto{\k20}~{\k90}ry 
+Comment: 1,0:03:18.19,0:03:20.30,Default2,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}ba{\k27}by{\k62}~ 
+Comment: 1,0:03:20.41,0:03:22.53,Default2,,0,0,0,karaoke,{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Comment: 1,0:03:22.63,0:03:24.05,Default,,0,0,0,karaoke,{\k27}Where {\k27}you {\k55}come {\k20}from 
+Comment: 1,0:03:22.63,0:03:24.05,Default2,,0,0,0,karaoke,{\k27}Where {\k27}you {\k55}come {\k20}from 
+Comment: 1,0:03:24.02,0:03:26.97,Default,,0,0,0,karaoke,{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Comment: 1,0:03:24.02,0:03:26.97,Default2,,0,0,0,karaoke,{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Comment: 1,0:03:27.08,0:03:29.19,Default,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}lo{\k90}ver 
+Comment: 1,0:03:27.08,0:03:29.19,Default2,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}lo{\k27}ve{\k62}~r 
+Comment: 1,0:03:29.30,0:03:31.21,Default,,0,0,0,karaoke,{\k27}Are {\k27}you {\k55}lone{\k69}ly 
+Comment: 1,0:03:29.30,0:03:31.21,Default2,,0,0,0,karaoke,{\k27}Are {\k27}you {\k55}lone{\k69}ly 
+Comment: 1,0:03:31.25,0:03:33.22,Default,,0,0,0,karaoke,{\k27}The {\k27}thing {\k27}we {\k55}need {\k48}is 
+Comment: 1,0:03:31.25,0:03:33.22,Default2,,0,0,0,karaoke,{\k27}The {\k27}thing {\k27}we {\k55}need {\k48}is 
+Comment: 1,0:03:33.19,0:03:35.86,Default,,0,0,0,karaoke,{\k27}Ne{\k27}ver {\k27}all {\k27}that {\k27}hard {\k27}to {\k27}find {\k62}oh 
+Comment: 1,0:03:33.19,0:03:35.86,Default2,,0,0,0,karaoke,{\k27}Ne{\k27}ver {\k27}all {\k27}that {\k27}hard {\k27}to {\k27}find {\k62}oh 
+Comment: 1,0:03:35.97,0:03:38.08,Default,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}ba{\k90}by 
+Comment: 1,0:03:35.97,0:03:38.08,Default2,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}ba{\k27}by{\k62}~ 
+Comment: 1,0:03:38.19,0:03:40.30,Default,,0,0,0,karaoke,{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Comment: 1,0:03:38.19,0:03:40.30,Default2,,0,0,0,karaoke,{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Comment: 1,0:03:40.41,0:03:41.83,Default,,0,0,0,karaoke,{\k27}Where {\k27}you {\k55}come {\k20}from 
+Comment: 1,0:03:40.41,0:03:41.83,Default2,,0,0,0,karaoke,{\k27}Where {\k27}you {\k55}come {\k20}from 
+Comment: 1,0:03:41.80,0:03:44.68,Default,,0,0,0,karaoke,{\k20}And {\k27}where {\k27}you {\k27}gon{\k27}na {\k34}go {\k27}this {\k27}time {\k55}oh 
+Comment: 1,0:03:41.80,0:03:44.68,Default2,,0,0,0,karaoke,{\k27}And {\k27}where {\k27}you {\k27}gon{\k27}na {\k27}go {\k27}this {\k27}time {\k55}oh 
+Comment: 1,0:03:44.79,0:03:46.83,Default,,0,0,0,karaoke,{\k27}You’re {\k27}so {\k48}love{\k90}ly 
+Comment: 1,0:03:44.79,0:03:46.90,Default2,,0,0,0,karaoke,{\k27}You’re {\k27}so {\k55}love{\k27}ly{\k62}~ 
+Comment: 1,0:03:46.94,0:03:48.91,Default,,0,0,0,karaoke,{\k27}Are {\k27}you {\k62}lone{\k69}ly 
+Comment: 1,0:03:47.01,0:03:49.12,Default2,,0,0,0,karaoke,{\k27}Are {\k27}you {\k55}lone{\k90}ly 
+Comment: 1,0:03:48.95,0:03:50.93,Default,,0,0,0,karaoke,{\k27}Or {\k27}gi{\k27}ving {\k48}up {\k34}on {\k20}the 
+Comment: 1,0:03:49.23,0:03:50.65,Default2,,0,0,0,karaoke,{\k27}Gi{\k27}ving {\k55}up {\k20}on 
+Comment: 1,0:03:50.62,0:03:55.03,Default2,,0,0,0,karaoke,{\k430}The … 
+Comment: 1,0:03:50.90,0:03:55.72,Default,,0,0,0,karaoke,{\k27}In{\k27}no{\k27}cence {\k41}you {\k48}left {\k27}be{\k270}hind 
+Comment: 1,0:04:13.47,0:04:15.58,Default,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}ba{\k90}by 
+Comment: 1,0:04:13.47,0:04:15.58,Default2,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}ba{\k27}by{\k62}~ 
+Comment: 1,0:04:15.69,0:04:17.80,Default,,0,0,0,karaoke,{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Comment: 1,0:04:15.69,0:04:17.80,Default2,,0,0,0,karaoke,{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Comment: 1,0:04:17.91,0:04:19.33,Default,,0,0,0,karaoke,{\k27}Where {\k27}you {\k55}come {\k20}from 
+Comment: 1,0:04:17.91,0:04:19.33,Default2,,0,0,0,karaoke,{\k27}Where {\k27}you {\k55}come {\k20}from 
+Comment: 1,0:04:19.30,0:04:22.25,Default,,0,0,0,karaoke,{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Comment: 1,0:04:19.30,0:04:22.25,Default2,,0,0,0,karaoke,{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Comment: 1,0:04:22.36,0:04:24.47,Default,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}lo{\k90}ver 
+Comment: 1,0:04:22.36,0:04:24.47,Default2,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}lo{\k27}ve{\k62}~r 
+Comment: 1,0:04:24.58,0:04:26.48,Default,,0,0,0,karaoke,{\k27}Are {\k27}you {\k55}lone{\k69}ly 
+Comment: 1,0:04:24.58,0:04:26.48,Default2,,0,0,0,karaoke,{\k27}Are {\k27}you {\k55}lone{\k69}ly 
+Comment: 1,0:04:26.52,0:04:28.50,Default,,0,0,0,karaoke,{\k27}The {\k27}thing {\k27}we {\k55}need {\k48}is 
+Comment: 1,0:04:26.52,0:04:28.50,Default2,,0,0,0,karaoke,{\k27}The {\k27}thing {\k27}we {\k55}need {\k48}is 
+Comment: 1,0:04:28.47,0:04:31.14,Default,,0,0,0,karaoke,{\k20}Ne{\k34}ver {\k27}all {\k27}that {\k27}hard {\k27}to {\k27}find {\k62}oh 
+Comment: 1,0:04:28.47,0:04:31.14,Default2,,0,0,0,karaoke,{\k27}Ne{\k27}ver {\k27}all {\k27}that {\k27}hard {\k27}to {\k27}find {\k62}oh 
+Comment: 1,0:04:31.25,0:04:33.36,Default,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}ba{\k90}by 
+Comment: 1,0:04:31.25,0:04:33.36,Default2,,0,0,0,karaoke,{\k27}Tell {\k27}me {\k55}ba{\k27}by{\k62}~ 
+Comment: 1,0:04:33.47,0:04:35.58,Default,,0,0,0,karaoke,{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Comment: 1,0:04:33.47,0:04:35.58,Default2,,0,0,0,karaoke,{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Comment: 1,0:04:35.69,0:04:37.11,Default,,0,0,0,karaoke,{\k27}Where {\k27}you {\k55}come {\k20}from 
+Comment: 1,0:04:35.69,0:04:37.11,Default2,,0,0,0,karaoke,{\k27}Where {\k27}you {\k55}come {\k20}from 
+Comment: 1,0:04:37.08,0:04:40.03,Default,,0,0,0,karaoke,{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Comment: 1,0:04:37.08,0:04:39.96,Default2,,0,0,0,karaoke,{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k55}oh 
+Comment: 1,0:04:40.06,0:04:42.18,Default2,,0,0,0,karaoke,{\k27}You’re {\k27}so {\k55}love{\k27}ly{\k62}~ 
+Comment: 1,0:04:40.13,0:04:42.25,Default,,0,0,0,karaoke,{\k27}You’re {\k27}so {\k55}love{\k90}ly 
+Comment: 1,0:04:42.29,0:04:44.40,Default2,,0,0,0,karaoke,{\k27}Are {\k27}you {\k55}lone{\k90}ly 
+Comment: 1,0:04:42.36,0:04:44.19,Default,,0,0,0,karaoke,{\k27}Are {\k27}you {\k55}lone{\k62}ly 
+Comment: 1,0:04:44.23,0:04:46.21,Default,,0,0,0,karaoke,{\k27}Or {\k27}gi{\k27}ving {\k55}up {\k27}on {\k20}the 
+Comment: 1,0:04:44.51,0:04:45.93,Default2,,0,0,0,karaoke,{\k27}Gi{\k27}ving {\k55}up {\k20}on 
+Comment: 1,0:04:45.90,0:04:50.10,Default2,,0,0,0,karaoke,{\k236}The{\k27}~{\k27}~{\k118}~ 
+Comment: 1,0:04:46.18,0:04:50.23,Default,,0,0,0,karaoke,{\k27}In{\k27}no{\k41}cence {\k41}you {\k34}left {\k222}be… 
+Comment: 1,0:04:50.69,0:04:52.46,Default,,0,0,0,karaoke,{\k27}…Hi{\k27}~{\k111}~nd 
+Comment: 1,0:04:50.69,0:04:52.46,Default2,,0,0,0,karaoke,{\k166}…Hind 
+Dialogue: 1,0:01:19.10,0:01:22.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}They {\k27}come {\k27}from {\k27}eve{\k13}ry {\k27}state {\k13}to {\k41}find 
+Dialogue: 1,0:01:21.32,0:01:24.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Some {\k27}dreams {\k27}were {\k27}meant {\k13}to {\k27}be {\k13}de{\k41}clined 
+Dialogue: 1,0:01:23.54,0:01:26.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Tell {\k13}the {\k20}man {\k27}what {\k27}did {\k13}you {\k27}have {\k13}in {\k41}mind 
+Dialogue: 1,0:01:25.76,0:01:28.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What {\k27}have {\k27}you {\k27}come {\k27}to {\k69}do 
+Dialogue: 1,0:01:27.98,0:01:31.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}No {\k34}tur{\k20}ning {\k27}wa{\k20}ter {\k27}in{\k13}to {\k41}wine 
+Dialogue: 1,0:01:30.28,0:01:33.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}No {\k27}lear{\k27}ning {\k27}while {\k13}you’re {\k27}in {\k13}the {\k41}line 
+Dialogue: 1,0:01:32.50,0:01:35.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I’ll {\k27}take {\k27}you {\k27}to {\k13}the {\k27}bro{\k13}ken {\k41}sign 
+Dialogue: 1,0:01:34.72,0:01:37.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You {\k27}see {\k27}these {\k27}lights {\k27}are {\k69}blue 
+Dialogue: 1,0:01:37.01,0:01:38.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Come {\k13}and {\k13}get {\k13}it 
+Dialogue: 1,0:01:37.71,0:01:40.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Lost {\k13}it {\k13}at {\k13}the {\k13}ci{\k13}ty {\k13}li{\k27}mit 
+Dialogue: 1,0:01:39.23,0:01:40.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Say {\k13}good{\k6}bye 
+Dialogue: 1,0:01:39.65,0:01:42.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}’Cause {\k27}they {\k13}will {\k13}find {\k13}a {\k13}way {\k13}to {\k13}trim {\k27}it 
+Dialogue: 1,0:01:41.46,0:01:43.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Eve{\k13}ry{\k13}bo{\k20}dy 
+Dialogue: 1,0:01:42.15,0:01:44.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Loo{\k20}kin’ {\k13}for {\k13}a {\k13}sil{\k13}ly {\k13}gim{\k6}mick 
+Dialogue: 1,0:01:43.40,0:01:45.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Got{\k13}ta {\k13}get {\k13}a{\k20}way 
+Dialogue: 1,0:01:44.23,0:01:46.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Can’t {\k13}take {\k13}it {\k13}for {\k13}a{\k13}no{\k13}ther {\k13}mi{\k20}nute 
+Dialogue: 1,0:01:45.83,0:01:48.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}This {\k27}town {\k27}is {\k27}made {\k13}of {\k27}ma{\k13}ny {\k41}things 
+Dialogue: 1,0:01:48.05,0:01:51.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Just {\k27}look {\k27}at {\k27}what {\k13}the {\k27}cur{\k13}rent {\k41}brings 
+Dialogue: 1,0:01:50.28,0:01:53.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}So {\k27}high {\k27}it’s {\k27}on{\k13}ly {\k27}pro{\k13}mi{\k41}sing 
+Dialogue: 1,0:01:52.50,0:01:55.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}This {\k27}place {\k27}was {\k27}made {\k27}on {\k90}you 
+Dialogue: 1,0:01:55.00,0:02:00.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}ba{\k111}by {\k27}what’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Dialogue: 1,0:01:59.44,0:02:01.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}you {\k55}come {\k20}from 
+Dialogue: 1,0:02:00.83,0:02:04.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Dialogue: 1,0:02:03.89,0:02:08.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}lo{\k111}ver {\k27}are {\k27}you {\k55}lone{\k69}ly 
+Dialogue: 1,0:02:08.05,0:02:10.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k27}thing {\k27}we {\k55}need {\k48}is 
+Dialogue: 1,0:02:10.00,0:02:13.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ne{\k27}ver {\k27}all {\k27}that {\k27}hard {\k27}to {\k27}find {\k62}oh 
+Dialogue: 1,0:02:12.78,0:02:15.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}ba{\k90}by 
+Dialogue: 1,0:02:12.78,0:02:15.79,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}ba{\k27}by{\k62}~ 
+Dialogue: 1,0:02:15.00,0:02:17.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k69}ry 
+Dialogue: 1,0:02:15.00,0:02:17.80,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k69}ry 
+Dialogue: 1,0:02:16.94,0:02:19.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}do {\k27}you {\k55}come {\k27}from 
+Dialogue: 1,0:02:16.94,0:02:19.61,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}do {\k27}you {\k55}come {\k27}from 
+Dialogue: 1,0:02:18.68,0:02:22.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Dialogue: 1,0:02:18.68,0:02:22.53,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Dialogue: 1,0:02:21.73,0:02:24.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You’re {\k27}so {\k55}love{\k90}ly 
+Dialogue: 1,0:02:21.73,0:02:24.75,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You’re {\k27}so {\k55}love{\k27}ly{\k62}~ 
+Dialogue: 1,0:02:23.96,0:02:26.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k27}you {\k55}lone{\k69}ly 
+Dialogue: 1,0:02:23.96,0:02:26.97,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k27}you {\k55}lone{\k90}ly 
+Dialogue: 1,0:02:25.90,0:02:28.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Or {\k27}gi{\k27}ving {\k55}up {\k27}on {\k20}the 
+Dialogue: 1,0:02:26.18,0:02:28.50,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Gi{\k27}ving {\k55}up {\k20}on 
+Dialogue: 1,0:02:27.57,0:02:33.85,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k236}The{\k20}~{\k27}~{\k243}~ 
+Dialogue: 1,0:02:27.85,0:02:32.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}In{\k20}no{\k27}cence {\k27}you {\k27}left {\k27}be{\k215}hind 
+Dialogue: 1,0:02:41.32,0:02:44.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Some {\k34}claim {\k27}to {\k27}have {\k13}the {\k27}for{\k13}ti{\k41}tude 
+Dialogue: 1,0:02:43.61,0:02:46.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Too {\k27}shrewd {\k27}to {\k27}blow {\k13}the {\k27}in{\k13}ter{\k41}lude 
+Dialogue: 1,0:02:45.83,0:02:48.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Sus{\k27}tai{\k27}ning {\k27}pain {\k20}to {\k27}set {\k13}a {\k41}mood 
+Dialogue: 1,0:02:48.12,0:02:51.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Step {\k27}out {\k27}to {\k27}be {\k27}re{\k62}newed 
+Dialogue: 1,0:02:50.28,0:02:53.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I’ll {\k27}move {\k27}you {\k27}like {\k13}a {\k27}ba{\k13}ri{\k41}tone 
+Dialogue: 1,0:02:52.50,0:02:55.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Jun{\k13}gle {\k34}Bro{\k27}thers {\k27}on {\k13}the {\k27}mi{\k13}cro{\k41}phone 
+Dialogue: 1,0:02:54.79,0:02:57.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Get{\k13}ting {\k27}o{\k27}ver {\k27}with {\k13}an {\k27}un{\k13}der{\k41}tone 
+Dialogue: 1,0:02:57.01,0:02:59.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}It’s {\k27}time {\k27}to {\k27}turn {\k27}to {\k41}stone 
+Dialogue: 1,0:02:58.96,0:03:00.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Chit{\k13}ty {\k13}chit{\k13}ty {\k13}ba{\k6}by 
+Dialogue: 1,0:02:59.79,0:03:02.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}When {\k13}your {\k13}nose {\k13}is {\k13}in {\k13}the {\k13}nit{\k13}ty {\k13}grit{\k6}ty 
+Dialogue: 1,0:03:01.18,0:03:03.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Life {\k13}could {\k13}be {\k13}a {\k13}lit{\k13}tle {\k6}sweet 
+Dialogue: 1,0:03:02.15,0:03:04.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}But {\k13}life {\k13}could {\k13}be {\k13}a {\k13}lit{\k6}tle … 
+Dialogue: 1,0:03:03.12,0:03:04.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Kit{\k27}ty 
+Dialogue: 1,0:03:03.68,0:03:05.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}What {\k13}a {\k13}pi{\k20}ty 
+Dialogue: 1,0:03:04.37,0:03:06.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Bos{\k13}ton {\k13}and {\k13}a {\k13}Kan{\k13}sas {\k13}ci{\k6}ty 
+Dialogue: 1,0:03:05.62,0:03:07.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Loo{\k13}king {\k13}for {\k13}a {\k13}hun{\k6}dred 
+Dialogue: 1,0:03:06.46,0:03:08.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}But {\k13}you {\k13}on{\k13}ly {\k13}e{\k13}ver {\k13}found {\k13}a {\k13}fif{\k27}ty 
+Dialogue: 1,0:03:08.12,0:03:11.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Three {\k27}fin{\k27}gers {\k27}in {\k13}the {\k27}ho{\k13}ney{\k41}comb 
+Dialogue: 1,0:03:10.35,0:03:13.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You {\k27}ring {\k27}just {\k27}like {\k13}a {\k27}xy{\k13}lo{\k41}phone 
+Dialogue: 1,0:03:12.57,0:03:15.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}De{\k27}vo{\k27}ted {\k27}to {\k13}the {\k27}chro{\k13}mo{\k41}some 
+Dialogue: 1,0:03:14.79,0:03:18.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k27}day {\k27}that {\k27}you {\k27}left {\k90}home 
+Dialogue: 1,0:03:17.29,0:03:22.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}ba{\k111}by {\k27}what’s {\k27}your {\k34}sto{\k20}~{\k90}ry 
+Dialogue: 1,0:03:17.29,0:03:20.30,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}ba{\k27}by{\k62}~ 
+Dialogue: 1,0:03:19.51,0:03:22.53,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Dialogue: 1,0:03:21.73,0:03:24.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}you {\k55}come {\k20}from 
+Dialogue: 1,0:03:21.73,0:03:24.05,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}you {\k55}come {\k20}from 
+Dialogue: 1,0:03:23.12,0:03:26.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Dialogue: 1,0:03:23.12,0:03:26.97,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Dialogue: 1,0:03:26.18,0:03:29.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}lo{\k90}ver 
+Dialogue: 1,0:03:26.18,0:03:29.19,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}lo{\k27}ve{\k62}~r 
+Dialogue: 1,0:03:28.40,0:03:31.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k27}you {\k55}lone{\k69}ly 
+Dialogue: 1,0:03:28.40,0:03:31.21,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k27}you {\k55}lone{\k69}ly 
+Dialogue: 1,0:03:30.35,0:03:33.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k27}thing {\k27}we {\k55}need {\k48}is 
+Dialogue: 1,0:03:30.35,0:03:33.22,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k27}thing {\k27}we {\k55}need {\k48}is 
+Dialogue: 1,0:03:32.29,0:03:35.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ne{\k27}ver {\k27}all {\k27}that {\k27}hard {\k27}to {\k27}find {\k62}oh 
+Dialogue: 1,0:03:32.29,0:03:35.86,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ne{\k27}ver {\k27}all {\k27}that {\k27}hard {\k27}to {\k27}find {\k62}oh 
+Dialogue: 1,0:03:35.07,0:03:38.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}ba{\k90}by 
+Dialogue: 1,0:03:35.07,0:03:38.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}ba{\k27}by{\k62}~ 
+Dialogue: 1,0:03:37.29,0:03:40.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Dialogue: 1,0:03:37.29,0:03:40.30,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Dialogue: 1,0:03:39.51,0:03:41.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}you {\k55}come {\k20}from 
+Dialogue: 1,0:03:39.51,0:03:41.83,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}you {\k55}come {\k20}from 
+Dialogue: 1,0:03:40.90,0:03:44.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k27}where {\k27}you {\k27}gon{\k27}na {\k34}go {\k27}this {\k27}time {\k55}oh 
+Dialogue: 1,0:03:40.90,0:03:44.68,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}where {\k27}you {\k27}gon{\k27}na {\k27}go {\k27}this {\k27}time {\k55}oh 
+Dialogue: 1,0:03:43.89,0:03:46.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You’re {\k27}so {\k48}love{\k90}ly 
+Dialogue: 1,0:03:43.89,0:03:46.90,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You’re {\k27}so {\k55}love{\k27}ly{\k62}~ 
+Dialogue: 1,0:03:46.04,0:03:48.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k27}you {\k62}lone{\k69}ly 
+Dialogue: 1,0:03:46.11,0:03:49.12,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k27}you {\k55}lone{\k90}ly 
+Dialogue: 1,0:03:48.05,0:03:50.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Or {\k27}gi{\k27}ving {\k48}up {\k34}on {\k20}the 
+Dialogue: 1,0:03:48.33,0:03:50.65,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Gi{\k27}ving {\k55}up {\k20}on 
+Dialogue: 1,0:03:49.72,0:03:55.03,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k430}The … 
+Dialogue: 1,0:03:50.00,0:03:55.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}In{\k27}no{\k27}cence {\k41}you {\k48}left {\k27}be{\k270}hind 
+Dialogue: 1,0:04:12.57,0:04:15.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}ba{\k90}by 
+Dialogue: 1,0:04:12.57,0:04:15.58,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}ba{\k27}by{\k62}~ 
+Dialogue: 1,0:04:14.79,0:04:17.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Dialogue: 1,0:04:14.79,0:04:17.80,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Dialogue: 1,0:04:17.01,0:04:19.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}you {\k55}come {\k20}from 
+Dialogue: 1,0:04:17.01,0:04:19.33,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}you {\k55}come {\k20}from 
+Dialogue: 1,0:04:18.40,0:04:22.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Dialogue: 1,0:04:18.40,0:04:22.25,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Dialogue: 1,0:04:21.46,0:04:24.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}lo{\k90}ver 
+Dialogue: 1,0:04:21.46,0:04:24.47,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}lo{\k27}ve{\k62}~r 
+Dialogue: 1,0:04:23.68,0:04:26.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k27}you {\k55}lone{\k69}ly 
+Dialogue: 1,0:04:23.68,0:04:26.48,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k27}you {\k55}lone{\k69}ly 
+Dialogue: 1,0:04:25.62,0:04:28.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k27}thing {\k27}we {\k55}need {\k48}is 
+Dialogue: 1,0:04:25.62,0:04:28.50,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k27}thing {\k27}we {\k55}need {\k48}is 
+Dialogue: 1,0:04:27.57,0:04:31.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ne{\k34}ver {\k27}all {\k27}that {\k27}hard {\k27}to {\k27}find {\k62}oh 
+Dialogue: 1,0:04:27.57,0:04:31.14,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ne{\k27}ver {\k27}all {\k27}that {\k27}hard {\k27}to {\k27}find {\k62}oh 
+Dialogue: 1,0:04:30.35,0:04:33.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}ba{\k90}by 
+Dialogue: 1,0:04:30.35,0:04:33.36,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me {\k55}ba{\k27}by{\k62}~ 
+Dialogue: 1,0:04:32.57,0:04:35.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Dialogue: 1,0:04:32.57,0:04:35.58,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What’s {\k27}your {\k27}sto{\k27}~{\k90}ry 
+Dialogue: 1,0:04:34.79,0:04:37.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}you {\k55}come {\k20}from 
+Dialogue: 1,0:04:34.79,0:04:37.11,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}you {\k55}come {\k20}from 
+Dialogue: 1,0:04:36.18,0:04:40.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k62}oh 
+Dialogue: 1,0:04:36.18,0:04:39.96,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}where {\k27}you {\k27}wan{\k27}na {\k27}go {\k27}this {\k27}time {\k55}oh 
+Dialogue: 1,0:04:39.16,0:04:42.18,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You’re {\k27}so {\k55}love{\k27}ly{\k62}~ 
+Dialogue: 1,0:04:39.23,0:04:42.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You’re {\k27}so {\k55}love{\k90}ly 
+Dialogue: 1,0:04:41.39,0:04:44.40,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k27}you {\k55}lone{\k90}ly 
+Dialogue: 1,0:04:41.46,0:04:44.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k27}you {\k55}lone{\k62}ly 
+Dialogue: 1,0:04:43.33,0:04:46.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Or {\k27}gi{\k27}ving {\k55}up {\k27}on {\k20}the 
+Dialogue: 1,0:04:43.61,0:04:45.93,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Gi{\k27}ving {\k55}up {\k20}on 
+Dialogue: 1,0:04:45.00,0:04:50.10,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k236}The{\k27}~{\k27}~{\k118}~ 
+Dialogue: 1,0:04:45.28,0:04:50.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}In{\k27}no{\k41}cence {\k41}you {\k34}left {\k222}be… 
+Dialogue: 1,0:04:49.79,0:04:52.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}…Hi{\k27}~{\k111}~nd 
+Dialogue: 1,0:04:49.79,0:04:52.46,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k166}…Hind 

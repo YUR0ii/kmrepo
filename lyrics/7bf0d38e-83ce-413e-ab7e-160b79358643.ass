@@ -1,0 +1,103 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:20.68,0:00:24.25,Default,,0,0,0,karaoke,{\k46}Leaves {\k15}are {\k30}fall{\k46}ing {\k30}all {\k15}a {\k162}round 
+Comment: 1,0:00:25.00,0:00:29.15,Default,,0,0,0,karaoke,{\k30}Ti{\k61}me {\k15}I {\k30}was {\k15}on {\k30}my {\k46}wa{\k173}y 
+Comment: 1,0:00:31.17,0:00:34.43,Default,,0,0,0,karaoke,{\k30}Thanks {\k15}to {\k61}you, {\k30}I’m {\k46}much {\k30}o{\k100}bliged 
+Comment: 1,0:00:35.49,0:00:38.71,Default,,0,0,0,karaoke,{\k30}For {\k15}such {\k46}a {\k15}ples{\k30}ant {\k30}st{\k142}ay 
+Comment: 1,0:00:40.74,0:00:44.15,Default,,0,0,0,karaoke,{\k15}But {\k46}now {\k30}it’s {\k30}time {\k30}for {\k46}me {\k15}to {\k46}g{\k69}o 
+Comment: 1,0:00:44.44,0:00:49.52,Default,,0,0,0,karaoke,{\k30}The {\k30}Aut{\k61}umn {\k15}mo{\k15}on {\k30}li{\k30}ghts {\k30}my {\k250}way 
+Comment: 1,0:00:50.46,0:00:52.22,Default,,0,0,0,karaoke,{\k15}For {\k15}now {\k15}I {\k30}smell {\k15}the {\k73}rain 
+Comment: 1,0:00:52.16,0:00:53.95,Default,,0,0,0,karaoke,{\k46}And {\k15}with {\k30}it {\k77}pain 
+Comment: 1,0:00:54.01,0:00:59.16,Default,,0,0,0,karaoke,{\k15}And {\k30}it’s {\k30}head{\k46}ed {\k46}my {\k46}wa{\k289}y 
+Comment: 1,0:01:02.03,0:01:05.61,Default,,0,0,0,karaoke,{\k46}Ahhh {\k46}some{\k30}times {\k15}I {\k30}grow {\k15}s{\k30}o {\k30}ti{\k100}red 
+Comment: 1,0:01:06.35,0:01:09.00,Default,,0,0,0,karaoke,{\k15}But {\k15}I {\k15}know {\k15}I’ve {\k15}got {\k30}one {\k15}thing {\k15}I {\k15}got{\k30}ta {\k69}do 
+Comment: 1,0:01:08.98,0:01:10.08,Default,,0,0,0,karaoke,{\k15}Ram{\k15}ble {\k15}O{\k54}n 
+Comment: 1,0:01:11.14,0:01:13.82,Default,,0,0,0,karaoke,{\k15}And {\k30}now’s {\k30}the {\k30}time {\k15}the {\k30}time {\k30}is {\k73}now, 
+Comment: 1,0:01:13.76,0:01:15.48,Default,,0,0,0,karaoke,{\k15}Sing {\k30}my {\k30}so{\k84}ng 
+Comment: 1,0:01:15.77,0:01:18.45,Default,,0,0,0,karaoke,{\k15}Going {\k30}round {\k30}the {\k30}world {\k15}I {\k15}got{\k15}ta {\k15}find {\k30}my {\k30}gir{\k27}l 
+Comment: 1,0:01:18.39,0:01:20.27,Default,,0,0,0,karaoke,{\k30}On {\k30}my {\k30}wa{\k84}y 
+Comment: 1,0:01:20.55,0:01:23.20,Default,,0,0,0,karaoke,{\k15}I’ve {\k30}been {\k15}this {\k46}way {\k30}ten {\k46}years {\k15}to {\k15}the {\k38}day 
+Comment: 1,0:01:23.18,0:01:24.28,Default,,0,0,0,karaoke,{\k15}Ram{\k15}ble {\k15}O{\k54}n 
+Comment: 1,0:01:25.49,0:01:28.14,Default,,0,0,0,karaoke,{\k30}Got {\k15}the {\k46}queen {\k15}of {\k15}all {\k30}my {\k30}dr{\k69}eams 
+Comment: 1,0:01:28.58,0:01:31.69,Default,,0,0,0,karaoke,{\k30}Got {\k30}no {\k46}time {\k30}for {\k15}spread{\k46}ing {\k100}roots 
+Comment: 1,0:01:32.28,0:01:35.97,Default,,0,0,0,karaoke,{\k15}The {\k30}time {\k46}has {\k61}come {\k15}to {\k15}b{\k15}e {\k15}go{\k142}ne 
+Comment: 1,0:01:37.99,0:01:42.72,Default,,0,0,0,karaoke,{\k15}And {\k15}though {\k30}our {\k30}health {\k46}we {\k77}drank {\k30}a {\k123}thousand {\k92}times 
+Comment: 1,0:01:42.77,0:01:47.16,Default,,0,0,0,karaoke,{\k30}It’s {\k46}time {\k30}to {\k30}ram{\k15}ble {\k273}on 
+Comment: 1,0:02:06.38,0:02:07.64,Default,,0,0,0,karaoke,{\k15}Ram{\k30}ble {\k15}o{\k54}n 
+Comment: 1,0:02:08.70,0:02:11.19,Default,,0,0,0,karaoke,{\k15}And {\k30}now’s {\k15}the {\k46}time, {\k15}the {\k46}time {\k69}is now, 
+Comment: 1,0:02:11.17,0:02:12.89,Default,,0,0,0,karaoke,{\k30}Sing {\k30}my {\k15}so{\k84}ng 
+Comment: 1,0:02:13.18,0:02:15.98,Default,,0,0,0,karaoke,{\k15}I’m {\k15}going {\k30}round {\k15}the {\k30}world {\k15}I’m {\k15}going {\k15}to {\k30}find {\k15}my {\k15}g{\k54}irl, 
+Comment: 1,0:02:15.95,0:02:17.67,Default,,0,0,0,karaoke,{\k30}On {\k46}my {\k15}w{\k69}ay 
+Comment: 1,0:02:18.11,0:02:20.61,Default,,0,0,0,karaoke,{\k15}I’ve {\k30}been {\k15}this {\k46}way {\k15}ten {\k30}years {\k15}to {\k30}the {\k38}day 
+Comment: 1,0:02:20.58,0:02:22.15,Default,,0,0,0,karaoke,{\k15}Ram{\k46}ble {\k15}o{\k69}n 
+Comment: 1,0:02:22.74,0:02:26.28,Default,,0,0,0,karaoke,{\k30}Gotta {\k30}find {\k15}the {\k46}queen {\k15}of {\k30}all {\k30}my {\k142}Dreams 
+Comment: 1,0:02:29.07,0:02:32.37,Default,,0,0,0,karaoke,{\k15}I’m {\k15}gonna {\k30}take {\k15}a {\k15}little {\k227}time 
+Comment: 1,0:02:35.86,0:02:38.82,Default,,0,0,0,karaoke,{\k30}Mine’s {\k30}a {\k46}tale {\k30}that {\k30}can’t {\k30}be {\k84}told 
+Comment: 1,0:02:39.56,0:02:43.10,Default,,0,0,0,karaoke,{\k30}My {\k30}free{\k46}dom {\k30}I {\k61}hold {\k142}dear 
+Comment: 1,0:02:45.74,0:02:52.90,Default,,0,0,0,karaoke,{\k15}How {\k46}years {\k15}a{\k46}go {\k30}in {\k46}days {\k30}of {\k46}old {\k30}when {\k30}mag{\k61}ic {\k15}fil{\k15}led {\k15}the {\k15}a{\k243}ir 
+Comment: 1,0:02:55.00,0:03:02.85,Default,,0,0,0,karaoke,{\k15}T’was {\k15}in {\k30}the {\k46}dark{\k30}est {\k30}depths {\k30}of {\k61}Mor{\k138}dor {\k30}I {\k15}met {\k15}a {\k61}girl {\k30}so {\k61}fa{\k158}ir 
+Comment: 1,0:03:04.41,0:03:07.44,Default,,0,0,0,karaoke,{\k15}But {\k77}Gollum {\k15}and {\k15}the {\k46}Ev{\k15}il {\k15}O{\k92}ne 
+Comment: 1,0:03:07.50,0:03:16.05,Default,,0,0,0,karaoke,{\k30}Crept {\k30}up {\k30}and {\k30}slip{\k15}ped {\k46}aw{\k15}ay {\k30}with {\k77}he{\k77}r {\k61}he{\k61}r {\k61}her {\k273}Yeah 
+Comment: 1,0:03:18.45,0:03:20.94,Default,,0,0,0,karaoke,{\k15}Ain’t {\k15}no{\k15}thing {\k15}I {\k30}can {\k61}do {\k84}now 
+Comment: 1,0:03:21.54,0:03:23.26,Default,,0,0,0,karaoke,{\k15}I {\k30}guess {\k15}I {\k30}keep {\k69}on 
+Comment: 1,0:03:23.24,0:03:30.17,Default,,0,0,0,karaoke,{\k30}Ram{\k30}bli{\k77}ng {\k15}I’{\k15}m {\k30}gon{\k262}na {\k30}sing {\k30}my {\k158}song 
+Comment: 1,0:03:32.34,0:03:34.87,Default,,0,0,0,karaoke,{\k30}Gonna {\k30}ram{\k30}ble {\k15}o{\k30}n {\k30}sing {\k30}my {\k15}so{\k27}ng 
+Comment: 1,0:03:34.81,0:03:37.30,Default,,0,0,0,karaoke,{\k30}Gonna {\k46}work my {\k15}way {\k30}all {\k30}around {\k30}the {\k54}world 
+Comment: 1,0:03:37.28,0:03:38.15,Default,,0,0,0,karaoke,{\k30}Ram{\k30}ble {\k15}on 
+Dialogue: 1,0:00:19.78,0:00:24.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Leaves {\k15}are {\k30}fall{\k46}ing {\k30}all {\k15}a {\k162}round 
+Dialogue: 1,0:00:24.10,0:00:29.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ti{\k61}me {\k15}I {\k30}was {\k15}on {\k30}my {\k46}wa{\k173}y 
+Dialogue: 1,0:00:30.27,0:00:34.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Thanks {\k15}to {\k61}you, {\k30}I’m {\k46}much {\k30}o{\k100}bliged 
+Dialogue: 1,0:00:34.59,0:00:38.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}For {\k15}such {\k46}a {\k15}ples{\k30}ant {\k30}st{\k142}ay 
+Dialogue: 1,0:00:39.84,0:00:44.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k46}now {\k30}it’s {\k30}time {\k30}for {\k46}me {\k15}to {\k46}g{\k69}o 
+Dialogue: 1,0:00:43.54,0:00:49.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k30}Aut{\k61}umn {\k15}mo{\k15}on {\k30}li{\k30}ghts {\k30}my {\k250}way 
+Dialogue: 1,0:00:49.56,0:00:52.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}For {\k15}now {\k15}I {\k30}smell {\k15}the {\k73}rain 
+Dialogue: 1,0:00:51.26,0:00:53.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}And {\k15}with {\k30}it {\k77}pain 
+Dialogue: 1,0:00:53.11,0:00:59.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k30}it’s {\k30}head{\k46}ed {\k46}my {\k46}wa{\k289}y 
+Dialogue: 1,0:01:01.13,0:01:05.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Ahhh {\k46}some{\k30}times {\k15}I {\k30}grow {\k15}s{\k30}o {\k30}ti{\k100}red 
+Dialogue: 1,0:01:05.45,0:01:09.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}I {\k15}know {\k15}I’ve {\k15}got {\k30}one {\k15}thing {\k15}I {\k15}got{\k30}ta {\k69}do 
+Dialogue: 1,0:01:08.08,0:01:10.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ram{\k15}ble {\k15}O{\k54}n 
+Dialogue: 1,0:01:10.24,0:01:13.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k30}now’s {\k30}the {\k30}time {\k15}the {\k30}time {\k30}is {\k73}now, 
+Dialogue: 1,0:01:12.86,0:01:15.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Sing {\k30}my {\k30}so{\k84}ng 
+Dialogue: 1,0:01:14.87,0:01:18.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Going {\k30}round {\k30}the {\k30}world {\k15}I {\k15}got{\k15}ta {\k15}find {\k30}my {\k30}gir{\k27}l 
+Dialogue: 1,0:01:17.49,0:01:20.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}On {\k30}my {\k30}wa{\k84}y 
+Dialogue: 1,0:01:19.65,0:01:23.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’ve {\k30}been {\k15}this {\k46}way {\k30}ten {\k46}years {\k15}to {\k15}the {\k38}day 
+Dialogue: 1,0:01:22.28,0:01:24.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ram{\k15}ble {\k15}O{\k54}n 
+Dialogue: 1,0:01:24.59,0:01:28.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Got {\k15}the {\k46}queen {\k15}of {\k15}all {\k30}my {\k30}dr{\k69}eams 
+Dialogue: 1,0:01:27.68,0:01:31.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Got {\k30}no {\k46}time {\k30}for {\k15}spread{\k46}ing {\k100}roots 
+Dialogue: 1,0:01:31.38,0:01:35.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k30}time {\k46}has {\k61}come {\k15}to {\k15}b{\k15}e {\k15}go{\k142}ne 
+Dialogue: 1,0:01:37.09,0:01:42.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}though {\k30}our {\k30}health {\k46}we {\k77}drank {\k30}a {\k123}thousand {\k92}times 
+Dialogue: 1,0:01:41.87,0:01:47.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It’s {\k46}time {\k30}to {\k30}ram{\k15}ble {\k273}on 
+Dialogue: 1,0:02:05.48,0:02:07.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ram{\k30}ble {\k15}o{\k54}n 
+Dialogue: 1,0:02:07.80,0:02:11.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k30}now’s {\k15}the {\k46}time, {\k15}the {\k46}time {\k69}is now, 
+Dialogue: 1,0:02:10.27,0:02:12.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Sing {\k30}my {\k15}so{\k84}ng 
+Dialogue: 1,0:02:12.28,0:02:15.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k15}going {\k30}round {\k15}the {\k30}world {\k15}I’m {\k15}going {\k15}to {\k30}find {\k15}my {\k15}g{\k54}irl, 
+Dialogue: 1,0:02:15.05,0:02:17.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}On {\k46}my {\k15}w{\k69}ay 
+Dialogue: 1,0:02:17.21,0:02:20.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’ve {\k30}been {\k15}this {\k46}way {\k15}ten {\k30}years {\k15}to {\k30}the {\k38}day 
+Dialogue: 1,0:02:19.68,0:02:22.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ram{\k46}ble {\k15}o{\k69}n 
+Dialogue: 1,0:02:21.84,0:02:26.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Gotta {\k30}find {\k15}the {\k46}queen {\k15}of {\k30}all {\k30}my {\k142}Dreams 
+Dialogue: 1,0:02:28.17,0:02:32.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k15}gonna {\k30}take {\k15}a {\k15}little {\k227}time 
+Dialogue: 1,0:02:34.96,0:02:38.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Mine’s {\k30}a {\k46}tale {\k30}that {\k30}can’t {\k30}be {\k84}told 
+Dialogue: 1,0:02:38.66,0:02:43.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}My {\k30}free{\k46}dom {\k30}I {\k61}hold {\k142}dear 
+Dialogue: 1,0:02:44.84,0:02:52.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}How {\k46}years {\k15}a{\k46}go {\k30}in {\k46}days {\k30}of {\k46}old {\k30}when {\k30}mag{\k61}ic {\k15}fil{\k15}led {\k15}the {\k15}a{\k243}ir 
+Dialogue: 1,0:02:54.10,0:03:02.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}T’was {\k15}in {\k30}the {\k46}dark{\k30}est {\k30}depths {\k30}of {\k61}Mor{\k138}dor {\k30}I {\k15}met {\k15}a {\k61}girl {\k30}so {\k61}fa{\k158}ir 
+Dialogue: 1,0:03:03.51,0:03:07.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k77}Gollum {\k15}and {\k15}the {\k46}Ev{\k15}il {\k15}O{\k92}ne 
+Dialogue: 1,0:03:06.60,0:03:16.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Crept {\k30}up {\k30}and {\k30}slip{\k15}ped {\k46}aw{\k15}ay {\k30}with {\k77}he{\k77}r {\k61}he{\k61}r {\k61}her {\k273}Yeah 
+Dialogue: 1,0:03:17.55,0:03:20.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ain’t {\k15}no{\k15}thing {\k15}I {\k30}can {\k61}do {\k84}now 
+Dialogue: 1,0:03:20.64,0:03:23.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k30}guess {\k15}I {\k30}keep {\k69}on 
+Dialogue: 1,0:03:22.34,0:03:30.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ram{\k30}bli{\k77}ng {\k15}I’{\k15}m {\k30}gon{\k262}na {\k30}sing {\k30}my {\k158}song 
+Dialogue: 1,0:03:31.44,0:03:34.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Gonna {\k30}ram{\k30}ble {\k15}o{\k30}n {\k30}sing {\k30}my {\k15}so{\k27}ng 
+Dialogue: 1,0:03:33.91,0:03:37.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Gonna {\k46}work my {\k15}way {\k30}all {\k30}around {\k30}the {\k54}world 
+Dialogue: 1,0:03:36.38,0:03:38.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ram{\k30}ble {\k15}on 

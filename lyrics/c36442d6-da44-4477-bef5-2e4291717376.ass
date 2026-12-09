@@ -1,0 +1,75 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.56,0:00:18.55,Default,,0,0,0,karaoke,{\k53}I {\k21}need {\k75}an {\k21}ea{\k42}sy {\k75}friend 
+Comment: 1,0:00:18.56,0:00:22.08,Default,,0,0,0,karaoke,{\k32}I {\k85}do … {\k32}with {\k64}an {\k32}ear {\k42}to {\k53}lend 
+Comment: 1,0:00:22.09,0:00:25.83,Default,,0,0,0,karaoke,{\k32}I {\k107}do … {\k32}think {\k64}you {\k21}fit {\k42}this {\k64}shoe 
+Comment: 1,0:00:25.84,0:00:29.91,Default,,0,0,0,karaoke,{\k42}I {\k96}do … {\k21}but {\k64}you {\k32}have {\k42}a {\k96}clue 
+Comment: 1,0:00:30.56,0:00:33.98,Default,,0,0,0,karaoke,{\k32}I’ll {\k75}take {\k42}ad{\k21}van{\k42}tage {\k117}while 
+Comment: 1,0:00:34.31,0:00:36.98,Default,,0,0,0,karaoke,{\k21}You {\k32}hang {\k64}me {\k42}out {\k21}to {\k75}dry 
+Comment: 1,0:00:36.98,0:00:40.67,Default,,0,0,0,karaoke,{\k32}But {\k42}I {\k42}can’t {\k42}see {\k53}you {\k21}eve{\k32}ry {\k91}night 
+Comment: 1,0:00:40.73,0:00:42.98,Default,,0,0,0,karaoke,{\k214}Free 
+Comment: 1,0:00:44.06,0:00:47.37,Default,,0,0,0,karaoke,{\k42}I {\k278}do … 
+Comment: 1,0:00:48.13,0:00:51.49,Default,,0,0,0,karaoke,{\k85}I’m {\k32}stan{\k64}din’ {\k21}in {\k42}your {\k80}line 
+Comment: 1,0:00:51.56,0:00:54.98,Default,,0,0,0,karaoke,{\k32}I {\k75}do … {\k32}hope {\k64}you {\k32}have {\k42}the {\k53}time 
+Comment: 1,0:00:54.98,0:00:58.51,Default,,0,0,0,karaoke,{\k42}I {\k85}do … {\k32}pick {\k64}a {\k21}num{\k42}ber {\k53}too 
+Comment: 1,0:00:58.52,0:01:02.69,Default,,0,0,0,karaoke,{\k53}I {\k85}do … {\k32}keep {\k64}a {\k32}date {\k42}with {\k96}you 
+Comment: 1,0:01:03.13,0:01:06.55,Default,,0,0,0,karaoke,{\k42}I’ll {\k42}take {\k42}ad{\k32}van{\k42}tage {\k128}while 
+Comment: 1,0:01:06.66,0:01:09.55,Default,,0,0,0,karaoke,{\k32}You {\k42}hang {\k64}me {\k42}out {\k21}to {\k75}dry 
+Comment: 1,0:01:09.56,0:01:13.30,Default,,0,0,0,karaoke,{\k32}But {\k32}I {\k42}can’t {\k42}see {\k53}you {\k21}eve{\k42}ry {\k96}night 
+Comment: 1,0:01:13.31,0:01:16.57,Default,,0,0,0,karaoke,{\k316}Free 
+Comment: 1,0:01:52.84,0:01:56.05,Default,,0,0,0,karaoke,{\k75}I {\k32}need {\k64}an {\k21}ea{\k53}sy {\k64}friend 
+Comment: 1,0:01:56.06,0:01:59.58,Default,,0,0,0,karaoke,{\k42}I {\k75}do … {\k32}with {\k64}an {\k21}ear {\k42}to {\k64}lend 
+Comment: 1,0:01:59.59,0:02:03.23,Default,,0,0,0,karaoke,{\k42}I {\k85}do … {\k21}think {\k75}you {\k21}fit {\k42}this {\k64}shoe 
+Comment: 1,0:02:03.23,0:02:07.19,Default,,0,0,0,karaoke,{\k42}I {\k96}do … {\k21}but {\k64}you {\k21}have {\k42}a {\k96}clue 
+Comment: 1,0:02:07.73,0:02:10.94,Default,,0,0,0,karaoke,{\k32}I’ll {\k32}take {\k64}ad{\k32}van{\k42}tage {\k107}while 
+Comment: 1,0:02:11.38,0:02:14.16,Default,,0,0,0,karaoke,{\k42}You {\k21}hang {\k64}me {\k42}out {\k21}to {\k75}dry 
+Comment: 1,0:02:14.16,0:02:17.91,Default,,0,0,0,karaoke,{\k32}But {\k42}I {\k42}can’t {\k42}see {\k42}you {\k32}eve{\k42}ry {\k21}ni{\k64}~ght 
+Comment: 1,0:02:17.91,0:02:23.26,Default,,0,0,0,karaoke,{\k21}Oh, {\k42}I {\k32}can’t {\k53}see {\k42}you {\k21}eve{\k42}ry {\k267}night … 
+Comment: 1,0:02:24.45,0:02:27.55,Default,,0,0,0,karaoke,{\k300}Free 
+Comment: 1,0:02:27.56,0:02:31.14,Default,,0,0,0,karaoke,{\k53}I {\k294}do … 
+Comment: 1,0:02:31.20,0:02:34.83,Default,,0,0,0,karaoke,{\k42}I {\k310}do … 
+Comment: 1,0:02:34.84,0:02:38.48,Default,,0,0,0,karaoke,{\k42}I {\k310}do … 
+Comment: 1,0:02:38.48,0:02:41.80,Default,,0,0,0,karaoke,{\k42}I {\k278}do … 
+Dialogue: 1,0:00:14.66,0:00:18.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I {\k21}need {\k75}an {\k21}ea{\k42}sy {\k75}friend 
+Dialogue: 1,0:00:17.66,0:00:22.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k85}do … {\k32}with {\k64}an {\k32}ear {\k42}to {\k53}lend 
+Dialogue: 1,0:00:21.19,0:00:25.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k107}do … {\k32}think {\k64}you {\k21}fit {\k42}this {\k64}shoe 
+Dialogue: 1,0:00:24.94,0:00:29.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k96}do … {\k21}but {\k64}you {\k32}have {\k42}a {\k96}clue 
+Dialogue: 1,0:00:29.66,0:00:33.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’ll {\k75}take {\k42}ad{\k21}van{\k42}tage {\k117}while 
+Dialogue: 1,0:00:33.41,0:00:36.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k32}hang {\k64}me {\k42}out {\k21}to {\k75}dry 
+Dialogue: 1,0:00:36.08,0:00:40.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}But {\k42}I {\k42}can’t {\k42}see {\k53}you {\k21}eve{\k32}ry {\k91}night 
+Dialogue: 1,0:00:39.83,0:00:42.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k214}Free 
+Dialogue: 1,0:00:43.16,0:00:47.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k278}do … 
+Dialogue: 1,0:00:47.23,0:00:51.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}I’m {\k32}stan{\k64}din’ {\k21}in {\k42}your {\k80}line 
+Dialogue: 1,0:00:50.66,0:00:54.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k75}do … {\k32}hope {\k64}you {\k32}have {\k42}the {\k53}time 
+Dialogue: 1,0:00:54.08,0:00:58.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k85}do … {\k32}pick {\k64}a {\k21}num{\k42}ber {\k53}too 
+Dialogue: 1,0:00:57.62,0:01:02.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I {\k85}do … {\k32}keep {\k64}a {\k32}date {\k42}with {\k96}you 
+Dialogue: 1,0:01:02.23,0:01:06.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I’ll {\k42}take {\k42}ad{\k32}van{\k42}tage {\k128}while 
+Dialogue: 1,0:01:05.76,0:01:09.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You {\k42}hang {\k64}me {\k42}out {\k21}to {\k75}dry 
+Dialogue: 1,0:01:08.66,0:01:13.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}But {\k32}I {\k42}can’t {\k42}see {\k53}you {\k21}eve{\k42}ry {\k96}night 
+Dialogue: 1,0:01:12.41,0:01:16.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k316}Free 
+Dialogue: 1,0:01:51.94,0:01:56.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}I {\k32}need {\k64}an {\k21}ea{\k53}sy {\k64}friend 
+Dialogue: 1,0:01:55.16,0:01:59.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k75}do … {\k32}with {\k64}an {\k21}ear {\k42}to {\k64}lend 
+Dialogue: 1,0:01:58.69,0:02:03.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k85}do … {\k21}think {\k75}you {\k21}fit {\k42}this {\k64}shoe 
+Dialogue: 1,0:02:02.33,0:02:07.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k96}do … {\k21}but {\k64}you {\k21}have {\k42}a {\k96}clue 
+Dialogue: 1,0:02:06.83,0:02:10.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’ll {\k32}take {\k64}ad{\k32}van{\k42}tage {\k107}while 
+Dialogue: 1,0:02:10.48,0:02:14.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k21}hang {\k64}me {\k42}out {\k21}to {\k75}dry 
+Dialogue: 1,0:02:13.26,0:02:17.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}But {\k42}I {\k42}can’t {\k42}see {\k42}you {\k32}eve{\k42}ry {\k21}ni{\k64}~ght 
+Dialogue: 1,0:02:17.01,0:02:23.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh, {\k42}I {\k32}can’t {\k53}see {\k42}you {\k21}eve{\k42}ry {\k267}night … 
+Dialogue: 1,0:02:23.55,0:02:27.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k300}Free 
+Dialogue: 1,0:02:26.66,0:02:31.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I {\k294}do … 
+Dialogue: 1,0:02:30.30,0:02:34.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k310}do … 
+Dialogue: 1,0:02:33.94,0:02:38.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k310}do … 
+Dialogue: 1,0:02:37.58,0:02:41.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k278}do … 

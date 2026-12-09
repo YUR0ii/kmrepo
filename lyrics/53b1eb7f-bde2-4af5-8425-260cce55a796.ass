@@ -1,0 +1,69 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.65,0:00:19.06,Default,,0,0,0,karaoke,{\k43}Black {\k87}night 
+Comment: 1,0:00:19.34,0:00:21.03,Default,,0,0,0,karaoke,{\k16}Is {\k32}not {\k38}ri{\k71}~ght 
+Comment: 1,0:00:21.15,0:00:22.84,Default,,0,0,0,karaoke,{\k16}I {\k16}do{\k21}~n’t {\k104}feel 
+Comment: 1,0:00:22.96,0:00:24.37,Default,,0,0,0,karaoke,{\k43}So {\k87}bright, 
+Comment: 1,0:00:24.65,0:00:26.29,Default,,0,0,0,karaoke,{\k21}I {\k43}don’t {\k87}care 
+Comment: 1,0:00:26.40,0:00:27.93,Default,,0,0,0,karaoke,{\k21}To {\k32}sit {\k38}ti{\k49}~ght 
+Comment: 1,0:00:27.94,0:00:33.13,Default,,0,0,0,karaoke,{\k43}May{\k27}be {\k21}I’ll {\k38}find {\k27}on {\k21}the {\k38}way {\k27}down {\k21}the {\k32}line {\k27}that {\k21}I’m {\k158}free, 
+Comment: 1,0:00:33.85,0:00:36.96,Default,,0,0,0,karaoke,{\k87}Free {\k21}to {\k21}be {\k169}me 
+Comment: 1,0:00:38.83,0:00:47.53,Default,,0,0,0,karaoke,{\k43}Black {\k43}night {\k32}is {\k60}a {\k43}long {\k49}way {\k32}from {\k180}home {\k49}oh {\k38}oh {\k49}oh {\k235}oh 
+Comment: 1,0:00:59.63,0:01:01.27,Default,,0,0,0,karaoke,{\k21}I {\k38}don’t {\k93}need 
+Comment: 1,0:01:01.39,0:01:03.07,Default,,0,0,0,karaoke,{\k21}A {\k32}dark {\k32}tree{\k71}~ 
+Comment: 1,0:01:03.14,0:01:04.77,Default,,0,0,0,karaoke,{\k16}I {\k49}don’t {\k87}want 
+Comment: 1,0:01:04.89,0:01:06.58,Default,,0,0,0,karaoke,{\k21}A {\k38}rough {\k98}sea, 
+Comment: 1,0:01:06.70,0:01:08.38,Default,,0,0,0,karaoke,{\k21}I {\k43}can’t {\k21}fee{\k71}~l 
+Comment: 1,0:01:08.50,0:01:09.92,Default,,0,0,0,karaoke,{\k21}I {\k32}can’t {\k38}see{\k38}~ 
+Comment: 1,0:01:09.93,0:01:15.12,Default,,0,0,0,karaoke,{\k43}May{\k27}be {\k21}I’ll {\k38}find {\k27}on {\k21}the {\k38}way {\k27}down {\k21}the {\k32}line {\k27}that {\k21}I’m {\k158}free, 
+Comment: 1,0:01:15.95,0:01:19.06,Default,,0,0,0,karaoke,{\k87}Free {\k21}to {\k21}be {\k169}me 
+Comment: 1,0:01:20.98,0:01:29.46,Default,,0,0,0,karaoke,{\k43}Black {\k43}night {\k32}is {\k60}a {\k43}long {\k49}way {\k32}from {\k224}home {\k60}oh {\k27}oh {\k218}oh 
+Comment: 1,0:02:28.16,0:02:29.57,Default,,0,0,0,karaoke,{\k43}Black {\k87}night, 
+Comment: 1,0:02:29.91,0:02:31.49,Default,,0,0,0,karaoke,{\k43}Black {\k32}ni{\k71}~ght 
+Comment: 1,0:02:31.60,0:02:33.40,Default,,0,0,0,karaoke,{\k16}I {\k38}don’t {\k114}need 
+Comment: 1,0:02:33.47,0:02:34.99,Default,,0,0,0,karaoke,{\k43}Black {\k98}night, 
+Comment: 1,0:02:35.11,0:02:36.96,Default,,0,0,0,karaoke,{\k16}I can’t{\k49}~ {\k109}see 
+Comment: 1,0:02:37.08,0:02:38.33,Default,,0,0,0,karaoke,{\k49}Dark {\k27}ni{\k38}~ght 
+Comment: 1,0:02:38.34,0:02:43.64,Default,,0,0,0,karaoke,{\k43}May{\k27}be {\k21}I’ll {\k49}find {\k27}on {\k21}the {\k38}way {\k27}down {\k21}the {\k32}line {\k27}that {\k21}I’m {\k158}free, 
+Comment: 1,0:02:44.36,0:02:47.47,Default,,0,0,0,karaoke,{\k87}Free {\k21}to {\k21}be {\k169}me 
+Comment: 1,0:02:49.34,0:02:56.07,Default,,0,0,0,karaoke,{\k43}Black {\k43}night {\k32}is {\k60}a {\k43}long {\k49}way {\k32}from {\k180}home {\k49}oh {\k38}oh {\k49}oh {\k38}oh 
+Dialogue: 1,0:00:16.75,0:00:19.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Black {\k87}night 
+Dialogue: 1,0:00:18.44,0:00:21.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Is {\k32}not {\k38}ri{\k71}~ght 
+Dialogue: 1,0:00:20.25,0:00:22.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k16}do{\k21}~n’t {\k104}feel 
+Dialogue: 1,0:00:22.06,0:00:24.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}So {\k87}bright, 
+Dialogue: 1,0:00:23.75,0:00:26.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k43}don’t {\k87}care 
+Dialogue: 1,0:00:25.50,0:00:27.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}To {\k32}sit {\k38}ti{\k49}~ght 
+Dialogue: 1,0:00:27.04,0:00:33.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}May{\k27}be {\k21}I’ll {\k38}find {\k27}on {\k21}the {\k38}way {\k27}down {\k21}the {\k32}line {\k27}that {\k21}I’m {\k158}free, 
+Dialogue: 1,0:00:32.95,0:00:36.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Free {\k21}to {\k21}be {\k169}me 
+Dialogue: 1,0:00:37.93,0:00:47.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Black {\k43}night {\k32}is {\k60}a {\k43}long {\k49}way {\k32}from {\k180}home {\k49}oh {\k38}oh {\k49}oh {\k235}oh 
+Dialogue: 1,0:00:58.73,0:01:01.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k38}don’t {\k93}need 
+Dialogue: 1,0:01:00.49,0:01:03.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}A {\k32}dark {\k32}tree{\k71}~ 
+Dialogue: 1,0:01:02.24,0:01:04.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k49}don’t {\k87}want 
+Dialogue: 1,0:01:03.99,0:01:06.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}A {\k38}rough {\k98}sea, 
+Dialogue: 1,0:01:05.80,0:01:08.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k43}can’t {\k21}fee{\k71}~l 
+Dialogue: 1,0:01:07.60,0:01:09.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k32}can’t {\k38}see{\k38}~ 
+Dialogue: 1,0:01:09.03,0:01:15.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}May{\k27}be {\k21}I’ll {\k38}find {\k27}on {\k21}the {\k38}way {\k27}down {\k21}the {\k32}line {\k27}that {\k21}I’m {\k158}free, 
+Dialogue: 1,0:01:15.05,0:01:19.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Free {\k21}to {\k21}be {\k169}me 
+Dialogue: 1,0:01:20.08,0:01:29.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Black {\k43}night {\k32}is {\k60}a {\k43}long {\k49}way {\k32}from {\k224}home {\k60}oh {\k27}oh {\k218}oh 
+Dialogue: 1,0:02:27.26,0:02:29.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Black {\k87}night, 
+Dialogue: 1,0:02:29.01,0:02:31.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Black {\k32}ni{\k71}~ght 
+Dialogue: 1,0:02:30.70,0:02:33.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k38}don’t {\k114}need 
+Dialogue: 1,0:02:32.57,0:02:34.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Black {\k98}night, 
+Dialogue: 1,0:02:34.21,0:02:36.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I can’t{\k49}~ {\k109}see 
+Dialogue: 1,0:02:36.18,0:02:38.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Dark {\k27}ni{\k38}~ght 
+Dialogue: 1,0:02:37.44,0:02:43.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}May{\k27}be {\k21}I’ll {\k49}find {\k27}on {\k21}the {\k38}way {\k27}down {\k21}the {\k32}line {\k27}that {\k21}I’m {\k158}free, 
+Dialogue: 1,0:02:43.46,0:02:47.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Free {\k21}to {\k21}be {\k169}me 
+Dialogue: 1,0:02:48.44,0:02:56.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Black {\k43}night {\k32}is {\k60}a {\k43}long {\k49}way {\k32}from {\k180}home {\k49}oh {\k38}oh {\k49}oh {\k38}oh 

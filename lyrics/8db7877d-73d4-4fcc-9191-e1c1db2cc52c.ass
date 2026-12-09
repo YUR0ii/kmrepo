@@ -1,0 +1,141 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:35.22,0:00:37.77,Default,,0,0,0,karaoke,{\k25}Some{\k25}one {\k25}falls {\k25}to {\k77}pie{\k64}ces 
+Comment: 1,0:00:37.80,0:00:40.23,Default,,0,0,0,karaoke,{\k25}Slee{\k25}ping {\k32}all {\k45}a{\k25}lo{\k77}~ne 
+Comment: 1,0:00:40.39,0:00:43.40,Default,,0,0,0,karaoke,{\k32}Some{\k51}one {\k71}kills {\k32}the {\k103}pain 
+Comment: 1,0:00:43.49,0:00:46.31,Default,,0,0,0,karaoke,{\k25}Spin{\k25}ning {\k25}in {\k25}the {\k77}si{\k90}lence 
+Comment: 1,0:00:46.34,0:00:50.45,Default,,0,0,0,karaoke,{\k25}To {\k51}fina{\k25}lly{\k32}~ {\k32}drift {\k51}a{\k181}way 
+Comment: 1,0:00:51.77,0:00:54.33,Default,,0,0,0,karaoke,{\k25}Some{\k25}one {\k32}gets {\k25}ex{\k77}ci{\k58}ted 
+Comment: 1,0:00:54.36,0:00:56.66,Default,,0,0,0,karaoke,{\k25}In {\k25}a {\k32}cha{\k25}pe{\k25}~l{\k25}ya{\k58}~rd 
+Comment: 1,0:00:56.69,0:00:59.70,Default,,0,0,0,karaoke,{\k25}And {\k32}cat{\k45}ches {\k58}a {\k51}bou{\k77}quet 
+Comment: 1,0:00:59.79,0:01:02.61,Default,,0,0,0,karaoke,{\k25}A{\k25}no{\k25}ther {\k32}lays {\k25}a {\k77}do{\k58}zen 
+Comment: 1,0:01:02.64,0:01:06.75,Default,,0,0,0,karaoke,{\k58}White {\k51}ro{\k32}ses {\k71}on {\k25}a {\k161}grave 
+Comment: 1,0:01:07.49,0:01:08.82,Default,,0,0,0,karaoke,{\k90}Yea{\k32}~h 
+Comment: 1,0:01:08.85,0:01:10.96,Default,,0,0,0,karaoke,{\k25}And {\k25}to {\k51}be {\k32}your{\k64}self 
+Comment: 1,0:01:10.98,0:01:14.64,Default,,0,0,0,karaoke,{\k25}Is {\k77}all {\k45}that {\k32}you {\k51}can {\k122}do 
+Comment: 1,0:01:15.12,0:01:16.97,Default,,0,0,0,karaoke,{\k32}He{\k142}~y 
+Comment: 1,0:01:17.39,0:01:19.17,Default,,0,0,0,karaoke,{\k25}To {\k51}be {\k25}your{\k64}self 
+Comment: 1,0:01:19.20,0:01:27.84,Default,,0,0,0,karaoke,{\k32}Is {\k45}a{\k25}~ll {\k19}tha{\k25}~t {\k32}you {\k45}can {\k77}do{\k25}~{\k77}~{\k45}~{\k161}~{\k239}~ 
+Comment: 1,0:01:35.24,0:01:38.06,Default,,0,0,0,karaoke,{\k25}Some{\k25}one {\k25}finds {\k25}sal{\k77}va{\k90}tion 
+Comment: 1,0:01:38.09,0:01:40.06,Default,,0,0,0,karaoke,{\k25}In {\k25}e{\k25}ve{\k25}ry{\k32}o{\k51}~ne 
+Comment: 1,0:01:40.16,0:01:43.43,Default,,0,0,0,karaoke,{\k25}An{\k25}o{\k51}ther {\k51}on{\k51}ly {\k109}pain 
+Comment: 1,0:01:43.52,0:01:46.08,Default,,0,0,0,karaoke,{\k25}Some{\k25}one {\k32}tries {\k25}to {\k45}hide {\k32}him{\k58}self 
+Comment: 1,0:01:46.11,0:01:50.67,Default,,0,0,0,karaoke,{\k32}Down {\k25}in{\k45}side {\k32}him{\k51}self {\k51}he {\k25}pra{\k181}~ys 
+Comment: 1,0:01:51.80,0:01:54.23,Default,,0,0,0,karaoke,{\k25}Some{\k25}one {\k32}swears {\k25}his {\k51}true{\k25}~ {\k45}love 
+Comment: 1,0:01:54.19,0:01:56.75,Default,,0,0,0,karaoke,{\k25}Un{\k25}til {\k32}the {\k32}end {\k38}of {\k32}ti{\k58}~me 
+Comment: 1,0:01:56.85,0:02:00.11,Default,,0,0,0,karaoke,{\k32}A{\k25}no{\k19}the{\k32}~r {\k45}runs {\k25}a{\k32}~{\k103}way 
+Comment: 1,0:02:00.21,0:02:03.22,Default,,0,0,0,karaoke,{\k25}Se{\k32}parate {\k25}or {\k25}u{\k77}ni{\k103}ted 
+Comment: 1,0:02:03.38,0:02:06.97,Default,,0,0,0,karaoke,{\k32}Heal{\k51}thy {\k51}or {\k71}in{\k71}sa{\k71}~ne 
+Comment: 1,0:02:07.00,0:02:09.11,Default,,0,0,0,karaoke,{\k25}And {\k25}to {\k58}be {\k25}your{\k64}self 
+Comment: 1,0:02:09.13,0:02:12.86,Default,,0,0,0,karaoke,{\k25}Is {\k71}all {\k51}that {\k32}you {\k51}can {\k129}do 
+Comment: 1,0:02:13.27,0:02:15.06,Default,,0,0,0,karaoke,{\k45}Yea{\k122}~h 
+Comment: 1,0:02:15.60,0:02:17.38,Default,,0,0,0,karaoke,{\k25}To {\k51}be {\k25}your{\k64}self 
+Comment: 1,0:02:17.41,0:02:23.27,Default,,0,0,0,karaoke,{\k25}Is {\k77}all {\k45}that {\k32}you {\k51}can {\k90}do{\k25}~{\k64}~{\k25}~{\k135}~ 
+Comment: 1,0:02:23.82,0:02:25.66,Default,,0,0,0,karaoke,{\k25}To {\k51}be {\k25}your{\k71}self 
+Comment: 1,0:02:25.69,0:02:29.35,Default,,0,0,0,karaoke,{\k25}Is {\k77}all {\k45}that {\k32}you {\k51}can {\k122}do 
+Comment: 1,0:02:29.96,0:02:31.81,Default,,0,0,0,karaoke,{\k32}He{\k25}~{\k25}~{\k90}~y 
+Comment: 1,0:02:32.16,0:02:33.94,Default,,0,0,0,karaoke,{\k32}To {\k45}be {\k25}your{\k64}self 
+Comment: 1,0:02:33.97,0:02:41.90,Default,,0,0,0,karaoke,{\k25}Is {\k77}all {\k45}that {\k32}you {\k58}can {\k148}do{\k25}~{\k25}~{\k103}~{\k239}~ 
+Comment: 1,0:03:14.01,0:03:16.83,Default,,0,0,0,karaoke,{\k25}E{\k19}ven {\k25}when {\k25}you’ve {\k51}paid {\k25}e{\k25}nou{\k71}~gh 
+Comment: 1,0:03:16.92,0:03:18.77,Default,,0,0,0,karaoke,{\k38}Been {\k19}pulled {\k25}a{\k58}part{\k32}~ 
+Comment: 1,0:03:18.80,0:03:21.49,Default,,0,0,0,karaoke,{\k19}Or {\k32}been {\k19}he{\k25}~ld {\k58}u{\k19}~{\k84}~p 
+Comment: 1,0:03:22.03,0:03:24.78,Default,,0,0,0,karaoke,{\k25}Ev{\k25}ery {\k25}sin{\k25}gle {\k51}memo{\k25}ry {\k25}o{\k58}~f 
+Comment: 1,0:03:24.81,0:03:26.98,Default,,0,0,0,karaoke,{\k25}The {\k32}good {\k38}or {\k32}ba{\k77}~d 
+Comment: 1,0:03:27.08,0:03:29.89,Default,,0,0,0,karaoke,{\k45}Fa{\k32}ces {\k32}of {\k38}lu{\k25}~{\k97}~ck 
+Comment: 1,0:03:30.05,0:03:32.55,Default,,0,0,0,karaoke,{\k25}Don’t {\k25}lose {\k25}a{\k25}ny {\k51}sleep {\k25}to{\k19}ni{\k12}~{\k25}~ght 
+Comment: 1,0:03:32.58,0:03:34.75,Default,,0,0,0,karaoke,{\k32}I’m {\k32}sure {\k45}e{\k38}very{\k25}thi{\k32}~ng 
+Comment: 1,0:03:34.78,0:03:37.85,Default,,0,0,0,karaoke,{\k25}Will {\k32}end {\k38}up {\k32}al{\k32}ri{\k19}~{\k116}~ght 
+Comment: 1,0:03:38.01,0:03:40.63,Default,,0,0,0,karaoke,{\k32}You {\k25}may {\k25}win {\k25}or {\k71}lo{\k71}~se 
+Comment: 1,0:03:40.66,0:03:42.83,Default,,0,0,0,karaoke,{\k25}But {\k19}to {\k51}be {\k32}your{\k77}self 
+Comment: 1,0:03:42.93,0:03:46.19,Default,,0,0,0,karaoke,{\k25}Is {\k45}all {\k51}that {\k32}you {\k51}can {\k109}do 
+Comment: 1,0:03:47.00,0:03:48.33,Default,,0,0,0,karaoke,{\k25}Yea{\k97}~h 
+Comment: 1,0:03:49.01,0:03:50.72,Default,,0,0,0,karaoke,{\k25}To {\k45}be {\k32}your{\k58}self 
+Comment: 1,0:03:50.75,0:03:54.47,Default,,0,0,0,karaoke,{\k25}Is {\k71}all {\k45}that {\k32}you {\k51}can {\k19}do{\k25}~{\k90}~ 
+Comment: 1,0:03:55.41,0:03:56.93,Default,,0,0,0,karaoke,{\k103}O{\k38}~h 
+Comment: 1,0:03:56.96,0:03:58.68,Default,,0,0,0,karaoke,{\k25}To {\k45}be {\k32}your{\k58}self 
+Comment: 1,0:03:58.71,0:04:02.62,Default,,0,0,0,karaoke,{\k32}Is {\k71}all {\k45}that {\k32}you {\k51}can {\k148}do 
+Comment: 1,0:04:02.78,0:04:04.89,Default,,0,0,0,karaoke,{\k32}He{\k168}~y 
+Comment: 1,0:04:05.05,0:04:06.76,Default,,0,0,0,karaoke,{\k25}To {\k51}be {\k25}your{\k58}self 
+Comment: 1,0:04:06.79,0:04:12.52,Default,,0,0,0,karaoke,{\k32}Is {\k71}all {\k45}that {\k32}you {\k45}can {\k122}do{\k71}~ {\k19}u~{\k25}yeah{\k97}~h 
+Comment: 1,0:04:13.07,0:04:14.78,Default,,0,0,0,karaoke,{\k25}To {\k51}be {\k25}your{\k58}self 
+Comment: 1,0:04:14.81,0:04:17.70,Default,,0,0,0,karaoke,{\k25}Is {\k77}all {\k45}that {\k32}you {\k97}can 
+Comment: 1,0:04:17.85,0:04:18.86,Default,,0,0,0,karaoke,{\k25}Be {\k25}your{\k38}self 
+Comment: 1,0:04:18.89,0:04:21.58,Default,,0,0,0,karaoke,{\k25}Is {\k77}all {\k45}that {\k32}you {\k77}can 
+Comment: 1,0:04:21.67,0:04:23.06,Default,,0,0,0,karaoke,{\k25}Be {\k25}your{\k77}self 
+Comment: 1,0:04:23.16,0:04:30.05,Default,,0,0,0,karaoke,{\k25}Is {\k51}all {\k51}that {\k25}you {\k58}can {\k155}do{\k32}~{\k168}~{\k58}~{\k51}~ 
+Dialogue: 1,0:00:34.32,0:00:37.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Some{\k25}one {\k25}falls {\k25}to {\k77}pie{\k64}ces 
+Dialogue: 1,0:00:36.90,0:00:40.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Slee{\k25}ping {\k32}all {\k45}a{\k25}lo{\k77}~ne 
+Dialogue: 1,0:00:39.49,0:00:43.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Some{\k51}one {\k71}kills {\k32}the {\k103}pain 
+Dialogue: 1,0:00:42.59,0:00:46.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Spin{\k25}ning {\k25}in {\k25}the {\k77}si{\k90}lence 
+Dialogue: 1,0:00:45.44,0:00:50.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}To {\k51}fina{\k25}lly{\k32}~ {\k32}drift {\k51}a{\k181}way 
+Dialogue: 1,0:00:50.87,0:00:54.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Some{\k25}one {\k32}gets {\k25}ex{\k77}ci{\k58}ted 
+Dialogue: 1,0:00:53.46,0:00:56.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}In {\k25}a {\k32}cha{\k25}pe{\k25}~l{\k25}ya{\k58}~rd 
+Dialogue: 1,0:00:55.79,0:00:59.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k32}cat{\k45}ches {\k58}a {\k51}bou{\k77}quet 
+Dialogue: 1,0:00:58.89,0:01:02.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A{\k25}no{\k25}ther {\k32}lays {\k25}a {\k77}do{\k58}zen 
+Dialogue: 1,0:01:01.74,0:01:06.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}White {\k51}ro{\k32}ses {\k71}on {\k25}a {\k161}grave 
+Dialogue: 1,0:01:06.59,0:01:08.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Yea{\k32}~h 
+Dialogue: 1,0:01:07.95,0:01:10.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}to {\k51}be {\k32}your{\k64}self 
+Dialogue: 1,0:01:10.08,0:01:14.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Is {\k77}all {\k45}that {\k32}you {\k51}can {\k122}do 
+Dialogue: 1,0:01:14.22,0:01:16.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}He{\k142}~y 
+Dialogue: 1,0:01:16.49,0:01:19.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}To {\k51}be {\k25}your{\k64}self 
+Dialogue: 1,0:01:18.30,0:01:27.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Is {\k45}a{\k25}~ll {\k19}tha{\k25}~t {\k32}you {\k45}can {\k77}do{\k25}~{\k77}~{\k45}~{\k161}~{\k239}~ 
+Dialogue: 1,0:01:34.34,0:01:38.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Some{\k25}one {\k25}finds {\k25}sal{\k77}va{\k90}tion 
+Dialogue: 1,0:01:37.19,0:01:40.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}In {\k25}e{\k25}ve{\k25}ry{\k32}o{\k51}~ne 
+Dialogue: 1,0:01:39.26,0:01:43.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}An{\k25}o{\k51}ther {\k51}on{\k51}ly {\k109}pain 
+Dialogue: 1,0:01:42.62,0:01:46.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Some{\k25}one {\k32}tries {\k25}to {\k45}hide {\k32}him{\k58}self 
+Dialogue: 1,0:01:45.21,0:01:50.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Down {\k25}in{\k45}side {\k32}him{\k51}self {\k51}he {\k25}pra{\k181}~ys 
+Dialogue: 1,0:01:50.90,0:01:54.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Some{\k25}one {\k32}swears {\k25}his {\k51}true{\k25}~ {\k45}love 
+Dialogue: 1,0:01:53.29,0:01:56.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Un{\k25}til {\k32}the {\k32}end {\k38}of {\k32}ti{\k58}~me 
+Dialogue: 1,0:01:55.95,0:02:00.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}A{\k25}no{\k19}the{\k32}~r {\k45}runs {\k25}a{\k32}~{\k103}way 
+Dialogue: 1,0:01:59.31,0:02:03.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Se{\k32}parate {\k25}or {\k25}u{\k77}ni{\k103}ted 
+Dialogue: 1,0:02:02.48,0:02:06.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Heal{\k51}thy {\k51}or {\k71}in{\k71}sa{\k71}~ne 
+Dialogue: 1,0:02:06.10,0:02:09.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}to {\k58}be {\k25}your{\k64}self 
+Dialogue: 1,0:02:08.23,0:02:12.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Is {\k71}all {\k51}that {\k32}you {\k51}can {\k129}do 
+Dialogue: 1,0:02:12.37,0:02:15.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yea{\k122}~h 
+Dialogue: 1,0:02:14.70,0:02:17.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}To {\k51}be {\k25}your{\k64}self 
+Dialogue: 1,0:02:16.51,0:02:23.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Is {\k77}all {\k45}that {\k32}you {\k51}can {\k90}do{\k25}~{\k64}~{\k25}~{\k135}~ 
+Dialogue: 1,0:02:22.92,0:02:25.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}To {\k51}be {\k25}your{\k71}self 
+Dialogue: 1,0:02:24.79,0:02:29.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Is {\k77}all {\k45}that {\k32}you {\k51}can {\k122}do 
+Dialogue: 1,0:02:29.06,0:02:31.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}He{\k25}~{\k25}~{\k90}~y 
+Dialogue: 1,0:02:31.26,0:02:33.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}To {\k45}be {\k25}your{\k64}self 
+Dialogue: 1,0:02:33.07,0:02:41.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Is {\k77}all {\k45}that {\k32}you {\k58}can {\k148}do{\k25}~{\k25}~{\k103}~{\k239}~ 
+Dialogue: 1,0:03:13.11,0:03:16.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}E{\k19}ven {\k25}when {\k25}you’ve {\k51}paid {\k25}e{\k25}nou{\k71}~gh 
+Dialogue: 1,0:03:16.02,0:03:18.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Been {\k19}pulled {\k25}a{\k58}part{\k32}~ 
+Dialogue: 1,0:03:17.90,0:03:21.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Or {\k32}been {\k19}he{\k25}~ld {\k58}u{\k19}~{\k84}~p 
+Dialogue: 1,0:03:21.13,0:03:24.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ev{\k25}ery {\k25}sin{\k25}gle {\k51}memo{\k25}ry {\k25}o{\k58}~f 
+Dialogue: 1,0:03:23.91,0:03:26.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The {\k32}good {\k38}or {\k32}ba{\k77}~d 
+Dialogue: 1,0:03:26.18,0:03:29.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Fa{\k32}ces {\k32}of {\k38}lu{\k25}~{\k97}~ck 
+Dialogue: 1,0:03:29.15,0:03:32.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Don’t {\k25}lose {\k25}a{\k25}ny {\k51}sleep {\k25}to{\k19}ni{\k12}~{\k25}~ght 
+Dialogue: 1,0:03:31.68,0:03:34.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’m {\k32}sure {\k45}e{\k38}very{\k25}thi{\k32}~ng 
+Dialogue: 1,0:03:33.88,0:03:37.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Will {\k32}end {\k38}up {\k32}al{\k32}ri{\k19}~{\k116}~ght 
+Dialogue: 1,0:03:37.11,0:03:40.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You {\k25}may {\k25}win {\k25}or {\k71}lo{\k71}~se 
+Dialogue: 1,0:03:39.76,0:03:42.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k19}to {\k51}be {\k32}your{\k77}self 
+Dialogue: 1,0:03:42.03,0:03:46.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Is {\k45}all {\k51}that {\k32}you {\k51}can {\k109}do 
+Dialogue: 1,0:03:46.10,0:03:48.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Yea{\k97}~h 
+Dialogue: 1,0:03:48.11,0:03:50.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}To {\k45}be {\k32}your{\k58}self 
+Dialogue: 1,0:03:49.85,0:03:54.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Is {\k71}all {\k45}that {\k32}you {\k51}can {\k19}do{\k25}~{\k90}~ 
+Dialogue: 1,0:03:54.51,0:03:56.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}O{\k38}~h 
+Dialogue: 1,0:03:56.06,0:03:58.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}To {\k45}be {\k32}your{\k58}self 
+Dialogue: 1,0:03:57.81,0:04:02.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Is {\k71}all {\k45}that {\k32}you {\k51}can {\k148}do 
+Dialogue: 1,0:04:01.88,0:04:04.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}He{\k168}~y 
+Dialogue: 1,0:04:04.15,0:04:06.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}To {\k51}be {\k25}your{\k58}self 
+Dialogue: 1,0:04:05.89,0:04:12.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Is {\k71}all {\k45}that {\k32}you {\k45}can {\k122}do{\k71}~ {\k19}u~{\k25}yeah{\k97}~h 
+Dialogue: 1,0:04:12.17,0:04:14.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}To {\k51}be {\k25}your{\k58}self 
+Dialogue: 1,0:04:13.91,0:04:17.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Is {\k77}all {\k45}that {\k32}you {\k97}can 
+Dialogue: 1,0:04:16.95,0:04:18.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Be {\k25}your{\k38}self 
+Dialogue: 1,0:04:17.99,0:04:21.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Is {\k77}all {\k45}that {\k32}you {\k77}can 
+Dialogue: 1,0:04:20.77,0:04:23.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Be {\k25}your{\k77}self 
+Dialogue: 1,0:04:22.26,0:04:30.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Is {\k51}all {\k51}that {\k25}you {\k58}can {\k155}do{\k32}~{\k168}~{\k58}~{\k51}~ 

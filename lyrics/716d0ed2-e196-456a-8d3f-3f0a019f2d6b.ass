@@ -1,0 +1,171 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[Aegisub Project Garbage]
+Audio File: C:\Users\yuro\Proton Drive\amay3240\My files\karaoke\medias\716d0ed2-e196-456a-8d3f-3f0a019f2d6b.mkv
+Video File: C:\Users\yuro\Proton Drive\amay3240\My files\karaoke\medias\716d0ed2-e196-456a-8d3f-3f0a019f2d6b.mkv
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.74,0:00:13.10,Default,,0,0,0,karaoke,{\k24}Now {\k36}that {\k36}she’s {\k30}back 
+Comment: 1,0:00:13.06,0:00:14.72,Default,,0,0,0,karaoke,{\k18}In {\k18}the {\k36}at{\k36}mo{\k48}sphere 
+Comment: 1,0:00:14.74,0:00:16.46,Default,,0,0,0,karaoke,{\k18}With {\k54}drops {\k24}of {\k18}Ju{\k18}pi{\k30}ter 
+Comment: 1,0:00:16.42,0:00:21.80,Default,,0,0,0,karaoke,{\k48}In {\k30}her {\k60}hair {\k42}hey{\k30}~{\k24}~{\k24}~{\k42}~{\k228}~ 
+Comment: 1,0:00:23.80,0:00:25.16,Default,,0,0,0,karaoke,{\k18}She {\k36}acts {\k36}like {\k24}sum{\k12}mer 
+Comment: 1,0:00:25.18,0:00:26.84,Default,,0,0,0,karaoke,{\k24}And {\k42}walks {\k36}like {\k54}rain 
+Comment: 1,0:00:26.86,0:00:28.16,Default,,0,0,0,karaoke,{\k18}Re{\k48}minds {\k24}me {\k30}that 
+Comment: 1,0:00:28.12,0:00:33.86,Default,,0,0,0,karaoke,{\k36}There’s {\k24}a {\k30}time {\k24}to {\k60}change {\k36}hey{\k24}~{\k18}~{\k18}~{\k48}~{\k246}~ 
+Comment: 1,0:00:35.92,0:00:37.16,Default,,0,0,0,karaoke,{\k42}Since {\k24}the {\k18}re{\k30}turn 
+Comment: 1,0:00:37.12,0:00:38.78,Default,,0,0,0,karaoke,{\k18}From {\k18}her {\k42}stay {\k18}on {\k18}the {\k42}moon 
+Comment: 1,0:00:38.74,0:00:40.10,Default,,0,0,0,karaoke,{\k18}She {\k18}lis{\k24}tens {\k30}like {\k36}spring 
+Comment: 1,0:00:40.12,0:00:41.78,Default,,0,0,0,karaoke,{\k18}And {\k30}she {\k30}talks {\k30}like {\k48}June 
+Comment: 1,0:00:41.80,0:00:44.42,Default,,0,0,0,karaoke,{\k36}Hey{\k30}~{\k18}~{\k18}~{\k42}~{\k108}~ 
+Comment: 1,0:00:44.74,0:00:47.30,Default,,0,0,0,karaoke,{\k36}Hey{\k18}~{\k24}~{\k18}~{\k24}~{\k36}~{\k90}~ 
+Comment: 1,0:00:48.04,0:00:49.34,Default,,0,0,0,karaoke,{\k18}But {\k36}tell {\k66}me 
+Comment: 1,0:00:49.36,0:00:52.34,Default,,0,0,0,karaoke,{\k18}Did {\k24}you {\k42}sail {\k18}a{\k60}cross {\k18}the {\k108}sun? 
+Comment: 1,0:00:52.36,0:00:54.74,Default,,0,0,0,karaoke,{\k18}Did {\k18}you {\k24}make {\k18}it {\k18}to {\k18}the {\k24}Mil{\k30}ky {\k60}Way 
+Comment: 1,0:00:54.76,0:00:57.44,Default,,0,0,0,karaoke,{\k18}To {\k42}see {\k24}that {\k42}lights {\k30}all {\k36}fa{\k66}ded 
+Comment: 1,0:00:57.46,0:01:00.26,Default,,0,0,0,karaoke,{\k24}And {\k24}that {\k30}hea{\k24}ven {\k24}is {\k36}o{\k24}ver{\k48}ra{\k36}ted? 
+Comment: 1,0:01:00.28,0:01:04.58,Default,,0,0,0,karaoke,{\k36}Tell {\k72}me, {\k24}did {\k18}you {\k36}fall {\k18}for {\k18}a {\k24}shoo{\k36}ting {\k138}star 
+Comment: 1,0:01:04.72,0:01:06.74,Default,,0,0,0,karaoke,{\k30}One {\k18}with{\k18}out {\k18}a {\k18}per{\k18}ma{\k36}nent {\k36}scar? 
+Comment: 1,0:01:06.76,0:01:08.36,Default,,0,0,0,karaoke,{\k18}And {\k54}did {\k18}you {\k36}miss {\k24}me 
+Comment: 1,0:01:08.38,0:01:09.92,Default,,0,0,0,karaoke,{\k36}While {\k24}you {\k30}were {\k18}loo{\k36}king 
+Comment: 1,0:01:09.88,0:01:15.56,Default,,0,0,0,karaoke,{\k42}For {\k42}your{\k42}se{\k36}~lf {\k42}out {\k354}there? 
+Comment: 1,0:01:23.98,0:01:25.28,Default,,0,0,0,karaoke,{\k24}Now {\k30}that {\k42}she’s {\k24}back 
+Comment: 1,0:01:25.24,0:01:27.32,Default,,0,0,0,karaoke,{\k24}From {\k36}that {\k42}soul {\k30}va{\k36}ca{\k30}tion 
+Comment: 1,0:01:27.28,0:01:30.44,Default,,0,0,0,karaoke,{\k30}Tra{\k24}cing {\k18}her {\k36}way {\k36}through {\k18}the {\k30}con{\k24}stel{\k42}la{\k48}tion 
+Comment: 1,0:01:30.40,0:01:33.92,Default,,0,0,0,karaoke,{\k24}Hey{\k24}~{\k24}~{\k42}~{\k228}~ 
+Comment: 1,0:01:36.04,0:01:37.58,Default,,0,0,0,karaoke,{\k18}She {\k42}checks {\k36}out {\k24}Mo{\k24}zart 
+Comment: 1,0:01:37.54,0:01:39.14,Default,,0,0,0,karaoke,{\k24}While {\k24}she {\k30}does {\k36}Tae-{\k36}Bo 
+Comment: 1,0:01:39.10,0:01:40.34,Default,,0,0,0,karaoke,{\k18}Re{\k54}minds {\k24}me {\k18}that 
+Comment: 1,0:01:40.36,0:01:45.26,Default,,0,0,0,karaoke,{\k42}There’s {\k18}a {\k42}room {\k18}to {\k54}grow, {\k30}hey{\k24}~{\k18}~{\k18}~{\k48}~{\k168}~ 
+Comment: 1,0:01:48.04,0:01:50.96,Default,,0,0,0,karaoke,{\k24}Now {\k24}that {\k48}she’s {\k36}back {\k24}in {\k24}the {\k30}at{\k36}mo{\k36}sphere 
+Comment: 1,0:01:50.92,0:01:54.38,Default,,0,0,0,karaoke,{\k18}I’m {\k24}a{\k42}fraid {\k24}that {\k36}she {\k36}might {\k30}think {\k18}of {\k48}me {\k60}as 
+Comment: 1,0:01:54.40,0:01:57.14,Default,,0,0,0,karaoke,{\k42}Plain {\k42}old {\k42}Jane {\k18}told {\k18}a {\k18}sto{\k18}ry {\k18}’bout {\k18}a {\k30}man 
+Comment: 1,0:01:57.10,0:01:58.58,Default,,0,0,0,karaoke,{\k24}Who {\k18}was {\k24}too {\k12}a{\k18}fraid {\k18}to {\k24}fly 
+Comment: 1,0:01:58.54,0:02:00.26,Default,,0,0,0,karaoke,{\k24}So {\k18}he {\k18}ne{\k24}ver {\k24}did {\k54}land 
+Comment: 1,0:02:00.28,0:02:01.58,Default,,0,0,0,karaoke,{\k18}But {\k36}tell {\k66}me 
+Comment: 1,0:02:01.60,0:02:04.58,Default,,0,0,0,karaoke,{\k18}Did {\k18}the {\k30}wind {\k30}sweep {\k18}you {\k24}off {\k42}your {\k108}feet? 
+Comment: 1,0:02:04.60,0:02:06.92,Default,,0,0,0,karaoke,{\k18}Did {\k24}you {\k18}final{\k18}ly {\k18}get {\k24}the {\k18}cha{\k18}~nce {\k18}to {\k48}dance 
+Comment: 1,0:02:06.94,0:02:09.68,Default,,0,0,0,karaoke,{\k18}A{\k48}long {\k18}the {\k24}light {\k18}of {\k138}day 
+Comment: 1,0:02:09.76,0:02:12.26,Default,,0,0,0,karaoke,{\k18}And {\k30}head {\k36}back {\k24}to {\k18}the {\k18}Mil{\k24}ky {\k72}Way? 
+Comment: 1,0:02:12.28,0:02:16.58,Default,,0,0,0,karaoke,{\k18}And {\k42}tell {\k96}me, {\k18}did {\k18}Ve{\k36}nus {\k42}blow {\k42}your {\k108}mind? 
+Comment: 1,0:02:16.60,0:02:18.92,Default,,0,0,0,karaoke,{\k24}Was {\k18}it {\k18}eve{\k18}ry{\k24}thing {\k18}you {\k18}wan{\k24}ted {\k18}to {\k42}find? 
+Comment: 1,0:02:18.94,0:02:20.60,Default,,0,0,0,karaoke,{\k18}And {\k24}did {\k36}you {\k42}miss {\k36}me 
+Comment: 1,0:02:20.56,0:02:22.10,Default,,0,0,0,karaoke,{\k36}While {\k24}you {\k30}were {\k18}loo{\k36}king 
+Comment: 1,0:02:22.06,0:02:27.80,Default,,0,0,0,karaoke,{\k42}For {\k42}your{\k42}se{\k36}~lf {\k48}out {\k354}there? 
+Comment: 1,0:02:35.26,0:02:36.26,Default,,0,0,0,karaoke,{\k24}Can {\k18}you {\k12}i{\k18}ma{\k18}gine 
+Comment: 1,0:02:36.22,0:02:39.38,Default,,0,0,0,karaoke,{\k30}No {\k54}love, {\k66}pride, {\k54}deep-{\k54}fried {\k18}chic{\k30}ken? 
+Comment: 1,0:02:39.40,0:02:44.72,Default,,0,0,0,karaoke,{\k24}Your {\k48}best {\k66}friend {\k48}al{\k96}ways {\k18}stic{\k18}king {\k36}up {\k18}for {\k150}you 
+Comment: 1,0:02:45.58,0:02:47.36,Default,,0,0,0,karaoke,{\k24}E{\k18}ven {\k24}when {\k18}I {\k24}know {\k30}you’re {\k30}wrong? 
+Comment: 1,0:02:47.32,0:02:49.76,Default,,0,0,0,karaoke,{\k24}Can {\k18}you {\k12}i{\k18}ma{\k18}gine {\k36}no {\k60}first {\k48}dance? 
+Comment: 1,0:02:49.72,0:02:51.68,Default,,0,0,0,karaoke,{\k66}Freeze-{\k42}dried {\k36}ro{\k42}mance? 
+Comment: 1,0:02:51.70,0:02:54.44,Default,,0,0,0,karaoke,{\k54}Five-{\k54}hour {\k42}phone {\k24}con{\k24}ver{\k30}sa{\k36}tion? 
+Comment: 1,0:02:54.46,0:02:57.32,Default,,0,0,0,karaoke,{\k18}The {\k36}best {\k36}soy {\k30}lat{\k24}te {\k24}that {\k18}you {\k18}e{\k24}ver {\k48}had 
+Comment: 1,0:02:57.34,0:03:00.26,Default,,0,0,0,karaoke,{\k60}And {\k222}me? 
+Comment: 1,0:03:00.40,0:03:01.76,Default,,0,0,0,karaoke,{\k24}But {\k42}tell {\k60}me 
+Comment: 1,0:03:01.78,0:03:04.70,Default,,0,0,0,karaoke,{\k18}Did {\k18}the {\k36}wind {\k24}sweep {\k18}you {\k24}off {\k36}your {\k108}feet? 
+Comment: 1,0:03:04.72,0:03:06.38,Default,,0,0,0,karaoke,{\k24}Did {\k18}you {\k18}final{\k24}ly {\k18}get {\k18}the {\k36}chance 
+Comment: 1,0:03:06.34,0:03:09.80,Default,,0,0,0,karaoke,{\k18}To {\k60}dance {\k18}a{\k54}long {\k18}the {\k24}light {\k18}of {\k126}day 
+Comment: 1,0:03:09.88,0:03:12.44,Default,,0,0,0,karaoke,{\k24}And {\k30}head {\k36}back {\k30}t’ward {\k18}the {\k18}Mil{\k30}ky {\k60}Way? 
+Comment: 1,0:03:12.46,0:03:13.70,Default,,0,0,0,karaoke,{\k18}But {\k36}tell {\k60}me 
+Comment: 1,0:03:13.72,0:03:16.70,Default,,0,0,0,karaoke,{\k24}Did {\k24}you {\k42}sail {\k18}a{\k60}cross {\k18}the {\k102}sun? 
+Comment: 1,0:03:16.72,0:03:19.16,Default,,0,0,0,karaoke,{\k24}Did {\k18}you {\k24}make {\k18}it {\k18}to {\k18}the {\k24}Mil{\k36}ky {\k54}Way 
+Comment: 1,0:03:19.12,0:03:21.86,Default,,0,0,0,karaoke,{\k24}To {\k42}see {\k12}th{\k12}at {\k42}lights {\k36}all {\k30}fa{\k18}de{\k48}~d 
+Comment: 1,0:03:21.88,0:03:24.62,Default,,0,0,0,karaoke,{\k24}And {\k36}that {\k18}hea{\k24}ven {\k18}is {\k42}o{\k24}ver{\k48}ra{\k30}ted? 
+Comment: 1,0:03:24.64,0:03:28.94,Default,,0,0,0,karaoke,{\k42}Tell {\k78}me, {\k18}did {\k18}you {\k36}fall {\k18}for {\k18}a {\k30}shoo{\k36}ting {\k126}star 
+Comment: 1,0:03:29.08,0:03:31.22,Default,,0,0,0,karaoke,{\k36}One {\k18}with{\k18}out {\k18}a {\k18}per{\k18}ma{\k36}nent {\k42}scar? 
+Comment: 1,0:03:31.24,0:03:32.84,Default,,0,0,0,karaoke,{\k18}And {\k30}did {\k36}you {\k36}miss {\k30}me 
+Comment: 1,0:03:32.80,0:03:37.94,Default,,0,0,0,karaoke,{\k36}While {\k24}you {\k30}were {\k18}loo{\k42}king {\k42}for {\k42}your{\k42}se{\k228}~lf 
+Comment: 1,0:03:43.66,0:03:45.44,Default,,0,0,0,karaoke,{\k24}And {\k24}did {\k18}you {\k18}final{\k12}ly {\k24}get {\k18}the {\k30}chance 
+Comment: 1,0:03:45.46,0:03:52.04,Default,,0,0,0,karaoke,{\k18}To {\k60}dance {\k18}a{\k42}long {\k18}the {\k30}light {\k24}of {\k72}day{\k366}~? 
+Comment: 1,0:03:54.22,0:03:57.98,Default,,0,0,0,karaoke,{\k18}And {\k24}did {\k24}you {\k90}fall {\k30}from {\k18}a {\k24}shoo{\k30}ting {\k60}sta{\k48}~r 
+Comment: 1,0:03:58.00,0:04:03.44,Default,,0,0,0,karaoke,{\k78}Fall {\k24}from {\k18}a {\k36}shoo{\k36}ting {\k72}sta{\k270}~r? 
+Comment: 1,0:04:06.34,0:04:07.64,Default,,0,0,0,karaoke,{\k18}And {\k18}are {\k18}you {\k48}lone{\k18}ly 
+Comment: 1,0:04:07.66,0:04:12.44,Default,,0,0,0,karaoke,{\k30}Loo{\k30}kin’ {\k36}for {\k42}your{\k66}self {\k54}out {\k210}there? 
+Dialogue: 1,0:00:10.84,0:00:13.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Now {\k36}that {\k36}she’s {\k30}back 
+Dialogue: 1,0:00:12.16,0:00:14.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k18}the {\k36}at{\k36}mo{\k48}sphere 
+Dialogue: 1,0:00:13.84,0:00:16.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}With {\k54}drops {\k24}of {\k18}Ju{\k18}pi{\k30}ter 
+Dialogue: 1,0:00:15.52,0:00:21.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}In {\k30}her {\k60}hair {\k42}hey{\k30}~{\k24}~{\k24}~{\k42}~{\k228}~ 
+Dialogue: 1,0:00:22.90,0:00:25.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k36}acts {\k36}like {\k24}sum{\k12}mer 
+Dialogue: 1,0:00:24.28,0:00:26.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k42}walks {\k36}like {\k54}rain 
+Dialogue: 1,0:00:25.96,0:00:28.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Re{\k48}minds {\k24}me {\k30}that 
+Dialogue: 1,0:00:27.22,0:00:33.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}There’s {\k24}a {\k30}time {\k24}to {\k60}change {\k36}hey{\k24}~{\k18}~{\k18}~{\k48}~{\k246}~ 
+Dialogue: 1,0:00:35.02,0:00:37.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Since {\k24}the {\k18}re{\k30}turn 
+Dialogue: 1,0:00:36.22,0:00:38.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}From {\k18}her {\k42}stay {\k18}on {\k18}the {\k42}moon 
+Dialogue: 1,0:00:37.84,0:00:40.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k18}lis{\k24}tens {\k30}like {\k36}spring 
+Dialogue: 1,0:00:39.22,0:00:41.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k30}she {\k30}talks {\k30}like {\k48}June 
+Dialogue: 1,0:00:40.90,0:00:44.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Hey{\k30}~{\k18}~{\k18}~{\k42}~{\k108}~ 
+Dialogue: 1,0:00:43.84,0:00:47.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Hey{\k18}~{\k24}~{\k18}~{\k24}~{\k36}~{\k90}~ 
+Dialogue: 1,0:00:47.14,0:00:49.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k36}tell {\k66}me 
+Dialogue: 1,0:00:48.46,0:00:52.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Did {\k24}you {\k42}sail {\k18}a{\k60}cross {\k18}the {\k108}sun? 
+Dialogue: 1,0:00:51.46,0:00:54.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Did {\k18}you {\k24}make {\k18}it {\k18}to {\k18}the {\k24}Mil{\k30}ky {\k60}Way 
+Dialogue: 1,0:00:53.86,0:00:57.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k42}see {\k24}that {\k42}lights {\k30}all {\k36}fa{\k66}ded 
+Dialogue: 1,0:00:56.56,0:01:00.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}that {\k30}hea{\k24}ven {\k24}is {\k36}o{\k24}ver{\k48}ra{\k36}ted? 
+Dialogue: 1,0:00:59.38,0:01:04.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Tell {\k72}me, {\k24}did {\k18}you {\k36}fall {\k18}for {\k18}a {\k24}shoo{\k36}ting {\k138}star 
+Dialogue: 1,0:01:03.82,0:01:06.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}One {\k18}with{\k18}out {\k18}a {\k18}per{\k18}ma{\k36}nent {\k36}scar? 
+Dialogue: 1,0:01:05.86,0:01:08.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k54}did {\k18}you {\k36}miss {\k24}me 
+Dialogue: 1,0:01:07.48,0:01:09.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}While {\k24}you {\k30}were {\k18}loo{\k36}king 
+Dialogue: 1,0:01:08.98,0:01:15.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}For {\k42}your{\k42}se{\k36}~lf {\k42}out {\k354}there? 
+Dialogue: 1,0:01:23.08,0:01:25.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Now {\k30}that {\k42}she’s {\k24}back 
+Dialogue: 1,0:01:24.34,0:01:27.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}From {\k36}that {\k42}soul {\k30}va{\k36}ca{\k30}tion 
+Dialogue: 1,0:01:26.38,0:01:30.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Tra{\k24}cing {\k18}her {\k36}way {\k36}through {\k18}the {\k30}con{\k24}stel{\k42}la{\k48}tion 
+Dialogue: 1,0:01:29.50,0:01:33.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Hey{\k24}~{\k24}~{\k42}~{\k228}~ 
+Dialogue: 1,0:01:35.14,0:01:37.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k42}checks {\k36}out {\k24}Mo{\k24}zart 
+Dialogue: 1,0:01:36.64,0:01:39.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}While {\k24}she {\k30}does {\k36}Tae-{\k36}Bo 
+Dialogue: 1,0:01:38.20,0:01:40.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Re{\k54}minds {\k24}me {\k18}that 
+Dialogue: 1,0:01:39.46,0:01:45.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}There’s {\k18}a {\k42}room {\k18}to {\k54}grow, {\k30}hey{\k24}~{\k18}~{\k18}~{\k48}~{\k168}~ 
+Dialogue: 1,0:01:47.14,0:01:50.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Now {\k24}that {\k48}she’s {\k36}back {\k24}in {\k24}the {\k30}at{\k36}mo{\k36}sphere 
+Dialogue: 1,0:01:50.02,0:01:54.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k24}a{\k42}fraid {\k24}that {\k36}she {\k36}might {\k30}think {\k18}of {\k48}me {\k60}as 
+Dialogue: 1,0:01:53.50,0:01:57.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Plain {\k42}old {\k42}Jane {\k18}told {\k18}a {\k18}sto{\k18}ry {\k18}’bout {\k18}a {\k30}man 
+Dialogue: 1,0:01:56.20,0:01:58.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Who {\k18}was {\k24}too {\k12}a{\k18}fraid {\k18}to {\k24}fly 
+Dialogue: 1,0:01:57.64,0:02:00.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k18}he {\k18}ne{\k24}ver {\k24}did {\k54}land 
+Dialogue: 1,0:01:59.38,0:02:01.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k36}tell {\k66}me 
+Dialogue: 1,0:02:00.70,0:02:04.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Did {\k18}the {\k30}wind {\k30}sweep {\k18}you {\k24}off {\k42}your {\k108}feet? 
+Dialogue: 1,0:02:03.70,0:02:06.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Did {\k24}you {\k18}final{\k18}ly {\k18}get {\k24}the {\k18}cha{\k18}~nce {\k18}to {\k48}dance 
+Dialogue: 1,0:02:06.04,0:02:09.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k48}long {\k18}the {\k24}light {\k18}of {\k138}day 
+Dialogue: 1,0:02:08.86,0:02:12.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k30}head {\k36}back {\k24}to {\k18}the {\k18}Mil{\k24}ky {\k72}Way? 
+Dialogue: 1,0:02:11.38,0:02:16.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k42}tell {\k96}me, {\k18}did {\k18}Ve{\k36}nus {\k42}blow {\k42}your {\k108}mind? 
+Dialogue: 1,0:02:15.70,0:02:18.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Was {\k18}it {\k18}eve{\k18}ry{\k24}thing {\k18}you {\k18}wan{\k24}ted {\k18}to {\k42}find? 
+Dialogue: 1,0:02:18.04,0:02:20.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k24}did {\k36}you {\k42}miss {\k36}me 
+Dialogue: 1,0:02:19.66,0:02:22.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}While {\k24}you {\k30}were {\k18}loo{\k36}king 
+Dialogue: 1,0:02:21.16,0:02:27.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}For {\k42}your{\k42}se{\k36}~lf {\k48}out {\k354}there? 
+Dialogue: 1,0:02:34.36,0:02:36.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Can {\k18}you {\k12}i{\k18}ma{\k18}gine 
+Dialogue: 1,0:02:35.32,0:02:39.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}No {\k54}love, {\k66}pride, {\k54}deep-{\k54}fried {\k18}chic{\k30}ken? 
+Dialogue: 1,0:02:38.50,0:02:44.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Your {\k48}best {\k66}friend {\k48}al{\k96}ways {\k18}stic{\k18}king {\k36}up {\k18}for {\k150}you 
+Dialogue: 1,0:02:44.68,0:02:47.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}E{\k18}ven {\k24}when {\k18}I {\k24}know {\k30}you’re {\k30}wrong? 
+Dialogue: 1,0:02:46.42,0:02:49.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Can {\k18}you {\k12}i{\k18}ma{\k18}gine {\k36}no {\k60}first {\k48}dance? 
+Dialogue: 1,0:02:48.82,0:02:51.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Freeze-{\k42}dried {\k36}ro{\k42}mance? 
+Dialogue: 1,0:02:50.80,0:02:54.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Five-{\k54}hour {\k42}phone {\k24}con{\k24}ver{\k30}sa{\k36}tion? 
+Dialogue: 1,0:02:53.56,0:02:57.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k36}best {\k36}soy {\k30}lat{\k24}te {\k24}that {\k18}you {\k18}e{\k24}ver {\k48}had 
+Dialogue: 1,0:02:56.44,0:03:00.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}And {\k222}me? 
+Dialogue: 1,0:02:59.50,0:03:01.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k42}tell {\k60}me 
+Dialogue: 1,0:03:00.88,0:03:04.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Did {\k18}the {\k36}wind {\k24}sweep {\k18}you {\k24}off {\k36}your {\k108}feet? 
+Dialogue: 1,0:03:03.82,0:03:06.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Did {\k18}you {\k18}final{\k24}ly {\k18}get {\k18}the {\k36}chance 
+Dialogue: 1,0:03:05.44,0:03:09.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k60}dance {\k18}a{\k54}long {\k18}the {\k24}light {\k18}of {\k126}day 
+Dialogue: 1,0:03:08.98,0:03:12.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k30}head {\k36}back {\k30}t’ward {\k18}the {\k18}Mil{\k30}ky {\k60}Way? 
+Dialogue: 1,0:03:11.56,0:03:13.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k36}tell {\k60}me 
+Dialogue: 1,0:03:12.82,0:03:16.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Did {\k24}you {\k42}sail {\k18}a{\k60}cross {\k18}the {\k102}sun? 
+Dialogue: 1,0:03:15.82,0:03:19.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Did {\k18}you {\k24}make {\k18}it {\k18}to {\k18}the {\k24}Mil{\k36}ky {\k54}Way 
+Dialogue: 1,0:03:18.22,0:03:21.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k42}see {\k12}th{\k12}at {\k42}lights {\k36}all {\k30}fa{\k18}de{\k48}~d 
+Dialogue: 1,0:03:20.98,0:03:24.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k36}that {\k18}hea{\k24}ven {\k18}is {\k42}o{\k24}ver{\k48}ra{\k30}ted? 
+Dialogue: 1,0:03:23.74,0:03:28.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Tell {\k78}me, {\k18}did {\k18}you {\k36}fall {\k18}for {\k18}a {\k30}shoo{\k36}ting {\k126}star 
+Dialogue: 1,0:03:28.18,0:03:31.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}One {\k18}with{\k18}out {\k18}a {\k18}per{\k18}ma{\k36}nent {\k42}scar? 
+Dialogue: 1,0:03:30.34,0:03:32.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k30}did {\k36}you {\k36}miss {\k30}me 
+Dialogue: 1,0:03:31.90,0:03:37.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}While {\k24}you {\k30}were {\k18}loo{\k42}king {\k42}for {\k42}your{\k42}se{\k228}~lf 
+Dialogue: 1,0:03:42.76,0:03:45.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}did {\k18}you {\k18}final{\k12}ly {\k24}get {\k18}the {\k30}chance 
+Dialogue: 1,0:03:44.56,0:03:52.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k60}dance {\k18}a{\k42}long {\k18}the {\k30}light {\k24}of {\k72}day{\k366}~? 
+Dialogue: 1,0:03:53.32,0:03:57.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k24}did {\k24}you {\k90}fall {\k30}from {\k18}a {\k24}shoo{\k30}ting {\k60}sta{\k48}~r 
+Dialogue: 1,0:03:57.10,0:04:03.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Fall {\k24}from {\k18}a {\k36}shoo{\k36}ting {\k72}sta{\k270}~r? 
+Dialogue: 1,0:04:05.44,0:04:07.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}are {\k18}you {\k48}lone{\k18}ly 
+Dialogue: 1,0:04:06.76,0:04:12.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Loo{\k30}kin’ {\k36}for {\k42}your{\k66}self {\k54}out {\k210}there?

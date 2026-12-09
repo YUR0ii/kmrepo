@@ -1,0 +1,71 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:29.56,0:00:33.02,Default,,0,0,0,karaoke,{\k25}Some{\k25}one {\k58}told {\k25}me {\k77}long {\k25}a{\k96}go, 
+Comment: 1,0:00:33.69,0:00:36.77,Default,,0,0,0,karaoke,{\k32}There’s {\k25}a {\k51}calm {\k25}be{\k77}fore {\k25}the {\k58}storm 
+Comment: 1,0:00:36.80,0:00:43.82,Default,,0,0,0,karaoke,{\k32}I {\k226}know, {\k32}it’s {\k51}been {\k51}co{\k51}min’ {\k45}for {\k58}some {\k142}time 
+Comment: 1,0:00:46.11,0:00:49.64,Default,,0,0,0,karaoke,{\k32}When {\k32}it’s {\k45}o{\k32}ver, {\k71}so {\k32}they {\k96}say, 
+Comment: 1,0:00:50.31,0:00:53.39,Default,,0,0,0,karaoke,{\k25}I{\k25}~t’ll {\k58}rain {\k25}a {\k64}sun{\k38}ny {\k58}day 
+Comment: 1,0:00:53.42,0:01:00.69,Default,,0,0,0,karaoke,{\k32}I {\k219}know, {\k58}shi{\k32}nin’ {\k38}do{\k38}~wn {\k45}like {\k32}wa{\k219}ter 
+Comment: 1,0:01:03.25,0:01:05.61,Default,,0,0,0,karaoke,{\k64}I {\k19}wan{\k19}na {\k32}kno{\k90}~w 
+Comment: 1,0:01:05.77,0:01:10.07,Default,,0,0,0,karaoke,{\k32}Have {\k25}you {\k19}e{\k77}ver {\k77}seen {\k25}the {\k161}rain 
+Comment: 1,0:01:11.52,0:01:13.89,Default,,0,0,0,karaoke,{\k64}I {\k19}wan{\k19}na {\k32}kno{\k90}~w 
+Comment: 1,0:01:14.05,0:01:18.35,Default,,0,0,0,karaoke,{\k32}Have {\k25}you {\k19}e{\k64}ver {\k90}seen {\k25}the {\k161}rain 
+Comment: 1,0:01:19.80,0:01:25.20,Default,,0,0,0,karaoke,{\k32}Co{\k45}min’ {\k103}down {\k32}on {\k51}sun{\k25}ny {\k239}day? 
+Comment: 1,0:01:27.56,0:01:30.89,Default,,0,0,0,karaoke,{\k25}Yes{\k32}ter{\k51}day, {\k32}and {\k71}days {\k25}be{\k84}fore, 
+Comment: 1,0:01:31.70,0:01:34.77,Default,,0,0,0,karaoke,{\k32}Sun {\k25}is {\k51}cold {\k25}and {\k77}rain {\k25}is {\k58}hard 
+Comment: 1,0:01:34.80,0:01:41.76,Default,,0,0,0,karaoke,{\k32}I {\k219}know, {\k38}been {\k45}that {\k71}way {\k38}for {\k45}all {\k51}my {\k142}time 
+Comment: 1,0:01:44.12,0:01:47.51,Default,,0,0,0,karaoke,{\k25}Till {\k32}for{\k45}e{\k32}ver {\k71}on {\k25}it {\k96}goes 
+Comment: 1,0:01:48.19,0:01:51.26,Default,,0,0,0,karaoke,{\k25}Through {\k25}the {\k51}cir{\k25}cle {\k77}fast {\k25}and {\k64}slow, 
+Comment: 1,0:01:51.29,0:01:58.57,Default,,0,0,0,karaoke,{\k32}I {\k226}know, {\k25}it {\k51}can’t {\k51}stop, {\k38}I {\k64}won{\k226}der 
+Comment: 1,0:02:01.19,0:02:03.49,Default,,0,0,0,karaoke,{\k64}I {\k19}wan{\k19}na {\k25}kno{\k90}~w 
+Comment: 1,0:02:03.64,0:02:07.95,Default,,0,0,0,karaoke,{\k32}Have {\k25}you {\k19}e{\k64}ver {\k90}seen {\k25}the {\k161}rain 
+Comment: 1,0:02:09.46,0:02:11.83,Default,,0,0,0,karaoke,{\k64}I {\k19}wan{\k19}na {\k38}kno{\k84}~w 
+Comment: 1,0:02:11.99,0:02:16.29,Default,,0,0,0,karaoke,{\k32}Have {\k25}you {\k19}e{\k64}ver {\k90}seen {\k25}the {\k161}rain 
+Comment: 1,0:02:17.68,0:02:21.72,Default,,0,0,0,karaoke,{\k25}Co{\k45}min’ {\k103}down {\k32}on {\k51}sun{\k25}ny {\k109}day? 
+Comment: 1,0:02:22.85,0:02:25.15,Default,,0,0,0,karaoke,{\k219}Yeah 
+Comment: 1,0:02:25.95,0:02:28.38,Default,,0,0,0,karaoke,{\k71}I {\k19}wan{\k19}na {\k32}kno{\k90}~w 
+Comment: 1,0:02:28.54,0:02:32.84,Default,,0,0,0,karaoke,{\k32}Have {\k25}you {\k19}e{\k64}ver {\k90}seen {\k25}the {\k161}rain 
+Comment: 1,0:02:34.30,0:02:36.66,Default,,0,0,0,karaoke,{\k64}I {\k19}wan{\k19}na {\k32}kno{\k90}~w 
+Comment: 1,0:02:36.82,0:02:41.12,Default,,0,0,0,karaoke,{\k32}Have {\k25}you {\k19}e{\k64}ver {\k90}seen {\k25}the {\k161}rain 
+Comment: 1,0:02:42.57,0:02:45.97,Default,,0,0,0,karaoke,{\k25}Co{\k45}min’ {\k103}down {\k32}on {\k51}sun{\k25}ny {\k45}day? 
+Dialogue: 1,0:00:28.66,0:00:33.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Some{\k25}one {\k58}told {\k25}me {\k77}long {\k25}a{\k96}go, 
+Dialogue: 1,0:00:32.79,0:00:36.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}There’s {\k25}a {\k51}calm {\k25}be{\k77}fore {\k25}the {\k58}storm 
+Dialogue: 1,0:00:35.90,0:00:43.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k226}know, {\k32}it’s {\k51}been {\k51}co{\k51}min’ {\k45}for {\k58}some {\k142}time 
+Dialogue: 1,0:00:45.21,0:00:49.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}When {\k32}it’s {\k45}o{\k32}ver, {\k71}so {\k32}they {\k96}say, 
+Dialogue: 1,0:00:49.41,0:00:53.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I{\k25}~t’ll {\k58}rain {\k25}a {\k64}sun{\k38}ny {\k58}day 
+Dialogue: 1,0:00:52.52,0:01:00.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k219}know, {\k58}shi{\k32}nin’ {\k38}do{\k38}~wn {\k45}like {\k32}wa{\k219}ter 
+Dialogue: 1,0:01:02.35,0:01:05.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}I {\k19}wan{\k19}na {\k32}kno{\k90}~w 
+Dialogue: 1,0:01:04.87,0:01:10.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Have {\k25}you {\k19}e{\k77}ver {\k77}seen {\k25}the {\k161}rain 
+Dialogue: 1,0:01:10.62,0:01:13.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}I {\k19}wan{\k19}na {\k32}kno{\k90}~w 
+Dialogue: 1,0:01:13.15,0:01:18.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Have {\k25}you {\k19}e{\k64}ver {\k90}seen {\k25}the {\k161}rain 
+Dialogue: 1,0:01:18.90,0:01:25.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Co{\k45}min’ {\k103}down {\k32}on {\k51}sun{\k25}ny {\k239}day? 
+Dialogue: 1,0:01:26.66,0:01:30.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Yes{\k32}ter{\k51}day, {\k32}and {\k71}days {\k25}be{\k84}fore, 
+Dialogue: 1,0:01:30.80,0:01:34.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Sun {\k25}is {\k51}cold {\k25}and {\k77}rain {\k25}is {\k58}hard 
+Dialogue: 1,0:01:33.90,0:01:41.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k219}know, {\k38}been {\k45}that {\k71}way {\k38}for {\k45}all {\k51}my {\k142}time 
+Dialogue: 1,0:01:43.22,0:01:47.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Till {\k32}for{\k45}e{\k32}ver {\k71}on {\k25}it {\k96}goes 
+Dialogue: 1,0:01:47.29,0:01:51.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Through {\k25}the {\k51}cir{\k25}cle {\k77}fast {\k25}and {\k64}slow, 
+Dialogue: 1,0:01:50.39,0:01:58.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k226}know, {\k25}it {\k51}can’t {\k51}stop, {\k38}I {\k64}won{\k226}der 
+Dialogue: 1,0:02:00.29,0:02:03.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}I {\k19}wan{\k19}na {\k25}kno{\k90}~w 
+Dialogue: 1,0:02:02.74,0:02:07.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Have {\k25}you {\k19}e{\k64}ver {\k90}seen {\k25}the {\k161}rain 
+Dialogue: 1,0:02:08.56,0:02:11.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}I {\k19}wan{\k19}na {\k38}kno{\k84}~w 
+Dialogue: 1,0:02:11.09,0:02:16.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Have {\k25}you {\k19}e{\k64}ver {\k90}seen {\k25}the {\k161}rain 
+Dialogue: 1,0:02:16.78,0:02:21.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Co{\k45}min’ {\k103}down {\k32}on {\k51}sun{\k25}ny {\k109}day? 
+Dialogue: 1,0:02:21.95,0:02:25.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k219}Yeah 
+Dialogue: 1,0:02:25.05,0:02:28.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}I {\k19}wan{\k19}na {\k32}kno{\k90}~w 
+Dialogue: 1,0:02:27.64,0:02:32.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Have {\k25}you {\k19}e{\k64}ver {\k90}seen {\k25}the {\k161}rain 
+Dialogue: 1,0:02:33.40,0:02:36.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}I {\k19}wan{\k19}na {\k32}kno{\k90}~w 
+Dialogue: 1,0:02:35.92,0:02:41.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Have {\k25}you {\k19}e{\k64}ver {\k90}seen {\k25}the {\k161}rain 
+Dialogue: 1,0:02:41.67,0:02:45.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Co{\k45}min’ {\k103}down {\k32}on {\k51}sun{\k25}ny {\k45}day? 

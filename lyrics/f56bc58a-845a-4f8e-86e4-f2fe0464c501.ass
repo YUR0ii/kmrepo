@@ -1,0 +1,45 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:42.70,0:00:45.27,Default,,0,0,0,karaoke,{\k25}Look {\k25}in{\k34}side {\k34}and {\k34}you {\k34}will {\k59}see 
+Comment: 1,0:00:45.25,0:00:49.57,Default,,0,0,0,karaoke,{\k17}The {\k25}words {\k34}are {\k25}cutt{\k42}ing {\k34}deep {\k25}in{\k42}side {\k25}my {\k17}brain{\k132}~ 
+Comment: 1,0:00:50.88,0:00:53.62,Default,,0,0,0,karaoke,{\k17}Thund{\k34}er {\k34}burn{\k42}ing, {\k25}quick{\k42}ly {\k25}burn{\k42}ing 
+Comment: 1,0:00:53.60,0:00:57.75,Default,,0,0,0,karaoke,{\k25}Knife {\k34}of {\k34}words {\k34}is {\k25}driv{\k34}ing {\k42}me {\k25}in{\k17}sane{\k132}~ 
+Comment: 1,0:00:58.72,0:01:03.51,Default,,0,0,0,karaoke,{\k34}In{\k17}sane{\k68}~{\k17}~{\k17}~{\k76}~ {\k238}yeah 
+Comment: 1,0:01:11.42,0:01:13.99,Default,,0,0,0,karaoke,{\k17}Rav{\k34}en {\k34}black {\k34}is {\k34}on {\k34}my {\k59}track 
+Comment: 1,0:01:13.97,0:01:18.46,Default,,0,0,0,karaoke,{\k17}He {\k25}shows {\k34}me {\k34}how {\k34}to {\k25}neu{\k34}tra{\k42}lize {\k34}the {\k25}knife{\k132}~ 
+Comment: 1,0:01:19.68,0:01:22.26,Default,,0,0,0,karaoke,{\k34}Show {\k25}to {\k34}me {\k34}in {\k42}sur{\k17}ger{\k59}y 
+Comment: 1,0:01:22.24,0:01:26.01,Default,,0,0,0,karaoke,{\k17}The {\k25}art {\k34}of {\k25}fight{\k42}ing {\k34}words {\k34}to {\k25}con{\k34}quer {\k17}life{\k76}~ 
+Comment: 1,0:01:27.27,0:01:32.40,Default,,0,0,0,karaoke,{\k34}Con{\k34}quer {\k17}life{\k51}~{\k17}~{\k17}~{\k17}~{\k76}~ {\k238}yeah 
+Comment: 1,0:02:45.76,0:02:48.25,Default,,0,0,0,karaoke,{\k25}Now {\k25}the {\k25}wick{\k34}ed {\k34}lance {\k34}of {\k59}fear 
+Comment: 1,0:02:48.23,0:02:52.55,Default,,0,0,0,karaoke,{\k17}Is {\k17}driv{\k34}ing {\k34}from {\k34}my {\k34}head{\k34}y {\k34}mount{\k34}ain {\k17}brain{\k132}~ 
+Comment: 1,0:02:53.86,0:02:56.35,Default,,0,0,0,karaoke,{\k25}Crash {\k34}course {\k34}in {\k34}brain {\k42}sur{\k17}ger{\k51}y 
+Comment: 1,0:02:56.33,0:03:00.10,Default,,0,0,0,karaoke,{\k17}Has {\k25}stopped {\k34}the {\k25}blood{\k34}y {\k42}knife {\k34}of {\k34}words {\k25}a{\k17}gain{\k76}~ 
+Comment: 1,0:03:01.27,0:03:04.78,Default,,0,0,0,karaoke,{\k144}Yeah, {\k127}yeah, {\k17}yeah{\k17}~{\k34}~ 
+Dialogue: 1,0:00:41.80,0:00:45.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Look {\k25}in{\k34}side {\k34}and {\k34}you {\k34}will {\k59}see 
+Dialogue: 1,0:00:44.35,0:00:49.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The {\k25}words {\k34}are {\k25}cutt{\k42}ing {\k34}deep {\k25}in{\k42}side {\k25}my {\k17}brain{\k132}~ 
+Dialogue: 1,0:00:49.98,0:00:53.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Thund{\k34}er {\k34}burn{\k42}ing, {\k25}quick{\k42}ly {\k25}burn{\k42}ing 
+Dialogue: 1,0:00:52.70,0:00:57.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Knife {\k34}of {\k34}words {\k34}is {\k25}driv{\k34}ing {\k42}me {\k25}in{\k17}sane{\k132}~ 
+Dialogue: 1,0:00:57.82,0:01:03.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}In{\k17}sane{\k68}~{\k17}~{\k17}~{\k76}~ {\k238}yeah 
+Dialogue: 1,0:01:10.52,0:01:13.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Rav{\k34}en {\k34}black {\k34}is {\k34}on {\k34}my {\k59}track 
+Dialogue: 1,0:01:13.07,0:01:18.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}He {\k25}shows {\k34}me {\k34}how {\k34}to {\k25}neu{\k34}tra{\k42}lize {\k34}the {\k25}knife{\k132}~ 
+Dialogue: 1,0:01:18.78,0:01:22.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Show {\k25}to {\k34}me {\k34}in {\k42}sur{\k17}ger{\k59}y 
+Dialogue: 1,0:01:21.34,0:01:26.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The {\k25}art {\k34}of {\k25}fight{\k42}ing {\k34}words {\k34}to {\k25}con{\k34}quer {\k17}life{\k76}~ 
+Dialogue: 1,0:01:26.37,0:01:32.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Con{\k34}quer {\k17}life{\k51}~{\k17}~{\k17}~{\k17}~{\k76}~ {\k238}yeah 
+Dialogue: 1,0:02:44.86,0:02:48.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Now {\k25}the {\k25}wick{\k34}ed {\k34}lance {\k34}of {\k59}fear 
+Dialogue: 1,0:02:47.33,0:02:52.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Is {\k17}driv{\k34}ing {\k34}from {\k34}my {\k34}head{\k34}y {\k34}mount{\k34}ain {\k17}brain{\k132}~ 
+Dialogue: 1,0:02:52.96,0:02:56.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Crash {\k34}course {\k34}in {\k34}brain {\k42}sur{\k17}ger{\k51}y 
+Dialogue: 1,0:02:55.43,0:03:00.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Has {\k25}stopped {\k34}the {\k25}blood{\k34}y {\k42}knife {\k34}of {\k34}words {\k25}a{\k17}gain{\k76}~ 
+Dialogue: 1,0:03:00.37,0:03:04.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k144}Yeah, {\k127}yeah, {\k17}yeah{\k17}~{\k34}~ 

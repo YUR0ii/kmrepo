@@ -1,0 +1,113 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:20.53,0:00:24.01,Default,,0,0,0,karaoke,{\k10}Eve{\k16}~{\k30}ry{\k20}where{\k33}~ {\k30}the {\k20}sun{\k56}~ {\k30}is {\k46}shin{\k43}ing 
+Comment: 1,0:00:24.84,0:00:28.33,Default,,0,0,0,karaoke,{\k30}All {\k23}a{\k30}round{\k30}~ {\k23}the {\k36}world{\k13}~{\k26}~ {\k33}it’s {\k46}shin{\k43}ing 
+Comment: 1,0:00:29.46,0:00:31.61,Default,,0,0,0,karaoke,{\k30}But {\k30}cold {\k53}winds {\k13}blow{\k77}~ 
+Comment: 1,0:00:31.64,0:00:35.79,Default,,0,0,0,karaoke,{\k23}A{\k40}cross {\k46}your {\k50}mind{\k10}~{\k10}~{\k93}~{\k20}~{\k26}~{\k83}~ 
+Comment: 1,0:00:37.07,0:00:38.07,Default,,0,0,0,karaoke,{\k23}Con{\k23}fu{\k43}sion 
+Comment: 1,0:00:38.67,0:00:41.08,Default,,0,0,0,karaoke,{\k23}It’s {\k30}such {\k26}a {\k10}ter{\k16}~{\k26}ri{\k33}ble {\k16}shame{\k46}~ 
+Comment: 1,0:00:41.38,0:00:42.39,Default,,0,0,0,karaoke,{\k20}Con{\k30}fu{\k40}sion 
+Comment: 1,0:00:43.03,0:00:45.33,Default,,0,0,0,karaoke,{\k23}You {\k26}don’t {\k26}know {\k10}what{\k20}~ {\k30}you’re {\k23}say{\k60}ing 
+Comment: 1,0:00:46.27,0:00:48.21,Default,,0,0,0,karaoke,{\k26}You’ve {\k26}lost {\k13}your{\k13}~ {\k30}love {\k23}and {\k16}you {\k33}just 
+Comment: 1,0:00:48.18,0:00:49.45,Default,,0,0,0,karaoke,{\k26}Can’t {\k26}car{\k20}ry {\k43}on 
+Comment: 1,0:00:49.42,0:00:50.63,Default,,0,0,0,karaoke,{\k33}Can’t {\k26}car{\k13}ry {\k6}on{\k13}~{\k16}~ 
+Comment: 1,0:00:50.59,0:00:52.23,Default,,0,0,0,karaoke,{\k26}You {\k23}feel {\k30}there’s {\k16}no {\k20}one {\k16}there{\k20}~ 
+Comment: 1,0:00:52.20,0:00:53.94,Default,,0,0,0,karaoke,{\k26}For {\k30}you {\k26}to {\k20}lean {\k23}on{\k36}~ 
+Comment: 1,0:00:54.38,0:00:57.99,Default,,0,0,0,karaoke,{\k26}To {\k26}lean{\k26}~{\k13}~{\k13}~ {\k244}on 
+Comment: 1,0:01:16.84,0:01:20.42,Default,,0,0,0,karaoke,{\k30}Ev{\k23}ery {\k16}night{\k40}~ {\k26}you’re {\k56}out {\k56}there {\k50}dar{\k46}lin’ 
+Comment: 1,0:01:21.19,0:01:24.78,Default,,0,0,0,karaoke,{\k26}You’re {\k30}al{\k43}~{\k43}ways {\k26}out{\k50}~ {\k30}there {\k53}run{\k43}nin’ 
+Comment: 1,0:01:25.95,0:01:28.36,Default,,0,0,0,karaoke,{\k13}And {\k43}I {\k10}see{\k16}~ {\k36}that {\k50}lost {\k60}look 
+Comment: 1,0:01:28.49,0:01:32.31,Default,,0,0,0,karaoke,{\k30}In {\k26}your {\k53}eyes{\k13}~{\k10}~{\k80}~{\k30}~{\k16}~{\k33}~{\k77}~ 
+Comment: 1,0:01:33.38,0:01:34.42,Default,,0,0,0,karaoke,{\k23}Con{\k26}fu{\k43}sion 
+Comment: 1,0:01:35.02,0:01:37.70,Default,,0,0,0,karaoke,{\k23}I {\k30}don’t {\k26}know {\k26}what {\k30}I {\k26}should {\k20}do{\k73}~ 
+Comment: 1,0:01:37.73,0:01:38.77,Default,,0,0,0,karaoke,{\k23}Con{\k26}fu{\k43}sion 
+Comment: 1,0:01:39.38,0:01:41.82,Default,,0,0,0,karaoke,{\k10}I{\k16}~ {\k30}leave {\k23}it {\k10}all{\k20}~ {\k26}up {\k26}to {\k20}you{\k50}~ 
+Comment: 1,0:01:42.66,0:01:44.56,Default,,0,0,0,karaoke,{\k20}You’ve {\k36}lost {\k23}your {\k26}love {\k23}and {\k20}you {\k30}just 
+Comment: 1,0:01:44.53,0:01:45.87,Default,,0,0,0,karaoke,{\k30}Can’t {\k26}car{\k23}ry {\k43}on 
+Comment: 1,0:01:45.87,0:01:47.01,Default,,0,0,0,karaoke,{\k10}Can’t{\k23}~ {\k26}car{\k13}ry {\k10}on{\k10}~{\k10}~ 
+Comment: 1,0:01:46.98,0:01:48.58,Default,,0,0,0,karaoke,{\k23}You {\k26}feel {\k26}there’s {\k20}no {\k20}one {\k33}there 
+Comment: 1,0:01:48.58,0:01:50.32,Default,,0,0,0,karaoke,{\k10}For{\k16}~ {\k30}you {\k23}to {\k23}lean {\k23}on{\k36}~ 
+Comment: 1,0:01:50.32,0:01:54.04,Default,,0,0,0,karaoke,{\k23}To {\k30}lean{\k46}~ {\k261}on 
+Comment: 1,0:02:14.60,0:02:17.81,Default,,0,0,0,karaoke,{\k20}Dark{\k36}~ {\k13}is{\k36}~ {\k23}the {\k26}road{\k33}~ {\k23}you {\k53}wan{\k43}der 
+Comment: 1,0:02:18.92,0:02:22.23,Default,,0,0,0,karaoke,{\k26}And {\k20}as{\k36}~ {\k30}you {\k80}stand {\k26}there {\k46}un{\k53}der 
+Comment: 1,0:02:23.24,0:02:25.15,Default,,0,0,0,karaoke,{\k26}The {\k33}star{\k50}ry {\k10}sky{\k60}~ 
+Comment: 1,0:02:25.41,0:02:29.60,Default,,0,0,0,karaoke,{\k23}You {\k40}feel {\k40}sad {\k36}in{\k30}side{\k10}~{\k13}~{\k77}~{\k26}~{\k30}~{\k80}~ 
+Comment: 1,0:02:30.87,0:02:31.91,Default,,0,0,0,karaoke,{\k23}Con{\k26}fu{\k43}sion 
+Comment: 1,0:02:32.55,0:02:35.12,Default,,0,0,0,karaoke,{\k23}You {\k26}know {\k26}it’s {\k16}driv{\k13}~{\k23}in’ {\k23}me {\k23}wild{\k70}~ 
+Comment: 1,0:02:35.16,0:02:36.19,Default,,0,0,0,karaoke,{\k23}Con{\k30}fu{\k40}sion 
+Comment: 1,0:02:36.80,0:02:39.51,Default,,0,0,0,karaoke,{\k26}It {\k30}comes {\k26}as {\k10}no{\k20}~ {\k30}big {\k23}sur{\k20}prise{\k73}~ 
+Comment: 1,0:02:40.08,0:02:41.99,Default,,0,0,0,karaoke,{\k26}You’ve {\k26}lost {\k26}your {\k26}love {\k26}and {\k13}you {\k16}just{\k16}~ 
+Comment: 1,0:02:41.95,0:02:43.29,Default,,0,0,0,karaoke,{\k30}Can’t {\k23}car{\k26}ry {\k43}on 
+Comment: 1,0:02:43.29,0:02:44.46,Default,,0,0,0,karaoke,{\k30}Can’t {\k23}car{\k13}ry {\k13}on{\k10}~{\k16}~ 
+Comment: 1,0:02:44.43,0:02:46.04,Default,,0,0,0,karaoke,{\k23}You {\k23}feel {\k30}there’s {\k16}no {\k23}one {\k33}there 
+Comment: 1,0:02:46.04,0:02:47.75,Default,,0,0,0,karaoke,{\k23}For {\k26}you {\k30}to {\k23}lean {\k16}on{\k40}~ 
+Comment: 1,0:02:48.21,0:02:51.96,Default,,0,0,0,karaoke,{\k26}To {\k30}lean{\k40}~ {\k23}on{\k23}~{\k220}~ 
+Comment: 1,0:03:02.31,0:03:04.89,Default,,0,0,0,karaoke,{\k30}Con{\k73}fu{\k33}~{\k110}sion 
+Comment: 1,0:03:06.63,0:03:09.24,Default,,0,0,0,karaoke,{\k26}Con{\k77}fu{\k13}~{\k23}~{\k110}sion 
+Comment: 1,0:03:12.12,0:03:14.60,Default,,0,0,0,karaoke,{\k23}Con{\k80}fu{\k26}~{\k107}sion 
+Comment: 1,0:03:16.37,0:03:18.92,Default,,0,0,0,karaoke,{\k30}Con{\k77}fu{\k10}~{\k16}~{\k110}sion 
+Comment: 1,0:03:20.73,0:03:23.27,Default,,0,0,0,karaoke,{\k26}Con{\k80}fu{\k30}~{\k107}sion 
+Comment: 1,0:03:25.05,0:03:27.59,Default,,0,0,0,karaoke,{\k30}Con{\k73}fu{\k10}~{\k20}~{\k110}sion 
+Comment: 1,0:03:29.46,0:03:31.00,Default,,0,0,0,karaoke,{\k20}Con{\k80}fu{\k30}~{\k13}sion 
+Dialogue: 1,0:00:19.63,0:00:24.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Eve{\k16}~{\k30}ry{\k20}where{\k33}~ {\k30}the {\k20}sun{\k56}~ {\k30}is {\k46}shin{\k43}ing 
+Dialogue: 1,0:00:23.94,0:00:28.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}All {\k23}a{\k30}round{\k30}~ {\k23}the {\k36}world{\k13}~{\k26}~ {\k33}it’s {\k46}shin{\k43}ing 
+Dialogue: 1,0:00:28.56,0:00:31.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}But {\k30}cold {\k53}winds {\k13}blow{\k77}~ 
+Dialogue: 1,0:00:30.74,0:00:35.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A{\k40}cross {\k46}your {\k50}mind{\k10}~{\k10}~{\k93}~{\k20}~{\k26}~{\k83}~ 
+Dialogue: 1,0:00:36.17,0:00:38.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Con{\k23}fu{\k43}sion 
+Dialogue: 1,0:00:37.77,0:00:41.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k30}such {\k26}a {\k10}ter{\k16}~{\k26}ri{\k33}ble {\k16}shame{\k46}~ 
+Dialogue: 1,0:00:40.48,0:00:42.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Con{\k30}fu{\k40}sion 
+Dialogue: 1,0:00:42.13,0:00:45.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k26}don’t {\k26}know {\k10}what{\k20}~ {\k30}you’re {\k23}say{\k60}ing 
+Dialogue: 1,0:00:45.37,0:00:48.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You’ve {\k26}lost {\k13}your{\k13}~ {\k30}love {\k23}and {\k16}you {\k33}just 
+Dialogue: 1,0:00:47.28,0:00:49.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Can’t {\k26}car{\k20}ry {\k43}on 
+Dialogue: 1,0:00:48.52,0:00:50.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Can’t {\k26}car{\k13}ry {\k6}on{\k13}~{\k16}~ 
+Dialogue: 1,0:00:49.69,0:00:52.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k23}feel {\k30}there’s {\k16}no {\k20}one {\k16}there{\k20}~ 
+Dialogue: 1,0:00:51.30,0:00:53.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}For {\k30}you {\k26}to {\k20}lean {\k23}on{\k36}~ 
+Dialogue: 1,0:00:53.48,0:00:57.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To {\k26}lean{\k26}~{\k13}~{\k13}~ {\k244}on 
+Dialogue: 1,0:01:15.94,0:01:20.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ev{\k23}ery {\k16}night{\k40}~ {\k26}you’re {\k56}out {\k56}there {\k50}dar{\k46}lin’ 
+Dialogue: 1,0:01:20.29,0:01:24.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You’re {\k30}al{\k43}~{\k43}ways {\k26}out{\k50}~ {\k30}there {\k53}run{\k43}nin’ 
+Dialogue: 1,0:01:25.05,0:01:28.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k43}I {\k10}see{\k16}~ {\k36}that {\k50}lost {\k60}look 
+Dialogue: 1,0:01:27.59,0:01:32.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k26}your {\k53}eyes{\k13}~{\k10}~{\k80}~{\k30}~{\k16}~{\k33}~{\k77}~ 
+Dialogue: 1,0:01:32.48,0:01:34.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Con{\k26}fu{\k43}sion 
+Dialogue: 1,0:01:34.12,0:01:37.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k30}don’t {\k26}know {\k26}what {\k30}I {\k26}should {\k20}do{\k73}~ 
+Dialogue: 1,0:01:36.83,0:01:38.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Con{\k26}fu{\k43}sion 
+Dialogue: 1,0:01:38.48,0:01:41.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I{\k16}~ {\k30}leave {\k23}it {\k10}all{\k20}~ {\k26}up {\k26}to {\k20}you{\k50}~ 
+Dialogue: 1,0:01:41.76,0:01:44.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You’ve {\k36}lost {\k23}your {\k26}love {\k23}and {\k20}you {\k30}just 
+Dialogue: 1,0:01:43.63,0:01:45.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Can’t {\k26}car{\k23}ry {\k43}on 
+Dialogue: 1,0:01:44.97,0:01:47.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Can’t{\k23}~ {\k26}car{\k13}ry {\k10}on{\k10}~{\k10}~ 
+Dialogue: 1,0:01:46.08,0:01:48.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k26}feel {\k26}there’s {\k20}no {\k20}one {\k33}there 
+Dialogue: 1,0:01:47.68,0:01:50.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}For{\k16}~ {\k30}you {\k23}to {\k23}lean {\k23}on{\k36}~ 
+Dialogue: 1,0:01:49.42,0:01:54.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k30}lean{\k46}~ {\k261}on 
+Dialogue: 1,0:02:13.70,0:02:17.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Dark{\k36}~ {\k13}is{\k36}~ {\k23}the {\k26}road{\k33}~ {\k23}you {\k53}wan{\k43}der 
+Dialogue: 1,0:02:18.02,0:02:22.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k20}as{\k36}~ {\k30}you {\k80}stand {\k26}there {\k46}un{\k53}der 
+Dialogue: 1,0:02:22.34,0:02:25.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k33}star{\k50}ry {\k10}sky{\k60}~ 
+Dialogue: 1,0:02:24.51,0:02:29.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k40}feel {\k40}sad {\k36}in{\k30}side{\k10}~{\k13}~{\k77}~{\k26}~{\k30}~{\k80}~ 
+Dialogue: 1,0:02:29.97,0:02:31.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Con{\k26}fu{\k43}sion 
+Dialogue: 1,0:02:31.65,0:02:35.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k26}know {\k26}it’s {\k16}driv{\k13}~{\k23}in’ {\k23}me {\k23}wild{\k70}~ 
+Dialogue: 1,0:02:34.26,0:02:36.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Con{\k30}fu{\k40}sion 
+Dialogue: 1,0:02:35.90,0:02:39.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It {\k30}comes {\k26}as {\k10}no{\k20}~ {\k30}big {\k23}sur{\k20}prise{\k73}~ 
+Dialogue: 1,0:02:39.18,0:02:41.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You’ve {\k26}lost {\k26}your {\k26}love {\k26}and {\k13}you {\k16}just{\k16}~ 
+Dialogue: 1,0:02:41.05,0:02:43.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Can’t {\k23}car{\k26}ry {\k43}on 
+Dialogue: 1,0:02:42.39,0:02:44.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Can’t {\k23}car{\k13}ry {\k13}on{\k10}~{\k16}~ 
+Dialogue: 1,0:02:43.53,0:02:46.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k23}feel {\k30}there’s {\k16}no {\k23}one {\k33}there 
+Dialogue: 1,0:02:45.14,0:02:47.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}For {\k26}you {\k30}to {\k23}lean {\k16}on{\k40}~ 
+Dialogue: 1,0:02:47.31,0:02:51.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To {\k30}lean{\k40}~ {\k23}on{\k23}~{\k220}~ 
+Dialogue: 1,0:03:01.41,0:03:04.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Con{\k73}fu{\k33}~{\k110}sion 
+Dialogue: 1,0:03:05.73,0:03:09.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Con{\k77}fu{\k13}~{\k23}~{\k110}sion 
+Dialogue: 1,0:03:11.22,0:03:14.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Con{\k80}fu{\k26}~{\k107}sion 
+Dialogue: 1,0:03:15.47,0:03:18.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Con{\k77}fu{\k10}~{\k16}~{\k110}sion 
+Dialogue: 1,0:03:19.83,0:03:23.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Con{\k80}fu{\k30}~{\k107}sion 
+Dialogue: 1,0:03:24.15,0:03:27.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Con{\k73}fu{\k10}~{\k20}~{\k110}sion 
+Dialogue: 1,0:03:28.56,0:03:31.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Con{\k80}fu{\k30}~{\k13}sion 

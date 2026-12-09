@@ -1,0 +1,67 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:04.33,0:00:07.28,Default,,0,0,0,karaoke,{\k24}When {\k24}I’m {\k30}walk{\k42}ing {\k24}be{\k48}side {\k91}her 
+Comment: 1,0:00:08.27,0:00:11.22,Default,,0,0,0,karaoke,{\k24}Peo{\k24}ple {\k30}tell {\k42}me {\k24}I’m {\k24}lu{\k24}~{\k91}cky 
+Comment: 1,0:00:12.16,0:00:15.47,Default,,0,0,0,karaoke,{\k24}Yes, {\k30}I {\k30}know, {\k30}I’m {\k30}a {\k24}lu{\k42}cky {\k109}guy 
+Comment: 1,0:00:16.10,0:00:19.18,Default,,0,0,0,karaoke,{\k24}I {\k24}re{\k30}mem{\k42}ber {\k24}the {\k48}first {\k103}time 
+Comment: 1,0:00:19.99,0:00:23.00,Default,,0,0,0,karaoke,{\k24}I {\k24}was {\k30}lone{\k42}ly {\k24}with{\k24}out{\k24}~ {\k97}her 
+Comment: 1,0:00:23.94,0:00:27.25,Default,,0,0,0,karaoke,{\k24}Yes, {\k30}I’m {\k30}think{\k30}ing {\k30}a{\k30}bout {\k42}her {\k103}now 
+Comment: 1,0:00:27.82,0:00:31.14,Default,,0,0,0,karaoke,{\k24}Ev{\k24}’ry {\k24}li{\k24}~{\k24}ttle{\k24}~ {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Comment: 1,0:00:31.95,0:00:35.27,Default,,0,0,0,karaoke,{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}yeah{\k78}~ 
+Comment: 1,0:00:35.59,0:00:38.91,Default,,0,0,0,karaoke,{\k24}And {\k24}you {\k24}know{\k24}~ {\k48}the {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Comment: 1,0:00:39.66,0:00:43.16,Default,,0,0,0,karaoke,{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}oo{\k97}~ 
+Comment: 1,0:00:43.30,0:00:46.26,Default,,0,0,0,karaoke,{\k24}When {\k24}I’m {\k24}with {\k48}her {\k24}I’m {\k48}hap{\k91}py 
+Comment: 1,0:00:47.19,0:00:50.14,Default,,0,0,0,karaoke,{\k24}Just {\k24}to {\k30}know {\k42}that {\k30}she {\k48}loves {\k84}me 
+Comment: 1,0:00:51.14,0:00:54.45,Default,,0,0,0,karaoke,{\k24}Yes, {\k30}I {\k30}know {\k36}that {\k30}she {\k42}loves {\k30}me {\k97}now 
+Comment: 1,0:00:55.14,0:00:58.10,Default,,0,0,0,karaoke,{\k24}There {\k24}is {\k30}one {\k42}thing {\k30}I’m {\k48}sure {\k84}of 
+Comment: 1,0:00:59.15,0:01:02.10,Default,,0,0,0,karaoke,{\k24}I {\k24}will {\k24}love {\k48}her {\k24}fo{\k24}re{\k24}~{\k91}ver 
+Comment: 1,0:01:03.10,0:01:06.54,Default,,0,0,0,karaoke,{\k24}For {\k30}I {\k36}know, {\k30}love {\k30}will {\k30}ne{\k42}ver {\k109}die 
+Comment: 1,0:01:07.04,0:01:10.36,Default,,0,0,0,karaoke,{\k24}Ev{\k24}’ry {\k24}li{\k24}~{\k24}ttle{\k24}~ {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Comment: 1,0:01:11.17,0:01:14.49,Default,,0,0,0,karaoke,{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}yeah{\k78}~ 
+Comment: 1,0:01:14.81,0:01:18.13,Default,,0,0,0,karaoke,{\k24}And {\k24}you {\k24}know{\k24}~ {\k48}the {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Comment: 1,0:01:18.94,0:01:23.72,Default,,0,0,0,karaoke,{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}oo{\k224}~ 
+Comment: 1,0:01:34.12,0:01:37.44,Default,,0,0,0,karaoke,{\k24}Ev{\k24}’ry {\k24}li{\k24}~{\k24}ttle{\k24}~ {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Comment: 1,0:01:38.25,0:01:41.57,Default,,0,0,0,karaoke,{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}yeah{\k78}~ 
+Comment: 1,0:01:41.89,0:01:45.21,Default,,0,0,0,karaoke,{\k24}And {\k24}you {\k24}know{\k24}~ {\k48}the {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Comment: 1,0:01:45.96,0:01:49.64,Default,,0,0,0,karaoke,{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}oo{\k115}~ 
+Comment: 1,0:01:52.03,0:01:54.74,Default,,0,0,0,karaoke,{\k24}Ev{\k24}’ry {\k24}lit{\k24}tle {\k36}thing{\k12}~{\k115}~ 
+Comment: 1,0:01:56.04,0:01:57.78,Default,,0,0,0,karaoke,{\k24}Ev{\k24}’ry {\k24}lit{\k24}tle {\k36}thing{\k12}~{\k18}~. 
+Dialogue: 1,0:00:03.43,0:00:07.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}When {\k24}I’m {\k30}walk{\k42}ing {\k24}be{\k48}side {\k91}her 
+Dialogue: 1,0:00:07.37,0:00:11.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Peo{\k24}ple {\k30}tell {\k42}me {\k24}I’m {\k24}lu{\k24}~{\k91}cky 
+Dialogue: 1,0:00:11.26,0:00:15.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Yes, {\k30}I {\k30}know, {\k30}I’m {\k30}a {\k24}lu{\k42}cky {\k109}guy 
+Dialogue: 1,0:00:15.20,0:00:19.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}re{\k30}mem{\k42}ber {\k24}the {\k48}first {\k103}time 
+Dialogue: 1,0:00:19.09,0:00:23.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}was {\k30}lone{\k42}ly {\k24}with{\k24}out{\k24}~ {\k97}her 
+Dialogue: 1,0:00:23.04,0:00:27.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Yes, {\k30}I’m {\k30}think{\k30}ing {\k30}a{\k30}bout {\k42}her {\k103}now 
+Dialogue: 1,0:00:26.92,0:00:31.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ev{\k24}’ry {\k24}li{\k24}~{\k24}ttle{\k24}~ {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Dialogue: 1,0:00:31.05,0:00:35.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}yeah{\k78}~ 
+Dialogue: 1,0:00:34.69,0:00:38.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}you {\k24}know{\k24}~ {\k48}the {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Dialogue: 1,0:00:38.76,0:00:43.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}oo{\k97}~ 
+Dialogue: 1,0:00:42.40,0:00:46.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}When {\k24}I’m {\k24}with {\k48}her {\k24}I’m {\k48}hap{\k91}py 
+Dialogue: 1,0:00:46.29,0:00:50.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Just {\k24}to {\k30}know {\k42}that {\k30}she {\k48}loves {\k84}me 
+Dialogue: 1,0:00:50.24,0:00:54.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Yes, {\k30}I {\k30}know {\k36}that {\k30}she {\k42}loves {\k30}me {\k97}now 
+Dialogue: 1,0:00:54.24,0:00:58.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}There {\k24}is {\k30}one {\k42}thing {\k30}I’m {\k48}sure {\k84}of 
+Dialogue: 1,0:00:58.25,0:01:02.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}will {\k24}love {\k48}her {\k24}fo{\k24}re{\k24}~{\k91}ver 
+Dialogue: 1,0:01:02.20,0:01:06.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}For {\k30}I {\k36}know, {\k30}love {\k30}will {\k30}ne{\k42}ver {\k109}die 
+Dialogue: 1,0:01:06.14,0:01:10.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ev{\k24}’ry {\k24}li{\k24}~{\k24}ttle{\k24}~ {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Dialogue: 1,0:01:10.27,0:01:14.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}yeah{\k78}~ 
+Dialogue: 1,0:01:13.91,0:01:18.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}you {\k24}know{\k24}~ {\k48}the {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Dialogue: 1,0:01:18.04,0:01:23.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}oo{\k224}~ 
+Dialogue: 1,0:01:33.22,0:01:37.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ev{\k24}’ry {\k24}li{\k24}~{\k24}ttle{\k24}~ {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Dialogue: 1,0:01:37.35,0:01:41.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}yeah{\k78}~ 
+Dialogue: 1,0:01:40.99,0:01:45.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}you {\k24}know{\k24}~ {\k48}the {\k24}thing{\k48}~ {\k24}she {\k78}does 
+Dialogue: 1,0:01:45.06,0:01:49.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k48}does {\k48}for {\k24}me{\k72}~, {\k24}oo{\k115}~ 
+Dialogue: 1,0:01:51.13,0:01:54.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ev{\k24}’ry {\k24}lit{\k24}tle {\k36}thing{\k12}~{\k115}~ 
+Dialogue: 1,0:01:55.14,0:01:57.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ev{\k24}’ry {\k24}lit{\k24}tle {\k36}thing{\k12}~{\k18}~. 

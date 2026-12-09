@@ -1,0 +1,63 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.32,0:00:15.23,Default,,0,0,0,karaoke,{\k50}I {\k25}give {\k50}her {\k50}all {\k50}my {\k152}love 
+Comment: 1,0:00:15.38,0:00:18.92,Default,,0,0,0,karaoke,{\k50}That’s {\k25}all {\k50}I {\k50}do{\k165}~ 
+Comment: 1,0:00:19.51,0:00:23.30,Default,,0,0,0,karaoke,{\k50}And {\k25}if {\k50}you {\k50}saw {\k50}my {\k139}love 
+Comment: 1,0:00:23.65,0:00:26.48,Default,,0,0,0,karaoke,{\k50}You’d {\k25}love {\k50}her {\k50}too{\k95}~ 
+Comment: 1,0:00:26.51,0:00:29.72,Default,,0,0,0,karaoke,{\k25}I{\k25}~ {\k50}love {\k209}her 
+Comment: 1,0:00:32.04,0:00:35.82,Default,,0,0,0,karaoke,{\k50}She {\k25}gives {\k76}me {\k25}ev{\k50}’ry{\k139}thing 
+Comment: 1,0:00:36.17,0:00:39.95,Default,,0,0,0,karaoke,{\k57}And {\k25}ten{\k50}der{\k57}ly{\k177}~ 
+Comment: 1,0:00:40.36,0:00:44.40,Default,,0,0,0,karaoke,{\k50}The {\k50}kiss {\k57}my {\k25}lo{\k50}ver {\k158}brings 
+Comment: 1,0:00:44.56,0:00:47.45,Default,,0,0,0,karaoke,{\k50}She {\k50}brings {\k31}to {\k50}me{\k95}~ 
+Comment: 1,0:00:47.48,0:00:50.63,Default,,0,0,0,karaoke,{\k25}And {\k25}I {\k44}love {\k209}her 
+Comment: 1,0:00:53.26,0:00:56.67,Default,,0,0,0,karaoke,{\k25}A {\k25}love {\k50}like {\k228}ours 
+Comment: 1,0:00:57.27,0:01:00.48,Default,,0,0,0,karaoke,{\k50}Could {\k25}ne{\k57}ver {\k177}die 
+Comment: 1,0:01:01.46,0:01:04.04,Default,,0,0,0,karaoke,{\k50}As {\k25}long {\k50}as {\k120}I 
+Comment: 1,0:01:04.07,0:01:07.79,Default,,0,0,0,karaoke,{\k50}Have {\k50}you {\k19}near{\k19}~ {\k222}me 
+Comment: 1,0:01:09.92,0:01:13.96,Default,,0,0,0,karaoke,{\k50}Bright {\k50}are {\k31}the {\k76}stars {\k25}that {\k158}shine 
+Comment: 1,0:01:14.11,0:01:17.90,Default,,0,0,0,karaoke,{\k57}Dark {\k25}is {\k50}the {\k57}sky{\k177}~ 
+Comment: 1,0:01:18.43,0:01:22.41,Default,,0,0,0,karaoke,{\k50}I {\k50}know {\k50}this {\k25}love {\k50}of {\k158}mine 
+Comment: 1,0:01:22.57,0:01:25.46,Default,,0,0,0,karaoke,{\k57}Will {\k25}ne{\k50}ver {\k50}die{\k95}~ 
+Comment: 1,0:01:25.49,0:01:29.97,Default,,0,0,0,karaoke,{\k25}And {\k25}I {\k50}love {\k336}her 
+Comment: 1,0:01:52.37,0:01:56.42,Default,,0,0,0,karaoke,{\k50}Bright {\k50}are {\k31}the {\k82}stars {\k25}that {\k152}shine 
+Comment: 1,0:01:56.57,0:02:00.36,Default,,0,0,0,karaoke,{\k57}Dark {\k31}is {\k50}the {\k50}sky{\k177}~ 
+Comment: 1,0:02:00.83,0:02:04.93,Default,,0,0,0,karaoke,{\k57}I {\k50}know {\k50}this {\k25}love {\k57}of {\k158}mine 
+Comment: 1,0:02:05.09,0:02:08.05,Default,,0,0,0,karaoke,{\k50}Will {\k25}ne{\k57}ver {\k31}die{\k120}~ 
+Comment: 1,0:02:08.07,0:02:10.59,Default,,0,0,0,karaoke,{\k25}And {\k25}I {\k50}love {\k139}her. 
+Dialogue: 1,0:00:10.42,0:00:15.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}I {\k25}give {\k50}her {\k50}all {\k50}my {\k152}love 
+Dialogue: 1,0:00:14.48,0:00:18.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}That’s {\k25}all {\k50}I {\k50}do{\k165}~ 
+Dialogue: 1,0:00:18.61,0:00:23.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}And {\k25}if {\k50}you {\k50}saw {\k50}my {\k139}love 
+Dialogue: 1,0:00:22.75,0:00:26.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}You’d {\k25}love {\k50}her {\k50}too{\k95}~ 
+Dialogue: 1,0:00:25.61,0:00:29.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I{\k25}~ {\k50}love {\k209}her 
+Dialogue: 1,0:00:31.14,0:00:35.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}She {\k25}gives {\k76}me {\k25}ev{\k50}’ry{\k139}thing 
+Dialogue: 1,0:00:35.27,0:00:39.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}And {\k25}ten{\k50}der{\k57}ly{\k177}~ 
+Dialogue: 1,0:00:39.46,0:00:44.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}The {\k50}kiss {\k57}my {\k25}lo{\k50}ver {\k158}brings 
+Dialogue: 1,0:00:43.66,0:00:47.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}She {\k50}brings {\k31}to {\k50}me{\k95}~ 
+Dialogue: 1,0:00:46.58,0:00:50.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}I {\k44}love {\k209}her 
+Dialogue: 1,0:00:52.36,0:00:56.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A {\k25}love {\k50}like {\k228}ours 
+Dialogue: 1,0:00:56.37,0:01:00.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Could {\k25}ne{\k57}ver {\k177}die 
+Dialogue: 1,0:01:00.56,0:01:04.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}As {\k25}long {\k50}as {\k120}I 
+Dialogue: 1,0:01:03.17,0:01:07.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Have {\k50}you {\k19}near{\k19}~ {\k222}me 
+Dialogue: 1,0:01:09.02,0:01:13.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Bright {\k50}are {\k31}the {\k76}stars {\k25}that {\k158}shine 
+Dialogue: 1,0:01:13.21,0:01:17.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Dark {\k25}is {\k50}the {\k57}sky{\k177}~ 
+Dialogue: 1,0:01:17.53,0:01:22.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}I {\k50}know {\k50}this {\k25}love {\k50}of {\k158}mine 
+Dialogue: 1,0:01:21.67,0:01:25.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Will {\k25}ne{\k50}ver {\k50}die{\k95}~ 
+Dialogue: 1,0:01:24.59,0:01:29.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}I {\k50}love {\k336}her 
+Dialogue: 1,0:01:51.47,0:01:56.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Bright {\k50}are {\k31}the {\k82}stars {\k25}that {\k152}shine 
+Dialogue: 1,0:01:55.67,0:02:00.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Dark {\k31}is {\k50}the {\k50}sky{\k177}~ 
+Dialogue: 1,0:01:59.93,0:02:04.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k50}know {\k50}this {\k25}love {\k57}of {\k158}mine 
+Dialogue: 1,0:02:04.19,0:02:08.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Will {\k25}ne{\k57}ver {\k31}die{\k120}~ 
+Dialogue: 1,0:02:07.17,0:02:10.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}I {\k50}love {\k139}her. 

@@ -1,0 +1,85 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:18.90,0:00:20.74,Default,,0,0,0,karaoke,{\k18}Mis{\k18}sis{\k18}sip{\k22}pi {\k22}Queen{\k72}~ 
+Comment: 1,0:00:21.85,0:00:24.68,Default,,0,0,0,karaoke,{\k18}If {\k22}you {\k41}know {\k18}what {\k45}I {\k125}mean 
+Comment: 1,0:00:25.68,0:00:27.56,Default,,0,0,0,karaoke,{\k22}Mis{\k18}sis{\k18}sip{\k18}pi {\k30}Queen{\k68}~ 
+Comment: 1,0:00:28.64,0:00:31.20,Default,,0,0,0,karaoke,{\k22}She {\k26}taught {\k18}me {\k22}ev{\k18}ery{\k136}thing 
+Comment: 1,0:00:32.28,0:00:34.88,Default,,0,0,0,karaoke,{\k18}Way {\k45}down {\k15}a{\k45}round {\k41}Vicks{\k83}burg 
+Comment: 1,0:00:35.47,0:00:38.07,Default,,0,0,0,karaoke,{\k22}A{\k18}round {\k22}Lou{\k22}i{\k18}si{\k22}an{\k18}a {\k22}way{\k79}~ 
+Comment: 1,0:00:39.07,0:00:41.25,Default,,0,0,0,karaoke,{\k22}Lived {\k22}a {\k41}Ca{\k22}jun {\k41}la{\k56}dy 
+Comment: 1,0:00:42.29,0:00:44.48,Default,,0,0,0,karaoke,{\k18}A{\k22}board {\k18}the {\k26}Mis{\k18}sis{\k22}sip{\k18}pi {\k60}Queen 
+Comment: 1,0:00:45.89,0:00:48.38,Default,,0,0,0,karaoke,{\k22}You {\k45}know {\k18}she {\k22}was {\k22}a {\k37}danc{\k68}er 
+Comment: 1,0:00:49.19,0:00:51.15,Default,,0,0,0,karaoke,{\k18}She {\k41}moved {\k18}bet{\k26}ter {\k41}on {\k26}wine{\k11}~ 
+Comment: 1,0:00:51.13,0:00:52.86,Default,,0,0,0,karaoke,{\k22}While {\k18}the {\k26}rest {\k15}of {\k41}them {\k37}dudes 
+Comment: 1,0:00:52.83,0:00:54.79,Default,,0,0,0,karaoke,{\k18}Were {\k22}a {\k22}get{\k18}tin’ {\k41}their {\k60}kicks 
+Comment: 1,0:00:54.96,0:00:56.34,Default,,0,0,0,karaoke,{\k15}Boy {\k30}I {\k18}beg {\k26}your {\k22}par{\k15}don 
+Comment: 1,0:00:56.32,0:00:58.62,Default,,0,0,0,karaoke,{\k18}I {\k22}was {\k22}get{\k18}ting {\k11}mine{\k125}~ 
+Comment: 1,0:01:00.00,0:01:01.77,Default,,0,0,0,karaoke,{\k18}Mis{\k22}sis{\k22}sip{\k22}pi {\k79}Queen 
+Comment: 1,0:01:02.99,0:01:05.52,Default,,0,0,0,karaoke,{\k18}If {\k22}you {\k15}know{\k7}~{\k22}~ {\k22}what {\k22}I {\k109}mean 
+Comment: 1,0:01:06.44,0:01:08.52,Default,,0,0,0,karaoke,{\k18}Mis{\k22}sis{\k68}sip{\k18}pi {\k68}Queen 
+Comment: 1,0:01:09.89,0:01:12.46,Default,,0,0,0,karaoke,{\k18}She {\k22}taught {\k18}me {\k26}ev{\k22}ery{\k136}thing 
+Comment: 1,0:01:13.53,0:01:16.18,Default,,0,0,0,karaoke,{\k30}This {\k37}la{\k22}dy {\k22}she{\k26}~ {\k37}asked {\k75}me 
+Comment: 1,0:01:16.83,0:01:18.98,Default,,0,0,0,karaoke,{\k18}If {\k22}I {\k18}would {\k22}be {\k18}her {\k30}man{\k72}~ 
+Comment: 1,0:01:20.47,0:01:22.92,Default,,0,0,0,karaoke,{\k22}You {\k41}know {\k22}that {\k37}I {\k41}told {\k22}her{\k45}~ 
+Comment: 1,0:01:23.73,0:01:25.92,Default,,0,0,0,karaoke,{\k41}I’d {\k45}do {\k18}what {\k37}I {\k64}can 
+Comment: 1,0:01:27.37,0:01:29.56,Default,,0,0,0,karaoke,{\k18}To {\k45}keep {\k18}her {\k22}look{\k22}ing {\k18}pret{\k60}ty 
+Comment: 1,0:01:30.60,0:01:32.52,Default,,0,0,0,karaoke,{\k37}Buy {\k22}her {\k22}dress{\k22}es {\k41}that {\k15}shine{\k18}~ 
+Comment: 1,0:01:32.49,0:01:34.26,Default,,0,0,0,karaoke,{\k22}While {\k22}the {\k22}rest {\k18}of {\k41}them {\k37}dudes 
+Comment: 1,0:01:34.24,0:01:36.20,Default,,0,0,0,karaoke,{\k22}Was {\k18}a {\k26}mak{\k18}ing {\k41}their {\k56}bread 
+Comment: 1,0:01:36.40,0:01:37.79,Default,,0,0,0,karaoke,{\k22}Boy {\k18}I {\k22}beg {\k26}your {\k22}par{\k15}don 
+Comment: 1,0:01:37.76,0:01:41.13,Default,,0,0,0,karaoke,{\k22}I {\k18}was {\k22}los{\k18}ing {\k30}mine{\k212}~ 
+Comment: 1,0:02:08.63,0:02:11.38,Default,,0,0,0,karaoke,{\k30}You {\k45}know {\k18}she {\k22}was {\k18}a {\k41}danc{\k22}er{\k18}~{\k45}~ 
+Comment: 1,0:02:11.89,0:02:13.85,Default,,0,0,0,karaoke,{\k18}She {\k22}moved{\k22}~ {\k18}bet{\k26}ter {\k41}on {\k34}wine 
+Comment: 1,0:02:13.82,0:02:15.59,Default,,0,0,0,karaoke,{\k22}While {\k18}the {\k26}rest {\k18}of {\k41}them {\k37}dudes 
+Comment: 1,0:02:15.57,0:02:17.64,Default,,0,0,0,karaoke,{\k22}Was {\k18}a {\k26}get{\k15}tin’ {\k45}their {\k68}kicks 
+Comment: 1,0:02:17.69,0:02:19.04,Default,,0,0,0,karaoke,{\k18}Boy {\k22}I {\k22}beg {\k18}your {\k18}par{\k22}don 
+Comment: 1,0:02:19.02,0:02:20.79,Default,,0,0,0,karaoke,{\k15}I {\k22}was {\k22}get{\k22}ting {\k83}mine 
+Comment: 1,0:02:21.29,0:02:24.24,Default,,0,0,0,karaoke,{\k151}Whoa {\k26}Mis{\k18}sis{\k18}sip{\k22}pi {\k45}Queen 
+Dialogue: 1,0:00:18.00,0:00:20.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Mis{\k18}sis{\k18}sip{\k22}pi {\k22}Queen{\k72}~ 
+Dialogue: 1,0:00:20.95,0:00:24.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k22}you {\k41}know {\k18}what {\k45}I {\k125}mean 
+Dialogue: 1,0:00:24.78,0:00:27.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Mis{\k18}sis{\k18}sip{\k18}pi {\k30}Queen{\k68}~ 
+Dialogue: 1,0:00:27.74,0:00:31.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She {\k26}taught {\k18}me {\k22}ev{\k18}ery{\k136}thing 
+Dialogue: 1,0:00:31.38,0:00:34.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Way {\k45}down {\k15}a{\k45}round {\k41}Vicks{\k83}burg 
+Dialogue: 1,0:00:34.57,0:00:38.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k18}round {\k22}Lou{\k22}i{\k18}si{\k22}an{\k18}a {\k22}way{\k79}~ 
+Dialogue: 1,0:00:38.17,0:00:41.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lived {\k22}a {\k41}Ca{\k22}jun {\k41}la{\k56}dy 
+Dialogue: 1,0:00:41.39,0:00:44.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k22}board {\k18}the {\k26}Mis{\k18}sis{\k22}sip{\k18}pi {\k60}Queen 
+Dialogue: 1,0:00:44.99,0:00:48.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k45}know {\k18}she {\k22}was {\k22}a {\k37}danc{\k68}er 
+Dialogue: 1,0:00:48.29,0:00:51.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k41}moved {\k18}bet{\k26}ter {\k41}on {\k26}wine{\k11}~ 
+Dialogue: 1,0:00:50.23,0:00:52.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}While {\k18}the {\k26}rest {\k15}of {\k41}them {\k37}dudes 
+Dialogue: 1,0:00:51.93,0:00:54.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Were {\k22}a {\k22}get{\k18}tin’ {\k41}their {\k60}kicks 
+Dialogue: 1,0:00:54.06,0:00:56.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Boy {\k30}I {\k18}beg {\k26}your {\k22}par{\k15}don 
+Dialogue: 1,0:00:55.42,0:00:58.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k22}was {\k22}get{\k18}ting {\k11}mine{\k125}~ 
+Dialogue: 1,0:00:59.10,0:01:01.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Mis{\k22}sis{\k22}sip{\k22}pi {\k79}Queen 
+Dialogue: 1,0:01:02.09,0:01:05.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k22}you {\k15}know{\k7}~{\k22}~ {\k22}what {\k22}I {\k109}mean 
+Dialogue: 1,0:01:05.54,0:01:08.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Mis{\k22}sis{\k68}sip{\k18}pi {\k68}Queen 
+Dialogue: 1,0:01:08.99,0:01:12.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k22}taught {\k18}me {\k26}ev{\k22}ery{\k136}thing 
+Dialogue: 1,0:01:12.63,0:01:16.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}This {\k37}la{\k22}dy {\k22}she{\k26}~ {\k37}asked {\k75}me 
+Dialogue: 1,0:01:15.93,0:01:18.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k22}I {\k18}would {\k22}be {\k18}her {\k30}man{\k72}~ 
+Dialogue: 1,0:01:19.57,0:01:22.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k41}know {\k22}that {\k37}I {\k41}told {\k22}her{\k45}~ 
+Dialogue: 1,0:01:22.83,0:01:25.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’d {\k45}do {\k18}what {\k37}I {\k64}can 
+Dialogue: 1,0:01:26.47,0:01:29.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k45}keep {\k18}her {\k22}look{\k22}ing {\k18}pret{\k60}ty 
+Dialogue: 1,0:01:29.70,0:01:32.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Buy {\k22}her {\k22}dress{\k22}es {\k41}that {\k15}shine{\k18}~ 
+Dialogue: 1,0:01:31.59,0:01:34.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}While {\k22}the {\k22}rest {\k18}of {\k41}them {\k37}dudes 
+Dialogue: 1,0:01:33.34,0:01:36.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Was {\k18}a {\k26}mak{\k18}ing {\k41}their {\k56}bread 
+Dialogue: 1,0:01:35.50,0:01:37.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Boy {\k18}I {\k22}beg {\k26}your {\k22}par{\k15}don 
+Dialogue: 1,0:01:36.86,0:01:41.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k18}was {\k22}los{\k18}ing {\k30}mine{\k212}~ 
+Dialogue: 1,0:02:07.73,0:02:11.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}You {\k45}know {\k18}she {\k22}was {\k18}a {\k41}danc{\k22}er{\k18}~{\k45}~ 
+Dialogue: 1,0:02:10.99,0:02:13.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k22}moved{\k22}~ {\k18}bet{\k26}ter {\k41}on {\k34}wine 
+Dialogue: 1,0:02:12.92,0:02:15.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}While {\k18}the {\k26}rest {\k18}of {\k41}them {\k37}dudes 
+Dialogue: 1,0:02:14.67,0:02:17.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Was {\k18}a {\k26}get{\k15}tin’ {\k45}their {\k68}kicks 
+Dialogue: 1,0:02:16.79,0:02:19.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Boy {\k22}I {\k22}beg {\k18}your {\k18}par{\k22}don 
+Dialogue: 1,0:02:18.12,0:02:20.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k22}was {\k22}get{\k22}ting {\k83}mine 
+Dialogue: 1,0:02:20.39,0:02:24.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k151}Whoa {\k26}Mis{\k18}sis{\k18}sip{\k22}pi {\k45}Queen 

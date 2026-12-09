@@ -1,0 +1,37 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:02.17,0:00:04.18,Default,,0,0,0,karaoke,{\k8}All {\k8}you {\k16}have {\k8}to {\k16}do {\k16}is {\k8}take {\k12}a {\k29}cup {\k16}of {\k25}flo{\k25}ur 
+Comment: 1,0:00:04.17,0:00:06.06,Default,,0,0,0,karaoke,{\k25}Add {\k16}it {\k29}to {\k20}the {\k87}mix! 
+Comment: 1,0:00:06.12,0:00:08.10,Default,,0,0,0,karaoke,{\k12}Now {\k12}just {\k16}take {\k8}a {\k12}li{\k8}ttle {\k16}some{\k12}thing {\k29}sweet, {\k25}not {\k25}so{\k8}ur 
+Comment: 1,0:00:08.08,0:00:10.10,Default,,0,0,0,karaoke,{\k12}A {\k25}bit {\k20}of {\k25}salt, {\k16}just {\k12}a {\k79}pinch! 
+Comment: 1,0:00:10.17,0:00:11.93,Default,,0,0,0,karaoke,{\k16}Bak{\k12}ing {\k20}these {\k29}treats {\k16}is {\k29}such {\k20}a {\k20}cinch 
+Comment: 1,0:00:11.92,0:00:14.10,Default,,0,0,0,karaoke,{\k8}Add {\k16}a {\k16}tea{\k33}spoon {\k20}of {\k16}va{\k25}nil{\k70}la 
+Comment: 1,0:00:14.12,0:00:15.85,Default,,0,0,0,karaoke,{\k8}Add {\k12}a {\k8}litt{\k16}le {\k25}more, {\k8}and {\k12}you {\k29}count {\k16}to {\k25}four 
+Comment: 1,0:00:15.83,0:00:17.85,Default,,0,0,0,karaoke,{\k8}And {\k8}you {\k20}ne{\k20}ver {\k25}get {\k33}your {\k16}fill{\k58}a 
+Comment: 1,0:00:17.83,0:00:19.72,Default,,0,0,0,karaoke,{\k25}Cup{\k41}cakes, {\k25}so {\k29}sweet {\k25}and {\k20}tast{\k12}y 
+Comment: 1,0:00:19.67,0:00:21.52,Default,,0,0,0,karaoke,{\k25}Cup{\k41}cakes, {\k25}don’t {\k20}be {\k25}too {\k20}hast{\k16}y 
+Comment: 1,0:00:21.46,0:00:24.76,Default,,0,0,0,karaoke,{\k25}Cup{\k70}cakes, {\k16}cup{\k33}cakes {\k16}cup{\k25}cakes {\k25}cup{\k108}cakes! 
+Dialogue: 1,0:00:01.27,0:00:04.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}All {\k8}you {\k16}have {\k8}to {\k16}do {\k16}is {\k8}take {\k12}a {\k29}cup {\k16}of {\k25}flo{\k25}ur 
+Dialogue: 1,0:00:03.27,0:00:06.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Add {\k16}it {\k29}to {\k20}the {\k87}mix! 
+Dialogue: 1,0:00:05.22,0:00:08.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Now {\k12}just {\k16}take {\k8}a {\k12}li{\k8}ttle {\k16}some{\k12}thing {\k29}sweet, {\k25}not {\k25}so{\k8}ur 
+Dialogue: 1,0:00:07.18,0:00:10.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}A {\k25}bit {\k20}of {\k25}salt, {\k16}just {\k12}a {\k79}pinch! 
+Dialogue: 1,0:00:09.27,0:00:11.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Bak{\k12}ing {\k20}these {\k29}treats {\k16}is {\k29}such {\k20}a {\k20}cinch 
+Dialogue: 1,0:00:11.02,0:00:14.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}Add {\k16}a {\k16}tea{\k33}spoon {\k20}of {\k16}va{\k25}nil{\k70}la 
+Dialogue: 1,0:00:13.22,0:00:15.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}Add {\k12}a {\k8}litt{\k16}le {\k25}more, {\k8}and {\k12}you {\k29}count {\k16}to {\k25}four 
+Dialogue: 1,0:00:14.93,0:00:17.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}And {\k8}you {\k20}ne{\k20}ver {\k25}get {\k33}your {\k16}fill{\k58}a 
+Dialogue: 1,0:00:16.93,0:00:19.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Cup{\k41}cakes, {\k25}so {\k29}sweet {\k25}and {\k20}tast{\k12}y 
+Dialogue: 1,0:00:18.77,0:00:21.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Cup{\k41}cakes, {\k25}don’t {\k20}be {\k25}too {\k20}hast{\k16}y 
+Dialogue: 1,0:00:20.56,0:00:24.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Cup{\k70}cakes, {\k16}cup{\k33}cakes {\k16}cup{\k25}cakes {\k25}cup{\k108}cakes! 

@@ -1,0 +1,49 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:09.31,0:00:14.17,Default,,0,0,0,karaoke,{\k36}If {\k36}you’re {\k64}listen{\k57}ing {\k64}to {\k64}this {\k151}song 
+Comment: 1,0:00:14.36,0:00:20.52,Default,,0,0,0,karaoke,{\k21}You {\k28}may {\k64}think {\k64}the {\k79}chords {\k50}are {\k50}go{\k64}ing {\k180}wrong 
+Comment: 1,0:00:22.88,0:00:29.83,Default,,0,0,0,karaoke,{\k36}But {\k36}they’re {\k173}not, {\k36}we {\k36}just {\k50}wrote {\k28}it {\k36}like {\k252}that 
+Comment: 1,0:00:32.40,0:00:37.05,Default,,0,0,0,karaoke,{\k28}When {\k28}you’re {\k64}listen{\k64}ing {\k64}late {\k64}at {\k137}night 
+Comment: 1,0:00:37.24,0:00:43.11,Default,,0,0,0,karaoke,{\k28}You {\k28}may {\k64}think {\k50}the {\k101}band {\k36}are {\k36}not {\k64}quite {\k166}right 
+Comment: 1,0:00:45.32,0:00:51.13,Default,,0,0,0,karaoke,{\k28}But {\k36}they {\k180}are, {\k28}they {\k28}just {\k50}play {\k28}it {\k36}like {\k151}that 
+Comment: 1,0:00:54.06,0:00:58.63,Default,,0,0,0,karaoke,{\k28}It {\k28}doesn’t{\k28}~ {\k28}rea{\k28}lly {\k28}ma{\k28}tter {\k57}what {\k64}chords {\k36}I {\k86}play 
+Comment: 1,0:00:58.68,0:01:05.13,Default,,0,0,0,karaoke,{\k36}What {\k64}words {\k43}I {\k72}say {\k50}or {\k64}time {\k50}of {\k64}day {\k50}it {\k137}is 
+Comment: 1,0:01:05.32,0:01:10.61,Default,,0,0,0,karaoke,{\k14}As {\k28}it’s {\k50}on{\k36}ly {\k21}a {\k64}Nor{\k21}thern {\k281}song 
+Comment: 1,0:01:33.25,0:01:37.75,Default,,0,0,0,karaoke,{\k43}It {\k28}doesn’t{\k28}~ {\k28}rea{\k28}lly {\k28}ma{\k28}tter {\k57}what {\k50}clothes {\k50}I {\k64}wear 
+Comment: 1,0:01:37.80,0:01:44.18,Default,,0,0,0,karaoke,{\k50}Or {\k57}how {\k57}I {\k57}fare {\k57}or {\k57}if {\k50}my {\k64}hair {\k50}is {\k122}brown 
+Comment: 1,0:01:44.22,0:01:48.94,Default,,0,0,0,karaoke,{\k28}As {\k36}it’s {\k50}on{\k36}ly {\k28}a {\k57}Nor{\k28}thern {\k194}song 
+Comment: 1,0:01:51.51,0:01:55.80,Default,,0,0,0,karaoke,{\k28}If {\k28}you {\k64}think {\k57}the {\k64}har{\k57}mo{\k115}ny 
+Comment: 1,0:01:55.99,0:02:01.65,Default,,0,0,0,karaoke,{\k28}Is {\k28}a {\k57}lit{\k57}tle {\k64}off {\k57}and {\k57}out {\k57}of {\k144}key 
+Comment: 1,0:02:03.86,0:02:05.83,Default,,0,0,0,karaoke,{\k28}You’re {\k28}co{\k129}rrect 
+Comment: 1,0:02:06.60,0:02:10.67,Default,,0,0,0,karaoke,{\k14}There {\k14}is {\k43}no{\k28}bo{\k28}dy {\k267}there 
+Comment: 1,0:02:23.20,0:02:26.77,Default,,0,0,0,karaoke,{\k28}And {\k28}I {\k50}told {\k28}you {\k28}there’s {\k57}no {\k36}one {\k86}there 
+Dialogue: 1,0:00:08.41,0:00:14.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}If {\k36}you’re {\k64}listen{\k57}ing {\k64}to {\k64}this {\k151}song 
+Dialogue: 1,0:00:13.46,0:00:20.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k28}may {\k64}think {\k64}the {\k79}chords {\k50}are {\k50}go{\k64}ing {\k180}wrong 
+Dialogue: 1,0:00:21.98,0:00:29.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}But {\k36}they’re {\k173}not, {\k36}we {\k36}just {\k50}wrote {\k28}it {\k36}like {\k252}that 
+Dialogue: 1,0:00:31.50,0:00:37.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}When {\k28}you’re {\k64}listen{\k64}ing {\k64}late {\k64}at {\k137}night 
+Dialogue: 1,0:00:36.34,0:00:43.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You {\k28}may {\k64}think {\k50}the {\k101}band {\k36}are {\k36}not {\k64}quite {\k166}right 
+Dialogue: 1,0:00:44.42,0:00:51.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}But {\k36}they {\k180}are, {\k28}they {\k28}just {\k50}play {\k28}it {\k36}like {\k151}that 
+Dialogue: 1,0:00:53.16,0:00:58.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}It {\k28}doesn’t{\k28}~ {\k28}rea{\k28}lly {\k28}ma{\k28}tter {\k57}what {\k64}chords {\k36}I {\k86}play 
+Dialogue: 1,0:00:57.78,0:01:05.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}What {\k64}words {\k43}I {\k72}say {\k50}or {\k64}time {\k50}of {\k64}day {\k50}it {\k137}is 
+Dialogue: 1,0:01:04.42,0:01:10.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}As {\k28}it’s {\k50}on{\k36}ly {\k21}a {\k64}Nor{\k21}thern {\k281}song 
+Dialogue: 1,0:01:32.35,0:01:37.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}It {\k28}doesn’t{\k28}~ {\k28}rea{\k28}lly {\k28}ma{\k28}tter {\k57}what {\k50}clothes {\k50}I {\k64}wear 
+Dialogue: 1,0:01:36.90,0:01:44.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Or {\k57}how {\k57}I {\k57}fare {\k57}or {\k57}if {\k50}my {\k64}hair {\k50}is {\k122}brown 
+Dialogue: 1,0:01:43.32,0:01:48.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}As {\k36}it’s {\k50}on{\k36}ly {\k28}a {\k57}Nor{\k28}thern {\k194}song 
+Dialogue: 1,0:01:50.61,0:01:55.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}If {\k28}you {\k64}think {\k57}the {\k64}har{\k57}mo{\k115}ny 
+Dialogue: 1,0:01:55.09,0:02:01.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Is {\k28}a {\k57}lit{\k57}tle {\k64}off {\k57}and {\k57}out {\k57}of {\k144}key 
+Dialogue: 1,0:02:02.96,0:02:05.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You’re {\k28}co{\k129}rrect 
+Dialogue: 1,0:02:05.70,0:02:10.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}There {\k14}is {\k43}no{\k28}bo{\k28}dy {\k267}there 
+Dialogue: 1,0:02:22.30,0:02:26.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}I {\k50}told {\k28}you {\k28}there’s {\k57}no {\k36}one {\k86}there 

@@ -1,0 +1,179 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:12.60,0:00:14.36,Default,,0,0,0,karaoke,{\k26}You {\k37}took {\k42}my {\k21}ha{\k37}~nd 
+Comment: 1,0:00:14.31,0:00:16.02,Default,,0,0,0,karaoke,{\k21}You {\k42}showed {\k42}me {\k53}how 
+Comment: 1,0:00:16.02,0:00:17.73,Default,,0,0,0,karaoke,{\k21}You {\k42}pro{\k42}mised {\k53}me 
+Comment: 1,0:00:17.74,0:00:20.03,Default,,0,0,0,karaoke,{\k21}You’d {\k42}be {\k21}a{\k21}~{\k21}rou{\k91}~nd 
+Comment: 1,0:00:20.15,0:00:21.53,Default,,0,0,0,karaoke,{\k16}Uh{\k21}~ {\k21}huh{\k69}~ 
+Comment: 1,0:00:21.81,0:00:23.73,Default,,0,0,0,karaoke,{\k42}That’s {\k21}ri{\k117}~ght 
+Comment: 1,0:00:26.31,0:00:28.07,Default,,0,0,0,karaoke,{\k26}I {\k37}took {\k42}your {\k21}wo{\k37}~rds 
+Comment: 1,0:00:28.02,0:00:29.73,Default,,0,0,0,karaoke,{\k21}And {\k42}I {\k42}be{\k53}lieved 
+Comment: 1,0:00:29.74,0:00:31.45,Default,,0,0,0,karaoke,{\k21}In {\k42}eve{\k42}ry{\k53}thing 
+Comment: 1,0:00:31.45,0:00:33.75,Default,,0,0,0,karaoke,{\k21}You {\k42}said {\k21}to{\k21}~ {\k21}me{\k91}~ 
+Comment: 1,0:00:33.86,0:00:35.25,Default,,0,0,0,karaoke,{\k16}Yeah{\k21}~ {\k21}huh{\k69}~ 
+Comment: 1,0:00:35.52,0:00:37.45,Default,,0,0,0,karaoke,{\k42}That’s {\k21}ri{\k117}~ght 
+Comment: 1,0:00:39.17,0:00:41.30,Default,,0,0,0,karaoke,{\k42}If {\k64}some{\k37}o{\k26}~ne {\k32}said 
+Comment: 1,0:00:41.31,0:00:44.03,Default,,0,0,0,karaoke,{\k69}Three {\k37}years {\k42}from {\k21}no{\k91}~w 
+Comment: 1,0:00:44.10,0:00:46.07,Default,,0,0,0,karaoke,{\k21}You’d {\k21}be {\k85}long {\k42}go{\k16}~ne 
+Comment: 1,0:00:46.02,0:00:47.78,Default,,0,0,0,karaoke,{\k42}I’d {\k64}stand {\k42}u{\k16}~p 
+Comment: 1,0:00:47.74,0:00:50.89,Default,,0,0,0,karaoke,{\k42}And {\k64}punch {\k37}the{\k48}~m {\k21}ou{\k91}~t 
+Comment: 1,0:00:51.01,0:00:53.84,Default,,0,0,0,karaoke,{\k16}’Cause {\k21}they’re {\k91}all {\k37}wro{\k107}~ng 
+Comment: 1,0:00:53.95,0:00:55.55,Default,,0,0,0,karaoke,{\k42}I {\k107}know 
+Comment: 1,0:00:55.67,0:00:57.32,Default,,0,0,0,karaoke,{\k42}Bet{\k112}ter 
+Comment: 1,0:00:57.43,0:01:00.53,Default,,0,0,0,karaoke,{\k37}’Cause {\k42}you {\k48}said {\k37}for{\k42}e{\k91}ver 
+Comment: 1,0:01:00.60,0:01:02.46,Default,,0,0,0,karaoke,{\k26}And {\k37}e{\k112}ver 
+Comment: 1,0:01:02.58,0:01:06.21,Default,,0,0,0,karaoke,{\k42}Who {\k310}knew? 
+Comment: 1,0:01:10.88,0:01:12.64,Default,,0,0,0,karaoke,{\k26}Re{\k37}mem{\k42}ber {\k21}whe{\k37}~n 
+Comment: 1,0:01:12.60,0:01:14.30,Default,,0,0,0,karaoke,{\k21}We {\k42}were {\k42}such {\k53}fools 
+Comment: 1,0:01:14.31,0:01:16.02,Default,,0,0,0,karaoke,{\k21}And {\k42}so {\k42}con{\k53}vinced 
+Comment: 1,0:01:16.02,0:01:18.32,Default,,0,0,0,karaoke,{\k21}And {\k42}just {\k21}too{\k21}~ {\k21}coo{\k91}~l 
+Comment: 1,0:01:18.43,0:01:19.98,Default,,0,0,0,karaoke,{\k16}Oh{\k21}~ {\k21}no{\k85}~ 
+Comment: 1,0:01:20.10,0:01:22.18,Default,,0,0,0,karaoke,{\k16}No{\k26}~ {\k21}no{\k133}~ 
+Comment: 1,0:01:24.60,0:01:26.36,Default,,0,0,0,karaoke,{\k26}I {\k37}wish {\k42}I {\k21}cou{\k37}~ld 
+Comment: 1,0:01:26.31,0:01:28.02,Default,,0,0,0,karaoke,{\k21}Touch {\k42}you {\k42}a{\k53}gain 
+Comment: 1,0:01:28.02,0:01:29.73,Default,,0,0,0,karaoke,{\k21}I {\k42}wish {\k42}I {\k53}could 
+Comment: 1,0:01:29.74,0:01:32.09,Default,,0,0,0,karaoke,{\k21}Still {\k42}call {\k21}you{\k21}~ {\k21}frie{\k96}~nd 
+Comment: 1,0:01:32.20,0:01:33.53,Default,,0,0,0,karaoke,{\k32}I’d {\k21}gi{\k69}~ve 
+Comment: 1,0:01:33.81,0:01:36.37,Default,,0,0,0,karaoke,{\k64}A{\k42}ny{\k139}thing 
+Comment: 1,0:01:37.45,0:01:39.59,Default,,0,0,0,karaoke,{\k42}When {\k64}some{\k37}o{\k26}~ne {\k32}said 
+Comment: 1,0:01:39.60,0:01:42.32,Default,,0,0,0,karaoke,{\k42}Count {\k26}your {\k37}bles{\k42}sings {\k21}no{\k91}~w 
+Comment: 1,0:01:42.38,0:01:44.36,Default,,0,0,0,karaoke,{\k21}For {\k21}they’re {\k85}long {\k42}go{\k16}~ne 
+Comment: 1,0:01:44.31,0:01:46.45,Default,,0,0,0,karaoke,{\k42}I {\k64}guess {\k42}I{\k21}~ {\k32}just 
+Comment: 1,0:01:46.45,0:01:49.18,Default,,0,0,0,karaoke,{\k64}Did{\k42}n’t {\k42}know {\k21}ho{\k91}~w 
+Comment: 1,0:01:49.29,0:01:52.12,Default,,0,0,0,karaoke,{\k16}I {\k26}was {\k85}all {\k37}wro{\k107}~ng 
+Comment: 1,0:01:52.24,0:01:53.84,Default,,0,0,0,karaoke,{\k42}They {\k107}knew 
+Comment: 1,0:01:53.95,0:01:55.61,Default,,0,0,0,karaoke,{\k42}Bet{\k112}ter 
+Comment: 1,0:01:55.72,0:01:58.82,Default,,0,0,0,karaoke,{\k37}Still {\k42}you {\k48}said {\k37}for{\k42}e{\k91}ver 
+Comment: 1,0:01:58.88,0:02:00.75,Default,,0,0,0,karaoke,{\k26}And {\k37}e{\k112}ver 
+Comment: 1,0:02:00.86,0:02:03.48,Default,,0,0,0,karaoke,{\k42}Who {\k208}knew? 
+Comment: 1,0:02:04.67,0:02:06.59,Default,,0,0,0,karaoke,{\k16}Yeah{\k32}~ {\k133}yeah 
+Comment: 1,0:02:09.17,0:02:10.71,Default,,0,0,0,karaoke,{\k26}I’ll {\k37}keep {\k42}you {\k37}locked 
+Comment: 1,0:02:10.67,0:02:12.53,Default,,0,0,0,karaoke,{\k42}In {\k42}my {\k91}head 
+Comment: 1,0:02:12.60,0:02:16.66,Default,,0,0,0,karaoke,{\k26}Un{\k37}til {\k42}we {\k42}meet {\k21}a{\k21}~{\k10}gai{\k32}~{\k160}~n 
+Comment: 1,0:02:17.74,0:02:19.34,Default,,0,0,0,karaoke,{\k21}Un{\k48}til {\k80}we 
+Comment: 1,0:02:19.45,0:02:22.50,Default,,0,0,0,karaoke,{\k26}Un{\k37}til {\k48}we {\k16}mee{\k26}~t {\k16}a{\k21}~{\k21}gai{\k80}~n 
+Comment: 1,0:02:22.77,0:02:24.43,Default,,0,0,0,karaoke,{\k10}And {\k26}I {\k37}won’t {\k42}for{\k21}ge{\k16}~t 
+Comment: 1,0:02:24.43,0:02:26.25,Default,,0,0,0,karaoke,{\k37}You {\k42}my {\k91}friend 
+Comment: 1,0:02:26.31,0:02:28.28,Default,,0,0,0,karaoke,{\k26}What {\k37}hap{\k123}pened? 
+Comment: 1,0:02:28.88,0:02:31.02,Default,,0,0,0,karaoke,{\k42}If {\k64}some{\k37}o{\k26}~ne {\k32}said 
+Comment: 1,0:02:31.02,0:02:33.75,Default,,0,0,0,karaoke,{\k69}Three {\k37}years {\k42}from {\k21}no{\k91}~w 
+Comment: 1,0:02:33.81,0:02:35.78,Default,,0,0,0,karaoke,{\k21}You’d {\k21}be {\k85}long {\k42}go{\k16}~ne 
+Comment: 1,0:02:35.74,0:02:37.50,Default,,0,0,0,karaoke,{\k42}I’d {\k64}stand {\k42}u{\k16}~p 
+Comment: 1,0:02:37.45,0:02:40.71,Default,,0,0,0,karaoke,{\k42}And {\k64}punch {\k58}the{\k32}~m {\k21}ou{\k42}~{\k53}~t 
+Comment: 1,0:02:40.72,0:02:41.14,Default,,0,0,0,karaoke,{\k16}’Cause {\k16}they’re 
+Comment: 1,0:02:41.15,0:02:43.45,Default,,0,0,0,karaoke,{\k64}A{\k16}~ll {\k10}wro{\k10}~{\k21}~ng {\k42}a{\k53}~nd 
+Comment: 1,0:02:43.45,0:02:45.16,Default,,0,0,0,karaoke,{\k26}That {\k42}last {\k37}ki{\k53}~ss 
+Comment: 1,0:02:45.17,0:02:46.82,Default,,0,0,0,karaoke,{\k21}I’ll {\k42}che{\k91}rish 
+Comment: 1,0:02:46.88,0:02:50.30,Default,,0,0,0,karaoke,{\k21}Un{\k42}til {\k37}we {\k26}mee{\k26}~t {\k37}a{\k42}gai{\k42}~{\k53}~n 
+Comment: 1,0:02:50.31,0:02:52.02,Default,,0,0,0,karaoke,{\k26}And {\k37}time {\k42}ma{\k53}~kes 
+Comment: 1,0:02:52.02,0:02:53.73,Default,,0,0,0,karaoke,{\k21}It {\k42}har{\k42}de{\k53}~r 
+Comment: 1,0:02:53.74,0:02:54.86,Default,,0,0,0,karaoke,{\k21}I {\k21}wi{\k21}~sh {\k37}I 
+Comment: 1,0:02:54.86,0:02:57.16,Default,,0,0,0,karaoke,{\k37}Could {\k10}re{\k16}~{\k21}~{\k21}me{\k16}~m{\k96}ber 
+Comment: 1,0:02:57.17,0:02:58.87,Default,,0,0,0,karaoke,{\k21}But {\k42}I {\k42}kee{\k53}~p 
+Comment: 1,0:02:58.88,0:03:00.53,Default,,0,0,0,karaoke,{\k26}Your {\k21}me{\k21}~m{\k85}’ry 
+Comment: 1,0:03:00.60,0:03:04.02,Default,,0,0,0,karaoke,{\k21}You {\k21}vi{\k26}~{\k42}sit {\k37}me {\k42}in {\k21}my{\k21}~ {\k42}slee{\k53}~p 
+Comment: 1,0:03:04.02,0:03:05.95,Default,,0,0,0,karaoke,{\k26}My {\k37}dar{\k48}li{\k69}~n’ 
+Comment: 1,0:03:06.01,0:03:08.03,Default,,0,0,0,karaoke,{\k37}Who {\k155}knew? 
+Comment: 1,0:03:09.17,0:03:10.82,Default,,0,0,0,karaoke,{\k26}My {\k42}dar{\k85}lin’ 
+Comment: 1,0:03:10.88,0:03:12.70,Default,,0,0,0,karaoke,{\k21}My {\k42}dar{\k107}lin’ 
+Comment: 1,0:03:12.81,0:03:14.20,Default,,0,0,0,karaoke,{\k42}Who {\k85}knew? 
+Comment: 1,0:03:14.31,0:03:15.96,Default,,0,0,0,karaoke,{\k21}My {\k48}dar{\k85}lin’ 
+Comment: 1,0:03:16.02,0:03:17.62,Default,,0,0,0,karaoke,{\k21}I {\k42}miss {\k85}you 
+Comment: 1,0:03:17.74,0:03:19.45,Default,,0,0,0,karaoke,{\k21}My {\k42}dar{\k96}lin’ 
+Comment: 1,0:03:19.72,0:03:23.14,Default,,0,0,0,karaoke,{\k16}Who{\k26}~ {\k289}knew? 
+Comment: 1,0:03:26.58,0:03:27.69,Default,,0,0,0,karaoke,{\k42}Who {\k58}knew? 
+Dialogue: 1,0:00:11.70,0:00:14.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k37}took {\k42}my {\k21}ha{\k37}~nd 
+Dialogue: 1,0:00:13.41,0:00:16.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k42}showed {\k42}me {\k53}how 
+Dialogue: 1,0:00:15.12,0:00:17.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k42}pro{\k42}mised {\k53}me 
+Dialogue: 1,0:00:16.84,0:00:20.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You’d {\k42}be {\k21}a{\k21}~{\k21}rou{\k91}~nd 
+Dialogue: 1,0:00:19.25,0:00:21.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Uh{\k21}~ {\k21}huh{\k69}~ 
+Dialogue: 1,0:00:20.91,0:00:23.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}That’s {\k21}ri{\k117}~ght 
+Dialogue: 1,0:00:25.41,0:00:28.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k37}took {\k42}your {\k21}wo{\k37}~rds 
+Dialogue: 1,0:00:27.12,0:00:29.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k42}I {\k42}be{\k53}lieved 
+Dialogue: 1,0:00:28.84,0:00:31.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}In {\k42}eve{\k42}ry{\k53}thing 
+Dialogue: 1,0:00:30.55,0:00:33.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k42}said {\k21}to{\k21}~ {\k21}me{\k91}~ 
+Dialogue: 1,0:00:32.96,0:00:35.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Yeah{\k21}~ {\k21}huh{\k69}~ 
+Dialogue: 1,0:00:34.62,0:00:37.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}That’s {\k21}ri{\k117}~ght 
+Dialogue: 1,0:00:38.27,0:00:41.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}If {\k64}some{\k37}o{\k26}~ne {\k32}said 
+Dialogue: 1,0:00:40.41,0:00:44.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Three {\k37}years {\k42}from {\k21}no{\k91}~w 
+Dialogue: 1,0:00:43.20,0:00:46.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You’d {\k21}be {\k85}long {\k42}go{\k16}~ne 
+Dialogue: 1,0:00:45.12,0:00:47.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I’d {\k64}stand {\k42}u{\k16}~p 
+Dialogue: 1,0:00:46.84,0:00:50.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}And {\k64}punch {\k37}the{\k48}~m {\k21}ou{\k91}~t 
+Dialogue: 1,0:00:50.11,0:00:53.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k21}they’re {\k91}all {\k37}wro{\k107}~ng 
+Dialogue: 1,0:00:53.05,0:00:55.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k107}know 
+Dialogue: 1,0:00:54.77,0:00:57.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Bet{\k112}ter 
+Dialogue: 1,0:00:56.53,0:01:00.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}’Cause {\k42}you {\k48}said {\k37}for{\k42}e{\k91}ver 
+Dialogue: 1,0:00:59.70,0:01:02.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k37}e{\k112}ver 
+Dialogue: 1,0:01:01.68,0:01:06.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Who {\k310}knew? 
+Dialogue: 1,0:01:09.98,0:01:12.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Re{\k37}mem{\k42}ber {\k21}whe{\k37}~n 
+Dialogue: 1,0:01:11.70,0:01:14.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}We {\k42}were {\k42}such {\k53}fools 
+Dialogue: 1,0:01:13.41,0:01:16.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k42}so {\k42}con{\k53}vinced 
+Dialogue: 1,0:01:15.12,0:01:18.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k42}just {\k21}too{\k21}~ {\k21}coo{\k91}~l 
+Dialogue: 1,0:01:17.53,0:01:19.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Oh{\k21}~ {\k21}no{\k85}~ 
+Dialogue: 1,0:01:19.20,0:01:22.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}No{\k26}~ {\k21}no{\k133}~ 
+Dialogue: 1,0:01:23.70,0:01:26.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k37}wish {\k42}I {\k21}cou{\k37}~ld 
+Dialogue: 1,0:01:25.41,0:01:28.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Touch {\k42}you {\k42}a{\k53}gain 
+Dialogue: 1,0:01:27.12,0:01:29.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k42}wish {\k42}I {\k53}could 
+Dialogue: 1,0:01:28.84,0:01:32.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Still {\k42}call {\k21}you{\k21}~ {\k21}frie{\k96}~nd 
+Dialogue: 1,0:01:31.30,0:01:33.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k21}gi{\k69}~ve 
+Dialogue: 1,0:01:32.91,0:01:36.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}A{\k42}ny{\k139}thing 
+Dialogue: 1,0:01:36.55,0:01:39.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}When {\k64}some{\k37}o{\k26}~ne {\k32}said 
+Dialogue: 1,0:01:38.70,0:01:42.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Count {\k26}your {\k37}bles{\k42}sings {\k21}no{\k91}~w 
+Dialogue: 1,0:01:41.48,0:01:44.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}For {\k21}they’re {\k85}long {\k42}go{\k16}~ne 
+Dialogue: 1,0:01:43.41,0:01:46.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k64}guess {\k42}I{\k21}~ {\k32}just 
+Dialogue: 1,0:01:45.55,0:01:49.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Did{\k42}n’t {\k42}know {\k21}ho{\k91}~w 
+Dialogue: 1,0:01:48.39,0:01:52.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k26}was {\k85}all {\k37}wro{\k107}~ng 
+Dialogue: 1,0:01:51.34,0:01:53.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}They {\k107}knew 
+Dialogue: 1,0:01:53.05,0:01:55.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Bet{\k112}ter 
+Dialogue: 1,0:01:54.82,0:01:58.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Still {\k42}you {\k48}said {\k37}for{\k42}e{\k91}ver 
+Dialogue: 1,0:01:57.98,0:02:00.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k37}e{\k112}ver 
+Dialogue: 1,0:01:59.96,0:02:03.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Who {\k208}knew? 
+Dialogue: 1,0:02:03.77,0:02:06.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Yeah{\k32}~ {\k133}yeah 
+Dialogue: 1,0:02:08.27,0:02:10.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’ll {\k37}keep {\k42}you {\k37}locked 
+Dialogue: 1,0:02:09.77,0:02:12.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}In {\k42}my {\k91}head 
+Dialogue: 1,0:02:11.70,0:02:16.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k37}til {\k42}we {\k42}meet {\k21}a{\k21}~{\k10}gai{\k32}~{\k160}~n 
+Dialogue: 1,0:02:16.84,0:02:19.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Un{\k48}til {\k80}we 
+Dialogue: 1,0:02:18.55,0:02:22.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k37}til {\k48}we {\k16}mee{\k26}~t {\k16}a{\k21}~{\k21}gai{\k80}~n 
+Dialogue: 1,0:02:21.87,0:02:24.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}And {\k26}I {\k37}won’t {\k42}for{\k21}ge{\k16}~t 
+Dialogue: 1,0:02:23.53,0:02:26.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}You {\k42}my {\k91}friend 
+Dialogue: 1,0:02:25.41,0:02:28.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What {\k37}hap{\k123}pened? 
+Dialogue: 1,0:02:27.98,0:02:31.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}If {\k64}some{\k37}o{\k26}~ne {\k32}said 
+Dialogue: 1,0:02:30.12,0:02:33.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Three {\k37}years {\k42}from {\k21}no{\k91}~w 
+Dialogue: 1,0:02:32.91,0:02:35.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You’d {\k21}be {\k85}long {\k42}go{\k16}~ne 
+Dialogue: 1,0:02:34.84,0:02:37.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I’d {\k64}stand {\k42}u{\k16}~p 
+Dialogue: 1,0:02:36.55,0:02:40.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}And {\k64}punch {\k58}the{\k32}~m {\k21}ou{\k42}~{\k53}~t 
+Dialogue: 1,0:02:39.82,0:02:41.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k16}they’re 
+Dialogue: 1,0:02:40.25,0:02:43.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}A{\k16}~ll {\k10}wro{\k10}~{\k21}~ng {\k42}a{\k53}~nd 
+Dialogue: 1,0:02:42.55,0:02:45.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That {\k42}last {\k37}ki{\k53}~ss 
+Dialogue: 1,0:02:44.27,0:02:46.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’ll {\k42}che{\k91}rish 
+Dialogue: 1,0:02:45.98,0:02:50.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Un{\k42}til {\k37}we {\k26}mee{\k26}~t {\k37}a{\k42}gai{\k42}~{\k53}~n 
+Dialogue: 1,0:02:49.41,0:02:52.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k37}time {\k42}ma{\k53}~kes 
+Dialogue: 1,0:02:51.12,0:02:53.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}It {\k42}har{\k42}de{\k53}~r 
+Dialogue: 1,0:02:52.84,0:02:54.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}wi{\k21}~sh {\k37}I 
+Dialogue: 1,0:02:53.96,0:02:57.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Could {\k10}re{\k16}~{\k21}~{\k21}me{\k16}~m{\k96}ber 
+Dialogue: 1,0:02:56.27,0:02:58.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k42}I {\k42}kee{\k53}~p 
+Dialogue: 1,0:02:57.98,0:03:00.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Your {\k21}me{\k21}~m{\k85}’ry 
+Dialogue: 1,0:02:59.70,0:03:04.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}vi{\k26}~{\k42}sit {\k37}me {\k42}in {\k21}my{\k21}~ {\k42}slee{\k53}~p 
+Dialogue: 1,0:03:03.12,0:03:05.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}My {\k37}dar{\k48}li{\k69}~n’ 
+Dialogue: 1,0:03:05.11,0:03:08.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Who {\k155}knew? 
+Dialogue: 1,0:03:08.27,0:03:10.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}My {\k42}dar{\k85}lin’ 
+Dialogue: 1,0:03:09.98,0:03:12.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}My {\k42}dar{\k107}lin’ 
+Dialogue: 1,0:03:11.91,0:03:14.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Who {\k85}knew? 
+Dialogue: 1,0:03:13.41,0:03:15.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}My {\k48}dar{\k85}lin’ 
+Dialogue: 1,0:03:15.12,0:03:17.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k42}miss {\k85}you 
+Dialogue: 1,0:03:16.84,0:03:19.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}My {\k42}dar{\k96}lin’ 
+Dialogue: 1,0:03:18.82,0:03:23.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Who{\k26}~ {\k289}knew? 
+Dialogue: 1,0:03:25.68,0:03:27.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Who {\k58}knew? 

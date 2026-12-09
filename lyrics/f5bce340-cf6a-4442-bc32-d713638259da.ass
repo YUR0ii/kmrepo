@@ -1,0 +1,301 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:20.18,0:00:21.33,Default,,0,0,0,karaoke,{\k23}There {\k23}ain’t {\k11}a {\k35}rea{\k11}son 
+Comment: 1,0:00:21.35,0:00:23.20,Default,,0,0,0,karaoke,{\k23}You {\k23}and {\k23}me {\k23}should {\k23}be {\k23}a{\k35}lone 
+Comment: 1,0:00:23.22,0:00:24.14,Default,,0,0,0,karaoke,{\k23}To{\k58}night 
+Comment: 1,0:00:24.16,0:00:25.08,Default,,0,0,0,karaoke,{\k46}Yeah {\k23}ba{\k11}by 
+Comment: 1,0:00:25.10,0:00:26.02,Default,,0,0,0,karaoke,{\k23}To{\k23}ni{\k35}~ght 
+Comment: 1,0:00:26.03,0:00:27.54,Default,,0,0,0,karaoke,{\k46}Yeah {\k23}ba{\k70}by 
+Comment: 1,0:00:27.68,0:00:28.83,Default,,0,0,0,karaoke,{\k23}I {\k23}got {\k11}a {\k35}rea{\k11}son 
+Comment: 1,0:00:28.85,0:00:30.71,Default,,0,0,0,karaoke,{\k23}That {\k23}you {\k23}hoo {\k23}should {\k23}take {\k23}me {\k35}home 
+Comment: 1,0:00:30.72,0:00:32.52,Default,,0,0,0,karaoke,{\k23}To{\k23}ni{\k123}~ght 
+Comment: 1,0:00:35.18,0:00:36.10,Default,,0,0,0,karaoke,{\k23}I {\k23}need {\k11}a {\k23}man 
+Comment: 1,0:00:36.11,0:00:37.03,Default,,0,0,0,karaoke,{\k23}That {\k23}thinks {\k23}it’s {\k11}right 
+Comment: 1,0:00:37.05,0:00:38.21,Default,,0,0,0,karaoke,{\k23}When {\k23}it’s {\k23}so {\k35}wrong 
+Comment: 1,0:00:38.22,0:00:39.14,Default,,0,0,0,karaoke,{\k23}To{\k23}ni{\k35}~ght 
+Comment: 1,0:00:39.16,0:00:40.08,Default,,0,0,0,karaoke,{\k46}Yeah {\k23}ba{\k11}by 
+Comment: 1,0:00:40.10,0:00:41.02,Default,,0,0,0,karaoke,{\k23}To{\k23}ni{\k35}~ght 
+Comment: 1,0:00:41.04,0:00:42.60,Default,,0,0,0,karaoke,{\k46}Yeah {\k23}ba{\k76}by 
+Comment: 1,0:00:42.68,0:00:43.83,Default,,0,0,0,karaoke,{\k23}Right {\k23}on {\k11}the {\k11}li{\k23}~{\k11}mits 
+Comment: 1,0:00:43.85,0:00:44.53,Default,,0,0,0,karaoke,{\k23}Where {\k23}we {\k11}know 
+Comment: 1,0:00:44.55,0:00:45.71,Default,,0,0,0,karaoke,{\k23}We {\k23}both {\k23}be{\k35}long 
+Comment: 1,0:00:45.72,0:00:47.52,Default,,0,0,0,karaoke,{\k23}To{\k23}ni{\k123}~ght 
+Comment: 1,0:00:49.01,0:00:52.86,Default,,0,0,0,karaoke,{\k35}It’s {\k35}time {\k23}to {\k70}feel {\k70}the {\k140}rush 
+Comment: 1,0:00:52.99,0:00:56.43,Default,,0,0,0,karaoke,{\k23}To {\k23}push {\k23}the {\k46}da{\k23}~n{\k46}ge{\k23}~{\k123}rous 
+Comment: 1,0:00:56.51,0:00:58.60,Default,,0,0,0,karaoke,{\k35}I’m {\k35}gon{\k23}na {\k46}run {\k23}back {\k35}to 
+Comment: 1,0:00:58.62,0:01:00.47,Default,,0,0,0,karaoke,{\k23}To {\k23}the {\k70}edge {\k23}with {\k35}you 
+Comment: 1,0:01:00.49,0:01:01.53,Default,,0,0,0,karaoke,{\k23}Where {\k23}we {\k23}can {\k23}both 
+Comment: 1,0:01:01.55,0:01:03.99,Default,,0,0,0,karaoke,{\k35}Fall {\k46}o’er {\k46}in {\k23}lo{\k82}~ve 
+Comment: 1,0:01:04.01,0:01:05.86,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Comment: 1,0:01:06.35,0:01:08.21,Default,,0,0,0,karaoke,{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Comment: 1,0:01:08.23,0:01:09.38,Default,,0,0,0,karaoke,{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Comment: 1,0:01:09.40,0:01:11.43,Default,,0,0,0,karaoke,{\k23}A {\k23}mo{\k23}ment {\k23}of {\k23}tru{\k76}~th 
+Comment: 1,0:01:11.51,0:01:13.48,Default,,0,0,0,karaoke,{\k23}Out {\k23}on {\k23}the {\k117}edge 
+Comment: 1,0:01:13.85,0:01:15.65,Default,,0,0,0,karaoke,{\k23}Of {\k23}glo{\k23}~{\k99}ry 
+Comment: 1,0:01:15.73,0:01:16.88,Default,,0,0,0,karaoke,{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Comment: 1,0:01:16.90,0:01:18.93,Default,,0,0,0,karaoke,{\k23}A {\k23}mo{\k23}ment {\k23}with {\k23}you{\k76}~ 
+Comment: 1,0:01:19.01,0:01:20.40,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Comment: 1,0:01:20.41,0:01:21.33,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:01:21.35,0:01:22.27,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:01:22.29,0:01:23.21,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:01:23.23,0:01:24.15,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:01:24.16,0:01:25.08,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:01:25.10,0:01:26.43,Default,,0,0,0,karaoke,{\k23}The {\k99}edge 
+Comment: 1,0:01:26.51,0:01:28.37,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Comment: 1,0:01:28.85,0:01:30.71,Default,,0,0,0,karaoke,{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Comment: 1,0:01:30.73,0:01:31.88,Default,,0,0,0,karaoke,{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Comment: 1,0:01:31.90,0:01:33.99,Default,,0,0,0,karaoke,{\k23}A {\k23}mo{\k23}ment {\k23}with {\k105}you 
+Comment: 1,0:01:34.95,0:01:36.34,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Comment: 1,0:01:36.35,0:01:39.50,Default,,0,0,0,karaoke,{\k23}With {\k281}you 
+Comment: 1,0:01:44.56,0:01:45.48,Default,,0,0,0,karaoke,{\k23}A{\k23}no{\k11}ther {\k23}shot 
+Comment: 1,0:01:45.49,0:01:47.59,Default,,0,0,0,karaoke,{\k23}Be{\k23}fore {\k23}we {\k23}kiss {\k23}the {\k23}o{\k23}ther {\k35}side 
+Comment: 1,0:01:47.60,0:01:48.52,Default,,0,0,0,karaoke,{\k23}To{\k23}ni{\k35}~ght 
+Comment: 1,0:01:48.54,0:01:49.46,Default,,0,0,0,karaoke,{\k46}Yeah {\k23}ba{\k11}by 
+Comment: 1,0:01:49.48,0:01:50.40,Default,,0,0,0,karaoke,{\k23}To{\k23}ni{\k35}~ght 
+Comment: 1,0:01:50.42,0:01:51.92,Default,,0,0,0,karaoke,{\k46}Yeah {\k23}ba{\k70}by 
+Comment: 1,0:01:52.06,0:01:52.98,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k11}the {\k23}edge 
+Comment: 1,0:01:52.99,0:01:55.09,Default,,0,0,0,karaoke,{\k23}Of {\k23}some{\k23}thing {\k23}fi{\k23}nal {\k23}we {\k23}call {\k35}life 
+Comment: 1,0:01:55.10,0:01:56.02,Default,,0,0,0,karaoke,{\k23}To{\k23}ni{\k35}~ght 
+Comment: 1,0:01:56.04,0:01:56.96,Default,,0,0,0,karaoke,{\k23}Al{\k58}right 
+Comment: 1,0:01:56.98,0:01:58.25,Default,,0,0,0,karaoke,{\k23}Al{\k93}right 
+Comment: 1,0:01:59.56,0:02:00.71,Default,,0,0,0,karaoke,{\k23}Put {\k23}on {\k11}your {\k35}shades {\k11}’cause 
+Comment: 1,0:02:00.73,0:02:02.59,Default,,0,0,0,karaoke,{\k23}I’ll {\k23}be {\k23}dan{\k23}cing {\k23}in {\k23}the {\k35}flames 
+Comment: 1,0:02:02.60,0:02:03.53,Default,,0,0,0,karaoke,{\k23}To{\k23}ni{\k35}~ght 
+Comment: 1,0:02:03.54,0:02:04.46,Default,,0,0,0,karaoke,{\k46}Yeah {\k23}ba{\k11}by 
+Comment: 1,0:02:04.48,0:02:05.40,Default,,0,0,0,karaoke,{\k23}To{\k23}ni{\k35}~ght 
+Comment: 1,0:02:05.42,0:02:06.92,Default,,0,0,0,karaoke,{\k46}Yeah {\k23}ba{\k70}by 
+Comment: 1,0:02:07.06,0:02:07.98,Default,,0,0,0,karaoke,{\k23}It {\k23}isn’t {\k11}he{\k23}~ll 
+Comment: 1,0:02:08.00,0:02:10.09,Default,,0,0,0,karaoke,{\k23}If {\k23}eve{\k23}ry{\k23}bo{\k23}dy {\k23}knows {\k23}my {\k35}name 
+Comment: 1,0:02:10.11,0:02:11.03,Default,,0,0,0,karaoke,{\k23}To{\k23}ni{\k35}~ght 
+Comment: 1,0:02:11.04,0:02:11.96,Default,,0,0,0,karaoke,{\k23}Al{\k58}right 
+Comment: 1,0:02:11.98,0:02:13.25,Default,,0,0,0,karaoke,{\k23}Al{\k93}right 
+Comment: 1,0:02:13.39,0:02:17.24,Default,,0,0,0,karaoke,{\k35}It’s {\k35}time {\k23}to {\k70}feel {\k70}the {\k140}rush 
+Comment: 1,0:02:17.37,0:02:20.81,Default,,0,0,0,karaoke,{\k23}To {\k23}push {\k23}the {\k46}da{\k23}~n{\k46}ge{\k23}~{\k123}rous 
+Comment: 1,0:02:20.89,0:02:22.98,Default,,0,0,0,karaoke,{\k35}I’m {\k35}gon{\k23}na {\k46}run {\k23}back {\k35}to 
+Comment: 1,0:02:23.00,0:02:24.15,Default,,0,0,0,karaoke,{\k23}To {\k23}the {\k58}edge 
+Comment: 1,0:02:24.17,0:02:24.86,Default,,0,0,0,karaoke,{\k23}With {\k35}you 
+Comment: 1,0:02:24.87,0:02:25.91,Default,,0,0,0,karaoke,{\k23}Where {\k23}we {\k23}can {\k23}both 
+Comment: 1,0:02:25.93,0:02:28.37,Default,,0,0,0,karaoke,{\k35}Fall {\k46}o’er {\k46}in {\k23}lo{\k82}~ve 
+Comment: 1,0:02:28.39,0:02:30.25,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Comment: 1,0:02:30.73,0:02:32.59,Default,,0,0,0,karaoke,{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Comment: 1,0:02:32.61,0:02:33.76,Default,,0,0,0,karaoke,{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Comment: 1,0:02:33.78,0:02:35.81,Default,,0,0,0,karaoke,{\k23}A {\k23}mo{\k23}ment {\k23}of {\k23}tru{\k76}~th 
+Comment: 1,0:02:35.89,0:02:38.10,Default,,0,0,0,karaoke,{\k23}Out {\k23}on {\k23}the {\k140}edge 
+Comment: 1,0:02:38.23,0:02:40.09,Default,,0,0,0,karaoke,{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Comment: 1,0:02:40.11,0:02:41.26,Default,,0,0,0,karaoke,{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Comment: 1,0:02:41.28,0:02:43.31,Default,,0,0,0,karaoke,{\k23}A {\k23}mo{\k23}ment {\k23}with {\k23}you{\k76}~ 
+Comment: 1,0:02:43.39,0:02:44.78,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Comment: 1,0:02:44.80,0:02:45.72,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:02:45.73,0:02:46.65,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:02:46.67,0:02:47.59,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:02:47.61,0:02:48.53,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:02:48.55,0:02:49.47,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:02:49.48,0:02:50.81,Default,,0,0,0,karaoke,{\k23}The {\k99}edge 
+Comment: 1,0:02:50.89,0:02:52.75,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Comment: 1,0:02:53.23,0:02:55.03,Default,,0,0,0,karaoke,{\k23}Of {\k23}glo{\k23}~{\k99}ry 
+Comment: 1,0:02:55.11,0:02:56.26,Default,,0,0,0,karaoke,{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Comment: 1,0:02:56.28,0:02:58.84,Default,,0,0,0,karaoke,{\k23}A {\k23}mo{\k23}ment {\k23}with {\k152}you 
+Comment: 1,0:02:59.33,0:03:00.72,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Comment: 1,0:03:00.73,0:03:03.88,Default,,0,0,0,karaoke,{\k23}With {\k281}you 
+Comment: 1,0:03:08.70,0:03:10.09,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Comment: 1,0:03:10.11,0:03:13.26,Default,,0,0,0,karaoke,{\k23}With {\k281}you 
+Comment: 1,0:03:16.20,0:03:17.59,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Comment: 1,0:03:17.61,0:03:20.76,Default,,0,0,0,karaoke,{\k23}With {\k281}you 
+Comment: 1,0:04:02.15,0:04:04.00,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Comment: 1,0:04:04.49,0:04:06.35,Default,,0,0,0,karaoke,{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Comment: 1,0:04:06.36,0:04:07.52,Default,,0,0,0,karaoke,{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Comment: 1,0:04:07.54,0:04:09.57,Default,,0,0,0,karaoke,{\k23}A {\k23}mo{\k23}ment {\k23}of {\k23}tru{\k76}~th 
+Comment: 1,0:04:09.65,0:04:11.86,Default,,0,0,0,karaoke,{\k23}Out {\k23}on {\k23}the {\k140}edge 
+Comment: 1,0:04:11.99,0:04:13.85,Default,,0,0,0,karaoke,{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Comment: 1,0:04:13.87,0:04:15.02,Default,,0,0,0,karaoke,{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Comment: 1,0:04:15.04,0:04:17.07,Default,,0,0,0,karaoke,{\k23}A {\k23}mo{\k23}ment {\k23}with {\k23}you{\k76}~ 
+Comment: 1,0:04:17.15,0:04:18.54,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Comment: 1,0:04:18.55,0:04:19.47,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:04:19.49,0:04:20.41,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:04:20.43,0:04:21.35,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:04:21.37,0:04:22.29,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:04:22.30,0:04:23.22,Default,,0,0,0,karaoke,{\k23}The {\k58}edge 
+Comment: 1,0:04:23.24,0:04:24.57,Default,,0,0,0,karaoke,{\k23}The {\k99}edge 
+Comment: 1,0:04:24.65,0:04:26.51,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Comment: 1,0:04:26.99,0:04:28.79,Default,,0,0,0,karaoke,{\k23}Of {\k23}glo{\k23}~{\k99}ry 
+Comment: 1,0:04:28.87,0:04:30.02,Default,,0,0,0,karaoke,{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Comment: 1,0:04:30.04,0:04:32.13,Default,,0,0,0,karaoke,{\k23}A {\k23}mo{\k23}ment {\k23}with {\k105}you 
+Comment: 1,0:04:32.62,0:04:33.54,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:33.55,0:04:34.47,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:34.49,0:04:35.41,Default,,0,0,0,karaoke,{\k23}With {\k46}you{\k11}~ 
+Comment: 1,0:04:35.43,0:04:36.35,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:36.37,0:04:37.81,Default,,0,0,0,karaoke,{\k23}With {\k111}you 
+Comment: 1,0:04:38.71,0:04:40.10,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Comment: 1,0:04:40.12,0:04:41.04,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:41.05,0:04:41.98,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:41.99,0:04:42.91,Default,,0,0,0,karaoke,{\k23}With {\k46}you{\k11}~ 
+Comment: 1,0:04:42.93,0:04:43.85,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:43.87,0:04:45.32,Default,,0,0,0,karaoke,{\k23}With {\k111}you 
+Comment: 1,0:04:46.21,0:04:47.60,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Comment: 1,0:04:47.62,0:04:48.54,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:48.56,0:04:49.48,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:49.49,0:04:50.41,Default,,0,0,0,karaoke,{\k23}With {\k46}you{\k11}~ 
+Comment: 1,0:04:50.43,0:04:51.35,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:51.37,0:04:52.82,Default,,0,0,0,karaoke,{\k23}With {\k111}you 
+Comment: 1,0:04:53.71,0:04:55.10,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Comment: 1,0:04:55.12,0:04:56.04,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:56.06,0:04:56.98,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:56.99,0:04:57.91,Default,,0,0,0,karaoke,{\k23}With {\k46}you{\k11}~ 
+Comment: 1,0:04:57.93,0:04:58.85,Default,,0,0,0,karaoke,{\k23}With {\k23}you{\k35}~ 
+Comment: 1,0:04:58.87,0:04:59.73,Default,,0,0,0,karaoke,{\k23}With {\k52}you 
+Dialogue: 1,0:00:19.28,0:00:21.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}There {\k23}ain’t {\k11}a {\k35}rea{\k11}son 
+Dialogue: 1,0:00:20.45,0:00:23.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k23}and {\k23}me {\k23}should {\k23}be {\k23}a{\k35}lone 
+Dialogue: 1,0:00:22.32,0:00:24.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k58}night 
+Dialogue: 1,0:00:23.26,0:00:25.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Yeah {\k23}ba{\k11}by 
+Dialogue: 1,0:00:24.20,0:00:26.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ni{\k35}~ght 
+Dialogue: 1,0:00:25.13,0:00:27.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Yeah {\k23}ba{\k70}by 
+Dialogue: 1,0:00:26.78,0:00:28.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}got {\k11}a {\k35}rea{\k11}son 
+Dialogue: 1,0:00:27.95,0:00:30.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That {\k23}you {\k23}hoo {\k23}should {\k23}take {\k23}me {\k35}home 
+Dialogue: 1,0:00:29.82,0:00:32.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ni{\k123}~ght 
+Dialogue: 1,0:00:34.28,0:00:36.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}need {\k11}a {\k23}man 
+Dialogue: 1,0:00:35.21,0:00:37.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That {\k23}thinks {\k23}it’s {\k11}right 
+Dialogue: 1,0:00:36.15,0:00:38.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}When {\k23}it’s {\k23}so {\k35}wrong 
+Dialogue: 1,0:00:37.32,0:00:39.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ni{\k35}~ght 
+Dialogue: 1,0:00:38.26,0:00:40.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Yeah {\k23}ba{\k11}by 
+Dialogue: 1,0:00:39.20,0:00:41.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ni{\k35}~ght 
+Dialogue: 1,0:00:40.14,0:00:42.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Yeah {\k23}ba{\k76}by 
+Dialogue: 1,0:00:41.78,0:00:43.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Right {\k23}on {\k11}the {\k11}li{\k23}~{\k11}mits 
+Dialogue: 1,0:00:42.95,0:00:44.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Where {\k23}we {\k11}know 
+Dialogue: 1,0:00:43.65,0:00:45.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k23}both {\k23}be{\k35}long 
+Dialogue: 1,0:00:44.82,0:00:47.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ni{\k123}~ght 
+Dialogue: 1,0:00:48.11,0:00:52.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k35}time {\k23}to {\k70}feel {\k70}the {\k140}rush 
+Dialogue: 1,0:00:52.09,0:00:56.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k23}push {\k23}the {\k46}da{\k23}~n{\k46}ge{\k23}~{\k123}rous 
+Dialogue: 1,0:00:55.61,0:00:58.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’m {\k35}gon{\k23}na {\k46}run {\k23}back {\k35}to 
+Dialogue: 1,0:00:57.72,0:01:00.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k23}the {\k70}edge {\k23}with {\k35}you 
+Dialogue: 1,0:00:59.59,0:01:01.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Where {\k23}we {\k23}can {\k23}both 
+Dialogue: 1,0:01:00.65,0:01:03.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Fall {\k46}o’er {\k46}in {\k23}lo{\k82}~ve 
+Dialogue: 1,0:01:03.11,0:01:05.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Dialogue: 1,0:01:05.45,0:01:08.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Dialogue: 1,0:01:07.33,0:01:09.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Dialogue: 1,0:01:08.50,0:01:11.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k23}mo{\k23}ment {\k23}of {\k23}tru{\k76}~th 
+Dialogue: 1,0:01:10.61,0:01:13.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Out {\k23}on {\k23}the {\k117}edge 
+Dialogue: 1,0:01:12.95,0:01:15.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Of {\k23}glo{\k23}~{\k99}ry 
+Dialogue: 1,0:01:14.83,0:01:16.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Dialogue: 1,0:01:16.00,0:01:18.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k23}mo{\k23}ment {\k23}with {\k23}you{\k76}~ 
+Dialogue: 1,0:01:18.11,0:01:20.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Dialogue: 1,0:01:19.51,0:01:21.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:01:20.45,0:01:22.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:01:21.39,0:01:23.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:01:22.33,0:01:24.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:01:23.26,0:01:25.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:01:24.20,0:01:26.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k99}edge 
+Dialogue: 1,0:01:25.61,0:01:28.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Dialogue: 1,0:01:27.95,0:01:30.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Dialogue: 1,0:01:29.83,0:01:31.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Dialogue: 1,0:01:31.00,0:01:33.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k23}mo{\k23}ment {\k23}with {\k105}you 
+Dialogue: 1,0:01:34.05,0:01:36.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Dialogue: 1,0:01:35.45,0:01:39.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k281}you 
+Dialogue: 1,0:01:43.66,0:01:45.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A{\k23}no{\k11}ther {\k23}shot 
+Dialogue: 1,0:01:44.59,0:01:47.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Be{\k23}fore {\k23}we {\k23}kiss {\k23}the {\k23}o{\k23}ther {\k35}side 
+Dialogue: 1,0:01:46.70,0:01:48.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ni{\k35}~ght 
+Dialogue: 1,0:01:47.64,0:01:49.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Yeah {\k23}ba{\k11}by 
+Dialogue: 1,0:01:48.58,0:01:50.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ni{\k35}~ght 
+Dialogue: 1,0:01:49.52,0:01:51.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Yeah {\k23}ba{\k70}by 
+Dialogue: 1,0:01:51.16,0:01:52.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k11}the {\k23}edge 
+Dialogue: 1,0:01:52.09,0:01:55.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Of {\k23}some{\k23}thing {\k23}fi{\k23}nal {\k23}we {\k23}call {\k35}life 
+Dialogue: 1,0:01:54.20,0:01:56.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ni{\k35}~ght 
+Dialogue: 1,0:01:55.14,0:01:56.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Al{\k58}right 
+Dialogue: 1,0:01:56.08,0:01:58.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Al{\k93}right 
+Dialogue: 1,0:01:58.66,0:02:00.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}on {\k11}your {\k35}shades {\k11}’cause 
+Dialogue: 1,0:01:59.83,0:02:02.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’ll {\k23}be {\k23}dan{\k23}cing {\k23}in {\k23}the {\k35}flames 
+Dialogue: 1,0:02:01.70,0:02:03.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ni{\k35}~ght 
+Dialogue: 1,0:02:02.64,0:02:04.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Yeah {\k23}ba{\k11}by 
+Dialogue: 1,0:02:03.58,0:02:05.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ni{\k35}~ght 
+Dialogue: 1,0:02:04.52,0:02:06.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Yeah {\k23}ba{\k70}by 
+Dialogue: 1,0:02:06.16,0:02:07.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It {\k23}isn’t {\k11}he{\k23}~ll 
+Dialogue: 1,0:02:07.10,0:02:10.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}eve{\k23}ry{\k23}bo{\k23}dy {\k23}knows {\k23}my {\k35}name 
+Dialogue: 1,0:02:09.21,0:02:11.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ni{\k35}~ght 
+Dialogue: 1,0:02:10.14,0:02:11.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Al{\k58}right 
+Dialogue: 1,0:02:11.08,0:02:13.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Al{\k93}right 
+Dialogue: 1,0:02:12.49,0:02:17.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k35}time {\k23}to {\k70}feel {\k70}the {\k140}rush 
+Dialogue: 1,0:02:16.47,0:02:20.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k23}push {\k23}the {\k46}da{\k23}~n{\k46}ge{\k23}~{\k123}rous 
+Dialogue: 1,0:02:19.99,0:02:22.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’m {\k35}gon{\k23}na {\k46}run {\k23}back {\k35}to 
+Dialogue: 1,0:02:22.10,0:02:24.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k23}the {\k58}edge 
+Dialogue: 1,0:02:23.27,0:02:24.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k35}you 
+Dialogue: 1,0:02:23.97,0:02:25.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Where {\k23}we {\k23}can {\k23}both 
+Dialogue: 1,0:02:25.03,0:02:28.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Fall {\k46}o’er {\k46}in {\k23}lo{\k82}~ve 
+Dialogue: 1,0:02:27.49,0:02:30.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Dialogue: 1,0:02:29.83,0:02:32.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Dialogue: 1,0:02:31.71,0:02:33.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Dialogue: 1,0:02:32.88,0:02:35.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k23}mo{\k23}ment {\k23}of {\k23}tru{\k76}~th 
+Dialogue: 1,0:02:34.99,0:02:38.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Out {\k23}on {\k23}the {\k140}edge 
+Dialogue: 1,0:02:37.33,0:02:40.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Dialogue: 1,0:02:39.21,0:02:41.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Dialogue: 1,0:02:40.38,0:02:43.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k23}mo{\k23}ment {\k23}with {\k23}you{\k76}~ 
+Dialogue: 1,0:02:42.49,0:02:44.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Dialogue: 1,0:02:43.90,0:02:45.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:02:44.83,0:02:46.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:02:45.77,0:02:47.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:02:46.71,0:02:48.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:02:47.65,0:02:49.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:02:48.58,0:02:50.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k99}edge 
+Dialogue: 1,0:02:49.99,0:02:52.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Dialogue: 1,0:02:52.33,0:02:55.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Of {\k23}glo{\k23}~{\k99}ry 
+Dialogue: 1,0:02:54.21,0:02:56.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Dialogue: 1,0:02:55.38,0:02:58.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k23}mo{\k23}ment {\k23}with {\k152}you 
+Dialogue: 1,0:02:58.43,0:03:00.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Dialogue: 1,0:02:59.83,0:03:03.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k281}you 
+Dialogue: 1,0:03:07.80,0:03:10.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Dialogue: 1,0:03:09.21,0:03:13.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k281}you 
+Dialogue: 1,0:03:15.30,0:03:17.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Dialogue: 1,0:03:16.71,0:03:20.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k281}you 
+Dialogue: 1,0:04:01.25,0:04:04.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Dialogue: 1,0:04:03.59,0:04:06.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Dialogue: 1,0:04:05.46,0:04:07.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Dialogue: 1,0:04:06.64,0:04:09.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k23}mo{\k23}ment {\k23}of {\k23}tru{\k76}~th 
+Dialogue: 1,0:04:08.75,0:04:11.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Out {\k23}on {\k23}the {\k140}edge 
+Dialogue: 1,0:04:11.09,0:04:13.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Of {\k23}glo{\k23}~{\k105}ry 
+Dialogue: 1,0:04:12.97,0:04:15.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Dialogue: 1,0:04:14.14,0:04:17.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k23}mo{\k23}ment {\k23}with {\k23}you{\k76}~ 
+Dialogue: 1,0:04:16.25,0:04:18.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Dialogue: 1,0:04:17.65,0:04:19.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:04:18.59,0:04:20.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:04:19.53,0:04:21.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:04:20.47,0:04:22.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:04:21.40,0:04:23.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k58}edge 
+Dialogue: 1,0:04:22.34,0:04:24.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k99}edge 
+Dialogue: 1,0:04:23.75,0:04:26.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k105}edge 
+Dialogue: 1,0:04:26.09,0:04:28.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Of {\k23}glo{\k23}~{\k99}ry 
+Dialogue: 1,0:04:27.97,0:04:30.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I’m {\k23}hang{\k23}ing {\k11}on 
+Dialogue: 1,0:04:29.14,0:04:32.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k23}mo{\k23}ment {\k23}with {\k105}you 
+Dialogue: 1,0:04:31.72,0:04:33.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:32.65,0:04:34.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:33.59,0:04:35.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k46}you{\k11}~ 
+Dialogue: 1,0:04:34.53,0:04:36.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:35.47,0:04:37.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k111}you 
+Dialogue: 1,0:04:37.81,0:04:40.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Dialogue: 1,0:04:39.22,0:04:41.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:40.15,0:04:41.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:41.09,0:04:42.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k46}you{\k11}~ 
+Dialogue: 1,0:04:42.03,0:04:43.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:42.97,0:04:45.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k111}you 
+Dialogue: 1,0:04:45.31,0:04:47.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Dialogue: 1,0:04:46.72,0:04:48.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:47.66,0:04:49.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:48.59,0:04:50.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k46}you{\k11}~ 
+Dialogue: 1,0:04:49.53,0:04:51.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:50.47,0:04:52.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k111}you 
+Dialogue: 1,0:04:52.81,0:04:55.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k58}edge 
+Dialogue: 1,0:04:54.22,0:04:56.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:55.16,0:04:56.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:56.09,0:04:57.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k46}you{\k11}~ 
+Dialogue: 1,0:04:57.03,0:04:58.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k23}you{\k35}~ 
+Dialogue: 1,0:04:57.97,0:04:59.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k52}you 

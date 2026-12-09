@@ -1,0 +1,49 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.70,0:00:24.22,Default,,0,0,0,karaoke,{\k348}Throw {\k37}it {\k289}all {\k32}a{\k235}way 
+Comment: 1,0:00:24.34,0:00:27.55,Default,,0,0,0,karaoke,{\k85}Lets {\k64}lose {\k37}our{\k26}selves{\k96}~ 
+Comment: 1,0:00:27.98,0:00:32.05,Default,,0,0,0,karaoke,{\k42}Cause {\k42}there’s {\k150}no {\k160}one 
+Comment: 1,0:00:32.05,0:00:36.76,Default,,0,0,0,karaoke,{\k128}Left {\k53}for {\k85}us {\k85}to {\k107}blame 
+Comment: 1,0:00:36.77,0:00:41.37,Default,,0,0,0,karaoke,{\k32}It’s {\k32}a {\k91}shame {\k37}we’re {\k75}all {\k42}dy{\k32}~{\k107}ing 
+Comment: 1,0:00:41.70,0:00:43.99,Default,,0,0,0,karaoke,{\k42}And {\k32}do {\k144}you 
+Comment: 1,0:00:44.05,0:00:49.24,Default,,0,0,0,karaoke,{\k85}Think {\k48}you {\k37}de{\k53}serve{\k32}~ {\k53}your{\k32}~ {\k85}free{\k80}dom? 
+Comment: 1,0:00:49.30,0:00:55.19,Default,,0,0,0,karaoke,{\k283}How {\k37}could {\k32}you {\k225}send 
+Comment: 1,0:00:55.57,0:01:02.10,Default,,0,0,0,karaoke,{\k48}Us {\k257}so {\k48}far {\k37}a{\k64}way {\k53}from {\k32}home{\k101}~ 
+Comment: 1,0:01:02.43,0:01:11.05,Default,,0,0,0,karaoke,{\k37}When {\k37}you {\k155}know {\k192}damn {\k96}well {\k58}that {\k91}this {\k85}is {\k96}wrong 
+Comment: 1,0:01:11.05,0:01:15.76,Default,,0,0,0,karaoke,{\k32}I {\k16}will {\k58}still {\k42}lay {\k42}down {\k42}my {\k53}life{\k32}~ {\k26}for {\k26}you{\k85}~ 
+Comment: 1,0:01:16.20,0:01:18.28,Default,,0,0,0,karaoke,{\k32}And {\k32}do {\k133}you 
+Comment: 1,0:01:18.34,0:01:23.63,Default,,0,0,0,karaoke,{\k96}Think {\k53}you {\k32}de{\k53}serve{\k32}~ {\k53}your{\k32}~ {\k75}free{\k91}dom? 
+Comment: 1,0:01:23.75,0:01:32.69,Default,,0,0,0,karaoke,{\k235}No {\k69}I {\k53}don’t {\k230}think{\k101}~ {\k37}you {\k155}do 
+Comment: 1,0:01:33.87,0:01:43.30,Default,,0,0,0,karaoke,{\k85}There’s {\k64}no{\k32}~ {\k75}jus{\k96}tice {\k171}in{\k128}~ {\k37}the {\k241}world 
+Comment: 1,0:01:43.41,0:01:49.67,Default,,0,0,0,karaoke,{\k53}There’s {\k42}no {\k155}jus{\k101}tice {\k53}in {\k32}the {\k176}world 
+Comment: 1,0:01:49.78,0:01:53.15,Default,,0,0,0,karaoke,{\k26}And {\k32}there {\k37}nev{\k32}~{\k26}er {\k171}was 
+Dialogue: 1,0:00:13.80,0:00:24.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k348}Throw {\k37}it {\k289}all {\k32}a{\k235}way 
+Dialogue: 1,0:00:23.44,0:00:27.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Lets {\k64}lose {\k37}our{\k26}selves{\k96}~ 
+Dialogue: 1,0:00:27.08,0:00:32.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Cause {\k42}there’s {\k150}no {\k160}one 
+Dialogue: 1,0:00:31.15,0:00:36.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Left {\k53}for {\k85}us {\k85}to {\k107}blame 
+Dialogue: 1,0:00:35.87,0:00:41.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}It’s {\k32}a {\k91}shame {\k37}we’re {\k75}all {\k42}dy{\k32}~{\k107}ing 
+Dialogue: 1,0:00:40.80,0:00:43.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}And {\k32}do {\k144}you 
+Dialogue: 1,0:00:43.15,0:00:49.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Think {\k48}you {\k37}de{\k53}serve{\k32}~ {\k53}your{\k32}~ {\k85}free{\k80}dom? 
+Dialogue: 1,0:00:48.40,0:00:55.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k283}How {\k37}could {\k32}you {\k225}send 
+Dialogue: 1,0:00:54.67,0:01:02.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Us {\k257}so {\k48}far {\k37}a{\k64}way {\k53}from {\k32}home{\k101}~ 
+Dialogue: 1,0:01:01.53,0:01:11.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}When {\k37}you {\k155}know {\k192}damn {\k96}well {\k58}that {\k91}this {\k85}is {\k96}wrong 
+Dialogue: 1,0:01:10.15,0:01:15.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k16}will {\k58}still {\k42}lay {\k42}down {\k42}my {\k53}life{\k32}~ {\k26}for {\k26}you{\k85}~ 
+Dialogue: 1,0:01:15.30,0:01:18.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k32}do {\k133}you 
+Dialogue: 1,0:01:17.44,0:01:23.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k96}Think {\k53}you {\k32}de{\k53}serve{\k32}~ {\k53}your{\k32}~ {\k75}free{\k91}dom? 
+Dialogue: 1,0:01:22.85,0:01:32.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k235}No {\k69}I {\k53}don’t {\k230}think{\k101}~ {\k37}you {\k155}do 
+Dialogue: 1,0:01:32.97,0:01:43.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}There’s {\k64}no{\k32}~ {\k75}jus{\k96}tice {\k171}in{\k128}~ {\k37}the {\k241}world 
+Dialogue: 1,0:01:42.51,0:01:49.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}There’s {\k42}no {\k155}jus{\k101}tice {\k53}in {\k32}the {\k176}world 
+Dialogue: 1,0:01:48.88,0:01:53.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k32}there {\k37}nev{\k32}~{\k26}er {\k171}was 

@@ -1,0 +1,151 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.74,0:00:01.65,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up, 
+Comment: 1,0:00:01.73,0:00:02.65,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up 
+Comment: 1,0:00:02.73,0:00:03.64,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up, 
+Comment: 1,0:00:03.73,0:00:04.70,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k56}up 
+Comment: 1,0:00:04.79,0:00:05.70,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up, 
+Comment: 1,0:00:05.79,0:00:06.70,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up 
+Comment: 1,0:00:06.73,0:00:09.64,Default,,0,0,0,karaoke,{\k49}It’s {\k230}dare 
+Comment: 1,0:00:15.78,0:00:18.69,Default,,0,0,0,karaoke,{\k49}It’s {\k230}dare 
+Comment: 1,0:00:24.70,0:00:28.55,Default,,0,0,0,karaoke,{\k56}You’ve {\k49}got {\k24}to {\k49}press {\k49}it {\k49}on {\k93}you 
+Comment: 1,0:00:28.70,0:00:30.92,Default,,0,0,0,karaoke,{\k49}You {\k81}just {\k49}think {\k31}it 
+Comment: 1,0:00:30.94,0:00:34.54,Default,,0,0,0,karaoke,{\k49}That’s {\k56}what {\k49}you {\k56}do {\k49}ba{\k87}by 
+Comment: 1,0:00:35.00,0:00:38.60,Default,,0,0,0,karaoke,{\k49}Hold {\k49}it {\k99}down {\k149}dare 
+Comment: 1,0:00:40.68,0:00:44.59,Default,,0,0,0,karaoke,{\k49}Jump {\k56}with {\k24}them {\k68}all {\k56}and {\k56}move {\k68}it 
+Comment: 1,0:00:44.67,0:00:46.71,Default,,0,0,0,karaoke,{\k49}Jump {\k49}back {\k24}and {\k68}forth 
+Comment: 1,0:00:46.80,0:00:50.77,Default,,0,0,0,karaoke,{\k18}And {\k49}feel {\k49}like {\k74}you {\k24}were {\k56}dare {\k43}your{\k68}self 
+Comment: 1,0:00:50.85,0:00:55.26,Default,,0,0,0,karaoke,{\k12}To {\k43}work {\k112}it {\k262}out 
+Comment: 1,0:00:58.66,0:01:00.63,Default,,0,0,0,karaoke,{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k56}harm, 
+Comment: 1,0:01:00.65,0:01:03.50,Default,,0,0,0,karaoke,{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k143}harm 
+Comment: 1,0:01:05.71,0:01:07.24,Default,,0,0,0,karaoke,{\k49}It’s {\k93}dare 
+Comment: 1,0:01:07.71,0:01:08.62,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up, 
+Comment: 1,0:01:08.64,0:01:09.62,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k56}up 
+Comment: 1,0:01:09.70,0:01:10.61,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up, 
+Comment: 1,0:01:10.70,0:01:11.68,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k56}up 
+Comment: 1,0:01:11.76,0:01:12.55,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k37}up 
+Comment: 1,0:01:12.57,0:01:15.54,Default,,0,0,0,karaoke,{\k56}It’s {\k230}dare 
+Comment: 1,0:01:21.62,0:01:24.59,Default,,0,0,0,karaoke,{\k56}It’s {\k230}dare 
+Comment: 1,0:01:30.61,0:01:34.52,Default,,0,0,0,karaoke,{\k49}You’ve {\k49}got {\k31}to {\k49}press {\k49}it {\k49}on {\k99}you 
+Comment: 1,0:01:34.67,0:01:36.89,Default,,0,0,0,karaoke,{\k43}You {\k81}just {\k49}think {\k37}it 
+Comment: 1,0:01:36.92,0:01:40.39,Default,,0,0,0,karaoke,{\k49}That’s {\k49}what {\k49}you {\k49}do, {\k49}ba{\k87}by 
+Comment: 1,0:01:40.91,0:01:44.50,Default,,0,0,0,karaoke,{\k49}Hold {\k56}it {\k93}down {\k149}dare 
+Comment: 1,0:01:46.65,0:01:50.50,Default,,0,0,0,karaoke,{\k43}Jump {\k56}with {\k24}the {\k68}moon {\k56}and {\k49}move {\k74}it 
+Comment: 1,0:01:50.65,0:01:52.62,Default,,0,0,0,karaoke,{\k49}Jump {\k43}back {\k24}and {\k68}forth 
+Comment: 1,0:01:52.71,0:01:56.55,Default,,0,0,0,karaoke,{\k18}It {\k43}feels {\k56}like {\k68}you {\k31}would {\k68}dare {\k24}your{\k62}self 
+Comment: 1,0:01:56.64,0:02:00.11,Default,,0,0,0,karaoke,{\k24}To {\k49}work {\k99}it {\k162}out 
+Comment: 1,0:02:02.57,0:02:04.54,Default,,0,0,0,karaoke,{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k56}harm 
+Comment: 1,0:02:04.56,0:02:07.41,Default,,0,0,0,karaoke,{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k143}harm 
+Comment: 1,0:02:09.56,0:02:11.09,Default,,0,0,0,karaoke,{\k49}It’s {\k93}dare 
+Comment: 1,0:02:11.56,0:02:12.53,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k56}up, 
+Comment: 1,0:02:12.62,0:02:13.53,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up 
+Comment: 1,0:02:13.61,0:02:14.53,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up, 
+Comment: 1,0:02:14.61,0:02:15.52,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up 
+Comment: 1,0:02:15.55,0:02:16.46,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up 
+Comment: 1,0:02:16.49,0:02:18.15,Default,,0,0,0,karaoke,{\k62}It’s {\k93}dare 
+Comment: 1,0:02:18.55,0:02:20.52,Default,,0,0,0,karaoke,{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k56}harm 
+Comment: 1,0:02:20.54,0:02:23.39,Default,,0,0,0,karaoke,{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k143}harm 
+Comment: 1,0:02:25.47,0:02:27.13,Default,,0,0,0,karaoke,{\k62}It’s {\k93}dare 
+Comment: 1,0:02:27.53,0:02:28.44,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up, 
+Comment: 1,0:02:28.53,0:02:29.44,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up 
+Comment: 1,0:02:29.53,0:02:30.44,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up, 
+Comment: 1,0:02:30.53,0:02:31.44,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k49}up 
+Comment: 1,0:02:31.53,0:02:32.50,Default,,0,0,0,karaoke,{\k12}Co{\k18}ming {\k56}up 
+Comment: 1,0:02:32.59,0:02:34.50,Default,,0,0,0,karaoke,{\k49}It’s {\k131}dare 
+Comment: 1,0:02:35.52,0:02:39.43,Default,,0,0,0,karaoke,{\k49}You’ve {\k49}got {\k24}to {\k49}press {\k49}it {\k49}on {\k106}you 
+Comment: 1,0:02:39.58,0:02:41.80,Default,,0,0,0,karaoke,{\k43}You {\k74}just {\k49}think {\k43}it 
+Comment: 1,0:02:41.83,0:02:45.30,Default,,0,0,0,karaoke,{\k49}That’s {\k49}what {\k49}you {\k49}do, {\k49}ba{\k87}by 
+Comment: 1,0:02:45.76,0:02:49.42,Default,,0,0,0,karaoke,{\k49}Hold {\k56}it {\k99}down {\k149}dare 
+Comment: 1,0:02:51.50,0:02:55.41,Default,,0,0,0,karaoke,{\k49}Jump {\k49}with {\k24}the {\k68}moon {\k56}and {\k56}move {\k74}it 
+Comment: 1,0:02:55.56,0:02:57.53,Default,,0,0,0,karaoke,{\k49}Jump {\k43}back {\k24}and {\k68}forth 
+Comment: 1,0:02:57.55,0:03:01.40,Default,,0,0,0,karaoke,{\k18}And {\k49}feel {\k49}like {\k68}you {\k31}would {\k68}dare {\k24}your{\k62}self 
+Comment: 1,0:03:01.49,0:03:05.02,Default,,0,0,0,karaoke,{\k24}To {\k56}work {\k99}it {\k162}out 
+Comment: 1,0:03:07.48,0:03:11.32,Default,,0,0,0,karaoke,{\k43}You’ve {\k56}got {\k24}to {\k49}press {\k49}it {\k49}on {\k99}you 
+Comment: 1,0:03:11.47,0:03:13.69,Default,,0,0,0,karaoke,{\k49}You {\k74}just {\k49}think {\k37}it 
+Comment: 1,0:03:13.72,0:03:17.19,Default,,0,0,0,karaoke,{\k49}That’s {\k49}what {\k49}you {\k49}do, {\k49}ba{\k87}by 
+Comment: 1,0:03:17.71,0:03:21.37,Default,,0,0,0,karaoke,{\k49}Hold {\k56}it {\k99}down {\k149}dare 
+Comment: 1,0:03:23.46,0:03:27.36,Default,,0,0,0,karaoke,{\k49}Jump {\k49}with {\k24}them {\k68}all {\k56}and {\k49}move {\k81}it 
+Comment: 1,0:03:27.51,0:03:29.49,Default,,0,0,0,karaoke,{\k49}Jump {\k43}back {\k31}and {\k62}forth 
+Comment: 1,0:03:29.51,0:03:33.42,Default,,0,0,0,karaoke,{\k24}It {\k43}feels {\k49}like {\k74}you {\k24}would {\k68}dare {\k24}your{\k68}self 
+Comment: 1,0:03:33.50,0:03:35.85,Default,,0,0,0,karaoke,{\k18}To {\k49}work {\k93}it {\k62}out 
+Dialogue: 1,0:00:00.00,0:00:01.65,Default,,0,0,0,fx,{\k16\fad(300,200)}{\k12}Co{\k18}ming {\k49}up, 
+Dialogue: 1,0:00:00.83,0:00:02.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up 
+Dialogue: 1,0:00:01.83,0:00:03.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up, 
+Dialogue: 1,0:00:02.83,0:00:04.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k56}up 
+Dialogue: 1,0:00:03.89,0:00:05.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up, 
+Dialogue: 1,0:00:04.89,0:00:06.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up 
+Dialogue: 1,0:00:05.83,0:00:09.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}It’s {\k230}dare 
+Dialogue: 1,0:00:14.88,0:00:18.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}It’s {\k230}dare 
+Dialogue: 1,0:00:23.80,0:00:28.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}You’ve {\k49}got {\k24}to {\k49}press {\k49}it {\k49}on {\k93}you 
+Dialogue: 1,0:00:27.80,0:00:30.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}You {\k81}just {\k49}think {\k31}it 
+Dialogue: 1,0:00:30.04,0:00:34.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}That’s {\k56}what {\k49}you {\k56}do {\k49}ba{\k87}by 
+Dialogue: 1,0:00:34.10,0:00:38.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Hold {\k49}it {\k99}down {\k149}dare 
+Dialogue: 1,0:00:39.78,0:00:44.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Jump {\k56}with {\k24}them {\k68}all {\k56}and {\k56}move {\k68}it 
+Dialogue: 1,0:00:43.77,0:00:46.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Jump {\k49}back {\k24}and {\k68}forth 
+Dialogue: 1,0:00:45.90,0:00:50.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k49}feel {\k49}like {\k74}you {\k24}were {\k56}dare {\k43}your{\k68}self 
+Dialogue: 1,0:00:49.95,0:00:55.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}To {\k43}work {\k112}it {\k262}out 
+Dialogue: 1,0:00:57.76,0:01:00.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k56}harm, 
+Dialogue: 1,0:00:59.75,0:01:03.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k143}harm 
+Dialogue: 1,0:01:04.81,0:01:07.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}It’s {\k93}dare 
+Dialogue: 1,0:01:06.81,0:01:08.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up, 
+Dialogue: 1,0:01:07.74,0:01:09.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k56}up 
+Dialogue: 1,0:01:08.80,0:01:10.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up, 
+Dialogue: 1,0:01:09.80,0:01:11.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k56}up 
+Dialogue: 1,0:01:10.86,0:01:12.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k37}up 
+Dialogue: 1,0:01:11.67,0:01:15.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}It’s {\k230}dare 
+Dialogue: 1,0:01:20.72,0:01:24.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}It’s {\k230}dare 
+Dialogue: 1,0:01:29.71,0:01:34.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}You’ve {\k49}got {\k31}to {\k49}press {\k49}it {\k49}on {\k99}you 
+Dialogue: 1,0:01:33.77,0:01:36.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}You {\k81}just {\k49}think {\k37}it 
+Dialogue: 1,0:01:36.02,0:01:40.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}That’s {\k49}what {\k49}you {\k49}do, {\k49}ba{\k87}by 
+Dialogue: 1,0:01:40.01,0:01:44.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Hold {\k56}it {\k93}down {\k149}dare 
+Dialogue: 1,0:01:45.75,0:01:50.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Jump {\k56}with {\k24}the {\k68}moon {\k56}and {\k49}move {\k74}it 
+Dialogue: 1,0:01:49.75,0:01:52.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Jump {\k43}back {\k24}and {\k68}forth 
+Dialogue: 1,0:01:51.81,0:01:56.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It {\k43}feels {\k56}like {\k68}you {\k31}would {\k68}dare {\k24}your{\k62}self 
+Dialogue: 1,0:01:55.74,0:02:00.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k49}work {\k99}it {\k162}out 
+Dialogue: 1,0:02:01.67,0:02:04.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k56}harm 
+Dialogue: 1,0:02:03.66,0:02:07.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k143}harm 
+Dialogue: 1,0:02:08.66,0:02:11.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}It’s {\k93}dare 
+Dialogue: 1,0:02:10.66,0:02:12.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k56}up, 
+Dialogue: 1,0:02:11.72,0:02:13.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up 
+Dialogue: 1,0:02:12.71,0:02:14.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up, 
+Dialogue: 1,0:02:13.71,0:02:15.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up 
+Dialogue: 1,0:02:14.65,0:02:16.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up 
+Dialogue: 1,0:02:15.59,0:02:18.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}It’s {\k93}dare 
+Dialogue: 1,0:02:17.65,0:02:20.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k56}harm 
+Dialogue: 1,0:02:19.64,0:02:23.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ne{\k24}ver {\k24}did {\k56}no {\k143}harm 
+Dialogue: 1,0:02:24.57,0:02:27.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}It’s {\k93}dare 
+Dialogue: 1,0:02:26.63,0:02:28.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up, 
+Dialogue: 1,0:02:27.63,0:02:29.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up 
+Dialogue: 1,0:02:28.63,0:02:30.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up, 
+Dialogue: 1,0:02:29.63,0:02:31.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k49}up 
+Dialogue: 1,0:02:30.63,0:02:32.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Co{\k18}ming {\k56}up 
+Dialogue: 1,0:02:31.69,0:02:34.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}It’s {\k131}dare 
+Dialogue: 1,0:02:34.62,0:02:39.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}You’ve {\k49}got {\k24}to {\k49}press {\k49}it {\k49}on {\k106}you 
+Dialogue: 1,0:02:38.68,0:02:41.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}You {\k74}just {\k49}think {\k43}it 
+Dialogue: 1,0:02:40.93,0:02:45.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}That’s {\k49}what {\k49}you {\k49}do, {\k49}ba{\k87}by 
+Dialogue: 1,0:02:44.86,0:02:49.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Hold {\k56}it {\k99}down {\k149}dare 
+Dialogue: 1,0:02:50.60,0:02:55.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Jump {\k49}with {\k24}the {\k68}moon {\k56}and {\k56}move {\k74}it 
+Dialogue: 1,0:02:54.66,0:02:57.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Jump {\k43}back {\k24}and {\k68}forth 
+Dialogue: 1,0:02:56.65,0:03:01.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k49}feel {\k49}like {\k68}you {\k31}would {\k68}dare {\k24}your{\k62}self 
+Dialogue: 1,0:03:00.59,0:03:05.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k56}work {\k99}it {\k162}out 
+Dialogue: 1,0:03:06.58,0:03:11.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}You’ve {\k56}got {\k24}to {\k49}press {\k49}it {\k49}on {\k99}you 
+Dialogue: 1,0:03:10.57,0:03:13.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}You {\k74}just {\k49}think {\k37}it 
+Dialogue: 1,0:03:12.82,0:03:17.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}That’s {\k49}what {\k49}you {\k49}do, {\k49}ba{\k87}by 
+Dialogue: 1,0:03:16.81,0:03:21.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Hold {\k56}it {\k99}down {\k149}dare 
+Dialogue: 1,0:03:22.56,0:03:27.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Jump {\k49}with {\k24}them {\k68}all {\k56}and {\k49}move {\k81}it 
+Dialogue: 1,0:03:26.61,0:03:29.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Jump {\k43}back {\k31}and {\k62}forth 
+Dialogue: 1,0:03:28.61,0:03:33.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}It {\k43}feels {\k49}like {\k74}you {\k24}would {\k68}dare {\k24}your{\k68}self 
+Dialogue: 1,0:03:32.60,0:03:35.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k49}work {\k93}it {\k62}out 

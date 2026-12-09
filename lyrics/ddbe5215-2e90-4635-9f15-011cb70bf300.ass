@@ -1,0 +1,37 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.97,0:00:05.12,Default,,0,0,0,karaoke,{\k61}Oh{\k17}~{\k35}~, {\k35}dir{\k35}ty {\k26}Mag{\k26}gie {\k66}Mae 
+Comment: 1,0:00:05.19,0:00:07.86,Default,,0,0,0,karaoke,{\k17}They {\k44}have {\k35}ta{\k22}ken {\k48}her {\k22}a{\k66}way 
+Comment: 1,0:00:08.07,0:00:12.59,Default,,0,0,0,karaoke,{\k17}And{\k17}~ {\k17}she’ll {\k17}ne{\k53}ver {\k35}walk {\k35}down {\k35}Lisle {\k35}Street {\k17}a{\k35}ny {\k17}mo{\k106}wer 
+Comment: 1,0:00:13.55,0:00:16.61,Default,,0,0,0,karaoke,{\k17}Oh{\k35}~, {\k17}the {\k35}judge {\k35}he {\k35}guil{\k22}ty {\k8}found{\k26}~ {\k61}her 
+Comment: 1,0:00:16.91,0:00:19.48,Default,,0,0,0,karaoke,{\k17}A {\k17}rob{\k35}bing {\k17}the {\k35}home{\k17}ward {\k17}boun{\k22}~{\k66}der 
+Comment: 1,0:00:19.56,0:00:22.05,Default,,0,0,0,karaoke,{\k35}That {\k35}dir{\k35}ty, {\k35}no {\k35}good {\k22}rob{\k39}bing 
+Comment: 1,0:00:22.03,0:00:24.04,Default,,0,0,0,karaoke,{\k22}Mag{\k35}gie {\k132}Mae 
+Comment: 1,0:00:25.31,0:00:28.01,Default,,0,0,0,karaoke,{\k17}It’s {\k22}the {\k35}part {\k35}of {\k17}Li{\k44}ver{\k88}pool 
+Comment: 1,0:00:28.36,0:00:30.71,Default,,0,0,0,karaoke,{\k17}She-{\k35}ay {\k35}re{\k35}turned {\k22}me {\k79}to 
+Comment: 1,0:00:31.36,0:00:33.19,Default,,0,0,0,karaoke,{\k35}Two {\k35}pounds {\k22}ten {\k35}a {\k44}week 
+Comment: 1,0:00:33.17,0:00:34.56,Default,,0,0,0,karaoke,{\k39}That {\k22}was {\k35}my {\k22}pay{\k8}~. 
+Dialogue: 1,0:00:01.07,0:00:05.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Oh{\k17}~{\k35}~, {\k35}dir{\k35}ty {\k26}Mag{\k26}gie {\k66}Mae 
+Dialogue: 1,0:00:04.29,0:00:07.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}They {\k44}have {\k35}ta{\k22}ken {\k48}her {\k22}a{\k66}way 
+Dialogue: 1,0:00:07.17,0:00:12.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And{\k17}~ {\k17}she’ll {\k17}ne{\k53}ver {\k35}walk {\k35}down {\k35}Lisle {\k35}Street {\k17}a{\k35}ny {\k17}mo{\k106}wer 
+Dialogue: 1,0:00:12.65,0:00:16.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Oh{\k35}~, {\k17}the {\k35}judge {\k35}he {\k35}guil{\k22}ty {\k8}found{\k26}~ {\k61}her 
+Dialogue: 1,0:00:16.01,0:00:19.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k17}rob{\k35}bing {\k17}the {\k35}home{\k17}ward {\k17}boun{\k22}~{\k66}der 
+Dialogue: 1,0:00:18.66,0:00:22.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}That {\k35}dir{\k35}ty, {\k35}no {\k35}good {\k22}rob{\k39}bing 
+Dialogue: 1,0:00:21.13,0:00:24.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Mag{\k35}gie {\k132}Mae 
+Dialogue: 1,0:00:24.41,0:00:28.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k22}the {\k35}part {\k35}of {\k17}Li{\k44}ver{\k88}pool 
+Dialogue: 1,0:00:27.46,0:00:30.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}She-{\k35}ay {\k35}re{\k35}turned {\k22}me {\k79}to 
+Dialogue: 1,0:00:30.46,0:00:33.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Two {\k35}pounds {\k22}ten {\k35}a {\k44}week 
+Dialogue: 1,0:00:32.27,0:00:34.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}That {\k22}was {\k35}my {\k22}pay{\k8}~. 

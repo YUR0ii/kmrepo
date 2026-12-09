@@ -1,0 +1,111 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:25.01,0:00:27.96,Default,,0,0,0,karaoke,{\k22}Thought {\k26}I {\k26}ran {\k48}in{\k48}to {\k48}you {\k63}down 
+Comment: 1,0:00:27.97,0:00:31.27,Default,,0,0,0,karaoke,{\k15}On{\k33}~{\k22}~ {\k78}the {\k169}street 
+Comment: 1,0:00:32.94,0:00:35.97,Default,,0,0,0,karaoke,{\k30}Then {\k22}it {\k30}turned {\k48}out {\k48}to {\k45}on{\k67}ly 
+Comment: 1,0:00:35.98,0:00:39.39,Default,,0,0,0,karaoke,{\k15}Be{\k33}~{\k26}~ {\k45}a{\k30}~ {\k180}dream 
+Comment: 1,0:00:40.94,0:00:44.50,Default,,0,0,0,karaoke,{\k26}I {\k26}made {\k26}a {\k52}point {\k45}to {\k52}burn {\k48}all {\k26}of{\k41}~ 
+Comment: 1,0:00:44.47,0:00:47.54,Default,,0,0,0,karaoke,{\k52}The {\k22}pho{\k48}to{\k15}graphs{\k37}~{\k120}~ 
+Comment: 1,0:00:48.95,0:00:52.50,Default,,0,0,0,karaoke,{\k26}She {\k26}went {\k26}a{\k48}way {\k48}and {\k48}then {\k52}I {\k22}took{\k45}~ 
+Comment: 1,0:00:52.48,0:00:55.59,Default,,0,0,0,karaoke,{\k48}A {\k26}dif{\k52}ferent {\k15}path{\k30}~{\k127}~ 
+Comment: 1,0:00:56.95,0:01:00.51,Default,,0,0,0,karaoke,{\k22}I {\k30}re{\k26}mem{\k48}ber {\k48}the {\k52}face {\k22}but {\k30}I {\k22}can’t{\k41}~ 
+Comment: 1,0:01:00.49,0:01:02.95,Default,,0,0,0,karaoke,{\k48}Re{\k26}call {\k48}the {\k15}name{\k33}~{\k63}~ 
+Comment: 1,0:01:04.43,0:01:10.17,Default,,0,0,0,karaoke,{\k30}Now {\k22}I {\k30}won{\k22}der {\k22}how {\k22}What{\k30}~{\k52}ser{\k48}name {\k22}has{\k30}~ {\k229}been 
+Comment: 1,0:01:24.95,0:01:27.23,Default,,0,0,0,karaoke,{\k26}Seems {\k30}that {\k22}she {\k45}di{\k52}sap{\k41}peared 
+Comment: 1,0:01:27.21,0:01:31.37,Default,,0,0,0,karaoke,{\k75}With{\k18}out{\k30}~{\k26}~ {\k45}a{\k30}~ {\k180}trace 
+Comment: 1,0:01:32.96,0:01:35.95,Default,,0,0,0,karaoke,{\k26}Did {\k26}she {\k22}ev{\k48}er {\k48}mar{\k52}ry {\k63}old 
+Comment: 1,0:01:35.93,0:01:39.34,Default,,0,0,0,karaoke,{\k15}Whats{\k63}~ {\k45}is{\k30}~ {\k176}face? 
+Comment: 1,0:01:40.93,0:01:44.49,Default,,0,0,0,karaoke,{\k30}I {\k22}made {\k26}a {\k52}point {\k45}to {\k52}burn {\k48}all {\k26}of{\k41}~ 
+Comment: 1,0:01:44.46,0:01:47.61,Default,,0,0,0,karaoke,{\k52}The {\k26}pho{\k45}to{\k15}graphs{\k37}~{\k127}~ 
+Comment: 1,0:01:48.97,0:01:51.74,Default,,0,0,0,karaoke,{\k22}She {\k26}went {\k30}a{\k48}way {\k45}and {\k56}then {\k37}I 
+Comment: 1,0:01:51.71,0:01:55.54,Default,,0,0,0,karaoke,{\k26}Took{\k22}~{\k26}~ {\k48}a {\k26}diff{\k48}erent {\k15}path{\k33}~{\k124}~ 
+Comment: 1,0:01:56.94,0:01:59.75,Default,,0,0,0,karaoke,{\k26}I {\k26}re{\k26}mem{\k48}ber {\k48}the {\k52}face {\k22}but {\k18}I 
+Comment: 1,0:01:59.72,0:02:02.98,Default,,0,0,0,karaoke,{\k26}Can’t{\k26}~{\k22}~ {\k48}re{\k30}call {\k45}the {\k15}name{\k33}~{\k67}~ 
+Comment: 1,0:02:04.46,0:02:06.74,Default,,0,0,0,karaoke,{\k26}Now {\k22}I {\k26}won{\k26}der {\k22}how {\k26}What{\k26}~{\k41}ser 
+Comment: 1,0:02:06.71,0:02:10.19,Default,,0,0,0,karaoke,{\k48}Name {\k18}has{\k37}~ {\k233}been 
+Comment: 1,0:02:40.43,0:02:42.29,Default,,0,0,0,karaoke,{\k30}Re{\k45}mem{\k101}ber 
+Comment: 1,0:02:42.46,0:02:44.17,Default,,0,0,0,karaoke,{\k26}What{\k48}e{\k86}ver 
+Comment: 1,0:02:44.41,0:02:48.38,Default,,0,0,0,karaoke,{\k33}It {\k48}seems {\k45}like {\k52}for{\k48}e{\k45}ver {\k30}a{\k26}go{\k56}~ 
+Comment: 1,0:02:48.43,0:02:50.34,Default,,0,0,0,karaoke,{\k30}Re{\k45}mem{\k105}ber 
+Comment: 1,0:02:50.39,0:02:52.33,Default,,0,0,0,karaoke,{\k33}What{\k48}e{\k101}ver 
+Comment: 1,0:02:52.38,0:02:56.35,Default,,0,0,0,karaoke,{\k33}It {\k45}seems {\k52}like {\k48}for{\k52}e{\k48}ver {\k22}a{\k22}go{\k60}~ 
+Comment: 1,0:02:56.40,0:02:58.04,Default,,0,0,0,karaoke,{\k33}The {\k45}re{\k75}grets 
+Comment: 1,0:02:58.43,0:03:00.78,Default,,0,0,0,karaoke,{\k30}Are {\k45}use{\k30}less {\k22}in {\k26}my {\k71}mind 
+Comment: 1,0:03:00.95,0:03:04.39,Default,,0,0,0,karaoke,{\k26}She’s {\k26}in {\k26}my {\k48}head {\k48}I {\k48}must {\k26}con{\k22}fess{\k60}~ 
+Comment: 1,0:03:04.44,0:03:06.08,Default,,0,0,0,karaoke,{\k30}The {\k45}re{\k78}grets 
+Comment: 1,0:03:06.43,0:03:08.75,Default,,0,0,0,karaoke,{\k30}Are {\k45}use{\k30}less {\k22}in {\k26}my {\k67}mind 
+Comment: 1,0:03:08.95,0:03:12.44,Default,,0,0,0,karaoke,{\k26}She’s {\k26}in {\k26}my {\k48}head {\k48}so {\k45}long {\k26}a{\k26}go{\k63}~ 
+Comment: 1,0:03:12.45,0:03:13.41,Default,,0,0,0,karaoke,{\k30}Go{\k56}~ 
+Comment: 1,0:03:13.43,0:03:14.43,Default,,0,0,0,karaoke,{\k26}Go{\k63}~ 
+Comment: 1,0:03:14.44,0:03:15.40,Default,,0,0,0,karaoke,{\k26}Go{\k60}~ 
+Comment: 1,0:03:15.42,0:03:18.07,Default,,0,0,0,karaoke,{\k30}Go{\k225}~ 
+Comment: 1,0:03:20.49,0:03:21.42,Default,,0,0,0,karaoke,{\k26}Go{\k56}~ 
+Comment: 1,0:03:21.43,0:03:22.40,Default,,0,0,0,karaoke,{\k26}Go{\k60}~ 
+Comment: 1,0:03:22.41,0:03:23.41,Default,,0,0,0,karaoke,{\k30}Go{\k60}~ 
+Comment: 1,0:03:23.42,0:03:24.43,Default,,0,0,0,karaoke,{\k30}Go{\k60}~ 
+Comment: 1,0:03:24.44,0:03:26.04,Default,,0,0,0,karaoke,{\k26}Go{\k124}~ 
+Comment: 1,0:03:28.42,0:03:31.49,Default,,0,0,0,karaoke,{\k30}And {\k48}in {\k48}the {\k48}dar{\k48}kest {\k71}night 
+Comment: 1,0:03:32.41,0:03:36.42,Default,,0,0,0,karaoke,{\k30}If {\k52}my {\k52}me{\k48}mo{\k48}ry {\k45}serves {\k30}me {\k22}right{\k60}~ 
+Comment: 1,0:03:36.47,0:03:39.57,Default,,0,0,0,karaoke,{\k26}I’ll {\k48}ne{\k48}ver {\k18}turn{\k33}~ {\k45}back {\k78}time 
+Comment: 1,0:03:40.45,0:03:44.04,Default,,0,0,0,karaoke,{\k26}For{\k52}get{\k45}ting {\k52}you {\k52}but {\k45}not {\k26}the {\k26}time{\k22}~ 
+Dialogue: 1,0:00:24.11,0:00:27.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Thought {\k26}I {\k26}ran {\k48}in{\k48}to {\k48}you {\k63}down 
+Dialogue: 1,0:00:27.07,0:00:31.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}On{\k33}~{\k22}~ {\k78}the {\k169}street 
+Dialogue: 1,0:00:32.04,0:00:35.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Then {\k22}it {\k30}turned {\k48}out {\k48}to {\k45}on{\k67}ly 
+Dialogue: 1,0:00:35.08,0:00:39.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Be{\k33}~{\k26}~ {\k45}a{\k30}~ {\k180}dream 
+Dialogue: 1,0:00:40.04,0:00:44.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}made {\k26}a {\k52}point {\k45}to {\k52}burn {\k48}all {\k26}of{\k41}~ 
+Dialogue: 1,0:00:43.57,0:00:47.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}The {\k22}pho{\k48}to{\k15}graphs{\k37}~{\k120}~ 
+Dialogue: 1,0:00:48.05,0:00:52.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}She {\k26}went {\k26}a{\k48}way {\k48}and {\k48}then {\k52}I {\k22}took{\k45}~ 
+Dialogue: 1,0:00:51.58,0:00:55.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}A {\k26}dif{\k52}ferent {\k15}path{\k30}~{\k127}~ 
+Dialogue: 1,0:00:56.05,0:01:00.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k30}re{\k26}mem{\k48}ber {\k48}the {\k52}face {\k22}but {\k30}I {\k22}can’t{\k41}~ 
+Dialogue: 1,0:00:59.59,0:01:02.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Re{\k26}call {\k48}the {\k15}name{\k33}~{\k63}~ 
+Dialogue: 1,0:01:03.53,0:01:10.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Now {\k22}I {\k30}won{\k22}der {\k22}how {\k22}What{\k30}~{\k52}ser{\k48}name {\k22}has{\k30}~ {\k229}been 
+Dialogue: 1,0:01:24.05,0:01:27.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Seems {\k30}that {\k22}she {\k45}di{\k52}sap{\k41}peared 
+Dialogue: 1,0:01:26.31,0:01:31.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}With{\k18}out{\k30}~{\k26}~ {\k45}a{\k30}~ {\k180}trace 
+Dialogue: 1,0:01:32.06,0:01:35.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Did {\k26}she {\k22}ev{\k48}er {\k48}mar{\k52}ry {\k63}old 
+Dialogue: 1,0:01:35.03,0:01:39.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Whats{\k63}~ {\k45}is{\k30}~ {\k176}face? 
+Dialogue: 1,0:01:40.03,0:01:44.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k22}made {\k26}a {\k52}point {\k45}to {\k52}burn {\k48}all {\k26}of{\k41}~ 
+Dialogue: 1,0:01:43.56,0:01:47.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}The {\k26}pho{\k45}to{\k15}graphs{\k37}~{\k127}~ 
+Dialogue: 1,0:01:48.07,0:01:51.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She {\k26}went {\k30}a{\k48}way {\k45}and {\k56}then {\k37}I 
+Dialogue: 1,0:01:50.81,0:01:55.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Took{\k22}~{\k26}~ {\k48}a {\k26}diff{\k48}erent {\k15}path{\k33}~{\k124}~ 
+Dialogue: 1,0:01:56.04,0:01:59.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}re{\k26}mem{\k48}ber {\k48}the {\k52}face {\k22}but {\k18}I 
+Dialogue: 1,0:01:58.82,0:02:02.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Can’t{\k26}~{\k22}~ {\k48}re{\k30}call {\k45}the {\k15}name{\k33}~{\k67}~ 
+Dialogue: 1,0:02:03.56,0:02:06.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Now {\k22}I {\k26}won{\k26}der {\k22}how {\k26}What{\k26}~{\k41}ser 
+Dialogue: 1,0:02:05.81,0:02:10.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Name {\k18}has{\k37}~ {\k233}been 
+Dialogue: 1,0:02:39.53,0:02:42.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Re{\k45}mem{\k101}ber 
+Dialogue: 1,0:02:41.56,0:02:44.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What{\k48}e{\k86}ver 
+Dialogue: 1,0:02:43.51,0:02:48.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}It {\k48}seems {\k45}like {\k52}for{\k48}e{\k45}ver {\k30}a{\k26}go{\k56}~ 
+Dialogue: 1,0:02:47.53,0:02:50.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Re{\k45}mem{\k105}ber 
+Dialogue: 1,0:02:49.49,0:02:52.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}What{\k48}e{\k101}ver 
+Dialogue: 1,0:02:51.48,0:02:56.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}It {\k45}seems {\k52}like {\k48}for{\k52}e{\k48}ver {\k22}a{\k22}go{\k60}~ 
+Dialogue: 1,0:02:55.50,0:02:58.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k45}re{\k75}grets 
+Dialogue: 1,0:02:57.53,0:03:00.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Are {\k45}use{\k30}less {\k22}in {\k26}my {\k71}mind 
+Dialogue: 1,0:03:00.05,0:03:04.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}She’s {\k26}in {\k26}my {\k48}head {\k48}I {\k48}must {\k26}con{\k22}fess{\k60}~ 
+Dialogue: 1,0:03:03.54,0:03:06.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k45}re{\k78}grets 
+Dialogue: 1,0:03:05.53,0:03:08.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Are {\k45}use{\k30}less {\k22}in {\k26}my {\k67}mind 
+Dialogue: 1,0:03:08.05,0:03:12.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}She’s {\k26}in {\k26}my {\k48}head {\k48}so {\k45}long {\k26}a{\k26}go{\k63}~ 
+Dialogue: 1,0:03:11.55,0:03:13.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Go{\k56}~ 
+Dialogue: 1,0:03:12.53,0:03:14.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Go{\k63}~ 
+Dialogue: 1,0:03:13.54,0:03:15.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Go{\k60}~ 
+Dialogue: 1,0:03:14.52,0:03:18.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Go{\k225}~ 
+Dialogue: 1,0:03:19.59,0:03:21.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Go{\k56}~ 
+Dialogue: 1,0:03:20.53,0:03:22.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Go{\k60}~ 
+Dialogue: 1,0:03:21.51,0:03:23.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Go{\k60}~ 
+Dialogue: 1,0:03:22.52,0:03:24.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Go{\k60}~ 
+Dialogue: 1,0:03:23.54,0:03:26.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Go{\k124}~ 
+Dialogue: 1,0:03:27.52,0:03:31.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k48}in {\k48}the {\k48}dar{\k48}kest {\k71}night 
+Dialogue: 1,0:03:31.51,0:03:36.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}If {\k52}my {\k52}me{\k48}mo{\k48}ry {\k45}serves {\k30}me {\k22}right{\k60}~ 
+Dialogue: 1,0:03:35.57,0:03:39.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’ll {\k48}ne{\k48}ver {\k18}turn{\k33}~ {\k45}back {\k78}time 
+Dialogue: 1,0:03:39.55,0:03:44.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}For{\k52}get{\k45}ting {\k52}you {\k52}but {\k45}not {\k26}the {\k26}time{\k22}~ 

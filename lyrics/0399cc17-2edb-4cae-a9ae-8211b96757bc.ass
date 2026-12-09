@@ -1,0 +1,167 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:02.10,0:00:05.28,Default,,0,0,0,karaoke,{\k37}Is {\k42}this {\k42}the {\k85}real {\k101}life? 
+Comment: 1,0:00:05.82,0:00:08.47,Default,,0,0,0,karaoke,{\k37}Is {\k37}this {\k37}just {\k42}fan{\k26}ta{\k74}sy? 
+Comment: 1,0:00:09.28,0:00:12.20,Default,,0,0,0,karaoke,{\k42}Caught {\k31}in {\k47}a {\k85}land{\k74}slide 
+Comment: 1,0:00:12.21,0:00:15.98,Default,,0,0,0,karaoke,{\k37}No {\k42}es{\k42}cape {\k37}from {\k37}re{\k37}a{\k42}li{\k90}ty 
+Comment: 1,0:00:16.68,0:00:19.65,Default,,0,0,0,karaoke,{\k42}O{\k42}pen {\k42}your {\k159}eyes! 
+Comment: 1,0:00:19.76,0:00:26.62,Default,,0,0,0,karaoke,{\k42}Look {\k42}up {\k37}to {\k47}the {\k95}skies {\k90}and {\k319}see! 
+Comment: 1,0:00:27.06,0:00:30.45,Default,,0,0,0,karaoke,{\k47}I’m {\k42}just {\k42}a {\k85}poor {\k15}boy{\k95}~ 
+Comment: 1,0:00:30.51,0:00:32.64,Default,,0,0,0,karaoke,{\k37}I {\k37}need {\k47}no {\k42}sym{\k26}pa{\k10}thy 
+Comment: 1,0:00:32.64,0:00:37.05,Default,,0,0,0,karaoke,{\k37}Be{\k42}cause {\k37}I’m {\k42}ea{\k42}sy {\k79}come, {\k42}ea{\k37}sy {\k69}go 
+Comment: 1,0:00:37.11,0:00:40.35,Default,,0,0,0,karaoke,{\k42}Lit{\k37}tle {\k85}high, {\k42}lit{\k37}tle {\k69}low 
+Comment: 1,0:00:40.41,0:00:43.87,Default,,0,0,0,karaoke,{\k42}A{\k42}ny {\k42}way {\k42}the {\k90}wind {\k74}blows 
+Comment: 1,0:00:43.93,0:00:49.67,Default,,0,0,0,karaoke,{\k37}Doe{\k37}sn’t {\k42}real{\k42}ly {\k85}mat{\k42}ter {\k42}to {\k234}me 
+Comment: 1,0:00:49.78,0:00:54.19,Default,,0,0,0,karaoke,{\k42}To{\k42}~ {\k345}me 
+Comment: 1,0:00:57.44,0:00:59.41,Default,,0,0,0,karaoke,{\k37}Ma{\k149}ma 
+Comment: 1,0:01:00.42,0:01:02.87,Default,,0,0,0,karaoke,{\k42}Just {\k42}killed {\k21}a {\k127}man 
+Comment: 1,0:01:03.78,0:01:06.64,Default,,0,0,0,karaoke,{\k15}Put {\k26}a {\k31}gun {\k26}a{\k58}gainst {\k31}his {\k85}head 
+Comment: 1,0:01:06.76,0:01:10.32,Default,,0,0,0,karaoke,{\k37}Pulled {\k47}my {\k26}trig{\k37}ger, {\k31}now {\k47}he’s {\k117}dead 
+Comment: 1,0:01:10.96,0:01:12.76,Default,,0,0,0,karaoke,{\k26}Ma{\k143}ma 
+Comment: 1,0:01:13.46,0:01:16.86,Default,,0,0,0,karaoke,{\k42}Life {\k47}had {\k63}just {\k21}be{\k154}gun 
+Comment: 1,0:01:17.35,0:01:23.62,Default,,0,0,0,karaoke,{\k37}But {\k53}now {\k37}I’ve {\k42}gone {\k42}and {\k58}thrown {\k21}it {\k26}a{\k63}~ll {\k31}a{\k202}way 
+Comment: 1,0:01:24.59,0:01:30.43,Default,,0,0,0,karaoke,{\k26}Ma{\k228}ma, {\k42}ooh {\k21}ooh {\k21}ooh {\k234}ooh! 
+Comment: 1,0:01:30.97,0:01:34.37,Default,,0,0,0,karaoke,{\k21}Di{\k21}dn’t {\k63}mean {\k21}to {\k42}make {\k37}you {\k122}cry 
+Comment: 1,0:01:34.48,0:01:39.27,Default,,0,0,0,karaoke,{\k26}If {\k42}I’m {\k42}not {\k42}back {\k21}a{\k63}gain {\k37}this {\k47}time {\k21}to{\k47}mor{\k74}row 
+Comment: 1,0:01:39.33,0:01:42.67,Default,,0,0,0,karaoke,{\k21}Car{\k21}ry {\k127}on, {\k26}car{\k21}ry {\k106}on 
+Comment: 1,0:01:42.68,0:01:48.26,Default,,0,0,0,karaoke,{\k26}As {\k26}if {\k31}no{\k31}thing {\k37}real{\k26}ly {\k31}mat{\k335}ters 
+Comment: 1,0:01:56.73,0:01:58.59,Default,,0,0,0,karaoke,{\k42}Too {\k133}late 
+Comment: 1,0:01:59.71,0:02:02.37,Default,,0,0,0,karaoke,{\k42}My {\k37}time {\k37}has {\k138}come 
+Comment: 1,0:02:03.12,0:02:05.98,Default,,0,0,0,karaoke,{\k42}Sends {\k26}shi{\k37}vers {\k37}down {\k42}my {\k90}spine 
+Comment: 1,0:02:06.10,0:02:09.55,Default,,0,0,0,karaoke,{\k26}Bo{\k47}dy’s {\k37}a{\k21}ching {\k37}all {\k31}the {\k26}ti{\k106}~me 
+Comment: 1,0:02:10.30,0:02:12.96,Default,,0,0,0,karaoke,{\k31}Good{\k95}bye {\k21}eve{\k21}ry{\k21}bo{\k63}dy 
+Comment: 1,0:02:13.28,0:02:16.10,Default,,0,0,0,karaoke,{\k42}I’ve {\k69}got {\k21}to {\k138}go 
+Comment: 1,0:02:16.69,0:02:19.34,Default,,0,0,0,karaoke,{\k21}Got{\k21}ta {\k53}leave {\k26}you {\k47}all {\k31}be{\k53}hind 
+Comment: 1,0:02:19.35,0:02:22.96,Default,,0,0,0,karaoke,{\k26}And {\k26}fa{\k90}~ce {\k26}the {\k180}truth 
+Comment: 1,0:02:23.87,0:02:30.04,Default,,0,0,0,karaoke,{\k31}Ma{\k223}ma, {\k42}ooh {\k21}ooh {\k26}ooh {\k260}ooh! 
+Comment: 1,0:02:30.68,0:02:33.76,Default,,0,0,0,karaoke,{\k63}I {\k21}don’t {\k31}wan{\k37}na {\k143}die 
+Comment: 1,0:02:33.88,0:02:35.36,Default,,0,0,0,karaoke,{\k21}I {\k42}some{\k42}times {\k31}wish 
+Comment: 1,0:02:35.37,0:02:40.42,Default,,0,0,0,karaoke,{\k42}I’d {\k21}ne{\k15}ver {\k42}been {\k42}born {\k21}at {\k21}a{\k287}~ll 
+Comment: 1,0:03:07.89,0:03:10.75,Default,,0,0,0,karaoke,{\k42}I {\k21}see {\k21}a {\k21}lit{\k15}tle {\k21}sil{\k21}hou{\k21}et{\k21}to {\k21}of {\k21}a {\k26}man 
+Comment: 1,0:03:10.76,0:03:12.40,Default,,0,0,0,karaoke,{\k15}Sca{\k21}ra{\k47}mouche, {\k15}sca{\k21}ra{\k31}mouche 
+Comment: 1,0:03:12.41,0:03:14.37,Default,,0,0,0,karaoke,{\k15}Will {\k21}you {\k15}do {\k21}the {\k37}fan{\k42}dan{\k31}go? 
+Comment: 1,0:03:14.38,0:03:15.92,Default,,0,0,0,karaoke,{\k15}Thun{\k21}der{\k15}bolt {\k21}and {\k42}light{\k26}ning 
+Comment: 1,0:03:15.92,0:03:17.94,Default,,0,0,0,karaoke,{\k21}Ve{\k21}ry, {\k15}ve{\k26}ry {\k37}fright’{\k42}ning {\k26}me 
+Comment: 1,0:03:17.94,0:03:18.74,Default,,0,0,0,karaoke,{\k21}(Ga{\k15}li{\k21}le{\k10}o) 
+Comment: 1,0:03:18.69,0:03:19.53,Default,,0,0,0,karaoke,{\k21}Ga{\k15}li{\k21}le{\k15}o 
+Comment: 1,0:03:19.54,0:03:20.33,Default,,0,0,0,karaoke,{\k21}(Ga{\k15}li{\k21}le{\k10}o) 
+Comment: 1,0:03:20.34,0:03:21.13,Default,,0,0,0,karaoke,{\k15}Ga{\k15}li{\k21}le{\k15}o 
+Comment: 1,0:03:21.08,0:03:23.37,Default,,0,0,0,karaoke,{\k21}Ga{\k15}li{\k21}le{\k15}o {\k21}fi{\k21}ga{\k101}ro 
+Comment: 1,0:03:24.54,0:03:27.78,Default,,0,0,0,karaoke,{\k37}I’m {\k21}just {\k21}a {\k42}poor {\k42}boy, {\k37}no{\k15}bo{\k26}dy {\k42}loves {\k26}me 
+Comment: 1,0:03:27.79,0:03:30.92,Default,,0,0,0,karaoke,{\k37}(He’s {\k21}just {\k15}a {\k42}poor {\k42}boy {\k15}from {\k21}a {\k37}poor {\k15}fa{\k21}mi{\k31}ly) 
+Comment: 1,0:03:30.93,0:03:34.65,Default,,0,0,0,karaoke,{\k42}(Spare {\k15}him {\k26}his {\k37}life {\k15}from {\k21}this {\k42}mons{\k21}tro{\k21}si{\k117}ty!) 
+Comment: 1,0:03:35.77,0:03:38.53,Default,,0,0,0,karaoke,{\k15}Ea{\k21}sy {\k42}come, {\k21}ea{\k21}sy {\k37}go, {\k21}will {\k15}you {\k26}let {\k15}me {\k26}go? 
+Comment: 1,0:03:38.54,0:03:42.15,Default,,0,0,0,karaoke,{\k42}(Bis{\k42}mil{\k37}lah, {\k58}no, {\k21}we {\k21}will {\k21}not {\k15}let {\k21}you {\k69}go) 
+Comment: 1,0:03:42.53,0:03:45.35,Default,,0,0,0,karaoke,{\k42}(Bis{\k42}mil{\k21}lah, {\k15}we {\k15}will {\k21}not {\k15}let {\k26}you {\k69}go) 
+Comment: 1,0:03:45.72,0:03:48.43,Default,,0,0,0,karaoke,{\k37}(Bis{\k42}mil{\k21}lah, {\k21}we {\k15}will {\k21}not {\k21}let {\k15}you {\k63}go) 
+Comment: 1,0:03:48.49,0:03:50.03,Default,,0,0,0,karaoke,{\k21}(Will {\k21}not {\k21}let {\k21}you {\k58}go) 
+Comment: 1,0:03:50.09,0:03:51.25,Default,,0,0,0,karaoke,{\k21}(Will {\k15}not {\k21}let {\k21}you {\k26}go) 
+Comment: 1,0:03:51.26,0:03:53.28,Default,,0,0,0,karaoke,{\k21}Let {\k15}me {\k26}go{\k37}~{\k42}~{\k37}~{\k10}~! 
+Comment: 1,0:03:53.28,0:03:55.88,Default,,0,0,0,karaoke,{\k31}(No, {\k42}no, {\k37}no, {\k37}no, {\k42}no, {\k37}no, {\k21}no!) 
+Comment: 1,0:03:55.84,0:03:57.59,Default,,0,0,0,karaoke,{\k21}Oh, {\k15}ma{\k21}ma {\k21}mi{\k15}a, {\k15}ma{\k21}ma {\k21}mi{\k10}a! 
+Comment: 1,0:03:57.59,0:03:59.18,Default,,0,0,0,karaoke,{\k15}(Ma{\k21}ma {\k15}mi{\k21}a, {\k21}let {\k21}me {\k31}go!) 
+Comment: 1,0:03:59.19,0:04:04.03,Default,,0,0,0,karaoke,{\k31}(Bee{\k63}~l{\k21}ze{\k42}bub {\k21}has {\k15}a {\k15}de{\k21}vil {\k21}put {\k21}a{\k37}side {\k42}for {\k63}me{\k21}~{\k31}~) 
+Comment: 1,0:04:04.03,0:04:10.94,Default,,0,0,0,karaoke,{\k42}(For {\k63}me{\k21}~{\k42}~, {\k47}for {\k463}me!) 
+Comment: 1,0:04:16.80,0:04:18.87,Default,,0,0,0,karaoke,{\k26}So {\k37}you {\k31}think {\k26}you {\k26}can {\k31}stone {\k15}me 
+Comment: 1,0:04:18.88,0:04:21.64,Default,,0,0,0,karaoke,{\k31}And {\k31}spit {\k15}in {\k42}my {\k26}eye{\k15}~{\k101}~? 
+Comment: 1,0:04:22.98,0:04:24.99,Default,,0,0,0,karaoke,{\k26}So {\k31}you {\k26}think {\k31}you {\k26}can {\k31}love {\k15}me 
+Comment: 1,0:04:25.00,0:04:27.87,Default,,0,0,0,karaoke,{\k26}And {\k31}leave {\k31}me {\k26}to {\k31}die{\k15}~{\k63}~{\k47}~? 
+Comment: 1,0:04:27.93,0:04:31.54,Default,,0,0,0,karaoke,{\k42}Oh{\k127}~, {\k42}ba{\k69}by{\k69}~! 
+Comment: 1,0:04:31.65,0:04:34.84,Default,,0,0,0,karaoke,{\k31}Can’t {\k26}do {\k31}this {\k26}to {\k26}me, {\k47}ba{\k69}by{\k47}~ 
+Comment: 1,0:04:34.85,0:04:36.60,Default,,0,0,0,karaoke,{\k31}Just {\k15}got{\k15}ta {\k15}get {\k85}out 
+Comment: 1,0:04:36.60,0:04:41.55,Default,,0,0,0,karaoke,{\k26}Just {\k15}got{\k15}ta {\k31}get {\k26}right {\k26}out{\k26}ta {\k31}he{\k21}~{\k260}~re 
+Comment: 1,0:04:56.88,0:05:06.72,Default,,0,0,0,karaoke,{\k494}Ooh! {\k58}Ooh{\k26}~, {\k90}yeah! {\k47}Ooh{\k21}~, {\k234}yeah! 
+Comment: 1,0:05:13.70,0:05:16.78,Default,,0,0,0,karaoke,{\k37}No{\k37}thing {\k37}real{\k31}ly {\k53}mat{\k101}ters 
+Comment: 1,0:05:17.10,0:05:20.61,Default,,0,0,0,karaoke,{\k31}A{\k31}ny{\k47}one {\k58}can {\k170}see 
+Comment: 1,0:05:20.67,0:05:23.86,Default,,0,0,0,karaoke,{\k31}No{\k31}thing {\k31}real{\k31}ly {\k53}mat{\k127}ters 
+Comment: 1,0:05:24.71,0:05:33.70,Default,,0,0,0,karaoke,{\k42}No{\k31}thing {\k31}real{\k37}ly {\k37}mat{\k127}ters {\k42}to {\k537}me 
+Comment: 1,0:05:44.88,0:05:48.66,Default,,0,0,0,karaoke,{\k37}(A{\k37}ny{\k53}way {\k31}the {\k117}wind {\k90}blows) 
+Dialogue: 1,0:00:01.20,0:00:05.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Is {\k42}this {\k42}the {\k85}real {\k101}life? 
+Dialogue: 1,0:00:04.92,0:00:08.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Is {\k37}this {\k37}just {\k42}fan{\k26}ta{\k74}sy? 
+Dialogue: 1,0:00:08.38,0:00:12.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Caught {\k31}in {\k47}a {\k85}land{\k74}slide 
+Dialogue: 1,0:00:11.31,0:00:15.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}No {\k42}es{\k42}cape {\k37}from {\k37}re{\k37}a{\k42}li{\k90}ty 
+Dialogue: 1,0:00:15.78,0:00:19.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}O{\k42}pen {\k42}your {\k159}eyes! 
+Dialogue: 1,0:00:18.86,0:00:26.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Look {\k42}up {\k37}to {\k47}the {\k95}skies {\k90}and {\k319}see! 
+Dialogue: 1,0:00:26.16,0:00:30.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I’m {\k42}just {\k42}a {\k85}poor {\k15}boy{\k95}~ 
+Dialogue: 1,0:00:29.61,0:00:32.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}need {\k47}no {\k42}sym{\k26}pa{\k10}thy 
+Dialogue: 1,0:00:31.74,0:00:37.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Be{\k42}cause {\k37}I’m {\k42}ea{\k42}sy {\k79}come, {\k42}ea{\k37}sy {\k69}go 
+Dialogue: 1,0:00:36.21,0:00:40.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Lit{\k37}tle {\k85}high, {\k42}lit{\k37}tle {\k69}low 
+Dialogue: 1,0:00:39.51,0:00:43.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}A{\k42}ny {\k42}way {\k42}the {\k90}wind {\k74}blows 
+Dialogue: 1,0:00:43.03,0:00:49.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Doe{\k37}sn’t {\k42}real{\k42}ly {\k85}mat{\k42}ter {\k42}to {\k234}me 
+Dialogue: 1,0:00:48.88,0:00:54.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}To{\k42}~ {\k345}me 
+Dialogue: 1,0:00:56.54,0:00:59.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Ma{\k149}ma 
+Dialogue: 1,0:00:59.52,0:01:02.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Just {\k42}killed {\k21}a {\k127}man 
+Dialogue: 1,0:01:02.88,0:01:06.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Put {\k26}a {\k31}gun {\k26}a{\k58}gainst {\k31}his {\k85}head 
+Dialogue: 1,0:01:05.86,0:01:10.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Pulled {\k47}my {\k26}trig{\k37}ger, {\k31}now {\k47}he’s {\k117}dead 
+Dialogue: 1,0:01:10.06,0:01:12.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ma{\k143}ma 
+Dialogue: 1,0:01:12.56,0:01:16.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Life {\k47}had {\k63}just {\k21}be{\k154}gun 
+Dialogue: 1,0:01:16.45,0:01:23.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}But {\k53}now {\k37}I’ve {\k42}gone {\k42}and {\k58}thrown {\k21}it {\k26}a{\k63}~ll {\k31}a{\k202}way 
+Dialogue: 1,0:01:23.69,0:01:30.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ma{\k228}ma, {\k42}ooh {\k21}ooh {\k21}ooh {\k234}ooh! 
+Dialogue: 1,0:01:30.07,0:01:34.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Di{\k21}dn’t {\k63}mean {\k21}to {\k42}make {\k37}you {\k122}cry 
+Dialogue: 1,0:01:33.58,0:01:39.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}If {\k42}I’m {\k42}not {\k42}back {\k21}a{\k63}gain {\k37}this {\k47}time {\k21}to{\k47}mor{\k74}row 
+Dialogue: 1,0:01:38.43,0:01:42.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Car{\k21}ry {\k127}on, {\k26}car{\k21}ry {\k106}on 
+Dialogue: 1,0:01:41.78,0:01:48.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}As {\k26}if {\k31}no{\k31}thing {\k37}real{\k26}ly {\k31}mat{\k335}ters 
+Dialogue: 1,0:01:55.83,0:01:58.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Too {\k133}late 
+Dialogue: 1,0:01:58.81,0:02:02.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}My {\k37}time {\k37}has {\k138}come 
+Dialogue: 1,0:02:02.22,0:02:05.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Sends {\k26}shi{\k37}vers {\k37}down {\k42}my {\k90}spine 
+Dialogue: 1,0:02:05.20,0:02:09.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Bo{\k47}dy’s {\k37}a{\k21}ching {\k37}all {\k31}the {\k26}ti{\k106}~me 
+Dialogue: 1,0:02:09.40,0:02:12.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Good{\k95}bye {\k21}eve{\k21}ry{\k21}bo{\k63}dy 
+Dialogue: 1,0:02:12.38,0:02:16.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I’ve {\k69}got {\k21}to {\k138}go 
+Dialogue: 1,0:02:15.79,0:02:19.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Got{\k21}ta {\k53}leave {\k26}you {\k47}all {\k31}be{\k53}hind 
+Dialogue: 1,0:02:18.45,0:02:22.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}fa{\k90}~ce {\k26}the {\k180}truth 
+Dialogue: 1,0:02:22.97,0:02:30.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Ma{\k223}ma, {\k42}ooh {\k21}ooh {\k26}ooh {\k260}ooh! 
+Dialogue: 1,0:02:29.78,0:02:33.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k21}don’t {\k31}wan{\k37}na {\k143}die 
+Dialogue: 1,0:02:32.98,0:02:35.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k42}some{\k42}times {\k31}wish 
+Dialogue: 1,0:02:34.47,0:02:40.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I’d {\k21}ne{\k15}ver {\k42}been {\k42}born {\k21}at {\k21}a{\k287}~ll 
+Dialogue: 1,0:03:06.99,0:03:10.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k21}see {\k21}a {\k21}lit{\k15}tle {\k21}sil{\k21}hou{\k21}et{\k21}to {\k21}of {\k21}a {\k26}man 
+Dialogue: 1,0:03:09.86,0:03:12.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Sca{\k21}ra{\k47}mouche, {\k15}sca{\k21}ra{\k31}mouche 
+Dialogue: 1,0:03:11.51,0:03:14.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Will {\k21}you {\k15}do {\k21}the {\k37}fan{\k42}dan{\k31}go? 
+Dialogue: 1,0:03:13.48,0:03:15.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Thun{\k21}der{\k15}bolt {\k21}and {\k42}light{\k26}ning 
+Dialogue: 1,0:03:15.02,0:03:17.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ve{\k21}ry, {\k15}ve{\k26}ry {\k37}fright’{\k42}ning {\k26}me 
+Dialogue: 1,0:03:17.04,0:03:18.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}(Ga{\k15}li{\k21}le{\k10}o) 
+Dialogue: 1,0:03:17.79,0:03:19.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ga{\k15}li{\k21}le{\k15}o 
+Dialogue: 1,0:03:18.64,0:03:20.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}(Ga{\k15}li{\k21}le{\k10}o) 
+Dialogue: 1,0:03:19.44,0:03:21.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ga{\k15}li{\k21}le{\k15}o 
+Dialogue: 1,0:03:20.18,0:03:23.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ga{\k15}li{\k21}le{\k15}o {\k21}fi{\k21}ga{\k101}ro 
+Dialogue: 1,0:03:23.64,0:03:27.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I’m {\k21}just {\k21}a {\k42}poor {\k42}boy, {\k37}no{\k15}bo{\k26}dy {\k42}loves {\k26}me 
+Dialogue: 1,0:03:26.89,0:03:30.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}(He’s {\k21}just {\k15}a {\k42}poor {\k42}boy {\k15}from {\k21}a {\k37}poor {\k15}fa{\k21}mi{\k31}ly) 
+Dialogue: 1,0:03:30.03,0:03:34.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}(Spare {\k15}him {\k26}his {\k37}life {\k15}from {\k21}this {\k42}mons{\k21}tro{\k21}si{\k117}ty!) 
+Dialogue: 1,0:03:34.87,0:03:38.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ea{\k21}sy {\k42}come, {\k21}ea{\k21}sy {\k37}go, {\k21}will {\k15}you {\k26}let {\k15}me {\k26}go? 
+Dialogue: 1,0:03:37.64,0:03:42.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}(Bis{\k42}mil{\k37}lah, {\k58}no, {\k21}we {\k21}will {\k21}not {\k15}let {\k21}you {\k69}go) 
+Dialogue: 1,0:03:41.63,0:03:45.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}(Bis{\k42}mil{\k21}lah, {\k15}we {\k15}will {\k21}not {\k15}let {\k26}you {\k69}go) 
+Dialogue: 1,0:03:44.82,0:03:48.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}(Bis{\k42}mil{\k21}lah, {\k21}we {\k15}will {\k21}not {\k21}let {\k15}you {\k63}go) 
+Dialogue: 1,0:03:47.59,0:03:50.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}(Will {\k21}not {\k21}let {\k21}you {\k58}go) 
+Dialogue: 1,0:03:49.19,0:03:51.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}(Will {\k15}not {\k21}let {\k21}you {\k26}go) 
+Dialogue: 1,0:03:50.36,0:03:53.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Let {\k15}me {\k26}go{\k37}~{\k42}~{\k37}~{\k10}~! 
+Dialogue: 1,0:03:52.38,0:03:55.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}(No, {\k42}no, {\k37}no, {\k37}no, {\k42}no, {\k37}no, {\k21}no!) 
+Dialogue: 1,0:03:54.94,0:03:57.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh, {\k15}ma{\k21}ma {\k21}mi{\k15}a, {\k15}ma{\k21}ma {\k21}mi{\k10}a! 
+Dialogue: 1,0:03:56.69,0:03:59.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}(Ma{\k21}ma {\k15}mi{\k21}a, {\k21}let {\k21}me {\k31}go!) 
+Dialogue: 1,0:03:58.29,0:04:04.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}(Bee{\k63}~l{\k21}ze{\k42}bub {\k21}has {\k15}a {\k15}de{\k21}vil {\k21}put {\k21}a{\k37}side {\k42}for {\k63}me{\k21}~{\k31}~) 
+Dialogue: 1,0:04:03.13,0:04:10.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}(For {\k63}me{\k21}~{\k42}~, {\k47}for {\k463}me!) 
+Dialogue: 1,0:04:15.90,0:04:18.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}So {\k37}you {\k31}think {\k26}you {\k26}can {\k31}stone {\k15}me 
+Dialogue: 1,0:04:17.98,0:04:21.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k31}spit {\k15}in {\k42}my {\k26}eye{\k15}~{\k101}~? 
+Dialogue: 1,0:04:22.08,0:04:24.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}So {\k31}you {\k26}think {\k31}you {\k26}can {\k31}love {\k15}me 
+Dialogue: 1,0:04:24.10,0:04:27.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k31}leave {\k31}me {\k26}to {\k31}die{\k15}~{\k63}~{\k47}~? 
+Dialogue: 1,0:04:27.03,0:04:31.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Oh{\k127}~, {\k42}ba{\k69}by{\k69}~! 
+Dialogue: 1,0:04:30.75,0:04:34.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Can’t {\k26}do {\k31}this {\k26}to {\k26}me, {\k47}ba{\k69}by{\k47}~ 
+Dialogue: 1,0:04:33.95,0:04:36.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Just {\k15}got{\k15}ta {\k15}get {\k85}out 
+Dialogue: 1,0:04:35.70,0:04:41.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Just {\k15}got{\k15}ta {\k31}get {\k26}right {\k26}out{\k26}ta {\k31}he{\k21}~{\k260}~re 
+Dialogue: 1,0:04:55.98,0:05:06.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k494}Ooh! {\k58}Ooh{\k26}~, {\k90}yeah! {\k47}Ooh{\k21}~, {\k234}yeah! 
+Dialogue: 1,0:05:12.80,0:05:16.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}No{\k37}thing {\k37}real{\k31}ly {\k53}mat{\k101}ters 
+Dialogue: 1,0:05:16.20,0:05:20.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}A{\k31}ny{\k47}one {\k58}can {\k170}see 
+Dialogue: 1,0:05:19.77,0:05:23.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}No{\k31}thing {\k31}real{\k31}ly {\k53}mat{\k127}ters 
+Dialogue: 1,0:05:23.81,0:05:33.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}No{\k31}thing {\k31}real{\k37}ly {\k37}mat{\k127}ters {\k42}to {\k537}me 
+Dialogue: 1,0:05:43.98,0:05:48.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}(A{\k37}ny{\k53}way {\k31}the {\k117}wind {\k90}blows) 

@@ -1,0 +1,150 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.48,0:00:06.31,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k28}na {\k34}lose {\k34}that {\k131}girl 
+Comment: 1,0:00:04.73,0:00:07.79,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k45}that {\k85}girl 
+Comment: 1,0:00:07.29,0:00:11.27,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k28}na {\k142}lose {\k45}that {\k28}girl{\k96}~ 
+Comment: 1,0:00:08.55,0:00:13.03,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k45}that {\k227}girl 
+Comment: 1,0:00:12.02,0:00:14.74,Default,,0,0,0,karaoke,{\k22}If {\k22}you {\k22}don’t {\k28}take {\k62}her {\k45}out {\k22}to{\k34}night 
+Comment: 1,0:00:14.76,0:00:17.53,Default,,0,0,0,karaoke,{\k22}She’s {\k22}gon{\k28}na {\k34}change {\k34}her {\k125}mind 
+Comment: 1,0:00:15.90,0:00:20.44,Default2,,0,0,0,karaoke,{\k45}She’s {\k45}gon{\k45}na {\k28}change {\k45}her {\k233}mind 
+Comment: 1,0:00:19.37,0:00:22.04,Default,,0,0,0,karaoke,{\k22}And {\k22}I {\k22}will {\k22}take {\k62}her {\k45}out {\k22}to{\k34}night 
+Comment: 1,0:00:22.05,0:00:24.43,Default,,0,0,0,karaoke,{\k22}And {\k22}I {\k22}will {\k34}treat {\k39}her {\k85}kind 
+Comment: 1,0:00:23.19,0:00:26.20,Default2,,0,0,0,karaoke,{\k45}I’m {\k45}gon{\k45}na {\k28}treat {\k39}her {\k85}kind 
+Comment: 1,0:00:25.70,0:00:28.19,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k22}na {\k34}lose {\k34}that {\k102}girl 
+Comment: 1,0:00:26.84,0:00:29.84,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k85}girl 
+Comment: 1,0:00:29.29,0:00:33.32,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k28}na {\k131}lose {\k22}that{\k28}~ {\k28}girl{\k108}~ 
+Comment: 1,0:00:30.43,0:00:34.86,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k227}girl 
+Comment: 1,0:00:33.84,0:00:36.51,Default,,0,0,0,karaoke,{\k22}If {\k22}you {\k22}don’t {\k22}treat {\k62}her {\k39}right, {\k34}my {\k28}friend 
+Comment: 1,0:00:36.52,0:00:39.30,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k28}na {\k39}find {\k34}her {\k119}gone 
+Comment: 1,0:00:37.66,0:00:42.09,Default2,,0,0,0,karaoke,{\k45}You’re {\k45}gon{\k45}na {\k28}find {\k39}her {\k227}gone 
+Comment: 1,0:00:41.08,0:00:43.80,Default,,0,0,0,karaoke,{\k22}’Cos {\k22}I {\k22}will {\k22}treat {\k62}her {\k45}right {\k28}and {\k34}then 
+Comment: 1,0:00:43.82,0:00:46.42,Default,,0,0,0,karaoke,{\k22}You’ll {\k22}be {\k22}the {\k34}lone{\k28}ly {\k119}one 
+Comment: 1,0:00:44.90,0:00:47.90,Default2,,0,0,0,karaoke,{\k45}You’re {\k45}not {\k45}the {\k28}on{\k39}ly {\k85}one 
+Comment: 1,0:00:47.40,0:00:49.84,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k22}na {\k34}lose {\k39}that {\k91}girl 
+Comment: 1,0:00:48.54,0:00:51.55,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k85}girl 
+Comment: 1,0:00:51.05,0:00:54.63,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k28}na {\k131}lose {\k45}that {\k28}girl{\k68}~ 
+Comment: 1,0:00:52.19,0:00:55.20,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k85}girl 
+Comment: 1,0:00:54.70,0:00:59.13,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k28}na {\k108}lose{\k28}~{\k22}~{\k199}~ 
+Comment: 1,0:00:55.84,0:00:58.90,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k22}lose {\k45}that {\k91}girl 
+Comment: 1,0:00:59.26,0:01:00.61,Default,,0,0,0,karaoke,{\k22}I’ll {\k22}make {\k22}a {\k56}point 
+Comment: 1,0:00:59.26,0:01:00.61,Default2,,0,0,0,karaoke,{\k22}I’ll {\k22}make {\k22}a {\k56}point 
+Comment: 1,0:01:00.62,0:01:03.52,Default,,0,0,0,karaoke,{\k22}Of {\k22}tak{\k22}ing {\k22}her {\k22}a{\k28}way {\k45}from {\k91}you 
+Comment: 1,0:01:00.62,0:01:03.06,Default2,,0,0,0,karaoke,{\k22}Of {\k22}tak{\k22}ing {\k22}her {\k22}a{\k22}way {\k45}from {\k51}you 
+Comment: 1,0:01:03.07,0:01:05.23,Default2,,0,0,0,karaoke,{\k45}Whach {\k28}what {\k45}you {\k85}do 
+Comment: 1,0:01:04.44,0:01:05.51,Default,,0,0,0,karaoke,{\k28}Yeah{\k68}~ 
+Comment: 1,0:01:06.49,0:01:08.07,Default,,0,0,0,karaoke,{\k22}The {\k22}way {\k22}you {\k22}treat {\k56}her 
+Comment: 1,0:01:06.49,0:01:08.07,Default2,,0,0,0,karaoke,{\k22}The {\k22}way {\k22}you {\k22}treat {\k56}her 
+Comment: 1,0:01:08.09,0:01:13.66,Default,,0,0,0,karaoke,{\k22}What {\k68}else {\k28}can {\k45}I {\k148}do{\k22}~{\k210}~ 
+Comment: 1,0:01:08.09,0:01:13.66,Default2,,0,0,0,karaoke,{\k22}What {\k68}else {\k22}can {\k51}I {\k381}do 
+Comment: 1,0:01:15.78,0:01:20.21,Default2,,0,0,0,karaoke,{\k45}You’re {\k45}gon{\k45}na {\k22}lose {\k45}that {\k227}girl 
+Comment: 1,0:01:23.07,0:01:26.14,Default2,,0,0,0,karaoke,{\k45}You’re {\k45}gon{\k45}na {\k28}lose {\k39}that {\k91}girl 
+Comment: 1,0:01:25.58,0:01:28.13,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k22}na {\k45}lose {\k28}that {\k102}girl 
+Comment: 1,0:01:26.72,0:01:29.78,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k45}that {\k85}girl 
+Comment: 1,0:01:29.23,0:01:32.86,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k28}na {\k136}lose {\k45}that {\k22}girl{\k74}~ 
+Comment: 1,0:01:30.37,0:01:33.43,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k45}that {\k85}girl 
+Comment: 1,0:01:32.87,0:01:37.30,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k28}na {\k108}lose{\k28}~{\k22}~{\k199}~ 
+Comment: 1,0:01:34.01,0:01:37.08,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k91}girl 
+Comment: 1,0:01:37.43,0:01:38.79,Default,,0,0,0,karaoke,{\k22}I’ll {\k22}make {\k22}a {\k56}point 
+Comment: 1,0:01:37.43,0:01:38.79,Default2,,0,0,0,karaoke,{\k22}I’ll {\k22}make {\k22}a {\k56}point 
+Comment: 1,0:01:38.80,0:01:41.63,Default,,0,0,0,karaoke,{\k22}Of {\k22}tak{\k22}ing {\k22}her {\k22}a{\k28}way {\k45}from {\k85}you 
+Comment: 1,0:01:38.80,0:01:41.29,Default2,,0,0,0,karaoke,{\k22}Of {\k22}tak{\k22}ing {\k22}her {\k22}a{\k22}way {\k45}from {\k56}you 
+Comment: 1,0:01:41.31,0:01:43.40,Default2,,0,0,0,karaoke,{\k45}Whach {\k22}what {\k45}you {\k85}do 
+Comment: 1,0:01:42.62,0:01:43.69,Default,,0,0,0,karaoke,{\k28}Yeah{\k68}~ 
+Comment: 1,0:01:44.67,0:01:46.19,Default,,0,0,0,karaoke,{\k22}The {\k22}way {\k22}you {\k22}treat {\k51}her 
+Comment: 1,0:01:44.67,0:01:46.25,Default2,,0,0,0,karaoke,{\k22}The {\k22}way {\k22}you {\k22}treat {\k56}her 
+Comment: 1,0:01:46.26,0:01:50.07,Default,,0,0,0,karaoke,{\k28}What {\k62}else {\k28}can {\k45}I {\k205}do 
+Comment: 1,0:01:46.26,0:01:51.55,Default2,,0,0,0,karaoke,{\k22}What {\k68}else {\k22}can {\k45}I {\k358}do 
+Comment: 1,0:01:50.14,0:01:52.80,Default,,0,0,0,karaoke,{\k22}If {\k22}you {\k22}don’t {\k22}take {\k62}her {\k45}out {\k28}to{\k28}night 
+Comment: 1,0:01:52.82,0:01:55.59,Default,,0,0,0,karaoke,{\k22}She’s {\k22}gon{\k22}na {\k34}change {\k39}her {\k125}mind 
+Comment: 1,0:01:53.96,0:01:58.44,Default2,,0,0,0,karaoke,{\k45}She’s {\k45}gon{\k45}na {\k28}change {\k39}her {\k233}mind 
+Comment: 1,0:01:57.43,0:02:00.09,Default,,0,0,0,karaoke,{\k22}And {\k22}I {\k22}will {\k22}take {\k68}her {\k39}out {\k28}to{\k28}night 
+Comment: 1,0:02:00.11,0:02:02.54,Default,,0,0,0,karaoke,{\k22}And {\k22}I {\k28}will {\k34}treat {\k45}her {\k79}kind 
+Comment: 1,0:02:01.31,0:02:04.31,Default2,,0,0,0,karaoke,{\k45}I’m {\k45}gon{\k45}na {\k22}treat {\k45}her {\k85}kind 
+Comment: 1,0:02:03.81,0:02:06.25,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k22}na {\k45}lose {\k28}that {\k91}girl 
+Comment: 1,0:02:04.95,0:02:08.01,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k91}girl 
+Comment: 1,0:02:07.46,0:02:11.15,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k28}na {\k136}lose {\k45}that {\k22}girl{\k79}~ 
+Comment: 1,0:02:08.66,0:02:11.66,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k85}girl 
+Comment: 1,0:02:11.16,0:02:14.62,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gon{\k28}na {\k108}lose{\k22}~{\k28}~{\k102}~ 
+Comment: 1,0:02:12.30,0:02:16.73,Default2,,0,0,0,karaoke,{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k28}na {\k91}lose {\k91}that {\k108}girl. 
+Comment: 1,0:02:14.64,0:02:16.73,Default,,0,0,0,karaoke,{\k91}That {\k22}girl{\k85}~. 
+Dialogue: 1,0:00:02.58,0:00:06.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k28}na {\k34}lose {\k34}that {\k131}girl 
+Dialogue: 1,0:00:03.83,0:00:07.79,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k45}that {\k85}girl 
+Dialogue: 1,0:00:06.39,0:00:11.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k28}na {\k142}lose {\k45}that {\k28}girl{\k96}~ 
+Dialogue: 1,0:00:07.65,0:00:13.03,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k45}that {\k227}girl 
+Dialogue: 1,0:00:11.12,0:00:14.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}If {\k22}you {\k22}don’t {\k28}take {\k62}her {\k45}out {\k22}to{\k34}night 
+Dialogue: 1,0:00:13.86,0:00:17.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She’s {\k22}gon{\k28}na {\k34}change {\k34}her {\k125}mind 
+Dialogue: 1,0:00:15.00,0:00:20.44,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}She’s {\k45}gon{\k45}na {\k28}change {\k45}her {\k233}mind 
+Dialogue: 1,0:00:18.47,0:00:22.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}I {\k22}will {\k22}take {\k62}her {\k45}out {\k22}to{\k34}night 
+Dialogue: 1,0:00:21.15,0:00:24.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}I {\k22}will {\k34}treat {\k39}her {\k85}kind 
+Dialogue: 1,0:00:22.29,0:00:26.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I’m {\k45}gon{\k45}na {\k28}treat {\k39}her {\k85}kind 
+Dialogue: 1,0:00:24.80,0:00:28.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k22}na {\k34}lose {\k34}that {\k102}girl 
+Dialogue: 1,0:00:25.94,0:00:29.84,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k85}girl 
+Dialogue: 1,0:00:28.39,0:00:33.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k28}na {\k131}lose {\k22}that{\k28}~ {\k28}girl{\k108}~ 
+Dialogue: 1,0:00:29.53,0:00:34.86,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k227}girl 
+Dialogue: 1,0:00:32.94,0:00:36.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}If {\k22}you {\k22}don’t {\k22}treat {\k62}her {\k39}right, {\k34}my {\k28}friend 
+Dialogue: 1,0:00:35.62,0:00:39.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k28}na {\k39}find {\k34}her {\k119}gone 
+Dialogue: 1,0:00:36.76,0:00:42.09,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}You’re {\k45}gon{\k45}na {\k28}find {\k39}her {\k227}gone 
+Dialogue: 1,0:00:40.18,0:00:43.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cos {\k22}I {\k22}will {\k22}treat {\k62}her {\k45}right {\k28}and {\k34}then 
+Dialogue: 1,0:00:42.92,0:00:46.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’ll {\k22}be {\k22}the {\k34}lone{\k28}ly {\k119}one 
+Dialogue: 1,0:00:44.00,0:00:47.90,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}You’re {\k45}not {\k45}the {\k28}on{\k39}ly {\k85}one 
+Dialogue: 1,0:00:46.50,0:00:49.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k22}na {\k34}lose {\k39}that {\k91}girl 
+Dialogue: 1,0:00:47.64,0:00:51.55,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k85}girl 
+Dialogue: 1,0:00:50.15,0:00:54.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k28}na {\k131}lose {\k45}that {\k28}girl{\k68}~ 
+Dialogue: 1,0:00:51.29,0:00:55.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k85}girl 
+Dialogue: 1,0:00:53.80,0:00:59.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k28}na {\k108}lose{\k28}~{\k22}~{\k199}~ 
+Dialogue: 1,0:00:54.94,0:00:58.90,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k22}lose {\k45}that {\k91}girl 
+Dialogue: 1,0:00:58.36,0:01:00.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ll {\k22}make {\k22}a {\k56}point 
+Dialogue: 1,0:00:58.36,0:01:00.61,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ll {\k22}make {\k22}a {\k56}point 
+Dialogue: 1,0:00:59.72,0:01:03.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Of {\k22}tak{\k22}ing {\k22}her {\k22}a{\k28}way {\k45}from {\k91}you 
+Dialogue: 1,0:00:59.72,0:01:03.06,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Of {\k22}tak{\k22}ing {\k22}her {\k22}a{\k22}way {\k45}from {\k51}you 
+Dialogue: 1,0:01:02.17,0:01:05.23,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Whach {\k28}what {\k45}you {\k85}do 
+Dialogue: 1,0:01:03.54,0:01:05.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Yeah{\k68}~ 
+Dialogue: 1,0:01:05.59,0:01:08.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}way {\k22}you {\k22}treat {\k56}her 
+Dialogue: 1,0:01:05.59,0:01:08.07,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}way {\k22}you {\k22}treat {\k56}her 
+Dialogue: 1,0:01:07.19,0:01:13.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What {\k68}else {\k28}can {\k45}I {\k148}do{\k22}~{\k210}~ 
+Dialogue: 1,0:01:07.19,0:01:13.66,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What {\k68}else {\k22}can {\k51}I {\k381}do 
+Dialogue: 1,0:01:14.88,0:01:20.21,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}You’re {\k45}gon{\k45}na {\k22}lose {\k45}that {\k227}girl 
+Dialogue: 1,0:01:22.17,0:01:26.14,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}You’re {\k45}gon{\k45}na {\k28}lose {\k39}that {\k91}girl 
+Dialogue: 1,0:01:24.68,0:01:28.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k22}na {\k45}lose {\k28}that {\k102}girl 
+Dialogue: 1,0:01:25.82,0:01:29.78,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k45}that {\k85}girl 
+Dialogue: 1,0:01:28.33,0:01:32.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k28}na {\k136}lose {\k45}that {\k22}girl{\k74}~ 
+Dialogue: 1,0:01:29.47,0:01:33.43,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k45}that {\k85}girl 
+Dialogue: 1,0:01:31.97,0:01:37.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k28}na {\k108}lose{\k28}~{\k22}~{\k199}~ 
+Dialogue: 1,0:01:33.11,0:01:37.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k91}girl 
+Dialogue: 1,0:01:36.53,0:01:38.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ll {\k22}make {\k22}a {\k56}point 
+Dialogue: 1,0:01:36.53,0:01:38.79,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ll {\k22}make {\k22}a {\k56}point 
+Dialogue: 1,0:01:37.90,0:01:41.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Of {\k22}tak{\k22}ing {\k22}her {\k22}a{\k28}way {\k45}from {\k85}you 
+Dialogue: 1,0:01:37.90,0:01:41.29,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Of {\k22}tak{\k22}ing {\k22}her {\k22}a{\k22}way {\k45}from {\k56}you 
+Dialogue: 1,0:01:40.41,0:01:43.40,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Whach {\k22}what {\k45}you {\k85}do 
+Dialogue: 1,0:01:41.72,0:01:43.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Yeah{\k68}~ 
+Dialogue: 1,0:01:43.77,0:01:46.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}way {\k22}you {\k22}treat {\k51}her 
+Dialogue: 1,0:01:43.77,0:01:46.25,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}way {\k22}you {\k22}treat {\k56}her 
+Dialogue: 1,0:01:45.36,0:01:50.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}What {\k62}else {\k28}can {\k45}I {\k205}do 
+Dialogue: 1,0:01:45.36,0:01:51.55,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What {\k68}else {\k22}can {\k45}I {\k358}do 
+Dialogue: 1,0:01:49.24,0:01:52.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}If {\k22}you {\k22}don’t {\k22}take {\k62}her {\k45}out {\k28}to{\k28}night 
+Dialogue: 1,0:01:51.92,0:01:55.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She’s {\k22}gon{\k22}na {\k34}change {\k39}her {\k125}mind 
+Dialogue: 1,0:01:53.06,0:01:58.44,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}She’s {\k45}gon{\k45}na {\k28}change {\k39}her {\k233}mind 
+Dialogue: 1,0:01:56.53,0:02:00.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}I {\k22}will {\k22}take {\k68}her {\k39}out {\k28}to{\k28}night 
+Dialogue: 1,0:01:59.21,0:02:02.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}I {\k28}will {\k34}treat {\k45}her {\k79}kind 
+Dialogue: 1,0:02:00.41,0:02:04.31,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I’m {\k45}gon{\k45}na {\k22}treat {\k45}her {\k85}kind 
+Dialogue: 1,0:02:02.91,0:02:06.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k22}na {\k45}lose {\k28}that {\k91}girl 
+Dialogue: 1,0:02:04.05,0:02:08.01,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k91}girl 
+Dialogue: 1,0:02:06.56,0:02:11.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k28}na {\k136}lose {\k45}that {\k22}girl{\k79}~ 
+Dialogue: 1,0:02:07.76,0:02:11.66,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k22}na {\k28}lose {\k39}that {\k85}girl 
+Dialogue: 1,0:02:10.26,0:02:14.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gon{\k28}na {\k108}lose{\k22}~{\k28}~{\k102}~ 
+Dialogue: 1,0:02:11.40,0:02:16.73,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yes, {\k22}yes, {\k22}you’re {\k22}gon{\k28}na {\k91}lose {\k91}that {\k108}girl. 
+Dialogue: 1,0:02:13.74,0:02:16.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}That {\k22}girl{\k85}~. 

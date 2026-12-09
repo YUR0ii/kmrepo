@@ -1,0 +1,101 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:18.16,0:00:22.28,Default,,0,0,0,karaoke,{\k42}You {\k32}take {\k32}a {\k26}mor{\k37}tal {\k230}man, 
+Comment: 1,0:00:25.02,0:00:29.41,Default,,0,0,0,karaoke,{\k42}And {\k21}put {\k21}him {\k42}in {\k42}con{\k42}tro{\k214}~l 
+Comment: 1,0:00:31.89,0:00:36.17,Default,,0,0,0,karaoke,{\k48}Watch {\k37}him {\k21}be{\k32}come {\k32}a {\k246}god, 
+Comment: 1,0:00:38.76,0:00:42.07,Default,,0,0,0,karaoke,{\k42}Watch {\k26}peo{\k32}ples {\k32}heads {\k42}a’{\k21}ro{\k123}~ll, 
+Comment: 1,0:00:43.91,0:00:45.94,Default,,0,0,0,karaoke,{\k42}A’{\k150}roll 
+Comment: 1,0:00:47.34,0:00:52.91,Default,,0,0,0,karaoke,{\k42}A’{\k42}ro{\k10}~{\k262}~{\k21}~{\k166}~ll 
+Comment: 1,0:00:55.28,0:00:58.71,Default,,0,0,0,karaoke,{\k59}Just {\k48}like {\k21}the {\k21}Pie{\k16}~{\k26}~d {\k37}Pi{\k10}~{\k21}~{\k69}per 
+Comment: 1,0:00:58.77,0:01:01.82,Default,,0,0,0,karaoke,{\k59}Led {\k64}rats {\k21}throu{\k16}~{\k26}~gh {\k21}the {\k85}streets 
+Comment: 1,0:01:01.93,0:01:05.25,Default,,0,0,0,karaoke,{\k21}We {\k59}dance {\k48}like {\k21}the {\k21}ma{\k21}ri{\k21}o{\k107}nettes, 
+Comment: 1,0:01:05.58,0:01:07.88,Default,,0,0,0,karaoke,{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k53}ny 
+Comment: 1,0:01:07.94,0:01:10.67,Default,,0,0,0,karaoke,{\k32}Of {\k32}des{\k59}truc{\k21}tio{\k118}~n 
+Comment: 1,0:01:13.57,0:01:17.48,Default,,0,0,0,karaoke,{\k37}Ac{\k21}ting {\k32}like {\k37}a {\k37}ro{\k214}bot, 
+Comment: 1,0:01:19.96,0:01:24.24,Default,,0,0,0,karaoke,{\k42}Its {\k21}me{\k37}tal {\k48}brain {\k26}cor{\k241}rodes 
+Comment: 1,0:01:26.82,0:01:31.65,Default,,0,0,0,karaoke,{\k37}You {\k21}try {\k32}to {\k26}take {\k26}its {\k21}pu{\k21}~{\k16}~{\k268}~lse 
+Comment: 1,0:01:33.75,0:01:36.96,Default,,0,0,0,karaoke,{\k37}Be{\k32}fore {\k32}the {\k26}head {\k48}ex{\k26}plo{\k107}~des 
+Comment: 1,0:01:38.84,0:01:40.98,Default,,0,0,0,karaoke,{\k42}Ex{\k160}plodes, 
+Comment: 1,0:01:42.22,0:01:48.60,Default,,0,0,0,karaoke,{\k48}Ex{\k16}plo{\k305}~{\k21}~{\k236}~des 
+Comment: 1,0:01:50.22,0:01:53.64,Default,,0,0,0,karaoke,{\k59}Just {\k48}like {\k21}the {\k21}Pie{\k16}~{\k26}~d {\k37}Pi{\k10}~{\k21}~{\k69}per 
+Comment: 1,0:01:53.70,0:01:56.75,Default,,0,0,0,karaoke,{\k59}Led {\k64}rats {\k21}throu{\k16}~{\k26}~gh {\k21}the {\k85}streets 
+Comment: 1,0:01:56.87,0:02:00.13,Default,,0,0,0,karaoke,{\k21}We {\k59}dance {\k64}like {\k21}ma{\k21}ri{\k21}o{\k107}nettes, 
+Comment: 1,0:02:00.52,0:02:02.98,Default,,0,0,0,karaoke,{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k69}ny 
+Comment: 1,0:02:03.95,0:02:07.38,Default,,0,0,0,karaoke,{\k59}Just {\k48}like {\k21}the {\k21}Pie{\k16}~{\k26}~d {\k37}Pi{\k10}~{\k21}~{\k69}per 
+Comment: 1,0:02:07.44,0:02:10.49,Default,,0,0,0,karaoke,{\k59}Led {\k64}rats {\k21}throu{\k16}~{\k26}~gh {\k21}the {\k85}streets 
+Comment: 1,0:02:10.60,0:02:13.92,Default,,0,0,0,karaoke,{\k21}We {\k64}dance {\k64}like {\k21}ma{\k21}ri{\k21}o{\k107}nettes, 
+Comment: 1,0:02:14.25,0:02:16.71,Default,,0,0,0,karaoke,{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k69}ny 
+Comment: 1,0:02:17.68,0:02:20.09,Default,,0,0,0,karaoke,{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k64}ny 
+Comment: 1,0:02:20.15,0:02:24.06,Default,,0,0,0,karaoke,{\k21}Of {\k32}des{\k32}truc{\k21}tio{\k273}~n 
+Comment: 1,0:02:52.72,0:02:56.84,Default,,0,0,0,karaoke,{\k42}The {\k37}earth {\k37}starts {\k26}to {\k32}rum{\k225}ble 
+Comment: 1,0:03:00.01,0:03:04.24,Default,,0,0,0,karaoke,{\k48}World {\k32}po{\k48}wers {\k59}fa{\k16}~{\k209}~ll 
+Comment: 1,0:03:06.56,0:03:11.11,Default,,0,0,0,karaoke,{\k48}A’{\k26}war{\k26}ring {\k26}for {\k37}the {\k42}hea{\k236}vens, 
+Comment: 1,0:03:13.26,0:03:17.01,Default,,0,0,0,karaoke,{\k32}A {\k32}peace{\k32}ful {\k64}man {\k59}stands {\k26}ta{\k118}~ll 
+Comment: 1,0:03:18.52,0:03:20.71,Default,,0,0,0,karaoke,{\k37}A’{\k171}tall 
+Comment: 1,0:03:21.85,0:03:27.90,Default,,0,0,0,karaoke,{\k48}A’{\k300}ta~{\k21}~{\k21}~{\k203}~ll 
+Comment: 1,0:03:29.84,0:03:33.27,Default,,0,0,0,karaoke,{\k59}Just {\k48}like {\k21}the {\k21}Pie~{\k16}~{\k26}~d {\k37}Pi{\k10}~{\k21}~{\k69}per 
+Comment: 1,0:03:33.33,0:03:36.38,Default,,0,0,0,karaoke,{\k59}Led {\k64}rats {\k21}throu{\k16}~{\k26}~gh {\k21}the {\k85}streets 
+Comment: 1,0:03:36.49,0:03:39.81,Default,,0,0,0,karaoke,{\k21}We {\k64}dance {\k64}like {\k21}ma{\k21}ri{\k21}o{\k107}nettes, 
+Comment: 1,0:03:40.14,0:03:42.60,Default,,0,0,0,karaoke,{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k69}ny 
+Comment: 1,0:03:43.57,0:03:47.00,Default,,0,0,0,karaoke,{\k59}Just {\k48}like {\k21}the {\k21}Pie{\k16}~{\k26}~d {\k37}Pi{\k10}~{\k21}~{\k69}per 
+Comment: 1,0:03:47.06,0:03:50.11,Default,,0,0,0,karaoke,{\k59}Led {\k64}rats {\k21}throu{\k16}~{\k26}~gh {\k21}the {\k85}streets 
+Comment: 1,0:03:50.23,0:03:53.54,Default,,0,0,0,karaoke,{\k21}We {\k64}dance {\k64}like {\k21}ma{\k21}ri{\k21}o{\k107}nettes, 
+Comment: 1,0:03:53.93,0:03:56.82,Default,,0,0,0,karaoke,{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k37}ny{\k10}~{\k64}~ 
+Comment: 1,0:03:57.36,0:03:59.61,Default,,0,0,0,karaoke,{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k48}ny 
+Comment: 1,0:03:59.61,0:04:01.32,Default,,0,0,0,karaoke,{\k32}Of {\k32}des{\k26}tru{\k42}~c{\k26}tion 
+Dialogue: 1,0:00:17.26,0:00:22.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k32}take {\k32}a {\k26}mor{\k37}tal {\k230}man, 
+Dialogue: 1,0:00:24.12,0:00:29.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}And {\k21}put {\k21}him {\k42}in {\k42}con{\k42}tro{\k214}~l 
+Dialogue: 1,0:00:30.99,0:00:36.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Watch {\k37}him {\k21}be{\k32}come {\k32}a {\k246}god, 
+Dialogue: 1,0:00:37.86,0:00:42.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Watch {\k26}peo{\k32}ples {\k32}heads {\k42}a’{\k21}ro{\k123}~ll, 
+Dialogue: 1,0:00:43.01,0:00:45.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}A’{\k150}roll 
+Dialogue: 1,0:00:46.44,0:00:52.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}A’{\k42}ro{\k10}~{\k262}~{\k21}~{\k166}~ll 
+Dialogue: 1,0:00:54.38,0:00:58.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Just {\k48}like {\k21}the {\k21}Pie{\k16}~{\k26}~d {\k37}Pi{\k10}~{\k21}~{\k69}per 
+Dialogue: 1,0:00:57.87,0:01:01.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Led {\k64}rats {\k21}throu{\k16}~{\k26}~gh {\k21}the {\k85}streets 
+Dialogue: 1,0:01:01.03,0:01:05.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}We {\k59}dance {\k48}like {\k21}the {\k21}ma{\k21}ri{\k21}o{\k107}nettes, 
+Dialogue: 1,0:01:04.68,0:01:07.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k53}ny 
+Dialogue: 1,0:01:07.04,0:01:10.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Of {\k32}des{\k59}truc{\k21}tio{\k118}~n 
+Dialogue: 1,0:01:12.67,0:01:17.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Ac{\k21}ting {\k32}like {\k37}a {\k37}ro{\k214}bot, 
+Dialogue: 1,0:01:19.06,0:01:24.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Its {\k21}me{\k37}tal {\k48}brain {\k26}cor{\k241}rodes 
+Dialogue: 1,0:01:25.92,0:01:31.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}You {\k21}try {\k32}to {\k26}take {\k26}its {\k21}pu{\k21}~{\k16}~{\k268}~lse 
+Dialogue: 1,0:01:32.85,0:01:36.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Be{\k32}fore {\k32}the {\k26}head {\k48}ex{\k26}plo{\k107}~des 
+Dialogue: 1,0:01:37.94,0:01:40.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Ex{\k160}plodes, 
+Dialogue: 1,0:01:41.32,0:01:48.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Ex{\k16}plo{\k305}~{\k21}~{\k236}~des 
+Dialogue: 1,0:01:49.32,0:01:53.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Just {\k48}like {\k21}the {\k21}Pie{\k16}~{\k26}~d {\k37}Pi{\k10}~{\k21}~{\k69}per 
+Dialogue: 1,0:01:52.80,0:01:56.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Led {\k64}rats {\k21}throu{\k16}~{\k26}~gh {\k21}the {\k85}streets 
+Dialogue: 1,0:01:55.97,0:02:00.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}We {\k59}dance {\k64}like {\k21}ma{\k21}ri{\k21}o{\k107}nettes, 
+Dialogue: 1,0:01:59.62,0:02:02.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k69}ny 
+Dialogue: 1,0:02:03.05,0:02:07.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Just {\k48}like {\k21}the {\k21}Pie{\k16}~{\k26}~d {\k37}Pi{\k10}~{\k21}~{\k69}per 
+Dialogue: 1,0:02:06.54,0:02:10.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Led {\k64}rats {\k21}throu{\k16}~{\k26}~gh {\k21}the {\k85}streets 
+Dialogue: 1,0:02:09.70,0:02:13.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}We {\k64}dance {\k64}like {\k21}ma{\k21}ri{\k21}o{\k107}nettes, 
+Dialogue: 1,0:02:13.35,0:02:16.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k69}ny 
+Dialogue: 1,0:02:16.78,0:02:20.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k64}ny 
+Dialogue: 1,0:02:19.25,0:02:24.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Of {\k32}des{\k32}truc{\k21}tio{\k273}~n 
+Dialogue: 1,0:02:51.82,0:02:56.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}The {\k37}earth {\k37}starts {\k26}to {\k32}rum{\k225}ble 
+Dialogue: 1,0:02:59.11,0:03:04.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}World {\k32}po{\k48}wers {\k59}fa{\k16}~{\k209}~ll 
+Dialogue: 1,0:03:05.66,0:03:11.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}A’{\k26}war{\k26}ring {\k26}for {\k37}the {\k42}hea{\k236}vens, 
+Dialogue: 1,0:03:12.36,0:03:17.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}A {\k32}peace{\k32}ful {\k64}man {\k59}stands {\k26}ta{\k118}~ll 
+Dialogue: 1,0:03:17.62,0:03:20.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}A’{\k171}tall 
+Dialogue: 1,0:03:20.95,0:03:27.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}A’{\k300}ta~{\k21}~{\k21}~{\k203}~ll 
+Dialogue: 1,0:03:28.94,0:03:33.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Just {\k48}like {\k21}the {\k21}Pie~{\k16}~{\k26}~d {\k37}Pi{\k10}~{\k21}~{\k69}per 
+Dialogue: 1,0:03:32.43,0:03:36.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Led {\k64}rats {\k21}throu{\k16}~{\k26}~gh {\k21}the {\k85}streets 
+Dialogue: 1,0:03:35.59,0:03:39.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}We {\k64}dance {\k64}like {\k21}ma{\k21}ri{\k21}o{\k107}nettes, 
+Dialogue: 1,0:03:39.24,0:03:42.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k69}ny 
+Dialogue: 1,0:03:42.67,0:03:47.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Just {\k48}like {\k21}the {\k21}Pie{\k16}~{\k26}~d {\k37}Pi{\k10}~{\k21}~{\k69}per 
+Dialogue: 1,0:03:46.16,0:03:50.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Led {\k64}rats {\k21}throu{\k16}~{\k26}~gh {\k21}the {\k85}streets 
+Dialogue: 1,0:03:49.33,0:03:53.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}We {\k64}dance {\k64}like {\k21}ma{\k21}ri{\k21}o{\k107}nettes, 
+Dialogue: 1,0:03:53.03,0:03:56.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k37}ny{\k10}~{\k64}~ 
+Dialogue: 1,0:03:56.46,0:03:59.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Sway{\k42}ing {\k37}to {\k21}the {\k21}sym{\k21}pho{\k48}ny 
+Dialogue: 1,0:03:58.71,0:04:01.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Of {\k32}des{\k26}tru{\k42}~c{\k26}tion 

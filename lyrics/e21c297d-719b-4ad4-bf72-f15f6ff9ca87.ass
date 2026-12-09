@@ -1,0 +1,95 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.45,0:00:11.69,Default,,0,0,0,karaoke,{\k18}Hang{\k56}~{\k37}ing {\k200}on 
+Comment: 1,0:00:12.95,0:00:17.66,Default,,0,0,0,karaoke,{\k60}Here {\k68}un{\k71}til {\k79}I’m {\k181}gone 
+Comment: 1,0:00:19.30,0:00:23.15,Default,,0,0,0,karaoke,{\k56}Right {\k68}where {\k75}I {\k71}be{\k34}long{\k68}~ 
+Comment: 1,0:00:23.39,0:00:28.33,Default,,0,0,0,karaoke,{\k75}Just {\k75}hang{\k37}ing {\k295}on 
+Comment: 1,0:00:33.60,0:00:36.88,Default,,0,0,0,karaoke,{\k75}E{\k41}ven {\k200}though 
+Comment: 1,0:00:38.26,0:00:42.90,Default,,0,0,0,karaoke,{\k71}Watched {\k49}you {\k71}come {\k79}and {\k181}go 
+Comment: 1,0:00:44.57,0:00:48.34,Default,,0,0,0,karaoke,{\k60}How {\k56}was {\k83}I {\k15}to{\k64}~ {\k87}know 
+Comment: 1,0:00:48.58,0:00:53.45,Default,,0,0,0,karaoke,{\k79}You’d {\k79}steal {\k37}the {\k279}show? 
+Comment: 1,0:00:58.00,0:01:02.38,Default,,0,0,0,karaoke,{\k83}One {\k75}day {\k45}I’ll {\k113}have {\k41}e{\k68}nough 
+Comment: 1,0:01:02.81,0:01:07.56,Default,,0,0,0,karaoke,{\k34}To {\k143}gam{\k22}~{\k264}ble 
+Comment: 1,0:01:10.79,0:01:18.61,Default,,0,0,0,karaoke,{\k64}I’ll {\k87}wait {\k34}to {\k113}hear {\k45}your {\k37}fi{\k37}~{\k83}nal {\k18}call{\k22}~{\k226}~ 
+Comment: 1,0:01:21.35,0:01:25.12,Default,,0,0,0,karaoke,{\k41}Bet {\k34}it {\k291}all 
+Comment: 1,0:01:30.01,0:01:33.70,Default,,0,0,0,karaoke,{\k41}I’m {\k79}hang{\k49}ing {\k189}on 
+Comment: 1,0:01:35.16,0:01:39.83,Default,,0,0,0,karaoke,{\k60}Here {\k60}un{\k71}til {\k22}I’m{\k26}~{\k34}~ {\k181}gone 
+Comment: 1,0:01:41.44,0:01:45.28,Default,,0,0,0,karaoke,{\k64}Right {\k64}where {\k75}I {\k79}be{\k90}long 
+Comment: 1,0:01:45.45,0:01:50.28,Default,,0,0,0,karaoke,{\k79}Just {\k79}hang{\k45}ing {\k268}on 
+Comment: 1,0:01:55.32,0:01:58.98,Default,,0,0,0,karaoke,{\k37}And {\k83}e{\k37}ven {\k196}though 
+Comment: 1,0:02:00.09,0:02:05.03,Default,,0,0,0,karaoke,{\k34}I {\k60}pass {\k56}the {\k79}time {\k15}a{\k30}~{\k37}~{\k170}lone 
+Comment: 1,0:02:06.75,0:02:10.52,Default,,0,0,0,karaoke,{\k52}Some{\k64}where {\k79}so {\k15}un{\k60}~{\k30}known{\k64}~ 
+Comment: 1,0:02:10.72,0:02:15.74,Default,,0,0,0,karaoke,{\k75}It {\k79}heals {\k41}the {\k295}soul 
+Comment: 1,0:02:20.18,0:02:25.35,Default,,0,0,0,karaoke,{\k83}You {\k79}ask {\k34}for {\k121}walls {\k37}I’ll {\k79}build {\k71}them 
+Comment: 1,0:02:25.36,0:02:29.47,Default,,0,0,0,karaoke,{\k136}High{\k264}er 
+Comment: 1,0:02:32.89,0:02:37.38,Default,,0,0,0,karaoke,{\k75}We’ll {\k75}lie {\k41}in {\k117}sha{\k41}dows {\k22}of{\k64}~ 
+Comment: 1,0:02:37.54,0:02:40.89,Default,,0,0,0,karaoke,{\k45}Them {\k22}all{\k18}~{\k238}~ 
+Comment: 1,0:02:46.28,0:02:49.78,Default,,0,0,0,karaoke,{\k75}I’d {\k79}stand {\k41}but {\k79}they’re {\k64}much 
+Comment: 1,0:02:49.84,0:02:53.53,Default,,0,0,0,karaoke,{\k22}Too{\k174}~ {\k162}tall 
+Comment: 1,0:02:56.08,0:02:59.89,Default,,0,0,0,karaoke,{\k41}And {\k45}I {\k283}fall 
+Comment: 1,0:03:07.13,0:03:12.82,Default,,0,0,0,karaoke,{\k94}Fe{\k64}bru{\k26}~{\k45}ar{\k90}y {\k238}stars 
+Comment: 1,0:03:14.43,0:03:20.28,Default,,0,0,0,karaoke,{\k90}Float{\k68}ing{\k26}~ {\k22}in{\k64}~ {\k45}the {\k64}dark{\k18}~{\k174}~ 
+Comment: 1,0:03:21.69,0:03:27.62,Default,,0,0,0,karaoke,{\k90}Tem{\k68}po{\k22}~{\k45}rar{\k83}y {\k64}scars{\k18}~{\k189}~ 
+Comment: 1,0:03:28.88,0:03:35.07,Default,,0,0,0,karaoke,{\k98}Fe{\k64}bru{\k26}~{\k45}ar{\k87}y {\k287}stars 
+Comment: 1,0:03:36.14,0:03:41.69,Default,,0,0,0,karaoke,{\k90}Fe{\k56}bru{\k30}~{\k45}ar{\k83}y {\k238}stars 
+Comment: 1,0:03:43.22,0:03:48.92,Default,,0,0,0,karaoke,{\k90}Float{\k64}ing{\k26}~ {\k22}in{\k68}~ {\k45}the {\k56}dark{\k18}~{\k166}~ 
+Comment: 1,0:03:50.44,0:03:56.18,Default,,0,0,0,karaoke,{\k90}Tem{\k90}po{\k41}rar{\k87}y {\k60}scars{\k22}~{\k170}~ 
+Comment: 1,0:03:57.59,0:04:02.50,Default,,0,0,0,karaoke,{\k87}Fe{\k64}bru{\k22}~{\k45}ar{\k83}y {\k177}stars 
+Comment: 1,0:04:04.52,0:04:09.84,Default,,0,0,0,karaoke,{\k94}Fe{\k60}bru{\k22}~{\k45}ar{\k79}y {\k219}stars 
+Comment: 1,0:04:11.59,0:04:17.25,Default,,0,0,0,karaoke,{\k87}Float{\k60}ing{\k34}~ {\k22}in{\k64}~ {\k41}the {\k56}dark{\k22}~{\k166}~ 
+Comment: 1,0:04:18.67,0:04:24.48,Default,,0,0,0,karaoke,{\k90}Tem{\k64}po{\k22}~{\k41}rar{\k87}y {\k60}scars{\k18}~{\k185}~ 
+Comment: 1,0:04:25.70,0:04:28.94,Default,,0,0,0,karaoke,{\k94}Fe{\k60}bru{\k26}~{\k45}ar{\k87}y 
+Comment: 1,0:04:29.22,0:04:33.60,Default,,0,0,0,karaoke,{\k427}Stars 
+Dialogue: 1,0:00:07.55,0:00:11.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hang{\k56}~{\k37}ing {\k200}on 
+Dialogue: 1,0:00:12.05,0:00:17.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Here {\k68}un{\k71}til {\k79}I’m {\k181}gone 
+Dialogue: 1,0:00:18.40,0:00:23.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Right {\k68}where {\k75}I {\k71}be{\k34}long{\k68}~ 
+Dialogue: 1,0:00:22.49,0:00:28.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Just {\k75}hang{\k37}ing {\k295}on 
+Dialogue: 1,0:00:32.70,0:00:36.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}E{\k41}ven {\k200}though 
+Dialogue: 1,0:00:37.36,0:00:42.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Watched {\k49}you {\k71}come {\k79}and {\k181}go 
+Dialogue: 1,0:00:43.67,0:00:48.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}How {\k56}was {\k83}I {\k15}to{\k64}~ {\k87}know 
+Dialogue: 1,0:00:47.68,0:00:53.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}You’d {\k79}steal {\k37}the {\k279}show? 
+Dialogue: 1,0:00:57.10,0:01:02.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}One {\k75}day {\k45}I’ll {\k113}have {\k41}e{\k68}nough 
+Dialogue: 1,0:01:01.91,0:01:07.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}To {\k143}gam{\k22}~{\k264}ble 
+Dialogue: 1,0:01:09.89,0:01:18.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}I’ll {\k87}wait {\k34}to {\k113}hear {\k45}your {\k37}fi{\k37}~{\k83}nal {\k18}call{\k22}~{\k226}~ 
+Dialogue: 1,0:01:20.45,0:01:25.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Bet {\k34}it {\k291}all 
+Dialogue: 1,0:01:29.11,0:01:33.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’m {\k79}hang{\k49}ing {\k189}on 
+Dialogue: 1,0:01:34.26,0:01:39.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Here {\k60}un{\k71}til {\k22}I’m{\k26}~{\k34}~ {\k181}gone 
+Dialogue: 1,0:01:40.54,0:01:45.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Right {\k64}where {\k75}I {\k79}be{\k90}long 
+Dialogue: 1,0:01:44.55,0:01:50.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Just {\k79}hang{\k45}ing {\k268}on 
+Dialogue: 1,0:01:54.42,0:01:58.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k83}e{\k37}ven {\k196}though 
+Dialogue: 1,0:01:59.19,0:02:05.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k60}pass {\k56}the {\k79}time {\k15}a{\k30}~{\k37}~{\k170}lone 
+Dialogue: 1,0:02:05.85,0:02:10.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Some{\k64}where {\k79}so {\k15}un{\k60}~{\k30}known{\k64}~ 
+Dialogue: 1,0:02:09.82,0:02:15.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}It {\k79}heals {\k41}the {\k295}soul 
+Dialogue: 1,0:02:19.28,0:02:25.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}You {\k79}ask {\k34}for {\k121}walls {\k37}I’ll {\k79}build {\k71}them 
+Dialogue: 1,0:02:24.46,0:02:29.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k136}High{\k264}er 
+Dialogue: 1,0:02:31.99,0:02:37.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}We’ll {\k75}lie {\k41}in {\k117}sha{\k41}dows {\k22}of{\k64}~ 
+Dialogue: 1,0:02:36.64,0:02:40.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Them {\k22}all{\k18}~{\k238}~ 
+Dialogue: 1,0:02:45.38,0:02:49.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}I’d {\k79}stand {\k41}but {\k79}they’re {\k64}much 
+Dialogue: 1,0:02:48.94,0:02:53.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Too{\k174}~ {\k162}tall 
+Dialogue: 1,0:02:55.18,0:02:59.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k45}I {\k283}fall 
+Dialogue: 1,0:03:06.23,0:03:12.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k94}Fe{\k64}bru{\k26}~{\k45}ar{\k90}y {\k238}stars 
+Dialogue: 1,0:03:13.53,0:03:20.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Float{\k68}ing{\k26}~ {\k22}in{\k64}~ {\k45}the {\k64}dark{\k18}~{\k174}~ 
+Dialogue: 1,0:03:20.79,0:03:27.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Tem{\k68}po{\k22}~{\k45}rar{\k83}y {\k64}scars{\k18}~{\k189}~ 
+Dialogue: 1,0:03:27.98,0:03:35.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k98}Fe{\k64}bru{\k26}~{\k45}ar{\k87}y {\k287}stars 
+Dialogue: 1,0:03:35.24,0:03:41.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Fe{\k56}bru{\k30}~{\k45}ar{\k83}y {\k238}stars 
+Dialogue: 1,0:03:42.32,0:03:48.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Float{\k64}ing{\k26}~ {\k22}in{\k68}~ {\k45}the {\k56}dark{\k18}~{\k166}~ 
+Dialogue: 1,0:03:49.54,0:03:56.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Tem{\k90}po{\k41}rar{\k87}y {\k60}scars{\k22}~{\k170}~ 
+Dialogue: 1,0:03:56.69,0:04:02.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Fe{\k64}bru{\k22}~{\k45}ar{\k83}y {\k177}stars 
+Dialogue: 1,0:04:03.62,0:04:09.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k94}Fe{\k60}bru{\k22}~{\k45}ar{\k79}y {\k219}stars 
+Dialogue: 1,0:04:10.69,0:04:17.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Float{\k60}ing{\k34}~ {\k22}in{\k64}~ {\k41}the {\k56}dark{\k22}~{\k166}~ 
+Dialogue: 1,0:04:17.77,0:04:24.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Tem{\k64}po{\k22}~{\k41}rar{\k87}y {\k60}scars{\k18}~{\k185}~ 
+Dialogue: 1,0:04:24.80,0:04:28.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k94}Fe{\k60}bru{\k26}~{\k45}ar{\k87}y 
+Dialogue: 1,0:04:28.32,0:04:33.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k427}Stars 

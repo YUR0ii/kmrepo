@@ -1,0 +1,65 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:16.66,0:00:19.35,Default,,0,0,0,karaoke,{\k15}Hel{\k37}lo {\k33}there {\k30}la{\k18}dies {\k18}and {\k33}gen{\k15}tle{\k56}men 
+Comment: 1,0:00:19.36,0:00:21.46,Default,,0,0,0,karaoke,{\k18}Hel{\k33}lo {\k26}there {\k41}la{\k15}dies {\k18}and {\k45}gents 
+Comment: 1,0:00:21.43,0:00:23.38,Default,,0,0,0,karaoke,{\k11}Are {\k18}you {\k22}read{\k15}y {\k18}to {\k97}rock? 
+Comment: 1,0:00:23.43,0:00:25.41,Default,,0,0,0,karaoke,{\k18}Are {\k15}you {\k22}read{\k18}y {\k18}or {\k94}not? 
+Comment: 1,0:00:26.14,0:00:28.87,Default,,0,0,0,karaoke,{\k18}Hel{\k30}lo {\k33}there {\k33}la{\k15}dies {\k22}and {\k33}gen{\k18}tle{\k56}men 
+Comment: 1,0:00:28.88,0:00:31.01,Default,,0,0,0,karaoke,{\k15}Hel{\k37}lo {\k33}there {\k30}la{\k15}dies {\k22}and {\k48}gents 
+Comment: 1,0:00:30.99,0:00:32.78,Default,,0,0,0,karaoke,{\k11}Are {\k18}you {\k11}read{\k18}y {\k18}to {\k90}rock? 
+Comment: 1,0:00:32.98,0:00:35.04,Default,,0,0,0,karaoke,{\k15}Are {\k15}you {\k22}read{\k18}y {\k18}or {\k105}not? 
+Comment: 1,0:00:35.65,0:00:38.42,Default,,0,0,0,karaoke,{\k18}Would {\k18}you {\k18}like {\k15}to {\k18}do {\k15}a {\k18}num{\k11}ber {\k22}with {\k56}me?{\k52}~ 
+Comment: 1,0:00:38.40,0:00:41.06,Default,,0,0,0,karaoke,{\k11}Would {\k22}you {\k18}like {\k15}to {\k15}do {\k15}a {\k22}num{\k15}ber {\k18}with {\k52}me?{\k48}~ 
+Comment: 1,0:00:41.07,0:00:43.80,Default,,0,0,0,karaoke,{\k18}Would {\k15}you {\k33}like {\k67}to {\k15}would {\k18}you {\k33}like {\k60}to 
+Comment: 1,0:00:43.78,0:00:46.48,Default,,0,0,0,karaoke,{\k15}Would {\k18}you {\k15}like {\k18}to {\k22}do {\k11}a {\k18}num{\k11}ber {\k22}with {\k56}me?{\k48}~ 
+Comment: 1,0:00:46.49,0:00:49.18,Default,,0,0,0,karaoke,{\k18}Hel{\k33}lo {\k33}there {\k30}la{\k15}dies {\k22}and {\k33}gen{\k15}tle{\k56}men 
+Comment: 1,0:00:49.20,0:00:51.25,Default,,0,0,0,karaoke,{\k18}Hel{\k30}lo {\k30}there {\k33}la{\k18}dies {\k18}and {\k45}gents 
+Comment: 1,0:00:51.23,0:00:53.13,Default,,0,0,0,karaoke,{\k11}Are {\k18}you {\k18}read{\k11}y {\k22}to {\k97}rock? 
+Comment: 1,0:00:53.19,0:00:55.17,Default,,0,0,0,karaoke,{\k15}Are {\k18}you {\k18}read{\k15}y {\k22}or {\k97}not? 
+Comment: 1,0:00:55.82,0:00:58.55,Default,,0,0,0,karaoke,{\k18}Hel{\k33}lo {\k33}there {\k33}la{\k15}dies {\k18}and {\k33}gen{\k18}tle{\k56}men 
+Comment: 1,0:00:58.53,0:01:00.66,Default,,0,0,0,karaoke,{\k18}Hel{\k18}lo{\k15}~ {\k33}there {\k30}la{\k18}dies {\k18}and {\k48}gents 
+Comment: 1,0:01:00.63,0:01:02.43,Default,,0,0,0,karaoke,{\k11}Are {\k15}you {\k18}read{\k11}y {\k22}to {\k90}rock? 
+Comment: 1,0:01:02.59,0:01:04.87,Default,,0,0,0,karaoke,{\k15}Are {\k18}you {\k22}read{\k7}y {\k18}or {\k60}not?{\k75}~ 
+Comment: 1,0:01:05.26,0:01:07.96,Default,,0,0,0,karaoke,{\k15}Would {\k18}you {\k18}like {\k15}to {\k18}do {\k15}a {\k18}num{\k11}ber {\k22}with {\k60}me?{\k45}~ 
+Comment: 1,0:01:07.93,0:01:10.52,Default,,0,0,0,karaoke,{\k15}Would {\k18}you {\k18}like {\k15}to {\k15}do {\k18}a {\k18}num{\k11}ber {\k26}with {\k90}me? 
+Comment: 1,0:01:10.53,0:01:13.38,Default,,0,0,0,karaoke,{\k26}Would {\k18}you {\k33}like {\k67}to {\k15}would {\k15}you {\k37}like {\k60}to 
+Comment: 1,0:01:13.35,0:01:17.44,Default,,0,0,0,karaoke,{\k15}Would {\k18}you {\k15}like {\k18}to {\k22}do {\k11}a {\k18}num{\k11}ber {\k22}with {\k244}me? 
+Comment: 1,0:01:26.40,0:01:32.41,Default,,0,0,0,karaoke,{\k146}Ooo{\k33}~{\k30}~{\k18}~{\k33}~ {\k11}ooo{\k139}~{\k33}~{\k30}~{\k18}~{\k37}~{\k56}~ 
+Dialogue: 1,0:00:15.76,0:00:19.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hel{\k37}lo {\k33}there {\k30}la{\k18}dies {\k18}and {\k33}gen{\k15}tle{\k56}men 
+Dialogue: 1,0:00:18.46,0:00:21.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hel{\k33}lo {\k26}there {\k41}la{\k15}dies {\k18}and {\k45}gents 
+Dialogue: 1,0:00:20.53,0:00:23.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Are {\k18}you {\k22}read{\k15}y {\k18}to {\k97}rock? 
+Dialogue: 1,0:00:22.53,0:00:25.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Are {\k15}you {\k22}read{\k18}y {\k18}or {\k94}not? 
+Dialogue: 1,0:00:25.24,0:00:28.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hel{\k30}lo {\k33}there {\k33}la{\k15}dies {\k22}and {\k33}gen{\k18}tle{\k56}men 
+Dialogue: 1,0:00:27.98,0:00:31.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hel{\k37}lo {\k33}there {\k30}la{\k15}dies {\k22}and {\k48}gents 
+Dialogue: 1,0:00:30.09,0:00:32.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Are {\k18}you {\k11}read{\k18}y {\k18}to {\k90}rock? 
+Dialogue: 1,0:00:32.08,0:00:35.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Are {\k15}you {\k22}read{\k18}y {\k18}or {\k105}not? 
+Dialogue: 1,0:00:34.75,0:00:38.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Would {\k18}you {\k18}like {\k15}to {\k18}do {\k15}a {\k18}num{\k11}ber {\k22}with {\k56}me?{\k52}~ 
+Dialogue: 1,0:00:37.50,0:00:41.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Would {\k22}you {\k18}like {\k15}to {\k15}do {\k15}a {\k22}num{\k15}ber {\k18}with {\k52}me?{\k48}~ 
+Dialogue: 1,0:00:40.17,0:00:43.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Would {\k15}you {\k33}like {\k67}to {\k15}would {\k18}you {\k33}like {\k60}to 
+Dialogue: 1,0:00:42.88,0:00:46.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Would {\k18}you {\k15}like {\k18}to {\k22}do {\k11}a {\k18}num{\k11}ber {\k22}with {\k56}me?{\k48}~ 
+Dialogue: 1,0:00:45.59,0:00:49.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hel{\k33}lo {\k33}there {\k30}la{\k15}dies {\k22}and {\k33}gen{\k15}tle{\k56}men 
+Dialogue: 1,0:00:48.30,0:00:51.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hel{\k30}lo {\k30}there {\k33}la{\k18}dies {\k18}and {\k45}gents 
+Dialogue: 1,0:00:50.33,0:00:53.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Are {\k18}you {\k18}read{\k11}y {\k22}to {\k97}rock? 
+Dialogue: 1,0:00:52.29,0:00:55.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Are {\k18}you {\k18}read{\k15}y {\k22}or {\k97}not? 
+Dialogue: 1,0:00:54.92,0:00:58.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hel{\k33}lo {\k33}there {\k33}la{\k15}dies {\k18}and {\k33}gen{\k18}tle{\k56}men 
+Dialogue: 1,0:00:57.63,0:01:00.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hel{\k18}lo{\k15}~ {\k33}there {\k30}la{\k18}dies {\k18}and {\k48}gents 
+Dialogue: 1,0:00:59.73,0:01:02.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Are {\k15}you {\k18}read{\k11}y {\k22}to {\k90}rock? 
+Dialogue: 1,0:01:01.69,0:01:04.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Are {\k18}you {\k22}read{\k7}y {\k18}or {\k60}not?{\k75}~ 
+Dialogue: 1,0:01:04.36,0:01:07.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Would {\k18}you {\k18}like {\k15}to {\k18}do {\k15}a {\k18}num{\k11}ber {\k22}with {\k60}me?{\k45}~ 
+Dialogue: 1,0:01:07.03,0:01:10.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Would {\k18}you {\k18}like {\k15}to {\k15}do {\k18}a {\k18}num{\k11}ber {\k26}with {\k90}me? 
+Dialogue: 1,0:01:09.63,0:01:13.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Would {\k18}you {\k33}like {\k67}to {\k15}would {\k15}you {\k37}like {\k60}to 
+Dialogue: 1,0:01:12.45,0:01:17.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Would {\k18}you {\k15}like {\k18}to {\k22}do {\k11}a {\k18}num{\k11}ber {\k22}with {\k244}me? 
+Dialogue: 1,0:01:25.50,0:01:32.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k146}Ooo{\k33}~{\k30}~{\k18}~{\k33}~ {\k11}ooo{\k139}~{\k33}~{\k30}~{\k18}~{\k37}~{\k56}~ 

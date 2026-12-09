@@ -1,0 +1,123 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.90,0:00:03.77,Default,,0,0,0,karaoke,{\k27}In {\k20}the {\k129}town, 
+Comment: 1,0:00:03.81,0:00:06.10,Default,,0,0,0,karaoke,{\k20}Where {\k34}I {\k27}was {\k136}born, 
+Comment: 1,0:00:06.27,0:00:08.35,Default,,0,0,0,karaoke,{\k41}Lived {\k20}a {\k41}ma{\k20}~{\k75}~n, 
+Comment: 1,0:00:08.39,0:00:10.68,Default,,0,0,0,karaoke,{\k20}Who {\k34}sailed {\k20}to {\k143}sea. 
+Comment: 1,0:00:10.85,0:00:12.73,Default,,0,0,0,karaoke,{\k13}And {\k27}he {\k136}told 
+Comment: 1,0:00:12.77,0:00:15.05,Default,,0,0,0,karaoke,{\k20}Us {\k20}of {\k27}his {\k150}life 
+Comment: 1,0:00:15.23,0:00:17.10,Default,,0,0,0,karaoke,{\k41}In {\k20}the {\k27}la{\k20}~{\k68}~nd 
+Comment: 1,0:00:17.14,0:00:19.16,Default,,0,0,0,karaoke,{\k27}Of {\k34}sub{\k20}ma{\k109}rines. 
+Comment: 1,0:00:19.60,0:00:21.48,Default,,0,0,0,karaoke,{\k34}So {\k27}we {\k116}sailed 
+Comment: 1,0:00:21.52,0:00:23.80,Default,,0,0,0,karaoke,{\k27}Down {\k27}to {\k27}the {\k136}sun, 
+Comment: 1,0:00:23.98,0:00:25.92,Default,,0,0,0,karaoke,{\k27}Till {\k27}we {\k34}fou{\k20}~{\k75}~nd 
+Comment: 1,0:00:25.96,0:00:27.84,Default,,0,0,0,karaoke,{\k20}A {\k20}sea {\k27}of {\k109}green. 
+Comment: 1,0:00:28.35,0:00:30.37,Default,,0,0,0,karaoke,{\k27}And {\k20}we {\k143}lived 
+Comment: 1,0:00:30.40,0:00:32.49,Default,,0,0,0,karaoke,{\k13}Be{\k34}neath {\k27}the {\k123}waves 
+Comment: 1,0:00:32.66,0:00:34.81,Default,,0,0,0,karaoke,{\k20}In {\k34}our {\k34}ye{\k20}~l{\k95}low 
+Comment: 1,0:00:34.92,0:00:36.66,Default,,0,0,0,karaoke,{\k27}Sub{\k27}ma{\k109}rine. 
+Comment: 1,0:00:37.65,0:00:41.85,Default,,0,0,0,karaoke,{\k47}We {\k54}all {\k54}live {\k34}in {\k20}a {\k34}yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Comment: 1,0:00:41.96,0:00:43.97,Default,,0,0,0,karaoke,{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k82}rine, 
+Comment: 1,0:00:44.08,0:00:46.23,Default,,0,0,0,karaoke,{\k41}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine. 
+Comment: 1,0:00:46.33,0:00:50.47,Default,,0,0,0,karaoke,{\k54}We {\k47}all {\k54}live {\k34}in {\k20}a {\k34}yel{\k20}low {\k34}sub{\k20}ma{\k82}rine, 
+Comment: 1,0:00:50.57,0:00:52.66,Default,,0,0,0,karaoke,{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Comment: 1,0:00:52.76,0:00:54.37,Default,,0,0,0,karaoke,{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k41}rine. 
+Comment: 1,0:00:54.40,0:00:56.28,Default,,0,0,0,karaoke,{\k13}And {\k34}our {\k129}friends 
+Comment: 1,0:00:56.32,0:00:58.54,Default,,0,0,0,karaoke,{\k27}Are {\k27}all {\k20}a{\k136}board. 
+Comment: 1,0:00:58.71,0:01:00.72,Default,,0,0,0,karaoke,{\k34}Ma{\k27}ny {\k27}more {\k27}of {\k75}them 
+Comment: 1,0:01:00.83,0:01:02.77,Default,,0,0,0,karaoke,{\k34}Live {\k34}next {\k116}door. 
+Comment: 1,0:01:03.15,0:01:05.03,Default,,0,0,0,karaoke,{\k34}And {\k20}the {\k123}band 
+Comment: 1,0:01:05.07,0:01:08.65,Default,,0,0,0,karaoke,{\k20}Be{\k41}gins {\k47}to {\k239}play. 
+Comment: 1,0:01:12.38,0:01:16.58,Default,,0,0,0,karaoke,{\k54}We {\k54}all {\k47}live {\k34}in {\k20}a {\k34}yel{\k20}low {\k41}sub{\k20}ma{\k82}rine, 
+Comment: 1,0:01:16.69,0:01:18.77,Default,,0,0,0,karaoke,{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Comment: 1,0:01:18.88,0:01:20.96,Default,,0,0,0,karaoke,{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine. 
+Comment: 1,0:01:21.07,0:01:25.20,Default,,0,0,0,karaoke,{\k54}We {\k47}all {\k54}live {\k27}in {\k27}a {\k27}yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Comment: 1,0:01:25.30,0:01:27.32,Default,,0,0,0,karaoke,{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k82}rine, 
+Comment: 1,0:01:27.42,0:01:30.87,Default,,0,0,0,karaoke,{\k27}Yel{\k27}low {\k34}sub{\k20}ma{\k225}rine! 
+Comment: 1,0:01:46.84,0:01:48.72,Default,,0,0,0,karaoke,{\k27}As {\k20}we {\k129}live 
+Comment: 1,0:01:48.75,0:01:51.04,Default,,0,0,0,karaoke,{\k20}A {\k34}life {\k27}of {\k136}ease, 
+Comment: 1,0:01:51.15,0:01:53.09,Default,,0,0,0,karaoke,{\k34}Eve{\k20}ry{\k34}one {\k20}of {\k75}us 
+Comment: 1,0:01:53.13,0:01:55.35,Default,,0,0,0,karaoke,{\k20}Has {\k34}all {\k20}we {\k136}need. 
+Comment: 1,0:01:55.52,0:01:57.33,Default,,0,0,0,karaoke,{\k27}Sky {\k27}of {\k116}blue 
+Comment: 1,0:01:57.37,0:01:59.66,Default,,0,0,0,karaoke,{\k41}And {\k20}sea {\k27}of {\k129}green 
+Comment: 1,0:01:59.83,0:02:01.91,Default,,0,0,0,karaoke,{\k20}In {\k41}our {\k27}ye{\k20}~l{\k88}low 
+Comment: 1,0:02:02.02,0:02:03.83,Default,,0,0,0,karaoke,{\k34}Sub{\k20}ma{\k116}rine. 
+Comment: 1,0:02:04.75,0:02:09.02,Default,,0,0,0,karaoke,{\k54}We {\k54}all {\k54}live {\k34}in {\k20}a {\k34}yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Comment: 1,0:02:09.13,0:02:11.14,Default,,0,0,0,karaoke,{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k82}rine, 
+Comment: 1,0:02:11.25,0:02:13.33,Default,,0,0,0,karaoke,{\k41}Yel{\k20}low {\k27}sub{\k20}ma{\k88}rine. 
+Comment: 1,0:02:13.50,0:02:17.64,Default,,0,0,0,karaoke,{\k47}We {\k54}all {\k47}live {\k41}in {\k13}a {\k34}yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Comment: 1,0:02:17.74,0:02:19.83,Default,,0,0,0,karaoke,{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Comment: 1,0:02:19.93,0:02:21.94,Default,,0,0,0,karaoke,{\k34}Yel{\k20}low {\k27}sub{\k20}ma{\k88}rine. 
+Comment: 1,0:02:22.05,0:02:26.25,Default,,0,0,0,karaoke,{\k54}We {\k54}all {\k54}live {\k27}in {\k20}a {\k34}yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Comment: 1,0:02:26.36,0:02:28.44,Default,,0,0,0,karaoke,{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Comment: 1,0:02:28.54,0:02:30.56,Default,,0,0,0,karaoke,{\k34}Yel{\k20}low {\k27}sub{\k20}ma{\k88}rine. 
+Comment: 1,0:02:30.66,0:02:34.87,Default,,0,0,0,karaoke,{\k54}We {\k54}all {\k54}live {\k34}in {\k20}a {\k34}yel{\k20}low {\k27}sub{\k20}ma{\k88}rine, 
+Comment: 1,0:02:34.97,0:02:36.99,Default,,0,0,0,karaoke,{\k27}Yel{\k27}low {\k34}sub{\k20}ma{\k82}rine, 
+Comment: 1,0:02:37.09,0:02:38.56,Default,,0,0,0,karaoke,{\k27}Yel{\k27}low {\k34}sub{\k20}ma{\k27}rine! 
+Dialogue: 1,0:00:01.00,0:00:03.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}In {\k20}the {\k129}town, 
+Dialogue: 1,0:00:02.91,0:00:06.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Where {\k34}I {\k27}was {\k136}born, 
+Dialogue: 1,0:00:05.37,0:00:08.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Lived {\k20}a {\k41}ma{\k20}~{\k75}~n, 
+Dialogue: 1,0:00:07.49,0:00:10.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Who {\k34}sailed {\k20}to {\k143}sea. 
+Dialogue: 1,0:00:09.95,0:00:12.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k27}he {\k136}told 
+Dialogue: 1,0:00:11.87,0:00:15.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Us {\k20}of {\k27}his {\k150}life 
+Dialogue: 1,0:00:14.33,0:00:17.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}In {\k20}the {\k27}la{\k20}~{\k68}~nd 
+Dialogue: 1,0:00:16.24,0:00:19.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Of {\k34}sub{\k20}ma{\k109}rines. 
+Dialogue: 1,0:00:18.70,0:00:21.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}So {\k27}we {\k116}sailed 
+Dialogue: 1,0:00:20.62,0:00:23.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Down {\k27}to {\k27}the {\k136}sun, 
+Dialogue: 1,0:00:23.08,0:00:25.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Till {\k27}we {\k34}fou{\k20}~{\k75}~nd 
+Dialogue: 1,0:00:25.06,0:00:27.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A {\k20}sea {\k27}of {\k109}green. 
+Dialogue: 1,0:00:27.45,0:00:30.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k20}we {\k143}lived 
+Dialogue: 1,0:00:29.50,0:00:32.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Be{\k34}neath {\k27}the {\k123}waves 
+Dialogue: 1,0:00:31.76,0:00:34.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k34}our {\k34}ye{\k20}~l{\k95}low 
+Dialogue: 1,0:00:34.02,0:00:36.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Sub{\k27}ma{\k109}rine. 
+Dialogue: 1,0:00:36.75,0:00:41.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}We {\k54}all {\k54}live {\k34}in {\k20}a {\k34}yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Dialogue: 1,0:00:41.06,0:00:43.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k82}rine, 
+Dialogue: 1,0:00:43.18,0:00:46.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine. 
+Dialogue: 1,0:00:45.43,0:00:50.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}We {\k47}all {\k54}live {\k34}in {\k20}a {\k34}yel{\k20}low {\k34}sub{\k20}ma{\k82}rine, 
+Dialogue: 1,0:00:49.67,0:00:52.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Dialogue: 1,0:00:51.86,0:00:54.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k41}rine. 
+Dialogue: 1,0:00:53.50,0:00:56.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k34}our {\k129}friends 
+Dialogue: 1,0:00:55.42,0:00:58.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Are {\k27}all {\k20}a{\k136}board. 
+Dialogue: 1,0:00:57.81,0:01:00.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ma{\k27}ny {\k27}more {\k27}of {\k75}them 
+Dialogue: 1,0:00:59.93,0:01:02.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Live {\k34}next {\k116}door. 
+Dialogue: 1,0:01:02.25,0:01:05.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k20}the {\k123}band 
+Dialogue: 1,0:01:04.17,0:01:08.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Be{\k41}gins {\k47}to {\k239}play. 
+Dialogue: 1,0:01:11.48,0:01:16.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}We {\k54}all {\k47}live {\k34}in {\k20}a {\k34}yel{\k20}low {\k41}sub{\k20}ma{\k82}rine, 
+Dialogue: 1,0:01:15.79,0:01:18.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Dialogue: 1,0:01:17.98,0:01:20.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine. 
+Dialogue: 1,0:01:20.17,0:01:25.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}We {\k47}all {\k54}live {\k27}in {\k27}a {\k27}yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Dialogue: 1,0:01:24.40,0:01:27.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k82}rine, 
+Dialogue: 1,0:01:26.52,0:01:30.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Yel{\k27}low {\k34}sub{\k20}ma{\k225}rine! 
+Dialogue: 1,0:01:45.94,0:01:48.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}As {\k20}we {\k129}live 
+Dialogue: 1,0:01:47.85,0:01:51.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A {\k34}life {\k27}of {\k136}ease, 
+Dialogue: 1,0:01:50.25,0:01:53.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Eve{\k20}ry{\k34}one {\k20}of {\k75}us 
+Dialogue: 1,0:01:52.23,0:01:55.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Has {\k34}all {\k20}we {\k136}need. 
+Dialogue: 1,0:01:54.62,0:01:57.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Sky {\k27}of {\k116}blue 
+Dialogue: 1,0:01:56.47,0:01:59.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k20}sea {\k27}of {\k129}green 
+Dialogue: 1,0:01:58.93,0:02:01.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k41}our {\k27}ye{\k20}~l{\k88}low 
+Dialogue: 1,0:02:01.12,0:02:03.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Sub{\k20}ma{\k116}rine. 
+Dialogue: 1,0:02:03.85,0:02:09.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}We {\k54}all {\k54}live {\k34}in {\k20}a {\k34}yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Dialogue: 1,0:02:08.23,0:02:11.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k82}rine, 
+Dialogue: 1,0:02:10.35,0:02:13.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Yel{\k20}low {\k27}sub{\k20}ma{\k88}rine. 
+Dialogue: 1,0:02:12.60,0:02:17.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}We {\k54}all {\k47}live {\k41}in {\k13}a {\k34}yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Dialogue: 1,0:02:16.84,0:02:19.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Dialogue: 1,0:02:19.03,0:02:21.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yel{\k20}low {\k27}sub{\k20}ma{\k88}rine. 
+Dialogue: 1,0:02:21.15,0:02:26.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}We {\k54}all {\k54}live {\k27}in {\k20}a {\k34}yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Dialogue: 1,0:02:25.46,0:02:28.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yel{\k20}low {\k34}sub{\k20}ma{\k88}rine, 
+Dialogue: 1,0:02:27.64,0:02:30.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yel{\k20}low {\k27}sub{\k20}ma{\k88}rine. 
+Dialogue: 1,0:02:29.76,0:02:34.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}We {\k54}all {\k54}live {\k34}in {\k20}a {\k34}yel{\k20}low {\k27}sub{\k20}ma{\k88}rine, 
+Dialogue: 1,0:02:34.07,0:02:36.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Yel{\k27}low {\k34}sub{\k20}ma{\k82}rine, 
+Dialogue: 1,0:02:36.19,0:02:38.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Yel{\k27}low {\k34}sub{\k20}ma{\k27}rine! 

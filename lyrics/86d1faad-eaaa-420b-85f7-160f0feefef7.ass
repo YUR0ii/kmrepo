@@ -1,0 +1,65 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:16.26,0:00:18.87,Default,,0,0,0,karaoke,{\k67}I {\k33}once {\k33}had {\k16}a {\k100}girl 
+Comment: 1,0:00:18.94,0:00:20.76,Default,,0,0,0,karaoke,{\k33}Or {\k33}should {\k16}I {\k88}say 
+Comment: 1,0:00:20.95,0:00:22.65,Default,,0,0,0,karaoke,{\k16}She {\k33}once {\k33}had {\k75}me? 
+Comment: 1,0:00:23.80,0:00:26.76,Default,,0,0,0,karaoke,{\k83}She {\k67}showed {\k16}me {\k33}her {\k83}room 
+Comment: 1,0:00:26.82,0:00:28.77,Default,,0,0,0,karaoke,{\k33}I{\k33}sn’t {\k16}it {\k100}good 
+Comment: 1,0:00:28.84,0:00:30.87,Default,,0,0,0,karaoke,{\k33}Nor{\k16}we{\k50}gian {\k92}wood? 
+Comment: 1,0:00:31.52,0:00:34.56,Default,,0,0,0,karaoke,{\k33}She {\k33}asked {\k33}me {\k16}to {\k50}stay {\k33}and {\k33}she {\k33}told {\k25}me 
+Comment: 1,0:00:34.54,0:00:36.95,Default,,0,0,0,karaoke,{\k16}To {\k33}sit {\k33}a{\k33}ny{\k113}where 
+Comment: 1,0:00:39.41,0:00:42.49,Default,,0,0,0,karaoke,{\k33}So {\k33}I {\k50}looked {\k16}a{\k33}round {\k33}and {\k33}I {\k33}no{\k29}ticed 
+Comment: 1,0:00:42.43,0:00:45.04,Default,,0,0,0,karaoke,{\k50}There {\k16}wa{\k33}sn’t {\k16}a {\k134}chair 
+Comment: 1,0:00:47.80,0:00:50.75,Default,,0,0,0,karaoke,{\k83}I {\k50}sat {\k33}on {\k33}a {\k83}rug 
+Comment: 1,0:00:50.82,0:00:54.86,Default,,0,0,0,karaoke,{\k33}Bi{\k33}ding {\k33}my {\k100}time {\k33}drin{\k33}king {\k33}her {\k92}wine 
+Comment: 1,0:00:55.68,0:00:58.68,Default,,0,0,0,karaoke,{\k100}We {\k50}talked {\k16}un{\k50}til {\k71}two 
+Comment: 1,0:00:58.70,0:01:00.73,Default,,0,0,0,karaoke,{\k33}And {\k33}then {\k33}she {\k92}said 
+Comment: 1,0:01:01.05,0:01:04.13,Default,,0,0,0,karaoke,{\k16}It’s {\k33}time {\k16}for {\k230}bed 
+Comment: 1,0:01:20.01,0:01:23.09,Default,,0,0,0,karaoke,{\k16}She {\k33}told {\k25}me {\k25}she {\k50}worked {\k33}in {\k33}the {\k33}mor{\k46}ning 
+Comment: 1,0:01:23.03,0:01:25.77,Default,,0,0,0,karaoke,{\k16}And {\k33}star{\k33}ted {\k16}to {\k163}laugh 
+Comment: 1,0:01:27.90,0:01:30.09,Default,,0,0,0,karaoke,{\k33}I {\k33}told {\k33}her {\k33}I {\k33}di{\k41}dn’t 
+Comment: 1,0:01:30.08,0:01:33.83,Default,,0,0,0,karaoke,{\k33}And {\k33}crawled {\k33}off {\k16}to {\k33}sleep {\k16}in {\k33}the {\k163}bath 
+Comment: 1,0:01:36.45,0:01:39.45,Default,,0,0,0,karaoke,{\k83}And {\k50}when {\k50}I {\k16}a{\k88}woke 
+Comment: 1,0:01:39.47,0:01:41.63,Default,,0,0,0,karaoke,{\k33}I {\k33}was {\k33}a{\k104}lone 
+Comment: 1,0:01:41.65,0:01:43.51,Default,,0,0,0,karaoke,{\k16}This {\k33}bird {\k33}had {\k92}flown 
+Comment: 1,0:01:44.84,0:01:47.67,Default,,0,0,0,karaoke,{\k67}So {\k50}I {\k33}lit {\k33}a {\k88}fire 
+Comment: 1,0:01:47.69,0:01:49.68,Default,,0,0,0,karaoke,{\k16}I{\k50}sn’t {\k33}it {\k88}good 
+Comment: 1,0:01:49.71,0:01:51.65,Default,,0,0,0,karaoke,{\k33}Nor{\k33}we{\k50}gian {\k67}wood? 
+Dialogue: 1,0:00:15.36,0:00:18.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}I {\k33}once {\k33}had {\k16}a {\k100}girl 
+Dialogue: 1,0:00:18.04,0:00:20.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Or {\k33}should {\k16}I {\k88}say 
+Dialogue: 1,0:00:20.05,0:00:22.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}She {\k33}once {\k33}had {\k75}me? 
+Dialogue: 1,0:00:22.90,0:00:26.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}She {\k67}showed {\k16}me {\k33}her {\k83}room 
+Dialogue: 1,0:00:25.92,0:00:28.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I{\k33}sn’t {\k16}it {\k100}good 
+Dialogue: 1,0:00:27.94,0:00:30.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Nor{\k16}we{\k50}gian {\k92}wood? 
+Dialogue: 1,0:00:30.62,0:00:34.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}She {\k33}asked {\k33}me {\k16}to {\k50}stay {\k33}and {\k33}she {\k33}told {\k25}me 
+Dialogue: 1,0:00:33.64,0:00:36.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}To {\k33}sit {\k33}a{\k33}ny{\k113}where 
+Dialogue: 1,0:00:38.51,0:00:42.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}So {\k33}I {\k50}looked {\k16}a{\k33}round {\k33}and {\k33}I {\k33}no{\k29}ticed 
+Dialogue: 1,0:00:41.53,0:00:45.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}There {\k16}wa{\k33}sn’t {\k16}a {\k134}chair 
+Dialogue: 1,0:00:46.90,0:00:50.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}I {\k50}sat {\k33}on {\k33}a {\k83}rug 
+Dialogue: 1,0:00:49.92,0:00:54.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Bi{\k33}ding {\k33}my {\k100}time {\k33}drin{\k33}king {\k33}her {\k92}wine 
+Dialogue: 1,0:00:54.78,0:00:58.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}We {\k50}talked {\k16}un{\k50}til {\k71}two 
+Dialogue: 1,0:00:57.80,0:01:00.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k33}then {\k33}she {\k92}said 
+Dialogue: 1,0:01:00.15,0:01:04.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k33}time {\k16}for {\k230}bed 
+Dialogue: 1,0:01:19.11,0:01:23.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}She {\k33}told {\k25}me {\k25}she {\k50}worked {\k33}in {\k33}the {\k33}mor{\k46}ning 
+Dialogue: 1,0:01:22.13,0:01:25.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k33}star{\k33}ted {\k16}to {\k163}laugh 
+Dialogue: 1,0:01:27.00,0:01:30.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k33}told {\k33}her {\k33}I {\k33}di{\k41}dn’t 
+Dialogue: 1,0:01:29.18,0:01:33.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k33}crawled {\k33}off {\k16}to {\k33}sleep {\k16}in {\k33}the {\k163}bath 
+Dialogue: 1,0:01:35.55,0:01:39.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}And {\k50}when {\k50}I {\k16}a{\k88}woke 
+Dialogue: 1,0:01:38.57,0:01:41.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k33}was {\k33}a{\k104}lone 
+Dialogue: 1,0:01:40.75,0:01:43.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}This {\k33}bird {\k33}had {\k92}flown 
+Dialogue: 1,0:01:43.94,0:01:47.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}So {\k50}I {\k33}lit {\k33}a {\k88}fire 
+Dialogue: 1,0:01:46.79,0:01:49.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I{\k50}sn’t {\k33}it {\k88}good 
+Dialogue: 1,0:01:48.81,0:01:51.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Nor{\k33}we{\k50}gian {\k67}wood? 

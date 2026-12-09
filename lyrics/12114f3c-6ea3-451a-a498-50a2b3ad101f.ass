@@ -1,0 +1,57 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.45,0:00:02.35,Default,,0,0,0,karaoke,{\k180}B+? 
+Comment: 1,0:00:04.05,0:00:09.25,Default,,0,0,0,karaoke,{\k75}Wharrgarbl! {\k120}Twilight..? {\k157}Did you... {\k157}fail? 
+Comment: 1,0:00:10.35,0:00:14.42,Default,,0,0,0,karaoke,{\k30}I {\k52}was {\k52}pre{\k52}pared {\k45}to {\k52}do {\k45}my {\k67}best 
+Comment: 1,0:00:14.47,0:00:18.47,Default,,0,0,0,karaoke,{\k30}Thought {\k45}I {\k45}could {\k52}han{\k60}dle {\k37}a{\k45}ny {\k75}test 
+Comment: 1,0:00:18.52,0:00:22.22,Default,,0,0,0,karaoke,{\k30}For {\k37}I {\k52}can {\k37}do {\k60}so {\k45}ma{\k45}ny {\k52}tricks 
+Comment: 1,0:00:22.27,0:00:28.45,Default,,0,0,0,karaoke,{\k15}But {\k37}I {\k22}was{\k30}n’t {\k52}pre{\k52}pared {\k60}for {\k337}this 
+Comment: 1,0:00:36.07,0:00:40.07,Default,,0,0,0,karaoke,{\k30}Le{\k37}vi{\k30}ta{\k30}tion {\k22}would {\k30}have {\k37}been {\k45}a {\k127}breeze 
+Comment: 1,0:00:40.20,0:00:43.60,Default,,0,0,0,karaoke,{\k30}Facts {\k30}and {\k22}fi{\k22}gures {\k30}I {\k15}re{\k52}cite {\k60}with {\k67}ease 
+Comment: 1,0:00:43.57,0:00:48.77,Default,,0,0,0,karaoke,{\k15}The {\k22}square {\k15}root {\k22}of {\k90}546 {\k15}is {\k330}23.36664289109 
+Comment: 1,0:00:48.90,0:00:50.50,Default,,0,0,0,karaoke,{\k150}She is correct! 
+Comment: 1,0:00:51.00,0:00:54.32,Default,,0,0,0,karaoke,{\k105}(I could ace a quizz on) {\k37}friend{\k45}ship’s {\k135}bliss 
+Comment: 1,0:00:54.45,0:00:58.82,Default,,0,0,0,karaoke,{\k22}But {\k22}I {\k22}was{\k30}n’t {\k45}pre{\k60}pared {\k45}for {\k180}this 
+Comment: 1,0:00:59.02,0:01:02.42,Default,,0,0,0,karaoke,{\k37}Will {\k52}I {\k75}fail {\k30}or {\k45}will {\k37}I {\k52}pass 
+Comment: 1,0:01:02.47,0:01:05.80,Default,,0,0,0,karaoke,{\k52}I {\k45}can’t {\k52}be {\k172}sure 
+Comment: 1,0:01:06.82,0:01:10.37,Default,,0,0,0,karaoke,{\k15}My {\k45}mind {\k37}is {\k82}sharp, {\k30}my {\k37}skills {\k52}in{\k45}tact 
+Comment: 1,0:01:10.42,0:01:14.12,Default,,0,0,0,karaoke,{\k52}My {\k52}heart {\k45}is {\k210}pure 
+Comment: 1,0:01:14.92,0:01:18.62,Default,,0,0,0,karaoke,{\k52}Oh {\k45}I’ve {\k15}ta{\k22}ken {\k60}my {\k52}share {\k45}of {\k67}licks 
+Comment: 1,0:01:18.67,0:01:22.60,Default,,0,0,0,karaoke,{\k22}I’ve {\k52}made {\k52}it {\k45}through {\k52}the {\k45}thin {\k45}and {\k67}thick 
+Comment: 1,0:01:22.65,0:01:26.50,Default,,0,0,0,karaoke,{\k30}But {\k52}no {\k52}I {\k45}was{\k195}n’t 
+Comment: 1,0:01:26.70,0:01:30.55,Default,,0,0,0,karaoke,{\k30}Oh {\k45}no {\k52}I {\k52}was{\k195}n’t 
+Comment: 1,0:01:30.75,0:01:38.87,Default,,0,0,0,karaoke,{\k22}No {\k45}I {\k52}was{\k45}n’t {\k52}pre{\k105}pared {\k97}for {\k382}this 
+Dialogue: 1,0:00:00.00,0:00:02.35,Default,,0,0,0,fx,{\k45\fad(300,200)}{\k180}B+? 
+Dialogue: 1,0:00:03.15,0:00:09.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Wharrgarbl! {\k120}Twilight..? {\k157}Did you... {\k157}fail? 
+Dialogue: 1,0:00:09.45,0:00:14.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k52}was {\k52}pre{\k52}pared {\k45}to {\k52}do {\k45}my {\k67}best 
+Dialogue: 1,0:00:13.57,0:00:18.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Thought {\k45}I {\k45}could {\k52}han{\k60}dle {\k37}a{\k45}ny {\k75}test 
+Dialogue: 1,0:00:17.62,0:00:22.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}For {\k37}I {\k52}can {\k37}do {\k60}so {\k45}ma{\k45}ny {\k52}tricks 
+Dialogue: 1,0:00:21.37,0:00:28.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k37}I {\k22}was{\k30}n’t {\k52}pre{\k52}pared {\k60}for {\k337}this 
+Dialogue: 1,0:00:35.17,0:00:40.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Le{\k37}vi{\k30}ta{\k30}tion {\k22}would {\k30}have {\k37}been {\k45}a {\k127}breeze 
+Dialogue: 1,0:00:39.30,0:00:43.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Facts {\k30}and {\k22}fi{\k22}gures {\k30}I {\k15}re{\k52}cite {\k60}with {\k67}ease 
+Dialogue: 1,0:00:42.67,0:00:48.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k22}square {\k15}root {\k22}of {\k90}546 {\k15}is {\k330}23.36664289109 
+Dialogue: 1,0:00:48.00,0:00:50.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}She is correct! 
+Dialogue: 1,0:00:50.10,0:00:54.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}(I could ace a quizz on) {\k37}friend{\k45}ship’s {\k135}bliss 
+Dialogue: 1,0:00:53.55,0:00:58.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}I {\k22}was{\k30}n’t {\k45}pre{\k60}pared {\k45}for {\k180}this 
+Dialogue: 1,0:00:58.12,0:01:02.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Will {\k52}I {\k75}fail {\k30}or {\k45}will {\k37}I {\k52}pass 
+Dialogue: 1,0:01:01.57,0:01:05.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I {\k45}can’t {\k52}be {\k172}sure 
+Dialogue: 1,0:01:05.92,0:01:10.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}My {\k45}mind {\k37}is {\k82}sharp, {\k30}my {\k37}skills {\k52}in{\k45}tact 
+Dialogue: 1,0:01:09.52,0:01:14.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}My {\k52}heart {\k45}is {\k210}pure 
+Dialogue: 1,0:01:14.02,0:01:18.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Oh {\k45}I’ve {\k15}ta{\k22}ken {\k60}my {\k52}share {\k45}of {\k67}licks 
+Dialogue: 1,0:01:17.77,0:01:22.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ve {\k52}made {\k52}it {\k45}through {\k52}the {\k45}thin {\k45}and {\k67}thick 
+Dialogue: 1,0:01:21.75,0:01:26.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}But {\k52}no {\k52}I {\k45}was{\k195}n’t 
+Dialogue: 1,0:01:25.80,0:01:30.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Oh {\k45}no {\k52}I {\k52}was{\k195}n’t 
+Dialogue: 1,0:01:29.85,0:01:38.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}No {\k45}I {\k52}was{\k45}n’t {\k52}pre{\k105}pared {\k97}for {\k382}this 

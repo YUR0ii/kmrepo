@@ -1,0 +1,81 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:51.49,0:00:54.00,Default,,0,0,0,karaoke,{\k241}Wow! 
+Comment: 1,0:00:58.22,0:00:59.62,Default,,0,0,0,karaoke,{\k15}No {\k19}life {\k19}’till {\k11}lea{\k65}ther 
+Comment: 1,0:00:59.64,0:01:03.30,Default,,0,0,0,karaoke,{\k7}We’re {\k11}gon{\k7}na {\k15}kick {\k11}some {\k30}ass {\k19}to{\k49}night{\k202}~ 
+Comment: 1,0:01:07.14,0:01:08.58,Default,,0,0,0,karaoke,{\k7}We {\k7}got {\k11}the {\k19}me{\k7}tal {\k30}mad{\k49}ness 
+Comment: 1,0:01:08.60,0:01:10.38,Default,,0,0,0,karaoke,{\k11}When {\k19}our {\k19}fans {\k19}start {\k11}scream{\k7}ing {\k19}it’s {\k61}right 
+Comment: 1,0:01:10.86,0:01:12.99,Default,,0,0,0,karaoke,{\k15}Well {\k15}al{\k19}right{\k19}~{\k38}~, {\k34}yeah{\k19}~{\k42}~ 
+Comment: 1,0:01:13.15,0:01:15.13,Default,,0,0,0,karaoke,{\k7}When {\k19}we {\k19}start {\k7}to {\k26}rock {\k22}we {\k30}ne{\k19}ver{\k34}~ 
+Comment: 1,0:01:15.11,0:01:16.58,Default,,0,0,0,karaoke,{\k11}Wan{\k7}na {\k22}stop {\k11}a{\k7}gain{\k34}~{\k42}~ 
+Comment: 1,0:01:18.02,0:01:19.80,Default,,0,0,0,karaoke,{\k26}Hit {\k26}the {\k114}lights 
+Comment: 1,0:01:20.85,0:01:22.63,Default,,0,0,0,karaoke,{\k26}Hit {\k26}the {\k114}lights 
+Comment: 1,0:01:23.64,0:01:25.43,Default,,0,0,0,karaoke,{\k26}Hit {\k26}the {\k114}lights 
+Comment: 1,0:01:26.82,0:01:28.99,Default,,0,0,0,karaoke,{\k206}Uh 
+Comment: 1,0:01:33.56,0:01:35.15,Default,,0,0,0,karaoke,{\k11}You {\k7}know {\k7}our {\k11}fans {\k7}are {\k19}in{\k38}sane{\k45}~ 
+Comment: 1,0:01:35.17,0:01:38.71,Default,,0,0,0,karaoke,{\k7}Gon{\k11}na {\k19}blow {\k15}this {\k19}place {\k19}a{\k252}way 
+Comment: 1,0:01:42.59,0:01:44.11,Default,,0,0,0,karaoke,{\k19}With {\k19}vo{\k7}lume {\k34}high{\k61}er 
+Comment: 1,0:01:44.16,0:01:45.95,Default,,0,0,0,karaoke,{\k19}Than {\k15}a{\k19}ny{\k19}thing {\k19}to{\k76}day 
+Comment: 1,0:01:46.11,0:01:48.36,Default,,0,0,0,karaoke,{\k11}The {\k15}on{\k19}ly {\k15}way{\k22}~{\k38}~, {\k11}yeah{\k15}~{\k65}~ 
+Comment: 1,0:01:48.60,0:01:50.50,Default,,0,0,0,karaoke,{\k7}When {\k11}we {\k19}start {\k7}to {\k30}rock {\k22}we {\k22}ne{\k26}ver{\k30}~ 
+Comment: 1,0:01:50.48,0:01:52.00,Default,,0,0,0,karaoke,{\k11}Wan{\k7}na {\k22}stop {\k15}a{\k7}gain{\k34}~{\k42}~ 
+Comment: 1,0:01:53.43,0:01:55.21,Default,,0,0,0,karaoke,{\k26}Hit {\k26}the {\k114}lights 
+Comment: 1,0:01:56.26,0:01:57.93,Default,,0,0,0,karaoke,{\k26}Hit {\k26}the {\k103}lights 
+Comment: 1,0:01:59.05,0:02:01.83,Default,,0,0,0,karaoke,{\k26}Hit {\k26}the {\k214}lights 
+Comment: 1,0:02:08.97,0:02:10.41,Default,,0,0,0,karaoke,{\k19}With {\k15}all {\k15}our {\k19}scream{\k65}ing 
+Comment: 1,0:02:10.46,0:02:13.74,Default,,0,0,0,karaoke,{\k19}You’ll {\k19}rip {\k15}right {\k11}through {\k15}your {\k237}brain 
+Comment: 1,0:02:17.81,0:02:19.37,Default,,0,0,0,karaoke,{\k11}We {\k7}got {\k11}the {\k15}le{\k11}thal {\k26}po{\k61}wer 
+Comment: 1,0:02:19.42,0:02:21.28,Default,,0,0,0,karaoke,{\k7}It {\k11}is {\k15}caus{\k19}ing {\k19}you {\k19}sweet {\k84}pain 
+Comment: 1,0:02:21.45,0:02:23.62,Default,,0,0,0,karaoke,{\k19}Oh, {\k15}sweet {\k15}pain{\k22}~{\k38}~, {\k26}yeah{\k26}~{\k42}~ 
+Comment: 1,0:02:23.82,0:02:25.72,Default,,0,0,0,karaoke,{\k15}When {\k7}we {\k19}start {\k7}to {\k26}rock, {\k22}we {\k22}ne{\k26}ver{\k30}~ 
+Comment: 1,0:02:25.70,0:02:27.18,Default,,0,0,0,karaoke,{\k11}Wan{\k7}na {\k22}stop {\k15}a{\k38}gain{\k42}~ 
+Comment: 1,0:02:28.65,0:02:30.43,Default,,0,0,0,karaoke,{\k26}Hit {\k26}the {\k114}lights 
+Comment: 1,0:02:31.44,0:02:33.11,Default,,0,0,0,karaoke,{\k26}Hit {\k26}the {\k103}lights 
+Comment: 1,0:02:34.27,0:02:36.02,Default,,0,0,0,karaoke,{\k22}Hit {\k26}the {\k114}lights 
+Comment: 1,0:02:37.03,0:02:38.36,Default,,0,0,0,karaoke,{\k26}Hit {\k22}them {\k72}lights 
+Dialogue: 1,0:00:50.59,0:00:54.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k241}Wow! 
+Dialogue: 1,0:00:57.32,0:00:59.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}No {\k19}life {\k19}’till {\k11}lea{\k65}ther 
+Dialogue: 1,0:00:58.74,0:01:03.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}We’re {\k11}gon{\k7}na {\k15}kick {\k11}some {\k30}ass {\k19}to{\k49}night{\k202}~ 
+Dialogue: 1,0:01:06.24,0:01:08.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}We {\k7}got {\k11}the {\k19}me{\k7}tal {\k30}mad{\k49}ness 
+Dialogue: 1,0:01:07.70,0:01:10.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}When {\k19}our {\k19}fans {\k19}start {\k11}scream{\k7}ing {\k19}it’s {\k61}right 
+Dialogue: 1,0:01:09.96,0:01:12.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Well {\k15}al{\k19}right{\k19}~{\k38}~, {\k34}yeah{\k19}~{\k42}~ 
+Dialogue: 1,0:01:12.25,0:01:15.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}When {\k19}we {\k19}start {\k7}to {\k26}rock {\k22}we {\k30}ne{\k19}ver{\k34}~ 
+Dialogue: 1,0:01:14.21,0:01:16.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Wan{\k7}na {\k22}stop {\k11}a{\k7}gain{\k34}~{\k42}~ 
+Dialogue: 1,0:01:17.12,0:01:19.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hit {\k26}the {\k114}lights 
+Dialogue: 1,0:01:19.95,0:01:22.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hit {\k26}the {\k114}lights 
+Dialogue: 1,0:01:22.74,0:01:25.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hit {\k26}the {\k114}lights 
+Dialogue: 1,0:01:25.92,0:01:28.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k206}Uh 
+Dialogue: 1,0:01:32.66,0:01:35.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k7}know {\k7}our {\k11}fans {\k7}are {\k19}in{\k38}sane{\k45}~ 
+Dialogue: 1,0:01:34.27,0:01:38.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Gon{\k11}na {\k19}blow {\k15}this {\k19}place {\k19}a{\k252}way 
+Dialogue: 1,0:01:41.69,0:01:44.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}With {\k19}vo{\k7}lume {\k34}high{\k61}er 
+Dialogue: 1,0:01:43.26,0:01:45.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Than {\k15}a{\k19}ny{\k19}thing {\k19}to{\k76}day 
+Dialogue: 1,0:01:45.21,0:01:48.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}The {\k15}on{\k19}ly {\k15}way{\k22}~{\k38}~, {\k11}yeah{\k15}~{\k65}~ 
+Dialogue: 1,0:01:47.70,0:01:50.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}When {\k11}we {\k19}start {\k7}to {\k30}rock {\k22}we {\k22}ne{\k26}ver{\k30}~ 
+Dialogue: 1,0:01:49.58,0:01:52.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Wan{\k7}na {\k22}stop {\k15}a{\k7}gain{\k34}~{\k42}~ 
+Dialogue: 1,0:01:52.53,0:01:55.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hit {\k26}the {\k114}lights 
+Dialogue: 1,0:01:55.36,0:01:57.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hit {\k26}the {\k103}lights 
+Dialogue: 1,0:01:58.15,0:02:01.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hit {\k26}the {\k214}lights 
+Dialogue: 1,0:02:08.07,0:02:10.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}With {\k15}all {\k15}our {\k19}scream{\k65}ing 
+Dialogue: 1,0:02:09.56,0:02:13.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You’ll {\k19}rip {\k15}right {\k11}through {\k15}your {\k237}brain 
+Dialogue: 1,0:02:16.91,0:02:19.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}We {\k7}got {\k11}the {\k15}le{\k11}thal {\k26}po{\k61}wer 
+Dialogue: 1,0:02:18.52,0:02:21.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}It {\k11}is {\k15}caus{\k19}ing {\k19}you {\k19}sweet {\k84}pain 
+Dialogue: 1,0:02:20.55,0:02:23.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Oh, {\k15}sweet {\k15}pain{\k22}~{\k38}~, {\k26}yeah{\k26}~{\k42}~ 
+Dialogue: 1,0:02:22.92,0:02:25.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}When {\k7}we {\k19}start {\k7}to {\k26}rock, {\k22}we {\k22}ne{\k26}ver{\k30}~ 
+Dialogue: 1,0:02:24.80,0:02:27.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Wan{\k7}na {\k22}stop {\k15}a{\k38}gain{\k42}~ 
+Dialogue: 1,0:02:27.75,0:02:30.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hit {\k26}the {\k114}lights 
+Dialogue: 1,0:02:30.54,0:02:33.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hit {\k26}the {\k103}lights 
+Dialogue: 1,0:02:33.37,0:02:36.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hit {\k26}the {\k114}lights 
+Dialogue: 1,0:02:36.13,0:02:38.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hit {\k22}them {\k72}lights 

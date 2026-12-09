@@ -1,0 +1,51 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:01.90,0:01:08.55,Default,,0,0,0,karaoke,{\k33}I’m {\k180}on {\k40}my {\k160}time {\k20}with {\k26}eve{\k26}ry{\k167}one. 
+Comment: 1,0:01:10.53,0:01:18.19,Default,,0,0,0,karaoke,{\k33}I {\k187}have {\k26}ve{\k133}ry {\k60}bad {\k53}pos{\k260}ture. 
+Comment: 1,0:01:20.29,0:01:28.22,Default,,0,0,0,karaoke,{\k26}Sit {\k53}and {\k66}drink {\k26}Pen{\k33}ny{\k20}roy{\k93}al {\k461}Tea. 
+Comment: 1,0:01:28.39,0:01:35.92,Default,,0,0,0,karaoke,{\k26}Dis{\k46}till {\k26}the {\k60}life {\k46}that’s {\k26}in{\k26}side {\k86}of {\k394}me. 
+Comment: 1,0:01:36.95,0:01:44.68,Default,,0,0,0,karaoke,{\k26}Sit {\k53}and {\k80}drink {\k26}Pen{\k26}ny{\k26}roy{\k86}al {\k434}Tea. 
+Comment: 1,0:01:45.38,0:01:52.57,Default,,0,0,0,karaoke,{\k53}I’m {\k26}a{\k53}ne{\k73}mic {\k26}roy{\k80}al{\k394}ty. 
+Comment: 1,0:01:52.74,0:01:59.47,Default,,0,0,0,karaoke,{\k33}Give {\k187}me {\k33}Leo{\k133}nard {\k53}Cohen {\k40}af{\k26}ter{\k153}world, 
+Comment: 1,0:02:01.57,0:02:08.97,Default,,0,0,0,karaoke,{\k26}So {\k173}I {\k40}can {\k147}sigh {\k26}e{\k26}ter{\k33}nal{\k254}ly. 
+Comment: 1,0:02:11.01,0:02:18.80,Default,,0,0,0,karaoke,{\k33}I’m {\k46}so {\k53}ti{\k80}red, {\k33}I {\k73}can’t {\k448}sleep. 
+Comment: 1,0:02:19.57,0:02:27.10,Default,,0,0,0,karaoke,{\k46}I’m {\k26}a{\k53}ne{\k80}mic {\k26}roy{\k73}al{\k434}ty. 
+Comment: 1,0:02:27.87,0:02:35.46,Default,,0,0,0,karaoke,{\k46}I’m {\k26}a {\k53}li{\k73}ar {\k33}and {\k80}a {\k434}thief. 
+Comment: 1,0:02:36.30,0:02:44.16,Default,,0,0,0,karaoke,{\k46}I’m {\k26}a{\k53}ne{\k73}mic {\k26}roy{\k80}al{\k468}ty. 
+Comment: 1,0:02:46.20,0:02:55.53,Default,,0,0,0,karaoke,{\k46}I’m {\k280}on {\k53}warm {\k247}milk {\k40}la{\k26}xa{\k227}tives, 
+Comment: 1,0:02:57.91,0:03:07.04,Default,,0,0,0,karaoke,{\k40}Cher{\k227}ry {\k40}fla{\k167}vored {\k66}an{\k73}ta{\k287}cids. 
+Comment: 1,0:03:09.28,0:03:17.41,Default,,0,0,0,karaoke,{\k33}Sit {\k46}and {\k86}drink {\k26}Pen{\k26}ny{\k26}roy{\k80}al {\k475}Tea. 
+Comment: 1,0:03:17.58,0:03:25.71,Default,,0,0,0,karaoke,{\k26}Dis{\k53}till {\k26}the {\k60}life {\k46}that’s {\k33}in{\k20}side {\k86}of {\k448}me. 
+Comment: 1,0:03:26.41,0:03:34.07,Default,,0,0,0,karaoke,{\k53}I’m {\k26}a{\k40}ne{\k40}mic {\k26}Pen{\k26}ny{\k20}roy{\k86}al {\k434}Tea. 
+Comment: 1,0:03:34.97,0:03:41.63,Default,,0,0,0,karaoke,{\k46}I’m {\k26}a{\k60}ne{\k73}mic {\k26}roy{\k86}al{\k334}ty. 
+Dialogue: 1,0:01:01.00,0:01:08.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’m {\k180}on {\k40}my {\k160}time {\k20}with {\k26}eve{\k26}ry{\k167}one. 
+Dialogue: 1,0:01:09.63,0:01:18.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k187}have {\k26}ve{\k133}ry {\k60}bad {\k53}pos{\k260}ture. 
+Dialogue: 1,0:01:19.39,0:01:28.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Sit {\k53}and {\k66}drink {\k26}Pen{\k33}ny{\k20}roy{\k93}al {\k461}Tea. 
+Dialogue: 1,0:01:27.49,0:01:35.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Dis{\k46}till {\k26}the {\k60}life {\k46}that’s {\k26}in{\k26}side {\k86}of {\k394}me. 
+Dialogue: 1,0:01:36.05,0:01:44.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Sit {\k53}and {\k80}drink {\k26}Pen{\k26}ny{\k26}roy{\k86}al {\k434}Tea. 
+Dialogue: 1,0:01:44.48,0:01:52.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I’m {\k26}a{\k53}ne{\k73}mic {\k26}roy{\k80}al{\k394}ty. 
+Dialogue: 1,0:01:51.84,0:01:59.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Give {\k187}me {\k33}Leo{\k133}nard {\k53}Cohen {\k40}af{\k26}ter{\k153}world, 
+Dialogue: 1,0:02:00.67,0:02:08.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}So {\k173}I {\k40}can {\k147}sigh {\k26}e{\k26}ter{\k33}nal{\k254}ly. 
+Dialogue: 1,0:02:10.11,0:02:18.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’m {\k46}so {\k53}ti{\k80}red, {\k33}I {\k73}can’t {\k448}sleep. 
+Dialogue: 1,0:02:18.67,0:02:27.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’m {\k26}a{\k53}ne{\k80}mic {\k26}roy{\k73}al{\k434}ty. 
+Dialogue: 1,0:02:26.97,0:02:35.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’m {\k26}a {\k53}li{\k73}ar {\k33}and {\k80}a {\k434}thief. 
+Dialogue: 1,0:02:35.40,0:02:44.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’m {\k26}a{\k53}ne{\k73}mic {\k26}roy{\k80}al{\k468}ty. 
+Dialogue: 1,0:02:45.30,0:02:55.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’m {\k280}on {\k53}warm {\k247}milk {\k40}la{\k26}xa{\k227}tives, 
+Dialogue: 1,0:02:57.01,0:03:07.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Cher{\k227}ry {\k40}fla{\k167}vored {\k66}an{\k73}ta{\k287}cids. 
+Dialogue: 1,0:03:08.38,0:03:17.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Sit {\k46}and {\k86}drink {\k26}Pen{\k26}ny{\k26}roy{\k80}al {\k475}Tea. 
+Dialogue: 1,0:03:16.68,0:03:25.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Dis{\k53}till {\k26}the {\k60}life {\k46}that’s {\k33}in{\k20}side {\k86}of {\k448}me. 
+Dialogue: 1,0:03:25.51,0:03:34.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I’m {\k26}a{\k40}ne{\k40}mic {\k26}Pen{\k26}ny{\k20}roy{\k86}al {\k434}Tea. 
+Dialogue: 1,0:03:34.07,0:03:41.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’m {\k26}a{\k60}ne{\k73}mic {\k26}roy{\k86}al{\k334}ty. 

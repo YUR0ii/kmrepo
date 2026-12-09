@@ -1,0 +1,101 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.95,0:00:19.23,Default,,0,0,0,karaoke,{\k41}Let {\k41}me {\k41}know {\k20}that {\k41}I’ve {\k41}done {\k88}wrong 
+Comment: 1,0:00:19.28,0:00:22.41,Default,,0,0,0,karaoke,{\k41}When {\k41}I’ve {\k41}known {\k41}this {\k41}all {\k20}a{\k73}long 
+Comment: 1,0:00:22.41,0:00:25.90,Default,,0,0,0,karaoke,{\k20}I {\k41}go {\k20}a{\k62}round {\k20}a {\k41}time {\k41}or {\k88}two 
+Comment: 1,0:00:25.96,0:00:29.24,Default,,0,0,0,karaoke,{\k41}Just {\k41}to {\k41}waste {\k41}my {\k41}time {\k20}with {\k88}you 
+Comment: 1,0:00:29.29,0:00:32.52,Default,,0,0,0,karaoke,{\k41}Tell {\k41}me {\k41}all {\k20}that {\k20}you’ve {\k20}thrown {\k20}a{\k104}way 
+Comment: 1,0:00:32.63,0:00:35.86,Default,,0,0,0,karaoke,{\k41}Find {\k41}out {\k41}games {\k20}you {\k20}don’t {\k20}wan{\k20}na {\k104}play 
+Comment: 1,0:00:35.97,0:00:37.22,Default,,0,0,0,karaoke,{\k41}You {\k73}are 
+Comment: 1,0:00:37.22,0:00:41.81,Default,,0,0,0,karaoke,{\k41}The {\k41}on{\k41}ly {\k41}one {\k41}that {\k41}needs {\k20}to {\k177}know 
+Comment: 1,0:00:41.81,0:00:46.08,Default,,0,0,0,karaoke,{\k41}I’ll {\k41}keep {\k41}you {\k41}my {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k125}cret 
+Comment: 1,0:00:47.23,0:00:48.90,Default,,0,0,0,karaoke,{\k41}Don’t {\k20}tell {\k20}an{\k41}y{\k31}one 
+Comment: 1,0:00:48.90,0:00:53.17,Default,,0,0,0,karaoke,{\k41}Or {\k41}you’ll {\k41}be {\k20}just {\k20}an{\k20}oth{\k20}er {\k41}re{\k166}gret 
+Comment: 1,0:00:54.95,0:00:57.24,Default,,0,0,0,karaoke,{\k20}My {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k73}cret 
+Comment: 1,0:00:57.25,0:00:59.27,Default,,0,0,0,karaoke,{\k41}Who {\k41}has {\k20}to {\k88}know? 
+Comment: 1,0:00:59.33,0:01:02.61,Default,,0,0,0,karaoke,{\k41}When {\k41}we {\k41}live {\k41}such {\k31}frag{\k31}ile {\k88}lives 
+Comment: 1,0:01:02.67,0:01:05.79,Default,,0,0,0,karaoke,{\k41}It’s {\k20}the {\k41}best {\k62}way {\k41}we {\k20}sur{\k73}vive 
+Comment: 1,0:01:05.80,0:01:09.29,Default,,0,0,0,karaoke,{\k20}I {\k41}go {\k20}a{\k62}round {\k20}a {\k41}time {\k41}or {\k88}two 
+Comment: 1,0:01:09.34,0:01:12.62,Default,,0,0,0,karaoke,{\k41}Just {\k41}to {\k41}waste {\k41}my {\k41}time {\k20}with {\k88}you 
+Comment: 1,0:01:12.68,0:01:15.91,Default,,0,0,0,karaoke,{\k41}Tell {\k41}me {\k41}all {\k20}that {\k20}you’ve {\k20}thrown {\k20}a{\k104}way 
+Comment: 1,0:01:16.02,0:01:19.30,Default,,0,0,0,karaoke,{\k41}Find {\k41}out {\k41}games {\k20}you {\k20}don’t {\k20}wan{\k20}na {\k109}play 
+Comment: 1,0:01:19.36,0:01:20.60,Default,,0,0,0,karaoke,{\k41}You {\k73}are 
+Comment: 1,0:01:20.61,0:01:25.19,Default,,0,0,0,karaoke,{\k41}The {\k41}on{\k41}ly {\k41}one {\k41}that {\k41}needs {\k20}to {\k177}know 
+Comment: 1,0:01:25.20,0:01:29.42,Default,,0,0,0,karaoke,{\k41}I’ll {\k41}keep {\k41}you {\k41}my {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k119}cret 
+Comment: 1,0:01:30.62,0:01:32.28,Default,,0,0,0,karaoke,{\k41}Don’t {\k20}tell {\k20}an{\k41}y{\k31}one 
+Comment: 1,0:01:32.29,0:01:36.51,Default,,0,0,0,karaoke,{\k41}Or {\k41}you’ll {\k41}be {\k20}just {\k20}an{\k20}oth{\k20}er {\k41}re{\k161}gret 
+Comment: 1,0:01:38.34,0:01:40.63,Default,,0,0,0,karaoke,{\k20}My {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k73}cret 
+Comment: 1,0:01:40.63,0:01:42.30,Default,,0,0,0,karaoke,{\k41}Who {\k41}has {\k20}to {\k52}know? 
+Comment: 1,0:01:42.30,0:01:45.53,Default,,0,0,0,karaoke,{\k41}The {\k41}way {\k41}she {\k41}feels {\k41}in{\k104}side 
+Comment: 1,0:01:45.64,0:01:48.92,Default,,0,0,0,karaoke,{\k41}Those {\k41}thoughts {\k41}I {\k41}can’t {\k20}de{\k20}~{\k109}ny 
+Comment: 1,0:01:48.97,0:01:52.26,Default,,0,0,0,karaoke,{\k41}These {\k41}sleep{\k41}ing {\k41}thoughts {\k41}won’t {\k62}lie{\k46}~ 
+Comment: 1,0:01:52.31,0:01:54.81,Default,,0,0,0,karaoke,{\k41}And {\k46}all {\k36}I’ve {\k41}tried {\k20}to{\k20}~ {\k31}hide 
+Comment: 1,0:01:54.82,0:01:58.46,Default,,0,0,0,karaoke,{\k41}It’s {\k20}eat{\k41}ing {\k41}me {\k20}a{\k20}~{\k166}part 
+Comment: 1,0:01:58.57,0:02:04.77,Default,,0,0,0,karaoke,{\k62}Trace {\k62}this {\k62}life {\k20}ou{\k187}~{\k213}~t 
+Comment: 1,0:02:15.26,0:02:19.42,Default,,0,0,0,karaoke,{\k41}I’ll {\k41}keep {\k41}you {\k41}my {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k114}cret 
+Comment: 1,0:02:20.68,0:02:22.34,Default,,0,0,0,karaoke,{\k41}Don’t {\k20}tell {\k20}an{\k41}y{\k31}one 
+Comment: 1,0:02:22.35,0:02:26.46,Default,,0,0,0,karaoke,{\k41}Or {\k41}you’ll {\k41}be {\k20}just {\k20}an{\k20}oth{\k20}er {\k41}re{\k151}gret 
+Comment: 1,0:02:28.61,0:02:33.45,Default,,0,0,0,karaoke,{\k41}I’ll {\k41}keep {\k41}you {\k41}my {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k20}cre{\k41}~{\k119}~t 
+Comment: 1,0:02:34.03,0:02:35.69,Default,,0,0,0,karaoke,{\k41}Don’t {\k20}tell {\k20}an{\k41}y{\k31}one 
+Comment: 1,0:02:35.70,0:02:40.65,Default,,0,0,0,karaoke,{\k41}Or {\k41}you’ll {\k41}be {\k20}just {\k20}an{\k20}oth{\k20}er {\k41}re{\k20}gret{\k41}~{\k172}~ 
+Comment: 1,0:02:41.75,0:02:43.62,Default,,0,0,0,karaoke,{\k20}My {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k31}cret 
+Comment: 1,0:02:43.62,0:02:45.29,Default,,0,0,0,karaoke,{\k20}Dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k31}cret 
+Comment: 1,0:02:45.29,0:02:47.37,Default,,0,0,0,karaoke,{\k20}Dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k73}cret 
+Comment: 1,0:02:47.38,0:02:49.62,Default,,0,0,0,karaoke,{\k41}Who {\k41}has {\k20}to {\k109}know? 
+Comment: 1,0:02:50.72,0:02:53.06,Default,,0,0,0,karaoke,{\k41}Who {\k41}has {\k20}to {\k41}kno{\k20}~{\k57}~w? 
+Dialogue: 1,0:00:15.05,0:00:19.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Let {\k41}me {\k41}know {\k20}that {\k41}I’ve {\k41}done {\k88}wrong 
+Dialogue: 1,0:00:18.38,0:00:22.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}When {\k41}I’ve {\k41}known {\k41}this {\k41}all {\k20}a{\k73}long 
+Dialogue: 1,0:00:21.51,0:00:25.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}go {\k20}a{\k62}round {\k20}a {\k41}time {\k41}or {\k88}two 
+Dialogue: 1,0:00:25.06,0:00:29.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Just {\k41}to {\k41}waste {\k41}my {\k41}time {\k20}with {\k88}you 
+Dialogue: 1,0:00:28.39,0:00:32.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Tell {\k41}me {\k41}all {\k20}that {\k20}you’ve {\k20}thrown {\k20}a{\k104}way 
+Dialogue: 1,0:00:31.73,0:00:35.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Find {\k41}out {\k41}games {\k20}you {\k20}don’t {\k20}wan{\k20}na {\k104}play 
+Dialogue: 1,0:00:35.07,0:00:37.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You {\k73}are 
+Dialogue: 1,0:00:36.32,0:00:41.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}The {\k41}on{\k41}ly {\k41}one {\k41}that {\k41}needs {\k20}to {\k177}know 
+Dialogue: 1,0:00:40.91,0:00:46.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’ll {\k41}keep {\k41}you {\k41}my {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k125}cret 
+Dialogue: 1,0:00:46.33,0:00:48.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Don’t {\k20}tell {\k20}an{\k41}y{\k31}one 
+Dialogue: 1,0:00:48.00,0:00:53.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Or {\k41}you’ll {\k41}be {\k20}just {\k20}an{\k20}oth{\k20}er {\k41}re{\k166}gret 
+Dialogue: 1,0:00:54.05,0:00:57.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}My {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k73}cret 
+Dialogue: 1,0:00:56.35,0:00:59.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Who {\k41}has {\k20}to {\k88}know? 
+Dialogue: 1,0:00:58.43,0:01:02.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}When {\k41}we {\k41}live {\k41}such {\k31}frag{\k31}ile {\k88}lives 
+Dialogue: 1,0:01:01.77,0:01:05.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It’s {\k20}the {\k41}best {\k62}way {\k41}we {\k20}sur{\k73}vive 
+Dialogue: 1,0:01:04.90,0:01:09.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}go {\k20}a{\k62}round {\k20}a {\k41}time {\k41}or {\k88}two 
+Dialogue: 1,0:01:08.44,0:01:12.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Just {\k41}to {\k41}waste {\k41}my {\k41}time {\k20}with {\k88}you 
+Dialogue: 1,0:01:11.78,0:01:15.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Tell {\k41}me {\k41}all {\k20}that {\k20}you’ve {\k20}thrown {\k20}a{\k104}way 
+Dialogue: 1,0:01:15.12,0:01:19.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Find {\k41}out {\k41}games {\k20}you {\k20}don’t {\k20}wan{\k20}na {\k109}play 
+Dialogue: 1,0:01:18.46,0:01:20.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You {\k73}are 
+Dialogue: 1,0:01:19.71,0:01:25.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}The {\k41}on{\k41}ly {\k41}one {\k41}that {\k41}needs {\k20}to {\k177}know 
+Dialogue: 1,0:01:24.30,0:01:29.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’ll {\k41}keep {\k41}you {\k41}my {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k119}cret 
+Dialogue: 1,0:01:29.72,0:01:32.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Don’t {\k20}tell {\k20}an{\k41}y{\k31}one 
+Dialogue: 1,0:01:31.39,0:01:36.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Or {\k41}you’ll {\k41}be {\k20}just {\k20}an{\k20}oth{\k20}er {\k41}re{\k161}gret 
+Dialogue: 1,0:01:37.44,0:01:40.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}My {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k73}cret 
+Dialogue: 1,0:01:39.73,0:01:42.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Who {\k41}has {\k20}to {\k52}know? 
+Dialogue: 1,0:01:41.40,0:01:45.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}The {\k41}way {\k41}she {\k41}feels {\k41}in{\k104}side 
+Dialogue: 1,0:01:44.74,0:01:48.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Those {\k41}thoughts {\k41}I {\k41}can’t {\k20}de{\k20}~{\k109}ny 
+Dialogue: 1,0:01:48.07,0:01:52.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}These {\k41}sleep{\k41}ing {\k41}thoughts {\k41}won’t {\k62}lie{\k46}~ 
+Dialogue: 1,0:01:51.41,0:01:54.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k46}all {\k36}I’ve {\k41}tried {\k20}to{\k20}~ {\k31}hide 
+Dialogue: 1,0:01:53.92,0:01:58.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It’s {\k20}eat{\k41}ing {\k41}me {\k20}a{\k20}~{\k166}part 
+Dialogue: 1,0:01:57.67,0:02:04.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}Trace {\k62}this {\k62}life {\k20}ou{\k187}~{\k213}~t 
+Dialogue: 1,0:02:14.36,0:02:19.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’ll {\k41}keep {\k41}you {\k41}my {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k114}cret 
+Dialogue: 1,0:02:19.78,0:02:22.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Don’t {\k20}tell {\k20}an{\k41}y{\k31}one 
+Dialogue: 1,0:02:21.45,0:02:26.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Or {\k41}you’ll {\k41}be {\k20}just {\k20}an{\k20}oth{\k20}er {\k41}re{\k151}gret 
+Dialogue: 1,0:02:27.71,0:02:33.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’ll {\k41}keep {\k41}you {\k41}my {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k20}cre{\k41}~{\k119}~t 
+Dialogue: 1,0:02:33.13,0:02:35.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Don’t {\k20}tell {\k20}an{\k41}y{\k31}one 
+Dialogue: 1,0:02:34.80,0:02:40.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Or {\k41}you’ll {\k41}be {\k20}just {\k20}an{\k20}oth{\k20}er {\k41}re{\k20}gret{\k41}~{\k172}~ 
+Dialogue: 1,0:02:40.85,0:02:43.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}My {\k20}dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k31}cret 
+Dialogue: 1,0:02:42.72,0:02:45.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k31}cret 
+Dialogue: 1,0:02:44.39,0:02:47.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Dirt{\k20}y {\k20}lit{\k20}tle {\k41}se{\k73}cret 
+Dialogue: 1,0:02:46.48,0:02:49.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Who {\k41}has {\k20}to {\k109}know? 
+Dialogue: 1,0:02:49.82,0:02:53.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Who {\k41}has {\k20}to {\k41}kno{\k20}~{\k57}~w? 

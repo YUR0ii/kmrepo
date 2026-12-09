@@ -1,0 +1,103 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:02:31.15,0:02:33.74,Default,,0,0,0,karaoke,{\k24}Tick{\k21}ing {\k27}a{\k86}way {\k24}the {\k33}mom{\k30}ents 
+Comment: 1,0:02:33.70,0:02:36.66,Default,,0,0,0,karaoke,{\k21}That {\k24}make {\k21}up {\k24}a {\k46}dull {\k18}day{\k12}~{\k116}~ 
+Comment: 1,0:02:38.56,0:02:40.91,Default,,0,0,0,karaoke,{\k21}Frit{\k24}ter {\k21}and {\k70}waste {\k21}the {\k64}hours 
+Comment: 1,0:02:40.87,0:02:44.14,Default,,0,0,0,karaoke,{\k9}In {\k15}an {\k43}off-{\k40}hand {\k40}way{\k12}~{\k156}~ 
+Comment: 1,0:02:45.89,0:02:49.15,Default,,0,0,0,karaoke,{\k21}Kick{\k24}ing {\k24}a{\k67}round {\k21}on {\k24}a {\k24}piece {\k46}of {\k61}ground 
+Comment: 1,0:02:49.12,0:02:51.65,Default,,0,0,0,karaoke,{\k15}In {\k21}your {\k49}home {\k18}town{\k15}~{\k123}~ 
+Comment: 1,0:02:53.21,0:02:55.46,Default,,0,0,0,karaoke,{\k21}Wait{\k21}ing {\k21}for {\k43}some{\k24}one {\k24}or {\k43}some{\k15}thing 
+Comment: 1,0:02:55.42,0:02:58.39,Default,,0,0,0,karaoke,{\k21}To {\k49}show {\k21}you {\k24}the {\k33}way{\k12}~{\k123}~ 
+Comment: 1,0:03:00.44,0:03:04.17,Default,,0,0,0,karaoke,{\k52}Tired {\k46}of {\k43}ly{\k30}ing {\k58}in {\k24}the {\k58}sun{\k49}shine 
+Comment: 1,0:03:04.16,0:03:07.40,Default,,0,0,0,karaoke,{\k52}Stay{\k24}ing {\k67}home {\k24}to {\k46}watch {\k24}the {\k73}rain 
+Comment: 1,0:03:07.80,0:03:11.59,Default,,0,0,0,karaoke,{\k21}And {\k49}you {\k43}are {\k52}young {\k18}and {\k67}life {\k30}is {\k86}long 
+Comment: 1,0:03:11.61,0:03:15.16,Default,,0,0,0,karaoke,{\k15}And {\k61}there {\k30}is {\k43}time {\k27}to {\k52}kill {\k21}to{\k92}day 
+Comment: 1,0:03:16.01,0:03:19.00,Default,,0,0,0,karaoke,{\k46}And {\k46}then {\k46}one {\k40}day {\k36}you {\k73}find 
+Comment: 1,0:03:19.83,0:03:23.19,Default,,0,0,0,karaoke,{\k49}Ten {\k46}years {\k24}have {\k64}got {\k27}be{\k67}hind {\k46}you 
+Comment: 1,0:03:23.18,0:03:26.61,Default,,0,0,0,karaoke,{\k43}No {\k49}one {\k43}told {\k33}you {\k61}when {\k30}to {\k70}run 
+Comment: 1,0:03:27.46,0:03:32.67,Default,,0,0,0,karaoke,{\k49}You {\k43}missed {\k27}the {\k49}start{\k36}ing {\k304}gun 
+Comment: 1,0:04:56.98,0:04:58.92,Default,,0,0,0,karaoke,{\k18}And {\k21}you {\k43}run, {\k24}and {\k27}you {\k49}run 
+Comment: 1,0:04:58.89,0:05:00.65,Default,,0,0,0,karaoke,{\k12}To {\k27}catch {\k33}up {\k21}with {\k24}the {\k46}sun 
+Comment: 1,0:05:00.61,0:05:03.05,Default,,0,0,0,karaoke,{\k12}But {\k33}it’s {\k40}sink{\k18}ing{\k9}~{\k120}~ 
+Comment: 1,0:05:04.83,0:05:06.16,Default,,0,0,0,karaoke,{\k24}Rac{\k21}ing {\k21}a{\k55}round 
+Comment: 1,0:05:06.39,0:05:10.25,Default,,0,0,0,karaoke,{\k18}To {\k24}come {\k24}up {\k18}be{\k46}hind {\k18}you {\k27}a{\k40}gain{\k18}~{\k138}~ 
+Comment: 1,0:05:11.72,0:05:13.33,Default,,0,0,0,karaoke,{\k21}The {\k24}sun {\k21}is {\k21}the {\k61}same 
+Comment: 1,0:05:13.32,0:05:14.90,Default,,0,0,0,karaoke,{\k18}In {\k18}a {\k24}re{\k18}la{\k27}tive {\k40}way 
+Comment: 1,0:05:14.86,0:05:17.27,Default,,0,0,0,karaoke,{\k15}But {\k30}you’re {\k36}ol{\k21}der{\k9}~{\k116}~ 
+Comment: 1,0:05:18.98,0:05:20.47,Default,,0,0,0,karaoke,{\k27}Short{\k18}er {\k24}of {\k67}breath 
+Comment: 1,0:05:20.49,0:05:24.10,Default,,0,0,0,karaoke,{\k24}And {\k27}one {\k67}day {\k24}clos{\k24}er {\k21}to {\k160}death 
+Comment: 1,0:05:26.15,0:05:29.88,Default,,0,0,0,karaoke,{\k40}Ever{\k49}y {\k43}year {\k49}is {\k46}gett{\k46}ing {\k49}short{\k40}er 
+Comment: 1,0:05:29.87,0:05:33.08,Default,,0,0,0,karaoke,{\k36}Nev{\k27}er {\k64}seem {\k24}to {\k49}find {\k21}the {\k86}time 
+Comment: 1,0:05:33.60,0:05:36.93,Default,,0,0,0,karaoke,{\k40}Plans {\k49}that {\k46}eith{\k27}er {\k61}come {\k30}to {\k67}naught 
+Comment: 1,0:05:37.04,0:05:40.56,Default,,0,0,0,karaoke,{\k18}Or {\k43}half {\k24}a {\k61}page {\k43}of {\k27}scribb{\k33}led {\k89}lines 
+Comment: 1,0:05:40.98,0:05:45.73,Default,,0,0,0,karaoke,{\k46}Hang{\k46}ing {\k46}on {\k49}in {\k43}qui{\k49}et {\k46}des{\k21}pe{\k70}ra{\k46}tion 
+Comment: 1,0:05:45.69,0:05:48.32,Default,,0,0,0,karaoke,{\k46}Is {\k46}the {\k27}Eng{\k55}lish {\k76}way 
+Comment: 1,0:05:48.34,0:05:50.10,Default,,0,0,0,karaoke,{\k12}The {\k49}time {\k33}is {\k70}gone 
+Comment: 1,0:05:50.22,0:05:52.25,Default,,0,0,0,karaoke,{\k18}The {\k46}song {\k30}is {\k46}ov{\k52}er 
+Comment: 1,0:05:52.28,0:05:58.32,Default,,0,0,0,karaoke,{\k52}Thought {\k46}I’d {\k46}some{\k49}thing {\k49}more {\k30}to {\k21}say{\k21}~{\k276}~ 
+Comment: 1,0:06:13.17,0:06:17.89,Default,,0,0,0,karaoke,{\k36}Home,{\k163}~ {\k49}Home {\k27}a{\k27}gain{\k156}~ 
+Comment: 1,0:06:20.62,0:06:26.14,Default,,0,0,0,karaoke,{\k21}I {\k76}like {\k30}to {\k43}be {\k95}here {\k18}when {\k58}I {\k24}can{\k12}~{\k15}~{\k144}~ 
+Comment: 1,0:06:28.71,0:06:33.40,Default,,0,0,0,karaoke,{\k67}When {\k27}I {\k43}come {\k80}home {\k49}cold {\k24}and {\k33}tir{\k132}ed 
+Comment: 1,0:06:35.58,0:06:38.29,Default,,0,0,0,karaoke,{\k24}It’s {\k49}good {\k21}to {\k73}warm {\k24}my {\k67}bones 
+Comment: 1,0:06:38.25,0:06:41.06,Default,,0,0,0,karaoke,{\k21}Be{\k70}side {\k27}the {\k30}fi{\k120}re 
+Comment: 1,0:06:43.58,0:06:47.00,Default,,0,0,0,karaoke,{\k49}Far {\k33}a{\k80}way, {\k21}a{\k46}cross {\k24}the {\k76}field 
+Comment: 1,0:06:47.52,0:06:50.78,Default,,0,0,0,karaoke,{\k12}The {\k52}toll{\k30}ing {\k70}of {\k30}the {\k27}ir{\k30}on {\k61}bell 
+Comment: 1,0:06:51.73,0:06:55.00,Default,,0,0,0,karaoke,{\k46}Calls {\k30}the {\k73}faith{\k30}ful {\k24}to {\k40}their {\k70}knees 
+Comment: 1,0:06:55.52,0:07:01.46,Default,,0,0,0,karaoke,{\k24}To {\k49}hear {\k24}the {\k86}soft{\k46}ly {\k55}spok{\k49}en {\k52}mag{\k61}ic {\k135}spell... 
+Dialogue: 1,0:02:30.25,0:02:33.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Tick{\k21}ing {\k27}a{\k86}way {\k24}the {\k33}mom{\k30}ents 
+Dialogue: 1,0:02:32.80,0:02:36.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}That {\k24}make {\k21}up {\k24}a {\k46}dull {\k18}day{\k12}~{\k116}~ 
+Dialogue: 1,0:02:37.66,0:02:40.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Frit{\k24}ter {\k21}and {\k70}waste {\k21}the {\k64}hours 
+Dialogue: 1,0:02:39.97,0:02:44.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}In {\k15}an {\k43}off-{\k40}hand {\k40}way{\k12}~{\k156}~ 
+Dialogue: 1,0:02:44.99,0:02:49.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Kick{\k24}ing {\k24}a{\k67}round {\k21}on {\k24}a {\k24}piece {\k46}of {\k61}ground 
+Dialogue: 1,0:02:48.22,0:02:51.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In {\k21}your {\k49}home {\k18}town{\k15}~{\k123}~ 
+Dialogue: 1,0:02:52.31,0:02:55.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Wait{\k21}ing {\k21}for {\k43}some{\k24}one {\k24}or {\k43}some{\k15}thing 
+Dialogue: 1,0:02:54.52,0:02:58.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}To {\k49}show {\k21}you {\k24}the {\k33}way{\k12}~{\k123}~ 
+Dialogue: 1,0:02:59.54,0:03:04.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Tired {\k46}of {\k43}ly{\k30}ing {\k58}in {\k24}the {\k58}sun{\k49}shine 
+Dialogue: 1,0:03:03.26,0:03:07.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Stay{\k24}ing {\k67}home {\k24}to {\k46}watch {\k24}the {\k73}rain 
+Dialogue: 1,0:03:06.90,0:03:11.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k49}you {\k43}are {\k52}young {\k18}and {\k67}life {\k30}is {\k86}long 
+Dialogue: 1,0:03:10.71,0:03:15.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k61}there {\k30}is {\k43}time {\k27}to {\k52}kill {\k21}to{\k92}day 
+Dialogue: 1,0:03:15.11,0:03:19.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}And {\k46}then {\k46}one {\k40}day {\k36}you {\k73}find 
+Dialogue: 1,0:03:18.93,0:03:23.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Ten {\k46}years {\k24}have {\k64}got {\k27}be{\k67}hind {\k46}you 
+Dialogue: 1,0:03:22.28,0:03:26.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k49}one {\k43}told {\k33}you {\k61}when {\k30}to {\k70}run 
+Dialogue: 1,0:03:26.56,0:03:32.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}You {\k43}missed {\k27}the {\k49}start{\k36}ing {\k304}gun 
+Dialogue: 1,0:04:56.08,0:04:58.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k21}you {\k43}run, {\k24}and {\k27}you {\k49}run 
+Dialogue: 1,0:04:57.99,0:05:00.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}To {\k27}catch {\k33}up {\k21}with {\k24}the {\k46}sun 
+Dialogue: 1,0:04:59.71,0:05:03.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k33}it’s {\k40}sink{\k18}ing{\k9}~{\k120}~ 
+Dialogue: 1,0:05:03.93,0:05:06.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Rac{\k21}ing {\k21}a{\k55}round 
+Dialogue: 1,0:05:05.49,0:05:10.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k24}come {\k24}up {\k18}be{\k46}hind {\k18}you {\k27}a{\k40}gain{\k18}~{\k138}~ 
+Dialogue: 1,0:05:10.82,0:05:13.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k24}sun {\k21}is {\k21}the {\k61}same 
+Dialogue: 1,0:05:12.42,0:05:14.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k18}a {\k24}re{\k18}la{\k27}tive {\k40}way 
+Dialogue: 1,0:05:13.96,0:05:17.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k30}you’re {\k36}ol{\k21}der{\k9}~{\k116}~ 
+Dialogue: 1,0:05:18.08,0:05:20.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Short{\k18}er {\k24}of {\k67}breath 
+Dialogue: 1,0:05:19.59,0:05:24.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k27}one {\k67}day {\k24}clos{\k24}er {\k21}to {\k160}death 
+Dialogue: 1,0:05:25.25,0:05:29.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Ever{\k49}y {\k43}year {\k49}is {\k46}gett{\k46}ing {\k49}short{\k40}er 
+Dialogue: 1,0:05:28.97,0:05:33.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Nev{\k27}er {\k64}seem {\k24}to {\k49}find {\k21}the {\k86}time 
+Dialogue: 1,0:05:32.70,0:05:36.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Plans {\k49}that {\k46}eith{\k27}er {\k61}come {\k30}to {\k67}naught 
+Dialogue: 1,0:05:36.14,0:05:40.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Or {\k43}half {\k24}a {\k61}page {\k43}of {\k27}scribb{\k33}led {\k89}lines 
+Dialogue: 1,0:05:40.08,0:05:45.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Hang{\k46}ing {\k46}on {\k49}in {\k43}qui{\k49}et {\k46}des{\k21}pe{\k70}ra{\k46}tion 
+Dialogue: 1,0:05:44.79,0:05:48.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Is {\k46}the {\k27}Eng{\k55}lish {\k76}way 
+Dialogue: 1,0:05:47.44,0:05:50.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}The {\k49}time {\k33}is {\k70}gone 
+Dialogue: 1,0:05:49.32,0:05:52.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k46}song {\k30}is {\k46}ov{\k52}er 
+Dialogue: 1,0:05:51.38,0:05:58.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Thought {\k46}I’d {\k46}some{\k49}thing {\k49}more {\k30}to {\k21}say{\k21}~{\k276}~ 
+Dialogue: 1,0:06:12.27,0:06:17.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Home,{\k163}~ {\k49}Home {\k27}a{\k27}gain{\k156}~ 
+Dialogue: 1,0:06:19.72,0:06:26.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k76}like {\k30}to {\k43}be {\k95}here {\k18}when {\k58}I {\k24}can{\k12}~{\k15}~{\k144}~ 
+Dialogue: 1,0:06:27.81,0:06:33.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}When {\k27}I {\k43}come {\k80}home {\k49}cold {\k24}and {\k33}tir{\k132}ed 
+Dialogue: 1,0:06:34.68,0:06:38.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}It’s {\k49}good {\k21}to {\k73}warm {\k24}my {\k67}bones 
+Dialogue: 1,0:06:37.35,0:06:41.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Be{\k70}side {\k27}the {\k30}fi{\k120}re 
+Dialogue: 1,0:06:42.68,0:06:47.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Far {\k33}a{\k80}way, {\k21}a{\k46}cross {\k24}the {\k76}field 
+Dialogue: 1,0:06:46.62,0:06:50.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}The {\k52}toll{\k30}ing {\k70}of {\k30}the {\k27}ir{\k30}on {\k61}bell 
+Dialogue: 1,0:06:50.83,0:06:55.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Calls {\k30}the {\k73}faith{\k30}ful {\k24}to {\k40}their {\k70}knees 
+Dialogue: 1,0:06:54.62,0:07:01.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k49}hear {\k24}the {\k86}soft{\k46}ly {\k55}spok{\k49}en {\k52}mag{\k61}ic {\k135}spell... 

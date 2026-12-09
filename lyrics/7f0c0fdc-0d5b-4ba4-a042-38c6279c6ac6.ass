@@ -1,0 +1,47 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:29.98,0:00:33.14,Default,,0,0,0,karaoke,{\k21}Lu{\k21}ci{\k21}fer {\k21}Sam{\k84}~, {\k21}si{\k47}am {\k68}cat 
+Comment: 1,0:00:34.21,0:00:36.16,Default,,0,0,0,karaoke,{\k21}Al{\k26}ways {\k21}sit{\k21}ting {\k21}by {\k21}your {\k52}side 
+Comment: 1,0:00:36.16,0:00:39.86,Default,,0,0,0,karaoke,{\k42}Al{\k42}ways{\k63}~ {\k47}by {\k26}your {\k137}side 
+Comment: 1,0:00:41.08,0:00:47.27,Default,,0,0,0,karaoke,{\k42}That {\k42}cat, {\k21}some{\k21}thing {\k26}I {\k42}can’t {\k52}ex{\k74}plain{\k26}~{\k259}~ 
+Comment: 1,0:01:14.41,0:01:17.53,Default,,0,0,0,karaoke,{\k21}Jen{\k21}ni{\k21}fer {\k42}Gen{\k63}tle, {\k42}you’re {\k21}a {\k68}witch 
+Comment: 1,0:01:18.65,0:01:22.08,Default,,0,0,0,karaoke,{\k42}You’re {\k21}the {\k42}left {\k63}side, {\k42}he’s {\k21}the {\k42}right {\k58}side 
+Comment: 1,0:01:22.08,0:01:24.35,Default,,0,0,0,karaoke,{\k21}Oh{\k37}~ {\k42}no{\k116}~ 
+Comment: 1,0:01:25.42,0:01:32.13,Default,,0,0,0,karaoke,{\k42}That {\k42}cat, {\k21}some{\k21}thing {\k26}I {\k42}can’t {\k52}ex{\k74}plain{\k26}~{\k312}~ 
+Comment: 1,0:01:58.48,0:02:02.23,Default,,0,0,0,karaoke,{\k63}Lu{\k42}ci{\k63}fer {\k42}go {\k26}to {\k126}see 
+Comment: 1,0:02:02.71,0:02:06.09,Default,,0,0,0,karaoke,{\k42}Be {\k21}a {\k42}hip {\k68}cat, {\k42}be {\k21}a {\k42}ship’s {\k47}cat 
+Comment: 1,0:02:06.10,0:02:09.43,Default,,0,0,0,karaoke,{\k42}Some{\k42}where{\k84}~, {\k21}a{\k21}ny{\k42}where{\k68}~ 
+Comment: 1,0:02:09.54,0:02:16.04,Default,,0,0,0,karaoke,{\k42}That {\k42}cat, {\k21}some{\k21}thing {\k21}I {\k42}can’t {\k52}ex{\k68}plain{\k26}~{\k301}~ 
+Comment: 1,0:02:41.91,0:02:45.66,Default,,0,0,0,karaoke,{\k63}Night {\k42}prow{\k63}ling {\k31}sift{\k47}ing {\k116}sand 
+Comment: 1,0:02:46.15,0:02:47.89,Default,,0,0,0,karaoke,{\k21}Hi{\k21}ding {\k21}a{\k21}round {\k21}on {\k21}the {\k37}ground 
+Comment: 1,0:02:47.89,0:02:51.59,Default,,0,0,0,karaoke,{\k42}He’ll {\k21}be {\k84}found {\k21}when {\k42}you’re {\k21}a{\k126}round 
+Comment: 1,0:02:52.97,0:02:59.58,Default,,0,0,0,karaoke,{\k42}That {\k42}cat, {\k21}some{\k21}thing {\k26}I {\k42}can’t {\k52}ex{\k68}plain{\k26}~{\k63}~{\k31}~{\k211}~. 
+Dialogue: 1,0:00:29.08,0:00:33.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Lu{\k21}ci{\k21}fer {\k21}Sam{\k84}~, {\k21}si{\k47}am {\k68}cat 
+Dialogue: 1,0:00:33.31,0:00:36.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Al{\k26}ways {\k21}sit{\k21}ting {\k21}by {\k21}your {\k52}side 
+Dialogue: 1,0:00:35.26,0:00:39.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Al{\k42}ways{\k63}~ {\k47}by {\k26}your {\k137}side 
+Dialogue: 1,0:00:40.18,0:00:47.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}That {\k42}cat, {\k21}some{\k21}thing {\k26}I {\k42}can’t {\k52}ex{\k74}plain{\k26}~{\k259}~ 
+Dialogue: 1,0:01:13.51,0:01:17.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Jen{\k21}ni{\k21}fer {\k42}Gen{\k63}tle, {\k42}you’re {\k21}a {\k68}witch 
+Dialogue: 1,0:01:17.75,0:01:22.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You’re {\k21}the {\k42}left {\k63}side, {\k42}he’s {\k21}the {\k42}right {\k58}side 
+Dialogue: 1,0:01:21.18,0:01:24.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh{\k37}~ {\k42}no{\k116}~ 
+Dialogue: 1,0:01:24.52,0:01:32.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}That {\k42}cat, {\k21}some{\k21}thing {\k26}I {\k42}can’t {\k52}ex{\k74}plain{\k26}~{\k312}~ 
+Dialogue: 1,0:01:57.58,0:02:02.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Lu{\k42}ci{\k63}fer {\k42}go {\k26}to {\k126}see 
+Dialogue: 1,0:02:01.81,0:02:06.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Be {\k21}a {\k42}hip {\k68}cat, {\k42}be {\k21}a {\k42}ship’s {\k47}cat 
+Dialogue: 1,0:02:05.20,0:02:09.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Some{\k42}where{\k84}~, {\k21}a{\k21}ny{\k42}where{\k68}~ 
+Dialogue: 1,0:02:08.64,0:02:16.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}That {\k42}cat, {\k21}some{\k21}thing {\k21}I {\k42}can’t {\k52}ex{\k68}plain{\k26}~{\k301}~ 
+Dialogue: 1,0:02:41.01,0:02:45.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Night {\k42}prow{\k63}ling {\k31}sift{\k47}ing {\k116}sand 
+Dialogue: 1,0:02:45.25,0:02:47.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Hi{\k21}ding {\k21}a{\k21}round {\k21}on {\k21}the {\k37}ground 
+Dialogue: 1,0:02:46.99,0:02:51.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}He’ll {\k21}be {\k84}found {\k21}when {\k42}you’re {\k21}a{\k126}round 
+Dialogue: 1,0:02:52.07,0:02:59.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}That {\k42}cat, {\k21}some{\k21}thing {\k26}I {\k42}can’t {\k52}ex{\k68}plain{\k26}~{\k63}~{\k31}~{\k211}~. 

@@ -1,0 +1,57 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:25.09,0:00:29.61,Default,,0,0,0,karaoke,{\k312}Ah{\k130}~ 
+Comment: 1,0:00:30.45,0:00:35.30,Default,,0,0,0,karaoke,{\k74}Be{\k111}cause {\k37}the {\k79}world {\k32}is{\k37}~ {\k102}round 
+Comment: 1,0:00:35.34,0:00:41.93,Default,,0,0,0,karaoke,{\k37}It {\k79}turns {\k37}me{\k37}~ {\k111}on{\k41}~{\k37}~{\k37}~{\k32}~{\k37}~{\k158}~ 
+Comment: 1,0:00:42.85,0:00:48.22,Default,,0,0,0,karaoke,{\k41}Be{\k261}cause {\k32}the {\k191}world 
+Comment: 1,0:00:48.49,0:00:54.10,Default,,0,0,0,karaoke,{\k74}Is {\k307}round{\k167}~ 
+Comment: 1,0:00:55.25,0:00:59.60,Default,,0,0,0,karaoke,{\k303}Ah{\k121}~ 
+Comment: 1,0:01:00.52,0:01:05.24,Default,,0,0,0,karaoke,{\k65}Be{\k116}cause {\k37}the {\k74}wind {\k37}is{\k37}~ {\k93}high 
+Comment: 1,0:01:05.33,0:01:11.77,Default,,0,0,0,karaoke,{\k32}It {\k79}blows {\k32}my{\k37}~ {\k121}mind{\k37}~{\k37}~{\k32}~{\k37}~{\k37}~{\k149}~ 
+Comment: 1,0:01:12.79,0:01:18.02,Default,,0,0,0,karaoke,{\k37}Be{\k256}cause {\k37}the {\k181}wind 
+Comment: 1,0:01:18.38,0:01:23.80,Default,,0,0,0,karaoke,{\k69}Is {\k298}high{\k163}~ 
+Comment: 1,0:01:25.00,0:01:28.84,Default,,0,0,0,karaoke,{\k312}Ah{\k60}~ 
+Comment: 1,0:01:28.83,0:01:32.66,Default,,0,0,0,karaoke,{\k37}Love {\k37}is {\k27}old{\k41}~ {\k41}love {\k37}is {\k149}new 
+Comment: 1,0:01:34.84,0:01:39.79,Default,,0,0,0,karaoke,{\k41}Love {\k32}is {\k32}all{\k41}~ {\k41}love {\k32}is {\k261}you 
+Comment: 1,0:01:42.35,0:01:47.07,Default,,0,0,0,karaoke,{\k74}Be{\k107}cause {\k37}the {\k74}sky {\k32}is{\k32}~ {\k102}blue 
+Comment: 1,0:01:47.15,0:01:53.13,Default,,0,0,0,karaoke,{\k32}It {\k74}makes {\k32}me{\k37}~ {\k116}cry{\k41}~{\k37}~{\k32}~{\k37}~{\k37}~{\k107}~ 
+Comment: 1,0:01:54.52,0:01:59.80,Default,,0,0,0,karaoke,{\k37}Be{\k261}cause {\k32}the {\k186}sky 
+Comment: 1,0:02:00.07,0:02:05.49,Default,,0,0,0,karaoke,{\k69}Is {\k261}blue{\k13}~{\k18}~{\k167}~ 
+Comment: 1,0:02:06.69,0:02:15.79,Default,,0,0,0,karaoke,{\k111}Ah{\k37}~{\k32}~{\k32}~{\k74}~{\k116}~{\k37}~{\k69}~{\k37}~{\k32}~{\k317}~ 
+Comment: 1,0:02:18.40,0:02:27.17,Default,,0,0,0,karaoke,{\k111}Ah{\k37}~{\k32}~{\k37}~{\k32}~{\k37}~{\k79}~{\k65}~{\k79}~{\k69}~{\k284}~ 
+Comment: 1,0:02:29.96,0:02:34.63,Default,,0,0,0,karaoke,{\k51}Ah{\k9}~{\k41}~{\k9}~{\k41}~{\k9}~{\k37}~{\k9}~{\k46}~{\k18}~{\k23}~{\k158}~ 
+Comment: 1,0:02:35.88,0:02:41.11,Default,,0,0,0,karaoke,{\k107}Ah{\k37}~{\k32}~{\k37}~{\k74}~{\k223}~ 
+Dialogue: 1,0:00:24.19,0:00:29.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k312}Ah{\k130}~ 
+Dialogue: 1,0:00:29.55,0:00:35.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Be{\k111}cause {\k37}the {\k79}world {\k32}is{\k37}~ {\k102}round 
+Dialogue: 1,0:00:34.44,0:00:41.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}It {\k79}turns {\k37}me{\k37}~ {\k111}on{\k41}~{\k37}~{\k37}~{\k32}~{\k37}~{\k158}~ 
+Dialogue: 1,0:00:41.95,0:00:48.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Be{\k261}cause {\k32}the {\k191}world 
+Dialogue: 1,0:00:47.59,0:00:54.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Is {\k307}round{\k167}~ 
+Dialogue: 1,0:00:54.35,0:00:59.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k303}Ah{\k121}~ 
+Dialogue: 1,0:00:59.62,0:01:05.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Be{\k116}cause {\k37}the {\k74}wind {\k37}is{\k37}~ {\k93}high 
+Dialogue: 1,0:01:04.43,0:01:11.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}It {\k79}blows {\k32}my{\k37}~ {\k121}mind{\k37}~{\k37}~{\k32}~{\k37}~{\k37}~{\k149}~ 
+Dialogue: 1,0:01:11.89,0:01:18.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Be{\k256}cause {\k37}the {\k181}wind 
+Dialogue: 1,0:01:17.48,0:01:23.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Is {\k298}high{\k163}~ 
+Dialogue: 1,0:01:24.10,0:01:28.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k312}Ah{\k60}~ 
+Dialogue: 1,0:01:27.93,0:01:32.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Love {\k37}is {\k27}old{\k41}~ {\k41}love {\k37}is {\k149}new 
+Dialogue: 1,0:01:33.94,0:01:39.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Love {\k32}is {\k32}all{\k41}~ {\k41}love {\k32}is {\k261}you 
+Dialogue: 1,0:01:41.45,0:01:47.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Be{\k107}cause {\k37}the {\k74}sky {\k32}is{\k32}~ {\k102}blue 
+Dialogue: 1,0:01:46.25,0:01:53.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}It {\k74}makes {\k32}me{\k37}~ {\k116}cry{\k41}~{\k37}~{\k32}~{\k37}~{\k37}~{\k107}~ 
+Dialogue: 1,0:01:53.62,0:01:59.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Be{\k261}cause {\k32}the {\k186}sky 
+Dialogue: 1,0:01:59.17,0:02:05.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Is {\k261}blue{\k13}~{\k18}~{\k167}~ 
+Dialogue: 1,0:02:05.79,0:02:15.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k111}Ah{\k37}~{\k32}~{\k32}~{\k74}~{\k116}~{\k37}~{\k69}~{\k37}~{\k32}~{\k317}~ 
+Dialogue: 1,0:02:17.50,0:02:27.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k111}Ah{\k37}~{\k32}~{\k37}~{\k32}~{\k37}~{\k79}~{\k65}~{\k79}~{\k69}~{\k284}~ 
+Dialogue: 1,0:02:29.06,0:02:34.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Ah{\k9}~{\k41}~{\k9}~{\k41}~{\k9}~{\k37}~{\k9}~{\k46}~{\k18}~{\k23}~{\k158}~ 
+Dialogue: 1,0:02:34.98,0:02:41.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}Ah{\k37}~{\k32}~{\k37}~{\k74}~{\k223}~ 

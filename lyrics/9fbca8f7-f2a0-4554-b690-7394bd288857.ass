@@ -1,0 +1,108 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.18,0:00:19.75,Default,,0,0,0,karaoke,{\k32}I’d {\k32}like {\k16}to {\k179}be {\k24}un{\k32}der {\k24}the {\k105}sea 
+Comment: 1,0:00:19.81,0:00:24.39,Default,,0,0,0,karaoke,{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k162}shade. 
+Comment: 1,0:00:25.75,0:00:30.25,Default,,0,0,0,karaoke,{\k24}He’d {\k24}led {\k32}us {\k179}in {\k24}knows {\k24}where {\k32}we’ve {\k97}been 
+Comment: 1,0:00:30.31,0:00:34.89,Default,,0,0,0,karaoke,{\k16}In {\k16}his {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k162}shade. 
+Comment: 1,0:00:36.17,0:00:41.07,Default,,0,0,0,karaoke,{\k32}I’d {\k32}ask {\k32}my {\k97}friends {\k32}to {\k65}come {\k24}and {\k65}see{\k97}~ 
+Comment: 1,0:00:41.46,0:00:46.36,Default,,0,0,0,karaoke,{\k40}An {\k32}oc{\k32}to{\k65}pus{\k56}’s {\k32}gar{\k32}den {\k32}with {\k154}me. 
+Comment: 1,0:00:46.67,0:00:51.20,Default,,0,0,0,karaoke,{\k32}I’d {\k32}like {\k16}to {\k187}be {\k24}un{\k24}der {\k32}the {\k93}sea 
+Comment: 1,0:00:46.67,0:00:51.20,Default2,,0,0,0,karaoke,{\k32}I’d {\k32}like {\k16}to {\k187}be {\k24}un{\k24}der {\k32}the {\k93}sea 
+Comment: 1,0:00:51.22,0:00:55.80,Default,,0,0,0,karaoke,{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k162}shade. 
+Comment: 1,0:00:51.22,0:00:55.80,Default2,,0,0,0,karaoke,{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k162}shade. 
+Comment: 1,0:00:57.08,0:01:01.66,Default,,0,0,0,karaoke,{\k24}We {\k32}would {\k24}be {\k179}warm {\k24}be{\k40}low {\k24}the {\k97}storm 
+Comment: 1,0:00:58.71,0:01:00.84,Default2,,0,0,0,karaoke,{\k65}Uh {\k138}hu 
+Comment: 1,0:01:01.31,0:01:03.45,Default2,,0,0,0,karaoke,{\k65}Hu{\k138}~ 
+Comment: 1,0:01:01.72,0:01:06.38,Default,,0,0,0,karaoke,{\k16}In {\k24}our {\k24}lit{\k32}tle {\k40}hide {\k16}a{\k56}way {\k24}be{\k32}neath {\k24}the {\k162}waves. 
+Comment: 1,0:01:04.73,0:01:08.98,Default2,,0,0,0,karaoke,{\k65}Ah {\k65}ha{\k32}~{\k32}~{\k32}~{\k32}~{\k154}~ 
+Comment: 1,0:01:07.66,0:01:12.15,Default,,0,0,0,karaoke,{\k24}Res{\k32}ting {\k32}our {\k170}heads {\k32}on {\k24}the {\k32}sea {\k89}bed 
+Comment: 1,0:01:09.29,0:01:11.42,Default2,,0,0,0,karaoke,{\k65}Uh {\k138}hu 
+Comment: 1,0:01:11.89,0:01:14.03,Default2,,0,0,0,karaoke,{\k65}Hu{\k138}~ 
+Comment: 1,0:01:12.22,0:01:16.87,Default,,0,0,0,karaoke,{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k24}near {\k24}a {\k162}cave. 
+Comment: 1,0:01:15.23,0:01:21.06,Default2,,0,0,0,karaoke,{\k65}Ah {\k65}ha{\k32}~{\k32}~{\k32}~{\k32}~{\k313}~ 
+Comment: 1,0:01:18.32,0:01:23.26,Default,,0,0,0,karaoke,{\k32}We {\k32}would {\k105}sing {\k32}and {\k65}dance {\k32}a{\k73}round{\k109}~ 
+Comment: 1,0:01:23.28,0:01:27.21,Default,,0,0,0,karaoke,{\k32}Be{\k32}cause {\k32}we {\k97}know {\k32}we {\k32}can’t {\k32}be {\k89}found. 
+Comment: 1,0:01:28.49,0:01:32.94,Default,,0,0,0,karaoke,{\k32}I’d {\k32}like {\k16}to {\k179}be {\k24}un{\k24}der {\k32}the {\k93}sea 
+Comment: 1,0:01:28.49,0:01:32.94,Default2,,0,0,0,karaoke,{\k32}I’d {\k32}like {\k16}to {\k179}be {\k24}un{\k24}der {\k32}the {\k93}sea 
+Comment: 1,0:01:32.97,0:01:38.40,Default,,0,0,0,karaoke,{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k248}shade. 
+Comment: 1,0:01:32.97,0:01:38.40,Default2,,0,0,0,karaoke,{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k248}shade. 
+Comment: 1,0:01:59.74,0:02:03.91,Default,,0,0,0,karaoke,{\k24}We {\k32}would {\k179}shout {\k40}and {\k24}swim {\k24}a{\k81}bout 
+Comment: 1,0:02:01.04,0:02:03.66,Default2,,0,0,0,karaoke,{\k73}Ah {\k179}ha 
+Comment: 1,0:02:03.72,0:02:06.02,Default2,,0,0,0,karaoke,{\k73}Uh{\k146}~ 
+Comment: 1,0:02:04.13,0:02:08.63,Default,,0,0,0,karaoke,{\k24}The {\k24}co{\k73}ral {\k24}that {\k56}lies {\k16}be{\k32}neath {\k24}the {\k162}waves. 
+Comment: 1,0:02:06.98,0:02:11.47,Default2,,0,0,0,karaoke,{\k65}Lies {\k65}be{\k32}neath {\k32}the {\k32}o{\k32}cean {\k179}waves. 
+Comment: 1,0:02:10.23,0:02:14.57,Default,,0,0,0,karaoke,{\k24}Oh {\k32}what {\k122}joy {\k16}for {\k32}ev’{\k32}ry {\k24}girl {\k32}and {\k105}boy 
+Comment: 1,0:02:11.54,0:02:14.08,Default2,,0,0,0,karaoke,{\k73}Ah {\k170}ha 
+Comment: 1,0:02:14.14,0:02:16.93,Default2,,0,0,0,karaoke,{\k81}Uh{\k187}~ 
+Comment: 1,0:02:14.79,0:02:18.88,Default,,0,0,0,karaoke,{\k24}Know{\k73}ing {\k32}they’re {\k24}hap{\k40}py {\k32}and {\k32}they’re {\k138}safe. 
+Comment: 1,0:02:17.39,0:02:23.56,Default2,,0,0,0,karaoke,{\k65}Hap{\k65}py {\k65}and {\k65}they’re {\k345}safe. 
+Comment: 1,0:02:20.65,0:02:24.74,Default,,0,0,0,karaoke,{\k24}We {\k40}would {\k81}be {\k40}so {\k24}hap{\k40}py {\k32}you {\k24}and {\k89}me 
+Comment: 1,0:02:25.21,0:02:29.46,Default,,0,0,0,karaoke,{\k32}No {\k32}one {\k48}there {\k16}to {\k24}tell {\k40}us {\k32}what {\k16}to {\k170}do. 
+Comment: 1,0:02:30.74,0:02:35.19,Default,,0,0,0,karaoke,{\k32}I’d {\k32}like {\k16}to {\k179}be {\k16}un{\k32}der {\k32}the {\k93}sea 
+Comment: 1,0:02:32.29,0:02:34.83,Default2,,0,0,0,karaoke,{\k73}Ah {\k170}ha 
+Comment: 1,0:02:34.89,0:02:39.99,Default2,,0,0,0,karaoke,{\k325}Ah {\k174}uh 
+Comment: 1,0:02:35.22,0:02:39.38,Default,,0,0,0,karaoke,{\k16}In {\k16}an {\k32}oc{\k32}to{\k16}pus{\k32}’s {\k32}gar{\k65}den {\k32}with {\k130}you. 
+Comment: 1,0:02:40.02,0:02:45.12,Default2,,0,0,0,karaoke,{\k325}Ah {\k174}uh 
+Comment: 1,0:02:40.34,0:02:44.51,Default,,0,0,0,karaoke,{\k16}In {\k16}an {\k32}oc{\k32}to{\k16}pus{\k32}’s {\k32}gar{\k65}den {\k32}with {\k130}you. 
+Comment: 1,0:02:45.14,0:02:48.42,Default2,,0,0,0,karaoke,{\k317}Ah 
+Comment: 1,0:02:45.47,0:02:48.66,Default,,0,0,0,karaoke,{\k16}In {\k16}an {\k32}oc{\k32}to{\k16}pus{\k32}’s {\k32}gar{\k65}den {\k32}with {\k32}you. 
+Dialogue: 1,0:00:14.28,0:00:19.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k32}like {\k16}to {\k179}be {\k24}un{\k32}der {\k24}the {\k105}sea 
+Dialogue: 1,0:00:18.91,0:00:24.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k162}shade. 
+Dialogue: 1,0:00:24.85,0:00:30.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}He’d {\k24}led {\k32}us {\k179}in {\k24}knows {\k24}where {\k32}we’ve {\k97}been 
+Dialogue: 1,0:00:29.41,0:00:34.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}his {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k162}shade. 
+Dialogue: 1,0:00:35.27,0:00:41.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k32}ask {\k32}my {\k97}friends {\k32}to {\k65}come {\k24}and {\k65}see{\k97}~ 
+Dialogue: 1,0:00:40.56,0:00:46.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}An {\k32}oc{\k32}to{\k65}pus{\k56}’s {\k32}gar{\k32}den {\k32}with {\k154}me. 
+Dialogue: 1,0:00:45.77,0:00:51.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k32}like {\k16}to {\k187}be {\k24}un{\k24}der {\k32}the {\k93}sea 
+Dialogue: 1,0:00:45.77,0:00:51.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k32}like {\k16}to {\k187}be {\k24}un{\k24}der {\k32}the {\k93}sea 
+Dialogue: 1,0:00:50.32,0:00:55.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k162}shade. 
+Dialogue: 1,0:00:50.32,0:00:55.80,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k162}shade. 
+Dialogue: 1,0:00:56.18,0:01:01.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k32}would {\k24}be {\k179}warm {\k24}be{\k40}low {\k24}the {\k97}storm 
+Dialogue: 1,0:00:57.81,0:01:00.84,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Uh {\k138}hu 
+Dialogue: 1,0:01:00.41,0:01:03.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Hu{\k138}~ 
+Dialogue: 1,0:01:00.82,0:01:06.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k24}our {\k24}lit{\k32}tle {\k40}hide {\k16}a{\k56}way {\k24}be{\k32}neath {\k24}the {\k162}waves. 
+Dialogue: 1,0:01:03.83,0:01:08.98,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Ah {\k65}ha{\k32}~{\k32}~{\k32}~{\k32}~{\k154}~ 
+Dialogue: 1,0:01:06.76,0:01:12.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Res{\k32}ting {\k32}our {\k170}heads {\k32}on {\k24}the {\k32}sea {\k89}bed 
+Dialogue: 1,0:01:08.39,0:01:11.42,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Uh {\k138}hu 
+Dialogue: 1,0:01:10.99,0:01:14.03,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Hu{\k138}~ 
+Dialogue: 1,0:01:11.32,0:01:16.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k24}near {\k24}a {\k162}cave. 
+Dialogue: 1,0:01:14.33,0:01:21.06,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Ah {\k65}ha{\k32}~{\k32}~{\k32}~{\k32}~{\k313}~ 
+Dialogue: 1,0:01:17.42,0:01:23.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}We {\k32}would {\k105}sing {\k32}and {\k65}dance {\k32}a{\k73}round{\k109}~ 
+Dialogue: 1,0:01:22.38,0:01:27.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Be{\k32}cause {\k32}we {\k97}know {\k32}we {\k32}can’t {\k32}be {\k89}found. 
+Dialogue: 1,0:01:27.59,0:01:32.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k32}like {\k16}to {\k179}be {\k24}un{\k24}der {\k32}the {\k93}sea 
+Dialogue: 1,0:01:27.59,0:01:32.94,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k32}like {\k16}to {\k179}be {\k24}un{\k24}der {\k32}the {\k93}sea 
+Dialogue: 1,0:01:32.07,0:01:38.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k248}shade. 
+Dialogue: 1,0:01:32.07,0:01:38.40,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}an {\k32}oc{\k32}to{\k24}pus{\k32}’s {\k24}gar{\k65}den {\k16}in {\k24}the {\k248}shade. 
+Dialogue: 1,0:01:58.84,0:02:03.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k32}would {\k179}shout {\k40}and {\k24}swim {\k24}a{\k81}bout 
+Dialogue: 1,0:02:00.14,0:02:03.66,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Ah {\k179}ha 
+Dialogue: 1,0:02:02.82,0:02:06.02,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Uh{\k146}~ 
+Dialogue: 1,0:02:03.23,0:02:08.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k24}co{\k73}ral {\k24}that {\k56}lies {\k16}be{\k32}neath {\k24}the {\k162}waves. 
+Dialogue: 1,0:02:06.08,0:02:11.47,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Lies {\k65}be{\k32}neath {\k32}the {\k32}o{\k32}cean {\k179}waves. 
+Dialogue: 1,0:02:09.33,0:02:14.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Oh {\k32}what {\k122}joy {\k16}for {\k32}ev’{\k32}ry {\k24}girl {\k32}and {\k105}boy 
+Dialogue: 1,0:02:10.64,0:02:14.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Ah {\k170}ha 
+Dialogue: 1,0:02:13.24,0:02:16.93,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k81}Uh{\k187}~ 
+Dialogue: 1,0:02:13.89,0:02:18.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Know{\k73}ing {\k32}they’re {\k24}hap{\k40}py {\k32}and {\k32}they’re {\k138}safe. 
+Dialogue: 1,0:02:16.49,0:02:23.56,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Hap{\k65}py {\k65}and {\k65}they’re {\k345}safe. 
+Dialogue: 1,0:02:19.75,0:02:24.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k40}would {\k81}be {\k40}so {\k24}hap{\k40}py {\k32}you {\k24}and {\k89}me 
+Dialogue: 1,0:02:24.31,0:02:29.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}No {\k32}one {\k48}there {\k16}to {\k24}tell {\k40}us {\k32}what {\k16}to {\k170}do. 
+Dialogue: 1,0:02:29.84,0:02:35.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k32}like {\k16}to {\k179}be {\k16}un{\k32}der {\k32}the {\k93}sea 
+Dialogue: 1,0:02:31.39,0:02:34.83,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Ah {\k170}ha 
+Dialogue: 1,0:02:33.99,0:02:39.99,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k325}Ah {\k174}uh 
+Dialogue: 1,0:02:34.32,0:02:39.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}an {\k32}oc{\k32}to{\k16}pus{\k32}’s {\k32}gar{\k65}den {\k32}with {\k130}you. 
+Dialogue: 1,0:02:39.12,0:02:45.12,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k325}Ah {\k174}uh 
+Dialogue: 1,0:02:39.44,0:02:44.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}an {\k32}oc{\k32}to{\k16}pus{\k32}’s {\k32}gar{\k65}den {\k32}with {\k130}you. 
+Dialogue: 1,0:02:44.24,0:02:48.42,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k317}Ah 
+Dialogue: 1,0:02:44.57,0:02:48.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}an {\k32}oc{\k32}to{\k16}pus{\k32}’s {\k32}gar{\k65}den {\k32}with {\k32}you. 

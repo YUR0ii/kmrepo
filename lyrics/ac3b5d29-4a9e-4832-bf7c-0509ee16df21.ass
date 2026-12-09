@@ -1,0 +1,55 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.31,0:00:10.44,Default,,0,0,0,karaoke,{\k27}Ru{\k36}mour {\k27}spread{\k18}in’ {\k18}round’{\k73}~ 
+Comment: 1,0:00:10.98,0:00:13.99,Default,,0,0,0,karaoke,{\k18}In {\k55}that {\k36}Tex{\k27}as {\k18}town{\k133}~ 
+Comment: 1,0:00:14.96,0:00:18.84,Default,,0,0,0,karaoke,{\k27}’Bout {\k36}that {\k46}shack {\k64}out{\k18}side{\k64}~ {\k18}La {\k101}Grange 
+Comment: 1,0:00:19.48,0:00:21.43,Default,,0,0,0,karaoke,{\k18}And {\k18}you {\k18}know {\k18}what {\k18}I’m {\k18}talk{\k18}in’ {\k55}’bout 
+Comment: 1,0:00:21.51,0:00:22.86,Default,,0,0,0,karaoke,{\k18}Just {\k27}let {\k18}me {\k18}know{\k41}~ 
+Comment: 1,0:00:22.90,0:00:25.17,Default,,0,0,0,karaoke,{\k27}If {\k18}you {\k27}wan{\k18}na {\k124}go 
+Comment: 1,0:00:26.22,0:00:30.02,Default,,0,0,0,karaoke,{\k36}To {\k55}that {\k27}home{\k27}~ {\k73}out {\k18}on{\k27}~{\k27}~ {\k27}the {\k18}range{\k27}~ 
+Comment: 1,0:00:30.01,0:00:33.48,Default,,0,0,0,karaoke,{\k18}They {\k18}got’a {\k18}lot {\k18}of {\k18}nice {\k36}girls {\k207}ha 
+Comment: 1,0:00:37.40,0:00:40.04,Default,,0,0,0,karaoke,{\k27}Have {\k18}mer{\k207}cy 
+Comment: 1,0:00:42.02,0:00:44.06,Default,,0,0,0,karaoke,{\k18}A {\k18}haw, {\k18}haw{\k27}~, {\k36}haw, {\k73}haw 
+Comment: 1,0:00:44.33,0:00:45.03,Default,,0,0,0,karaoke,{\k18}A {\k41}haw 
+Comment: 1,0:00:45.07,0:00:48.68,Default,,0,0,0,karaoke,{\k27}A {\k18}haw, {\k36}haw, {\k36}haw, {\k27}oh {\k18}well {\k18}I {\k36}hear {\k27}it’s {\k18}fine{\k83}~ 
+Comment: 1,0:00:49.41,0:00:52.00,Default,,0,0,0,karaoke,{\k18}If {\k27}you’ve {\k36}got {\k27}the {\k83}time {\k55}ooh 
+Comment: 1,0:00:52.73,0:00:55.37,Default,,0,0,0,karaoke,{\k46}And {\k46}the {\k18}ten{\k55}~ {\k27}to {\k60}get 
+Comment: 1,0:00:55.41,0:00:58.19,Default,,0,0,0,karaoke,{\k46}Your {\k36}self {\k18}in{\k46}~ {\k18}a {\k27}hmm {\k73}hmm 
+Comment: 1,0:00:58.46,0:01:00.59,Default,,0,0,0,karaoke,{\k27}And {\k27}I {\k27}hear {\k27}it’s {\k92}tight 
+Comment: 1,0:01:01.51,0:01:03.87,Default,,0,0,0,karaoke,{\k36}Most {\k36}eve{\k27}ry {\k124}night 
+Comment: 1,0:01:05.11,0:01:09.27,Default,,0,0,0,karaoke,{\k18}But {\k27}now{\k27}~ {\k46}I {\k27}might{\k55}~ {\k18}be{\k46}~ {\k36}mis{\k27}tak{\k36}en{\k36}~ 
+Comment: 1,0:01:09.27,0:01:11.35,Default,,0,0,0,karaoke,{\k46}Hmm, {\k27}hmm, {\k124}hmm 
+Comment: 1,0:01:12.50,0:01:13.52,Default,,0,0,0,karaoke,{\k36}Have {\k18}mer{\k36}cy! 
+Dialogue: 1,0:00:07.41,0:00:10.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ru{\k36}mour {\k27}spread{\k18}in’ {\k18}round’{\k73}~ 
+Dialogue: 1,0:00:10.08,0:00:13.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k55}that {\k36}Tex{\k27}as {\k18}town{\k133}~ 
+Dialogue: 1,0:00:14.06,0:00:18.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}’Bout {\k36}that {\k46}shack {\k64}out{\k18}side{\k64}~ {\k18}La {\k101}Grange 
+Dialogue: 1,0:00:18.58,0:00:21.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}you {\k18}know {\k18}what {\k18}I’m {\k18}talk{\k18}in’ {\k55}’bout 
+Dialogue: 1,0:00:20.61,0:00:22.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Just {\k27}let {\k18}me {\k18}know{\k41}~ 
+Dialogue: 1,0:00:22.00,0:00:25.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}If {\k18}you {\k27}wan{\k18}na {\k124}go 
+Dialogue: 1,0:00:25.32,0:00:30.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To {\k55}that {\k27}home{\k27}~ {\k73}out {\k18}on{\k27}~{\k27}~ {\k27}the {\k18}range{\k27}~ 
+Dialogue: 1,0:00:29.11,0:00:33.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}They {\k18}got’a {\k18}lot {\k18}of {\k18}nice {\k36}girls {\k207}ha 
+Dialogue: 1,0:00:36.50,0:00:40.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Have {\k18}mer{\k207}cy 
+Dialogue: 1,0:00:41.12,0:00:44.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k18}haw, {\k18}haw{\k27}~, {\k36}haw, {\k73}haw 
+Dialogue: 1,0:00:43.43,0:00:45.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k41}haw 
+Dialogue: 1,0:00:44.17,0:00:48.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}A {\k18}haw, {\k36}haw, {\k36}haw, {\k27}oh {\k18}well {\k18}I {\k36}hear {\k27}it’s {\k18}fine{\k83}~ 
+Dialogue: 1,0:00:48.51,0:00:52.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k27}you’ve {\k36}got {\k27}the {\k83}time {\k55}ooh 
+Dialogue: 1,0:00:51.83,0:00:55.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}And {\k46}the {\k18}ten{\k55}~ {\k27}to {\k60}get 
+Dialogue: 1,0:00:54.51,0:00:58.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Your {\k36}self {\k18}in{\k46}~ {\k18}a {\k27}hmm {\k73}hmm 
+Dialogue: 1,0:00:57.56,0:01:00.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}I {\k27}hear {\k27}it’s {\k92}tight 
+Dialogue: 1,0:01:00.61,0:01:03.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Most {\k36}eve{\k27}ry {\k124}night 
+Dialogue: 1,0:01:04.21,0:01:09.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k27}now{\k27}~ {\k46}I {\k27}might{\k55}~ {\k18}be{\k46}~ {\k36}mis{\k27}tak{\k36}en{\k36}~ 
+Dialogue: 1,0:01:08.37,0:01:11.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Hmm, {\k27}hmm, {\k124}hmm 
+Dialogue: 1,0:01:11.60,0:01:13.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Have {\k18}mer{\k36}cy! 

@@ -1,0 +1,105 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:32.56,0:00:35.43,Default,,0,0,0,karaoke,{\k35}Tough {\k105}times {\k17}de{\k52}mand {\k35}tough {\k30}talk 
+Comment: 1,0:00:35.38,0:00:38.66,Default,,0,0,0,karaoke,{\k17}De{\k52}mand {\k35}tough {\k35}hearts {\k17}de{\k44}mand {\k35}tough {\k79}songs 
+Comment: 1,0:00:39.44,0:00:42.32,Default,,0,0,0,karaoke,{\k26}De{\k52}mand {\k35}tough {\k35}talk {\k17}de{\k44}mand {\k44}tough {\k22}hearts 
+Comment: 1,0:00:42.26,0:00:44.96,Default,,0,0,0,karaoke,{\k17}De{\k52}mand {\k35}tough {\k44}songs {\k17}de{\k92}mand 
+Comment: 1,0:00:45.00,0:00:47.92,Default,,0,0,0,karaoke,{\k17}We {\k17}can {\k35}rise {\k17}and {\k35}fall {\k35}like {\k35}em{\k88}pires 
+Comment: 1,0:00:48.00,0:00:50.83,Default,,0,0,0,karaoke,{\k17}Flow {\k17}in {\k35}and {\k35}out {\k17}like {\k17}the {\k132}tide 
+Comment: 1,0:00:52.14,0:00:55.07,Default,,0,0,0,karaoke,{\k17}Be {\k35}vain {\k17}and {\k61}smart, {\k35}hum{\k17}ble {\k17}and {\k79}dumb 
+Comment: 1,0:00:56.11,0:00:58.60,Default,,0,0,0,karaoke,{\k17}We {\k17}can {\k17}hit {\k35}and {\k35}miss {\k35}like {\k79}pride 
+Comment: 1,0:00:59.82,0:01:02.13,Default,,0,0,0,karaoke,{\k35}Just {\k35}like {\k150}pride 
+Comment: 1,0:01:03.08,0:01:06.36,Default,,0,0,0,karaoke,{\k17}We {\k17}can {\k17}cir{\k17}cle {\k17}a{\k52}round {\k35}like {\k17}hur{\k17}ri{\k105}canes 
+Comment: 1,0:01:07.41,0:01:10.42,Default,,0,0,0,karaoke,{\k35}Dance {\k26}and {\k61}dream {\k35}like {\k17}lov{\k114}ers 
+Comment: 1,0:01:11.64,0:01:14.74,Default,,0,0,0,karaoke,{\k17}Att{\k35}ack {\k17}the {\k35}day {\k26}like {\k35}birds {\k35}of {\k97}pray 
+Comment: 1,0:01:15.79,0:01:18.45,Default,,0,0,0,karaoke,{\k17}Or {\k17}sca{\k35}ven{\k35}gers {\k26}un{\k26}der {\k26}cov{\k70}er 
+Comment: 1,0:01:19.32,0:01:22.91,Default,,0,0,0,karaoke,{\k35}Un{\k35}der {\k17}cov{\k260}er 
+Comment: 1,0:01:25.58,0:01:28.95,Default,,0,0,0,karaoke,{\k26}Look {\k97}in {\k17}to {\k17}the {\k44}eye {\k17}of {\k26}the {\k79}storm 
+Comment: 1,0:01:30.00,0:01:33.27,Default,,0,0,0,karaoke,{\k17}Look {\k105}out {\k17}for {\k17}the {\k35}force {\k17}with{\k26}out {\k79}form 
+Comment: 1,0:01:33.97,0:01:37.60,Default,,0,0,0,karaoke,{\k26}Look {\k17}a{\k105}round {\k17}at {\k17}the {\k35}sight {\k35}and {\k97}sound 
+Comment: 1,0:01:38.47,0:01:43.46,Default,,0,0,0,karaoke,{\k17}Look {\k123}in {\k17}look {\k35}out {\k26}look {\k17}a{\k251}round 
+Comment: 1,0:01:48.26,0:01:51.14,Default,,0,0,0,karaoke,{\k35}Tough {\k105}times {\k17}de{\k52}mand {\k35}tough {\k30}talk 
+Comment: 1,0:01:51.08,0:01:55.24,Default,,0,0,0,karaoke,{\k17}De{\k52}mand {\k35}tough {\k35}hearts {\k17}de{\k52}mand {\k35}tough {\k35}songs {\k17}de{\k105}mand 
+Comment: 1,0:01:55.23,0:01:57.36,Default,,0,0,0,karaoke,{\k17}We {\k17}can {\k35}move {\k17}with {\k17}sav{\k17}age {\k79}grace 
+Comment: 1,0:01:57.88,0:02:01.07,Default,,0,0,0,karaoke,{\k17}To {\k17}the {\k17}rhy{\k88}thms {\k17}of {\k8}the {\k141}night 
+Comment: 1,0:02:02.38,0:02:05.74,Default,,0,0,0,karaoke,{\k35}Cool {\k17}and {\k17}re{\k35}mote {\k35}like {\k35}danc{\k35}ing {\k114}girls 
+Comment: 1,0:02:06.17,0:02:09.36,Default,,0,0,0,karaoke,{\k17}In {\k17}the {\k35}heat {\k17}of {\k17}the {\k35}beat {\k17}of {\k17}the {\k132}lights 
+Comment: 1,0:02:10.32,0:02:11.83,Default,,0,0,0,karaoke,{\k26}Of {\k17}the {\k97}lights 
+Comment: 1,0:02:13.23,0:02:16.16,Default,,0,0,0,karaoke,{\k17}We {\k17}can {\k35}wear {\k17}the {\k61}rose {\k17}of {\k26}ro{\k88}mance 
+Comment: 1,0:02:17.56,0:02:20.66,Default,,0,0,0,karaoke,{\k26}An {\k17}air {\k26}of {\k61}joie{\k17}de{\k150}vivre 
+Comment: 1,0:02:21.88,0:02:25.07,Default,,0,0,0,karaoke,{\k17}Too-{\k35}ten{\k17}der {\k35}hearts {\k35}up{\k35}on {\k35}our {\k97}sleeves 
+Comment: 1,0:02:26.03,0:02:28.60,Default,,0,0,0,karaoke,{\k17}Or {\k17}skin {\k35}as {\k35}thick {\k35}as {\k105}thieves 
+Comment: 1,0:02:29.56,0:02:33.14,Default,,0,0,0,karaoke,{\k35}Thick {\k44}as {\k26}thiev{\k242}es 
+Comment: 1,0:02:35.73,0:02:39.10,Default,,0,0,0,karaoke,{\k26}Look {\k105}in {\k17}to {\k17}the {\k35}eye {\k17}of {\k17}the {\k88}storm 
+Comment: 1,0:02:40.06,0:02:43.42,Default,,0,0,0,karaoke,{\k17}Look {\k105}out {\k17}for {\k17}the {\k44}force {\k17}with{\k26}out {\k79}form 
+Comment: 1,0:02:44.03,0:02:47.66,Default,,0,0,0,karaoke,{\k26}Look {\k17}a{\k105}round {\k17}at {\k17}the {\k35}sight {\k35}and {\k97}sound 
+Comment: 1,0:02:48.53,0:02:53.43,Default,,0,0,0,karaoke,{\k17}Look {\k123}in {\k17}look {\k44}out {\k17}look {\k17}a{\k242}round 
+Comment: 1,0:03:48.88,0:03:51.76,Default,,0,0,0,karaoke,{\k35}Tough {\k105}times {\k17}de{\k52}mand {\k35}tough {\k30}talk 
+Comment: 1,0:03:51.70,0:03:56.13,Default,,0,0,0,karaoke,{\k17}De{\k52}mand {\k35}tough {\k35}hearts {\k17}de{\k52}mand {\k35}tough {\k35}songs {\k17}de{\k132}mand 
+Comment: 1,0:03:57.35,0:04:00.63,Default,,0,0,0,karaoke,{\k17}Look {\k97}in {\k17}to {\k17}the {\k44}eye {\k17}of {\k17}the {\k88}storm 
+Comment: 1,0:04:01.58,0:04:04.95,Default,,0,0,0,karaoke,{\k17}Look {\k105}out {\k17}for {\k17}the {\k44}force {\k17}with{\k26}out {\k79}form 
+Comment: 1,0:04:05.64,0:04:09.18,Default,,0,0,0,karaoke,{\k26}Look {\k17}a{\k97}round {\k17}at {\k17}the {\k44}sight {\k26}and {\k97}sound 
+Comment: 1,0:04:10.14,0:04:13.42,Default,,0,0,0,karaoke,{\k17}Look {\k105}in {\k17}look {\k17}the {\k35}storm {\k17}in {\k17}the {\k88}eye 
+Comment: 1,0:04:14.38,0:04:17.92,Default,,0,0,0,karaoke,{\k17}Look {\k97}out {\k17}for {\k17}the {\k44}sea {\k26}and {\k26}the {\k97}sky 
+Comment: 1,0:04:18.35,0:04:22.60,Default,,0,0,0,karaoke,{\k26}Look {\k17}a{\k105}round {\k17}at {\k17}the {\k35}sight {\k70}and {\k123}sounds 
+Comment: 1,0:04:22.85,0:04:27.93,Default,,0,0,0,karaoke,{\k26}Look {\k105}in {\k26}look {\k35}out {\k17}look {\k26}a{\k260}round 
+Comment: 1,0:04:38.20,0:04:42.63,Default,,0,0,0,karaoke,{\k35}Tough {\k105}times {\k17}de{\k52}mand {\k52}tough {\k167}hearts 
+Comment: 1,0:04:43.67,0:04:46.77,Default,,0,0,0,karaoke,{\k44}Tough {\k105}times {\k26}de{\k52}mand {\k35}tough {\k35}talk 
+Dialogue: 1,0:00:31.66,0:00:35.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Tough {\k105}times {\k17}de{\k52}mand {\k35}tough {\k30}talk 
+Dialogue: 1,0:00:34.48,0:00:38.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}De{\k52}mand {\k35}tough {\k35}hearts {\k17}de{\k44}mand {\k35}tough {\k79}songs 
+Dialogue: 1,0:00:38.54,0:00:42.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}De{\k52}mand {\k35}tough {\k35}talk {\k17}de{\k44}mand {\k44}tough {\k22}hearts 
+Dialogue: 1,0:00:41.36,0:00:44.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}De{\k52}mand {\k35}tough {\k44}songs {\k17}de{\k92}mand 
+Dialogue: 1,0:00:44.10,0:00:47.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}We {\k17}can {\k35}rise {\k17}and {\k35}fall {\k35}like {\k35}em{\k88}pires 
+Dialogue: 1,0:00:47.10,0:00:50.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Flow {\k17}in {\k35}and {\k35}out {\k17}like {\k17}the {\k132}tide 
+Dialogue: 1,0:00:51.24,0:00:55.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be {\k35}vain {\k17}and {\k61}smart, {\k35}hum{\k17}ble {\k17}and {\k79}dumb 
+Dialogue: 1,0:00:55.21,0:00:58.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}We {\k17}can {\k17}hit {\k35}and {\k35}miss {\k35}like {\k79}pride 
+Dialogue: 1,0:00:58.92,0:01:02.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Just {\k35}like {\k150}pride 
+Dialogue: 1,0:01:02.18,0:01:06.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}We {\k17}can {\k17}cir{\k17}cle {\k17}a{\k52}round {\k35}like {\k17}hur{\k17}ri{\k105}canes 
+Dialogue: 1,0:01:06.51,0:01:10.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Dance {\k26}and {\k61}dream {\k35}like {\k17}lov{\k114}ers 
+Dialogue: 1,0:01:10.74,0:01:14.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Att{\k35}ack {\k17}the {\k35}day {\k26}like {\k35}birds {\k35}of {\k97}pray 
+Dialogue: 1,0:01:14.89,0:01:18.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Or {\k17}sca{\k35}ven{\k35}gers {\k26}un{\k26}der {\k26}cov{\k70}er 
+Dialogue: 1,0:01:18.42,0:01:22.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Un{\k35}der {\k17}cov{\k260}er 
+Dialogue: 1,0:01:24.68,0:01:28.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look {\k97}in {\k17}to {\k17}the {\k44}eye {\k17}of {\k26}the {\k79}storm 
+Dialogue: 1,0:01:29.10,0:01:33.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k105}out {\k17}for {\k17}the {\k35}force {\k17}with{\k26}out {\k79}form 
+Dialogue: 1,0:01:33.07,0:01:37.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look {\k17}a{\k105}round {\k17}at {\k17}the {\k35}sight {\k35}and {\k97}sound 
+Dialogue: 1,0:01:37.57,0:01:43.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k123}in {\k17}look {\k35}out {\k26}look {\k17}a{\k251}round 
+Dialogue: 1,0:01:47.36,0:01:51.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Tough {\k105}times {\k17}de{\k52}mand {\k35}tough {\k30}talk 
+Dialogue: 1,0:01:50.18,0:01:55.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}De{\k52}mand {\k35}tough {\k35}hearts {\k17}de{\k52}mand {\k35}tough {\k35}songs {\k17}de{\k105}mand 
+Dialogue: 1,0:01:54.33,0:01:57.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}We {\k17}can {\k35}move {\k17}with {\k17}sav{\k17}age {\k79}grace 
+Dialogue: 1,0:01:56.98,0:02:01.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}To {\k17}the {\k17}rhy{\k88}thms {\k17}of {\k8}the {\k141}night 
+Dialogue: 1,0:02:01.48,0:02:05.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Cool {\k17}and {\k17}re{\k35}mote {\k35}like {\k35}danc{\k35}ing {\k114}girls 
+Dialogue: 1,0:02:05.27,0:02:09.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}In {\k17}the {\k35}heat {\k17}of {\k17}the {\k35}beat {\k17}of {\k17}the {\k132}lights 
+Dialogue: 1,0:02:09.42,0:02:11.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Of {\k17}the {\k97}lights 
+Dialogue: 1,0:02:12.33,0:02:16.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}We {\k17}can {\k35}wear {\k17}the {\k61}rose {\k17}of {\k26}ro{\k88}mance 
+Dialogue: 1,0:02:16.66,0:02:20.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}An {\k17}air {\k26}of {\k61}joie{\k17}de{\k150}vivre 
+Dialogue: 1,0:02:20.98,0:02:25.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Too-{\k35}ten{\k17}der {\k35}hearts {\k35}up{\k35}on {\k35}our {\k97}sleeves 
+Dialogue: 1,0:02:25.13,0:02:28.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Or {\k17}skin {\k35}as {\k35}thick {\k35}as {\k105}thieves 
+Dialogue: 1,0:02:28.66,0:02:33.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Thick {\k44}as {\k26}thiev{\k242}es 
+Dialogue: 1,0:02:34.83,0:02:39.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look {\k105}in {\k17}to {\k17}the {\k35}eye {\k17}of {\k17}the {\k88}storm 
+Dialogue: 1,0:02:39.16,0:02:43.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k105}out {\k17}for {\k17}the {\k44}force {\k17}with{\k26}out {\k79}form 
+Dialogue: 1,0:02:43.13,0:02:47.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look {\k17}a{\k105}round {\k17}at {\k17}the {\k35}sight {\k35}and {\k97}sound 
+Dialogue: 1,0:02:47.63,0:02:53.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k123}in {\k17}look {\k44}out {\k17}look {\k17}a{\k242}round 
+Dialogue: 1,0:03:47.98,0:03:51.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Tough {\k105}times {\k17}de{\k52}mand {\k35}tough {\k30}talk 
+Dialogue: 1,0:03:50.80,0:03:56.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}De{\k52}mand {\k35}tough {\k35}hearts {\k17}de{\k52}mand {\k35}tough {\k35}songs {\k17}de{\k132}mand 
+Dialogue: 1,0:03:56.45,0:04:00.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k97}in {\k17}to {\k17}the {\k44}eye {\k17}of {\k17}the {\k88}storm 
+Dialogue: 1,0:04:00.68,0:04:04.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k105}out {\k17}for {\k17}the {\k44}force {\k17}with{\k26}out {\k79}form 
+Dialogue: 1,0:04:04.74,0:04:09.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look {\k17}a{\k97}round {\k17}at {\k17}the {\k44}sight {\k26}and {\k97}sound 
+Dialogue: 1,0:04:09.24,0:04:13.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k105}in {\k17}look {\k17}the {\k35}storm {\k17}in {\k17}the {\k88}eye 
+Dialogue: 1,0:04:13.48,0:04:17.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k97}out {\k17}for {\k17}the {\k44}sea {\k26}and {\k26}the {\k97}sky 
+Dialogue: 1,0:04:17.45,0:04:22.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look {\k17}a{\k105}round {\k17}at {\k17}the {\k35}sight {\k70}and {\k123}sounds 
+Dialogue: 1,0:04:21.95,0:04:27.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look {\k105}in {\k26}look {\k35}out {\k17}look {\k26}a{\k260}round 
+Dialogue: 1,0:04:37.30,0:04:42.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Tough {\k105}times {\k17}de{\k52}mand {\k52}tough {\k167}hearts 
+Dialogue: 1,0:04:42.77,0:04:46.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Tough {\k105}times {\k26}de{\k52}mand {\k35}tough {\k35}talk 

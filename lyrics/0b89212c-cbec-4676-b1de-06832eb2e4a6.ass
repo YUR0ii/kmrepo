@@ -1,0 +1,93 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.14,0:00:05.05,Default,,0,0,0,karaoke,{\k22}The {\k100}long {\k89}and {\k50}win{\k72}ding {\k22}roa{\k123}~d 
+Comment: 1,0:00:05.62,0:00:09.08,Default,,0,0,0,karaoke,{\k44}Tha{\k44}~{\k50}~t {\k195}leads 
+Comment: 1,0:00:09.15,0:00:12.55,Default,,0,0,0,karaoke,{\k44}To {\k89}your {\k195}door 
+Comment: 1,0:00:15.25,0:00:19.94,Default,,0,0,0,karaoke,{\k89}Will {\k44}ne{\k89}ver {\k22}dis{\k27}ap{\k184}pear 
+Comment: 1,0:00:22.19,0:00:28.11,Default,,0,0,0,karaoke,{\k22}I’ve {\k33}seen {\k33}that {\k22}roa{\k83}~d {\k44}be{\k111}fo{\k44}~{\k184}~re 
+Comment: 1,0:00:29.63,0:00:34.94,Default,,0,0,0,karaoke,{\k89}It {\k44}al{\k89}ways {\k89}leads {\k44}me {\k162}here 
+Comment: 1,0:00:37.08,0:00:42.10,Default,,0,0,0,karaoke,{\k33}Lead {\k33}me {\k83}to {\k61}your {\k279}door 
+Comment: 1,0:00:42.90,0:00:47.36,Default,,0,0,0,karaoke,{\k22}The {\k89}wild {\k89}and {\k44}win{\k89}dy {\k100}night 
+Comment: 1,0:00:48.44,0:00:51.22,Default,,0,0,0,karaoke,{\k50}That {\k83}the {\k134}rain 
+Comment: 1,0:00:52.13,0:00:56.54,Default,,0,0,0,karaoke,{\k44}Washed {\k89}a{\k296}way 
+Comment: 1,0:00:59.07,0:01:03.71,Default,,0,0,0,karaoke,{\k55}Has {\k44}left {\k111}me {\k22}pool {\k33}of {\k184}tears 
+Comment: 1,0:01:05.96,0:01:11.26,Default,,0,0,0,karaoke,{\k22}Cry{\k44}ing {\k89}for {\k22}the {\k111}day{\k44}~{\k184}~ 
+Comment: 1,0:01:12.95,0:01:15.18,Default,,0,0,0,karaoke,{\k89}Why {\k44}leave {\k78}me 
+Comment: 1,0:01:15.19,0:01:17.59,Default,,0,0,0,karaoke,{\k50}Stan{\k39}ding {\k139}here 
+Comment: 1,0:01:20.51,0:01:25.76,Default,,0,0,0,karaoke,{\k27}Let {\k16}me {\k123}know {\k22}the {\k324}way 
+Comment: 1,0:01:26.66,0:01:29.73,Default,,0,0,0,karaoke,{\k22}Ma{\k22}ny {\k95}times {\k22}I’ve {\k22}been {\k22}a{\k89}lone 
+Comment: 1,0:01:30.08,0:01:33.20,Default,,0,0,0,karaoke,{\k22}And {\k22}ma{\k22}ny {\k89}times {\k22}I’ve {\k123}cried 
+Comment: 1,0:01:33.89,0:01:35.33,Default,,0,0,0,karaoke,{\k22}A{\k22}ny{\k89}way 
+Comment: 1,0:01:35.40,0:01:37.18,Default,,0,0,0,karaoke,{\k39}You’ll {\k22}ne{\k22}ver {\k83}know 
+Comment: 1,0:01:37.24,0:01:40.14,Default,,0,0,0,karaoke,{\k22}The {\k22}ma{\k22}ny {\k67}ways {\k33}I’ve {\k111}tried 
+Comment: 1,0:01:40.88,0:01:45.57,Default,,0,0,0,karaoke,{\k22}But {\k89}still {\k89}they {\k44}lead {\k89}me {\k123}back 
+Comment: 1,0:01:46.42,0:01:49.15,Default,,0,0,0,karaoke,{\k44}To {\k44}ve{\k27}ry {\k22}lo{\k123}~ng 
+Comment: 1,0:01:50.06,0:01:54.13,Default,,0,0,0,karaoke,{\k44}Win{\k89}ding {\k263}road 
+Comment: 1,0:01:56.33,0:01:58.50,Default,,0,0,0,karaoke,{\k89}You {\k44}left {\k72}me 
+Comment: 1,0:01:58.57,0:02:01.41,Default,,0,0,0,karaoke,{\k89}Stan{\k22}ding {\k162}here 
+Comment: 1,0:02:03.89,0:02:09.02,Default,,0,0,0,karaoke,{\k22}A {\k61}long, {\k44}long {\k44}time {\k22}a{\k100}go, {\k44}oh {\k162}yeh 
+Comment: 1,0:02:10.99,0:02:13.22,Default,,0,0,0,karaoke,{\k89}Don’t {\k50}leave {\k72}me 
+Comment: 1,0:02:13.29,0:02:16.75,Default,,0,0,0,karaoke,{\k61}Wai{\k22}ting {\k251}here 
+Comment: 1,0:02:18.77,0:02:24.86,Default,,0,0,0,karaoke,{\k33}Lead {\k33}me {\k78}to {\k55}your {\k397}door 
+Comment: 1,0:02:38.92,0:02:43.56,Default,,0,0,0,karaoke,{\k22}But {\k95}still {\k89}they {\k44}lead {\k89}me {\k111}back 
+Comment: 1,0:02:44.52,0:02:47.42,Default,,0,0,0,karaoke,{\k44}To {\k89}the {\k44}lo{\k100}~ng 
+Comment: 1,0:02:48.16,0:02:52.57,Default,,0,0,0,karaoke,{\k55}Win{\k89}ding {\k285}road 
+Comment: 1,0:02:55.04,0:02:59.34,Default,,0,0,0,karaoke,{\k44}You {\k44}left {\k89}me {\k44}stan{\k33}ding {\k22}he{\k139}~re 
+Comment: 1,0:03:02.15,0:03:05.10,Default,,0,0,0,karaoke,{\k22}A {\k44}long, {\k44}long {\k44}time {\k44}a{\k83}go 
+Comment: 1,0:03:05.12,0:03:08.63,Default,,0,0,0,karaoke,{\k27}Oh{\k100}~, {\k22}oh{\k22}~, {\k22}yeh{\k22}~{\k44}~, {\k78}yeh 
+Comment: 1,0:03:09.09,0:03:11.26,Default,,0,0,0,karaoke,{\k89}Don’t {\k44}keep {\k72}me 
+Comment: 1,0:03:11.33,0:03:13.95,Default,,0,0,0,karaoke,{\k55}Wai{\k33}ting {\k162}here 
+Comment: 1,0:03:16.53,0:03:23.57,Default,,0,0,0,karaoke,{\k67}Lead {\k22}me {\k89}to {\k134}your {\k380}door 
+Comment: 1,0:03:24.43,0:03:27.16,Default,,0,0,0,karaoke,{\k39}Yeh {\k44}yeh {\k89}yeh {\k89}yeh. 
+Dialogue: 1,0:00:00.00,0:00:05.05,Default,,0,0,0,fx,{\k76\fad(300,200)}{\k22}The {\k100}long {\k89}and {\k50}win{\k72}ding {\k22}roa{\k123}~d 
+Dialogue: 1,0:00:04.72,0:00:09.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Tha{\k44}~{\k50}~t {\k195}leads 
+Dialogue: 1,0:00:08.25,0:00:12.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}To {\k89}your {\k195}door 
+Dialogue: 1,0:00:14.35,0:00:19.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Will {\k44}ne{\k89}ver {\k22}dis{\k27}ap{\k184}pear 
+Dialogue: 1,0:00:21.29,0:00:28.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ve {\k33}seen {\k33}that {\k22}roa{\k83}~d {\k44}be{\k111}fo{\k44}~{\k184}~re 
+Dialogue: 1,0:00:28.73,0:00:34.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}It {\k44}al{\k89}ways {\k89}leads {\k44}me {\k162}here 
+Dialogue: 1,0:00:36.18,0:00:42.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Lead {\k33}me {\k83}to {\k61}your {\k279}door 
+Dialogue: 1,0:00:42.00,0:00:47.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k89}wild {\k89}and {\k44}win{\k89}dy {\k100}night 
+Dialogue: 1,0:00:47.54,0:00:51.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}That {\k83}the {\k134}rain 
+Dialogue: 1,0:00:51.23,0:00:56.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Washed {\k89}a{\k296}way 
+Dialogue: 1,0:00:58.17,0:01:03.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Has {\k44}left {\k111}me {\k22}pool {\k33}of {\k184}tears 
+Dialogue: 1,0:01:05.06,0:01:11.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Cry{\k44}ing {\k89}for {\k22}the {\k111}day{\k44}~{\k184}~ 
+Dialogue: 1,0:01:12.05,0:01:15.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Why {\k44}leave {\k78}me 
+Dialogue: 1,0:01:14.29,0:01:17.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Stan{\k39}ding {\k139}here 
+Dialogue: 1,0:01:19.61,0:01:25.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Let {\k16}me {\k123}know {\k22}the {\k324}way 
+Dialogue: 1,0:01:25.76,0:01:29.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ma{\k22}ny {\k95}times {\k22}I’ve {\k22}been {\k22}a{\k89}lone 
+Dialogue: 1,0:01:29.18,0:01:33.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}ma{\k22}ny {\k89}times {\k22}I’ve {\k123}cried 
+Dialogue: 1,0:01:32.99,0:01:35.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k22}ny{\k89}way 
+Dialogue: 1,0:01:34.50,0:01:37.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}You’ll {\k22}ne{\k22}ver {\k83}know 
+Dialogue: 1,0:01:36.34,0:01:40.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}ma{\k22}ny {\k67}ways {\k33}I’ve {\k111}tried 
+Dialogue: 1,0:01:39.98,0:01:45.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k89}still {\k89}they {\k44}lead {\k89}me {\k123}back 
+Dialogue: 1,0:01:45.52,0:01:49.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}To {\k44}ve{\k27}ry {\k22}lo{\k123}~ng 
+Dialogue: 1,0:01:49.16,0:01:54.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Win{\k89}ding {\k263}road 
+Dialogue: 1,0:01:55.43,0:01:58.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}You {\k44}left {\k72}me 
+Dialogue: 1,0:01:57.67,0:02:01.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Stan{\k22}ding {\k162}here 
+Dialogue: 1,0:02:02.99,0:02:09.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k61}long, {\k44}long {\k44}time {\k22}a{\k100}go, {\k44}oh {\k162}yeh 
+Dialogue: 1,0:02:10.09,0:02:13.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Don’t {\k50}leave {\k72}me 
+Dialogue: 1,0:02:12.39,0:02:16.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Wai{\k22}ting {\k251}here 
+Dialogue: 1,0:02:17.87,0:02:24.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Lead {\k33}me {\k78}to {\k55}your {\k397}door 
+Dialogue: 1,0:02:38.02,0:02:43.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k95}still {\k89}they {\k44}lead {\k89}me {\k111}back 
+Dialogue: 1,0:02:43.62,0:02:47.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}To {\k89}the {\k44}lo{\k100}~ng 
+Dialogue: 1,0:02:47.26,0:02:52.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Win{\k89}ding {\k285}road 
+Dialogue: 1,0:02:54.14,0:02:59.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}You {\k44}left {\k89}me {\k44}stan{\k33}ding {\k22}he{\k139}~re 
+Dialogue: 1,0:03:01.25,0:03:05.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k44}long, {\k44}long {\k44}time {\k44}a{\k83}go 
+Dialogue: 1,0:03:04.22,0:03:08.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Oh{\k100}~, {\k22}oh{\k22}~, {\k22}yeh{\k22}~{\k44}~, {\k78}yeh 
+Dialogue: 1,0:03:08.19,0:03:11.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Don’t {\k44}keep {\k72}me 
+Dialogue: 1,0:03:10.43,0:03:13.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Wai{\k33}ting {\k162}here 
+Dialogue: 1,0:03:15.63,0:03:23.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Lead {\k22}me {\k89}to {\k134}your {\k380}door 
+Dialogue: 1,0:03:23.53,0:03:27.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Yeh {\k44}yeh {\k89}yeh {\k89}yeh. 

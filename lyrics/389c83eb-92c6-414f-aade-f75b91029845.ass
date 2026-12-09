@@ -1,0 +1,75 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:49.11,0:00:51.71,Default,,0,0,0,karaoke,{\k28}You’ve {\k28}be{\k28}come {\k28}a {\k28}part {\k28}of {\k78}me 
+Comment: 1,0:00:51.75,0:00:53.92,Default,,0,0,0,karaoke,{\k35}You’ll {\k28}al{\k28}ways {\k28}be {\k28}right {\k57}here 
+Comment: 1,0:00:53.96,0:00:56.63,Default,,0,0,0,karaoke,{\k28}You’ve {\k28}be{\k28}come {\k28}a {\k35}part {\k28}of {\k78}me 
+Comment: 1,0:00:56.68,0:00:58.78,Default,,0,0,0,karaoke,{\k28}You’ll {\k28}al{\k28}ways {\k28}be {\k28}right {\k57}here 
+Comment: 1,0:00:58.82,0:01:01.49,Default,,0,0,0,karaoke,{\k50}I {\k50}can’t {\k42}se{\k42}pa{\k71}rate 
+Comment: 1,0:01:01.53,0:01:03.71,Default,,0,0,0,karaoke,{\k28}My{\k35}self {\k28}from {\k28}what {\k28}I’ve {\k57}done 
+Comment: 1,0:01:03.75,0:01:06.42,Default,,0,0,0,karaoke,{\k28}Gi{\k28}ving {\k28}up {\k28}a {\k28}part {\k28}of {\k85}me 
+Comment: 1,0:01:06.46,0:01:09.71,Default,,0,0,0,karaoke,{\k28}I’ve {\k28}let {\k28}my{\k28}self {\k28}be{\k71}come {\k100}You 
+Comment: 1,0:01:09.75,0:01:14.92,Default,,0,0,0,karaoke,{\k121}You {\k128}You {\k257}You 
+Comment: 1,0:01:37.96,0:01:40.63,Default,,0,0,0,karaoke,{\k28}You’ve {\k28}be{\k28}come {\k35}a {\k35}part {\k28}of {\k71}me 
+Comment: 1,0:01:40.68,0:01:42.92,Default,,0,0,0,karaoke,{\k42}You’ll {\k21}al{\k28}ways {\k35}be {\k28}right {\k57}here 
+Comment: 1,0:01:42.89,0:01:45.63,Default,,0,0,0,karaoke,{\k28}You’ve {\k28}be{\k28}come {\k28}a {\k28}part {\k28}of {\k92}me 
+Comment: 1,0:01:45.68,0:01:47.85,Default,,0,0,0,karaoke,{\k28}You’ll {\k28}al{\k28}ways {\k28}be {\k28}my {\k64}fear 
+Comment: 1,0:01:47.82,0:01:50.49,Default,,0,0,0,karaoke,{\k50}I {\k50}can’t {\k42}se{\k35}pa{\k78}rate 
+Comment: 1,0:01:50.53,0:01:52.63,Default,,0,0,0,karaoke,{\k28}My{\k28}self {\k28}from {\k28}what {\k28}I’ve {\k57}done 
+Comment: 1,0:01:52.68,0:01:55.42,Default,,0,0,0,karaoke,{\k28}Gi{\k28}ving {\k28}up {\k28}a {\k42}part {\k28}of {\k78}me 
+Comment: 1,0:01:55.39,0:02:01.78,Default,,0,0,0,karaoke,{\k28}I’ve {\k28}let {\k28}my{\k28}self {\k28}be{\k71}come {\k414}you 
+Comment: 1,0:02:29.39,0:02:31.99,Default,,0,0,0,karaoke,{\k28}You’ve {\k28}be{\k35}come {\k28}a {\k28}part {\k28}of {\k71}me 
+Comment: 1,0:02:32.11,0:02:34.28,Default,,0,0,0,karaoke,{\k42}You’ll {\k28}al{\k28}ways {\k28}be {\k28}right {\k50}here 
+Comment: 1,0:02:34.25,0:02:36.92,Default,,0,0,0,karaoke,{\k42}You’ve {\k28}be{\k28}come {\k28}a {\k28}part {\k28}of {\k71}me 
+Comment: 1,0:02:36.96,0:02:39.21,Default,,0,0,0,karaoke,{\k42}You’ll {\k28}al{\k28}ways {\k28}be {\k28}right {\k57}here 
+Comment: 1,0:02:39.18,0:02:41.92,Default,,0,0,0,karaoke,{\k57}I {\k57}can’t {\k35}se{\k35}pa{\k78}rate 
+Comment: 1,0:02:41.96,0:02:44.06,Default,,0,0,0,karaoke,{\k28}My{\k28}self {\k28}from {\k28}what {\k28}I’ve {\k57}done 
+Comment: 1,0:02:44.11,0:02:46.78,Default,,0,0,0,karaoke,{\k28}Gi{\k28}ving {\k28}up {\k28}a {\k35}part {\k35}of {\k71}me 
+Comment: 1,0:02:46.82,0:02:51.63,Default,,0,0,0,karaoke,{\k28}I’ve {\k28}let {\k57}myself {\k28}be{\k78}come {\k250}you 
+Comment: 1,0:02:51.68,0:02:56.49,Default,,0,0,0,karaoke,{\k28}I’ve {\k28}let {\k57}myself {\k28}be{\k57}come {\k271}you 
+Comment: 1,0:02:56.53,0:02:58.78,Default,,0,0,0,karaoke,{\k28}I’ve {\k42}let {\k28}my{\k35}self {\k28}be{\k50}come 
+Comment: 1,0:02:58.75,0:03:03.63,Default,,0,0,0,karaoke,{\k64}Lost {\k28}in{\k57}side{\k64}these {\k71}thoughts {\k57}of {\k135}you 
+Comment: 1,0:03:03.68,0:03:06.49,Default,,0,0,0,karaoke,{\k28}Gi{\k28}ving {\k28}up {\k28}a {\k42}part {\k28}of {\k85}me 
+Comment: 1,0:03:06.53,0:03:10.78,Default,,0,0,0,karaoke,{\k21}I’ve {\k28}let {\k21}my{\k28}self {\k28}be{\k71}come {\k214}you 
+Dialogue: 1,0:00:48.21,0:00:51.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You’ve {\k28}be{\k28}come {\k28}a {\k28}part {\k28}of {\k78}me 
+Dialogue: 1,0:00:50.85,0:00:53.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}You’ll {\k28}al{\k28}ways {\k28}be {\k28}right {\k57}here 
+Dialogue: 1,0:00:53.06,0:00:56.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You’ve {\k28}be{\k28}come {\k28}a {\k35}part {\k28}of {\k78}me 
+Dialogue: 1,0:00:55.78,0:00:58.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You’ll {\k28}al{\k28}ways {\k28}be {\k28}right {\k57}here 
+Dialogue: 1,0:00:57.92,0:01:01.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}I {\k50}can’t {\k42}se{\k42}pa{\k71}rate 
+Dialogue: 1,0:01:00.63,0:01:03.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}My{\k35}self {\k28}from {\k28}what {\k28}I’ve {\k57}done 
+Dialogue: 1,0:01:02.85,0:01:06.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Gi{\k28}ving {\k28}up {\k28}a {\k28}part {\k28}of {\k85}me 
+Dialogue: 1,0:01:05.56,0:01:09.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I’ve {\k28}let {\k28}my{\k28}self {\k28}be{\k71}come {\k100}You 
+Dialogue: 1,0:01:08.85,0:01:14.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}You {\k128}You {\k257}You 
+Dialogue: 1,0:01:37.06,0:01:40.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You’ve {\k28}be{\k28}come {\k35}a {\k35}part {\k28}of {\k71}me 
+Dialogue: 1,0:01:39.78,0:01:42.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You’ll {\k21}al{\k28}ways {\k35}be {\k28}right {\k57}here 
+Dialogue: 1,0:01:41.99,0:01:45.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You’ve {\k28}be{\k28}come {\k28}a {\k28}part {\k28}of {\k92}me 
+Dialogue: 1,0:01:44.78,0:01:47.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You’ll {\k28}al{\k28}ways {\k28}be {\k28}my {\k64}fear 
+Dialogue: 1,0:01:46.92,0:01:50.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}I {\k50}can’t {\k42}se{\k35}pa{\k78}rate 
+Dialogue: 1,0:01:49.63,0:01:52.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}My{\k28}self {\k28}from {\k28}what {\k28}I’ve {\k57}done 
+Dialogue: 1,0:01:51.78,0:01:55.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Gi{\k28}ving {\k28}up {\k28}a {\k42}part {\k28}of {\k78}me 
+Dialogue: 1,0:01:54.49,0:02:01.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I’ve {\k28}let {\k28}my{\k28}self {\k28}be{\k71}come {\k414}you 
+Dialogue: 1,0:02:28.49,0:02:31.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You’ve {\k28}be{\k35}come {\k28}a {\k28}part {\k28}of {\k71}me 
+Dialogue: 1,0:02:31.21,0:02:34.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You’ll {\k28}al{\k28}ways {\k28}be {\k28}right {\k50}here 
+Dialogue: 1,0:02:33.35,0:02:36.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You’ve {\k28}be{\k28}come {\k28}a {\k28}part {\k28}of {\k71}me 
+Dialogue: 1,0:02:36.06,0:02:39.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You’ll {\k28}al{\k28}ways {\k28}be {\k28}right {\k57}here 
+Dialogue: 1,0:02:38.28,0:02:41.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k57}can’t {\k35}se{\k35}pa{\k78}rate 
+Dialogue: 1,0:02:41.06,0:02:44.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}My{\k28}self {\k28}from {\k28}what {\k28}I’ve {\k57}done 
+Dialogue: 1,0:02:43.21,0:02:46.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Gi{\k28}ving {\k28}up {\k28}a {\k35}part {\k35}of {\k71}me 
+Dialogue: 1,0:02:45.92,0:02:51.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I’ve {\k28}let {\k57}myself {\k28}be{\k78}come {\k250}you 
+Dialogue: 1,0:02:50.78,0:02:56.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I’ve {\k28}let {\k57}myself {\k28}be{\k57}come {\k271}you 
+Dialogue: 1,0:02:55.63,0:02:58.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I’ve {\k42}let {\k28}my{\k35}self {\k28}be{\k50}come 
+Dialogue: 1,0:02:57.85,0:03:03.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Lost {\k28}in{\k57}side{\k64}these {\k71}thoughts {\k57}of {\k135}you 
+Dialogue: 1,0:03:02.78,0:03:06.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Gi{\k28}ving {\k28}up {\k28}a {\k42}part {\k28}of {\k85}me 
+Dialogue: 1,0:03:05.63,0:03:10.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’ve {\k28}let {\k21}my{\k28}self {\k28}be{\k71}come {\k214}you 

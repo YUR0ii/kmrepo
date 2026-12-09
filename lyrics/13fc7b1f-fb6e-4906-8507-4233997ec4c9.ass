@@ -1,0 +1,99 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.30,0:00:11.67,Default,,0,0,0,karaoke,{\k43}Ooh {\k43}I {\k43}need {\k43}your {\k65}love {\k87}babe, 
+Comment: 1,0:00:11.73,0:00:14.40,Default,,0,0,0,karaoke,{\k49}Guess {\k38}you {\k49}know {\k21}it’s {\k98}true 
+Comment: 1,0:00:15.22,0:00:18.65,Default,,0,0,0,karaoke,{\k43}Hope {\k43}you {\k43}need {\k38}my {\k70}love {\k92}babe, 
+Comment: 1,0:00:18.72,0:00:21.27,Default,,0,0,0,karaoke,{\k38}Just {\k43}like {\k43}I {\k21}need {\k98}you 
+Comment: 1,0:00:22.15,0:00:25.47,Default,,0,0,0,karaoke,{\k65}Hold {\k103}me, {\k70}love {\k81}me 
+Comment: 1,0:00:25.54,0:00:28.86,Default,,0,0,0,karaoke,{\k76}Hold {\k98}me, {\k76}love {\k70}me 
+Comment: 1,0:00:28.87,0:00:32.51,Default,,0,0,0,karaoke,{\k60}Ain’t {\k43}got {\k27}no{\k16}thin’ {\k32}but {\k76}love {\k98}babe, 
+Comment: 1,0:00:32.96,0:00:35.24,Default,,0,0,0,karaoke,{\k38}Eight {\k43}days {\k21}a {\k21}wee{\k16}~{\k76}~k 
+Comment: 1,0:00:35.91,0:00:39.33,Default,,0,0,0,karaoke,{\k49}Love {\k43}you {\k32}eve{\k32}ry {\k87}day {\k87}girl, 
+Comment: 1,0:00:39.40,0:00:42.17,Default,,0,0,0,karaoke,{\k43}Al{\k43}ways {\k38}on {\k32}my {\k109}mind 
+Comment: 1,0:00:42.83,0:00:46.26,Default,,0,0,0,karaoke,{\k49}One {\k38}thing {\k27}I {\k43}can {\k81}say {\k92}girl, 
+Comment: 1,0:00:46.33,0:00:48.94,Default,,0,0,0,karaoke,{\k43}Love {\k43}you {\k38}all {\k27}the {\k98}time 
+Comment: 1,0:00:49.71,0:00:53.03,Default,,0,0,0,karaoke,{\k70}Hold {\k98}me, {\k65}love {\k87}me 
+Comment: 1,0:00:53.09,0:00:56.36,Default,,0,0,0,karaoke,{\k70}Hold {\k103}me, {\k70}love {\k70}me 
+Comment: 1,0:00:56.42,0:01:00.18,Default,,0,0,0,karaoke,{\k60}Ain’t {\k43}got {\k27}no{\k16}thin’ {\k38}but {\k70}love, {\k109}girl, 
+Comment: 1,0:01:00.46,0:01:02.85,Default,,0,0,0,karaoke,{\k38}Eight {\k54}days {\k21}a {\k21}wee{\k21}~{\k70}~k 
+Comment: 1,0:01:03.41,0:01:06.45,Default,,0,0,0,karaoke,{\k87}Eight {\k76}days {\k10}a {\k120}week, 
+Comment: 1,0:01:06.79,0:01:10.05,Default,,0,0,0,karaoke,{\k16}I {\k49}lo{\k43}~{\k38}~{\k43}~{\k32}~ve {\k92}you 
+Comment: 1,0:01:10.44,0:01:13.44,Default,,0,0,0,karaoke,{\k87}Eight {\k70}days {\k16}a {\k114}week, 
+Comment: 1,0:01:13.77,0:01:17.20,Default,,0,0,0,karaoke,{\k16}Is {\k49}not {\k38}e{\k43}nough {\k43}to {\k32}show, {\k32}I {\k76}care 
+Comment: 1,0:01:17.21,0:01:20.80,Default,,0,0,0,karaoke,{\k60}Ooh {\k43}I {\k38}need {\k49}your {\k65}love {\k92}babe, 
+Comment: 1,0:01:20.87,0:01:23.48,Default,,0,0,0,karaoke,{\k43}Guess {\k38}you {\k43}know {\k27}it’s {\k98}true 
+Comment: 1,0:01:24.30,0:01:27.68,Default,,0,0,0,karaoke,{\k49}Hope {\k38}you {\k38}need {\k49}my {\k65}love {\k87}babe, 
+Comment: 1,0:01:27.74,0:01:30.46,Default,,0,0,0,karaoke,{\k43}Just {\k49}like {\k43}I {\k27}need {\k98}you 
+Comment: 1,0:01:31.18,0:01:34.55,Default,,0,0,0,karaoke,{\k70}Hold {\k98}me, {\k70}love {\k87}me 
+Comment: 1,0:01:34.62,0:01:37.88,Default,,0,0,0,karaoke,{\k70}Hold {\k103}me, {\k70}love {\k70}me 
+Comment: 1,0:01:37.89,0:01:41.48,Default,,0,0,0,karaoke,{\k65}Ain’t {\k38}got {\k32}no{\k16}thin’ {\k32}but {\k76}love {\k87}babe, 
+Comment: 1,0:01:42.04,0:01:44.27,Default,,0,0,0,karaoke,{\k32}Eight {\k43}days {\k21}a {\k27}wee{\k16}~{\k70}~k 
+Comment: 1,0:01:44.98,0:01:47.92,Default,,0,0,0,karaoke,{\k87}Eight {\k76}days {\k10}a {\k109}week, 
+Comment: 1,0:01:48.37,0:01:51.52,Default,,0,0,0,karaoke,{\k10}I {\k49}lo{\k43}~{\k43}~{\k43}~{\k32}~ve {\k81}you 
+Comment: 1,0:01:51.97,0:01:54.80,Default,,0,0,0,karaoke,{\k92}Eight {\k70}days {\k16}a {\k92}week, 
+Comment: 1,0:01:55.35,0:01:58.84,Default,,0,0,0,karaoke,{\k10}Is {\k49}not {\k38}e{\k43}nough {\k43}to {\k32}show, {\k38}I {\k81}care 
+Comment: 1,0:01:58.84,0:02:02.33,Default,,0,0,0,karaoke,{\k49}Love {\k43}you {\k38}eve{\k32}ry {\k87}day {\k87}girl, 
+Comment: 1,0:02:02.39,0:02:05.22,Default,,0,0,0,karaoke,{\k43}Al{\k49}ways {\k38}on {\k27}my {\k114}mind 
+Comment: 1,0:02:05.94,0:02:09.37,Default,,0,0,0,karaoke,{\k43}One {\k38}thing {\k32}I {\k38}can {\k87}say {\k92}girl, 
+Comment: 1,0:02:09.43,0:02:12.09,Default,,0,0,0,karaoke,{\k43}Love {\k43}you {\k43}all {\k27}the {\k98}time 
+Comment: 1,0:02:12.87,0:02:16.30,Default,,0,0,0,karaoke,{\k70}Hold {\k98}me, {\k76}love {\k87}me 
+Comment: 1,0:02:16.36,0:02:19.57,Default,,0,0,0,karaoke,{\k70}Hold {\k98}me, {\k70}love {\k70}me 
+Comment: 1,0:02:19.63,0:02:23.23,Default,,0,0,0,karaoke,{\k60}Ain’t {\k38}got {\k32}no{\k16}thin’ {\k38}but {\k70}love {\k92}babe, 
+Comment: 1,0:02:23.67,0:02:26.01,Default,,0,0,0,karaoke,{\k38}Eight {\k43}days {\k21}a {\k27}wee{\k21}~{\k70}~k 
+Comment: 1,0:02:27.11,0:02:29.45,Default,,0,0,0,karaoke,{\k43}Eight {\k38}days {\k21}a {\k27}wee{\k21}~{\k70}~k 
+Comment: 1,0:02:30.60,0:02:32.34,Default,,0,0,0,karaoke,{\k32}Eight {\k43}days {\k21}a {\k27}wee{\k21}~{\k16}~k 
+Dialogue: 1,0:00:07.40,0:00:11.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Ooh {\k43}I {\k43}need {\k43}your {\k65}love {\k87}babe, 
+Dialogue: 1,0:00:10.83,0:00:14.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Guess {\k38}you {\k49}know {\k21}it’s {\k98}true 
+Dialogue: 1,0:00:14.32,0:00:18.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Hope {\k43}you {\k43}need {\k38}my {\k70}love {\k92}babe, 
+Dialogue: 1,0:00:17.82,0:00:21.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Just {\k43}like {\k43}I {\k21}need {\k98}you 
+Dialogue: 1,0:00:21.25,0:00:25.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Hold {\k103}me, {\k70}love {\k81}me 
+Dialogue: 1,0:00:24.64,0:00:28.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k76}Hold {\k98}me, {\k76}love {\k70}me 
+Dialogue: 1,0:00:27.97,0:00:32.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ain’t {\k43}got {\k27}no{\k16}thin’ {\k32}but {\k76}love {\k98}babe, 
+Dialogue: 1,0:00:32.06,0:00:35.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Eight {\k43}days {\k21}a {\k21}wee{\k16}~{\k76}~k 
+Dialogue: 1,0:00:35.01,0:00:39.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Love {\k43}you {\k32}eve{\k32}ry {\k87}day {\k87}girl, 
+Dialogue: 1,0:00:38.50,0:00:42.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Al{\k43}ways {\k38}on {\k32}my {\k109}mind 
+Dialogue: 1,0:00:41.93,0:00:46.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}One {\k38}thing {\k27}I {\k43}can {\k81}say {\k92}girl, 
+Dialogue: 1,0:00:45.43,0:00:48.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Love {\k43}you {\k38}all {\k27}the {\k98}time 
+Dialogue: 1,0:00:48.81,0:00:53.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Hold {\k98}me, {\k65}love {\k87}me 
+Dialogue: 1,0:00:52.19,0:00:56.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Hold {\k103}me, {\k70}love {\k70}me 
+Dialogue: 1,0:00:55.52,0:01:00.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ain’t {\k43}got {\k27}no{\k16}thin’ {\k38}but {\k70}love, {\k109}girl, 
+Dialogue: 1,0:00:59.56,0:01:02.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Eight {\k54}days {\k21}a {\k21}wee{\k21}~{\k70}~k 
+Dialogue: 1,0:01:02.51,0:01:06.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Eight {\k76}days {\k10}a {\k120}week, 
+Dialogue: 1,0:01:05.89,0:01:10.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k49}lo{\k43}~{\k38}~{\k43}~{\k32}~ve {\k92}you 
+Dialogue: 1,0:01:09.54,0:01:13.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Eight {\k70}days {\k16}a {\k114}week, 
+Dialogue: 1,0:01:12.87,0:01:17.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Is {\k49}not {\k38}e{\k43}nough {\k43}to {\k32}show, {\k32}I {\k76}care 
+Dialogue: 1,0:01:16.31,0:01:20.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ooh {\k43}I {\k38}need {\k49}your {\k65}love {\k92}babe, 
+Dialogue: 1,0:01:19.97,0:01:23.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Guess {\k38}you {\k43}know {\k27}it’s {\k98}true 
+Dialogue: 1,0:01:23.40,0:01:27.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Hope {\k38}you {\k38}need {\k49}my {\k65}love {\k87}babe, 
+Dialogue: 1,0:01:26.84,0:01:30.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k49}like {\k43}I {\k27}need {\k98}you 
+Dialogue: 1,0:01:30.28,0:01:34.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Hold {\k98}me, {\k70}love {\k87}me 
+Dialogue: 1,0:01:33.72,0:01:37.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Hold {\k103}me, {\k70}love {\k70}me 
+Dialogue: 1,0:01:36.99,0:01:41.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Ain’t {\k38}got {\k32}no{\k16}thin’ {\k32}but {\k76}love {\k87}babe, 
+Dialogue: 1,0:01:41.14,0:01:44.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Eight {\k43}days {\k21}a {\k27}wee{\k16}~{\k70}~k 
+Dialogue: 1,0:01:44.08,0:01:47.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Eight {\k76}days {\k10}a {\k109}week, 
+Dialogue: 1,0:01:47.47,0:01:51.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I {\k49}lo{\k43}~{\k43}~{\k43}~{\k32}~ve {\k81}you 
+Dialogue: 1,0:01:51.07,0:01:54.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}Eight {\k70}days {\k16}a {\k92}week, 
+Dialogue: 1,0:01:54.45,0:01:58.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Is {\k49}not {\k38}e{\k43}nough {\k43}to {\k32}show, {\k38}I {\k81}care 
+Dialogue: 1,0:01:57.94,0:02:02.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Love {\k43}you {\k38}eve{\k32}ry {\k87}day {\k87}girl, 
+Dialogue: 1,0:02:01.49,0:02:05.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Al{\k49}ways {\k38}on {\k27}my {\k114}mind 
+Dialogue: 1,0:02:05.04,0:02:09.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}One {\k38}thing {\k32}I {\k38}can {\k87}say {\k92}girl, 
+Dialogue: 1,0:02:08.53,0:02:12.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Love {\k43}you {\k43}all {\k27}the {\k98}time 
+Dialogue: 1,0:02:11.97,0:02:16.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Hold {\k98}me, {\k76}love {\k87}me 
+Dialogue: 1,0:02:15.46,0:02:19.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Hold {\k98}me, {\k70}love {\k70}me 
+Dialogue: 1,0:02:18.73,0:02:23.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ain’t {\k38}got {\k32}no{\k16}thin’ {\k38}but {\k70}love {\k92}babe, 
+Dialogue: 1,0:02:22.77,0:02:26.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Eight {\k43}days {\k21}a {\k27}wee{\k21}~{\k70}~k 
+Dialogue: 1,0:02:26.21,0:02:29.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Eight {\k38}days {\k21}a {\k27}wee{\k21}~{\k70}~k 
+Dialogue: 1,0:02:29.70,0:02:32.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Eight {\k43}days {\k21}a {\k27}wee{\k21}~{\k16}~k 

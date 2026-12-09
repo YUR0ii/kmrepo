@@ -1,0 +1,87 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:27.92,0:00:34.07,Default,,0,0,0,karaoke,{\k151}You {\k25}and {\k85}me {\k90}are {\k35}the {\k216}same 
+Comment: 1,0:00:34.17,0:00:36.18,Default,,0,0,0,karaoke,{\k20}We {\k50}don’t {\k121}know 
+Comment: 1,0:00:36.23,0:00:40.52,Default,,0,0,0,karaoke,{\k25}Or {\k90}care {\k100}who’s {\k25}to {\k176}blame 
+Comment: 1,0:00:41.23,0:00:43.14,Default,,0,0,0,karaoke,{\k20}But {\k25}we {\k45}know {\k90}that 
+Comment: 1,0:00:43.19,0:00:47.58,Default,,0,0,0,karaoke,{\k20}Who{\k20}e{\k30}ver {\k146}holds {\k25}the {\k186}reins 
+Comment: 1,0:00:47.68,0:00:49.75,Default,,0,0,0,karaoke,{\k25}No{\k35}thing {\k30}will {\k55}cha{\k50}~nge 
+Comment: 1,0:00:49.75,0:00:54.38,Default,,0,0,0,karaoke,{\k45}Our {\k80}cause {\k35}has {\k60}gone {\k55}in{\k176}sane 
+Comment: 1,0:00:54.64,0:00:56.65,Default,,0,0,0,karaoke,{\k15}And {\k25}these {\k20}wa{\k85}~{\k45}~rs 
+Comment: 1,0:00:56.65,0:01:00.49,Default,,0,0,0,karaoke,{\k45}They {\k95}ca{\k95}~n’t {\k25}be {\k20}wo{\k90}~n 
+Comment: 1,0:01:01.65,0:01:03.61,Default,,0,0,0,karaoke,{\k20}And {\k40}these {\k25}wa{\k100}~rs 
+Comment: 1,0:01:03.66,0:01:08.00,Default,,0,0,0,karaoke,{\k20}They {\k90}ca{\k100}~n’t {\k30}be {\k181}won 
+Comment: 1,0:01:08.40,0:01:10.02,Default,,0,0,0,karaoke,{\k15}And {\k15}do {\k30}you {\k30}want {\k60}them 
+Comment: 1,0:01:10.02,0:01:14.45,Default,,0,0,0,karaoke,{\k30}To {\k30}go {\k20}o{\k55}~n {\k20}and {\k45}o{\k55}~n {\k20}and {\k156}on? 
+Comment: 1,0:01:14.50,0:01:16.77,Default,,0,0,0,karaoke,{\k55}Why {\k35}split {\k40}these {\k85}states? 
+Comment: 1,0:01:16.77,0:01:20.60,Default,,0,0,0,karaoke,{\k15}When {\k20}there {\k20}can {\k20}be {\k110}on{\k35}ly {\k151}one! 
+Comment: 1,0:01:20.60,0:01:26.70,Default,,0,0,0,karaoke,{\k15}And {\k15}must {\k20}we {\k25}do {\k30}as {\k35}we’re {\k20}to{\k438}~ld? 
+Comment: 1,0:01:26.70,0:01:34.97,Default,,0,0,0,karaoke,{\k20}Must {\k20}we {\k25}do {\k30}as {\k35}we’re {\k20}to{\k171}~{\k20}~{\k45}~{\k20}~{\k20}~{\k20}~{\k368}~ld? 
+Comment: 1,0:01:57.81,0:02:03.01,Default,,0,0,0,karaoke,{\k126}You {\k25}and {\k35}me {\k20}fa{\k65}~{\k25}~ll {\k35}in {\k176}line 
+Comment: 1,0:02:03.11,0:02:08.75,Default,,0,0,0,karaoke,{\k15}To {\k35}be {\k25}pu{\k15}ni{\k70}~shed {\k35}for {\k20}u{\k20}~{\k35}~n{\k80}pro{\k40}ven {\k161}crimes 
+Comment: 1,0:02:08.86,0:02:10.47,Default,,0,0,0,karaoke,{\k20}And {\k35}we {\k35}know {\k60}that 
+Comment: 1,0:02:10.47,0:02:14.10,Default,,0,0,0,karaoke,{\k40}There’s {\k35}no {\k40}one {\k80}we {\k30}can {\k126}trust 
+Comment: 1,0:02:14.15,0:02:16.27,Default,,0,0,0,karaoke,{\k25}Ou{\k20}~r {\k35}an{\k30}cient {\k30}he{\k60}roes 
+Comment: 1,0:02:16.27,0:02:20.15,Default,,0,0,0,karaoke,{\k20}They {\k35}are {\k35}tur{\k75}ning {\k35}to {\k176}dust 
+Comment: 1,0:02:20.20,0:02:22.02,Default,,0,0,0,karaoke,{\k20}And {\k30}these {\k121}wars 
+Comment: 1,0:02:22.02,0:02:25.80,Default,,0,0,0,karaoke,{\k40}They {\k20}ca{\k60}~{\k75}~n’t {\k35}be {\k136}won 
+Comment: 1,0:02:25.85,0:02:27.86,Default,,0,0,0,karaoke,{\k20}Does {\k15}a{\k20}ny{\k35}one {\k20}kno{\k80}~w 
+Comment: 1,0:02:27.86,0:02:31.85,Default,,0,0,0,karaoke,{\k35}Or {\k35}care {\k35}how {\k20}they{\k65}~ {\k25}be{\k171}gun? 
+Comment: 1,0:02:31.95,0:02:33.46,Default,,0,0,0,karaoke,{\k20}They {\k40}just {\k25}pro{\k55}mise 
+Comment: 1,0:02:33.46,0:02:37.34,Default,,0,0,0,karaoke,{\k25}To {\k30}go {\k50}on {\k20}and {\k85}on {\k10}and {\k156}on 
+Comment: 1,0:02:37.39,0:02:39.41,Default,,0,0,0,karaoke,{\k20}But {\k25}soon {\k20}we {\k45}will {\k80}see 
+Comment: 1,0:02:39.41,0:02:43.19,Default,,0,0,0,karaoke,{\k20}There {\k15}can {\k20}be {\k100}on{\k40}ly {\k171}one! 
+Comment: 1,0:02:43.24,0:02:49.09,Default,,0,0,0,karaoke,{\k20}U{\k45}ni{\k45}ted {\k20}Sta{\k443}~tes 
+Comment: 1,0:02:49.14,0:02:58.02,Default,,0,0,0,karaoke,{\k25}U{\k40}ni{\k40}ted {\k20}Sta{\k176}~{\k20}~{\k50}~{\k20}~{\k20}~{\k20}~{\k176}~tes {\k40}o{\k226}~f... 
+Comment: 1,0:03:19.49,0:03:25.59,Default,,0,0,0,karaoke,{\k35}Eu{\k55}ra{\k151}sia! {\k146}sia! {\k146}sia! {\k65}sia! 
+Comment: 1,0:03:25.55,0:03:31.49,Default,,0,0,0,karaoke,{\k20}Eu{\k60}ra{\k146}sia! {\k146}sia! {\k151}sia! {\k60}sia! 
+Comment: 1,0:03:31.44,0:03:37.95,Default,,0,0,0,karaoke,{\k20}Eu{\k65}ra{\k156}sia! {\k151}sia! {\k166}sia! {\k80}sia! 
+Dialogue: 1,0:00:27.02,0:00:34.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k151}You {\k25}and {\k85}me {\k90}are {\k35}the {\k216}same 
+Dialogue: 1,0:00:33.27,0:00:36.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}We {\k50}don’t {\k121}know 
+Dialogue: 1,0:00:35.33,0:00:40.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Or {\k90}care {\k100}who’s {\k25}to {\k176}blame 
+Dialogue: 1,0:00:40.33,0:00:43.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k25}we {\k45}know {\k90}that 
+Dialogue: 1,0:00:42.29,0:00:47.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Who{\k20}e{\k30}ver {\k146}holds {\k25}the {\k186}reins 
+Dialogue: 1,0:00:46.78,0:00:49.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No{\k35}thing {\k30}will {\k55}cha{\k50}~nge 
+Dialogue: 1,0:00:48.85,0:00:54.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Our {\k80}cause {\k35}has {\k60}gone {\k55}in{\k176}sane 
+Dialogue: 1,0:00:53.74,0:00:56.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k25}these {\k20}wa{\k85}~{\k45}~rs 
+Dialogue: 1,0:00:55.75,0:01:00.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}They {\k95}ca{\k95}~n’t {\k25}be {\k20}wo{\k90}~n 
+Dialogue: 1,0:01:00.75,0:01:03.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k40}these {\k25}wa{\k100}~rs 
+Dialogue: 1,0:01:02.76,0:01:08.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}They {\k90}ca{\k100}~n’t {\k30}be {\k181}won 
+Dialogue: 1,0:01:07.50,0:01:10.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}do {\k30}you {\k30}want {\k60}them 
+Dialogue: 1,0:01:09.12,0:01:14.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}To {\k30}go {\k20}o{\k55}~n {\k20}and {\k45}o{\k55}~n {\k20}and {\k156}on? 
+Dialogue: 1,0:01:13.60,0:01:16.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Why {\k35}split {\k40}these {\k85}states? 
+Dialogue: 1,0:01:15.87,0:01:20.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}When {\k20}there {\k20}can {\k20}be {\k110}on{\k35}ly {\k151}one! 
+Dialogue: 1,0:01:19.70,0:01:26.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}must {\k20}we {\k25}do {\k30}as {\k35}we’re {\k20}to{\k438}~ld? 
+Dialogue: 1,0:01:25.80,0:01:34.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Must {\k20}we {\k25}do {\k30}as {\k35}we’re {\k20}to{\k171}~{\k20}~{\k45}~{\k20}~{\k20}~{\k20}~{\k368}~ld? 
+Dialogue: 1,0:01:56.91,0:02:03.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k126}You {\k25}and {\k35}me {\k20}fa{\k65}~{\k25}~ll {\k35}in {\k176}line 
+Dialogue: 1,0:02:02.21,0:02:08.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}To {\k35}be {\k25}pu{\k15}ni{\k70}~shed {\k35}for {\k20}u{\k20}~{\k35}~n{\k80}pro{\k40}ven {\k161}crimes 
+Dialogue: 1,0:02:07.96,0:02:10.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k35}we {\k35}know {\k60}that 
+Dialogue: 1,0:02:09.57,0:02:14.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}There’s {\k35}no {\k40}one {\k80}we {\k30}can {\k126}trust 
+Dialogue: 1,0:02:13.25,0:02:16.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ou{\k20}~r {\k35}an{\k30}cient {\k30}he{\k60}roes 
+Dialogue: 1,0:02:15.37,0:02:20.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}They {\k35}are {\k35}tur{\k75}ning {\k35}to {\k176}dust 
+Dialogue: 1,0:02:19.30,0:02:22.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k30}these {\k121}wars 
+Dialogue: 1,0:02:21.12,0:02:25.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}They {\k20}ca{\k60}~{\k75}~n’t {\k35}be {\k136}won 
+Dialogue: 1,0:02:24.95,0:02:27.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Does {\k15}a{\k20}ny{\k35}one {\k20}kno{\k80}~w 
+Dialogue: 1,0:02:26.96,0:02:31.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Or {\k35}care {\k35}how {\k20}they{\k65}~ {\k25}be{\k171}gun? 
+Dialogue: 1,0:02:31.05,0:02:33.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}They {\k40}just {\k25}pro{\k55}mise 
+Dialogue: 1,0:02:32.56,0:02:37.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}To {\k30}go {\k50}on {\k20}and {\k85}on {\k10}and {\k156}on 
+Dialogue: 1,0:02:36.49,0:02:39.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k25}soon {\k20}we {\k45}will {\k80}see 
+Dialogue: 1,0:02:38.51,0:02:43.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}There {\k15}can {\k20}be {\k100}on{\k40}ly {\k171}one! 
+Dialogue: 1,0:02:42.34,0:02:49.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}U{\k45}ni{\k45}ted {\k20}Sta{\k443}~tes 
+Dialogue: 1,0:02:48.24,0:02:58.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}U{\k40}ni{\k40}ted {\k20}Sta{\k176}~{\k20}~{\k50}~{\k20}~{\k20}~{\k20}~{\k176}~tes {\k40}o{\k226}~f... 
+Dialogue: 1,0:03:18.59,0:03:25.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Eu{\k55}ra{\k151}sia! {\k146}sia! {\k146}sia! {\k65}sia! 
+Dialogue: 1,0:03:24.65,0:03:31.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Eu{\k60}ra{\k146}sia! {\k146}sia! {\k151}sia! {\k60}sia! 
+Dialogue: 1,0:03:30.54,0:03:37.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Eu{\k65}ra{\k156}sia! {\k151}sia! {\k166}sia! {\k80}sia! 

@@ -1,0 +1,95 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:24.70,0:00:27.05,Default,,0,0,0,karaoke,{\k30}Wake {\k30}in {\k30}a {\k30}sweat {\k30}a{\k75}gain 
+Comment: 1,0:00:27.10,0:00:30.57,Default,,0,0,0,karaoke,{\k30}A{\k30}no{\k30}ther {\k30}day’s {\k30}been {\k30}laid {\k30}to {\k127}waste 
+Comment: 1,0:00:30.70,0:00:33.27,Default,,0,0,0,karaoke,{\k30}In {\k30}my {\k30}dis{\k157}grace 
+Comment: 1,0:00:34.30,0:00:36.65,Default,,0,0,0,karaoke,{\k30}Stuck {\k30}in {\k30}my {\k30}head {\k30}a{\k75}gain 
+Comment: 1,0:00:36.70,0:00:40.17,Default,,0,0,0,karaoke,{\k30}Feels {\k30}like {\k30}I’ll {\k30}ne{\k30}ver {\k30}leave {\k30}this {\k127}place 
+Comment: 1,0:00:40.30,0:00:42.80,Default,,0,0,0,karaoke,{\k30}There’s {\k30}no {\k30}es{\k150}cape 
+Comment: 1,0:00:43.00,0:00:46.85,Default,,0,0,0,karaoke,{\k30}I’m {\k30}my {\k60}own {\k60}worst {\k60}e{\k60}ne{\k75}my 
+Comment: 1,0:00:46.90,0:00:51.65,Default,,0,0,0,karaoke,{\k30}I’ve {\k60}gi{\k60}ven {\k315}up... 
+Comment: 1,0:00:51.70,0:00:53.75,Default,,0,0,0,karaoke,{\k30}I’m {\k30}sick {\k30}of {\k30}fee{\k75}ling 
+Comment: 1,0:00:53.80,0:00:56.75,Default,,0,0,0,karaoke,{\k30}Is {\k30}there {\k30}no{\k15}thing {\k30}you {\k45}can {\k105}say? 
+Comment: 1,0:00:56.80,0:01:01.25,Default,,0,0,0,karaoke,{\k60}Take {\k60}this {\k180}all {\k30}a{\k105}way 
+Comment: 1,0:01:01.30,0:01:03.35,Default,,0,0,0,karaoke,{\k30}I’m {\k30}suf{\k30}fo{\k30}ca{\k75}ting! 
+Comment: 1,0:01:03.40,0:01:06.95,Default,,0,0,0,karaoke,{\k30}Tell {\k30}me {\k30}what {\k15}the {\k30}fuck {\k45}is {\k165}wrong 
+Comment: 1,0:01:07.00,0:01:10.17,Default,,0,0,0,karaoke,{\k60}With {\k247}me! 
+Comment: 1,0:01:10.30,0:01:12.65,Default,,0,0,0,karaoke,{\k30}I {\k30}don’t {\k30}know {\k30}what {\k30}to {\k75}take 
+Comment: 1,0:01:12.70,0:01:16.17,Default,,0,0,0,karaoke,{\k30}Thought {\k30}I {\k30}was {\k30}fo{\k30}cused {\k30}but {\k30}I’m {\k127}scared 
+Comment: 1,0:01:16.30,0:01:18.87,Default,,0,0,0,karaoke,{\k30}I’m {\k30}not {\k30}pre{\k157}pared 
+Comment: 1,0:01:19.90,0:01:22.25,Default,,0,0,0,karaoke,{\k30}I {\k30}hy{\k30}per{\k30}ven{\k30}ti{\k75}late 
+Comment: 1,0:01:22.30,0:01:25.77,Default,,0,0,0,karaoke,{\k30}Look{\k30}ing {\k30}for {\k30}help {\k30}some{\k30}how {\k30}some{\k127}where 
+Comment: 1,0:01:25.90,0:01:28.40,Default,,0,0,0,karaoke,{\k30}And {\k30}no {\k30}one {\k150}cares 
+Comment: 1,0:01:28.60,0:01:32.45,Default,,0,0,0,karaoke,{\k30}I’m {\k30}my {\k60}own {\k60}worst {\k60}e{\k60}ne{\k75}my 
+Comment: 1,0:01:32.50,0:01:37.25,Default,,0,0,0,karaoke,{\k30}I’ve {\k60}gi{\k60}ven {\k315}up... 
+Comment: 1,0:01:37.30,0:01:39.35,Default,,0,0,0,karaoke,{\k30}I’m {\k30}sick {\k30}of {\k30}fee{\k75}ling 
+Comment: 1,0:01:39.40,0:01:42.35,Default,,0,0,0,karaoke,{\k30}Is {\k30}there {\k30}no{\k15}thing {\k30}you {\k45}can {\k105}say? 
+Comment: 1,0:01:42.40,0:01:46.85,Default,,0,0,0,karaoke,{\k60}Take {\k60}this {\k180}all {\k30}a{\k105}way 
+Comment: 1,0:01:46.90,0:01:48.95,Default,,0,0,0,karaoke,{\k30}I’m {\k30}suf{\k30}fo{\k30}ca{\k75}ting! 
+Comment: 1,0:01:49.00,0:01:52.55,Default,,0,0,0,karaoke,{\k30}Tell {\k30}me {\k30}what {\k15}the {\k30}fuck {\k45}is {\k165}wrong 
+Comment: 1,0:01:52.60,0:01:57.50,Default,,0,0,0,karaoke,{\k60}With {\k420}me! 
+Comment: 1,0:02:00.40,0:02:07.40,Default,,0,0,0,karaoke,{\k690}GOD! 
+Comment: 1,0:02:10.60,0:02:15.35,Default,,0,0,0,karaoke,{\k30}Put {\k30}me {\k30}out {\k30}of {\k60}my {\k60}mi{\k60}se{\k165}ry 
+Comment: 1,0:02:15.40,0:02:20.15,Default,,0,0,0,karaoke,{\k30}Put {\k30}me {\k30}out {\k30}of {\k60}my {\k60}mi{\k60}se{\k165}ry 
+Comment: 1,0:02:20.20,0:02:22.47,Default,,0,0,0,karaoke,{\k30}Put {\k30}me {\k30}out {\k30}of {\k97}my... 
+Comment: 1,0:02:22.60,0:02:44.45,Default,,0,0,0,karaoke,{\k30}Put {\k30}me {\k30}out {\k30}of {\k60}my {\k60}fuck{\k60}ing {\k60}mi{\k60}se{\k960}ry{\k795}~! 
+Comment: 1,0:02:44.50,0:02:49.25,Default,,0,0,0,karaoke,{\k30}I’ve {\k60}gi{\k60}ven {\k315}up 
+Comment: 1,0:02:49.30,0:02:51.35,Default,,0,0,0,karaoke,{\k30}I’m {\k30}sick {\k30}of {\k30}feel{\k75}ing 
+Comment: 1,0:02:51.40,0:02:54.35,Default,,0,0,0,karaoke,{\k30}Is {\k30}there {\k30}no{\k15}thing {\k30}you {\k45}can {\k105}say? 
+Comment: 1,0:02:54.40,0:02:58.85,Default,,0,0,0,karaoke,{\k60}Take {\k60}this {\k180}all {\k30}a{\k105}way 
+Comment: 1,0:02:58.90,0:03:00.95,Default,,0,0,0,karaoke,{\k30}I’m {\k30}suf{\k30}fo{\k30}ca{\k75}ting! 
+Comment: 1,0:03:01.00,0:03:04.55,Default,,0,0,0,karaoke,{\k30}Tell {\k30}me {\k30}what {\k15}the {\k30}fuck {\k45}is {\k165}wrong 
+Comment: 1,0:03:04.60,0:03:08.30,Default,,0,0,0,karaoke,{\k60}With {\k300}me! 
+Dialogue: 1,0:00:23.80,0:00:27.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wake {\k30}in {\k30}a {\k30}sweat {\k30}a{\k75}gain 
+Dialogue: 1,0:00:26.20,0:00:30.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A{\k30}no{\k30}ther {\k30}day’s {\k30}been {\k30}laid {\k30}to {\k127}waste 
+Dialogue: 1,0:00:29.80,0:00:33.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k30}my {\k30}dis{\k157}grace 
+Dialogue: 1,0:00:33.40,0:00:36.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Stuck {\k30}in {\k30}my {\k30}head {\k30}a{\k75}gain 
+Dialogue: 1,0:00:35.80,0:00:40.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Feels {\k30}like {\k30}I’ll {\k30}ne{\k30}ver {\k30}leave {\k30}this {\k127}place 
+Dialogue: 1,0:00:39.40,0:00:42.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}There’s {\k30}no {\k30}es{\k150}cape 
+Dialogue: 1,0:00:42.10,0:00:46.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}my {\k60}own {\k60}worst {\k60}e{\k60}ne{\k75}my 
+Dialogue: 1,0:00:46.00,0:00:51.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ve {\k60}gi{\k60}ven {\k315}up... 
+Dialogue: 1,0:00:50.80,0:00:53.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}sick {\k30}of {\k30}fee{\k75}ling 
+Dialogue: 1,0:00:52.90,0:00:56.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Is {\k30}there {\k30}no{\k15}thing {\k30}you {\k45}can {\k105}say? 
+Dialogue: 1,0:00:55.90,0:01:01.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Take {\k60}this {\k180}all {\k30}a{\k105}way 
+Dialogue: 1,0:01:00.40,0:01:03.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}suf{\k30}fo{\k30}ca{\k75}ting! 
+Dialogue: 1,0:01:02.50,0:01:06.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Tell {\k30}me {\k30}what {\k15}the {\k30}fuck {\k45}is {\k165}wrong 
+Dialogue: 1,0:01:06.10,0:01:10.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}With {\k247}me! 
+Dialogue: 1,0:01:09.40,0:01:12.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k30}don’t {\k30}know {\k30}what {\k30}to {\k75}take 
+Dialogue: 1,0:01:11.80,0:01:16.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Thought {\k30}I {\k30}was {\k30}fo{\k30}cused {\k30}but {\k30}I’m {\k127}scared 
+Dialogue: 1,0:01:15.40,0:01:18.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}not {\k30}pre{\k157}pared 
+Dialogue: 1,0:01:19.00,0:01:22.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k30}hy{\k30}per{\k30}ven{\k30}ti{\k75}late 
+Dialogue: 1,0:01:21.40,0:01:25.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Look{\k30}ing {\k30}for {\k30}help {\k30}some{\k30}how {\k30}some{\k127}where 
+Dialogue: 1,0:01:25.00,0:01:28.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k30}no {\k30}one {\k150}cares 
+Dialogue: 1,0:01:27.70,0:01:32.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}my {\k60}own {\k60}worst {\k60}e{\k60}ne{\k75}my 
+Dialogue: 1,0:01:31.60,0:01:37.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ve {\k60}gi{\k60}ven {\k315}up... 
+Dialogue: 1,0:01:36.40,0:01:39.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}sick {\k30}of {\k30}fee{\k75}ling 
+Dialogue: 1,0:01:38.50,0:01:42.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Is {\k30}there {\k30}no{\k15}thing {\k30}you {\k45}can {\k105}say? 
+Dialogue: 1,0:01:41.50,0:01:46.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Take {\k60}this {\k180}all {\k30}a{\k105}way 
+Dialogue: 1,0:01:46.00,0:01:48.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}suf{\k30}fo{\k30}ca{\k75}ting! 
+Dialogue: 1,0:01:48.10,0:01:52.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Tell {\k30}me {\k30}what {\k15}the {\k30}fuck {\k45}is {\k165}wrong 
+Dialogue: 1,0:01:51.70,0:01:57.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}With {\k420}me! 
+Dialogue: 1,0:01:59.50,0:02:07.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k690}GOD! 
+Dialogue: 1,0:02:09.70,0:02:15.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Put {\k30}me {\k30}out {\k30}of {\k60}my {\k60}mi{\k60}se{\k165}ry 
+Dialogue: 1,0:02:14.50,0:02:20.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Put {\k30}me {\k30}out {\k30}of {\k60}my {\k60}mi{\k60}se{\k165}ry 
+Dialogue: 1,0:02:19.30,0:02:22.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Put {\k30}me {\k30}out {\k30}of {\k97}my... 
+Dialogue: 1,0:02:21.70,0:02:44.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Put {\k30}me {\k30}out {\k30}of {\k60}my {\k60}fuck{\k60}ing {\k60}mi{\k60}se{\k960}ry{\k795}~! 
+Dialogue: 1,0:02:43.60,0:02:49.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ve {\k60}gi{\k60}ven {\k315}up 
+Dialogue: 1,0:02:48.40,0:02:51.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}sick {\k30}of {\k30}feel{\k75}ing 
+Dialogue: 1,0:02:50.50,0:02:54.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Is {\k30}there {\k30}no{\k15}thing {\k30}you {\k45}can {\k105}say? 
+Dialogue: 1,0:02:53.50,0:02:58.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Take {\k60}this {\k180}all {\k30}a{\k105}way 
+Dialogue: 1,0:02:58.00,0:03:00.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}suf{\k30}fo{\k30}ca{\k75}ting! 
+Dialogue: 1,0:03:00.10,0:03:04.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Tell {\k30}me {\k30}what {\k15}the {\k30}fuck {\k45}is {\k165}wrong 
+Dialogue: 1,0:03:03.70,0:03:08.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}With {\k300}me! 

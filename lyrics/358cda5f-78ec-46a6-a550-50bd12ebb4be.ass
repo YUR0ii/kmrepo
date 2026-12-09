@@ -1,0 +1,77 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:16.04,0:00:18.91,Default,,0,0,0,karaoke,{\k22}When {\k22}you {\k26}feel {\k30}you’re {\k18}a{\k155}lone 
+Comment: 1,0:00:20.10,0:00:23.19,Default,,0,0,0,karaoke,{\k22}Cut {\k11}off{\k18}~ {\k22}from {\k30}this {\k18}cruel{\k34}~ {\k140}world 
+Comment: 1,0:00:23.93,0:00:29.53,Default,,0,0,0,karaoke,{\k18}Your {\k7}in{\k26}~{\k41}stincts {\k30}tel{\k22}~{\k45}ling {\k45}you {\k45}to {\k163}run{\k102}~ 
+Comment: 1,0:00:31.59,0:00:34.62,Default,,0,0,0,karaoke,{\k22}List{\k26}en {\k22}to {\k22}your {\k144}heart{\k53}~ 
+Comment: 1,0:00:35.46,0:00:38.83,Default,,0,0,0,karaoke,{\k26}Those {\k30}an{\k41}gel {\k15}voi{\k34}~{\k136}ces{\k41}~ 
+Comment: 1,0:00:39.30,0:00:43.88,Default,,0,0,0,karaoke,{\k26}They’ll {\k30}sing {\k37}to {\k18}you{\k37}~, {\k26}they’ll{\k22}~ {\k45}be {\k45}your {\k102}guide{\k53}~ 
+Comment: 1,0:00:43.93,0:00:47.75,Default,,0,0,0,karaoke,{\k41}Back {\k22}home{\k53}~{\k45}~{\k34}~ {\k34}when {\k140}life 
+Comment: 1,0:00:48.18,0:00:53.32,Default,,0,0,0,karaoke,{\k41}Leaves{\k34}~ {\k60}us {\k30}blind{\k204}~{\k132}~ 
+Comment: 1,0:00:53.98,0:00:55.56,Default,,0,0,0,karaoke,{\k18}Love{\k75}~{\k53}~ 
+Comment: 1,0:00:55.88,0:00:59.74,Default,,0,0,0,karaoke,{\k68}Keeps {\k37}us{\k41}~ {\k227}kind 
+Comment: 1,0:01:00.40,0:01:05.54,Default,,0,0,0,karaoke,{\k22}It {\k30}keeps {\k45}us {\k406}kind 
+Comment: 1,0:01:17.44,0:01:20.61,Default,,0,0,0,karaoke,{\k30}When {\k30}you’ve {\k22}suf{\k26}fered {\k26}e{\k125}nough{\k45}~ 
+Comment: 1,0:01:21.31,0:01:25.05,Default,,0,0,0,karaoke,{\k18}And {\k30}your {\k26}spi{\k22}rit {\k30}is {\k15}break{\k30}~{\k189}ing 
+Comment: 1,0:01:25.41,0:01:31.08,Default,,0,0,0,karaoke,{\k22}You’re {\k15}grow{\k18}~{\k34}ing {\k26}des{\k30}~{\k41}perate {\k45}from {\k49}the {\k163}fight{\k110}~ 
+Comment: 1,0:01:33.11,0:01:36.21,Default,,0,0,0,karaoke,{\k18}Re{\k26}mem{\k22}ber {\k34}you’re {\k144}loved{\k53}~ 
+Comment: 1,0:01:36.71,0:01:40.15,Default,,0,0,0,karaoke,{\k22}And {\k18}you {\k18}al{\k11}~{\k15}ways{\k22}~ {\k11}will{\k18}~{\k26}~ {\k117}be{\k49}~ 
+Comment: 1,0:01:40.74,0:01:45.05,Default,,0,0,0,karaoke,{\k26}This {\k30}me{\k37}lo{\k56}dy {\k22}will{\k34}~ {\k45}bring {\k41}you {\k125}right 
+Comment: 1,0:01:45.37,0:01:49.38,Default,,0,0,0,karaoke,{\k49}Back {\k26}home{\k41}~{\k41}~{\k49}~ {\k34}when {\k148}life 
+Comment: 1,0:01:49.69,0:01:54.73,Default,,0,0,0,karaoke,{\k45}Leaves{\k34}~ {\k60}us {\k26}blind{\k189}~{\k136}~ 
+Comment: 1,0:01:55.38,0:01:56.81,Default,,0,0,0,karaoke,{\k26}Love{\k60}~{\k45}~ 
+Comment: 1,0:01:57.36,0:02:01.63,Default,,0,0,0,karaoke,{\k72}Keeps {\k45}us{\k26}~ {\k273}kind 
+Comment: 1,0:02:02.67,0:02:04.93,Default,,0,0,0,karaoke,{\k37}When {\k178}life 
+Comment: 1,0:02:04.99,0:02:10.21,Default,,0,0,0,karaoke,{\k30}Leaves{\k49}~ {\k64}us {\k30}blind{\k18}~{\k189}~{\k129}~ 
+Comment: 1,0:02:10.79,0:02:12.33,Default,,0,0,0,karaoke,{\k22}Love{\k75}~{\k45}~ 
+Comment: 1,0:02:12.65,0:02:17.04,Default,,0,0,0,karaoke,{\k37}Keeps{\k34}~ {\k41}us{\k34}~ {\k280}kind 
+Comment: 1,0:02:17.96,0:02:21.71,Default,,0,0,0,karaoke,{\k45}Oh {\k22}hey{\k144}~ {\k106}oh{\k45}~ 
+Comment: 1,0:02:21.91,0:02:25.39,Default,,0,0,0,karaoke,{\k34}Oh {\k26}hey{\k140}~ {\k136}oh 
+Comment: 1,0:02:25.63,0:02:32.79,Default,,0,0,0,karaoke,{\k37}Oh {\k22}hey{\k159}~ {\k185}oh{\k254}~{\k45}~ 
+Comment: 1,0:02:33.37,0:02:37.11,Default,,0,0,0,karaoke,{\k37}Oh {\k26}hey{\k144}~ {\k106}oh{\k49}~ 
+Comment: 1,0:02:37.17,0:02:40.80,Default,,0,0,0,karaoke,{\k41}Oh {\k26}hey{\k140}~ {\k144}oh 
+Comment: 1,0:02:40.96,0:02:47.78,Default,,0,0,0,karaoke,{\k45}Oh {\k22}hey{\k151}~ {\k189}oh{\k258}~{\k3}~ 
+Dialogue: 1,0:00:15.14,0:00:18.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k22}you {\k26}feel {\k30}you’re {\k18}a{\k155}lone 
+Dialogue: 1,0:00:19.20,0:00:23.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Cut {\k11}off{\k18}~ {\k22}from {\k30}this {\k18}cruel{\k34}~ {\k140}world 
+Dialogue: 1,0:00:23.03,0:00:29.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Your {\k7}in{\k26}~{\k41}stincts {\k30}tel{\k22}~{\k45}ling {\k45}you {\k45}to {\k163}run{\k102}~ 
+Dialogue: 1,0:00:30.69,0:00:34.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}List{\k26}en {\k22}to {\k22}your {\k144}heart{\k53}~ 
+Dialogue: 1,0:00:34.56,0:00:38.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Those {\k30}an{\k41}gel {\k15}voi{\k34}~{\k136}ces{\k41}~ 
+Dialogue: 1,0:00:38.40,0:00:43.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They’ll {\k30}sing {\k37}to {\k18}you{\k37}~, {\k26}they’ll{\k22}~ {\k45}be {\k45}your {\k102}guide{\k53}~ 
+Dialogue: 1,0:00:43.03,0:00:47.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Back {\k22}home{\k53}~{\k45}~{\k34}~ {\k34}when {\k140}life 
+Dialogue: 1,0:00:47.28,0:00:53.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Leaves{\k34}~ {\k60}us {\k30}blind{\k204}~{\k132}~ 
+Dialogue: 1,0:00:53.08,0:00:55.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Love{\k75}~{\k53}~ 
+Dialogue: 1,0:00:54.98,0:00:59.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Keeps {\k37}us{\k41}~ {\k227}kind 
+Dialogue: 1,0:00:59.50,0:01:05.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It {\k30}keeps {\k45}us {\k406}kind 
+Dialogue: 1,0:01:16.54,0:01:20.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k30}you’ve {\k22}suf{\k26}fered {\k26}e{\k125}nough{\k45}~ 
+Dialogue: 1,0:01:20.41,0:01:25.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k30}your {\k26}spi{\k22}rit {\k30}is {\k15}break{\k30}~{\k189}ing 
+Dialogue: 1,0:01:24.51,0:01:31.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k15}grow{\k18}~{\k34}ing {\k26}des{\k30}~{\k41}perate {\k45}from {\k49}the {\k163}fight{\k110}~ 
+Dialogue: 1,0:01:32.21,0:01:36.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Re{\k26}mem{\k22}ber {\k34}you’re {\k144}loved{\k53}~ 
+Dialogue: 1,0:01:35.81,0:01:40.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k18}you {\k18}al{\k11}~{\k15}ways{\k22}~ {\k11}will{\k18}~{\k26}~ {\k117}be{\k49}~ 
+Dialogue: 1,0:01:39.84,0:01:45.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}This {\k30}me{\k37}lo{\k56}dy {\k22}will{\k34}~ {\k45}bring {\k41}you {\k125}right 
+Dialogue: 1,0:01:44.47,0:01:49.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Back {\k26}home{\k41}~{\k41}~{\k49}~ {\k34}when {\k148}life 
+Dialogue: 1,0:01:48.79,0:01:54.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Leaves{\k34}~ {\k60}us {\k26}blind{\k189}~{\k136}~ 
+Dialogue: 1,0:01:54.48,0:01:56.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Love{\k60}~{\k45}~ 
+Dialogue: 1,0:01:56.46,0:02:01.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Keeps {\k45}us{\k26}~ {\k273}kind 
+Dialogue: 1,0:02:01.77,0:02:04.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}When {\k178}life 
+Dialogue: 1,0:02:04.09,0:02:10.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Leaves{\k49}~ {\k64}us {\k30}blind{\k18}~{\k189}~{\k129}~ 
+Dialogue: 1,0:02:09.89,0:02:12.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Love{\k75}~{\k45}~ 
+Dialogue: 1,0:02:11.75,0:02:17.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Keeps{\k34}~ {\k41}us{\k34}~ {\k280}kind 
+Dialogue: 1,0:02:17.06,0:02:21.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Oh {\k22}hey{\k144}~ {\k106}oh{\k45}~ 
+Dialogue: 1,0:02:21.01,0:02:25.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Oh {\k26}hey{\k140}~ {\k136}oh 
+Dialogue: 1,0:02:24.73,0:02:32.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Oh {\k22}hey{\k159}~ {\k185}oh{\k254}~{\k45}~ 
+Dialogue: 1,0:02:32.47,0:02:37.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Oh {\k26}hey{\k144}~ {\k106}oh{\k49}~ 
+Dialogue: 1,0:02:36.27,0:02:40.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Oh {\k26}hey{\k140}~ {\k144}oh 
+Dialogue: 1,0:02:40.06,0:02:47.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Oh {\k22}hey{\k151}~ {\k189}oh{\k258}~{\k3}~ 

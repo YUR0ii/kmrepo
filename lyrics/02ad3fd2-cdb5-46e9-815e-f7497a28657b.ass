@@ -1,0 +1,115 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:10.91,0:00:13.21,Default,,0,0,0,karaoke,{\k112}Well {\k18}lis{\k18}ten {\k18}ev{\k18}ery{\k18}bo{\k14}dy 
+Comment: 1,0:00:13.16,0:00:16.49,Default,,0,0,0,karaoke,{\k18}Let {\k18}me {\k18}tell {\k18}you {\k18}bout {\k18}the {\k28}rock {\k37}n {\k145}roll 
+Comment: 1,0:00:17.56,0:00:19.21,Default,,0,0,0,karaoke,{\k56}Oh {\k28}feel {\k37}that {\k18}rhy{\k14}thm 
+Comment: 1,0:00:19.16,0:00:22.26,Default,,0,0,0,karaoke,{\k18}And {\k18}it’s {\k18}real{\k18}ly {\k18}gon{\k18}na {\k18}thrill {\k37}your {\k131}soul 
+Comment: 1,0:00:22.91,0:00:26.61,Default,,0,0,0,karaoke,{\k103}Hmmm {\k56}come {\k18}a{\k46}long {\k18}with {\k37}me{\k79}~ 
+Comment: 1,0:00:26.66,0:00:29.38,Default,,0,0,0,karaoke,{\k28}To {\k18}a {\k37}land {\k37}of {\k37}make {\k18}be{\k84}lieve 
+Comment: 1,0:00:29.37,0:00:31.68,Default,,0,0,0,karaoke,{\k37}She {\k37}said {\k18}wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Comment: 1,0:00:31.62,0:00:34.44,Default,,0,0,0,karaoke,{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k103}~ 
+Comment: 1,0:00:35.56,0:00:37.21,Default,,0,0,0,karaoke,{\k18}She {\k18}loves {\k18}that {\k37}rock {\k37}n {\k23}roll 
+Comment: 1,0:00:37.16,0:00:40.26,Default,,0,0,0,karaoke,{\k28}And {\k18}she {\k37}plays {\k18}it {\k37}all {\k37}night {\k121}long 
+Comment: 1,0:00:41.56,0:00:43.30,Default,,0,0,0,karaoke,{\k37}Oh {\k18}that’s {\k18}all {\k18}she {\k18}ev{\k18}er {\k18}tells {\k14}me 
+Comment: 1,0:00:43.25,0:00:46.35,Default,,0,0,0,karaoke,{\k18}When {\k18}I {\k18}call {\k18}her {\k18}on {\k18}the {\k18}tel{\k37}e{\k131}phone 
+Comment: 1,0:00:47.56,0:00:50.80,Default,,0,0,0,karaoke,{\k18}She {\k18}says{\k18}~ {\k37}feel {\k37}that {\k18}ju{\k18}mp{\k18}in’ {\k37}be{\k89}at 
+Comment: 1,0:00:50.84,0:00:53.66,Default,,0,0,0,karaoke,{\k18}And{\k18}~ {\k18}get {\k37}up {\k37}on {\k37}your {\k37}fe{\k65}et 
+Comment: 1,0:00:53.66,0:00:55.77,Default,,0,0,0,karaoke,{\k18}She {\k18}says {\k18}a {\k18}wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Comment: 1,0:00:55.72,0:00:58.54,Default,,0,0,0,karaoke,{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k103}~ 
+Comment: 1,0:00:59.09,0:01:03.97,Default,,0,0,0,karaoke,{\k37}Oh {\k37}let {\k37}those {\k75}gui{\k65}tars {\k84}play, {\k37}play {\k18}for {\k84}me 
+Comment: 1,0:01:03.97,0:01:08.76,Default,,0,0,0,karaoke,{\k37}Play {\k18}for {\k56}me {\k37}oh {\k37}let {\k37}that {\k75}song {\k56}ring {\k112}out 
+Comment: 1,0:01:08.84,0:01:12.41,Default,,0,0,0,karaoke,{\k37}That’s {\k37}how {\k37}it’s {\k37}meant {\k37}to {\k18}be{\k18}~{\k18}~{\k103}~ 
+Comment: 1,0:01:13.16,0:01:14.85,Default,,0,0,0,karaoke,{\k37}Well {\k18}it {\k37}rolls {\k18}like {\k18}a {\k28}train 
+Comment: 1,0:01:14.84,0:01:18.08,Default,,0,0,0,karaoke,{\k18}That’s {\k18}a {\k18}com{\k18}in’ {\k18}on{\k18}~ {\k18}down {\k37}the {\k145}track 
+Comment: 1,0:01:19.06,0:01:20.80,Default,,0,0,0,karaoke,{\k18}She {\k37}rolled {\k18}ov{\k18}er {\k37}Beet{\k18}ho{\k14}ven 
+Comment: 1,0:01:20.75,0:01:23.76,Default,,0,0,0,karaoke,{\k18}And {\k18}she {\k37}gave {\k37}Tchai{\k37}kov{\k37}sky {\k103}back 
+Comment: 1,0:01:24.59,0:01:28.26,Default,,0,0,0,karaoke,{\k37}Oh{\k37}~ {\k28}she {\k37}loves {\k37}that {\k18}dri{\k18}~{\k18}vin’ {\k37}be{\k84}at 
+Comment: 1,0:01:28.25,0:01:31.02,Default,,0,0,0,karaoke,{\k18}She {\k18}goes {\k18}dan{\k37}cin’ {\k37}on {\k28}down {\k18}the {\k89}street 
+Comment: 1,0:01:31.06,0:01:33.18,Default,,0,0,0,karaoke,{\k18}She {\k18}says {\k18}a {\k18}wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Comment: 1,0:01:33.12,0:01:37.44,Default,,0,0,0,karaoke,{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k28}king{\k243}~ 
+Comment: 1,0:02:00.50,0:02:03.88,Default,,0,0,0,karaoke,{\k37}Oh {\k37}let {\k37}those {\k75}gui{\k65}tars {\k75}play 
+Comment: 1,0:02:03.87,0:02:06.51,Default,,0,0,0,karaoke,{\k37}Play {\k18}for {\k93}me, {\k37}play {\k18}for {\k46}me 
+Comment: 1,0:02:06.50,0:02:10.16,Default,,0,0,0,karaoke,{\k37}Oh {\k37}let {\k37}that {\k75}song {\k56}ring {\k112}out 
+Comment: 1,0:02:10.25,0:02:13.72,Default,,0,0,0,karaoke,{\k37}That’s {\k37}how {\k37}it’s {\k37}meant {\k28}to {\k18}be{\k18}~{\k18}~{\k103}~ 
+Comment: 1,0:02:14.56,0:02:16.02,Default,,0,0,0,karaoke,{\k46}Well {\k18}when {\k18}she {\k18}comes {\k18}a{\k14}round 
+Comment: 1,0:02:15.97,0:02:19.30,Default,,0,0,0,karaoke,{\k18}And {\k18}I’m {\k18}a {\k18}list{\k18}enin’ {\k18}to {\k18}the {\k18}ra{\k37}di{\k135}o 
+Comment: 1,0:02:20.37,0:02:22.02,Default,,0,0,0,karaoke,{\k28}She {\k18}says {\k18}you {\k37}can’t {\k18}do{\k18}~ {\k14}that 
+Comment: 1,0:02:21.97,0:02:26.52,Default,,0,0,0,karaoke,{\k18}Cause {\k18}all {\k18}I {\k18}wan{\k18}na {\k18}do {\k18}is {\k18}rock {\k28}n {\k121}roll{\k18}~{\k18}~{\k107}~ 
+Comment: 1,0:02:26.56,0:02:29.29,Default,,0,0,0,karaoke,{\k46}Now {\k37}here {\k37}I’m {\k28}gon{\k28}na {\k84}stay 
+Comment: 1,0:02:29.28,0:02:32.38,Default,,0,0,0,karaoke,{\k37}Where {\k37}that {\k37}mu{\k37}sic {\k37}starts {\k18}to {\k93}play 
+Comment: 1,0:02:32.37,0:02:34.58,Default,,0,0,0,karaoke,{\k37}She {\k28}says {\k18}wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Comment: 1,0:02:34.53,0:02:37.44,Default,,0,0,0,karaoke,{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k112}~ 
+Comment: 1,0:02:37.53,0:02:39.04,Default,,0,0,0,karaoke,{\k75}Oh {\k65}yeah 
+Comment: 1,0:02:39.03,0:02:40.58,Default,,0,0,0,karaoke,{\k18}Wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Comment: 1,0:02:40.53,0:02:43.44,Default,,0,0,0,karaoke,{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k112}~ 
+Comment: 1,0:02:43.53,0:02:44.94,Default,,0,0,0,karaoke,{\k75}Oh {\k18}oh{\k37}~ 
+Comment: 1,0:02:44.94,0:02:46.49,Default,,0,0,0,karaoke,{\k18}Wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Comment: 1,0:02:46.44,0:02:49.35,Default,,0,0,0,karaoke,{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k112}~ 
+Comment: 1,0:02:49.44,0:02:50.85,Default,,0,0,0,karaoke,{\k75}Ooo {\k18}ye{\k37}ah 
+Comment: 1,0:02:50.84,0:02:52.40,Default,,0,0,0,karaoke,{\k18}Wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Comment: 1,0:02:52.34,0:02:55.16,Default,,0,0,0,karaoke,{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k103}~ 
+Comment: 1,0:02:55.25,0:02:58.40,Default,,0,0,0,karaoke,{\k75}She {\k28}says{\k56}~ {\k18}wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Comment: 1,0:02:58.34,0:03:00.60,Default,,0,0,0,karaoke,{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k46}~ 
+Dialogue: 1,0:00:10.01,0:00:13.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Well {\k18}lis{\k18}ten {\k18}ev{\k18}ery{\k18}bo{\k14}dy 
+Dialogue: 1,0:00:12.26,0:00:16.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Let {\k18}me {\k18}tell {\k18}you {\k18}bout {\k18}the {\k28}rock {\k37}n {\k145}roll 
+Dialogue: 1,0:00:16.66,0:00:19.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Oh {\k28}feel {\k37}that {\k18}rhy{\k14}thm 
+Dialogue: 1,0:00:18.26,0:00:22.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}it’s {\k18}real{\k18}ly {\k18}gon{\k18}na {\k18}thrill {\k37}your {\k131}soul 
+Dialogue: 1,0:00:22.01,0:00:26.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Hmmm {\k56}come {\k18}a{\k46}long {\k18}with {\k37}me{\k79}~ 
+Dialogue: 1,0:00:25.76,0:00:29.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}To {\k18}a {\k37}land {\k37}of {\k37}make {\k18}be{\k84}lieve 
+Dialogue: 1,0:00:28.47,0:00:31.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}She {\k37}said {\k18}wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Dialogue: 1,0:00:30.72,0:00:34.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k103}~ 
+Dialogue: 1,0:00:34.66,0:00:37.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k18}loves {\k18}that {\k37}rock {\k37}n {\k23}roll 
+Dialogue: 1,0:00:36.26,0:00:40.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k18}she {\k37}plays {\k18}it {\k37}all {\k37}night {\k121}long 
+Dialogue: 1,0:00:40.66,0:00:43.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Oh {\k18}that’s {\k18}all {\k18}she {\k18}ev{\k18}er {\k18}tells {\k14}me 
+Dialogue: 1,0:00:42.35,0:00:46.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}When {\k18}I {\k18}call {\k18}her {\k18}on {\k18}the {\k18}tel{\k37}e{\k131}phone 
+Dialogue: 1,0:00:46.66,0:00:50.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k18}says{\k18}~ {\k37}feel {\k37}that {\k18}ju{\k18}mp{\k18}in’ {\k37}be{\k89}at 
+Dialogue: 1,0:00:49.94,0:00:53.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And{\k18}~ {\k18}get {\k37}up {\k37}on {\k37}your {\k37}fe{\k65}et 
+Dialogue: 1,0:00:52.76,0:00:55.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k18}says {\k18}a {\k18}wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Dialogue: 1,0:00:54.82,0:00:58.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k103}~ 
+Dialogue: 1,0:00:58.19,0:01:03.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Oh {\k37}let {\k37}those {\k75}gui{\k65}tars {\k84}play, {\k37}play {\k18}for {\k84}me 
+Dialogue: 1,0:01:03.07,0:01:08.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Play {\k18}for {\k56}me {\k37}oh {\k37}let {\k37}that {\k75}song {\k56}ring {\k112}out 
+Dialogue: 1,0:01:07.94,0:01:12.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}That’s {\k37}how {\k37}it’s {\k37}meant {\k37}to {\k18}be{\k18}~{\k18}~{\k103}~ 
+Dialogue: 1,0:01:12.26,0:01:14.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Well {\k18}it {\k37}rolls {\k18}like {\k18}a {\k28}train 
+Dialogue: 1,0:01:13.94,0:01:18.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}That’s {\k18}a {\k18}com{\k18}in’ {\k18}on{\k18}~ {\k18}down {\k37}the {\k145}track 
+Dialogue: 1,0:01:18.16,0:01:20.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k37}rolled {\k18}ov{\k18}er {\k37}Beet{\k18}ho{\k14}ven 
+Dialogue: 1,0:01:19.85,0:01:23.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}she {\k37}gave {\k37}Tchai{\k37}kov{\k37}sky {\k103}back 
+Dialogue: 1,0:01:23.69,0:01:28.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Oh{\k37}~ {\k28}she {\k37}loves {\k37}that {\k18}dri{\k18}~{\k18}vin’ {\k37}be{\k84}at 
+Dialogue: 1,0:01:27.35,0:01:31.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k18}goes {\k18}dan{\k37}cin’ {\k37}on {\k28}down {\k18}the {\k89}street 
+Dialogue: 1,0:01:30.16,0:01:33.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k18}says {\k18}a {\k18}wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Dialogue: 1,0:01:32.22,0:01:37.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k28}king{\k243}~ 
+Dialogue: 1,0:01:59.60,0:02:03.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Oh {\k37}let {\k37}those {\k75}gui{\k65}tars {\k75}play 
+Dialogue: 1,0:02:02.97,0:02:06.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Play {\k18}for {\k93}me, {\k37}play {\k18}for {\k46}me 
+Dialogue: 1,0:02:05.60,0:02:10.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Oh {\k37}let {\k37}that {\k75}song {\k56}ring {\k112}out 
+Dialogue: 1,0:02:09.35,0:02:13.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}That’s {\k37}how {\k37}it’s {\k37}meant {\k28}to {\k18}be{\k18}~{\k18}~{\k103}~ 
+Dialogue: 1,0:02:13.66,0:02:16.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Well {\k18}when {\k18}she {\k18}comes {\k18}a{\k14}round 
+Dialogue: 1,0:02:15.07,0:02:19.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}I’m {\k18}a {\k18}list{\k18}enin’ {\k18}to {\k18}the {\k18}ra{\k37}di{\k135}o 
+Dialogue: 1,0:02:19.47,0:02:22.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}She {\k18}says {\k18}you {\k37}can’t {\k18}do{\k18}~ {\k14}that 
+Dialogue: 1,0:02:21.07,0:02:26.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Cause {\k18}all {\k18}I {\k18}wan{\k18}na {\k18}do {\k18}is {\k18}rock {\k28}n {\k121}roll{\k18}~{\k18}~{\k107}~ 
+Dialogue: 1,0:02:25.66,0:02:29.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Now {\k37}here {\k37}I’m {\k28}gon{\k28}na {\k84}stay 
+Dialogue: 1,0:02:28.38,0:02:32.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Where {\k37}that {\k37}mu{\k37}sic {\k37}starts {\k18}to {\k93}play 
+Dialogue: 1,0:02:31.47,0:02:34.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}She {\k28}says {\k18}wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Dialogue: 1,0:02:33.63,0:02:37.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k112}~ 
+Dialogue: 1,0:02:36.63,0:02:39.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Oh {\k65}yeah 
+Dialogue: 1,0:02:38.13,0:02:40.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Dialogue: 1,0:02:39.63,0:02:43.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k112}~ 
+Dialogue: 1,0:02:42.63,0:02:44.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Oh {\k18}oh{\k37}~ 
+Dialogue: 1,0:02:44.04,0:02:46.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Dialogue: 1,0:02:45.54,0:02:49.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k112}~ 
+Dialogue: 1,0:02:48.54,0:02:50.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Ooo {\k18}ye{\k37}ah 
+Dialogue: 1,0:02:49.94,0:02:52.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Dialogue: 1,0:02:51.44,0:02:55.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k103}~ 
+Dialogue: 1,0:02:54.35,0:02:58.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}She {\k28}says{\k56}~ {\k18}wam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k18}a {\k18}lam {\k14}a 
+Dialogue: 1,0:02:57.44,0:03:00.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Rock {\k37}n {\k56}roll {\k37}is {\k18}king{\k46}~ 

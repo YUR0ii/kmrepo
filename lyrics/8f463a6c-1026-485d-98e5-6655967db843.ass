@@ -1,0 +1,67 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.20,0:00:17.65,Default,,0,0,0,karaoke,{\k26}Such {\k26}a {\k26}lone{\k26}ly {\k130}day, 
+Comment: 1,0:00:18.34,0:00:20.40,Default,,0,0,0,karaoke,{\k26}And {\k32}it’s {\k137}mine 
+Comment: 1,0:00:21.48,0:00:27.48,Default,,0,0,0,karaoke,{\k19}The {\k32}most {\k32}lone{\k19}li{\k32}est {\k26}day {\k26}in {\k26}my {\k111}li{\k26}~{\k32}~{\k203}~fe 
+Comment: 1,0:00:27.96,0:00:30.29,Default,,0,0,0,karaoke,{\k26}Such {\k26}a {\k26}lone{\k26}ly {\k117}day, 
+Comment: 1,0:00:31.11,0:00:33.17,Default,,0,0,0,karaoke,{\k26}Should {\k26}be {\k144}banned 
+Comment: 1,0:00:34.51,0:00:40.18,Default,,0,0,0,karaoke,{\k13}It’s {\k19}a {\k45}day {\k19}that {\k65}I {\k32}can’t {\k19}sta{\k13}~{\k91}~{\k19}~{\k19}~{\k13}~{\k19}~{\k163}~nd 
+Comment: 1,0:00:40.60,0:00:46.40,Default,,0,0,0,karaoke,{\k19}The {\k45}most {\k26}lone{\k19}li{\k26}est {\k26}day {\k26}in {\k26}my {\k104}li{\k26}~{\k32}~{\k189}~fe 
+Comment: 1,0:00:47.02,0:00:52.69,Default,,0,0,0,karaoke,{\k19}The {\k39}most {\k26}lone{\k19}li{\k32}est {\k26}day {\k26}in {\k26}my {\k104}li{\k26}~{\k26}~{\k183}~fe 
+Comment: 1,0:00:53.44,0:00:55.90,Default,,0,0,0,karaoke,{\k26}Such {\k26}a {\k26}lone{\k26}ly {\k130}day, 
+Comment: 1,0:00:56.65,0:00:58.97,Default,,0,0,0,karaoke,{\k13}Shoul{\k13}dn’t {\k26}e{\k26}xi{\k144}~st 
+Comment: 1,0:01:00.05,0:01:05.65,Default,,0,0,0,karaoke,{\k19}It’s {\k13}a {\k45}day {\k19}that {\k65}I’ll {\k13}never {\k19}mi{\k13}~{\k13}~{\k104}~{\k13}~{\k13}~{\k13}~{\k13}~{\k170}~ss 
+Comment: 1,0:01:06.21,0:01:08.60,Default,,0,0,0,karaoke,{\k32}Such {\k19}a {\k26}lone{\k26}ly {\k124}day, 
+Comment: 1,0:01:09.42,0:01:11.42,Default,,0,0,0,karaoke,{\k26}And {\k26}it’s {\k137}mine 
+Comment: 1,0:01:12.56,0:01:18.55,Default,,0,0,0,karaoke,{\k19}The {\k39}most {\k26}lone{\k26}li{\k26}est {\k26}day {\k26}in {\k26}my {\k104}li{\k32}~{\k26}~{\k209}fe 
+Comment: 1,0:01:18.72,0:01:21.04,Default,,0,0,0,karaoke,{\k32}And {\k19}if {\k26}you {\k144}go, 
+Comment: 1,0:01:21.86,0:01:24.71,Default,,0,0,0,karaoke,{\k32}I {\k26}wan{\k26}na {\k26}go {\k26}with {\k137}you 
+Comment: 1,0:01:25.07,0:01:27.46,Default,,0,0,0,karaoke,{\k26}And {\k26}if {\k26}you {\k150}die, 
+Comment: 1,0:01:28.21,0:01:31.19,Default,,0,0,0,karaoke,{\k32}I {\k19}wan{\k26}na {\k32}die {\k19}with {\k157}you 
+Comment: 1,0:01:31.35,0:01:40.49,Default,,0,0,0,karaoke,{\k150}Take {\k85}your {\k78}hand {\k72}and {\k78}walk {\k32}a{\k45}~{\k360}way 
+Comment: 1,0:02:02.79,0:02:08.78,Default,,0,0,0,karaoke,{\k13}The {\k39}most {\k32}lone{\k19}li{\k26}est {\k32}day {\k19}in {\k26}my {\k104}li{\k26}~{\k26}~{\k222}~fe 
+Comment: 1,0:02:08.94,0:02:15.07,Default,,0,0,0,karaoke,{\k13}The {\k45}most {\k26}lone{\k26}li{\k26}est {\k32}day {\k19}in {\k26}my {\k98}li{\k32}~{\k26}~{\k229}~fe 
+Comment: 1,0:02:15.23,0:02:17.29,Default,,0,0,0,karaoke,{\k13}The {\k39}most {\k32}lone{\k19}li{\k26}est {\k26}day {\k19}in {\k19}my 
+Comment: 1,0:02:17.32,0:02:27.12,Default,,0,0,0,karaoke,{\k13}Li{\k19}~{\k91}~{\k32}~{\k45}~{\k72}~{\k39}~{\k65}~{\k78}~{\k78}~{\k78}~{\k78}~{\k78}~{\k196}~ife 
+Comment: 1,0:02:27.67,0:02:30.26,Default,,0,0,0,karaoke,{\k32}Such {\k26}a {\k26}lone{\k26}ly {\k137}day, 
+Comment: 1,0:02:30.95,0:02:33.08,Default,,0,0,0,karaoke,{\k19}And {\k32}it’s {\k150}mine 
+Comment: 1,0:02:34.48,0:02:40.80,Default,,0,0,0,karaoke,{\k13}It’s {\k19}a {\k45}day {\k13}that {\k19}I’m {\k45}glad {\k19}I {\k19}sur{\k26}vi{\k19}~{\k104}~{\k19}~{\k19}~{\k26}~{\k19}~{\k189}~ved 
+Dialogue: 1,0:00:14.30,0:00:17.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Such {\k26}a {\k26}lone{\k26}ly {\k130}day, 
+Dialogue: 1,0:00:17.44,0:00:20.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k32}it’s {\k137}mine 
+Dialogue: 1,0:00:20.58,0:00:27.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k32}most {\k32}lone{\k19}li{\k32}est {\k26}day {\k26}in {\k26}my {\k111}li{\k26}~{\k32}~{\k203}~fe 
+Dialogue: 1,0:00:27.06,0:00:30.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Such {\k26}a {\k26}lone{\k26}ly {\k117}day, 
+Dialogue: 1,0:00:30.21,0:00:33.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Should {\k26}be {\k144}banned 
+Dialogue: 1,0:00:33.61,0:00:40.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}It’s {\k19}a {\k45}day {\k19}that {\k65}I {\k32}can’t {\k19}sta{\k13}~{\k91}~{\k19}~{\k19}~{\k13}~{\k19}~{\k163}~nd 
+Dialogue: 1,0:00:39.70,0:00:46.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k45}most {\k26}lone{\k19}li{\k26}est {\k26}day {\k26}in {\k26}my {\k104}li{\k26}~{\k32}~{\k189}~fe 
+Dialogue: 1,0:00:46.12,0:00:52.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k39}most {\k26}lone{\k19}li{\k32}est {\k26}day {\k26}in {\k26}my {\k104}li{\k26}~{\k26}~{\k183}~fe 
+Dialogue: 1,0:00:52.54,0:00:55.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Such {\k26}a {\k26}lone{\k26}ly {\k130}day, 
+Dialogue: 1,0:00:55.75,0:00:58.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Shoul{\k13}dn’t {\k26}e{\k26}xi{\k144}~st 
+Dialogue: 1,0:00:59.15,0:01:05.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}It’s {\k13}a {\k45}day {\k19}that {\k65}I’ll {\k13}never {\k19}mi{\k13}~{\k13}~{\k104}~{\k13}~{\k13}~{\k13}~{\k13}~{\k170}~ss 
+Dialogue: 1,0:01:05.31,0:01:08.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Such {\k19}a {\k26}lone{\k26}ly {\k124}day, 
+Dialogue: 1,0:01:08.52,0:01:11.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}it’s {\k137}mine 
+Dialogue: 1,0:01:11.66,0:01:18.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k39}most {\k26}lone{\k26}li{\k26}est {\k26}day {\k26}in {\k26}my {\k104}li{\k32}~{\k26}~{\k209}fe 
+Dialogue: 1,0:01:17.82,0:01:21.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k19}if {\k26}you {\k144}go, 
+Dialogue: 1,0:01:20.96,0:01:24.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k26}wan{\k26}na {\k26}go {\k26}with {\k137}you 
+Dialogue: 1,0:01:24.17,0:01:27.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}if {\k26}you {\k150}die, 
+Dialogue: 1,0:01:27.31,0:01:31.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k19}wan{\k26}na {\k32}die {\k19}with {\k157}you 
+Dialogue: 1,0:01:30.45,0:01:40.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}Take {\k85}your {\k78}hand {\k72}and {\k78}walk {\k32}a{\k45}~{\k360}way 
+Dialogue: 1,0:02:01.89,0:02:08.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}The {\k39}most {\k32}lone{\k19}li{\k26}est {\k32}day {\k19}in {\k26}my {\k104}li{\k26}~{\k26}~{\k222}~fe 
+Dialogue: 1,0:02:08.04,0:02:15.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}The {\k45}most {\k26}lone{\k26}li{\k26}est {\k32}day {\k19}in {\k26}my {\k98}li{\k32}~{\k26}~{\k229}~fe 
+Dialogue: 1,0:02:14.33,0:02:17.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}The {\k39}most {\k32}lone{\k19}li{\k26}est {\k26}day {\k19}in {\k19}my 
+Dialogue: 1,0:02:16.42,0:02:27.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Li{\k19}~{\k91}~{\k32}~{\k45}~{\k72}~{\k39}~{\k65}~{\k78}~{\k78}~{\k78}~{\k78}~{\k78}~{\k196}~ife 
+Dialogue: 1,0:02:26.77,0:02:30.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Such {\k26}a {\k26}lone{\k26}ly {\k137}day, 
+Dialogue: 1,0:02:30.05,0:02:33.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k32}it’s {\k150}mine 
+Dialogue: 1,0:02:33.58,0:02:40.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}It’s {\k19}a {\k45}day {\k13}that {\k19}I’m {\k45}glad {\k19}I {\k19}sur{\k26}vi{\k19}~{\k104}~{\k19}~{\k19}~{\k26}~{\k19}~{\k189}~ved 

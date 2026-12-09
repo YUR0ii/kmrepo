@@ -1,0 +1,87 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:12.60,0:00:16.31,Default,,0,0,0,karaoke,{\k8}Hey, {\k26}Ni{\k34}ki{\k61}ta, {\k21}is {\k30}it {\k178}cold 
+Comment: 1,0:00:17.35,0:00:22.42,Default,,0,0,0,karaoke,{\k21}In {\k52}your {\k17}lit{\k30}tle {\k109}cor{\k39}ner {\k43}of {\k21}the {\k161}world 
+Comment: 1,0:00:23.63,0:00:28.17,Default,,0,0,0,karaoke,{\k47}You {\k21}could {\k95}roll {\k30}a{\k47}round {\k21}the {\k178}globe, 
+Comment: 1,0:00:29.16,0:00:33.76,Default,,0,0,0,karaoke,{\k8}And {\k13}ne{\k34}ver {\k34}find {\k34}a {\k39}war{\k26}mer {\k56}soul {\k21}to {\k178}know 
+Comment: 1,0:00:34.83,0:00:38.64,Default,,0,0,0,karaoke,{\k17}Oh, {\k30}I {\k47}saw {\k26}you {\k47}by {\k21}the {\k178}wall, 
+Comment: 1,0:00:40.37,0:00:44.48,Default,,0,0,0,karaoke,{\k21}Ten {\k26}of {\k56}your {\k21}tin {\k39}sol{\k30}diers {\k34}in {\k34}a {\k135}row 
+Comment: 1,0:00:45.78,0:00:50.37,Default,,0,0,0,karaoke,{\k17}With {\k56}eyes, {\k13}that {\k95}looked {\k43}like {\k30}ice {\k30}on {\k161}fire, 
+Comment: 1,0:00:51.49,0:00:56.04,Default,,0,0,0,karaoke,{\k21}The {\k13}hu{\k21}man {\k61}heart {\k8}a {\k34}cap{\k34}tive {\k47}in {\k26}the {\k174}snow 
+Comment: 1,0:00:57.12,0:01:01.62,Default,,0,0,0,karaoke,{\k21}Oh {\k30}Ni{\k34}ki{\k52}ta, {\k39}you {\k17}will {\k34}ne{\k34}ver {\k174}know 
+Comment: 1,0:01:03.44,0:01:06.68,Default,,0,0,0,karaoke,{\k17}A{\k34}ny{\k30}thing {\k34}a{\k34}bout {\k39}my {\k122}home 
+Comment: 1,0:01:07.23,0:01:12.43,Default,,0,0,0,karaoke,{\k34}I’ll {\k21}ne{\k30}ver {\k34}know {\k34}how {\k34}good {\k34}it {\k34}feels {\k34}to {\k39}hold {\k174}you, 
+Comment: 1,0:01:14.03,0:01:18.19,Default,,0,0,0,karaoke,{\k43}Ni{\k52}ki{\k56}ta, {\k34}I {\k52}need {\k34}you {\k130}so 
+Comment: 1,0:01:19.44,0:01:23.95,Default,,0,0,0,karaoke,{\k13}Oh, {\k34}Ni{\k52}ki{\k34}ta, {\k26}is {\k47}the {\k21}o{\k30}ther {\k178}side 
+Comment: 1,0:01:25.37,0:01:28.96,Default,,0,0,0,karaoke,{\k34}Of {\k17}a{\k34}ny {\k34}gi{\k34}ven {\k34}line {\k34}in {\k122}time 
+Comment: 1,0:01:29.86,0:01:33.84,Default,,0,0,0,karaoke,{\k34}Coun{\k21}ting {\k34}ten {\k30}tin {\k56}sol{\k17}diers {\k26}in {\k43}a {\k122}row? 
+Comment: 1,0:01:34.75,0:01:42.13,Default,,0,0,0,karaoke,{\k69}Oh {\k95}no, {\k34}Ni{\k61}ki{\k52}ta, {\k34}you’ll {\k56}ne{\k39}ver {\k283}know 
+Comment: 1,0:01:50.18,0:01:53.90,Default,,0,0,0,karaoke,{\k13}Do {\k30}you {\k21}e{\k47}ver {\k34}dream {\k34}of {\k178}me? 
+Comment: 1,0:01:54.98,0:02:00.18,Default,,0,0,0,karaoke,{\k30}Do {\k39}you {\k17}e{\k30}ver {\k52}see {\k21}the {\k34}let{\k34}ters {\k39}that {\k30}I {\k178}write? 
+Comment: 1,0:02:01.26,0:02:05.02,Default,,0,0,0,karaoke,{\k47}When {\k21}you {\k21}look {\k43}up {\k39}through {\k17}the {\k174}wire, 
+Comment: 1,0:02:06.49,0:02:11.34,Default,,0,0,0,karaoke,{\k17}Ni{\k34}ki{\k34}ta, {\k34}do {\k34}you {\k34}count {\k34}the {\k39}stars {\k30}at {\k178}night? 
+Comment: 1,0:02:12.77,0:02:16.23,Default,,0,0,0,karaoke,{\k17}And {\k34}if {\k30}there {\k56}comes {\k17}a {\k178}time, 
+Comment: 1,0:02:17.96,0:02:22.29,Default,,0,0,0,karaoke,{\k39}Guns {\k17}and {\k47}gates {\k21}no {\k47}lon{\k26}ger {\k26}hold {\k39}you {\k156}in 
+Comment: 1,0:02:23.41,0:02:27.56,Default,,0,0,0,karaoke,{\k34}And {\k21}if {\k34}you’re {\k52}free {\k34}to {\k26}make {\k21}a {\k178}choice, 
+Comment: 1,0:02:28.90,0:02:33.67,Default,,0,0,0,karaoke,{\k21}Just {\k26}look {\k26}to{\k47}wards {\k21}the {\k34}west {\k34}and {\k52}find {\k21}a {\k178}friend 
+Comment: 1,0:02:34.70,0:02:39.21,Default,,0,0,0,karaoke,{\k21}Oh {\k30}Ni{\k52}ki{\k21}ta, {\k30}you {\k47}will {\k26}ne{\k30}ver {\k178}know 
+Comment: 1,0:02:41.03,0:02:44.26,Default,,0,0,0,karaoke,{\k13}A{\k34}ny{\k34}thing {\k34}a{\k34}bout {\k34}my {\k126}home 
+Comment: 1,0:02:44.86,0:02:50.02,Default,,0,0,0,karaoke,{\k26}I’ll {\k26}ne{\k30}ver {\k34}know {\k34}how {\k39}good {\k26}it {\k43}feels {\k30}to {\k39}hold {\k174}you, 
+Comment: 1,0:02:51.66,0:02:57.30,Default,,0,0,0,karaoke,{\k47}Ni{\k52}ki{\k47}ta, {\k39}you’ll {\k43}ne{\k52}ver {\k270}know 
+Comment: 1,0:03:47.30,0:03:51.29,Default,,0,0,0,karaoke,{\k17}Oh {\k34}Ni{\k34}ki{\k52}ta, {\k34}you {\k17}will {\k26}ne{\k43}ver {\k126}know 
+Comment: 1,0:03:52.19,0:03:56.91,Default,,0,0,0,karaoke,{\k26}Ne{\k30}ver {\k82}know {\k21}a{\k30}ny{\k39}thing {\k30}a{\k39}bout {\k34}my {\k126}home 
+Comment: 1,0:03:57.29,0:04:02.67,Default,,0,0,0,karaoke,{\k34}I’ll {\k34}ne{\k34}ver {\k34}know {\k34}how {\k34}good {\k30}it {\k34}feels {\k34}to {\k52}hold {\k165}you 
+Comment: 1,0:04:04.31,0:04:08.55,Default,,0,0,0,karaoke,{\k43}Ni{\k52}ki{\k39}ta, {\k47}I {\k34}need {\k17}you {\k178}so 
+Comment: 1,0:04:09.63,0:04:14.35,Default,,0,0,0,karaoke,{\k21}Oh {\k30}Ni{\k39}ki{\k47}ta, {\k39}give {\k17}the {\k52}o{\k13}ther {\k200}side 
+Comment: 1,0:04:15.56,0:04:19.19,Default,,0,0,0,karaoke,{\k17}Of {\k56}a{\k21}ny {\k34}gi{\k34}ven {\k47}line {\k13}in {\k126}time 
+Comment: 1,0:04:20.10,0:04:24.08,Default,,0,0,0,karaoke,{\k39}Coun{\k21}ting {\k30}ten {\k34}tin {\k52}sol{\k17}diers {\k30}in {\k30}a {\k130}row? 
+Comment: 1,0:04:25.02,0:04:29.92,Default,,0,0,0,karaoke,{\k65}Oh {\k104}no, {\k34}Ni{\k47}ki{\k61}ta, {\k30}you’ll {\k56}ne{\k34}ver {\k43}know 
+Dialogue: 1,0:00:11.70,0:00:16.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}Hey, {\k26}Ni{\k34}ki{\k61}ta, {\k21}is {\k30}it {\k178}cold 
+Dialogue: 1,0:00:16.45,0:00:22.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}In {\k52}your {\k17}lit{\k30}tle {\k109}cor{\k39}ner {\k43}of {\k21}the {\k161}world 
+Dialogue: 1,0:00:22.73,0:00:28.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}You {\k21}could {\k95}roll {\k30}a{\k47}round {\k21}the {\k178}globe, 
+Dialogue: 1,0:00:28.26,0:00:33.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}And {\k13}ne{\k34}ver {\k34}find {\k34}a {\k39}war{\k26}mer {\k56}soul {\k21}to {\k178}know 
+Dialogue: 1,0:00:33.93,0:00:38.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Oh, {\k30}I {\k47}saw {\k26}you {\k47}by {\k21}the {\k178}wall, 
+Dialogue: 1,0:00:39.47,0:00:44.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ten {\k26}of {\k56}your {\k21}tin {\k39}sol{\k30}diers {\k34}in {\k34}a {\k135}row 
+Dialogue: 1,0:00:44.88,0:00:50.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}With {\k56}eyes, {\k13}that {\k95}looked {\k43}like {\k30}ice {\k30}on {\k161}fire, 
+Dialogue: 1,0:00:50.59,0:00:56.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k13}hu{\k21}man {\k61}heart {\k8}a {\k34}cap{\k34}tive {\k47}in {\k26}the {\k174}snow 
+Dialogue: 1,0:00:56.22,0:01:01.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k30}Ni{\k34}ki{\k52}ta, {\k39}you {\k17}will {\k34}ne{\k34}ver {\k174}know 
+Dialogue: 1,0:01:02.54,0:01:06.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A{\k34}ny{\k30}thing {\k34}a{\k34}bout {\k39}my {\k122}home 
+Dialogue: 1,0:01:06.33,0:01:12.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I’ll {\k21}ne{\k30}ver {\k34}know {\k34}how {\k34}good {\k34}it {\k34}feels {\k34}to {\k39}hold {\k174}you, 
+Dialogue: 1,0:01:13.13,0:01:18.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Ni{\k52}ki{\k56}ta, {\k34}I {\k52}need {\k34}you {\k130}so 
+Dialogue: 1,0:01:18.54,0:01:23.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Oh, {\k34}Ni{\k52}ki{\k34}ta, {\k26}is {\k47}the {\k21}o{\k30}ther {\k178}side 
+Dialogue: 1,0:01:24.47,0:01:28.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Of {\k17}a{\k34}ny {\k34}gi{\k34}ven {\k34}line {\k34}in {\k122}time 
+Dialogue: 1,0:01:28.96,0:01:33.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Coun{\k21}ting {\k34}ten {\k30}tin {\k56}sol{\k17}diers {\k26}in {\k43}a {\k122}row? 
+Dialogue: 1,0:01:33.85,0:01:42.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Oh {\k95}no, {\k34}Ni{\k61}ki{\k52}ta, {\k34}you’ll {\k56}ne{\k39}ver {\k283}know 
+Dialogue: 1,0:01:49.28,0:01:53.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Do {\k30}you {\k21}e{\k47}ver {\k34}dream {\k34}of {\k178}me? 
+Dialogue: 1,0:01:54.08,0:02:00.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Do {\k39}you {\k17}e{\k30}ver {\k52}see {\k21}the {\k34}let{\k34}ters {\k39}that {\k30}I {\k178}write? 
+Dialogue: 1,0:02:00.36,0:02:05.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}When {\k21}you {\k21}look {\k43}up {\k39}through {\k17}the {\k174}wire, 
+Dialogue: 1,0:02:05.59,0:02:11.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ni{\k34}ki{\k34}ta, {\k34}do {\k34}you {\k34}count {\k34}the {\k39}stars {\k30}at {\k178}night? 
+Dialogue: 1,0:02:11.87,0:02:16.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k34}if {\k30}there {\k56}comes {\k17}a {\k178}time, 
+Dialogue: 1,0:02:17.06,0:02:22.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Guns {\k17}and {\k47}gates {\k21}no {\k47}lon{\k26}ger {\k26}hold {\k39}you {\k156}in 
+Dialogue: 1,0:02:22.51,0:02:27.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k21}if {\k34}you’re {\k52}free {\k34}to {\k26}make {\k21}a {\k178}choice, 
+Dialogue: 1,0:02:28.00,0:02:33.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Just {\k26}look {\k26}to{\k47}wards {\k21}the {\k34}west {\k34}and {\k52}find {\k21}a {\k178}friend 
+Dialogue: 1,0:02:33.80,0:02:39.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k30}Ni{\k52}ki{\k21}ta, {\k30}you {\k47}will {\k26}ne{\k30}ver {\k178}know 
+Dialogue: 1,0:02:40.13,0:02:44.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}A{\k34}ny{\k34}thing {\k34}a{\k34}bout {\k34}my {\k126}home 
+Dialogue: 1,0:02:43.96,0:02:50.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’ll {\k26}ne{\k30}ver {\k34}know {\k34}how {\k39}good {\k26}it {\k43}feels {\k30}to {\k39}hold {\k174}you, 
+Dialogue: 1,0:02:50.76,0:02:57.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Ni{\k52}ki{\k47}ta, {\k39}you’ll {\k43}ne{\k52}ver {\k270}know 
+Dialogue: 1,0:03:46.40,0:03:51.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Oh {\k34}Ni{\k34}ki{\k52}ta, {\k34}you {\k17}will {\k26}ne{\k43}ver {\k126}know 
+Dialogue: 1,0:03:51.29,0:03:56.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ne{\k30}ver {\k82}know {\k21}a{\k30}ny{\k39}thing {\k30}a{\k39}bout {\k34}my {\k126}home 
+Dialogue: 1,0:03:56.39,0:04:02.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I’ll {\k34}ne{\k34}ver {\k34}know {\k34}how {\k34}good {\k30}it {\k34}feels {\k34}to {\k52}hold {\k165}you 
+Dialogue: 1,0:04:03.41,0:04:08.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Ni{\k52}ki{\k39}ta, {\k47}I {\k34}need {\k17}you {\k178}so 
+Dialogue: 1,0:04:08.73,0:04:14.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k30}Ni{\k39}ki{\k47}ta, {\k39}give {\k17}the {\k52}o{\k13}ther {\k200}side 
+Dialogue: 1,0:04:14.66,0:04:19.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Of {\k56}a{\k21}ny {\k34}gi{\k34}ven {\k47}line {\k13}in {\k126}time 
+Dialogue: 1,0:04:19.20,0:04:24.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Coun{\k21}ting {\k30}ten {\k34}tin {\k52}sol{\k17}diers {\k30}in {\k30}a {\k130}row? 
+Dialogue: 1,0:04:24.12,0:04:29.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Oh {\k104}no, {\k34}Ni{\k47}ki{\k61}ta, {\k30}you’ll {\k56}ne{\k34}ver {\k43}know 

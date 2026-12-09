@@ -1,0 +1,121 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:09.62,0:01:10.40,Default,,0,0,0,karaoke,{\k25}Watch {\k25}your {\k18}tongue 
+Comment: 1,0:01:10.43,0:01:13.47,Default,,0,0,0,karaoke,{\k18}Or {\k25}have {\k25}it {\k25}cut {\k25}from {\k25}your {\k150}head 
+Comment: 1,0:01:13.62,0:01:17.59,Default,,0,0,0,karaoke,{\k25}Save {\k25}your {\k25}life {\k25}by {\k25}kee{\k25}ping {\k25}whis{\k25}pers {\k25}un{\k50}said{\k25}~{\k87}~ 
+Comment: 1,0:01:17.62,0:01:21.59,Default,,0,0,0,karaoke,{\k25}Chil{\k37}dren {\k25}roam {\k25}the {\k25}streets {\k25}now {\k25}or{\k25}phans {\k25}of {\k150}war 
+Comment: 1,0:01:21.74,0:01:25.84,Default,,0,0,0,karaoke,{\k25}Bo{\k25}dies {\k25}han{\k25}ging {\k25}in {\k25}the {\k25}streets {\k25}to {\k25}a{\k50}dore{\k25}~{\k100}~ 
+Comment: 1,0:01:25.87,0:01:29.84,Default,,0,0,0,karaoke,{\k25}Ro{\k25}yal {\k25}flames {\k25}will {\k25}carve {\k25}the {\k50}path {\k25}in {\k50}cha{\k12}os{\k100}~ 
+Comment: 1,0:01:29.87,0:01:32.97,Default,,0,0,0,karaoke,{\k25}Brin{\k25}ging {\k25}day{\k56}light {\k12}to {\k12}the {\k143}night 
+Comment: 1,0:01:33.87,0:01:37.72,Default,,0,0,0,karaoke,{\k37}Death {\k25}is {\k25}ri{\k25}ding {\k25}in {\k25}the {\k25}town{\k25}~ {\k25}with {\k50}ar{\k25}mor{\k62}~ 
+Comment: 1,0:01:37.74,0:01:40.53,Default,,0,0,0,karaoke,{\k25}They’ve {\k25}come {\k25}to {\k25}take {\k25}all {\k25}your {\k118}rights 
+Comment: 1,0:01:40.62,0:01:43.97,Default,,0,0,0,karaoke,{\k75}Hail {\k12}to {\k12}the {\k225}king 
+Comment: 1,0:01:44.62,0:01:48.09,Default,,0,0,0,karaoke,{\k75}Hail {\k12}to {\k12}the {\k237}one 
+Comment: 1,0:01:48.74,0:01:52.22,Default,,0,0,0,karaoke,{\k75}Kneel {\k12}to {\k12}the {\k237}crown 
+Comment: 1,0:01:52.74,0:01:56.72,Default,,0,0,0,karaoke,{\k75}Stand {\k12}in {\k12}the {\k187}sun{\k100}~ 
+Comment: 1,0:01:56.74,0:01:59.40,Default,,0,0,0,karaoke,{\k75}Hail {\k12}to {\k18}the {\k93}king{\k56}~ 
+Comment: 1,0:01:59.43,0:02:00.28,Default,,0,0,0,karaoke,{\k75}Hail! 
+Comment: 1,0:02:00.37,0:02:01.28,Default,,0,0,0,karaoke,{\k81}Hail! 
+Comment: 1,0:02:01.37,0:02:02.47,Default,,0,0,0,karaoke,{\k100}Hail! 
+Comment: 1,0:02:03.37,0:02:05.47,Default,,0,0,0,karaoke,{\k37}The {\k162}King... 
+Comment: 1,0:02:06.49,0:02:10.22,Default,,0,0,0,karaoke,{\k25}Blood {\k25}is {\k25}spilt {\k25}while {\k25}hol{\k25}ding {\k25}keys {\k25}to {\k25}the {\k137}throne 
+Comment: 1,0:02:10.62,0:02:14.59,Default,,0,0,0,karaoke,{\k25}Born {\k25}a{\k25}gain {\k25}but {\k25}it’s {\k25}too {\k25}late {\k25}to {\k25}a{\k50}tone{\k25}~{\k87}~ 
+Comment: 1,0:02:14.62,0:02:18.59,Default,,0,0,0,karaoke,{\k50}No {\k25}mer{\k25}cy {\k25}from {\k25}the {\k25}edge {\k25}of {\k37}the {\k25}blade{\k12}~{\k112}~ 
+Comment: 1,0:02:18.74,0:02:22.59,Default,,0,0,0,karaoke,{\k25}Dare {\k25}es{\k25}cape {\k25}and {\k25}learn {\k25}the {\k25}price {\k25}to {\k25}be {\k50}paid{\k25}~{\k75}~ 
+Comment: 1,0:02:22.62,0:02:26.78,Default,,0,0,0,karaoke,{\k37}Let {\k25}the {\k25}wa{\k25}ter {\k25}flow {\k25}with {\k62}shades {\k25}of {\k37}red {\k25}now{\k93}~ 
+Comment: 1,0:02:26.87,0:02:29.97,Default,,0,0,0,karaoke,{\k25}A{\k25}rrows {\k25}black {\k50}out {\k12}all {\k12}the {\k150}light 
+Comment: 1,0:02:30.87,0:02:34.72,Default,,0,0,0,karaoke,{\k25}Death {\k25}is {\k25}ri{\k25}ding {\k25}in {\k37}the {\k25}town{\k25}~ {\k25}with {\k50}ar{\k25}mor{\k62}~ 
+Comment: 1,0:02:34.74,0:02:37.59,Default,,0,0,0,karaoke,{\k25}They’ve {\k25}come {\k25}to {\k25}grant {\k25}you {\k25}your {\k37}rights{\k87}~ 
+Comment: 1,0:02:37.62,0:02:40.97,Default,,0,0,0,karaoke,{\k75}Hail {\k12}to {\k12}the {\k225}king 
+Comment: 1,0:02:41.62,0:02:45.09,Default,,0,0,0,karaoke,{\k75}Hail {\k12}to {\k12}the {\k237}one 
+Comment: 1,0:02:45.74,0:02:49.22,Default,,0,0,0,karaoke,{\k75}Kneel {\k12}to {\k12}the {\k237}crown 
+Comment: 1,0:02:49.74,0:02:53.72,Default,,0,0,0,karaoke,{\k75}Stand {\k12}in {\k12}the {\k187}sun{\k100}~ 
+Comment: 1,0:02:53.74,0:02:56.40,Default,,0,0,0,karaoke,{\k75}Hail {\k12}to {\k18}the {\k93}king{\k56}~ 
+Comment: 1,0:02:56.43,0:02:57.28,Default,,0,0,0,karaoke,{\k75}Hail! 
+Comment: 1,0:02:57.37,0:02:58.28,Default,,0,0,0,karaoke,{\k81}Hail! 
+Comment: 1,0:02:58.37,0:02:59.47,Default,,0,0,0,karaoke,{\k100}Hail! 
+Comment: 1,0:03:00.37,0:03:03.84,Default,,0,0,0,karaoke,{\k37}The {\k300}King... 
+Comment: 1,0:03:59.37,0:04:02.34,Default,,0,0,0,karaoke,{\k25}There’s {\k25}a {\k50}taste {\k50}of {\k25}fear{\k112}~ 
+Comment: 1,0:04:02.37,0:04:03.34,Default,,0,0,0,karaoke,{\k87}Hail! 
+Comment: 1,0:04:03.37,0:04:06.47,Default,,0,0,0,karaoke,{\k25}When {\k25}the {\k50}hench{\k50}man {\k25}call{\k125}~ 
+Comment: 1,0:04:06.49,0:04:07.47,Default,,0,0,0,karaoke,{\k87}Hail! 
+Comment: 1,0:04:07.49,0:04:11.53,Default,,0,0,0,karaoke,{\k25}I{\k25}ron {\k50}fist {\k50}to {\k56}tame {\k25}the {\k18}land{\k143}~ 
+Comment: 1,0:04:11.62,0:04:17.22,Default,,0,0,0,karaoke,{\k25}I{\k31}ron {\k50}fits {\k43}to {\k50}claim {\k25}it {\k31}all{\k293}~ 
+Comment: 1,0:04:17.24,0:04:20.59,Default,,0,0,0,karaoke,{\k75}Hail {\k12}to {\k12}the {\k225}king 
+Comment: 1,0:04:21.24,0:04:24.72,Default,,0,0,0,karaoke,{\k75}Hail {\k12}to {\k12}the {\k237}one 
+Comment: 1,0:04:25.37,0:04:28.84,Default,,0,0,0,karaoke,{\k75}Kneel {\k12}to {\k12}the {\k237}crown 
+Comment: 1,0:04:29.37,0:04:33.47,Default,,0,0,0,karaoke,{\k75}Stand {\k12}in {\k12}the {\k187}sun{\k112}~ 
+Comment: 1,0:04:33.49,0:04:37.09,Default,,0,0,0,karaoke,{\k75}Hail {\k12}to {\k12}the {\k250}king 
+Comment: 1,0:04:37.49,0:04:41.22,Default,,0,0,0,karaoke,{\k75}Hail {\k12}to {\k12}the {\k262}one 
+Comment: 1,0:04:41.62,0:04:45.47,Default,,0,0,0,karaoke,{\k75}Kneel {\k12}to {\k12}the {\k275}crown 
+Comment: 1,0:04:45.62,0:04:49.72,Default,,0,0,0,karaoke,{\k75}Stand {\k12}in {\k12}the {\k125}sun{\k25}~{\k37}~{\k112}~ 
+Comment: 1,0:04:49.74,0:04:52.40,Default,,0,0,0,karaoke,{\k75}Hail {\k12}to {\k12}the {\k100}king{\k56}~ 
+Comment: 1,0:04:52.43,0:04:53.28,Default,,0,0,0,karaoke,{\k75}Hail! 
+Comment: 1,0:04:53.37,0:04:54.28,Default,,0,0,0,karaoke,{\k81}Hail! 
+Comment: 1,0:04:54.37,0:04:54.84,Default,,0,0,0,karaoke,{\k37}Hail! 
+Dialogue: 1,0:01:08.72,0:01:10.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Watch {\k25}your {\k18}tongue 
+Dialogue: 1,0:01:09.53,0:01:13.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Or {\k25}have {\k25}it {\k25}cut {\k25}from {\k25}your {\k150}head 
+Dialogue: 1,0:01:12.72,0:01:17.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Save {\k25}your {\k25}life {\k25}by {\k25}kee{\k25}ping {\k25}whis{\k25}pers {\k25}un{\k50}said{\k25}~{\k87}~ 
+Dialogue: 1,0:01:16.72,0:01:21.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Chil{\k37}dren {\k25}roam {\k25}the {\k25}streets {\k25}now {\k25}or{\k25}phans {\k25}of {\k150}war 
+Dialogue: 1,0:01:20.84,0:01:25.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Bo{\k25}dies {\k25}han{\k25}ging {\k25}in {\k25}the {\k25}streets {\k25}to {\k25}a{\k50}dore{\k25}~{\k100}~ 
+Dialogue: 1,0:01:24.97,0:01:29.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ro{\k25}yal {\k25}flames {\k25}will {\k25}carve {\k25}the {\k50}path {\k25}in {\k50}cha{\k12}os{\k100}~ 
+Dialogue: 1,0:01:28.97,0:01:32.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Brin{\k25}ging {\k25}day{\k56}light {\k12}to {\k12}the {\k143}night 
+Dialogue: 1,0:01:32.97,0:01:37.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Death {\k25}is {\k25}ri{\k25}ding {\k25}in {\k25}the {\k25}town{\k25}~ {\k25}with {\k50}ar{\k25}mor{\k62}~ 
+Dialogue: 1,0:01:36.84,0:01:40.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}They’ve {\k25}come {\k25}to {\k25}take {\k25}all {\k25}your {\k118}rights 
+Dialogue: 1,0:01:39.72,0:01:43.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail {\k12}to {\k12}the {\k225}king 
+Dialogue: 1,0:01:43.72,0:01:48.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail {\k12}to {\k12}the {\k237}one 
+Dialogue: 1,0:01:47.84,0:01:52.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Kneel {\k12}to {\k12}the {\k237}crown 
+Dialogue: 1,0:01:51.84,0:01:56.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Stand {\k12}in {\k12}the {\k187}sun{\k100}~ 
+Dialogue: 1,0:01:55.84,0:01:59.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail {\k12}to {\k18}the {\k93}king{\k56}~ 
+Dialogue: 1,0:01:58.53,0:02:00.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail! 
+Dialogue: 1,0:01:59.47,0:02:01.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}Hail! 
+Dialogue: 1,0:02:00.47,0:02:02.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}Hail! 
+Dialogue: 1,0:02:02.47,0:02:05.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}The {\k162}King... 
+Dialogue: 1,0:02:05.59,0:02:10.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Blood {\k25}is {\k25}spilt {\k25}while {\k25}hol{\k25}ding {\k25}keys {\k25}to {\k25}the {\k137}throne 
+Dialogue: 1,0:02:09.72,0:02:14.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Born {\k25}a{\k25}gain {\k25}but {\k25}it’s {\k25}too {\k25}late {\k25}to {\k25}a{\k50}tone{\k25}~{\k87}~ 
+Dialogue: 1,0:02:13.72,0:02:18.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}No {\k25}mer{\k25}cy {\k25}from {\k25}the {\k25}edge {\k25}of {\k37}the {\k25}blade{\k12}~{\k112}~ 
+Dialogue: 1,0:02:17.84,0:02:22.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Dare {\k25}es{\k25}cape {\k25}and {\k25}learn {\k25}the {\k25}price {\k25}to {\k25}be {\k50}paid{\k25}~{\k75}~ 
+Dialogue: 1,0:02:21.72,0:02:26.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k25}the {\k25}wa{\k25}ter {\k25}flow {\k25}with {\k62}shades {\k25}of {\k37}red {\k25}now{\k93}~ 
+Dialogue: 1,0:02:25.97,0:02:29.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A{\k25}rrows {\k25}black {\k50}out {\k12}all {\k12}the {\k150}light 
+Dialogue: 1,0:02:29.97,0:02:34.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Death {\k25}is {\k25}ri{\k25}ding {\k25}in {\k37}the {\k25}town{\k25}~ {\k25}with {\k50}ar{\k25}mor{\k62}~ 
+Dialogue: 1,0:02:33.84,0:02:37.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}They’ve {\k25}come {\k25}to {\k25}grant {\k25}you {\k25}your {\k37}rights{\k87}~ 
+Dialogue: 1,0:02:36.72,0:02:40.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail {\k12}to {\k12}the {\k225}king 
+Dialogue: 1,0:02:40.72,0:02:45.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail {\k12}to {\k12}the {\k237}one 
+Dialogue: 1,0:02:44.84,0:02:49.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Kneel {\k12}to {\k12}the {\k237}crown 
+Dialogue: 1,0:02:48.84,0:02:53.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Stand {\k12}in {\k12}the {\k187}sun{\k100}~ 
+Dialogue: 1,0:02:52.84,0:02:56.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail {\k12}to {\k18}the {\k93}king{\k56}~ 
+Dialogue: 1,0:02:55.53,0:02:57.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail! 
+Dialogue: 1,0:02:56.47,0:02:58.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}Hail! 
+Dialogue: 1,0:02:57.47,0:02:59.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}Hail! 
+Dialogue: 1,0:02:59.47,0:03:03.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}The {\k300}King... 
+Dialogue: 1,0:03:58.47,0:04:02.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}There’s {\k25}a {\k50}taste {\k50}of {\k25}fear{\k112}~ 
+Dialogue: 1,0:04:01.47,0:04:03.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Hail! 
+Dialogue: 1,0:04:02.47,0:04:06.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}When {\k25}the {\k50}hench{\k50}man {\k25}call{\k125}~ 
+Dialogue: 1,0:04:05.59,0:04:07.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Hail! 
+Dialogue: 1,0:04:06.59,0:04:11.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I{\k25}ron {\k50}fist {\k50}to {\k56}tame {\k25}the {\k18}land{\k143}~ 
+Dialogue: 1,0:04:10.72,0:04:17.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I{\k31}ron {\k50}fits {\k43}to {\k50}claim {\k25}it {\k31}all{\k293}~ 
+Dialogue: 1,0:04:16.34,0:04:20.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail {\k12}to {\k12}the {\k225}king 
+Dialogue: 1,0:04:20.34,0:04:24.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail {\k12}to {\k12}the {\k237}one 
+Dialogue: 1,0:04:24.47,0:04:28.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Kneel {\k12}to {\k12}the {\k237}crown 
+Dialogue: 1,0:04:28.47,0:04:33.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Stand {\k12}in {\k12}the {\k187}sun{\k112}~ 
+Dialogue: 1,0:04:32.59,0:04:37.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail {\k12}to {\k12}the {\k250}king 
+Dialogue: 1,0:04:36.59,0:04:41.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail {\k12}to {\k12}the {\k262}one 
+Dialogue: 1,0:04:40.72,0:04:45.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Kneel {\k12}to {\k12}the {\k275}crown 
+Dialogue: 1,0:04:44.72,0:04:49.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Stand {\k12}in {\k12}the {\k125}sun{\k25}~{\k37}~{\k112}~ 
+Dialogue: 1,0:04:48.84,0:04:52.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail {\k12}to {\k12}the {\k100}king{\k56}~ 
+Dialogue: 1,0:04:51.53,0:04:53.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hail! 
+Dialogue: 1,0:04:52.47,0:04:54.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}Hail! 
+Dialogue: 1,0:04:53.47,0:04:54.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Hail! 

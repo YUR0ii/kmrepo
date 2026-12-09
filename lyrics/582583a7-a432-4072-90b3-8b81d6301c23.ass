@@ -1,0 +1,119 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.62,0:00:16.01,Default,,0,0,0,karaoke,{\k17}Jo{\k17}han{\k17}na {\k34}drove {\k17}slow{\k25}ly 
+Comment: 1,0:00:15.99,0:00:17.38,Default,,0,0,0,karaoke,{\k34}In{\k34}to {\k17}the {\k17}ci{\k25}ty 
+Comment: 1,0:00:17.37,0:00:18.93,Default,,0,0,0,karaoke,{\k17}The {\k34}Hud{\k17}son {\k34}Ri{\k17}ver {\k25}all 
+Comment: 1,0:00:18.92,0:00:20.09,Default,,0,0,0,karaoke,{\k25}Filled {\k25}with {\k55}snow 
+Comment: 1,0:00:20.12,0:00:21.51,Default,,0,0,0,karaoke,{\k17}She {\k34}spied {\k17}the {\k34}ring {\k25}on 
+Comment: 1,0:00:21.50,0:00:23.06,Default,,0,0,0,karaoke,{\k17}His {\k34}ho{\k17}nor’s {\k34}fin{\k43}ger 
+Comment: 1,0:00:23.04,0:00:25.77,Default,,0,0,0,karaoke,{\k68}Oh{\k51}~{\k141}~ 
+Comment: 1,0:00:28.38,0:00:29.77,Default,,0,0,0,karaoke,{\k17}A {\k17}thou{\k34}sand {\k34}years {\k25}in 
+Comment: 1,0:00:29.75,0:00:31.14,Default,,0,0,0,karaoke,{\k34}One {\k34}piece {\k17}of {\k34}sil{\k8}ver 
+Comment: 1,0:00:31.13,0:00:32.69,Default,,0,0,0,karaoke,{\k17}She {\k17}took {\k34}it {\k34}from {\k43}his 
+Comment: 1,0:00:32.68,0:00:34.02,Default,,0,0,0,karaoke,{\k17}Li{\k17}ly {\k34}white {\k55}hand 
+Comment: 1,0:00:34.05,0:00:35.44,Default,,0,0,0,karaoke,{\k17}Showed {\k34}no {\k34}fear {\k43}she’d 
+Comment: 1,0:00:35.43,0:00:36.48,Default,,0,0,0,karaoke,{\k17}Seen {\k34}the {\k43}thing 
+Comment: 1,0:00:36.46,0:00:38.02,Default,,0,0,0,karaoke,{\k17}In {\k17}the {\k34}young {\k34}men’s {\k17}wing {\k25}at 
+Comment: 1,0:00:38.01,0:00:41.21,Default,,0,0,0,karaoke,{\k34}Sloan-{\k34}Ket{\k17}te{\k223}ring 
+Comment: 1,0:00:53.23,0:00:54.11,Default,,0,0,0,karaoke,{\k17}Look {\k34}out{\k25}side 
+Comment: 1,0:00:54.09,0:00:55.66,Default,,0,0,0,karaoke,{\k17}At {\k17}the {\k34}rain{\k34}coats {\k34}co{\k8}ming 
+Comment: 1,0:00:55.64,0:00:57.33,Default,,0,0,0,karaoke,{\k34}Say {\k124}oh 
+Comment: 1,0:00:58.65,0:00:59.53,Default,,0,0,0,karaoke,{\k17}Look {\k34}out{\k25}side 
+Comment: 1,0:00:59.51,0:01:01.07,Default,,0,0,0,karaoke,{\k17}At {\k17}the {\k34}rain{\k34}coats {\k34}co{\k8}ming 
+Comment: 1,0:01:01.06,0:01:03.74,Default,,0,0,0,karaoke,{\k34}Say {\k223}oh 
+Comment: 1,0:01:05.70,0:01:07.44,Default,,0,0,0,karaoke,{\k34}Ay {\k34}ay {\k34}ay {\k60}ay 
+Comment: 1,0:01:08.46,0:01:09.50,Default,,0,0,0,karaoke,{\k34}Ay {\k34}ay {\k25}ay 
+Comment: 1,0:01:09.49,0:01:10.88,Default,,0,0,0,karaoke,{\k17}His {\k17}ho{\k17}nor {\k34}drove {\k17}south{\k25}ward 
+Comment: 1,0:01:10.87,0:01:12.43,Default,,0,0,0,karaoke,{\k34}See{\k34}king {\k17}ex{\k17}o{\k17}ti{\k25}ca 
+Comment: 1,0:01:12.41,0:01:13.98,Default,,0,0,0,karaoke,{\k34}Down {\k17}to {\k17}the {\k17}Pue{\k34}blo {\k25}huts 
+Comment: 1,0:01:13.96,0:01:15.18,Default,,0,0,0,karaoke,{\k34}Of {\k17}New {\k17}Me{\k17}xi{\k25}co 
+Comment: 1,0:01:15.17,0:01:17.07,Default,,0,0,0,karaoke,{\k17}Cut {\k34}his {\k34}teeth {\k34}on {\k34}tur{\k25}quoise 
+Comment: 1,0:01:17.06,0:01:17.93,Default,,0,0,0,karaoke,{\k17}Har{\k17}mo{\k17}ni{\k25}cas 
+Comment: 1,0:01:17.92,0:01:20.64,Default,,0,0,0,karaoke,{\k51}Oh{\k17}~{\k17}~{\k34}~{\k141}~ 
+Comment: 1,0:01:23.42,0:01:24.64,Default,,0,0,0,karaoke,{\k17}I {\k17}saw {\k17}Jo{\k34}han{\k25}na 
+Comment: 1,0:01:24.63,0:01:26.02,Default,,0,0,0,karaoke,{\k34}Down {\k34}in {\k17}the {\k17}su{\k17}~b{\k8}way 
+Comment: 1,0:01:26.00,0:01:27.56,Default,,0,0,0,karaoke,{\k17}She {\k17}took {\k17}an {\k17}a{\k34}part{\k17}ment {\k25}in 
+Comment: 1,0:01:27.55,0:01:28.90,Default,,0,0,0,karaoke,{\k17}Wa{\k17}shing{\k17}ton {\k73}Heights 
+Comment: 1,0:01:28.93,0:01:30.32,Default,,0,0,0,karaoke,{\k17}Half {\k17}of {\k17}the {\k34}ring {\k43}lies 
+Comment: 1,0:01:30.30,0:01:31.35,Default,,0,0,0,karaoke,{\k17}He{\k17}~re {\k17}with {\k43}me 
+Comment: 1,0:01:31.34,0:01:32.73,Default,,0,0,0,karaoke,{\k17}But {\k17}the {\k17}o{\k17}the{\k17}~r {\k43}half’s 
+Comment: 1,0:01:32.71,0:01:36.17,Default,,0,0,0,karaoke,{\k17}At {\k17}the {\k17}bot{\k17}tom {\k17}of {\k17}the {\k232}sea 
+Comment: 1,0:01:48.11,0:01:48.98,Default,,0,0,0,karaoke,{\k17}Look {\k34}out{\k25}side 
+Comment: 1,0:01:48.97,0:01:50.53,Default,,0,0,0,karaoke,{\k17}At {\k17}the {\k34}rain{\k34}coats {\k34}co{\k8}ming 
+Comment: 1,0:01:50.52,0:01:52.21,Default,,0,0,0,karaoke,{\k34}Say {\k124}oh 
+Comment: 1,0:01:53.61,0:01:54.49,Default,,0,0,0,karaoke,{\k17}Look {\k34}out{\k25}side 
+Comment: 1,0:01:54.47,0:01:56.03,Default,,0,0,0,karaoke,{\k17}At {\k17}the {\k34}rain{\k34}coats {\k34}co{\k8}ming 
+Comment: 1,0:01:56.02,0:01:57.71,Default,,0,0,0,karaoke,{\k34}Say {\k124}oh 
+Comment: 1,0:01:59.12,0:01:59.99,Default,,0,0,0,karaoke,{\k17}Look {\k34}out{\k25}side 
+Comment: 1,0:01:59.98,0:02:01.45,Default,,0,0,0,karaoke,{\k17}At {\k17}the {\k34}rain{\k34}coats {\k25}co{\k8}ming 
+Comment: 1,0:02:01.44,0:02:03.13,Default,,0,0,0,karaoke,{\k34}Say {\k124}oh 
+Comment: 1,0:02:04.53,0:02:05.41,Default,,0,0,0,karaoke,{\k17}Look {\k34}out{\k25}side 
+Comment: 1,0:02:05.39,0:02:06.96,Default,,0,0,0,karaoke,{\k17}At {\k17}the {\k34}rain{\k34}coats {\k34}co{\k8}ming 
+Comment: 1,0:02:06.94,0:02:09.15,Default,,0,0,0,karaoke,{\k34}Say {\k176}oh 
+Comment: 1,0:02:11.59,0:02:13.32,Default,,0,0,0,karaoke,{\k34}Ay {\k34}ay {\k34}ay {\k60}ay 
+Comment: 1,0:02:14.34,0:02:15.64,Default,,0,0,0,karaoke,{\k34}Ay {\k34}ay {\k34}ay {\k17}ay 
+Dialogue: 1,0:00:13.72,0:00:16.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Jo{\k17}han{\k17}na {\k34}drove {\k17}slow{\k25}ly 
+Dialogue: 1,0:00:15.09,0:00:17.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}In{\k34}to {\k17}the {\k17}ci{\k25}ty 
+Dialogue: 1,0:00:16.47,0:00:18.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The {\k34}Hud{\k17}son {\k34}Ri{\k17}ver {\k25}all 
+Dialogue: 1,0:00:18.02,0:00:20.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Filled {\k25}with {\k55}snow 
+Dialogue: 1,0:00:19.22,0:00:21.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}She {\k34}spied {\k17}the {\k34}ring {\k25}on 
+Dialogue: 1,0:00:20.60,0:00:23.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}His {\k34}ho{\k17}nor’s {\k34}fin{\k43}ger 
+Dialogue: 1,0:00:22.14,0:00:25.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Oh{\k51}~{\k141}~ 
+Dialogue: 1,0:00:27.48,0:00:29.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k17}thou{\k34}sand {\k34}years {\k25}in 
+Dialogue: 1,0:00:28.85,0:00:31.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}One {\k34}piece {\k17}of {\k34}sil{\k8}ver 
+Dialogue: 1,0:00:30.23,0:00:32.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}She {\k17}took {\k34}it {\k34}from {\k43}his 
+Dialogue: 1,0:00:31.78,0:00:34.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Li{\k17}ly {\k34}white {\k55}hand 
+Dialogue: 1,0:00:33.15,0:00:35.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Showed {\k34}no {\k34}fear {\k43}she’d 
+Dialogue: 1,0:00:34.53,0:00:36.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Seen {\k34}the {\k43}thing 
+Dialogue: 1,0:00:35.56,0:00:38.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}In {\k17}the {\k34}young {\k34}men’s {\k17}wing {\k25}at 
+Dialogue: 1,0:00:37.11,0:00:41.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Sloan-{\k34}Ket{\k17}te{\k223}ring 
+Dialogue: 1,0:00:52.33,0:00:54.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k34}out{\k25}side 
+Dialogue: 1,0:00:53.19,0:00:55.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}At {\k17}the {\k34}rain{\k34}coats {\k34}co{\k8}ming 
+Dialogue: 1,0:00:54.74,0:00:57.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Say {\k124}oh 
+Dialogue: 1,0:00:57.75,0:00:59.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k34}out{\k25}side 
+Dialogue: 1,0:00:58.61,0:01:01.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}At {\k17}the {\k34}rain{\k34}coats {\k34}co{\k8}ming 
+Dialogue: 1,0:01:00.16,0:01:03.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Say {\k223}oh 
+Dialogue: 1,0:01:04.80,0:01:07.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ay {\k34}ay {\k34}ay {\k60}ay 
+Dialogue: 1,0:01:07.56,0:01:09.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ay {\k34}ay {\k25}ay 
+Dialogue: 1,0:01:08.59,0:01:10.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}His {\k17}ho{\k17}nor {\k34}drove {\k17}south{\k25}ward 
+Dialogue: 1,0:01:09.97,0:01:12.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}See{\k34}king {\k17}ex{\k17}o{\k17}ti{\k25}ca 
+Dialogue: 1,0:01:11.51,0:01:13.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Down {\k17}to {\k17}the {\k17}Pue{\k34}blo {\k25}huts 
+Dialogue: 1,0:01:13.06,0:01:15.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Of {\k17}New {\k17}Me{\k17}xi{\k25}co 
+Dialogue: 1,0:01:14.27,0:01:17.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Cut {\k34}his {\k34}teeth {\k34}on {\k34}tur{\k25}quoise 
+Dialogue: 1,0:01:16.16,0:01:17.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Har{\k17}mo{\k17}ni{\k25}cas 
+Dialogue: 1,0:01:17.02,0:01:20.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Oh{\k17}~{\k17}~{\k34}~{\k141}~ 
+Dialogue: 1,0:01:22.52,0:01:24.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k17}saw {\k17}Jo{\k34}han{\k25}na 
+Dialogue: 1,0:01:23.73,0:01:26.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Down {\k34}in {\k17}the {\k17}su{\k17}~b{\k8}way 
+Dialogue: 1,0:01:25.10,0:01:27.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}She {\k17}took {\k17}an {\k17}a{\k34}part{\k17}ment {\k25}in 
+Dialogue: 1,0:01:26.65,0:01:28.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Wa{\k17}shing{\k17}ton {\k73}Heights 
+Dialogue: 1,0:01:28.03,0:01:30.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Half {\k17}of {\k17}the {\k34}ring {\k43}lies 
+Dialogue: 1,0:01:29.40,0:01:31.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}He{\k17}~re {\k17}with {\k43}me 
+Dialogue: 1,0:01:30.44,0:01:32.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}But {\k17}the {\k17}o{\k17}the{\k17}~r {\k43}half’s 
+Dialogue: 1,0:01:31.81,0:01:36.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}At {\k17}the {\k17}bot{\k17}tom {\k17}of {\k17}the {\k232}sea 
+Dialogue: 1,0:01:47.21,0:01:48.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k34}out{\k25}side 
+Dialogue: 1,0:01:48.07,0:01:50.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}At {\k17}the {\k34}rain{\k34}coats {\k34}co{\k8}ming 
+Dialogue: 1,0:01:49.62,0:01:52.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Say {\k124}oh 
+Dialogue: 1,0:01:52.71,0:01:54.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k34}out{\k25}side 
+Dialogue: 1,0:01:53.57,0:01:56.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}At {\k17}the {\k34}rain{\k34}coats {\k34}co{\k8}ming 
+Dialogue: 1,0:01:55.12,0:01:57.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Say {\k124}oh 
+Dialogue: 1,0:01:58.22,0:01:59.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k34}out{\k25}side 
+Dialogue: 1,0:01:59.08,0:02:01.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}At {\k17}the {\k34}rain{\k34}coats {\k25}co{\k8}ming 
+Dialogue: 1,0:02:00.54,0:02:03.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Say {\k124}oh 
+Dialogue: 1,0:02:03.63,0:02:05.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Look {\k34}out{\k25}side 
+Dialogue: 1,0:02:04.49,0:02:06.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}At {\k17}the {\k34}rain{\k34}coats {\k34}co{\k8}ming 
+Dialogue: 1,0:02:06.04,0:02:09.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Say {\k176}oh 
+Dialogue: 1,0:02:10.69,0:02:13.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ay {\k34}ay {\k34}ay {\k60}ay 
+Dialogue: 1,0:02:13.44,0:02:15.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ay {\k34}ay {\k34}ay {\k17}ay 

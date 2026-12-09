@@ -1,0 +1,85 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.04,0:00:10.56,Default,,0,0,0,karaoke,{\k26}Just {\k22}a{\k26}bout {\k18}a {\k48}year {\k22}a{\k22}go{\k56}~ 
+Comment: 1,0:00:11.58,0:00:14.37,Default,,0,0,0,karaoke,{\k18}I {\k29}set {\k67}out {\k14}o{\k33}~n {\k22}the {\k37}roa{\k44}~d 
+Comment: 1,0:00:15.54,0:00:18.63,Default,,0,0,0,karaoke,{\k29}See{\k22}kin’ {\k48}my {\k48}fame {\k26}and {\k14}fo{\k26}~r{\k14}tu{\k67}~ne 
+Comment: 1,0:00:19.17,0:00:22.11,Default,,0,0,0,karaoke,{\k22}Loo{\k26}~{\k22}kin’ {\k26}for {\k22}a {\k14}po{\k33}~t {\k22}of {\k44}go{\k48}~ld 
+Comment: 1,0:00:23.20,0:00:26.74,Default,,0,0,0,karaoke,{\k29}Things {\k41}got {\k97}bad {\k29}and {\k29}things {\k37}got {\k14}wo{\k63}~rse 
+Comment: 1,0:00:26.79,0:00:29.73,Default,,0,0,0,karaoke,{\k18}I {\k26}guess {\k67}you’d {\k48}know {\k26}the {\k22}tu{\k74}~ne 
+Comment: 1,0:00:30.79,0:00:32.12,Default,,0,0,0,karaoke,{\k14}Oh{\k26}~ {\k18}Lo{\k63}~rd 
+Comment: 1,0:00:32.66,0:00:36.83,Default,,0,0,0,karaoke,{\k22}Stuck {\k44}in {\k14}Lo{\k33}~{\k22}di{\k26}~ {\k48}a{\k18}gai{\k175}~n 
+Comment: 1,0:00:38.15,0:00:41.42,Default,,0,0,0,karaoke,{\k14}I {\k33}rode {\k63}in {\k14}o{\k33}~n {\k26}the {\k18}Grey{\k26}~{\k22}hou{\k63}~nd 
+Comment: 1,0:00:41.62,0:00:44.67,Default,,0,0,0,karaoke,{\k26}I’ll {\k22}be {\k26}wal{\k22}kin’ {\k48}out {\k26}if {\k44}I {\k78}go 
+Comment: 1,0:00:45.88,0:00:48.60,Default,,0,0,0,karaoke,{\k26}I {\k26}was {\k48}just {\k44}pas{\k29}sin’ {\k18}throu{\k67}~gh 
+Comment: 1,0:00:48.57,0:00:52.44,Default,,0,0,0,karaoke,{\k18}Mu{\k33}~st {\k56}be {\k29}se{\k48}ven {\k14}mo{\k33}~nths {\k11}o{\k33}~r {\k52}mo{\k44}~re 
+Comment: 1,0:00:53.32,0:00:56.48,Default,,0,0,0,karaoke,{\k18}I {\k29}ran {\k44}out {\k22}of {\k52}time {\k26}and {\k11}mo{\k29}~{\k14}ney{\k56}~ 
+Comment: 1,0:00:57.35,0:01:00.07,Default,,0,0,0,karaoke,{\k22}Looks {\k48}like {\k26}they {\k37}took {\k29}my {\k18}frie{\k78}~nd 
+Comment: 1,0:01:01.12,0:01:02.53,Default,,0,0,0,karaoke,{\k14}Oh{\k29}~ {\k18}Lo{\k67}~rd 
+Comment: 1,0:01:02.80,0:01:08.40,Default,,0,0,0,karaoke,{\k18}I’m {\k26}stuck {\k44}in {\k14}Lo{\k33}~{\k18}di{\k37}~ {\k44}a{\k14}gai{\k295}~n 
+Comment: 1,0:01:23.61,0:01:26.52,Default,,0,0,0,karaoke,{\k18}The {\k48}man {\k26}from {\k22}the {\k48}ma{\k26}ga{\k18}zi{\k70}~ne 
+Comment: 1,0:01:27.61,0:01:30.10,Default,,0,0,0,karaoke,{\k26}Said {\k44}I {\k22}was {\k44}on {\k26}my {\k74}way 
+Comment: 1,0:01:31.35,0:01:34.59,Default,,0,0,0,karaoke,{\k29}Some{\k48}where {\k22}I {\k52}lost {\k22}con{\k18}ne{\k22}~c{\k22}tio{\k74}~ns 
+Comment: 1,0:01:35.01,0:01:37.91,Default,,0,0,0,karaoke,{\k14}Ra{\k33}~n {\k44}out {\k18}of {\k18}so{\k37}~ngs {\k18}to {\k48}play{\k44}~ 
+Comment: 1,0:01:38.74,0:01:42.69,Default,,0,0,0,karaoke,{\k18}I {\k29}came {\k44}in{\k22}to {\k74}town {\k18}a {\k29}one {\k14}ni{\k37}~ght {\k14}sta{\k37}~{\k41}~nd 
+Comment: 1,0:01:42.70,0:01:45.57,Default,,0,0,0,karaoke,{\k33}Looks {\k41}like {\k26}my {\k44}plans {\k48}fell {\k14}throu{\k67}~gh 
+Comment: 1,0:01:46.55,0:01:47.96,Default,,0,0,0,karaoke,{\k14}Oh{\k29}~ {\k14}Lo{\k70}~rd 
+Comment: 1,0:01:48.42,0:01:53.83,Default,,0,0,0,karaoke,{\k29}Stuck {\k41}in {\k14}Lo{\k33}~{\k18}di{\k29}~ {\k48}a{\k14}gai{\k298}~n 
+Comment: 1,0:02:01.31,0:02:03.17,Default,,0,0,0,karaoke,{\k119}Mmm{\k11}~{\k44}~ 
+Comment: 1,0:02:03.66,0:02:06.57,Default,,0,0,0,karaoke,{\k26}If {\k22}I {\k22}o{\k22}nly {\k52}had {\k18}a {\k14}do{\k33}~l{\k18}la{\k48}~r 
+Comment: 1,0:02:07.21,0:02:10.12,Default,,0,0,0,karaoke,{\k18}For {\k33}ev’{\k41}ry {\k14}so{\k33}~ng {\k48}I’ve {\k37}su{\k11}~{\k41}~ng 
+Comment: 1,0:02:10.95,0:02:14.75,Default,,0,0,0,karaoke,{\k29}And {\k11}e{\k22}~v’{\k33}ry {\k89}time {\k33}I’ve {\k11}ha{\k33}~d {\k26}to {\k14}play{\k26}~{\k37}~ 
+Comment: 1,0:02:14.76,0:02:17.59,Default,,0,0,0,karaoke,{\k26}While {\k26}peo{\k41}ple {\k14}sa{\k33}~t {\k14}the{\k33}~re {\k37}dru{\k44}~nk 
+Comment: 1,0:02:18.53,0:02:21.10,Default,,0,0,0,karaoke,{\k22}You {\k29}know {\k67}I’d {\k44}catch {\k26}the {\k14}ne{\k41}~xt 
+Comment: 1,0:02:21.15,0:02:25.17,Default,,0,0,0,karaoke,{\k14}Trai{\k59}~{\k63}~n {\k22}ba{\k29}~ck {\k22}to {\k48}where {\k44}I {\k18}li{\k67}~ve 
+Comment: 1,0:02:26.34,0:02:27.67,Default,,0,0,0,karaoke,{\k14}Oh{\k29}~ {\k14}Lo{\k63}~rd 
+Comment: 1,0:02:28.21,0:02:32.87,Default,,0,0,0,karaoke,{\k26}Stuck {\k41}in {\k14}Lo{\k37}~{\k14}di{\k29}~ {\k48}a{\k18}gai{\k224}~n 
+Comment: 1,0:02:33.89,0:02:35.15,Default,,0,0,0,karaoke,{\k14}Oh{\k26}~ {\k14}Lo{\k59}~rd 
+Comment: 1,0:02:35.49,0:02:39.55,Default,,0,0,0,karaoke,{\k22}I’m {\k29}stuck {\k41}in {\k14}Lo{\k37}~{\k22}di{\k26}~ {\k41}a{\k22}gai{\k138}~n 
+Dialogue: 1,0:00:07.14,0:00:10.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Just {\k22}a{\k26}bout {\k18}a {\k48}year {\k22}a{\k22}go{\k56}~ 
+Dialogue: 1,0:00:10.68,0:00:14.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k29}set {\k67}out {\k14}o{\k33}~n {\k22}the {\k37}roa{\k44}~d 
+Dialogue: 1,0:00:14.64,0:00:18.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}See{\k22}kin’ {\k48}my {\k48}fame {\k26}and {\k14}fo{\k26}~r{\k14}tu{\k67}~ne 
+Dialogue: 1,0:00:18.27,0:00:22.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k26}~{\k22}kin’ {\k26}for {\k22}a {\k14}po{\k33}~t {\k22}of {\k44}go{\k48}~ld 
+Dialogue: 1,0:00:22.30,0:00:26.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Things {\k41}got {\k97}bad {\k29}and {\k29}things {\k37}got {\k14}wo{\k63}~rse 
+Dialogue: 1,0:00:25.89,0:00:29.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k26}guess {\k67}you’d {\k48}know {\k26}the {\k22}tu{\k74}~ne 
+Dialogue: 1,0:00:29.89,0:00:32.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Oh{\k26}~ {\k18}Lo{\k63}~rd 
+Dialogue: 1,0:00:31.76,0:00:36.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Stuck {\k44}in {\k14}Lo{\k33}~{\k22}di{\k26}~ {\k48}a{\k18}gai{\k175}~n 
+Dialogue: 1,0:00:37.25,0:00:41.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k33}rode {\k63}in {\k14}o{\k33}~n {\k26}the {\k18}Grey{\k26}~{\k22}hou{\k63}~nd 
+Dialogue: 1,0:00:40.72,0:00:44.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’ll {\k22}be {\k26}wal{\k22}kin’ {\k48}out {\k26}if {\k44}I {\k78}go 
+Dialogue: 1,0:00:44.98,0:00:48.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}was {\k48}just {\k44}pas{\k29}sin’ {\k18}throu{\k67}~gh 
+Dialogue: 1,0:00:47.67,0:00:52.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Mu{\k33}~st {\k56}be {\k29}se{\k48}ven {\k14}mo{\k33}~nths {\k11}o{\k33}~r {\k52}mo{\k44}~re 
+Dialogue: 1,0:00:52.42,0:00:56.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k29}ran {\k44}out {\k22}of {\k52}time {\k26}and {\k11}mo{\k29}~{\k14}ney{\k56}~ 
+Dialogue: 1,0:00:56.45,0:01:00.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Looks {\k48}like {\k26}they {\k37}took {\k29}my {\k18}frie{\k78}~nd 
+Dialogue: 1,0:01:00.22,0:01:02.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Oh{\k29}~ {\k18}Lo{\k67}~rd 
+Dialogue: 1,0:01:01.90,0:01:08.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k26}stuck {\k44}in {\k14}Lo{\k33}~{\k18}di{\k37}~ {\k44}a{\k14}gai{\k295}~n 
+Dialogue: 1,0:01:22.71,0:01:26.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k48}man {\k26}from {\k22}the {\k48}ma{\k26}ga{\k18}zi{\k70}~ne 
+Dialogue: 1,0:01:26.71,0:01:30.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Said {\k44}I {\k22}was {\k44}on {\k26}my {\k74}way 
+Dialogue: 1,0:01:30.45,0:01:34.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Some{\k48}where {\k22}I {\k52}lost {\k22}con{\k18}ne{\k22}~c{\k22}tio{\k74}~ns 
+Dialogue: 1,0:01:34.11,0:01:37.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ra{\k33}~n {\k44}out {\k18}of {\k18}so{\k37}~ngs {\k18}to {\k48}play{\k44}~ 
+Dialogue: 1,0:01:37.84,0:01:42.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k29}came {\k44}in{\k22}to {\k74}town {\k18}a {\k29}one {\k14}ni{\k37}~ght {\k14}sta{\k37}~{\k41}~nd 
+Dialogue: 1,0:01:41.80,0:01:45.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Looks {\k41}like {\k26}my {\k44}plans {\k48}fell {\k14}throu{\k67}~gh 
+Dialogue: 1,0:01:45.65,0:01:47.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Oh{\k29}~ {\k14}Lo{\k70}~rd 
+Dialogue: 1,0:01:47.52,0:01:53.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Stuck {\k41}in {\k14}Lo{\k33}~{\k18}di{\k29}~ {\k48}a{\k14}gai{\k298}~n 
+Dialogue: 1,0:02:00.41,0:02:03.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k119}Mmm{\k11}~{\k44}~ 
+Dialogue: 1,0:02:02.76,0:02:06.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}If {\k22}I {\k22}o{\k22}nly {\k52}had {\k18}a {\k14}do{\k33}~l{\k18}la{\k48}~r 
+Dialogue: 1,0:02:06.31,0:02:10.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}For {\k33}ev’{\k41}ry {\k14}so{\k33}~ng {\k48}I’ve {\k37}su{\k11}~{\k41}~ng 
+Dialogue: 1,0:02:10.05,0:02:14.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k11}e{\k22}~v’{\k33}ry {\k89}time {\k33}I’ve {\k11}ha{\k33}~d {\k26}to {\k14}play{\k26}~{\k37}~ 
+Dialogue: 1,0:02:13.86,0:02:17.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}While {\k26}peo{\k41}ple {\k14}sa{\k33}~t {\k14}the{\k33}~re {\k37}dru{\k44}~nk 
+Dialogue: 1,0:02:17.63,0:02:21.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k29}know {\k67}I’d {\k44}catch {\k26}the {\k14}ne{\k41}~xt 
+Dialogue: 1,0:02:20.25,0:02:25.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Trai{\k59}~{\k63}~n {\k22}ba{\k29}~ck {\k22}to {\k48}where {\k44}I {\k18}li{\k67}~ve 
+Dialogue: 1,0:02:25.44,0:02:27.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Oh{\k29}~ {\k14}Lo{\k63}~rd 
+Dialogue: 1,0:02:27.31,0:02:32.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Stuck {\k41}in {\k14}Lo{\k37}~{\k14}di{\k29}~ {\k48}a{\k18}gai{\k224}~n 
+Dialogue: 1,0:02:32.99,0:02:35.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Oh{\k26}~ {\k14}Lo{\k59}~rd 
+Dialogue: 1,0:02:34.59,0:02:39.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k29}stuck {\k41}in {\k14}Lo{\k37}~{\k22}di{\k26}~ {\k41}a{\k22}gai{\k138}~n 

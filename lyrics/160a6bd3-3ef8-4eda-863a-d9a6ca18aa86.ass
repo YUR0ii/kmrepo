@@ -1,0 +1,101 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:10.30,0:00:13.36,Default,,0,0,0,karaoke,{\k105}Love {\k52}me {\k32}or {\k46}leave {\k59}me 
+Comment: 1,0:00:13.39,0:00:15.46,Default,,0,0,0,karaoke,{\k52}Make {\k52}your {\k92}choice 
+Comment: 1,0:00:15.49,0:00:17.96,Default,,0,0,0,karaoke,{\k52}But {\k32}be{\k52}lieve {\k98}me 
+Comment: 1,0:00:17.99,0:00:20.53,Default,,0,0,0,karaoke,{\k32}I {\k32}love {\k177}you 
+Comment: 1,0:00:20.56,0:00:25.99,Default,,0,0,0,karaoke,{\k26}I {\k26}do, {\k26}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k263}do 
+Comment: 1,0:00:26.94,0:00:30.07,Default,,0,0,0,karaoke,{\k105}I {\k52}can’t {\k32}con{\k52}ceal {\k59}it 
+Comment: 1,0:00:30.10,0:00:32.17,Default,,0,0,0,karaoke,{\k52}Don’t {\k52}you {\k92}see? 
+Comment: 1,0:00:32.20,0:00:34.67,Default,,0,0,0,karaoke,{\k52}Can’t {\k32}you {\k19}fee{\k32}~l {\k98}it? 
+Comment: 1,0:00:34.70,0:00:37.24,Default,,0,0,0,karaoke,{\k32}Don’t {\k32}you {\k177}too? 
+Comment: 1,0:00:37.27,0:00:42.37,Default,,0,0,0,karaoke,{\k26}I {\k26}do, {\k26}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k230}do 
+Comment: 1,0:00:42.93,0:00:45.00,Default,,0,0,0,karaoke,{\k19}Oh{\k32}~ {\k144}I’ve 
+Comment: 1,0:00:45.03,0:00:46.71,Default,,0,0,0,karaoke,{\k19}Bee{\k32}~n {\k19}drea{\k32}~{\k52}ming 
+Comment: 1,0:00:46.74,0:00:52.30,Default,,0,0,0,karaoke,{\k52}Through {\k52}my {\k138}lone{\k19}ly{\k32}~ {\k19}pa{\k230}~st 
+Comment: 1,0:00:52.47,0:00:55.53,Default,,0,0,0,karaoke,{\k39}No{\k13}~w {\k52}I {\k52}just {\k32}made {\k105}it 
+Comment: 1,0:00:55.56,0:00:59.14,Default,,0,0,0,karaoke,{\k52}I {\k105}found {\k46}you {\k32}at {\k19}la{\k92}~st 
+Comment: 1,0:00:59.18,0:01:01.18,Default,,0,0,0,karaoke,{\k52}So {\k26}come {\k111}on 
+Comment: 1,0:01:01.22,0:01:03.29,Default,,0,0,0,karaoke,{\k52}Now {\k32}let’s {\k19}try{\k32}~ {\k59}it 
+Comment: 1,0:01:03.32,0:01:05.39,Default,,0,0,0,karaoke,{\k52}I {\k52}love {\k92}you 
+Comment: 1,0:01:05.43,0:01:07.83,Default,,0,0,0,karaoke,{\k52}Can’t {\k32}de{\k19}ny{\k32}~ {\k92}it 
+Comment: 1,0:01:07.86,0:01:10.40,Default,,0,0,0,karaoke,{\k32}’Cause {\k32}it’s {\k177}true 
+Comment: 1,0:01:10.43,0:01:16.84,Default,,0,0,0,karaoke,{\k26}I {\k26}do, {\k26}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k361}do 
+Comment: 1,0:01:41.22,0:01:43.36,Default,,0,0,0,karaoke,{\k19}Oh{\k32}~ {\k151}no 
+Comment: 1,0:01:43.32,0:01:45.33,Default,,0,0,0,karaoke,{\k19}Ha{\k32}~rd {\k19}fee{\k32}~{\k85}lings 
+Comment: 1,0:01:45.36,0:01:47.43,Default,,0,0,0,karaoke,{\k39}Be{\k32}tween {\k125}you 
+Comment: 1,0:01:47.47,0:01:50.66,Default,,0,0,0,karaoke,{\k19}A{\k32}~nd {\k19}me{\k236}~ 
+Comment: 1,0:01:50.76,0:01:53.82,Default,,0,0,0,karaoke,{\k52}If {\k52}we {\k52}can’t {\k26}make {\k111}it 
+Comment: 1,0:01:53.85,0:01:57.43,Default,,0,0,0,karaoke,{\k52}But {\k105}just {\k52}wait {\k39}and {\k32}see{\k65}~ 
+Comment: 1,0:01:57.47,0:01:59.54,Default,,0,0,0,karaoke,{\k52}So {\k52}come {\k92}on 
+Comment: 1,0:01:59.57,0:02:01.64,Default,,0,0,0,karaoke,{\k52}Now {\k32}let’s {\k19}try{\k32}~ {\k59}it 
+Comment: 1,0:02:01.68,0:02:03.68,Default,,0,0,0,karaoke,{\k52}I {\k52}love {\k85}you 
+Comment: 1,0:02:03.72,0:02:06.18,Default,,0,0,0,karaoke,{\k52}Can’t {\k32}de{\k19}ny{\k32}~ {\k98}it 
+Comment: 1,0:02:06.22,0:02:08.75,Default,,0,0,0,karaoke,{\k32}’Cause {\k32}it’s {\k177}true 
+Comment: 1,0:02:08.78,0:02:14.01,Default,,0,0,0,karaoke,{\k26}I {\k26}do, {\k26}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k243}do 
+Comment: 1,0:02:14.18,0:02:18.36,Default,,0,0,0,karaoke,{\k52}So{\k52}~ {\k105}love {\k52}me {\k32}or {\k19}lea{\k32}~ve {\k59}me 
+Comment: 1,0:02:18.39,0:02:20.46,Default,,0,0,0,karaoke,{\k52}Make {\k52}your {\k92}choice 
+Comment: 1,0:02:20.49,0:02:22.90,Default,,0,0,0,karaoke,{\k52}But {\k32}be{\k46}lieve {\k98}me 
+Comment: 1,0:02:22.93,0:02:25.46,Default,,0,0,0,karaoke,{\k32}I {\k32}love {\k177}you 
+Comment: 1,0:02:25.49,0:02:30.40,Default,,0,0,0,karaoke,{\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k197}do 
+Comment: 1,0:02:31.94,0:02:35.07,Default,,0,0,0,karaoke,{\k105}I {\k52}can’t {\k39}con{\k46}ceal {\k59}it 
+Comment: 1,0:02:35.10,0:02:37.17,Default,,0,0,0,karaoke,{\k52}Don’t {\k52}you {\k92}see? 
+Comment: 1,0:02:37.20,0:02:39.61,Default,,0,0,0,karaoke,{\k52}Can’t {\k32}you {\k52}feel {\k92}it? 
+Comment: 1,0:02:39.64,0:02:42.17,Default,,0,0,0,karaoke,{\k32}Don’t {\k32}you {\k177}too? 
+Comment: 1,0:02:42.20,0:02:46.12,Default,,0,0,0,karaoke,{\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k98}do 
+Dialogue: 1,0:00:09.40,0:00:13.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}Love {\k52}me {\k32}or {\k46}leave {\k59}me 
+Dialogue: 1,0:00:12.49,0:00:15.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Make {\k52}your {\k92}choice 
+Dialogue: 1,0:00:14.59,0:00:17.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}But {\k32}be{\k52}lieve {\k98}me 
+Dialogue: 1,0:00:17.09,0:00:20.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k32}love {\k177}you 
+Dialogue: 1,0:00:19.66,0:00:25.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}do, {\k26}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k263}do 
+Dialogue: 1,0:00:26.04,0:00:30.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}I {\k52}can’t {\k32}con{\k52}ceal {\k59}it 
+Dialogue: 1,0:00:29.20,0:00:32.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Don’t {\k52}you {\k92}see? 
+Dialogue: 1,0:00:31.30,0:00:34.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Can’t {\k32}you {\k19}fee{\k32}~l {\k98}it? 
+Dialogue: 1,0:00:33.80,0:00:37.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Don’t {\k32}you {\k177}too? 
+Dialogue: 1,0:00:36.37,0:00:42.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}do, {\k26}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k230}do 
+Dialogue: 1,0:00:42.03,0:00:45.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Oh{\k32}~ {\k144}I’ve 
+Dialogue: 1,0:00:44.13,0:00:46.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Bee{\k32}~n {\k19}drea{\k32}~{\k52}ming 
+Dialogue: 1,0:00:45.84,0:00:52.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Through {\k52}my {\k138}lone{\k19}ly{\k32}~ {\k19}pa{\k230}~st 
+Dialogue: 1,0:00:51.57,0:00:55.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}No{\k13}~w {\k52}I {\k52}just {\k32}made {\k105}it 
+Dialogue: 1,0:00:54.66,0:00:59.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I {\k105}found {\k46}you {\k32}at {\k19}la{\k92}~st 
+Dialogue: 1,0:00:58.28,0:01:01.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}So {\k26}come {\k111}on 
+Dialogue: 1,0:01:00.32,0:01:03.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Now {\k32}let’s {\k19}try{\k32}~ {\k59}it 
+Dialogue: 1,0:01:02.42,0:01:05.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I {\k52}love {\k92}you 
+Dialogue: 1,0:01:04.53,0:01:07.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Can’t {\k32}de{\k19}ny{\k32}~ {\k92}it 
+Dialogue: 1,0:01:06.96,0:01:10.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}’Cause {\k32}it’s {\k177}true 
+Dialogue: 1,0:01:09.53,0:01:16.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}do, {\k26}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k361}do 
+Dialogue: 1,0:01:40.32,0:01:43.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Oh{\k32}~ {\k151}no 
+Dialogue: 1,0:01:42.42,0:01:45.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ha{\k32}~rd {\k19}fee{\k32}~{\k85}lings 
+Dialogue: 1,0:01:44.46,0:01:47.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Be{\k32}tween {\k125}you 
+Dialogue: 1,0:01:46.57,0:01:50.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}A{\k32}~nd {\k19}me{\k236}~ 
+Dialogue: 1,0:01:49.86,0:01:53.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}If {\k52}we {\k52}can’t {\k26}make {\k111}it 
+Dialogue: 1,0:01:52.95,0:01:57.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}But {\k105}just {\k52}wait {\k39}and {\k32}see{\k65}~ 
+Dialogue: 1,0:01:56.57,0:01:59.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}So {\k52}come {\k92}on 
+Dialogue: 1,0:01:58.67,0:02:01.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Now {\k32}let’s {\k19}try{\k32}~ {\k59}it 
+Dialogue: 1,0:02:00.78,0:02:03.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I {\k52}love {\k85}you 
+Dialogue: 1,0:02:02.82,0:02:06.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Can’t {\k32}de{\k19}ny{\k32}~ {\k98}it 
+Dialogue: 1,0:02:05.32,0:02:08.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}’Cause {\k32}it’s {\k177}true 
+Dialogue: 1,0:02:07.88,0:02:14.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}do, {\k26}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k243}do 
+Dialogue: 1,0:02:13.28,0:02:18.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}So{\k52}~ {\k105}love {\k52}me {\k32}or {\k19}lea{\k32}~ve {\k59}me 
+Dialogue: 1,0:02:17.49,0:02:20.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Make {\k52}your {\k92}choice 
+Dialogue: 1,0:02:19.59,0:02:22.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}But {\k32}be{\k46}lieve {\k98}me 
+Dialogue: 1,0:02:22.03,0:02:25.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k32}love {\k177}you 
+Dialogue: 1,0:02:24.59,0:02:30.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k197}do 
+Dialogue: 1,0:02:31.04,0:02:35.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}I {\k52}can’t {\k39}con{\k46}ceal {\k59}it 
+Dialogue: 1,0:02:34.20,0:02:37.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Don’t {\k52}you {\k92}see? 
+Dialogue: 1,0:02:36.30,0:02:39.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Can’t {\k32}you {\k52}feel {\k92}it? 
+Dialogue: 1,0:02:38.74,0:02:42.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Don’t {\k32}you {\k177}too? 
+Dialogue: 1,0:02:41.30,0:02:46.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k32}do, {\k32}I {\k32}do, {\k32}I {\k32}do, {\k26}I {\k32}do, {\k32}I {\k98}do 

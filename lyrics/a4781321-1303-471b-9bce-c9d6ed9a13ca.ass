@@ -1,0 +1,41 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.06,0:00:15.98,Default,,0,0,0,karaoke,{\k34}She {\k34}broke {\k68}down {\k17}and {\k51}let {\k34}me {\k243}in 
+Comment: 1,0:00:21.99,0:00:27.09,Default,,0,0,0,karaoke,{\k51}Made {\k34}me {\k51}see {\k68}where {\k34}I’ve {\k34}bee{\k226}~n 
+Comment: 1,0:00:34.63,0:00:37.17,Default,,0,0,0,karaoke,{\k34}Been {\k51}down {\k51}one {\k34}ti{\k72}~me 
+Comment: 1,0:00:37.36,0:00:40.45,Default,,0,0,0,karaoke,{\k34}Been {\k51}down {\k34}two {\k34}ti{\k145}~mes 
+Comment: 1,0:00:42.32,0:00:45.58,Default,,0,0,0,karaoke,{\k17}I’m {\k17}ne{\k17}ver {\k17}go{\k17}ing {\k51}back {\k17}a{\k162}gain 
+Comment: 1,0:00:46.59,0:00:53.05,Default,,0,0,0,karaoke,{\k273}Hm{\k363}~ 
+Comment: 1,0:01:24.69,0:01:27.48,Default,,0,0,0,karaoke,{\k119}Hm{\k17}~{\k34}~{\k34}~{\k34}~{\k29}~ 
+Comment: 1,0:01:27.42,0:01:32.69,Default,,0,0,0,karaoke,{\k34}You {\k17}don’t {\k34}know {\k17}what {\k34}it {\k51}means {\k51}to {\k34}wi{\k243}~n 
+Comment: 1,0:01:38.36,0:01:43.62,Default,,0,0,0,karaoke,{\k51}Come {\k51}down {\k34}and {\k51}see {\k34}me {\k17}a{\k17}gai{\k17}~{\k243}~n 
+Comment: 1,0:01:51.00,0:01:53.53,Default,,0,0,0,karaoke,{\k34}Been {\k51}down {\k51}one {\k34}ti{\k72}~me 
+Comment: 1,0:01:53.73,0:01:56.27,Default,,0,0,0,karaoke,{\k34}Been {\k51}down {\k34}two {\k34}ti{\k89}~mes 
+Comment: 1,0:01:57.49,0:02:01.95,Default,,0,0,0,karaoke,{\k51}Hm{\k17}~{\k51}~, {\k17}I’m {\k17}ne{\k17}ver {\k17}go{\k17}ing {\k51}back {\k17}a{\k162}gain 
+Comment: 1,0:02:02.96,0:02:07.11,Default,,0,0,0,karaoke,{\k34}Hm{\k239}~{\k132}~ 
+Dialogue: 1,0:00:10.16,0:00:15.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}She {\k34}broke {\k68}down {\k17}and {\k51}let {\k34}me {\k243}in 
+Dialogue: 1,0:00:21.09,0:00:27.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Made {\k34}me {\k51}see {\k68}where {\k34}I’ve {\k34}bee{\k226}~n 
+Dialogue: 1,0:00:33.73,0:00:37.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Been {\k51}down {\k51}one {\k34}ti{\k72}~me 
+Dialogue: 1,0:00:36.46,0:00:40.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Been {\k51}down {\k34}two {\k34}ti{\k145}~mes 
+Dialogue: 1,0:00:41.42,0:00:45.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m {\k17}ne{\k17}ver {\k17}go{\k17}ing {\k51}back {\k17}a{\k162}gain 
+Dialogue: 1,0:00:45.69,0:00:53.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k273}Hm{\k363}~ 
+Dialogue: 1,0:01:23.79,0:01:27.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k119}Hm{\k17}~{\k34}~{\k34}~{\k34}~{\k29}~ 
+Dialogue: 1,0:01:26.52,0:01:32.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You {\k17}don’t {\k34}know {\k17}what {\k34}it {\k51}means {\k51}to {\k34}wi{\k243}~n 
+Dialogue: 1,0:01:37.46,0:01:43.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Come {\k51}down {\k34}and {\k51}see {\k34}me {\k17}a{\k17}gai{\k17}~{\k243}~n 
+Dialogue: 1,0:01:50.10,0:01:53.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Been {\k51}down {\k51}one {\k34}ti{\k72}~me 
+Dialogue: 1,0:01:52.83,0:01:56.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Been {\k51}down {\k34}two {\k34}ti{\k89}~mes 
+Dialogue: 1,0:01:56.59,0:02:01.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Hm{\k17}~{\k51}~, {\k17}I’m {\k17}ne{\k17}ver {\k17}go{\k17}ing {\k51}back {\k17}a{\k162}gain 
+Dialogue: 1,0:02:02.06,0:02:07.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Hm{\k239}~{\k132}~ 

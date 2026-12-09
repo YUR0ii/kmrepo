@@ -1,0 +1,37 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.51,0:00:04.87,Default,,0,0,0,karaoke,{\k126}Look 
+Comment: 1,0:00:06.16,0:00:06.83,Default,,0,0,0,karaoke,{\k8}If {\k17}you {\k30}had 
+Comment: 1,0:00:08.32,0:00:09.45,Default,,0,0,0,karaoke,{\k21}One {\k80}shot 
+Comment: 1,0:00:10.24,0:00:12.21,Default,,0,0,0,karaoke,{\k15}To {\k23}sit {\k8}on {\k30}your {\k17}la{\k23}zy {\k67}butt 
+Comment: 1,0:00:13.01,0:00:15.55,Default,,0,0,0,karaoke,{\k10}And {\k26}watch {\k26}all {\k17}the {\k26}T{\k21}V {\k15}you {\k6}e{\k13}ver {\k30}wan{\k50}ted 
+Comment: 1,0:00:15.77,0:00:17.68,Default,,0,0,0,karaoke,{\k4}Un{\k8}til {\k26}your {\k34}brain {\k4}tur{\k6}ned {\k15}to {\k80}mush 
+Comment: 1,0:00:18.61,0:00:19.80,Default,,0,0,0,karaoke,{\k17}Would {\k17}you {\k17}go {\k17}for {\k39}it? 
+Comment: 1,0:00:20.02,0:00:21.54,Default,,0,0,0,karaoke,{\k13}Or {\k19}just {\k17}let {\k10}it {\k80}slip? 
+Comment: 1,0:00:21.53,0:00:24.09,Default,,0,0,0,karaoke,{\k246}Yo 
+Comment: 1,0:02:13.78,0:02:16.82,Default,,0,0,0,karaoke,{\k13}’Mah{\k30}na {\k26}Mah{\k224}na’ 
+Comment: 1,0:04:08.30,0:04:10.25,Default,,0,0,0,karaoke,{\k10}You {\k17}can {\k26}watch {\k10}an{\k10}y{\k13}thing {\k8}you {\k26}want {\k17}to {\k43}man 
+Dialogue: 1,0:00:02.61,0:00:04.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k126}Look 
+Dialogue: 1,0:00:05.26,0:00:06.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}If {\k17}you {\k30}had 
+Dialogue: 1,0:00:07.42,0:00:09.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}One {\k80}shot 
+Dialogue: 1,0:00:09.34,0:00:12.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}To {\k23}sit {\k8}on {\k30}your {\k17}la{\k23}zy {\k67}butt 
+Dialogue: 1,0:00:12.11,0:00:15.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}And {\k26}watch {\k26}all {\k17}the {\k26}T{\k21}V {\k15}you {\k6}e{\k13}ver {\k30}wan{\k50}ted 
+Dialogue: 1,0:00:14.87,0:00:17.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k4}Un{\k8}til {\k26}your {\k34}brain {\k4}tur{\k6}ned {\k15}to {\k80}mush 
+Dialogue: 1,0:00:17.71,0:00:19.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Would {\k17}you {\k17}go {\k17}for {\k39}it? 
+Dialogue: 1,0:00:19.12,0:00:21.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Or {\k19}just {\k17}let {\k10}it {\k80}slip? 
+Dialogue: 1,0:00:20.63,0:00:24.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k246}Yo 
+Dialogue: 1,0:02:12.88,0:02:16.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}’Mah{\k30}na {\k26}Mah{\k224}na’ 
+Dialogue: 1,0:04:07.40,0:04:10.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}You {\k17}can {\k26}watch {\k10}an{\k10}y{\k13}thing {\k8}you {\k26}want {\k17}to {\k43}man 

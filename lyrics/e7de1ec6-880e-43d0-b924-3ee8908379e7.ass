@@ -1,0 +1,85 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.19,0:00:18.17,Default,,0,0,0,karaoke,{\k11}All{\k91}~{\k37}~ {\k26}through {\k18}the {\k102}day 
+Comment: 1,0:00:18.64,0:00:22.35,Default,,0,0,0,karaoke,{\k30}I {\k18}me {\k37}mine{\k18}~ {\k26}I {\k18}me {\k34}mine{\k22}~ {\k26}I {\k22}me {\k53}mine{\k49}~ 
+Comment: 1,0:00:23.35,0:00:26.26,Default,,0,0,0,karaoke,{\k7}All{\k11}~{\k83}~{\k37}~ {\k26}through{\k11}~ {\k15}the {\k87}night 
+Comment: 1,0:00:26.85,0:00:30.21,Default,,0,0,0,karaoke,{\k26}I {\k18}me {\k53}mine {\k11}I{\k22}~ {\k15}me {\k34}mine{\k22}~ {\k26}I {\k15}me {\k79}mine 
+Comment: 1,0:00:30.87,0:00:33.48,Default,,0,0,0,karaoke,{\k30}Now {\k26}they’re {\k45}fright{\k15}ened {\k18}of {\k11}leav{\k37}~{\k22}ing {\k41}it 
+Comment: 1,0:00:33.50,0:00:35.61,Default,,0,0,0,karaoke,{\k11}Ev{\k22}~{\k22}ery{\k34}one’s {\k30}weav{\k11}~{\k22}ing {\k45}it 
+Comment: 1,0:00:35.62,0:00:38.76,Default,,0,0,0,karaoke,{\k15}Com{\k15}ing {\k53}on {\k26}strong{\k26}~ {\k15}all{\k22}~ {\k26}the {\k15}time{\k45}~{\k41}~ 
+Comment: 1,0:00:39.57,0:00:42.75,Default,,0,0,0,karaoke,{\k15}All{\k56}~{\k68}~ {\k30}through {\k11}the {\k7}day{\k11}~{\k64}~{\k41}~ 
+Comment: 1,0:00:42.96,0:00:45.30,Default,,0,0,0,karaoke,{\k26}I {\k18}me {\k15}mine{\k163}~ 
+Comment: 1,0:00:47.74,0:00:50.08,Default,,0,0,0,karaoke,{\k11}I{\k7}~{\k41}~ {\k30}me {\k45}me {\k15}mine{\k72}~ 
+Comment: 1,0:00:51.43,0:00:53.69,Default,,0,0,0,karaoke,{\k11}I{\k7}~{\k45}~ {\k26}me {\k45}me {\k15}mine{\k64}~ 
+Comment: 1,0:00:55.15,0:00:57.45,Default,,0,0,0,karaoke,{\k11}I{\k7}~{\k45}~ {\k30}me {\k41}me {\k11}mine{\k22}~{\k49}~ 
+Comment: 1,0:00:58.83,0:01:02.73,Default,,0,0,0,karaoke,{\k11}I{\k7}~{\k26}~{\k18}~ {\k30}me {\k37}me {\k15}mine{\k26}~{\k205}~ 
+Comment: 1,0:01:05.98,0:01:09.19,Default,,0,0,0,karaoke,{\k7}All{\k87}~{\k41}~ {\k34}I {\k37}can {\k15}hear{\k41}~{\k45}~ 
+Comment: 1,0:01:09.40,0:01:12.65,Default,,0,0,0,karaoke,{\k30}I {\k22}me {\k34}mine{\k18}~ {\k26}I {\k18}me {\k34}mine{\k18}~ {\k26}I {\k11}me {\k72}mine 
+Comment: 1,0:01:13.99,0:01:17.17,Default,,0,0,0,karaoke,{\k11}E{\k91}~{\k22}~{\k18}ven {\k49}those {\k7}tears{\k11}~{\k94}~ 
+Comment: 1,0:01:17.22,0:01:20.78,Default,,0,0,0,karaoke,{\k30}I {\k15}me {\k37}mine{\k18}~ {\k30}I {\k18}me {\k41}mine{\k11}~ {\k34}I {\k15}me {\k45}mine{\k45}~ 
+Comment: 1,0:01:21.17,0:01:23.70,Default,,0,0,0,karaoke,{\k26}No {\k37}one’s {\k41}fright{\k15}ened {\k30}of {\k26}play{\k22}ing {\k41}it 
+Comment: 1,0:01:23.72,0:01:25.60,Default,,0,0,0,karaoke,{\k7}Ev{\k18}~{\k18}ery{\k41}one’s {\k22}say{\k26}ing {\k41}it 
+Comment: 1,0:01:25.62,0:01:28.49,Default,,0,0,0,karaoke,{\k11}Flow{\k15}~{\k26}ing {\k41}more {\k7}free{\k22}~{\k26}ly {\k26}than {\k98}wine 
+Comment: 1,0:01:29.61,0:01:32.63,Default,,0,0,0,karaoke,{\k18}All{\k53}~{\k60}~ {\k30}through {\k15}the {\k7}day{\k11}~{\k94}~ 
+Comment: 1,0:01:32.91,0:01:35.37,Default,,0,0,0,karaoke,{\k30}I {\k18}me {\k15}mine{\k170}~ 
+Comment: 1,0:01:37.70,0:01:40.11,Default,,0,0,0,karaoke,{\k11}I{\k11}~{\k41}~ {\k34}me {\k41}me {\k15}mine{\k30}~{\k45}~ 
+Comment: 1,0:01:41.42,0:01:43.84,Default,,0,0,0,karaoke,{\k11}I{\k7}~{\k45}~ {\k30}me {\k41}me {\k11}mine{\k37}~{\k45}~ 
+Comment: 1,0:01:45.14,0:01:47.45,Default,,0,0,0,karaoke,{\k11}I{\k7}~{\k45}~ {\k26}me {\k41}me {\k15}mine{\k26}~{\k45}~ 
+Comment: 1,0:01:48.83,0:01:52.80,Default,,0,0,0,karaoke,{\k11}I{\k11}~{\k22}~{\k18}~ {\k26}me {\k41}me {\k15}mine{\k22}~{\k11}~{\k205}~ 
+Comment: 1,0:01:55.97,0:01:59.15,Default,,0,0,0,karaoke,{\k102}All{\k34}~ {\k34}I {\k37}can {\k11}hear{\k41}~{\k45}~ 
+Comment: 1,0:01:59.35,0:02:02.68,Default,,0,0,0,karaoke,{\k30}I {\k22}me {\k37}mine{\k15}~ {\k30}I {\k15}me {\k34}mine{\k22}~ {\k22}I {\k18}me {\k72}mine 
+Comment: 1,0:02:03.99,0:02:07.16,Default,,0,0,0,karaoke,{\k11}E{\k91}~{\k18}~{\k22}ven {\k45}those {\k7}tears{\k64}~{\k45}~ 
+Comment: 1,0:02:07.21,0:02:10.73,Default,,0,0,0,karaoke,{\k30}I {\k15}me {\k34}mine{\k18}~ {\k34}I {\k18}me {\k37}mine{\k15}~ {\k30}I {\k18}me {\k87}mine 
+Comment: 1,0:02:11.13,0:02:13.62,Default,,0,0,0,karaoke,{\k26}No {\k41}one’s {\k41}fright{\k15}ened {\k26}of {\k22}play{\k26}ing {\k37}it 
+Comment: 1,0:02:13.64,0:02:15.56,Default,,0,0,0,karaoke,{\k7}Ev{\k7}~{\k18}~{\k15}ery{\k41}one’s {\k30}say{\k18}ing {\k41}it 
+Comment: 1,0:02:15.61,0:02:18.45,Default,,0,0,0,karaoke,{\k11}Flow{\k15}~{\k26}ing {\k41}more {\k11}free{\k22}~{\k18}ly {\k26}than {\k98}wine 
+Comment: 1,0:02:19.56,0:02:22.59,Default,,0,0,0,karaoke,{\k11}All{\k72}~{\k41}~ {\k26}through {\k26}your {\k68}life{\k45}~ 
+Comment: 1,0:02:22.90,0:02:24.75,Default,,0,0,0,karaoke,{\k26}I {\k15}me {\k15}mine{\k117}~ 
+Dialogue: 1,0:00:14.29,0:00:18.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}All{\k91}~{\k37}~ {\k26}through {\k18}the {\k102}day 
+Dialogue: 1,0:00:17.74,0:00:22.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k18}me {\k37}mine{\k18}~ {\k26}I {\k18}me {\k34}mine{\k22}~ {\k26}I {\k22}me {\k53}mine{\k49}~ 
+Dialogue: 1,0:00:22.45,0:00:26.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}All{\k11}~{\k83}~{\k37}~ {\k26}through{\k11}~ {\k15}the {\k87}night 
+Dialogue: 1,0:00:25.95,0:00:30.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k18}me {\k53}mine {\k11}I{\k22}~ {\k15}me {\k34}mine{\k22}~ {\k26}I {\k15}me {\k79}mine 
+Dialogue: 1,0:00:29.97,0:00:33.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Now {\k26}they’re {\k45}fright{\k15}ened {\k18}of {\k11}leav{\k37}~{\k22}ing {\k41}it 
+Dialogue: 1,0:00:32.60,0:00:35.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ev{\k22}~{\k22}ery{\k34}one’s {\k30}weav{\k11}~{\k22}ing {\k45}it 
+Dialogue: 1,0:00:34.72,0:00:38.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Com{\k15}ing {\k53}on {\k26}strong{\k26}~ {\k15}all{\k22}~ {\k26}the {\k15}time{\k45}~{\k41}~ 
+Dialogue: 1,0:00:38.67,0:00:42.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}All{\k56}~{\k68}~ {\k30}through {\k11}the {\k7}day{\k11}~{\k64}~{\k41}~ 
+Dialogue: 1,0:00:42.06,0:00:45.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k18}me {\k15}mine{\k163}~ 
+Dialogue: 1,0:00:46.84,0:00:50.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k7}~{\k41}~ {\k30}me {\k45}me {\k15}mine{\k72}~ 
+Dialogue: 1,0:00:50.53,0:00:53.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k7}~{\k45}~ {\k26}me {\k45}me {\k15}mine{\k64}~ 
+Dialogue: 1,0:00:54.25,0:00:57.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k7}~{\k45}~ {\k30}me {\k41}me {\k11}mine{\k22}~{\k49}~ 
+Dialogue: 1,0:00:57.93,0:01:02.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k7}~{\k26}~{\k18}~ {\k30}me {\k37}me {\k15}mine{\k26}~{\k205}~ 
+Dialogue: 1,0:01:05.08,0:01:09.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}All{\k87}~{\k41}~ {\k34}I {\k37}can {\k15}hear{\k41}~{\k45}~ 
+Dialogue: 1,0:01:08.50,0:01:12.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k22}me {\k34}mine{\k18}~ {\k26}I {\k18}me {\k34}mine{\k18}~ {\k26}I {\k11}me {\k72}mine 
+Dialogue: 1,0:01:13.09,0:01:17.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}E{\k91}~{\k22}~{\k18}ven {\k49}those {\k7}tears{\k11}~{\k94}~ 
+Dialogue: 1,0:01:16.32,0:01:20.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k15}me {\k37}mine{\k18}~ {\k30}I {\k18}me {\k41}mine{\k11}~ {\k34}I {\k15}me {\k45}mine{\k45}~ 
+Dialogue: 1,0:01:20.27,0:01:23.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}No {\k37}one’s {\k41}fright{\k15}ened {\k30}of {\k26}play{\k22}ing {\k41}it 
+Dialogue: 1,0:01:22.82,0:01:25.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Ev{\k18}~{\k18}ery{\k41}one’s {\k22}say{\k26}ing {\k41}it 
+Dialogue: 1,0:01:24.72,0:01:28.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Flow{\k15}~{\k26}ing {\k41}more {\k7}free{\k22}~{\k26}ly {\k26}than {\k98}wine 
+Dialogue: 1,0:01:28.71,0:01:32.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}All{\k53}~{\k60}~ {\k30}through {\k15}the {\k7}day{\k11}~{\k94}~ 
+Dialogue: 1,0:01:32.01,0:01:35.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k18}me {\k15}mine{\k170}~ 
+Dialogue: 1,0:01:36.80,0:01:40.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k11}~{\k41}~ {\k34}me {\k41}me {\k15}mine{\k30}~{\k45}~ 
+Dialogue: 1,0:01:40.52,0:01:43.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k7}~{\k45}~ {\k30}me {\k41}me {\k11}mine{\k37}~{\k45}~ 
+Dialogue: 1,0:01:44.24,0:01:47.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k7}~{\k45}~ {\k26}me {\k41}me {\k15}mine{\k26}~{\k45}~ 
+Dialogue: 1,0:01:47.93,0:01:52.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k11}~{\k22}~{\k18}~ {\k26}me {\k41}me {\k15}mine{\k22}~{\k11}~{\k205}~ 
+Dialogue: 1,0:01:55.07,0:01:59.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k102}All{\k34}~ {\k34}I {\k37}can {\k11}hear{\k41}~{\k45}~ 
+Dialogue: 1,0:01:58.45,0:02:02.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k22}me {\k37}mine{\k15}~ {\k30}I {\k15}me {\k34}mine{\k22}~ {\k22}I {\k18}me {\k72}mine 
+Dialogue: 1,0:02:03.09,0:02:07.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}E{\k91}~{\k18}~{\k22}ven {\k45}those {\k7}tears{\k64}~{\k45}~ 
+Dialogue: 1,0:02:06.31,0:02:10.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k15}me {\k34}mine{\k18}~ {\k34}I {\k18}me {\k37}mine{\k15}~ {\k30}I {\k18}me {\k87}mine 
+Dialogue: 1,0:02:10.23,0:02:13.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}No {\k41}one’s {\k41}fright{\k15}ened {\k26}of {\k22}play{\k26}ing {\k37}it 
+Dialogue: 1,0:02:12.74,0:02:15.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Ev{\k7}~{\k18}~{\k15}ery{\k41}one’s {\k30}say{\k18}ing {\k41}it 
+Dialogue: 1,0:02:14.71,0:02:18.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Flow{\k15}~{\k26}ing {\k41}more {\k11}free{\k22}~{\k18}ly {\k26}than {\k98}wine 
+Dialogue: 1,0:02:18.66,0:02:22.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}All{\k72}~{\k41}~ {\k26}through {\k26}your {\k68}life{\k45}~ 
+Dialogue: 1,0:02:22.00,0:02:24.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k15}me {\k15}mine{\k117}~ 

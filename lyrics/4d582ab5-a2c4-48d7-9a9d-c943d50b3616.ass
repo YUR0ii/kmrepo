@@ -1,0 +1,179 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:06.67,0:00:08.48,Default,,0,0,0,karaoke,{\k22}Ba {\k22}la {\k68}la {\k22}la {\k34}la 
+Comment: 1,0:00:08.49,0:00:10.70,Default,,0,0,0,karaoke,{\k45}Ba {\k45}la {\k45}la {\k74}la 
+Comment: 1,0:00:10.77,0:00:12.12,Default,,0,0,0,karaoke,{\k22}Ba {\k22}la {\k79}la 
+Comment: 1,0:00:12.14,0:00:13.95,Default,,0,0,0,karaoke,{\k22}Ba {\k22}la {\k68}la {\k22}la {\k34}la 
+Comment: 1,0:00:13.96,0:00:16.23,Default,,0,0,0,karaoke,{\k45}Ba {\k45}la {\k45}la {\k79}la 
+Comment: 1,0:00:16.24,0:00:18.45,Default,,0,0,0,karaoke,{\k22}Ba {\k22}la {\k165}la 
+Comment: 1,0:00:18.52,0:00:20.11,Default,,0,0,0,karaoke,{\k22}There{\k68}~ {\k22}used {\k22}to {\k11}be 
+Comment: 1,0:00:20.12,0:00:21.70,Default,,0,0,0,karaoke,{\k22}A {\k22}grey{\k22}ing {\k45}to{\k34}wer 
+Comment: 1,0:00:21.72,0:00:24.78,Default,,0,0,0,karaoke,{\k22}A{\k45}lone{\k22}~ {\k45}on {\k22}the {\k22}sea{\k114}~ 
+Comment: 1,0:00:24.91,0:00:27.18,Default,,0,0,0,karaoke,{\k22}You{\k91}~ {\k22}be{\k79}came 
+Comment: 1,0:00:27.19,0:00:31.45,Default,,0,0,0,karaoke,{\k45}The {\k45}light {\k45}on {\k22}the {\k68}dark {\k45}side {\k22}of {\k22}me{\k96}~ 
+Comment: 1,0:00:31.75,0:00:33.96,Default,,0,0,0,karaoke,{\k22}Love{\k91}~ {\k22}re{\k74}mains 
+Comment: 1,0:00:34.03,0:00:36.07,Default,,0,0,0,karaoke,{\k45}A {\k22}drug{\k22}~ {\k45}that’s {\k22}the {\k34}high 
+Comment: 1,0:00:36.08,0:00:37.89,Default,,0,0,0,karaoke,{\k22}And {\k45}not {\k22}the {\k22}pill{\k57}~ 
+Comment: 1,0:00:37.91,0:00:39.26,Default,,0,0,0,karaoke,{\k22}But {\k22}did {\k22}you {\k57}know 
+Comment: 1,0:00:39.28,0:00:40.80,Default,,0,0,0,karaoke,{\k22}That {\k11}when {\k34}it {\k74}snows 
+Comment: 1,0:00:40.87,0:00:43.77,Default,,0,0,0,karaoke,{\k45}My {\k68}eyes {\k22}be{\k22}come{\k22}~ {\k22}large{\k22}~ {\k51}and 
+Comment: 1,0:00:43.84,0:00:45.88,Default,,0,0,0,karaoke,{\k22}The {\k68}light {\k22}that {\k45}you {\k22}shine{\k11}~ 
+Comment: 1,0:00:45.89,0:00:48.16,Default,,0,0,0,karaoke,{\k45}Can’t {\k45}be {\k125}seen? 
+Comment: 1,0:00:49.03,0:00:51.98,Default,,0,0,0,karaoke,{\k45}Ba{\k45}by{\k91}~ {\k22}I {\k22}com{\k22}pare {\k22}you {\k11}to 
+Comment: 1,0:00:51.99,0:00:55.40,Default,,0,0,0,karaoke,{\k22}A {\k45}kiss {\k45}from {\k22}a {\k22}rose{\k22}~{\k22}~ {\k22}on{\k22}~ {\k22}the {\k57}grey 
+Comment: 1,0:00:55.41,0:00:57.45,Default,,0,0,0,karaoke,{\k22}Ooh{\k45}~ {\k22}the {\k22}more {\k22}I {\k22}get {\k22}of {\k11}you 
+Comment: 1,0:00:57.46,0:01:01.50,Default,,0,0,0,karaoke,{\k22}The {\k45}stran{\k45}ger {\k22}it {\k22}feels{\k68}~ {\k22}yeah{\k22}~{\k119}~ 
+Comment: 1,0:01:01.57,0:01:05.37,Default,,0,0,0,karaoke,{\k22}And {\k45}now {\k45}that {\k45}your {\k45}rose {\k45}is {\k22}in {\k96}bloom 
+Comment: 1,0:01:05.67,0:01:07.71,Default,,0,0,0,karaoke,{\k22}A {\k45}light {\k39}hits {\k22}the {\k22}gloom{\k39}~ 
+Comment: 1,0:01:07.73,0:01:10.90,Default,,0,0,0,karaoke,{\k22}On{\k22}~ {\k45}the {\k216}grey 
+Comment: 1,0:01:10.98,0:01:12.79,Default,,0,0,0,karaoke,{\k22}Ba {\k22}la {\k68}la {\k22}la {\k34}la 
+Comment: 1,0:01:12.80,0:01:15.07,Default,,0,0,0,karaoke,{\k45}Ba {\k45}la {\k45}la {\k79}la 
+Comment: 1,0:01:15.08,0:01:17.06,Default,,0,0,0,karaoke,{\k22}Ba {\k22}la {\k142}la 
+Comment: 1,0:01:17.36,0:01:18.94,Default,,0,0,0,karaoke,{\k22}There{\k68}~ {\k22}is {\k22}so {\k11}much 
+Comment: 1,0:01:18.96,0:01:20.54,Default,,0,0,0,karaoke,{\k22}A {\k22}man {\k22}can {\k45}tell {\k34}you 
+Comment: 1,0:01:20.55,0:01:23.45,Default,,0,0,0,karaoke,{\k22}So {\k45}much{\k22}~ {\k45}he {\k22}can {\k22}say{\k96}~ 
+Comment: 1,0:01:23.75,0:01:25.96,Default,,0,0,0,karaoke,{\k22}You{\k91}~ {\k22}re{\k74}main 
+Comment: 1,0:01:26.03,0:01:30.12,Default,,0,0,0,karaoke,{\k45}My {\k45}po{\k45}wer {\k45}my {\k45}plea{\k45}sure {\k45}my {\k79}pain 
+Comment: 1,0:01:30.13,0:01:31.71,Default,,0,0,0,karaoke,{\k22}Ba{\k22}~{\k22}by{\k22}~{\k57}~ 
+Comment: 1,0:01:31.73,0:01:33.14,Default,,0,0,0,karaoke,{\k22}To {\k22}me {\k22}you’re {\k22}like {\k22}a {\k11}grow{\k5}ing 
+Comment: 1,0:01:33.10,0:01:35.70,Default,,0,0,0,karaoke,{\k22}Ad{\k22}dic{\k22}tion {\k22}that {\k22}I {\k22}can’t {\k22}de{\k91}ny 
+Comment: 1,0:01:36.06,0:01:36.96,Default,,0,0,0,karaoke,{\k22}Won’t {\k22}you {\k22}tell {\k11}me 
+Comment: 1,0:01:36.97,0:01:39.30,Default,,0,0,0,karaoke,{\k22}Is {\k22}that {\k22}heal{\k22}thy {\k68}ba{\k62}by? 
+Comment: 1,0:01:39.42,0:01:40.78,Default,,0,0,0,karaoke,{\k22}But {\k22}did {\k22}you {\k57}know 
+Comment: 1,0:01:40.79,0:01:42.32,Default,,0,0,0,karaoke,{\k22}That {\k11}when {\k34}it {\k74}snows 
+Comment: 1,0:01:42.39,0:01:45.11,Default,,0,0,0,karaoke,{\k45}My {\k68}eyes {\k22}be{\k22}come{\k22}~ {\k22}large{\k22}~ {\k34}and 
+Comment: 1,0:01:45.13,0:01:47.39,Default,,0,0,0,karaoke,{\k45}The {\k68}light {\k22}that {\k45}you {\k22}shine{\k11}~ 
+Comment: 1,0:01:47.41,0:01:49.50,Default,,0,0,0,karaoke,{\k45}Can’t {\k45}be {\k108}seen? 
+Comment: 1,0:01:50.66,0:01:53.61,Default,,0,0,0,karaoke,{\k45}Ba{\k45}by{\k91}~ {\k22}I {\k22}com{\k22}pare {\k22}you {\k11}to 
+Comment: 1,0:01:53.62,0:01:57.03,Default,,0,0,0,karaoke,{\k22}A {\k45}kiss {\k45}from {\k22}a {\k22}rose{\k22}~{\k22}~ {\k22}on{\k22}~ {\k22}the {\k57}grey 
+Comment: 1,0:01:57.04,0:01:59.08,Default,,0,0,0,karaoke,{\k22}Ooh{\k45}~ {\k22}the {\k22}more {\k22}I {\k22}get {\k22}of {\k11}you 
+Comment: 1,0:01:59.09,0:02:03.30,Default,,0,0,0,karaoke,{\k22}The {\k45}stran{\k45}ger {\k22}it {\k22}feels{\k68}~ {\k22}yeah{\k22}~{\k136}~ 
+Comment: 1,0:02:03.43,0:02:07.00,Default,,0,0,0,karaoke,{\k45}Now {\k45}that {\k45}your {\k45}rose {\k45}is {\k22}in {\k96}bloom 
+Comment: 1,0:02:07.30,0:02:09.34,Default,,0,0,0,karaoke,{\k22}A {\k45}light {\k45}hits {\k22}the {\k22}gloom{\k34}~ 
+Comment: 1,0:02:09.36,0:02:13.56,Default,,0,0,0,karaoke,{\k22}On{\k22}~ {\k22}the {\k342}grey 
+Comment: 1,0:02:23.89,0:02:26.62,Default,,0,0,0,karaoke,{\k136}I’ve {\k125}been 
+Comment: 1,0:02:26.63,0:02:30.32,Default,,0,0,0,karaoke,{\k45}Kissed {\k45}by {\k22}a {\k68}rose {\k45}on {\k22}the {\k108}grey 
+Comment: 1,0:02:30.74,0:02:32.09,Default,,0,0,0,karaoke,{\k91}I’ve {\k34}been 
+Comment: 1,0:02:32.10,0:02:35.45,Default,,0,0,0,karaoke,{\k45}Kissed {\k45}by {\k22}a {\k68}rose {\k45}on {\k22}the {\k74}grey 
+Comment: 1,0:02:35.98,0:02:38.48,Default,,0,0,0,karaoke,{\k22}And {\k22}if {\k68}I {\k45}should {\k79}fall 
+Comment: 1,0:02:38.49,0:02:41.15,Default,,0,0,0,karaoke,{\k22}Will {\k22}it {\k45}all {\k22}go{\k22}~ {\k22}a{\k96}way? 
+Comment: 1,0:02:41.28,0:02:43.09,Default,,0,0,0,karaoke,{\k22}I’ve{\k114}~ {\k34}been 
+Comment: 1,0:02:43.11,0:02:46.86,Default,,0,0,0,karaoke,{\k45}Kissed {\k45}by {\k22}a {\k68}rose {\k45}on {\k22}the {\k114}grey 
+Comment: 1,0:02:46.93,0:02:47.88,Default,,0,0,0,karaoke,{\k28}There {\k22}is {\k22}so {\k11}much 
+Comment: 1,0:02:47.90,0:02:49.48,Default,,0,0,0,karaoke,{\k22}A {\k22}man {\k22}can {\k45}tell {\k34}you 
+Comment: 1,0:02:49.49,0:02:51.76,Default,,0,0,0,karaoke,{\k22}So {\k45}much{\k22}~ {\k45}he {\k22}can {\k22}say{\k22}~{\k11}~ 
+Comment: 1,0:02:51.77,0:02:53.53,Default,,0,0,0,karaoke,{\k68}You {\k22}re{\k74}main 
+Comment: 1,0:02:53.60,0:02:58.03,Default,,0,0,0,karaoke,{\k45}My {\k45}po{\k45}wer {\k45}my {\k45}plea{\k45}sure {\k45}my {\k114}pain 
+Comment: 1,0:02:59.30,0:03:00.71,Default,,0,0,0,karaoke,{\k22}To {\k22}me {\k22}you’re {\k22}like {\k22}a {\k11}grow{\k5}ing 
+Comment: 1,0:03:00.67,0:03:03.33,Default,,0,0,0,karaoke,{\k22}Ad{\k22}dic{\k22}tion {\k22}that {\k22}I {\k22}can’t {\k22}de{\k96}ny 
+Comment: 1,0:03:03.40,0:03:04.59,Default,,0,0,0,karaoke,{\k22}Now {\k22}won’t {\k22}you {\k22}tell {\k17}me 
+Comment: 1,0:03:04.60,0:03:06.98,Default,,0,0,0,karaoke,{\k22}Is {\k68}that {\k22}heal{\k22}thy {\k68}ba{\k22}by? 
+Comment: 1,0:03:07.00,0:03:08.41,Default,,0,0,0,karaoke,{\k22}But {\k22}did {\k22}you {\k62}know 
+Comment: 1,0:03:08.42,0:03:10.00,Default,,0,0,0,karaoke,{\k22}That {\k17}when {\k22}it {\k85}snows 
+Comment: 1,0:03:10.07,0:03:12.80,Default,,0,0,0,karaoke,{\k45}My {\k68}eyes {\k22}be{\k22}come{\k22}~ {\k22}large{\k22}~ {\k34}and 
+Comment: 1,0:03:12.81,0:03:15.31,Default,,0,0,0,karaoke,{\k45}The {\k68}light {\k22}that {\k45}you {\k22}shine{\k34}~ 
+Comment: 1,0:03:15.32,0:03:17.81,Default,,0,0,0,karaoke,{\k34}Can’t {\k22}be{\k34}~ {\k148}seen? 
+Comment: 1,0:03:18.23,0:03:21.18,Default,,0,0,0,karaoke,{\k45}Ba{\k45}by{\k91}~ {\k22}I {\k22}com{\k22}pare {\k22}you {\k11}to 
+Comment: 1,0:03:21.19,0:03:24.60,Default,,0,0,0,karaoke,{\k22}A {\k45}kiss {\k45}from {\k22}a {\k22}rose{\k22}~{\k22}~ {\k22}on{\k22}~ {\k22}the {\k57}grey 
+Comment: 1,0:03:24.61,0:03:26.65,Default,,0,0,0,karaoke,{\k22}Ooh{\k45}~ {\k22}the {\k22}more {\k22}I {\k22}get {\k22}of {\k11}you 
+Comment: 1,0:03:26.66,0:03:30.87,Default,,0,0,0,karaoke,{\k22}The {\k45}stran{\k45}ger {\k22}it {\k22}feels{\k68}~ {\k22}yeah{\k22}~{\k136}~ 
+Comment: 1,0:03:31.00,0:03:34.58,Default,,0,0,0,karaoke,{\k45}Now {\k45}that {\k45}your {\k45}rose {\k45}is {\k22}in {\k96}bloom 
+Comment: 1,0:03:34.87,0:03:36.91,Default,,0,0,0,karaoke,{\k22}A {\k45}light {\k45}hits {\k22}the {\k22}gloom{\k34}~ 
+Comment: 1,0:03:36.93,0:03:38.68,Default,,0,0,0,karaoke,{\k22}On{\k22}~ {\k22}the {\k96}grey 
+Comment: 1,0:03:38.98,0:03:40.33,Default,,0,0,0,karaoke,{\k22}Yes {\k22}I {\k22}com{\k22}pare {\k22}you {\k11}to 
+Comment: 1,0:03:40.35,0:03:43.47,Default,,0,0,0,karaoke,{\k22}A {\k45}kiss {\k45}from {\k22}a {\k22}rose{\k22}~{\k22}~ {\k22}on{\k22}~ {\k22}the {\k28}grey 
+Dialogue: 1,0:00:05.77,0:00:08.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}la {\k68}la {\k22}la {\k34}la 
+Dialogue: 1,0:00:07.59,0:00:10.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ba {\k45}la {\k45}la {\k74}la 
+Dialogue: 1,0:00:09.87,0:00:12.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}la {\k79}la 
+Dialogue: 1,0:00:11.24,0:00:13.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}la {\k68}la {\k22}la {\k34}la 
+Dialogue: 1,0:00:13.06,0:00:16.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ba {\k45}la {\k45}la {\k79}la 
+Dialogue: 1,0:00:15.34,0:00:18.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}la {\k165}la 
+Dialogue: 1,0:00:17.62,0:00:20.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}There{\k68}~ {\k22}used {\k22}to {\k11}be 
+Dialogue: 1,0:00:19.22,0:00:21.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k22}grey{\k22}ing {\k45}to{\k34}wer 
+Dialogue: 1,0:00:20.82,0:00:24.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k45}lone{\k22}~ {\k45}on {\k22}the {\k22}sea{\k114}~ 
+Dialogue: 1,0:00:24.01,0:00:27.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You{\k91}~ {\k22}be{\k79}came 
+Dialogue: 1,0:00:26.29,0:00:31.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}The {\k45}light {\k45}on {\k22}the {\k68}dark {\k45}side {\k22}of {\k22}me{\k96}~ 
+Dialogue: 1,0:00:30.85,0:00:33.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Love{\k91}~ {\k22}re{\k74}mains 
+Dialogue: 1,0:00:33.13,0:00:36.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}A {\k22}drug{\k22}~ {\k45}that’s {\k22}the {\k34}high 
+Dialogue: 1,0:00:35.18,0:00:37.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k45}not {\k22}the {\k22}pill{\k57}~ 
+Dialogue: 1,0:00:37.01,0:00:39.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}did {\k22}you {\k57}know 
+Dialogue: 1,0:00:38.38,0:00:40.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That {\k11}when {\k34}it {\k74}snows 
+Dialogue: 1,0:00:39.97,0:00:43.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}My {\k68}eyes {\k22}be{\k22}come{\k22}~ {\k22}large{\k22}~ {\k51}and 
+Dialogue: 1,0:00:42.94,0:00:45.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k68}light {\k22}that {\k45}you {\k22}shine{\k11}~ 
+Dialogue: 1,0:00:44.99,0:00:48.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Can’t {\k45}be {\k125}seen? 
+Dialogue: 1,0:00:48.13,0:00:51.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ba{\k45}by{\k91}~ {\k22}I {\k22}com{\k22}pare {\k22}you {\k11}to 
+Dialogue: 1,0:00:51.09,0:00:55.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k45}kiss {\k45}from {\k22}a {\k22}rose{\k22}~{\k22}~ {\k22}on{\k22}~ {\k22}the {\k57}grey 
+Dialogue: 1,0:00:54.51,0:00:57.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ooh{\k45}~ {\k22}the {\k22}more {\k22}I {\k22}get {\k22}of {\k11}you 
+Dialogue: 1,0:00:56.56,0:01:01.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k45}stran{\k45}ger {\k22}it {\k22}feels{\k68}~ {\k22}yeah{\k22}~{\k119}~ 
+Dialogue: 1,0:01:00.67,0:01:05.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k45}now {\k45}that {\k45}your {\k45}rose {\k45}is {\k22}in {\k96}bloom 
+Dialogue: 1,0:01:04.77,0:01:07.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k45}light {\k39}hits {\k22}the {\k22}gloom{\k39}~ 
+Dialogue: 1,0:01:06.83,0:01:10.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}On{\k22}~ {\k45}the {\k216}grey 
+Dialogue: 1,0:01:10.08,0:01:12.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}la {\k68}la {\k22}la {\k34}la 
+Dialogue: 1,0:01:11.90,0:01:15.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ba {\k45}la {\k45}la {\k79}la 
+Dialogue: 1,0:01:14.18,0:01:17.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}la {\k142}la 
+Dialogue: 1,0:01:16.46,0:01:18.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}There{\k68}~ {\k22}is {\k22}so {\k11}much 
+Dialogue: 1,0:01:18.06,0:01:20.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k22}man {\k22}can {\k45}tell {\k34}you 
+Dialogue: 1,0:01:19.65,0:01:23.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}So {\k45}much{\k22}~ {\k45}he {\k22}can {\k22}say{\k96}~ 
+Dialogue: 1,0:01:22.85,0:01:25.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You{\k91}~ {\k22}re{\k74}main 
+Dialogue: 1,0:01:25.13,0:01:30.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}My {\k45}po{\k45}wer {\k45}my {\k45}plea{\k45}sure {\k45}my {\k79}pain 
+Dialogue: 1,0:01:29.23,0:01:31.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba{\k22}~{\k22}by{\k22}~{\k57}~ 
+Dialogue: 1,0:01:30.83,0:01:33.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k22}me {\k22}you’re {\k22}like {\k22}a {\k11}grow{\k5}ing 
+Dialogue: 1,0:01:32.20,0:01:35.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ad{\k22}dic{\k22}tion {\k22}that {\k22}I {\k22}can’t {\k22}de{\k91}ny 
+Dialogue: 1,0:01:35.16,0:01:36.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Won’t {\k22}you {\k22}tell {\k11}me 
+Dialogue: 1,0:01:36.07,0:01:39.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Is {\k22}that {\k22}heal{\k22}thy {\k68}ba{\k62}by? 
+Dialogue: 1,0:01:38.52,0:01:40.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}did {\k22}you {\k57}know 
+Dialogue: 1,0:01:39.89,0:01:42.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That {\k11}when {\k34}it {\k74}snows 
+Dialogue: 1,0:01:41.49,0:01:45.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}My {\k68}eyes {\k22}be{\k22}come{\k22}~ {\k22}large{\k22}~ {\k34}and 
+Dialogue: 1,0:01:44.23,0:01:47.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}The {\k68}light {\k22}that {\k45}you {\k22}shine{\k11}~ 
+Dialogue: 1,0:01:46.51,0:01:49.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Can’t {\k45}be {\k108}seen? 
+Dialogue: 1,0:01:49.76,0:01:53.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ba{\k45}by{\k91}~ {\k22}I {\k22}com{\k22}pare {\k22}you {\k11}to 
+Dialogue: 1,0:01:52.72,0:01:57.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k45}kiss {\k45}from {\k22}a {\k22}rose{\k22}~{\k22}~ {\k22}on{\k22}~ {\k22}the {\k57}grey 
+Dialogue: 1,0:01:56.14,0:01:59.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ooh{\k45}~ {\k22}the {\k22}more {\k22}I {\k22}get {\k22}of {\k11}you 
+Dialogue: 1,0:01:58.19,0:02:03.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k45}stran{\k45}ger {\k22}it {\k22}feels{\k68}~ {\k22}yeah{\k22}~{\k136}~ 
+Dialogue: 1,0:02:02.53,0:02:07.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Now {\k45}that {\k45}your {\k45}rose {\k45}is {\k22}in {\k96}bloom 
+Dialogue: 1,0:02:06.40,0:02:09.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k45}light {\k45}hits {\k22}the {\k22}gloom{\k34}~ 
+Dialogue: 1,0:02:08.46,0:02:13.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}On{\k22}~ {\k22}the {\k342}grey 
+Dialogue: 1,0:02:22.99,0:02:26.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k136}I’ve {\k125}been 
+Dialogue: 1,0:02:25.73,0:02:30.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Kissed {\k45}by {\k22}a {\k68}rose {\k45}on {\k22}the {\k108}grey 
+Dialogue: 1,0:02:29.84,0:02:32.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}I’ve {\k34}been 
+Dialogue: 1,0:02:31.20,0:02:35.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Kissed {\k45}by {\k22}a {\k68}rose {\k45}on {\k22}the {\k74}grey 
+Dialogue: 1,0:02:35.08,0:02:38.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}if {\k68}I {\k45}should {\k79}fall 
+Dialogue: 1,0:02:37.59,0:02:41.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Will {\k22}it {\k45}all {\k22}go{\k22}~ {\k22}a{\k96}way? 
+Dialogue: 1,0:02:40.38,0:02:43.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ve{\k114}~ {\k34}been 
+Dialogue: 1,0:02:42.21,0:02:46.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Kissed {\k45}by {\k22}a {\k68}rose {\k45}on {\k22}the {\k114}grey 
+Dialogue: 1,0:02:46.03,0:02:47.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}There {\k22}is {\k22}so {\k11}much 
+Dialogue: 1,0:02:47.00,0:02:49.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k22}man {\k22}can {\k45}tell {\k34}you 
+Dialogue: 1,0:02:48.59,0:02:51.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}So {\k45}much{\k22}~ {\k45}he {\k22}can {\k22}say{\k22}~{\k11}~ 
+Dialogue: 1,0:02:50.87,0:02:53.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}You {\k22}re{\k74}main 
+Dialogue: 1,0:02:52.70,0:02:58.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}My {\k45}po{\k45}wer {\k45}my {\k45}plea{\k45}sure {\k45}my {\k114}pain 
+Dialogue: 1,0:02:58.40,0:03:00.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k22}me {\k22}you’re {\k22}like {\k22}a {\k11}grow{\k5}ing 
+Dialogue: 1,0:02:59.77,0:03:03.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ad{\k22}dic{\k22}tion {\k22}that {\k22}I {\k22}can’t {\k22}de{\k96}ny 
+Dialogue: 1,0:03:02.50,0:03:04.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Now {\k22}won’t {\k22}you {\k22}tell {\k17}me 
+Dialogue: 1,0:03:03.70,0:03:06.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Is {\k68}that {\k22}heal{\k22}thy {\k68}ba{\k22}by? 
+Dialogue: 1,0:03:06.10,0:03:08.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}did {\k22}you {\k62}know 
+Dialogue: 1,0:03:07.52,0:03:10.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That {\k17}when {\k22}it {\k85}snows 
+Dialogue: 1,0:03:09.17,0:03:12.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}My {\k68}eyes {\k22}be{\k22}come{\k22}~ {\k22}large{\k22}~ {\k34}and 
+Dialogue: 1,0:03:11.91,0:03:15.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}The {\k68}light {\k22}that {\k45}you {\k22}shine{\k34}~ 
+Dialogue: 1,0:03:14.42,0:03:17.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Can’t {\k22}be{\k34}~ {\k148}seen? 
+Dialogue: 1,0:03:17.33,0:03:21.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ba{\k45}by{\k91}~ {\k22}I {\k22}com{\k22}pare {\k22}you {\k11}to 
+Dialogue: 1,0:03:20.29,0:03:24.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k45}kiss {\k45}from {\k22}a {\k22}rose{\k22}~{\k22}~ {\k22}on{\k22}~ {\k22}the {\k57}grey 
+Dialogue: 1,0:03:23.71,0:03:26.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ooh{\k45}~ {\k22}the {\k22}more {\k22}I {\k22}get {\k22}of {\k11}you 
+Dialogue: 1,0:03:25.76,0:03:30.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k45}stran{\k45}ger {\k22}it {\k22}feels{\k68}~ {\k22}yeah{\k22}~{\k136}~ 
+Dialogue: 1,0:03:30.10,0:03:34.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Now {\k45}that {\k45}your {\k45}rose {\k45}is {\k22}in {\k96}bloom 
+Dialogue: 1,0:03:33.97,0:03:36.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k45}light {\k45}hits {\k22}the {\k22}gloom{\k34}~ 
+Dialogue: 1,0:03:36.03,0:03:38.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}On{\k22}~ {\k22}the {\k96}grey 
+Dialogue: 1,0:03:38.08,0:03:40.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Yes {\k22}I {\k22}com{\k22}pare {\k22}you {\k11}to 
+Dialogue: 1,0:03:39.45,0:03:43.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k45}kiss {\k45}from {\k22}a {\k22}rose{\k22}~{\k22}~ {\k22}on{\k22}~ {\k22}the {\k28}grey 

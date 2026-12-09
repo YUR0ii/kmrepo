@@ -1,0 +1,237 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:05.99,0:00:08.30,Default,,0,0,0,karaoke,{\k221}Uh 
+Comment: 1,0:00:10.55,0:00:13.86,Default,,0,0,0,karaoke,{\k57}Uh {\k49}hmm {\k214}mmm 
+Comment: 1,0:00:20.61,0:00:22.57,Default,,0,0,0,karaoke,{\k42}Ow {\k21}she’s {\k28}a {\k92}brick 
+Comment: 1,0:00:23.61,0:00:25.14,Default,,0,0,0,karaoke,{\k142}House 
+Comment: 1,0:00:26.47,0:00:28.06,Default,,0,0,0,karaoke,{\k28}She’s {\k28}migh{\k14}ty, {\k28}migh{\k49}ty 
+Comment: 1,0:00:28.11,0:00:29.71,Default,,0,0,0,karaoke,{\k28}Just {\k14}let{\k14}tin’ {\k14}it {\k28}all {\k28}hang {\k21}out 
+Comment: 1,0:00:29.68,0:00:31.85,Default,,0,0,0,karaoke,{\k42}Ah {\k28}she’s {\k28}a {\k107}brick 
+Comment: 1,0:00:32.67,0:00:33.99,Default,,0,0,0,karaoke,{\k121}House 
+Comment: 1,0:00:34.74,0:00:36.13,Default,,0,0,0,karaoke,{\k14}I {\k28}like {\k28}la{\k14}dies {\k42}stacked 
+Comment: 1,0:00:36.17,0:00:37.41,Default,,0,0,0,karaoke,{\k14}And {\k28}that’s {\k14}a {\k57}fact 
+Comment: 1,0:00:37.46,0:00:38.70,Default,,0,0,0,karaoke,{\k28}Ain’t {\k14}hold{\k14}in’ {\k28}no{\k14}thin’ {\k14}back 
+Comment: 1,0:00:38.67,0:00:40.84,Default,,0,0,0,karaoke,{\k42}Ow {\k28}she’s {\k28}a {\k107}brick 
+Comment: 1,0:00:41.59,0:00:42.98,Default,,0,0,0,karaoke,{\k128}House 
+Comment: 1,0:00:43.73,0:00:45.05,Default,,0,0,0,karaoke,{\k42}Well {\k28}we’re {\k14}to{\k28}geth{\k7}er 
+Comment: 1,0:00:45.02,0:00:46.40,Default,,0,0,0,karaoke,{\k14}E{\k14}very{\k28}bo{\k14}dy {\k57}knows 
+Comment: 1,0:00:46.45,0:00:48.76,Default,,0,0,0,karaoke,{\k14}This {\k14}is {\k14}how {\k14}the {\k28}sto{\k14}ry {\k121}goes 
+Comment: 1,0:00:48.94,0:00:50.04,Default,,0,0,0,karaoke,{\k28}She {\k28}knows {\k28}she’s {\k14}got 
+Comment: 1,0:00:50.09,0:00:52.11,Default,,0,0,0,karaoke,{\k28}E{\k28}very{\k35}thing{\k14}~{\k85}~ 
+Comment: 1,0:00:52.30,0:00:54.32,Default,,0,0,0,karaoke,{\k28}Mmm {\k14}that {\k14}a {\k14}wo{\k21}man {\k99}needs 
+Comment: 1,0:00:54.51,0:00:56.04,Default,,0,0,0,karaoke,{\k28}To {\k14}get {\k14}a {\k85}man 
+Comment: 1,0:00:56.15,0:00:57.68,Default,,0,0,0,karaoke,{\k57}Yeah, {\k85}yeah 
+Comment: 1,0:00:57.86,0:00:59.39,Default,,0,0,0,karaoke,{\k28}How {\k28}can {\k28}she {\k28}lose{\k28}~ 
+Comment: 1,0:00:59.43,0:01:01.32,Default,,0,0,0,karaoke,{\k14}With{\k14}~{\k14}the {\k21}soul {\k28}she {\k85}use 
+Comment: 1,0:01:01.43,0:01:02.53,Default,,0,0,0,karaoke,{\k14}Thir{\k14}ty- {\k28}six{\k42}~ 
+Comment: 1,0:01:02.57,0:01:03.32,Default,,0,0,0,karaoke,{\k14}Twen{\k14}ty- {\k35}four 
+Comment: 1,0:01:03.36,0:01:04.17,Default,,0,0,0,karaoke,{\k21}Thir{\k28}ty- {\k21}six 
+Comment: 1,0:01:04.22,0:01:05.67,Default,,0,0,0,karaoke,{\k28}Ow {\k14}what {\k14}a {\k14}win{\k21}nin’ {\k28}hand{\k14}~ 
+Comment: 1,0:01:05.64,0:01:07.60,Default,,0,0,0,karaoke,{\k28}’Cause {\k21}she’s {\k28}a {\k107}brick 
+Comment: 1,0:01:08.43,0:01:09.95,Default,,0,0,0,karaoke,{\k142}House 
+Comment: 1,0:01:11.14,0:01:12.66,Default,,0,0,0,karaoke,{\k28}She’s {\k28}migh{\k14}ty, {\k28}migh{\k42}ty 
+Comment: 1,0:01:12.71,0:01:14.45,Default,,0,0,0,karaoke,{\k14}Ah {\k28}just {\k14}let{\k14}tin’ {\k14}it {\k28}all {\k28}hang {\k21}out 
+Comment: 1,0:01:14.42,0:01:16.52,Default,,0,0,0,karaoke,{\k35}Ah {\k28}she’s {\k28}a {\k107}brick 
+Comment: 1,0:01:17.27,0:01:18.59,Default,,0,0,0,karaoke,{\k121}House 
+Comment: 1,0:01:18.99,0:01:20.73,Default,,0,0,0,karaoke,{\k49}Ow {\k28}like {\k28}la{\k14}dies {\k42}stacked 
+Comment: 1,0:01:20.77,0:01:22.01,Default,,0,0,0,karaoke,{\k14}And {\k28}that’s {\k14}a {\k57}fact 
+Comment: 1,0:01:22.06,0:01:23.23,Default,,0,0,0,karaoke,{\k21}Ain’t {\k14}hold{\k14}in’ {\k28}no{\k14}thin’ {\k14}back 
+Comment: 1,0:01:23.27,0:01:25.44,Default,,0,0,0,karaoke,{\k35}Ow {\k28}she’s {\k28}a {\k28}brick{\k85}~ 
+Comment: 1,0:01:26.19,0:01:27.65,Default,,0,0,0,karaoke,{\k135}House 
+Comment: 1,0:01:27.84,0:01:29.65,Default,,0,0,0,karaoke,{\k85}Yeah {\k21}she’s {\k14}the {\k49}one 
+Comment: 1,0:01:29.69,0:01:30.79,Default,,0,0,0,karaoke,{\k14}The {\k21}on{\k14}ly {\k49}one 
+Comment: 1,0:01:30.83,0:01:32.79,Default,,0,0,0,karaoke,{\k14}Who’s {\k21}built {\k14}like {\k14}an {\k28}A{\k14}ma{\k78}zon 
+Comment: 1,0:01:32.83,0:01:33.43,Default,,0,0,0,karaoke,{\k28}Mmm {\k21}mmm 
+Comment: 1,0:01:33.40,0:01:35.00,Default,,0,0,0,karaoke,{\k28}The {\k28}clothes {\k28}she {\k64}wear 
+Comment: 1,0:01:35.04,0:01:36.78,Default,,0,0,0,karaoke,{\k28}Her {\k21}sex{\k14}y {\k99}ways 
+Comment: 1,0:01:36.97,0:01:39.42,Default,,0,0,0,karaoke,{\k28}Make {\k57}a {\k35}old {\k14}man{\k28}~ {\k71}wish 
+Comment: 1,0:01:39.47,0:01:40.57,Default,,0,0,0,karaoke,{\k28}For {\k21}young{\k14}er {\k14}days{\k21}~ 
+Comment: 1,0:01:40.61,0:01:42.14,Default,,0,0,0,karaoke,{\k49}Yeah, {\k92}yeah 
+Comment: 1,0:01:42.25,0:01:43.85,Default,,0,0,0,karaoke,{\k28}She {\k28}knows {\k28}she’s {\k64}built 
+Comment: 1,0:01:43.89,0:01:46.49,Default,,0,0,0,karaoke,{\k28}And {\k28}knows {\k28}how {\k21}to {\k14}please{\k128}~ 
+Comment: 1,0:01:46.67,0:01:48.63,Default,,0,0,0,karaoke,{\k21}Sure {\k28}’nough {\k28}can {\k28}knock {\k28}a {\k28}strong{\k21}~ 
+Comment: 1,0:01:48.60,0:01:49.84,Default,,0,0,0,karaoke,{\k21}Man {\k28}to {\k28}his {\k35}knees 
+Comment: 1,0:01:49.89,0:01:51.70,Default,,0,0,0,karaoke,{\k28}’Cause {\k28}she’s {\k28}a {\k85}brick 
+Comment: 1,0:01:52.67,0:01:53.98,Default,,0,0,0,karaoke,{\k121}House 
+Comment: 1,0:01:54.88,0:01:57.05,Default,,0,0,0,karaoke,{\k57}Yeah {\k28}she’s {\k28}migh{\k14}ty, {\k21}migh{\k14}ty{\k42}~ 
+Comment: 1,0:01:57.09,0:01:59.48,Default,,0,0,0,karaoke,{\k28}Just {\k14}let{\k14}tin’ {\k14}it {\k21}all {\k28}hang {\k28}out {\k78}ey 
+Comment: 1,0:01:59.52,0:02:00.62,Default,,0,0,0,karaoke,{\k99}Brick 
+Comment: 1,0:02:01.45,0:02:02.69,Default,,0,0,0,karaoke,{\k114}House 
+Comment: 1,0:02:03.59,0:02:05.04,Default,,0,0,0,karaoke,{\k14}I {\k28}like {\k28}la{\k14}dies {\k49}stacked 
+Comment: 1,0:02:05.09,0:02:06.18,Default,,0,0,0,karaoke,{\k28}That’s {\k14}a {\k57}fact 
+Comment: 1,0:02:06.23,0:02:08.97,Default,,0,0,0,karaoke,{\k28}Ain’t {\k14}hold{\k14}in’ {\k28}no{\k14}thin’ {\k35}back {\k128}ow 
+Comment: 1,0:02:09.08,0:02:09.75,Default,,0,0,0,karaoke,{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Comment: 1,0:02:09.80,0:02:11.32,Default,,0,0,0,karaoke,{\k14}Shake {\k14}it {\k28}down {\k85}now 
+Comment: 1,0:02:11.37,0:02:12.04,Default,,0,0,0,karaoke,{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Comment: 1,0:02:12.08,0:02:13.54,Default,,0,0,0,karaoke,{\k14}Shake {\k14}it {\k21}down {\k85}now 
+Comment: 1,0:02:13.58,0:02:14.25,Default,,0,0,0,karaoke,{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Comment: 1,0:02:14.29,0:02:15.75,Default,,0,0,0,karaoke,{\k14}Shake {\k14}it {\k28}down {\k78}now 
+Comment: 1,0:02:15.79,0:02:16.46,Default,,0,0,0,karaoke,{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Comment: 1,0:02:16.50,0:02:17.96,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k14}ka {\k21}ka {\k71}ka 
+Comment: 1,0:02:18.00,0:02:18.67,Default,,0,0,0,karaoke,{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Comment: 1,0:02:18.72,0:02:20.17,Default,,0,0,0,karaoke,{\k14}Shake {\k14}it {\k28}down {\k78}now 
+Comment: 1,0:02:20.21,0:02:20.89,Default,,0,0,0,karaoke,{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Comment: 1,0:02:20.93,0:02:22.38,Default,,0,0,0,karaoke,{\k14}Shake {\k14}it {\k21}down {\k85}now 
+Comment: 1,0:02:22.43,0:02:23.10,Default,,0,0,0,karaoke,{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Comment: 1,0:02:23.14,0:02:24.60,Default,,0,0,0,karaoke,{\k14}Shake {\k14}it {\k28}down {\k78}now 
+Comment: 1,0:02:24.64,0:02:25.59,Default,,0,0,0,karaoke,{\k14}Ah {\k14}shake{\k14}~{\k21}~{\k14}~{\k7}~ 
+Comment: 1,0:02:25.57,0:02:26.59,Default,,0,0,0,karaoke,{\k92}Ow 
+Comment: 1,0:02:26.64,0:02:27.88,Default,,0,0,0,karaoke,{\k114}Brick 
+Comment: 1,0:02:28.06,0:02:29.52,Default,,0,0,0,karaoke,{\k135}House 
+Comment: 1,0:02:29.71,0:02:32.30,Default,,0,0,0,karaoke,{\k57}Yeah {\k28}she’s {\k21}migh{\k21}ty, {\k21}migh{\k14}ty{\k85}~ 
+Comment: 1,0:02:32.35,0:02:34.09,Default,,0,0,0,karaoke,{\k14}Ah {\k28}just {\k14}let{\k14}tin’ {\k14}it {\k28}all {\k28}hang {\k21}out 
+Comment: 1,0:02:34.06,0:02:36.16,Default,,0,0,0,karaoke,{\k49}Ow {\k42}a {\k107}brick 
+Comment: 1,0:02:36.84,0:02:38.15,Default,,0,0,0,karaoke,{\k121}House 
+Comment: 1,0:02:38.55,0:02:40.30,Default,,0,0,0,karaoke,{\k78}Yeah {\k28}she’s {\k14}the {\k14}one{\k28}~ 
+Comment: 1,0:02:40.34,0:02:41.44,Default,,0,0,0,karaoke,{\k14}The {\k28}on{\k14}ly {\k42}one 
+Comment: 1,0:02:41.48,0:02:42.94,Default,,0,0,0,karaoke,{\k14}And {\k28}built {\k14}like {\k14}an {\k21}A{\k14}ma{\k28}zon 
+Comment: 1,0:02:42.98,0:02:44.01,Default,,0,0,0,karaoke,{\k92}Yeah 
+Comment: 1,0:02:44.05,0:02:45.15,Default,,0,0,0,karaoke,{\k14}Shake{\k28}~{\k14}ka {\k14}shake{\k14}~{\k14}ka 
+Comment: 1,0:02:45.19,0:02:46.22,Default,,0,0,0,karaoke,{\k14}Shake {\k14}it {\k21}down {\k42}now 
+Comment: 1,0:02:46.26,0:02:46.86,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k21}ka 
+Comment: 1,0:02:46.83,0:02:47.36,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k14}ka 
+Comment: 1,0:02:47.40,0:02:48.43,Default,,0,0,0,karaoke,{\k14}Shake {\k14}it {\k28}down {\k35}now 
+Comment: 1,0:02:48.47,0:02:49.07,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k21}ka 
+Comment: 1,0:02:49.04,0:02:49.57,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k14}ka 
+Comment: 1,0:02:49.61,0:02:50.64,Default,,0,0,0,karaoke,{\k14}Shake {\k14}it {\k28}down {\k35}now 
+Comment: 1,0:02:50.69,0:02:51.21,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k14}ka 
+Comment: 1,0:02:51.26,0:02:51.78,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k14}ka 
+Comment: 1,0:02:51.83,0:02:52.85,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k14}shake {\k49}it 
+Comment: 1,0:02:52.90,0:02:53.43,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k14}ka 
+Comment: 1,0:02:53.47,0:02:54.00,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k14}ka 
+Comment: 1,0:02:54.04,0:02:55.07,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~ {\k28}now, {\k35}now 
+Comment: 1,0:02:55.11,0:02:55.71,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k21}ka 
+Comment: 1,0:02:55.68,0:02:56.21,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k14}ka 
+Comment: 1,0:02:56.25,0:02:57.28,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~ {\k28}now, {\k35}now 
+Comment: 1,0:02:57.32,0:02:57.92,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k21}ka 
+Comment: 1,0:02:57.89,0:02:58.42,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k14}ka 
+Comment: 1,0:02:58.46,0:02:59.56,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~ {\k28}now, {\k42}now 
+Comment: 1,0:02:59.61,0:03:00.13,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k14}ka 
+Comment: 1,0:03:00.10,0:03:00.92,Default,,0,0,0,karaoke,{\k14}Shake{\k14}~{\k42}ka 
+Comment: 1,0:03:00.96,0:03:03.27,Default,,0,0,0,karaoke,{\k14}Shake {\k206}it 
+Comment: 1,0:03:09.81,0:03:11.41,Default,,0,0,0,karaoke,{\k28}Ow {\k28}a {\k92}brick 
+Comment: 1,0:03:12.38,0:03:12.91,Default,,0,0,0,karaoke,{\k42}House 
+Dialogue: 1,0:00:05.09,0:00:08.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k221}Uh 
+Dialogue: 1,0:00:09.65,0:00:13.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Uh {\k49}hmm {\k214}mmm 
+Dialogue: 1,0:00:19.71,0:00:22.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Ow {\k21}she’s {\k28}a {\k92}brick 
+Dialogue: 1,0:00:22.71,0:00:25.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k142}House 
+Dialogue: 1,0:00:25.57,0:00:28.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}She’s {\k28}migh{\k14}ty, {\k28}migh{\k49}ty 
+Dialogue: 1,0:00:27.21,0:00:29.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Just {\k14}let{\k14}tin’ {\k14}it {\k28}all {\k28}hang {\k21}out 
+Dialogue: 1,0:00:28.78,0:00:31.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Ah {\k28}she’s {\k28}a {\k107}brick 
+Dialogue: 1,0:00:31.77,0:00:33.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}House 
+Dialogue: 1,0:00:33.84,0:00:36.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k28}like {\k28}la{\k14}dies {\k42}stacked 
+Dialogue: 1,0:00:35.27,0:00:37.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k28}that’s {\k14}a {\k57}fact 
+Dialogue: 1,0:00:36.56,0:00:38.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ain’t {\k14}hold{\k14}in’ {\k28}no{\k14}thin’ {\k14}back 
+Dialogue: 1,0:00:37.77,0:00:40.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Ow {\k28}she’s {\k28}a {\k107}brick 
+Dialogue: 1,0:00:40.69,0:00:42.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}House 
+Dialogue: 1,0:00:42.83,0:00:45.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Well {\k28}we’re {\k14}to{\k28}geth{\k7}er 
+Dialogue: 1,0:00:44.12,0:00:46.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}E{\k14}very{\k28}bo{\k14}dy {\k57}knows 
+Dialogue: 1,0:00:45.55,0:00:48.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}This {\k14}is {\k14}how {\k14}the {\k28}sto{\k14}ry {\k121}goes 
+Dialogue: 1,0:00:48.04,0:00:50.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}She {\k28}knows {\k28}she’s {\k14}got 
+Dialogue: 1,0:00:49.19,0:00:52.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}E{\k28}very{\k35}thing{\k14}~{\k85}~ 
+Dialogue: 1,0:00:51.40,0:00:54.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Mmm {\k14}that {\k14}a {\k14}wo{\k21}man {\k99}needs 
+Dialogue: 1,0:00:53.61,0:00:56.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}To {\k14}get {\k14}a {\k85}man 
+Dialogue: 1,0:00:55.25,0:00:57.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Yeah, {\k85}yeah 
+Dialogue: 1,0:00:56.96,0:00:59.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}How {\k28}can {\k28}she {\k28}lose{\k28}~ 
+Dialogue: 1,0:00:58.53,0:01:01.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}With{\k14}~{\k14}the {\k21}soul {\k28}she {\k85}use 
+Dialogue: 1,0:01:00.53,0:01:02.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Thir{\k14}ty- {\k28}six{\k42}~ 
+Dialogue: 1,0:01:01.67,0:01:03.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Twen{\k14}ty- {\k35}four 
+Dialogue: 1,0:01:02.46,0:01:04.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Thir{\k28}ty- {\k21}six 
+Dialogue: 1,0:01:03.32,0:01:05.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ow {\k14}what {\k14}a {\k14}win{\k21}nin’ {\k28}hand{\k14}~ 
+Dialogue: 1,0:01:04.74,0:01:07.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}’Cause {\k21}she’s {\k28}a {\k107}brick 
+Dialogue: 1,0:01:07.53,0:01:09.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k142}House 
+Dialogue: 1,0:01:10.24,0:01:12.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}She’s {\k28}migh{\k14}ty, {\k28}migh{\k42}ty 
+Dialogue: 1,0:01:11.81,0:01:14.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ah {\k28}just {\k14}let{\k14}tin’ {\k14}it {\k28}all {\k28}hang {\k21}out 
+Dialogue: 1,0:01:13.52,0:01:16.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Ah {\k28}she’s {\k28}a {\k107}brick 
+Dialogue: 1,0:01:16.37,0:01:18.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}House 
+Dialogue: 1,0:01:18.09,0:01:20.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Ow {\k28}like {\k28}la{\k14}dies {\k42}stacked 
+Dialogue: 1,0:01:19.87,0:01:22.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k28}that’s {\k14}a {\k57}fact 
+Dialogue: 1,0:01:21.16,0:01:23.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ain’t {\k14}hold{\k14}in’ {\k28}no{\k14}thin’ {\k14}back 
+Dialogue: 1,0:01:22.37,0:01:25.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Ow {\k28}she’s {\k28}a {\k28}brick{\k85}~ 
+Dialogue: 1,0:01:25.29,0:01:27.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k135}House 
+Dialogue: 1,0:01:26.94,0:01:29.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Yeah {\k21}she’s {\k14}the {\k49}one 
+Dialogue: 1,0:01:28.79,0:01:30.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}The {\k21}on{\k14}ly {\k49}one 
+Dialogue: 1,0:01:29.93,0:01:32.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Who’s {\k21}built {\k14}like {\k14}an {\k28}A{\k14}ma{\k78}zon 
+Dialogue: 1,0:01:31.93,0:01:33.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Mmm {\k21}mmm 
+Dialogue: 1,0:01:32.50,0:01:35.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}The {\k28}clothes {\k28}she {\k64}wear 
+Dialogue: 1,0:01:34.14,0:01:36.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Her {\k21}sex{\k14}y {\k99}ways 
+Dialogue: 1,0:01:36.07,0:01:39.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Make {\k57}a {\k35}old {\k14}man{\k28}~ {\k71}wish 
+Dialogue: 1,0:01:38.57,0:01:40.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}For {\k21}young{\k14}er {\k14}days{\k21}~ 
+Dialogue: 1,0:01:39.71,0:01:42.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Yeah, {\k92}yeah 
+Dialogue: 1,0:01:41.35,0:01:43.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}She {\k28}knows {\k28}she’s {\k64}built 
+Dialogue: 1,0:01:42.99,0:01:46.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}knows {\k28}how {\k21}to {\k14}please{\k128}~ 
+Dialogue: 1,0:01:45.77,0:01:48.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Sure {\k28}’nough {\k28}can {\k28}knock {\k28}a {\k28}strong{\k21}~ 
+Dialogue: 1,0:01:47.70,0:01:49.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Man {\k28}to {\k28}his {\k35}knees 
+Dialogue: 1,0:01:48.99,0:01:51.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}’Cause {\k28}she’s {\k28}a {\k85}brick 
+Dialogue: 1,0:01:51.77,0:01:53.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}House 
+Dialogue: 1,0:01:53.98,0:01:57.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Yeah {\k28}she’s {\k28}migh{\k14}ty, {\k21}migh{\k14}ty{\k42}~ 
+Dialogue: 1,0:01:56.19,0:01:59.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Just {\k14}let{\k14}tin’ {\k14}it {\k21}all {\k28}hang {\k28}out {\k78}ey 
+Dialogue: 1,0:01:58.62,0:02:00.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k99}Brick 
+Dialogue: 1,0:02:00.55,0:02:02.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k114}House 
+Dialogue: 1,0:02:02.69,0:02:05.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k28}like {\k28}la{\k14}dies {\k49}stacked 
+Dialogue: 1,0:02:04.19,0:02:06.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}That’s {\k14}a {\k57}fact 
+Dialogue: 1,0:02:05.33,0:02:08.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ain’t {\k14}hold{\k14}in’ {\k28}no{\k14}thin’ {\k35}back {\k128}ow 
+Dialogue: 1,0:02:08.18,0:02:09.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:08.90,0:02:11.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake {\k14}it {\k28}down {\k85}now 
+Dialogue: 1,0:02:10.47,0:02:12.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:11.18,0:02:13.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake {\k14}it {\k21}down {\k85}now 
+Dialogue: 1,0:02:12.68,0:02:14.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:13.39,0:02:15.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake {\k14}it {\k28}down {\k78}now 
+Dialogue: 1,0:02:14.89,0:02:16.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:15.60,0:02:17.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k14}ka {\k21}ka {\k71}ka 
+Dialogue: 1,0:02:17.10,0:02:18.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:17.82,0:02:20.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake {\k14}it {\k28}down {\k78}now 
+Dialogue: 1,0:02:19.31,0:02:20.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:20.03,0:02:22.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake {\k14}it {\k21}down {\k85}now 
+Dialogue: 1,0:02:21.53,0:02:23.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ah {\k14}shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:22.24,0:02:24.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake {\k14}it {\k28}down {\k78}now 
+Dialogue: 1,0:02:23.74,0:02:25.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ah {\k14}shake{\k14}~{\k21}~{\k14}~{\k7}~ 
+Dialogue: 1,0:02:24.67,0:02:26.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}Ow 
+Dialogue: 1,0:02:25.74,0:02:27.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k114}Brick 
+Dialogue: 1,0:02:27.16,0:02:29.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k135}House 
+Dialogue: 1,0:02:28.81,0:02:32.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Yeah {\k28}she’s {\k21}migh{\k21}ty, {\k21}migh{\k14}ty{\k85}~ 
+Dialogue: 1,0:02:31.45,0:02:34.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ah {\k28}just {\k14}let{\k14}tin’ {\k14}it {\k28}all {\k28}hang {\k21}out 
+Dialogue: 1,0:02:33.16,0:02:36.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Ow {\k42}a {\k107}brick 
+Dialogue: 1,0:02:35.94,0:02:38.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}House 
+Dialogue: 1,0:02:37.65,0:02:40.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Yeah {\k28}she’s {\k14}the {\k14}one{\k28}~ 
+Dialogue: 1,0:02:39.44,0:02:41.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}The {\k28}on{\k14}ly {\k42}one 
+Dialogue: 1,0:02:40.58,0:02:42.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k28}built {\k14}like {\k14}an {\k21}A{\k14}ma{\k28}zon 
+Dialogue: 1,0:02:42.08,0:02:44.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}Yeah 
+Dialogue: 1,0:02:43.15,0:02:45.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k28}~{\k14}ka {\k14}shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:44.29,0:02:46.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake {\k14}it {\k21}down {\k42}now 
+Dialogue: 1,0:02:45.36,0:02:46.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k21}ka 
+Dialogue: 1,0:02:45.93,0:02:47.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:46.50,0:02:48.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake {\k14}it {\k28}down {\k35}now 
+Dialogue: 1,0:02:47.57,0:02:49.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k21}ka 
+Dialogue: 1,0:02:48.14,0:02:49.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:48.71,0:02:50.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake {\k14}it {\k28}down {\k35}now 
+Dialogue: 1,0:02:49.79,0:02:51.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:50.36,0:02:51.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:50.93,0:02:52.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k14}shake {\k49}it 
+Dialogue: 1,0:02:52.00,0:02:53.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:52.57,0:02:54.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:53.14,0:02:55.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~ {\k28}now, {\k35}now 
+Dialogue: 1,0:02:54.21,0:02:55.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k21}ka 
+Dialogue: 1,0:02:54.78,0:02:56.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:55.35,0:02:57.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~ {\k28}now, {\k35}now 
+Dialogue: 1,0:02:56.42,0:02:57.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k21}ka 
+Dialogue: 1,0:02:56.99,0:02:58.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:57.56,0:02:59.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~ {\k28}now, {\k42}now 
+Dialogue: 1,0:02:58.71,0:03:00.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k14}ka 
+Dialogue: 1,0:02:59.20,0:03:00.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake{\k14}~{\k42}ka 
+Dialogue: 1,0:03:00.06,0:03:03.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Shake {\k206}it 
+Dialogue: 1,0:03:08.91,0:03:11.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ow {\k28}a {\k92}brick 
+Dialogue: 1,0:03:11.48,0:03:12.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}House 

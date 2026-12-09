@@ -1,0 +1,211 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.55,0:00:05.25,Default,,0,0,0,karaoke,{\k16}It’s {\k26}just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Comment: 1,0:00:05.26,0:00:06.32,Default,,0,0,0,karaoke,{\k16}It’s {\k26}best {\k16}if {\k26}you {\k10}just 
+Comment: 1,0:00:06.28,0:00:07.40,Default,,0,0,0,karaoke,{\k42}Wait {\k42}your {\k16}turn 
+Comment: 1,0:00:07.40,0:00:08.68,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Comment: 1,0:00:08.69,0:00:10.29,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Comment: 1,0:00:10.83,0:00:12.11,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Comment: 1,0:00:12.12,0:00:13.72,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Comment: 1,0:00:14.26,0:00:15.54,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Comment: 1,0:00:15.55,0:00:17.15,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Comment: 1,0:00:17.69,0:00:18.97,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Comment: 1,0:00:18.97,0:00:20.57,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Comment: 1,0:00:21.55,0:00:24.43,Default,,0,0,0,karaoke,{\k16}I {\k26}pitch {\k16}with {\k26}a {\k16}gre{\k42}nade{\k133}~ 
+Comment: 1,0:00:24.55,0:00:27.86,Default,,0,0,0,karaoke,{\k16}Swing {\k26}a{\k16}way {\k26}if {\k16}you’re {\k26}feel{\k16}ing {\k42}brave{\k133}~ 
+Comment: 1,0:00:27.92,0:00:29.84,Default,,0,0,0,karaoke,{\k21}There’s {\k21}so {\k21}much {\k26}po{\k16}wer {\k26}in {\k16}my {\k32}name 
+Comment: 1,0:00:29.85,0:00:32.04,Default,,0,0,0,karaoke,{\k26}If {\k16}you {\k26}pop {\k16}off {\k26}and {\k16}you {\k21}say {\k26}it {\k21}stea{\k10}dy 
+Comment: 1,0:00:32.05,0:00:34.77,Default,,0,0,0,karaoke,{\k21}I’m {\k21}gon’ {\k21}do {\k16}the {\k42}wave{\k139}~ 
+Comment: 1,0:00:35.26,0:00:38.20,Default,,0,0,0,karaoke,{\k16}I’m {\k26}such {\k16}a {\k26}fuck{\k16}in’ {\k26}la{\k16}~{\k85}dy{\k53}~ 
+Comment: 1,0:00:38.26,0:00:41.57,Default,,0,0,0,karaoke,{\k16}You {\k26}don’t {\k16}have {\k26}to {\k21}be {\k21}so {\k16}af{\k42}raid{\k133}~ 
+Comment: 1,0:00:41.69,0:00:43.56,Default,,0,0,0,karaoke,{\k16}’Cause {\k26}I {\k16}got {\k26}room {\k16}up {\k26}on {\k16}my {\k32}team 
+Comment: 1,0:00:43.56,0:00:44.90,Default,,0,0,0,karaoke,{\k26}You {\k16}can {\k26}play {\k16}but {\k26}hold {\k10}up 
+Comment: 1,0:00:44.85,0:00:46.40,Default,,0,0,0,karaoke,{\k26}Just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Comment: 1,0:00:46.40,0:00:47.41,Default,,0,0,0,karaoke,{\k16}It’s {\k26}best {\k16}if {\k26}you {\k5}just 
+Comment: 1,0:00:47.42,0:00:48.06,Default,,0,0,0,karaoke,{\k42}Wait {\k10}your... 
+Comment: 1,0:00:48.06,0:00:51.27,Default,,0,0,0,karaoke,{\k26}It’s {\k37}get{\k26}ting {\k64}crow{\k21}ded {\k58}o{\k26}ver {\k48}here 
+Comment: 1,0:00:51.28,0:00:54.91,Default,,0,0,0,karaoke,{\k26}But {\k58}babe {\k26}the {\k58}wait {\k26}is {\k58}o{\k96}ver 
+Comment: 1,0:00:54.92,0:00:58.13,Default,,0,0,0,karaoke,{\k26}Some{\k37}times {\k26}it {\k58}takes {\k26}a {\k58}thou{\k26}sand {\k48}tries 
+Comment: 1,0:00:58.13,0:01:02.09,Default,,0,0,0,karaoke,{\k26}To {\k58}win {\k26}the {\k58}wait {\k26}is {\k58}o{\k128}ver 
+Comment: 1,0:01:02.85,0:01:04.18,Default,,0,0,0,karaoke,{\k26}Fum{\k16}ble {\k26}don’t {\k16}you {\k26}fum{\k10}ble 
+Comment: 1,0:01:04.13,0:01:06.22,Default,,0,0,0,karaoke,{\k26}That’s {\k16}a {\k26}flag {\k32}on {\k32}the {\k64}play 
+Comment: 1,0:01:06.28,0:01:07.56,Default,,0,0,0,karaoke,{\k26}Babe {\k16}if {\k26}you {\k16}don’t {\k26}wan{\k5}na 
+Comment: 1,0:01:07.56,0:01:09.27,Default,,0,0,0,karaoke,{\k26}Then {\k16}you {\k26}don’t {\k32}have {\k26}to {\k32}wait 
+Comment: 1,0:01:09.28,0:01:10.13,Default,,0,0,0,karaoke,{\k26}But {\k16}to{\k26}ge{\k5}ther 
+Comment: 1,0:01:10.13,0:01:15.54,Default,,0,0,0,karaoke,{\k42}We {\k26}gon’{\k21}~ {\k37}be {\k42}tak{\k26}ing {\k58}o{\k273}ver 
+Comment: 1,0:01:15.55,0:01:17.25,Default,,0,0,0,karaoke,{\k16}It’s {\k26}just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Comment: 1,0:01:17.26,0:01:18.27,Default,,0,0,0,karaoke,{\k16}It’s {\k26}best {\k16}if {\k26}you {\k5}just 
+Comment: 1,0:01:18.28,0:01:19.82,Default,,0,0,0,karaoke,{\k42}Wait {\k42}your {\k21}turn{\k37}~ 
+Comment: 1,0:01:19.83,0:01:22.72,Default,,0,0,0,karaoke,{\k16}So {\k26}you {\k16}don’t {\k26}wan{\k16}na {\k42}wait{\k133}~ 
+Comment: 1,0:01:22.83,0:01:26.15,Default,,0,0,0,karaoke,{\k16}I {\k26}hate {\k16}to {\k26}hear {\k16}that’s {\k26}such {\k21}a {\k37}shame{\k133}~ 
+Comment: 1,0:01:26.26,0:01:28.13,Default,,0,0,0,karaoke,{\k16}’Cos {\k26}if {\k16}you {\k26}play {\k16}it {\k42}side{\k32}ways 
+Comment: 1,0:01:28.13,0:01:29.84,Default,,0,0,0,karaoke,{\k21}Ain’t {\k21}no {\k26}time{\k16}out {\k26}in {\k16}my {\k32}game 
+Comment: 1,0:01:29.85,0:01:33.06,Default,,0,0,0,karaoke,{\k26}They {\k16}al{\k26}rea{\k16}dy {\k26}un{\k16}der{\k42}way{\k139}~ 
+Comment: 1,0:01:33.55,0:01:36.16,Default,,0,0,0,karaoke,{\k16}I {\k26}know {\k16}you {\k26}want {\k16}to {\k42}win{\k107}~ 
+Comment: 1,0:01:36.55,0:01:40.29,Default,,0,0,0,karaoke,{\k16}And {\k26}you {\k16}wish {\k26}I {\k16}would {\k26}let {\k16}you {\k21}in{\k10}~{\k10}~{\k21}~{\k10}~{\k10}~{\k42}~{\k91}~ 
+Comment: 1,0:01:40.40,0:01:41.84,Default,,0,0,0,karaoke,{\k16}Get {\k26}in {\k16}line {\k26}o{\k16}ver {\k32}here 
+Comment: 1,0:01:41.85,0:01:43.18,Default,,0,0,0,karaoke,{\k26}You {\k16}can {\k26}play {\k16}but {\k26}hold {\k10}up 
+Comment: 1,0:01:43.13,0:01:44.68,Default,,0,0,0,karaoke,{\k26}Just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Comment: 1,0:01:44.69,0:01:45.70,Default,,0,0,0,karaoke,{\k16}It’s {\k26}best {\k16}if {\k26}you {\k5}just 
+Comment: 1,0:01:45.71,0:01:46.34,Default,,0,0,0,karaoke,{\k42}Wait {\k10}your... 
+Comment: 1,0:01:46.30,0:01:49.56,Default,,0,0,0,karaoke,{\k26}It’s {\k42}get{\k26}ting {\k64}crow{\k26}ded {\k58}o{\k26}ver {\k42}here 
+Comment: 1,0:01:49.56,0:01:53.20,Default,,0,0,0,karaoke,{\k26}But {\k58}babe {\k26}the {\k58}wait {\k26}is {\k58}o{\k96}ver 
+Comment: 1,0:01:53.21,0:01:56.41,Default,,0,0,0,karaoke,{\k26}Some{\k37}times {\k26}it {\k58}takes {\k26}a {\k58}thou{\k26}sand {\k48}tries 
+Comment: 1,0:01:56.42,0:02:00.32,Default,,0,0,0,karaoke,{\k26}To {\k58}win {\k26}the {\k58}wait {\k26}is {\k58}o{\k123}ver 
+Comment: 1,0:02:01.13,0:02:02.47,Default,,0,0,0,karaoke,{\k26}Fum{\k16}ble {\k26}don’t {\k16}you {\k26}fum{\k10}ble 
+Comment: 1,0:02:02.42,0:02:04.50,Default,,0,0,0,karaoke,{\k26}That’s {\k16}a {\k32}flag {\k26}on {\k26}the {\k69}play 
+Comment: 1,0:02:04.56,0:02:05.84,Default,,0,0,0,karaoke,{\k26}Babe {\k16}if {\k26}you {\k16}don’t {\k26}wan{\k5}na 
+Comment: 1,0:02:05.85,0:02:07.56,Default,,0,0,0,karaoke,{\k26}Then {\k16}you {\k32}don’t {\k26}have {\k26}to {\k32}wait 
+Comment: 1,0:02:07.56,0:02:08.47,Default,,0,0,0,karaoke,{\k26}But {\k16}to{\k26}ge{\k10}ther 
+Comment: 1,0:02:08.47,0:02:13.82,Default,,0,0,0,karaoke,{\k37}We {\k26}gon’{\k16}~ {\k42}be {\k42}tak{\k26}ing {\k58}o{\k273}ver 
+Comment: 1,0:02:13.83,0:02:15.54,Default,,0,0,0,karaoke,{\k16}It’s {\k26}just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Comment: 1,0:02:15.55,0:02:16.56,Default,,0,0,0,karaoke,{\k16}It’s {\k26}best {\k16}if {\k26}you {\k5}just 
+Comment: 1,0:02:16.56,0:02:18.22,Default,,0,0,0,karaoke,{\k42}Wait {\k42}your {\k21}tu{\k48}~rn 
+Comment: 1,0:02:18.28,0:02:21.65,Default,,0,0,0,karaoke,{\k26}Ba{\k16}by {\k26}put {\k16}the {\k26}work {\k16}in {\k26}like {\k16}a {\k42}cham{\k42}pi{\k69}on 
+Comment: 1,0:02:21.71,0:02:23.47,Default,,0,0,0,karaoke,{\k26}But {\k16}the {\k26}crowd {\k16}is {\k26}screa{\k16}ming {\k26}with {\k10}their 
+Comment: 1,0:02:23.42,0:02:25.07,Default,,0,0,0,karaoke,{\k42}Hands {\k42}way {\k26}up{\k42}~ 
+Comment: 1,0:02:25.13,0:02:27.38,Default,,0,0,0,karaoke,{\k26}Could{\k16}n’t {\k26}be {\k16}with {\k26}no {\k16}one {\k85}else 
+Comment: 1,0:02:27.44,0:02:31.98,Default,,0,0,0,karaoke,{\k16}You’re {\k16}the {\k80}on{\k64}ly{\k21}~ {\k85}way {\k69}I’ll {\k16}win{\k75}~ 
+Comment: 1,0:02:31.99,0:02:35.36,Default,,0,0,0,karaoke,{\k26}Ba{\k16}by {\k26}got {\k16}the {\k26}whole{\k16}~ {\k42}world {\k42}stan{\k42}ding {\k69}up 
+Comment: 1,0:02:35.42,0:02:36.70,Default,,0,0,0,karaoke,{\k26}Damn {\k16}I’m {\k26}glad {\k16}I {\k26}picked {\k5}ya 
+Comment: 1,0:02:36.71,0:02:38.84,Default,,0,0,0,karaoke,{\k26}Took {\k16}a {\k42}chance {\k42}on {\k26}love{\k16}~{\k32}~ 
+Comment: 1,0:02:38.85,0:02:40.88,Default,,0,0,0,karaoke,{\k42}Ba{\k26}by {\k123}love 
+Comment: 1,0:02:41.21,0:02:43.56,Default,,0,0,0,karaoke,{\k26}The {\k37}time {\k26}is {\k58}now {\k26}and {\k48}now 
+Comment: 1,0:02:43.56,0:02:48.43,Default,,0,0,0,karaoke,{\k26}The {\k58}wait {\k26}is {\k58}o{\k305}ver 
+Comment: 1,0:02:48.55,0:02:49.82,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Comment: 1,0:02:49.83,0:02:51.43,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Comment: 1,0:02:51.97,0:02:53.25,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Comment: 1,0:02:53.26,0:02:54.86,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Comment: 1,0:02:55.40,0:02:56.68,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Comment: 1,0:02:56.69,0:02:58.29,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Comment: 1,0:02:58.83,0:03:00.11,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Comment: 1,0:03:00.12,0:03:01.66,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k58}ver 
+Comment: 1,0:03:01.78,0:03:04.98,Default,,0,0,0,karaoke,{\k26}It’s {\k37}get{\k26}ting {\k58}crow{\k26}ded {\k58}o{\k26}ver {\k48}here 
+Comment: 1,0:03:04.99,0:03:08.63,Default,,0,0,0,karaoke,{\k26}But {\k58}babe {\k26}the {\k58}wait {\k26}is {\k58}o{\k96}ver 
+Comment: 1,0:03:08.63,0:03:11.84,Default,,0,0,0,karaoke,{\k26}Some{\k37}times {\k26}it {\k58}takes {\k26}a {\k58}thou{\k26}sand {\k48}tries 
+Comment: 1,0:03:11.85,0:03:15.81,Default,,0,0,0,karaoke,{\k26}To {\k58}win {\k26}the {\k58}wait {\k26}is {\k58}o{\k128}ver 
+Comment: 1,0:03:16.56,0:03:17.90,Default,,0,0,0,karaoke,{\k26}Fum{\k16}ble {\k26}don’t {\k16}you {\k26}fum{\k10}ble 
+Comment: 1,0:03:17.85,0:03:19.93,Default,,0,0,0,karaoke,{\k26}That’s {\k16}a {\k32}flag {\k26}on {\k26}the {\k69}play 
+Comment: 1,0:03:19.99,0:03:21.32,Default,,0,0,0,karaoke,{\k26}Babe {\k16}if {\k26}you {\k16}don’t {\k26}wan{\k10}na 
+Comment: 1,0:03:21.28,0:03:22.98,Default,,0,0,0,karaoke,{\k26}Then {\k16}you {\k32}don’t {\k26}have {\k26}to {\k32}wait 
+Comment: 1,0:03:22.99,0:03:23.90,Default,,0,0,0,karaoke,{\k26}But {\k16}to{\k26}ge{\k10}ther 
+Comment: 1,0:03:23.90,0:03:29.25,Default,,0,0,0,karaoke,{\k37}We {\k26}go{\k16}~n’ {\k42}be {\k42}tak{\k26}ing {\k58}o{\k273}ver 
+Comment: 1,0:03:29.26,0:03:30.97,Default,,0,0,0,karaoke,{\k16}It’s {\k26}just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Comment: 1,0:03:30.97,0:03:31.98,Default,,0,0,0,karaoke,{\k16}It’s {\k26}best {\k16}if {\k26}you {\k5}just 
+Comment: 1,0:03:31.99,0:03:35.25,Default,,0,0,0,karaoke,{\k42}Wait {\k42}your {\k21}tu{\k208}~rn 
+Comment: 1,0:03:38.69,0:03:39.97,Default,,0,0,0,karaoke,{\k16}Just {\k42}wait {\k42}your {\k16}turn 
+Comment: 1,0:03:39.97,0:03:41.25,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Comment: 1,0:03:41.26,0:03:42.86,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Comment: 1,0:03:43.40,0:03:44.68,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Comment: 1,0:03:44.69,0:03:45.75,Default,,0,0,0,karaoke,{\k16}The {\k26}wait {\k16}is {\k26}o{\k10}ver 
+Dialogue: 1,0:00:02.65,0:00:05.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k26}just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Dialogue: 1,0:00:04.36,0:00:06.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k26}best {\k16}if {\k26}you {\k10}just 
+Dialogue: 1,0:00:05.38,0:00:07.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Wait {\k42}your {\k16}turn 
+Dialogue: 1,0:00:06.50,0:00:08.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Dialogue: 1,0:00:07.79,0:00:10.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Dialogue: 1,0:00:09.93,0:00:12.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Dialogue: 1,0:00:11.22,0:00:13.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Dialogue: 1,0:00:13.36,0:00:15.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Dialogue: 1,0:00:14.65,0:00:17.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Dialogue: 1,0:00:16.79,0:00:18.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Dialogue: 1,0:00:18.07,0:00:20.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Dialogue: 1,0:00:20.65,0:00:24.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k26}pitch {\k16}with {\k26}a {\k16}gre{\k42}nade{\k133}~ 
+Dialogue: 1,0:00:23.65,0:00:27.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Swing {\k26}a{\k16}way {\k26}if {\k16}you’re {\k26}feel{\k16}ing {\k42}brave{\k133}~ 
+Dialogue: 1,0:00:27.02,0:00:29.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}There’s {\k21}so {\k21}much {\k26}po{\k16}wer {\k26}in {\k16}my {\k32}name 
+Dialogue: 1,0:00:28.95,0:00:32.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}If {\k16}you {\k26}pop {\k16}off {\k26}and {\k16}you {\k21}say {\k26}it {\k21}stea{\k10}dy 
+Dialogue: 1,0:00:31.15,0:00:34.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k21}gon’ {\k21}do {\k16}the {\k42}wave{\k139}~ 
+Dialogue: 1,0:00:34.36,0:00:38.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’m {\k26}such {\k16}a {\k26}fuck{\k16}in’ {\k26}la{\k16}~{\k85}dy{\k53}~ 
+Dialogue: 1,0:00:37.36,0:00:41.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k26}don’t {\k16}have {\k26}to {\k21}be {\k21}so {\k16}af{\k42}raid{\k133}~ 
+Dialogue: 1,0:00:40.79,0:00:43.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k26}I {\k16}got {\k26}room {\k16}up {\k26}on {\k16}my {\k32}team 
+Dialogue: 1,0:00:42.66,0:00:44.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k16}can {\k26}play {\k16}but {\k26}hold {\k10}up 
+Dialogue: 1,0:00:43.95,0:00:46.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Dialogue: 1,0:00:45.50,0:00:47.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k26}best {\k16}if {\k26}you {\k5}just 
+Dialogue: 1,0:00:46.52,0:00:48.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Wait {\k10}your... 
+Dialogue: 1,0:00:47.16,0:00:51.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It’s {\k37}get{\k26}ting {\k64}crow{\k21}ded {\k58}o{\k26}ver {\k48}here 
+Dialogue: 1,0:00:50.38,0:00:54.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k58}babe {\k26}the {\k58}wait {\k26}is {\k58}o{\k96}ver 
+Dialogue: 1,0:00:54.02,0:00:58.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Some{\k37}times {\k26}it {\k58}takes {\k26}a {\k58}thou{\k26}sand {\k48}tries 
+Dialogue: 1,0:00:57.23,0:01:02.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To {\k58}win {\k26}the {\k58}wait {\k26}is {\k58}o{\k128}ver 
+Dialogue: 1,0:01:01.95,0:01:04.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Fum{\k16}ble {\k26}don’t {\k16}you {\k26}fum{\k10}ble 
+Dialogue: 1,0:01:03.23,0:01:06.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That’s {\k16}a {\k26}flag {\k32}on {\k32}the {\k64}play 
+Dialogue: 1,0:01:05.38,0:01:07.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Babe {\k16}if {\k26}you {\k16}don’t {\k26}wan{\k5}na 
+Dialogue: 1,0:01:06.66,0:01:09.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Then {\k16}you {\k26}don’t {\k32}have {\k26}to {\k32}wait 
+Dialogue: 1,0:01:08.38,0:01:10.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k16}to{\k26}ge{\k5}ther 
+Dialogue: 1,0:01:09.23,0:01:15.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}We {\k26}gon’{\k21}~ {\k37}be {\k42}tak{\k26}ing {\k58}o{\k273}ver 
+Dialogue: 1,0:01:14.65,0:01:17.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k26}just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Dialogue: 1,0:01:16.36,0:01:18.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k26}best {\k16}if {\k26}you {\k5}just 
+Dialogue: 1,0:01:17.38,0:01:19.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Wait {\k42}your {\k21}turn{\k37}~ 
+Dialogue: 1,0:01:18.93,0:01:22.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}So {\k26}you {\k16}don’t {\k26}wan{\k16}na {\k42}wait{\k133}~ 
+Dialogue: 1,0:01:21.93,0:01:26.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k26}hate {\k16}to {\k26}hear {\k16}that’s {\k26}such {\k21}a {\k37}shame{\k133}~ 
+Dialogue: 1,0:01:25.36,0:01:28.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cos {\k26}if {\k16}you {\k26}play {\k16}it {\k42}side{\k32}ways 
+Dialogue: 1,0:01:27.23,0:01:29.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ain’t {\k21}no {\k26}time{\k16}out {\k26}in {\k16}my {\k32}game 
+Dialogue: 1,0:01:28.95,0:01:33.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They {\k16}al{\k26}rea{\k16}dy {\k26}un{\k16}der{\k42}way{\k139}~ 
+Dialogue: 1,0:01:32.65,0:01:36.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k26}know {\k16}you {\k26}want {\k16}to {\k42}win{\k107}~ 
+Dialogue: 1,0:01:35.65,0:01:40.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k26}you {\k16}wish {\k26}I {\k16}would {\k26}let {\k16}you {\k21}in{\k10}~{\k10}~{\k21}~{\k10}~{\k10}~{\k42}~{\k91}~ 
+Dialogue: 1,0:01:39.50,0:01:41.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Get {\k26}in {\k16}line {\k26}o{\k16}ver {\k32}here 
+Dialogue: 1,0:01:40.95,0:01:43.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k16}can {\k26}play {\k16}but {\k26}hold {\k10}up 
+Dialogue: 1,0:01:42.23,0:01:44.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Dialogue: 1,0:01:43.79,0:01:45.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k26}best {\k16}if {\k26}you {\k5}just 
+Dialogue: 1,0:01:44.81,0:01:46.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Wait {\k10}your... 
+Dialogue: 1,0:01:45.40,0:01:49.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It’s {\k42}get{\k26}ting {\k64}crow{\k26}ded {\k58}o{\k26}ver {\k42}here 
+Dialogue: 1,0:01:48.66,0:01:53.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k58}babe {\k26}the {\k58}wait {\k26}is {\k58}o{\k96}ver 
+Dialogue: 1,0:01:52.31,0:01:56.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Some{\k37}times {\k26}it {\k58}takes {\k26}a {\k58}thou{\k26}sand {\k48}tries 
+Dialogue: 1,0:01:55.52,0:02:00.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To {\k58}win {\k26}the {\k58}wait {\k26}is {\k58}o{\k123}ver 
+Dialogue: 1,0:02:00.23,0:02:02.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Fum{\k16}ble {\k26}don’t {\k16}you {\k26}fum{\k10}ble 
+Dialogue: 1,0:02:01.52,0:02:04.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That’s {\k16}a {\k32}flag {\k26}on {\k26}the {\k69}play 
+Dialogue: 1,0:02:03.66,0:02:05.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Babe {\k16}if {\k26}you {\k16}don’t {\k26}wan{\k5}na 
+Dialogue: 1,0:02:04.95,0:02:07.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Then {\k16}you {\k32}don’t {\k26}have {\k26}to {\k32}wait 
+Dialogue: 1,0:02:06.66,0:02:08.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k16}to{\k26}ge{\k10}ther 
+Dialogue: 1,0:02:07.57,0:02:13.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}We {\k26}gon’{\k16}~ {\k42}be {\k42}tak{\k26}ing {\k58}o{\k273}ver 
+Dialogue: 1,0:02:12.93,0:02:15.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k26}just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Dialogue: 1,0:02:14.65,0:02:16.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k26}best {\k16}if {\k26}you {\k5}just 
+Dialogue: 1,0:02:15.66,0:02:18.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Wait {\k42}your {\k21}tu{\k48}~rn 
+Dialogue: 1,0:02:17.38,0:02:21.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ba{\k16}by {\k26}put {\k16}the {\k26}work {\k16}in {\k26}like {\k16}a {\k42}cham{\k42}pi{\k69}on 
+Dialogue: 1,0:02:20.81,0:02:23.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k16}the {\k26}crowd {\k16}is {\k26}screa{\k16}ming {\k26}with {\k10}their 
+Dialogue: 1,0:02:22.52,0:02:25.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Hands {\k42}way {\k26}up{\k42}~ 
+Dialogue: 1,0:02:24.23,0:02:27.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Could{\k16}n’t {\k26}be {\k16}with {\k26}no {\k16}one {\k85}else 
+Dialogue: 1,0:02:26.54,0:02:31.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You’re {\k16}the {\k80}on{\k64}ly{\k21}~ {\k85}way {\k69}I’ll {\k16}win{\k75}~ 
+Dialogue: 1,0:02:31.09,0:02:35.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ba{\k16}by {\k26}got {\k16}the {\k26}whole{\k16}~ {\k42}world {\k42}stan{\k42}ding {\k69}up 
+Dialogue: 1,0:02:34.52,0:02:36.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Damn {\k16}I’m {\k26}glad {\k16}I {\k26}picked {\k5}ya 
+Dialogue: 1,0:02:35.81,0:02:38.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Took {\k16}a {\k42}chance {\k42}on {\k26}love{\k16}~{\k32}~ 
+Dialogue: 1,0:02:37.95,0:02:40.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Ba{\k26}by {\k123}love 
+Dialogue: 1,0:02:40.31,0:02:43.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k37}time {\k26}is {\k58}now {\k26}and {\k48}now 
+Dialogue: 1,0:02:42.66,0:02:48.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k58}wait {\k26}is {\k58}o{\k305}ver 
+Dialogue: 1,0:02:47.65,0:02:49.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Dialogue: 1,0:02:48.93,0:02:51.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Dialogue: 1,0:02:51.07,0:02:53.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Dialogue: 1,0:02:52.36,0:02:54.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Dialogue: 1,0:02:54.50,0:02:56.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Dialogue: 1,0:02:55.79,0:02:58.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Dialogue: 1,0:02:57.93,0:03:00.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Dialogue: 1,0:02:59.22,0:03:01.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k58}ver 
+Dialogue: 1,0:03:00.88,0:03:04.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It’s {\k37}get{\k26}ting {\k58}crow{\k26}ded {\k58}o{\k26}ver {\k48}here 
+Dialogue: 1,0:03:04.09,0:03:08.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k58}babe {\k26}the {\k58}wait {\k26}is {\k58}o{\k96}ver 
+Dialogue: 1,0:03:07.73,0:03:11.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Some{\k37}times {\k26}it {\k58}takes {\k26}a {\k58}thou{\k26}sand {\k48}tries 
+Dialogue: 1,0:03:10.95,0:03:15.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To {\k58}win {\k26}the {\k58}wait {\k26}is {\k58}o{\k128}ver 
+Dialogue: 1,0:03:15.66,0:03:17.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Fum{\k16}ble {\k26}don’t {\k16}you {\k26}fum{\k10}ble 
+Dialogue: 1,0:03:16.95,0:03:19.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That’s {\k16}a {\k32}flag {\k26}on {\k26}the {\k69}play 
+Dialogue: 1,0:03:19.09,0:03:21.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Babe {\k16}if {\k26}you {\k16}don’t {\k26}wan{\k10}na 
+Dialogue: 1,0:03:20.38,0:03:22.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Then {\k16}you {\k32}don’t {\k26}have {\k26}to {\k32}wait 
+Dialogue: 1,0:03:22.09,0:03:23.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k16}to{\k26}ge{\k10}ther 
+Dialogue: 1,0:03:23.00,0:03:29.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}We {\k26}go{\k16}~n’ {\k42}be {\k42}tak{\k26}ing {\k58}o{\k273}ver 
+Dialogue: 1,0:03:28.36,0:03:30.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k26}just {\k16}the {\k26}way {\k16}the {\k26}game {\k16}is {\k16}played 
+Dialogue: 1,0:03:30.07,0:03:31.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k26}best {\k16}if {\k26}you {\k5}just 
+Dialogue: 1,0:03:31.09,0:03:35.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Wait {\k42}your {\k21}tu{\k208}~rn 
+Dialogue: 1,0:03:37.79,0:03:39.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Just {\k42}wait {\k42}your {\k16}turn 
+Dialogue: 1,0:03:39.07,0:03:41.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Dialogue: 1,0:03:40.36,0:03:42.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k64}ver 
+Dialogue: 1,0:03:42.50,0:03:44.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k32}ver 
+Dialogue: 1,0:03:43.79,0:03:45.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}wait {\k16}is {\k26}o{\k10}ver 

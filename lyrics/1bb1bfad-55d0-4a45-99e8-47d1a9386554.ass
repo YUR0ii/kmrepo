@@ -1,0 +1,45 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:22.39,0:00:25.90,Default,,0,0,0,karaoke,{\k30}I {\k45}have {\k48}to {\k63}find {\k41}a {\k112}way 
+Comment: 1,0:00:26.40,0:00:29.91,Default,,0,0,0,karaoke,{\k30}To {\k45}make {\k45}this {\k56}all {\k18}o{\k30}-o{\k116}kay 
+Comment: 1,0:00:30.15,0:00:34.30,Default,,0,0,0,karaoke,{\k22}I {\k30}can’t {\k22}be{\k37}lieve {\k30}this {\k63}small {\k18}mi{\k30}-is{\k150}take 
+Comment: 1,0:00:34.35,0:00:37.49,Default,,0,0,0,karaoke,{\k30}Could{\k26}’ve {\k30}caused {\k48}so {\k52}much {\k22}he-{\k22}art{\k71}ache 
+Comment: 1,0:00:37.46,0:00:41.42,Default,,0,0,0,karaoke,{\k52}Oh {\k333}why, 
+Comment: 1,0:00:41.40,0:00:44.99,Default,,0,0,0,karaoke,{\k48}Oh {\k131}why{\k18}-e{\k22}-y{\k26}-e{\k101}-y 
+Comment: 1,0:00:45.79,0:00:49.60,Default,,0,0,0,karaoke,{\k105}Lo{\k90}sing {\k82}pro{\k26}-o{\k67}mise 
+Comment: 1,0:00:49.61,0:00:53.80,Default,,0,0,0,karaoke,{\k30}I {\k45}don’t {\k26}kno{\k26}-ow {\k48}what {\k48}to {\k183}do 
+Comment: 1,0:00:53.85,0:00:57.59,Default,,0,0,0,karaoke,{\k105}See{\k105}king {\k86}ans{\k67}wers 
+Comment: 1,0:00:57.56,0:01:01.30,Default,,0,0,0,karaoke,{\k26}I {\k60}fear {\k18}I{\k22}-I {\k52}won’t {\k41}get {\k142}through 
+Comment: 1,0:01:01.35,0:01:04.37,Default,,0,0,0,karaoke,{\k22}To{\k22}-o {\k247}you 
+Comment: 1,0:01:05.36,0:01:09.29,Default,,0,0,0,karaoke,{\k48}Oh {\k333}why, 
+Comment: 1,0:01:09.34,0:01:14.27,Default,,0,0,0,karaoke,{\k52}Oh {\k123}why{\k26}-e{\k26}-y{\k30}-e{\k225}-y 
+Comment: 1,0:01:15.67,0:01:17.05,Default,,0,0,0,karaoke,{\k33}Oh {\k93}Spike, 
+Comment: 1,0:01:17.25,0:01:18.29,Default,,0,0,0,karaoke,{\k22}What {\k15}have {\k18}I {\k37}done? 
+Dialogue: 1,0:00:21.49,0:00:25.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k45}have {\k48}to {\k63}find {\k41}a {\k112}way 
+Dialogue: 1,0:00:25.50,0:00:29.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}To {\k45}make {\k45}this {\k56}all {\k18}o{\k30}-o{\k116}kay 
+Dialogue: 1,0:00:29.25,0:00:34.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k30}can’t {\k22}be{\k37}lieve {\k30}this {\k63}small {\k18}mi{\k30}-is{\k150}take 
+Dialogue: 1,0:00:33.45,0:00:37.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Could{\k26}’ve {\k30}caused {\k48}so {\k52}much {\k22}he-{\k22}art{\k71}ache 
+Dialogue: 1,0:00:36.56,0:00:41.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Oh {\k333}why, 
+Dialogue: 1,0:00:40.50,0:00:44.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Oh {\k131}why{\k18}-e{\k22}-y{\k26}-e{\k101}-y 
+Dialogue: 1,0:00:44.89,0:00:49.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}Lo{\k90}sing {\k82}pro{\k26}-o{\k67}mise 
+Dialogue: 1,0:00:48.71,0:00:53.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k45}don’t {\k26}kno{\k26}-ow {\k48}what {\k48}to {\k183}do 
+Dialogue: 1,0:00:52.95,0:00:57.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}See{\k105}king {\k86}ans{\k67}wers 
+Dialogue: 1,0:00:56.66,0:01:01.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k60}fear {\k18}I{\k22}-I {\k52}won’t {\k41}get {\k142}through 
+Dialogue: 1,0:01:00.45,0:01:04.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To{\k22}-o {\k247}you 
+Dialogue: 1,0:01:04.46,0:01:09.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Oh {\k333}why, 
+Dialogue: 1,0:01:08.44,0:01:14.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Oh {\k123}why{\k26}-e{\k26}-y{\k30}-e{\k225}-y 
+Dialogue: 1,0:01:14.77,0:01:17.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Oh {\k93}Spike, 
+Dialogue: 1,0:01:16.35,0:01:18.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What {\k15}have {\k18}I {\k37}done? 

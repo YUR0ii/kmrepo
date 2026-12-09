@@ -1,0 +1,77 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:30.02,0:00:33.52,Default,,0,0,0,karaoke,{\k104}Pink, {\k34}it’s {\k34}my {\k34}new {\k34}ob{\k34}ses{\k61}sion. 
+Comment: 1,0:00:34.90,0:00:39.62,Default,,0,0,0,karaoke,{\k69}Yeah {\k69}pink, {\k34}it’s {\k34}not {\k34}e{\k34}ven {\k34}a {\k34}ques{\k113}tion. 
+Comment: 1,0:00:41.18,0:00:45.20,Default,,0,0,0,karaoke,{\k69}Pink {\k34}on {\k34}the {\k34}lips {\k34}of {\k34}your {\k34}lo{\k113}ver, 
+Comment: 1,0:00:46.41,0:00:50.78,Default,,0,0,0,karaoke,{\k34}’Cause {\k69}pink {\k34}is {\k34}the {\k34}love {\k34}you {\k34}dis{\k34}cov{\k113}er. 
+Comment: 1,0:00:52.34,0:00:56.45,Default,,0,0,0,karaoke,{\k69}Pink {\k34}as {\k34}the {\k34}bing {\k34}on {\k34}your {\k34}cher{\k122}ry. 
+Comment: 1,0:00:57.92,0:01:01.95,Default,,0,0,0,karaoke,{\k104}Pink, {\k34}’cause {\k34}you {\k34}are {\k34}so {\k34}ve{\k113}ry. 
+Comment: 1,0:01:03.50,0:01:07.62,Default,,0,0,0,karaoke,{\k69}Pink, {\k34}it’s {\k34}the {\k34}col{\k34}or {\k34}of {\k34}pas{\k122}sion, 
+Comment: 1,0:01:08.74,0:01:14.59,Default,,0,0,0,karaoke,{\k17}’Cause {\k17}to{\k69}day {\k34}it {\k34}just {\k34}goes {\k34}with {\k34}the {\k43}fash{\k104}ion{\k148}~ . 
+Comment: 1,0:01:14.67,0:01:18.87,Default,,0,0,0,karaoke,{\k69}Pink, {\k34}it {\k34}was {\k34}love {\k34}at {\k34}first {\k165}sight. 
+Comment: 1,0:01:19.90,0:01:24.45,Default,,0,0,0,karaoke,{\k34}Yeah {\k69}pink, {\k34}when {\k34}I {\k34}turn {\k34}out {\k34}the {\k165}light. 
+Comment: 1,0:01:25.48,0:01:29.50,Default,,0,0,0,karaoke,{\k34}And {\k69}pink {\k34}gets {\k34}me {\k34}high {\k34}as {\k34}a {\k113}kite. 
+Comment: 1,0:01:30.89,0:01:37.40,Default,,0,0,0,karaoke,{\k26}And {\k34}I {\k69}think {\k26}e{\k43}very{\k34}thing {\k52}is {\k43}go{\k52}ing {\k61}to {\k69}be {\k61}all{\k65}right 
+Comment: 1,0:01:37.43,0:01:43.55,Default,,0,0,0,karaoke,{\k69}No {\k61}ma{\k69}tter {\k69}what {\k69}we {\k69}do {\k69}to{\k34}night{\k87}~ . 
+Comment: 1,0:01:43.62,0:01:46.77,Default,,0,0,0,karaoke,{\k26}You {\k17}could {\k34}be {\k34}my {\k34}fla{\k34}min{\k122}go, 
+Comment: 1,0:01:47.89,0:01:52.27,Default,,0,0,0,karaoke,{\k34}’Coz {\k69}pink {\k34}is {\k34}the {\k34}new {\k34}kin{\k34}da {\k34}lin{\k113}go. 
+Comment: 1,0:01:53.82,0:01:57.93,Default,,0,0,0,karaoke,{\k69}Pink, {\k34}like {\k34}a {\k34}de{\k34}co {\k34}um{\k34}brel{\k122}la. 
+Comment: 1,0:01:59.06,0:02:03.52,Default,,0,0,0,karaoke,{\k34}It’s {\k69}kink, {\k34}but {\k34}you {\k34}don’t {\k34}e{\k34}ver {\k34}tell {\k122}her. 
+Comment: 1,0:02:04.99,0:02:09.10,Default,,0,0,0,karaoke,{\k69}Pink, {\k34}it {\k34}was {\k34}love {\k34}at {\k43}first {\k148}sight, 
+Comment: 1,0:02:10.22,0:02:14.59,Default,,0,0,0,karaoke,{\k34}And {\k69}pink, {\k34}when {\k34}I {\k34}turn {\k34}out {\k34}the {\k148}light. 
+Comment: 1,0:02:15.80,0:02:20.26,Default,,0,0,0,karaoke,{\k34}And {\k69}pink {\k34}gets {\k34}me {\k34}high {\k34}as {\k34}a {\k156}kite. 
+Comment: 1,0:02:21.21,0:02:27.98,Default,,0,0,0,karaoke,{\k26}And {\k26}I {\k78}think {\k34}e{\k34}very{\k34}thing {\k52}is {\k52}go{\k52}ing {\k52}to {\k69}be {\k69}all{\k82}right 
+Comment: 1,0:02:28.01,0:02:37.48,Default,,0,0,0,karaoke,{\k43}No {\k69}ma{\k69}tter {\k69}what {\k69}we {\k69}do {\k69}to{\k475}night. 
+Comment: 1,0:02:56.70,0:03:00.73,Default,,0,0,0,karaoke,{\k104}I {\k34}want {\k34}to {\k34}be {\k34}your {\k34}lo{\k113}ver. 
+Comment: 1,0:03:02.28,0:03:06.39,Default,,0,0,0,karaoke,{\k87}I, {\k17}I {\k17}wa{\k17}nna {\k34}wrap {\k34}you {\k34}in {\k34}rub{\k122}ber. 
+Comment: 1,0:03:07.52,0:03:12.06,Default,,0,0,0,karaoke,{\k34}As {\k69}pink {\k34}as {\k34}the {\k34}sheets {\k34}that {\k34}we {\k34}lay {\k130}on, 
+Comment: 1,0:03:13.10,0:03:17.03,Default,,0,0,0,karaoke,{\k34}’Cause {\k69}pink {\k34}it’s {\k34}my {\k34}fa{\k34}vor{\k34}ite {\k34}cray{\k69}on. 
+Comment: 1,0:03:17.63,0:03:22.53,Default,,0,0,0,karaoke,{\k139}Yeah {\k69}pink, {\k34}it {\k34}was {\k34}love {\k34}at {\k34}first {\k95}sight. 
+Comment: 1,0:03:23.65,0:03:28.72,Default,,0,0,0,karaoke,{\k104}Yeah {\k69}pink, {\k34}when {\k34}I {\k34}turn {\k34}out {\k34}the {\k148}light. 
+Comment: 1,0:03:29.93,0:03:33.95,Default,,0,0,0,karaoke,{\k34}And {\k69}pink {\k34}it’s {\k34}like {\k34}red, {\k34}but {\k52}not {\k95}quite. 
+Comment: 1,0:03:35.33,0:03:41.89,Default,,0,0,0,karaoke,{\k26}And {\k26}I {\k69}think {\k34}ev{\k34}ery{\k43}thing {\k43}is {\k52}go{\k52}ing {\k61}to {\k61}be {\k69}all{\k69}right 
+Comment: 1,0:03:41.88,0:03:50.61,Default,,0,0,0,karaoke,{\k69}No {\k61}mat{\k69}ter {\k69}what {\k69}we {\k69}do {\k78}to{\k375}night. 
+Dialogue: 1,0:00:29.12,0:00:33.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k104}Pink, {\k34}it’s {\k34}my {\k34}new {\k34}ob{\k34}ses{\k61}sion. 
+Dialogue: 1,0:00:34.00,0:00:39.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Yeah {\k69}pink, {\k34}it’s {\k34}not {\k34}e{\k34}ven {\k34}a {\k34}ques{\k113}tion. 
+Dialogue: 1,0:00:40.28,0:00:45.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Pink {\k34}on {\k34}the {\k34}lips {\k34}of {\k34}your {\k34}lo{\k113}ver, 
+Dialogue: 1,0:00:45.51,0:00:50.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Cause {\k69}pink {\k34}is {\k34}the {\k34}love {\k34}you {\k34}dis{\k34}cov{\k113}er. 
+Dialogue: 1,0:00:51.44,0:00:56.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Pink {\k34}as {\k34}the {\k34}bing {\k34}on {\k34}your {\k34}cher{\k122}ry. 
+Dialogue: 1,0:00:57.02,0:01:01.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k104}Pink, {\k34}’cause {\k34}you {\k34}are {\k34}so {\k34}ve{\k113}ry. 
+Dialogue: 1,0:01:02.60,0:01:07.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Pink, {\k34}it’s {\k34}the {\k34}col{\k34}or {\k34}of {\k34}pas{\k122}sion, 
+Dialogue: 1,0:01:07.84,0:01:14.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}’Cause {\k17}to{\k69}day {\k34}it {\k34}just {\k34}goes {\k34}with {\k34}the {\k43}fash{\k104}ion{\k148}~ . 
+Dialogue: 1,0:01:13.77,0:01:18.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Pink, {\k34}it {\k34}was {\k34}love {\k34}at {\k34}first {\k165}sight. 
+Dialogue: 1,0:01:19.00,0:01:24.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yeah {\k69}pink, {\k34}when {\k34}I {\k34}turn {\k34}out {\k34}the {\k165}light. 
+Dialogue: 1,0:01:24.58,0:01:29.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k69}pink {\k34}gets {\k34}me {\k34}high {\k34}as {\k34}a {\k113}kite. 
+Dialogue: 1,0:01:29.99,0:01:37.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k34}I {\k69}think {\k26}e{\k43}very{\k34}thing {\k52}is {\k43}go{\k52}ing {\k61}to {\k69}be {\k61}all{\k65}right 
+Dialogue: 1,0:01:36.53,0:01:43.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}No {\k61}ma{\k69}tter {\k69}what {\k69}we {\k69}do {\k69}to{\k34}night{\k87}~ . 
+Dialogue: 1,0:01:42.72,0:01:46.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k17}could {\k34}be {\k34}my {\k34}fla{\k34}min{\k122}go, 
+Dialogue: 1,0:01:46.99,0:01:52.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Coz {\k69}pink {\k34}is {\k34}the {\k34}new {\k34}kin{\k34}da {\k34}lin{\k113}go. 
+Dialogue: 1,0:01:52.92,0:01:57.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Pink, {\k34}like {\k34}a {\k34}de{\k34}co {\k34}um{\k34}brel{\k122}la. 
+Dialogue: 1,0:01:58.16,0:02:03.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}It’s {\k69}kink, {\k34}but {\k34}you {\k34}don’t {\k34}e{\k34}ver {\k34}tell {\k122}her. 
+Dialogue: 1,0:02:04.09,0:02:09.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Pink, {\k34}it {\k34}was {\k34}love {\k34}at {\k43}first {\k148}sight, 
+Dialogue: 1,0:02:09.32,0:02:14.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k69}pink, {\k34}when {\k34}I {\k34}turn {\k34}out {\k34}the {\k148}light. 
+Dialogue: 1,0:02:14.90,0:02:20.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k69}pink {\k34}gets {\k34}me {\k34}high {\k34}as {\k34}a {\k156}kite. 
+Dialogue: 1,0:02:20.31,0:02:27.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}I {\k78}think {\k34}e{\k34}very{\k34}thing {\k52}is {\k52}go{\k52}ing {\k52}to {\k69}be {\k69}all{\k82}right 
+Dialogue: 1,0:02:27.11,0:02:37.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k69}ma{\k69}tter {\k69}what {\k69}we {\k69}do {\k69}to{\k475}night. 
+Dialogue: 1,0:02:55.80,0:03:00.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k104}I {\k34}want {\k34}to {\k34}be {\k34}your {\k34}lo{\k113}ver. 
+Dialogue: 1,0:03:01.38,0:03:06.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}I, {\k17}I {\k17}wa{\k17}nna {\k34}wrap {\k34}you {\k34}in {\k34}rub{\k122}ber. 
+Dialogue: 1,0:03:06.62,0:03:12.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}As {\k69}pink {\k34}as {\k34}the {\k34}sheets {\k34}that {\k34}we {\k34}lay {\k130}on, 
+Dialogue: 1,0:03:12.20,0:03:17.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Cause {\k69}pink {\k34}it’s {\k34}my {\k34}fa{\k34}vor{\k34}ite {\k34}cray{\k69}on. 
+Dialogue: 1,0:03:16.73,0:03:22.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k139}Yeah {\k69}pink, {\k34}it {\k34}was {\k34}love {\k34}at {\k34}first {\k95}sight. 
+Dialogue: 1,0:03:22.75,0:03:28.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k104}Yeah {\k69}pink, {\k34}when {\k34}I {\k34}turn {\k34}out {\k34}the {\k148}light. 
+Dialogue: 1,0:03:29.03,0:03:33.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k69}pink {\k34}it’s {\k34}like {\k34}red, {\k34}but {\k52}not {\k95}quite. 
+Dialogue: 1,0:03:34.43,0:03:41.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}I {\k69}think {\k34}ev{\k34}ery{\k43}thing {\k43}is {\k52}go{\k52}ing {\k61}to {\k61}be {\k69}all{\k69}right 
+Dialogue: 1,0:03:40.98,0:03:50.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}No {\k61}mat{\k69}ter {\k69}what {\k69}we {\k69}do {\k78}to{\k375}night. 

@@ -1,0 +1,35 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.52,0:00:12.17,Default,,0,0,0,karaoke,{\k49}Sing {\k37}us {\k22}a {\k26}song{\k34}~ {\k34}of {\k37}the {\k26}cen{\k53}~{\k34}tu{\k98}ry 
+Comment: 1,0:00:12.23,0:00:16.73,Default,,0,0,0,karaoke,{\k15}That’s {\k45}lou{\k30}der {\k34}than {\k11}bombs{\k34}~ {\k37}and {\k34}e{\k75}ter{\k37}ni{\k83}ty 
+Comment: 1,0:00:16.75,0:00:21.45,Default,,0,0,0,karaoke,{\k26}The {\k37}e{\k34}ra {\k34}of {\k15}sta{\k30}~{\k30}tic {\k34}and {\k22}con{\k53}~{\k37}tra{\k102}band 
+Comment: 1,0:00:21.50,0:00:26.04,Default,,0,0,0,karaoke,{\k11}That’s {\k34}lea{\k34}ding {\k37}us {\k15}in{\k30}~{\k30}to {\k34}the {\k83}Pro{\k37}mised {\k94}Land 
+Comment: 1,0:00:26.29,0:00:30.72,Default,,0,0,0,karaoke,{\k41}Tell {\k34}us {\k18}a {\k56}sto{\k37}ry {\k41}that’s {\k41}by {\k37}can{\k26}dle{\k94}light 
+Comment: 1,0:00:31.00,0:00:35.16,Default,,0,0,0,karaoke,{\k41}Wa{\k34}ging {\k18}a {\k56}war{\k37}~ {\k30}and {\k41}lo{\k26}sing {\k26}the {\k91}fight 
+Comment: 1,0:00:35.48,0:00:40.48,Default,,0,0,0,karaoke,{\k34}They’re {\k45}play{\k26}ing {\k41}a {\k15}song{\k30}~ {\k37}of {\k34}the {\k18}cen{\k68}~{\k34}tu{\k102}ry 
+Comment: 1,0:00:40.53,0:00:45.00,Default,,0,0,0,karaoke,{\k41}Pa{\k37}nic {\k30}and {\k18}pro{\k30}~{\k34}mise {\k34}and {\k41}pro{\k34}spe{\k30}ri{\k102}ty 
+Comment: 1,0:00:45.32,0:00:50.10,Default,,0,0,0,karaoke,{\k49}Tell {\k30}me {\k30}a {\k53}sto{\k45}ry {\k34}in{\k37}to {\k49}that {\k34}good {\k102}night 
+Comment: 1,0:00:50.76,0:00:55.98,Default,,0,0,0,karaoke,{\k41}Sing {\k37}us {\k26}a {\k26}song{\k163}~{\k26}~ {\k68}for {\k121}me 
+Dialogue: 1,0:00:06.62,0:00:12.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Sing {\k37}us {\k22}a {\k26}song{\k34}~ {\k34}of {\k37}the {\k26}cen{\k53}~{\k34}tu{\k98}ry 
+Dialogue: 1,0:00:11.33,0:00:16.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}That’s {\k45}lou{\k30}der {\k34}than {\k11}bombs{\k34}~ {\k37}and {\k34}e{\k75}ter{\k37}ni{\k83}ty 
+Dialogue: 1,0:00:15.85,0:00:21.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k37}e{\k34}ra {\k34}of {\k15}sta{\k30}~{\k30}tic {\k34}and {\k22}con{\k53}~{\k37}tra{\k102}band 
+Dialogue: 1,0:00:20.60,0:00:26.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}That’s {\k34}lea{\k34}ding {\k37}us {\k15}in{\k30}~{\k30}to {\k34}the {\k83}Pro{\k37}mised {\k94}Land 
+Dialogue: 1,0:00:25.39,0:00:30.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Tell {\k34}us {\k18}a {\k56}sto{\k37}ry {\k41}that’s {\k41}by {\k37}can{\k26}dle{\k94}light 
+Dialogue: 1,0:00:30.10,0:00:35.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Wa{\k34}ging {\k18}a {\k56}war{\k37}~ {\k30}and {\k41}lo{\k26}sing {\k26}the {\k91}fight 
+Dialogue: 1,0:00:34.58,0:00:40.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}They’re {\k45}play{\k26}ing {\k41}a {\k15}song{\k30}~ {\k37}of {\k34}the {\k18}cen{\k68}~{\k34}tu{\k102}ry 
+Dialogue: 1,0:00:39.63,0:00:45.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Pa{\k37}nic {\k30}and {\k18}pro{\k30}~{\k34}mise {\k34}and {\k41}pro{\k34}spe{\k30}ri{\k102}ty 
+Dialogue: 1,0:00:44.42,0:00:50.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Tell {\k30}me {\k30}a {\k53}sto{\k45}ry {\k34}in{\k37}to {\k49}that {\k34}good {\k102}night 
+Dialogue: 1,0:00:49.86,0:00:55.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Sing {\k37}us {\k26}a {\k26}song{\k163}~{\k26}~ {\k68}for {\k121}me 

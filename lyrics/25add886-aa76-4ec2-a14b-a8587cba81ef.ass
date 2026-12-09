@@ -1,0 +1,87 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.38,0:00:20.82,Default,,0,0,0,karaoke,{\k70}One {\k246}love, {\k58}one {\k41}hea{\k35}~{\k82}~rt 
+Comment: 1,0:00:20.90,0:00:26.47,Default,,0,0,0,karaoke,{\k76}Let’s {\k58}get {\k29}to{\k52}ge{\k41}ther {\k64}and {\k82}feel {\k64}all {\k76}right 
+Comment: 1,0:00:26.48,0:00:28.76,Default,,0,0,0,karaoke,{\k23}Hear {\k29}the {\k23}chil{\k29}dren {\k35}cry{\k76}ing 
+Comment: 1,0:00:29.48,0:00:32.17,Default,,0,0,0,karaoke,{\k35}Hear {\k23}the {\k35}chil{\k29}dren {\k41}cry{\k94}ing 
+Comment: 1,0:00:32.60,0:00:33.23,Default,,0,0,0,karaoke,{\k29}Say{\k23}in’ 
+Comment: 1,0:00:33.24,0:00:38.93,Default,,0,0,0,karaoke,{\k41}Give {\k35}thanks {\k41}and {\k35}praise {\k23}to {\k23}the {\k70}Lord {\k29}and {\k29}I {\k29}will {\k76}feel {\k52}all {\k70}right 
+Comment: 1,0:00:38.94,0:00:39.81,Default,,0,0,0,karaoke,{\k35}Say{\k41}in’ 
+Comment: 1,0:00:39.83,0:00:45.22,Default,,0,0,0,karaoke,{\k82}Let’s {\k58}get {\k29}to{\k52}ge{\k23}ther {\k70}and {\k82}feel {\k52}all {\k76}right 
+Comment: 1,0:00:45.23,0:00:46.63,Default,,0,0,0,karaoke,{\k17}Woo, {\k17}woo, {\k23}woo, {\k70}woo 
+Comment: 1,0:00:46.94,0:00:49.74,Default,,0,0,0,karaoke,{\k29}Let {\k41}them {\k35}all {\k41}pass {\k41}all {\k82}their 
+Comment: 1,0:00:50.05,0:00:52.15,Default,,0,0,0,karaoke,{\k35}Dir{\k35}ty {\k29}re{\k99}marks 
+Comment: 1,0:00:53.29,0:00:55.33,Default,,0,0,0,karaoke,{\k29}There {\k29}is {\k29}one {\k41}ques{\k64}tion 
+Comment: 1,0:00:55.34,0:00:58.38,Default,,0,0,0,karaoke,{\k41}I’d {\k23}real{\k35}ly {\k35}like {\k29}to {\k129}ask 
+Comment: 1,0:00:59.46,0:01:02.50,Default,,0,0,0,karaoke,{\k29}Is {\k29}there {\k23}a {\k35}pla{\k70}~ce {\k29}for {\k76}the 
+Comment: 1,0:01:02.63,0:01:04.32,Default,,0,0,0,karaoke,{\k29}Hope{\k35}less {\k35}sin{\k58}ner 
+Comment: 1,0:01:04.40,0:01:10.20,Default,,0,0,0,karaoke,{\k41}Who {\k76}has {\k41}hurt {\k41}all {\k35}man{\k82}kind {\k41}just {\k88}to {\k35}save {\k29}his {\k58}own? 
+Comment: 1,0:01:10.21,0:01:11.37,Default,,0,0,0,karaoke,{\k17}Be{\k88}lieve 
+Comment: 1,0:01:11.92,0:01:17.37,Default,,0,0,0,karaoke,{\k58}One {\k270}love, {\k58}one {\k29}hea{\k29}~{\k88}~rt 
+Comment: 1,0:01:17.50,0:01:22.60,Default,,0,0,0,karaoke,{\k82}Let’s {\k58}get {\k29}to{\k52}ge{\k23}ther {\k70}and {\k82}feel {\k52}all {\k47}right 
+Comment: 1,0:01:22.62,0:01:25.07,Default,,0,0,0,karaoke,{\k23}As {\k23}it {\k17}was {\k17}in {\k17}the {\k17}be{\k23}gin{\k94}ning 
+Comment: 1,0:01:25.61,0:01:28.71,Default,,0,0,0,karaoke,{\k23}So {\k29}shall {\k23}it {\k35}be {\k17}in {\k23}the {\k146}end 
+Comment: 1,0:01:29.67,0:01:35.88,Default,,0,0,0,karaoke,{\k41}Give {\k41}thanks {\k35}and {\k35}praise {\k23}to {\k23}the {\k76}Lord {\k29}and {\k29}I {\k23}will {\k76}feel {\k58}all {\k117}right 
+Comment: 1,0:01:36.25,0:01:41.94,Default,,0,0,0,karaoke,{\k58}Le{\k29}~t’s {\k47}get {\k41}to{\k41}ge{\k35}ther {\k58}and {\k82}feel {\k58}all {\k105}right 
+Comment: 1,0:01:43.25,0:01:48.40,Default,,0,0,0,karaoke,{\k41}Let’s {\k29}get {\k29}to{\k47}ge{\k29}ther {\k41}to {\k35}fight {\k35}this {\k23}Ho{\k29}ly {\k29}Ar{\k23}ma{\k17}ged{\k17}do{\k76}~n 
+Comment: 1,0:01:49.18,0:01:51.22,Default,,0,0,0,karaoke,{\k29}So {\k29}when {\k23}the {\k35}Man {\k76}comes 
+Comment: 1,0:01:51.30,0:01:54.22,Default,,0,0,0,karaoke,{\k41}There {\k35}will {\k47}be {\k29}no {\k41}no {\k88}doom 
+Comment: 1,0:01:55.53,0:02:00.45,Default,,0,0,0,karaoke,{\k29}Have {\k29}pi{\k29}ty {\k29}on {\k23}tho{\k58}~se {\k35}whose {\k41}chan{\k35}ces {\k41}grow {\k41}thin{\k88}ner 
+Comment: 1,0:02:00.59,0:02:03.68,Default,,0,0,0,karaoke,{\k35}There {\k47}ain’t {\k29}no{\k29}~ {\k35}hi{\k41}ding {\k29}pla{\k52}~ce 
+Comment: 1,0:02:03.76,0:02:06.56,Default,,0,0,0,karaoke,{\k35}From {\k35}the {\k35}Fa{\k29}ther {\k29}of {\k29}Cre{\k41}a{\k35}tion 
+Comment: 1,0:02:06.58,0:02:07.98,Default,,0,0,0,karaoke,{\k29}Say{\k99}in’ 
+Comment: 1,0:02:08.11,0:02:13.03,Default,,0,0,0,karaoke,{\k64}One {\k246}love, {\k64}one {\k105}heart 
+Comment: 1,0:02:13.58,0:02:18.79,Default,,0,0,0,karaoke,{\k76}Let’s {\k52}get {\k23}to{\k41}ge{\k41}ther {\k76}and {\k82}feel {\k58}all {\k58}right 
+Comment: 1,0:02:18.81,0:02:21.32,Default,,0,0,0,karaoke,{\k29}I’m {\k29}plea{\k29}ding {\k23}to {\k41}man{\k88}kind 
+Comment: 1,0:02:22.04,0:02:24.20,Default,,0,0,0,karaoke,{\k35}Oh {\k170}Lord 
+Comment: 1,0:02:25.51,0:02:31.72,Default,,0,0,0,karaoke,{\k41}Give {\k41}thanks {\k35}and {\k35}praise {\k23}to {\k23}the {\k76}Lord {\k29}and {\k29}I {\k23}will {\k76}feel {\k58}all {\k117}right 
+Comment: 1,0:02:32.03,0:02:37.01,Default,,0,0,0,karaoke,{\k82}Let’s {\k58}get {\k35}to{\k41}ge{\k35}ther {\k64}and {\k82}feel {\k58}all {\k29}right 
+Dialogue: 1,0:00:14.48,0:00:20.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}One {\k246}love, {\k58}one {\k41}hea{\k35}~{\k82}~rt 
+Dialogue: 1,0:00:20.00,0:00:26.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k76}Let’s {\k58}get {\k29}to{\k52}ge{\k41}ther {\k64}and {\k82}feel {\k64}all {\k76}right 
+Dialogue: 1,0:00:25.58,0:00:28.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hear {\k29}the {\k23}chil{\k29}dren {\k35}cry{\k76}ing 
+Dialogue: 1,0:00:28.58,0:00:32.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Hear {\k23}the {\k35}chil{\k29}dren {\k41}cry{\k94}ing 
+Dialogue: 1,0:00:31.70,0:00:33.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Say{\k23}in’ 
+Dialogue: 1,0:00:32.34,0:00:38.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Give {\k35}thanks {\k41}and {\k35}praise {\k23}to {\k23}the {\k70}Lord {\k29}and {\k29}I {\k29}will {\k76}feel {\k52}all {\k70}right 
+Dialogue: 1,0:00:38.04,0:00:39.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Say{\k41}in’ 
+Dialogue: 1,0:00:38.93,0:00:45.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Let’s {\k58}get {\k29}to{\k52}ge{\k23}ther {\k70}and {\k82}feel {\k52}all {\k76}right 
+Dialogue: 1,0:00:44.33,0:00:46.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Woo, {\k17}woo, {\k23}woo, {\k70}woo 
+Dialogue: 1,0:00:46.04,0:00:49.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Let {\k41}them {\k35}all {\k41}pass {\k41}all {\k82}their 
+Dialogue: 1,0:00:49.15,0:00:52.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Dir{\k35}ty {\k29}re{\k99}marks 
+Dialogue: 1,0:00:52.39,0:00:55.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}There {\k29}is {\k29}one {\k41}ques{\k64}tion 
+Dialogue: 1,0:00:54.44,0:00:58.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’d {\k23}real{\k35}ly {\k35}like {\k29}to {\k129}ask 
+Dialogue: 1,0:00:58.56,0:01:02.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Is {\k29}there {\k23}a {\k35}pla{\k70}~ce {\k29}for {\k76}the 
+Dialogue: 1,0:01:01.73,0:01:04.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Hope{\k35}less {\k35}sin{\k58}ner 
+Dialogue: 1,0:01:03.50,0:01:10.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Who {\k76}has {\k41}hurt {\k41}all {\k35}man{\k82}kind {\k41}just {\k88}to {\k35}save {\k29}his {\k58}own? 
+Dialogue: 1,0:01:09.31,0:01:11.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be{\k88}lieve 
+Dialogue: 1,0:01:11.02,0:01:17.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}One {\k270}love, {\k58}one {\k29}hea{\k29}~{\k88}~rt 
+Dialogue: 1,0:01:16.60,0:01:22.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Let’s {\k58}get {\k29}to{\k52}ge{\k23}ther {\k70}and {\k82}feel {\k52}all {\k47}right 
+Dialogue: 1,0:01:21.72,0:01:25.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}As {\k23}it {\k17}was {\k17}in {\k17}the {\k17}be{\k23}gin{\k94}ning 
+Dialogue: 1,0:01:24.71,0:01:28.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}So {\k29}shall {\k23}it {\k35}be {\k17}in {\k23}the {\k146}end 
+Dialogue: 1,0:01:28.77,0:01:35.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Give {\k41}thanks {\k35}and {\k35}praise {\k23}to {\k23}the {\k76}Lord {\k29}and {\k29}I {\k23}will {\k76}feel {\k58}all {\k117}right 
+Dialogue: 1,0:01:35.35,0:01:41.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Le{\k29}~t’s {\k47}get {\k41}to{\k41}ge{\k35}ther {\k58}and {\k82}feel {\k58}all {\k105}right 
+Dialogue: 1,0:01:42.35,0:01:48.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Let’s {\k29}get {\k29}to{\k47}ge{\k29}ther {\k41}to {\k35}fight {\k35}this {\k23}Ho{\k29}ly {\k29}Ar{\k23}ma{\k17}ged{\k17}do{\k76}~n 
+Dialogue: 1,0:01:48.28,0:01:51.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}So {\k29}when {\k23}the {\k35}Man {\k76}comes 
+Dialogue: 1,0:01:50.40,0:01:54.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}There {\k35}will {\k47}be {\k29}no {\k41}no {\k88}doom 
+Dialogue: 1,0:01:54.63,0:02:00.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Have {\k29}pi{\k29}ty {\k29}on {\k23}tho{\k58}~se {\k35}whose {\k41}chan{\k35}ces {\k41}grow {\k41}thin{\k88}ner 
+Dialogue: 1,0:01:59.69,0:02:03.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}There {\k47}ain’t {\k29}no{\k29}~ {\k35}hi{\k41}ding {\k29}pla{\k52}~ce 
+Dialogue: 1,0:02:02.86,0:02:06.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}From {\k35}the {\k35}Fa{\k29}ther {\k29}of {\k29}Cre{\k41}a{\k35}tion 
+Dialogue: 1,0:02:05.68,0:02:07.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Say{\k99}in’ 
+Dialogue: 1,0:02:07.21,0:02:13.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}One {\k246}love, {\k64}one {\k105}heart 
+Dialogue: 1,0:02:12.68,0:02:18.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k76}Let’s {\k52}get {\k23}to{\k41}ge{\k41}ther {\k76}and {\k82}feel {\k58}all {\k58}right 
+Dialogue: 1,0:02:17.91,0:02:21.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’m {\k29}plea{\k29}ding {\k23}to {\k41}man{\k88}kind 
+Dialogue: 1,0:02:21.14,0:02:24.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k170}Lord 
+Dialogue: 1,0:02:24.61,0:02:31.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Give {\k41}thanks {\k35}and {\k35}praise {\k23}to {\k23}the {\k76}Lord {\k29}and {\k29}I {\k23}will {\k76}feel {\k58}all {\k117}right 
+Dialogue: 1,0:02:31.13,0:02:37.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Let’s {\k58}get {\k35}to{\k41}ge{\k35}ther {\k64}and {\k82}feel {\k58}all {\k29}right 

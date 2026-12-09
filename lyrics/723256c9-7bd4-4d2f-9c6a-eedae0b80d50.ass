@@ -1,0 +1,33 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.00,0:00:23.31,Default,,0,0,0,karaoke,{\k45}Dad{\k45}dy’s {\k120}flown {\k15}a{\k60}cross {\k30}the {\k45}o{\k260}cean 
+Comment: 1,0:00:26.94,0:00:32.96,Default,,0,0,0,karaoke,{\k45}Lea{\k30}ving {\k67}just {\k97}a {\k45}me{\k45}mo{\k260}ry 
+Comment: 1,0:00:36.29,0:00:43.21,Default,,0,0,0,karaoke,{\k30}A {\k45}snap{\k75}shot {\k30}in {\k90}the {\k45}fami{\k45}ly {\k60}al{\k260}bum 
+Comment: 1,0:00:46.24,0:00:53.31,Default,,0,0,0,karaoke,{\k15}Dad{\k105}dy {\k15}what {\k105}else {\k60}did {\k30}you {\k90}leave {\k30}for {\k244}me? 
+Comment: 1,0:00:58.30,0:01:03.41,Default,,0,0,0,karaoke,{\k15}Dad{\k45}dy, {\k30}what {\k30}d’ya {\k30}leave {\k15}be{\k45}hind {\k30}for {\k260}me? 
+Comment: 1,0:01:06.14,0:01:13.06,Default,,0,0,0,karaoke,{\k30}All {\k15}in {\k30}all {\k30}it {\k135}was {\k30}just {\k30}a {\k60}brick {\k30}in {\k30}the {\k260}wall 
+Comment: 1,0:01:15.79,0:01:22.71,Default,,0,0,0,karaoke,{\k30}All {\k15}in {\k45}all {\k30}it {\k60}was {\k45}all {\k60}just {\k60}bricks {\k45}in {\k30}the {\k260}wall 
+Comment: 1,0:01:56.04,0:01:58.93,Default,,0,0,0,karaoke,{\k60}One, {\k60}two, {\k158}three 
+Comment: 1,0:02:00.56,0:02:00.96,Default,,0,0,0,karaoke,{\k30}Hey 
+Dialogue: 1,0:00:16.10,0:00:23.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Dad{\k45}dy’s {\k120}flown {\k15}a{\k60}cross {\k30}the {\k45}o{\k260}cean 
+Dialogue: 1,0:00:26.04,0:00:32.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Lea{\k30}ving {\k67}just {\k97}a {\k45}me{\k45}mo{\k260}ry 
+Dialogue: 1,0:00:35.39,0:00:43.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A {\k45}snap{\k75}shot {\k30}in {\k90}the {\k45}fami{\k45}ly {\k60}al{\k260}bum 
+Dialogue: 1,0:00:45.34,0:00:53.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k105}dy {\k15}what {\k105}else {\k60}did {\k30}you {\k90}leave {\k30}for {\k244}me? 
+Dialogue: 1,0:00:57.40,0:01:03.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k45}dy, {\k30}what {\k30}d’ya {\k30}leave {\k15}be{\k45}hind {\k30}for {\k260}me? 
+Dialogue: 1,0:01:05.24,0:01:13.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}All {\k15}in {\k30}all {\k30}it {\k135}was {\k30}just {\k30}a {\k60}brick {\k30}in {\k30}the {\k260}wall 
+Dialogue: 1,0:01:14.89,0:01:22.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}All {\k15}in {\k45}all {\k30}it {\k60}was {\k45}all {\k60}just {\k60}bricks {\k45}in {\k30}the {\k260}wall 
+Dialogue: 1,0:01:55.14,0:01:58.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}One, {\k60}two, {\k158}three 
+Dialogue: 1,0:01:59.66,0:02:00.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Hey 

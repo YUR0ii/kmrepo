@@ -1,0 +1,67 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:29.47,0:00:36.61,Default,,0,0,0,karaoke,{\k63}I {\k67}was {\k71}born {\k67}to {\k88}break, {\k63}shal{\k75}low {\k59}pa{\k63}ra{\k84}dise 
+Comment: 1,0:00:36.60,0:00:43.95,Default,,0,0,0,karaoke,{\k67}Con{\k75}sumed, {\k71}I {\k59}ig{\k92}nore {\k67}me{\k67}te{\k67}o{\k63}ric {\k92}rise 
+Comment: 1,0:00:43.94,0:00:51.09,Default,,0,0,0,karaoke,{\k63}If {\k67}the {\k75}blade {\k54}is {\k88}dull, {\k75}there {\k59}is {\k71}con{\k63}se{\k84}quence 
+Comment: 1,0:00:51.11,0:00:57.88,Default,,0,0,0,karaoke,{\k75}You {\k63}dis{\k71}please {\k59}the {\k88}host, {\k71}there {\k63}is {\k71}no {\k54}de{\k46}fense 
+Comment: 1,0:00:57.82,0:01:04.25,Default,,0,0,0,karaoke,{\k42}Tell {\k50}me {\k50}the {\k88}waves {\k88}won’t {\k312}rise 
+Comment: 1,0:01:04.53,0:01:11.85,Default,,0,0,0,karaoke,{\k59}And {\k37}mon{\k50}sters {\k42}will {\k80}fade {\k105}with {\k25}ti{\k29}~{\k126}~{\k164}me 
+Comment: 1,0:01:11.87,0:01:18.77,Default,,0,0,0,karaoke,{\k42}To {\k42}tem{\k46}per {\k42}the {\k80}blade {\k105}with {\k33}the {\k46}twist {\k50}of {\k50}a {\k139}knife 
+Comment: 1,0:01:19.05,0:01:26.36,Default,,0,0,0,karaoke,{\k42}A {\k42}sun {\k59}kil{\k42}ler {\k80}lul{\k92}la{\k33}by{\k33}~{\k118}~{\k177}~ 
+Comment: 1,0:01:27.24,0:01:34.38,Default,,0,0,0,karaoke,{\k59}They {\k71}were {\k75}born {\k50}of {\k97}dust, {\k67}shal{\k75}low {\k54}pa{\k63}ra{\k88}sites 
+Comment: 1,0:01:34.37,0:01:41.68,Default,,0,0,0,karaoke,{\k67}Break{\k75}down {\k63}de{\k59}struc{\k105}tion, {\k50}o{\k75}cean {\k67}floors {\k63}col{\k92}lide 
+Comment: 1,0:01:41.71,0:01:48.94,Default,,0,0,0,karaoke,{\k54}If {\k75}the {\k67}blade {\k59}is {\k97}dull, {\k67}there {\k63}is {\k67}con{\k63}se{\k97}quence 
+Comment: 1,0:01:49.01,0:01:55.61,Default,,0,0,0,karaoke,{\k54}If {\k59}I {\k75}stay, {\k54}I {\k105}know {\k59}I’ll {\k67}be {\k71}vi{\k50}o{\k50}lent 
+Comment: 1,0:01:55.59,0:02:02.36,Default,,0,0,0,karaoke,{\k42}Tell {\k50}me {\k50}the {\k80}waves {\k97}won’t {\k274}rise~{\k71}~ 
+Comment: 1,0:02:02.39,0:02:09.58,Default,,0,0,0,karaoke,{\k46}And {\k42}mon{\k46}sters {\k42}will {\k84}fade {\k92}with {\k25}ti{\k37}~{\k122}~{\k168}me 
+Comment: 1,0:02:09.56,0:02:16.71,Default,,0,0,0,karaoke,{\k46}To {\k42}tem{\k46}per {\k46}the {\k80}blaze {\k101}with {\k42}the {\k46}twist {\k50}of {\k42}a {\k160}knife 
+Comment: 1,0:02:16.78,0:02:24.09,Default,,0,0,0,karaoke,{\k46}A {\k42}sun {\k46}ki{\k46}ller {\k88}lul{\k84}la{\k59}by{\k71}~{\k29}~{\k59}~{\k29}~{\k118}~ 
+Comment: 1,0:02:24.46,0:02:29.87,Default,,0,0,0,karaoke,{\k63}Sun {\k71}kil{\k63}ler {\k71}sing {\k75}me {\k25}to {\k160}sleep 
+Comment: 1,0:02:31.67,0:02:36.96,Default,,0,0,0,karaoke,{\k71}Sun {\k67}kil{\k63}ler {\k67}sing {\k75}me {\k21}to {\k151}sleep 
+Comment: 1,0:02:38.93,0:02:44.22,Default,,0,0,0,karaoke,{\k67}Sun {\k59}kil{\k63}ler {\k75}sing {\k71}me {\k29}to {\k151}sleep 
+Comment: 1,0:02:46.15,0:02:51.35,Default,,0,0,0,karaoke,{\k59}Sun {\k71}kil{\k63}ler {\k71}sing {\k71}me {\k29}to {\k143}sleep 
+Comment: 1,0:02:53.32,0:02:58.57,Default,,0,0,0,karaoke,{\k67}Sun {\k59}kil{\k71}ler {\k71}sing {\k71}me {\k25}to {\k147}sleep 
+Comment: 1,0:03:00.58,0:03:05.36,Default,,0,0,0,karaoke,{\k63}Sun {\k63}kil{\k71}ler {\k63}sing {\k75}me {\k25}to {\k105}sleep 
+Comment: 1,0:03:05.94,0:03:12.03,Default,,0,0,0,karaoke,{\k67}Sun {\k67}kil{\k59}ler {\k80}sing {\k71}me {\k25}to {\k227}sleep 
+Comment: 1,0:03:13.28,0:03:19.63,Default,,0,0,0,karaoke,{\k59}Sun {\k63}kil{\k63}ler {\k80}sing {\k67}me {\k25}to {\k265}sleep 
+Comment: 1,0:03:20.41,0:03:26.29,Default,,0,0,0,karaoke,{\k71}Sun {\k59}kil{\k67}ler {\k59}sing {\k80}me {\k29}to {\k210}sleep 
+Comment: 1,0:03:27.71,0:03:35.07,Default,,0,0,0,karaoke,{\k54}Sun {\k67}kil{\k59}ler {\k67}sing {\k80}me {\k29}to {\k367}sleep 
+Dialogue: 1,0:00:28.57,0:00:36.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k67}was {\k71}born {\k67}to {\k88}break, {\k63}shal{\k75}low {\k59}pa{\k63}ra{\k84}dise 
+Dialogue: 1,0:00:35.70,0:00:43.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Con{\k75}sumed, {\k71}I {\k59}ig{\k92}nore {\k67}me{\k67}te{\k67}o{\k63}ric {\k92}rise 
+Dialogue: 1,0:00:43.04,0:00:51.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}If {\k67}the {\k75}blade {\k54}is {\k88}dull, {\k75}there {\k59}is {\k71}con{\k63}se{\k84}quence 
+Dialogue: 1,0:00:50.21,0:00:57.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}You {\k63}dis{\k71}please {\k59}the {\k88}host, {\k71}there {\k63}is {\k71}no {\k54}de{\k46}fense 
+Dialogue: 1,0:00:56.92,0:01:04.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Tell {\k50}me {\k50}the {\k88}waves {\k88}won’t {\k312}rise 
+Dialogue: 1,0:01:03.63,0:01:11.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}And {\k37}mon{\k50}sters {\k42}will {\k80}fade {\k105}with {\k25}ti{\k29}~{\k126}~{\k164}me 
+Dialogue: 1,0:01:10.97,0:01:18.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}To {\k42}tem{\k46}per {\k42}the {\k80}blade {\k105}with {\k33}the {\k46}twist {\k50}of {\k50}a {\k139}knife 
+Dialogue: 1,0:01:18.15,0:01:26.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}A {\k42}sun {\k59}kil{\k42}ler {\k80}lul{\k92}la{\k33}by{\k33}~{\k118}~{\k177}~ 
+Dialogue: 1,0:01:26.34,0:01:34.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}They {\k71}were {\k75}born {\k50}of {\k97}dust, {\k67}shal{\k75}low {\k54}pa{\k63}ra{\k88}sites 
+Dialogue: 1,0:01:33.47,0:01:41.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Break{\k75}down {\k63}de{\k59}struc{\k105}tion, {\k50}o{\k75}cean {\k67}floors {\k63}col{\k92}lide 
+Dialogue: 1,0:01:40.81,0:01:48.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}If {\k75}the {\k67}blade {\k59}is {\k97}dull, {\k67}there {\k63}is {\k67}con{\k63}se{\k97}quence 
+Dialogue: 1,0:01:48.11,0:01:55.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}If {\k59}I {\k75}stay, {\k54}I {\k105}know {\k59}I’ll {\k67}be {\k71}vi{\k50}o{\k50}lent 
+Dialogue: 1,0:01:54.69,0:02:02.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Tell {\k50}me {\k50}the {\k80}waves {\k97}won’t {\k274}rise~{\k71}~ 
+Dialogue: 1,0:02:01.49,0:02:09.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}And {\k42}mon{\k46}sters {\k42}will {\k84}fade {\k92}with {\k25}ti{\k37}~{\k122}~{\k168}me 
+Dialogue: 1,0:02:08.66,0:02:16.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}To {\k42}tem{\k46}per {\k46}the {\k80}blaze {\k101}with {\k42}the {\k46}twist {\k50}of {\k42}a {\k160}knife 
+Dialogue: 1,0:02:15.88,0:02:24.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}A {\k42}sun {\k46}ki{\k46}ller {\k88}lul{\k84}la{\k59}by{\k71}~{\k29}~{\k59}~{\k29}~{\k118}~ 
+Dialogue: 1,0:02:23.56,0:02:29.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Sun {\k71}kil{\k63}ler {\k71}sing {\k75}me {\k25}to {\k160}sleep 
+Dialogue: 1,0:02:30.77,0:02:36.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Sun {\k67}kil{\k63}ler {\k67}sing {\k75}me {\k21}to {\k151}sleep 
+Dialogue: 1,0:02:38.03,0:02:44.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Sun {\k59}kil{\k63}ler {\k75}sing {\k71}me {\k29}to {\k151}sleep 
+Dialogue: 1,0:02:45.25,0:02:51.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Sun {\k71}kil{\k63}ler {\k71}sing {\k71}me {\k29}to {\k143}sleep 
+Dialogue: 1,0:02:52.42,0:02:58.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Sun {\k59}kil{\k71}ler {\k71}sing {\k71}me {\k25}to {\k147}sleep 
+Dialogue: 1,0:02:59.68,0:03:05.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Sun {\k63}kil{\k71}ler {\k63}sing {\k75}me {\k25}to {\k105}sleep 
+Dialogue: 1,0:03:05.04,0:03:12.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Sun {\k67}kil{\k59}ler {\k80}sing {\k71}me {\k25}to {\k227}sleep 
+Dialogue: 1,0:03:12.38,0:03:19.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Sun {\k63}kil{\k63}ler {\k80}sing {\k67}me {\k25}to {\k265}sleep 
+Dialogue: 1,0:03:19.51,0:03:26.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Sun {\k59}kil{\k67}ler {\k59}sing {\k80}me {\k29}to {\k210}sleep 
+Dialogue: 1,0:03:26.81,0:03:35.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Sun {\k67}kil{\k59}ler {\k67}sing {\k80}me {\k29}to {\k367}sleep 
