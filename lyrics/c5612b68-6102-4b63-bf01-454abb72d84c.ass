@@ -1,0 +1,92 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Megalomania
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:55.65,0:00:58.72,Default,,0,0,0,karaoke,{\k102}Pa{\k30}ra{\k164}dise
+Comment: 1,0:00:59.04,0:01:02.68,Default,,0,0,0,karaoke,{\k82}Comes {\k61}at {\k20}a {\k82}price{\k107}~
+Comment: 1,0:01:02.73,0:01:06.94,Default,,0,0,0,karaoke,{\k41}That {\k41}I {\k41}am {\k61}not {\k20}pre{\k61}pared {\k20}to {\k123}pay
+Comment: 1,0:01:07.25,0:01:15.01,Default,,0,0,0,karaoke,{\k82}What{\k82}~ {\k154}were {\k164}we {\k143}built {\k138}for?
+Comment: 1,0:01:15.06,0:01:20.35,Default,,0,0,0,karaoke,{\k30}Could {\k82}some{\k82}one {\k61}tell {\k30}me {\k231}please?
+Comment: 1,0:01:21.64,0:01:24.87,Default,,0,0,0,karaoke,{\k41}The {\k71}good {\k92}news {\k107}is
+Comment: 1,0:01:24.93,0:01:28.98,Default,,0,0,0,karaoke,{\k41}She {\k82}can’t {\k82}have {\k82}ba{\k107}bies
+Comment: 1,0:01:29.04,0:01:33.04,Default,,0,0,0,karaoke,{\k41}And {\k41}won’t {\k41}ac{\k61}cept {\k41}gifts {\k30}from {\k133}me
+Comment: 1,0:01:33.56,0:01:38.38,Default,,0,0,0,karaoke,{\k82}What{\k82}~ {\k113}are {\k51}they {\k143}for?
+Comment: 1,0:01:38.49,0:01:43.06,Default,,0,0,0,karaoke,{\k113}They’ll {\k51}just {\k164}grow {\k118}up
+Comment: 1,0:01:43.11,0:01:48.14,Default,,0,0,0,karaoke,{\k30}And {\k51}break {\k30}the {\k61}laws {\k30}you’ve {\k287}loved
+Comment: 1,0:01:53.18,0:01:58.11,Default,,0,0,0,karaoke,{\k482}Take
+Comment: 1,0:01:58.93,0:02:05.71,Default,,0,0,0,karaoke,{\k92}Off {\k174}your {\k164}dis{\k236}guise
+Comment: 1,0:02:06.02,0:02:12.03,Default,,0,0,0,karaoke,{\k30}I {\k123}know {\k61}that {\k133}un{\k41}der{\k200}neath
+Comment: 1,0:02:12.08,0:02:16.24,Default,,0,0,0,karaoke,{\k51}It’s {\k354}me
+Comment: 1,0:02:16.30,0:02:19.79,Default,,0,0,0,karaoke,{\k154}Uh {\k184}uh
+Comment: 1,0:02:19.79,0:02:22.25,Default,,0,0,0,karaoke,{\k236}Uh
+Comment: 1,0:02:22.36,0:02:24.82,Default,,0,0,0,karaoke,{\k71}Uh {\k30}uh {\k133}uh
+Comment: 1,0:02:24.82,0:02:28.83,Default,,0,0,0,karaoke,{\k71}Uh {\k20}uh {\k41}uh {\k30}uh {\k61}uh {\k30}uh {\k41}uh {\k92}uh
+Comment: 1,0:02:28.83,0:02:31.24,Default,,0,0,0,karaoke,{\k46}Uh {\k184}uh
+Comment: 1,0:02:33.56,0:02:37.20,Default,,0,0,0,karaoke,{\k82}Use{\k102}less {\k30}de{\k138}vice
+Comment: 1,0:02:37.25,0:02:41.26,Default,,0,0,0,karaoke,{\k41}It {\k113}won’t {\k51}suf{\k102}fice{\k82}~
+Comment: 1,0:02:41.26,0:02:45.68,Default,,0,0,0,karaoke,{\k51}I {\k41}want {\k30}a {\k71}new {\k61}game {\k30}to {\k143}play
+Comment: 1,0:02:45.78,0:02:50.45,Default,,0,0,0,karaoke,{\k82}When{\k82}~ {\k123}I {\k51}am {\k118}gone
+Comment: 1,0:02:50.51,0:02:53.69,Default,,0,0,0,karaoke,{\k30}It {\k123}won’t {\k41}be {\k113}long
+Comment: 1,0:02:53.69,0:02:59.29,Default,,0,0,0,karaoke,{\k41}Be{\k71}fore {\k51}I {\k41}dis{\k61}turb {\k20}you {\k20}in {\k20}the {\k220}dark
+Comment: 1,0:03:00.27,0:03:03.86,Default,,0,0,0,karaoke,{\k41}And {\k102}pa{\k30}ra{\k174}dise
+Comment: 1,0:03:03.97,0:03:07.61,Default,,0,0,0,karaoke,{\k82}Comes {\k51}at {\k30}a {\k71}price{\k118}~
+Comment: 1,0:03:07.67,0:03:12.08,Default,,0,0,0,karaoke,{\k30}That {\k51}I {\k41}am {\k51}not {\k30}pre{\k51}pared {\k41}to {\k133}pay
+Comment: 1,0:03:12.19,0:03:19.07,Default,,0,0,0,karaoke,{\k133}What{\k154}~ {\k41}were {\k123}we {\k41}built{\k102}~ {\k82}for?
+Comment: 1,0:03:19.07,0:03:25.23,Default,,0,0,0,karaoke,{\k41}Will {\k41}some{\k41}one {\k61}tell {\k61}me {\k82}please{\k277}~?
+Comment: 1,0:03:28.52,0:03:34.17,Default,,0,0,0,karaoke,{\k554}Take
+Comment: 1,0:03:34.28,0:03:41.16,Default,,0,0,0,karaoke,{\k82}Off {\k174}your {\k164}dis{\k256}guise
+Comment: 1,0:03:41.47,0:03:53.90,Default,,0,0,0,karaoke,{\k30}I {\k123}know {\k41}that {\k133}un{\k41}der{\k226}neath {\k51}it’s {\k585}me
+Comment: 1,0:03:54.62,0:04:01.24,Default,,0,0,0,karaoke,{\k652}Oh
+Comment: 1,0:04:01.30,0:04:07.25,Default,,0,0,0,karaoke,{\k585}Oh
+Comment: 1,0:04:07.82,0:04:13.78,Default,,0,0,0,karaoke,{\k585}Oh
+Comment: 1,0:04:14.24,0:04:20.61,Default,,0,0,0,karaoke,{\k626}Oh
+Dialogue: 1,0:00:54.75,0:00:58.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k102}Pa{\k30}ra{\k164}dise
+Dialogue: 1,0:00:58.14,0:01:02.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Comes {\k61}at {\k20}a {\k82}price{\k107}~
+Dialogue: 1,0:01:01.83,0:01:06.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}That {\k41}I {\k41}am {\k61}not {\k20}pre{\k61}pared {\k20}to {\k123}pay
+Dialogue: 1,0:01:06.35,0:01:15.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}What{\k82}~ {\k154}were {\k164}we {\k143}built {\k138}for?
+Dialogue: 1,0:01:14.16,0:01:20.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Could {\k82}some{\k82}one {\k61}tell {\k30}me {\k231}please?
+Dialogue: 1,0:01:20.74,0:01:24.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}The {\k71}good {\k92}news {\k107}is
+Dialogue: 1,0:01:24.03,0:01:28.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}She {\k82}can’t {\k82}have {\k82}ba{\k107}bies
+Dialogue: 1,0:01:28.14,0:01:33.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k41}won’t {\k41}ac{\k61}cept {\k41}gifts {\k30}from {\k133}me
+Dialogue: 1,0:01:32.66,0:01:38.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}What{\k82}~ {\k113}are {\k51}they {\k143}for?
+Dialogue: 1,0:01:37.59,0:01:43.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k113}They’ll {\k51}just {\k164}grow {\k118}up
+Dialogue: 1,0:01:42.21,0:01:48.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k51}break {\k30}the {\k61}laws {\k30}you’ve {\k287}loved
+Dialogue: 1,0:01:52.28,0:01:58.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k482}Take
+Dialogue: 1,0:01:58.03,0:02:05.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}Off {\k174}your {\k164}dis{\k236}guise
+Dialogue: 1,0:02:05.12,0:02:12.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k123}know {\k61}that {\k133}un{\k41}der{\k200}neath
+Dialogue: 1,0:02:11.18,0:02:16.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}It’s {\k354}me
+Dialogue: 1,0:02:15.40,0:02:19.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k154}Uh {\k184}uh
+Dialogue: 1,0:02:18.89,0:02:22.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k236}Uh
+Dialogue: 1,0:02:21.46,0:02:24.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Uh {\k30}uh {\k133}uh
+Dialogue: 1,0:02:23.92,0:02:28.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Uh {\k20}uh {\k41}uh {\k30}uh {\k61}uh {\k30}uh {\k41}uh {\k92}uh
+Dialogue: 1,0:02:27.93,0:02:31.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Uh {\k184}uh
+Dialogue: 1,0:02:32.66,0:02:37.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Use{\k102}less {\k30}de{\k138}vice
+Dialogue: 1,0:02:36.35,0:02:41.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It {\k113}won’t {\k51}suf{\k102}fice{\k82}~
+Dialogue: 1,0:02:40.36,0:02:45.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}I {\k41}want {\k30}a {\k71}new {\k61}game {\k30}to {\k143}play
+Dialogue: 1,0:02:44.88,0:02:50.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}When{\k82}~ {\k123}I {\k51}am {\k118}gone
+Dialogue: 1,0:02:49.61,0:02:53.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It {\k123}won’t {\k41}be {\k113}long
+Dialogue: 1,0:02:52.79,0:02:59.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Be{\k71}fore {\k51}I {\k41}dis{\k61}turb {\k20}you {\k20}in {\k20}the {\k220}dark
+Dialogue: 1,0:02:59.37,0:03:03.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k102}pa{\k30}ra{\k174}dise
+Dialogue: 1,0:03:03.07,0:03:07.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Comes {\k51}at {\k30}a {\k71}price{\k118}~
+Dialogue: 1,0:03:06.77,0:03:12.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}That {\k51}I {\k41}am {\k51}not {\k30}pre{\k51}pared {\k41}to {\k133}pay
+Dialogue: 1,0:03:11.29,0:03:19.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}What{\k154}~ {\k41}were {\k123}we {\k41}built{\k102}~ {\k82}for?
+Dialogue: 1,0:03:18.17,0:03:25.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Will {\k41}some{\k41}one {\k61}tell {\k61}me {\k82}please{\k277}~?
+Dialogue: 1,0:03:27.62,0:03:34.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k554}Take
+Dialogue: 1,0:03:33.38,0:03:41.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Off {\k174}your {\k164}dis{\k256}guise
+Dialogue: 1,0:03:40.57,0:03:53.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k123}know {\k41}that {\k133}un{\k41}der{\k226}neath {\k51}it’s {\k585}me
+Dialogue: 1,0:03:53.72,0:04:01.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k652}Oh
+Dialogue: 1,0:04:00.40,0:04:07.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k585}Oh
+Dialogue: 1,0:04:06.92,0:04:13.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k585}Oh
+Dialogue: 1,0:04:13.34,0:04:20.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k626}Oh

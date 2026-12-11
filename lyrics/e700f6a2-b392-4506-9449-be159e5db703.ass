@@ -1,0 +1,224 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Heal The World
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:08.94,0:01:11.91,Default,,0,0,0,karaoke,{\k37}There’s {\k18}a {\k101}place {\k18}in {\k27}your {\k83}heart
+Comment: 1,0:01:11.90,0:01:15.15,Default,,0,0,0,karaoke,{\k27}And {\k27}I {\k46}know {\k37}that {\k37}it {\k27}is {\k27}lo{\k83}~ve
+Comment: 1,0:01:15.14,0:01:16.96,Default,,0,0,0,karaoke,{\k18}And {\k27}this {\k83}place {\k18}could {\k23}much
+Comment: 1,0:01:16.90,0:01:20.25,Default,,0,0,0,karaoke,{\k46}Brigh{\k37}ter {\k37}than {\k27}to{\k46}mor{\k129}row
+Comment: 1,0:01:20.89,0:01:23.81,Default,,0,0,0,karaoke,{\k27}And {\k27}if {\k92}you {\k18}real{\k27}ly {\k88}try
+Comment: 1,0:01:23.85,0:01:26.96,Default,,0,0,0,karaoke,{\k27}You’ll {\k27}find {\k37}there’s {\k37}no {\k46}need {\k18}to {\k37}cry{\k69}~
+Comment: 1,0:01:27.00,0:01:28.82,Default,,0,0,0,karaoke,{\k18}In {\k27}this {\k83}place {\k18}you’ll {\k23}feel
+Comment: 1,0:01:28.76,0:01:32.20,Default,,0,0,0,karaoke,{\k46}There’s {\k37}no {\k37}hurt {\k27}or {\k46}sor{\k138}row
+Comment: 1,0:01:33.12,0:01:36.00,Default,,0,0,0,karaoke,{\k27}There {\k64}are {\k46}ways {\k27}to {\k37}get {\k74}there
+Comment: 1,0:01:35.99,0:01:39.05,Default,,0,0,0,karaoke,{\k27}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k83}ving
+Comment: 1,0:01:39.05,0:01:41.56,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k18}lit{\k27}tle {\k157}space
+Comment: 1,0:01:42.01,0:01:44.47,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k143}place
+Comment: 1,0:01:44.51,0:01:47.48,Default,,0,0,0,karaoke,{\k46}Heal {\k27}the {\k213}world!
+Comment: 1,0:01:47.57,0:01:50.45,Default,,0,0,0,karaoke,{\k37}Make {\k18}it {\k18}a {\k18}bet{\k37}ter {\k148}place
+Comment: 1,0:01:50.91,0:01:53.32,Default,,0,0,0,karaoke,{\k37}For {\k55}you {\k46}and {\k37}for {\k27}me{\k27}~
+Comment: 1,0:01:53.31,0:01:56.33,Default,,0,0,0,karaoke,{\k46}And {\k37}the {\k37}en{\k46}tire {\k18}hu{\k27}man {\k78}race!
+Comment: 1,0:01:56.37,0:01:59.71,Default,,0,0,0,karaoke,{\k46}There {\k101}are {\k37}peo{\k27}ple {\k37}dy{\k74}ing
+Comment: 1,0:01:59.71,0:02:02.77,Default,,0,0,0,karaoke,{\k27}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k83}ving
+Comment: 1,0:02:02.76,0:02:04.16,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Comment: 1,0:02:04.15,0:02:08.56,Default,,0,0,0,karaoke,{\k46}For {\k55}you {\k46}and {\k18}fo{\k27}~r {\k236}me!
+Comment: 1,0:02:11.29,0:02:14.21,Default,,0,0,0,karaoke,{\k27}If {\k27}you {\k92}want {\k18}to {\k37}know {\k78}why
+Comment: 1,0:02:14.25,0:02:17.23,Default,,0,0,0,karaoke,{\k27}There’s {\k27}a {\k37}love {\k37}that {\k37}can{\k27}not {\k18}lie{\k74}~
+Comment: 1,0:02:17.22,0:02:18.52,Default,,0,0,0,karaoke,{\k18}Love {\k37}is {\k64}strong
+Comment: 1,0:02:18.51,0:02:22.60,Default,,0,0,0,karaoke,{\k27}It {\k18}on{\k27}ly {\k37}cares {\k27}for {\k37}joy{\k46}ful {\k37}gi{\k138}ving
+Comment: 1,0:02:23.15,0:02:26.07,Default,,0,0,0,karaoke,{\k18}If {\k27}we {\k101}try, {\k18}we {\k27}shall {\k88}see
+Comment: 1,0:02:26.11,0:02:29.04,Default,,0,0,0,karaoke,{\k18}In {\k37}this {\k37}bliss {\k37}we {\k27}can{\k37}not {\k18}fee{\k69}~l
+Comment: 1,0:02:29.08,0:02:30.38,Default,,0,0,0,karaoke,{\k27}Fear {\k27}or {\k64}threat
+Comment: 1,0:02:30.37,0:02:34.37,Default,,0,0,0,karaoke,{\k18}We {\k18}stop {\k37}e{\k37}xis{\k37}ting {\k37}and {\k37}start {\k37}li{\k129}ving
+Comment: 1,0:02:35.38,0:02:38.63,Default,,0,0,0,karaoke,{\k27}Then {\k74}it {\k46}feels {\k18}that {\k37}al{\k111}ways
+Comment: 1,0:02:38.62,0:02:41.27,Default,,0,0,0,karaoke,{\k46}Love’s {\k18}e{\k37}nough {\k18}for {\k18}us {\k37}grow{\k78}ing
+Comment: 1,0:02:41.31,0:02:43.45,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k111}world!
+Comment: 1,0:02:44.09,0:02:46.78,Default,,0,0,0,karaoke,{\k18}Oh, {\k18}make {\k18}a {\k18}bet{\k37}ter {\k148}world!
+Comment: 1,0:02:46.87,0:02:49.56,Default,,0,0,0,karaoke,{\k37}Heal {\k18}the {\k203}world!
+Comment: 1,0:02:49.83,0:02:53.08,Default,,0,0,0,karaoke,{\k37}Make {\k18}it {\k18}a {\k18}bet{\k37}ter {\k185}place
+Comment: 1,0:02:53.17,0:02:55.67,Default,,0,0,0,karaoke,{\k37}For {\k55}you {\k46}and {\k37}for {\k18}me{\k46}~
+Comment: 1,0:02:55.67,0:02:58.64,Default,,0,0,0,karaoke,{\k46}And {\k27}the {\k46}en{\k37}tire {\k18}hu{\k27}man {\k83}race!
+Comment: 1,0:02:58.72,0:03:02.07,Default,,0,0,0,karaoke,{\k37}There {\k92}are {\k46}peo{\k27}ple {\k37}dy{\k83}ing
+Comment: 1,0:03:02.06,0:03:05.03,Default,,0,0,0,karaoke,{\k18}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k83}ving
+Comment: 1,0:03:05.03,0:03:06.51,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k46}place
+Comment: 1,0:03:06.51,0:03:10.22,Default,,0,0,0,karaoke,{\k37}For {\k55}you {\k46}and {\k18}fo{\k27}~r {\k176}me!
+Comment: 1,0:03:10.95,0:03:13.28,Default,,0,0,0,karaoke,{\k18}And {\k18}the {\k27}dream {\k27}we {\k37}were {\k27}con{\k27}cei{\k18}~ved {\k18}in
+Comment: 1,0:03:13.27,0:03:16.34,Default,,0,0,0,karaoke,{\k46}Will {\k18}re{\k18}veal {\k18}a {\k27}joy{\k27}ful {\k138}face
+Comment: 1,0:03:16.88,0:03:19.30,Default,,0,0,0,karaoke,{\k18}And {\k18}the {\k37}world {\k18}we {\k37}once {\k18}be{\k27}lie{\k27}~ved {\k27}in
+Comment: 1,0:03:19.29,0:03:22.27,Default,,0,0,0,karaoke,{\k46}Will {\k27}shine {\k18}a{\k27}gain {\k27}in {\k138}grace
+Comment: 1,0:03:22.81,0:03:25.79,Default,,0,0,0,karaoke,{\k37}Then {\k37}why {\k18}do {\k37}we {\k37}keep {\k37}strang{\k37}ling {\k46}life
+Comment: 1,0:03:25.78,0:03:28.70,Default,,0,0,0,karaoke,{\k18}Wound {\k18}this {\k37}earth, {\k18}cru{\k18}ci{\k18}fy {\k37}it’s {\k115}soul?
+Comment: 1,0:03:28.74,0:03:30.05,Default,,0,0,0,karaoke,{\k18}Though {\k18}it’s {\k37}plain {\k18}to {\k27}see
+Comment: 1,0:03:30.04,0:03:31.99,Default,,0,0,0,karaoke,{\k18}This {\k18}world {\k18}is {\k37}hea{\k18}ven{\k74}ly
+Comment: 1,0:03:32.08,0:03:34.31,Default,,0,0,0,karaoke,{\k46}Be {\k55}God’s {\k111}glow
+Comment: 1,0:03:34.30,0:03:37.23,Default,,0,0,0,karaoke,{\k18}We {\k37}could {\k83}fly {\k18}so{\k46}~ {\k78}high
+Comment: 1,0:03:37.27,0:03:40.29,Default,,0,0,0,karaoke,{\k18}Let {\k37}our {\k37}spi{\k37}rits {\k46}ne{\k27}ver {\k18}die{\k69}~
+Comment: 1,0:03:40.32,0:03:41.72,Default,,0,0,0,karaoke,{\k18}In {\k37}my {\k74}heart
+Comment: 1,0:03:41.71,0:03:45.71,Default,,0,0,0,karaoke,{\k18}I {\k37}feel, {\k37}you {\k37}are {\k37}all {\k37}my {\k37}bro{\k148}thers
+Comment: 1,0:03:45.98,0:03:48.86,Default,,0,0,0,karaoke,{\k18}Cre{\k18}ate {\k37}a {\k92}world {\k18}with {\k37}no {\k55}fear
+Comment: 1,0:03:48.85,0:03:52.01,Default,,0,0,0,karaoke,{\k27}To{\k18}ge{\k27}ther {\k37}we’ll {\k37}cry {\k55}hap{\k27}py {\k18}tea{\k55}~rs
+Comment: 1,0:03:52.00,0:03:54.23,Default,,0,0,0,karaoke,{\k27}We’ll {\k18}see {\k18}the {\k83}na{\k27}tions {\k37}turn
+Comment: 1,0:03:54.22,0:03:57.75,Default,,0,0,0,karaoke,{\k27}Their {\k37}swords {\k37}in{\k37}to {\k27}plow-{\k27}sha{\k148}~res
+Comment: 1,0:03:58.30,0:04:01.36,Default,,0,0,0,karaoke,{\k27}We {\k83}could {\k37}real{\k27}ly {\k37}get {\k83}there
+Comment: 1,0:04:01.36,0:04:04.28,Default,,0,0,0,karaoke,{\k18}If {\k18}you {\k37}cared {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k78}ving
+Comment: 1,0:04:04.32,0:04:06.97,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k18}lit{\k37}tle {\k162}space
+Comment: 1,0:04:07.01,0:04:09.79,Default,,0,0,0,karaoke,{\k18}To {\k27}make {\k18}a {\k18}bet{\k37}ter {\k148}place!
+Comment: 1,0:04:09.88,0:04:12.39,Default,,0,0,0,karaoke,{\k37}Heal {\k18}the {\k185}world!
+Comment: 1,0:04:12.84,0:04:16.05,Default,,0,0,0,karaoke,{\k37}Make {\k18}it {\k18}a {\k18}bet{\k37}ter {\k180}place
+Comment: 1,0:04:16.09,0:04:18.69,Default,,0,0,0,karaoke,{\k37}For {\k74}you {\k46}and {\k37}for {\k18}me{\k37}~
+Comment: 1,0:04:18.68,0:04:21.65,Default,,0,0,0,karaoke,{\k37}And {\k27}the {\k46}en{\k46}tire {\k18}hu{\k27}man {\k83}race!
+Comment: 1,0:04:21.74,0:04:25.04,Default,,0,0,0,karaoke,{\k37}There {\k92}are {\k46}peo{\k27}ple {\k37}dy{\k78}ing
+Comment: 1,0:04:25.07,0:04:28.00,Default,,0,0,0,karaoke,{\k18}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k78}ving
+Comment: 1,0:04:28.04,0:04:29.44,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Comment: 1,0:04:29.43,0:04:33.05,Default,,0,0,0,karaoke,{\k37}For {\k74}you {\k46}and {\k18}fo{\k18}~r {\k157}me!
+Comment: 1,0:04:33.60,0:04:36.48,Default,,0,0,0,karaoke,{\k37}Heal {\k27}the {\k213}world!
+Comment: 1,0:04:36.56,0:04:39.86,Default,,0,0,0,karaoke,{\k37}Make {\k18}it {\k18}a {\k18}bet{\k37}ter {\k189}place
+Comment: 1,0:04:39.90,0:04:42.50,Default,,0,0,0,karaoke,{\k37}For {\k64}you {\k46}and {\k37}for {\k18}me{\k46}~
+Comment: 1,0:04:42.49,0:04:45.42,Default,,0,0,0,karaoke,{\k37}And {\k27}the {\k46}en{\k37}tire {\k18}hu{\k37}man {\k78}race!
+Comment: 1,0:04:45.46,0:04:48.75,Default,,0,0,0,karaoke,{\k37}There {\k101}are {\k37}peo{\k27}ple {\k37}dy{\k78}ing
+Comment: 1,0:04:48.79,0:04:51.77,Default,,0,0,0,karaoke,{\k18}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k83}ving
+Comment: 1,0:04:51.76,0:04:53.15,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Comment: 1,0:04:53.15,0:04:56.77,Default,,0,0,0,karaoke,{\k46}For {\k64}you {\k46}and {\k18}fo{\k18}~r {\k18}me{\k138}~!
+Comment: 1,0:04:57.32,0:05:00.20,Default,,0,0,0,karaoke,{\k37}Heal {\k27}the {\k213}world!
+Comment: 1,0:05:00.28,0:05:03.58,Default,,0,0,0,karaoke,{\k37}Make {\k18}it {\k18}a {\k18}bet{\k46}ter {\k180}place
+Comment: 1,0:05:03.62,0:05:06.13,Default,,0,0,0,karaoke,{\k37}For {\k64}you {\k46}and {\k37}for {\k18}me{\k37}~
+Comment: 1,0:05:06.12,0:05:09.04,Default,,0,0,0,karaoke,{\k46}And {\k27}the {\k46}en{\k37}tire {\k18}hu{\k37}man {\k69}race!
+Comment: 1,0:05:09.08,0:05:12.43,Default,,0,0,0,karaoke,{\k46}There {\k101}are {\k37}peo{\k27}ple {\k37}dy{\k74}ing
+Comment: 1,0:05:12.42,0:05:15.44,Default,,0,0,0,karaoke,{\k27}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k78}ving
+Comment: 1,0:05:15.48,0:05:16.87,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Comment: 1,0:05:16.87,0:05:20.49,Default,,0,0,0,karaoke,{\k37}For {\k64}you {\k55}and {\k18}fo{\k18}~r {\k157}me!
+Comment: 1,0:05:20.94,0:05:24.29,Default,,0,0,0,karaoke,{\k46}There {\k101}are {\k37}peo{\k27}ple {\k37}dy{\k74}ing
+Comment: 1,0:05:24.37,0:05:27.30,Default,,0,0,0,karaoke,{\k18}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k78}ving
+Comment: 1,0:05:27.34,0:05:28.73,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Comment: 1,0:05:28.72,0:05:32.16,Default,,0,0,0,karaoke,{\k37}For {\k64}you {\k46}and {\k18}fo{\k27}~r {\k138}me!
+Comment: 1,0:05:32.80,0:05:36.10,Default,,0,0,0,karaoke,{\k46}There {\k92}are {\k46}peo{\k27}ple {\k37}dy{\k69}ing
+Comment: 1,0:05:36.14,0:05:39.16,Default,,0,0,0,karaoke,{\k18}If {\k18}you {\k46}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k78}ving
+Comment: 1,0:05:39.19,0:05:40.59,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Comment: 1,0:05:40.58,0:05:44.02,Default,,0,0,0,karaoke,{\k37}For {\k74}you {\k46}and {\k18}fo{\k18}~r {\k138}me!
+Comment: 1,0:05:45.03,0:05:47.54,Default,,0,0,0,karaoke,{\k27}For {\k18}a {\k18}bet{\k37}ter {\k138}place!
+Comment: 1,0:05:48.00,0:05:50.51,Default,,0,0,0,karaoke,{\k27}For {\k18}a {\k18}bet{\k37}ter {\k138}place!
+Comment: 1,0:05:50.96,0:05:53.47,Default,,0,0,0,karaoke,{\k27}For {\k18}a {\k18}bet{\k37}ter {\k138}place!
+Comment: 1,0:05:54.30,0:05:57.18,Default,,0,0,0,karaoke,{\k37}Heal {\k27}the {\k37}world {\k37}we {\k46}live {\k92}in!
+Comment: 1,0:05:57.26,0:06:00.14,Default,,0,0,0,karaoke,{\k37}Save {\k27}it {\k37}for {\k37}our {\k37}chil{\k101}dren!
+Comment: 1,0:06:00.23,0:06:03.11,Default,,0,0,0,karaoke,{\k37}Heal {\k27}the {\k37}world {\k37}we {\k46}live {\k92}in!
+Comment: 1,0:06:03.19,0:06:06.07,Default,,0,0,0,karaoke,{\k37}Save {\k27}it {\k37}for {\k37}our {\k37}chil{\k101}dren!
+Comment: 1,0:06:06.16,0:06:09.03,Default,,0,0,0,karaoke,{\k37}Heal {\k27}the {\k37}world {\k37}we {\k46}live {\k92}in!
+Comment: 1,0:06:09.12,0:06:12.00,Default,,0,0,0,karaoke,{\k37}Save {\k27}it {\k37}for {\k37}our {\k37}chil{\k101}dren!
+Comment: 1,0:06:12.09,0:06:14.96,Default,,0,0,0,karaoke,{\k37}Heal {\k27}the {\k37}world {\k37}we {\k46}live {\k92}in!
+Comment: 1,0:06:15.05,0:06:18.95,Default,,0,0,0,karaoke,{\k37}Save {\k27}it {\k37}for {\k37}our {\k46}chil{\k194}dren!
+Dialogue: 1,0:01:08.04,0:01:11.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}There’s {\k18}a {\k101}place {\k18}in {\k27}your {\k83}heart
+Dialogue: 1,0:01:11.00,0:01:15.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}I {\k46}know {\k37}that {\k37}it {\k27}is {\k27}lo{\k83}~ve
+Dialogue: 1,0:01:14.24,0:01:16.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k27}this {\k83}place {\k18}could {\k23}much
+Dialogue: 1,0:01:16.00,0:01:20.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Brigh{\k37}ter {\k37}than {\k27}to{\k46}mor{\k129}row
+Dialogue: 1,0:01:19.99,0:01:23.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}if {\k92}you {\k18}real{\k27}ly {\k88}try
+Dialogue: 1,0:01:22.95,0:01:26.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You’ll {\k27}find {\k37}there’s {\k37}no {\k46}need {\k18}to {\k37}cry{\k69}~
+Dialogue: 1,0:01:26.10,0:01:28.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k27}this {\k83}place {\k18}you’ll {\k23}feel
+Dialogue: 1,0:01:27.86,0:01:32.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}There’s {\k37}no {\k37}hurt {\k27}or {\k46}sor{\k138}row
+Dialogue: 1,0:01:32.22,0:01:36.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}There {\k64}are {\k46}ways {\k27}to {\k37}get {\k74}there
+Dialogue: 1,0:01:35.09,0:01:39.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k83}ving
+Dialogue: 1,0:01:38.15,0:01:41.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k18}lit{\k27}tle {\k157}space
+Dialogue: 1,0:01:41.11,0:01:44.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k143}place
+Dialogue: 1,0:01:43.61,0:01:47.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Heal {\k27}the {\k213}world!
+Dialogue: 1,0:01:46.67,0:01:50.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Make {\k18}it {\k18}a {\k18}bet{\k37}ter {\k148}place
+Dialogue: 1,0:01:50.01,0:01:53.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}For {\k55}you {\k46}and {\k37}for {\k27}me{\k27}~
+Dialogue: 1,0:01:52.41,0:01:56.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}And {\k37}the {\k37}en{\k46}tire {\k18}hu{\k27}man {\k78}race!
+Dialogue: 1,0:01:55.47,0:01:59.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}There {\k101}are {\k37}peo{\k27}ple {\k37}dy{\k74}ing
+Dialogue: 1,0:01:58.81,0:02:02.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k83}ving
+Dialogue: 1,0:02:01.86,0:02:04.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Dialogue: 1,0:02:03.25,0:02:08.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}For {\k55}you {\k46}and {\k18}fo{\k27}~r {\k236}me!
+Dialogue: 1,0:02:10.39,0:02:14.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}If {\k27}you {\k92}want {\k18}to {\k37}know {\k78}why
+Dialogue: 1,0:02:13.35,0:02:17.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}There’s {\k27}a {\k37}love {\k37}that {\k37}can{\k27}not {\k18}lie{\k74}~
+Dialogue: 1,0:02:16.32,0:02:18.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Love {\k37}is {\k64}strong
+Dialogue: 1,0:02:17.61,0:02:22.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}It {\k18}on{\k27}ly {\k37}cares {\k27}for {\k37}joy{\k46}ful {\k37}gi{\k138}ving
+Dialogue: 1,0:02:22.25,0:02:26.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k27}we {\k101}try, {\k18}we {\k27}shall {\k88}see
+Dialogue: 1,0:02:25.21,0:02:29.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k37}this {\k37}bliss {\k37}we {\k27}can{\k37}not {\k18}fee{\k69}~l
+Dialogue: 1,0:02:28.18,0:02:30.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}or {\k64}threat
+Dialogue: 1,0:02:29.47,0:02:34.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k18}stop {\k37}e{\k37}xis{\k37}ting {\k37}and {\k37}start {\k37}li{\k129}ving
+Dialogue: 1,0:02:34.48,0:02:38.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Then {\k74}it {\k46}feels {\k18}that {\k37}al{\k111}ways
+Dialogue: 1,0:02:37.72,0:02:41.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Love’s {\k18}e{\k37}nough {\k18}for {\k18}us {\k37}grow{\k78}ing
+Dialogue: 1,0:02:40.41,0:02:43.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k111}world!
+Dialogue: 1,0:02:43.19,0:02:46.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Oh, {\k18}make {\k18}a {\k18}bet{\k37}ter {\k148}world!
+Dialogue: 1,0:02:45.97,0:02:49.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Heal {\k18}the {\k203}world!
+Dialogue: 1,0:02:48.93,0:02:53.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Make {\k18}it {\k18}a {\k18}bet{\k37}ter {\k185}place
+Dialogue: 1,0:02:52.27,0:02:55.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}For {\k55}you {\k46}and {\k37}for {\k18}me{\k46}~
+Dialogue: 1,0:02:54.77,0:02:58.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}And {\k27}the {\k46}en{\k37}tire {\k18}hu{\k27}man {\k83}race!
+Dialogue: 1,0:02:57.82,0:03:02.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}There {\k92}are {\k46}peo{\k27}ple {\k37}dy{\k83}ing
+Dialogue: 1,0:03:01.16,0:03:05.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k83}ving
+Dialogue: 1,0:03:04.13,0:03:06.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k46}place
+Dialogue: 1,0:03:05.61,0:03:10.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}For {\k55}you {\k46}and {\k18}fo{\k27}~r {\k176}me!
+Dialogue: 1,0:03:10.05,0:03:13.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}the {\k27}dream {\k27}we {\k37}were {\k27}con{\k27}cei{\k18}~ved {\k18}in
+Dialogue: 1,0:03:12.37,0:03:16.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Will {\k18}re{\k18}veal {\k18}a {\k27}joy{\k27}ful {\k138}face
+Dialogue: 1,0:03:15.98,0:03:19.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}the {\k37}world {\k18}we {\k37}once {\k18}be{\k27}lie{\k27}~ved {\k27}in
+Dialogue: 1,0:03:18.39,0:03:22.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Will {\k27}shine {\k18}a{\k27}gain {\k27}in {\k138}grace
+Dialogue: 1,0:03:21.91,0:03:25.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Then {\k37}why {\k18}do {\k37}we {\k37}keep {\k37}strang{\k37}ling {\k46}life
+Dialogue: 1,0:03:24.88,0:03:28.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Wound {\k18}this {\k37}earth, {\k18}cru{\k18}ci{\k18}fy {\k37}it’s {\k115}soul?
+Dialogue: 1,0:03:27.84,0:03:30.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Though {\k18}it’s {\k37}plain {\k18}to {\k27}see
+Dialogue: 1,0:03:29.14,0:03:31.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k18}world {\k18}is {\k37}hea{\k18}ven{\k74}ly
+Dialogue: 1,0:03:31.18,0:03:34.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Be {\k55}God’s {\k111}glow
+Dialogue: 1,0:03:33.40,0:03:37.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k37}could {\k83}fly {\k18}so{\k46}~ {\k78}high
+Dialogue: 1,0:03:36.37,0:03:40.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Let {\k37}our {\k37}spi{\k37}rits {\k46}ne{\k27}ver {\k18}die{\k69}~
+Dialogue: 1,0:03:39.42,0:03:41.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k37}my {\k74}heart
+Dialogue: 1,0:03:40.81,0:03:45.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k37}feel, {\k37}you {\k37}are {\k37}all {\k37}my {\k37}bro{\k148}thers
+Dialogue: 1,0:03:45.08,0:03:48.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Cre{\k18}ate {\k37}a {\k92}world {\k18}with {\k37}no {\k55}fear
+Dialogue: 1,0:03:47.95,0:03:52.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}To{\k18}ge{\k27}ther {\k37}we’ll {\k37}cry {\k55}hap{\k27}py {\k18}tea{\k55}~rs
+Dialogue: 1,0:03:51.10,0:03:54.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}We’ll {\k18}see {\k18}the {\k83}na{\k27}tions {\k37}turn
+Dialogue: 1,0:03:53.32,0:03:57.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Their {\k37}swords {\k37}in{\k37}to {\k27}plow-{\k27}sha{\k148}~res
+Dialogue: 1,0:03:57.40,0:04:01.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}We {\k83}could {\k37}real{\k27}ly {\k37}get {\k83}there
+Dialogue: 1,0:04:00.46,0:04:04.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k18}you {\k37}cared {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k78}ving
+Dialogue: 1,0:04:03.42,0:04:06.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k18}lit{\k37}tle {\k162}space
+Dialogue: 1,0:04:06.11,0:04:09.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k27}make {\k18}a {\k18}bet{\k37}ter {\k148}place!
+Dialogue: 1,0:04:08.98,0:04:12.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Heal {\k18}the {\k185}world!
+Dialogue: 1,0:04:11.94,0:04:16.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Make {\k18}it {\k18}a {\k18}bet{\k37}ter {\k180}place
+Dialogue: 1,0:04:15.19,0:04:18.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}For {\k74}you {\k46}and {\k37}for {\k18}me{\k37}~
+Dialogue: 1,0:04:17.78,0:04:21.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k27}the {\k46}en{\k46}tire {\k18}hu{\k27}man {\k83}race!
+Dialogue: 1,0:04:20.84,0:04:25.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}There {\k92}are {\k46}peo{\k27}ple {\k37}dy{\k78}ing
+Dialogue: 1,0:04:24.17,0:04:28.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k78}ving
+Dialogue: 1,0:04:27.14,0:04:29.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Dialogue: 1,0:04:28.53,0:04:33.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}For {\k74}you {\k46}and {\k18}fo{\k18}~r {\k157}me!
+Dialogue: 1,0:04:32.70,0:04:36.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Heal {\k27}the {\k213}world!
+Dialogue: 1,0:04:35.66,0:04:39.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Make {\k18}it {\k18}a {\k18}bet{\k37}ter {\k189}place
+Dialogue: 1,0:04:39.00,0:04:42.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}For {\k64}you {\k46}and {\k37}for {\k18}me{\k46}~
+Dialogue: 1,0:04:41.59,0:04:45.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k27}the {\k46}en{\k37}tire {\k18}hu{\k37}man {\k78}race!
+Dialogue: 1,0:04:44.56,0:04:48.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}There {\k101}are {\k37}peo{\k27}ple {\k37}dy{\k78}ing
+Dialogue: 1,0:04:47.89,0:04:51.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k83}ving
+Dialogue: 1,0:04:50.86,0:04:53.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Dialogue: 1,0:04:52.25,0:04:56.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}For {\k64}you {\k46}and {\k18}fo{\k18}~r {\k18}me{\k138}~!
+Dialogue: 1,0:04:56.42,0:05:00.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Heal {\k27}the {\k213}world!
+Dialogue: 1,0:04:59.38,0:05:03.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Make {\k18}it {\k18}a {\k18}bet{\k46}ter {\k180}place
+Dialogue: 1,0:05:02.72,0:05:06.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}For {\k64}you {\k46}and {\k37}for {\k18}me{\k37}~
+Dialogue: 1,0:05:05.22,0:05:09.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}And {\k27}the {\k46}en{\k37}tire {\k18}hu{\k37}man {\k69}race!
+Dialogue: 1,0:05:08.18,0:05:12.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}There {\k101}are {\k37}peo{\k27}ple {\k37}dy{\k74}ing
+Dialogue: 1,0:05:11.52,0:05:15.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k78}ving
+Dialogue: 1,0:05:14.58,0:05:16.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Dialogue: 1,0:05:15.97,0:05:20.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}For {\k64}you {\k55}and {\k18}fo{\k18}~r {\k157}me!
+Dialogue: 1,0:05:20.04,0:05:24.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}There {\k101}are {\k37}peo{\k27}ple {\k37}dy{\k74}ing
+Dialogue: 1,0:05:23.47,0:05:27.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k18}you {\k37}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k78}ving
+Dialogue: 1,0:05:26.44,0:05:28.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Dialogue: 1,0:05:27.82,0:05:32.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}For {\k64}you {\k46}and {\k18}fo{\k27}~r {\k138}me!
+Dialogue: 1,0:05:31.90,0:05:36.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}There {\k92}are {\k46}peo{\k27}ple {\k37}dy{\k69}ing
+Dialogue: 1,0:05:35.24,0:05:39.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k18}you {\k46}care {\k18}e{\k37}nough {\k18}for {\k18}the {\k37}li{\k78}ving
+Dialogue: 1,0:05:38.29,0:05:40.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k18}bet{\k37}ter {\k37}place
+Dialogue: 1,0:05:39.68,0:05:44.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}For {\k74}you {\k46}and {\k18}fo{\k18}~r {\k138}me!
+Dialogue: 1,0:05:44.13,0:05:47.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}For {\k18}a {\k18}bet{\k37}ter {\k138}place!
+Dialogue: 1,0:05:47.10,0:05:50.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}For {\k18}a {\k18}bet{\k37}ter {\k138}place!
+Dialogue: 1,0:05:50.06,0:05:53.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}For {\k18}a {\k18}bet{\k37}ter {\k138}place!
+Dialogue: 1,0:05:53.40,0:05:57.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Heal {\k27}the {\k37}world {\k37}we {\k46}live {\k92}in!
+Dialogue: 1,0:05:56.36,0:06:00.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Save {\k27}it {\k37}for {\k37}our {\k37}chil{\k101}dren!
+Dialogue: 1,0:05:59.33,0:06:03.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Heal {\k27}the {\k37}world {\k37}we {\k46}live {\k92}in!
+Dialogue: 1,0:06:02.29,0:06:06.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Save {\k27}it {\k37}for {\k37}our {\k37}chil{\k101}dren!
+Dialogue: 1,0:06:05.26,0:06:09.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Heal {\k27}the {\k37}world {\k37}we {\k46}live {\k92}in!
+Dialogue: 1,0:06:08.22,0:06:12.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Save {\k27}it {\k37}for {\k37}our {\k37}chil{\k101}dren!
+Dialogue: 1,0:06:11.19,0:06:14.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Heal {\k27}the {\k37}world {\k37}we {\k46}live {\k92}in!
+Dialogue: 1,0:06:14.15,0:06:18.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Save {\k27}it {\k37}for {\k37}our {\k46}chil{\k194}dren!

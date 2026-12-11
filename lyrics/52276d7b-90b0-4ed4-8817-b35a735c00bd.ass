@@ -1,0 +1,44 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Blackout
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:12.35,0:00:24.30,Default,,0,0,0,karaoke,{\k149}Uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k137}uh
+Comment: 1,0:00:24.32,0:00:36.27,Default,,0,0,0,karaoke,{\k149}Uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k137}uh
+Comment: 1,0:00:36.30,0:00:47.13,Default,,0,0,0,karaoke,{\k598}Don’t {\k74}kid{\k24}~ {\k49}your{\k324}self
+Comment: 1,0:00:47.28,0:01:00.35,Default,,0,0,0,karaoke,{\k99}And {\k598}don’t {\k99}fool {\k49}your{\k449}self
+Comment: 1,0:01:01.75,0:01:09.46,Default,,0,0,0,karaoke,{\k149}This {\k149}love’s {\k74}too{\k74}~ {\k49}good {\k24}to {\k237}last
+Comment: 1,0:01:09.98,0:01:23.18,Default,,0,0,0,karaoke,{\k24}And {\k49}I’m {\k24}too{\k24}~ {\k124}old {\k24}to {\k149}dream{\k74}~{\k24}~{\k149}~{\k99}~{\k49}~{\k24}~{\k24}~{\k199}~{\k237}~
+Comment: 1,0:01:23.70,0:01:35.03,Default,,0,0,0,karaoke,{\k548}Don’t {\k99}grow {\k49}up{\k49}~ {\k49}too {\k324}fast
+Comment: 1,0:01:35.18,0:01:47.75,Default,,0,0,0,karaoke,{\k99}And {\k199}don’t{\k49}~{\k12}~{\k24}~{\k24}~{\k12}~{\k174}~ {\k99}em{\k62}brace{\k49}~ {\k37}the {\k399}past
+Comment: 1,0:01:49.65,0:01:57.73,Default,,0,0,0,karaoke,{\k149}This {\k149}life’s {\k49}too{\k99}~ {\k49}good {\k24}to {\k274}last
+Comment: 1,0:01:57.88,0:02:12.45,Default,,0,0,0,karaoke,{\k24}And {\k49}I’m {\k24}too {\k149}young {\k24}to {\k149}care{\k74}~{\k24}~{\k149}~{\k99}~{\k49}~{\k24}~{\k24}~{\k199}~{\k374}~
+Comment: 1,0:03:11.49,0:03:22.81,Default,,0,0,0,karaoke,{\k648}Don’t {\k49}kid{\k49}~ {\k49}your{\k74}self{\k24}~{\k224}~
+Comment: 1,0:03:22.96,0:03:36.04,Default,,0,0,0,karaoke,{\k99}And {\k199}don’t{\k49}~{\k12}~{\k37}~{\k24}~{\k12}~{\k261}~ {\k99}fool {\k49}your{\k449}self
+Comment: 1,0:03:37.43,0:03:45.58,Default,,0,0,0,karaoke,{\k149}This {\k149}life {\k49}could{\k99}~ {\k49}be {\k24}the {\k280}last
+Comment: 1,0:03:45.67,0:03:58.24,Default,,0,0,0,karaoke,{\k24}And {\k49}we’re {\k24}too {\k149}young {\k24}to {\k149}see{\k74}~{\k24}~{\k149}~{\k99}~{\k49}~{\k24}~{\k24}~{\k199}~{\k174}~
+Dialogue: 1,0:00:11.45,0:00:24.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k149}Uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k137}uh
+Dialogue: 1,0:00:23.42,0:00:36.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k149}Uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k149}uh {\k137}uh
+Dialogue: 1,0:00:35.40,0:00:47.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k598}Don’t {\k74}kid{\k24}~ {\k49}your{\k324}self
+Dialogue: 1,0:00:46.38,0:01:00.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k99}And {\k598}don’t {\k99}fool {\k49}your{\k449}self
+Dialogue: 1,0:01:00.85,0:01:09.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k149}This {\k149}love’s {\k74}too{\k74}~ {\k49}good {\k24}to {\k237}last
+Dialogue: 1,0:01:09.08,0:01:23.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k49}I’m {\k24}too{\k24}~ {\k124}old {\k24}to {\k149}dream{\k74}~{\k24}~{\k149}~{\k99}~{\k49}~{\k24}~{\k24}~{\k199}~{\k237}~
+Dialogue: 1,0:01:22.80,0:01:35.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k548}Don’t {\k99}grow {\k49}up{\k49}~ {\k49}too {\k324}fast
+Dialogue: 1,0:01:34.28,0:01:47.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k99}And {\k199}don’t{\k49}~{\k12}~{\k24}~{\k24}~{\k12}~{\k174}~ {\k99}em{\k62}brace{\k49}~ {\k37}the {\k399}past
+Dialogue: 1,0:01:48.75,0:01:57.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k149}This {\k149}life’s {\k49}too{\k99}~ {\k49}good {\k24}to {\k274}last
+Dialogue: 1,0:01:56.98,0:02:12.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k49}I’m {\k24}too {\k149}young {\k24}to {\k149}care{\k74}~{\k24}~{\k149}~{\k99}~{\k49}~{\k24}~{\k24}~{\k199}~{\k374}~
+Dialogue: 1,0:03:10.59,0:03:22.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k648}Don’t {\k49}kid{\k49}~ {\k49}your{\k74}self{\k24}~{\k224}~
+Dialogue: 1,0:03:22.06,0:03:36.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k99}And {\k199}don’t{\k49}~{\k12}~{\k37}~{\k24}~{\k12}~{\k261}~ {\k99}fool {\k49}your{\k449}self
+Dialogue: 1,0:03:36.53,0:03:45.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k149}This {\k149}life {\k49}could{\k99}~ {\k49}be {\k24}the {\k280}last
+Dialogue: 1,0:03:44.77,0:03:58.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k49}we’re {\k24}too {\k149}young {\k24}to {\k149}see{\k74}~{\k24}~{\k149}~{\k99}~{\k49}~{\k24}~{\k24}~{\k199}~{\k174}~

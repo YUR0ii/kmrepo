@@ -1,0 +1,52 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: In The Flesh
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:57.30,0:02:03.91,Default,,0,0,0,karaoke,{\k29}So {\k89}ya {\k39}thought {\k79}ya {\k29}might {\k44}like {\k119}to {\k34}go {\k14}to {\k29}the {\k139}show.
+Comment: 1,0:02:06.75,0:02:10.88,Default,,0,0,0,karaoke,{\k29}To {\k84}feel {\k19}the {\k74}warm {\k29}thrill {\k34}of {\k54}con{\k24}fu{\k49}sion
+Comment: 1,0:02:10.88,0:02:13.77,Default,,0,0,0,karaoke,{\k34}That {\k34}space {\k24}ca{\k34}det {\k149}glow.
+Comment: 1,0:02:16.60,0:02:20.88,Default,,0,0,0,karaoke,{\k29}I’ve {\k79}got {\k34}some {\k49}bad {\k59}news {\k14}for {\k44}you {\k29}sun{\k74}shine.
+Comment: 1,0:02:20.88,0:02:24.96,Default,,0,0,0,karaoke,{\k39}Pink {\k19}is{\k29}n’t {\k69}well {\k34}he {\k44}stayed {\k29}back {\k9}at {\k19}the {\k29}ho{\k69}tel
+Comment: 1,0:02:24.96,0:02:30.19,Default,,0,0,0,karaoke,{\k29}And {\k39}they’ve {\k29}sent {\k19}us {\k14}a{\k119}long {\k14}as {\k39}a {\k19}sur{\k14}ro{\k44}gate {\k124}band.
+Comment: 1,0:02:30.29,0:02:35.26,Default,,0,0,0,karaoke,{\k19}We’re {\k39}going {\k19}to {\k64}find {\k29}out {\k39}where {\k29}you {\k49}fans {\k29}real{\k39}ly {\k49}sta{\k29}~{\k44}nd.
+Comment: 1,0:02:35.26,0:02:39.59,Default,,0,0,0,karaoke,{\k29}Are {\k34}there {\k14}an{\k24}y {\k89}queers {\k14}in {\k29}the {\k39}thea{\k24}tre {\k19}to{\k99}night?
+Comment: 1,0:02:39.69,0:02:42.38,Default,,0,0,0,karaoke,{\k19}Get {\k19}’em {\k24}up {\k14}a{\k39}gainst {\k24}the {\k114}wall.
+Comment: 1,0:02:42.48,0:02:44.62,Default,,0,0,0,karaoke,{\k114}Get {\k89}them!
+Comment: 1,0:02:44.67,0:02:46.81,Default,,0,0,0,karaoke,{\k29}Now {\k39}there*s {\k24}one {\k9}in {\k24}the {\k29}spot{\k44}light
+Comment: 1,0:02:46.76,0:02:49.10,Default,,0,0,0,karaoke,{\k19}He {\k24}don’t {\k19}look {\k34}right {\k14}to {\k109}me.
+Comment: 1,0:02:49.20,0:02:51.93,Default,,0,0,0,karaoke,{\k19}Get {\k24}him {\k24}up {\k19}a{\k39}gainst {\k24}the {\k109}wall.
+Comment: 1,0:02:52.03,0:02:54.27,Default,,0,0,0,karaoke,{\k119}Get {\k94}them!
+Comment: 1,0:02:54.32,0:02:59.15,Default,,0,0,0,karaoke,{\k19}And {\k24}that {\k54}one {\k29}looks {\k29}Jew{\k79}ish {\k19}and {\k19}that {\k29}one’s {\k19}a {\k144}coon.
+Comment: 1,0:02:59.20,0:03:03.28,Default,,0,0,0,karaoke,{\k29}Who {\k24}let {\k24}all {\k44}this {\k34}riff{\k74}raff {\k24}in{\k24}to {\k14}the {\k99}room?
+Comment: 1,0:03:03.28,0:03:08.16,Default,,0,0,0,karaoke,{\k34}There’s {\k44}one {\k24}smok{\k14}ing {\k24}a {\k139}joint {\k29}and {\k14}an{\k14}oth{\k14}er {\k24}with {\k94}spots!
+Comment: 1,0:03:08.70,0:03:14.18,Default,,0,0,0,karaoke,{\k24}If {\k29}I {\k29}had {\k29}my {\k189}way {\k34}I’d {\k24}have {\k44}all {\k19}of {\k69}them {\k39}shot.
+Dialogue: 1,0:01:56.40,0:02:03.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}So {\k89}ya {\k39}thought {\k79}ya {\k29}might {\k44}like {\k119}to {\k34}go {\k14}to {\k29}the {\k139}show.
+Dialogue: 1,0:02:05.85,0:02:10.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}To {\k84}feel {\k19}the {\k74}warm {\k29}thrill {\k34}of {\k54}con{\k24}fu{\k49}sion
+Dialogue: 1,0:02:09.98,0:02:13.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}That {\k34}space {\k24}ca{\k34}det {\k149}glow.
+Dialogue: 1,0:02:15.70,0:02:20.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’ve {\k79}got {\k34}some {\k49}bad {\k59}news {\k14}for {\k44}you {\k29}sun{\k74}shine.
+Dialogue: 1,0:02:19.98,0:02:24.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Pink {\k19}is{\k29}n’t {\k69}well {\k34}he {\k44}stayed {\k29}back {\k9}at {\k19}the {\k29}ho{\k69}tel
+Dialogue: 1,0:02:24.06,0:02:30.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k39}they’ve {\k29}sent {\k19}us {\k14}a{\k119}long {\k14}as {\k39}a {\k19}sur{\k14}ro{\k44}gate {\k124}band.
+Dialogue: 1,0:02:29.39,0:02:35.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}We’re {\k39}going {\k19}to {\k64}find {\k29}out {\k39}where {\k29}you {\k49}fans {\k29}real{\k39}ly {\k49}sta{\k29}~{\k44}nd.
+Dialogue: 1,0:02:34.36,0:02:39.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Are {\k34}there {\k14}an{\k24}y {\k89}queers {\k14}in {\k29}the {\k39}thea{\k24}tre {\k19}to{\k99}night?
+Dialogue: 1,0:02:38.79,0:02:42.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Get {\k19}’em {\k24}up {\k14}a{\k39}gainst {\k24}the {\k114}wall.
+Dialogue: 1,0:02:41.58,0:02:44.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k114}Get {\k89}them!
+Dialogue: 1,0:02:43.77,0:02:46.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Now {\k39}there*s {\k24}one {\k9}in {\k24}the {\k29}spot{\k44}light
+Dialogue: 1,0:02:45.86,0:02:49.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}He {\k24}don’t {\k19}look {\k34}right {\k14}to {\k109}me.
+Dialogue: 1,0:02:48.30,0:02:51.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Get {\k24}him {\k24}up {\k19}a{\k39}gainst {\k24}the {\k109}wall.
+Dialogue: 1,0:02:51.13,0:02:54.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k119}Get {\k94}them!
+Dialogue: 1,0:02:53.42,0:02:59.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k24}that {\k54}one {\k29}looks {\k29}Jew{\k79}ish {\k19}and {\k19}that {\k29}one’s {\k19}a {\k144}coon.
+Dialogue: 1,0:02:58.30,0:03:03.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Who {\k24}let {\k24}all {\k44}this {\k34}riff{\k74}raff {\k24}in{\k24}to {\k14}the {\k99}room?
+Dialogue: 1,0:03:02.38,0:03:08.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}There’s {\k44}one {\k24}smok{\k14}ing {\k24}a {\k139}joint {\k29}and {\k14}an{\k14}oth{\k14}er {\k24}with {\k94}spots!
+Dialogue: 1,0:03:07.80,0:03:14.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}If {\k29}I {\k29}had {\k29}my {\k189}way {\k34}I’d {\k24}have {\k44}all {\k19}of {\k69}them {\k39}shot.

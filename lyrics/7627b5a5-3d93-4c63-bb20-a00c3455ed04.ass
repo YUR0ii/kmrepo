@@ -1,0 +1,198 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Beat It
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:59.90,0:01:00.54,Default,,0,0,0,karaoke,{\k21}They {\k21}told {\k10}him:
+Comment: 1,0:01:00.54,0:01:02.92,Default,,0,0,0,karaoke,{\k21}Don’t {\k21}you {\k21}e{\k21}ver {\k21}come {\k21}a{\k43}round {\k54}here.
+Comment: 1,0:01:02.93,0:01:04.22,Default,,0,0,0,karaoke,{\k21}Don’t {\k21}wan{\k21}na {\k21}see {\k21}your {\k10}face,
+Comment: 1,0:01:04.23,0:01:06.28,Default,,0,0,0,karaoke,{\k21}You {\k21}bet{\k21}ter {\k21}dis{\k21}ap{\k86}pear.
+Comment: 1,0:01:06.39,0:01:07.90,Default,,0,0,0,karaoke,{\k21}The {\k21}fi{\k21}re’s {\k21}in {\k21}their {\k32}eyes
+Comment: 1,0:01:07.91,0:01:09.63,Default,,0,0,0,karaoke,{\k21}And {\k21}their {\k21}words {\k21}are {\k21}real{\k21}ly {\k32}clear.
+Comment: 1,0:01:09.64,0:01:11.04,Default,,0,0,0,karaoke,{\k43}So {\k21}beat {\k64}it,
+Comment: 1,0:01:11.38,0:01:12.77,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it.
+Comment: 1,0:01:13.76,0:01:14.62,Default,,0,0,0,karaoke,{\k21}You {\k21}bet{\k21}ter {\k10}run,
+Comment: 1,0:01:14.62,0:01:16.78,Default,,0,0,0,karaoke,{\k21}You {\k21}bet{\k21}ter {\k21}do {\k21}what {\k43}you {\k54}can.
+Comment: 1,0:01:16.79,0:01:18.14,Default,,0,0,0,karaoke,{\k21}Don’t {\k21}wan{\k21}na {\k21}see {\k21}no {\k16}blood,
+Comment: 1,0:01:18.09,0:01:20.14,Default,,0,0,0,karaoke,{\k21}Don’t {\k21}be {\k21}a {\k21}ma{\k21}cho {\k86}man.
+Comment: 1,0:01:20.26,0:01:21.76,Default,,0,0,0,karaoke,{\k21}You {\k21}wan{\k21}na {\k43}be {\k32}tough,
+Comment: 1,0:01:21.77,0:01:23.50,Default,,0,0,0,karaoke,{\k21}Bet{\k21}ter {\k21}do {\k21}what {\k43}you {\k32}can.
+Comment: 1,0:01:23.51,0:01:24.90,Default,,0,0,0,karaoke,{\k43}So {\k21}beat {\k64}it.
+Comment: 1,0:01:25.24,0:01:26.96,Default,,0,0,0,karaoke,{\k21}But {\k21}you {\k21}wan{\k21}na {\k43}be {\k32}bad.
+Comment: 1,0:01:26.97,0:01:30.64,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Comment: 1,0:01:30.65,0:01:33.57,Default,,0,0,0,karaoke,{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Comment: 1,0:01:34.12,0:01:35.63,Default,,0,0,0,karaoke,{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Comment: 1,0:01:35.64,0:01:37.52,Default,,0,0,0,karaoke,{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Comment: 1,0:01:37.58,0:01:39.31,Default,,0,0,0,karaoke,{\k43}It {\k21}doe{\k43}sn’t {\k21}mat{\k32}ter
+Comment: 1,0:01:39.32,0:01:40.83,Default,,0,0,0,karaoke,{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Comment: 1,0:01:40.83,0:01:42.23,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it,
+Comment: 1,0:01:42.57,0:01:43.97,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it.
+Comment: 1,0:01:44.30,0:01:45.70,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it,
+Comment: 1,0:01:46.03,0:01:47.43,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it.
+Comment: 1,0:01:48.41,0:01:49.49,Default,,0,0,0,karaoke,{\k21}They’re {\k21}out {\k21}to {\k21}get {\k10}you,
+Comment: 1,0:01:49.50,0:01:51.44,Default,,0,0,0,karaoke,{\k21}Bet{\k21}ter {\k21}leave {\k21}while {\k43}you {\k54}can.
+Comment: 1,0:01:51.45,0:01:52.74,Default,,0,0,0,karaoke,{\k21}Don’t {\k21}wan{\k21}na {\k21}be {\k21}a {\k10}boy,
+Comment: 1,0:01:52.75,0:01:54.80,Default,,0,0,0,karaoke,{\k21}You {\k21}wan{\k21}na {\k21}be {\k21}a {\k86}man.
+Comment: 1,0:01:54.91,0:01:56.42,Default,,0,0,0,karaoke,{\k21}You {\k21}wan{\k21}na {\k21}stay {\k21}a{\k32}live,
+Comment: 1,0:01:56.43,0:01:58.15,Default,,0,0,0,karaoke,{\k21}Bet{\k21}ter {\k21}do {\k21}what {\k43}you {\k32}can.
+Comment: 1,0:01:58.16,0:01:59.56,Default,,0,0,0,karaoke,{\k43}So {\k21}beat {\k64}it,
+Comment: 1,0:01:59.90,0:02:01.29,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it.
+Comment: 1,0:02:02.28,0:02:03.35,Default,,0,0,0,karaoke,{\k21}You {\k21}have {\k21}to {\k21}show {\k10}them
+Comment: 1,0:02:03.36,0:02:05.30,Default,,0,0,0,karaoke,{\k21}That {\k21}you’re {\k21}real{\k21}ly {\k43}not {\k54}scared
+Comment: 1,0:02:05.31,0:02:06.60,Default,,0,0,0,karaoke,{\k21}You’re {\k21}play{\k21}in’ {\k21}with {\k21}your {\k10}life,
+Comment: 1,0:02:06.61,0:02:08.66,Default,,0,0,0,karaoke,{\k21}This {\k21}ain’t {\k21}no {\k21}truth {\k21}or {\k86}dare.
+Comment: 1,0:02:08.78,0:02:10.28,Default,,0,0,0,karaoke,{\k21}They’ll {\k21}kick {\k21}you, {\k21}then {\k21}they {\k21}beat {\k10}you,
+Comment: 1,0:02:10.29,0:02:12.02,Default,,0,0,0,karaoke,{\k21}Then {\k21}they’ll {\k21}tell {\k21}you {\k43}it’s {\k32}fair.
+Comment: 1,0:02:12.02,0:02:13.42,Default,,0,0,0,karaoke,{\k43}So {\k21}beat {\k64}it.
+Comment: 1,0:02:13.76,0:02:15.48,Default,,0,0,0,karaoke,{\k21}But {\k21}you {\k21}wan{\k21}na {\k43}be {\k32}bad.
+Comment: 1,0:02:15.49,0:02:19.16,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Comment: 1,0:02:19.17,0:02:22.09,Default,,0,0,0,karaoke,{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Comment: 1,0:02:22.86,0:02:24.15,Default,,0,0,0,karaoke,{\k21}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Comment: 1,0:02:24.15,0:02:26.04,Default,,0,0,0,karaoke,{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Comment: 1,0:02:26.10,0:02:27.83,Default,,0,0,0,karaoke,{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Comment: 1,0:02:27.84,0:02:29.35,Default,,0,0,0,karaoke,{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Comment: 1,0:02:29.35,0:02:33.03,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Comment: 1,0:02:33.04,0:02:35.95,Default,,0,0,0,karaoke,{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Comment: 1,0:02:36.50,0:02:38.01,Default,,0,0,0,karaoke,{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Comment: 1,0:02:38.02,0:02:39.90,Default,,0,0,0,karaoke,{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Comment: 1,0:02:39.97,0:02:41.69,Default,,0,0,0,karaoke,{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Comment: 1,0:02:41.70,0:02:43.21,Default,,0,0,0,karaoke,{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Comment: 1,0:02:43.22,0:02:45.92,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k64}it.
+Comment: 1,0:02:46.25,0:02:49.92,Default,,0,0,0,karaoke,{\k21}Beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k205}it.
+Comment: 1,0:02:53.18,0:02:55.45,Default,,0,0,0,karaoke,{\k21}Beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k64}it.
+Comment: 1,0:02:55.78,0:02:59.45,Default,,0,0,0,karaoke,{\k21}Beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k205}it.
+Comment: 1,0:03:02.71,0:03:06.38,Default,,0,0,0,karaoke,{\k21}Beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k205}it.
+Comment: 1,0:03:39.05,0:03:42.29,Default,,0,0,0,karaoke,{\k21}Beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Comment: 1,0:03:42.30,0:03:45.21,Default,,0,0,0,karaoke,{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Comment: 1,0:03:45.76,0:03:47.27,Default,,0,0,0,karaoke,{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Comment: 1,0:03:47.28,0:03:49.22,Default,,0,0,0,karaoke,{\k21}And {\k43}strong {\k21}is {\k43}your {\k54}fight.
+Comment: 1,0:03:49.23,0:03:50.95,Default,,0,0,0,karaoke,{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Comment: 1,0:03:50.96,0:03:52.47,Default,,0,0,0,karaoke,{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Comment: 1,0:03:52.48,0:03:56.15,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Comment: 1,0:03:56.16,0:03:59.29,Default,,0,0,0,karaoke,{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k86}ted.
+Comment: 1,0:03:59.62,0:04:01.13,Default,,0,0,0,karaoke,{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Comment: 1,0:04:01.14,0:04:03.03,Default,,0,0,0,karaoke,{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Comment: 1,0:04:03.09,0:04:04.81,Default,,0,0,0,karaoke,{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Comment: 1,0:04:04.82,0:04:06.33,Default,,0,0,0,karaoke,{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Comment: 1,0:04:06.34,0:04:10.01,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Comment: 1,0:04:10.02,0:04:12.94,Default,,0,0,0,karaoke,{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Comment: 1,0:04:13.49,0:04:15.00,Default,,0,0,0,karaoke,{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Comment: 1,0:04:15.00,0:04:16.89,Default,,0,0,0,karaoke,{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Comment: 1,0:04:16.95,0:04:18.68,Default,,0,0,0,karaoke,{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Comment: 1,0:04:18.69,0:04:20.19,Default,,0,0,0,karaoke,{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Comment: 1,0:04:20.20,0:04:23.88,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Comment: 1,0:04:23.88,0:04:26.96,Default,,0,0,0,karaoke,{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k81}ted.
+Comment: 1,0:04:27.35,0:04:28.86,Default,,0,0,0,karaoke,{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Comment: 1,0:04:28.87,0:04:30.75,Default,,0,0,0,karaoke,{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Comment: 1,0:04:30.82,0:04:32.54,Default,,0,0,0,karaoke,{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Comment: 1,0:04:32.55,0:04:34.06,Default,,0,0,0,karaoke,{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Comment: 1,0:04:34.06,0:04:37.68,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k27}it.
+Comment: 1,0:04:37.69,0:04:40.61,Default,,0,0,0,karaoke,{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Comment: 1,0:04:41.21,0:04:42.72,Default,,0,0,0,karaoke,{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Comment: 1,0:04:42.73,0:04:44.62,Default,,0,0,0,karaoke,{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Comment: 1,0:04:44.62,0:04:46.35,Default,,0,0,0,karaoke,{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Comment: 1,0:04:46.36,0:04:47.87,Default,,0,0,0,karaoke,{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Comment: 1,0:04:47.87,0:04:51.60,Default,,0,0,0,karaoke,{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k37}it.
+Comment: 1,0:04:51.61,0:04:54.15,Default,,0,0,0,karaoke,{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k27}ted.
+Dialogue: 1,0:00:59.00,0:01:00.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}They {\k21}told {\k10}him:
+Dialogue: 1,0:00:59.64,0:01:02.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Don’t {\k21}you {\k21}e{\k21}ver {\k21}come {\k21}a{\k43}round {\k54}here.
+Dialogue: 1,0:01:02.03,0:01:04.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Don’t {\k21}wan{\k21}na {\k21}see {\k21}your {\k10}face,
+Dialogue: 1,0:01:03.33,0:01:06.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}bet{\k21}ter {\k21}dis{\k21}ap{\k86}pear.
+Dialogue: 1,0:01:05.49,0:01:07.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k21}fi{\k21}re’s {\k21}in {\k21}their {\k32}eyes
+Dialogue: 1,0:01:07.01,0:01:09.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}their {\k21}words {\k21}are {\k21}real{\k21}ly {\k32}clear.
+Dialogue: 1,0:01:08.74,0:01:11.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}So {\k21}beat {\k64}it,
+Dialogue: 1,0:01:10.48,0:01:12.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it.
+Dialogue: 1,0:01:12.86,0:01:14.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}bet{\k21}ter {\k10}run,
+Dialogue: 1,0:01:13.72,0:01:16.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}bet{\k21}ter {\k21}do {\k21}what {\k43}you {\k54}can.
+Dialogue: 1,0:01:15.89,0:01:18.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Don’t {\k21}wan{\k21}na {\k21}see {\k21}no {\k16}blood,
+Dialogue: 1,0:01:17.19,0:01:20.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Don’t {\k21}be {\k21}a {\k21}ma{\k21}cho {\k86}man.
+Dialogue: 1,0:01:19.36,0:01:21.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}wan{\k21}na {\k43}be {\k32}tough,
+Dialogue: 1,0:01:20.87,0:01:23.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Bet{\k21}ter {\k21}do {\k21}what {\k43}you {\k32}can.
+Dialogue: 1,0:01:22.61,0:01:24.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}So {\k21}beat {\k64}it.
+Dialogue: 1,0:01:24.34,0:01:26.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k21}you {\k21}wan{\k21}na {\k43}be {\k32}bad.
+Dialogue: 1,0:01:26.07,0:01:30.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Dialogue: 1,0:01:29.75,0:01:33.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Dialogue: 1,0:01:33.22,0:01:35.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Dialogue: 1,0:01:34.74,0:01:37.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Dialogue: 1,0:01:36.68,0:01:39.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}It {\k21}doe{\k43}sn’t {\k21}mat{\k32}ter
+Dialogue: 1,0:01:38.42,0:01:40.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Dialogue: 1,0:01:39.93,0:01:42.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it,
+Dialogue: 1,0:01:41.67,0:01:43.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it.
+Dialogue: 1,0:01:43.40,0:01:45.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it,
+Dialogue: 1,0:01:45.13,0:01:47.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it.
+Dialogue: 1,0:01:47.51,0:01:49.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}They’re {\k21}out {\k21}to {\k21}get {\k10}you,
+Dialogue: 1,0:01:48.60,0:01:51.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Bet{\k21}ter {\k21}leave {\k21}while {\k43}you {\k54}can.
+Dialogue: 1,0:01:50.55,0:01:52.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Don’t {\k21}wan{\k21}na {\k21}be {\k21}a {\k10}boy,
+Dialogue: 1,0:01:51.85,0:01:54.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}wan{\k21}na {\k21}be {\k21}a {\k86}man.
+Dialogue: 1,0:01:54.01,0:01:56.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}wan{\k21}na {\k21}stay {\k21}a{\k32}live,
+Dialogue: 1,0:01:55.53,0:01:58.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Bet{\k21}ter {\k21}do {\k21}what {\k43}you {\k32}can.
+Dialogue: 1,0:01:57.26,0:01:59.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}So {\k21}beat {\k64}it,
+Dialogue: 1,0:01:59.00,0:02:01.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it.
+Dialogue: 1,0:02:01.38,0:02:03.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}have {\k21}to {\k21}show {\k10}them
+Dialogue: 1,0:02:02.46,0:02:05.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}That {\k21}you’re {\k21}real{\k21}ly {\k43}not {\k54}scared
+Dialogue: 1,0:02:04.41,0:02:06.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You’re {\k21}play{\k21}in’ {\k21}with {\k21}your {\k10}life,
+Dialogue: 1,0:02:05.71,0:02:08.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}This {\k21}ain’t {\k21}no {\k21}truth {\k21}or {\k86}dare.
+Dialogue: 1,0:02:07.88,0:02:10.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}They’ll {\k21}kick {\k21}you, {\k21}then {\k21}they {\k21}beat {\k10}you,
+Dialogue: 1,0:02:09.39,0:02:12.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Then {\k21}they’ll {\k21}tell {\k21}you {\k43}it’s {\k32}fair.
+Dialogue: 1,0:02:11.12,0:02:13.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}So {\k21}beat {\k64}it.
+Dialogue: 1,0:02:12.86,0:02:15.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k21}you {\k21}wan{\k21}na {\k43}be {\k32}bad.
+Dialogue: 1,0:02:14.59,0:02:19.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Dialogue: 1,0:02:18.27,0:02:22.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Dialogue: 1,0:02:21.96,0:02:24.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Dialogue: 1,0:02:23.25,0:02:26.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Dialogue: 1,0:02:25.20,0:02:27.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Dialogue: 1,0:02:26.94,0:02:29.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Dialogue: 1,0:02:28.45,0:02:33.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Dialogue: 1,0:02:32.14,0:02:35.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Dialogue: 1,0:02:35.60,0:02:38.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Dialogue: 1,0:02:37.12,0:02:39.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Dialogue: 1,0:02:39.07,0:02:41.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Dialogue: 1,0:02:40.80,0:02:43.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Dialogue: 1,0:02:42.32,0:02:45.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k64}it.
+Dialogue: 1,0:02:45.35,0:02:49.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k205}it.
+Dialogue: 1,0:02:52.28,0:02:55.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k64}it.
+Dialogue: 1,0:02:54.88,0:02:59.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k205}it.
+Dialogue: 1,0:03:01.81,0:03:06.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k21}it, {\k21}beat {\k205}it.
+Dialogue: 1,0:03:38.15,0:03:42.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Dialogue: 1,0:03:41.40,0:03:45.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Dialogue: 1,0:03:44.86,0:03:47.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Dialogue: 1,0:03:46.38,0:03:49.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k43}strong {\k21}is {\k43}your {\k54}fight.
+Dialogue: 1,0:03:48.33,0:03:50.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Dialogue: 1,0:03:50.06,0:03:52.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Dialogue: 1,0:03:51.58,0:03:56.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Dialogue: 1,0:03:55.26,0:03:59.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k86}ted.
+Dialogue: 1,0:03:58.72,0:04:01.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Dialogue: 1,0:04:00.24,0:04:03.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Dialogue: 1,0:04:02.19,0:04:04.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Dialogue: 1,0:04:03.92,0:04:06.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Dialogue: 1,0:04:05.44,0:04:10.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Dialogue: 1,0:04:09.12,0:04:12.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Dialogue: 1,0:04:12.59,0:04:15.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Dialogue: 1,0:04:14.10,0:04:16.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Dialogue: 1,0:04:16.05,0:04:18.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Dialogue: 1,0:04:17.79,0:04:20.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Dialogue: 1,0:04:19.30,0:04:23.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k32}it.
+Dialogue: 1,0:04:22.98,0:04:26.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k81}ted.
+Dialogue: 1,0:04:26.45,0:04:28.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Dialogue: 1,0:04:27.97,0:04:30.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Dialogue: 1,0:04:29.92,0:04:32.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Dialogue: 1,0:04:31.65,0:04:34.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Dialogue: 1,0:04:33.16,0:04:37.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k27}it.
+Dialogue: 1,0:04:36.79,0:04:40.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k64}ted.
+Dialogue: 1,0:04:40.31,0:04:42.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Show{\k21}in’ {\k43}how {\k21}fun{\k10}ky
+Dialogue: 1,0:04:41.83,0:04:44.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k43}strong {\k21}is {\k43}your {\k48}fight.
+Dialogue: 1,0:04:43.72,0:04:46.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}It {\k21}does{\k43}n’t {\k21}mat{\k32}ter
+Dialogue: 1,0:04:45.46,0:04:47.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Who’s {\k21}wrong {\k43}or {\k32}right.
+Dialogue: 1,0:04:46.97,0:04:51.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Just {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k64}it, {\k21}beat {\k37}it.
+Dialogue: 1,0:04:50.71,0:04:54.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k21}one {\k21}wants {\k21}to {\k43}be {\k21}de{\k43}fea{\k27}ted.

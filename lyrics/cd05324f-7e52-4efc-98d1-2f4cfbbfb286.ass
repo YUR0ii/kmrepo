@@ -1,0 +1,84 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: For Whom The Bell Tolls
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:02:06.55,0:02:08.59,Default,,0,0,0,karaoke,{\k18}Make {\k37}his {\k50}fight {\k31}on {\k18}the {\k37}hill
+Comment: 1,0:02:08.61,0:02:10.59,Default,,0,0,0,karaoke,{\k25}In {\k25}the {\k31}ear{\k25}ly {\k81}day.
+Comment: 1,0:02:10.68,0:02:13.59,Default,,0,0,0,karaoke,{\k18}Cons{\k31}tant {\k50}chill {\k18}deep {\k31}in{\k131}side.
+Comment: 1,0:02:14.68,0:02:16.72,Default,,0,0,0,karaoke,{\k18}Shou{\k31}ting {\k56}gun, {\k18}on {\k31}they {\k37}run
+Comment: 1,0:02:16.75,0:02:18.79,Default,,0,0,0,karaoke,{\k18}Through{\k25}the {\k31}end{\k31}less {\k25}grey{\k62}~.
+Comment: 1,0:02:18.82,0:02:20.79,Default,,0,0,0,karaoke,{\k18}On {\k31}they {\k50}fight, {\k18}for {\k18}the {\k18}ri{\k31}~ght.
+Comment: 1,0:02:20.82,0:02:22.86,Default,,0,0,0,karaoke,{\k25}Yes, {\k18}but {\k18}who{\k25}~’s {\k31}to {\k75}say?
+Comment: 1,0:02:22.88,0:02:24.86,Default,,0,0,0,karaoke,{\k18}For {\k31}a {\k50}hill {\k18}men {\k31}would {\k37}kill.
+Comment: 1,0:02:24.89,0:02:26.93,Default,,0,0,0,karaoke,{\k37}Why? {\k18}They {\k18}do{\k18}~ {\k25}not {\k25}kno{\k50}~w.
+Comment: 1,0:02:26.95,0:02:29.93,Default,,0,0,0,karaoke,{\k18}Stiff{\k31}ened {\k50}wounds {\k25}test {\k25}their {\k137}pride.
+Comment: 1,0:02:30.96,0:02:33.00,Default,,0,0,0,karaoke,{\k18}Men {\k37}of {\k50}five, {\k18}still {\k18}a{\k12}li{\k37}~ve
+Comment: 1,0:02:33.03,0:02:35.00,Default,,0,0,0,karaoke,{\k18}Through {\k18}the {\k18}ra{\k25}~{\k31}ging {\k25}glo{\k50}~w.
+Comment: 1,0:02:35.03,0:02:37.01,Default,,0,0,0,karaoke,{\k18}Gone {\k31}in{\k56}sane {\k12}from {\k18}the {\k18}pa{\k31}~in
+Comment: 1,0:02:37.03,0:02:39.76,Default,,0,0,0,karaoke,{\k18}That {\k31}they {\k18}sure{\k18}~{\k31}ly {\k143}know.
+Comment: 1,0:02:41.42,0:02:44.58,Default,,0,0,0,karaoke,{\k25}For {\k50}whom {\k25}the {\k18}be{\k37}~ll {\k18}to{\k131}~lls.
+Comment: 1,0:02:45.67,0:02:48.15,Default,,0,0,0,karaoke,{\k37}Time {\k31}mar{\k37}ches {\k131}on
+Comment: 1,0:02:49.55,0:02:54.16,Default,,0,0,0,karaoke,{\k25}For {\k50}whom {\k25}the {\k18}be{\k37}~ll {\k18}to{\k275}~lls.
+Comment: 1,0:03:19.85,0:03:21.83,Default,,0,0,0,karaoke,{\k18}Take {\k25}a {\k50}look {\k18}to {\k31}the {\k43}sky
+Comment: 1,0:03:21.86,0:03:23.90,Default,,0,0,0,karaoke,{\k31}Just {\k18}be{\k37}fore {\k31}you {\k25}die{\k50}~.
+Comment: 1,0:03:23.92,0:03:26.84,Default,,0,0,0,karaoke,{\k31}It’s {\k18}the {\k43}last {\k25}time {\k31}he {\k131}will.
+Comment: 1,0:03:27.99,0:03:29.97,Default,,0,0,0,karaoke,{\k18}Black{\k31}ened {\k50}roar, {\k18}ma{\k31}ssive {\k37}roar
+Comment: 1,0:03:30.00,0:03:31.97,Default,,0,0,0,karaoke,{\k31}Fills {\k18}the {\k18}cru{\k18}~m{\k31}bli{\k25}~ng {\k43}sky.
+Comment: 1,0:03:32.00,0:03:34.04,Default,,0,0,0,karaoke,{\k18}Sha{\k31}ttered {\k50}goal {\k18}fills {\k18}his {\k18}sou{\k37}~l
+Comment: 1,0:03:34.07,0:03:35.98,Default,,0,0,0,karaoke,{\k12}With {\k18}a {\k12}ru{\k18}~th{\k37}less {\k81}cry.
+Comment: 1,0:03:36.07,0:03:38.11,Default,,0,0,0,karaoke,{\k25}Stran{\k25}ger {\k56}now {\k18}are {\k31}his {\k37}eyes
+Comment: 1,0:03:38.14,0:03:40.11,Default,,0,0,0,karaoke,{\k12}To {\k37}this {\k31}mis{\k31}te{\k25}ry{\k50}~.
+Comment: 1,0:03:40.20,0:03:43.31,Default,,0,0,0,karaoke,{\k25}Hears {\k25}the {\k37}si{\k31}lence {\k31}so {\k43}lou{\k106}~d.
+Comment: 1,0:03:44.27,0:03:46.12,Default,,0,0,0,karaoke,{\k18}Crack {\k31}of {\k50}dawn, {\k18}all {\k31}is {\k25}gone
+Comment: 1,0:03:46.09,0:03:48.31,Default,,0,0,0,karaoke,{\k18}Ex{\k31}cept {\k18}the {\k37}will {\k31}to {\k25}be{\k50}~.
+Comment: 1,0:03:48.34,0:03:50.32,Default,,0,0,0,karaoke,{\k18}Now {\k31}they {\k50}see {\k12}what {\k18}will {\k18}be{\k37}~,
+Comment: 1,0:03:50.34,0:03:53.01,Default,,0,0,0,karaoke,{\k25}Blin{\k18}ded {\k12}ey{\k25}~es {\k25}to {\k25}see{\k125}~.
+Comment: 1,0:03:54.66,0:03:57.83,Default,,0,0,0,karaoke,{\k25}For {\k50}whom {\k31}the {\k18}be{\k31}~ll {\k18}to{\k131}~lls.
+Comment: 1,0:03:58.98,0:04:01.40,Default,,0,0,0,karaoke,{\k31}Time {\k37}mar{\k37}ches {\k125}on
+Comment: 1,0:04:02.80,0:04:06.59,Default,,0,0,0,karaoke,{\k25}For {\k50}whom {\k25}the {\k18}be{\k31}~ll {\k131}to{\k18}~{\k18}~{\k18}~{\k18}~{\k12}~lls.
+Dialogue: 1,0:02:05.65,0:02:08.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k37}his {\k50}fight {\k31}on {\k18}the {\k37}hill
+Dialogue: 1,0:02:07.71,0:02:10.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}In {\k25}the {\k31}ear{\k25}ly {\k81}day.
+Dialogue: 1,0:02:09.78,0:02:13.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Cons{\k31}tant {\k50}chill {\k18}deep {\k31}in{\k131}side.
+Dialogue: 1,0:02:13.78,0:02:16.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shou{\k31}ting {\k56}gun, {\k18}on {\k31}they {\k37}run
+Dialogue: 1,0:02:15.85,0:02:18.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Through{\k25}the {\k31}end{\k31}less {\k25}grey{\k62}~.
+Dialogue: 1,0:02:17.92,0:02:20.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}On {\k31}they {\k50}fight, {\k18}for {\k18}the {\k18}ri{\k31}~ght.
+Dialogue: 1,0:02:19.92,0:02:22.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Yes, {\k18}but {\k18}who{\k25}~’s {\k31}to {\k75}say?
+Dialogue: 1,0:02:21.98,0:02:24.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}For {\k31}a {\k50}hill {\k18}men {\k31}would {\k37}kill.
+Dialogue: 1,0:02:23.99,0:02:26.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Why? {\k18}They {\k18}do{\k18}~ {\k25}not {\k25}kno{\k50}~w.
+Dialogue: 1,0:02:26.05,0:02:29.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Stiff{\k31}ened {\k50}wounds {\k25}test {\k25}their {\k137}pride.
+Dialogue: 1,0:02:30.06,0:02:33.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Men {\k37}of {\k50}five, {\k18}still {\k18}a{\k12}li{\k37}~ve
+Dialogue: 1,0:02:32.13,0:02:35.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Through {\k18}the {\k18}ra{\k25}~{\k31}ging {\k25}glo{\k50}~w.
+Dialogue: 1,0:02:34.13,0:02:37.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Gone {\k31}in{\k56}sane {\k12}from {\k18}the {\k18}pa{\k31}~in
+Dialogue: 1,0:02:36.13,0:02:39.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}That {\k31}they {\k18}sure{\k18}~{\k31}ly {\k143}know.
+Dialogue: 1,0:02:40.52,0:02:44.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}For {\k50}whom {\k25}the {\k18}be{\k37}~ll {\k18}to{\k131}~lls.
+Dialogue: 1,0:02:44.77,0:02:48.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Time {\k31}mar{\k37}ches {\k131}on
+Dialogue: 1,0:02:48.65,0:02:54.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}For {\k50}whom {\k25}the {\k18}be{\k37}~ll {\k18}to{\k275}~lls.
+Dialogue: 1,0:03:18.95,0:03:21.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Take {\k25}a {\k50}look {\k18}to {\k31}the {\k43}sky
+Dialogue: 1,0:03:20.96,0:03:23.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Just {\k18}be{\k37}fore {\k31}you {\k25}die{\k50}~.
+Dialogue: 1,0:03:23.02,0:03:26.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}It’s {\k18}the {\k43}last {\k25}time {\k31}he {\k131}will.
+Dialogue: 1,0:03:27.09,0:03:29.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Black{\k31}ened {\k50}roar, {\k18}ma{\k31}ssive {\k37}roar
+Dialogue: 1,0:03:29.10,0:03:31.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Fills {\k18}the {\k18}cru{\k18}~m{\k31}bli{\k25}~ng {\k43}sky.
+Dialogue: 1,0:03:31.10,0:03:34.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Sha{\k31}ttered {\k50}goal {\k18}fills {\k18}his {\k18}sou{\k37}~l
+Dialogue: 1,0:03:33.17,0:03:35.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}With {\k18}a {\k12}ru{\k18}~th{\k37}less {\k81}cry.
+Dialogue: 1,0:03:35.17,0:03:38.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Stran{\k25}ger {\k56}now {\k18}are {\k31}his {\k37}eyes
+Dialogue: 1,0:03:37.24,0:03:40.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}To {\k37}this {\k31}mis{\k31}te{\k25}ry{\k50}~.
+Dialogue: 1,0:03:39.30,0:03:43.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Hears {\k25}the {\k37}si{\k31}lence {\k31}so {\k43}lou{\k106}~d.
+Dialogue: 1,0:03:43.37,0:03:46.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Crack {\k31}of {\k50}dawn, {\k18}all {\k31}is {\k25}gone
+Dialogue: 1,0:03:45.19,0:03:48.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ex{\k31}cept {\k18}the {\k37}will {\k31}to {\k25}be{\k50}~.
+Dialogue: 1,0:03:47.44,0:03:50.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Now {\k31}they {\k50}see {\k12}what {\k18}will {\k18}be{\k37}~,
+Dialogue: 1,0:03:49.44,0:03:53.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Blin{\k18}ded {\k12}ey{\k25}~es {\k25}to {\k25}see{\k125}~.
+Dialogue: 1,0:03:53.76,0:03:57.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}For {\k50}whom {\k31}the {\k18}be{\k31}~ll {\k18}to{\k131}~lls.
+Dialogue: 1,0:03:58.08,0:04:01.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Time {\k37}mar{\k37}ches {\k125}on
+Dialogue: 1,0:04:01.90,0:04:06.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}For {\k50}whom {\k25}the {\k18}be{\k31}~ll {\k131}to{\k18}~{\k18}~{\k18}~{\k18}~{\k12}~lls.

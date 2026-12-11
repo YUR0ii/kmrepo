@@ -1,0 +1,52 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Little Wing
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:40.88,0:00:43.20,Default,,0,0,0,karaoke,{\k33}Well {\k30}she’s {\k33}walk{\k124}in’
+Comment: 1,0:00:44.23,0:00:47.05,Default,,0,0,0,karaoke,{\k33}Through {\k22}the {\k26}clouds{\k18}~{\k22}~{\k18}~{\k75}~{\k52}~
+Comment: 1,0:00:47.89,0:00:50.55,Default,,0,0,0,karaoke,{\k15}With {\k26}a {\k15}cir{\k26}~{\k30}cus {\k22}mind{\k120}~
+Comment: 1,0:00:50.60,0:00:54.36,Default,,0,0,0,karaoke,{\k41}That’s {\k18}run{\k26}ning{\k60}~ {\k22}’round{\k196}~
+Comment: 1,0:00:55.39,0:00:59.45,Default,,0,0,0,karaoke,{\k11}But{\k18}ter{\k15}flies{\k33}~ {\k45}and {\k15}ze{\k30}~{\k18}bras{\k49}~ {\k18}and {\k45}moon{\k94}beams
+Comment: 1,0:01:00.37,0:01:03.41,Default,,0,0,0,karaoke,{\k7}And {\k15}a-{\k45}fair{\k71}y {\k26}tales{\k15}~{\k113}~
+Comment: 1,0:01:03.65,0:01:05.48,Default,,0,0,0,karaoke,{\k22}That’s {\k30}all {\k11}she {\k11}ev{\k18}er {\k26}thinks {\k11}a{\k41}bout
+Comment: 1,0:01:06.59,0:01:11.06,Default,,0,0,0,karaoke,{\k18}Rid{\k18}in’ {\k26}with {\k22}the {\k11}wind{\k30}~{\k67}~{\k15}~{\k226}~
+Comment: 1,0:01:13.60,0:01:15.44,Default,,0,0,0,karaoke,{\k22}When {\k37}I’m {\k18}sad{\k41}~{\k52}~
+Comment: 1,0:01:16.43,0:01:19.66,Default,,0,0,0,karaoke,{\k30}She{\k26}~ {\k37}comes {\k22}to {\k22}me{\k18}~{\k18}~{\k15}~{\k75}~{\k45}~
+Comment: 1,0:01:20.62,0:01:23.47,Default,,0,0,0,karaoke,{\k15}With {\k22}a {\k18}thou{\k33}~{\k30}sand {\k26}smiles{\k128}~
+Comment: 1,0:01:23.52,0:01:27.16,Default,,0,0,0,karaoke,{\k22}She {\k30}gives {\k18}to {\k15}me{\k52}~ {\k22}free{\k192}~
+Comment: 1,0:01:28.35,0:01:31.95,Default,,0,0,0,karaoke,{\k26}It’s {\k15}all{\k30}~ {\k18}right{\k33}~, {\k37}she {\k15}said{\k41}~ {\k33}it’s {\k30}all {\k67}right
+Comment: 1,0:01:33.10,0:01:36.67,Default,,0,0,0,karaoke,{\k22}Take {\k15}an{\k22}y{\k64}thing {\k37}you {\k18}want{\k30}~ {\k41}from {\k30}me{\k15}~{\k49}~
+Comment: 1,0:01:37.51,0:01:38.74,Default,,0,0,0,karaoke,{\k11}An{\k18}y{\k82}thing
+Comment: 1,0:01:40.03,0:01:45.04,Default,,0,0,0,karaoke,{\k30}An{\k37}y{\k18}thing{\k22}~{\k67}~{\k22}~{\k290}~
+Comment: 1,0:01:50.59,0:01:55.10,Default,,0,0,0,karaoke,{\k22}Fly{\k22}~ {\k22}on{\k60}~ {\k11}lit{\k22}tle {\k18}wing{\k41}~{\k218}~
+Comment: 1,0:02:20.12,0:02:23.76,Default,,0,0,0,karaoke,{\k37}Yeah {\k45}yeah {\k18}yeah{\k22}~{\k15}~{\k56}~, {\k15}lit{\k22}tle {\k18}wing{\k18}~{\k15}~{\k67}~
+Dialogue: 1,0:00:39.98,0:00:43.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Well {\k30}she’s {\k33}walk{\k124}in’
+Dialogue: 1,0:00:43.33,0:00:47.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Through {\k22}the {\k26}clouds{\k18}~{\k22}~{\k18}~{\k75}~{\k52}~
+Dialogue: 1,0:00:46.99,0:00:50.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With {\k26}a {\k15}cir{\k26}~{\k30}cus {\k22}mind{\k120}~
+Dialogue: 1,0:00:49.70,0:00:54.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}That’s {\k18}run{\k26}ning{\k60}~ {\k22}’round{\k196}~
+Dialogue: 1,0:00:54.49,0:00:59.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But{\k18}ter{\k15}flies{\k33}~ {\k45}and {\k15}ze{\k30}~{\k18}bras{\k49}~ {\k18}and {\k45}moon{\k94}beams
+Dialogue: 1,0:00:59.47,0:01:03.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And {\k15}a-{\k45}fair{\k71}y {\k26}tales{\k15}~{\k113}~
+Dialogue: 1,0:01:02.75,0:01:05.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That’s {\k30}all {\k11}she {\k11}ev{\k18}er {\k26}thinks {\k11}a{\k41}bout
+Dialogue: 1,0:01:05.69,0:01:11.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Rid{\k18}in’ {\k26}with {\k22}the {\k11}wind{\k30}~{\k67}~{\k15}~{\k226}~
+Dialogue: 1,0:01:12.70,0:01:15.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k37}I’m {\k18}sad{\k41}~{\k52}~
+Dialogue: 1,0:01:15.53,0:01:19.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}She{\k26}~ {\k37}comes {\k22}to {\k22}me{\k18}~{\k18}~{\k15}~{\k75}~{\k45}~
+Dialogue: 1,0:01:19.72,0:01:23.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With {\k22}a {\k18}thou{\k33}~{\k30}sand {\k26}smiles{\k128}~
+Dialogue: 1,0:01:22.62,0:01:27.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She {\k30}gives {\k18}to {\k15}me{\k52}~ {\k22}free{\k192}~
+Dialogue: 1,0:01:27.45,0:01:31.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It’s {\k15}all{\k30}~ {\k18}right{\k33}~, {\k37}she {\k15}said{\k41}~ {\k33}it’s {\k30}all {\k67}right
+Dialogue: 1,0:01:32.20,0:01:36.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Take {\k15}an{\k22}y{\k64}thing {\k37}you {\k18}want{\k30}~ {\k41}from {\k30}me{\k15}~{\k49}~
+Dialogue: 1,0:01:36.61,0:01:38.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}An{\k18}y{\k82}thing
+Dialogue: 1,0:01:39.13,0:01:45.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}An{\k37}y{\k18}thing{\k22}~{\k67}~{\k22}~{\k290}~
+Dialogue: 1,0:01:49.69,0:01:55.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fly{\k22}~ {\k22}on{\k60}~ {\k11}lit{\k22}tle {\k18}wing{\k41}~{\k218}~
+Dialogue: 1,0:02:19.22,0:02:23.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Yeah {\k45}yeah {\k18}yeah{\k22}~{\k15}~{\k56}~, {\k15}lit{\k22}tle {\k18}wing{\k18}~{\k15}~{\k67}~

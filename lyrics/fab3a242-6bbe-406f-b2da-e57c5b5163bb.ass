@@ -1,0 +1,172 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Fireball
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.88,0:00:09.98,Default,,0,0,0,karaoke,{\k30}Mr. {\k24}World{\k24}wide {\k12}to {\k18}in{\k12}fin{\k24}i{\k54}ty
+Comment: 1,0:00:10.01,0:00:11.51,Default,,0,0,0,karaoke,{\k12}You {\k12}know {\k12}the {\k18}roof {\k18}on {\k66}fire
+Comment: 1,0:00:11.59,0:00:12.66,Default,,0,0,0,karaoke,{\k12}We {\k12}gon’ {\k12}boog{\k12}ie {\k12}oog{\k12}ie {\k12}oog{\k12}ie
+Comment: 1,0:00:12.68,0:00:13.94,Default,,0,0,0,karaoke,{\k12}Jig{\k12}gle, {\k12}wig{\k12}gle {\k12}and {\k54}dance
+Comment: 1,0:00:13.96,0:00:15.40,Default,,0,0,0,karaoke,{\k18}Like {\k12}the {\k12}roof {\k24}on {\k66}fire
+Comment: 1,0:00:15.49,0:00:16.62,Default,,0,0,0,karaoke,{\k12}We {\k12}gon’ {\k24}drink {\k24}drinks {\k18}and {\k12}take
+Comment: 1,0:00:16.64,0:00:17.90,Default,,0,0,0,karaoke,{\k18}Shots {\k18}un{\k12}til {\k12}we {\k18}fall {\k36}out
+Comment: 1,0:00:17.92,0:00:19.42,Default,,0,0,0,karaoke,{\k12}Like {\k12}the {\k12}roof {\k24}on {\k79}fire
+Comment: 1,0:00:19.50,0:00:21.37,Default,,0,0,0,karaoke,{\k12}Now {\k12}ba{\k12}by {\k12}get {\k12}your {\k12}boo{\k12}ty {\k12}na{\k12}ked, {\k12}take {\k12}off {\k12}all {\k12}your {\k18}clothes
+Comment: 1,0:00:21.39,0:00:23.01,Default,,0,0,0,karaoke,{\k18}And {\k24}light {\k24}the {\k12}roof {\k30}on {\k42}fire
+Comment: 1,0:00:23.03,0:00:25.87,Default,,0,0,0,karaoke,{\k12}Tell {\k12}her, {\k12}tell {\k12}her {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k18}by
+Comment: 1,0:00:25.90,0:00:27.03,Default,,0,0,0,karaoke,{\k18}I’m {\k30}on {\k54}fire
+Comment: 1,0:00:27.05,0:00:29.89,Default,,0,0,0,karaoke,{\k12}I {\k12}tell {\k12}her {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k30}by
+Comment: 1,0:00:29.91,0:00:33.30,Default,,0,0,0,karaoke,{\k12}I’m {\k30}a {\k54}fire{\k231}ball
+Comment: 1,0:00:45.99,0:00:46.82,Default,,0,0,0,karaoke,{\k48}Fire{\k24}ball
+Comment: 1,0:00:46.84,0:00:48.40,Default,,0,0,0,karaoke,{\k18}I {\k18}saw, {\k12}I {\k18}came, {\k18}I {\k24}con{\k18}quered {\k18}or
+Comment: 1,0:00:48.42,0:00:50.47,Default,,0,0,0,karaoke,{\k12}Should {\k12}I {\k12}say, {\k12}I {\k18}saw, {\k12}I {\k12}con{\k12}quered, {\k18}I {\k73}came
+Comment: 1,0:00:50.49,0:00:51.63,Default,,0,0,0,karaoke,{\k12}They {\k12}say {\k12}the {\k12}chi{\k12}co {\k18}on {\k24}fire
+Comment: 1,0:00:51.65,0:00:52.78,Default,,0,0,0,karaoke,{\k12}And {\k18}he {\k18}no {\k24}li{\k12}ar {\k12}while {\k6}y’all
+Comment: 1,0:00:52.81,0:00:54.49,Default,,0,0,0,karaoke,{\k12}Slip{\k12}pin’ {\k24}he {\k12}run{\k12}nin’ {\k12}the {\k73}game
+Comment: 1,0:00:54.51,0:00:56.50,Default,,0,0,0,karaoke,{\k24}Now {\k24}big {\k24}bang {\k12}boog{\k12}ie {\k12}get {\k12}that {\k12}kit{\k12}ty {\k12}lit{\k12}tle {\k12}noog{\k6}ie
+Comment: 1,0:00:56.46,0:00:58.32,Default,,0,0,0,karaoke,{\k12}In {\k12}a {\k24}nice {\k18}nice {\k12}lit{\k30}tle {\k66}shade
+Comment: 1,0:00:58.35,0:00:59.91,Default,,0,0,0,karaoke,{\k12}I {\k18}gave {\k12}Su{\k12}zie {\k12}lit{\k12}tle {\k12}pat {\k12}up {\k12}on {\k12}the {\k12}boo{\k6}ty
+Comment: 1,0:00:59.87,0:01:01.00,Default,,0,0,0,karaoke,{\k12}And {\k12}she {\k12}turned {\k12}a{\k12}round {\k12}and {\k30}said
+Comment: 1,0:01:01.02,0:01:01.98,Default,,0,0,0,karaoke,{\k18}Walk {\k24}this {\k42}way
+Comment: 1,0:01:02.00,0:01:03.50,Default,,0,0,0,karaoke,{\k24}I {\k24}was {\k12}born{\k79}~
+Comment: 1,0:01:04.07,0:01:05.81,Default,,0,0,0,karaoke,{\k12}In {\k24}a {\k12}flame{\k115}~
+Comment: 1,0:01:05.96,0:01:09.53,Default,,0,0,0,karaoke,{\k18}Ma{\k18}ma {\k12}said{\k24}~ {\k24}that {\k18}eve{\k18}ry{\k12}one{\k24}~ {\k24}would {\k12}know {\k24}my {\k18}name{\k97}~
+Comment: 1,0:01:09.85,0:01:11.41,Default,,0,0,0,karaoke,{\k18}I’m {\k18}the {\k12}best{\k97}~
+Comment: 1,0:01:11.56,0:01:13.61,Default,,0,0,0,karaoke,{\k24}You’ve {\k18}ev{\k24}er {\k12}had{\k115}~
+Comment: 1,0:01:13.75,0:01:17.14,Default,,0,0,0,karaoke,{\k18}If {\k24}you {\k12}think{\k18}~ {\k30}I’m {\k12}burn{\k18}ing {\k36}out, {\k24}I {\k18}nev{\k24}er {\k12}am{\k79}~
+Comment: 1,0:01:17.22,0:01:21.03,Default,,0,0,0,karaoke,{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k54}~
+Comment: 1,0:01:21.12,0:01:24.93,Default,,0,0,0,karaoke,{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k54}~
+Comment: 1,0:01:24.95,0:01:28.83,Default,,0,0,0,karaoke,{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k60}~
+Comment: 1,0:01:28.91,0:01:32.17,Default,,0,0,0,karaoke,{\k12}I’m{\k36}~ {\k12}on{\k36}~ {\k18}fire{\k30}~{\k170}~
+Comment: 1,0:01:32.80,0:01:35.83,Default,,0,0,0,karaoke,{\k54}Fire{\k237}ball
+Comment: 1,0:01:48.39,0:01:49.34,Default,,0,0,0,karaoke,{\k54}Fire{\k30}ball
+Comment: 1,0:01:49.36,0:01:51.11,Default,,0,0,0,karaoke,{\k30}Sticks {\k18}and {\k30}stones {\k18}may {\k18}break {\k24}my {\k24}bones
+Comment: 1,0:01:51.13,0:01:53.06,Default,,0,0,0,karaoke,{\k18}But {\k12}I {\k18}don’t {\k18}care {\k18}what {\k24}y’all {\k12}say{\k12}~{\k48}~
+Comment: 1,0:01:53.14,0:01:54.03,Default,,0,0,0,karaoke,{\k12}’Cause {\k12}as {\k12}the {\k24}world {\k18}turns
+Comment: 1,0:01:54.05,0:01:54.94,Default,,0,0,0,karaoke,{\k18}Y’all {\k18}boys {\k12}gon{\k12}na {\k18}learn
+Comment: 1,0:01:54.97,0:01:56.89,Default,,0,0,0,karaoke,{\k12}That {\k18}this {\k12}chi{\k12}co {\k18}right {\k12}here {\k30}don’t {\k66}play
+Comment: 1,0:01:56.91,0:01:59.08,Default,,0,0,0,karaoke,{\k24}That {\k30}boy’s {\k12}from {\k12}the {\k24}bot{\k24}tom {\k12}bot{\k12}tom {\k12}of {\k12}the {\k30}map
+Comment: 1,0:01:59.11,0:02:00.67,Default,,0,0,0,karaoke,{\k18}M.{\k24}I{\k30}.A. {\k12}U.{\k24}S.{\k36}A.
+Comment: 1,0:02:00.69,0:02:03.47,Default,,0,0,0,karaoke,{\k12}I {\k24}gave {\k12}Su{\k12}zie {\k12}lit{\k12}tle {\k12}pat {\k12}up {\k12}on {\k12}the {\k12}boo{\k12}ty {\k12}and {\k12}she {\k12}turned {\k12}a{\k12}round {\k18}and {\k30}said
+Comment: 1,0:02:03.49,0:02:04.44,Default,,0,0,0,karaoke,{\k18}Walk {\k24}this {\k42}way
+Comment: 1,0:02:04.46,0:02:05.96,Default,,0,0,0,karaoke,{\k24}I {\k24}was {\k12}born{\k79}~
+Comment: 1,0:02:06.53,0:02:08.28,Default,,0,0,0,karaoke,{\k12}In {\k24}a {\k12}flame{\k115}~
+Comment: 1,0:02:08.42,0:02:11.99,Default,,0,0,0,karaoke,{\k18}Ma{\k18}ma {\k12}said{\k24}~ {\k24}that {\k18}eve{\k18}ry{\k12}one{\k24}~ {\k24}would {\k12}know {\k24}my {\k18}name{\k97}~
+Comment: 1,0:02:12.32,0:02:13.88,Default,,0,0,0,karaoke,{\k18}I’m {\k18}the {\k12}best{\k97}~
+Comment: 1,0:02:14.02,0:02:16.07,Default,,0,0,0,karaoke,{\k24}You’ve {\k18}ev{\k24}er {\k12}had{\k115}~
+Comment: 1,0:02:16.21,0:02:19.60,Default,,0,0,0,karaoke,{\k18}If {\k24}you {\k12}think{\k18}~ {\k30}I’m {\k12}burn{\k18}ing {\k36}out, {\k24}I {\k18}nev{\k24}er {\k12}am{\k79}~
+Comment: 1,0:02:19.68,0:02:23.50,Default,,0,0,0,karaoke,{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k54}~
+Comment: 1,0:02:23.58,0:02:27.39,Default,,0,0,0,karaoke,{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k54}~
+Comment: 1,0:02:27.42,0:02:31.29,Default,,0,0,0,karaoke,{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k60}~
+Comment: 1,0:02:31.37,0:02:34.64,Default,,0,0,0,karaoke,{\k12}I’m{\k36}~ {\k12}on{\k36}~ {\k18}fire{\k30}~{\k170}~
+Comment: 1,0:02:35.27,0:02:38.29,Default,,0,0,0,karaoke,{\k54}Fire{\k237}ball
+Comment: 1,0:02:51.71,0:02:53.63,Default,,0,0,0,karaoke,{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Comment: 1,0:02:53.66,0:02:55.58,Default,,0,0,0,karaoke,{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Comment: 1,0:02:55.60,0:02:57.53,Default,,0,0,0,karaoke,{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Comment: 1,0:02:57.55,0:02:59.48,Default,,0,0,0,karaoke,{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Comment: 1,0:02:59.50,0:03:01.43,Default,,0,0,0,karaoke,{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Comment: 1,0:03:01.45,0:03:03.37,Default,,0,0,0,karaoke,{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Comment: 1,0:03:03.40,0:03:05.32,Default,,0,0,0,karaoke,{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Comment: 1,0:03:05.34,0:03:07.15,Default,,0,0,0,karaoke,{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k24}down
+Comment: 1,0:03:07.17,0:03:09.22,Default,,0,0,0,karaoke,{\k12}Now {\k12}we’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k36}back
+Comment: 1,0:03:09.24,0:03:11.17,Default,,0,0,0,karaoke,{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k36}back
+Comment: 1,0:03:11.19,0:03:13.12,Default,,0,0,0,karaoke,{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k36}back
+Comment: 1,0:03:13.14,0:03:15.06,Default,,0,0,0,karaoke,{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k36}back
+Comment: 1,0:03:15.09,0:03:17.07,Default,,0,0,0,karaoke,{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k42}back
+Comment: 1,0:03:17.09,0:03:18.96,Default,,0,0,0,karaoke,{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k30}back
+Comment: 1,0:03:18.98,0:03:21.27,Default,,0,0,0,karaoke,{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k73}back
+Comment: 1,0:03:22.03,0:03:25.29,Default,,0,0,0,karaoke,{\k54}Fire{\k261}ball
+Comment: 1,0:03:37.67,0:03:40.70,Default,,0,0,0,karaoke,{\k54}Fire{\k237}ball
+Comment: 1,0:03:46.07,0:03:48.85,Default,,0,0,0,karaoke,{\k12}I {\k12}tell {\k12}her {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k24}by
+Comment: 1,0:03:48.88,0:03:49.95,Default,,0,0,0,karaoke,{\k12}I’m {\k30}on {\k54}fire
+Comment: 1,0:03:49.97,0:03:52.81,Default,,0,0,0,karaoke,{\k12}I {\k12}tell {\k12}her {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k30}by
+Comment: 1,0:03:52.83,0:03:54.39,Default,,0,0,0,karaoke,{\k12}I’m {\k36}a {\k48}fire{\k48}ball
+Dialogue: 1,0:00:06.98,0:00:09.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Mr. {\k24}World{\k24}wide {\k12}to {\k18}in{\k12}fin{\k24}i{\k54}ty
+Dialogue: 1,0:00:09.11,0:00:11.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k12}know {\k12}the {\k18}roof {\k18}on {\k66}fire
+Dialogue: 1,0:00:10.69,0:00:12.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We {\k12}gon’ {\k12}boog{\k12}ie {\k12}oog{\k12}ie {\k12}oog{\k12}ie
+Dialogue: 1,0:00:11.78,0:00:13.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Jig{\k12}gle, {\k12}wig{\k12}gle {\k12}and {\k54}dance
+Dialogue: 1,0:00:13.06,0:00:15.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Like {\k12}the {\k12}roof {\k24}on {\k66}fire
+Dialogue: 1,0:00:14.59,0:00:16.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We {\k12}gon’ {\k24}drink {\k24}drinks {\k18}and {\k12}take
+Dialogue: 1,0:00:15.74,0:00:17.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shots {\k18}un{\k12}til {\k12}we {\k18}fall {\k36}out
+Dialogue: 1,0:00:17.02,0:00:19.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Like {\k12}the {\k12}roof {\k24}on {\k79}fire
+Dialogue: 1,0:00:18.60,0:00:21.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Now {\k12}ba{\k12}by {\k12}get {\k12}your {\k12}boo{\k12}ty {\k12}na{\k12}ked, {\k12}take {\k12}off {\k12}all {\k12}your {\k18}clothes
+Dialogue: 1,0:00:20.49,0:00:23.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k24}light {\k24}the {\k12}roof {\k30}on {\k42}fire
+Dialogue: 1,0:00:22.13,0:00:25.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Tell {\k12}her, {\k12}tell {\k12}her {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k18}by
+Dialogue: 1,0:00:25.00,0:00:27.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k30}on {\k54}fire
+Dialogue: 1,0:00:26.15,0:00:29.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k12}tell {\k12}her {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k30}by
+Dialogue: 1,0:00:29.01,0:00:33.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m {\k30}a {\k54}fire{\k231}ball
+Dialogue: 1,0:00:45.09,0:00:46.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Fire{\k24}ball
+Dialogue: 1,0:00:45.94,0:00:48.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}saw, {\k12}I {\k18}came, {\k18}I {\k24}con{\k18}quered {\k18}or
+Dialogue: 1,0:00:47.52,0:00:50.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Should {\k12}I {\k12}say, {\k12}I {\k18}saw, {\k12}I {\k12}con{\k12}quered, {\k18}I {\k73}came
+Dialogue: 1,0:00:49.59,0:00:51.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}They {\k12}say {\k12}the {\k12}chi{\k12}co {\k18}on {\k24}fire
+Dialogue: 1,0:00:50.75,0:00:52.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k18}he {\k18}no {\k24}li{\k12}ar {\k12}while {\k6}y’all
+Dialogue: 1,0:00:51.91,0:00:54.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Slip{\k12}pin’ {\k24}he {\k12}run{\k12}nin’ {\k12}the {\k73}game
+Dialogue: 1,0:00:53.61,0:00:56.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Now {\k24}big {\k24}bang {\k12}boog{\k12}ie {\k12}get {\k12}that {\k12}kit{\k12}ty {\k12}lit{\k12}tle {\k12}noog{\k6}ie
+Dialogue: 1,0:00:55.56,0:00:58.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}In {\k12}a {\k24}nice {\k18}nice {\k12}lit{\k30}tle {\k66}shade
+Dialogue: 1,0:00:57.45,0:00:59.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k18}gave {\k12}Su{\k12}zie {\k12}lit{\k12}tle {\k12}pat {\k12}up {\k12}on {\k12}the {\k12}boo{\k6}ty
+Dialogue: 1,0:00:58.97,0:01:01.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}she {\k12}turned {\k12}a{\k12}round {\k12}and {\k30}said
+Dialogue: 1,0:01:00.12,0:01:01.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Walk {\k24}this {\k42}way
+Dialogue: 1,0:01:01.10,0:01:03.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}was {\k12}born{\k79}~
+Dialogue: 1,0:01:03.17,0:01:05.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}In {\k24}a {\k12}flame{\k115}~
+Dialogue: 1,0:01:05.06,0:01:09.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ma{\k18}ma {\k12}said{\k24}~ {\k24}that {\k18}eve{\k18}ry{\k12}one{\k24}~ {\k24}would {\k12}know {\k24}my {\k18}name{\k97}~
+Dialogue: 1,0:01:08.95,0:01:11.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}the {\k12}best{\k97}~
+Dialogue: 1,0:01:10.66,0:01:13.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’ve {\k18}ev{\k24}er {\k12}had{\k115}~
+Dialogue: 1,0:01:12.85,0:01:17.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k24}you {\k12}think{\k18}~ {\k30}I’m {\k12}burn{\k18}ing {\k36}out, {\k24}I {\k18}nev{\k24}er {\k12}am{\k79}~
+Dialogue: 1,0:01:16.32,0:01:21.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k54}~
+Dialogue: 1,0:01:20.22,0:01:24.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k54}~
+Dialogue: 1,0:01:24.05,0:01:28.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k60}~
+Dialogue: 1,0:01:28.01,0:01:32.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m{\k36}~ {\k12}on{\k36}~ {\k18}fire{\k30}~{\k170}~
+Dialogue: 1,0:01:31.90,0:01:35.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Fire{\k237}ball
+Dialogue: 1,0:01:47.49,0:01:49.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Fire{\k30}ball
+Dialogue: 1,0:01:48.46,0:01:51.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Sticks {\k18}and {\k30}stones {\k18}may {\k18}break {\k24}my {\k24}bones
+Dialogue: 1,0:01:50.23,0:01:53.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k12}I {\k18}don’t {\k18}care {\k18}what {\k24}y’all {\k12}say{\k12}~{\k48}~
+Dialogue: 1,0:01:52.24,0:01:54.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}’Cause {\k12}as {\k12}the {\k24}world {\k18}turns
+Dialogue: 1,0:01:53.15,0:01:54.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Y’all {\k18}boys {\k12}gon{\k12}na {\k18}learn
+Dialogue: 1,0:01:54.07,0:01:56.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}That {\k18}this {\k12}chi{\k12}co {\k18}right {\k12}here {\k30}don’t {\k66}play
+Dialogue: 1,0:01:56.01,0:01:59.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}That {\k30}boy’s {\k12}from {\k12}the {\k24}bot{\k24}tom {\k12}bot{\k12}tom {\k12}of {\k12}the {\k30}map
+Dialogue: 1,0:01:58.21,0:02:00.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}M.{\k24}I{\k30}.A. {\k12}U.{\k24}S.{\k36}A.
+Dialogue: 1,0:01:59.79,0:02:03.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k24}gave {\k12}Su{\k12}zie {\k12}lit{\k12}tle {\k12}pat {\k12}up {\k12}on {\k12}the {\k12}boo{\k12}ty {\k12}and {\k12}she {\k12}turned {\k12}a{\k12}round {\k18}and {\k30}said
+Dialogue: 1,0:02:02.59,0:02:04.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Walk {\k24}this {\k42}way
+Dialogue: 1,0:02:03.56,0:02:05.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}was {\k12}born{\k79}~
+Dialogue: 1,0:02:05.63,0:02:08.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}In {\k24}a {\k12}flame{\k115}~
+Dialogue: 1,0:02:07.52,0:02:11.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ma{\k18}ma {\k12}said{\k24}~ {\k24}that {\k18}eve{\k18}ry{\k12}one{\k24}~ {\k24}would {\k12}know {\k24}my {\k18}name{\k97}~
+Dialogue: 1,0:02:11.42,0:02:13.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}the {\k12}best{\k97}~
+Dialogue: 1,0:02:13.12,0:02:16.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’ve {\k18}ev{\k24}er {\k12}had{\k115}~
+Dialogue: 1,0:02:15.31,0:02:19.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k24}you {\k12}think{\k18}~ {\k30}I’m {\k12}burn{\k18}ing {\k36}out, {\k24}I {\k18}nev{\k24}er {\k12}am{\k79}~
+Dialogue: 1,0:02:18.78,0:02:23.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k54}~
+Dialogue: 1,0:02:22.68,0:02:27.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k54}~
+Dialogue: 1,0:02:26.52,0:02:31.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m{\k36}~ {\k48}on {\k42}fire{\k18}~{\k12}~{\k24}~{\k42}~{\k18}~{\k12}~{\k18}~{\k30}~{\k60}~
+Dialogue: 1,0:02:30.47,0:02:34.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m{\k36}~ {\k12}on{\k36}~ {\k18}fire{\k30}~{\k170}~
+Dialogue: 1,0:02:34.37,0:02:38.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Fire{\k237}ball
+Dialogue: 1,0:02:50.81,0:02:53.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Dialogue: 1,0:02:52.76,0:02:55.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Dialogue: 1,0:02:54.70,0:02:57.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Dialogue: 1,0:02:56.65,0:02:59.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Dialogue: 1,0:02:58.60,0:03:01.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Dialogue: 1,0:03:00.55,0:03:03.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Dialogue: 1,0:03:02.50,0:03:05.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k36}down
+Dialogue: 1,0:03:04.44,0:03:07.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k12}We’re {\k12}tak{\k12}ing {\k12}it {\k24}down
+Dialogue: 1,0:03:06.27,0:03:09.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Now {\k12}we’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k36}back
+Dialogue: 1,0:03:08.34,0:03:11.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k36}back
+Dialogue: 1,0:03:10.29,0:03:13.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k36}back
+Dialogue: 1,0:03:12.24,0:03:15.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k36}back
+Dialogue: 1,0:03:14.19,0:03:17.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k42}back
+Dialogue: 1,0:03:16.19,0:03:18.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k30}back
+Dialogue: 1,0:03:18.08,0:03:21.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k12}We’re {\k12}bring{\k12}ing {\k12}it {\k73}back
+Dialogue: 1,0:03:21.13,0:03:25.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Fire{\k261}ball
+Dialogue: 1,0:03:36.77,0:03:40.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Fire{\k237}ball
+Dialogue: 1,0:03:45.17,0:03:48.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k12}tell {\k12}her {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k24}by
+Dialogue: 1,0:03:47.98,0:03:49.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m {\k30}on {\k54}fire
+Dialogue: 1,0:03:49.07,0:03:52.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k12}tell {\k12}her {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k12}by {\k12}ba{\k30}by
+Dialogue: 1,0:03:51.93,0:03:54.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m {\k36}a {\k48}fire{\k48}ball

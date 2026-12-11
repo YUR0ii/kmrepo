@@ -1,0 +1,152 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Aeroplane
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.18,0:00:13.50,Default,,0,0,0,karaoke,{\k22}I {\k29}like {\k22}plea{\k22}sure {\k44}spiked {\k29}with {\k29}pain {\k22}and
+Comment: 1,0:00:13.55,0:00:15.80,Default,,0,0,0,karaoke,{\k29}Mu{\k29}sic {\k29}is {\k29}my {\k14}a{\k14}e{\k22}ro{\k44}plane
+Comment: 1,0:00:15.85,0:00:19.59,Default,,0,0,0,karaoke,{\k59}It’s {\k59}my {\k66}ae{\k51}ro{\k126}plane
+Comment: 1,0:00:20.68,0:00:23.01,Default,,0,0,0,karaoke,{\k29}Song{\k29}bird {\k29}sweet {\k22}and {\k29}sou{\k29}~r {\k37}Jane {\k14}and
+Comment: 1,0:00:23.06,0:00:25.31,Default,,0,0,0,karaoke,{\k29}Mu{\k29}sic {\k22}is {\k22}my {\k14}a{\k14}e{\k29}ro{\k51}plane
+Comment: 1,0:00:25.36,0:00:28.87,Default,,0,0,0,karaoke,{\k66}It’s {\k59}my {\k59}ae{\k59}ro{\k96}plane
+Comment: 1,0:00:28.92,0:00:32.29,Default,,0,0,0,karaoke,{\k37}Plea{\k37}sure {\k37}spiked {\k74}with {\k141}pain
+Comment: 1,0:00:32.86,0:00:37.86,Default,,0,0,0,karaoke,{\k37}That {\k14}mo{\k29}ther{\k29}fuc{\k29}ker’s {\k37}al{\k59}ways {\k44}spiked {\k44}with {\k163}pain
+Comment: 1,0:00:39.69,0:00:44.17,Default,,0,0,0,karaoke,{\k22}Loo{\k22}king {\k29}in {\k37}my {\k37}own {\k118}eyes, {\k59}hey {\k111}Lord
+Comment: 1,0:00:44.22,0:00:48.48,Default,,0,0,0,karaoke,{\k44}I {\k29}can’t {\k37}find {\k29}the {\k66}love {\k29}I {\k37}wa{\k141}~nt
+Comment: 1,0:00:49.27,0:00:52.12,Default,,0,0,0,karaoke,{\k29}Some{\k29}one {\k22}bet{\k29}ter {\k37}slap {\k126}me
+Comment: 1,0:00:52.61,0:00:55.01,Default,,0,0,0,karaoke,{\k29}Be{\k29}fore {\k29}I {\k29}start {\k29}to {\k81}rust
+Comment: 1,0:00:55.06,0:00:58.58,Default,,0,0,0,karaoke,{\k22}Be{\k29}fore {\k29}I {\k29}start {\k37}to {\k14}de{\k22}com{\k155}pose
+Comment: 1,0:00:58.77,0:01:02.59,Default,,0,0,0,karaoke,{\k29}Loo{\k29}king {\k29}in {\k37}my {\k51}rear{\k37}view {\k22}mir{\k133}ror
+Comment: 1,0:01:03.60,0:01:07.78,Default,,0,0,0,karaoke,{\k37}Loo{\k29}king {\k29}in {\k29}my {\k59}rear{\k22}view {\k29}mir{\k22}ro{\k148}~r
+Comment: 1,0:01:08.43,0:01:11.72,Default,,0,0,0,karaoke,{\k37}I {\k29}can {\k29}make {\k29}it {\k14}dis{\k29}ap{\k148}pear
+Comment: 1,0:01:13.55,0:01:16.18,Default,,0,0,0,karaoke,{\k14}I {\k22}can {\k22}make {\k29}it {\k51}dis{\k59}ap{\k51}pear
+Comment: 1,0:01:16.22,0:01:17.88,Default,,0,0,0,karaoke,{\k29}Have {\k29}no {\k96}fear
+Comment: 1,0:01:18.01,0:01:20.33,Default,,0,0,0,karaoke,{\k29}I {\k29}like {\k22}plea{\k22}sure {\k37}spiked {\k29}with {\k37}pain {\k14}and
+Comment: 1,0:01:20.38,0:01:22.71,Default,,0,0,0,karaoke,{\k29}Mu{\k29}sic {\k29}is {\k29}my {\k14}a{\k14}e{\k29}ro{\k44}plane
+Comment: 1,0:01:22.76,0:01:26.50,Default,,0,0,0,karaoke,{\k59}It’s {\k51}my {\k59}ae{\k59}ro{\k133}plane
+Comment: 1,0:01:27.51,0:01:29.84,Default,,0,0,0,karaoke,{\k22}Song{\k29}bird {\k29}sweet {\k22}and {\k29}sou{\k29}~r {\k37}Jane {\k22}and
+Comment: 1,0:01:29.89,0:01:32.22,Default,,0,0,0,karaoke,{\k29}Mu{\k29}sic {\k22}is {\k37}my {\k14}a{\k14}e{\k29}ro{\k44}plane
+Comment: 1,0:01:32.26,0:01:35.41,Default,,0,0,0,karaoke,{\k37}It’s {\k59}my {\k66}ae{\k51}ro{\k89}plane
+Comment: 1,0:01:35.46,0:01:38.97,Default,,0,0,0,karaoke,{\k59}Plea{\k29}sure {\k29}spiked {\k74}with {\k148}pain
+Comment: 1,0:01:39.62,0:01:44.47,Default,,0,0,0,karaoke,{\k29}That {\k29}mo{\k37}ther{\k29}fuc{\k22}ker’s {\k29}al{\k66}ways {\k37}spiked {\k29}with {\k163}pain
+Comment: 1,0:01:46.30,0:01:50.85,Default,,0,0,0,karaoke,{\k22}Sit{\k22}ting {\k29}in {\k29}my {\k37}kit{\k126}chen, {\k44}hey {\k133}girl
+Comment: 1,0:01:50.90,0:01:54.86,Default,,0,0,0,karaoke,{\k22}I’m {\k22}tur{\k29}ning {\k29}in{\k29}to {\k59}dust {\k29}a{\k37}gai{\k126}~n
+Comment: 1,0:01:55.06,0:01:58.87,Default,,0,0,0,karaoke,{\k66}My {\k29}me{\k22}lan{\k37}cho{\k37}ly {\k37}ba{\k141}by
+Comment: 1,0:01:59.07,0:02:01.55,Default,,0,0,0,karaoke,{\k29}The {\k37}star {\k22}of {\k29}maz{\k29}zy {\k89}must
+Comment: 1,0:02:01.60,0:02:04.74,Default,,0,0,0,karaoke,{\k37}Push {\k29}her {\k37}voice {\k29}in{\k22}side {\k22}of {\k126}me
+Comment: 1,0:02:04.94,0:02:09.05,Default,,0,0,0,karaoke,{\k29}I’m {\k29}o{\k29}ver{\k37}co{\k22}ming {\k66}gra{\k22}vi{\k37}ty{\k126}~
+Comment: 1,0:02:09.69,0:02:14.02,Default,,0,0,0,karaoke,{\k29}I’m {\k29}o{\k37}ver{\k29}co{\k29}ming {\k51}gra{\k29}vi{\k29}ty{\k155}~
+Comment: 1,0:02:14.44,0:02:18.92,Default,,0,0,0,karaoke,{\k37}It’s {\k37}ea{\k22}sy {\k37}when {\k74}you’re {\k59}sad {\k29}to {\k141}be
+Comment: 1,0:02:19.42,0:02:22.27,Default,,0,0,0,karaoke,{\k22}It’s {\k22}ea{\k22}sy {\k29}when {\k29}you’re {\k29}sa{\k118}~d,
+Comment: 1,0:02:22.46,0:02:24.12,Default,,0,0,0,karaoke,{\k29}Sad {\k29}like {\k96}me
+Comment: 1,0:02:24.24,0:02:26.57,Default,,0,0,0,karaoke,{\k29}I {\k29}like {\k29}plea{\k22}sure {\k29}spiked {\k37}with {\k29}pain {\k14}and
+Comment: 1,0:02:26.62,0:02:28.95,Default,,0,0,0,karaoke,{\k29}Mu{\k29}sic {\k37}is {\k29}my {\k14}a{\k14}e{\k29}ro{\k37}plane
+Comment: 1,0:02:29.00,0:02:32.74,Default,,0,0,0,karaoke,{\k59}It’s {\k59}my {\k51}ae{\k59}ro{\k133}plane
+Comment: 1,0:02:33.68,0:02:36.00,Default,,0,0,0,karaoke,{\k29}Song{\k29}bird {\k29}sweet {\k29}and {\k22}sou{\k29}~r {\k37}Jane {\k14}and
+Comment: 1,0:02:36.05,0:02:38.68,Default,,0,0,0,karaoke,{\k29}Mu{\k29}sic {\k37}is {\k29}my {\k14}a{\k14}e{\k29}ro{\k66}plane
+Comment: 1,0:02:38.72,0:02:41.87,Default,,0,0,0,karaoke,{\k29}It’s {\k44}my {\k66}ae{\k51}ro{\k37}pla{\k74}~ne
+Comment: 1,0:02:41.92,0:02:46.92,Default,,0,0,0,karaoke,{\k44}Plea{\k37}sure {\k59}spiked {\k81}with {\k267}pain
+Comment: 1,0:02:52.54,0:02:53.38,Default,,0,0,0,karaoke,{\k29}Just {\k29}one {\k14}note
+Comment: 1,0:02:53.43,0:02:54.49,Default,,0,0,0,karaoke,{\k14}Could {\k37}make {\k29}me {\k14}float
+Comment: 1,0:02:54.54,0:02:57.02,Default,,0,0,0,karaoke,{\k22}Could {\k37}make {\k29}me {\k29}float {\k14}a{\k103}way
+Comment: 1,0:02:57.14,0:02:57.98,Default,,0,0,0,karaoke,{\k29}One {\k29}note {\k14}from
+Comment: 1,0:02:58.03,0:02:59.17,Default,,0,0,0,karaoke,{\k14}The {\k37}song {\k37}she {\k14}wrote
+Comment: 1,0:02:59.22,0:03:01.62,Default,,0,0,0,karaoke,{\k14}Could {\k37}fuck {\k29}me {\k14}where {\k29}I {\k103}lay
+Comment: 1,0:03:01.74,0:03:02.59,Default,,0,0,0,karaoke,{\k37}Just {\k29}one {\k7}note
+Comment: 1,0:03:02.64,0:03:03.78,Default,,0,0,0,karaoke,{\k14}Could {\k37}make {\k37}me {\k14}choke
+Comment: 1,0:03:03.82,0:03:04.67,Default,,0,0,0,karaoke,{\k29}One {\k22}note {\k22}that’s
+Comment: 1,0:03:04.71,0:03:06.30,Default,,0,0,0,karaoke,{\k22}Not {\k14}a {\k111}lie
+Comment: 1,0:03:06.42,0:03:07.19,Default,,0,0,0,karaoke,{\k22}Just {\k29}one {\k14}note
+Comment: 1,0:03:07.24,0:03:08.38,Default,,0,0,0,karaoke,{\k22}Could {\k29}cut {\k37}my {\k14}throat
+Comment: 1,0:03:08.43,0:03:10.98,Default,,0,0,0,karaoke,{\k22}One {\k29}note {\k29}could {\k89}make {\k29}me {\k44}die
+Comment: 1,0:03:11.03,0:03:13.35,Default,,0,0,0,karaoke,{\k29}I {\k29}like {\k22}plea{\k22}sure {\k37}spiked {\k37}with {\k29}pain {\k14}and
+Comment: 1,0:03:13.40,0:03:15.73,Default,,0,0,0,karaoke,{\k29}Mu{\k29}sic {\k29}is {\k22}my {\k14}a{\k14}e{\k14}ro{\k66}plane
+Comment: 1,0:03:15.78,0:03:19.37,Default,,0,0,0,karaoke,{\k51}It’s {\k59}my {\k59}ae{\k51}ro{\k126}plane
+Comment: 1,0:03:20.38,0:03:22.71,Default,,0,0,0,karaoke,{\k29}Song{\k29}bird {\k29}sweet {\k29}and {\k14}sou{\k29}~r {\k37}Jane {\k22}and
+Comment: 1,0:03:22.76,0:03:25.01,Default,,0,0,0,karaoke,{\k29}Mu{\k29}sic {\k29}is {\k29}my {\k14}a{\k14}e{\k29}ro{\k37}plane
+Comment: 1,0:03:25.06,0:03:28.80,Default,,0,0,0,karaoke,{\k66}It’s {\k51}my {\k59}ae{\k59}ro{\k37}pla{\k89}~ne
+Comment: 1,0:03:28.92,0:03:32.22,Default,,0,0,0,karaoke,{\k22}Plea{\k14}sure {\k22}spiked {\k37}with {\k222}pain
+Comment: 1,0:03:39.32,0:03:42.83,Default,,0,0,0,karaoke,{\k51}It’s {\k59}my {\k51}ae{\k59}ro{\k118}plane
+Comment: 1,0:03:43.92,0:03:47.74,Default,,0,0,0,karaoke,{\k66}It’s {\k51}my {\k59}ae{\k59}ro{\k133}plane
+Comment: 1,0:03:48.60,0:03:52.27,Default,,0,0,0,karaoke,{\k51}It’s {\k59}my {\k59}ae{\k59}ro{\k126}plane
+Comment: 1,0:03:53.28,0:03:56.79,Default,,0,0,0,karaoke,{\k51}It’s {\k59}my {\k51}ae{\k59}ro{\k118}plane
+Comment: 1,0:03:57.88,0:04:00.95,Default,,0,0,0,karaoke,{\k66}It’s {\k51}my {\k59}ae{\k59}ro{\k59}plane
+Dialogue: 1,0:00:10.28,0:00:13.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k29}like {\k22}plea{\k22}sure {\k44}spiked {\k29}with {\k29}pain {\k22}and
+Dialogue: 1,0:00:12.65,0:00:15.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Mu{\k29}sic {\k29}is {\k29}my {\k14}a{\k14}e{\k22}ro{\k44}plane
+Dialogue: 1,0:00:14.95,0:00:19.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}It’s {\k59}my {\k66}ae{\k51}ro{\k126}plane
+Dialogue: 1,0:00:19.78,0:00:23.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Song{\k29}bird {\k29}sweet {\k22}and {\k29}sou{\k29}~r {\k37}Jane {\k14}and
+Dialogue: 1,0:00:22.16,0:00:25.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Mu{\k29}sic {\k22}is {\k22}my {\k14}a{\k14}e{\k29}ro{\k51}plane
+Dialogue: 1,0:00:24.46,0:00:28.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}It’s {\k59}my {\k59}ae{\k59}ro{\k96}plane
+Dialogue: 1,0:00:28.02,0:00:32.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Plea{\k37}sure {\k37}spiked {\k74}with {\k141}pain
+Dialogue: 1,0:00:31.96,0:00:37.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}That {\k14}mo{\k29}ther{\k29}fuc{\k29}ker’s {\k37}al{\k59}ways {\k44}spiked {\k44}with {\k163}pain
+Dialogue: 1,0:00:38.79,0:00:44.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}king {\k29}in {\k37}my {\k37}own {\k118}eyes, {\k59}hey {\k111}Lord
+Dialogue: 1,0:00:43.32,0:00:48.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}I {\k29}can’t {\k37}find {\k29}the {\k66}love {\k29}I {\k37}wa{\k141}~nt
+Dialogue: 1,0:00:48.37,0:00:52.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Some{\k29}one {\k22}bet{\k29}ter {\k37}slap {\k126}me
+Dialogue: 1,0:00:51.71,0:00:55.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Be{\k29}fore {\k29}I {\k29}start {\k29}to {\k81}rust
+Dialogue: 1,0:00:54.16,0:00:58.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be{\k29}fore {\k29}I {\k29}start {\k37}to {\k14}de{\k22}com{\k155}pose
+Dialogue: 1,0:00:57.87,0:01:02.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Loo{\k29}king {\k29}in {\k37}my {\k51}rear{\k37}view {\k22}mir{\k133}ror
+Dialogue: 1,0:01:02.70,0:01:07.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Loo{\k29}king {\k29}in {\k29}my {\k59}rear{\k22}view {\k29}mir{\k22}ro{\k148}~r
+Dialogue: 1,0:01:07.53,0:01:11.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k29}can {\k29}make {\k29}it {\k14}dis{\k29}ap{\k148}pear
+Dialogue: 1,0:01:12.65,0:01:16.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k22}can {\k22}make {\k29}it {\k51}dis{\k59}ap{\k51}pear
+Dialogue: 1,0:01:15.32,0:01:17.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Have {\k29}no {\k96}fear
+Dialogue: 1,0:01:17.11,0:01:20.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k29}like {\k22}plea{\k22}sure {\k37}spiked {\k29}with {\k37}pain {\k14}and
+Dialogue: 1,0:01:19.48,0:01:22.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Mu{\k29}sic {\k29}is {\k29}my {\k14}a{\k14}e{\k29}ro{\k44}plane
+Dialogue: 1,0:01:21.86,0:01:26.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}It’s {\k51}my {\k59}ae{\k59}ro{\k133}plane
+Dialogue: 1,0:01:26.61,0:01:29.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Song{\k29}bird {\k29}sweet {\k22}and {\k29}sou{\k29}~r {\k37}Jane {\k22}and
+Dialogue: 1,0:01:28.99,0:01:32.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Mu{\k29}sic {\k22}is {\k37}my {\k14}a{\k14}e{\k29}ro{\k44}plane
+Dialogue: 1,0:01:31.36,0:01:35.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}It’s {\k59}my {\k66}ae{\k51}ro{\k89}plane
+Dialogue: 1,0:01:34.56,0:01:38.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Plea{\k29}sure {\k29}spiked {\k74}with {\k148}pain
+Dialogue: 1,0:01:38.72,0:01:44.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}That {\k29}mo{\k37}ther{\k29}fuc{\k22}ker’s {\k29}al{\k66}ways {\k37}spiked {\k29}with {\k163}pain
+Dialogue: 1,0:01:45.40,0:01:50.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Sit{\k22}ting {\k29}in {\k29}my {\k37}kit{\k126}chen, {\k44}hey {\k133}girl
+Dialogue: 1,0:01:50.00,0:01:54.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}tur{\k29}ning {\k29}in{\k29}to {\k59}dust {\k29}a{\k37}gai{\k126}~n
+Dialogue: 1,0:01:54.16,0:01:58.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}My {\k29}me{\k22}lan{\k37}cho{\k37}ly {\k37}ba{\k141}by
+Dialogue: 1,0:01:58.17,0:02:01.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}The {\k37}star {\k22}of {\k29}maz{\k29}zy {\k89}must
+Dialogue: 1,0:02:00.70,0:02:04.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Push {\k29}her {\k37}voice {\k29}in{\k22}side {\k22}of {\k126}me
+Dialogue: 1,0:02:04.04,0:02:09.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’m {\k29}o{\k29}ver{\k37}co{\k22}ming {\k66}gra{\k22}vi{\k37}ty{\k126}~
+Dialogue: 1,0:02:08.79,0:02:14.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’m {\k29}o{\k37}ver{\k29}co{\k29}ming {\k51}gra{\k29}vi{\k29}ty{\k155}~
+Dialogue: 1,0:02:13.54,0:02:18.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}It’s {\k37}ea{\k22}sy {\k37}when {\k74}you’re {\k59}sad {\k29}to {\k141}be
+Dialogue: 1,0:02:18.52,0:02:22.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It’s {\k22}ea{\k22}sy {\k29}when {\k29}you’re {\k29}sa{\k118}~d,
+Dialogue: 1,0:02:21.56,0:02:24.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Sad {\k29}like {\k96}me
+Dialogue: 1,0:02:23.34,0:02:26.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k29}like {\k29}plea{\k22}sure {\k29}spiked {\k37}with {\k29}pain {\k14}and
+Dialogue: 1,0:02:25.72,0:02:28.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Mu{\k29}sic {\k37}is {\k29}my {\k14}a{\k14}e{\k29}ro{\k37}plane
+Dialogue: 1,0:02:28.10,0:02:32.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}It’s {\k59}my {\k51}ae{\k59}ro{\k133}plane
+Dialogue: 1,0:02:32.78,0:02:36.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Song{\k29}bird {\k29}sweet {\k29}and {\k22}sou{\k29}~r {\k37}Jane {\k14}and
+Dialogue: 1,0:02:35.15,0:02:38.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Mu{\k29}sic {\k37}is {\k29}my {\k14}a{\k14}e{\k29}ro{\k66}plane
+Dialogue: 1,0:02:37.82,0:02:41.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}It’s {\k44}my {\k66}ae{\k51}ro{\k37}pla{\k74}~ne
+Dialogue: 1,0:02:41.02,0:02:46.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Plea{\k37}sure {\k59}spiked {\k81}with {\k267}pain
+Dialogue: 1,0:02:51.64,0:02:53.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Just {\k29}one {\k14}note
+Dialogue: 1,0:02:52.53,0:02:54.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Could {\k37}make {\k29}me {\k14}float
+Dialogue: 1,0:02:53.64,0:02:57.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Could {\k37}make {\k29}me {\k29}float {\k14}a{\k103}way
+Dialogue: 1,0:02:56.24,0:02:57.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}One {\k29}note {\k14}from
+Dialogue: 1,0:02:57.13,0:02:59.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}The {\k37}song {\k37}she {\k14}wrote
+Dialogue: 1,0:02:58.32,0:03:01.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Could {\k37}fuck {\k29}me {\k14}where {\k29}I {\k103}lay
+Dialogue: 1,0:03:00.84,0:03:02.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Just {\k29}one {\k7}note
+Dialogue: 1,0:03:01.74,0:03:03.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Could {\k37}make {\k37}me {\k14}choke
+Dialogue: 1,0:03:02.92,0:03:04.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}One {\k22}note {\k22}that’s
+Dialogue: 1,0:03:03.81,0:03:06.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Not {\k14}a {\k111}lie
+Dialogue: 1,0:03:05.52,0:03:07.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Just {\k29}one {\k14}note
+Dialogue: 1,0:03:06.34,0:03:08.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Could {\k29}cut {\k37}my {\k14}throat
+Dialogue: 1,0:03:07.53,0:03:10.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}One {\k29}note {\k29}could {\k89}make {\k29}me {\k44}die
+Dialogue: 1,0:03:10.13,0:03:13.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k29}like {\k22}plea{\k22}sure {\k37}spiked {\k37}with {\k29}pain {\k14}and
+Dialogue: 1,0:03:12.50,0:03:15.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Mu{\k29}sic {\k29}is {\k22}my {\k14}a{\k14}e{\k14}ro{\k66}plane
+Dialogue: 1,0:03:14.88,0:03:19.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}It’s {\k59}my {\k59}ae{\k51}ro{\k126}plane
+Dialogue: 1,0:03:19.48,0:03:22.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Song{\k29}bird {\k29}sweet {\k29}and {\k14}sou{\k29}~r {\k37}Jane {\k22}and
+Dialogue: 1,0:03:21.86,0:03:25.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Mu{\k29}sic {\k29}is {\k29}my {\k14}a{\k14}e{\k29}ro{\k37}plane
+Dialogue: 1,0:03:24.16,0:03:28.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}It’s {\k51}my {\k59}ae{\k59}ro{\k37}pla{\k89}~ne
+Dialogue: 1,0:03:28.02,0:03:32.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Plea{\k14}sure {\k22}spiked {\k37}with {\k222}pain
+Dialogue: 1,0:03:38.42,0:03:42.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}It’s {\k59}my {\k51}ae{\k59}ro{\k118}plane
+Dialogue: 1,0:03:43.02,0:03:47.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}It’s {\k51}my {\k59}ae{\k59}ro{\k133}plane
+Dialogue: 1,0:03:47.70,0:03:52.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}It’s {\k59}my {\k59}ae{\k59}ro{\k126}plane
+Dialogue: 1,0:03:52.38,0:03:56.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}It’s {\k59}my {\k51}ae{\k59}ro{\k118}plane
+Dialogue: 1,0:03:56.98,0:04:00.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}It’s {\k51}my {\k59}ae{\k59}ro{\k59}plane

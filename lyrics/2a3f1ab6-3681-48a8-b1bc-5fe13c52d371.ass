@@ -1,0 +1,96 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Dead Star
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:21.90,0:00:27.25,Default,,0,0,0,karaoke,{\k121}Shame {\k84}o{\k65}~n {\k253}you
+Comment: 1,0:00:27.71,0:00:30.53,Default,,0,0,0,karaoke,{\k75}For {\k75}thin{\k121}king
+Comment: 1,0:00:31.65,0:00:42.48,Default,,0,0,0,karaoke,{\k215}You’re {\k46}a{\k93}~n {\k150}ex{\k93}cep{\k159}tio{\k37}~{\k276}~n
+Comment: 1,0:00:44.21,0:00:52.98,Default,,0,0,0,karaoke,{\k65}We’re {\k28}a{\k112}~{\k253}~ll {\k75}to {\k332}blame
+Comment: 1,0:00:54.15,0:01:06.06,Default,,0,0,0,karaoke,{\k131}Cra{\k75}shing {\k56}do{\k46}~wn {\k65}to {\k103}Ea{\k37}~{\k84}~{\k581}~rth
+Comment: 1,0:01:08.96,0:01:18.62,Default,,0,0,0,karaoke,{\k103}Was{\k121}ting {\k37}a{\k112}~nd {\k150}bur{\k75}ning {\k37}o{\k112}~ut, {\k206}you’re
+Comment: 1,0:01:19.46,0:01:30.53,Default,,0,0,0,karaoke,{\k75}Fa{\k150}ding {\k46}li{\k103}~ke {\k75}a {\k75}de{\k75}ad {\k215}star {\k112}Whoa{\k37}~{\k131}~h
+Comment: 1,0:01:31.46,0:01:43.46,Default,,0,0,0,karaoke,{\k103}Harm {\k121}is {\k93}co{\k46}~{\k84}mi{\k75}~ng {\k140}your {\k525}way
+Comment: 1,0:01:43.83,0:01:52.84,Default,,0,0,0,karaoke,{\k56}Yeah, {\k84}it’s {\k46}co{\k75}~{\k37}mi{\k131}~{\k56}~ng {\k84}your {\k318}way
+Comment: 1,0:01:55.93,0:01:59.96,Default,,0,0,0,karaoke,{\k93}You {\k121}used {\k103}to {\k75}be
+Comment: 1,0:01:59.96,0:02:07.28,Default,,0,0,0,karaoke,{\k65}E{\k75}~{\k75}very{\k37}thi{\k112}~ng {\k150}to {\k206}me
+Comment: 1,0:02:07.74,0:02:19.93,Default,,0,0,0,karaoke,{\k37}And {\k28}now {\k46}you’re {\k112}ti{\k56}red {\k131}of {\k75}fi{\k75}~gh{\k646}ting
+Comment: 1,0:02:20.86,0:02:26.87,Default,,0,0,0,karaoke,{\k103}Ti{\k75}red {\k140}of {\k65}fi{\k75}~gh{\k131}ting
+Comment: 1,0:02:26.86,0:02:33.25,Default,,0,0,0,karaoke,{\k75}Figh{\k75}ting {\k75}your{\k37}se{\k365}~lf
+Comment: 1,0:02:34.46,0:02:39.06,Default,,0,0,0,karaoke,{\k75}Your{\k37}se{\k337}~lf
+Comment: 1,0:02:40.36,0:02:45.48,Default,,0,0,0,karaoke,{\k75}Your{\k37}se{\k389}~lf
+Comment: 1,0:02:46.46,0:02:54.25,Default,,0,0,0,karaoke,{\k75}Your{\k37}se{\k656}~lf
+Comment: 1,0:02:57.52,0:03:03.15,Default,,0,0,0,karaoke,{\k131}Sh~{\k37}a{\k46}~{\k65}me {\k75}on {\k196}you
+Comment: 1,0:03:03.80,0:03:06.62,Default,,0,0,0,karaoke,{\k75}For {\k75}thin{\k121}king
+Comment: 1,0:03:07.46,0:03:15.95,Default,,0,0,0,karaoke,{\k84}You’re {\k84}a{\k93}~{\k28}~{\k56}~{\k56}~{\k75}~ll {\k65}a{\k295}lone
+Comment: 1,0:03:17.21,0:03:28.84,Default,,0,0,0,karaoke,{\k28}If {\k46}you {\k103}want {\k46}I’ll {\k65}make {\k46}you {\k56}wish {\k56}you {\k75}we{\k28}~{\k46}~{\k18}~{\k37}~{\k28}~{\k103}~{\k365}~re
+Comment: 1,0:03:29.86,0:03:40.46,Default,,0,0,0,karaoke,{\k28}Fai{\k65}~{\k56}~{\k75}ling {\k65}to {\k75}im{\k56}pre{\k628}~ss
+Comment: 1,0:03:45.05,0:03:52.42,Default,,0,0,0,karaoke,{\k103}Why {\k112}can’t {\k37}you{\k121}~ {\k103}slee{\k37}~{\k37}~{\k37}~{\k37}~{\k98}~p
+Comment: 1,0:03:52.46,0:03:54.81,Default,,0,0,0,karaoke,{\k225}With
+Comment: 1,0:03:55.46,0:03:59.17,Default,,0,0,0,karaoke,{\k75}Some{\k37}o{\k112}~ne {\k46}who’{\k89}~ll
+Comment: 1,0:03:59.21,0:04:03.43,Default,,0,0,0,karaoke,{\k65}Pro{\k75}te{\k84}ct {\k187}you
+Comment: 1,0:04:03.71,0:04:06.81,Default,,0,0,0,karaoke,{\k300}Yeah
+Comment: 1,0:04:07.46,0:04:19.46,Default,,0,0,0,karaoke,{\k103}Harm {\k121}is {\k112}co{\k37}~{\k84}mi{\k65}~ng {\k131}your {\k534}way
+Comment: 1,0:04:19.83,0:04:29.50,Default,,0,0,0,karaoke,{\k65}Yeah, {\k84}It’s {\k46}co{\k75}~{\k159}mi{\k46}~ng {\k93}your {\k384}way
+Comment: 1,0:04:32.02,0:04:36.06,Default,,0,0,0,karaoke,{\k84}You {\k121}used {\k103}to {\k84}be
+Comment: 1,0:04:36.05,0:04:43.56,Default,,0,0,0,karaoke,{\k56}E{\k75}~{\k84}very{\k28}thi{\k112}~ng {\k150}to {\k234}me
+Comment: 1,0:04:43.65,0:04:56.21,Default,,0,0,0,karaoke,{\k37}And {\k37}now {\k46}you’re {\k103}ti{\k65}red {\k131}of {\k84}fi{\k75}~gh{\k665}ting
+Comment: 1,0:04:56.86,0:05:02.96,Default,,0,0,0,karaoke,{\k93}Ti{\k75}red {\k140}of {\k75}fi{\k65}~gh{\k150}ting
+Comment: 1,0:05:02.96,0:05:09.43,Default,,0,0,0,karaoke,{\k75}Figh{\k75}ting {\k75}your{\k37}se{\k375}~lf
+Comment: 1,0:05:10.55,0:05:15.06,Default,,0,0,0,karaoke,{\k75}Your{\k37}se{\k328}~lf
+Comment: 1,0:05:16.46,0:05:21.29,Default,,0,0,0,karaoke,{\k75}Your{\k37}se{\k360}~lf
+Comment: 1,0:05:22.55,0:05:31.28,Default,,0,0,0,karaoke,{\k75}Your{\k37}se{\k750}~lf
+Comment: 1,0:06:26.96,0:06:31.93,Default,,0,0,0,karaoke,{\k65}Figh{\k84}ting {\k65}your{\k37}se{\k234}~lf
+Comment: 1,0:06:32.96,0:06:37.84,Default,,0,0,0,karaoke,{\k65}Figh{\k84}ting {\k65}your{\k37}se{\k225}~lf
+Comment: 1,0:06:38.96,0:06:41.21,Default,,0,0,0,karaoke,{\k75}Figh{\k37}ti{\k103}~ng
+Dialogue: 1,0:00:21.00,0:00:27.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}Shame {\k84}o{\k65}~n {\k253}you
+Dialogue: 1,0:00:26.81,0:00:30.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}For {\k75}thin{\k121}king
+Dialogue: 1,0:00:30.75,0:00:42.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k215}You’re {\k46}a{\k93}~n {\k150}ex{\k93}cep{\k159}tio{\k37}~{\k276}~n
+Dialogue: 1,0:00:43.31,0:00:52.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}We’re {\k28}a{\k112}~{\k253}~ll {\k75}to {\k332}blame
+Dialogue: 1,0:00:53.25,0:01:06.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k131}Cra{\k75}shing {\k56}do{\k46}~wn {\k65}to {\k103}Ea{\k37}~{\k84}~{\k581}~rth
+Dialogue: 1,0:01:08.06,0:01:18.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Was{\k121}ting {\k37}a{\k112}~nd {\k150}bur{\k75}ning {\k37}o{\k112}~ut, {\k206}you’re
+Dialogue: 1,0:01:18.56,0:01:30.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Fa{\k150}ding {\k46}li{\k103}~ke {\k75}a {\k75}de{\k75}ad {\k215}star {\k112}Whoa{\k37}~{\k131}~h
+Dialogue: 1,0:01:30.56,0:01:43.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Harm {\k121}is {\k93}co{\k46}~{\k84}mi{\k75}~ng {\k140}your {\k525}way
+Dialogue: 1,0:01:42.93,0:01:52.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Yeah, {\k84}it’s {\k46}co{\k75}~{\k37}mi{\k131}~{\k56}~ng {\k84}your {\k318}way
+Dialogue: 1,0:01:55.03,0:01:59.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}You {\k121}used {\k103}to {\k75}be
+Dialogue: 1,0:01:59.06,0:02:07.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}E{\k75}~{\k75}very{\k37}thi{\k112}~ng {\k150}to {\k206}me
+Dialogue: 1,0:02:06.84,0:02:19.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k28}now {\k46}you’re {\k112}ti{\k56}red {\k131}of {\k75}fi{\k75}~gh{\k646}ting
+Dialogue: 1,0:02:19.96,0:02:26.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Ti{\k75}red {\k140}of {\k65}fi{\k75}~gh{\k131}ting
+Dialogue: 1,0:02:25.96,0:02:33.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Figh{\k75}ting {\k75}your{\k37}se{\k365}~lf
+Dialogue: 1,0:02:33.56,0:02:39.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Your{\k37}se{\k337}~lf
+Dialogue: 1,0:02:39.46,0:02:45.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Your{\k37}se{\k389}~lf
+Dialogue: 1,0:02:45.56,0:02:54.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Your{\k37}se{\k656}~lf
+Dialogue: 1,0:02:56.62,0:03:03.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k131}Sh~{\k37}a{\k46}~{\k65}me {\k75}on {\k196}you
+Dialogue: 1,0:03:02.90,0:03:06.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}For {\k75}thin{\k121}king
+Dialogue: 1,0:03:06.56,0:03:15.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k84}You’re {\k84}a{\k93}~{\k28}~{\k56}~{\k56}~{\k75}~ll {\k65}a{\k295}lone
+Dialogue: 1,0:03:16.31,0:03:28.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}If {\k46}you {\k103}want {\k46}I’ll {\k65}make {\k46}you {\k56}wish {\k56}you {\k75}we{\k28}~{\k46}~{\k18}~{\k37}~{\k28}~{\k103}~{\k365}~re
+Dialogue: 1,0:03:28.96,0:03:40.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Fai{\k65}~{\k56}~{\k75}ling {\k65}to {\k75}im{\k56}pre{\k628}~ss
+Dialogue: 1,0:03:44.15,0:03:52.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Why {\k112}can’t {\k37}you{\k121}~ {\k103}slee{\k37}~{\k37}~{\k37}~{\k37}~{\k98}~p
+Dialogue: 1,0:03:51.56,0:03:54.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k225}With
+Dialogue: 1,0:03:54.56,0:03:59.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Some{\k37}o{\k112}~ne {\k46}who’{\k89}~ll
+Dialogue: 1,0:03:58.31,0:04:03.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Pro{\k75}te{\k84}ct {\k187}you
+Dialogue: 1,0:04:02.81,0:04:06.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k300}Yeah
+Dialogue: 1,0:04:06.56,0:04:19.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Harm {\k121}is {\k112}co{\k37}~{\k84}mi{\k65}~ng {\k131}your {\k534}way
+Dialogue: 1,0:04:18.93,0:04:29.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Yeah, {\k84}It’s {\k46}co{\k75}~{\k159}mi{\k46}~ng {\k93}your {\k384}way
+Dialogue: 1,0:04:31.12,0:04:36.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k84}You {\k121}used {\k103}to {\k84}be
+Dialogue: 1,0:04:35.15,0:04:43.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}E{\k75}~{\k84}very{\k28}thi{\k112}~ng {\k150}to {\k234}me
+Dialogue: 1,0:04:42.75,0:04:56.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k37}now {\k46}you’re {\k103}ti{\k65}red {\k131}of {\k84}fi{\k75}~gh{\k665}ting
+Dialogue: 1,0:04:55.96,0:05:02.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Ti{\k75}red {\k140}of {\k75}fi{\k65}~gh{\k150}ting
+Dialogue: 1,0:05:02.06,0:05:09.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Figh{\k75}ting {\k75}your{\k37}se{\k375}~lf
+Dialogue: 1,0:05:09.65,0:05:15.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Your{\k37}se{\k328}~lf
+Dialogue: 1,0:05:15.56,0:05:21.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Your{\k37}se{\k360}~lf
+Dialogue: 1,0:05:21.65,0:05:31.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Your{\k37}se{\k750}~lf
+Dialogue: 1,0:06:26.06,0:06:31.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Figh{\k84}ting {\k65}your{\k37}se{\k234}~lf
+Dialogue: 1,0:06:32.06,0:06:37.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Figh{\k84}ting {\k65}your{\k37}se{\k225}~lf
+Dialogue: 1,0:06:38.06,0:06:41.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Figh{\k37}ti{\k103}~ng

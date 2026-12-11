@@ -1,0 +1,52 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Another Brick In The Wall (Part II)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:09.76,0:00:16.19,Default,,0,0,0,karaoke,{\k29}We {\k61}don’t {\k58}need {\k87}no {\k50}e{\k32}du{\k50}ca{\k262}tion.
+Comment: 1,0:00:19.00,0:00:25.15,Default,,0,0,0,karaoke,{\k29}We {\k54}don’t {\k61}need {\k83}no {\k54}thought {\k32}con{\k287}trol.
+Comment: 1,0:00:27.89,0:00:34.69,Default,,0,0,0,karaoke,{\k29}No {\k54}dark {\k40}sar{\k50}ca{\k87}sm {\k54}in {\k29}the {\k58}class{\k265}room.
+Comment: 1,0:00:37.32,0:00:43.39,Default,,0,0,0,karaoke,{\k54}Tea{\k36}cher, {\k54}leave {\k87}them {\k58}kids {\k25}a{\k280}lone.
+Comment: 1,0:00:47.69,0:00:54.09,Default,,0,0,0,karaoke,{\k112}Hey, {\k21}tea{\k94}cher, {\k29}leave {\k29}them {\k32}kids {\k10}a{\k298}lone.
+Comment: 1,0:00:56.39,0:00:57.33,Default,,0,0,0,karaoke,{\k25}All {\k14}in {\k43}all
+Comment: 1,0:00:57.27,0:01:03.12,Default,,0,0,0,karaoke,{\k29}It’s {\k32}just {\k83}a{\k18}no{\k36}ther {\k32}brick {\k50}in {\k36}the {\k254}wall.
+Comment: 1,0:01:05.64,0:01:06.87,Default,,0,0,0,karaoke,{\k25}All {\k18}in {\k43}all {\k25}you’re
+Comment: 1,0:01:06.84,0:01:11.89,Default,,0,0,0,karaoke,{\k32}Just {\k83}a{\k18}no{\k40}ther {\k32}brick {\k50}in {\k32}the {\k203}wall.
+Comment: 1,0:01:14.34,0:01:20.85,Default,,0,0,0,karaoke,{\k40}We {\k54}don’t {\k58}need {\k76}no {\k50}e{\k32}du{\k58}ca{\k269}tion.
+Comment: 1,0:01:23.55,0:01:29.62,Default,,0,0,0,karaoke,{\k36}We {\k54}don’t {\k58}need {\k76}no {\k58}thought {\k36}con{\k276}trol.
+Comment: 1,0:01:32.51,0:01:39.35,Default,,0,0,0,karaoke,{\k29}No {\k50}dark {\k36}sar{\k58}ca{\k83}sm {\k47}in {\k40}the {\k58}class{\k269}room.
+Comment: 1,0:01:41.98,0:01:48.05,Default,,0,0,0,karaoke,{\k40}Tea{\k50}chers, {\k58}leave {\k80}them {\k50}kids {\k32}a{\k283}lone.
+Comment: 1,0:01:52.35,0:01:58.31,Default,,0,0,0,karaoke,{\k109}Hey, {\k32}tea{\k83}cher, {\k25}leave {\k32}us {\k29}kids {\k14}a{\k258}lone.
+Comment: 1,0:02:01.05,0:02:01.95,Default,,0,0,0,karaoke,{\k25}All {\k21}in {\k32}all
+Comment: 1,0:02:01.93,0:02:07.93,Default,,0,0,0,karaoke,{\k25}You’re {\k32}just {\k87}a{\k25}no{\k29}ther {\k32}brick {\k54}in {\k29}the {\k273}wall.
+Comment: 1,0:02:10.30,0:02:11.49,Default,,0,0,0,karaoke,{\k29}All {\k18}in {\k40}all {\k21}you’re
+Comment: 1,0:02:11.47,0:02:15.50,Default,,0,0,0,karaoke,{\k32}Just {\k83}a{\k25}no{\k32}ther {\k32}brick {\k47}in {\k36}the {\k101}wall.
+Dialogue: 1,0:00:08.86,0:00:16.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}We {\k61}don’t {\k58}need {\k87}no {\k50}e{\k32}du{\k50}ca{\k262}tion.
+Dialogue: 1,0:00:18.10,0:00:25.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}We {\k54}don’t {\k61}need {\k83}no {\k54}thought {\k32}con{\k287}trol.
+Dialogue: 1,0:00:26.99,0:00:34.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}No {\k54}dark {\k40}sar{\k50}ca{\k87}sm {\k54}in {\k29}the {\k58}class{\k265}room.
+Dialogue: 1,0:00:36.42,0:00:43.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Tea{\k36}cher, {\k54}leave {\k87}them {\k58}kids {\k25}a{\k280}lone.
+Dialogue: 1,0:00:46.79,0:00:54.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Hey, {\k21}tea{\k94}cher, {\k29}leave {\k29}them {\k32}kids {\k10}a{\k298}lone.
+Dialogue: 1,0:00:55.49,0:00:57.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}All {\k14}in {\k43}all
+Dialogue: 1,0:00:56.37,0:01:03.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}It’s {\k32}just {\k83}a{\k18}no{\k36}ther {\k32}brick {\k50}in {\k36}the {\k254}wall.
+Dialogue: 1,0:01:04.74,0:01:06.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}All {\k18}in {\k43}all {\k25}you’re
+Dialogue: 1,0:01:05.94,0:01:11.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Just {\k83}a{\k18}no{\k40}ther {\k32}brick {\k50}in {\k32}the {\k203}wall.
+Dialogue: 1,0:01:13.44,0:01:20.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}We {\k54}don’t {\k58}need {\k76}no {\k50}e{\k32}du{\k58}ca{\k269}tion.
+Dialogue: 1,0:01:22.65,0:01:29.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}We {\k54}don’t {\k58}need {\k76}no {\k58}thought {\k36}con{\k276}trol.
+Dialogue: 1,0:01:31.61,0:01:39.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}No {\k50}dark {\k36}sar{\k58}ca{\k83}sm {\k47}in {\k40}the {\k58}class{\k269}room.
+Dialogue: 1,0:01:41.08,0:01:48.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Tea{\k50}chers, {\k58}leave {\k80}them {\k50}kids {\k32}a{\k283}lone.
+Dialogue: 1,0:01:51.45,0:01:58.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k109}Hey, {\k32}tea{\k83}cher, {\k25}leave {\k32}us {\k29}kids {\k14}a{\k258}lone.
+Dialogue: 1,0:02:00.15,0:02:01.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}All {\k21}in {\k32}all
+Dialogue: 1,0:02:01.03,0:02:07.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’re {\k32}just {\k87}a{\k25}no{\k29}ther {\k32}brick {\k54}in {\k29}the {\k273}wall.
+Dialogue: 1,0:02:09.40,0:02:11.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}All {\k18}in {\k40}all {\k21}you’re
+Dialogue: 1,0:02:10.57,0:02:15.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Just {\k83}a{\k25}no{\k32}ther {\k32}brick {\k47}in {\k36}the {\k101}wall.

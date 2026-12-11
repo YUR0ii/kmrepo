@@ -1,0 +1,84 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Think For Yourself
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:04.87,0:00:07.96,Default,,0,0,0,karaoke,{\k28}I’ve {\k46}got {\k40}a {\k34}word{\k28}~ {\k28}or {\k92}two
+Comment: 1,0:00:08.55,0:00:13.15,Default,,0,0,0,karaoke,{\k28}To {\k34}say {\k28}a{\k23}bout{\k28}~ {\k40}the {\k46}things {\k40}that {\k17}you{\k34}~ {\k126}do
+Comment: 1,0:00:15.93,0:00:19.19,Default,,0,0,0,karaoke,{\k28}You’re {\k40}tell{\k46}ing {\k23}all{\k40}~ {\k34}those {\k103}lies
+Comment: 1,0:00:19.61,0:00:23.34,Default,,0,0,0,karaoke,{\k28}A{\k40}bout {\k28}the {\k46}good {\k46}things {\k46}that {\k46}we {\k23}can’t{\k28}~ {\k28}have
+Comment: 1,0:00:23.36,0:00:26.22,Default,,0,0,0,karaoke,{\k40}If {\k23}we{\k28}~ {\k23}close{\k28}~ {\k40}our {\k92}eyes
+Comment: 1,0:00:26.35,0:00:29.10,Default,,0,0,0,karaoke,{\k46}Do {\k23}what {\k23}you {\k28}want {\k40}to {\k103}do
+Comment: 1,0:00:29.75,0:00:32.67,Default,,0,0,0,karaoke,{\k23}And {\k46}go {\k23}where {\k23}you’re {\k28}go{\k40}ing {\k97}to
+Comment: 1,0:00:33.61,0:00:35.38,Default,,0,0,0,karaoke,{\k46}Think {\k17}for {\k28}your{\k40}self {\k34}’cos
+Comment: 1,0:00:35.40,0:00:38.84,Default,,0,0,0,karaoke,{\k23}I{\k23}~ {\k23}won’t {\k23}be {\k46}there {\k40}with {\k28}you{\k126}~
+Comment: 1,0:00:41.62,0:00:44.89,Default,,0,0,0,karaoke,{\k28}I {\k46}left {\k46}you {\k23}far{\k40}~ {\k28}be{\k103}hind
+Comment: 1,0:00:45.31,0:00:47.65,Default,,0,0,0,karaoke,{\k28}The {\k34}ru{\k34}ins {\k23}of{\k28}~ {\k40}the {\k34}life
+Comment: 1,0:00:47.67,0:00:50.71,Default,,0,0,0,karaoke,{\k40}That {\k17}you{\k28}~ {\k34}had {\k40}in {\k132}mind
+Comment: 1,0:00:52.79,0:00:56.35,Default,,0,0,0,karaoke,{\k28}And {\k40}though {\k46}you {\k23}still{\k40}~ {\k40}can’t {\k126}see
+Comment: 1,0:00:56.48,0:00:58.89,Default,,0,0,0,karaoke,{\k28}I {\k34}know {\k34}your {\k51}mind’s {\k40}made {\k40}up
+Comment: 1,0:00:58.90,0:01:03.21,Default,,0,0,0,karaoke,{\k40}You’re {\k23}go{\k28}~{\k40}nna {\k46}cause {\k23}more{\k28}~ {\k46}mi{\k46}se{\k97}ry
+Comment: 1,0:01:03.34,0:01:06.09,Default,,0,0,0,karaoke,{\k46}Do {\k23}what {\k23}you {\k28}want {\k40}to {\k103}do
+Comment: 1,0:01:06.79,0:01:09.72,Default,,0,0,0,karaoke,{\k23}And {\k40}go {\k23}where {\k23}you’re {\k28}go{\k40}ing {\k103}to
+Comment: 1,0:01:10.65,0:01:12.42,Default,,0,0,0,karaoke,{\k46}Think {\k17}for {\k28}your{\k40}self {\k34}’cos
+Comment: 1,0:01:12.44,0:01:15.94,Default,,0,0,0,karaoke,{\k23}I{\k23}~ {\k23}won’t {\k23}be {\k46}there {\k46}with {\k28}you{\k126}~
+Comment: 1,0:01:18.66,0:01:21.99,Default,,0,0,0,karaoke,{\k28}Al{\k46}though {\k46}your {\k28}mind’s{\k40}~ {\k40}o{\k92}paque
+Comment: 1,0:01:22.35,0:01:27.52,Default,,0,0,0,karaoke,{\k28}Try {\k34}think{\k40}ing {\k23}more{\k28}~ {\k40}if {\k40}just {\k46}for {\k23}your{\k28}~ {\k46}own {\k126}sake
+Comment: 1,0:01:29.84,0:01:33.45,Default,,0,0,0,karaoke,{\k28}The {\k40}fu{\k46}ture {\k28}still{\k40}~ {\k51}looks {\k115}good
+Comment: 1,0:01:33.58,0:01:36.91,Default,,0,0,0,karaoke,{\k28}And {\k28}you’ve {\k40}got {\k23}time{\k40}~ {\k28}to {\k46}rec{\k46}ti{\k23}fy{\k17}~
+Comment: 1,0:01:36.92,0:01:40.31,Default,,0,0,0,karaoke,{\k46}All {\k46}the {\k40}things {\k23}that{\k34}~ {\k46}you {\k92}should
+Comment: 1,0:01:40.44,0:01:43.19,Default,,0,0,0,karaoke,{\k46}Do {\k23}what {\k23}you {\k28}want {\k40}to {\k103}do
+Comment: 1,0:01:43.89,0:01:46.82,Default,,0,0,0,karaoke,{\k23}And {\k46}go {\k23}where {\k23}you’re {\k28}go{\k40}ing {\k97}to
+Comment: 1,0:01:47.75,0:01:49.52,Default,,0,0,0,karaoke,{\k46}Think {\k23}for {\k23}your{\k46}self {\k28}’cos
+Comment: 1,0:01:49.54,0:01:53.04,Default,,0,0,0,karaoke,{\k23}I{\k23}~ {\k23}won’t {\k23}be {\k46}there {\k40}with {\k28}you{\k132}~
+Comment: 1,0:01:55.07,0:01:57.82,Default,,0,0,0,karaoke,{\k46}Do {\k23}what {\k23}you {\k28}want {\k40}to {\k103}do
+Comment: 1,0:01:58.47,0:02:01.56,Default,,0,0,0,karaoke,{\k23}And {\k46}go {\k23}where {\k23}you’re {\k28}go{\k40}ing {\k115}to
+Comment: 1,0:02:02.33,0:02:04.16,Default,,0,0,0,karaoke,{\k46}Think {\k23}for {\k23}your{\k46}self {\k34}’cos
+Comment: 1,0:02:04.17,0:02:07.61,Default,,0,0,0,karaoke,{\k23}I{\k23}~ {\k23}won’t {\k23}be {\k46}there {\k40}with {\k28}you{\k126}~
+Comment: 1,0:02:09.64,0:02:11.47,Default,,0,0,0,karaoke,{\k46}Think {\k23}for {\k23}your{\k46}self {\k34}’cos
+Comment: 1,0:02:11.49,0:02:15.22,Default,,0,0,0,karaoke,{\k23}I{\k23}~ {\k23}won’t {\k23}be {\k46}there {\k40}with {\k28}you{\k155}~.
+Dialogue: 1,0:00:03.97,0:00:07.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I’ve {\k46}got {\k40}a {\k34}word{\k28}~ {\k28}or {\k92}two
+Dialogue: 1,0:00:07.65,0:00:13.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}To {\k34}say {\k28}a{\k23}bout{\k28}~ {\k40}the {\k46}things {\k40}that {\k17}you{\k34}~ {\k126}do
+Dialogue: 1,0:00:15.03,0:00:19.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You’re {\k40}tell{\k46}ing {\k23}all{\k40}~ {\k34}those {\k103}lies
+Dialogue: 1,0:00:18.71,0:00:23.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}A{\k40}bout {\k28}the {\k46}good {\k46}things {\k46}that {\k46}we {\k23}can’t{\k28}~ {\k28}have
+Dialogue: 1,0:00:22.46,0:00:26.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}If {\k23}we{\k28}~ {\k23}close{\k28}~ {\k40}our {\k92}eyes
+Dialogue: 1,0:00:25.45,0:00:29.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Do {\k23}what {\k23}you {\k28}want {\k40}to {\k103}do
+Dialogue: 1,0:00:28.85,0:00:32.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k46}go {\k23}where {\k23}you’re {\k28}go{\k40}ing {\k97}to
+Dialogue: 1,0:00:32.71,0:00:35.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Think {\k17}for {\k28}your{\k40}self {\k34}’cos
+Dialogue: 1,0:00:34.50,0:00:38.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I{\k23}~ {\k23}won’t {\k23}be {\k46}there {\k40}with {\k28}you{\k126}~
+Dialogue: 1,0:00:40.72,0:00:44.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k46}left {\k46}you {\k23}far{\k40}~ {\k28}be{\k103}hind
+Dialogue: 1,0:00:44.41,0:00:47.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}The {\k34}ru{\k34}ins {\k23}of{\k28}~ {\k40}the {\k34}life
+Dialogue: 1,0:00:46.77,0:00:50.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}That {\k17}you{\k28}~ {\k34}had {\k40}in {\k132}mind
+Dialogue: 1,0:00:51.89,0:00:56.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k40}though {\k46}you {\k23}still{\k40}~ {\k40}can’t {\k126}see
+Dialogue: 1,0:00:55.58,0:00:58.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k34}know {\k34}your {\k51}mind’s {\k40}made {\k40}up
+Dialogue: 1,0:00:58.00,0:01:03.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}You’re {\k23}go{\k28}~{\k40}nna {\k46}cause {\k23}more{\k28}~ {\k46}mi{\k46}se{\k97}ry
+Dialogue: 1,0:01:02.44,0:01:06.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Do {\k23}what {\k23}you {\k28}want {\k40}to {\k103}do
+Dialogue: 1,0:01:05.89,0:01:09.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k40}go {\k23}where {\k23}you’re {\k28}go{\k40}ing {\k103}to
+Dialogue: 1,0:01:09.75,0:01:12.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Think {\k17}for {\k28}your{\k40}self {\k34}’cos
+Dialogue: 1,0:01:11.54,0:01:15.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I{\k23}~ {\k23}won’t {\k23}be {\k46}there {\k46}with {\k28}you{\k126}~
+Dialogue: 1,0:01:17.76,0:01:21.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Al{\k46}though {\k46}your {\k28}mind’s{\k40}~ {\k40}o{\k92}paque
+Dialogue: 1,0:01:21.45,0:01:27.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Try {\k34}think{\k40}ing {\k23}more{\k28}~ {\k40}if {\k40}just {\k46}for {\k23}your{\k28}~ {\k46}own {\k126}sake
+Dialogue: 1,0:01:28.94,0:01:33.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}The {\k40}fu{\k46}ture {\k28}still{\k40}~ {\k51}looks {\k115}good
+Dialogue: 1,0:01:32.68,0:01:36.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}you’ve {\k40}got {\k23}time{\k40}~ {\k28}to {\k46}rec{\k46}ti{\k23}fy{\k17}~
+Dialogue: 1,0:01:36.02,0:01:40.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}All {\k46}the {\k40}things {\k23}that{\k34}~ {\k46}you {\k92}should
+Dialogue: 1,0:01:39.54,0:01:43.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Do {\k23}what {\k23}you {\k28}want {\k40}to {\k103}do
+Dialogue: 1,0:01:42.99,0:01:46.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k46}go {\k23}where {\k23}you’re {\k28}go{\k40}ing {\k97}to
+Dialogue: 1,0:01:46.85,0:01:49.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Think {\k23}for {\k23}your{\k46}self {\k28}’cos
+Dialogue: 1,0:01:48.64,0:01:53.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I{\k23}~ {\k23}won’t {\k23}be {\k46}there {\k40}with {\k28}you{\k132}~
+Dialogue: 1,0:01:54.17,0:01:57.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Do {\k23}what {\k23}you {\k28}want {\k40}to {\k103}do
+Dialogue: 1,0:01:57.57,0:02:01.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k46}go {\k23}where {\k23}you’re {\k28}go{\k40}ing {\k115}to
+Dialogue: 1,0:02:01.43,0:02:04.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Think {\k23}for {\k23}your{\k46}self {\k34}’cos
+Dialogue: 1,0:02:03.27,0:02:07.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I{\k23}~ {\k23}won’t {\k23}be {\k46}there {\k40}with {\k28}you{\k126}~
+Dialogue: 1,0:02:08.74,0:02:11.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Think {\k23}for {\k23}your{\k46}self {\k34}’cos
+Dialogue: 1,0:02:10.59,0:02:15.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I{\k23}~ {\k23}won’t {\k23}be {\k46}there {\k40}with {\k28}you{\k155}~.

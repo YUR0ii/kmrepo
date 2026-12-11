@@ -1,0 +1,112 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Ticket To Ride
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.35,0:00:11.21,Default,,0,0,0,karaoke,{\k24}I {\k48}think {\k48}I’m {\k24}gon{\k24}na {\k24}be {\k30}sa{\k54}~d
+Comment: 1,0:00:11.23,0:00:15.47,Default,,0,0,0,karaoke,{\k18}I {\k24}think {\k24}it’s {\k24}to{\k192}day, {\k132}yeah
+Comment: 1,0:00:15.97,0:00:18.83,Default,,0,0,0,karaoke,{\k24}The {\k48}girl {\k48}that’s {\k24}dri{\k24}ving {\k24}me {\k24}ma{\k18}~{\k42}~d
+Comment: 1,0:00:18.85,0:00:22.55,Default,,0,0,0,karaoke,{\k24}Is {\k24}go{\k24}ing {\k24}a{\k264}way
+Comment: 1,0:00:23.89,0:00:27.23,Default,,0,0,0,karaoke,{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k108}~de
+Comment: 1,0:00:27.73,0:00:31.49,Default,,0,0,0,karaoke,{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k42}~{\k108}~de
+Comment: 1,0:00:31.57,0:00:34.13,Default,,0,0,0,karaoke,{\k42}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k84}ride
+Comment: 1,0:00:34.15,0:00:36.59,Default,,0,0,0,karaoke,{\k24}But {\k24}she {\k42}don’t {\k24}ca{\k12}~{\k108}~re
+Comment: 1,0:00:38.95,0:00:41.81,Default,,0,0,0,karaoke,{\k24}She {\k48}said {\k48}that {\k24}li{\k24}ving {\k24}with {\k24}me{\k60}~
+Comment: 1,0:00:41.83,0:00:45.89,Default,,0,0,0,karaoke,{\k24}Is {\k24}bring{\k24}ing {\k24}her {\k192}down, {\k108}yeah
+Comment: 1,0:00:46.63,0:00:49.61,Default,,0,0,0,karaoke,{\k24}For {\k48}she {\k48}would {\k30}ne{\k24}ver {\k24}be {\k36}free{\k54}~
+Comment: 1,0:00:49.63,0:00:53.15,Default,,0,0,0,karaoke,{\k24}When {\k24}I {\k24}was {\k24}a{\k246}round
+Comment: 1,0:00:54.67,0:00:58.01,Default,,0,0,0,karaoke,{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k108}~de
+Comment: 1,0:00:58.51,0:01:02.27,Default,,0,0,0,karaoke,{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k42}~{\k108}~de
+Comment: 1,0:01:02.35,0:01:04.97,Default,,0,0,0,karaoke,{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k84}ride
+Comment: 1,0:01:04.99,0:01:07.73,Default,,0,0,0,karaoke,{\k24}But {\k30}she {\k42}don’t {\k36}care{\k18}~{\k114}~
+Comment: 1,0:01:09.91,0:01:13.19,Default,,0,0,0,karaoke,{\k24}I {\k24}don’t {\k24}know {\k24}why {\k24}she’s {\k24}ri{\k24}din’ {\k24}so {\k48}hi{\k78}~gh
+Comment: 1,0:01:13.63,0:01:14.69,Default,,0,0,0,karaoke,{\k12}She {\k12}ought {\k12}to {\k24}think {\k36}twice
+Comment: 1,0:01:14.71,0:01:17.57,Default,,0,0,0,karaoke,{\k12}She {\k12}ought {\k12}to {\k18}do {\k42}right {\k36}by {\k144}me
+Comment: 1,0:01:17.65,0:01:20.99,Default,,0,0,0,karaoke,{\k24}Be{\k24}fore {\k24}she {\k24}gets {\k24}to {\k24}say{\k24}ing {\k24}good{\k24}bye{\k30}~{\k78}~
+Comment: 1,0:01:21.49,0:01:22.43,Default,,0,0,0,karaoke,{\k12}She {\k12}ought {\k12}to {\k18}think {\k30}twice
+Comment: 1,0:01:22.45,0:01:25.73,Default,,0,0,0,karaoke,{\k12}She {\k12}ought {\k12}to {\k18}do {\k42}right {\k30}by {\k192}me
+Comment: 1,0:01:27.37,0:01:30.23,Default,,0,0,0,karaoke,{\k24}I {\k48}think {\k48}I’m {\k24}gon{\k24}na {\k24}be {\k30}sa{\k54}~d
+Comment: 1,0:01:30.25,0:01:34.55,Default,,0,0,0,karaoke,{\k24}I {\k24}think {\k24}it’s {\k24}to{\k192}day, {\k18}yeah{\k18}~{\k18}~{\k78}~
+Comment: 1,0:01:35.23,0:01:38.15,Default,,0,0,0,karaoke,{\k24}The {\k48}girl {\k48}that’s {\k30}dri{\k24}ving {\k24}me {\k24}ma{\k12}~{\k48}~d
+Comment: 1,0:01:38.23,0:01:41.93,Default,,0,0,0,karaoke,{\k24}Is {\k24}go{\k24}ing {\k24}a{\k264}way
+Comment: 1,0:01:43.39,0:01:46.73,Default,,0,0,0,karaoke,{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k108}~de
+Comment: 1,0:01:47.29,0:01:51.23,Default,,0,0,0,karaoke,{\k48}She’s {\k30}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k48}~{\k114}~de
+Comment: 1,0:01:51.31,0:01:53.99,Default,,0,0,0,karaoke,{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k90}ride
+Comment: 1,0:01:54.01,0:01:56.63,Default,,0,0,0,karaoke,{\k24}But {\k30}she {\k42}don’t {\k36}care{\k18}~{\k102}~
+Comment: 1,0:01:58.93,0:02:02.21,Default,,0,0,0,karaoke,{\k24}I {\k24}don’t {\k24}know {\k24}why {\k24}she’s {\k24}ri{\k24}din’ {\k30}so {\k36}hi{\k84}~gh
+Comment: 1,0:02:02.71,0:02:03.65,Default,,0,0,0,karaoke,{\k12}She {\k12}ought {\k12}to {\k18}think {\k30}twice
+Comment: 1,0:02:03.67,0:02:06.65,Default,,0,0,0,karaoke,{\k12}She {\k12}ought {\k12}to {\k18}do {\k42}right {\k36}by {\k156}me
+Comment: 1,0:02:06.79,0:02:10.07,Default,,0,0,0,karaoke,{\k18}Be{\k24}fore {\k24}she {\k24}gets {\k24}to {\k24}say{\k24}ing {\k24}good{\k24}bye{\k30}~{\k78}~
+Comment: 1,0:02:10.51,0:02:11.39,Default,,0,0,0,karaoke,{\k12}She {\k12}ought {\k12}to {\k18}think {\k24}twice
+Comment: 1,0:02:11.41,0:02:14.69,Default,,0,0,0,karaoke,{\k12}She {\k12}ought {\k12}to {\k18}do {\k42}right {\k30}by {\k192}me
+Comment: 1,0:02:16.33,0:02:19.37,Default,,0,0,0,karaoke,{\k24}She {\k48}said {\k48}that {\k30}li{\k24}ving {\k24}with {\k36}me{\k60}~
+Comment: 1,0:02:19.45,0:02:23.99,Default,,0,0,0,karaoke,{\k24}Is {\k24}bring{\k24}ing {\k30}her {\k186}down, {\k156}yeah
+Comment: 1,0:02:24.31,0:02:27.29,Default,,0,0,0,karaoke,{\k24}For {\k48}she {\k48}would {\k24}ne{\k24}ver {\k30}be {\k30}free{\k18}~{\k42}~
+Comment: 1,0:02:27.31,0:02:30.65,Default,,0,0,0,karaoke,{\k24}When {\k24}I {\k24}was {\k24}a{\k228}round
+Comment: 1,0:02:31.63,0:02:35.99,Default,,0,0,0,karaoke,{\k30}Ah{\k42}~, {\k48}she’s {\k30}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k132}~de
+Comment: 1,0:02:36.31,0:02:40.19,Default,,0,0,0,karaoke,{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k30}to {\k48}ri{\k48}~{\k108}~de
+Comment: 1,0:02:40.27,0:02:42.95,Default,,0,0,0,karaoke,{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k90}ride
+Comment: 1,0:02:42.97,0:02:45.53,Default,,0,0,0,karaoke,{\k24}But {\k30}she {\k42}don’t {\k30}care{\k120}~
+Comment: 1,0:02:46.63,0:02:49.25,Default,,0,0,0,karaoke,{\k48}My {\k24}ba{\k24}by {\k24}do{\k24}~n’t {\k108}care
+Comment: 1,0:02:50.47,0:02:53.09,Default,,0,0,0,karaoke,{\k48}My {\k24}ba{\k24}by {\k24}do{\k24}~n’t {\k108}care
+Comment: 1,0:02:54.31,0:02:56.93,Default,,0,0,0,karaoke,{\k48}My {\k24}ba{\k24}by {\k24}do{\k24}~n’t {\k108}care
+Comment: 1,0:02:58.15,0:03:00.17,Default,,0,0,0,karaoke,{\k48}My {\k24}ba{\k24}by {\k24}do{\k24}~n’t {\k48}care
+Dialogue: 1,0:00:07.45,0:00:11.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k48}think {\k48}I’m {\k24}gon{\k24}na {\k24}be {\k30}sa{\k54}~d
+Dialogue: 1,0:00:10.33,0:00:15.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k24}think {\k24}it’s {\k24}to{\k192}day, {\k132}yeah
+Dialogue: 1,0:00:15.07,0:00:18.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k48}girl {\k48}that’s {\k24}dri{\k24}ving {\k24}me {\k24}ma{\k18}~{\k42}~d
+Dialogue: 1,0:00:17.95,0:00:22.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Is {\k24}go{\k24}ing {\k24}a{\k264}way
+Dialogue: 1,0:00:22.99,0:00:27.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k108}~de
+Dialogue: 1,0:00:26.83,0:00:31.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k42}~{\k108}~de
+Dialogue: 1,0:00:30.67,0:00:34.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k84}ride
+Dialogue: 1,0:00:33.25,0:00:36.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}she {\k42}don’t {\k24}ca{\k12}~{\k108}~re
+Dialogue: 1,0:00:38.05,0:00:41.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k48}said {\k48}that {\k24}li{\k24}ving {\k24}with {\k24}me{\k60}~
+Dialogue: 1,0:00:40.93,0:00:45.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Is {\k24}bring{\k24}ing {\k24}her {\k192}down, {\k108}yeah
+Dialogue: 1,0:00:45.73,0:00:49.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}For {\k48}she {\k48}would {\k30}ne{\k24}ver {\k24}be {\k36}free{\k54}~
+Dialogue: 1,0:00:48.73,0:00:53.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}When {\k24}I {\k24}was {\k24}a{\k246}round
+Dialogue: 1,0:00:53.77,0:00:58.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k108}~de
+Dialogue: 1,0:00:57.61,0:01:02.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k42}~{\k108}~de
+Dialogue: 1,0:01:01.45,0:01:04.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k84}ride
+Dialogue: 1,0:01:04.09,0:01:07.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k30}she {\k42}don’t {\k36}care{\k18}~{\k114}~
+Dialogue: 1,0:01:09.01,0:01:13.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}don’t {\k24}know {\k24}why {\k24}she’s {\k24}ri{\k24}din’ {\k24}so {\k48}hi{\k78}~gh
+Dialogue: 1,0:01:12.73,0:01:14.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k12}ought {\k12}to {\k24}think {\k36}twice
+Dialogue: 1,0:01:13.81,0:01:17.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k12}ought {\k12}to {\k18}do {\k42}right {\k36}by {\k144}me
+Dialogue: 1,0:01:16.75,0:01:20.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Be{\k24}fore {\k24}she {\k24}gets {\k24}to {\k24}say{\k24}ing {\k24}good{\k24}bye{\k30}~{\k78}~
+Dialogue: 1,0:01:20.59,0:01:22.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k12}ought {\k12}to {\k18}think {\k30}twice
+Dialogue: 1,0:01:21.55,0:01:25.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k12}ought {\k12}to {\k18}do {\k42}right {\k30}by {\k192}me
+Dialogue: 1,0:01:26.47,0:01:30.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k48}think {\k48}I’m {\k24}gon{\k24}na {\k24}be {\k30}sa{\k54}~d
+Dialogue: 1,0:01:29.35,0:01:34.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}think {\k24}it’s {\k24}to{\k192}day, {\k18}yeah{\k18}~{\k18}~{\k78}~
+Dialogue: 1,0:01:34.33,0:01:38.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k48}girl {\k48}that’s {\k30}dri{\k24}ving {\k24}me {\k24}ma{\k12}~{\k48}~d
+Dialogue: 1,0:01:37.33,0:01:41.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Is {\k24}go{\k24}ing {\k24}a{\k264}way
+Dialogue: 1,0:01:42.49,0:01:46.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k108}~de
+Dialogue: 1,0:01:46.39,0:01:51.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}She’s {\k30}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k48}~{\k114}~de
+Dialogue: 1,0:01:50.41,0:01:53.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k90}ride
+Dialogue: 1,0:01:53.11,0:01:56.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k30}she {\k42}don’t {\k36}care{\k18}~{\k102}~
+Dialogue: 1,0:01:58.03,0:02:02.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}don’t {\k24}know {\k24}why {\k24}she’s {\k24}ri{\k24}din’ {\k30}so {\k36}hi{\k84}~gh
+Dialogue: 1,0:02:01.81,0:02:03.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k12}ought {\k12}to {\k18}think {\k30}twice
+Dialogue: 1,0:02:02.77,0:02:06.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k12}ought {\k12}to {\k18}do {\k42}right {\k36}by {\k156}me
+Dialogue: 1,0:02:05.89,0:02:10.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Be{\k24}fore {\k24}she {\k24}gets {\k24}to {\k24}say{\k24}ing {\k24}good{\k24}bye{\k30}~{\k78}~
+Dialogue: 1,0:02:09.61,0:02:11.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k12}ought {\k12}to {\k18}think {\k24}twice
+Dialogue: 1,0:02:10.51,0:02:14.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k12}ought {\k12}to {\k18}do {\k42}right {\k30}by {\k192}me
+Dialogue: 1,0:02:15.43,0:02:19.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k48}said {\k48}that {\k30}li{\k24}ving {\k24}with {\k36}me{\k60}~
+Dialogue: 1,0:02:18.55,0:02:23.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Is {\k24}bring{\k24}ing {\k30}her {\k186}down, {\k156}yeah
+Dialogue: 1,0:02:23.41,0:02:27.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}For {\k48}she {\k48}would {\k24}ne{\k24}ver {\k30}be {\k30}free{\k18}~{\k42}~
+Dialogue: 1,0:02:26.41,0:02:30.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}When {\k24}I {\k24}was {\k24}a{\k228}round
+Dialogue: 1,0:02:30.73,0:02:35.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ah{\k42}~, {\k48}she’s {\k30}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k48}ri{\k132}~de
+Dialogue: 1,0:02:35.41,0:02:40.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k30}to {\k48}ri{\k48}~{\k108}~de
+Dialogue: 1,0:02:39.37,0:02:42.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}She’s {\k24}got {\k24}a {\k24}tic{\k24}ket {\k24}to {\k90}ride
+Dialogue: 1,0:02:42.07,0:02:45.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k30}she {\k42}don’t {\k30}care{\k120}~
+Dialogue: 1,0:02:45.73,0:02:49.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}My {\k24}ba{\k24}by {\k24}do{\k24}~n’t {\k108}care
+Dialogue: 1,0:02:49.57,0:02:53.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}My {\k24}ba{\k24}by {\k24}do{\k24}~n’t {\k108}care
+Dialogue: 1,0:02:53.41,0:02:56.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}My {\k24}ba{\k24}by {\k24}do{\k24}~n’t {\k108}care
+Dialogue: 1,0:02:57.25,0:03:00.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}My {\k24}ba{\k24}by {\k24}do{\k24}~n’t {\k48}care

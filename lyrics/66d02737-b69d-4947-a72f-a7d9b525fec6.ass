@@ -1,0 +1,52 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Messenger
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.92,0:00:18.90,Default,,0,0,0,karaoke,{\k30}When {\k18}you {\k30}feel {\k30}you’re {\k18}a{\k161}lone
+Comment: 1,0:00:20.12,0:00:22.39,Default,,0,0,0,karaoke,{\k22}Cut {\k22}off {\k26}from {\k26}this {\k45}cruel {\k75}world
+Comment: 1,0:00:23.87,0:00:29.44,Default,,0,0,0,karaoke,{\k26}Your {\k22}ins{\k41}tincts {\k45}te{\k60}lling {\k37}you {\k37}to {\k277}run
+Comment: 1,0:00:31.52,0:00:34.47,Default,,0,0,0,karaoke,{\k22}Lis{\k22}ten {\k22}to {\k37}your {\k180}heart
+Comment: 1,0:00:35.34,0:00:38.82,Default,,0,0,0,karaoke,{\k37}Those {\k18}an{\k41}gel {\k52}voi{\k187}ces
+Comment: 1,0:00:39.17,0:00:45.83,Default,,0,0,0,karaoke,{\k30}They’ll {\k33}sing {\k33}to {\k52}you {\k7}/ {\k52}they’ll {\k37}be {\k45}your {\k172}guide {\k60}back {\k131}home
+Comment: 1,0:00:45.84,0:00:52.39,Default,,0,0,0,karaoke,{\k30}When {\k180}life {\k105}leaves {\k45}us {\k285}blind
+Comment: 1,0:00:53.87,0:00:59.14,Default,,0,0,0,karaoke,{\k180}Love {\k105}keeps {\k45}us {\k187}kind
+Comment: 1,0:01:00.32,0:01:04.88,Default,,0,0,0,karaoke,{\k22}It {\k45}keeps {\k37}us {\k341}kind
+Comment: 1,0:01:17.34,0:01:19.99,Default,,0,0,0,karaoke,{\k30}When {\k30}you’ve {\k22}suf{\k15}fe{\k22}red {\k15}e{\k120}nough
+Comment: 1,0:01:21.24,0:01:24.34,Default,,0,0,0,karaoke,{\k22}And {\k15}your {\k30}spi{\k37}rit {\k22}is {\k45}brea{\k127}king
+Comment: 1,0:01:25.29,0:01:30.79,Default,,0,0,0,karaoke,{\k22}You’re {\k22}gro{\k60}wing {\k33}des{\k22}pe{\k26}rate {\k52}from {\k37}the {\k262}fight
+Comment: 1,0:01:33.02,0:01:39.49,Default,,0,0,0,karaoke,{\k18}Re{\k26}mem{\k30}ber {\k26}you’re {\k150}lo{\k108}ved {\k22}and {\k22}you {\k15}al{\k52}ways {\k52}will {\k112}be
+Comment: 1,0:01:40.67,0:01:47.14,Default,,0,0,0,karaoke,{\k22}This {\k30}me{\k37}lo{\k60}dy {\k52}will {\k45}bring {\k45}you {\k172}right {\k45}back {\k127}home
+Comment: 1,0:01:47.34,0:01:53.29,Default,,0,0,0,karaoke,{\k30}When {\k195}life {\k101}leaves {\k33}us {\k225}blind
+Comment: 1,0:01:55.14,0:02:00.79,Default,,0,0,0,karaoke,{\k210}Love {\k90}keeps {\k52}us {\k202}kind
+Comment: 1,0:02:02.49,0:02:09.19,Default,,0,0,0,karaoke,{\k45}When {\k202}life {\k90}leaves {\k30}us {\k292}blind
+Comment: 1,0:02:10.59,0:02:15.72,Default,,0,0,0,karaoke,{\k180}Love {\k105}keeps {\k60}us {\k157}kind
+Dialogue: 1,0:00:15.02,0:00:18.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k18}you {\k30}feel {\k30}you’re {\k18}a{\k161}lone
+Dialogue: 1,0:00:19.22,0:00:22.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Cut {\k22}off {\k26}from {\k26}this {\k45}cruel {\k75}world
+Dialogue: 1,0:00:22.97,0:00:29.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Your {\k22}ins{\k41}tincts {\k45}te{\k60}lling {\k37}you {\k37}to {\k277}run
+Dialogue: 1,0:00:30.62,0:00:34.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lis{\k22}ten {\k22}to {\k37}your {\k180}heart
+Dialogue: 1,0:00:34.44,0:00:38.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Those {\k18}an{\k41}gel {\k52}voi{\k187}ces
+Dialogue: 1,0:00:38.27,0:00:45.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}They’ll {\k33}sing {\k33}to {\k52}you {\k7}/ {\k52}they’ll {\k37}be {\k45}your {\k172}guide {\k60}back {\k131}home
+Dialogue: 1,0:00:44.94,0:00:52.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k180}life {\k105}leaves {\k45}us {\k285}blind
+Dialogue: 1,0:00:52.97,0:00:59.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k180}Love {\k105}keeps {\k45}us {\k187}kind
+Dialogue: 1,0:00:59.42,0:01:04.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It {\k45}keeps {\k37}us {\k341}kind
+Dialogue: 1,0:01:16.44,0:01:19.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k30}you’ve {\k22}suf{\k15}fe{\k22}red {\k15}e{\k120}nough
+Dialogue: 1,0:01:20.34,0:01:24.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k15}your {\k30}spi{\k37}rit {\k22}is {\k45}brea{\k127}king
+Dialogue: 1,0:01:24.39,0:01:30.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’re {\k22}gro{\k60}wing {\k33}des{\k22}pe{\k26}rate {\k52}from {\k37}the {\k262}fight
+Dialogue: 1,0:01:32.12,0:01:39.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Re{\k26}mem{\k30}ber {\k26}you’re {\k150}lo{\k108}ved {\k22}and {\k22}you {\k15}al{\k52}ways {\k52}will {\k112}be
+Dialogue: 1,0:01:39.77,0:01:47.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}This {\k30}me{\k37}lo{\k60}dy {\k52}will {\k45}bring {\k45}you {\k172}right {\k45}back {\k127}home
+Dialogue: 1,0:01:46.44,0:01:53.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k195}life {\k101}leaves {\k33}us {\k225}blind
+Dialogue: 1,0:01:54.24,0:02:00.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k210}Love {\k90}keeps {\k52}us {\k202}kind
+Dialogue: 1,0:02:01.59,0:02:09.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}When {\k202}life {\k90}leaves {\k30}us {\k292}blind
+Dialogue: 1,0:02:09.69,0:02:15.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k180}Love {\k105}keeps {\k60}us {\k157}kind

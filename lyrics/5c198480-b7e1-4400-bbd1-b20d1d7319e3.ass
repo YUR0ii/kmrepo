@@ -1,0 +1,128 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Rock With You
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:19.42,0:00:22.70,Default,,0,0,0,karaoke,{\k118}Girl, {\k50}close {\k31}your {\k118}eyes
+Comment: 1,0:00:22.73,0:00:27.33,Default,,0,0,0,karaoke,{\k37}Let {\k25}that {\k25}rhy{\k25}thm {\k25}get {\k112}in{\k25}to {\k175}you
+Comment: 1,0:00:27.73,0:00:30.39,Default,,0,0,0,karaoke,{\k50}Don’t {\k62}try {\k18}to {\k56}fight {\k68}it
+Comment: 1,0:00:30.48,0:00:35.70,Default,,0,0,0,karaoke,{\k25}The{\k25}~re {\k50}ain’t {\k37}no{\k25}thin’ {\k37}that {\k87}you {\k50}can {\k175}do
+Comment: 1,0:00:36.17,0:00:39.70,Default,,0,0,0,karaoke,{\k25}Re{\k68}lax {\k43}your {\k18}mi{\k37}~{\k150}~nd
+Comment: 1,0:00:40.29,0:00:43.14,Default,,0,0,0,karaoke,{\k37}Lay {\k75}back {\k25}and {\k56}groove {\k37}with {\k43}mine
+Comment: 1,0:00:43.17,0:00:45.83,Default,,0,0,0,karaoke,{\k31}You {\k25}got{\k31}ta {\k56}feel {\k43}that {\k68}heat
+Comment: 1,0:00:45.85,0:00:48.14,Default,,0,0,0,karaoke,{\k31}And {\k25}we {\k31}can {\k37}ride {\k18}the {\k25}boo{\k50}gie
+Comment: 1,0:00:48.17,0:00:51.70,Default,,0,0,0,karaoke,{\k68}Share {\k43}that {\k62}beat {\k18}of {\k150}love
+Comment: 1,0:00:51.73,0:00:54.52,Default,,0,0,0,karaoke,{\k25}I {\k25}wan{\k25}na {\k50}rock {\k25}with {\k118}you
+Comment: 1,0:00:54.60,0:00:56.70,Default,,0,0,0,karaoke,{\k75}All {\k125}night
+Comment: 1,0:00:56.73,0:00:58.77,Default,,0,0,0,karaoke,{\k56}Dance {\k56}you {\k50}in{\k18}to {\k12}day
+Comment: 1,0:00:58.73,0:01:00.08,Default,,0,0,0,karaoke,{\k68}Sun{\k56}light
+Comment: 1,0:01:00.10,0:01:02.95,Default,,0,0,0,karaoke,{\k25}I {\k25}wan{\k25}na {\k62}rock {\k25}with {\k112}you
+Comment: 1,0:01:03.04,0:01:04.45,Default,,0,0,0,karaoke,{\k68}All {\k62}Night
+Comment: 1,0:01:04.42,0:01:08.89,Default,,0,0,0,karaoke,{\k18}We {\k25}gon{\k25}na {\k50}rock {\k25}the {\k62}night {\k18}a{\k50}way{\k162}~
+Comment: 1,0:01:10.17,0:01:12.64,Default,,0,0,0,karaoke,{\k37}Out {\k62}on {\k25}the {\k25}floo{\k87}~r
+Comment: 1,0:01:12.67,0:01:17.27,Default,,0,0,0,karaoke,{\k50}There {\k37}ain’t {\k37}no{\k25}bo{\k37}dy {\k87}there {\k37}but {\k137}us
+Comment: 1,0:01:18.04,0:01:21.02,Default,,0,0,0,karaoke,{\k93}Girl, {\k43}when {\k37}you {\k112}dance
+Comment: 1,0:01:20.98,0:01:26.45,Default,,0,0,0,karaoke,{\k68}There’s {\k25}a {\k31}ma{\k62}gic {\k37}that {\k56}must {\k31}be {\k62}lo{\k18}~{\k143}~ve
+Comment: 1,0:01:26.54,0:01:29.45,Default,,0,0,0,karaoke,{\k37}Just {\k68}take {\k25}it {\k37}slo{\k112}~w
+Comment: 1,0:01:30.54,0:01:33.83,Default,,0,0,0,karaoke,{\k25}’Cause {\k18}we {\k68}got {\k31}so {\k87}far {\k25}to {\k62}go
+Comment: 1,0:01:33.85,0:01:36.14,Default,,0,0,0,karaoke,{\k31}When {\k18}you {\k50}feel {\k50}that {\k68}heat
+Comment: 1,0:01:36.17,0:01:38.95,Default,,0,0,0,karaoke,{\k25}And {\k31}we {\k12}gon{\k18}na {\k31}ride {\k18}the {\k25}boo{\k25}gie{\k12}~{\k68}~
+Comment: 1,0:01:39.10,0:01:41.95,Default,,0,0,0,karaoke,{\k25}Share {\k25}that {\k50}beat {\k25}of {\k150}love!
+Comment: 1,0:01:41.98,0:01:44.77,Default,,0,0,0,karaoke,{\k25}I {\k25}wan{\k25}na {\k62}rock {\k25}with {\k106}you
+Comment: 1,0:01:44.85,0:01:47.02,Default,,0,0,0,karaoke,{\k81}All {\k125}night
+Comment: 1,0:01:47.04,0:01:49.02,Default,,0,0,0,karaoke,{\k50}Dance {\k50}you {\k50}in{\k25}to {\k12}day
+Comment: 1,0:01:49.04,0:01:50.45,Default,,0,0,0,karaoke,{\k75}Sun{\k56}light
+Comment: 1,0:01:50.42,0:01:53.14,Default,,0,0,0,karaoke,{\k25}I {\k18}wan{\k31}na {\k62}rock {\k25}with {\k100}you
+Comment: 1,0:01:53.23,0:01:54.89,Default,,0,0,0,karaoke,{\k81}All {\k75}night
+Comment: 1,0:01:54.92,0:01:59.14,Default,,0,0,0,karaoke,{\k18}We {\k12}gon{\k18}na {\k43}rock {\k31}the {\k56}night {\k18}a{\k50}way{\k162}~
+Comment: 1,0:02:00.10,0:02:05.27,Default,,0,0,0,karaoke,{\k50}And {\k50}when {\k37}the {\k25}groo{\k75}~ve {\k25}is {\k50}dead {\k25}and {\k168}gone
+Comment: 1,0:02:05.60,0:02:06.83,Default,,0,0,0,karaoke,{\k112}Yeah
+Comment: 1,0:02:07.23,0:02:11.33,Default,,0,0,0,karaoke,{\k18}You {\k31}know {\k25}that {\k150}love {\k37}sur{\k137}vives
+Comment: 1,0:02:11.35,0:02:18.20,Default,,0,0,0,karaoke,{\k31}So {\k25}we {\k31}can {\k143}rock {\k43}for{\k43}e{\k356}ver
+Comment: 1,0:02:29.17,0:02:31.27,Default,,0,0,0,karaoke,{\k31}I {\k18}wan{\k25}na {\k56}rock {\k31}with {\k37}you
+Comment: 1,0:02:31.29,0:02:33.14,Default,,0,0,0,karaoke,{\k31}I {\k25}wan{\k18}na {\k56}groove {\k18}with {\k25}you
+Comment: 1,0:02:33.10,0:02:38.27,Default,,0,0,0,karaoke,{\k343}Rock {\k37}with {\k125}you
+Comment: 1,0:02:38.29,0:02:39.33,Default,,0,0,0,karaoke,{\k62}Gi{\k31}~rl
+Comment: 1,0:02:39.35,0:02:41.33,Default,,0,0,0,karaoke,{\k81}Sun{\k106}light
+Comment: 1,0:02:41.35,0:02:42.52,Default,,0,0,0,karaoke,{\k37}Rock {\k18}with {\k12}you{\k12}~{\k25}~
+Comment: 1,0:02:42.54,0:02:44.14,Default,,0,0,0,karaoke,{\k31}Rock {\k31}with {\k18}you{\k68}~
+Comment: 1,0:02:44.23,0:02:45.52,Default,,0,0,0,karaoke,{\k118}Yeah
+Comment: 1,0:02:45.67,0:02:49.02,Default,,0,0,0,karaoke,{\k56}Dance {\k25}the {\k81}night {\k18}a{\k18}way{\k125}~
+Comment: 1,0:02:49.10,0:02:51.83,Default,,0,0,0,karaoke,{\k25}I {\k18}wan{\k37}na {\k50}rock {\k25}with {\k106}you
+Comment: 1,0:02:51.92,0:02:54.08,Default,,0,0,0,karaoke,{\k81}All {\k125}night
+Comment: 1,0:02:54.10,0:02:56.14,Default,,0,0,0,karaoke,{\k56}Rock {\k56}you {\k50}in{\k18}to {\k12}day
+Comment: 1,0:02:56.10,0:02:57.64,Default,,0,0,0,karaoke,{\k81}Sun{\k62}light
+Comment: 1,0:02:57.67,0:03:00.33,Default,,0,0,0,karaoke,{\k18}I {\k18}wan{\k25}na {\k87}rock {\k25}with {\k81}you
+Comment: 1,0:03:00.35,0:03:02.45,Default,,0,0,0,karaoke,{\k75}All {\k125}night
+Comment: 1,0:03:02.48,0:03:05.52,Default,,0,0,0,karaoke,{\k43}Rock {\k25}the {\k62}night {\k25}a{\k37}way{\k100}~
+Comment: 1,0:03:05.60,0:03:07.39,Default,,0,0,0,karaoke,{\k43}Feel {\k31}the {\k25}hea{\k68}~t
+Comment: 1,0:03:07.42,0:03:08.64,Default,,0,0,0,karaoke,{\k25}Feel {\k18}the {\k18}bea{\k50}~t
+Comment: 1,0:03:08.73,0:03:10.83,Default,,0,0,0,karaoke,{\k75}All {\k125}night
+Comment: 1,0:03:10.85,0:03:14.14,Default,,0,0,0,karaoke,{\k56}Rock {\k56}you {\k50}in{\k18}to {\k137}day
+Dialogue: 1,0:00:18.52,0:00:22.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}Girl, {\k50}close {\k31}your {\k118}eyes
+Dialogue: 1,0:00:21.83,0:00:27.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k25}that {\k25}rhy{\k25}thm {\k25}get {\k112}in{\k25}to {\k175}you
+Dialogue: 1,0:00:26.83,0:00:30.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Don’t {\k62}try {\k18}to {\k56}fight {\k68}it
+Dialogue: 1,0:00:29.58,0:00:35.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The{\k25}~re {\k50}ain’t {\k37}no{\k25}thin’ {\k37}that {\k87}you {\k50}can {\k175}do
+Dialogue: 1,0:00:35.27,0:00:39.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Re{\k68}lax {\k43}your {\k18}mi{\k37}~{\k150}~nd
+Dialogue: 1,0:00:39.39,0:00:43.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Lay {\k75}back {\k25}and {\k56}groove {\k37}with {\k43}mine
+Dialogue: 1,0:00:42.27,0:00:45.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You {\k25}got{\k31}ta {\k56}feel {\k43}that {\k68}heat
+Dialogue: 1,0:00:44.95,0:00:48.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k25}we {\k31}can {\k37}ride {\k18}the {\k25}boo{\k50}gie
+Dialogue: 1,0:00:47.27,0:00:51.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Share {\k43}that {\k62}beat {\k18}of {\k150}love
+Dialogue: 1,0:00:50.83,0:00:54.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}wan{\k25}na {\k50}rock {\k25}with {\k118}you
+Dialogue: 1,0:00:53.70,0:00:56.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}All {\k125}night
+Dialogue: 1,0:00:55.83,0:00:58.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Dance {\k56}you {\k50}in{\k18}to {\k12}day
+Dialogue: 1,0:00:57.83,0:01:00.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Sun{\k56}light
+Dialogue: 1,0:00:59.20,0:01:02.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}wan{\k25}na {\k62}rock {\k25}with {\k112}you
+Dialogue: 1,0:01:02.14,0:01:04.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}All {\k62}Night
+Dialogue: 1,0:01:03.52,0:01:08.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k25}gon{\k25}na {\k50}rock {\k25}the {\k62}night {\k18}a{\k50}way{\k162}~
+Dialogue: 1,0:01:09.27,0:01:12.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Out {\k62}on {\k25}the {\k25}floo{\k87}~r
+Dialogue: 1,0:01:11.77,0:01:17.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}There {\k37}ain’t {\k37}no{\k25}bo{\k37}dy {\k87}there {\k37}but {\k137}us
+Dialogue: 1,0:01:17.14,0:01:21.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Girl, {\k43}when {\k37}you {\k112}dance
+Dialogue: 1,0:01:20.08,0:01:26.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}There’s {\k25}a {\k31}ma{\k62}gic {\k37}that {\k56}must {\k31}be {\k62}lo{\k18}~{\k143}~ve
+Dialogue: 1,0:01:25.64,0:01:29.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Just {\k68}take {\k25}it {\k37}slo{\k112}~w
+Dialogue: 1,0:01:29.64,0:01:33.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}’Cause {\k18}we {\k68}got {\k31}so {\k87}far {\k25}to {\k62}go
+Dialogue: 1,0:01:32.95,0:01:36.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}When {\k18}you {\k50}feel {\k50}that {\k68}heat
+Dialogue: 1,0:01:35.27,0:01:38.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k31}we {\k12}gon{\k18}na {\k31}ride {\k18}the {\k25}boo{\k25}gie{\k12}~{\k68}~
+Dialogue: 1,0:01:38.20,0:01:41.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Share {\k25}that {\k50}beat {\k25}of {\k150}love!
+Dialogue: 1,0:01:41.08,0:01:44.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}wan{\k25}na {\k62}rock {\k25}with {\k106}you
+Dialogue: 1,0:01:43.95,0:01:47.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}All {\k125}night
+Dialogue: 1,0:01:46.14,0:01:49.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Dance {\k50}you {\k50}in{\k25}to {\k12}day
+Dialogue: 1,0:01:48.14,0:01:50.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Sun{\k56}light
+Dialogue: 1,0:01:49.52,0:01:53.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k18}wan{\k31}na {\k62}rock {\k25}with {\k100}you
+Dialogue: 1,0:01:52.33,0:01:54.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}All {\k75}night
+Dialogue: 1,0:01:54.02,0:01:59.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k12}gon{\k18}na {\k43}rock {\k31}the {\k56}night {\k18}a{\k50}way{\k162}~
+Dialogue: 1,0:01:59.20,0:02:05.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}And {\k50}when {\k37}the {\k25}groo{\k75}~ve {\k25}is {\k50}dead {\k25}and {\k168}gone
+Dialogue: 1,0:02:04.70,0:02:06.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Yeah
+Dialogue: 1,0:02:06.33,0:02:11.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k31}know {\k25}that {\k150}love {\k37}sur{\k137}vives
+Dialogue: 1,0:02:10.45,0:02:18.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}So {\k25}we {\k31}can {\k143}rock {\k43}for{\k43}e{\k356}ver
+Dialogue: 1,0:02:28.27,0:02:31.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k18}wan{\k25}na {\k56}rock {\k31}with {\k37}you
+Dialogue: 1,0:02:30.39,0:02:33.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k25}wan{\k18}na {\k56}groove {\k18}with {\k25}you
+Dialogue: 1,0:02:32.20,0:02:38.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k343}Rock {\k37}with {\k125}you
+Dialogue: 1,0:02:37.39,0:02:39.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}Gi{\k31}~rl
+Dialogue: 1,0:02:38.45,0:02:41.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}Sun{\k106}light
+Dialogue: 1,0:02:40.45,0:02:42.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Rock {\k18}with {\k12}you{\k12}~{\k25}~
+Dialogue: 1,0:02:41.64,0:02:44.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Rock {\k31}with {\k18}you{\k68}~
+Dialogue: 1,0:02:43.33,0:02:45.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}Yeah
+Dialogue: 1,0:02:44.77,0:02:49.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Dance {\k25}the {\k81}night {\k18}a{\k18}way{\k125}~
+Dialogue: 1,0:02:48.20,0:02:51.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k18}wan{\k37}na {\k50}rock {\k25}with {\k106}you
+Dialogue: 1,0:02:51.02,0:02:54.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}All {\k125}night
+Dialogue: 1,0:02:53.20,0:02:56.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Rock {\k56}you {\k50}in{\k18}to {\k12}day
+Dialogue: 1,0:02:55.20,0:02:57.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}Sun{\k62}light
+Dialogue: 1,0:02:56.77,0:03:00.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}wan{\k25}na {\k87}rock {\k25}with {\k81}you
+Dialogue: 1,0:02:59.45,0:03:02.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}All {\k125}night
+Dialogue: 1,0:03:01.58,0:03:05.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Rock {\k25}the {\k62}night {\k25}a{\k37}way{\k100}~
+Dialogue: 1,0:03:04.70,0:03:07.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Feel {\k31}the {\k25}hea{\k68}~t
+Dialogue: 1,0:03:06.52,0:03:08.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Feel {\k18}the {\k18}bea{\k50}~t
+Dialogue: 1,0:03:07.83,0:03:10.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}All {\k125}night
+Dialogue: 1,0:03:09.95,0:03:14.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Rock {\k56}you {\k50}in{\k18}to {\k137}day

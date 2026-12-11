@@ -1,0 +1,58 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Bliss
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:45.83,0:00:52.02,Default,,0,0,0,karaoke,{\k11}Ev{\k11}ery {\k23}th{\k35}ing {\k46}ab{\k35}out {\k35}you {\k70}is {\k58}how {\k58}I{\k35}’d {\k35}wan{\k23}na {\k128}be
+Comment: 1,0:00:52.04,0:00:58.64,Default,,0,0,0,karaoke,{\k23}Yo{\k35}ur {\k105}free{\k46}dom {\k58}comes {\k117}na{\k23}tur{\k23}all{\k216}y
+Comment: 1,0:01:00.71,0:01:07.02,Default,,0,0,0,karaoke,{\k23}Ev{\k11}ery {\k23}th{\k35}ing {\k46}ab{\k35}out {\k46}you {\k58}re{\k58}son{\k70}ate{\k23}s {\k35}hap{\k23}py{\k128}ness
+Comment: 1,0:01:07.04,0:01:14.34,Default,,0,0,0,karaoke,{\k23}Now {\k35}I {\k187}won’t {\k105}sett{\k105}le {\k46}for {\k216}less
+Comment: 1,0:01:17.11,0:01:21.55,Default,,0,0,0,karaoke,{\k11}G{\k70}i{\k11}ve {\k11}m{\k328}e
+Comment: 1,0:01:21.57,0:01:30.10,Default,,0,0,0,karaoke,{\k70}All {\k70}the {\k117}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k46}mi{\k35}~{\k246}~nd
+Comment: 1,0:01:30.24,0:01:36.55,Default,,0,0,0,karaoke,{\k46}U{\k23}h{\k46}uh{\k70}o{\k58}a{\k58}o{\k316}ah
+Comment: 1,0:01:49.58,0:01:55.77,Default,,0,0,0,karaoke,{\k11}Ev{\k11}ery {\k23}th{\k35}ing {\k46}ab{\k35}out {\k35}you {\k70}pains {\k46}my {\k105}e{\k35}~{\k23}n{\k128}vying
+Comment: 1,0:01:55.79,0:02:02.74,Default,,0,0,0,karaoke,{\k35}Yo{\k23}ur {\k105}soul {\k46}can’t {\k58}hate {\k105}a{\k23}~{\k23}ny {\k263}thing
+Comment: 1,0:02:04.46,0:02:10.89,Default,,0,0,0,karaoke,{\k23}Ev{\k23}ery {\k23}th{\k35}ing {\k46}ab{\k35}out {\k35}you {\k58}is {\k58}so {\k82}ea{\k35}sy {\k35}to {\k46}lo{\k23}~{\k70}ve
+Comment: 1,0:02:10.90,0:02:19.56,Default,,0,0,0,karaoke,{\k23}They {\k35}’re {\k140}wa{\k46}tching {\k93}you {\k58}from {\k140}abo{\k105}~{\k210}ve
+Comment: 1,0:02:20.86,0:02:33.03,Default,,0,0,0,karaoke,{\k93}Give {\k351}me {\k70}all {\k70}the {\k117}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k46}mi{\k35}~{\k164}~nd
+Comment: 1,0:02:33.05,0:02:40.53,Default,,0,0,0,karaoke,{\k23}I {\k46}want {\k23}the {\k140}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k46}mi{\k35}~{\k164}~nd
+Comment: 1,0:02:40.55,0:02:47.10,Default,,0,0,0,karaoke,{\k23}Give {\k46}me {\k23}the {\k140}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k152}mind
+Comment: 1,0:02:47.11,0:02:53.89,Default,,0,0,0,karaoke,{\k70}(U{\k46}~{\k70}~{\k58}~{\k58}~{\k363}oh)
+Comment: 1,0:03:08.56,0:03:14.40,Default,,0,0,0,karaoke,{\k11}’Ry {\k23}th{\k35}ing {\k46}ab{\k35}out {\k46}you {\k58}re{\k58}son{\k70}ate{\k23}s {\k35}hap{\k23}py{\k105}ness
+Comment: 1,0:03:14.42,0:03:23.66,Default,,0,0,0,karaoke,{\k35}Now {\k35}I {\k187}won’t {\k105}sett{\k105}le {\k46}for {\k398}less
+Comment: 1,0:03:24.61,0:03:36.73,Default,,0,0,0,karaoke,{\k128}Give {\k328}me {\k58}all {\k58}the {\k117}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k46}mi{\k35}~{\k169}~nd
+Comment: 1,0:03:36.80,0:03:44.28,Default,,0,0,0,karaoke,{\k23}I {\k46}want {\k23}the {\k140}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k46}mi{\k35}~{\k164}~nd
+Comment: 1,0:03:44.30,0:03:51.78,Default,,0,0,0,karaoke,{\k23}Give {\k46}me {\k23}the {\k128}peace {\k46}and {\k82}joy {\k58}in {\k58}your {\k46}mi{\k35}~{\k187}~nd
+Comment: 1,0:03:52.74,0:04:00.81,Default,,0,0,0,karaoke,{\k93}U{\k70}~{\k70}~{\k46}h{\k105}ah{\k35}oh{\k375}ah
+Dialogue: 1,0:00:44.93,0:00:52.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ev{\k11}ery {\k23}th{\k35}ing {\k46}ab{\k35}out {\k35}you {\k70}is {\k58}how {\k58}I{\k35}’d {\k35}wan{\k23}na {\k128}be
+Dialogue: 1,0:00:51.14,0:00:58.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Yo{\k35}ur {\k105}free{\k46}dom {\k58}comes {\k117}na{\k23}tur{\k23}all{\k216}y
+Dialogue: 1,0:00:59.81,0:01:07.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ev{\k11}ery {\k23}th{\k35}ing {\k46}ab{\k35}out {\k46}you {\k58}re{\k58}son{\k70}ate{\k23}s {\k35}hap{\k23}py{\k128}ness
+Dialogue: 1,0:01:06.14,0:01:14.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Now {\k35}I {\k187}won’t {\k105}sett{\k105}le {\k46}for {\k216}less
+Dialogue: 1,0:01:16.21,0:01:21.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}G{\k70}i{\k11}ve {\k11}m{\k328}e
+Dialogue: 1,0:01:20.67,0:01:30.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}All {\k70}the {\k117}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k46}mi{\k35}~{\k246}~nd
+Dialogue: 1,0:01:29.34,0:01:36.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}U{\k23}h{\k46}uh{\k70}o{\k58}a{\k58}o{\k316}ah
+Dialogue: 1,0:01:48.68,0:01:55.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ev{\k11}ery {\k23}th{\k35}ing {\k46}ab{\k35}out {\k35}you {\k70}pains {\k46}my {\k105}e{\k35}~{\k23}n{\k128}vying
+Dialogue: 1,0:01:54.89,0:02:02.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Yo{\k23}ur {\k105}soul {\k46}can’t {\k58}hate {\k105}a{\k23}~{\k23}ny {\k263}thing
+Dialogue: 1,0:02:03.56,0:02:10.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ev{\k23}ery {\k23}th{\k35}ing {\k46}ab{\k35}out {\k35}you {\k58}is {\k58}so {\k82}ea{\k35}sy {\k35}to {\k46}lo{\k23}~{\k70}ve
+Dialogue: 1,0:02:10.00,0:02:19.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}They {\k35}’re {\k140}wa{\k46}tching {\k93}you {\k58}from {\k140}abo{\k105}~{\k210}ve
+Dialogue: 1,0:02:19.96,0:02:33.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Give {\k351}me {\k70}all {\k70}the {\k117}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k46}mi{\k35}~{\k164}~nd
+Dialogue: 1,0:02:32.15,0:02:40.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k46}want {\k23}the {\k140}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k46}mi{\k35}~{\k164}~nd
+Dialogue: 1,0:02:39.65,0:02:47.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k46}me {\k23}the {\k140}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k152}mind
+Dialogue: 1,0:02:46.21,0:02:53.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}(U{\k46}~{\k70}~{\k58}~{\k58}~{\k363}oh)
+Dialogue: 1,0:03:07.66,0:03:14.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Ry {\k23}th{\k35}ing {\k46}ab{\k35}out {\k46}you {\k58}re{\k58}son{\k70}ate{\k23}s {\k35}hap{\k23}py{\k105}ness
+Dialogue: 1,0:03:13.52,0:03:23.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Now {\k35}I {\k187}won’t {\k105}sett{\k105}le {\k46}for {\k398}less
+Dialogue: 1,0:03:23.71,0:03:36.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Give {\k328}me {\k58}all {\k58}the {\k117}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k46}mi{\k35}~{\k169}~nd
+Dialogue: 1,0:03:35.90,0:03:44.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k46}want {\k23}the {\k140}peace {\k46}and {\k82}joy {\k70}in {\k58}your {\k46}mi{\k35}~{\k164}~nd
+Dialogue: 1,0:03:43.40,0:03:51.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k46}me {\k23}the {\k128}peace {\k46}and {\k82}joy {\k58}in {\k58}your {\k46}mi{\k35}~{\k187}~nd
+Dialogue: 1,0:03:51.84,0:04:00.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}U{\k70}~{\k70}~{\k46}h{\k105}ah{\k35}oh{\k375}ah

@@ -1,0 +1,112 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: With A Little Help From My Friends
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.70,0:00:12.38,Default,,0,0,0,karaoke,{\k34}What {\k19}would {\k34}you {\k61}think {\k22}if {\k34}I {\k57}sang {\k15}out {\k34}of {\k45}tune
+Comment: 1,0:00:12.40,0:00:16.24,Default,,0,0,0,karaoke,{\k34}Would {\k19}you {\k49}stand {\k30}up {\k30}and {\k61}walk {\k22}out {\k26}on {\k99}me?
+Comment: 1,0:00:17.55,0:00:21.20,Default,,0,0,0,karaoke,{\k34}Lend {\k22}me {\k26}your {\k57}ears {\k19}and {\k38}I’ll {\k57}sing {\k22}you {\k22}a {\k53}song
+Comment: 1,0:00:21.17,0:00:24.94,Default,,0,0,0,karaoke,{\k19}And {\k34}I’ll {\k49}try {\k26}not {\k30}to {\k53}sing {\k22}out {\k34}of {\k95}key
+Comment: 1,0:00:24.99,0:00:27.68,Default,,0,0,0,karaoke,{\k45}Oh {\k30}I {\k26}get {\k64}by {\k11}with {\k7}a {\k15}lit{\k11}tle {\k45}help
+Comment: 1,0:00:27.70,0:00:29.10,Default,,0,0,0,karaoke,{\k15}From {\k34}my {\k80}friends
+Comment: 1,0:00:29.34,0:00:32.00,Default,,0,0,0,karaoke,{\k53}Mmm {\k22}I {\k30}get {\k57}high {\k7}with {\k11}a {\k15}lit{\k19}tle {\k38}help
+Comment: 1,0:00:32.01,0:00:33.60,Default,,0,0,0,karaoke,{\k19}From {\k34}my {\k95}friends
+Comment: 1,0:00:33.65,0:00:36.38,Default,,0,0,0,karaoke,{\k49}Mmm{\k11}~{\k15}~ {\k11}gon{\k22}na {\k7}try{\k45}~ {\k7}with {\k11}a {\k19}lit{\k15}tle {\k45}help
+Comment: 1,0:00:36.40,0:00:39.32,Default,,0,0,0,karaoke,{\k15}From {\k34}my {\k232}friends
+Comment: 1,0:00:43.46,0:00:47.03,Default,,0,0,0,karaoke,{\k34}What {\k19}do {\k38}I {\k49}do {\k22}when {\k34}my {\k49}love {\k26}is {\k22}a{\k49}way?
+Comment: 1,0:00:47.01,0:00:50.65,Default,,0,0,0,karaoke,{\k19}Does {\k38}it {\k45}wor{\k26}ry {\k30}you {\k19}to {\k57}be {\k34}a{\k19}lo{\k64}~ne?
+Comment: 1,0:00:52.12,0:00:55.69,Default,,0,0,0,karaoke,{\k30}How {\k19}do {\k38}I {\k53}feel {\k26}by {\k22}the {\k57}end {\k22}of {\k22}the {\k53}day?
+Comment: 1,0:00:55.67,0:00:59.32,Default,,0,0,0,karaoke,{\k15}Are {\k34}you {\k53}sad {\k19}be{\k34}cause {\k22}you’re {\k53}on {\k30}your {\k15}o{\k76}~wn?
+Comment: 1,0:00:59.37,0:01:02.06,Default,,0,0,0,karaoke,{\k53}No {\k19}I {\k30}get {\k49}by {\k11}with {\k11}a {\k19}lit{\k11}tle {\k53}help
+Comment: 1,0:01:02.04,0:01:03.59,Default,,0,0,0,karaoke,{\k19}From {\k30}my {\k95}friends
+Comment: 1,0:01:03.64,0:01:06.34,Default,,0,0,0,karaoke,{\k49}Mmm{\k7}~{\k15}~ {\k34}get {\k49}high {\k11}with {\k11}a {\k19}lit{\k15}tle {\k45}help
+Comment: 1,0:01:06.31,0:01:07.83,Default,,0,0,0,karaoke,{\k15}From {\k38}my {\k87}friends
+Comment: 1,0:01:07.88,0:01:10.57,Default,,0,0,0,karaoke,{\k41}Mmm{\k7}~{\k22}~ {\k15}gon{\k19}na {\k7}try{\k45}~ {\k11}with {\k15}a {\k11}lit{\k15}tle {\k45}help
+Comment: 1,0:01:10.55,0:01:11.99,Default,,0,0,0,karaoke,{\k15}From {\k38}my {\k80}friends
+Comment: 1,0:01:12.42,0:01:16.60,Default,,0,0,0,karaoke,{\k30}Do {\k49}you {\k129}need {\k30}a{\k57}ny{\k53}bo{\k57}dy?
+Comment: 1,0:01:17.53,0:01:20.91,Default,,0,0,0,karaoke,{\k22}I {\k7}nee{\k41}~d {\k57}some{\k30}bo{\k22}dy {\k26}to {\k118}love
+Comment: 1,0:01:20.97,0:01:25.11,Default,,0,0,0,karaoke,{\k30}Could {\k53}it {\k129}be {\k30}a{\k53}ny{\k53}bo{\k53}dy?
+Comment: 1,0:01:26.08,0:01:29.31,Default,,0,0,0,karaoke,{\k15}I {\k57}want {\k53}some{\k26}bo{\k26}dy {\k26}to {\k106}love
+Comment: 1,0:01:30.54,0:01:34.12,Default,,0,0,0,karaoke,{\k30}Would {\k22}you {\k34}be{\k53}lieve {\k22}in {\k34}a {\k45}love {\k22}at {\k38}first {\k41}sight?
+Comment: 1,0:01:34.09,0:01:37.89,Default,,0,0,0,karaoke,{\k22}Yes {\k30}I’m {\k53}cer{\k22}tain {\k11}that {\k19}it {\k34}hap{\k45}pens {\k19}all {\k19}the {\k91}time
+Comment: 1,0:01:39.13,0:01:42.63,Default,,0,0,0,karaoke,{\k34}What {\k15}do {\k38}you {\k49}see {\k22}when {\k30}you {\k53}turn {\k26}out {\k26}the {\k41}light?
+Comment: 1,0:01:42.60,0:01:46.33,Default,,0,0,0,karaoke,{\k22}I {\k34}can’t {\k49}tell {\k26}you {\k11}but {\k19}I {\k30}kno{\k41}~w {\k30}it’s {\k95}mine
+Comment: 1,0:01:46.34,0:01:49.04,Default,,0,0,0,karaoke,{\k49}Oh {\k30}I {\k26}get {\k61}by {\k7}with {\k7}a {\k15}lit{\k15}tle {\k45}help
+Comment: 1,0:01:49.05,0:01:50.41,Default,,0,0,0,karaoke,{\k15}From {\k34}my {\k76}friends
+Comment: 1,0:01:50.69,0:01:53.31,Default,,0,0,0,karaoke,{\k41}Mmm{\k7}~{\k19}~ {\k30}get {\k61}high {\k7}with {\k7}a {\k11}lit{\k19}tle {\k45}help
+Comment: 1,0:01:53.29,0:01:54.84,Default,,0,0,0,karaoke,{\k19}From {\k38}my {\k87}friends
+Comment: 1,0:01:54.89,0:01:57.62,Default,,0,0,0,karaoke,{\k30}Oh{\k7}~ {\k41}I’m {\k11}gon{\k19}na {\k53}try {\k11}with {\k11}a {\k11}lit{\k19}tle {\k45}help
+Comment: 1,0:01:57.60,0:01:58.92,Default,,0,0,0,karaoke,{\k19}From {\k34}my {\k68}friends
+Comment: 1,0:01:59.47,0:02:03.73,Default,,0,0,0,karaoke,{\k30}Do {\k57}you {\k125}need {\k30}a{\k53}ny{\k53}bo{\k64}dy?
+Comment: 1,0:02:04.58,0:02:07.89,Default,,0,0,0,karaoke,{\k22}I {\k49}just {\k53}need {\k38}some{\k34}one {\k19}to{\k11}~ {\k91}love
+Comment: 1,0:02:08.05,0:02:12.20,Default,,0,0,0,karaoke,{\k30}Could {\k45}it {\k129}be {\k34}a{\k49}ny{\k53}bo{\k61}dy?
+Comment: 1,0:02:13.13,0:02:16.32,Default,,0,0,0,karaoke,{\k15}I {\k53}want {\k53}some{\k34}bo{\k22}dy {\k26}to {\k103}love
+Comment: 1,0:02:16.33,0:02:18.99,Default,,0,0,0,karaoke,{\k15}Oh{\k34}~ {\k26}I {\k22}get {\k61}by {\k7}with {\k11}a {\k11}lit{\k19}tle {\k45}help
+Comment: 1,0:02:19.01,0:02:20.29,Default,,0,0,0,karaoke,{\k11}From {\k38}my {\k68}friends
+Comment: 1,0:02:20.53,0:02:23.23,Default,,0,0,0,karaoke,{\k15}Mmm{\k22}~{\k7}~{\k26}~ {\k15}gon{\k19}na {\k7}try{\k53}~ {\k7}with {\k7}a {\k15}lit{\k15}tle {\k45}help
+Comment: 1,0:02:23.24,0:02:24.56,Default,,0,0,0,karaoke,{\k19}From {\k34}my {\k68}friends
+Comment: 1,0:02:24.84,0:02:27.50,Default,,0,0,0,karaoke,{\k34}Oh {\k38}I {\k34}get {\k53}high {\k7}with {\k11}a {\k11}lit{\k19}tle {\k45}help
+Comment: 1,0:02:27.48,0:02:29.03,Default,,0,0,0,karaoke,{\k19}From {\k38}my {\k87}friends
+Comment: 1,0:02:29.08,0:02:31.81,Default,,0,0,0,karaoke,{\k15}Yes{\k38}~ {\k22}I {\k30}get {\k49}by {\k7}with {\k15}a {\k19}lit{\k15}tle {\k49}help
+Comment: 1,0:02:31.79,0:02:32.80,Default,,0,0,0,karaoke,{\k15}From {\k34}my {\k41}friends
+Comment: 1,0:02:32.78,0:02:33.91,Default,,0,0,0,karaoke,{\k11}With {\k11}a {\k11}lit{\k15}tle {\k53}help
+Comment: 1,0:02:33.93,0:02:39.21,Default,,0,0,0,karaoke,{\k15}From {\k30}my {\k473}friends
+Dialogue: 1,0:00:07.80,0:00:12.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}What {\k19}would {\k34}you {\k61}think {\k22}if {\k34}I {\k57}sang {\k15}out {\k34}of {\k45}tune
+Dialogue: 1,0:00:11.50,0:00:16.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Would {\k19}you {\k49}stand {\k30}up {\k30}and {\k61}walk {\k22}out {\k26}on {\k99}me?
+Dialogue: 1,0:00:16.65,0:00:21.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Lend {\k22}me {\k26}your {\k57}ears {\k19}and {\k38}I’ll {\k57}sing {\k22}you {\k22}a {\k53}song
+Dialogue: 1,0:00:20.27,0:00:24.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k34}I’ll {\k49}try {\k26}not {\k30}to {\k53}sing {\k22}out {\k34}of {\k95}key
+Dialogue: 1,0:00:24.09,0:00:27.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Oh {\k30}I {\k26}get {\k64}by {\k11}with {\k7}a {\k15}lit{\k11}tle {\k45}help
+Dialogue: 1,0:00:26.80,0:00:29.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}From {\k34}my {\k80}friends
+Dialogue: 1,0:00:28.44,0:00:32.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Mmm {\k22}I {\k30}get {\k57}high {\k7}with {\k11}a {\k15}lit{\k19}tle {\k38}help
+Dialogue: 1,0:00:31.11,0:00:33.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}From {\k34}my {\k95}friends
+Dialogue: 1,0:00:32.75,0:00:36.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Mmm{\k11}~{\k15}~ {\k11}gon{\k22}na {\k7}try{\k45}~ {\k7}with {\k11}a {\k19}lit{\k15}tle {\k45}help
+Dialogue: 1,0:00:35.50,0:00:39.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}From {\k34}my {\k232}friends
+Dialogue: 1,0:00:42.56,0:00:47.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}What {\k19}do {\k38}I {\k49}do {\k22}when {\k34}my {\k49}love {\k26}is {\k22}a{\k49}way?
+Dialogue: 1,0:00:46.11,0:00:50.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Does {\k38}it {\k45}wor{\k26}ry {\k30}you {\k19}to {\k57}be {\k34}a{\k19}lo{\k64}~ne?
+Dialogue: 1,0:00:51.22,0:00:55.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}How {\k19}do {\k38}I {\k53}feel {\k26}by {\k22}the {\k57}end {\k22}of {\k22}the {\k53}day?
+Dialogue: 1,0:00:54.77,0:00:59.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Are {\k34}you {\k53}sad {\k19}be{\k34}cause {\k22}you’re {\k53}on {\k30}your {\k15}o{\k76}~wn?
+Dialogue: 1,0:00:58.47,0:01:02.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}No {\k19}I {\k30}get {\k49}by {\k11}with {\k11}a {\k19}lit{\k11}tle {\k53}help
+Dialogue: 1,0:01:01.14,0:01:03.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}From {\k30}my {\k95}friends
+Dialogue: 1,0:01:02.74,0:01:06.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Mmm{\k7}~{\k15}~ {\k34}get {\k49}high {\k11}with {\k11}a {\k19}lit{\k15}tle {\k45}help
+Dialogue: 1,0:01:05.41,0:01:07.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}From {\k38}my {\k87}friends
+Dialogue: 1,0:01:06.98,0:01:10.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Mmm{\k7}~{\k22}~ {\k15}gon{\k19}na {\k7}try{\k45}~ {\k11}with {\k15}a {\k11}lit{\k15}tle {\k45}help
+Dialogue: 1,0:01:09.65,0:01:11.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}From {\k38}my {\k80}friends
+Dialogue: 1,0:01:11.52,0:01:16.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Do {\k49}you {\k129}need {\k30}a{\k57}ny{\k53}bo{\k57}dy?
+Dialogue: 1,0:01:16.63,0:01:20.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k7}nee{\k41}~d {\k57}some{\k30}bo{\k22}dy {\k26}to {\k118}love
+Dialogue: 1,0:01:20.07,0:01:25.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Could {\k53}it {\k129}be {\k30}a{\k53}ny{\k53}bo{\k53}dy?
+Dialogue: 1,0:01:25.18,0:01:29.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k57}want {\k53}some{\k26}bo{\k26}dy {\k26}to {\k106}love
+Dialogue: 1,0:01:29.64,0:01:34.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Would {\k22}you {\k34}be{\k53}lieve {\k22}in {\k34}a {\k45}love {\k22}at {\k38}first {\k41}sight?
+Dialogue: 1,0:01:33.19,0:01:37.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Yes {\k30}I’m {\k53}cer{\k22}tain {\k11}that {\k19}it {\k34}hap{\k45}pens {\k19}all {\k19}the {\k91}time
+Dialogue: 1,0:01:38.23,0:01:42.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}What {\k15}do {\k38}you {\k49}see {\k22}when {\k30}you {\k53}turn {\k26}out {\k26}the {\k41}light?
+Dialogue: 1,0:01:41.70,0:01:46.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k34}can’t {\k49}tell {\k26}you {\k11}but {\k19}I {\k30}kno{\k41}~w {\k30}it’s {\k95}mine
+Dialogue: 1,0:01:45.44,0:01:49.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Oh {\k30}I {\k26}get {\k61}by {\k7}with {\k7}a {\k15}lit{\k15}tle {\k45}help
+Dialogue: 1,0:01:48.15,0:01:50.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}From {\k34}my {\k76}friends
+Dialogue: 1,0:01:49.79,0:01:53.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Mmm{\k7}~{\k19}~ {\k30}get {\k61}high {\k7}with {\k7}a {\k11}lit{\k19}tle {\k45}help
+Dialogue: 1,0:01:52.39,0:01:54.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}From {\k38}my {\k87}friends
+Dialogue: 1,0:01:53.99,0:01:57.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Oh{\k7}~ {\k41}I’m {\k11}gon{\k19}na {\k53}try {\k11}with {\k11}a {\k11}lit{\k19}tle {\k45}help
+Dialogue: 1,0:01:56.70,0:01:58.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}From {\k34}my {\k68}friends
+Dialogue: 1,0:01:58.57,0:02:03.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Do {\k57}you {\k125}need {\k30}a{\k53}ny{\k53}bo{\k64}dy?
+Dialogue: 1,0:02:03.68,0:02:07.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k49}just {\k53}need {\k38}some{\k34}one {\k19}to{\k11}~ {\k91}love
+Dialogue: 1,0:02:07.15,0:02:12.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Could {\k45}it {\k129}be {\k34}a{\k49}ny{\k53}bo{\k61}dy?
+Dialogue: 1,0:02:12.23,0:02:16.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k53}want {\k53}some{\k34}bo{\k22}dy {\k26}to {\k103}love
+Dialogue: 1,0:02:15.43,0:02:18.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k34}~ {\k26}I {\k22}get {\k61}by {\k7}with {\k11}a {\k11}lit{\k19}tle {\k45}help
+Dialogue: 1,0:02:18.11,0:02:20.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}From {\k38}my {\k68}friends
+Dialogue: 1,0:02:19.63,0:02:23.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Mmm{\k22}~{\k7}~{\k26}~ {\k15}gon{\k19}na {\k7}try{\k53}~ {\k7}with {\k7}a {\k15}lit{\k15}tle {\k45}help
+Dialogue: 1,0:02:22.34,0:02:24.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}From {\k34}my {\k68}friends
+Dialogue: 1,0:02:23.94,0:02:27.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Oh {\k38}I {\k34}get {\k53}high {\k7}with {\k11}a {\k11}lit{\k19}tle {\k45}help
+Dialogue: 1,0:02:26.58,0:02:29.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}From {\k38}my {\k87}friends
+Dialogue: 1,0:02:28.18,0:02:31.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Yes{\k38}~ {\k22}I {\k30}get {\k49}by {\k7}with {\k15}a {\k19}lit{\k15}tle {\k49}help
+Dialogue: 1,0:02:30.89,0:02:32.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}From {\k34}my {\k41}friends
+Dialogue: 1,0:02:31.88,0:02:33.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}With {\k11}a {\k11}lit{\k15}tle {\k53}help
+Dialogue: 1,0:02:33.03,0:02:39.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}From {\k30}my {\k473}friends

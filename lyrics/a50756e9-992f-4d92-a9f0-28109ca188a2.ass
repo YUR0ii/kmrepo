@@ -1,0 +1,88 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Run For Your Life
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.22,0:00:10.94,Default,,0,0,0,karaoke,{\k16}Well, {\k16}I’d {\k33}ra{\k33}ther {\k33}see {\k21}you {\k46}dead, {\k16}lit{\k16}tle {\k25}girl
+Comment: 1,0:00:10.93,0:00:13.23,Default,,0,0,0,karaoke,{\k21}Than {\k16}to {\k29}be {\k16}with {\k16}a{\k21}no{\k29}ther {\k67}man
+Comment: 1,0:00:13.85,0:00:16.37,Default,,0,0,0,karaoke,{\k12}You’d {\k33}bet{\k33}ter {\k33}keep {\k21}your {\k46}head, {\k16}lit{\k16}tle {\k25}girl
+Comment: 1,0:00:16.36,0:00:18.66,Default,,0,0,0,karaoke,{\k21}Or {\k16}I {\k29}won’t {\k33}know {\k21}where {\k29}I {\k67}am
+Comment: 1,0:00:18.90,0:00:22.09,Default,,0,0,0,karaoke,{\k16}You {\k16}bet{\k16}ter {\k33}run {\k16}for {\k16}your {\k16}life {\k16}if {\k21}you {\k46}can, {\k16}lit{\k16}tle {\k16}girl{\k38}~
+Comment: 1,0:00:22.12,0:00:24.81,Default,,0,0,0,karaoke,{\k33}Hide {\k21}your {\k29}head {\k16}in {\k21}the {\k46}sand, {\k16}lit{\k16}tle {\k16}girl{\k38}~
+Comment: 1,0:00:24.83,0:00:26.88,Default,,0,0,0,karaoke,{\k16}Catch {\k16}you {\k16}with {\k16}a{\k16}no{\k38}ther {\k72}man
+Comment: 1,0:00:26.87,0:00:31.17,Default,,0,0,0,karaoke,{\k38}That’s {\k16}the {\k46}end{\k72}-a, {\k16}lit{\k16}tle {\k211}girl
+Comment: 1,0:00:35.35,0:00:37.91,Default,,0,0,0,karaoke,{\k16}Well, {\k16}you {\k33}know {\k33}that {\k33}I’m {\k33}a {\k21}wi{\k33}cked {\k21}guy
+Comment: 1,0:00:37.89,0:00:40.32,Default,,0,0,0,karaoke,{\k16}And {\k16}I {\k16}was {\k33}born {\k16}with {\k16}a {\k16}jea{\k33}lous {\k63}mind
+Comment: 1,0:00:40.95,0:00:43.46,Default,,0,0,0,karaoke,{\k12}And {\k33}I {\k33}can’t {\k33}spend {\k21}my {\k46}whole {\k33}life {\k16}try{\k8}in’
+Comment: 1,0:00:43.45,0:00:45.75,Default,,0,0,0,karaoke,{\k16}Just {\k16}to {\k33}make {\k33}you {\k38}toe {\k16}the {\k63}line
+Comment: 1,0:00:45.99,0:00:49.23,Default,,0,0,0,karaoke,{\k16}You {\k16}bet{\k16}ter {\k33}run {\k16}for {\k16}your {\k16}life {\k16}if {\k21}you {\k46}can, {\k16}lit{\k16}tle {\k16}girl{\k42}~
+Comment: 1,0:00:49.26,0:00:51.94,Default,,0,0,0,karaoke,{\k33}Hide {\k16}your {\k29}head {\k16}in {\k21}the {\k46}sand, {\k16}lit{\k16}tle {\k16}girl{\k42}~
+Comment: 1,0:00:51.97,0:00:54.02,Default,,0,0,0,karaoke,{\k16}Catch {\k16}you {\k16}with {\k16}a{\k16}no{\k38}ther {\k72}man
+Comment: 1,0:00:54.00,0:00:58.26,Default,,0,0,0,karaoke,{\k38}That’s {\k16}the {\k46}end{\k67}-a, {\k16}lit{\k16}tle {\k211}girl
+Comment: 1,0:01:13.63,0:01:16.36,Default,,0,0,0,karaoke,{\k33}Let {\k38}this {\k33}be {\k21}a {\k46}ser{\k21}mon, {\k29}I {\k38}mean
+Comment: 1,0:01:16.35,0:01:18.40,Default,,0,0,0,karaoke,{\k33}Eve{\k33}ry{\k21}thing {\k38}I {\k67}said
+Comment: 1,0:01:19.10,0:01:21.83,Default,,0,0,0,karaoke,{\k33}Ba{\k33}by, {\k33}I’m {\k21}de{\k46}ter{\k33}mined {\k21}and {\k38}I’d
+Comment: 1,0:01:21.82,0:01:23.82,Default,,0,0,0,karaoke,{\k33}Ra{\k38}ther {\k29}see {\k25}you {\k63}dead
+Comment: 1,0:01:24.06,0:01:27.30,Default,,0,0,0,karaoke,{\k16}You {\k16}bet{\k16}ter {\k33}run {\k16}for {\k16}your {\k16}life {\k16}if {\k21}you {\k46}can, {\k16}lit{\k16}tle {\k16}girl{\k42}~
+Comment: 1,0:01:27.33,0:01:30.01,Default,,0,0,0,karaoke,{\k33}Hide {\k21}your {\k29}head {\k16}in {\k21}the {\k46}sand, {\k16}lit{\k16}tle {\k16}girl{\k38}~
+Comment: 1,0:01:30.04,0:01:32.09,Default,,0,0,0,karaoke,{\k21}Catch {\k12}you {\k16}with {\k16}a{\k16}no{\k38}ther {\k72}man
+Comment: 1,0:01:32.08,0:01:36.33,Default,,0,0,0,karaoke,{\k38}That’s {\k16}the {\k46}end{\k67}-a, {\k16}lit{\k16}tle {\k211}girl
+Comment: 1,0:01:40.68,0:01:43.24,Default,,0,0,0,karaoke,{\k16}I’d {\k33}ra{\k33}ther {\k33}see {\k21}you {\k46}dead, {\k16}lit{\k16}tle {\k25}girl
+Comment: 1,0:01:43.23,0:01:45.53,Default,,0,0,0,karaoke,{\k16}Than {\k21}to {\k29}be {\k16}with {\k16}a{\k16}no{\k33}ther {\k67}man
+Comment: 1,0:01:46.15,0:01:48.67,Default,,0,0,0,karaoke,{\k12}You’d {\k33}bet{\k33}ter {\k33}keep {\k21}your {\k46}head, {\k16}lit{\k16}tle {\k25}girl
+Comment: 1,0:01:48.65,0:01:50.96,Default,,0,0,0,karaoke,{\k16}Or {\k16}I {\k33}won’t {\k33}know {\k21}where {\k33}I {\k63}am
+Comment: 1,0:01:51.24,0:01:54.43,Default,,0,0,0,karaoke,{\k16}You {\k16}bet{\k16}ter {\k33}run {\k16}for {\k16}your {\k16}life {\k16}if {\k21}you {\k46}can, {\k16}lit{\k16}tle {\k16}girl{\k38}~
+Comment: 1,0:01:54.46,0:01:57.19,Default,,0,0,0,karaoke,{\k33}Hide {\k21}your {\k29}head {\k16}in {\k21}the {\k46}sand, {\k16}lit{\k16}tle {\k16}girl{\k42}~
+Comment: 1,0:01:57.22,0:01:59.27,Default,,0,0,0,karaoke,{\k16}Catch {\k16}you {\k16}with {\k16}a{\k16}no{\k38}ther {\k72}man
+Comment: 1,0:01:59.25,0:02:00.92,Default,,0,0,0,karaoke,{\k38}That’s {\k16}the {\k46}end{\k55}-a
+Comment: 1,0:02:00.99,0:02:03.55,Default,,0,0,0,karaoke,{\k16}Lit{\k16}tle {\k211}girl
+Comment: 1,0:02:07.43,0:02:08.93,Default,,0,0,0,karaoke,{\k21}No, {\k33}no, {\k84}no
+Comment: 1,0:02:10.15,0:02:11.56,Default,,0,0,0,karaoke,{\k21}No, {\k33}no, {\k76}no
+Comment: 1,0:02:12.82,0:02:13.81,Default,,0,0,0,karaoke,{\k21}No, {\k33}no, {\k33}no.
+Dialogue: 1,0:00:07.32,0:00:10.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Well, {\k16}I’d {\k33}ra{\k33}ther {\k33}see {\k21}you {\k46}dead, {\k16}lit{\k16}tle {\k25}girl
+Dialogue: 1,0:00:10.03,0:00:13.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Than {\k16}to {\k29}be {\k16}with {\k16}a{\k21}no{\k29}ther {\k67}man
+Dialogue: 1,0:00:12.95,0:00:16.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You’d {\k33}bet{\k33}ter {\k33}keep {\k21}your {\k46}head, {\k16}lit{\k16}tle {\k25}girl
+Dialogue: 1,0:00:15.46,0:00:18.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Or {\k16}I {\k29}won’t {\k33}know {\k21}where {\k29}I {\k67}am
+Dialogue: 1,0:00:18.00,0:00:22.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k16}bet{\k16}ter {\k33}run {\k16}for {\k16}your {\k16}life {\k16}if {\k21}you {\k46}can, {\k16}lit{\k16}tle {\k16}girl{\k38}~
+Dialogue: 1,0:00:21.22,0:00:24.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Hide {\k21}your {\k29}head {\k16}in {\k21}the {\k46}sand, {\k16}lit{\k16}tle {\k16}girl{\k38}~
+Dialogue: 1,0:00:23.93,0:00:26.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Catch {\k16}you {\k16}with {\k16}a{\k16}no{\k38}ther {\k72}man
+Dialogue: 1,0:00:25.97,0:00:31.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}That’s {\k16}the {\k46}end{\k72}-a, {\k16}lit{\k16}tle {\k211}girl
+Dialogue: 1,0:00:34.45,0:00:37.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Well, {\k16}you {\k33}know {\k33}that {\k33}I’m {\k33}a {\k21}wi{\k33}cked {\k21}guy
+Dialogue: 1,0:00:36.99,0:00:40.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k16}I {\k16}was {\k33}born {\k16}with {\k16}a {\k16}jea{\k33}lous {\k63}mind
+Dialogue: 1,0:00:40.05,0:00:43.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k33}I {\k33}can’t {\k33}spend {\k21}my {\k46}whole {\k33}life {\k16}try{\k8}in’
+Dialogue: 1,0:00:42.55,0:00:45.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Just {\k16}to {\k33}make {\k33}you {\k38}toe {\k16}the {\k63}line
+Dialogue: 1,0:00:45.09,0:00:49.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k16}bet{\k16}ter {\k33}run {\k16}for {\k16}your {\k16}life {\k16}if {\k21}you {\k46}can, {\k16}lit{\k16}tle {\k16}girl{\k42}~
+Dialogue: 1,0:00:48.36,0:00:51.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Hide {\k16}your {\k29}head {\k16}in {\k21}the {\k46}sand, {\k16}lit{\k16}tle {\k16}girl{\k42}~
+Dialogue: 1,0:00:51.07,0:00:54.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Catch {\k16}you {\k16}with {\k16}a{\k16}no{\k38}ther {\k72}man
+Dialogue: 1,0:00:53.10,0:00:58.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}That’s {\k16}the {\k46}end{\k67}-a, {\k16}lit{\k16}tle {\k211}girl
+Dialogue: 1,0:01:12.73,0:01:16.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Let {\k38}this {\k33}be {\k21}a {\k46}ser{\k21}mon, {\k29}I {\k38}mean
+Dialogue: 1,0:01:15.45,0:01:18.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Eve{\k33}ry{\k21}thing {\k38}I {\k67}said
+Dialogue: 1,0:01:18.20,0:01:21.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Ba{\k33}by, {\k33}I’m {\k21}de{\k46}ter{\k33}mined {\k21}and {\k38}I’d
+Dialogue: 1,0:01:20.92,0:01:23.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Ra{\k38}ther {\k29}see {\k25}you {\k63}dead
+Dialogue: 1,0:01:23.16,0:01:27.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k16}bet{\k16}ter {\k33}run {\k16}for {\k16}your {\k16}life {\k16}if {\k21}you {\k46}can, {\k16}lit{\k16}tle {\k16}girl{\k42}~
+Dialogue: 1,0:01:26.43,0:01:30.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Hide {\k21}your {\k29}head {\k16}in {\k21}the {\k46}sand, {\k16}lit{\k16}tle {\k16}girl{\k38}~
+Dialogue: 1,0:01:29.14,0:01:32.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Catch {\k12}you {\k16}with {\k16}a{\k16}no{\k38}ther {\k72}man
+Dialogue: 1,0:01:31.18,0:01:36.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}That’s {\k16}the {\k46}end{\k67}-a, {\k16}lit{\k16}tle {\k211}girl
+Dialogue: 1,0:01:39.78,0:01:43.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’d {\k33}ra{\k33}ther {\k33}see {\k21}you {\k46}dead, {\k16}lit{\k16}tle {\k25}girl
+Dialogue: 1,0:01:42.33,0:01:45.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Than {\k21}to {\k29}be {\k16}with {\k16}a{\k16}no{\k33}ther {\k67}man
+Dialogue: 1,0:01:45.25,0:01:48.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You’d {\k33}bet{\k33}ter {\k33}keep {\k21}your {\k46}head, {\k16}lit{\k16}tle {\k25}girl
+Dialogue: 1,0:01:47.75,0:01:50.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Or {\k16}I {\k33}won’t {\k33}know {\k21}where {\k33}I {\k63}am
+Dialogue: 1,0:01:50.34,0:01:54.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k16}bet{\k16}ter {\k33}run {\k16}for {\k16}your {\k16}life {\k16}if {\k21}you {\k46}can, {\k16}lit{\k16}tle {\k16}girl{\k38}~
+Dialogue: 1,0:01:53.56,0:01:57.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Hide {\k21}your {\k29}head {\k16}in {\k21}the {\k46}sand, {\k16}lit{\k16}tle {\k16}girl{\k42}~
+Dialogue: 1,0:01:56.32,0:01:59.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Catch {\k16}you {\k16}with {\k16}a{\k16}no{\k38}ther {\k72}man
+Dialogue: 1,0:01:58.35,0:02:00.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}That’s {\k16}the {\k46}end{\k55}-a
+Dialogue: 1,0:02:00.09,0:02:03.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Lit{\k16}tle {\k211}girl
+Dialogue: 1,0:02:06.53,0:02:08.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}No, {\k33}no, {\k84}no
+Dialogue: 1,0:02:09.25,0:02:11.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}No, {\k33}no, {\k76}no
+Dialogue: 1,0:02:11.92,0:02:13.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}No, {\k33}no, {\k33}no.

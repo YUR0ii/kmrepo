@@ -1,0 +1,140 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Kickstart My Heart
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:52.60,0:00:56.48,Default,,0,0,0,karaoke,{\k38}Ooh{\k76}~ {\k38}yeah{\k225}~
+Comment: 1,0:00:58.52,0:01:01.22,Default,,0,0,0,karaoke,{\k26}Hmm {\k15}mum {\k15}mum {\k19}mum {\k15}mum {\k15}mum {\k19}mum {\k133}ow
+Comment: 1,0:01:02.43,0:01:04.51,Default,,0,0,0,karaoke,{\k198}Yeah
+Comment: 1,0:01:05.10,0:01:08.00,Default,,0,0,0,karaoke,{\k19}When {\k34}I {\k30}get {\k19}high {\k19}I {\k26}get {\k22}high {\k34}on {\k30}speed{\k42}~
+Comment: 1,0:01:07.97,0:01:11.21,Default,,0,0,0,karaoke,{\k34}Top {\k30}Fuel {\k15}Fun{\k19}ny {\k19}Car’s {\k15}a {\k34}drug {\k19}for {\k45}me {\k19}my {\k61}heart
+Comment: 1,0:01:11.61,0:01:14.88,Default,,0,0,0,karaoke,{\k19}My {\k49}heart {\k38}kick{\k34}start {\k15}my {\k34}heart{\k126}~
+Comment: 1,0:01:16.04,0:01:18.74,Default,,0,0,0,karaoke,{\k15}Al{\k15}ways {\k19}got {\k15}the {\k34}cops {\k15}com{\k15}ing {\k22}af{\k30}ter {\k22}me{\k53}~
+Comment: 1,0:01:18.72,0:01:21.92,Default,,0,0,0,karaoke,{\k15}Cus{\k19}tom {\k30}built {\k30}bike {\k15}do{\k19}ing {\k34}one {\k30}oh {\k38}three {\k15}my {\k61}heart
+Comment: 1,0:01:22.32,0:01:25.51,Default,,0,0,0,karaoke,{\k22}My {\k49}heart {\k34}kick{\k30}start {\k19}my {\k30}heart{\k122}~
+Comment: 1,0:01:27.02,0:01:29.45,Default,,0,0,0,karaoke,{\k76}Ooh {\k11}are {\k19}you {\k15}read{\k30}y {\k30}girls?{\k49}~
+Comment: 1,0:01:29.43,0:01:31.90,Default,,0,0,0,karaoke,{\k80}Ooh {\k15}well {\k15}are {\k19}you {\k19}read{\k15}y{\k15}~ {\k57}now?
+Comment: 1,0:01:31.88,0:01:34.35,Default,,0,0,0,karaoke,{\k133}Whoa {\k103}yeah
+Comment: 1,0:01:34.63,0:01:37.26,Default,,0,0,0,karaoke,{\k45}Kick{\k19}start {\k11}my {\k38}heart {\k34}give {\k15}it {\k38}a {\k49}start
+Comment: 1,0:01:37.23,0:01:39.74,Default,,0,0,0,karaoke,{\k137}Whoa {\k103}yeah
+Comment: 1,0:01:39.99,0:01:42.34,Default,,0,0,0,karaoke,{\k130}Ba{\k95}by
+Comment: 1,0:01:42.63,0:01:45.06,Default,,0,0,0,karaoke,{\k130}Whoa {\k103}yeah
+Comment: 1,0:01:45.34,0:01:47.93,Default,,0,0,0,karaoke,{\k45}Kick{\k19}start {\k11}my {\k38}heart {\k15}hope {\k19}it {\k15}nev{\k34}er {\k49}stops
+Comment: 1,0:01:47.94,0:01:50.42,Default,,0,0,0,karaoke,{\k133}Whoa {\k103}yeah
+Comment: 1,0:01:50.81,0:01:55.96,Default,,0,0,0,karaoke,{\k34}Ba{\k19}by{\k198}~ {\k252}yeah
+Comment: 1,0:02:06.92,0:02:09.31,Default,,0,0,0,karaoke,{\k34}Sky{\k30}dive {\k19}na{\k15}ked {\k15}from {\k15}an {\k19}aer{\k34}o{\k30}plane{\k15}~
+Comment: 1,0:02:09.29,0:02:12.83,Default,,0,0,0,karaoke,{\k15}Or {\k19}a {\k15}la{\k15}dy {\k15}with {\k19}a {\k19}bod{\k15}y {\k30}from {\k15}out{\k34}er {\k49}space {\k19}my {\k61}heart
+Comment: 1,0:02:13.27,0:02:15.85,Default,,0,0,0,karaoke,{\k19}My {\k49}heart {\k34}kick{\k30}start {\k19}my {\k34}heart{\k61}~
+Comment: 1,0:02:17.32,0:02:20.25,Default,,0,0,0,karaoke,{\k34}Say {\k30}I {\k30}got {\k22}trou{\k15}ble {\k15}trou{\k15}ble {\k19}in {\k30}my {\k68}eyes
+Comment: 1,0:02:20.27,0:02:23.58,Default,,0,0,0,karaoke,{\k34}I’m {\k15}just {\k38}look{\k15}ing {\k15}for {\k19}an{\k15}oth{\k19}er {\k34}good {\k34}time {\k19}my {\k61}heart
+Comment: 1,0:02:23.94,0:02:27.14,Default,,0,0,0,karaoke,{\k22}My {\k45}heart {\k38}kick{\k30}start {\k19}my {\k30}heart{\k122}~
+Comment: 1,0:02:28.64,0:02:31.31,Default,,0,0,0,karaoke,{\k61}Yeah {\k22}are {\k19}you {\k19}read{\k30}y {\k34}girls?{\k68}~
+Comment: 1,0:02:31.36,0:02:34.40,Default,,0,0,0,karaoke,{\k68}Yeah {\k19}are {\k11}you {\k19}read{\k30}y {\k34}na {\k34}na {\k11}now?{\k65}~
+Comment: 1,0:02:34.88,0:02:36.05,Default,,0,0,0,karaoke,{\k107}Yeah
+Comment: 1,0:02:36.25,0:02:38.88,Default,,0,0,0,karaoke,{\k45}Kick{\k19}start {\k11}my {\k38}heart {\k30}give {\k15}it {\k38}a {\k53}start
+Comment: 1,0:02:38.89,0:02:41.37,Default,,0,0,0,karaoke,{\k133}Whoa {\k103}yeah
+Comment: 1,0:02:41.57,0:02:44.16,Default,,0,0,0,karaoke,{\k133}Ba{\k61}by{\k53}~
+Comment: 1,0:02:44.21,0:02:46.72,Default,,0,0,0,karaoke,{\k133}Whoa {\k107}yeah
+Comment: 1,0:02:46.96,0:02:49.55,Default,,0,0,0,karaoke,{\k45}Kick{\k15}start {\k15}my {\k38}heart {\k15}hope {\k19}it {\k15}nev{\k34}er {\k49}stops
+Comment: 1,0:02:49.57,0:02:52.08,Default,,0,0,0,karaoke,{\k133}Whoa {\k107}yeah
+Comment: 1,0:02:52.47,0:02:58.46,Default,,0,0,0,karaoke,{\k30}Ba{\k19}by{\k263}~{\k275}~
+Comment: 1,0:03:01.00,0:03:03.59,Default,,0,0,0,karaoke,{\k49}Ooh{\k22}~ {\k175}hoo
+Comment: 1,0:03:06.32,0:03:09.71,Default,,0,0,0,karaoke,{\k42}Mmm{\k42}~ {\k30}kick{\k26}start {\k19}my {\k19}heart{\k11}~{\k26}~{\k110}~
+Comment: 1,0:03:10.87,0:03:16.17,Default,,0,0,0,karaoke,{\k15}When {\k19}we {\k19}start{\k15}ed {\k34}this {\k65}band {\k26}all {\k22}we {\k26}need{\k53}ed {\k19}need{\k34}ed {\k30}was {\k30}a {\k26}laugh{\k80}~
+Comment: 1,0:03:16.46,0:03:20.27,Default,,0,0,0,karaoke,{\k49}Years {\k34}gone {\k26}by {\k26}I’d {\k45}say {\k34}we’ve {\k30}kicked {\k19}some {\k30}ass{\k72}~
+Comment: 1,0:03:21.50,0:03:24.44,Default,,0,0,0,karaoke,{\k19}When {\k26}I’m {\k30}en{\k61}raged {\k19}or {\k15}hit{\k19}tin’ {\k22}the {\k68}stage
+Comment: 1,0:03:24.45,0:03:26.73,Default,,0,0,0,karaoke,{\k19}Adren{\k15}a{\k19}line {\k15}a {\k34}rush{\k19}ing {\k34}through {\k30}my {\k30}veins
+Comment: 1,0:03:26.71,0:03:31.01,Default,,0,0,0,karaoke,{\k11}And {\k26}I’d {\k76}say {\k68}we’re {\k72}still {\k26}kick{\k30}ing {\k30}ass{\k76}~
+Comment: 1,0:03:32.33,0:03:35.22,Default,,0,0,0,karaoke,{\k22}Say {\k130}ooh {\k15}ah{\k110}~
+Comment: 1,0:03:35.20,0:03:37.56,Default,,0,0,0,karaoke,{\k45}Kick{\k15}start {\k15}my {\k19}heart {\k15}I {\k19}hope {\k15}it {\k19}nev{\k34}er {\k26}stops
+Comment: 1,0:03:37.53,0:03:40.54,Default,,0,0,0,karaoke,{\k11}And {\k19}to {\k61}think {\k22}we {\k65}did {\k22}all {\k26}of {\k34}this {\k26}to
+Comment: 1,0:03:40.52,0:03:44.25,Default,,0,0,0,karaoke,{\k267}Rock!{\k95}~
+Comment: 1,0:03:44.49,0:03:48.53,Default,,0,0,0,karaoke,{\k141}Yeah {\k45}kick{\k19}start {\k15}my {\k38}heart {\k30}give {\k15}it {\k38}a {\k49}start
+Comment: 1,0:03:48.55,0:03:53.51,Default,,0,0,0,karaoke,{\k164}Whoa {\k15}ba {\k19}ba {\k19}ba {\k15}ba {\k15}ba {\k19}ba {\k133}ba{\k84}by
+Comment: 1,0:03:53.90,0:03:56.34,Default,,0,0,0,karaoke,{\k130}Whoa {\k103}yeah
+Comment: 1,0:03:56.62,0:03:59.24,Default,,0,0,0,karaoke,{\k49}Kick{\k15}start {\k15}my {\k34}heart {\k15}hope {\k19}it {\k15}nev{\k34}er {\k53}stops
+Comment: 1,0:03:59.26,0:04:02.11,Default,,0,0,0,karaoke,{\k80}Whoa {\k65}uh {\k68}uh {\k61}uh
+Comment: 1,0:04:02.13,0:04:04.60,Default,,0,0,0,karaoke,{\k26}Ba{\k80}by{\k45}~ {\k34}oh {\k49}yeah
+Comment: 1,0:04:04.58,0:04:08.69,Default,,0,0,0,karaoke,{\k133}Whoa {\k267}yeah
+Comment: 1,0:04:15.32,0:04:17.80,Default,,0,0,0,karaoke,{\k133}Whoa {\k103}yeah
+Comment: 1,0:04:18.00,0:04:20.66,Default,,0,0,0,karaoke,{\k49}Kick{\k15}start {\k15}my {\k38}heart {\k15}hope {\k19}it {\k15}nev{\k34}er {\k53}stops
+Comment: 1,0:04:20.68,0:04:23.15,Default,,0,0,0,karaoke,{\k133}Whoa {\k103}yeah
+Comment: 1,0:04:23.51,0:04:26.06,Default,,0,0,0,karaoke,{\k34}Ba{\k153}by{\k19}~{\k38}~
+Comment: 1,0:04:26.03,0:04:28.51,Default,,0,0,0,karaoke,{\k133}Whoa {\k103}yeah
+Comment: 1,0:04:28.75,0:04:31.37,Default,,0,0,0,karaoke,{\k49}Kick{\k15}start {\k15}my {\k38}heart {\k30}give {\k15}it {\k38}a {\k49}start
+Comment: 1,0:04:31.39,0:04:33.86,Default,,0,0,0,karaoke,{\k133}Whoa {\k103}yeah
+Comment: 1,0:04:34.26,0:04:40.63,Default,,0,0,0,karaoke,{\k19}O{\k34}kay {\k49}boys {\k30}let’s {\k38}rock {\k22}the {\k57}hah{\k133}~ {\k240}house
+Comment: 1,0:04:44.78,0:04:45.56,Default,,0,0,0,karaoke,{\k68}Ooh!
+Dialogue: 1,0:00:51.70,0:00:56.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Ooh{\k76}~ {\k38}yeah{\k225}~
+Dialogue: 1,0:00:57.62,0:01:01.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hmm {\k15}mum {\k15}mum {\k19}mum {\k15}mum {\k15}mum {\k19}mum {\k133}ow
+Dialogue: 1,0:01:01.53,0:01:04.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k198}Yeah
+Dialogue: 1,0:01:04.20,0:01:08.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k34}I {\k30}get {\k19}high {\k19}I {\k26}get {\k22}high {\k34}on {\k30}speed{\k42}~
+Dialogue: 1,0:01:07.07,0:01:11.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Top {\k30}Fuel {\k15}Fun{\k19}ny {\k19}Car’s {\k15}a {\k34}drug {\k19}for {\k45}me {\k19}my {\k61}heart
+Dialogue: 1,0:01:10.71,0:01:14.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k49}heart {\k38}kick{\k34}start {\k15}my {\k34}heart{\k126}~
+Dialogue: 1,0:01:15.14,0:01:18.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Al{\k15}ways {\k19}got {\k15}the {\k34}cops {\k15}com{\k15}ing {\k22}af{\k30}ter {\k22}me{\k53}~
+Dialogue: 1,0:01:17.82,0:01:21.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Cus{\k19}tom {\k30}built {\k30}bike {\k15}do{\k19}ing {\k34}one {\k30}oh {\k38}three {\k15}my {\k61}heart
+Dialogue: 1,0:01:21.42,0:01:25.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}My {\k49}heart {\k34}kick{\k30}start {\k19}my {\k30}heart{\k122}~
+Dialogue: 1,0:01:26.12,0:01:29.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k76}Ooh {\k11}are {\k19}you {\k15}read{\k30}y {\k30}girls?{\k49}~
+Dialogue: 1,0:01:28.53,0:01:31.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}Ooh {\k15}well {\k15}are {\k19}you {\k19}read{\k15}y{\k15}~ {\k57}now?
+Dialogue: 1,0:01:30.98,0:01:34.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Whoa {\k103}yeah
+Dialogue: 1,0:01:33.73,0:01:37.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Kick{\k19}start {\k11}my {\k38}heart {\k34}give {\k15}it {\k38}a {\k49}start
+Dialogue: 1,0:01:36.33,0:01:39.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k137}Whoa {\k103}yeah
+Dialogue: 1,0:01:39.09,0:01:42.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k130}Ba{\k95}by
+Dialogue: 1,0:01:41.73,0:01:45.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k130}Whoa {\k103}yeah
+Dialogue: 1,0:01:44.44,0:01:47.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Kick{\k19}start {\k11}my {\k38}heart {\k15}hope {\k19}it {\k15}nev{\k34}er {\k49}stops
+Dialogue: 1,0:01:47.04,0:01:50.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Whoa {\k103}yeah
+Dialogue: 1,0:01:49.91,0:01:55.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ba{\k19}by{\k198}~ {\k252}yeah
+Dialogue: 1,0:02:06.02,0:02:09.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Sky{\k30}dive {\k19}na{\k15}ked {\k15}from {\k15}an {\k19}aer{\k34}o{\k30}plane{\k15}~
+Dialogue: 1,0:02:08.39,0:02:12.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Or {\k19}a {\k15}la{\k15}dy {\k15}with {\k19}a {\k19}bod{\k15}y {\k30}from {\k15}out{\k34}er {\k49}space {\k19}my {\k61}heart
+Dialogue: 1,0:02:12.37,0:02:15.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k49}heart {\k34}kick{\k30}start {\k19}my {\k34}heart{\k61}~
+Dialogue: 1,0:02:16.42,0:02:20.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Say {\k30}I {\k30}got {\k22}trou{\k15}ble {\k15}trou{\k15}ble {\k19}in {\k30}my {\k68}eyes
+Dialogue: 1,0:02:19.37,0:02:23.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I’m {\k15}just {\k38}look{\k15}ing {\k15}for {\k19}an{\k15}oth{\k19}er {\k34}good {\k34}time {\k19}my {\k61}heart
+Dialogue: 1,0:02:23.04,0:02:27.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}My {\k45}heart {\k38}kick{\k30}start {\k19}my {\k30}heart{\k122}~
+Dialogue: 1,0:02:27.74,0:02:31.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Yeah {\k22}are {\k19}you {\k19}read{\k30}y {\k34}girls?{\k68}~
+Dialogue: 1,0:02:30.46,0:02:34.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Yeah {\k19}are {\k11}you {\k19}read{\k30}y {\k34}na {\k34}na {\k11}now?{\k65}~
+Dialogue: 1,0:02:33.98,0:02:36.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}Yeah
+Dialogue: 1,0:02:35.35,0:02:38.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Kick{\k19}start {\k11}my {\k38}heart {\k30}give {\k15}it {\k38}a {\k53}start
+Dialogue: 1,0:02:37.99,0:02:41.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Whoa {\k103}yeah
+Dialogue: 1,0:02:40.67,0:02:44.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Ba{\k61}by{\k53}~
+Dialogue: 1,0:02:43.31,0:02:46.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Whoa {\k107}yeah
+Dialogue: 1,0:02:46.06,0:02:49.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Kick{\k15}start {\k15}my {\k38}heart {\k15}hope {\k19}it {\k15}nev{\k34}er {\k49}stops
+Dialogue: 1,0:02:48.67,0:02:52.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Whoa {\k107}yeah
+Dialogue: 1,0:02:51.57,0:02:58.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ba{\k19}by{\k263}~{\k275}~
+Dialogue: 1,0:03:00.10,0:03:03.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Ooh{\k22}~ {\k175}hoo
+Dialogue: 1,0:03:05.42,0:03:09.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Mmm{\k42}~ {\k30}kick{\k26}start {\k19}my {\k19}heart{\k11}~{\k26}~{\k110}~
+Dialogue: 1,0:03:09.97,0:03:16.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}When {\k19}we {\k19}start{\k15}ed {\k34}this {\k65}band {\k26}all {\k22}we {\k26}need{\k53}ed {\k19}need{\k34}ed {\k30}was {\k30}a {\k26}laugh{\k80}~
+Dialogue: 1,0:03:15.56,0:03:20.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Years {\k34}gone {\k26}by {\k26}I’d {\k45}say {\k34}we’ve {\k30}kicked {\k19}some {\k30}ass{\k72}~
+Dialogue: 1,0:03:20.60,0:03:24.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k26}I’m {\k30}en{\k61}raged {\k19}or {\k15}hit{\k19}tin’ {\k22}the {\k68}stage
+Dialogue: 1,0:03:23.55,0:03:26.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Adren{\k15}a{\k19}line {\k15}a {\k34}rush{\k19}ing {\k34}through {\k30}my {\k30}veins
+Dialogue: 1,0:03:25.81,0:03:31.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k26}I’d {\k76}say {\k68}we’re {\k72}still {\k26}kick{\k30}ing {\k30}ass{\k76}~
+Dialogue: 1,0:03:31.43,0:03:35.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Say {\k130}ooh {\k15}ah{\k110}~
+Dialogue: 1,0:03:34.30,0:03:37.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Kick{\k15}start {\k15}my {\k19}heart {\k15}I {\k19}hope {\k15}it {\k19}nev{\k34}er {\k26}stops
+Dialogue: 1,0:03:36.63,0:03:40.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k19}to {\k61}think {\k22}we {\k65}did {\k22}all {\k26}of {\k34}this {\k26}to
+Dialogue: 1,0:03:39.62,0:03:44.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k267}Rock!{\k95}~
+Dialogue: 1,0:03:43.59,0:03:48.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k141}Yeah {\k45}kick{\k19}start {\k15}my {\k38}heart {\k30}give {\k15}it {\k38}a {\k49}start
+Dialogue: 1,0:03:47.65,0:03:53.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k164}Whoa {\k15}ba {\k19}ba {\k19}ba {\k15}ba {\k15}ba {\k19}ba {\k133}ba{\k84}by
+Dialogue: 1,0:03:53.00,0:03:56.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k130}Whoa {\k103}yeah
+Dialogue: 1,0:03:55.72,0:03:59.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Kick{\k15}start {\k15}my {\k34}heart {\k15}hope {\k19}it {\k15}nev{\k34}er {\k53}stops
+Dialogue: 1,0:03:58.36,0:04:02.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}Whoa {\k65}uh {\k68}uh {\k61}uh
+Dialogue: 1,0:04:01.23,0:04:04.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ba{\k80}by{\k45}~ {\k34}oh {\k49}yeah
+Dialogue: 1,0:04:03.68,0:04:08.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Whoa {\k267}yeah
+Dialogue: 1,0:04:14.42,0:04:17.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Whoa {\k103}yeah
+Dialogue: 1,0:04:17.10,0:04:20.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Kick{\k15}start {\k15}my {\k38}heart {\k15}hope {\k19}it {\k15}nev{\k34}er {\k53}stops
+Dialogue: 1,0:04:19.78,0:04:23.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Whoa {\k103}yeah
+Dialogue: 1,0:04:22.61,0:04:26.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ba{\k153}by{\k19}~{\k38}~
+Dialogue: 1,0:04:25.13,0:04:28.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Whoa {\k103}yeah
+Dialogue: 1,0:04:27.85,0:04:31.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Kick{\k15}start {\k15}my {\k38}heart {\k30}give {\k15}it {\k38}a {\k49}start
+Dialogue: 1,0:04:30.49,0:04:33.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Whoa {\k103}yeah
+Dialogue: 1,0:04:33.36,0:04:40.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}O{\k34}kay {\k49}boys {\k30}let’s {\k38}rock {\k22}the {\k57}hah{\k133}~ {\k240}house
+Dialogue: 1,0:04:43.88,0:04:45.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Ooh!

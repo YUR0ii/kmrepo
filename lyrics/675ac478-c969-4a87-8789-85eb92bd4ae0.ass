@@ -1,0 +1,98 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Money (That’s What I Want)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.52,0:00:18.66,Default,,0,0,0,karaoke,{\k23}The {\k46}best {\k23}things {\k40}in {\k29}life {\k46}are {\k93}free
+Comment: 1,0:00:18.96,0:00:21.75,Default,,0,0,0,karaoke,{\k23}But {\k23}you {\k23}can {\k23}keep {\k23}’em {\k23}for {\k23}the {\k29}birds {\k40}and {\k35}bees
+Comment: 1,0:00:21.77,0:00:24.68,Default,,0,0,0,karaoke,{\k23}Now {\k23}give {\k23}me {\k46}mo{\k23}~{\k46}~{\k23}~{\k70}ney
+Comment: 1,0:00:25.45,0:00:27.60,Default,,0,0,0,karaoke,{\k23}That’s {\k23}what {\k23}I {\k23}want{\k111}~
+Comment: 1,0:00:29.08,0:00:33.51,Default,,0,0,0,karaoke,{\k23}That’s {\k23}what {\k29}I {\k70}want{\k64}~{\k46}~{\k29}~{\k40}~, {\k29}yeah{\k11}~{\k64}~
+Comment: 1,0:00:33.93,0:00:36.43,Default,,0,0,0,karaoke,{\k46}That’s {\k23}what {\k46}I {\k122}want
+Comment: 1,0:00:37.68,0:00:40.76,Default,,0,0,0,karaoke,{\k46}Your {\k23}lo{\k23}vin’ {\k46}give {\k23}me {\k46}a {\k87}thrill
+Comment: 1,0:00:41.18,0:00:43.97,Default,,0,0,0,karaoke,{\k23}But {\k46}your {\k23}lo{\k23}vin’ {\k46}don’t {\k23}pay {\k46}my {\k35}bills
+Comment: 1,0:00:43.99,0:00:46.96,Default,,0,0,0,karaoke,{\k23}Now {\k23}give {\k23}me {\k46}mo{\k23}~{\k46}~{\k23}~{\k76}ney
+Comment: 1,0:00:47.67,0:00:49.82,Default,,0,0,0,karaoke,{\k23}That’s {\k23}what {\k23}I {\k23}want{\k111}~
+Comment: 1,0:00:51.42,0:00:55.84,Default,,0,0,0,karaoke,{\k23}That’s {\k23}what {\k29}I {\k70}want{\k64}~{\k46}~{\k29}~{\k40}~, {\k29}yeah{\k11}~{\k64}~
+Comment: 1,0:00:56.27,0:00:58.77,Default,,0,0,0,karaoke,{\k46}That’s {\k23}what {\k46}I {\k122}want
+Comment: 1,0:01:00.01,0:01:03.21,Default,,0,0,0,karaoke,{\k23}Mo{\k23}ney {\k23}don’t {\k23}get {\k23}ev{\k23}’ry{\k29}thing, {\k46}it’s {\k93}true
+Comment: 1,0:01:03.81,0:01:06.37,Default,,0,0,0,karaoke,{\k23}What {\k23}it {\k23}don’t {\k46}get {\k46}I {\k46}can {\k35}use
+Comment: 1,0:01:06.38,0:01:09.35,Default,,0,0,0,karaoke,{\k23}Now {\k23}give {\k23}me {\k46}mo{\k23}~{\k46}~{\k23}~{\k76}ney
+Comment: 1,0:01:10.13,0:01:12.21,Default,,0,0,0,karaoke,{\k23}That’s {\k17}what {\k23}I {\k23}want{\k111}~
+Comment: 1,0:01:13.81,0:01:18.18,Default,,0,0,0,karaoke,{\k23}That’s {\k23}what {\k29}I {\k70}want{\k70}~{\k46}~{\k23}~{\k40}~, {\k29}yeah{\k70}~
+Comment: 1,0:01:18.78,0:01:20.46,Default,,0,0,0,karaoke,{\k46}That’s {\k23}what {\k46}I {\k40}want
+Comment: 1,0:01:20.48,0:01:24.43,Default,,0,0,0,karaoke,{\k385}Aah
+Comment: 1,0:01:37.43,0:01:40.63,Default,,0,0,0,karaoke,{\k23}Mo{\k23}ney {\k23}don’t {\k23}get {\k23}ev{\k23}’ry{\k29}thing, {\k46}it’s {\k93}true
+Comment: 1,0:01:41.29,0:01:43.85,Default,,0,0,0,karaoke,{\k23}What {\k23}it {\k23}don’t {\k46}get {\k46}I {\k23}can{\k23}~{\k23}~ {\k11}use
+Comment: 1,0:01:43.86,0:01:46.83,Default,,0,0,0,karaoke,{\k23}Now {\k23}give {\k29}me {\k46}mo{\k23}~{\k46}~{\k23}~{\k70}ney
+Comment: 1,0:01:47.61,0:01:49.75,Default,,0,0,0,karaoke,{\k23}That’s {\k17}what {\k29}I {\k23}want{\k111}~
+Comment: 1,0:01:51.29,0:01:55.66,Default,,0,0,0,karaoke,{\k23}That’s {\k23}what {\k29}I {\k70}want{\k70}~{\k46}~{\k23}~{\k46}~, {\k23}yeah{\k70}~
+Comment: 1,0:01:56.26,0:01:58.64,Default,,0,0,0,karaoke,{\k46}That’s {\k23}what {\k46}I {\k111}want
+Comment: 1,0:02:00.00,0:02:03.08,Default,,0,0,0,karaoke,{\k134}That’s {\k29}what {\k46}I {\k87}want
+Comment: 1,0:02:03.74,0:02:06.83,Default,,0,0,0,karaoke,{\k134}That’s {\k29}what {\k46}I {\k87}want
+Comment: 1,0:02:07.49,0:02:08.52,Default,,0,0,0,karaoke,{\k93}That’s
+Comment: 1,0:02:08.83,0:02:10.57,Default,,0,0,0,karaoke,{\k29}What {\k46}I {\k87}want
+Comment: 1,0:02:11.17,0:02:13.73,Default,,0,0,0,karaoke,{\k140}That’s {\k29}what {\k46}I {\k29}want
+Comment: 1,0:02:13.74,0:02:18.11,Default,,0,0,0,karaoke,{\k23}That’s {\k23}what {\k23}I {\k70}want{\k70}~{\k46}~{\k23}~{\k46}~, {\k23}yeah{\k11}~{\k64}~
+Comment: 1,0:02:18.65,0:02:21.09,Default,,0,0,0,karaoke,{\k46}That’s {\k23}what {\k46}I {\k116}want
+Comment: 1,0:02:22.45,0:02:23.49,Default,,0,0,0,karaoke,{\k93}That’s
+Comment: 1,0:02:23.80,0:02:25.54,Default,,0,0,0,karaoke,{\k29}What {\k46}I {\k87}want
+Comment: 1,0:02:26.20,0:02:27.23,Default,,0,0,0,karaoke,{\k93}That’s
+Comment: 1,0:02:27.54,0:02:29.28,Default,,0,0,0,karaoke,{\k29}What {\k46}I {\k87}want
+Comment: 1,0:02:29.94,0:02:30.97,Default,,0,0,0,karaoke,{\k93}That’s
+Comment: 1,0:02:31.28,0:02:33.02,Default,,0,0,0,karaoke,{\k29}What {\k46}I {\k87}want
+Comment: 1,0:02:33.68,0:02:36.18,Default,,0,0,0,karaoke,{\k134}That’s {\k29}what {\k46}I {\k29}want
+Comment: 1,0:02:36.19,0:02:40.62,Default,,0,0,0,karaoke,{\k23}That’s {\k23}what {\k29}I {\k70}want{\k70}~{\k46}~{\k23}~{\k46}~, {\k23}yeah{\k11}~{\k64}~
+Comment: 1,0:02:41.16,0:02:42.61,Default,,0,0,0,karaoke,{\k46}That’s {\k23}what {\k46}I {\k17}want.
+Dialogue: 1,0:00:14.62,0:00:18.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k46}best {\k23}things {\k40}in {\k29}life {\k46}are {\k93}free
+Dialogue: 1,0:00:18.06,0:00:21.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k23}you {\k23}can {\k23}keep {\k23}’em {\k23}for {\k23}the {\k29}birds {\k40}and {\k35}bees
+Dialogue: 1,0:00:20.87,0:00:24.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Now {\k23}give {\k23}me {\k46}mo{\k23}~{\k46}~{\k23}~{\k70}ney
+Dialogue: 1,0:00:24.55,0:00:27.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That’s {\k23}what {\k23}I {\k23}want{\k111}~
+Dialogue: 1,0:00:28.18,0:00:33.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That’s {\k23}what {\k29}I {\k70}want{\k64}~{\k46}~{\k29}~{\k40}~, {\k29}yeah{\k11}~{\k64}~
+Dialogue: 1,0:00:33.03,0:00:36.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}That’s {\k23}what {\k46}I {\k122}want
+Dialogue: 1,0:00:36.78,0:00:40.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Your {\k23}lo{\k23}vin’ {\k46}give {\k23}me {\k46}a {\k87}thrill
+Dialogue: 1,0:00:40.28,0:00:43.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k46}your {\k23}lo{\k23}vin’ {\k46}don’t {\k23}pay {\k46}my {\k35}bills
+Dialogue: 1,0:00:43.09,0:00:46.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Now {\k23}give {\k23}me {\k46}mo{\k23}~{\k46}~{\k23}~{\k76}ney
+Dialogue: 1,0:00:46.77,0:00:49.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That’s {\k23}what {\k23}I {\k23}want{\k111}~
+Dialogue: 1,0:00:50.52,0:00:55.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That’s {\k23}what {\k29}I {\k70}want{\k64}~{\k46}~{\k29}~{\k40}~, {\k29}yeah{\k11}~{\k64}~
+Dialogue: 1,0:00:55.37,0:00:58.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}That’s {\k23}what {\k46}I {\k122}want
+Dialogue: 1,0:00:59.11,0:01:03.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Mo{\k23}ney {\k23}don’t {\k23}get {\k23}ev{\k23}’ry{\k29}thing, {\k46}it’s {\k93}true
+Dialogue: 1,0:01:02.91,0:01:06.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}What {\k23}it {\k23}don’t {\k46}get {\k46}I {\k46}can {\k35}use
+Dialogue: 1,0:01:05.48,0:01:09.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Now {\k23}give {\k23}me {\k46}mo{\k23}~{\k46}~{\k23}~{\k76}ney
+Dialogue: 1,0:01:09.23,0:01:12.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That’s {\k17}what {\k23}I {\k23}want{\k111}~
+Dialogue: 1,0:01:12.91,0:01:18.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That’s {\k23}what {\k29}I {\k70}want{\k70}~{\k46}~{\k23}~{\k40}~, {\k29}yeah{\k70}~
+Dialogue: 1,0:01:17.88,0:01:20.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}That’s {\k23}what {\k46}I {\k40}want
+Dialogue: 1,0:01:19.58,0:01:24.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k385}Aah
+Dialogue: 1,0:01:36.53,0:01:40.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Mo{\k23}ney {\k23}don’t {\k23}get {\k23}ev{\k23}’ry{\k29}thing, {\k46}it’s {\k93}true
+Dialogue: 1,0:01:40.39,0:01:43.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}What {\k23}it {\k23}don’t {\k46}get {\k46}I {\k23}can{\k23}~{\k23}~ {\k11}use
+Dialogue: 1,0:01:42.96,0:01:46.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Now {\k23}give {\k29}me {\k46}mo{\k23}~{\k46}~{\k23}~{\k70}ney
+Dialogue: 1,0:01:46.71,0:01:49.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That’s {\k17}what {\k29}I {\k23}want{\k111}~
+Dialogue: 1,0:01:50.39,0:01:55.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That’s {\k23}what {\k29}I {\k70}want{\k70}~{\k46}~{\k23}~{\k46}~, {\k23}yeah{\k70}~
+Dialogue: 1,0:01:55.36,0:01:58.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}That’s {\k23}what {\k46}I {\k111}want
+Dialogue: 1,0:01:59.10,0:02:03.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k134}That’s {\k29}what {\k46}I {\k87}want
+Dialogue: 1,0:02:02.84,0:02:06.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k134}That’s {\k29}what {\k46}I {\k87}want
+Dialogue: 1,0:02:06.59,0:02:08.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}That’s
+Dialogue: 1,0:02:07.93,0:02:10.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}What {\k46}I {\k87}want
+Dialogue: 1,0:02:10.27,0:02:13.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k140}That’s {\k29}what {\k46}I {\k29}want
+Dialogue: 1,0:02:12.84,0:02:18.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That’s {\k23}what {\k23}I {\k70}want{\k70}~{\k46}~{\k23}~{\k46}~, {\k23}yeah{\k11}~{\k64}~
+Dialogue: 1,0:02:17.75,0:02:21.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}That’s {\k23}what {\k46}I {\k116}want
+Dialogue: 1,0:02:21.55,0:02:23.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}That’s
+Dialogue: 1,0:02:22.90,0:02:25.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}What {\k46}I {\k87}want
+Dialogue: 1,0:02:25.30,0:02:27.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}That’s
+Dialogue: 1,0:02:26.64,0:02:29.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}What {\k46}I {\k87}want
+Dialogue: 1,0:02:29.04,0:02:30.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}That’s
+Dialogue: 1,0:02:30.38,0:02:33.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}What {\k46}I {\k87}want
+Dialogue: 1,0:02:32.78,0:02:36.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k134}That’s {\k29}what {\k46}I {\k29}want
+Dialogue: 1,0:02:35.29,0:02:40.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That’s {\k23}what {\k29}I {\k70}want{\k70}~{\k46}~{\k23}~{\k46}~, {\k23}yeah{\k11}~{\k64}~
+Dialogue: 1,0:02:40.26,0:02:42.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}That’s {\k23}what {\k46}I {\k17}want.

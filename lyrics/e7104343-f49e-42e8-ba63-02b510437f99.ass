@@ -1,0 +1,134 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Who Can It Be Now
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.50,0:00:18.77,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k23}be{\k23}~
+Comment: 1,0:00:18.73,0:00:20.88,Default,,0,0,0,karaoke,{\k23}Knoc{\k23}kin’ {\k23}at {\k46}my {\k87}door?
+Comment: 1,0:00:21.60,0:00:22.69,Default,,0,0,0,karaoke,{\k11}Go {\k11}a{\k76}way
+Comment: 1,0:00:23.24,0:00:25.33,Default,,0,0,0,karaoke,{\k23}Don’t {\k23}come {\k23}’round {\k23}here {\k23}no {\k82}more
+Comment: 1,0:00:25.41,0:00:26.38,Default,,0,0,0,karaoke,{\k23}Can’t {\k23}you {\k23}see{\k17}~
+Comment: 1,0:00:26.34,0:00:28.49,Default,,0,0,0,karaoke,{\k23}That {\k52}it’s {\k23}late {\k23}at {\k82}night?
+Comment: 1,0:00:29.21,0:00:30.49,Default,,0,0,0,karaoke,{\k11}Ve{\k17}ry {\k87}tired
+Comment: 1,0:00:30.91,0:00:32.95,Default,,0,0,0,karaoke,{\k23}And {\k23}I’m {\k23}not {\k23}fee{\k23}lin’ {\k76}right
+Comment: 1,0:00:33.08,0:00:36.17,Default,,0,0,0,karaoke,{\k23}All {\k23}I {\k46}wish {\k23}is {\k23}to {\k23}be {\k52}a{\k82}lone
+Comment: 1,0:00:36.95,0:00:38.10,Default,,0,0,0,karaoke,{\k11}Stay {\k11}a{\k82}way
+Comment: 1,0:00:38.59,0:00:40.62,Default,,0,0,0,karaoke,{\k23}Don’t {\k23}you {\k23}in{\k23}vade {\k23}my {\k76}home
+Comment: 1,0:00:40.76,0:00:43.96,Default,,0,0,0,karaoke,{\k23}Best {\k70}off {\k23}if {\k23}you {\k23}hang {\k52}out{\k93}side
+Comment: 1,0:00:44.33,0:00:45.60,Default,,0,0,0,karaoke,{\k23}Don’t {\k17}come {\k76}in
+Comment: 1,0:00:46.26,0:00:47.89,Default,,0,0,0,karaoke,{\k23}I’ll {\k23}on{\k23}ly {\k23}run {\k23}and {\k35}hide
+Comment: 1,0:00:47.91,0:00:50.47,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k82}~w?
+Comment: 1,0:00:51.77,0:00:54.33,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k82}~w?
+Comment: 1,0:00:55.58,0:00:58.14,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k82}~w?
+Comment: 1,0:00:59.39,0:01:02.36,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k123}~w?
+Comment: 1,0:01:03.49,0:01:04.70,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k23}be{\k17}~
+Comment: 1,0:01:04.72,0:01:06.87,Default,,0,0,0,karaoke,{\k23}Knoc{\k23}kin’ {\k23}at {\k46}my {\k87}door?
+Comment: 1,0:01:07.30,0:01:08.81,Default,,0,0,0,karaoke,{\k23}Make {\k23}no {\k93}sound
+Comment: 1,0:01:09.23,0:01:11.27,Default,,0,0,0,karaoke,{\k23}Tip{\k23}toe {\k23}a{\k23}cross {\k23}the {\k76}floor
+Comment: 1,0:01:11.34,0:01:14.84,Default,,0,0,0,karaoke,{\k23}If {\k29}he {\k70}hears {\k23}he’ll {\k23}knock {\k46}all {\k11}day{\k11}~{\k99}~
+Comment: 1,0:01:14.98,0:01:16.31,Default,,0,0,0,karaoke,{\k23}I’ll {\k23}be {\k76}trapped
+Comment: 1,0:01:16.91,0:01:18.77,Default,,0,0,0,karaoke,{\k23}And {\k23}here {\k23}I’ll {\k23}have {\k23}to {\k58}stay
+Comment: 1,0:01:18.78,0:01:20.00,Default,,0,0,0,karaoke,{\k23}I’ve {\k23}done {\k29}no {\k35}harm
+Comment: 1,0:01:20.01,0:01:22.17,Default,,0,0,0,karaoke,{\k23}I {\k46}keep {\k23}to {\k23}my{\k87}self
+Comment: 1,0:01:22.65,0:01:23.63,Default,,0,0,0,karaoke,{\k23}There’s {\k11}no{\k11}thin’ {\k41}wrong
+Comment: 1,0:01:23.65,0:01:26.38,Default,,0,0,0,karaoke,{\k23}With {\k93}my {\k23}state {\k23}of {\k23}men{\k23}tal {\k52}health
+Comment: 1,0:01:26.46,0:01:27.67,Default,,0,0,0,karaoke,{\k23}I {\k23}like {\k23}it {\k23}he{\k17}~re
+Comment: 1,0:01:27.63,0:01:29.78,Default,,0,0,0,karaoke,{\k23}With {\k52}my {\k23}child{\k23}hood {\k82}friend
+Comment: 1,0:01:30.50,0:01:31.72,Default,,0,0,0,karaoke,{\k11}Here {\k17}they {\k82}come
+Comment: 1,0:01:32.20,0:01:33.83,Default,,0,0,0,karaoke,{\k23}Those {\k23}fee{\k46}lings {\k23}a{\k35}gain
+Comment: 1,0:01:33.84,0:01:36.52,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k93}~w?
+Comment: 1,0:01:37.65,0:01:40.39,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k99}~w?
+Comment: 1,0:01:41.46,0:01:44.20,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k99}~w?
+Comment: 1,0:01:45.21,0:01:47.95,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k99}~w?
+Comment: 1,0:01:49.19,0:01:50.41,Default,,0,0,0,karaoke,{\k23}Is {\k23}it {\k23}the {\k41}man
+Comment: 1,0:01:50.42,0:01:52.69,Default,,0,0,0,karaoke,{\k23}Come {\k17}to {\k23}take {\k23}me {\k23}a{\k17}way{\k87}~?
+Comment: 1,0:01:53.00,0:01:55.56,Default,,0,0,0,karaoke,{\k23}Why {\k23}do {\k23}they {\k23}fol{\k23}low {\k128}me?
+Comment: 1,0:01:56.75,0:01:58.14,Default,,0,0,0,karaoke,{\k23}It’s {\k23}not {\k23}the {\k23}fu{\k35}ture
+Comment: 1,0:01:58.16,0:02:00.37,Default,,0,0,0,karaoke,{\k23}That {\k23}I {\k46}can {\k23}see{\k93}~
+Comment: 1,0:02:00.50,0:02:03.12,Default,,0,0,0,karaoke,{\k23}It’s {\k23}just {\k23}my {\k23}fan{\k23}ta{\k134}sy
+Comment: 1,0:02:05.19,0:02:07.93,Default,,0,0,0,karaoke,{\k41}Yeah{\k222}~
+Comment: 1,0:02:34.72,0:02:36.11,Default,,0,0,0,karaoke,{\k46}Who? {\k46}Who? {\k23}Who{\k11}~?
+Comment: 1,0:02:36.13,0:02:38.75,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k87}~w?
+Comment: 1,0:02:39.94,0:02:42.50,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k82}~w?
+Comment: 1,0:02:43.80,0:02:46.36,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k82}~w?
+Comment: 1,0:02:47.61,0:02:51.35,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k11}no{\k11}~{\k199}~w?
+Comment: 1,0:02:51.42,0:02:55.97,Default,,0,0,0,karaoke,{\k304}Oh{\k64}~{\k76}~
+Comment: 1,0:02:57.05,0:02:58.90,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k23}it {\k70}be {\k35}now?
+Comment: 1,0:02:58.92,0:03:02.77,Default,,0,0,0,karaoke,{\k287}Oh {\k23}ee{\k23}~{\k23}~{\k17}~
+Comment: 1,0:03:02.73,0:03:03.71,Default,,0,0,0,karaoke,{\k87}Oh
+Comment: 1,0:03:04.84,0:03:05.76,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k35}it?
+Comment: 1,0:03:05.78,0:03:06.52,Default,,0,0,0,karaoke,{\k23}Who {\k23}can {\k17}it?
+Comment: 1,0:03:06.54,0:03:10.86,Default,,0,0,0,karaoke,{\k298}Oh{\k64}~{\k58}~
+Comment: 1,0:03:10.93,0:03:13.96,Default,,0,0,0,karaoke,{\k46}Who {\k17}ca{\k29}~n {\k46}it {\k41}be{\k70}~ {\k17}no{\k11}~{\k11}~w?
+Comment: 1,0:03:13.98,0:03:17.77,Default,,0,0,0,karaoke,{\k281}Oh {\k23}ee{\k23}~{\k23}~{\k17}~
+Comment: 1,0:03:17.73,0:03:22.58,Default,,0,0,0,karaoke,{\k76}Yeah {\k70}yeah {\k328}yeah
+Dialogue: 1,0:00:16.60,0:00:18.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k23}be{\k23}~
+Dialogue: 1,0:00:17.83,0:00:20.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Knoc{\k23}kin’ {\k23}at {\k46}my {\k87}door?
+Dialogue: 1,0:00:20.70,0:00:22.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Go {\k11}a{\k76}way
+Dialogue: 1,0:00:22.34,0:00:25.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k23}come {\k23}’round {\k23}here {\k23}no {\k82}more
+Dialogue: 1,0:00:24.51,0:00:26.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Can’t {\k23}you {\k23}see{\k17}~
+Dialogue: 1,0:00:25.44,0:00:28.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That {\k52}it’s {\k23}late {\k23}at {\k82}night?
+Dialogue: 1,0:00:28.31,0:00:30.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ve{\k17}ry {\k87}tired
+Dialogue: 1,0:00:30.01,0:00:32.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I’m {\k23}not {\k23}fee{\k23}lin’ {\k76}right
+Dialogue: 1,0:00:32.18,0:00:36.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}All {\k23}I {\k46}wish {\k23}is {\k23}to {\k23}be {\k52}a{\k82}lone
+Dialogue: 1,0:00:36.05,0:00:38.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Stay {\k11}a{\k82}way
+Dialogue: 1,0:00:37.69,0:00:40.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k23}you {\k23}in{\k23}vade {\k23}my {\k76}home
+Dialogue: 1,0:00:39.86,0:00:43.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Best {\k70}off {\k23}if {\k23}you {\k23}hang {\k52}out{\k93}side
+Dialogue: 1,0:00:43.43,0:00:45.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k17}come {\k76}in
+Dialogue: 1,0:00:45.36,0:00:47.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’ll {\k23}on{\k23}ly {\k23}run {\k23}and {\k35}hide
+Dialogue: 1,0:00:47.01,0:00:50.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k82}~w?
+Dialogue: 1,0:00:50.87,0:00:54.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k82}~w?
+Dialogue: 1,0:00:54.68,0:00:58.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k82}~w?
+Dialogue: 1,0:00:58.49,0:01:02.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k123}~w?
+Dialogue: 1,0:01:02.59,0:01:04.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k23}be{\k17}~
+Dialogue: 1,0:01:03.82,0:01:06.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Knoc{\k23}kin’ {\k23}at {\k46}my {\k87}door?
+Dialogue: 1,0:01:06.40,0:01:08.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Make {\k23}no {\k93}sound
+Dialogue: 1,0:01:08.33,0:01:11.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Tip{\k23}toe {\k23}a{\k23}cross {\k23}the {\k76}floor
+Dialogue: 1,0:01:10.44,0:01:14.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k29}he {\k70}hears {\k23}he’ll {\k23}knock {\k46}all {\k11}day{\k11}~{\k99}~
+Dialogue: 1,0:01:14.08,0:01:16.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’ll {\k23}be {\k76}trapped
+Dialogue: 1,0:01:16.01,0:01:18.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}here {\k23}I’ll {\k23}have {\k23}to {\k58}stay
+Dialogue: 1,0:01:17.88,0:01:20.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’ve {\k23}done {\k29}no {\k35}harm
+Dialogue: 1,0:01:19.11,0:01:22.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k46}keep {\k23}to {\k23}my{\k87}self
+Dialogue: 1,0:01:21.75,0:01:23.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}There’s {\k11}no{\k11}thin’ {\k41}wrong
+Dialogue: 1,0:01:22.75,0:01:26.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k93}my {\k23}state {\k23}of {\k23}men{\k23}tal {\k52}health
+Dialogue: 1,0:01:25.56,0:01:27.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}like {\k23}it {\k23}he{\k17}~re
+Dialogue: 1,0:01:26.73,0:01:29.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}With {\k52}my {\k23}child{\k23}hood {\k82}friend
+Dialogue: 1,0:01:29.60,0:01:31.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Here {\k17}they {\k82}come
+Dialogue: 1,0:01:31.30,0:01:33.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Those {\k23}fee{\k46}lings {\k23}a{\k35}gain
+Dialogue: 1,0:01:32.94,0:01:36.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k93}~w?
+Dialogue: 1,0:01:36.75,0:01:40.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k99}~w?
+Dialogue: 1,0:01:40.56,0:01:44.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k99}~w?
+Dialogue: 1,0:01:44.31,0:01:47.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k99}~w?
+Dialogue: 1,0:01:48.29,0:01:50.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Is {\k23}it {\k23}the {\k41}man
+Dialogue: 1,0:01:49.52,0:01:52.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Come {\k17}to {\k23}take {\k23}me {\k23}a{\k17}way{\k87}~?
+Dialogue: 1,0:01:52.10,0:01:55.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Why {\k23}do {\k23}they {\k23}fol{\k23}low {\k128}me?
+Dialogue: 1,0:01:55.85,0:01:58.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}not {\k23}the {\k23}fu{\k35}ture
+Dialogue: 1,0:01:57.26,0:02:00.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That {\k23}I {\k46}can {\k23}see{\k93}~
+Dialogue: 1,0:01:59.60,0:02:03.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}just {\k23}my {\k23}fan{\k23}ta{\k134}sy
+Dialogue: 1,0:02:04.29,0:02:07.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Yeah{\k222}~
+Dialogue: 1,0:02:33.82,0:02:36.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Who? {\k46}Who? {\k23}Who{\k11}~?
+Dialogue: 1,0:02:35.23,0:02:38.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k87}~w?
+Dialogue: 1,0:02:39.04,0:02:42.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k82}~w?
+Dialogue: 1,0:02:42.90,0:02:46.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k23}no{\k82}~w?
+Dialogue: 1,0:02:46.71,0:02:51.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k11}no{\k11}~{\k199}~w?
+Dialogue: 1,0:02:50.52,0:02:55.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k304}Oh{\k64}~{\k76}~
+Dialogue: 1,0:02:56.15,0:02:58.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k23}it {\k70}be {\k35}now?
+Dialogue: 1,0:02:58.02,0:03:02.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k287}Oh {\k23}ee{\k23}~{\k23}~{\k17}~
+Dialogue: 1,0:03:01.83,0:03:03.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Oh
+Dialogue: 1,0:03:03.94,0:03:05.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k35}it?
+Dialogue: 1,0:03:04.88,0:03:06.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Who {\k23}can {\k17}it?
+Dialogue: 1,0:03:05.64,0:03:10.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k298}Oh{\k64}~{\k58}~
+Dialogue: 1,0:03:10.03,0:03:13.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Who {\k17}ca{\k29}~n {\k46}it {\k41}be{\k70}~ {\k17}no{\k11}~{\k11}~w?
+Dialogue: 1,0:03:13.08,0:03:17.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k281}Oh {\k23}ee{\k23}~{\k23}~{\k17}~
+Dialogue: 1,0:03:16.83,0:03:22.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k76}Yeah {\k70}yeah {\k328}yeah

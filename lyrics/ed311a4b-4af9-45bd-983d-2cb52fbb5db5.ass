@@ -1,0 +1,102 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Dear Prudence
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.54,0:00:21.21,Default,,0,0,0,karaoke,{\k20}Dear{\k68}~ {\k36}Pru{\k233}dence
+Comment: 1,0:00:23.44,0:00:27.97,Default,,0,0,0,karaoke,{\k28}Won’t {\k16}you {\k20}come {\k40}out {\k20}to {\k36}play{\k24}~{\k257}~?
+Comment: 1,0:00:30.60,0:00:34.32,Default,,0,0,0,karaoke,{\k20}Dear{\k80}~ {\k36}Pru{\k225}dence
+Comment: 1,0:00:36.55,0:00:42.48,Default,,0,0,0,karaoke,{\k24}Greet {\k16}the {\k32}brand {\k20}new{\k24}~ {\k40}day{\k24}~{\k60}~{\k36}~{\k257}~{\k48}~
+Comment: 1,0:00:43.91,0:00:45.41,Default,,0,0,0,karaoke,{\k20}The {\k44}sun {\k20}is {\k56}up
+Comment: 1,0:00:45.47,0:00:47.14,Default,,0,0,0,karaoke,{\k20}The {\k48}sky {\k24}is {\k64}blue
+Comment: 1,0:00:47.16,0:00:48.75,Default,,0,0,0,karaoke,{\k20}It’s {\k36}beau{\k24}ti{\k68}ful
+Comment: 1,0:00:48.77,0:00:52.61,Default,,0,0,0,karaoke,{\k20}And {\k40}so {\k20}are {\k40}you {\k20}dear{\k84}~ {\k36}Pru{\k112}dence
+Comment: 1,0:00:54.72,0:00:59.60,Default,,0,0,0,karaoke,{\k28}Won’t {\k40}you {\k24}come {\k96}out {\k24}to {\k265}play?
+Comment: 1,0:01:03.04,0:01:06.60,Default,,0,0,0,karaoke,{\k12}Dear{\k80}~ {\k36}Pru{\k217}dence
+Comment: 1,0:01:08.75,0:01:13.23,Default,,0,0,0,karaoke,{\k20}O{\k16}pen {\k20}up {\k24}your{\k36}~ {\k40}eyes{\k20}~{\k261}~
+Comment: 1,0:01:15.66,0:01:19.42,Default,,0,0,0,karaoke,{\k20}Dear{\k88}~ {\k40}Pru{\k217}dence
+Comment: 1,0:01:21.45,0:01:26.94,Default,,0,0,0,karaoke,{\k16}See {\k20}the {\k24}sun{\k20}ny{\k28}~ {\k48}sky{\k20}~{\k56}~{\k48}~{\k257}~
+Comment: 1,0:01:28.73,0:01:30.32,Default,,0,0,0,karaoke,{\k20}The {\k36}wind {\k24}is {\k68}low
+Comment: 1,0:01:30.34,0:01:31.89,Default,,0,0,0,karaoke,{\k16}The {\k40}birds {\k20}will {\k68}sing
+Comment: 1,0:01:31.95,0:01:33.49,Default,,0,0,0,karaoke,{\k12}That {\k44}you {\k20}are {\k68}part
+Comment: 1,0:01:33.51,0:01:37.31,Default,,0,0,0,karaoke,{\k24}Of {\k32}e{\k20}very{\k44}thing {\k16}dear{\k84}~ {\k36}Pru{\k112}dence
+Comment: 1,0:01:39.26,0:01:44.59,Default,,0,0,0,karaoke,{\k40}Won’t {\k40}you {\k20}o{\k24}~{\k20}pen {\k36}up {\k60}your {\k281}eyes?
+Comment: 1,0:01:47.70,0:01:49.94,Default,,0,0,0,karaoke,{\k20}Look {\k20}a{\k60}round {\k112}’round
+Comment: 1,0:01:50.12,0:01:51.30,Default,,0,0,0,karaoke,{\k40}’Round {\k68}’round
+Comment: 1,0:01:51.32,0:01:54.12,Default,,0,0,0,karaoke,{\k64}’Round {\k56}’round {\k64}’round {\k52}’round {\k32}’round
+Comment: 1,0:01:54.10,0:01:57.65,Default,,0,0,0,karaoke,{\k20}Look {\k20}a{\k56}round {\k60}’round {\k76}’round {\k44}’round {\k68}’round
+Comment: 1,0:01:57.67,0:02:00.39,Default,,0,0,0,karaoke,{\k60}’Round {\k56}’round {\k52}’round {\k60}’round {\k32}’round
+Comment: 1,0:02:00.37,0:02:07.99,Default,,0,0,0,karaoke,{\k20}Look {\k20}a{\k160}round{\k148}~{\k160}~{\k241}~
+Comment: 1,0:02:11.38,0:02:15.06,Default,,0,0,0,karaoke,{\k16}Dear{\k84}~ {\k40}Pru{\k217}dence
+Comment: 1,0:02:17.13,0:02:21.57,Default,,0,0,0,karaoke,{\k20}Let {\k20}me {\k20}see {\k20}you{\k36}~ {\k44}smile{\k24}~{\k249}~
+Comment: 1,0:02:24.17,0:02:27.80,Default,,0,0,0,karaoke,{\k16}Dear{\k80}~ {\k40}Pru{\k217}dence
+Comment: 1,0:02:29.87,0:02:36.01,Default,,0,0,0,karaoke,{\k24}Like {\k16}a {\k20}lit{\k20}tle{\k36}~ {\k44}child{\k20}~{\k56}~{\k28}~{\k128}~{\k44}~{\k164}~
+Comment: 1,0:02:37.15,0:02:38.70,Default,,0,0,0,karaoke,{\k20}The {\k40}clouds {\k20}will {\k64}be
+Comment: 1,0:02:38.72,0:02:40.31,Default,,0,0,0,karaoke,{\k24}A {\k32}dai{\k20}sy {\k72}chain
+Comment: 1,0:02:40.33,0:02:41.87,Default,,0,0,0,karaoke,{\k16}So {\k36}let {\k24}me {\k68}see
+Comment: 1,0:02:41.85,0:02:45.65,Default,,0,0,0,karaoke,{\k20}You {\k40}smile {\k20}a{\k44}gain {\k16}dear{\k84}~ {\k40}Pru{\k104}dence
+Comment: 1,0:02:47.68,0:02:52.57,Default,,0,0,0,karaoke,{\k36}Won’t {\k36}you {\k40}let {\k20}me {\k40}see {\k52}you {\k253}smile?
+Comment: 1,0:02:55.44,0:02:58.56,Default,,0,0,0,karaoke,{\k48}Dear {\k36}Pru{\k217}dence
+Comment: 1,0:03:00.51,0:03:04.75,Default,,0,0,0,karaoke,{\k12}Oh {\k20}won’t {\k16}you {\k16}come {\k36}out {\k20}to {\k36}play{\k20}~{\k237}~?
+Comment: 1,0:03:07.02,0:03:09.61,Default,,0,0,0,karaoke,{\k12}Dear{\k80}~ {\k40}Pru{\k116}dence
+Comment: 1,0:03:12.13,0:03:18.22,Default,,0,0,0,karaoke,{\k24}Greet {\k12}the {\k36}brand {\k36}new {\k40}day{\k16}~{\k52}~{\k40}~{\k281}~{\k60}~
+Comment: 1,0:03:18.64,0:03:20.79,Default,,0,0,0,karaoke,{\k32}The {\k76}sun {\k32}is {\k64}up
+Comment: 1,0:03:21.53,0:03:23.80,Default,,0,0,0,karaoke,{\k32}The {\k76}sky {\k32}is {\k76}blue
+Comment: 1,0:03:24.39,0:03:26.98,Default,,0,0,0,karaoke,{\k32}It’s {\k72}beau{\k36}ti{\k32}ful{\k12}~{\k64}~
+Comment: 1,0:03:27.20,0:03:29.87,Default,,0,0,0,karaoke,{\k32}And {\k68}so {\k28}are {\k28}you{\k28}~{\k16}~{\k56}~
+Comment: 1,0:03:29.85,0:03:32.29,Default,,0,0,0,karaoke,{\k12}Dear{\k40}~{\k32}~ {\k36}Pru{\k112}dence
+Comment: 1,0:03:34.03,0:03:36.95,Default,,0,0,0,karaoke,{\k32}Won’t {\k40}you {\k20}come {\k92}out {\k32}to {\k64}play?
+Dialogue: 1,0:00:16.64,0:00:21.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Dear{\k68}~ {\k36}Pru{\k233}dence
+Dialogue: 1,0:00:22.54,0:00:27.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Won’t {\k16}you {\k20}come {\k40}out {\k20}to {\k36}play{\k24}~{\k257}~?
+Dialogue: 1,0:00:29.70,0:00:34.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Dear{\k80}~ {\k36}Pru{\k225}dence
+Dialogue: 1,0:00:35.65,0:00:42.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Greet {\k16}the {\k32}brand {\k20}new{\k24}~ {\k40}day{\k24}~{\k60}~{\k36}~{\k257}~{\k48}~
+Dialogue: 1,0:00:43.01,0:00:45.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k44}sun {\k20}is {\k56}up
+Dialogue: 1,0:00:44.57,0:00:47.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k48}sky {\k24}is {\k64}blue
+Dialogue: 1,0:00:46.26,0:00:48.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k36}beau{\k24}ti{\k68}ful
+Dialogue: 1,0:00:47.87,0:00:52.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k40}so {\k20}are {\k40}you {\k20}dear{\k84}~ {\k36}Pru{\k112}dence
+Dialogue: 1,0:00:53.82,0:00:59.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Won’t {\k40}you {\k24}come {\k96}out {\k24}to {\k265}play?
+Dialogue: 1,0:01:02.14,0:01:06.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Dear{\k80}~ {\k36}Pru{\k217}dence
+Dialogue: 1,0:01:07.85,0:01:13.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}O{\k16}pen {\k20}up {\k24}your{\k36}~ {\k40}eyes{\k20}~{\k261}~
+Dialogue: 1,0:01:14.76,0:01:19.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Dear{\k88}~ {\k40}Pru{\k217}dence
+Dialogue: 1,0:01:20.55,0:01:26.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}See {\k20}the {\k24}sun{\k20}ny{\k28}~ {\k48}sky{\k20}~{\k56}~{\k48}~{\k257}~
+Dialogue: 1,0:01:27.83,0:01:30.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k36}wind {\k24}is {\k68}low
+Dialogue: 1,0:01:29.44,0:01:31.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k40}birds {\k20}will {\k68}sing
+Dialogue: 1,0:01:31.05,0:01:33.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}That {\k44}you {\k20}are {\k68}part
+Dialogue: 1,0:01:32.61,0:01:37.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Of {\k32}e{\k20}very{\k44}thing {\k16}dear{\k84}~ {\k36}Pru{\k112}dence
+Dialogue: 1,0:01:38.36,0:01:44.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Won’t {\k40}you {\k20}o{\k24}~{\k20}pen {\k36}up {\k60}your {\k281}eyes?
+Dialogue: 1,0:01:46.80,0:01:49.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Look {\k20}a{\k60}round {\k112}’round
+Dialogue: 1,0:01:49.22,0:01:51.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}’Round {\k68}’round
+Dialogue: 1,0:01:50.42,0:01:54.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}’Round {\k56}’round {\k64}’round {\k52}’round {\k32}’round
+Dialogue: 1,0:01:53.20,0:01:57.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Look {\k20}a{\k56}round {\k60}’round {\k76}’round {\k44}’round {\k68}’round
+Dialogue: 1,0:01:56.77,0:02:00.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}’Round {\k56}’round {\k52}’round {\k60}’round {\k32}’round
+Dialogue: 1,0:01:59.47,0:02:07.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Look {\k20}a{\k160}round{\k148}~{\k160}~{\k241}~
+Dialogue: 1,0:02:10.48,0:02:15.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Dear{\k84}~ {\k40}Pru{\k217}dence
+Dialogue: 1,0:02:16.23,0:02:21.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Let {\k20}me {\k20}see {\k20}you{\k36}~ {\k44}smile{\k24}~{\k249}~
+Dialogue: 1,0:02:23.27,0:02:27.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Dear{\k80}~ {\k40}Pru{\k217}dence
+Dialogue: 1,0:02:28.97,0:02:36.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Like {\k16}a {\k20}lit{\k20}tle{\k36}~ {\k44}child{\k20}~{\k56}~{\k28}~{\k128}~{\k44}~{\k164}~
+Dialogue: 1,0:02:36.25,0:02:38.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k40}clouds {\k20}will {\k64}be
+Dialogue: 1,0:02:37.82,0:02:40.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}A {\k32}dai{\k20}sy {\k72}chain
+Dialogue: 1,0:02:39.43,0:02:41.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}So {\k36}let {\k24}me {\k68}see
+Dialogue: 1,0:02:40.95,0:02:45.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k40}smile {\k20}a{\k44}gain {\k16}dear{\k84}~ {\k40}Pru{\k104}dence
+Dialogue: 1,0:02:46.78,0:02:52.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Won’t {\k36}you {\k40}let {\k20}me {\k40}see {\k52}you {\k253}smile?
+Dialogue: 1,0:02:54.54,0:02:58.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Dear {\k36}Pru{\k217}dence
+Dialogue: 1,0:02:59.61,0:03:04.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Oh {\k20}won’t {\k16}you {\k16}come {\k36}out {\k20}to {\k36}play{\k20}~{\k237}~?
+Dialogue: 1,0:03:06.12,0:03:09.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Dear{\k80}~ {\k40}Pru{\k116}dence
+Dialogue: 1,0:03:11.23,0:03:18.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Greet {\k12}the {\k36}brand {\k36}new {\k40}day{\k16}~{\k52}~{\k40}~{\k281}~{\k60}~
+Dialogue: 1,0:03:17.74,0:03:20.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}The {\k76}sun {\k32}is {\k64}up
+Dialogue: 1,0:03:20.63,0:03:23.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}The {\k76}sky {\k32}is {\k76}blue
+Dialogue: 1,0:03:23.49,0:03:26.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}It’s {\k72}beau{\k36}ti{\k32}ful{\k12}~{\k64}~
+Dialogue: 1,0:03:26.30,0:03:29.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k68}so {\k28}are {\k28}you{\k28}~{\k16}~{\k56}~
+Dialogue: 1,0:03:28.95,0:03:32.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Dear{\k40}~{\k32}~ {\k36}Pru{\k112}dence
+Dialogue: 1,0:03:33.13,0:03:36.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Won’t {\k40}you {\k20}come {\k92}out {\k32}to {\k64}play?

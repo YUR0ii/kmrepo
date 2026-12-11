@@ -1,0 +1,54 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Liquid State
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:39.14,0:00:42.24,Default,,0,0,0,karaoke,{\k39}Take {\k19}me {\k39}for {\k39}a {\k162}ride
+Comment: 1,0:00:42.29,0:00:48.22,Default,,0,0,0,karaoke,{\k39}Break {\k19}me {\k39}up {\k39}and {\k39}steal {\k39}what’s {\k39}left {\k118}in{\k207}side
+Comment: 1,0:00:48.61,0:00:51.23,Default,,0,0,0,karaoke,{\k39}Hope {\k19}and {\k39}pray {\k39}i{\k39}ni{\k39}qui{\k34}ty
+Comment: 1,0:00:51.17,0:01:01.83,Default,,0,0,0,karaoke,{\k59}Has {\k157}died {\k157}in{\k78}side {\k78}and {\k78}left {\k59}a{\k39}~ {\k345}scar
+Comment: 1,0:01:04.40,0:01:07.51,Default,,0,0,0,karaoke,{\k39}I’m {\k19}on {\k39}red {\k39}a{\k162}lert
+Comment: 1,0:01:07.56,0:01:13.48,Default,,0,0,0,karaoke,{\k39}Bring {\k19}me {\k39}peace {\k39}and {\k39}wash {\k39}a{\k39}way {\k118}my {\k207}dirt
+Comment: 1,0:01:13.87,0:01:18.61,Default,,0,0,0,karaoke,{\k39}Spin {\k19}me {\k39}round {\k39}and {\k39}help {\k39}me {\k39}to {\k59}di{\k148}vert
+Comment: 1,0:01:18.61,0:01:27.10,Default,,0,0,0,karaoke,{\k157}And {\k78}walk {\k78}in{\k78}to {\k59}the {\k39}light{\k345}~
+Comment: 1,0:01:29.66,0:01:35.93,Default,,0,0,0,karaoke,{\k78}Warm {\k78}my {\k78}heart {\k118}to{\k261}night
+Comment: 1,0:01:35.98,0:01:42.00,Default,,0,0,0,karaoke,{\k78}Hold {\k78}my {\k78}head {\k118}up {\k236}tight
+Comment: 1,0:01:42.29,0:01:52.26,Default,,0,0,0,karaoke,{\k78}Help {\k78}me {\k78}to {\k118}sur{\k197}vive{\k78}~{\k355}~
+Comment: 1,0:01:54.92,0:01:58.03,Default,,0,0,0,karaoke,{\k39}Kick {\k19}me {\k39}when {\k39}I’m {\k162}down
+Comment: 1,0:01:58.08,0:01:59.51,Default,,0,0,0,karaoke,{\k39}Feed {\k19}me {\k39}poi{\k34}son
+Comment: 1,0:01:59.46,0:02:04.00,Default,,0,0,0,karaoke,{\k39}Fill {\k39}me {\k39}till {\k118}I {\k207}drown
+Comment: 1,0:02:04.40,0:02:09.14,Default,,0,0,0,karaoke,{\k39}Wake {\k19}me {\k39}up {\k39}be{\k39}fore {\k39}I {\k39}get {\k59}pushed {\k148}out
+Comment: 1,0:02:09.14,0:02:17.62,Default,,0,0,0,karaoke,{\k157}And {\k78}fall {\k78}in{\k78}to {\k59}the {\k39}night{\k345}~
+Comment: 1,0:02:20.19,0:02:26.46,Default,,0,0,0,karaoke,{\k78}Warm {\k78}my {\k78}heart {\k118}to{\k261}night
+Comment: 1,0:02:26.50,0:02:32.52,Default,,0,0,0,karaoke,{\k78}Hold {\k78}my {\k78}head {\k118}up {\k236}tight
+Comment: 1,0:02:32.82,0:02:40.81,Default,,0,0,0,karaoke,{\k78}Help {\k78}me {\k78}to {\k118}sur{\k197}vive{\k78}~{\k157}~
+Dialogue: 1,0:00:38.24,0:00:42.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Take {\k19}me {\k39}for {\k39}a {\k162}ride
+Dialogue: 1,0:00:41.39,0:00:48.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Break {\k19}me {\k39}up {\k39}and {\k39}steal {\k39}what’s {\k39}left {\k118}in{\k207}side
+Dialogue: 1,0:00:47.71,0:00:51.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Hope {\k19}and {\k39}pray {\k39}i{\k39}ni{\k39}qui{\k34}ty
+Dialogue: 1,0:00:50.27,0:01:01.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Has {\k157}died {\k157}in{\k78}side {\k78}and {\k78}left {\k59}a{\k39}~ {\k345}scar
+Dialogue: 1,0:01:03.50,0:01:07.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I’m {\k19}on {\k39}red {\k39}a{\k162}lert
+Dialogue: 1,0:01:06.66,0:01:13.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Bring {\k19}me {\k39}peace {\k39}and {\k39}wash {\k39}a{\k39}way {\k118}my {\k207}dirt
+Dialogue: 1,0:01:12.97,0:01:18.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Spin {\k19}me {\k39}round {\k39}and {\k39}help {\k39}me {\k39}to {\k59}di{\k148}vert
+Dialogue: 1,0:01:17.71,0:01:27.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k157}And {\k78}walk {\k78}in{\k78}to {\k59}the {\k39}light{\k345}~
+Dialogue: 1,0:01:28.76,0:01:35.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Warm {\k78}my {\k78}heart {\k118}to{\k261}night
+Dialogue: 1,0:01:35.08,0:01:42.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Hold {\k78}my {\k78}head {\k118}up {\k236}tight
+Dialogue: 1,0:01:41.39,0:01:52.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Help {\k78}me {\k78}to {\k118}sur{\k197}vive{\k78}~{\k355}~
+Dialogue: 1,0:01:54.02,0:01:58.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Kick {\k19}me {\k39}when {\k39}I’m {\k162}down
+Dialogue: 1,0:01:57.18,0:01:59.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Feed {\k19}me {\k39}poi{\k34}son
+Dialogue: 1,0:01:58.56,0:02:04.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Fill {\k39}me {\k39}till {\k118}I {\k207}drown
+Dialogue: 1,0:02:03.50,0:02:09.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Wake {\k19}me {\k39}up {\k39}be{\k39}fore {\k39}I {\k39}get {\k59}pushed {\k148}out
+Dialogue: 1,0:02:08.24,0:02:17.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k157}And {\k78}fall {\k78}in{\k78}to {\k59}the {\k39}night{\k345}~
+Dialogue: 1,0:02:19.29,0:02:26.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Warm {\k78}my {\k78}heart {\k118}to{\k261}night
+Dialogue: 1,0:02:25.60,0:02:32.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Hold {\k78}my {\k78}head {\k118}up {\k236}tight
+Dialogue: 1,0:02:31.92,0:02:40.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Help {\k78}me {\k78}to {\k118}sur{\k197}vive{\k78}~{\k157}~

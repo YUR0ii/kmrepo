@@ -1,0 +1,90 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Stockholm Syndrome
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:27.29,0:00:34.21,Default,,0,0,0,karaoke,{\k44}I {\k184}won’t {\k139}stand {\k50}in {\k22}you{\k22}~r {\k27}way{\k190}~
+Comment: 1,0:00:34.23,0:00:41.88,Default,,0,0,0,karaoke,{\k44}Let {\k50}your {\k201}ha{\k179}tred {\k279}grow
+Comment: 1,0:00:42.01,0:00:43.84,Default,,0,0,0,karaoke,{\k44}And {\k50}she’ll {\k16}screa{\k61}~m
+Comment: 1,0:00:43.85,0:00:45.74,Default,,0,0,0,karaoke,{\k44}And {\k50}she’ll {\k16}shou{\k67}~t
+Comment: 1,0:00:45.76,0:00:49.21,Default,,0,0,0,karaoke,{\k44}And {\k50}she’ll {\k22}pra{\k218}~y
+Comment: 1,0:00:49.23,0:00:52.63,Default,,0,0,0,karaoke,{\k33}And {\k33}she {\k39}had {\k33}a {\k190}name
+Comment: 1,0:00:52.70,0:00:56.83,Default,,0,0,0,karaoke,{\k44}Yeah {\k44}she {\k55}had {\k22}a {\k22}na{\k212}~me
+Comment: 1,0:00:56.95,0:01:04.16,Default,,0,0,0,karaoke,{\k22}And {\k44}I {\k190}won’t {\k145}hold {\k22}you{\k33}~{\k33}~ {\k33}ba{\k184}~ck
+Comment: 1,0:01:04.23,0:01:11.94,Default,,0,0,0,karaoke,{\k44}Let {\k50}your {\k201}an{\k207}ger {\k257}rise
+Comment: 1,0:01:11.95,0:01:13.84,Default,,0,0,0,karaoke,{\k44}And {\k44}we’ll {\k22}fly{\k67}~
+Comment: 1,0:01:13.85,0:01:15.69,Default,,0,0,0,karaoke,{\k33}And {\k55}we’ll {\k22}fa{\k61}~ll
+Comment: 1,0:01:15.70,0:01:19.10,Default,,0,0,0,karaoke,{\k44}And {\k72}we’ll {\k22}bu{\k190}~rn
+Comment: 1,0:01:19.17,0:01:22.63,Default,,0,0,0,karaoke,{\k27}No {\k44}one {\k44}will {\k27}re{\k190}call
+Comment: 1,0:01:22.70,0:01:28.56,Default,,0,0,0,karaoke,{\k44}No {\k44}one {\k22}wi{\k22}~ll {\k33}re{\k33}ca{\k375}~ll
+Comment: 1,0:01:35.12,0:01:40.82,Default,,0,0,0,karaoke,{\k184}This {\k139}is {\k44}the {\k22}la{\k78}~st {\k55}ti{\k33}~me
+Comment: 1,0:01:40.83,0:01:47.59,Default,,0,0,0,karaoke,{\k22}I’{\k61}~ll {\k95}a{\k134}ban{\k55}don {\k296}you
+Comment: 1,0:01:47.71,0:01:55.71,Default,,0,0,0,karaoke,{\k83}And {\k89}this {\k335}is {\k100}the {\k22}la{\k72}~st {\k50}ti{\k33}~me
+Comment: 1,0:01:55.72,0:02:02.37,Default,,0,0,0,karaoke,{\k22}I’{\k67}~ll {\k95}for{\k134}ge{\k55}~t {\k279}you
+Comment: 1,0:02:02.43,0:02:07.07,Default,,0,0,0,karaoke,{\k22}I{\k27}~ {\k50}wish {\k44}I {\k78}cou{\k229}~ld
+Comment: 1,0:02:12.51,0:02:18.93,Default,,0,0,0,karaoke,{\k190}Look {\k22}to{\k111}~ {\k22}the{\k33}~{\k50}~ {\k27}sta{\k173}~rs
+Comment: 1,0:02:19.00,0:02:26.66,Default,,0,0,0,karaoke,{\k44}Let {\k61}hope {\k22}bu{\k162}~rn {\k22}i{\k134}~n {\k55}your {\k251}eyes
+Comment: 1,0:02:26.78,0:02:28.73,Default,,0,0,0,karaoke,{\k44}And {\k50}we’ll {\k22}lo{\k67}~ve
+Comment: 1,0:02:28.74,0:02:30.58,Default,,0,0,0,karaoke,{\k39}And {\k44}we’ll {\k22}ho{\k67}~pe
+Comment: 1,0:02:30.59,0:02:33.99,Default,,0,0,0,karaoke,{\k44}And {\k67}we’ll {\k22}die{\k195}~
+Comment: 1,0:02:34.06,0:02:37.57,Default,,0,0,0,karaoke,{\k39}All {\k39}to {\k44}no {\k27}a{\k190}vail
+Comment: 1,0:02:37.64,0:02:42.83,Default,,0,0,0,karaoke,{\k39}All {\k44}to {\k55}no {\k33}a{\k27}vai{\k307}~l
+Comment: 1,0:02:50.01,0:02:55.59,Default,,0,0,0,karaoke,{\k184}This {\k139}is {\k44}the {\k22}la{\k72}~st {\k55}ti{\k27}~me
+Comment: 1,0:02:55.61,0:03:02.31,Default,,0,0,0,karaoke,{\k22}I’{\k67}~ll {\k83}a{\k151}ban{\k50}don {\k285}you
+Comment: 1,0:03:02.60,0:03:10.59,Default,,0,0,0,karaoke,{\k89}And {\k72}this {\k347}is {\k100}the {\k22}la{\k72}~st {\k50}ti{\k33}~me
+Comment: 1,0:03:10.61,0:03:17.20,Default,,0,0,0,karaoke,{\k22}I’{\k67}~ll {\k95}for{\k128}ge{\k55}~t {\k279}you
+Comment: 1,0:03:17.32,0:03:21.96,Default,,0,0,0,karaoke,{\k22}I{\k22}~ {\k44}wish {\k50}I {\k72}cou{\k240}~ld
+Comment: 1,0:04:01.15,0:04:06.68,Default,,0,0,0,karaoke,{\k184}This {\k134}is {\k55}the {\k22}la{\k67}~st {\k50}ti{\k27}~me
+Comment: 1,0:04:06.69,0:04:13.62,Default,,0,0,0,karaoke,{\k27}I’{\k67}~ll {\k95}a{\k139}ban{\k55}don {\k296}you
+Comment: 1,0:04:13.74,0:04:21.68,Default,,0,0,0,karaoke,{\k89}And {\k78}this {\k341}is {\k100}the {\k22}la{\k72}~st {\k44}ti{\k33}~me
+Comment: 1,0:04:21.69,0:04:28.39,Default,,0,0,0,karaoke,{\k33}I’{\k61}~ll {\k95}for{\k134}ge{\k50}~t {\k285}you
+Comment: 1,0:04:28.46,0:04:33.93,Default,,0,0,0,karaoke,{\k22}I{\k27}~ {\k44}wish {\k50}I {\k72}cou{\k55}~{\k263}~ld
+Comment: 1,0:04:36.91,0:04:39.25,Default,,0,0,0,karaoke,{\k22}I{\k22}~ {\k44}wish {\k44}I {\k27}cou{\k61}~ld
+Dialogue: 1,0:00:26.39,0:00:34.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}I {\k184}won’t {\k139}stand {\k50}in {\k22}you{\k22}~r {\k27}way{\k190}~
+Dialogue: 1,0:00:33.33,0:00:41.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Let {\k50}your {\k201}ha{\k179}tred {\k279}grow
+Dialogue: 1,0:00:41.11,0:00:43.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}And {\k50}she’ll {\k16}screa{\k61}~m
+Dialogue: 1,0:00:42.95,0:00:45.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}And {\k50}she’ll {\k16}shou{\k67}~t
+Dialogue: 1,0:00:44.86,0:00:49.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}And {\k50}she’ll {\k22}pra{\k218}~y
+Dialogue: 1,0:00:48.33,0:00:52.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k33}she {\k39}had {\k33}a {\k190}name
+Dialogue: 1,0:00:51.80,0:00:56.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Yeah {\k44}she {\k55}had {\k22}a {\k22}na{\k212}~me
+Dialogue: 1,0:00:56.05,0:01:04.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k44}I {\k190}won’t {\k145}hold {\k22}you{\k33}~{\k33}~ {\k33}ba{\k184}~ck
+Dialogue: 1,0:01:03.33,0:01:11.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Let {\k50}your {\k201}an{\k207}ger {\k257}rise
+Dialogue: 1,0:01:11.05,0:01:13.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}And {\k44}we’ll {\k22}fly{\k67}~
+Dialogue: 1,0:01:12.95,0:01:15.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k55}we’ll {\k22}fa{\k61}~ll
+Dialogue: 1,0:01:14.80,0:01:19.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}And {\k72}we’ll {\k22}bu{\k190}~rn
+Dialogue: 1,0:01:18.27,0:01:22.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}No {\k44}one {\k44}will {\k27}re{\k190}call
+Dialogue: 1,0:01:21.80,0:01:28.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}No {\k44}one {\k22}wi{\k22}~ll {\k33}re{\k33}ca{\k375}~ll
+Dialogue: 1,0:01:34.22,0:01:40.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k184}This {\k139}is {\k44}the {\k22}la{\k78}~st {\k55}ti{\k33}~me
+Dialogue: 1,0:01:39.93,0:01:47.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’{\k61}~ll {\k95}a{\k134}ban{\k55}don {\k296}you
+Dialogue: 1,0:01:46.81,0:01:55.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}And {\k89}this {\k335}is {\k100}the {\k22}la{\k72}~st {\k50}ti{\k33}~me
+Dialogue: 1,0:01:54.82,0:02:02.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’{\k67}~ll {\k95}for{\k134}ge{\k55}~t {\k279}you
+Dialogue: 1,0:02:01.53,0:02:07.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I{\k27}~ {\k50}wish {\k44}I {\k78}cou{\k229}~ld
+Dialogue: 1,0:02:11.61,0:02:18.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k190}Look {\k22}to{\k111}~ {\k22}the{\k33}~{\k50}~ {\k27}sta{\k173}~rs
+Dialogue: 1,0:02:18.10,0:02:26.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Let {\k61}hope {\k22}bu{\k162}~rn {\k22}i{\k134}~n {\k55}your {\k251}eyes
+Dialogue: 1,0:02:25.88,0:02:28.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}And {\k50}we’ll {\k22}lo{\k67}~ve
+Dialogue: 1,0:02:27.84,0:02:30.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k44}we’ll {\k22}ho{\k67}~pe
+Dialogue: 1,0:02:29.69,0:02:33.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}And {\k67}we’ll {\k22}die{\k195}~
+Dialogue: 1,0:02:33.16,0:02:37.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}All {\k39}to {\k44}no {\k27}a{\k190}vail
+Dialogue: 1,0:02:36.74,0:02:42.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}All {\k44}to {\k55}no {\k33}a{\k27}vai{\k307}~l
+Dialogue: 1,0:02:49.11,0:02:55.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k184}This {\k139}is {\k44}the {\k22}la{\k72}~st {\k55}ti{\k27}~me
+Dialogue: 1,0:02:54.71,0:03:02.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’{\k67}~ll {\k83}a{\k151}ban{\k50}don {\k285}you
+Dialogue: 1,0:03:01.70,0:03:10.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}And {\k72}this {\k347}is {\k100}the {\k22}la{\k72}~st {\k50}ti{\k33}~me
+Dialogue: 1,0:03:09.71,0:03:17.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’{\k67}~ll {\k95}for{\k128}ge{\k55}~t {\k279}you
+Dialogue: 1,0:03:16.42,0:03:21.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I{\k22}~ {\k44}wish {\k50}I {\k72}cou{\k240}~ld
+Dialogue: 1,0:04:00.25,0:04:06.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k184}This {\k134}is {\k55}the {\k22}la{\k67}~st {\k50}ti{\k27}~me
+Dialogue: 1,0:04:05.79,0:04:13.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I’{\k67}~ll {\k95}a{\k139}ban{\k55}don {\k296}you
+Dialogue: 1,0:04:12.84,0:04:21.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}And {\k78}this {\k341}is {\k100}the {\k22}la{\k72}~st {\k44}ti{\k33}~me
+Dialogue: 1,0:04:20.79,0:04:28.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’{\k61}~ll {\k95}for{\k134}ge{\k50}~t {\k285}you
+Dialogue: 1,0:04:27.56,0:04:33.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I{\k27}~ {\k44}wish {\k50}I {\k72}cou{\k55}~{\k263}~ld
+Dialogue: 1,0:04:36.01,0:04:39.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I{\k22}~ {\k44}wish {\k44}I {\k27}cou{\k61}~ld

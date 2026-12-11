@@ -1,0 +1,116 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Back In The U.S.S.R
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.98,0:00:18.57,Default,,0,0,0,karaoke,{\k30}Oh{\k124}~ {\k18}flew {\k22}in {\k18}from {\k22}Mi{\k18}am{\k22}i {\k22}Beach {\k11}B{\k26}O{\k41}A{\k67}C
+Comment: 1,0:00:18.62,0:00:21.06,Default,,0,0,0,karaoke,{\k45}Did{\k15}n’t {\k22}get {\k18}to {\k11}bed{\k15}~ {\k33}last {\k11}night{\k60}~
+Comment: 1,0:00:21.95,0:00:25.26,Default,,0,0,0,karaoke,{\k15}On{\k26}~ {\k18}the {\k22}way {\k18}the {\k26}pa{\k15}per {\k26}bag {\k22}was {\k22}on {\k41}my {\k7}knee{\k56}~
+Comment: 1,0:00:25.31,0:00:27.45,Default,,0,0,0,karaoke,{\k41}Man {\k22}I {\k18}had {\k22}a {\k7}dread{\k15}~{\k37}ful {\k37}flight
+Comment: 1,0:00:27.42,0:00:29.49,Default,,0,0,0,karaoke,{\k18}I’m {\k18}back {\k7}in {\k15}the {\k22}U.{\k22}S.{\k22}S.{\k15}R{\k52}~.
+Comment: 1,0:00:30.71,0:00:33.91,Default,,0,0,0,karaoke,{\k11}You {\k26}don’t {\k15}know {\k11}how {\k7}luck{\k18}~{\k15}y {\k26}you {\k83}are {\k18}boy{\k75}~
+Comment: 1,0:00:34.07,0:00:36.32,Default,,0,0,0,karaoke,{\k41}Back {\k11}in {\k11}the {\k22}U.{\k22}S.{\k18}S.{\k15}R{\k26}~{\k45}~.
+Comment: 1,0:00:37.05,0:00:37.72,Default,,0,0,0,karaoke,{\k56}Yeah
+Comment: 1,0:00:38.94,0:00:42.06,Default,,0,0,0,karaoke,{\k15}Been {\k22}a{\k22}way {\k18}so {\k22}long {\k22}I {\k22}hard{\k18}ly {\k41}knew {\k18}the {\k75}place
+Comment: 1,0:00:42.12,0:00:44.56,Default,,0,0,0,karaoke,{\k37}Gee {\k26}it’s {\k15}good {\k22}to {\k18}be {\k37}back {\k15}home{\k60}~
+Comment: 1,0:00:45.44,0:00:48.79,Default,,0,0,0,karaoke,{\k45}Leave {\k22}it {\k22}till {\k15}to{\k26}mor{\k7}row{\k15}~ {\k18}to {\k18}un{\k22}pack {\k45}my {\k64}case
+Comment: 1,0:00:48.84,0:00:50.94,Default,,0,0,0,karaoke,{\k37}Hon{\k22}ey {\k18}dis{\k22}con{\k11}nect{\k30}~ {\k22}the {\k33}phone
+Comment: 1,0:00:50.92,0:00:53.06,Default,,0,0,0,karaoke,{\k18}I’m {\k18}back {\k7}in {\k18}the {\k18}U.{\k26}S.{\k18}S.{\k15}R{\k60}~.
+Comment: 1,0:00:54.35,0:00:57.44,Default,,0,0,0,karaoke,{\k7}You {\k22}don’t {\k7}know {\k18}how {\k26}luck{\k22}y {\k18}you {\k83}are {\k18}boy{\k71}~
+Comment: 1,0:00:57.68,0:00:58.99,Default,,0,0,0,karaoke,{\k26}Back{\k15}~ {\k11}in {\k11}the {\k22}U.{\k33}S.
+Comment: 1,0:00:58.96,0:01:00.23,Default,,0,0,0,karaoke,{\k22}Back{\k18}~ {\k11}in {\k7}the {\k22}U.{\k33}S.
+Comment: 1,0:01:00.25,0:01:03.10,Default,,0,0,0,karaoke,{\k18}Back{\k18}~ {\k11}in {\k7}the {\k22}U.{\k18}S.{\k26}S.{\k18}R{\k15}~{\k117}~.
+Comment: 1,0:01:04.36,0:01:08.09,Default,,0,0,0,karaoke,{\k11}Well{\k7}~{\k22}~ {\k18}the {\k41}U{\k41}kraine {\k45}girls {\k18}real{\k22}ly {\k41}knock {\k22}me {\k67}out
+Comment: 1,0:01:08.14,0:01:10.81,Default,,0,0,0,karaoke,{\k26}They {\k30}leave {\k22}the{\k22}~ {\k45}West {\k18}be{\k15}hind{\k75}~
+Comment: 1,0:01:11.47,0:01:14.74,Default,,0,0,0,karaoke,{\k22}And {\k45}Mos{\k37}cow {\k45}girls {\k15}make {\k22}me {\k26}sing {\k37}and {\k15}shout{\k49}~
+Comment: 1,0:01:14.79,0:01:16.78,Default,,0,0,0,karaoke,{\k26}That {\k18}Geor{\k22}gia’s {\k18}al{\k22}ways {\k26}on {\k18}my {\k18}my {\k15}my
+Comment: 1,0:01:16.75,0:01:19.42,Default,,0,0,0,karaoke,{\k7}My{\k15}~ {\k22}my {\k18}my {\k22}my {\k18}my {\k11}my{\k7}~{\k26}~ {\k15}mind{\k11}~{\k79}~
+Comment: 1,0:01:20.83,0:01:22.94,Default,,0,0,0,karaoke,{\k33}Oh {\k22}come {\k143}on!
+Comment: 1,0:01:24.65,0:01:26.30,Default,,0,0,0,karaoke,{\k37}Woo! {\k117}Hey
+Comment: 1,0:01:27.25,0:01:28.19,Default,,0,0,0,karaoke,{\k15}Hoo {\k18}hoo! {\k49}Hey
+Comment: 1,0:01:28.39,0:01:30.45,Default,,0,0,0,karaoke,{\k18}Woo {\k52}hoo! {\k124}Yeah
+Comment: 1,0:01:31.37,0:01:32.45,Default,,0,0,0,karaoke,{\k41}Yeah {\k56}yeah
+Comment: 1,0:01:33.45,0:01:35.97,Default,,0,0,0,karaoke,{\k15}Hey{\k7}~{\k15}~ {\k22}I’m {\k18}back {\k11}in {\k11}the {\k22}U.{\k22}S.{\k18}S.{\k11}R{\k64}~.
+Comment: 1,0:01:37.23,0:01:40.24,Default,,0,0,0,karaoke,{\k7}You {\k22}don’t {\k15}know {\k11}how {\k22}luck{\k18}y {\k22}you {\k83}are {\k11}boys{\k30}~{\k45}~
+Comment: 1,0:01:40.55,0:01:43.29,Default,,0,0,0,karaoke,{\k22}Back{\k18}~ {\k7}in {\k11}the {\k22}U.{\k22}S.{\k18}S.{\k11}R{\k26}~{\k101}~.
+Comment: 1,0:01:44.78,0:01:48.55,Default,,0,0,0,karaoke,{\k7}Well{\k7}~{\k26}~ {\k22}the {\k37}U{\k41}kraine {\k41}girls {\k22}real{\k18}ly {\k15}knock{\k33}~ {\k22}me {\k67}out
+Comment: 1,0:01:48.60,0:01:51.11,Default,,0,0,0,karaoke,{\k22}They {\k33}leave {\k22}the{\k26}~ {\k37}West {\k22}be{\k15}hind{\k60}~
+Comment: 1,0:01:51.92,0:01:55.31,Default,,0,0,0,karaoke,{\k33}And {\k30}Mos{\k41}cow {\k45}girls {\k18}make {\k22}me {\k26}sing {\k41}and {\k15}shout{\k52}~
+Comment: 1,0:01:55.36,0:01:57.27,Default,,0,0,0,karaoke,{\k22}That {\k18}Geor{\k22}gia’s {\k22}al{\k18}ways {\k18}on {\k22}my {\k22}my {\k11}my
+Comment: 1,0:01:57.25,0:02:00.03,Default,,0,0,0,karaoke,{\k22}My {\k18}my {\k22}my {\k18}my {\k18}my {\k15}my{\k7}~{\k26}~ {\k15}mind{\k15}~{\k86}~
+Comment: 1,0:02:00.42,0:02:02.18,Default,,0,0,0,karaoke,{\k11}Oh{\k18}~{\k98}~{\k11}~{\k26}~
+Comment: 1,0:02:02.16,0:02:04.11,Default,,0,0,0,karaoke,{\k15}Show{\k18}~ {\k26}me {\k7}’round{\k18}~ {\k18}the {\k18}snow-{\k22}peaked {\k15}moun{\k22}tains
+Comment: 1,0:02:04.08,0:02:05.47,Default,,0,0,0,karaoke,{\k18}Way {\k41}down {\k67}south
+Comment: 1,0:02:05.52,0:02:08.07,Default,,0,0,0,karaoke,{\k45}Take {\k18}me {\k22}to {\k22}your {\k7}dad{\k15}~{\k37}dy’s {\k75}farm
+Comment: 1,0:02:08.92,0:02:12.27,Default,,0,0,0,karaoke,{\k18}Let{\k22}~ {\k26}me {\k18}hear {\k18}your {\k22}bal{\k18}a{\k26}lai{\k18}kas {\k22}ring{\k37}ing {\k7}out{\k64}~
+Comment: 1,0:02:12.32,0:02:14.46,Default,,0,0,0,karaoke,{\k41}Come {\k22}and {\k18}keep {\k22}your {\k22}com{\k15}rade{\k26}~ {\k11}warm{\k22}~
+Comment: 1,0:02:14.43,0:02:16.53,Default,,0,0,0,karaoke,{\k22}I’m {\k15}back {\k7}in {\k18}the {\k18}U.{\k22}S.{\k26}S.{\k11}R{\k18}~{\k37}~.
+Comment: 1,0:02:16.55,0:02:17.21,Default,,0,0,0,karaoke,{\k56}Hey
+Comment: 1,0:02:17.83,0:02:20.99,Default,,0,0,0,karaoke,{\k11}You {\k22}don’t {\k7}know {\k22}how {\k11}luck{\k11}~{\k22}y {\k26}you {\k83}are {\k7}boy{\k79}~
+Comment: 1,0:02:21.23,0:02:23.48,Default,,0,0,0,karaoke,{\k15}Back{\k26}~ {\k7}in {\k11}the {\k22}U.{\k22}S.{\k22}S.{\k11}R{\k26}~{\k7}~{\k41}~.
+Comment: 1,0:02:23.54,0:02:26.39,Default,,0,0,0,karaoke,{\k11}Oh{\k11}~{\k15}~{\k30}~{\k37}~ {\k18}let {\k22}me {\k26}tell {\k22}you {\k18}hon{\k60}ey
+Comment: 1,0:02:26.63,0:02:27.75,Default,,0,0,0,karaoke,{\k18}Hey {\k18}I’m {\k64}back
+Comment: 1,0:02:28.64,0:02:31.38,Default,,0,0,0,karaoke,{\k11}Woo{\k30}~ {\k11}ooh{\k15}~{\k18}~ {\k177}ooh
+Comment: 1,0:02:32.07,0:02:35.12,Default,,0,0,0,karaoke,{\k15}Woo{\k18}~ {\k15}ooh{\k33}~ {\k94}ooh {\k18}yeah{\k33}~{\k15}~{\k49}~
+Comment: 1,0:02:35.17,0:02:37.23,Default,,0,0,0,karaoke,{\k11}Back {\k7}in {\k18}the {\k18}U.{\k18}S.{\k11}S{\k30}~.{\k11}R{\k15}~{\k52}~.
+Dialogue: 1,0:00:13.08,0:00:18.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Oh{\k124}~ {\k18}flew {\k22}in {\k18}from {\k22}Mi{\k18}am{\k22}i {\k22}Beach {\k11}B{\k26}O{\k41}A{\k67}C
+Dialogue: 1,0:00:17.72,0:00:21.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Did{\k15}n’t {\k22}get {\k18}to {\k11}bed{\k15}~ {\k33}last {\k11}night{\k60}~
+Dialogue: 1,0:00:21.05,0:00:25.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}On{\k26}~ {\k18}the {\k22}way {\k18}the {\k26}pa{\k15}per {\k26}bag {\k22}was {\k22}on {\k41}my {\k7}knee{\k56}~
+Dialogue: 1,0:00:24.41,0:00:27.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Man {\k22}I {\k18}had {\k22}a {\k7}dread{\k15}~{\k37}ful {\k37}flight
+Dialogue: 1,0:00:26.52,0:00:29.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}back {\k7}in {\k15}the {\k22}U.{\k22}S.{\k22}S.{\k15}R{\k52}~.
+Dialogue: 1,0:00:29.81,0:00:33.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k26}don’t {\k15}know {\k11}how {\k7}luck{\k18}~{\k15}y {\k26}you {\k83}are {\k18}boy{\k75}~
+Dialogue: 1,0:00:33.17,0:00:36.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Back {\k11}in {\k11}the {\k22}U.{\k22}S.{\k18}S.{\k15}R{\k26}~{\k45}~.
+Dialogue: 1,0:00:36.15,0:00:37.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Yeah
+Dialogue: 1,0:00:38.04,0:00:42.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Been {\k22}a{\k22}way {\k18}so {\k22}long {\k22}I {\k22}hard{\k18}ly {\k41}knew {\k18}the {\k75}place
+Dialogue: 1,0:00:41.22,0:00:44.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Gee {\k26}it’s {\k15}good {\k22}to {\k18}be {\k37}back {\k15}home{\k60}~
+Dialogue: 1,0:00:44.54,0:00:48.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Leave {\k22}it {\k22}till {\k15}to{\k26}mor{\k7}row{\k15}~ {\k18}to {\k18}un{\k22}pack {\k45}my {\k64}case
+Dialogue: 1,0:00:47.94,0:00:50.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Hon{\k22}ey {\k18}dis{\k22}con{\k11}nect{\k30}~ {\k22}the {\k33}phone
+Dialogue: 1,0:00:50.02,0:00:53.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}back {\k7}in {\k18}the {\k18}U.{\k26}S.{\k18}S.{\k15}R{\k60}~.
+Dialogue: 1,0:00:53.45,0:00:57.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}You {\k22}don’t {\k7}know {\k18}how {\k26}luck{\k22}y {\k18}you {\k83}are {\k18}boy{\k71}~
+Dialogue: 1,0:00:56.78,0:00:58.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Back{\k15}~ {\k11}in {\k11}the {\k22}U.{\k33}S.
+Dialogue: 1,0:00:58.06,0:01:00.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Back{\k18}~ {\k11}in {\k7}the {\k22}U.{\k33}S.
+Dialogue: 1,0:00:59.35,0:01:03.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Back{\k18}~ {\k11}in {\k7}the {\k22}U.{\k18}S.{\k26}S.{\k18}R{\k15}~{\k117}~.
+Dialogue: 1,0:01:03.46,0:01:08.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Well{\k7}~{\k22}~ {\k18}the {\k41}U{\k41}kraine {\k45}girls {\k18}real{\k22}ly {\k41}knock {\k22}me {\k67}out
+Dialogue: 1,0:01:07.24,0:01:10.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They {\k30}leave {\k22}the{\k22}~ {\k45}West {\k18}be{\k15}hind{\k75}~
+Dialogue: 1,0:01:10.57,0:01:14.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k45}Mos{\k37}cow {\k45}girls {\k15}make {\k22}me {\k26}sing {\k37}and {\k15}shout{\k49}~
+Dialogue: 1,0:01:13.89,0:01:16.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That {\k18}Geor{\k22}gia’s {\k18}al{\k22}ways {\k26}on {\k18}my {\k18}my {\k15}my
+Dialogue: 1,0:01:15.85,0:01:19.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}My{\k15}~ {\k22}my {\k18}my {\k22}my {\k18}my {\k11}my{\k7}~{\k26}~ {\k15}mind{\k11}~{\k79}~
+Dialogue: 1,0:01:19.93,0:01:22.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Oh {\k22}come {\k143}on!
+Dialogue: 1,0:01:23.75,0:01:26.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Woo! {\k117}Hey
+Dialogue: 1,0:01:26.35,0:01:28.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hoo {\k18}hoo! {\k49}Hey
+Dialogue: 1,0:01:27.49,0:01:30.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Woo {\k52}hoo! {\k124}Yeah
+Dialogue: 1,0:01:30.47,0:01:32.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Yeah {\k56}yeah
+Dialogue: 1,0:01:32.55,0:01:35.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hey{\k7}~{\k15}~ {\k22}I’m {\k18}back {\k11}in {\k11}the {\k22}U.{\k22}S.{\k18}S.{\k11}R{\k64}~.
+Dialogue: 1,0:01:36.33,0:01:40.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}You {\k22}don’t {\k15}know {\k11}how {\k22}luck{\k18}y {\k22}you {\k83}are {\k11}boys{\k30}~{\k45}~
+Dialogue: 1,0:01:39.65,0:01:43.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Back{\k18}~ {\k7}in {\k11}the {\k22}U.{\k22}S.{\k18}S.{\k11}R{\k26}~{\k101}~.
+Dialogue: 1,0:01:43.88,0:01:48.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Well{\k7}~{\k26}~ {\k22}the {\k37}U{\k41}kraine {\k41}girls {\k22}real{\k18}ly {\k15}knock{\k33}~ {\k22}me {\k67}out
+Dialogue: 1,0:01:47.70,0:01:51.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}They {\k33}leave {\k22}the{\k26}~ {\k37}West {\k22}be{\k15}hind{\k60}~
+Dialogue: 1,0:01:51.02,0:01:55.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k30}Mos{\k41}cow {\k45}girls {\k18}make {\k22}me {\k26}sing {\k41}and {\k15}shout{\k52}~
+Dialogue: 1,0:01:54.46,0:01:57.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That {\k18}Geor{\k22}gia’s {\k22}al{\k18}ways {\k18}on {\k22}my {\k22}my {\k11}my
+Dialogue: 1,0:01:56.35,0:02:00.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}My {\k18}my {\k22}my {\k18}my {\k18}my {\k15}my{\k7}~{\k26}~ {\k15}mind{\k15}~{\k86}~
+Dialogue: 1,0:01:59.52,0:02:02.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k18}~{\k98}~{\k11}~{\k26}~
+Dialogue: 1,0:02:01.26,0:02:04.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Show{\k18}~ {\k26}me {\k7}’round{\k18}~ {\k18}the {\k18}snow-{\k22}peaked {\k15}moun{\k22}tains
+Dialogue: 1,0:02:03.18,0:02:05.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Way {\k41}down {\k67}south
+Dialogue: 1,0:02:04.62,0:02:08.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Take {\k18}me {\k22}to {\k22}your {\k7}dad{\k15}~{\k37}dy’s {\k75}farm
+Dialogue: 1,0:02:08.02,0:02:12.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Let{\k22}~ {\k26}me {\k18}hear {\k18}your {\k22}bal{\k18}a{\k26}lai{\k18}kas {\k22}ring{\k37}ing {\k7}out{\k64}~
+Dialogue: 1,0:02:11.42,0:02:14.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Come {\k22}and {\k18}keep {\k22}your {\k22}com{\k15}rade{\k26}~ {\k11}warm{\k22}~
+Dialogue: 1,0:02:13.53,0:02:16.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k15}back {\k7}in {\k18}the {\k18}U.{\k22}S.{\k26}S.{\k11}R{\k18}~{\k37}~.
+Dialogue: 1,0:02:15.65,0:02:17.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Hey
+Dialogue: 1,0:02:16.93,0:02:20.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k22}don’t {\k7}know {\k22}how {\k11}luck{\k11}~{\k22}y {\k26}you {\k83}are {\k7}boy{\k79}~
+Dialogue: 1,0:02:20.33,0:02:23.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Back{\k26}~ {\k7}in {\k11}the {\k22}U.{\k22}S.{\k22}S.{\k11}R{\k26}~{\k7}~{\k41}~.
+Dialogue: 1,0:02:22.64,0:02:26.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k11}~{\k15}~{\k30}~{\k37}~ {\k18}let {\k22}me {\k26}tell {\k22}you {\k18}hon{\k60}ey
+Dialogue: 1,0:02:25.73,0:02:27.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hey {\k18}I’m {\k64}back
+Dialogue: 1,0:02:27.74,0:02:31.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Woo{\k30}~ {\k11}ooh{\k15}~{\k18}~ {\k177}ooh
+Dialogue: 1,0:02:31.17,0:02:35.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Woo{\k18}~ {\k15}ooh{\k33}~ {\k94}ooh {\k18}yeah{\k33}~{\k15}~{\k49}~
+Dialogue: 1,0:02:34.27,0:02:37.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Back {\k7}in {\k18}the {\k18}U.{\k18}S.{\k11}S{\k30}~.{\k11}R{\k15}~{\k52}~.

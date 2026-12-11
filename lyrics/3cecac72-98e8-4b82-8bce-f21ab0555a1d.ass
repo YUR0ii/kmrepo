@@ -1,0 +1,306 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Do-Re-Mi
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:04.22,0:00:08.04,Default,,0,0,0,karaoke,{\k40}Let’s {\k51}start {\k22}at {\k17}the {\k22}ve{\k28}ry {\k45}be{\k45}gin{\k97}ning
+Comment: 1,0:00:08.11,0:00:11.48,Default,,0,0,0,karaoke,{\k22}A {\k22}ve{\k22}ry {\k34}good {\k80}place {\k22}to {\k120}start
+Comment: 1,0:00:11.55,0:00:13.77,Default,,0,0,0,karaoke,{\k22}When {\k22}you {\k40}read {\k22}you {\k22}be{\k34}gin {\k45}with
+Comment: 1,0:00:13.78,0:00:15.14,Default,,0,0,0,karaoke,{\k51}A, {\k40}B, {\k34}C
+Comment: 1,0:00:15.16,0:00:17.44,Default,,0,0,0,karaoke,{\k22}When {\k17}you {\k51}sing, {\k22}you {\k22}be{\k45}gin {\k34}with
+Comment: 1,0:00:17.45,0:00:19.38,Default,,0,0,0,karaoke,{\k45}Do-{\k51}re-{\k85}mi
+Comment: 1,0:00:19.40,0:00:21.16,Default,,0,0,0,karaoke,{\k45}Do-{\k45}re-{\k74}mi
+Comment: 1,0:00:21.17,0:00:22.71,Default,,0,0,0,karaoke,{\k51}Do-{\k40}re-{\k51}mi
+Comment: 1,0:00:22.72,0:00:24.31,Default,,0,0,0,karaoke,{\k22}The {\k45}first {\k51}three {\k28}notes
+Comment: 1,0:00:24.33,0:00:26.55,Default,,0,0,0,karaoke,{\k45}Just {\k22}hap{\k22}pen {\k45}to {\k74}be
+Comment: 1,0:00:26.62,0:00:28.49,Default,,0,0,0,karaoke,{\k45}Do-{\k40}re-{\k91}mi
+Comment: 1,0:00:28.57,0:00:30.33,Default,,0,0,0,karaoke,{\k45}Do-{\k45}re-{\k74}mi
+Comment: 1,0:00:30.34,0:00:33.71,Default,,0,0,0,karaoke,{\k34}Do-{\k28}re-{\k28}mi-{\k28}fa-{\k40}so-{\k34}la-{\k131}ti
+Comment: 1,0:00:34.47,0:00:37.83,Default,,0,0,0,karaoke,{\k17}Oh, {\k17}let’s {\k11}see {\k11}if {\k11}I {\k11}can {\k11}make {\k11}it {\k11}ea{\k11}si{\k200}er
+Comment: 1,0:00:39.97,0:00:40.70,Default,,0,0,0,karaoke,{\k63}Doe
+Comment: 1,0:00:40.71,0:00:41.56,Default,,0,0,0,karaoke,{\k17}A {\k57}deer
+Comment: 1,0:00:41.57,0:00:43.68,Default,,0,0,0,karaoke,{\k17}A {\k51}fe{\k45}male {\k85}deer
+Comment: 1,0:00:43.75,0:00:44.48,Default,,0,0,0,karaoke,{\k63}Ray
+Comment: 1,0:00:44.49,0:00:47.23,Default,,0,0,0,karaoke,{\k17}A {\k28}drop {\k17}of {\k34}gol{\k28}den {\k137}sun
+Comment: 1,0:00:47.59,0:00:48.32,Default,,0,0,0,karaoke,{\k63}Me
+Comment: 1,0:00:48.33,0:00:49.35,Default,,0,0,0,karaoke,{\k22}A {\k68}name
+Comment: 1,0:00:49.36,0:00:51.35,Default,,0,0,0,karaoke,{\k22}I {\k40}call {\k40}my{\k85}self
+Comment: 1,0:00:51.43,0:00:52.16,Default,,0,0,0,karaoke,{\k63}Far
+Comment: 1,0:00:52.17,0:00:55.08,Default,,0,0,0,karaoke,{\k22}A {\k22}long, {\k22}long {\k22}way {\k22}to {\k166}run
+Comment: 1,0:00:55.21,0:00:56.05,Default,,0,0,0,karaoke,{\k74}Sew
+Comment: 1,0:00:56.07,0:00:59.03,Default,,0,0,0,karaoke,{\k22}A {\k22}need{\k22}le {\k17}pul{\k22}ling {\k177}thread
+Comment: 1,0:00:59.10,0:00:59.95,Default,,0,0,0,karaoke,{\k74}La
+Comment: 1,0:00:59.96,0:01:02.87,Default,,0,0,0,karaoke,{\k17}A {\k28}note {\k17}to {\k22}fol{\k17}low {\k177}so
+Comment: 1,0:01:02.94,0:01:03.67,Default,,0,0,0,karaoke,{\k63}Tea
+Comment: 1,0:01:03.69,0:01:06.37,Default,,0,0,0,karaoke,{\k22}A {\k28}drink {\k22}with {\k28}jam {\k22}and {\k131}bread
+Comment: 1,0:01:06.38,0:01:08.77,Default,,0,0,0,karaoke,{\k22}That {\k28}will {\k40}bring {\k45}us {\k45}back {\k45}to
+Comment: 1,0:01:08.79,0:01:10.61,Default,,0,0,0,karaoke,{\k45}Do {\k45}oh {\k45}oh {\k34}oh
+Comment: 1,0:01:10.62,0:01:11.29,Default,,0,0,0,karaoke,{\k57}Doe!
+Comment: 1,0:01:11.31,0:01:12.15,Default,,0,0,0,karaoke,{\k22}A {\k51}deer
+Comment: 1,0:01:12.17,0:01:14.16,Default,,0,0,0,karaoke,{\k17}A {\k51}fe{\k40}male {\k80}deer
+Comment: 1,0:01:14.17,0:01:14.79,Default,,0,0,0,karaoke,{\k51}Ray!
+Comment: 1,0:01:14.80,0:01:17.60,Default,,0,0,0,karaoke,{\k17}A {\k22}drop {\k17}of {\k28}gol{\k22}den {\k160}sun
+Comment: 1,0:01:17.67,0:01:18.28,Default,,0,0,0,karaoke,{\k51}Me!
+Comment: 1,0:01:18.30,0:01:19.14,Default,,0,0,0,karaoke,{\k22}A {\k51}name
+Comment: 1,0:01:19.16,0:01:21.09,Default,,0,0,0,karaoke,{\k22}I {\k45}call {\k34}my{\k80}self
+Comment: 1,0:01:21.16,0:01:21.78,Default,,0,0,0,karaoke,{\k51}Far!
+Comment: 1,0:01:21.79,0:01:24.59,Default,,0,0,0,karaoke,{\k17}A {\k22}long, {\k22}long {\k17}way {\k22}to {\k166}run
+Comment: 1,0:01:24.60,0:01:25.27,Default,,0,0,0,karaoke,{\k57}Sew
+Comment: 1,0:01:25.29,0:01:28.08,Default,,0,0,0,karaoke,{\k22}A {\k22}need{\k17}le {\k22}pul{\k22}ling {\k160}thread
+Comment: 1,0:01:28.10,0:01:28.77,Default,,0,0,0,karaoke,{\k57}La
+Comment: 1,0:01:28.78,0:01:31.58,Default,,0,0,0,karaoke,{\k22}A {\k22}note {\k17}to {\k17}fol{\k28}low {\k160}so
+Comment: 1,0:01:31.65,0:01:32.38,Default,,0,0,0,karaoke,{\k63}Tea
+Comment: 1,0:01:32.39,0:01:34.78,Default,,0,0,0,karaoke,{\k17}A {\k22}drink {\k17}with {\k28}jam {\k22}and {\k120}bread
+Comment: 1,0:01:34.80,0:01:37.02,Default,,0,0,0,karaoke,{\k22}That {\k22}will {\k40}bring {\k45}us {\k40}back {\k40}to
+Comment: 1,0:01:37.03,0:01:37.76,Default,,0,0,0,karaoke,{\k63}Doe
+Comment: 1,0:01:37.72,0:01:38.62,Default,,0,0,0,karaoke,{\k22}A {\k57}deer
+Comment: 1,0:01:38.64,0:01:40.46,Default,,0,0,0,karaoke,{\k17}A {\k40}fe{\k40}male {\k74}deer
+Comment: 1,0:01:40.53,0:01:41.14,Default,,0,0,0,karaoke,{\k51}Ray
+Comment: 1,0:01:41.16,0:01:43.84,Default,,0,0,0,karaoke,{\k17}A {\k22}drop {\k22}of {\k22}gol{\k17}den {\k154}sun
+Comment: 1,0:01:43.91,0:01:44.58,Default,,0,0,0,karaoke,{\k57}Me
+Comment: 1,0:01:44.60,0:01:45.44,Default,,0,0,0,karaoke,{\k22}A {\k51}name
+Comment: 1,0:01:45.46,0:01:47.28,Default,,0,0,0,karaoke,{\k17}I {\k45}call {\k34}my{\k74}self
+Comment: 1,0:01:47.29,0:01:47.96,Default,,0,0,0,karaoke,{\k57}Far
+Comment: 1,0:01:47.98,0:01:50.60,Default,,0,0,0,karaoke,{\k17}A {\k22}long, {\k22}long {\k17}way {\k22}to {\k148}run
+Comment: 1,0:01:50.61,0:01:51.40,Default,,0,0,0,karaoke,{\k68}Sew
+Comment: 1,0:01:51.42,0:01:53.98,Default,,0,0,0,karaoke,{\k17}A {\k17}need{\k17}le {\k22}pul{\k22}ling {\k148}thread
+Comment: 1,0:01:53.99,0:01:54.72,Default,,0,0,0,karaoke,{\k63}La
+Comment: 1,0:01:54.74,0:01:57.30,Default,,0,0,0,karaoke,{\k17}A {\k17}note {\k17}to {\k17}fol{\k22}low {\k154}so
+Comment: 1,0:01:57.37,0:01:57.99,Default,,0,0,0,karaoke,{\k51}Tea
+Comment: 1,0:01:58.00,0:02:00.28,Default,,0,0,0,karaoke,{\k17}A {\k22}drink {\k17}with {\k22}jam {\k17}and {\k120}bread
+Comment: 1,0:02:00.30,0:02:04.23,Default,,0,0,0,karaoke,{\k17}That {\k17}will {\k51}bring {\k40}us {\k34}back {\k40}to {\k183}doe
+Comment: 1,0:02:04.31,0:02:06.07,Default,,0,0,0,karaoke,{\k17}Do-{\k22}re-{\k17}mi-{\k17}fa-{\k22}so-{\k22}la-{\k17}ti-{\k28}do
+Comment: 1,0:02:06.08,0:02:07.67,Default,,0,0,0,karaoke,{\k45}So-{\k103}do
+Comment: 1,0:02:07.80,0:02:09.68,Default,,0,0,0,karaoke,{\k28}Now {\k22}chil{\k40}dren, {\k17}do-{\k17}re-{\k22}mi-{\k22}fa-{\k5}so
+Comment: 1,0:02:09.69,0:02:10.82,Default,,0,0,0,karaoke,{\k11}And {\k11}so {\k11}on {\k11}are {\k11}on{\k11}ly {\k11}the {\k22}tools
+Comment: 1,0:02:10.84,0:02:12.31,Default,,0,0,0,karaoke,{\k11}We {\k17}use {\k17}to {\k17}build {\k17}a {\k57}song
+Comment: 1,0:02:12.39,0:02:13.80,Default,,0,0,0,karaoke,{\k22}Once {\k11}you {\k11}have {\k22}these {\k11}notes {\k17}in {\k17}your {\k17}heads
+Comment: 1,0:02:13.76,0:02:15.35,Default,,0,0,0,karaoke,{\k11}You {\k11}can {\k11}sing {\k17}a {\k22}mill{\k11}i{\k17}on {\k11}dif{\k11}fer{\k11}ent {\k11}tunes
+Comment: 1,0:02:15.36,0:02:16.78,Default,,0,0,0,karaoke,{\k40}By {\k22}mix{\k11}ing {\k11}them {\k45}up
+Comment: 1,0:02:16.80,0:02:17.81,Default,,0,0,0,karaoke,{\k17}Like {\k74}this
+Comment: 1,0:02:18.92,0:02:24.23,Default,,0,0,0,karaoke,{\k85}So-{\k63}do-{\k68}la-{\k68}fa-{\k68}mi-{\k68}do-{\k97}re
+Comment: 1,0:02:24.25,0:02:25.55,Default,,0,0,0,karaoke,{\k11}Can {\k17}you {\k11}do {\k80}that?
+Comment: 1,0:02:25.68,0:02:31.22,Default,,0,0,0,karaoke,{\k80}So-{\k63}do-{\k74}la-{\k74}fa-{\k74}mi-{\k68}do-{\k108}re
+Comment: 1,0:02:31.24,0:02:36.84,Default,,0,0,0,karaoke,{\k68}So-{\k68}do-{\k74}la-{\k68}ti-{\k80}do-{\k74}re-{\k114}do
+Comment: 1,0:02:36.85,0:02:42.11,Default,,0,0,0,karaoke,{\k74}So-{\k68}do-{\k74}la-{\k80}ti-{\k68}do-{\k85}re-{\k63}do
+Comment: 1,0:02:42.12,0:02:43.94,Default,,0,0,0,karaoke,{\k34}Now, {\k11}put {\k17}it {\k17}all {\k11}to{\k17}geth{\k63}er
+Comment: 1,0:02:44.01,0:02:50.59,Default,,0,0,0,karaoke,{\k85}So-{\k74}do-{\k85}la-{\k91}fa-{\k80}mi-{\k80}do-{\k148}re
+Comment: 1,0:02:50.66,0:02:56.89,Default,,0,0,0,karaoke,{\k85}So-{\k80}do-{\k85}la-{\k85}ti-{\k80}do-{\k85}re-{\k108}do
+Comment: 1,0:02:56.90,0:02:57.75,Default,,0,0,0,karaoke,{\k74}Good
+Comment: 1,0:02:57.76,0:02:59.58,Default,,0,0,0,karaoke,{\k17}But {\k11}it {\k11}does{\k17}n’t {\k28}mean {\k17}an{\k17}y{\k51}thing
+Comment: 1,0:02:59.65,0:03:01.24,Default,,0,0,0,karaoke,{\k22}So {\k22}we {\k11}put {\k28}in {\k63}words
+Comment: 1,0:03:01.26,0:03:02.85,Default,,0,0,0,karaoke,{\k28}One {\k28}word {\k11}for {\k17}e{\k22}very {\k40}note
+Comment: 1,0:03:02.86,0:03:03.82,Default,,0,0,0,karaoke,{\k11}Like {\k74}this
+Comment: 1,0:03:04.12,0:03:10.76,Default,,0,0,0,karaoke,{\k85}When {\k80}you {\k85}know {\k80}the {\k85}notes {\k80}to {\k154}sing
+Comment: 1,0:03:10.83,0:03:16.71,Default,,0,0,0,karaoke,{\k80}You {\k80}can {\k91}sing {\k85}most {\k85}a{\k85}ny{\k68}thing
+Comment: 1,0:03:16.67,0:03:17.46,Default,,0,0,0,karaoke,{\k11}To{\k11}geth{\k45}er
+Comment: 1,0:03:17.53,0:03:24.22,Default,,0,0,0,karaoke,{\k85}When {\k85}you {\k85}know {\k80}the {\k80}notes {\k80}to {\k160}sing
+Comment: 1,0:03:24.29,0:03:30.98,Default,,0,0,0,karaoke,{\k80}You {\k74}can {\k97}sing {\k80}most {\k85}a{\k80}ny{\k160}thing
+Comment: 1,0:03:31.05,0:03:31.73,Default,,0,0,0,karaoke,{\k57}Doe
+Comment: 1,0:03:31.68,0:03:32.47,Default,,0,0,0,karaoke,{\k22}A {\k45}deer
+Comment: 1,0:03:32.48,0:03:34.36,Default,,0,0,0,karaoke,{\k22}A {\k45}fe{\k40}male {\k68}deer
+Comment: 1,0:03:34.43,0:03:35.11,Default,,0,0,0,karaoke,{\k57}Ray
+Comment: 1,0:03:35.06,0:03:37.74,Default,,0,0,0,karaoke,{\k17}A {\k22}drop {\k17}of {\k22}gol{\k22}den {\k154}sun
+Comment: 1,0:03:37.81,0:03:38.43,Default,,0,0,0,karaoke,{\k51}Me
+Comment: 1,0:03:38.44,0:03:39.23,Default,,0,0,0,karaoke,{\k17}A {\k51}name
+Comment: 1,0:03:39.25,0:03:41.06,Default,,0,0,0,karaoke,{\k22}I {\k40}call {\k34}my{\k74}self
+Comment: 1,0:03:41.08,0:03:41.81,Default,,0,0,0,karaoke,{\k63}Far
+Comment: 1,0:03:41.77,0:03:44.39,Default,,0,0,0,karaoke,{\k17}A {\k22}long, {\k22}long {\k17}way {\k22}to {\k148}run
+Comment: 1,0:03:44.40,0:03:45.19,Default,,0,0,0,karaoke,{\k68}Sew
+Comment: 1,0:03:45.20,0:03:47.71,Default,,0,0,0,karaoke,{\k17}A {\k17}need{\k22}le {\k17}pul{\k17}ling {\k148}thread
+Comment: 1,0:03:47.73,0:03:48.46,Default,,0,0,0,karaoke,{\k63}La
+Comment: 1,0:03:48.47,0:03:51.15,Default,,0,0,0,karaoke,{\k17}A {\k22}note {\k17}to {\k17}fol{\k22}low {\k160}so
+Comment: 1,0:03:51.16,0:03:51.84,Default,,0,0,0,karaoke,{\k57}Tea
+Comment: 1,0:03:51.85,0:03:54.07,Default,,0,0,0,karaoke,{\k11}A {\k22}drink {\k22}with {\k22}jam {\k17}and {\k114}bread
+Comment: 1,0:03:54.09,0:03:58.25,Default,,0,0,0,karaoke,{\k22}That {\k22}will {\k40}bring {\k45}us {\k40}back {\k40}to {\k194}doe
+Comment: 1,0:03:58.33,0:04:01.29,Default,,0,0,0,karaoke,{\k40}Do-{\k45}re-{\k40}mi{\k45}-fa-{\k40}so-{\k40}la-{\k34}ti
+Comment: 1,0:04:01.25,0:04:04.67,Default,,0,0,0,karaoke,{\k45}Do-{\k45}do-{\k40}ti-{\k40}la-{\k40}so-{\k45}fa-{\k40}mi{\k34}-re
+Comment: 1,0:04:04.68,0:04:06.33,Default,,0,0,0,karaoke,{\k40}Do-{\k40}mi{\k74}-mi
+Comment: 1,0:04:06.35,0:04:07.88,Default,,0,0,0,karaoke,{\k40}Mi-{\k34}so-{\k68}so
+Comment: 1,0:04:07.84,0:04:09.65,Default,,0,0,0,karaoke,{\k45}Re-{\k45}fa-{\k80}fa
+Comment: 1,0:04:09.67,0:04:11.32,Default,,0,0,0,karaoke,{\k40}La-{\k40}ti-{\k74}ti
+Comment: 1,0:04:11.33,0:04:12.18,Default,,0,0,0,karaoke,{\k17}Do-{\k17}mi-{\k40}mi
+Comment: 1,0:04:12.13,0:04:12.98,Default,,0,0,0,karaoke,{\k22}Mi-{\k17}so-{\k34}so
+Comment: 1,0:04:12.99,0:04:13.89,Default,,0,0,0,karaoke,{\k28}Re-{\k17}fa-{\k34}fa
+Comment: 1,0:04:13.85,0:04:14.64,Default,,0,0,0,karaoke,{\k22}La-{\k22}ti-{\k22}ti
+Comment: 1,0:04:14.65,0:04:21.40,Default,,0,0,0,karaoke,{\k91}When {\k80}you {\k85}know {\k80}the {\k80}notes {\k80}to {\k166}sing
+Comment: 1,0:04:21.42,0:04:28.05,Default,,0,0,0,karaoke,{\k80}You {\k74}can {\k91}sing {\k91}most {\k80}an{\k80}y{\k154}thing
+Comment: 1,0:04:28.12,0:04:28.73,Default,,0,0,0,karaoke,{\k51}Doe
+Comment: 1,0:04:28.75,0:04:29.65,Default,,0,0,0,karaoke,{\k17}A {\k63}deer
+Comment: 1,0:04:29.67,0:04:31.54,Default,,0,0,0,karaoke,{\k17}A {\k40}fe{\k40}male {\k80}deer
+Comment: 1,0:04:31.56,0:04:32.29,Default,,0,0,0,karaoke,{\k63}Ray
+Comment: 1,0:04:32.30,0:04:34.92,Default,,0,0,0,karaoke,{\k11}A {\k22}drop {\k17}of {\k28}gol{\k17}den {\k154}sun
+Comment: 1,0:04:34.99,0:04:35.67,Default,,0,0,0,karaoke,{\k57}Me
+Comment: 1,0:04:35.68,0:04:36.53,Default,,0,0,0,karaoke,{\k22}A {\k51}name
+Comment: 1,0:04:36.54,0:04:38.42,Default,,0,0,0,karaoke,{\k17}I {\k45}call {\k40}my{\k74}self
+Comment: 1,0:04:38.49,0:04:39.16,Default,,0,0,0,karaoke,{\k57}Far
+Comment: 1,0:04:39.18,0:04:41.80,Default,,0,0,0,karaoke,{\k17}A {\k17}long, {\k22}long {\k17}way {\k22}to {\k154}run
+Comment: 1,0:04:41.81,0:04:42.54,Default,,0,0,0,karaoke,{\k63}Sew
+Comment: 1,0:04:42.56,0:04:45.18,Default,,0,0,0,karaoke,{\k17}A {\k17}need{\k22}le {\k17}pul{\k28}ling {\k148}thread
+Comment: 1,0:04:45.25,0:04:45.98,Default,,0,0,0,karaoke,{\k63}La
+Comment: 1,0:04:45.94,0:04:48.62,Default,,0,0,0,karaoke,{\k17}A {\k22}note {\k17}to {\k17}fol{\k17}low {\k166}so
+Comment: 1,0:04:48.63,0:04:49.36,Default,,0,0,0,karaoke,{\k63}Tea
+Comment: 1,0:04:49.38,0:04:51.60,Default,,0,0,0,karaoke,{\k17}A {\k17}drink {\k17}with {\k22}jam {\k17}and {\k120}bread
+Comment: 1,0:04:51.61,0:04:52.11,Default,,0,0,0,karaoke,{\k22}That {\k17}will
+Comment: 1,0:04:52.07,0:04:55.38,Default,,0,0,0,karaoke,{\k80}Bring {\k85}us {\k80}back {\k74}to
+Comment: 1,0:04:55.39,0:05:02.02,Default,,0,0,0,karaoke,{\k91}So-{\k80}do-{\k91}la-{\k80}fa-{\k80}mi-{\k85}do-{\k143}re
+Comment: 1,0:05:02.10,0:05:06.66,Default,,0,0,0,karaoke,{\k80}So-{\k85}do-{\k85}la-{\k80}fa-{\k114}ti
+Comment: 1,0:05:06.68,0:05:09.76,Default,,0,0,0,karaoke,{\k34}La {\k263}so
+Comment: 1,0:05:11.66,0:05:16.35,Default,,0,0,0,karaoke,{\k45}Ti {\k412}do
+Comment: 1,0:05:17.51,0:05:18.47,Default,,0,0,0,karaoke,{\k40}So {\k45}do
+Dialogue: 1,0:00:03.32,0:00:08.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Let’s {\k51}start {\k22}at {\k17}the {\k22}ve{\k28}ry {\k45}be{\k45}gin{\k97}ning
+Dialogue: 1,0:00:07.21,0:00:11.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k22}ve{\k22}ry {\k34}good {\k80}place {\k22}to {\k120}start
+Dialogue: 1,0:00:10.65,0:00:13.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k22}you {\k40}read {\k22}you {\k22}be{\k34}gin {\k45}with
+Dialogue: 1,0:00:12.88,0:00:15.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}A, {\k40}B, {\k34}C
+Dialogue: 1,0:00:14.26,0:00:17.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k17}you {\k51}sing, {\k22}you {\k22}be{\k45}gin {\k34}with
+Dialogue: 1,0:00:16.55,0:00:19.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Do-{\k51}re-{\k85}mi
+Dialogue: 1,0:00:18.50,0:00:21.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Do-{\k45}re-{\k74}mi
+Dialogue: 1,0:00:20.27,0:00:22.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Do-{\k40}re-{\k51}mi
+Dialogue: 1,0:00:21.82,0:00:24.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k45}first {\k51}three {\k28}notes
+Dialogue: 1,0:00:23.43,0:00:26.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Just {\k22}hap{\k22}pen {\k45}to {\k74}be
+Dialogue: 1,0:00:25.72,0:00:28.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Do-{\k40}re-{\k91}mi
+Dialogue: 1,0:00:27.67,0:00:30.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Do-{\k45}re-{\k74}mi
+Dialogue: 1,0:00:29.44,0:00:33.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Do-{\k28}re-{\k28}mi-{\k28}fa-{\k40}so-{\k34}la-{\k131}ti
+Dialogue: 1,0:00:33.57,0:00:37.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Oh, {\k17}let’s {\k11}see {\k11}if {\k11}I {\k11}can {\k11}make {\k11}it {\k11}ea{\k11}si{\k200}er
+Dialogue: 1,0:00:39.07,0:00:40.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Doe
+Dialogue: 1,0:00:39.81,0:00:41.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k57}deer
+Dialogue: 1,0:00:40.67,0:00:43.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k51}fe{\k45}male {\k85}deer
+Dialogue: 1,0:00:42.85,0:00:44.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Ray
+Dialogue: 1,0:00:43.59,0:00:47.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k28}drop {\k17}of {\k34}gol{\k28}den {\k137}sun
+Dialogue: 1,0:00:46.69,0:00:48.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Me
+Dialogue: 1,0:00:47.43,0:00:49.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k68}name
+Dialogue: 1,0:00:48.46,0:00:51.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k40}call {\k40}my{\k85}self
+Dialogue: 1,0:00:50.53,0:00:52.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Far
+Dialogue: 1,0:00:51.27,0:00:55.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k22}long, {\k22}long {\k22}way {\k22}to {\k166}run
+Dialogue: 1,0:00:54.31,0:00:56.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Sew
+Dialogue: 1,0:00:55.17,0:00:59.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k22}need{\k22}le {\k17}pul{\k22}ling {\k177}thread
+Dialogue: 1,0:00:58.20,0:00:59.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}La
+Dialogue: 1,0:00:59.06,0:01:02.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k28}note {\k17}to {\k22}fol{\k17}low {\k177}so
+Dialogue: 1,0:01:02.04,0:01:03.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Tea
+Dialogue: 1,0:01:02.79,0:01:06.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k28}drink {\k22}with {\k28}jam {\k22}and {\k131}bread
+Dialogue: 1,0:01:05.48,0:01:08.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That {\k28}will {\k40}bring {\k45}us {\k45}back {\k45}to
+Dialogue: 1,0:01:07.89,0:01:10.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Do {\k45}oh {\k45}oh {\k34}oh
+Dialogue: 1,0:01:09.72,0:01:11.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Doe!
+Dialogue: 1,0:01:10.41,0:01:12.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k51}deer
+Dialogue: 1,0:01:11.27,0:01:14.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k51}fe{\k40}male {\k80}deer
+Dialogue: 1,0:01:13.27,0:01:14.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Ray!
+Dialogue: 1,0:01:13.90,0:01:17.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k22}drop {\k17}of {\k28}gol{\k22}den {\k160}sun
+Dialogue: 1,0:01:16.77,0:01:18.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Me!
+Dialogue: 1,0:01:17.40,0:01:19.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k51}name
+Dialogue: 1,0:01:18.26,0:01:21.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k45}call {\k34}my{\k80}self
+Dialogue: 1,0:01:20.26,0:01:21.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Far!
+Dialogue: 1,0:01:20.89,0:01:24.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k22}long, {\k22}long {\k17}way {\k22}to {\k166}run
+Dialogue: 1,0:01:23.70,0:01:25.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Sew
+Dialogue: 1,0:01:24.39,0:01:28.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k22}need{\k17}le {\k22}pul{\k22}ling {\k160}thread
+Dialogue: 1,0:01:27.20,0:01:28.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}La
+Dialogue: 1,0:01:27.88,0:01:31.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k22}note {\k17}to {\k17}fol{\k28}low {\k160}so
+Dialogue: 1,0:01:30.75,0:01:32.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Tea
+Dialogue: 1,0:01:31.49,0:01:34.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k22}drink {\k17}with {\k28}jam {\k22}and {\k120}bread
+Dialogue: 1,0:01:33.90,0:01:37.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That {\k22}will {\k40}bring {\k45}us {\k40}back {\k40}to
+Dialogue: 1,0:01:36.13,0:01:37.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Doe
+Dialogue: 1,0:01:36.82,0:01:38.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k57}deer
+Dialogue: 1,0:01:37.74,0:01:40.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k40}fe{\k40}male {\k74}deer
+Dialogue: 1,0:01:39.63,0:01:41.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Ray
+Dialogue: 1,0:01:40.26,0:01:43.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k22}drop {\k22}of {\k22}gol{\k17}den {\k154}sun
+Dialogue: 1,0:01:43.01,0:01:44.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Me
+Dialogue: 1,0:01:43.70,0:01:45.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k51}name
+Dialogue: 1,0:01:44.56,0:01:47.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k45}call {\k34}my{\k74}self
+Dialogue: 1,0:01:46.39,0:01:47.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Far
+Dialogue: 1,0:01:47.08,0:01:50.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k22}long, {\k22}long {\k17}way {\k22}to {\k148}run
+Dialogue: 1,0:01:49.71,0:01:51.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Sew
+Dialogue: 1,0:01:50.52,0:01:53.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k17}need{\k17}le {\k22}pul{\k22}ling {\k148}thread
+Dialogue: 1,0:01:53.09,0:01:54.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}La
+Dialogue: 1,0:01:53.84,0:01:57.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k17}note {\k17}to {\k17}fol{\k22}low {\k154}so
+Dialogue: 1,0:01:56.47,0:01:57.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Tea
+Dialogue: 1,0:01:57.10,0:02:00.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k22}drink {\k17}with {\k22}jam {\k17}and {\k120}bread
+Dialogue: 1,0:01:59.40,0:02:04.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}That {\k17}will {\k51}bring {\k40}us {\k34}back {\k40}to {\k183}doe
+Dialogue: 1,0:02:03.41,0:02:06.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Do-{\k22}re-{\k17}mi-{\k17}fa-{\k22}so-{\k22}la-{\k17}ti-{\k28}do
+Dialogue: 1,0:02:05.18,0:02:07.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}So-{\k103}do
+Dialogue: 1,0:02:06.90,0:02:09.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Now {\k22}chil{\k40}dren, {\k17}do-{\k17}re-{\k22}mi-{\k22}fa-{\k5}so
+Dialogue: 1,0:02:08.79,0:02:10.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}so {\k11}on {\k11}are {\k11}on{\k11}ly {\k11}the {\k22}tools
+Dialogue: 1,0:02:09.94,0:02:12.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}We {\k17}use {\k17}to {\k17}build {\k17}a {\k57}song
+Dialogue: 1,0:02:11.49,0:02:13.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Once {\k11}you {\k11}have {\k22}these {\k11}notes {\k17}in {\k17}your {\k17}heads
+Dialogue: 1,0:02:12.86,0:02:15.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k11}can {\k11}sing {\k17}a {\k22}mill{\k11}i{\k17}on {\k11}dif{\k11}fer{\k11}ent {\k11}tunes
+Dialogue: 1,0:02:14.46,0:02:16.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}By {\k22}mix{\k11}ing {\k11}them {\k45}up
+Dialogue: 1,0:02:15.90,0:02:17.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Like {\k74}this
+Dialogue: 1,0:02:18.02,0:02:24.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}So-{\k63}do-{\k68}la-{\k68}fa-{\k68}mi-{\k68}do-{\k97}re
+Dialogue: 1,0:02:23.35,0:02:25.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Can {\k17}you {\k11}do {\k80}that?
+Dialogue: 1,0:02:24.78,0:02:31.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}So-{\k63}do-{\k74}la-{\k74}fa-{\k74}mi-{\k68}do-{\k108}re
+Dialogue: 1,0:02:30.34,0:02:36.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}So-{\k68}do-{\k74}la-{\k68}ti-{\k80}do-{\k74}re-{\k114}do
+Dialogue: 1,0:02:35.95,0:02:42.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}So-{\k68}do-{\k74}la-{\k80}ti-{\k68}do-{\k85}re-{\k63}do
+Dialogue: 1,0:02:41.22,0:02:43.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Now, {\k11}put {\k17}it {\k17}all {\k11}to{\k17}geth{\k63}er
+Dialogue: 1,0:02:43.11,0:02:50.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}So-{\k74}do-{\k85}la-{\k91}fa-{\k80}mi-{\k80}do-{\k148}re
+Dialogue: 1,0:02:49.76,0:02:56.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}So-{\k80}do-{\k85}la-{\k85}ti-{\k80}do-{\k85}re-{\k108}do
+Dialogue: 1,0:02:56.00,0:02:57.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Good
+Dialogue: 1,0:02:56.86,0:02:59.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}But {\k11}it {\k11}does{\k17}n’t {\k28}mean {\k17}an{\k17}y{\k51}thing
+Dialogue: 1,0:02:58.75,0:03:01.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}So {\k22}we {\k11}put {\k28}in {\k63}words
+Dialogue: 1,0:03:00.36,0:03:02.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}One {\k28}word {\k11}for {\k17}e{\k22}very {\k40}note
+Dialogue: 1,0:03:01.96,0:03:03.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Like {\k74}this
+Dialogue: 1,0:03:03.22,0:03:10.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}When {\k80}you {\k85}know {\k80}the {\k85}notes {\k80}to {\k154}sing
+Dialogue: 1,0:03:09.93,0:03:16.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}You {\k80}can {\k91}sing {\k85}most {\k85}a{\k85}ny{\k68}thing
+Dialogue: 1,0:03:15.77,0:03:17.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}To{\k11}geth{\k45}er
+Dialogue: 1,0:03:16.63,0:03:24.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}When {\k85}you {\k85}know {\k80}the {\k80}notes {\k80}to {\k160}sing
+Dialogue: 1,0:03:23.39,0:03:30.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}You {\k74}can {\k97}sing {\k80}most {\k85}a{\k80}ny{\k160}thing
+Dialogue: 1,0:03:30.15,0:03:31.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Doe
+Dialogue: 1,0:03:30.78,0:03:32.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k45}deer
+Dialogue: 1,0:03:31.58,0:03:34.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k45}fe{\k40}male {\k68}deer
+Dialogue: 1,0:03:33.53,0:03:35.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Ray
+Dialogue: 1,0:03:34.16,0:03:37.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k22}drop {\k17}of {\k22}gol{\k22}den {\k154}sun
+Dialogue: 1,0:03:36.91,0:03:38.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Me
+Dialogue: 1,0:03:37.54,0:03:39.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k51}name
+Dialogue: 1,0:03:38.35,0:03:41.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k40}call {\k34}my{\k74}self
+Dialogue: 1,0:03:40.18,0:03:41.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Far
+Dialogue: 1,0:03:40.87,0:03:44.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k22}long, {\k22}long {\k17}way {\k22}to {\k148}run
+Dialogue: 1,0:03:43.50,0:03:45.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Sew
+Dialogue: 1,0:03:44.30,0:03:47.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k17}need{\k22}le {\k17}pul{\k17}ling {\k148}thread
+Dialogue: 1,0:03:46.83,0:03:48.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}La
+Dialogue: 1,0:03:47.57,0:03:51.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k22}note {\k17}to {\k17}fol{\k22}low {\k160}so
+Dialogue: 1,0:03:50.26,0:03:51.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Tea
+Dialogue: 1,0:03:50.95,0:03:54.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k22}drink {\k22}with {\k22}jam {\k17}and {\k114}bread
+Dialogue: 1,0:03:53.19,0:03:58.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That {\k22}will {\k40}bring {\k45}us {\k40}back {\k40}to {\k194}doe
+Dialogue: 1,0:03:57.43,0:04:01.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Do-{\k45}re-{\k40}mi{\k45}-fa-{\k40}so-{\k40}la-{\k34}ti
+Dialogue: 1,0:04:00.35,0:04:04.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Do-{\k45}do-{\k40}ti-{\k40}la-{\k40}so-{\k45}fa-{\k40}mi{\k34}-re
+Dialogue: 1,0:04:03.78,0:04:06.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Do-{\k40}mi{\k74}-mi
+Dialogue: 1,0:04:05.45,0:04:07.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Mi-{\k34}so-{\k68}so
+Dialogue: 1,0:04:06.94,0:04:09.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Re-{\k45}fa-{\k80}fa
+Dialogue: 1,0:04:08.77,0:04:11.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}La-{\k40}ti-{\k74}ti
+Dialogue: 1,0:04:10.43,0:04:12.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Do-{\k17}mi-{\k40}mi
+Dialogue: 1,0:04:11.23,0:04:12.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Mi-{\k17}so-{\k34}so
+Dialogue: 1,0:04:12.09,0:04:13.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Re-{\k17}fa-{\k34}fa
+Dialogue: 1,0:04:12.95,0:04:14.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}La-{\k22}ti-{\k22}ti
+Dialogue: 1,0:04:13.75,0:04:21.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}When {\k80}you {\k85}know {\k80}the {\k80}notes {\k80}to {\k166}sing
+Dialogue: 1,0:04:20.52,0:04:28.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}You {\k74}can {\k91}sing {\k91}most {\k80}an{\k80}y{\k154}thing
+Dialogue: 1,0:04:27.22,0:04:28.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Doe
+Dialogue: 1,0:04:27.85,0:04:29.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k63}deer
+Dialogue: 1,0:04:28.77,0:04:31.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k40}fe{\k40}male {\k80}deer
+Dialogue: 1,0:04:30.66,0:04:32.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Ray
+Dialogue: 1,0:04:31.40,0:04:34.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k22}drop {\k17}of {\k28}gol{\k17}den {\k154}sun
+Dialogue: 1,0:04:34.09,0:04:35.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Me
+Dialogue: 1,0:04:34.78,0:04:36.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k51}name
+Dialogue: 1,0:04:35.64,0:04:38.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k45}call {\k40}my{\k74}self
+Dialogue: 1,0:04:37.59,0:04:39.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Far
+Dialogue: 1,0:04:38.28,0:04:41.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k17}long, {\k22}long {\k17}way {\k22}to {\k154}run
+Dialogue: 1,0:04:40.91,0:04:42.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Sew
+Dialogue: 1,0:04:41.66,0:04:45.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k17}need{\k22}le {\k17}pul{\k28}ling {\k148}thread
+Dialogue: 1,0:04:44.35,0:04:45.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}La
+Dialogue: 1,0:04:45.04,0:04:48.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k22}note {\k17}to {\k17}fol{\k17}low {\k166}so
+Dialogue: 1,0:04:47.73,0:04:49.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Tea
+Dialogue: 1,0:04:48.48,0:04:51.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k17}drink {\k17}with {\k22}jam {\k17}and {\k120}bread
+Dialogue: 1,0:04:50.71,0:04:52.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That {\k17}will
+Dialogue: 1,0:04:51.17,0:04:55.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}Bring {\k85}us {\k80}back {\k74}to
+Dialogue: 1,0:04:54.49,0:05:02.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}So-{\k80}do-{\k91}la-{\k80}fa-{\k80}mi-{\k85}do-{\k143}re
+Dialogue: 1,0:05:01.20,0:05:06.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}So-{\k85}do-{\k85}la-{\k80}fa-{\k114}ti
+Dialogue: 1,0:05:05.78,0:05:09.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}La {\k263}so
+Dialogue: 1,0:05:10.76,0:05:16.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ti {\k412}do
+Dialogue: 1,0:05:16.61,0:05:18.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}So {\k45}do

@@ -1,0 +1,112 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Heavy
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.60,0:00:06.45,Default,,0,0,0,karaoke,{\k25}I {\k20}don’t {\k25}like {\k25}my {\k40}mind {\k45}right {\k95}now
+Comment: 1,0:00:06.85,0:00:10.00,Default,,0,0,0,karaoke,{\k20}Sta{\k20}cking {\k40}up {\k25}pro{\k20}blems {\k15}that {\k20}are {\k20}so {\k20}un{\k25}ne{\k15}ces{\k20}sa{\k45}ry
+Comment: 1,0:00:10.05,0:00:13.00,Default,,0,0,0,karaoke,{\k25}Wish {\k15}that {\k20}I {\k25}could {\k45}slow {\k15}thing{\k60}~s {\k80}down
+Comment: 1,0:00:13.05,0:00:16.65,Default,,0,0,0,karaoke,{\k20}I {\k20}wan{\k20}na {\k40}let {\k40}go, {\k20}but {\k20}there’s {\k20}com{\k20}fort {\k20}in {\k20}the {\k20}pa{\k70}nic
+Comment: 1,0:00:16.75,0:00:20.00,Default,,0,0,0,karaoke,{\k20}And {\k20}I {\k60}drive {\k65}my{\k60}self {\k60}cra{\k30}zy
+Comment: 1,0:00:20.00,0:00:22.55,Default,,0,0,0,karaoke,{\k20}Thin{\k20}king {\k20}ev{\k20}ery{\k20}thing’s {\k20}a{\k40}bout {\k85}me
+Comment: 1,0:00:23.20,0:00:26.40,Default,,0,0,0,karaoke,{\k20}Yeah, {\k20}I {\k60}drive {\k60}my{\k60}self {\k60}cra{\k30}zy
+Comment: 1,0:00:26.40,0:00:28.95,Default,,0,0,0,karaoke,{\k20}’Cause {\k20}I {\k20}can’t {\k20}es{\k20}cape {\k20}the {\k20}gra{\k20}vi{\k85}ty
+Comment: 1,0:00:29.05,0:00:32.90,Default,,0,0,0,karaoke,{\k20}I’m {\k40}hol{\k40}ding {\k120}o{\k155}~n
+Comment: 1,0:00:33.20,0:00:35.60,Default,,0,0,0,karaoke,{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k20}thin{\k20}~g {\k40}so {\k25}hea{\k45}vy?
+Comment: 1,0:00:35.60,0:00:39.00,Default,,0,0,0,karaoke,{\k40}Hol{\k15}din{\k25}~g {\k120}o{\k130}~n
+Comment: 1,0:00:39.40,0:00:42.35,Default,,0,0,0,karaoke,{\k20}To {\k20}so {\k20}much {\k20}more {\k20}than {\k20}I{\k20}~ {\k40}can {\k25}car{\k80}ry
+Comment: 1,0:00:42.45,0:00:45.60,Default,,0,0,0,karaoke,{\k20}I {\k20}keep {\k20}drag{\k20}ging {\k20}a{\k15}roun{\k25}~d {\k40}what’s {\k40}brin{\k15}ging {\k15}me{\k25}~ {\k15}dow{\k15}~n
+Comment: 1,0:00:45.60,0:00:48.45,Default,,0,0,0,karaoke,{\k20}If {\k20}I {\k40}just {\k40}let {\k15}go{\k25}~, {\k20}I’d {\k25}be {\k35}set {\k35}free
+Comment: 1,0:00:48.45,0:00:52.05,Default,,0,0,0,karaoke,{\k40}Hol{\k15}din{\k25}~g {\k120}o{\k150}~n
+Comment: 1,0:00:52.40,0:00:54.80,Default,,0,0,0,karaoke,{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k20}thin{\k20}~g {\k40}so {\k20}hea{\k50}vy?
+Comment: 1,0:00:54.80,0:00:57.60,Default,,0,0,0,karaoke,{\k20}You {\k20}say {\k20}that {\k20}I’m {\k55}pa{\k45}ra{\k90}noid
+Comment: 1,0:00:58.00,0:01:01.20,Default,,0,0,0,karaoke,{\k20}But {\k20}I’m {\k20}pret{\k20}ty {\k60}sure {\k20}the {\k20}world {\k20}is {\k20}out {\k20}to {\k25}get {\k45}me
+Comment: 1,0:01:01.20,0:01:03.95,Default,,0,0,0,karaoke,{\k25}It’s {\k35}not {\k30}like {\k25}I {\k30}make {\k25}the {\k15}choice{\k80}~
+Comment: 1,0:01:05.00,0:01:07.85,Default,,0,0,0,karaoke,{\k20}To {\k20}let {\k20}my {\k40}mind {\k20}stay {\k20}so {\k20}fuc{\k20}king {\k25}mes{\k70}sy
+Comment: 1,0:01:08.20,0:01:11.40,Default,,0,0,0,karaoke,{\k20}I {\k20}know {\k20}I’m {\k20}not {\k20}the {\k20}cen{\k20}ter {\k20}of {\k20}the {\k45}u{\k15}ni{\k20}~{\k50}verse
+Comment: 1,0:01:11.40,0:01:14.35,Default,,0,0,0,karaoke,{\k20}But {\k20}you {\k20}keep {\k20}spin{\k20}ning {\k20}’round {\k20}me {\k20}just {\k40}the {\k85}same
+Comment: 1,0:01:14.60,0:01:17.80,Default,,0,0,0,karaoke,{\k20}I {\k20}know {\k20}I’m {\k20}not {\k20}the {\k20}cen{\k20}ter {\k20}of {\k20}the {\k40}u{\k10}ni{\k30}~{\k50}verse
+Comment: 1,0:01:17.80,0:01:20.25,Default,,0,0,0,karaoke,{\k20}But {\k20}you {\k20}keep {\k20}spin{\k20}ning {\k25}’round {\k30}me {\k30}just {\k25}the {\k25}same
+Comment: 1,0:01:20.25,0:01:23.85,Default,,0,0,0,karaoke,{\k20}I’m {\k40}hol{\k15}din{\k20}~g {\k120}o{\k135}~n
+Comment: 1,0:01:24.40,0:01:26.80,Default,,0,0,0,karaoke,{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k40}thing {\k40}so {\k25}hea{\k45}vy?
+Comment: 1,0:01:26.80,0:01:30.50,Default,,0,0,0,karaoke,{\k40}Hol{\k20}din{\k20}~g {\k120}o{\k160}~n
+Comment: 1,0:01:30.60,0:01:33.50,Default,,0,0,0,karaoke,{\k20}To {\k20}so {\k20}much {\k20}more {\k20}than {\k15}I{\k25}~ {\k40}can {\k25}car{\k75}ry
+Comment: 1,0:01:33.60,0:01:36.80,Default,,0,0,0,karaoke,{\k20}I {\k20}keep {\k20}drag{\k20}ging {\k20}a{\k20}roun{\k20}~d {\k40}what’s {\k40}brin{\k20}ging {\k15}me{\k25}~ {\k20}dow{\k10}~n
+Comment: 1,0:01:36.80,0:01:39.60,Default,,0,0,0,karaoke,{\k20}If {\k20}I {\k40}just {\k40}let {\k15}go{\k10}~{\k15}~, {\k20}I’d {\k20}be {\k40}set {\k30}free
+Comment: 1,0:01:39.60,0:01:43.05,Default,,0,0,0,karaoke,{\k40}Hol{\k15}din{\k25}~g {\k120}o{\k135}~n
+Comment: 1,0:01:43.60,0:01:46.50,Default,,0,0,0,karaoke,{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k40}thing {\k40}so {\k20}hea{\k100}vy?
+Comment: 1,0:01:46.60,0:01:49.80,Default,,0,0,0,karaoke,{\k20}I {\k20}know {\k20}I’m {\k20}not {\k20}the {\k20}cen{\k20}ter {\k20}of {\k20}the {\k40}u{\k15}ni{\k25}~{\k50}verse
+Comment: 1,0:01:49.80,0:01:52.65,Default,,0,0,0,karaoke,{\k20}But {\k20}you {\k20}keep {\k20}spin{\k20}ning {\k20}’round {\k20}me {\k20}just {\k30}the {\k85}same
+Comment: 1,0:01:53.00,0:01:56.20,Default,,0,0,0,karaoke,{\k20}I {\k20}know {\k20}I’m {\k20}not {\k20}the {\k20}cen{\k20}ter {\k20}of {\k20}the {\k40}u{\k10}ni{\k30}~{\k50}verse
+Comment: 1,0:01:56.20,0:01:59.10,Default,,0,0,0,karaoke,{\k20}But {\k20}you {\k20}keep {\k20}spin{\k20}ning {\k25}’round {\k35}me {\k15}jus{\k15}~t {\k20}the {\k70}same
+Comment: 1,0:01:59.20,0:02:02.40,Default,,0,0,0,karaoke,{\k20}And {\k20}I {\k60}drive {\k60}my{\k60}self {\k60}cra{\k30}zy
+Comment: 1,0:02:02.40,0:02:04.95,Default,,0,0,0,karaoke,{\k20}Thin{\k20}king {\k20}eve{\k20}ry{\k20}thing’s {\k20}a{\k15}bou{\k25}~t {\k85}me
+Comment: 1,0:02:05.20,0:02:08.60,Default,,0,0,0,karaoke,{\k40}Hol{\k20}din{\k20}~g {\k125}o{\k125}~n
+Comment: 1,0:02:09.20,0:02:11.60,Default,,0,0,0,karaoke,{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k15}thin{\k25}~g {\k40}so {\k20}hea{\k50}vy?
+Comment: 1,0:02:11.65,0:02:15.30,Default,,0,0,0,karaoke,{\k40}Hol{\k15}din{\k25}~g {\k120}o{\k155}~n
+Comment: 1,0:02:15.40,0:02:18.30,Default,,0,0,0,karaoke,{\k20}To {\k20}so {\k20}much {\k20}more {\k20}than {\k15}I{\k25}~ {\k35}can {\k25}car{\k80}ry
+Comment: 1,0:02:18.40,0:02:21.60,Default,,0,0,0,karaoke,{\k20}I {\k20}keep {\k20}drag{\k20}ging {\k20}a{\k20}roun{\k20}~d {\k40}what’s {\k40}brin{\k20}ging {\k35}me {\k20}dow{\k15}~n
+Comment: 1,0:02:21.60,0:02:24.40,Default,,0,0,0,karaoke,{\k20}If {\k20}I {\k35}just {\k45}let {\k20}go{\k20}~, {\k20}I’d {\k20}be {\k40}set {\k30}free
+Comment: 1,0:02:24.40,0:02:27.80,Default,,0,0,0,karaoke,{\k40}Hol{\k15}din{\k25}~g {\k120}o{\k130}~n
+Comment: 1,0:02:28.40,0:02:32.65,Default,,0,0,0,karaoke,{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k20}thin{\k20}~g {\k40}so {\k20}hea{\k235}vy?
+Comment: 1,0:02:34.80,0:02:39.05,Default,,0,0,0,karaoke,{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k20}thin{\k20}~g {\k40}so {\k20}hea{\k235}vy?
+Comment: 1,0:02:41.20,0:02:43.30,Default,,0,0,0,karaoke,{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k20}thin{\k20}~g {\k40}so {\k20}hea{\k20}vy?
+Dialogue: 1,0:00:02.70,0:00:06.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k20}don’t {\k25}like {\k25}my {\k40}mind {\k45}right {\k95}now
+Dialogue: 1,0:00:05.95,0:00:10.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Sta{\k20}cking {\k40}up {\k25}pro{\k20}blems {\k15}that {\k20}are {\k20}so {\k20}un{\k25}ne{\k15}ces{\k20}sa{\k45}ry
+Dialogue: 1,0:00:09.15,0:00:13.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Wish {\k15}that {\k20}I {\k25}could {\k45}slow {\k15}thing{\k60}~s {\k80}down
+Dialogue: 1,0:00:12.15,0:00:16.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}wan{\k20}na {\k40}let {\k40}go, {\k20}but {\k20}there’s {\k20}com{\k20}fort {\k20}in {\k20}the {\k20}pa{\k70}nic
+Dialogue: 1,0:00:15.85,0:00:20.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}I {\k60}drive {\k65}my{\k60}self {\k60}cra{\k30}zy
+Dialogue: 1,0:00:19.10,0:00:22.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Thin{\k20}king {\k20}ev{\k20}ery{\k20}thing’s {\k20}a{\k40}bout {\k85}me
+Dialogue: 1,0:00:22.30,0:00:26.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Yeah, {\k20}I {\k60}drive {\k60}my{\k60}self {\k60}cra{\k30}zy
+Dialogue: 1,0:00:25.50,0:00:28.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}’Cause {\k20}I {\k20}can’t {\k20}es{\k20}cape {\k20}the {\k20}gra{\k20}vi{\k85}ty
+Dialogue: 1,0:00:28.15,0:00:32.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k40}hol{\k40}ding {\k120}o{\k155}~n
+Dialogue: 1,0:00:32.30,0:00:35.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k20}thin{\k20}~g {\k40}so {\k25}hea{\k45}vy?
+Dialogue: 1,0:00:34.70,0:00:39.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Hol{\k15}din{\k25}~g {\k120}o{\k130}~n
+Dialogue: 1,0:00:38.50,0:00:42.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To {\k20}so {\k20}much {\k20}more {\k20}than {\k20}I{\k20}~ {\k40}can {\k25}car{\k80}ry
+Dialogue: 1,0:00:41.55,0:00:45.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}keep {\k20}drag{\k20}ging {\k20}a{\k15}roun{\k25}~d {\k40}what’s {\k40}brin{\k15}ging {\k15}me{\k25}~ {\k15}dow{\k15}~n
+Dialogue: 1,0:00:44.70,0:00:48.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}If {\k20}I {\k40}just {\k40}let {\k15}go{\k25}~, {\k20}I’d {\k25}be {\k35}set {\k35}free
+Dialogue: 1,0:00:47.55,0:00:52.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Hol{\k15}din{\k25}~g {\k120}o{\k150}~n
+Dialogue: 1,0:00:51.50,0:00:54.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k20}thin{\k20}~g {\k40}so {\k20}hea{\k50}vy?
+Dialogue: 1,0:00:53.90,0:00:57.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k20}say {\k20}that {\k20}I’m {\k55}pa{\k45}ra{\k90}noid
+Dialogue: 1,0:00:57.10,0:01:01.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}I’m {\k20}pret{\k20}ty {\k60}sure {\k20}the {\k20}world {\k20}is {\k20}out {\k20}to {\k25}get {\k45}me
+Dialogue: 1,0:01:00.30,0:01:03.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It’s {\k35}not {\k30}like {\k25}I {\k30}make {\k25}the {\k15}choice{\k80}~
+Dialogue: 1,0:01:04.10,0:01:07.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To {\k20}let {\k20}my {\k40}mind {\k20}stay {\k20}so {\k20}fuc{\k20}king {\k25}mes{\k70}sy
+Dialogue: 1,0:01:07.30,0:01:11.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}know {\k20}I’m {\k20}not {\k20}the {\k20}cen{\k20}ter {\k20}of {\k20}the {\k45}u{\k15}ni{\k20}~{\k50}verse
+Dialogue: 1,0:01:10.50,0:01:14.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}you {\k20}keep {\k20}spin{\k20}ning {\k20}’round {\k20}me {\k20}just {\k40}the {\k85}same
+Dialogue: 1,0:01:13.70,0:01:17.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}know {\k20}I’m {\k20}not {\k20}the {\k20}cen{\k20}ter {\k20}of {\k20}the {\k40}u{\k10}ni{\k30}~{\k50}verse
+Dialogue: 1,0:01:16.90,0:01:20.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}you {\k20}keep {\k20}spin{\k20}ning {\k25}’round {\k30}me {\k30}just {\k25}the {\k25}same
+Dialogue: 1,0:01:19.35,0:01:23.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k40}hol{\k15}din{\k20}~g {\k120}o{\k135}~n
+Dialogue: 1,0:01:23.50,0:01:26.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k40}thing {\k40}so {\k25}hea{\k45}vy?
+Dialogue: 1,0:01:25.90,0:01:30.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Hol{\k20}din{\k20}~g {\k120}o{\k160}~n
+Dialogue: 1,0:01:29.70,0:01:33.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To {\k20}so {\k20}much {\k20}more {\k20}than {\k15}I{\k25}~ {\k40}can {\k25}car{\k75}ry
+Dialogue: 1,0:01:32.70,0:01:36.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}keep {\k20}drag{\k20}ging {\k20}a{\k20}roun{\k20}~d {\k40}what’s {\k40}brin{\k20}ging {\k15}me{\k25}~ {\k20}dow{\k10}~n
+Dialogue: 1,0:01:35.90,0:01:39.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}If {\k20}I {\k40}just {\k40}let {\k15}go{\k10}~{\k15}~, {\k20}I’d {\k20}be {\k40}set {\k30}free
+Dialogue: 1,0:01:38.70,0:01:43.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Hol{\k15}din{\k25}~g {\k120}o{\k135}~n
+Dialogue: 1,0:01:42.70,0:01:46.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k40}thing {\k40}so {\k20}hea{\k100}vy?
+Dialogue: 1,0:01:45.70,0:01:49.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}know {\k20}I’m {\k20}not {\k20}the {\k20}cen{\k20}ter {\k20}of {\k20}the {\k40}u{\k15}ni{\k25}~{\k50}verse
+Dialogue: 1,0:01:48.90,0:01:52.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}you {\k20}keep {\k20}spin{\k20}ning {\k20}’round {\k20}me {\k20}just {\k30}the {\k85}same
+Dialogue: 1,0:01:52.10,0:01:56.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}know {\k20}I’m {\k20}not {\k20}the {\k20}cen{\k20}ter {\k20}of {\k20}the {\k40}u{\k10}ni{\k30}~{\k50}verse
+Dialogue: 1,0:01:55.30,0:01:59.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}you {\k20}keep {\k20}spin{\k20}ning {\k25}’round {\k35}me {\k15}jus{\k15}~t {\k20}the {\k70}same
+Dialogue: 1,0:01:58.30,0:02:02.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}I {\k60}drive {\k60}my{\k60}self {\k60}cra{\k30}zy
+Dialogue: 1,0:02:01.50,0:02:04.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Thin{\k20}king {\k20}eve{\k20}ry{\k20}thing’s {\k20}a{\k15}bou{\k25}~t {\k85}me
+Dialogue: 1,0:02:04.30,0:02:08.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Hol{\k20}din{\k20}~g {\k125}o{\k125}~n
+Dialogue: 1,0:02:08.30,0:02:11.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k15}thin{\k25}~g {\k40}so {\k20}hea{\k50}vy?
+Dialogue: 1,0:02:10.75,0:02:15.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Hol{\k15}din{\k25}~g {\k120}o{\k155}~n
+Dialogue: 1,0:02:14.50,0:02:18.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To {\k20}so {\k20}much {\k20}more {\k20}than {\k15}I{\k25}~ {\k35}can {\k25}car{\k80}ry
+Dialogue: 1,0:02:17.50,0:02:21.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}keep {\k20}drag{\k20}ging {\k20}a{\k20}roun{\k20}~d {\k40}what’s {\k40}brin{\k20}ging {\k35}me {\k20}dow{\k15}~n
+Dialogue: 1,0:02:20.70,0:02:24.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}If {\k20}I {\k35}just {\k45}let {\k20}go{\k20}~, {\k20}I’d {\k20}be {\k40}set {\k30}free
+Dialogue: 1,0:02:23.50,0:02:27.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Hol{\k15}din{\k25}~g {\k120}o{\k130}~n
+Dialogue: 1,0:02:27.50,0:02:32.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k20}thin{\k20}~g {\k40}so {\k20}hea{\k235}vy?
+Dialogue: 1,0:02:33.90,0:02:39.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k20}thin{\k20}~g {\k40}so {\k20}hea{\k235}vy?
+Dialogue: 1,0:02:40.30,0:02:43.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k20}is {\k20}eve{\k20}ry{\k20}thin{\k20}~g {\k40}so {\k20}hea{\k20}vy?

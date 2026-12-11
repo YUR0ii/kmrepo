@@ -1,0 +1,116 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: We Will Rock You
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:18.44,0:00:19.55,Default,,0,0,0,karaoke,{\k18}Bud{\k18}dy {\k18}you’re {\k18}a {\k27}boy
+Comment: 1,0:00:19.54,0:00:20.65,Default,,0,0,0,karaoke,{\k18}Make {\k18}a {\k36}big {\k27}noise
+Comment: 1,0:00:20.65,0:00:21.76,Default,,0,0,0,karaoke,{\k18}Play{\k18}in’ {\k18}in {\k18}the {\k27}street
+Comment: 1,0:00:21.75,0:00:22.87,Default,,0,0,0,karaoke,{\k18}Gon{\k18}na {\k18}be {\k18}a {\k27}big
+Comment: 1,0:00:22.86,0:00:23.79,Default,,0,0,0,karaoke,{\k36}Man {\k36}some {\k9}day
+Comment: 1,0:00:23.78,0:00:25.63,Default,,0,0,0,karaoke,{\k18}You {\k36}got {\k18}mud {\k36}on {\k18}your {\k46}face
+Comment: 1,0:00:25.62,0:00:27.24,Default,,0,0,0,karaoke,{\k18}You {\k36}big {\k36}dis{\k59}grace
+Comment: 1,0:00:27.28,0:00:28.39,Default,,0,0,0,karaoke,{\k18}Kic{\k18}kin’ {\k36}your {\k27}can
+Comment: 1,0:00:28.39,0:00:29.87,Default,,0,0,0,karaoke,{\k18}A{\k18}~ll {\k18}o{\k18}ver {\k18}the {\k46}place
+Comment: 1,0:00:29.86,0:00:30.24,Default,,0,0,0,karaoke,{\k18}Sing{\k9}in’
+Comment: 1,0:00:30.23,0:00:33.18,Default,,0,0,0,karaoke,{\k73}We {\k73}will, {\k73}we {\k64}will
+Comment: 1,0:00:33.18,0:00:34.98,Default,,0,0,0,karaoke,{\k36}Rock {\k133}you
+Comment: 1,0:00:36.13,0:00:39.08,Default,,0,0,0,karaoke,{\k73}We {\k73}will, {\k73}we {\k64}will
+Comment: 1,0:00:39.07,0:00:40.79,Default,,0,0,0,karaoke,{\k36}Rock {\k124}you
+Comment: 1,0:00:42.11,0:00:42.86,Default,,0,0,0,karaoke,{\k18}Bud{\k18}dy {\k18}you’re {\k9}a
+Comment: 1,0:00:42.85,0:00:44.33,Default,,0,0,0,karaoke,{\k36}Young {\k36}man, {\k36}hard {\k27}man
+Comment: 1,0:00:44.33,0:00:45.44,Default,,0,0,0,karaoke,{\k18}Shou{\k18}ting {\k18}in {\k18}the {\k27}street
+Comment: 1,0:00:45.43,0:00:46.54,Default,,0,0,0,karaoke,{\k18}Gon{\k18}na {\k18}take {\k36}on {\k9}the
+Comment: 1,0:00:46.54,0:00:47.47,Default,,0,0,0,karaoke,{\k36}World {\k36}some {\k9}day
+Comment: 1,0:00:47.46,0:00:49.22,Default,,0,0,0,karaoke,{\k18}You {\k36}got {\k18}blood {\k36}on {\k18}your {\k36}face
+Comment: 1,0:00:49.21,0:00:50.83,Default,,0,0,0,karaoke,{\k18}You {\k36}big {\k36}dis{\k59}grace
+Comment: 1,0:00:50.87,0:00:51.98,Default,,0,0,0,karaoke,{\k18}Wa{\k18}vin’ {\k36}your {\k18}ban{\k9}ner
+Comment: 1,0:00:51.97,0:00:53.78,Default,,0,0,0,karaoke,{\k18}A{\k18}~ll {\k18}o{\k18}ver {\k36}the {\k59}place
+Comment: 1,0:00:53.82,0:00:56.77,Default,,0,0,0,karaoke,{\k73}We {\k73}will, {\k73}we {\k64}will
+Comment: 1,0:00:56.76,0:00:58.06,Default,,0,0,0,karaoke,{\k36}Rock {\k82}you
+Comment: 1,0:00:58.51,0:00:59.72,Default,,0,0,0,karaoke,{\k27}Sing {\k36}it {\k46}ah
+Comment: 1,0:00:59.71,0:01:02.67,Default,,0,0,0,karaoke,{\k73}We {\k73}will, {\k73}we {\k64}will
+Comment: 1,0:01:02.66,0:01:04.47,Default,,0,0,0,karaoke,{\k36}Rock {\k133}you
+Comment: 1,0:01:05.61,0:01:06.35,Default,,0,0,0,karaoke,{\k18}Bud{\k18}dy {\k18}you’re {\k9}an
+Comment: 1,0:01:06.35,0:01:07.83,Default,,0,0,0,karaoke,{\k36}Old {\k36}man, {\k36}poor {\k27}man
+Comment: 1,0:01:07.82,0:01:08.93,Default,,0,0,0,karaoke,{\k18}Plea{\k18}din’ {\k18}with {\k18}your {\k27}eyes
+Comment: 1,0:01:08.93,0:01:10.04,Default,,0,0,0,karaoke,{\k18}Gon{\k18}na {\k18}make {\k18}you {\k27}some
+Comment: 1,0:01:10.03,0:01:10.96,Default,,0,0,0,karaoke,{\k36}Peace {\k36}some {\k9}day
+Comment: 1,0:01:10.95,0:01:12.94,Default,,0,0,0,karaoke,{\k18}You {\k36}got {\k18}mud {\k36}on {\k18}your {\k59}face
+Comment: 1,0:01:12.98,0:01:14.09,Default,,0,0,0,karaoke,{\k36}Big {\k36}dis{\k27}grace
+Comment: 1,0:01:14.09,0:01:15.57,Default,,0,0,0,karaoke,{\k36}Some{\k18}bo{\k18}dy {\k18}bet{\k18}ter {\k18}put {\k9}you
+Comment: 1,0:01:15.56,0:01:17.36,Default,,0,0,0,karaoke,{\k18}Ba{\k18}~ck {\k18}in{\k18}to {\k36}your {\k59}place
+Comment: 1,0:01:17.40,0:01:20.36,Default,,0,0,0,karaoke,{\k73}We {\k73}will, {\k73}we {\k64}will
+Comment: 1,0:01:20.35,0:01:21.65,Default,,0,0,0,karaoke,{\k36}Rock {\k18}you{\k18}~{\k46}~
+Comment: 1,0:01:21.64,0:01:22.66,Default,,0,0,0,karaoke,{\k27}Sing {\k64}it
+Comment: 1,0:01:22.75,0:01:23.31,Default,,0,0,0,karaoke,{\k18}Huh{\k27}~
+Comment: 1,0:01:23.30,0:01:26.26,Default,,0,0,0,karaoke,{\k73}We {\k73}will, {\k73}we {\k64}will
+Comment: 1,0:01:26.25,0:01:27.45,Default,,0,0,0,karaoke,{\k36}Rock {\k73}you
+Comment: 1,0:01:28.46,0:01:29.20,Default,,0,0,0,karaoke,{\k18}Eve{\k18}ry{\k18}bo{\k9}dy
+Comment: 1,0:01:29.20,0:01:32.15,Default,,0,0,0,karaoke,{\k73}We {\k73}will, {\k73}we {\k64}will
+Comment: 1,0:01:32.15,0:01:33.44,Default,,0,0,0,karaoke,{\k36}Rock {\k82}you
+Comment: 1,0:01:34.45,0:01:35.01,Default,,0,0,0,karaoke,{\k18}Huh{\k27}~
+Comment: 1,0:01:35.00,0:01:37.96,Default,,0,0,0,karaoke,{\k73}We {\k73}will, {\k73}we {\k64}will
+Comment: 1,0:01:37.95,0:01:39.34,Default,,0,0,0,karaoke,{\k36}Rock {\k92}you
+Comment: 1,0:01:40.25,0:01:40.91,Default,,0,0,0,karaoke,{\k13}Al{\k23}right {\k18}now
+Dialogue: 1,0:00:17.54,0:00:19.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Bud{\k18}dy {\k18}you’re {\k18}a {\k27}boy
+Dialogue: 1,0:00:18.64,0:00:20.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Make {\k18}a {\k36}big {\k27}noise
+Dialogue: 1,0:00:19.75,0:00:21.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Play{\k18}in’ {\k18}in {\k18}the {\k27}street
+Dialogue: 1,0:00:20.85,0:00:22.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Gon{\k18}na {\k18}be {\k18}a {\k27}big
+Dialogue: 1,0:00:21.96,0:00:23.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Man {\k36}some {\k9}day
+Dialogue: 1,0:00:22.88,0:00:25.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k36}got {\k18}mud {\k36}on {\k18}your {\k46}face
+Dialogue: 1,0:00:24.72,0:00:27.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k36}big {\k36}dis{\k59}grace
+Dialogue: 1,0:00:26.38,0:00:28.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Kic{\k18}kin’ {\k36}your {\k27}can
+Dialogue: 1,0:00:27.49,0:00:29.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k18}~ll {\k18}o{\k18}ver {\k18}the {\k46}place
+Dialogue: 1,0:00:28.96,0:00:30.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Sing{\k9}in’
+Dialogue: 1,0:00:29.33,0:00:33.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}We {\k73}will, {\k73}we {\k64}will
+Dialogue: 1,0:00:32.28,0:00:34.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Rock {\k133}you
+Dialogue: 1,0:00:35.23,0:00:39.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}We {\k73}will, {\k73}we {\k64}will
+Dialogue: 1,0:00:38.17,0:00:40.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Rock {\k124}you
+Dialogue: 1,0:00:41.21,0:00:42.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Bud{\k18}dy {\k18}you’re {\k9}a
+Dialogue: 1,0:00:41.95,0:00:44.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Young {\k36}man, {\k36}hard {\k27}man
+Dialogue: 1,0:00:43.43,0:00:45.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shou{\k18}ting {\k18}in {\k18}the {\k27}street
+Dialogue: 1,0:00:44.53,0:00:46.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Gon{\k18}na {\k18}take {\k36}on {\k9}the
+Dialogue: 1,0:00:45.64,0:00:47.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}World {\k36}some {\k9}day
+Dialogue: 1,0:00:46.56,0:00:49.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k36}got {\k18}blood {\k36}on {\k18}your {\k36}face
+Dialogue: 1,0:00:48.31,0:00:50.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k36}big {\k36}dis{\k59}grace
+Dialogue: 1,0:00:49.97,0:00:51.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Wa{\k18}vin’ {\k36}your {\k18}ban{\k9}ner
+Dialogue: 1,0:00:51.07,0:00:53.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k18}~ll {\k18}o{\k18}ver {\k36}the {\k59}place
+Dialogue: 1,0:00:52.92,0:00:56.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}We {\k73}will, {\k73}we {\k64}will
+Dialogue: 1,0:00:55.86,0:00:58.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Rock {\k82}you
+Dialogue: 1,0:00:57.61,0:00:59.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Sing {\k36}it {\k46}ah
+Dialogue: 1,0:00:58.81,0:01:02.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}We {\k73}will, {\k73}we {\k64}will
+Dialogue: 1,0:01:01.76,0:01:04.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Rock {\k133}you
+Dialogue: 1,0:01:04.71,0:01:06.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Bud{\k18}dy {\k18}you’re {\k9}an
+Dialogue: 1,0:01:05.45,0:01:07.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Old {\k36}man, {\k36}poor {\k27}man
+Dialogue: 1,0:01:06.92,0:01:08.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Plea{\k18}din’ {\k18}with {\k18}your {\k27}eyes
+Dialogue: 1,0:01:08.03,0:01:10.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Gon{\k18}na {\k18}make {\k18}you {\k27}some
+Dialogue: 1,0:01:09.13,0:01:10.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Peace {\k36}some {\k9}day
+Dialogue: 1,0:01:10.05,0:01:12.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k36}got {\k18}mud {\k36}on {\k18}your {\k59}face
+Dialogue: 1,0:01:12.08,0:01:14.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Big {\k36}dis{\k27}grace
+Dialogue: 1,0:01:13.19,0:01:15.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Some{\k18}bo{\k18}dy {\k18}bet{\k18}ter {\k18}put {\k9}you
+Dialogue: 1,0:01:14.66,0:01:17.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ba{\k18}~ck {\k18}in{\k18}to {\k36}your {\k59}place
+Dialogue: 1,0:01:16.50,0:01:20.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}We {\k73}will, {\k73}we {\k64}will
+Dialogue: 1,0:01:19.45,0:01:21.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Rock {\k18}you{\k18}~{\k46}~
+Dialogue: 1,0:01:20.74,0:01:22.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Sing {\k64}it
+Dialogue: 1,0:01:21.85,0:01:23.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Huh{\k27}~
+Dialogue: 1,0:01:22.40,0:01:26.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}We {\k73}will, {\k73}we {\k64}will
+Dialogue: 1,0:01:25.35,0:01:27.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Rock {\k73}you
+Dialogue: 1,0:01:27.56,0:01:29.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Eve{\k18}ry{\k18}bo{\k9}dy
+Dialogue: 1,0:01:28.30,0:01:32.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}We {\k73}will, {\k73}we {\k64}will
+Dialogue: 1,0:01:31.25,0:01:33.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Rock {\k82}you
+Dialogue: 1,0:01:33.55,0:01:35.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Huh{\k27}~
+Dialogue: 1,0:01:34.10,0:01:37.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}We {\k73}will, {\k73}we {\k64}will
+Dialogue: 1,0:01:37.05,0:01:39.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Rock {\k92}you
+Dialogue: 1,0:01:39.35,0:01:40.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Al{\k23}right {\k18}now

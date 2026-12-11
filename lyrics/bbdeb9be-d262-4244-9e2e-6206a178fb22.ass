@@ -1,0 +1,258 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Once in a Lifetime
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.18,0:00:18.88,Default,,0,0,0,karaoke,{\k11}And {\k14}you {\k26}may {\k22}find {\k29}your{\k55}self
+Comment: 1,0:00:19.19,0:00:21.15,Default,,0,0,0,karaoke,{\k11}Liv{\k11}ing {\k14}in {\k26}a {\k29}shot{\k40}gun {\k52}shack
+Comment: 1,0:00:21.64,0:00:23.42,Default,,0,0,0,karaoke,{\k11}And {\k14}you {\k22}may {\k26}find {\k29}your{\k63}self
+Comment: 1,0:00:23.65,0:00:25.50,Default,,0,0,0,karaoke,{\k11}In {\k14}a{\k14}no{\k22}ther {\k18}part {\k18}of {\k11}the {\k63}world
+Comment: 1,0:00:25.70,0:00:27.51,Default,,0,0,0,karaoke,{\k14}And {\k18}you {\k26}may {\k26}find {\k26}your{\k59}self
+Comment: 1,0:00:27.67,0:00:30.53,Default,,0,0,0,karaoke,{\k18}Be{\k22}hind {\k18}the {\k18}wheel {\k14}of {\k18}a {\k52}large {\k14}au{\k14}to{\k18}mo{\k63}bile
+Comment: 1,0:00:30.88,0:00:32.09,Default,,0,0,0,karaoke,{\k11}And {\k11}you {\k22}may {\k22}find {\k26}your{\k18}self
+Comment: 1,0:00:32.07,0:00:33.73,Default,,0,0,0,karaoke,{\k14}In {\k22}a {\k14}beau{\k18}ti{\k26}ful {\k59}house
+Comment: 1,0:00:34.78,0:00:36.30,Default,,0,0,0,karaoke,{\k11}With {\k18}a {\k14}beau{\k22}ti{\k14}ful {\k59}wife
+Comment: 1,0:00:36.80,0:00:38.53,Default,,0,0,0,karaoke,{\k14}And {\k11}you {\k18}may {\k26}ask {\k26}your{\k67}self,
+Comment: 1,0:00:38.58,0:00:39.35,Default,,0,0,0,karaoke,{\k67}Well,
+Comment: 1,0:00:40.07,0:00:41.44,Default,,0,0,0,karaoke,{\k33}How {\k14}did {\k29}I {\k18}get {\k29}here?
+Comment: 1,0:00:41.41,0:00:43.52,Default,,0,0,0,karaoke,{\k33}Let{\k14}ting {\k26}the {\k44}days {\k14}go{\k18}~ {\k48}by
+Comment: 1,0:00:43.50,0:00:45.57,Default,,0,0,0,karaoke,{\k40}Let {\k29}the {\k26}wa{\k22}ter {\k26}hold {\k26}me {\k26}down
+Comment: 1,0:00:45.54,0:00:47.58,Default,,0,0,0,karaoke,{\k29}Let{\k11}ting {\k26}the {\k40}days {\k14}go{\k22}~ {\k48}by
+Comment: 1,0:00:47.55,0:00:49.63,Default,,0,0,0,karaoke,{\k44}Wa{\k26}ter {\k22}flow{\k29}ing {\k22}un{\k26}der{\k26}ground
+Comment: 1,0:00:49.60,0:00:51.64,Default,,0,0,0,karaoke,{\k29}In{\k11}to {\k26}the {\k37}blue {\k11}a{\k29}~{\k48}gain
+Comment: 1,0:00:51.61,0:00:53.61,Default,,0,0,0,karaoke,{\k33}Af{\k11}ter {\k26}the {\k26}mo{\k26}ney’s {\k67}gone
+Comment: 1,0:00:53.66,0:00:55.70,Default,,0,0,0,karaoke,{\k37}Once {\k7}in {\k22}a {\k14}life{\k29}~{\k18}time{\k63}~
+Comment: 1,0:00:55.67,0:00:57.71,Default,,0,0,0,karaoke,{\k44}Wa{\k29}ter {\k22}flow{\k29}ing {\k22}un{\k26}der{\k18}ground
+Comment: 1,0:00:57.68,0:00:59.42,Default,,0,0,0,karaoke,{\k14}And {\k11}you {\k18}may {\k26}ask {\k29}your{\k63}self
+Comment: 1,0:00:59.73,0:01:01.32,Default,,0,0,0,karaoke,{\k26}How {\k11}do {\k26}I {\k33}work {\k52}this?
+Comment: 1,0:01:01.66,0:01:03.44,Default,,0,0,0,karaoke,{\k14}And {\k11}you {\k22}may {\k33}ask {\k26}your{\k59}self
+Comment: 1,0:01:03.71,0:01:06.12,Default,,0,0,0,karaoke,{\k18}Where {\k29}is {\k26}that {\k33}large {\k14}au{\k11}to{\k22}mo{\k74}bile?
+Comment: 1,0:01:06.17,0:01:07.76,Default,,0,0,0,karaoke,{\k11}And {\k11}you {\k26}may {\k22}tell {\k22}your{\k55}self
+Comment: 1,0:01:08.25,0:01:10.29,Default,,0,0,0,karaoke,{\k14}This {\k22}is {\k22}not {\k22}my {\k14}beau{\k14}ti{\k18}ful {\k63}house
+Comment: 1,0:01:10.45,0:01:12.19,Default,,0,0,0,karaoke,{\k14}And {\k11}you {\k26}may {\k26}tell {\k26}your{\k59}self
+Comment: 1,0:01:12.24,0:01:13.98,Default,,0,0,0,karaoke,{\k18}This {\k18}is {\k22}not {\k22}my {\k14}beau{\k14}ti{\k14}ful {\k37}wife
+Comment: 1,0:01:13.95,0:01:16.14,Default,,0,0,0,karaoke,{\k37}Let{\k14}ting {\k26}the {\k40}days {\k18}go{\k18}~ {\k52}by
+Comment: 1,0:01:16.11,0:01:18.15,Default,,0,0,0,karaoke,{\k37}Let {\k26}the {\k29}wa{\k26}ter {\k26}hold {\k22}me {\k26}down
+Comment: 1,0:01:18.12,0:01:20.19,Default,,0,0,0,karaoke,{\k29}Let{\k14}ting {\k26}the {\k37}days {\k18}go{\k22}~ {\k48}by
+Comment: 1,0:01:20.17,0:01:22.20,Default,,0,0,0,karaoke,{\k40}Wa{\k29}ter {\k26}flow{\k26}ing {\k22}un{\k22}der{\k26}ground
+Comment: 1,0:01:22.18,0:01:24.21,Default,,0,0,0,karaoke,{\k29}In{\k11}to {\k29}the {\k37}blue {\k14}a{\k29}~{\k40}gain
+Comment: 1,0:01:24.23,0:01:26.19,Default,,0,0,0,karaoke,{\k29}Af{\k14}ter {\k22}the {\k29}mo{\k26}ney’s {\k63}gone
+Comment: 1,0:01:26.24,0:01:28.31,Default,,0,0,0,karaoke,{\k33}Once {\k14}in {\k22}a {\k14}life{\k29}~{\k18}time{\k63}~
+Comment: 1,0:01:28.32,0:01:30.66,Default,,0,0,0,karaoke,{\k40}Wa{\k29}ter {\k26}flow{\k22}ing {\k26}un{\k22}der{\k55}ground
+Comment: 1,0:01:30.97,0:01:32.52,Default,,0,0,0,karaoke,{\k18}Same {\k14}as {\k11}it {\k18}e{\k18}ver {\k63}was
+Comment: 1,0:01:33.12,0:01:34.64,Default,,0,0,0,karaoke,{\k14}Same {\k18}as {\k11}it {\k18}e{\k14}ver {\k63}was
+Comment: 1,0:01:35.10,0:01:36.65,Default,,0,0,0,karaoke,{\k18}Same {\k14}as {\k14}it {\k14}e{\k22}ver {\k59}was
+Comment: 1,0:01:37.18,0:01:38.81,Default,,0,0,0,karaoke,{\k18}Same {\k22}as {\k14}it {\k18}e{\k18}ver {\k59}was
+Comment: 1,0:01:39.19,0:01:40.74,Default,,0,0,0,karaoke,{\k18}Same {\k14}as {\k11}it {\k18}e{\k18}ver {\k63}was
+Comment: 1,0:01:41.17,0:01:42.72,Default,,0,0,0,karaoke,{\k22}Same {\k14}as {\k14}it {\k18}e{\k14}ver {\k59}was
+Comment: 1,0:01:43.25,0:01:44.77,Default,,0,0,0,karaoke,{\k18}Same {\k18}as {\k14}it {\k14}e{\k14}ver {\k59}was
+Comment: 1,0:01:45.26,0:01:46.70,Default,,0,0,0,karaoke,{\k18}Same {\k14}as {\k11}it {\k14}e{\k14}ver {\k59}was
+Comment: 1,0:01:47.35,0:01:48.53,Default,,0,0,0,karaoke,{\k7}Wa{\k14}ter {\k11}dis{\k26}solv{\k48}ing
+Comment: 1,0:01:48.69,0:01:50.09,Default,,0,0,0,karaoke,{\k18}And {\k14}wa{\k11}ter {\k14}re{\k22}mov{\k48}ing
+Comment: 1,0:01:50.51,0:01:51.54,Default,,0,0,0,karaoke,{\k14}There {\k14}is {\k18}wa{\k44}ter
+Comment: 1,0:01:51.59,0:01:53.33,Default,,0,0,0,karaoke,{\k14}At {\k14}the {\k14}bot{\k11}tom {\k14}of {\k11}the {\k33}o{\k48}cean
+Comment: 1,0:01:53.71,0:01:54.89,Default,,0,0,0,karaoke,{\k14}Un{\k11}der {\k14}the {\k22}wa{\k44}ter
+Comment: 1,0:01:54.90,0:01:56.20,Default,,0,0,0,karaoke,{\k18}Car{\k14}ry {\k14}the {\k22}wa{\k48}ter
+Comment: 1,0:01:56.69,0:01:57.80,Default,,0,0,0,karaoke,{\k11}Re{\k22}move {\k14}the {\k22}wa{\k29}ter
+Comment: 1,0:01:57.81,0:01:59.55,Default,,0,0,0,karaoke,{\k14}At {\k22}the {\k14}bot{\k11}tom {\k11}of {\k14}the {\k29}o{\k44}cean
+Comment: 1,0:01:59.74,0:02:02.30,Default,,0,0,0,karaoke,{\k26}Wa{\k11}ter {\k11}dis{\k22}solv{\k33}ing {\k29}and {\k18}wa{\k11}ter {\k11}re{\k26}mov{\k44}ing
+Comment: 1,0:02:02.98,0:02:05.13,Default,,0,0,0,karaoke,{\k33}Let{\k14}ting {\k29}the {\k40}days {\k18}go{\k14}~ {\k52}by
+Comment: 1,0:02:05.11,0:02:07.14,Default,,0,0,0,karaoke,{\k44}Let {\k18}the {\k29}wa{\k26}ter {\k26}hold {\k26}me {\k22}down
+Comment: 1,0:02:07.12,0:02:09.19,Default,,0,0,0,karaoke,{\k26}Let{\k18}ting {\k26}the {\k37}days {\k18}go{\k22}~ {\k48}by
+Comment: 1,0:02:09.16,0:02:11.24,Default,,0,0,0,karaoke,{\k37}Wa{\k33}ter {\k22}flow{\k26}ing {\k26}un{\k26}der{\k26}ground
+Comment: 1,0:02:11.21,0:02:13.21,Default,,0,0,0,karaoke,{\k29}In{\k11}to {\k26}the {\k37}blue {\k11}a{\k29}~{\k44}gain
+Comment: 1,0:02:13.22,0:02:15.22,Default,,0,0,0,karaoke,{\k33}In{\k11}to {\k26}the {\k29}si{\k22}lent {\k26}wa{\k40}ter
+Comment: 1,0:02:15.23,0:02:17.30,Default,,0,0,0,karaoke,{\k33}Un{\k14}der {\k22}the {\k14}rocks{\k29}~ {\k11}and{\k29}~ {\k40}stone
+Comment: 1,0:02:17.28,0:02:19.39,Default,,0,0,0,karaoke,{\k48}There {\k26}is {\k29}wa{\k22}ter {\k26}un{\k22}der{\k26}ground
+Comment: 1,0:02:19.36,0:02:21.47,Default,,0,0,0,karaoke,{\k33}Let{\k14}ting {\k26}the {\k40}days {\k14}go{\k22}~ {\k48}by
+Comment: 1,0:02:21.45,0:02:23.56,Default,,0,0,0,karaoke,{\k44}Let {\k26}the {\k29}wa{\k22}ter {\k29}hold {\k22}me {\k26}down
+Comment: 1,0:02:23.53,0:02:25.61,Default,,0,0,0,karaoke,{\k29}Let{\k14}ting {\k26}the {\k40}days {\k14}go{\k22}~ {\k48}by
+Comment: 1,0:02:25.58,0:02:27.69,Default,,0,0,0,karaoke,{\k44}Wa{\k29}ter {\k22}flow{\k26}ing {\k26}un{\k22}der{\k29}ground
+Comment: 1,0:02:27.67,0:02:29.70,Default,,0,0,0,karaoke,{\k33}In{\k11}to {\k26}the {\k37}blue {\k11}a{\k26}~{\k48}gain
+Comment: 1,0:02:29.68,0:02:31.68,Default,,0,0,0,karaoke,{\k37}Af{\k7}ter {\k29}the {\k22}mo{\k26}ney’s {\k67}gone
+Comment: 1,0:02:31.72,0:02:33.76,Default,,0,0,0,karaoke,{\k37}Once {\k11}in {\k22}a {\k11}life{\k33}~{\k18}time{\k59}~
+Comment: 1,0:02:33.73,0:02:35.81,Default,,0,0,0,karaoke,{\k48}Wa{\k26}ter {\k26}flow{\k22}ing {\k26}un{\k26}der{\k22}ground
+Comment: 1,0:02:35.78,0:02:37.37,Default,,0,0,0,karaoke,{\k14}You {\k18}may {\k29}ask {\k29}your{\k55}self
+Comment: 1,0:02:37.79,0:02:39.68,Default,,0,0,0,karaoke,{\k22}What {\k29}is {\k22}that {\k14}beau{\k18}ti{\k11}ful {\k59}house?
+Comment: 1,0:02:40.25,0:02:41.84,Default,,0,0,0,karaoke,{\k11}You {\k22}may {\k22}ask {\k29}your{\k63}self
+Comment: 1,0:02:41.89,0:02:43.92,Default,,0,0,0,karaoke,{\k14}Where {\k22}does {\k26}that {\k18}high{\k22}way {\k37}go {\k52}to?
+Comment: 1,0:02:43.94,0:02:45.64,Default,,0,0,0,karaoke,{\k11}And {\k14}you {\k22}may {\k26}ask {\k26}your{\k59}self
+Comment: 1,0:02:46.02,0:02:46.90,Default,,0,0,0,karaoke,{\k11}Am {\k22}I {\k44}right?
+Comment: 1,0:02:46.91,0:02:47.98,Default,,0,0,0,karaoke,{\k14}Am {\k26}I {\k55}wrong?
+Comment: 1,0:02:47.99,0:02:49.62,Default,,0,0,0,karaoke,{\k11}And {\k11}you {\k26}may {\k18}say {\k14}to {\k26}your{\k44}self
+Comment: 1,0:02:49.63,0:02:50.55,Default,,0,0,0,karaoke,{\k29}My {\k52}God,
+Comment: 1,0:02:50.56,0:02:52.00,Default,,0,0,0,karaoke,{\k18}What {\k18}have {\k29}I {\k67}done?
+Comment: 1,0:02:52.20,0:02:54.39,Default,,0,0,0,karaoke,{\k37}Let{\k14}ting {\k22}the {\k44}days {\k18}go{\k18}~ {\k52}by
+Comment: 1,0:02:54.36,0:02:56.43,Default,,0,0,0,karaoke,{\k40}Let {\k26}the {\k29}wa{\k22}ter {\k26}hold {\k26}me {\k26}down
+Comment: 1,0:02:56.41,0:02:58.48,Default,,0,0,0,karaoke,{\k33}Let{\k11}ting {\k26}the {\k40}days {\k14}go{\k22}~ {\k48}by
+Comment: 1,0:02:58.46,0:03:00.53,Default,,0,0,0,karaoke,{\k44}Wa{\k29}ter {\k22}flow{\k22}ing {\k29}un{\k22}der{\k26}ground
+Comment: 1,0:03:00.50,0:03:02.54,Default,,0,0,0,karaoke,{\k33}In{\k11}to {\k26}the {\k33}blue {\k14}a{\k29}~{\k44}gain
+Comment: 1,0:03:02.51,0:03:04.59,Default,,0,0,0,karaoke,{\k37}In{\k11}to {\k29}the {\k22}si{\k29}lent {\k22}wa{\k44}ter
+Comment: 1,0:03:04.60,0:03:06.75,Default,,0,0,0,karaoke,{\k33}Un{\k14}der {\k22}the {\k11}rocks{\k29}~ {\k11}and{\k29}~ {\k52}stone
+Comment: 1,0:03:06.72,0:03:08.76,Default,,0,0,0,karaoke,{\k40}There {\k26}is {\k26}wa{\k22}ter {\k26}un{\k26}der{\k26}ground
+Comment: 1,0:03:08.73,0:03:10.84,Default,,0,0,0,karaoke,{\k33}Let{\k14}ting {\k22}the {\k37}days {\k14}go{\k26}~ {\k52}by
+Comment: 1,0:03:10.82,0:03:12.93,Default,,0,0,0,karaoke,{\k40}Let {\k22}the {\k33}wa{\k26}ter {\k22}hold {\k26}me {\k29}down
+Comment: 1,0:03:12.90,0:03:14.94,Default,,0,0,0,karaoke,{\k29}Let{\k14}ting {\k22}the {\k40}days {\k14}go{\k26}~ {\k44}by
+Comment: 1,0:03:14.91,0:03:17.02,Default,,0,0,0,karaoke,{\k44}Wa{\k29}ter {\k26}flow{\k22}ing {\k29}un{\k22}der{\k26}ground
+Comment: 1,0:03:17.00,0:03:19.07,Default,,0,0,0,karaoke,{\k33}In{\k11}to {\k26}the {\k33}blue {\k14}a{\k26}~{\k52}gain
+Comment: 1,0:03:19.04,0:03:21.04,Default,,0,0,0,karaoke,{\k33}Af{\k7}ter {\k29}the {\k26}mo{\k22}ney’s {\k70}gone
+Comment: 1,0:03:21.09,0:03:23.13,Default,,0,0,0,karaoke,{\k37}Once {\k11}in {\k22}a {\k11}li{\k33}~fe{\k14}ti{\k63}~me
+Comment: 1,0:03:23.14,0:03:25.44,Default,,0,0,0,karaoke,{\k48}Wa{\k26}ter {\k26}flow{\k26}ing {\k22}un{\k26}der{\k44}ground
+Comment: 1,0:03:25.45,0:03:27.00,Default,,0,0,0,karaoke,{\k14}Same {\k11}as {\k11}it {\k22}e{\k18}ver {\k67}was
+Comment: 1,0:03:27.50,0:03:29.23,Default,,0,0,0,karaoke,{\k14}Same {\k14}as {\k11}it {\k26}e{\k18}ver {\k78}was
+Comment: 1,0:03:29.54,0:03:30.50,Default,,0,0,0,karaoke,{\k26}Same {\k26}as {\k33}it
+Comment: 1,0:03:30.51,0:03:31.73,Default,,0,0,0,karaoke,{\k18}E{\k18}ver {\k74}was
+Comment: 1,0:03:32.00,0:03:33.66,Default,,0,0,0,karaoke,{\k11}A {\k18}look {\k11}where {\k29}my {\k29}hand {\k55}was
+Comment: 1,0:03:34.23,0:03:35.64,Default,,0,0,0,karaoke,{\k22}Time {\k14}is{\k14}n’t {\k18}hold{\k14}ing {\k44}up
+Comment: 1,0:03:36.28,0:03:37.65,Default,,0,0,0,karaoke,{\k14}Time {\k11}is{\k11}n’t {\k29}af{\k11}ter {\k48}us
+Comment: 1,0:03:38.29,0:03:39.77,Default,,0,0,0,karaoke,{\k18}Same {\k11}as {\k11}it {\k18}e{\k14}ver {\k63}was
+Comment: 1,0:03:40.04,0:03:41.78,Default,,0,0,0,karaoke,{\k33}A {\k14}same {\k14}as {\k11}it {\k18}e{\k14}ver {\k55}was
+Comment: 1,0:03:42.42,0:03:43.79,Default,,0,0,0,karaoke,{\k18}Same {\k14}as {\k14}it {\k14}e{\k18}ver {\k44}was
+Comment: 1,0:03:43.80,0:03:45.65,Default,,0,0,0,karaoke,{\k26}Same {\k14}as {\k26}it {\k18}e{\k22}ver {\k67}was
+Comment: 1,0:03:45.81,0:03:47.36,Default,,0,0,0,karaoke,{\k18}Same {\k14}as {\k11}it {\k22}e{\k14}ver {\k63}was
+Comment: 1,0:03:47.82,0:03:49.26,Default,,0,0,0,karaoke,{\k22}Same {\k14}as {\k14}it {\k18}e{\k18}ver {\k44}was
+Comment: 1,0:03:49.91,0:03:51.94,Default,,0,0,0,karaoke,{\k37}Rah {\k11}ta {\k26}tum, {\k37}ay, {\k40}no, {\k40}no
+Comment: 1,0:03:51.96,0:03:53.73,Default,,0,0,0,karaoke,{\k22}Same {\k22}as {\k14}it {\k22}e{\k22}ver {\k63}was
+Comment: 1,0:03:54.00,0:03:55.70,Default,,0,0,0,karaoke,{\k29}Yeah, {\k33}the {\k26}twis{\k18}ter {\k52}comes
+Comment: 1,0:03:56.01,0:03:57.64,Default,,0,0,0,karaoke,{\k22}Here {\k33}comes {\k18}the {\k26}twis{\k52}ter
+Comment: 1,0:03:58.25,0:03:59.87,Default,,0,0,0,karaoke,{\k22}Same {\k14}as {\k14}it {\k18}e{\k18}ver {\k63}was
+Comment: 1,0:04:00.18,0:04:01.70,Default,,0,0,0,karaoke,{\k18}Same {\k14}as {\k11}it {\k22}e{\k11}ver {\k63}was
+Comment: 1,0:04:02.27,0:04:03.75,Default,,0,0,0,karaoke,{\k18}Same {\k14}as {\k11}it {\k18}e{\k14}ver {\k59}was
+Comment: 1,0:04:04.32,0:04:05.76,Default,,0,0,0,karaoke,{\k18}Same {\k11}as {\k14}it {\k14}e{\k14}ver {\k59}was
+Comment: 1,0:04:06.36,0:04:08.40,Default,,0,0,0,karaoke,{\k37}Once {\k11}in {\k18}a {\k14}li{\k37}~fe{\k74}time
+Comment: 1,0:04:08.41,0:04:10.52,Default,,0,0,0,karaoke,{\k48}Let {\k26}the {\k26}wa{\k22}ter {\k26}hold {\k26}me {\k26}down
+Comment: 1,0:04:10.50,0:04:12.53,Default,,0,0,0,karaoke,{\k33}Let{\k11}ting {\k26}the {\k40}days {\k18}go{\k22}~ {\k40}by
+Comment: 1,0:04:12.51,0:04:14.62,Default,,0,0,0,karaoke,{\k44}Wa{\k33}ter {\k22}flow{\k26}ing {\k26}un{\k26}der{\k22}ground
+Comment: 1,0:04:14.59,0:04:17.04,Default,,0,0,0,karaoke,{\k33}Let{\k11}ting {\k29}the {\k40}days {\k14}go{\k22}~ {\k81}by
+Dialogue: 1,0:00:16.28,0:00:18.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k14}you {\k26}may {\k22}find {\k29}your{\k55}self
+Dialogue: 1,0:00:18.29,0:00:21.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Liv{\k11}ing {\k14}in {\k26}a {\k29}shot{\k40}gun {\k52}shack
+Dialogue: 1,0:00:20.74,0:00:23.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k14}you {\k22}may {\k26}find {\k29}your{\k63}self
+Dialogue: 1,0:00:22.75,0:00:25.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}In {\k14}a{\k14}no{\k22}ther {\k18}part {\k18}of {\k11}the {\k63}world
+Dialogue: 1,0:00:24.80,0:00:27.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k18}you {\k26}may {\k26}find {\k26}your{\k59}self
+Dialogue: 1,0:00:26.77,0:00:30.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Be{\k22}hind {\k18}the {\k18}wheel {\k14}of {\k18}a {\k52}large {\k14}au{\k14}to{\k18}mo{\k63}bile
+Dialogue: 1,0:00:29.98,0:00:32.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}you {\k22}may {\k22}find {\k26}your{\k18}self
+Dialogue: 1,0:00:31.17,0:00:33.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}In {\k22}a {\k14}beau{\k18}ti{\k26}ful {\k59}house
+Dialogue: 1,0:00:33.88,0:00:36.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}With {\k18}a {\k14}beau{\k22}ti{\k14}ful {\k59}wife
+Dialogue: 1,0:00:35.90,0:00:38.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k11}you {\k18}may {\k26}ask {\k26}your{\k67}self,
+Dialogue: 1,0:00:37.68,0:00:39.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Well,
+Dialogue: 1,0:00:39.17,0:00:41.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}How {\k14}did {\k29}I {\k18}get {\k29}here?
+Dialogue: 1,0:00:40.51,0:00:43.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Let{\k14}ting {\k26}the {\k44}days {\k14}go{\k18}~ {\k48}by
+Dialogue: 1,0:00:42.60,0:00:45.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Let {\k29}the {\k26}wa{\k22}ter {\k26}hold {\k26}me {\k26}down
+Dialogue: 1,0:00:44.64,0:00:47.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Let{\k11}ting {\k26}the {\k40}days {\k14}go{\k22}~ {\k48}by
+Dialogue: 1,0:00:46.65,0:00:49.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Wa{\k26}ter {\k22}flow{\k29}ing {\k22}un{\k26}der{\k26}ground
+Dialogue: 1,0:00:48.70,0:00:51.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}In{\k11}to {\k26}the {\k37}blue {\k11}a{\k29}~{\k48}gain
+Dialogue: 1,0:00:50.71,0:00:53.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Af{\k11}ter {\k26}the {\k26}mo{\k26}ney’s {\k67}gone
+Dialogue: 1,0:00:52.76,0:00:55.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Once {\k7}in {\k22}a {\k14}life{\k29}~{\k18}time{\k63}~
+Dialogue: 1,0:00:54.77,0:00:57.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Wa{\k29}ter {\k22}flow{\k29}ing {\k22}un{\k26}der{\k18}ground
+Dialogue: 1,0:00:56.78,0:00:59.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k11}you {\k18}may {\k26}ask {\k29}your{\k63}self
+Dialogue: 1,0:00:58.83,0:01:01.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}How {\k11}do {\k26}I {\k33}work {\k52}this?
+Dialogue: 1,0:01:00.76,0:01:03.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k11}you {\k22}may {\k33}ask {\k26}your{\k59}self
+Dialogue: 1,0:01:02.81,0:01:06.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Where {\k29}is {\k26}that {\k33}large {\k14}au{\k11}to{\k22}mo{\k74}bile?
+Dialogue: 1,0:01:05.27,0:01:07.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}you {\k26}may {\k22}tell {\k22}your{\k55}self
+Dialogue: 1,0:01:07.35,0:01:10.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}This {\k22}is {\k22}not {\k22}my {\k14}beau{\k14}ti{\k18}ful {\k63}house
+Dialogue: 1,0:01:09.55,0:01:12.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k11}you {\k26}may {\k26}tell {\k26}your{\k59}self
+Dialogue: 1,0:01:11.34,0:01:13.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k18}is {\k22}not {\k22}my {\k14}beau{\k14}ti{\k14}ful {\k37}wife
+Dialogue: 1,0:01:13.05,0:01:16.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let{\k14}ting {\k26}the {\k40}days {\k18}go{\k18}~ {\k52}by
+Dialogue: 1,0:01:15.21,0:01:18.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k26}the {\k29}wa{\k26}ter {\k26}hold {\k22}me {\k26}down
+Dialogue: 1,0:01:17.22,0:01:20.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Let{\k14}ting {\k26}the {\k37}days {\k18}go{\k22}~ {\k48}by
+Dialogue: 1,0:01:19.27,0:01:22.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Wa{\k29}ter {\k26}flow{\k26}ing {\k22}un{\k22}der{\k26}ground
+Dialogue: 1,0:01:21.28,0:01:24.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}In{\k11}to {\k29}the {\k37}blue {\k14}a{\k29}~{\k40}gain
+Dialogue: 1,0:01:23.33,0:01:26.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Af{\k14}ter {\k22}the {\k29}mo{\k26}ney’s {\k63}gone
+Dialogue: 1,0:01:25.34,0:01:28.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Once {\k14}in {\k22}a {\k14}life{\k29}~{\k18}time{\k63}~
+Dialogue: 1,0:01:27.42,0:01:30.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Wa{\k29}ter {\k26}flow{\k22}ing {\k26}un{\k22}der{\k55}ground
+Dialogue: 1,0:01:30.07,0:01:32.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k14}as {\k11}it {\k18}e{\k18}ver {\k63}was
+Dialogue: 1,0:01:32.22,0:01:34.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Same {\k18}as {\k11}it {\k18}e{\k14}ver {\k63}was
+Dialogue: 1,0:01:34.20,0:01:36.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k14}as {\k14}it {\k14}e{\k22}ver {\k59}was
+Dialogue: 1,0:01:36.28,0:01:38.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k22}as {\k14}it {\k18}e{\k18}ver {\k59}was
+Dialogue: 1,0:01:38.29,0:01:40.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k14}as {\k11}it {\k18}e{\k18}ver {\k63}was
+Dialogue: 1,0:01:40.27,0:01:42.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Same {\k14}as {\k14}it {\k18}e{\k14}ver {\k59}was
+Dialogue: 1,0:01:42.35,0:01:44.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k18}as {\k14}it {\k14}e{\k14}ver {\k59}was
+Dialogue: 1,0:01:44.36,0:01:46.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k14}as {\k11}it {\k14}e{\k14}ver {\k59}was
+Dialogue: 1,0:01:46.45,0:01:48.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Wa{\k14}ter {\k11}dis{\k26}solv{\k48}ing
+Dialogue: 1,0:01:47.79,0:01:50.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k14}wa{\k11}ter {\k14}re{\k22}mov{\k48}ing
+Dialogue: 1,0:01:49.61,0:01:51.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}There {\k14}is {\k18}wa{\k44}ter
+Dialogue: 1,0:01:50.69,0:01:53.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}At {\k14}the {\k14}bot{\k11}tom {\k14}of {\k11}the {\k33}o{\k48}cean
+Dialogue: 1,0:01:52.81,0:01:54.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Un{\k11}der {\k14}the {\k22}wa{\k44}ter
+Dialogue: 1,0:01:54.00,0:01:56.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Car{\k14}ry {\k14}the {\k22}wa{\k48}ter
+Dialogue: 1,0:01:55.79,0:01:57.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Re{\k22}move {\k14}the {\k22}wa{\k29}ter
+Dialogue: 1,0:01:56.91,0:01:59.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}At {\k22}the {\k14}bot{\k11}tom {\k11}of {\k14}the {\k29}o{\k44}cean
+Dialogue: 1,0:01:58.84,0:02:02.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Wa{\k11}ter {\k11}dis{\k22}solv{\k33}ing {\k29}and {\k18}wa{\k11}ter {\k11}re{\k26}mov{\k44}ing
+Dialogue: 1,0:02:02.08,0:02:05.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Let{\k14}ting {\k29}the {\k40}days {\k18}go{\k14}~ {\k52}by
+Dialogue: 1,0:02:04.21,0:02:07.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Let {\k18}the {\k29}wa{\k26}ter {\k26}hold {\k26}me {\k22}down
+Dialogue: 1,0:02:06.22,0:02:09.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Let{\k18}ting {\k26}the {\k37}days {\k18}go{\k22}~ {\k48}by
+Dialogue: 1,0:02:08.26,0:02:11.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Wa{\k33}ter {\k22}flow{\k26}ing {\k26}un{\k26}der{\k26}ground
+Dialogue: 1,0:02:10.31,0:02:13.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}In{\k11}to {\k26}the {\k37}blue {\k11}a{\k29}~{\k44}gain
+Dialogue: 1,0:02:12.32,0:02:15.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k11}to {\k26}the {\k29}si{\k22}lent {\k26}wa{\k40}ter
+Dialogue: 1,0:02:14.33,0:02:17.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Un{\k14}der {\k22}the {\k14}rocks{\k29}~ {\k11}and{\k29}~ {\k40}stone
+Dialogue: 1,0:02:16.38,0:02:19.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}There {\k26}is {\k29}wa{\k22}ter {\k26}un{\k22}der{\k26}ground
+Dialogue: 1,0:02:18.46,0:02:21.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Let{\k14}ting {\k26}the {\k40}days {\k14}go{\k22}~ {\k48}by
+Dialogue: 1,0:02:20.55,0:02:23.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Let {\k26}the {\k29}wa{\k22}ter {\k29}hold {\k22}me {\k26}down
+Dialogue: 1,0:02:22.63,0:02:25.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Let{\k14}ting {\k26}the {\k40}days {\k14}go{\k22}~ {\k48}by
+Dialogue: 1,0:02:24.68,0:02:27.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Wa{\k29}ter {\k22}flow{\k26}ing {\k26}un{\k22}der{\k29}ground
+Dialogue: 1,0:02:26.77,0:02:29.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k11}to {\k26}the {\k37}blue {\k11}a{\k26}~{\k48}gain
+Dialogue: 1,0:02:28.78,0:02:31.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Af{\k7}ter {\k29}the {\k22}mo{\k26}ney’s {\k67}gone
+Dialogue: 1,0:02:30.82,0:02:33.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Once {\k11}in {\k22}a {\k11}life{\k33}~{\k18}time{\k59}~
+Dialogue: 1,0:02:32.83,0:02:35.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Wa{\k26}ter {\k26}flow{\k22}ing {\k26}un{\k26}der{\k22}ground
+Dialogue: 1,0:02:34.88,0:02:37.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}You {\k18}may {\k29}ask {\k29}your{\k55}self
+Dialogue: 1,0:02:36.89,0:02:39.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What {\k29}is {\k22}that {\k14}beau{\k18}ti{\k11}ful {\k59}house?
+Dialogue: 1,0:02:39.35,0:02:41.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k22}may {\k22}ask {\k29}your{\k63}self
+Dialogue: 1,0:02:40.99,0:02:43.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Where {\k22}does {\k26}that {\k18}high{\k22}way {\k37}go {\k52}to?
+Dialogue: 1,0:02:43.04,0:02:45.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k14}you {\k22}may {\k26}ask {\k26}your{\k59}self
+Dialogue: 1,0:02:45.12,0:02:46.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Am {\k22}I {\k44}right?
+Dialogue: 1,0:02:46.01,0:02:47.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Am {\k26}I {\k55}wrong?
+Dialogue: 1,0:02:47.09,0:02:49.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}you {\k26}may {\k18}say {\k14}to {\k26}your{\k44}self
+Dialogue: 1,0:02:48.73,0:02:50.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}My {\k52}God,
+Dialogue: 1,0:02:49.66,0:02:52.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}What {\k18}have {\k29}I {\k67}done?
+Dialogue: 1,0:02:51.30,0:02:54.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let{\k14}ting {\k22}the {\k44}days {\k18}go{\k18}~ {\k52}by
+Dialogue: 1,0:02:53.46,0:02:56.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Let {\k26}the {\k29}wa{\k22}ter {\k26}hold {\k26}me {\k26}down
+Dialogue: 1,0:02:55.51,0:02:58.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Let{\k11}ting {\k26}the {\k40}days {\k14}go{\k22}~ {\k48}by
+Dialogue: 1,0:02:57.56,0:03:00.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Wa{\k29}ter {\k22}flow{\k22}ing {\k29}un{\k22}der{\k26}ground
+Dialogue: 1,0:02:59.60,0:03:02.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k11}to {\k26}the {\k33}blue {\k14}a{\k29}~{\k44}gain
+Dialogue: 1,0:03:01.61,0:03:04.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}In{\k11}to {\k29}the {\k22}si{\k29}lent {\k22}wa{\k44}ter
+Dialogue: 1,0:03:03.70,0:03:06.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Un{\k14}der {\k22}the {\k11}rocks{\k29}~ {\k11}and{\k29}~ {\k52}stone
+Dialogue: 1,0:03:05.82,0:03:08.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}There {\k26}is {\k26}wa{\k22}ter {\k26}un{\k26}der{\k26}ground
+Dialogue: 1,0:03:07.83,0:03:10.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Let{\k14}ting {\k22}the {\k37}days {\k14}go{\k26}~ {\k52}by
+Dialogue: 1,0:03:09.92,0:03:12.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Let {\k22}the {\k33}wa{\k26}ter {\k22}hold {\k26}me {\k29}down
+Dialogue: 1,0:03:12.00,0:03:14.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Let{\k14}ting {\k22}the {\k40}days {\k14}go{\k26}~ {\k44}by
+Dialogue: 1,0:03:14.01,0:03:17.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Wa{\k29}ter {\k26}flow{\k22}ing {\k29}un{\k22}der{\k26}ground
+Dialogue: 1,0:03:16.10,0:03:19.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k11}to {\k26}the {\k33}blue {\k14}a{\k26}~{\k52}gain
+Dialogue: 1,0:03:18.14,0:03:21.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Af{\k7}ter {\k29}the {\k26}mo{\k22}ney’s {\k70}gone
+Dialogue: 1,0:03:20.19,0:03:23.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Once {\k11}in {\k22}a {\k11}li{\k33}~fe{\k14}ti{\k63}~me
+Dialogue: 1,0:03:22.24,0:03:25.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Wa{\k26}ter {\k26}flow{\k26}ing {\k22}un{\k26}der{\k44}ground
+Dialogue: 1,0:03:24.55,0:03:27.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Same {\k11}as {\k11}it {\k22}e{\k18}ver {\k67}was
+Dialogue: 1,0:03:26.60,0:03:29.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Same {\k14}as {\k11}it {\k26}e{\k18}ver {\k78}was
+Dialogue: 1,0:03:28.64,0:03:30.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Same {\k26}as {\k33}it
+Dialogue: 1,0:03:29.61,0:03:31.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}E{\k18}ver {\k74}was
+Dialogue: 1,0:03:31.10,0:03:33.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k18}look {\k11}where {\k29}my {\k29}hand {\k55}was
+Dialogue: 1,0:03:33.33,0:03:35.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Time {\k14}is{\k14}n’t {\k18}hold{\k14}ing {\k44}up
+Dialogue: 1,0:03:35.38,0:03:37.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Time {\k11}is{\k11}n’t {\k29}af{\k11}ter {\k48}us
+Dialogue: 1,0:03:37.39,0:03:39.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k11}as {\k11}it {\k18}e{\k14}ver {\k63}was
+Dialogue: 1,0:03:39.14,0:03:41.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}A {\k14}same {\k14}as {\k11}it {\k18}e{\k14}ver {\k55}was
+Dialogue: 1,0:03:41.52,0:03:43.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k14}as {\k14}it {\k14}e{\k18}ver {\k44}was
+Dialogue: 1,0:03:42.90,0:03:45.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Same {\k14}as {\k26}it {\k18}e{\k22}ver {\k67}was
+Dialogue: 1,0:03:44.91,0:03:47.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k14}as {\k11}it {\k22}e{\k14}ver {\k63}was
+Dialogue: 1,0:03:46.92,0:03:49.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Same {\k14}as {\k14}it {\k18}e{\k18}ver {\k44}was
+Dialogue: 1,0:03:49.01,0:03:51.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Rah {\k11}ta {\k26}tum, {\k37}ay, {\k40}no, {\k40}no
+Dialogue: 1,0:03:51.06,0:03:53.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Same {\k22}as {\k14}it {\k22}e{\k22}ver {\k63}was
+Dialogue: 1,0:03:53.10,0:03:55.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Yeah, {\k33}the {\k26}twis{\k18}ter {\k52}comes
+Dialogue: 1,0:03:55.11,0:03:57.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Here {\k33}comes {\k18}the {\k26}twis{\k52}ter
+Dialogue: 1,0:03:57.35,0:03:59.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Same {\k14}as {\k14}it {\k18}e{\k18}ver {\k63}was
+Dialogue: 1,0:03:59.28,0:04:01.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k14}as {\k11}it {\k22}e{\k11}ver {\k63}was
+Dialogue: 1,0:04:01.37,0:04:03.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k14}as {\k11}it {\k18}e{\k14}ver {\k59}was
+Dialogue: 1,0:04:03.42,0:04:05.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Same {\k11}as {\k14}it {\k14}e{\k14}ver {\k59}was
+Dialogue: 1,0:04:05.46,0:04:08.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Once {\k11}in {\k18}a {\k14}li{\k37}~fe{\k74}time
+Dialogue: 1,0:04:07.51,0:04:10.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Let {\k26}the {\k26}wa{\k22}ter {\k26}hold {\k26}me {\k26}down
+Dialogue: 1,0:04:09.60,0:04:12.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Let{\k11}ting {\k26}the {\k40}days {\k18}go{\k22}~ {\k40}by
+Dialogue: 1,0:04:11.61,0:04:14.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Wa{\k33}ter {\k22}flow{\k26}ing {\k26}un{\k26}der{\k22}ground
+Dialogue: 1,0:04:13.69,0:04:17.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Let{\k11}ting {\k29}the {\k40}days {\k14}go{\k22}~ {\k81}by

@@ -1,0 +1,90 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Forest
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:26.50,0:00:30.60,Default,,0,0,0,karaoke,{\k30}Walk {\k40}with {\k30}me {\k50}my {\k20}litt{\k50}le {\k180}child
+Comment: 1,0:00:32.90,0:00:37.00,Default,,0,0,0,karaoke,{\k40}To {\k40}the {\k30}for{\k50}est {\k30}of {\k30}den{\k180}ial.
+Comment: 1,0:00:39.30,0:00:43.40,Default,,0,0,0,karaoke,{\k40}Speak {\k30}with {\k40}me {\k50}my {\k30}on{\k30}ly {\k180}mind
+Comment: 1,0:00:45.70,0:00:48.50,Default,,0,0,0,karaoke,{\k30}Walk {\k40}with {\k30}me {\k40}un{\k50}til {\k30}the {\k50}time
+Comment: 1,0:00:48.50,0:00:51.90,Default,,0,0,0,karaoke,{\k20}And {\k40}make {\k50}the {\k20}fo{\k60}rest {\k40}turn {\k40}to {\k60}wine.
+Comment: 1,0:00:51.90,0:00:54.95,Default,,0,0,0,karaoke,{\k20}You {\k40}take {\k30}the {\k20}le{\k60}gend {\k30}for {\k40}a {\k10}f{\k10}a{\k35}ll
+Comment: 1,0:00:54.90,0:00:56.80,Default,,0,0,0,karaoke,{\k40}You {\k40}saw {\k40}the {\k20}pro{\k40}duct.
+Comment: 1,0:00:56.80,0:01:03.30,Default,,0,0,0,karaoke,{\k30}Why {\k40}can’t {\k20}you {\k30}see {\k30}that {\k30}you {\k150}are {\k40}m{\k20}~{\k100}y {\k40}ch{\k20}i{\k90}ld
+Comment: 1,0:01:03.30,0:01:09.60,Default,,0,0,0,karaoke,{\k30}Why {\k30}don’t {\k30}you {\k20}know {\k20}that {\k30}you {\k120}are {\k170}my {\k170}mind.
+Comment: 1,0:01:09.60,0:01:12.70,Default,,0,0,0,karaoke,{\k30}Tell {\k30}ever{\k20}y{\k40}one {\k20}in {\k20}the {\k30}w{\k30}o{\k80}rld,
+Comment: 1,0:01:12.70,0:01:15.95,Default,,0,0,0,karaoke,{\k20}That {\k30}I{\k40}~{\k80}’m {\k40}y{\k20}o{\k85}u
+Comment: 1,0:01:16.00,0:01:24.00,Default,,0,0,0,karaoke,{\k20}Take {\k40}this {\k30}pro{\k20}mise {\k20}to {\k30}the {\k120}end {\k150}of {\k360}you.
+Comment: 1,0:01:29.70,0:01:34.00,Default,,0,0,0,karaoke,{\k50}Walk {\k30}with {\k40}me {\k40}my {\k20}litt{\k240}le
+Comment: 1,0:01:36.20,0:01:40.40,Default,,0,0,0,karaoke,{\k40}Take {\k40}this {\k30}pro{\k50}mise {\k40}to {\k40}the {\k170}end.
+Comment: 1,0:01:42.60,0:01:46.80,Default,,0,0,0,karaoke,{\k40}Speak {\k40}with {\k40}me {\k50}my {\k20}on{\k40}ly {\k180}mind
+Comment: 1,0:01:49.00,0:01:51.95,Default,,0,0,0,karaoke,{\k40}Walk {\k40}with {\k40}me {\k40}un{\k40}til {\k40}the {\k45}end
+Comment: 1,0:01:51.90,0:01:55.35,Default,,0,0,0,karaoke,{\k20}And {\k40}make {\k40}the {\k20}fo{\k70}rest {\k40}turn {\k30}to {\k75}sand.
+Comment: 1,0:01:55.30,0:01:58.50,Default,,0,0,0,karaoke,{\k20}You {\k40}take {\k40}the {\k20}le{\k50}gend {\k20}for {\k40}a {\k40}fa{\k40}ll
+Comment: 1,0:01:58.50,0:02:00.20,Default,,0,0,0,karaoke,{\k10}You {\k40}saw {\k40}the {\k30}pro{\k40}duct.
+Comment: 1,0:02:00.20,0:02:06.70,Default,,0,0,0,karaoke,{\k30}Why {\k40}can’t {\k30}you {\k30}see {\k20}that {\k30}you {\k140}are {\k50}m{\k20}~{\k90}y {\k40}ch{\k20}i{\k100}ld
+Comment: 1,0:02:06.70,0:02:12.90,Default,,0,0,0,karaoke,{\k30}Why {\k30}don’t {\k30}you {\k20}know {\k20}that {\k40}you {\k110}are {\k160}my {\k170}mind.
+Comment: 1,0:02:12.90,0:02:16.00,Default,,0,0,0,karaoke,{\k40}Tell {\k30}ever{\k20}y{\k40}one {\k20}in {\k20}the {\k30}w{\k30}o{\k70}rld,
+Comment: 1,0:02:16.00,0:02:19.40,Default,,0,0,0,karaoke,{\k20}That {\k40}I{\k20}~{\k90}’m {\k40}y{\k20}o{\k100}u
+Comment: 1,0:02:19.40,0:02:27.20,Default,,0,0,0,karaoke,{\k20}Take {\k30}this {\k40}pro{\k20}mise {\k10}to {\k40}the {\k110}end {\k140}of {\k360}you.
+Comment: 1,0:03:01.90,0:03:04.80,Default,,0,0,0,karaoke,{\k40}Take {\k40}this {\k20}pro{\k60}mise {\k20}for {\k40}a {\k60}ride
+Comment: 1,0:03:04.80,0:03:08.10,Default,,0,0,0,karaoke,{\k20}You {\k40}saw {\k40}the {\k30}fo{\k50}rest, {\k20}now {\k30}come {\k20}in{\k70}side.
+Comment: 1,0:03:08.10,0:03:11.20,Default,,0,0,0,karaoke,{\k20}You {\k60}took {\k20}the {\k20}le{\k50}gend {\k40}for {\k30}it’s {\k60}fall
+Comment: 1,0:03:11.20,0:03:14.45,Default,,0,0,0,karaoke,{\k20}You {\k40}saw {\k40}the {\k20}pro{\k60}duct {\k30}of {\k50}it {\k20}a{\k35}ll.
+Comment: 1,0:03:14.40,0:03:17.50,Default,,0,0,0,karaoke,{\k10}No {\k40}te{\k40}le{\k30}vis{\k60}ions {\k30}in {\k30}the {\k60}air
+Comment: 1,0:03:17.50,0:03:20.60,Default,,0,0,0,karaoke,{\k20}No {\k40}cir{\k40}cum{\k20}cis{\k60}ions {\k40}on {\k30}the {\k50}chair.
+Comment: 1,0:03:20.60,0:03:23.70,Default,,0,0,0,karaoke,{\k20}You {\k40}made {\k40}the {\k20}wea{\k60}pons {\k40}for {\k40}us {\k40}all.
+Comment: 1,0:03:23.70,0:03:25.30,Default,,0,0,0,karaoke,{\k20}Just {\k20}look {\k10}at {\k10}us {\k90}now!
+Comment: 1,0:03:25.40,0:03:31.60,Default,,0,0,0,karaoke,{\k30}Why {\k30}can’t {\k30}you {\k30}see {\k30}that {\k30}you {\k150}are {\k30}m{\k20}~{\k90}y {\k40}ch{\k20}i{\k80}ld
+Comment: 1,0:03:31.60,0:03:37.70,Default,,0,0,0,karaoke,{\k20}Why {\k40}don’t {\k30}you {\k20}know {\k20}that {\k50}you {\k100}are {\k150}my {\k170}mind.
+Comment: 1,0:03:37.70,0:03:40.60,Default,,0,0,0,karaoke,{\k40}Tell {\k30}ever{\k20}y{\k40}one {\k20}in {\k20}the {\k30}w{\k20}o{\k60}rld,
+Comment: 1,0:03:40.60,0:03:43.95,Default,,0,0,0,karaoke,{\k30}That {\k30}I{\k20}~{\k90}’m {\k40}y{\k20}o{\k95}u
+Comment: 1,0:03:44.00,0:03:50.10,Default,,0,0,0,karaoke,{\k20}Take {\k30}this {\k30}pro{\k20}mise {\k20}to {\k30}the {\k130}end {\k120}of {\k200}you.
+Dialogue: 1,0:00:25.60,0:00:30.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Walk {\k40}with {\k30}me {\k50}my {\k20}litt{\k50}le {\k180}child
+Dialogue: 1,0:00:32.00,0:00:37.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}To {\k40}the {\k30}for{\k50}est {\k30}of {\k30}den{\k180}ial.
+Dialogue: 1,0:00:38.40,0:00:43.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Speak {\k30}with {\k40}me {\k50}my {\k30}on{\k30}ly {\k180}mind
+Dialogue: 1,0:00:44.80,0:00:48.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Walk {\k40}with {\k30}me {\k40}un{\k50}til {\k30}the {\k50}time
+Dialogue: 1,0:00:47.60,0:00:51.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k40}make {\k50}the {\k20}fo{\k60}rest {\k40}turn {\k40}to {\k60}wine.
+Dialogue: 1,0:00:51.00,0:00:54.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k40}take {\k30}the {\k20}le{\k60}gend {\k30}for {\k40}a {\k10}f{\k10}a{\k35}ll
+Dialogue: 1,0:00:54.00,0:00:56.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}You {\k40}saw {\k40}the {\k20}pro{\k40}duct.
+Dialogue: 1,0:00:55.90,0:01:03.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Why {\k40}can’t {\k20}you {\k30}see {\k30}that {\k30}you {\k150}are {\k40}m{\k20}~{\k100}y {\k40}ch{\k20}i{\k90}ld
+Dialogue: 1,0:01:02.40,0:01:09.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Why {\k30}don’t {\k30}you {\k20}know {\k20}that {\k30}you {\k120}are {\k170}my {\k170}mind.
+Dialogue: 1,0:01:08.70,0:01:12.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Tell {\k30}ever{\k20}y{\k40}one {\k20}in {\k20}the {\k30}w{\k30}o{\k80}rld,
+Dialogue: 1,0:01:11.80,0:01:15.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}That {\k30}I{\k40}~{\k80}’m {\k40}y{\k20}o{\k85}u
+Dialogue: 1,0:01:15.10,0:01:24.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Take {\k40}this {\k30}pro{\k20}mise {\k20}to {\k30}the {\k120}end {\k150}of {\k360}you.
+Dialogue: 1,0:01:28.80,0:01:34.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Walk {\k30}with {\k40}me {\k40}my {\k20}litt{\k240}le
+Dialogue: 1,0:01:35.30,0:01:40.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Take {\k40}this {\k30}pro{\k50}mise {\k40}to {\k40}the {\k170}end.
+Dialogue: 1,0:01:41.70,0:01:46.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Speak {\k40}with {\k40}me {\k50}my {\k20}on{\k40}ly {\k180}mind
+Dialogue: 1,0:01:48.10,0:01:51.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Walk {\k40}with {\k40}me {\k40}un{\k40}til {\k40}the {\k45}end
+Dialogue: 1,0:01:51.00,0:01:55.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k40}make {\k40}the {\k20}fo{\k70}rest {\k40}turn {\k30}to {\k75}sand.
+Dialogue: 1,0:01:54.40,0:01:58.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k40}take {\k40}the {\k20}le{\k50}gend {\k20}for {\k40}a {\k40}fa{\k40}ll
+Dialogue: 1,0:01:57.60,0:02:00.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}You {\k40}saw {\k40}the {\k30}pro{\k40}duct.
+Dialogue: 1,0:01:59.30,0:02:06.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Why {\k40}can’t {\k30}you {\k30}see {\k20}that {\k30}you {\k140}are {\k50}m{\k20}~{\k90}y {\k40}ch{\k20}i{\k100}ld
+Dialogue: 1,0:02:05.80,0:02:12.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Why {\k30}don’t {\k30}you {\k20}know {\k20}that {\k40}you {\k110}are {\k160}my {\k170}mind.
+Dialogue: 1,0:02:12.00,0:02:16.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Tell {\k30}ever{\k20}y{\k40}one {\k20}in {\k20}the {\k30}w{\k30}o{\k70}rld,
+Dialogue: 1,0:02:15.10,0:02:19.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}That {\k40}I{\k20}~{\k90}’m {\k40}y{\k20}o{\k100}u
+Dialogue: 1,0:02:18.50,0:02:27.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Take {\k30}this {\k40}pro{\k20}mise {\k10}to {\k40}the {\k110}end {\k140}of {\k360}you.
+Dialogue: 1,0:03:01.00,0:03:04.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Take {\k40}this {\k20}pro{\k60}mise {\k20}for {\k40}a {\k60}ride
+Dialogue: 1,0:03:03.90,0:03:08.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k40}saw {\k40}the {\k30}fo{\k50}rest, {\k20}now {\k30}come {\k20}in{\k70}side.
+Dialogue: 1,0:03:07.20,0:03:11.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k60}took {\k20}the {\k20}le{\k50}gend {\k40}for {\k30}it’s {\k60}fall
+Dialogue: 1,0:03:10.30,0:03:14.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k40}saw {\k40}the {\k20}pro{\k60}duct {\k30}of {\k50}it {\k20}a{\k35}ll.
+Dialogue: 1,0:03:13.50,0:03:17.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}No {\k40}te{\k40}le{\k30}vis{\k60}ions {\k30}in {\k30}the {\k60}air
+Dialogue: 1,0:03:16.60,0:03:20.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}No {\k40}cir{\k40}cum{\k20}cis{\k60}ions {\k40}on {\k30}the {\k50}chair.
+Dialogue: 1,0:03:19.70,0:03:23.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k40}made {\k40}the {\k20}wea{\k60}pons {\k40}for {\k40}us {\k40}all.
+Dialogue: 1,0:03:22.80,0:03:25.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Just {\k20}look {\k10}at {\k10}us {\k90}now!
+Dialogue: 1,0:03:24.50,0:03:31.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Why {\k30}can’t {\k30}you {\k30}see {\k30}that {\k30}you {\k150}are {\k30}m{\k20}~{\k90}y {\k40}ch{\k20}i{\k80}ld
+Dialogue: 1,0:03:30.70,0:03:37.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k40}don’t {\k30}you {\k20}know {\k20}that {\k50}you {\k100}are {\k150}my {\k170}mind.
+Dialogue: 1,0:03:36.80,0:03:40.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Tell {\k30}ever{\k20}y{\k40}one {\k20}in {\k20}the {\k30}w{\k20}o{\k60}rld,
+Dialogue: 1,0:03:39.70,0:03:43.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}That {\k30}I{\k20}~{\k90}’m {\k40}y{\k20}o{\k95}u
+Dialogue: 1,0:03:43.10,0:03:50.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Take {\k30}this {\k30}pro{\k20}mise {\k20}to {\k30}the {\k130}end {\k120}of {\k200}you.

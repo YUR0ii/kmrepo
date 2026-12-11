@@ -1,0 +1,92 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Line
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:25.76,0:00:29.33,Default,,0,0,0,karaoke,{\k21}My {\k21}bo{\k63}dy’s {\k63}on {\k21}the {\k84}line {\k73}now
+Comment: 1,0:00:29.33,0:00:32.64,Default,,0,0,0,karaoke,{\k21}I {\k63}can’t {\k21}fight {\k63}this {\k84}time {\k68}now
+Comment: 1,0:00:32.70,0:00:39.43,Default,,0,0,0,karaoke,{\k21}I {\k63}can {\k21}feel {\k63}the {\k84}light {\k84}shine {\k42}on {\k84}my {\k84}face{\k42}~{\k73}~
+Comment: 1,0:00:39.44,0:00:42.38,Default,,0,0,0,karaoke,{\k21}Did {\k42}I {\k63}dis{\k21}a{\k63}ppoint {\k73}you?
+Comment: 1,0:00:42.39,0:00:46.07,Default,,0,0,0,karaoke,{\k42}Will {\k42}they {\k21}still {\k63}let {\k21}me {\k63}o{\k105}ver
+Comment: 1,0:00:46.18,0:00:49.12,Default,,0,0,0,karaoke,{\k21}If {\k63}I {\k63}cross {\k21}the {\k21}line{\k94}~?
+Comment: 1,0:00:50.39,0:00:51.96,Default,,0,0,0,karaoke,{\k21}Take {\k21}a {\k105}seat
+Comment: 1,0:00:52.07,0:00:57.01,Default,,0,0,0,karaoke,{\k21}But {\k21}I’d{\k21}~{\k105}~ {\k21}rat{\k21}her {\k42}you {\k42}not {\k21}be {\k63}here {\k105}for
+Comment: 1,0:00:57.12,0:01:00.70,Default,,0,0,0,karaoke,{\k21}What {\k21}could {\k105}be {\k21}my {\k21}fi{\k21}~{\k21}nal {\k115}form
+Comment: 1,0:01:01.33,0:01:04.28,Default,,0,0,0,karaoke,{\k21}Stay {\k21}your {\k21}pre{\k21}tty {\k42}eyes {\k42}on {\k115}course
+Comment: 1,0:01:05.54,0:01:10.80,Default,,0,0,0,karaoke,{\k21}Keep {\k63}the {\k21}me{\k63}mo{\k21}ries {\k63}of {\k21}who {\k42}I {\k63}was {\k42}be{\k94}fore
+Comment: 1,0:01:12.07,0:01:14.54,Default,,0,0,0,karaoke,{\k21}So {\k21}stay {\k63}with {\k42}me {\k21}be{\k68}cause
+Comment: 1,0:01:14.60,0:01:18.17,Default,,0,0,0,karaoke,{\k21}My {\k21}bo{\k63}dy’s {\k63}on {\k21}the {\k84}line {\k73}now
+Comment: 1,0:01:18.18,0:01:21.54,Default,,0,0,0,karaoke,{\k21}I {\k63}can’t {\k21}fight {\k63}this {\k84}time {\k73}now
+Comment: 1,0:01:21.54,0:01:28.28,Default,,0,0,0,karaoke,{\k21}I {\k63}can {\k21}feel {\k63}the {\k84}light {\k84}shine {\k42}on {\k84}my {\k84}face{\k42}~{\k73}~
+Comment: 1,0:01:28.28,0:01:31.22,Default,,0,0,0,karaoke,{\k21}Did {\k42}I {\k63}dis{\k21}a{\k63}ppoint {\k73}you?
+Comment: 1,0:01:31.23,0:01:34.91,Default,,0,0,0,karaoke,{\k42}Will {\k42}they {\k21}still {\k63}let {\k21}me {\k63}o{\k105}ver
+Comment: 1,0:01:35.02,0:01:38.22,Default,,0,0,0,karaoke,{\k21}If {\k63}I {\k63}cross {\k21}the {\k21}line{\k121}~?
+Comment: 1,0:01:39.23,0:01:40.64,Default,,0,0,0,karaoke,{\k21}Ho{\k21}nest{\k89}ly
+Comment: 1,0:01:40.70,0:01:45.75,Default,,0,0,0,karaoke,{\k21}I {\k21}thought {\k21}I{\k21}~{\k168}~ {\k21}was {\k21}fu{\k42}lly {\k21}pre{\k42}pared {\k94}for
+Comment: 1,0:01:46.60,0:01:49.12,Default,,0,0,0,karaoke,{\k21}The {\k42}thres{\k42}hold {\k42}in {\k94}store
+Comment: 1,0:01:50.18,0:01:52.91,Default,,0,0,0,karaoke,{\k21}Stay {\k21}your {\k21}pre{\k21}tty {\k42}eyes {\k42}on {\k94}course
+Comment: 1,0:01:54.18,0:01:59.64,Default,,0,0,0,karaoke,{\k21}I {\k21}guess {\k63}I {\k21}ne{\k63}ver {\k21}rea{\k63}lly {\k42}faced {\k21}my {\k63}fears {\k42}be{\k94}fore
+Comment: 1,0:02:00.91,0:02:03.43,Default,,0,0,0,karaoke,{\k21}So {\k21}stay {\k63}with {\k42}me {\k21}be{\k73}cause
+Comment: 1,0:02:03.44,0:02:07.01,Default,,0,0,0,karaoke,{\k21}My {\k21}bo{\k63}dy’s {\k63}on {\k21}the {\k84}line {\k73}now
+Comment: 1,0:02:07.02,0:02:10.38,Default,,0,0,0,karaoke,{\k21}Pull {\k63}the {\k21}blan{\k63}ket {\k84}tight {\k73}now
+Comment: 1,0:02:10.39,0:02:17.12,Default,,0,0,0,karaoke,{\k21}I {\k63}can {\k21}feel {\k63}the {\k84}light {\k84}shine {\k42}on {\k84}my {\k84}face{\k42}~{\k73}~
+Comment: 1,0:02:17.12,0:02:20.07,Default,,0,0,0,karaoke,{\k21}Did {\k42}I {\k63}dis{\k21}a{\k63}ppoint {\k73}you?
+Comment: 1,0:02:20.07,0:02:23.75,Default,,0,0,0,karaoke,{\k42}Will {\k42}they {\k21}still {\k63}let {\k21}me {\k63}o{\k105}ver
+Comment: 1,0:02:23.86,0:02:28.49,Default,,0,0,0,karaoke,{\k21}If {\k63}I {\k63}cross {\k21}the {\k21}line{\k21}~{\k242}~?
+Comment: 1,0:02:40.70,0:02:44.07,Default,,0,0,0,karaoke,{\k21}Please {\k63}don’t {\k21}let {\k63}them {\k84}see {\k73}me
+Comment: 1,0:02:44.07,0:02:47.43,Default,,0,0,0,karaoke,{\k21}Sure {\k63}there’s {\k21}no{\k63}thing {\k63}left {\k21}to {\k73}try
+Comment: 1,0:02:47.44,0:02:54.17,Default,,0,0,0,karaoke,{\k21}I {\k63}can {\k21}feel {\k63}the {\k84}light {\k84}shine {\k42}on {\k84}my {\k199}face
+Comment: 1,0:02:54.18,0:02:57.12,Default,,0,0,0,karaoke,{\k21}Did {\k42}I {\k63}dis{\k21}a{\k63}ppoint {\k73}you?
+Comment: 1,0:02:57.12,0:03:00.80,Default,,0,0,0,karaoke,{\k42}Will {\k42}they {\k21}still {\k63}let {\k21}me {\k63}o{\k105}ver
+Comment: 1,0:03:00.91,0:03:05.54,Default,,0,0,0,karaoke,{\k21}If {\k63}I {\k63}cross {\k21}the {\k21}line{\k21}~{\k242}~?
+Comment: 1,0:03:07.65,0:03:11.86,Default,,0,0,0,karaoke,{\k21}If {\k63}I {\k63}cross {\k21}the {\k242}line
+Comment: 1,0:03:14.39,0:03:16.80,Default,,0,0,0,karaoke,{\k21}If {\k63}I {\k63}cross {\k21}the {\k21}line{\k42}~
+Dialogue: 1,0:00:24.86,0:00:29.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}My {\k21}bo{\k63}dy’s {\k63}on {\k21}the {\k84}line {\k73}now
+Dialogue: 1,0:00:28.43,0:00:32.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k63}can’t {\k21}fight {\k63}this {\k84}time {\k68}now
+Dialogue: 1,0:00:31.80,0:00:39.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k63}can {\k21}feel {\k63}the {\k84}light {\k84}shine {\k42}on {\k84}my {\k84}face{\k42}~{\k73}~
+Dialogue: 1,0:00:38.54,0:00:42.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Did {\k42}I {\k63}dis{\k21}a{\k63}ppoint {\k73}you?
+Dialogue: 1,0:00:41.49,0:00:46.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Will {\k42}they {\k21}still {\k63}let {\k21}me {\k63}o{\k105}ver
+Dialogue: 1,0:00:45.28,0:00:49.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k63}I {\k63}cross {\k21}the {\k21}line{\k94}~?
+Dialogue: 1,0:00:49.49,0:00:51.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Take {\k21}a {\k105}seat
+Dialogue: 1,0:00:51.17,0:00:57.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k21}I’d{\k21}~{\k105}~ {\k21}rat{\k21}her {\k42}you {\k42}not {\k21}be {\k63}here {\k105}for
+Dialogue: 1,0:00:56.22,0:01:00.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k21}could {\k105}be {\k21}my {\k21}fi{\k21}~{\k21}nal {\k115}form
+Dialogue: 1,0:01:00.43,0:01:04.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Stay {\k21}your {\k21}pre{\k21}tty {\k42}eyes {\k42}on {\k115}course
+Dialogue: 1,0:01:04.64,0:01:10.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Keep {\k63}the {\k21}me{\k63}mo{\k21}ries {\k63}of {\k21}who {\k42}I {\k63}was {\k42}be{\k94}fore
+Dialogue: 1,0:01:11.17,0:01:14.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}So {\k21}stay {\k63}with {\k42}me {\k21}be{\k68}cause
+Dialogue: 1,0:01:13.70,0:01:18.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}My {\k21}bo{\k63}dy’s {\k63}on {\k21}the {\k84}line {\k73}now
+Dialogue: 1,0:01:17.28,0:01:21.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k63}can’t {\k21}fight {\k63}this {\k84}time {\k73}now
+Dialogue: 1,0:01:20.64,0:01:28.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k63}can {\k21}feel {\k63}the {\k84}light {\k84}shine {\k42}on {\k84}my {\k84}face{\k42}~{\k73}~
+Dialogue: 1,0:01:27.38,0:01:31.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Did {\k42}I {\k63}dis{\k21}a{\k63}ppoint {\k73}you?
+Dialogue: 1,0:01:30.33,0:01:34.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Will {\k42}they {\k21}still {\k63}let {\k21}me {\k63}o{\k105}ver
+Dialogue: 1,0:01:34.12,0:01:38.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k63}I {\k63}cross {\k21}the {\k21}line{\k121}~?
+Dialogue: 1,0:01:38.33,0:01:40.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ho{\k21}nest{\k89}ly
+Dialogue: 1,0:01:39.80,0:01:45.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}thought {\k21}I{\k21}~{\k168}~ {\k21}was {\k21}fu{\k42}lly {\k21}pre{\k42}pared {\k94}for
+Dialogue: 1,0:01:45.70,0:01:49.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k42}thres{\k42}hold {\k42}in {\k94}store
+Dialogue: 1,0:01:49.28,0:01:52.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Stay {\k21}your {\k21}pre{\k21}tty {\k42}eyes {\k42}on {\k94}course
+Dialogue: 1,0:01:53.28,0:01:59.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}guess {\k63}I {\k21}ne{\k63}ver {\k21}rea{\k63}lly {\k42}faced {\k21}my {\k63}fears {\k42}be{\k94}fore
+Dialogue: 1,0:02:00.01,0:02:03.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}So {\k21}stay {\k63}with {\k42}me {\k21}be{\k73}cause
+Dialogue: 1,0:02:02.54,0:02:07.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}My {\k21}bo{\k63}dy’s {\k63}on {\k21}the {\k84}line {\k73}now
+Dialogue: 1,0:02:06.12,0:02:10.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Pull {\k63}the {\k21}blan{\k63}ket {\k84}tight {\k73}now
+Dialogue: 1,0:02:09.49,0:02:17.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k63}can {\k21}feel {\k63}the {\k84}light {\k84}shine {\k42}on {\k84}my {\k84}face{\k42}~{\k73}~
+Dialogue: 1,0:02:16.22,0:02:20.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Did {\k42}I {\k63}dis{\k21}a{\k63}ppoint {\k73}you?
+Dialogue: 1,0:02:19.17,0:02:23.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Will {\k42}they {\k21}still {\k63}let {\k21}me {\k63}o{\k105}ver
+Dialogue: 1,0:02:22.96,0:02:28.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k63}I {\k63}cross {\k21}the {\k21}line{\k21}~{\k242}~?
+Dialogue: 1,0:02:39.80,0:02:44.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Please {\k63}don’t {\k21}let {\k63}them {\k84}see {\k73}me
+Dialogue: 1,0:02:43.17,0:02:47.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Sure {\k63}there’s {\k21}no{\k63}thing {\k63}left {\k21}to {\k73}try
+Dialogue: 1,0:02:46.54,0:02:54.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k63}can {\k21}feel {\k63}the {\k84}light {\k84}shine {\k42}on {\k84}my {\k199}face
+Dialogue: 1,0:02:53.28,0:02:57.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Did {\k42}I {\k63}dis{\k21}a{\k63}ppoint {\k73}you?
+Dialogue: 1,0:02:56.22,0:03:00.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Will {\k42}they {\k21}still {\k63}let {\k21}me {\k63}o{\k105}ver
+Dialogue: 1,0:03:00.01,0:03:05.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k63}I {\k63}cross {\k21}the {\k21}line{\k21}~{\k242}~?
+Dialogue: 1,0:03:06.75,0:03:11.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k63}I {\k63}cross {\k21}the {\k242}line
+Dialogue: 1,0:03:13.49,0:03:16.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k63}I {\k63}cross {\k21}the {\k21}line{\k42}~

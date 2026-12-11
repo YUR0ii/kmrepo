@@ -1,0 +1,106 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Greeting Song
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:06.08,0:00:08.91,Default,,0,0,0,karaoke,{\k273}Hah
+Comment: 1,0:00:09.07,0:00:09.86,Default,,0,0,0,karaoke,{\k68}Ergh
+Comment: 1,0:00:10.74,0:00:13.01,Default,,0,0,0,karaoke,{\k216}Woo
+Comment: 1,0:00:17.84,0:00:19.08,Default,,0,0,0,karaoke,{\k26}Driv{\k22}in’ {\k22}a{\k26}round{\k15}~
+Comment: 1,0:00:19.06,0:00:21.47,Default,,0,0,0,karaoke,{\k18}I’ve {\k22}got {\k18}my {\k26}ba{\k18}by {\k22}and {\k22}my {\k45}top {\k34}down
+Comment: 1,0:00:21.45,0:00:24.97,Default,,0,0,0,karaoke,{\k22}Ma{\k18}ry-{\k26}go-{\k45}round {\k18}I {\k22}ride {\k22}you {\k41}for {\k26}my {\k18}love{\k75}~
+Comment: 1,0:00:25.02,0:00:27.70,Default,,0,0,0,karaoke,{\k18}Throw{\k22}in’ {\k26}me {\k30}down{\k34}~ {\k18}in {\k26}the {\k45}back{\k34}seat
+Comment: 1,0:00:27.71,0:00:28.61,Default,,0,0,0,karaoke,{\k22}Un{\k22}der{\k34}ground
+Comment: 1,0:00:28.59,0:00:34.23,Default,,0,0,0,karaoke,{\k22}I’m {\k22}on {\k18}the {\k30}mound{\k18}~ {\k22}I {\k22}make {\k26}it {\k41}for {\k41}my {\k284}love
+Comment: 1,0:00:39.37,0:00:40.49,Default,,0,0,0,karaoke,{\k22}Mak{\k18}in’ {\k26}my {\k34}way
+Comment: 1,0:00:40.51,0:00:42.96,Default,,0,0,0,karaoke,{\k22}I {\k26}brake {\k18}a{\k22}no{\k22}ther {\k45}L{\k41}A {\k34}day
+Comment: 1,0:00:42.97,0:00:46.53,Default,,0,0,0,karaoke,{\k22}Time {\k22}in {\k22}the {\k45}town {\k26}I {\k18}need {\k22}it {\k41}for {\k30}my {\k91}love
+Comment: 1,0:00:46.58,0:00:47.71,Default,,0,0,0,karaoke,{\k18}My {\k22}Che{\k26}vro{\k34}let
+Comment: 1,0:00:47.72,0:00:50.14,Default,,0,0,0,karaoke,{\k18}Yo {\k22}rol{\k22}lin’ {\k18}to {\k26}a{\k18}no{\k22}ther {\k45}play {\k34}day
+Comment: 1,0:00:50.15,0:00:53.70,Default,,0,0,0,karaoke,{\k18}This {\k22}is {\k22}the {\k49}sound {\k22}I {\k18}lis{\k26}ten {\k41}for {\k22}my{\k22}~ {\k75}love
+Comment: 1,0:00:53.72,0:00:54.58,Default,,0,0,0,karaoke,{\k75}Who
+Comment: 1,0:00:54.82,0:00:56.25,Default,,0,0,0,karaoke,{\k22}You {\k22}talk{\k22}ing {\k64}to
+Comment: 1,0:00:56.64,0:00:58.11,Default,,0,0,0,karaoke,{\k22}Talk {\k22}to {\k26}me {\k64}you
+Comment: 1,0:00:59.07,0:01:01.64,Default,,0,0,0,karaoke,{\k45}Sound {\k45}of {\k45}mu{\k45}sic {\k64}who
+Comment: 1,0:01:01.96,0:01:03.42,Default,,0,0,0,karaoke,{\k26}You {\k22}talk{\k22}ing {\k64}to
+Comment: 1,0:01:03.78,0:01:05.28,Default,,0,0,0,karaoke,{\k22}Talk {\k22}to {\k26}me {\k68}you
+Comment: 1,0:01:06.25,0:01:11.62,Default,,0,0,0,karaoke,{\k45}Sound {\k41}of {\k45}mu{\k45}sic {\k182}I {\k87}love {\k79}you
+Comment: 1,0:01:11.64,0:01:15.23,Default,,0,0,0,karaoke,{\k178}Swim {\k68}through {\k45}me{\k56}~
+Comment: 1,0:01:15.24,0:01:18.87,Default,,0,0,0,karaoke,{\k174}Good {\k94}feel{\k83}ings
+Comment: 1,0:01:18.89,0:01:22.44,Default,,0,0,0,karaoke,{\k174}Come {\k68}to {\k45}me{\k56}~
+Comment: 1,0:01:22.42,0:01:24.26,Default,,0,0,0,karaoke,{\k22}Sought {\k22}and {\k18}I {\k26}found{\k22}~ {\k22}a {\k18}life {\k18}of
+Comment: 1,0:01:24.24,0:01:26.05,Default,,0,0,0,karaoke,{\k18}Mak{\k22}in’ {\k45}my {\k45}blood{\k37}sound
+Comment: 1,0:01:26.02,0:01:29.54,Default,,0,0,0,karaoke,{\k18}Do {\k18}a{\k26}ny{\k64}thing {\k22}for {\k18}the {\k26}one {\k45}I {\k98}love
+Comment: 1,0:01:29.59,0:01:31.40,Default,,0,0,0,karaoke,{\k18}Some{\k18}thing {\k30}pro{\k45}found {\k18}the {\k22}face {\k15}of
+Comment: 1,0:01:31.38,0:01:33.18,Default,,0,0,0,karaoke,{\k41}God {\k22}is {\k22}in {\k22}Sen{\k22}sur{\k37}round
+Comment: 1,0:01:33.16,0:01:37.70,Default,,0,0,0,karaoke,{\k18}I’m {\k22}on {\k22}the {\k26}mound{\k18}~ {\k22}I {\k22}make {\k22}it {\k45}for {\k45}my {\k68}love{\k22}~ {\k83}who
+Comment: 1,0:01:37.87,0:01:39.37,Default,,0,0,0,karaoke,{\k22}You {\k22}talk{\k22}ing {\k72}to
+Comment: 1,0:01:39.73,0:01:41.12,Default,,0,0,0,karaoke,{\k18}Talk {\k22}to {\k22}me {\k64}you
+Comment: 1,0:01:42.16,0:01:44.91,Default,,0,0,0,karaoke,{\k45}Sound {\k45}of {\k45}mu{\k45}sic {\k83}who
+Comment: 1,0:01:45.08,0:01:46.43,Default,,0,0,0,karaoke,{\k22}You {\k22}talk{\k22}ing {\k56}to
+Comment: 1,0:01:46.90,0:01:48.52,Default,,0,0,0,karaoke,{\k22}Talk {\k22}to {\k26}me {\k79}you
+Comment: 1,0:01:49.33,0:01:54.78,Default,,0,0,0,karaoke,{\k49}Sound {\k41}of {\k45}mu{\k45}sic {\k182}I {\k79}love {\k91}you
+Comment: 1,0:01:54.80,0:02:02.00,Default,,0,0,0,karaoke,{\k178}Swim {\k75}through {\k37}me{\k68}~ {\k178}good {\k87}feel{\k83}ings
+Comment: 1,0:02:02.01,0:02:07.31,Default,,0,0,0,karaoke,{\k178}Come {\k68}to {\k45}me{\k227}~
+Comment: 1,0:02:47.19,0:02:50.78,Default,,0,0,0,karaoke,{\k182}I {\k87}love {\k79}you
+Comment: 1,0:02:50.79,0:02:57.99,Default,,0,0,0,karaoke,{\k178}Swim {\k72}through {\k41}me{\k68}~ {\k182}good {\k87}feel{\k79}ings
+Comment: 1,0:02:58.01,0:03:01.56,Default,,0,0,0,karaoke,{\k178}Come {\k68}to {\k45}me{\k53}~
+Comment: 1,0:03:01.57,0:03:05.17,Default,,0,0,0,karaoke,{\k178}I {\k87}love {\k83}you
+Comment: 1,0:03:05.18,0:03:12.30,Default,,0,0,0,karaoke,{\k87}Swim{\k91}~ {\k72}through {\k45}me{\k60}~ {\k182}good {\k87}feel{\k75}ings
+Comment: 1,0:03:12.32,0:03:16.21,Default,,0,0,0,karaoke,{\k178}Come {\k72}to {\k45}me{\k60}~, {\k22}yeah
+Dialogue: 1,0:00:05.18,0:00:08.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k273}Hah
+Dialogue: 1,0:00:08.17,0:00:09.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Ergh
+Dialogue: 1,0:00:09.84,0:00:13.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k216}Woo
+Dialogue: 1,0:00:16.94,0:00:19.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Driv{\k22}in’ {\k22}a{\k26}round{\k15}~
+Dialogue: 1,0:00:18.16,0:00:21.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’ve {\k22}got {\k18}my {\k26}ba{\k18}by {\k22}and {\k22}my {\k45}top {\k34}down
+Dialogue: 1,0:00:20.55,0:00:24.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ma{\k18}ry-{\k26}go-{\k45}round {\k18}I {\k22}ride {\k22}you {\k41}for {\k26}my {\k18}love{\k75}~
+Dialogue: 1,0:00:24.12,0:00:27.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Throw{\k22}in’ {\k26}me {\k30}down{\k34}~ {\k18}in {\k26}the {\k45}back{\k34}seat
+Dialogue: 1,0:00:26.81,0:00:28.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Un{\k22}der{\k34}ground
+Dialogue: 1,0:00:27.69,0:00:34.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}on {\k18}the {\k30}mound{\k18}~ {\k22}I {\k22}make {\k26}it {\k41}for {\k41}my {\k284}love
+Dialogue: 1,0:00:38.47,0:00:40.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Mak{\k18}in’ {\k26}my {\k34}way
+Dialogue: 1,0:00:39.61,0:00:42.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k26}brake {\k18}a{\k22}no{\k22}ther {\k45}L{\k41}A {\k34}day
+Dialogue: 1,0:00:42.07,0:00:46.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Time {\k22}in {\k22}the {\k45}town {\k26}I {\k18}need {\k22}it {\k41}for {\k30}my {\k91}love
+Dialogue: 1,0:00:45.68,0:00:47.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}My {\k22}Che{\k26}vro{\k34}let
+Dialogue: 1,0:00:46.82,0:00:50.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Yo {\k22}rol{\k22}lin’ {\k18}to {\k26}a{\k18}no{\k22}ther {\k45}play {\k34}day
+Dialogue: 1,0:00:49.25,0:00:53.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k22}is {\k22}the {\k49}sound {\k22}I {\k18}lis{\k26}ten {\k41}for {\k22}my{\k22}~ {\k75}love
+Dialogue: 1,0:00:52.82,0:00:54.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Who
+Dialogue: 1,0:00:53.92,0:00:56.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}talk{\k22}ing {\k64}to
+Dialogue: 1,0:00:55.74,0:00:58.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Talk {\k22}to {\k26}me {\k64}you
+Dialogue: 1,0:00:58.17,0:01:01.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Sound {\k45}of {\k45}mu{\k45}sic {\k64}who
+Dialogue: 1,0:01:01.06,0:01:03.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k22}talk{\k22}ing {\k64}to
+Dialogue: 1,0:01:02.88,0:01:05.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Talk {\k22}to {\k26}me {\k68}you
+Dialogue: 1,0:01:05.35,0:01:11.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Sound {\k41}of {\k45}mu{\k45}sic {\k182}I {\k87}love {\k79}you
+Dialogue: 1,0:01:10.74,0:01:15.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k178}Swim {\k68}through {\k45}me{\k56}~
+Dialogue: 1,0:01:14.34,0:01:18.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k174}Good {\k94}feel{\k83}ings
+Dialogue: 1,0:01:17.99,0:01:22.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k174}Come {\k68}to {\k45}me{\k56}~
+Dialogue: 1,0:01:21.52,0:01:24.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Sought {\k22}and {\k18}I {\k26}found{\k22}~ {\k22}a {\k18}life {\k18}of
+Dialogue: 1,0:01:23.34,0:01:26.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Mak{\k22}in’ {\k45}my {\k45}blood{\k37}sound
+Dialogue: 1,0:01:25.12,0:01:29.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Do {\k18}a{\k26}ny{\k64}thing {\k22}for {\k18}the {\k26}one {\k45}I {\k98}love
+Dialogue: 1,0:01:28.69,0:01:31.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Some{\k18}thing {\k30}pro{\k45}found {\k18}the {\k22}face {\k15}of
+Dialogue: 1,0:01:30.48,0:01:33.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}God {\k22}is {\k22}in {\k22}Sen{\k22}sur{\k37}round
+Dialogue: 1,0:01:32.26,0:01:37.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k22}on {\k22}the {\k26}mound{\k18}~ {\k22}I {\k22}make {\k22}it {\k45}for {\k45}my {\k68}love{\k22}~ {\k83}who
+Dialogue: 1,0:01:36.97,0:01:39.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}talk{\k22}ing {\k72}to
+Dialogue: 1,0:01:38.83,0:01:41.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Talk {\k22}to {\k22}me {\k64}you
+Dialogue: 1,0:01:41.26,0:01:44.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Sound {\k45}of {\k45}mu{\k45}sic {\k83}who
+Dialogue: 1,0:01:44.18,0:01:46.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}talk{\k22}ing {\k56}to
+Dialogue: 1,0:01:46.00,0:01:48.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Talk {\k22}to {\k26}me {\k79}you
+Dialogue: 1,0:01:48.43,0:01:54.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Sound {\k41}of {\k45}mu{\k45}sic {\k182}I {\k79}love {\k91}you
+Dialogue: 1,0:01:53.90,0:02:02.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k178}Swim {\k75}through {\k37}me{\k68}~ {\k178}good {\k87}feel{\k83}ings
+Dialogue: 1,0:02:01.11,0:02:07.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k178}Come {\k68}to {\k45}me{\k227}~
+Dialogue: 1,0:02:46.29,0:02:50.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}I {\k87}love {\k79}you
+Dialogue: 1,0:02:49.89,0:02:57.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k178}Swim {\k72}through {\k41}me{\k68}~ {\k182}good {\k87}feel{\k79}ings
+Dialogue: 1,0:02:57.11,0:03:01.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k178}Come {\k68}to {\k45}me{\k53}~
+Dialogue: 1,0:03:00.67,0:03:05.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k178}I {\k87}love {\k83}you
+Dialogue: 1,0:03:04.28,0:03:12.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Swim{\k91}~ {\k72}through {\k45}me{\k60}~ {\k182}good {\k87}feel{\k75}ings
+Dialogue: 1,0:03:11.42,0:03:16.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k178}Come {\k72}to {\k45}me{\k60}~, {\k22}yeah

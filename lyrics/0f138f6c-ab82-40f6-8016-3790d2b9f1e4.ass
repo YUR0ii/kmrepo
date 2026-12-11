@@ -1,0 +1,104 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: In My Remains
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:33.38,0:00:35.63,Default,,0,0,0,karaoke,{\k89}Se{\k29}pa{\k96}rate
+Comment: 1,0:00:35.75,0:00:37.48,Default,,0,0,0,karaoke,{\k29}Sift{\k29}ing {\k29}through {\k14}the {\k44}wreck{\k14}age
+Comment: 1,0:00:37.53,0:00:40.46,Default,,0,0,0,karaoke,{\k29}I {\k29}can’t {\k89}con{\k29}cen{\k103}trate
+Comment: 1,0:00:40.50,0:00:42.24,Default,,0,0,0,karaoke,{\k29}Search{\k29}ing {\k29}for {\k14}the {\k44}mes{\k14}sage
+Comment: 1,0:00:42.29,0:00:45.21,Default,,0,0,0,karaoke,{\k29}In {\k29}the {\k89}fear {\k29}and {\k103}pain
+Comment: 1,0:00:45.26,0:00:48.48,Default,,0,0,0,karaoke,{\k29}Bro{\k29}ken {\k29}down {\k14}and {\k44}wait{\k29}ing {\k29}for {\k29}the {\k74}chance
+Comment: 1,0:00:48.52,0:00:51.15,Default,,0,0,0,karaoke,{\k29}To {\k29}feel{\k29}~ {\k29}a{\k29}~{\k103}live
+Comment: 1,0:00:51.20,0:00:56.72,Default,,0,0,0,karaoke,{\k59}Now {\k29}in{\k29}~ {\k148}my{\k29}~ {\k29}re{\k29}~{\k185}mains
+Comment: 1,0:00:56.84,0:01:00.65,Default,,0,0,0,karaoke,{\k29}Our {\k29}pro{\k29}mis{\k29}es {\k14}they {\k74}ne{\k29}ver{\k29}~ {\k103}came
+Comment: 1,0:01:00.70,0:01:06.22,Default,,0,0,0,karaoke,{\k59}Set {\k59}this {\k148}si{\k29}~{\k29}lence{\k29}~ {\k185}free
+Comment: 1,0:01:06.35,0:01:11.27,Default,,0,0,0,karaoke,{\k29}To {\k29}wash {\k29}a{\k29}way {\k14}the {\k74}worst {\k29}of{\k29}~ {\k215}me
+Comment: 1,0:01:11.39,0:01:13.72,Default,,0,0,0,karaoke,{\k89}Come {\k29}a{\k103}part
+Comment: 1,0:01:13.77,0:01:15.21,Default,,0,0,0,karaoke,{\k29}Fall{\k29}ing {\k29}in {\k14}the {\k29}cracks
+Comment: 1,0:01:15.26,0:01:18.48,Default,,0,0,0,karaoke,{\k29}Of {\k29}e{\k29}very {\k89}bro{\k29}ken {\k103}heart
+Comment: 1,0:01:18.52,0:01:20.26,Default,,0,0,0,karaoke,{\k29}Digg{\k29}ing {\k29}through {\k14}the {\k44}wreck{\k14}age
+Comment: 1,0:01:20.31,0:01:23.23,Default,,0,0,0,karaoke,{\k29}Of {\k29}your {\k89}dis{\k29}re{\k103}gard
+Comment: 1,0:01:23.28,0:01:26.49,Default,,0,0,0,karaoke,{\k29}Sink{\k29}ing {\k29}down {\k14}and {\k44}wait{\k29}ing {\k29}for {\k29}the {\k74}chance
+Comment: 1,0:01:26.54,0:01:29.17,Default,,0,0,0,karaoke,{\k29}To {\k29}feel{\k29}~ {\k29}a{\k29}~{\k103}live
+Comment: 1,0:01:29.22,0:01:34.74,Default,,0,0,0,karaoke,{\k59}Now {\k29}in{\k29}~ {\k148}my{\k29}~ {\k29}re{\k29}~{\k185}mains
+Comment: 1,0:01:34.86,0:01:38.67,Default,,0,0,0,karaoke,{\k29}Our {\k29}pro{\k29}mis{\k29}es {\k14}they {\k74}ne{\k29}ver{\k29}~ {\k103}came
+Comment: 1,0:01:38.72,0:01:44.24,Default,,0,0,0,karaoke,{\k59}Set {\k59}this {\k148}si{\k29}~{\k29}lence{\k29}~ {\k185}free
+Comment: 1,0:01:44.37,0:01:51.45,Default,,0,0,0,karaoke,{\k29}To {\k29}wash {\k29}a{\k29}way {\k14}the {\k74}worst {\k29}of{\k29}~ {\k430}me
+Comment: 1,0:01:57.73,0:02:01.25,Default,,0,0,0,karaoke,{\k59}Like {\k59}an {\k89}ar{\k29}~{\k103}my
+Comment: 1,0:02:01.30,0:02:03.55,Default,,0,0,0,karaoke,{\k89}Fall{\k29}~{\k96}ing
+Comment: 1,0:02:03.67,0:02:07.19,Default,,0,0,0,karaoke,{\k59}One {\k59}by {\k59}one {\k29}by{\k29}~ {\k103}one
+Comment: 1,0:02:07.24,0:02:10.75,Default,,0,0,0,karaoke,{\k59}Like {\k59}an {\k89}ar{\k29}~{\k103}my
+Comment: 1,0:02:10.80,0:02:13.05,Default,,0,0,0,karaoke,{\k89}Fall{\k29}~{\k96}ing
+Comment: 1,0:02:13.18,0:02:16.69,Default,,0,0,0,karaoke,{\k59}One {\k59}by {\k59}one {\k29}by{\k29}~ {\k103}one
+Comment: 1,0:02:16.74,0:02:20.26,Default,,0,0,0,karaoke,{\k59}Like {\k59}an {\k89}ar{\k29}~{\k103}my
+Comment: 1,0:02:20.31,0:02:22.56,Default,,0,0,0,karaoke,{\k89}Fall{\k29}~{\k96}ing
+Comment: 1,0:02:22.68,0:02:26.20,Default,,0,0,0,karaoke,{\k59}One {\k59}by {\k59}one {\k29}by{\k29}~ {\k103}one
+Comment: 1,0:02:26.25,0:02:29.76,Default,,0,0,0,karaoke,{\k59}Like {\k59}an {\k89}ar{\k29}~{\k103}my
+Comment: 1,0:02:29.81,0:02:32.06,Default,,0,0,0,karaoke,{\k89}Fall{\k29}~{\k96}ing
+Comment: 1,0:02:32.19,0:02:35.70,Default,,0,0,0,karaoke,{\k59}One {\k59}by {\k59}one {\k29}by{\k29}~ {\k103}one
+Comment: 1,0:02:35.75,0:02:41.27,Default,,0,0,0,karaoke,{\k59}Now {\k29}in{\k29}~ {\k148}my{\k29}~ {\k29}re{\k29}~{\k185}mains
+Comment: 1,0:02:41.39,0:02:45.21,Default,,0,0,0,karaoke,{\k29}Our {\k29}pro{\k29}mis{\k29}es {\k14}they {\k74}ne{\k29}ver{\k29}~ {\k103}came
+Comment: 1,0:02:45.26,0:02:50.78,Default,,0,0,0,karaoke,{\k59}Set {\k59}this {\k148}si{\k29}~{\k29}lence{\k29}~ {\k185}free
+Comment: 1,0:02:50.90,0:02:54.71,Default,,0,0,0,karaoke,{\k29}To {\k29}wash {\k29}a{\k29}way {\k14}the {\k74}worst {\k29}of{\k29}~ {\k103}me
+Comment: 1,0:02:54.76,0:02:58.28,Default,,0,0,0,karaoke,{\k59}Like {\k59}an {\k89}ar{\k29}~{\k103}my
+Comment: 1,0:02:58.40,0:03:00.73,Default,,0,0,0,karaoke,{\k89}Fall{\k29}~{\k103}ing
+Comment: 1,0:03:00.85,0:03:04.51,Default,,0,0,0,karaoke,{\k59}One {\k66}by {\k59}one {\k29}by{\k29}~ {\k111}one
+Comment: 1,0:03:04.56,0:03:08.15,Default,,0,0,0,karaoke,{\k59}Like {\k59}an {\k89}ar{\k37}~{\k103}my
+Comment: 1,0:03:08.28,0:03:10.53,Default,,0,0,0,karaoke,{\k81}Fall{\k29}~{\k103}ing
+Comment: 1,0:03:10.65,0:03:14.24,Default,,0,0,0,karaoke,{\k59}One {\k66}by {\k59}one {\k29}by{\k37}~ {\k96}one
+Dialogue: 1,0:00:32.48,0:00:35.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Se{\k29}pa{\k96}rate
+Dialogue: 1,0:00:34.85,0:00:37.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Sift{\k29}ing {\k29}through {\k14}the {\k44}wreck{\k14}age
+Dialogue: 1,0:00:36.63,0:00:40.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k29}can’t {\k89}con{\k29}cen{\k103}trate
+Dialogue: 1,0:00:39.60,0:00:42.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Search{\k29}ing {\k29}for {\k14}the {\k44}mes{\k14}sage
+Dialogue: 1,0:00:41.39,0:00:45.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}In {\k29}the {\k89}fear {\k29}and {\k103}pain
+Dialogue: 1,0:00:44.36,0:00:48.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Bro{\k29}ken {\k29}down {\k14}and {\k44}wait{\k29}ing {\k29}for {\k29}the {\k74}chance
+Dialogue: 1,0:00:47.62,0:00:51.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}To {\k29}feel{\k29}~ {\k29}a{\k29}~{\k103}live
+Dialogue: 1,0:00:50.30,0:00:56.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Now {\k29}in{\k29}~ {\k148}my{\k29}~ {\k29}re{\k29}~{\k185}mains
+Dialogue: 1,0:00:55.94,0:01:00.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Our {\k29}pro{\k29}mis{\k29}es {\k14}they {\k74}ne{\k29}ver{\k29}~ {\k103}came
+Dialogue: 1,0:00:59.80,0:01:06.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Set {\k59}this {\k148}si{\k29}~{\k29}lence{\k29}~ {\k185}free
+Dialogue: 1,0:01:05.45,0:01:11.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}To {\k29}wash {\k29}a{\k29}way {\k14}the {\k74}worst {\k29}of{\k29}~ {\k215}me
+Dialogue: 1,0:01:10.49,0:01:13.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Come {\k29}a{\k103}part
+Dialogue: 1,0:01:12.87,0:01:15.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Fall{\k29}ing {\k29}in {\k14}the {\k29}cracks
+Dialogue: 1,0:01:14.36,0:01:18.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Of {\k29}e{\k29}very {\k89}bro{\k29}ken {\k103}heart
+Dialogue: 1,0:01:17.62,0:01:20.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Digg{\k29}ing {\k29}through {\k14}the {\k44}wreck{\k14}age
+Dialogue: 1,0:01:19.41,0:01:23.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Of {\k29}your {\k89}dis{\k29}re{\k103}gard
+Dialogue: 1,0:01:22.38,0:01:26.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Sink{\k29}ing {\k29}down {\k14}and {\k44}wait{\k29}ing {\k29}for {\k29}the {\k74}chance
+Dialogue: 1,0:01:25.64,0:01:29.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}To {\k29}feel{\k29}~ {\k29}a{\k29}~{\k103}live
+Dialogue: 1,0:01:28.32,0:01:34.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Now {\k29}in{\k29}~ {\k148}my{\k29}~ {\k29}re{\k29}~{\k185}mains
+Dialogue: 1,0:01:33.96,0:01:38.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Our {\k29}pro{\k29}mis{\k29}es {\k14}they {\k74}ne{\k29}ver{\k29}~ {\k103}came
+Dialogue: 1,0:01:37.82,0:01:44.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Set {\k59}this {\k148}si{\k29}~{\k29}lence{\k29}~ {\k185}free
+Dialogue: 1,0:01:43.47,0:01:51.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}To {\k29}wash {\k29}a{\k29}way {\k14}the {\k74}worst {\k29}of{\k29}~ {\k430}me
+Dialogue: 1,0:01:56.83,0:02:01.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Like {\k59}an {\k89}ar{\k29}~{\k103}my
+Dialogue: 1,0:02:00.40,0:02:03.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Fall{\k29}~{\k96}ing
+Dialogue: 1,0:02:02.77,0:02:07.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}One {\k59}by {\k59}one {\k29}by{\k29}~ {\k103}one
+Dialogue: 1,0:02:06.34,0:02:10.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Like {\k59}an {\k89}ar{\k29}~{\k103}my
+Dialogue: 1,0:02:09.90,0:02:13.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Fall{\k29}~{\k96}ing
+Dialogue: 1,0:02:12.28,0:02:16.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}One {\k59}by {\k59}one {\k29}by{\k29}~ {\k103}one
+Dialogue: 1,0:02:15.84,0:02:20.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Like {\k59}an {\k89}ar{\k29}~{\k103}my
+Dialogue: 1,0:02:19.41,0:02:22.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Fall{\k29}~{\k96}ing
+Dialogue: 1,0:02:21.78,0:02:26.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}One {\k59}by {\k59}one {\k29}by{\k29}~ {\k103}one
+Dialogue: 1,0:02:25.35,0:02:29.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Like {\k59}an {\k89}ar{\k29}~{\k103}my
+Dialogue: 1,0:02:28.91,0:02:32.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Fall{\k29}~{\k96}ing
+Dialogue: 1,0:02:31.29,0:02:35.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}One {\k59}by {\k59}one {\k29}by{\k29}~ {\k103}one
+Dialogue: 1,0:02:34.85,0:02:41.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Now {\k29}in{\k29}~ {\k148}my{\k29}~ {\k29}re{\k29}~{\k185}mains
+Dialogue: 1,0:02:40.49,0:02:45.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Our {\k29}pro{\k29}mis{\k29}es {\k14}they {\k74}ne{\k29}ver{\k29}~ {\k103}came
+Dialogue: 1,0:02:44.36,0:02:50.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Set {\k59}this {\k148}si{\k29}~{\k29}lence{\k29}~ {\k185}free
+Dialogue: 1,0:02:50.00,0:02:54.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}To {\k29}wash {\k29}a{\k29}way {\k14}the {\k74}worst {\k29}of{\k29}~ {\k103}me
+Dialogue: 1,0:02:53.86,0:02:58.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Like {\k59}an {\k89}ar{\k29}~{\k103}my
+Dialogue: 1,0:02:57.50,0:03:00.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}Fall{\k29}~{\k103}ing
+Dialogue: 1,0:02:59.95,0:03:04.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}One {\k66}by {\k59}one {\k29}by{\k29}~ {\k111}one
+Dialogue: 1,0:03:03.66,0:03:08.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Like {\k59}an {\k89}ar{\k37}~{\k103}my
+Dialogue: 1,0:03:07.38,0:03:10.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}Fall{\k29}~{\k103}ing
+Dialogue: 1,0:03:09.75,0:03:14.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}One {\k66}by {\k59}one {\k29}by{\k37}~ {\k96}one

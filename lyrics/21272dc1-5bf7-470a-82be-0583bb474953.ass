@@ -1,0 +1,74 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Interstate Love Song
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:34.82,0:00:36.31,Default,,0,0,0,karaoke,{\k33}Wait{\k105}ing
+Comment: 1,0:00:37.30,0:00:40.12,Default,,0,0,0,karaoke,{\k15}On {\k22}a {\k33}Sun{\k18}day {\k33}af{\k37}ter{\k30}noon{\k79}~
+Comment: 1,0:00:40.13,0:00:44.83,Default,,0,0,0,karaoke,{\k33}For {\k71}what {\k75}I {\k33}read {\k15}be{\k56}tween {\k18}the {\k49}lines{\k105}~
+Comment: 1,0:00:45.83,0:00:49.70,Default,,0,0,0,karaoke,{\k15}Your {\k49}lies{\k313}~
+Comment: 1,0:00:53.30,0:00:54.83,Default,,0,0,0,karaoke,{\k37}Feel{\k105}in’
+Comment: 1,0:00:55.79,0:00:58.64,Default,,0,0,0,karaoke,{\k15}Like {\k18}a {\k37}hand {\k15}in {\k37}rust{\k30}ed {\k37}shame{\k82}~
+Comment: 1,0:00:58.65,0:01:03.32,Default,,0,0,0,karaoke,{\k33}So {\k71}do {\k67}you {\k33}laugh {\k18}or {\k56}does {\k18}it {\k49}cry{\k105}~?
+Comment: 1,0:01:04.31,0:01:08.14,Default,,0,0,0,karaoke,{\k15}Re{\k49}ply{\k309}~
+Comment: 1,0:01:20.19,0:01:24.74,Default,,0,0,0,karaoke,{\k33}Leav{\k173}in’ {\k15}on {\k56}a {\k71}sou{\k33}thern {\k60}train
+Comment: 1,0:01:24.71,0:01:28.10,Default,,0,0,0,karaoke,{\k49}On{\k15}ly{\k33}~ {\k37}yes{\k15}ter{\k177}day
+Comment: 1,0:01:28.15,0:01:31.23,Default,,0,0,0,karaoke,{\k33}You {\k101}lied{\k60}~{\k15}~{\k86}~
+Comment: 1,0:01:31.24,0:01:35.79,Default,,0,0,0,karaoke,{\k33}Pro{\k37}mi{\k101}ses {\k33}of {\k15}what {\k56}I {\k64}seemed {\k41}to {\k60}be
+Comment: 1,0:01:35.77,0:01:39.18,Default,,0,0,0,karaoke,{\k49}On{\k15}ly{\k33}~ {\k33}watched {\k18}the {\k181}time
+Comment: 1,0:01:39.20,0:01:42.28,Default,,0,0,0,karaoke,{\k30}Go {\k101}by{\k67}~{\k98}~
+Comment: 1,0:01:42.25,0:01:44.35,Default,,0,0,0,karaoke,{\k33}All {\k33}of {\k132}these
+Comment: 1,0:01:44.36,0:01:48.95,Default,,0,0,0,karaoke,{\k33}Things {\k30}you {\k56}said {\k52}to {\k275}me
+Comment: 1,0:02:04.66,0:02:06.19,Default,,0,0,0,karaoke,{\k33}Breath{\k109}ing
+Comment: 1,0:02:07.15,0:02:09.96,Default,,0,0,0,karaoke,{\k15}Is {\k18}the {\k33}hard{\k18}est {\k37}thing {\k33}to {\k33}do{\k79}~
+Comment: 1,0:02:09.94,0:02:14.94,Default,,0,0,0,karaoke,{\k37}With {\k71}all {\k67}I’ve {\k30}said {\k22}and {\k49}all {\k22}that’s {\k49}dead {\k18}for {\k22}you{\k22}~{\k75}~
+Comment: 1,0:02:15.56,0:02:18.37,Default,,0,0,0,karaoke,{\k18}You {\k49}lied{\k203}~
+Comment: 1,0:02:19.82,0:02:24.37,Default,,0,0,0,karaoke,{\k18}Good {\k45}bye{\k79}~{\k22}~{\k30}~{\k248}~
+Comment: 1,0:02:28.49,0:02:33.04,Default,,0,0,0,karaoke,{\k33}Leav{\k173}in’ {\k15}on {\k60}a {\k67}sou{\k37}thern {\k56}train
+Comment: 1,0:02:33.02,0:02:36.40,Default,,0,0,0,karaoke,{\k52}On{\k15}ly{\k33}~ {\k37}yes{\k15}ter{\k173}day
+Comment: 1,0:02:36.45,0:02:39.53,Default,,0,0,0,karaoke,{\k33}You {\k101}lied{\k64}~{\k11}~{\k86}~
+Comment: 1,0:02:39.54,0:02:44.10,Default,,0,0,0,karaoke,{\k37}Pro{\k30}mi{\k105}ses {\k33}of {\k15}what {\k56}I {\k67}seemed {\k37}to {\k60}be
+Comment: 1,0:02:44.07,0:02:47.49,Default,,0,0,0,karaoke,{\k11}On{\k41}~{\k11}ly{\k37}~ {\k33}watched {\k15}the {\k181}time
+Comment: 1,0:02:47.50,0:02:50.58,Default,,0,0,0,karaoke,{\k30}Go {\k101}by{\k67}~{\k98}~
+Comment: 1,0:02:50.56,0:02:52.58,Default,,0,0,0,karaoke,{\k33}All {\k37}of {\k120}these
+Comment: 1,0:02:52.59,0:02:55.30,Default,,0,0,0,karaoke,{\k22}Things {\k52}I {\k52}said {\k49}to {\k82}you
+Dialogue: 1,0:00:33.92,0:00:36.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Wait{\k105}ing
+Dialogue: 1,0:00:36.40,0:00:40.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}On {\k22}a {\k33}Sun{\k18}day {\k33}af{\k37}ter{\k30}noon{\k79}~
+Dialogue: 1,0:00:39.23,0:00:44.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}For {\k71}what {\k75}I {\k33}read {\k15}be{\k56}tween {\k18}the {\k49}lines{\k105}~
+Dialogue: 1,0:00:44.93,0:00:49.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Your {\k49}lies{\k313}~
+Dialogue: 1,0:00:52.40,0:00:54.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Feel{\k105}in’
+Dialogue: 1,0:00:54.89,0:00:58.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Like {\k18}a {\k37}hand {\k15}in {\k37}rust{\k30}ed {\k37}shame{\k82}~
+Dialogue: 1,0:00:57.75,0:01:03.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}So {\k71}do {\k67}you {\k33}laugh {\k18}or {\k56}does {\k18}it {\k49}cry{\k105}~?
+Dialogue: 1,0:01:03.41,0:01:08.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Re{\k49}ply{\k309}~
+Dialogue: 1,0:01:19.29,0:01:24.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Leav{\k173}in’ {\k15}on {\k56}a {\k71}sou{\k33}thern {\k60}train
+Dialogue: 1,0:01:23.81,0:01:28.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}On{\k15}ly{\k33}~ {\k37}yes{\k15}ter{\k177}day
+Dialogue: 1,0:01:27.25,0:01:31.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}You {\k101}lied{\k60}~{\k15}~{\k86}~
+Dialogue: 1,0:01:30.34,0:01:35.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Pro{\k37}mi{\k101}ses {\k33}of {\k15}what {\k56}I {\k64}seemed {\k41}to {\k60}be
+Dialogue: 1,0:01:34.87,0:01:39.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}On{\k15}ly{\k33}~ {\k33}watched {\k18}the {\k181}time
+Dialogue: 1,0:01:38.30,0:01:42.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Go {\k101}by{\k67}~{\k98}~
+Dialogue: 1,0:01:41.35,0:01:44.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}All {\k33}of {\k132}these
+Dialogue: 1,0:01:43.46,0:01:48.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Things {\k30}you {\k56}said {\k52}to {\k275}me
+Dialogue: 1,0:02:03.76,0:02:06.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Breath{\k109}ing
+Dialogue: 1,0:02:06.25,0:02:09.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Is {\k18}the {\k33}hard{\k18}est {\k37}thing {\k33}to {\k33}do{\k79}~
+Dialogue: 1,0:02:09.04,0:02:14.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}With {\k71}all {\k67}I’ve {\k30}said {\k22}and {\k49}all {\k22}that’s {\k49}dead {\k18}for {\k22}you{\k22}~{\k75}~
+Dialogue: 1,0:02:14.66,0:02:18.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k49}lied{\k203}~
+Dialogue: 1,0:02:18.92,0:02:24.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Good {\k45}bye{\k79}~{\k22}~{\k30}~{\k248}~
+Dialogue: 1,0:02:27.59,0:02:33.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Leav{\k173}in’ {\k15}on {\k60}a {\k67}sou{\k37}thern {\k56}train
+Dialogue: 1,0:02:32.12,0:02:36.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}On{\k15}ly{\k33}~ {\k37}yes{\k15}ter{\k173}day
+Dialogue: 1,0:02:35.55,0:02:39.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}You {\k101}lied{\k64}~{\k11}~{\k86}~
+Dialogue: 1,0:02:38.64,0:02:44.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Pro{\k30}mi{\k105}ses {\k33}of {\k15}what {\k56}I {\k67}seemed {\k37}to {\k60}be
+Dialogue: 1,0:02:43.17,0:02:47.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}On{\k41}~{\k11}ly{\k37}~ {\k33}watched {\k15}the {\k181}time
+Dialogue: 1,0:02:46.60,0:02:50.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Go {\k101}by{\k67}~{\k98}~
+Dialogue: 1,0:02:49.66,0:02:52.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}All {\k37}of {\k120}these
+Dialogue: 1,0:02:51.69,0:02:55.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Things {\k52}I {\k52}said {\k49}to {\k82}you

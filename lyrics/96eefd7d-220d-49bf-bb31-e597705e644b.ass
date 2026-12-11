@@ -1,0 +1,84 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Legends Never Die
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:12.65,0:00:16.04,Default,,0,0,0,karaoke,{\k24}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Comment: 1,0:00:16.39,0:00:19.14,Default,,0,0,0,karaoke,{\k28}When {\k24}the {\k36}world {\k20}is {\k24}ca{\k44}lling {\k88}you
+Comment: 1,0:00:19.92,0:00:25.86,Default,,0,0,0,karaoke,{\k20}Can {\k16}you {\k36}hear {\k36}them {\k100}screa{\k88}ming {\k84}out {\k84}your {\k116}name?
+Comment: 1,0:00:26.32,0:00:29.88,Default,,0,0,0,karaoke,{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Comment: 1,0:00:30.18,0:00:32.93,Default,,0,0,0,karaoke,{\k28}They {\k16}be{\k44}come {\k20}a {\k24}part {\k44}of {\k88}you
+Comment: 1,0:00:33.60,0:00:39.77,Default,,0,0,0,karaoke,{\k20}Eve{\k16}ry {\k36}time {\k36}you {\k100}bleed {\k88}for {\k44}rea{\k40}~{\k84}ching {\k84}great{\k56}ness
+Comment: 1,0:00:39.75,0:00:42.99,Default,,0,0,0,karaoke,{\k24}Re{\k36}lent{\k48}less {\k32}you{\k20}~ {\k32}sur{\k120}vive
+Comment: 1,0:00:44.01,0:00:47.37,Default,,0,0,0,karaoke,{\k24}They {\k16}ne{\k24}ver {\k40}lose {\k72}hope {\k24}when {\k20}e{\k20}very{\k40}thing’s {\k44}cold
+Comment: 1,0:00:47.35,0:00:49.66,Default,,0,0,0,karaoke,{\k20}And {\k16}the {\k36}figh{\k44}ting’s {\k104}near
+Comment: 1,0:00:50.93,0:00:54.13,Default,,0,0,0,karaoke,{\k16}It’s {\k28}deep {\k16}in {\k48}their {\k60}bones, {\k20}they’ll {\k32}run {\k12}in{\k24}to {\k52}smoke
+Comment: 1,0:00:54.11,0:00:56.74,Default,,0,0,0,karaoke,{\k24}When {\k16}the {\k56}fire {\k28}is {\k128}fierce
+Comment: 1,0:00:57.45,0:01:00.56,Default,,0,0,0,karaoke,{\k56}Oh, {\k20}pick {\k16}your{\k52}self {\k28}up{\k56}~, {\k72}’cause
+Comment: 1,0:01:00.58,0:01:04.14,Default,,0,0,0,karaoke,{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Comment: 1,0:01:04.41,0:01:07.16,Default,,0,0,0,karaoke,{\k28}When {\k24}the {\k36}world {\k20}is {\k24}ca{\k44}lling {\k88}you
+Comment: 1,0:01:07.86,0:01:13.80,Default,,0,0,0,karaoke,{\k20}Can {\k16}you {\k36}hear {\k36}them {\k100}screa{\k88}ming {\k84}out {\k84}your {\k116}name?
+Comment: 1,0:01:14.30,0:01:17.86,Default,,0,0,0,karaoke,{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Comment: 1,0:01:18.12,0:01:20.87,Default,,0,0,0,karaoke,{\k28}They {\k16}be{\k44}come {\k20}a {\k24}part {\k44}of {\k88}you
+Comment: 1,0:01:21.58,0:01:27.95,Default,,0,0,0,karaoke,{\k20}Eve{\k16}ry {\k36}time {\k36}you {\k100}bleed {\k88}for {\k44}rea{\k40}~{\k84}ching {\k84}great{\k76}ness
+Comment: 1,0:01:27.93,0:01:31.01,Default,,0,0,0,karaoke,{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k112}die
+Comment: 1,0:01:31.63,0:01:34.39,Default,,0,0,0,karaoke,{\k20}They’re {\k40}written {\k24}down {\k20}in {\k16}e{\k36}ter{\k16}ni{\k92}ty
+Comment: 1,0:01:35.29,0:01:40.62,Default,,0,0,0,karaoke,{\k24}But {\k16}you’ll {\k44}ne{\k36}ver {\k104}see {\k72}the {\k84}price {\k40}it {\k100}costs
+Comment: 1,0:01:40.64,0:01:45.04,Default,,0,0,0,karaoke,{\k20}The {\k60}scars {\k20}co{\k44}llec{\k44}ted {\k28}all {\k16}of {\k48}their {\k148}lives
+Comment: 1,0:01:45.79,0:01:49.03,Default,,0,0,0,karaoke,{\k16}When {\k28}eve{\k16}ry{\k48}thing’s {\k60}lost, {\k20}they {\k32}pick {\k12}up {\k36}their {\k44}hearts
+Comment: 1,0:01:49.01,0:01:51.32,Default,,0,0,0,karaoke,{\k16}And {\k20}a{\k64}venge {\k24}de{\k96}feat
+Comment: 1,0:01:52.67,0:01:55.94,Default,,0,0,0,karaoke,{\k16}Be{\k28}fore {\k16}it {\k48}all {\k60}starts, {\k20}they {\k16}suf{\k20}fer {\k44}through {\k48}harm
+Comment: 1,0:01:55.92,0:01:58.24,Default,,0,0,0,karaoke,{\k16}Just {\k20}to {\k64}touch {\k24}a {\k96}dream
+Comment: 1,0:01:59.26,0:02:02.30,Default,,0,0,0,karaoke,{\k56}Oh, {\k20}pick {\k16}your{\k52}self {\k28}up{\k56}~, {\k64}’cause
+Comment: 1,0:02:02.28,0:02:05.84,Default,,0,0,0,karaoke,{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Comment: 1,0:02:06.10,0:02:08.85,Default,,0,0,0,karaoke,{\k28}When {\k24}the {\k36}world {\k20}is {\k24}ca{\k44}lling {\k88}you
+Comment: 1,0:02:09.60,0:02:15.53,Default,,0,0,0,karaoke,{\k20}Can {\k16}you {\k36}hear {\k36}them {\k100}screa{\k88}ming {\k84}out {\k84}your {\k116}name?
+Comment: 1,0:02:16.03,0:02:19.59,Default,,0,0,0,karaoke,{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Comment: 1,0:02:19.81,0:02:22.57,Default,,0,0,0,karaoke,{\k28}They {\k16}be{\k44}come {\k20}a {\k24}part {\k44}of {\k88}you
+Comment: 1,0:02:23.27,0:02:29.65,Default,,0,0,0,karaoke,{\k20}Eve{\k16}ry {\k36}time {\k36}you {\k100}bleed {\k88}for {\k44}rea{\k40}~{\k84}ching {\k84}great{\k76}ness
+Comment: 1,0:02:29.63,0:02:32.54,Default,,0,0,0,karaoke,{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k96}die
+Dialogue: 1,0:00:11.75,0:00:16.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Dialogue: 1,0:00:15.49,0:00:19.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}When {\k24}the {\k36}world {\k20}is {\k24}ca{\k44}lling {\k88}you
+Dialogue: 1,0:00:19.02,0:00:25.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Can {\k16}you {\k36}hear {\k36}them {\k100}screa{\k88}ming {\k84}out {\k84}your {\k116}name?
+Dialogue: 1,0:00:25.42,0:00:29.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Dialogue: 1,0:00:29.28,0:00:32.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}They {\k16}be{\k44}come {\k20}a {\k24}part {\k44}of {\k88}you
+Dialogue: 1,0:00:32.70,0:00:39.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Eve{\k16}ry {\k36}time {\k36}you {\k100}bleed {\k88}for {\k44}rea{\k40}~{\k84}ching {\k84}great{\k56}ness
+Dialogue: 1,0:00:38.85,0:00:42.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Re{\k36}lent{\k48}less {\k32}you{\k20}~ {\k32}sur{\k120}vive
+Dialogue: 1,0:00:43.11,0:00:47.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}They {\k16}ne{\k24}ver {\k40}lose {\k72}hope {\k24}when {\k20}e{\k20}very{\k40}thing’s {\k44}cold
+Dialogue: 1,0:00:46.45,0:00:49.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k16}the {\k36}figh{\k44}ting’s {\k104}near
+Dialogue: 1,0:00:50.03,0:00:54.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k28}deep {\k16}in {\k48}their {\k60}bones, {\k20}they’ll {\k32}run {\k12}in{\k24}to {\k52}smoke
+Dialogue: 1,0:00:53.21,0:00:56.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}When {\k16}the {\k56}fire {\k28}is {\k128}fierce
+Dialogue: 1,0:00:56.55,0:01:00.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Oh, {\k20}pick {\k16}your{\k52}self {\k28}up{\k56}~, {\k72}’cause
+Dialogue: 1,0:00:59.68,0:01:04.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Dialogue: 1,0:01:03.51,0:01:07.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}When {\k24}the {\k36}world {\k20}is {\k24}ca{\k44}lling {\k88}you
+Dialogue: 1,0:01:06.96,0:01:13.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Can {\k16}you {\k36}hear {\k36}them {\k100}screa{\k88}ming {\k84}out {\k84}your {\k116}name?
+Dialogue: 1,0:01:13.40,0:01:17.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Dialogue: 1,0:01:17.22,0:01:20.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}They {\k16}be{\k44}come {\k20}a {\k24}part {\k44}of {\k88}you
+Dialogue: 1,0:01:20.68,0:01:27.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Eve{\k16}ry {\k36}time {\k36}you {\k100}bleed {\k88}for {\k44}rea{\k40}~{\k84}ching {\k84}great{\k76}ness
+Dialogue: 1,0:01:27.03,0:01:31.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k112}die
+Dialogue: 1,0:01:30.73,0:01:34.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}They’re {\k40}written {\k24}down {\k20}in {\k16}e{\k36}ter{\k16}ni{\k92}ty
+Dialogue: 1,0:01:34.39,0:01:40.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k16}you’ll {\k44}ne{\k36}ver {\k104}see {\k72}the {\k84}price {\k40}it {\k100}costs
+Dialogue: 1,0:01:39.74,0:01:45.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k60}scars {\k20}co{\k44}llec{\k44}ted {\k28}all {\k16}of {\k48}their {\k148}lives
+Dialogue: 1,0:01:44.89,0:01:49.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}When {\k28}eve{\k16}ry{\k48}thing’s {\k60}lost, {\k20}they {\k32}pick {\k12}up {\k36}their {\k44}hearts
+Dialogue: 1,0:01:48.11,0:01:51.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k20}a{\k64}venge {\k24}de{\k96}feat
+Dialogue: 1,0:01:51.77,0:01:55.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Be{\k28}fore {\k16}it {\k48}all {\k60}starts, {\k20}they {\k16}suf{\k20}fer {\k44}through {\k48}harm
+Dialogue: 1,0:01:55.02,0:01:58.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Just {\k20}to {\k64}touch {\k24}a {\k96}dream
+Dialogue: 1,0:01:58.36,0:02:02.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Oh, {\k20}pick {\k16}your{\k52}self {\k28}up{\k56}~, {\k64}’cause
+Dialogue: 1,0:02:01.38,0:02:05.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Dialogue: 1,0:02:05.20,0:02:08.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}When {\k24}the {\k36}world {\k20}is {\k24}ca{\k44}lling {\k88}you
+Dialogue: 1,0:02:08.70,0:02:15.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Can {\k16}you {\k36}hear {\k36}them {\k100}screa{\k88}ming {\k84}out {\k84}your {\k116}name?
+Dialogue: 1,0:02:15.13,0:02:19.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k80}die{\k80}~
+Dialogue: 1,0:02:18.91,0:02:22.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}They {\k16}be{\k44}come {\k20}a {\k24}part {\k44}of {\k88}you
+Dialogue: 1,0:02:22.37,0:02:29.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Eve{\k16}ry {\k36}time {\k36}you {\k100}bleed {\k88}for {\k44}rea{\k40}~{\k84}ching {\k84}great{\k76}ness
+Dialogue: 1,0:02:28.73,0:02:32.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Le{\k56}gends {\k36}ne{\k52}ver {\k96}die

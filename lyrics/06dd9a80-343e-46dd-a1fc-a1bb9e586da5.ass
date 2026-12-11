@@ -1,0 +1,136 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Sour Candy
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:06.90,0:00:10.20,Default,,0,0,0,karaoke,{\k25}So-{\k25}Sour{\k25}~ {\k25}can{\k219}dy
+Comment: 1,0:00:14.93,0:00:16.78,Default,,0,0,0,karaoke,{\k25}So-{\k25}Sour{\k25}~ {\k25}can{\k75}dy
+Comment: 1,0:00:16.87,0:00:18.35,Default,,0,0,0,karaoke,{\k25}I’m {\k25}sour{\k25}~ {\k25}can{\k37}dy
+Comment: 1,0:00:18.38,0:00:20.86,Default,,0,0,0,karaoke,{\k25}So {\k25}sweet, {\k12}then {\k12}I {\k12}get {\k12}a {\k12}lit{\k12}tle {\k25}an{\k25}gry, {\k62}yeah
+Comment: 1,0:00:20.89,0:00:22.12,Default,,0,0,0,karaoke,{\k25}Sour{\k25}~ {\k25}can{\k37}dy
+Comment: 1,0:00:22.14,0:00:24.75,Default,,0,0,0,karaoke,{\k37}Yeah, {\k12}yeah{\k25}~, {\k37}yeah, {\k37}yeah, {\k100}yeah
+Comment: 1,0:00:24.90,0:00:26.07,Default,,0,0,0,karaoke,{\k25}I’m {\k25}su{\k25}per {\k25}psy{\k6}cho
+Comment: 1,0:00:26.10,0:00:28.83,Default,,0,0,0,karaoke,{\k12}Make {\k18}it {\k25}cra{\k25}zy {\k12}when {\k12}I {\k25}turn {\k25}the {\k25}lights {\k25}low{\k56}~
+Comment: 1,0:00:28.86,0:00:30.09,Default,,0,0,0,karaoke,{\k25}Sour{\k25}~ {\k25}can{\k37}dy
+Comment: 1,0:00:30.11,0:00:32.03,Default,,0,0,0,karaoke,{\k37}Yeah, {\k12}yeah{\k25}~, {\k37}yeah, {\k69}yeah
+Comment: 1,0:00:32.12,0:00:35.86,Default,,0,0,0,karaoke,{\k25}Ask {\k25}me {\k25}to {\k25}be {\k25}nice, {\k25}and {\k25}then {\k25}I’ll {\k25}do {\k25}it {\k25}ex{\k25}tra {\k25}mean{\k37}~
+Comment: 1,0:00:35.89,0:00:40.13,Default,,0,0,0,karaoke,{\k25}Deut{\k25}ba{\k25}kke {\k25}pyo{\k25}jeong {\k25}ha{\k25}na{\k25}ye {\k25}neon {\k25}dang{\k25}hwang{\k25}ha{\k25}get{\k25}ji{\k62}~
+Comment: 1,0:00:40.15,0:00:45.08,Default,,0,0,0,karaoke,{\k25}Bi{\k25}ssan{\k25}cheo{\k25}gi{\k25}lan {\k25}mal{\k25}deu{\k25}llo {\k25}nal {\k25}po{\k25}jang{\k25}han{\k25}geon{\k25}~ {\k12}neo{\k18}~{\k12}ya{\k87}~
+Comment: 1,0:00:45.68,0:00:47.03,Default,,0,0,0,karaoke,{\k18}Neo{\k12}~{\k94}ya
+Comment: 1,0:00:48.12,0:00:51.86,Default,,0,0,0,karaoke,{\k25}If {\k25}you {\k25}wan{\k25}na {\k25}fix {\k25}me, {\k25}then {\k25}let’s {\k25}break {\k25}up {\k25}here {\k25}and {\k25}now{\k37}~
+Comment: 1,0:00:51.89,0:00:56.13,Default,,0,0,0,karaoke,{\k25}Geo{\k25}li{\k25}kki{\k25}meob{\k25}neun {\k25}nun{\k25}bi{\k25}che {\k25}neon {\k25}geo{\k25}lil {\k25}du{\k25}ni{\k12}kka{\k18}~{\k56}~
+Comment: 1,0:00:56.15,0:00:59.64,Default,,0,0,0,karaoke,{\k25}Tuk {\k25}kka{\k25}bo{\k25}myeon {\k25}eo{\k25}gi{\k25}meob{\k25}shi {\k25}so{\k25}li{\k25}ji{\k25}lleo{\k12}wa{\k12}~{\k12}~
+Comment: 1,0:00:59.67,0:01:01.15,Default,,0,0,0,karaoke,{\k25}Uh {\k18}huh{\k94}~
+Comment: 1,0:01:01.68,0:01:02.66,Default,,0,0,0,karaoke,{\k25}Uh {\k62}huh
+Comment: 1,0:01:02.68,0:01:04.85,Default,,0,0,0,karaoke,{\k25}Oh{\k25}~ {\k18}oh{\k31}~, {\k25}oh {\k81}oh
+Comment: 1,0:01:04.88,0:01:06.86,Default,,0,0,0,karaoke,{\k25}I’m {\k12}hard{\k12}~ {\k25}on {\k25}the {\k25}out{\k25}~{\k37}side
+Comment: 1,0:01:06.88,0:01:09.12,Default,,0,0,0,karaoke,{\k25}But {\k25}if {\k25}you {\k25}give {\k25}me{\k25}~ {\k62}time
+Comment: 1,0:01:09.14,0:01:12.88,Default,,0,0,0,karaoke,{\k25}Then {\k25}I {\k25}could {\k25}make{\k25}~ {\k25}time{\k25}~ {\k25}for{\k25}~ {\k25}your{\k25}~ {\k87}love
+Comment: 1,0:01:12.91,0:01:14.89,Default,,0,0,0,karaoke,{\k25}I’m {\k12}hard{\k12}~ {\k25}on {\k25}the {\k25}out{\k25}~{\k37}side
+Comment: 1,0:01:14.92,0:01:19.97,Default,,0,0,0,karaoke,{\k25}But {\k25}if {\k25}you {\k25}see {\k25}in{\k25}~{\k50}side, {\k25}in{\k25}~{\k50}side, {\k25}in{\k25}~{\k144}side
+Comment: 1,0:01:20.13,0:01:22.11,Default,,0,0,0,karaoke,{\k37}I {\k37}might {\k37}be {\k37}messed {\k37}up
+Comment: 1,0:01:22.13,0:01:24.12,Default,,0,0,0,karaoke,{\k37}But {\k37}I {\k37}know {\k37}what’s {\k37}up
+Comment: 1,0:01:24.14,0:01:26.31,Default,,0,0,0,karaoke,{\k37}You {\k37}want {\k37}a {\k37}real {\k56}taste
+Comment: 1,0:01:26.34,0:01:28.38,Default,,0,0,0,karaoke,{\k25}At {\k25}least {\k25}I’m {\k25}not {\k25}a {\k69}fake
+Comment: 1,0:01:28.41,0:01:30.33,Default,,0,0,0,karaoke,{\k37}Come, {\k37}come, {\k25}un{\k25}wrap {\k56}me
+Comment: 1,0:01:30.35,0:01:32.09,Default,,0,0,0,karaoke,{\k37}Come, {\k37}come, {\k25}un{\k25}wrap {\k37}me
+Comment: 1,0:01:32.11,0:01:34.09,Default,,0,0,0,karaoke,{\k37}I’ll {\k37}show {\k37}you {\k37}what’s {\k37}me
+Comment: 1,0:01:34.12,0:01:36.10,Default,,0,0,0,karaoke,{\k37}Close {\k37}your {\k37}eyes, {\k37}don’t {\k37}peek
+Comment: 1,0:01:36.13,0:01:38.36,Default,,0,0,0,karaoke,{\k37}Now {\k37}I’m {\k37}un{\k37}dres{\k62}sing
+Comment: 1,0:01:38.39,0:01:40.37,Default,,0,0,0,karaoke,{\k25}Un{\k25}wrap {\k25}sour{\k25}~ {\k25}can{\k62}dy
+Comment: 1,0:01:40.39,0:01:42.31,Default,,0,0,0,karaoke,{\k37}Come, {\k37}come, {\k25}un{\k25}wrap {\k56}me
+Comment: 1,0:01:42.34,0:01:44.13,Default,,0,0,0,karaoke,{\k37}Come, {\k37}come, {\k25}un{\k25}wrap {\k43}me
+Comment: 1,0:01:44.16,0:01:46.64,Default,,0,0,0,karaoke,{\k37}Come {\k37}on, {\k25}sour{\k25}~ {\k25}can{\k87}dy
+Comment: 1,0:01:46.67,0:01:48.84,Default,,0,0,0,karaoke,{\k25}Oh{\k25}~ {\k18}oh{\k31}~, {\k25}oh {\k81}oh
+Comment: 1,0:01:48.87,0:01:50.85,Default,,0,0,0,karaoke,{\k25}I’m {\k12}hard{\k12}~ {\k25}on {\k25}the {\k25}out{\k25}~{\k37}side
+Comment: 1,0:01:50.87,0:01:53.11,Default,,0,0,0,karaoke,{\k25}But {\k25}if {\k25}you {\k25}give {\k25}me{\k25}~ {\k62}time
+Comment: 1,0:01:53.13,0:01:56.87,Default,,0,0,0,karaoke,{\k25}Then {\k25}I {\k25}could {\k25}make{\k25}~ {\k25}time{\k25}~ {\k25}for{\k25}~ {\k25}your{\k25}~ {\k87}love
+Comment: 1,0:01:56.90,0:01:58.88,Default,,0,0,0,karaoke,{\k25}I’m {\k12}hard{\k12}~ {\k25}on {\k25}the {\k25}out{\k25}~{\k37}side
+Comment: 1,0:01:58.91,0:02:03.90,Default,,0,0,0,karaoke,{\k25}But {\k25}if {\k25}you {\k25}see {\k25}in{\k25}~{\k50}side, {\k25}in{\k25}~{\k50}side, {\k25}in{\k25}~{\k138}side
+Comment: 1,0:02:04.87,0:02:06.35,Default,,0,0,0,karaoke,{\k25}I’m {\k25}sour{\k25}~ {\k25}can{\k37}dy
+Comment: 1,0:02:06.37,0:02:08.86,Default,,0,0,0,karaoke,{\k25}So {\k25}sweet, {\k12}then {\k12}I {\k12}get {\k12}a {\k12}lit{\k12}tle {\k25}an{\k25}gry, {\k62}yeah
+Comment: 1,0:02:08.88,0:02:10.11,Default,,0,0,0,karaoke,{\k25}Sour{\k25}~ {\k25}can{\k37}dy
+Comment: 1,0:02:10.14,0:02:12.75,Default,,0,0,0,karaoke,{\k37}Yeah, {\k12}yeah{\k25}~, {\k37}yeah, {\k37}yeah, {\k100}yeah
+Comment: 1,0:02:12.90,0:02:14.07,Default,,0,0,0,karaoke,{\k25}I’m {\k25}su{\k25}per {\k25}psy{\k6}cho
+Comment: 1,0:02:14.09,0:02:16.83,Default,,0,0,0,karaoke,{\k12}Make {\k18}it {\k25}cra{\k25}zy {\k12}when {\k12}I {\k25}turn {\k25}the {\k25}lights {\k25}low{\k56}~
+Comment: 1,0:02:16.85,0:02:18.08,Default,,0,0,0,karaoke,{\k25}Sour{\k25}~ {\k25}can{\k37}dy
+Comment: 1,0:02:18.11,0:02:20.22,Default,,0,0,0,karaoke,{\k37}Yeah, {\k12}yeah{\k25}~, {\k37}yeah, {\k87}yeah
+Comment: 1,0:02:20.87,0:02:22.73,Default,,0,0,0,karaoke,{\k12}Take {\k12}a {\k25}bite, {\k12}take {\k12}a {\k100}bite
+Comment: 1,0:02:22.88,0:02:24.80,Default,,0,0,0,karaoke,{\k25}S-{\k25}Sour{\k25}~ {\k25}can{\k81}dy
+Comment: 1,0:02:24.88,0:02:26.74,Default,,0,0,0,karaoke,{\k12}Take {\k12}a {\k25}bite, {\k12}take {\k12}a {\k100}bite
+Comment: 1,0:02:26.89,0:02:28.81,Default,,0,0,0,karaoke,{\k25}S-{\k25}Sour{\k25}~ {\k25}can{\k81}dy
+Comment: 1,0:02:28.90,0:02:30.76,Default,,0,0,0,karaoke,{\k12}Take {\k12}a {\k25}bite, {\k12}take {\k12}a {\k100}bite
+Comment: 1,0:02:30.91,0:02:32.77,Default,,0,0,0,karaoke,{\k25}S-{\k25}Sour{\k25}~ {\k25}can{\k75}dy
+Comment: 1,0:02:32.85,0:02:34.71,Default,,0,0,0,karaoke,{\k12}Take {\k12}a {\k25}bite, {\k12}take {\k12}a {\k100}bite
+Comment: 1,0:02:34.86,0:02:36.22,Default,,0,0,0,karaoke,{\k25}Sour{\k25}~ {\k25}can{\k50}dy
+Dialogue: 1,0:00:06.00,0:00:10.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So-{\k25}Sour{\k25}~ {\k25}can{\k219}dy
+Dialogue: 1,0:00:14.03,0:00:16.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So-{\k25}Sour{\k25}~ {\k25}can{\k75}dy
+Dialogue: 1,0:00:15.97,0:00:18.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}sour{\k25}~ {\k25}can{\k37}dy
+Dialogue: 1,0:00:17.48,0:00:20.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So {\k25}sweet, {\k12}then {\k12}I {\k12}get {\k12}a {\k12}lit{\k12}tle {\k25}an{\k25}gry, {\k62}yeah
+Dialogue: 1,0:00:19.99,0:00:22.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Sour{\k25}~ {\k25}can{\k37}dy
+Dialogue: 1,0:00:21.24,0:00:24.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Yeah, {\k12}yeah{\k25}~, {\k37}yeah, {\k37}yeah, {\k100}yeah
+Dialogue: 1,0:00:24.00,0:00:26.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}su{\k25}per {\k25}psy{\k6}cho
+Dialogue: 1,0:00:25.20,0:00:28.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Make {\k18}it {\k25}cra{\k25}zy {\k12}when {\k12}I {\k25}turn {\k25}the {\k25}lights {\k25}low{\k56}~
+Dialogue: 1,0:00:27.96,0:00:30.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Sour{\k25}~ {\k25}can{\k37}dy
+Dialogue: 1,0:00:29.21,0:00:32.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Yeah, {\k12}yeah{\k25}~, {\k37}yeah, {\k69}yeah
+Dialogue: 1,0:00:31.22,0:00:35.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ask {\k25}me {\k25}to {\k25}be {\k25}nice, {\k25}and {\k25}then {\k25}I’ll {\k25}do {\k25}it {\k25}ex{\k25}tra {\k25}mean{\k37}~
+Dialogue: 1,0:00:34.99,0:00:40.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Deut{\k25}ba{\k25}kke {\k25}pyo{\k25}jeong {\k25}ha{\k25}na{\k25}ye {\k25}neon {\k25}dang{\k25}hwang{\k25}ha{\k25}get{\k25}ji{\k62}~
+Dialogue: 1,0:00:39.25,0:00:45.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Bi{\k25}ssan{\k25}cheo{\k25}gi{\k25}lan {\k25}mal{\k25}deu{\k25}llo {\k25}nal {\k25}po{\k25}jang{\k25}han{\k25}geon{\k25}~ {\k12}neo{\k18}~{\k12}ya{\k87}~
+Dialogue: 1,0:00:44.78,0:00:47.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Neo{\k12}~{\k94}ya
+Dialogue: 1,0:00:47.22,0:00:51.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}If {\k25}you {\k25}wan{\k25}na {\k25}fix {\k25}me, {\k25}then {\k25}let’s {\k25}break {\k25}up {\k25}here {\k25}and {\k25}now{\k37}~
+Dialogue: 1,0:00:50.99,0:00:56.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Geo{\k25}li{\k25}kki{\k25}meob{\k25}neun {\k25}nun{\k25}bi{\k25}che {\k25}neon {\k25}geo{\k25}lil {\k25}du{\k25}ni{\k12}kka{\k18}~{\k56}~
+Dialogue: 1,0:00:55.25,0:00:59.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Tuk {\k25}kka{\k25}bo{\k25}myeon {\k25}eo{\k25}gi{\k25}meob{\k25}shi {\k25}so{\k25}li{\k25}ji{\k25}lleo{\k12}wa{\k12}~{\k12}~
+Dialogue: 1,0:00:58.77,0:01:01.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Uh {\k18}huh{\k94}~
+Dialogue: 1,0:01:00.78,0:01:02.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Uh {\k62}huh
+Dialogue: 1,0:01:01.78,0:01:04.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Oh{\k25}~ {\k18}oh{\k31}~, {\k25}oh {\k81}oh
+Dialogue: 1,0:01:03.98,0:01:06.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k12}hard{\k12}~ {\k25}on {\k25}the {\k25}out{\k25}~{\k37}side
+Dialogue: 1,0:01:05.98,0:01:09.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}if {\k25}you {\k25}give {\k25}me{\k25}~ {\k62}time
+Dialogue: 1,0:01:08.24,0:01:12.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Then {\k25}I {\k25}could {\k25}make{\k25}~ {\k25}time{\k25}~ {\k25}for{\k25}~ {\k25}your{\k25}~ {\k87}love
+Dialogue: 1,0:01:12.01,0:01:14.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k12}hard{\k12}~ {\k25}on {\k25}the {\k25}out{\k25}~{\k37}side
+Dialogue: 1,0:01:14.02,0:01:19.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}if {\k25}you {\k25}see {\k25}in{\k25}~{\k50}side, {\k25}in{\k25}~{\k50}side, {\k25}in{\k25}~{\k144}side
+Dialogue: 1,0:01:19.23,0:01:22.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}might {\k37}be {\k37}messed {\k37}up
+Dialogue: 1,0:01:21.23,0:01:24.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}But {\k37}I {\k37}know {\k37}what’s {\k37}up
+Dialogue: 1,0:01:23.24,0:01:26.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}You {\k37}want {\k37}a {\k37}real {\k56}taste
+Dialogue: 1,0:01:25.44,0:01:28.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}At {\k25}least {\k25}I’m {\k25}not {\k25}a {\k69}fake
+Dialogue: 1,0:01:27.51,0:01:30.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Come, {\k37}come, {\k25}un{\k25}wrap {\k56}me
+Dialogue: 1,0:01:29.45,0:01:32.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Come, {\k37}come, {\k25}un{\k25}wrap {\k37}me
+Dialogue: 1,0:01:31.21,0:01:34.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I’ll {\k37}show {\k37}you {\k37}what’s {\k37}me
+Dialogue: 1,0:01:33.22,0:01:36.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Close {\k37}your {\k37}eyes, {\k37}don’t {\k37}peek
+Dialogue: 1,0:01:35.23,0:01:38.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Now {\k37}I’m {\k37}un{\k37}dres{\k62}sing
+Dialogue: 1,0:01:37.49,0:01:40.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Un{\k25}wrap {\k25}sour{\k25}~ {\k25}can{\k62}dy
+Dialogue: 1,0:01:39.49,0:01:42.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Come, {\k37}come, {\k25}un{\k25}wrap {\k56}me
+Dialogue: 1,0:01:41.44,0:01:44.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Come, {\k37}come, {\k25}un{\k25}wrap {\k43}me
+Dialogue: 1,0:01:43.26,0:01:46.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Come {\k37}on, {\k25}sour{\k25}~ {\k25}can{\k87}dy
+Dialogue: 1,0:01:45.77,0:01:48.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Oh{\k25}~ {\k18}oh{\k31}~, {\k25}oh {\k81}oh
+Dialogue: 1,0:01:47.97,0:01:50.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k12}hard{\k12}~ {\k25}on {\k25}the {\k25}out{\k25}~{\k37}side
+Dialogue: 1,0:01:49.97,0:01:53.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}if {\k25}you {\k25}give {\k25}me{\k25}~ {\k62}time
+Dialogue: 1,0:01:52.23,0:01:56.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Then {\k25}I {\k25}could {\k25}make{\k25}~ {\k25}time{\k25}~ {\k25}for{\k25}~ {\k25}your{\k25}~ {\k87}love
+Dialogue: 1,0:01:56.00,0:01:58.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k12}hard{\k12}~ {\k25}on {\k25}the {\k25}out{\k25}~{\k37}side
+Dialogue: 1,0:01:58.01,0:02:03.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}if {\k25}you {\k25}see {\k25}in{\k25}~{\k50}side, {\k25}in{\k25}~{\k50}side, {\k25}in{\k25}~{\k138}side
+Dialogue: 1,0:02:03.97,0:02:06.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}sour{\k25}~ {\k25}can{\k37}dy
+Dialogue: 1,0:02:05.47,0:02:08.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So {\k25}sweet, {\k12}then {\k12}I {\k12}get {\k12}a {\k12}lit{\k12}tle {\k25}an{\k25}gry, {\k62}yeah
+Dialogue: 1,0:02:07.98,0:02:10.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Sour{\k25}~ {\k25}can{\k37}dy
+Dialogue: 1,0:02:09.24,0:02:12.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Yeah, {\k12}yeah{\k25}~, {\k37}yeah, {\k37}yeah, {\k100}yeah
+Dialogue: 1,0:02:12.00,0:02:14.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}su{\k25}per {\k25}psy{\k6}cho
+Dialogue: 1,0:02:13.19,0:02:16.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Make {\k18}it {\k25}cra{\k25}zy {\k12}when {\k12}I {\k25}turn {\k25}the {\k25}lights {\k25}low{\k56}~
+Dialogue: 1,0:02:15.95,0:02:18.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Sour{\k25}~ {\k25}can{\k37}dy
+Dialogue: 1,0:02:17.21,0:02:20.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Yeah, {\k12}yeah{\k25}~, {\k37}yeah, {\k87}yeah
+Dialogue: 1,0:02:19.97,0:02:22.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Take {\k12}a {\k25}bite, {\k12}take {\k12}a {\k100}bite
+Dialogue: 1,0:02:21.98,0:02:24.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}S-{\k25}Sour{\k25}~ {\k25}can{\k81}dy
+Dialogue: 1,0:02:23.98,0:02:26.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Take {\k12}a {\k25}bite, {\k12}take {\k12}a {\k100}bite
+Dialogue: 1,0:02:25.99,0:02:28.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}S-{\k25}Sour{\k25}~ {\k25}can{\k81}dy
+Dialogue: 1,0:02:28.00,0:02:30.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Take {\k12}a {\k25}bite, {\k12}take {\k12}a {\k100}bite
+Dialogue: 1,0:02:30.01,0:02:32.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}S-{\k25}Sour{\k25}~ {\k25}can{\k75}dy
+Dialogue: 1,0:02:31.95,0:02:34.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Take {\k12}a {\k25}bite, {\k12}take {\k12}a {\k100}bite
+Dialogue: 1,0:02:33.96,0:02:36.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Sour{\k25}~ {\k25}can{\k50}dy

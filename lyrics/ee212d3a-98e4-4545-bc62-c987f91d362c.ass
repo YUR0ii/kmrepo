@@ -1,0 +1,90 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Up From The Bottom
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:20.84,0:00:26.12,Default,,0,0,0,karaoke,{\k32}In{\k32}side {\k23}it {\k32}fe{\k23}~els {\k56}like {\k28}I’ve {\k14}been {\k42}bare{\k18}ly {\k46}brea{\k23}~{\k144}thing
+Comment: 1,0:00:26.16,0:00:29.81,Default,,0,0,0,karaoke,{\k23}Fe{\k37}~els {\k56}like {\k32}air {\k14}is {\k37}run{\k28}ning {\k126}out
+Comment: 1,0:00:29.81,0:00:34.81,Default,,0,0,0,karaoke,{\k28}In {\k37}side {\k14}I’m {\k28}stu{\k37}~ck {\k56}here {\k18}sta{\k23}ring {\k37}at {\k32}the {\k32}cei{\k144}~ling
+Comment: 1,0:00:35.13,0:00:39.95,Default,,0,0,0,karaoke,{\k18}You{\k42}~ {\k51}put {\k14}u{\k18}~p {\k14}to {\k32}keep {\k28}me {\k60}down, {\k56}down, {\k56}down, {\k56}down, {\k23}down
+Comment: 1,0:00:39.95,0:00:41.26,Default,,0,0,0,karaoke,{\k9}Wa{\k14}king {\k14}up {\k14}with{\k14}out {\k9}a {\k46}name
+Comment: 1,0:00:41.26,0:00:43.97,Default,,0,0,0,karaoke,{\k18}O{\k14}pen {\k14}up {\k9}my {\k32}eyes, {\k14}kno{\k14}wing {\k9}no{\k28}thing {\k9}is {\k9}the {\k88}same
+Comment: 1,0:00:44.34,0:00:45.75,Default,,0,0,0,karaoke,{\k18}Cir{\k9}ce{\k18}ling {\k14}a{\k14}round {\k9}a {\k46}drain
+Comment: 1,0:00:45.74,0:00:47.94,Default,,0,0,0,karaoke,{\k14}As {\k18}I {\k18}re{\k14}a{\k23}lize {\k14}that {\k14}there’s {\k14}no {\k18}one {\k9}else {\k9}to {\k42}blame
+Comment: 1,0:00:47.94,0:00:52.52,Default,,0,0,0,karaoke,{\k14}You {\k28}keep {\k28}me {\k18}wai{\k32}~{\k84}ting, {\k32}down {\k84}here, {\k23}so {\k42}far {\k14}be{\k46}low
+Comment: 1,0:00:52.52,0:00:56.87,Default,,0,0,0,karaoke,{\k32}Sta{\k28}ring {\k51}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k98}ttom, {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k18}ttom
+Comment: 1,0:00:56.86,0:01:01.54,Default,,0,0,0,karaoke,{\k14}I {\k37}try {\k18}es{\k18}ca{\k37}~{\k84}ping, {\k28}but {\k84}there’s {\k28}no{\k46}where {\k14}to {\k46}go
+Comment: 1,0:01:01.54,0:01:07.57,Default,,0,0,0,karaoke,{\k28}Sta{\k23}ring {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k98}ttom, {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k191}ttom
+Comment: 1,0:01:10.18,0:01:15.51,Default,,0,0,0,karaoke,{\k28}Each {\k28}time {\k32}I {\k32}ho{\k18}~ld {\k56}my {\k23}fist {\k23}in{\k42}side {\k28}my {\k23}po{\k28}~{\k158}cket
+Comment: 1,0:01:15.55,0:01:19.16,Default,,0,0,0,karaoke,{\k46}Hold {\k60}my {\k14}bre{\k18}~ath {\k18}un{\k37}til {\k23}I’m {\k130}blue
+Comment: 1,0:01:19.15,0:01:24.49,Default,,0,0,0,karaoke,{\k28}Feels {\k28}like {\k32}a {\k56}knife {\k56}pushed {\k28}deep {\k23}in{\k32}side {\k32}a {\k23}so{\k28}~{\k154}cket
+Comment: 1,0:01:24.53,0:01:29.30,Default,,0,0,0,karaoke,{\k51}Brist{\k60}ling, {\k18}lis{\k18}te{\k42}ning {\k14}to {\k60}you, {\k56}you, {\k56}you, {\k56}you, {\k32}you
+Comment: 1,0:01:29.29,0:01:30.61,Default,,0,0,0,karaoke,{\k9}Wa{\k14}king {\k14}up {\k14}with{\k18}out {\k9}a {\k42}name
+Comment: 1,0:01:30.60,0:01:33.36,Default,,0,0,0,karaoke,{\k18}O{\k14}pe{\k14}ning {\k9}my {\k32}eyes {\k14}kno{\k14}wing {\k9}no{\k23}thing’s {\k9}go{\k14}nna {\k93}change
+Comment: 1,0:01:33.69,0:01:35.05,Default,,0,0,0,karaoke,{\k18}Cir{\k9}ce{\k18}ling {\k14}a{\k14}round {\k14}a {\k37}drain
+Comment: 1,0:01:35.04,0:01:37.24,Default,,0,0,0,karaoke,{\k23}As {\k9}I {\k18}re{\k14}a{\k23}lize {\k14}that {\k14}there’s {\k14}no {\k18}one {\k9}else {\k14}to {\k37}blame
+Comment: 1,0:01:37.24,0:01:41.87,Default,,0,0,0,karaoke,{\k18}You {\k23}keep {\k28}me {\k18}wai{\k37}~{\k79}ting, {\k32}down {\k84}here, {\k23}so {\k46}far {\k14}be{\k46}low
+Comment: 1,0:01:41.86,0:01:46.22,Default,,0,0,0,karaoke,{\k32}Sta{\k28}ring {\k51}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k98}ttom, {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k18}ttom
+Comment: 1,0:01:46.21,0:01:50.89,Default,,0,0,0,karaoke,{\k14}I {\k37}try {\k18}es{\k18}ca{\k37}~{\k84}ping, {\k28}but {\k84}there’s {\k28}no{\k46}where {\k14}to {\k46}go
+Comment: 1,0:01:50.88,0:01:57.90,Default,,0,0,0,karaoke,{\k28}Sta{\k23}ring {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k98}ttom, {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k289}ttom
+Comment: 1,0:02:00.41,0:02:02.66,Default,,0,0,0,karaoke,{\k9}E{\k14}very{\k14}bo{\k18}dy {\k28}out, {\k28}that {\k14}de{\k14}vil {\k23}is {\k23}co{\k28}ming
+Comment: 1,0:02:02.66,0:02:04.91,Default,,0,0,0,karaoke,{\k9}Poi{\k14}son {\k14}on {\k18}his {\k28}lips, {\k14}and {\k14}his {\k28}words {\k23}mean {\k23}no{\k28}thing
+Comment: 1,0:02:04.90,0:02:07.15,Default,,0,0,0,karaoke,{\k28}Cold {\k14}like {\k14}a {\k14}moun{\k14}tain{\k28}top, {\k14}fa{\k14}ther {\k14}ne{\k14}ver {\k28}loved {\k18}him
+Comment: 1,0:02:07.14,0:02:09.44,Default,,0,0,0,karaoke,{\k14}Ma{\k14}ma {\k14}said {\k14}he’s {\k23}bad {\k9}e{\k18}nough {\k28}times {\k14}that {\k18}it {\k28}sunk {\k23}in
+Comment: 1,0:02:09.43,0:02:11.68,Default,,0,0,0,karaoke,{\k9}E{\k14}very{\k14}bo{\k18}dy {\k28}out, {\k23}that {\k14}de{\k14}vil {\k23}is {\k23}co{\k32}ming
+Comment: 1,0:02:11.68,0:02:13.83,Default,,0,0,0,karaoke,{\k9}Pro{\k14}mise {\k14}you {\k18}the {\k23}world, {\k14}but {\k14}he’s {\k28}al{\k23}ways {\k23}blu{\k23}ffing
+Comment: 1,0:02:13.83,0:02:15.94,Default,,0,0,0,karaoke,{\k9}Be{\k14}fore {\k14}you {\k14}e{\k14}ven {\k23}know, {\k14}it’s {\k14}a {\k23}trap {\k23}you’re {\k28}stuck {\k9}in
+Comment: 1,0:02:15.93,0:02:20.23,Default,,0,0,0,karaoke,{\k18}He’s {\k23}gone {\k18}like {\k18}a {\k23}ghost, {\k23}al{\k14}rea{\k14}dy {\k32}off {\k18}ru{\k214}nning
+Comment: 1,0:02:35.55,0:02:40.23,Default,,0,0,0,karaoke,{\k18}You {\k23}keep {\k28}me {\k18}wai{\k32}~{\k84}ting, {\k32}down {\k84}here, {\k23}so {\k42}far {\k14}be{\k56}low
+Comment: 1,0:02:40.23,0:02:44.44,Default,,0,0,0,karaoke,{\k32}Sta{\k28}ring {\k51}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k102}ttom, {\k51}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k4}ttom
+Comment: 1,0:02:44.43,0:02:49.21,Default,,0,0,0,karaoke,{\k14}I {\k37}try {\k18}es{\k18}ca{\k37}~{\k84}ping, {\k28}but {\k84}there’s {\k28}no{\k46}where {\k14}to {\k56}go
+Comment: 1,0:02:49.20,0:02:54.25,Default,,0,0,0,karaoke,{\k28}Sta{\k23}ring {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k126}ttom, {\k18}go{\k37}tta {\k37}get {\k23}out {\k23}of {\k51}here
+Comment: 1,0:02:54.25,0:02:58.64,Default,,0,0,0,karaoke,{\k56}Up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k121}ttom, {\k18}go{\k37}tta {\k37}get {\k23}out {\k23}of {\k42}here
+Dialogue: 1,0:00:19.94,0:00:26.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}In{\k32}side {\k23}it {\k32}fe{\k23}~els {\k56}like {\k28}I’ve {\k14}been {\k42}bare{\k18}ly {\k46}brea{\k23}~{\k144}thing
+Dialogue: 1,0:00:25.26,0:00:29.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Fe{\k37}~els {\k56}like {\k32}air {\k14}is {\k37}run{\k28}ning {\k126}out
+Dialogue: 1,0:00:28.91,0:00:34.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}In {\k37}side {\k14}I’m {\k28}stu{\k37}~ck {\k56}here {\k18}sta{\k23}ring {\k37}at {\k32}the {\k32}cei{\k144}~ling
+Dialogue: 1,0:00:34.23,0:00:39.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You{\k42}~ {\k51}put {\k14}u{\k18}~p {\k14}to {\k32}keep {\k28}me {\k60}down, {\k56}down, {\k56}down, {\k56}down, {\k23}down
+Dialogue: 1,0:00:39.05,0:00:41.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Wa{\k14}king {\k14}up {\k14}with{\k14}out {\k9}a {\k46}name
+Dialogue: 1,0:00:40.36,0:00:43.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}O{\k14}pen {\k14}up {\k9}my {\k32}eyes, {\k14}kno{\k14}wing {\k9}no{\k28}thing {\k9}is {\k9}the {\k88}same
+Dialogue: 1,0:00:43.44,0:00:45.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Cir{\k9}ce{\k18}ling {\k14}a{\k14}round {\k9}a {\k46}drain
+Dialogue: 1,0:00:44.84,0:00:47.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}As {\k18}I {\k18}re{\k14}a{\k23}lize {\k14}that {\k14}there’s {\k14}no {\k18}one {\k9}else {\k9}to {\k42}blame
+Dialogue: 1,0:00:47.04,0:00:52.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}You {\k28}keep {\k28}me {\k18}wai{\k32}~{\k84}ting, {\k32}down {\k84}here, {\k23}so {\k42}far {\k14}be{\k46}low
+Dialogue: 1,0:00:51.62,0:00:56.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Sta{\k28}ring {\k51}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k98}ttom, {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k18}ttom
+Dialogue: 1,0:00:55.96,0:01:01.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k37}try {\k18}es{\k18}ca{\k37}~{\k84}ping, {\k28}but {\k84}there’s {\k28}no{\k46}where {\k14}to {\k46}go
+Dialogue: 1,0:01:00.64,0:01:07.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Sta{\k23}ring {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k98}ttom, {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k191}ttom
+Dialogue: 1,0:01:09.28,0:01:15.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Each {\k28}time {\k32}I {\k32}ho{\k18}~ld {\k56}my {\k23}fist {\k23}in{\k42}side {\k28}my {\k23}po{\k28}~{\k158}cket
+Dialogue: 1,0:01:14.65,0:01:19.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Hold {\k60}my {\k14}bre{\k18}~ath {\k18}un{\k37}til {\k23}I’m {\k130}blue
+Dialogue: 1,0:01:18.25,0:01:24.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Feels {\k28}like {\k32}a {\k56}knife {\k56}pushed {\k28}deep {\k23}in{\k32}side {\k32}a {\k23}so{\k28}~{\k154}cket
+Dialogue: 1,0:01:23.63,0:01:29.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Brist{\k60}ling, {\k18}lis{\k18}te{\k42}ning {\k14}to {\k60}you, {\k56}you, {\k56}you, {\k56}you, {\k32}you
+Dialogue: 1,0:01:28.39,0:01:30.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Wa{\k14}king {\k14}up {\k14}with{\k18}out {\k9}a {\k42}name
+Dialogue: 1,0:01:29.70,0:01:33.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}O{\k14}pe{\k14}ning {\k9}my {\k32}eyes {\k14}kno{\k14}wing {\k9}no{\k23}thing’s {\k9}go{\k14}nna {\k93}change
+Dialogue: 1,0:01:32.79,0:01:35.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Cir{\k9}ce{\k18}ling {\k14}a{\k14}round {\k14}a {\k37}drain
+Dialogue: 1,0:01:34.14,0:01:37.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}As {\k9}I {\k18}re{\k14}a{\k23}lize {\k14}that {\k14}there’s {\k14}no {\k18}one {\k9}else {\k14}to {\k37}blame
+Dialogue: 1,0:01:36.34,0:01:41.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k23}keep {\k28}me {\k18}wai{\k37}~{\k79}ting, {\k32}down {\k84}here, {\k23}so {\k46}far {\k14}be{\k46}low
+Dialogue: 1,0:01:40.96,0:01:46.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Sta{\k28}ring {\k51}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k98}ttom, {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k18}ttom
+Dialogue: 1,0:01:45.31,0:01:50.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k37}try {\k18}es{\k18}ca{\k37}~{\k84}ping, {\k28}but {\k84}there’s {\k28}no{\k46}where {\k14}to {\k46}go
+Dialogue: 1,0:01:49.98,0:01:57.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Sta{\k23}ring {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k98}ttom, {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k289}ttom
+Dialogue: 1,0:01:59.51,0:02:02.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}E{\k14}very{\k14}bo{\k18}dy {\k28}out, {\k28}that {\k14}de{\k14}vil {\k23}is {\k23}co{\k28}ming
+Dialogue: 1,0:02:01.76,0:02:04.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Poi{\k14}son {\k14}on {\k18}his {\k28}lips, {\k14}and {\k14}his {\k28}words {\k23}mean {\k23}no{\k28}thing
+Dialogue: 1,0:02:04.00,0:02:07.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Cold {\k14}like {\k14}a {\k14}moun{\k14}tain{\k28}top, {\k14}fa{\k14}ther {\k14}ne{\k14}ver {\k28}loved {\k18}him
+Dialogue: 1,0:02:06.24,0:02:09.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ma{\k14}ma {\k14}said {\k14}he’s {\k23}bad {\k9}e{\k18}nough {\k28}times {\k14}that {\k18}it {\k28}sunk {\k23}in
+Dialogue: 1,0:02:08.53,0:02:11.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}E{\k14}very{\k14}bo{\k18}dy {\k28}out, {\k23}that {\k14}de{\k14}vil {\k23}is {\k23}co{\k32}ming
+Dialogue: 1,0:02:10.78,0:02:13.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Pro{\k14}mise {\k14}you {\k18}the {\k23}world, {\k14}but {\k14}he’s {\k28}al{\k23}ways {\k23}blu{\k23}ffing
+Dialogue: 1,0:02:12.93,0:02:15.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Be{\k14}fore {\k14}you {\k14}e{\k14}ven {\k23}know, {\k14}it’s {\k14}a {\k23}trap {\k23}you’re {\k28}stuck {\k9}in
+Dialogue: 1,0:02:15.03,0:02:20.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}He’s {\k23}gone {\k18}like {\k18}a {\k23}ghost, {\k23}al{\k14}rea{\k14}dy {\k32}off {\k18}ru{\k214}nning
+Dialogue: 1,0:02:34.65,0:02:40.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k23}keep {\k28}me {\k18}wai{\k32}~{\k84}ting, {\k32}down {\k84}here, {\k23}so {\k42}far {\k14}be{\k56}low
+Dialogue: 1,0:02:39.33,0:02:44.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Sta{\k28}ring {\k51}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k102}ttom, {\k51}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k4}ttom
+Dialogue: 1,0:02:43.53,0:02:49.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I {\k37}try {\k18}es{\k18}ca{\k37}~{\k84}ping, {\k28}but {\k84}there’s {\k28}no{\k46}where {\k14}to {\k56}go
+Dialogue: 1,0:02:48.30,0:02:54.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Sta{\k23}ring {\k56}up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k126}ttom, {\k18}go{\k37}tta {\k37}get {\k23}out {\k23}of {\k51}here
+Dialogue: 1,0:02:53.35,0:02:58.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Up {\k18}fro{\k23}~m {\k14}the {\k14}bo{\k121}ttom, {\k18}go{\k37}tta {\k37}get {\k23}out {\k23}of {\k42}here

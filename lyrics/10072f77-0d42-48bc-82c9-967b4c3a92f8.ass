@@ -1,0 +1,62 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Edelweiss
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:12.31,0:00:18.97,Default,,0,0,0,karaoke,{\k99}E{\k44}del{\k226}weiss, {\k77}E{\k38}del{\k170}weiss
+Comment: 1,0:00:19.47,0:00:25.53,Default,,0,0,0,karaoke,{\k60}Ev’{\k38}ry {\k60}mor{\k55}ning {\k49}you {\k170}greet {\k159}me
+Comment: 1,0:00:25.65,0:00:29.06,Default,,0,0,0,karaoke,{\k126}Small {\k44}and {\k159}white
+Comment: 1,0:00:29.18,0:00:32.70,Default,,0,0,0,karaoke,{\k121}Clean {\k44}and {\k176}bright
+Comment: 1,0:00:32.82,0:00:39.59,Default,,0,0,0,karaoke,{\k88}You {\k88}look {\k55}hap{\k55}py {\k44}to {\k176}meet {\k159}me
+Comment: 1,0:00:39.66,0:00:41.96,Default,,0,0,0,karaoke,{\k82}Blos{\k27}som {\k44}of {\k66}snow
+Comment: 1,0:00:41.97,0:00:46.16,Default,,0,0,0,karaoke,{\k44}May {\k44}you {\k115}bloom {\k55}and {\k148}grow
+Comment: 1,0:00:46.28,0:00:49.08,Default,,0,0,0,karaoke,{\k104}Bloom {\k60}and {\k104}grow
+Comment: 1,0:00:49.09,0:00:53.10,Default,,0,0,0,karaoke,{\k55}For{\k165}ev{\k170}er
+Comment: 1,0:00:53.22,0:00:59.72,Default,,0,0,0,karaoke,{\k104}E{\k44}del{\k215}weiss, {\k66}E{\k44}del{\k165}weiss
+Comment: 1,0:01:00.06,0:01:08.77,Default,,0,0,0,karaoke,{\k121}Bless {\k44}my {\k49}home{\k71}land {\k66}for{\k187}ev{\k319}er
+Comment: 1,0:01:11.20,0:01:18.20,Default,,0,0,0,karaoke,{\k121}E{\k44}del{\k187}weiss, {\k99}E{\k55}del{\k181}weiss
+Comment: 1,0:01:18.32,0:01:24.65,Default,,0,0,0,karaoke,{\k71}Ev’{\k55}ry {\k66}mor{\k49}ning {\k44}you {\k181}greet {\k154}me
+Comment: 1,0:01:24.77,0:01:28.18,Default,,0,0,0,karaoke,{\k126}Small {\k44}and {\k159}white
+Comment: 1,0:01:28.19,0:01:31.60,Default,,0,0,0,karaoke,{\k115}Clean {\k49}and {\k165}bright
+Comment: 1,0:01:31.66,0:01:38.10,Default,,0,0,0,karaoke,{\k93}You {\k66}look {\k55}hap{\k44}py {\k66}to {\k159}meet {\k148}me
+Comment: 1,0:01:38.17,0:01:40.47,Default,,0,0,0,karaoke,{\k93}Blos{\k33}som {\k33}of {\k60}snow
+Comment: 1,0:01:40.43,0:01:44.67,Default,,0,0,0,karaoke,{\k49}May {\k49}you {\k110}bloom {\k44}and {\k159}grow
+Comment: 1,0:01:44.73,0:01:47.59,Default,,0,0,0,karaoke,{\k110}Bloom {\k55}and {\k110}grow
+Comment: 1,0:01:47.60,0:01:51.56,Default,,0,0,0,karaoke,{\k49}For{\k159}ev{\k176}er
+Comment: 1,0:01:51.68,0:01:58.56,Default,,0,0,0,karaoke,{\k99}E{\k49}del{\k237}weiss, {\k66}E{\k33}del{\k193}weiss
+Comment: 1,0:01:58.63,0:02:01.93,Default,,0,0,0,karaoke,{\k121}Bless {\k66}my {\k66}home{\k66}land
+Comment: 1,0:02:01.94,0:02:10.86,Default,,0,0,0,karaoke,{\k110}For{\k215}ev{\k556}er
+Dialogue: 1,0:00:11.41,0:00:18.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k99}E{\k44}del{\k226}weiss, {\k77}E{\k38}del{\k170}weiss
+Dialogue: 1,0:00:18.57,0:00:25.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ev’{\k38}ry {\k60}mor{\k55}ning {\k49}you {\k170}greet {\k159}me
+Dialogue: 1,0:00:24.75,0:00:29.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k126}Small {\k44}and {\k159}white
+Dialogue: 1,0:00:28.28,0:00:32.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}Clean {\k44}and {\k176}bright
+Dialogue: 1,0:00:31.92,0:00:39.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k88}You {\k88}look {\k55}hap{\k55}py {\k44}to {\k176}meet {\k159}me
+Dialogue: 1,0:00:38.76,0:00:41.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Blos{\k27}som {\k44}of {\k66}snow
+Dialogue: 1,0:00:41.07,0:00:46.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}May {\k44}you {\k115}bloom {\k55}and {\k148}grow
+Dialogue: 1,0:00:45.38,0:00:49.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k104}Bloom {\k60}and {\k104}grow
+Dialogue: 1,0:00:48.19,0:00:53.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}For{\k165}ev{\k170}er
+Dialogue: 1,0:00:52.32,0:00:59.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k104}E{\k44}del{\k215}weiss, {\k66}E{\k44}del{\k165}weiss
+Dialogue: 1,0:00:59.16,0:01:08.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}Bless {\k44}my {\k49}home{\k71}land {\k66}for{\k187}ev{\k319}er
+Dialogue: 1,0:01:10.30,0:01:18.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}E{\k44}del{\k187}weiss, {\k99}E{\k55}del{\k181}weiss
+Dialogue: 1,0:01:17.42,0:01:24.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Ev’{\k55}ry {\k66}mor{\k49}ning {\k44}you {\k181}greet {\k154}me
+Dialogue: 1,0:01:23.87,0:01:28.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k126}Small {\k44}and {\k159}white
+Dialogue: 1,0:01:27.29,0:01:31.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k115}Clean {\k49}and {\k165}bright
+Dialogue: 1,0:01:30.76,0:01:38.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}You {\k66}look {\k55}hap{\k44}py {\k66}to {\k159}meet {\k148}me
+Dialogue: 1,0:01:37.27,0:01:40.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Blos{\k33}som {\k33}of {\k60}snow
+Dialogue: 1,0:01:39.53,0:01:44.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}May {\k49}you {\k110}bloom {\k44}and {\k159}grow
+Dialogue: 1,0:01:43.83,0:01:47.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k110}Bloom {\k55}and {\k110}grow
+Dialogue: 1,0:01:46.70,0:01:51.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}For{\k159}ev{\k176}er
+Dialogue: 1,0:01:50.78,0:01:58.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k99}E{\k49}del{\k237}weiss, {\k66}E{\k33}del{\k193}weiss
+Dialogue: 1,0:01:57.73,0:02:01.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}Bless {\k66}my {\k66}home{\k66}land
+Dialogue: 1,0:02:01.04,0:02:10.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k110}For{\k215}ev{\k556}er

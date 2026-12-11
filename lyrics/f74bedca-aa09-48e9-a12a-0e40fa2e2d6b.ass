@@ -1,0 +1,84 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Plug In Baby
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:33.54,0:00:37.66,Default,,0,0,0,karaoke,{\k22}I’ve {\k44}ex{\k66}posed {\k44}your {\k226}lies,
+Comment: 1,0:00:37.73,0:00:40.03,Default,,0,0,0,karaoke,{\k22}Ba{\k44}~{\k22}by{\k132}~
+Comment: 1,0:00:40.15,0:00:41.69,Default,,0,0,0,karaoke,{\k22}The {\k33}un{\k33}der{\k22}nea{\k33}~th
+Comment: 1,0:00:41.70,0:00:44.50,Default,,0,0,0,karaoke,{\k44}No {\k66}big {\k33}sur{\k126}prise
+Comment: 1,0:00:44.57,0:00:46.87,Default,,0,0,0,karaoke,{\k22}Now {\k33}it’s {\k165}time
+Comment: 1,0:00:46.99,0:00:50.51,Default,,0,0,0,karaoke,{\k55}For {\k55}cha{\k44}~n{\k187}ging
+Comment: 1,0:00:50.52,0:00:54.87,Default,,0,0,0,karaoke,{\k88}And {\k22}clea{\k44}~n{\k44}sing {\k22}e{\k66}~{\k38}very{\k99}thing
+Comment: 1,0:00:54.94,0:01:00.99,Default,,0,0,0,karaoke,{\k22}To {\k27}for{\k38}get {\k66}your {\k441}love
+Comment: 1,0:01:04.64,0:01:08.55,Default,,0,0,0,karaoke,{\k44}My {\k22}plug {\k44}in {\k44}ba{\k226}by
+Comment: 1,0:01:08.61,0:01:11.47,Default,,0,0,0,karaoke,{\k33}Cru{\k33}ci{\k44}fies {\k44}my {\k44}e{\k22}ne{\k55}mies
+Comment: 1,0:01:11.48,0:01:16.38,Default,,0,0,0,karaoke,{\k22}When {\k44}I’m {\k44}tired {\k22}of {\k44}gi{\k303}ving
+Comment: 1,0:01:16.78,0:01:18.70,Default,,0,0,0,karaoke,{\k22}O{\k22}~{\k137}~h
+Comment: 1,0:01:18.76,0:01:22.06,Default,,0,0,0,karaoke,{\k44}My {\k22}plug {\k44}in {\k44}ba{\k165}by
+Comment: 1,0:01:22.07,0:01:25.98,Default,,0,0,0,karaoke,{\k22}In {\k44}un{\k33}bro{\k33}ken {\k44}vir{\k22}gin {\k22}re{\k44}a{\k22}li{\k93}ties
+Comment: 1,0:01:26.04,0:01:29.90,Default,,0,0,0,karaoke,{\k22}Is {\k44}tired {\k22}of {\k44}li{\k242}ving
+Comment: 1,0:01:30.02,0:01:35.63,Default,,0,0,0,karaoke,{\k88}Uh {\k66}uh {\k397}uh
+Comment: 1,0:01:48.33,0:01:51.57,Default,,0,0,0,karaoke,{\k66}Don’t {\k55}con{\k55}fu{\k137}~se
+Comment: 1,0:01:51.64,0:01:55.27,Default,,0,0,0,karaoke,{\k44}Ba{\k22}by, {\k33}you’re {\k44}gon{\k33}na {\k22}lo{\k22}~{\k132}~se
+Comment: 1,0:01:55.39,0:02:01.50,Default,,0,0,0,karaoke,{\k27}Your {\k60}own {\k44}ga{\k22}~{\k22}~{\k66}~{\k22}~{\k22}~{\k44}~{\k270}~me
+Comment: 1,0:02:01.62,0:02:04.64,Default,,0,0,0,karaoke,{\k27}Cha{\k38}~{\k66}~nge {\k159}me
+Comment: 1,0:02:04.65,0:02:09.00,Default,,0,0,0,karaoke,{\k88}Re{\k66}place {\k49}the {\k82}en{\k22}vy{\k115}ing
+Comment: 1,0:02:09.07,0:02:15.23,Default,,0,0,0,karaoke,{\k22}To {\k22}for{\k44}get {\k66}your {\k452}love
+Comment: 1,0:02:18.77,0:02:22.68,Default,,0,0,0,karaoke,{\k44}My {\k27}plug {\k38}in {\k44}ba{\k226}by
+Comment: 1,0:02:22.75,0:02:25.60,Default,,0,0,0,karaoke,{\k27}Cru{\k38}ci{\k49}fies {\k38}my {\k44}en{\k22}e{\k55}mies
+Comment: 1,0:02:25.61,0:02:30.84,Default,,0,0,0,karaoke,{\k22}When {\k44}I’m {\k44}tired {\k22}of {\k44}gi{\k336}ving
+Comment: 1,0:02:30.91,0:02:32.83,Default,,0,0,0,karaoke,{\k22}O{\k22}~{\k22}~{\k115}~h
+Comment: 1,0:02:32.90,0:02:36.19,Default,,0,0,0,karaoke,{\k44}My {\k27}plug {\k38}in {\k44}ba{\k165}by
+Comment: 1,0:02:36.20,0:02:40.17,Default,,0,0,0,karaoke,{\k22}In {\k44}un{\k33}bro{\k33}ken {\k44}vir{\k22}gin {\k22}re{\k44}a{\k22}li{\k99}ties
+Comment: 1,0:02:40.18,0:02:44.14,Default,,0,0,0,karaoke,{\k22}Is {\k38}tired {\k27}of {\k44}li{\k253}ving
+Comment: 1,0:02:44.15,0:02:47.61,Default,,0,0,0,karaoke,{\k44}U{\k22}~{\k22}~{\k22}~{\k44}~{\k182}~h
+Comment: 1,0:02:47.68,0:02:51.80,Default,,0,0,0,karaoke,{\k22}And {\k33}I’ve {\k33}seen {\k22}you{\k22}~{\k22}~r {\k44}lo{\k44}~{\k159}ving
+Comment: 1,0:02:52.15,0:02:57.32,Default,,0,0,0,karaoke,{\k44}Mine {\k44}is {\k242}go{\k176}~ne
+Comment: 1,0:02:57.38,0:03:02.23,Default,,0,0,0,karaoke,{\k22}And {\k66}I’ve {\k88}been {\k22}i{\k44}~n {\k44}trou{\k22}~{\k22}~{\k143}ble
+Comment: 1,0:03:02.24,0:03:07.74,Default,,0,0,0,karaoke,{\k66}Uh {\k44}uh {\k430}ah
+Dialogue: 1,0:00:32.64,0:00:37.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ve {\k44}ex{\k66}posed {\k44}your {\k226}lies,
+Dialogue: 1,0:00:36.83,0:00:40.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba{\k44}~{\k22}by{\k132}~
+Dialogue: 1,0:00:39.25,0:00:41.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k33}un{\k33}der{\k22}nea{\k33}~th
+Dialogue: 1,0:00:40.80,0:00:44.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}No {\k66}big {\k33}sur{\k126}prise
+Dialogue: 1,0:00:43.67,0:00:46.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Now {\k33}it’s {\k165}time
+Dialogue: 1,0:00:46.09,0:00:50.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}For {\k55}cha{\k44}~n{\k187}ging
+Dialogue: 1,0:00:49.62,0:00:54.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k88}And {\k22}clea{\k44}~n{\k44}sing {\k22}e{\k66}~{\k38}very{\k99}thing
+Dialogue: 1,0:00:54.04,0:01:00.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k27}for{\k38}get {\k66}your {\k441}love
+Dialogue: 1,0:01:03.74,0:01:08.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}My {\k22}plug {\k44}in {\k44}ba{\k226}by
+Dialogue: 1,0:01:07.71,0:01:11.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Cru{\k33}ci{\k44}fies {\k44}my {\k44}e{\k22}ne{\k55}mies
+Dialogue: 1,0:01:10.58,0:01:16.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k44}I’m {\k44}tired {\k22}of {\k44}gi{\k303}ving
+Dialogue: 1,0:01:15.88,0:01:18.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}O{\k22}~{\k137}~h
+Dialogue: 1,0:01:17.86,0:01:22.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}My {\k22}plug {\k44}in {\k44}ba{\k165}by
+Dialogue: 1,0:01:21.17,0:01:25.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}In {\k44}un{\k33}bro{\k33}ken {\k44}vir{\k22}gin {\k22}re{\k44}a{\k22}li{\k93}ties
+Dialogue: 1,0:01:25.14,0:01:29.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Is {\k44}tired {\k22}of {\k44}li{\k242}ving
+Dialogue: 1,0:01:29.12,0:01:35.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k88}Uh {\k66}uh {\k397}uh
+Dialogue: 1,0:01:47.43,0:01:51.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Don’t {\k55}con{\k55}fu{\k137}~se
+Dialogue: 1,0:01:50.74,0:01:55.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ba{\k22}by, {\k33}you’re {\k44}gon{\k33}na {\k22}lo{\k22}~{\k132}~se
+Dialogue: 1,0:01:54.49,0:02:01.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Your {\k60}own {\k44}ga{\k22}~{\k22}~{\k66}~{\k22}~{\k22}~{\k44}~{\k270}~me
+Dialogue: 1,0:02:00.72,0:02:04.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Cha{\k38}~{\k66}~nge {\k159}me
+Dialogue: 1,0:02:03.75,0:02:09.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k88}Re{\k66}place {\k49}the {\k82}en{\k22}vy{\k115}ing
+Dialogue: 1,0:02:08.17,0:02:15.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k22}for{\k44}get {\k66}your {\k452}love
+Dialogue: 1,0:02:17.87,0:02:22.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}My {\k27}plug {\k38}in {\k44}ba{\k226}by
+Dialogue: 1,0:02:21.85,0:02:25.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Cru{\k38}ci{\k49}fies {\k38}my {\k44}en{\k22}e{\k55}mies
+Dialogue: 1,0:02:24.71,0:02:30.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k44}I’m {\k44}tired {\k22}of {\k44}gi{\k336}ving
+Dialogue: 1,0:02:30.01,0:02:32.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}O{\k22}~{\k22}~{\k115}~h
+Dialogue: 1,0:02:32.00,0:02:36.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}My {\k27}plug {\k38}in {\k44}ba{\k165}by
+Dialogue: 1,0:02:35.30,0:02:40.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}In {\k44}un{\k33}bro{\k33}ken {\k44}vir{\k22}gin {\k22}re{\k44}a{\k22}li{\k99}ties
+Dialogue: 1,0:02:39.28,0:02:44.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Is {\k38}tired {\k27}of {\k44}li{\k253}ving
+Dialogue: 1,0:02:43.25,0:02:47.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}U{\k22}~{\k22}~{\k22}~{\k44}~{\k182}~h
+Dialogue: 1,0:02:46.78,0:02:51.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k33}I’ve {\k33}seen {\k22}you{\k22}~{\k22}~r {\k44}lo{\k44}~{\k159}ving
+Dialogue: 1,0:02:51.25,0:02:57.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Mine {\k44}is {\k242}go{\k176}~ne
+Dialogue: 1,0:02:56.48,0:03:02.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k66}I’ve {\k88}been {\k22}i{\k44}~n {\k44}trou{\k22}~{\k22}~{\k143}ble
+Dialogue: 1,0:03:01.34,0:03:07.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Uh {\k44}uh {\k430}ah

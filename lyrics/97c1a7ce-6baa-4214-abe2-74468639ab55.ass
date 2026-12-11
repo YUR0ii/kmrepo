@@ -1,0 +1,76 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: I Fought The Law
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:18.61,0:00:21.80,Default,,0,0,0,karaoke,{\k41}Break{\k26}in’{\k15}~ {\k41}rocks {\k18}in {\k56}the {\k45}hot {\k64}sun
+Comment: 1,0:00:21.81,0:00:25.04,Default,,0,0,0,karaoke,{\k18}I {\k41}fought {\k18}the {\k41}law {\k22}and {\k60}the {\k37}law {\k71}won
+Comment: 1,0:00:25.05,0:00:28.02,Default,,0,0,0,karaoke,{\k18}I {\k41}fought {\k18}the {\k41}law {\k22}and {\k56}the {\k37}law {\k49}won
+Comment: 1,0:00:28.03,0:00:31.41,Default,,0,0,0,karaoke,{\k18}I {\k41}need{\k22}ed{\k18}~ {\k18}mon{\k18}ey {\k56}’cause {\k26}I {\k37}had {\k67}none
+Comment: 1,0:00:31.43,0:00:34.58,Default,,0,0,0,karaoke,{\k18}I {\k41}fought {\k18}the {\k45}law {\k18}and {\k37}uh {\k22}the {\k33}law {\k67}won
+Comment: 1,0:00:34.59,0:00:37.60,Default,,0,0,0,karaoke,{\k22}I {\k37}fought {\k18}the {\k45}law {\k18}and {\k41}the {\k18}uh {\k37}law {\k49}won
+Comment: 1,0:00:37.57,0:00:40.84,Default,,0,0,0,karaoke,{\k22}I {\k37}left {\k37}my {\k18}ba{\k22}by {\k15}and {\k45}it {\k41}feels {\k15}so {\k18}bad{\k18}~{\k22}~
+Comment: 1,0:00:40.78,0:00:43.22,Default,,0,0,0,karaoke,{\k18}I {\k37}guess {\k37}my {\k45}race {\k18}is {\k75}run
+Comment: 1,0:00:44.06,0:00:47.33,Default,,0,0,0,karaoke,{\k22}She’s {\k18}the {\k41}best {\k41}girl {\k18}that {\k37}I {\k41}ev{\k18}er {\k22}had{\k15}~{\k37}~
+Comment: 1,0:00:47.30,0:00:50.42,Default,,0,0,0,karaoke,{\k15}I {\k37}fought {\k22}the {\k37}law {\k18}and {\k45}the {\k18}uh {\k37}law {\k67}won
+Comment: 1,0:00:50.43,0:00:54.04,Default,,0,0,0,karaoke,{\k22}I {\k37}fought {\k22}the {\k37}law {\k18}and {\k211}the
+Comment: 1,0:01:22.03,0:01:25.23,Default,,0,0,0,karaoke,{\k41}Rob{\k37}bin’ {\k18}peo{\k18}ple {\k22}with {\k60}a {\k41}six {\k67}gun
+Comment: 1,0:01:25.20,0:01:28.39,Default,,0,0,0,karaoke,{\k18}I {\k37}fought {\k22}the {\k37}law {\k18}and {\k41}uh {\k15}the {\k41}law {\k75}won
+Comment: 1,0:01:28.41,0:01:31.52,Default,,0,0,0,karaoke,{\k18}I {\k41}fought {\k22}the {\k37}law {\k18}and {\k41}uh {\k18}the {\k37}law {\k64}won
+Comment: 1,0:01:31.57,0:01:34.80,Default,,0,0,0,karaoke,{\k22}I {\k41}lost {\k18}my {\k45}girl {\k15}and {\k37}I {\k41}lost {\k22}my {\k30}fun{\k37}~
+Comment: 1,0:01:34.82,0:01:38.01,Default,,0,0,0,karaoke,{\k15}I {\k41}fought {\k22}the {\k37}law {\k22}and {\k41}uh {\k18}the {\k37}law {\k71}won
+Comment: 1,0:01:38.02,0:01:41.03,Default,,0,0,0,karaoke,{\k18}I {\k41}fought {\k18}the {\k22}law{\k18}~ {\k18}and {\k37}uh {\k22}the {\k37}law {\k52}won
+Comment: 1,0:01:41.00,0:01:44.23,Default,,0,0,0,karaoke,{\k18}I {\k41}left {\k37}my {\k22}ba{\k22}by {\k18}and {\k33}it {\k41}feels {\k18}so {\k18}bad{\k18}~{\k18}~
+Comment: 1,0:01:44.21,0:01:46.65,Default,,0,0,0,karaoke,{\k18}I {\k37}guess {\k41}my {\k37}race {\k18}is {\k79}run
+Comment: 1,0:01:47.53,0:01:50.76,Default,,0,0,0,karaoke,{\k18}She’s {\k18}the {\k41}best {\k41}girl {\k18}that {\k37}I {\k45}ev{\k18}er {\k18}had{\k22}~{\k30}~
+Comment: 1,0:01:50.73,0:01:53.92,Default,,0,0,0,karaoke,{\k22}I {\k37}fought {\k18}the {\k33}law {\k26}and {\k37}uh {\k26}the {\k33}law {\k71}won
+Comment: 1,0:01:53.94,0:01:57.58,Default,,0,0,0,karaoke,{\k18}I {\k37}fought {\k26}the {\k37}law {\k22}and {\k211}the
+Comment: 1,0:02:09.77,0:02:12.93,Default,,0,0,0,karaoke,{\k18}I {\k41}fought {\k18}the {\k37}law {\k22}and {\k60}the {\k37}law {\k67}won
+Comment: 1,0:02:12.98,0:02:16.10,Default,,0,0,0,karaoke,{\k18}I {\k37}fought {\k18}the {\k41}law {\k18}and {\k60}the {\k37}law {\k67}won
+Comment: 1,0:02:16.15,0:02:19.26,Default,,0,0,0,karaoke,{\k18}I {\k37}fought {\k18}the {\k41}law {\k18}and {\k56}the {\k37}law {\k71}won
+Comment: 1,0:02:19.28,0:02:22.28,Default,,0,0,0,karaoke,{\k18}I {\k41}fought {\k18}the {\k37}law {\k22}and {\k37}uh {\k15}the {\k18}law{\k15}~ {\k64}won
+Comment: 1,0:02:22.33,0:02:25.49,Default,,0,0,0,karaoke,{\k18}I {\k37}fought {\k22}the {\k37}law {\k18}and {\k60}the {\k37}law {\k71}won
+Comment: 1,0:02:25.50,0:02:28.62,Default,,0,0,0,karaoke,{\k18}I {\k41}fought {\k18}the {\k37}law {\k18}and {\k41}uh {\k18}the {\k41}law {\k64}won
+Comment: 1,0:02:28.63,0:02:31.78,Default,,0,0,0,karaoke,{\k18}I {\k41}fought {\k18}the {\k33}law {\k22}and {\k64}the {\k37}law {\k67}won
+Comment: 1,0:02:31.80,0:02:33.29,Default,,0,0,0,karaoke,{\k18}I {\k41}fought {\k18}the {\k41}law {\k15}and {\k3}the
+Dialogue: 1,0:00:17.71,0:00:21.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Break{\k26}in’{\k15}~ {\k41}rocks {\k18}in {\k56}the {\k45}hot {\k64}sun
+Dialogue: 1,0:00:20.91,0:00:25.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}fought {\k18}the {\k41}law {\k22}and {\k60}the {\k37}law {\k71}won
+Dialogue: 1,0:00:24.15,0:00:28.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}fought {\k18}the {\k41}law {\k22}and {\k56}the {\k37}law {\k49}won
+Dialogue: 1,0:00:27.13,0:00:31.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}need{\k22}ed{\k18}~ {\k18}mon{\k18}ey {\k56}’cause {\k26}I {\k37}had {\k67}none
+Dialogue: 1,0:00:30.53,0:00:34.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}fought {\k18}the {\k45}law {\k18}and {\k37}uh {\k22}the {\k33}law {\k67}won
+Dialogue: 1,0:00:33.69,0:00:37.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k37}fought {\k18}the {\k45}law {\k18}and {\k41}the {\k18}uh {\k37}law {\k49}won
+Dialogue: 1,0:00:36.67,0:00:40.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k37}left {\k37}my {\k18}ba{\k22}by {\k15}and {\k45}it {\k41}feels {\k15}so {\k18}bad{\k18}~{\k22}~
+Dialogue: 1,0:00:39.88,0:00:43.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k37}guess {\k37}my {\k45}race {\k18}is {\k75}run
+Dialogue: 1,0:00:43.16,0:00:47.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She’s {\k18}the {\k41}best {\k41}girl {\k18}that {\k37}I {\k41}ev{\k18}er {\k22}had{\k15}~{\k37}~
+Dialogue: 1,0:00:46.40,0:00:50.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k37}fought {\k22}the {\k37}law {\k18}and {\k45}the {\k18}uh {\k37}law {\k67}won
+Dialogue: 1,0:00:49.53,0:00:54.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k37}fought {\k22}the {\k37}law {\k18}and {\k211}the
+Dialogue: 1,0:01:21.13,0:01:25.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Rob{\k37}bin’ {\k18}peo{\k18}ple {\k22}with {\k60}a {\k41}six {\k67}gun
+Dialogue: 1,0:01:24.30,0:01:28.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k37}fought {\k22}the {\k37}law {\k18}and {\k41}uh {\k15}the {\k41}law {\k75}won
+Dialogue: 1,0:01:27.51,0:01:31.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}fought {\k22}the {\k37}law {\k18}and {\k41}uh {\k18}the {\k37}law {\k64}won
+Dialogue: 1,0:01:30.67,0:01:34.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k41}lost {\k18}my {\k45}girl {\k15}and {\k37}I {\k41}lost {\k22}my {\k30}fun{\k37}~
+Dialogue: 1,0:01:33.92,0:01:38.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k41}fought {\k22}the {\k37}law {\k22}and {\k41}uh {\k18}the {\k37}law {\k71}won
+Dialogue: 1,0:01:37.12,0:01:41.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}fought {\k18}the {\k22}law{\k18}~ {\k18}and {\k37}uh {\k22}the {\k37}law {\k52}won
+Dialogue: 1,0:01:40.10,0:01:44.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}left {\k37}my {\k22}ba{\k22}by {\k18}and {\k33}it {\k41}feels {\k18}so {\k18}bad{\k18}~{\k18}~
+Dialogue: 1,0:01:43.31,0:01:46.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k37}guess {\k41}my {\k37}race {\k18}is {\k79}run
+Dialogue: 1,0:01:46.63,0:01:50.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She’s {\k18}the {\k41}best {\k41}girl {\k18}that {\k37}I {\k45}ev{\k18}er {\k18}had{\k22}~{\k30}~
+Dialogue: 1,0:01:49.83,0:01:53.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k37}fought {\k18}the {\k33}law {\k26}and {\k37}uh {\k26}the {\k33}law {\k71}won
+Dialogue: 1,0:01:53.04,0:01:57.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k37}fought {\k26}the {\k37}law {\k22}and {\k211}the
+Dialogue: 1,0:02:08.87,0:02:12.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}fought {\k18}the {\k37}law {\k22}and {\k60}the {\k37}law {\k67}won
+Dialogue: 1,0:02:12.08,0:02:16.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k37}fought {\k18}the {\k41}law {\k18}and {\k60}the {\k37}law {\k67}won
+Dialogue: 1,0:02:15.25,0:02:19.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k37}fought {\k18}the {\k41}law {\k18}and {\k56}the {\k37}law {\k71}won
+Dialogue: 1,0:02:18.38,0:02:22.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}fought {\k18}the {\k37}law {\k22}and {\k37}uh {\k15}the {\k18}law{\k15}~ {\k64}won
+Dialogue: 1,0:02:21.43,0:02:25.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k37}fought {\k22}the {\k37}law {\k18}and {\k60}the {\k37}law {\k71}won
+Dialogue: 1,0:02:24.60,0:02:28.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}fought {\k18}the {\k37}law {\k18}and {\k41}uh {\k18}the {\k41}law {\k64}won
+Dialogue: 1,0:02:27.73,0:02:31.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}fought {\k18}the {\k33}law {\k22}and {\k64}the {\k37}law {\k67}won
+Dialogue: 1,0:02:30.90,0:02:33.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k41}fought {\k18}the {\k41}law {\k15}and {\k3}the

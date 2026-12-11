@@ -1,0 +1,172 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Star Walkin’ (League Of Legends Worlds Anthem)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.74,0:00:17.63,Default,,0,0,0,karaoke,{\k21}Don’t {\k10}e{\k21}ver {\k31}say {\k31}it’s {\k31}o{\k31}ver
+Comment: 1,0:00:17.64,0:00:19.22,Default,,0,0,0,karaoke,{\k21}If {\k52}I’m {\k31}brea{\k42}thin’
+Comment: 1,0:00:19.22,0:00:21.07,Default,,0,0,0,karaoke,{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k47}moon{\k42}light
+Comment: 1,0:00:21.07,0:00:22.49,Default,,0,0,0,karaoke,{\k15}And {\k21}I’m {\k58}spee{\k36}din’
+Comment: 1,0:00:22.50,0:00:24.40,Default,,0,0,0,karaoke,{\k21}I’m {\k15}hea{\k21}ded {\k15}to {\k15}the {\k89}stars,
+Comment: 1,0:00:24.40,0:00:25.77,Default,,0,0,0,karaoke,{\k21}Rea{\k21}dy {\k15}to {\k15}go {\k52}far
+Comment: 1,0:00:25.78,0:00:29.26,Default,,0,0,0,karaoke,{\k15}I’m {\k58}star {\k84}wal{\k179}kin’
+Comment: 1,0:00:29.32,0:00:31.16,Default,,0,0,0,karaoke,{\k15}Don’t {\k10}e{\k15}ver {\k36}say {\k21}it’s {\k31}o{\k42}ver
+Comment: 1,0:00:31.17,0:00:32.75,Default,,0,0,0,karaoke,{\k21}If {\k52}I’m {\k31}brea{\k42}thin’
+Comment: 1,0:00:32.75,0:00:34.60,Default,,0,0,0,karaoke,{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k52}moon{\k36}light
+Comment: 1,0:00:34.60,0:00:36.08,Default,,0,0,0,karaoke,{\k21}And {\k15}I’m {\k63}spee{\k36}din’
+Comment: 1,0:00:36.08,0:00:37.93,Default,,0,0,0,karaoke,{\k15}I’m {\k15}hea{\k21}ded {\k15}to {\k15}the {\k89}stars,
+Comment: 1,0:00:37.93,0:00:39.25,Default,,0,0,0,karaoke,{\k21}Rea{\k21}dy {\k15}to {\k15}go {\k47}far
+Comment: 1,0:00:39.26,0:00:42.32,Default,,0,0,0,karaoke,{\k21}I’m {\k58}star {\k79}wal{\k137}kin’
+Comment: 1,0:00:42.32,0:00:44.22,Default,,0,0,0,karaoke,{\k21}(I’m {\k21}star {\k21}wal{\k116}kin’)
+Comment: 1,0:00:44.33,0:00:46.23,Default,,0,0,0,karaoke,{\k15}On {\k21}a {\k21}mis{\k21}sion {\k21}to {\k21}get {\k21}high {\k36}up,
+Comment: 1,0:00:46.23,0:00:47.65,Default,,0,0,0,karaoke,{\k15}I {\k21}know {\k21}that {\k21}I{\k21}’ma {\k31}die
+Comment: 1,0:00:47.66,0:00:51.14,Default,,0,0,0,karaoke,{\k21}Rea{\k21}chin’ {\k21}for {\k21}a {\k21}life {\k21}that {\k21}I {\k21}don’t {\k21}real{\k21}ly {\k42}need {\k21}at {\k63}all
+Comment: 1,0:00:51.15,0:00:52.73,Default,,0,0,0,karaoke,{\k21}Ne{\k21}ver {\k10}lis{\k21}tened {\k21}to {\k10}re{\k42}plies,
+Comment: 1,0:00:52.73,0:00:54.42,Default,,0,0,0,karaoke,{\k21}Learned {\k21}a {\k15}les{\k26}son {\k21}from {\k21}the {\k31}wise
+Comment: 1,0:00:54.43,0:00:58.44,Default,,0,0,0,karaoke,{\k21}You {\k21}should {\k21}ne{\k21}ver {\k21}take {\k10}ad{\k52}vice {\k21}from {\k21}some{\k21}bo{\k21}dy {\k21}that {\k21}ain’t {\k95}try
+Comment: 1,0:00:58.92,0:01:01.93,Default,,0,0,0,karaoke,{\k15}They {\k21}said {\k21}I {\k21}woul{\k21}dn’t {\k21}make {\k21}it {\k21}out {\k21}a{\k105}live
+Comment: 1,0:01:02.25,0:01:05.31,Default,,0,0,0,karaoke,{\k21}They {\k21}told {\k21}me {\k21}I {\k21}would {\k21}ne{\k21}ver {\k21}see {\k21}the {\k105}rise
+Comment: 1,0:01:05.63,0:01:08.59,Default,,0,0,0,karaoke,{\k21}That’s {\k21}why {\k21}I {\k21}got{\k21}ta {\k21}get {\k21}’em {\k21}eve{\k21}ry {\k95}time
+Comment: 1,0:01:08.64,0:01:09.96,Default,,0,0,0,karaoke,{\k15}Got{\k21}ta {\k21}watch {\k21}’em {\k31}bleed, {\k10}too
+Comment: 1,0:01:09.97,0:01:11.92,Default,,0,0,0,karaoke,{\k21}Don’t {\k10}e{\k21}ver {\k31}say {\k31}it’s {\k31}o{\k36}ver
+Comment: 1,0:01:11.92,0:01:13.50,Default,,0,0,0,karaoke,{\k15}If {\k52}I’m {\k36}brea{\k42}thin’
+Comment: 1,0:01:13.51,0:01:15.35,Default,,0,0,0,karaoke,{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k47}moon{\k42}light
+Comment: 1,0:01:15.36,0:01:16.83,Default,,0,0,0,karaoke,{\k15}And {\k26}I’m {\k52}spee{\k42}din’
+Comment: 1,0:01:16.84,0:01:18.68,Default,,0,0,0,karaoke,{\k21}I’m {\k10}hea{\k21}ded {\k10}to {\k21}the {\k89}stars,
+Comment: 1,0:01:18.69,0:01:20.06,Default,,0,0,0,karaoke,{\k26}Rea{\k21}dy {\k10}to {\k10}go {\k58}far
+Comment: 1,0:01:20.06,0:01:23.54,Default,,0,0,0,karaoke,{\k15}I’m {\k58}star {\k84}wal{\k179}kin’
+Comment: 1,0:01:23.60,0:01:25.45,Default,,0,0,0,karaoke,{\k15}Don’t {\k10}e{\k15}ver {\k36}say {\k21}it’s {\k31}o{\k42}ver
+Comment: 1,0:01:25.45,0:01:27.03,Default,,0,0,0,karaoke,{\k21}If {\k52}I’m {\k31}brea{\k42}thin’
+Comment: 1,0:01:27.04,0:01:28.88,Default,,0,0,0,karaoke,{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k52}moon{\k36}light
+Comment: 1,0:01:28.89,0:01:30.36,Default,,0,0,0,karaoke,{\k21}And {\k15}I’m {\k63}spee{\k36}din’
+Comment: 1,0:01:30.37,0:01:32.21,Default,,0,0,0,karaoke,{\k15}I’m {\k15}hea{\k21}ded {\k15}to {\k15}the {\k89}stars,
+Comment: 1,0:01:32.22,0:01:33.53,Default,,0,0,0,karaoke,{\k21}Rea{\k21}dy {\k15}to {\k15}go {\k47}far
+Comment: 1,0:01:33.54,0:01:36.44,Default,,0,0,0,karaoke,{\k21}I’m {\k58}star {\k79}wal{\k121}kin’
+Comment: 1,0:01:36.45,0:01:37.92,Default,,0,0,0,karaoke,{\k137}(Walkin’)
+Comment: 1,0:01:38.40,0:01:41.62,Default,,0,0,0,karaoke,{\k21}Been {\k21}that {\k10}n**{\k21}*a {\k31}since {\k21}I {\k31}came {\k21}out {\k31}my {\k42}ma{\k58}ma
+Comment: 1,0:01:41.68,0:01:45.06,Default,,0,0,0,karaoke,{\k21}Than{\k21}kin’ {\k42}God {\k21}Dad{\k31}dy {\k10}ne{\k31}ver {\k21}wore {\k21}a {\k21}con{\k84}dom
+Comment: 1,0:01:45.17,0:01:48.12,Default,,0,0,0,karaoke,{\k21}Prove {\k21}’em {\k31}wrong {\k10}eve{\k31}ry {\k52}time {\k21}till {\k21}it’s {\k31}nor{\k42}mal
+Comment: 1,0:01:48.13,0:01:51.29,Default,,0,0,0,karaoke,{\k31}Why {\k10}wor{\k42}ship {\k10}le{\k21}gends {\k21}when {\k21}you {\k31}know {\k10}that {\k21}you {\k21}can {\k31}join {\k31}’em?
+Comment: 1,0:01:51.30,0:01:53.09,Default,,0,0,0,karaoke,{\k21}The-{\k31}These {\k10}n**{\k31}**s {\k21}don’t {\k21}like {\k31}me,
+Comment: 1,0:01:53.10,0:01:54.36,Default,,0,0,0,karaoke,{\k21}They {\k21}don’t {\k31}like {\k42}me
+Comment: 1,0:01:54.36,0:01:56.47,Default,,0,0,0,karaoke,{\k31}Like{\k31}ly, {\k21}they {\k21}wan{\k21}na {\k31}fight {\k42}me
+Comment: 1,0:01:56.48,0:01:58.38,Default,,0,0,0,karaoke,{\k21}Come {\k21}on, {\k31}try {\k21}it {\k42}out, {\k21}try {\k21}me
+Comment: 1,0:01:58.38,0:02:01.12,Default,,0,0,0,karaoke,{\k21}They {\k21}put {\k31}me {\k42}down, {\k21}but {\k21}I {\k10}ne{\k31}ver {\k31}cried {\k31}out,
+Comment: 1,0:02:01.13,0:02:01.76,Default,,0,0,0,karaoke,{\k42}“Why {\k10}me?”
+Comment: 1,0:02:01.76,0:02:02.76,Default,,0,0,0,karaoke,{\k21}Word {\k21}from {\k21}the {\k26}wise,
+Comment: 1,0:02:02.77,0:02:05.99,Default,,0,0,0,karaoke,{\k26}Don’t {\k21}put {\k31}worth {\k10}in{\k21}side {\k31}some {\k10}bo{\k21}dy {\k21}that {\k21}ain’t {\k95}try
+Comment: 1,0:02:06.31,0:02:09.63,Default,,0,0,0,karaoke,{\k31}They {\k21}said {\k21}I {\k21}woul{\k21}dn’t {\k31}make {\k21}it {\k21}out {\k10}a{\k121}live
+Comment: 1,0:02:09.69,0:02:12.96,Default,,0,0,0,karaoke,{\k42}They {\k21}told {\k21}me {\k21}I {\k21}would {\k10}ne{\k21}ver {\k21}see {\k21}the {\k116}rise
+Comment: 1,0:02:13.08,0:02:15.92,Default,,0,0,0,karaoke,{\k31}That’s {\k21}why {\k21}I {\k10}got{\k21}ta {\k21}get {\k31}’em {\k10}eve{\k31}ry {\k73}time
+Comment: 1,0:02:15.93,0:02:17.51,Default,,0,0,0,karaoke,{\k21}Got{\k21}ta {\k21}watch {\k21}’em {\k31}bleed, {\k31}too
+Comment: 1,0:02:17.52,0:02:19.52,Default,,0,0,0,karaoke,{\k31}Don’t {\k10}e{\k21}ver {\k31}say {\k31}it’s {\k31}o{\k31}ver
+Comment: 1,0:02:19.52,0:02:21.10,Default,,0,0,0,karaoke,{\k21}If {\k52}I’m {\k31}brea{\k42}thin’
+Comment: 1,0:02:21.11,0:02:22.95,Default,,0,0,0,karaoke,{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k47}moon{\k42}light
+Comment: 1,0:02:22.96,0:02:24.38,Default,,0,0,0,karaoke,{\k15}And {\k21}I’m {\k58}spee{\k36}din’
+Comment: 1,0:02:24.39,0:02:26.28,Default,,0,0,0,karaoke,{\k21}I’m {\k15}hea{\k21}ded {\k15}to {\k15}the {\k89}stars,
+Comment: 1,0:02:26.29,0:02:27.66,Default,,0,0,0,karaoke,{\k21}Rea{\k21}dy {\k15}to {\k15}go {\k52}far
+Comment: 1,0:02:27.66,0:02:31.15,Default,,0,0,0,karaoke,{\k15}I’m {\k58}star {\k84}wal{\k179}kin’
+Comment: 1,0:02:31.20,0:02:33.05,Default,,0,0,0,karaoke,{\k15}Don’t {\k10}e{\k15}ver {\k36}say {\k21}it’s {\k31}o{\k42}ver
+Comment: 1,0:02:33.05,0:02:34.63,Default,,0,0,0,karaoke,{\k21}If {\k52}I’m {\k31}brea{\k42}thin’
+Comment: 1,0:02:34.64,0:02:36.48,Default,,0,0,0,karaoke,{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k52}moon{\k36}light
+Comment: 1,0:02:36.49,0:02:37.96,Default,,0,0,0,karaoke,{\k21}And {\k15}I’m {\k63}spee{\k36}din’
+Comment: 1,0:02:37.97,0:02:39.81,Default,,0,0,0,karaoke,{\k15}I’m {\k15}hea{\k21}ded {\k15}to {\k15}the {\k89}stars,
+Comment: 1,0:02:39.82,0:02:41.14,Default,,0,0,0,karaoke,{\k21}Rea{\k21}dy {\k15}to {\k15}go {\k47}far
+Comment: 1,0:02:41.14,0:02:46.05,Default,,0,0,0,karaoke,{\k21}I’m {\k58}star {\k79}wal{\k322}kin’
+Comment: 1,0:02:51.98,0:02:55.04,Default,,0,0,0,karaoke,{\k15}(I’m {\k47}star {\k31}wal{\k200}kin’)
+Comment: 1,0:02:57.90,0:03:00.01,Default,,0,0,0,karaoke,{\k31}Don’t {\k10}e{\k21}ver {\k31}say {\k31}it’s {\k21}o{\k52}ver
+Comment: 1,0:03:00.01,0:03:01.59,Default,,0,0,0,karaoke,{\k21}If {\k21}I’m {\k52}brea{\k52}thin’
+Comment: 1,0:03:01.60,0:03:03.39,Default,,0,0,0,karaoke,{\k21}Ra{\k31}cin’ {\k21}to {\k21}the {\k31}moon{\k42}light
+Comment: 1,0:03:03.39,0:03:05.29,Default,,0,0,0,karaoke,{\k21}And {\k31}I’m {\k63}spee{\k63}din’
+Comment: 1,0:03:05.30,0:03:06.93,Default,,0,0,0,karaoke,{\k21}I’m {\k10}hea{\k10}ded {\k21}to {\k10}the {\k79}stars,
+Comment: 1,0:03:06.94,0:03:08.52,Default,,0,0,0,karaoke,{\k31}Rea{\k21}dy {\k15}to {\k21}go {\k58}far
+Comment: 1,0:03:08.52,0:03:11.32,Default,,0,0,0,karaoke,{\k26}I’m {\k73}star {\k73}wal{\k95}kin’
+Dialogue: 1,0:00:14.84,0:00:17.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Don’t {\k10}e{\k21}ver {\k31}say {\k31}it’s {\k31}o{\k31}ver
+Dialogue: 1,0:00:16.74,0:00:19.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k52}I’m {\k31}brea{\k42}thin’
+Dialogue: 1,0:00:18.32,0:00:21.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k47}moon{\k42}light
+Dialogue: 1,0:00:20.17,0:00:22.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k21}I’m {\k58}spee{\k36}din’
+Dialogue: 1,0:00:21.60,0:00:24.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k15}hea{\k21}ded {\k15}to {\k15}the {\k89}stars,
+Dialogue: 1,0:00:23.50,0:00:25.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Rea{\k21}dy {\k15}to {\k15}go {\k52}far
+Dialogue: 1,0:00:24.88,0:00:29.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k58}star {\k84}wal{\k179}kin’
+Dialogue: 1,0:00:28.42,0:00:31.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Don’t {\k10}e{\k15}ver {\k36}say {\k21}it’s {\k31}o{\k42}ver
+Dialogue: 1,0:00:30.27,0:00:32.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k52}I’m {\k31}brea{\k42}thin’
+Dialogue: 1,0:00:31.85,0:00:34.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k52}moon{\k36}light
+Dialogue: 1,0:00:33.70,0:00:36.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k15}I’m {\k63}spee{\k36}din’
+Dialogue: 1,0:00:35.18,0:00:37.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k15}hea{\k21}ded {\k15}to {\k15}the {\k89}stars,
+Dialogue: 1,0:00:37.03,0:00:39.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Rea{\k21}dy {\k15}to {\k15}go {\k47}far
+Dialogue: 1,0:00:38.36,0:00:42.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k58}star {\k79}wal{\k137}kin’
+Dialogue: 1,0:00:41.42,0:00:44.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}(I’m {\k21}star {\k21}wal{\k116}kin’)
+Dialogue: 1,0:00:43.43,0:00:46.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}On {\k21}a {\k21}mis{\k21}sion {\k21}to {\k21}get {\k21}high {\k36}up,
+Dialogue: 1,0:00:45.33,0:00:47.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k21}know {\k21}that {\k21}I{\k21}’ma {\k31}die
+Dialogue: 1,0:00:46.76,0:00:51.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Rea{\k21}chin’ {\k21}for {\k21}a {\k21}life {\k21}that {\k21}I {\k21}don’t {\k21}real{\k21}ly {\k42}need {\k21}at {\k63}all
+Dialogue: 1,0:00:50.25,0:00:52.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k21}ver {\k10}lis{\k21}tened {\k21}to {\k10}re{\k42}plies,
+Dialogue: 1,0:00:51.83,0:00:54.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Learned {\k21}a {\k15}les{\k26}son {\k21}from {\k21}the {\k31}wise
+Dialogue: 1,0:00:53.53,0:00:58.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}should {\k21}ne{\k21}ver {\k21}take {\k10}ad{\k52}vice {\k21}from {\k21}some{\k21}bo{\k21}dy {\k21}that {\k21}ain’t {\k95}try
+Dialogue: 1,0:00:58.02,0:01:01.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}They {\k21}said {\k21}I {\k21}woul{\k21}dn’t {\k21}make {\k21}it {\k21}out {\k21}a{\k105}live
+Dialogue: 1,0:01:01.35,0:01:05.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}They {\k21}told {\k21}me {\k21}I {\k21}would {\k21}ne{\k21}ver {\k21}see {\k21}the {\k105}rise
+Dialogue: 1,0:01:04.73,0:01:08.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}That’s {\k21}why {\k21}I {\k21}got{\k21}ta {\k21}get {\k21}’em {\k21}eve{\k21}ry {\k95}time
+Dialogue: 1,0:01:07.74,0:01:09.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Got{\k21}ta {\k21}watch {\k21}’em {\k31}bleed, {\k10}too
+Dialogue: 1,0:01:09.07,0:01:11.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Don’t {\k10}e{\k21}ver {\k31}say {\k31}it’s {\k31}o{\k36}ver
+Dialogue: 1,0:01:11.02,0:01:13.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}If {\k52}I’m {\k36}brea{\k42}thin’
+Dialogue: 1,0:01:12.61,0:01:15.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k47}moon{\k42}light
+Dialogue: 1,0:01:14.46,0:01:16.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k26}I’m {\k52}spee{\k42}din’
+Dialogue: 1,0:01:15.94,0:01:18.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k10}hea{\k21}ded {\k10}to {\k21}the {\k89}stars,
+Dialogue: 1,0:01:17.79,0:01:20.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Rea{\k21}dy {\k10}to {\k10}go {\k58}far
+Dialogue: 1,0:01:19.16,0:01:23.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k58}star {\k84}wal{\k179}kin’
+Dialogue: 1,0:01:22.70,0:01:25.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Don’t {\k10}e{\k15}ver {\k36}say {\k21}it’s {\k31}o{\k42}ver
+Dialogue: 1,0:01:24.55,0:01:27.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k52}I’m {\k31}brea{\k42}thin’
+Dialogue: 1,0:01:26.14,0:01:28.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k52}moon{\k36}light
+Dialogue: 1,0:01:27.99,0:01:30.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k15}I’m {\k63}spee{\k36}din’
+Dialogue: 1,0:01:29.47,0:01:32.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k15}hea{\k21}ded {\k15}to {\k15}the {\k89}stars,
+Dialogue: 1,0:01:31.32,0:01:33.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Rea{\k21}dy {\k15}to {\k15}go {\k47}far
+Dialogue: 1,0:01:32.64,0:01:36.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k58}star {\k79}wal{\k121}kin’
+Dialogue: 1,0:01:35.55,0:01:37.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k137}(Walkin’)
+Dialogue: 1,0:01:37.50,0:01:41.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Been {\k21}that {\k10}n**{\k21}*a {\k31}since {\k21}I {\k31}came {\k21}out {\k31}my {\k42}ma{\k58}ma
+Dialogue: 1,0:01:40.78,0:01:45.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Than{\k21}kin’ {\k42}God {\k21}Dad{\k31}dy {\k10}ne{\k31}ver {\k21}wore {\k21}a {\k21}con{\k84}dom
+Dialogue: 1,0:01:44.27,0:01:48.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Prove {\k21}’em {\k31}wrong {\k10}eve{\k31}ry {\k52}time {\k21}till {\k21}it’s {\k31}nor{\k42}mal
+Dialogue: 1,0:01:47.23,0:01:51.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Why {\k10}wor{\k42}ship {\k10}le{\k21}gends {\k21}when {\k21}you {\k31}know {\k10}that {\k21}you {\k21}can {\k31}join {\k31}’em?
+Dialogue: 1,0:01:50.40,0:01:53.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The-{\k31}These {\k10}n**{\k31}**s {\k21}don’t {\k21}like {\k31}me,
+Dialogue: 1,0:01:52.20,0:01:54.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}They {\k21}don’t {\k31}like {\k42}me
+Dialogue: 1,0:01:53.46,0:01:56.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Like{\k31}ly, {\k21}they {\k21}wan{\k21}na {\k31}fight {\k42}me
+Dialogue: 1,0:01:55.58,0:01:58.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Come {\k21}on, {\k31}try {\k21}it {\k42}out, {\k21}try {\k21}me
+Dialogue: 1,0:01:57.48,0:02:01.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}They {\k21}put {\k31}me {\k42}down, {\k21}but {\k21}I {\k10}ne{\k31}ver {\k31}cried {\k31}out,
+Dialogue: 1,0:02:00.23,0:02:01.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}“Why {\k10}me?”
+Dialogue: 1,0:02:00.86,0:02:02.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Word {\k21}from {\k21}the {\k26}wise,
+Dialogue: 1,0:02:01.87,0:02:05.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Don’t {\k21}put {\k31}worth {\k10}in{\k21}side {\k31}some {\k10}bo{\k21}dy {\k21}that {\k21}ain’t {\k95}try
+Dialogue: 1,0:02:05.41,0:02:09.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}They {\k21}said {\k21}I {\k21}woul{\k21}dn’t {\k31}make {\k21}it {\k21}out {\k10}a{\k121}live
+Dialogue: 1,0:02:08.79,0:02:12.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}They {\k21}told {\k21}me {\k21}I {\k21}would {\k10}ne{\k21}ver {\k21}see {\k21}the {\k116}rise
+Dialogue: 1,0:02:12.18,0:02:15.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}That’s {\k21}why {\k21}I {\k10}got{\k21}ta {\k21}get {\k31}’em {\k10}eve{\k31}ry {\k73}time
+Dialogue: 1,0:02:15.03,0:02:17.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Got{\k21}ta {\k21}watch {\k21}’em {\k31}bleed, {\k31}too
+Dialogue: 1,0:02:16.62,0:02:19.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Don’t {\k10}e{\k21}ver {\k31}say {\k31}it’s {\k31}o{\k31}ver
+Dialogue: 1,0:02:18.62,0:02:21.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k52}I’m {\k31}brea{\k42}thin’
+Dialogue: 1,0:02:20.21,0:02:22.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k47}moon{\k42}light
+Dialogue: 1,0:02:22.06,0:02:24.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k21}I’m {\k58}spee{\k36}din’
+Dialogue: 1,0:02:23.49,0:02:26.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k15}hea{\k21}ded {\k15}to {\k15}the {\k89}stars,
+Dialogue: 1,0:02:25.39,0:02:27.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Rea{\k21}dy {\k15}to {\k15}go {\k52}far
+Dialogue: 1,0:02:26.76,0:02:31.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k58}star {\k84}wal{\k179}kin’
+Dialogue: 1,0:02:30.30,0:02:33.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Don’t {\k10}e{\k15}ver {\k36}say {\k21}it’s {\k31}o{\k42}ver
+Dialogue: 1,0:02:32.15,0:02:34.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k52}I’m {\k31}brea{\k42}thin’
+Dialogue: 1,0:02:33.74,0:02:36.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ra{\k15}cin’ {\k21}to {\k21}the {\k52}moon{\k36}light
+Dialogue: 1,0:02:35.59,0:02:37.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k15}I’m {\k63}spee{\k36}din’
+Dialogue: 1,0:02:37.07,0:02:39.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k15}hea{\k21}ded {\k15}to {\k15}the {\k89}stars,
+Dialogue: 1,0:02:38.92,0:02:41.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Rea{\k21}dy {\k15}to {\k15}go {\k47}far
+Dialogue: 1,0:02:40.24,0:02:46.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k58}star {\k79}wal{\k322}kin’
+Dialogue: 1,0:02:51.08,0:02:55.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}(I’m {\k47}star {\k31}wal{\k200}kin’)
+Dialogue: 1,0:02:57.00,0:03:00.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Don’t {\k10}e{\k21}ver {\k31}say {\k31}it’s {\k21}o{\k52}ver
+Dialogue: 1,0:02:59.11,0:03:01.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k21}I’m {\k52}brea{\k52}thin’
+Dialogue: 1,0:03:00.70,0:03:03.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ra{\k31}cin’ {\k21}to {\k21}the {\k31}moon{\k42}light
+Dialogue: 1,0:03:02.49,0:03:05.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k31}I’m {\k63}spee{\k63}din’
+Dialogue: 1,0:03:04.40,0:03:06.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k10}hea{\k10}ded {\k21}to {\k10}the {\k79}stars,
+Dialogue: 1,0:03:06.04,0:03:08.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Rea{\k21}dy {\k15}to {\k21}go {\k58}far
+Dialogue: 1,0:03:07.62,0:03:11.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’m {\k73}star {\k73}wal{\k95}kin’

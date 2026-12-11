@@ -1,0 +1,130 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Porch
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.20,0:00:03.09,Default,,0,0,0,karaoke,{\k21}What {\k10}the {\k32}fuck {\k32}is {\k21}this {\k59}world
+Comment: 1,0:00:03.10,0:00:04.94,Default,,0,0,0,karaoke,{\k10}Run{\k21}ning {\k21}to{\k21}~? {\k16}you {\k16}did{\k21}n’t{\k43}~
+Comment: 1,0:00:05.00,0:00:06.84,Default,,0,0,0,karaoke,{\k21}Leave {\k10}a {\k16}mes{\k32}sage {\k16}at {\k16}least {\k59}I
+Comment: 1,0:00:06.85,0:00:08.74,Default,,0,0,0,karaoke,{\k10}Could {\k10}have {\k10}Heard {\k10}your {\k27}voice {\k21}one {\k27}last {\k27}time{\k32}~.
+Comment: 1,0:00:08.75,0:00:10.64,Default,,0,0,0,karaoke,{\k16}Dai{\k16}ly {\k21}mine{\k38}field {\k27}this {\k59}could
+Comment: 1,0:00:10.65,0:00:12.44,Default,,0,0,0,karaoke,{\k10}Be {\k21}my {\k27}time {\k21}’bout {\k86}you?
+Comment: 1,0:00:12.55,0:00:14.34,Default,,0,0,0,karaoke,{\k21}Would {\k16}you {\k27}hit {\k103}me?
+Comment: 1,0:00:14.46,0:00:16.02,Default,,0,0,0,karaoke,{\k16}Would {\k16}you {\k38}hit {\k76}me?
+Comment: 1,0:00:16.03,0:00:20.97,Default,,0,0,0,karaoke,{\k157}Ohhh{\k179}~{\k146}~
+Comment: 1,0:00:23.48,0:00:32.49,Default,,0,0,0,karaoke,{\k141}Whoa{\k130}~{\k16}~{\k27}~{\k168}~{\k21}~{\k135}~ {\k250}ow!
+Comment: 1,0:00:38.04,0:00:39.66,Default,,0,0,0,karaoke,{\k16}All {\k10}the {\k38}bills {\k16}go {\k27}by {\k43}and
+Comment: 1,0:00:39.67,0:00:41.51,Default,,0,0,0,karaoke,{\k10}I{\k10}ni{\k16}tia{\k38}tives {\k16}are {\k21}ta{\k27}ken {\k32}up
+Comment: 1,0:00:41.52,0:00:43.09,Default,,0,0,0,karaoke,{\k21}By {\k10}the {\k21}mid{\k92}dle
+Comment: 1,0:00:43.21,0:00:45.15,Default,,0,0,0,karaoke,{\k16}There {\k16}ain’t {\k10}gon{\k16}na {\k21}be {\k10}a{\k10}ny {\k10}mid{\k10}dle {\k10}a{\k10}ny {\k38}more
+Comment: 1,0:00:45.16,0:00:46.95,Default,,0,0,0,karaoke,{\k16}And {\k10}the {\k32}cross {\k21}I’m {\k21}bea{\k32}ring {\k32}home
+Comment: 1,0:00:46.96,0:00:48.69,Default,,0,0,0,karaoke,{\k16}Ain’t {\k10}in{\k16}di{\k16}ca{\k27}tive {\k21}of {\k21}my {\k32}place
+Comment: 1,0:00:48.70,0:00:50.26,Default,,0,0,0,karaoke,{\k21}Left {\k10}the {\k114}porch
+Comment: 1,0:00:50.54,0:00:51.89,Default,,0,0,0,karaoke,{\k16}Left {\k10}the {\k32}porch{\k65}~
+Comment: 1,0:00:51.90,0:00:56.95,Default,,0,0,0,karaoke,{\k157}Ohhh{\k184}~{\k152}~
+Comment: 1,0:00:59.78,0:01:01.95,Default,,0,0,0,karaoke,{\k48}Hear {\k38}my {\k27}name{\k92}~
+Comment: 1,0:01:02.01,0:01:04.07,Default,,0,0,0,karaoke,{\k21}Take {\k21}a {\k43}good {\k32}look{\k76}~
+Comment: 1,0:01:04.46,0:01:06.89,Default,,0,0,0,karaoke,{\k21}This {\k38}could {\k43}be{\k32}~ {\k16}the {\k27}day{\k54}~
+Comment: 1,0:01:06.90,0:01:09.01,Default,,0,0,0,karaoke,{\k43}Hold {\k38}my {\k38}hand{\k81}~
+Comment: 1,0:01:09.13,0:01:11.40,Default,,0,0,0,karaoke,{\k21}Walk {\k16}be{\k38}side {\k54}me{\k86}~
+Comment: 1,0:01:11.52,0:01:24.23,Default,,0,0,0,karaoke,{\k16}I {\k48}just {\k38}need{\k27}~ {\k21}to {\k179}say{\k135}~{\k21}~{\k21}~{\k190}~{\k255}~{\k304}~
+Comment: 1,0:02:10.92,0:02:12.38,Default,,0,0,0,karaoke,{\k43}Uh {\k92}huh
+Comment: 1,0:02:12.88,0:02:14.39,Default,,0,0,0,karaoke,{\k27}Uh {\k38}huh {\k76}yeah
+Comment: 1,0:02:14.40,0:02:15.91,Default,,0,0,0,karaoke,{\k43}Uh {\k97}huh
+Comment: 1,0:02:16.20,0:02:17.71,Default,,0,0,0,karaoke,{\k27}Uh {\k114}huh
+Comment: 1,0:02:17.83,0:02:19.66,Default,,0,0,0,karaoke,{\k38}Uh {\k43}huh {\k92}yeah
+Comment: 1,0:02:19.73,0:02:21.08,Default,,0,0,0,karaoke,{\k21}Uh {\k103}huh
+Comment: 1,0:02:21.79,0:02:22.98,Default,,0,0,0,karaoke,{\k108}Huh!
+Comment: 1,0:02:23.10,0:02:25.26,Default,,0,0,0,karaoke,{\k43}Hear {\k43}my {\k27}name{\k92}~
+Comment: 1,0:02:25.33,0:02:27.65,Default,,0,0,0,karaoke,{\k32}Take {\k16}a {\k38}good {\k38}look{\k97}~
+Comment: 1,0:02:27.77,0:02:30.26,Default,,0,0,0,karaoke,{\k21}This {\k48}could {\k43}be{\k27}~ {\k16}the {\k32}day{\k48}~
+Comment: 1,0:02:30.27,0:02:32.49,Default,,0,0,0,karaoke,{\k43}Hold {\k43}my {\k21}hand{\k103}~
+Comment: 1,0:02:32.55,0:02:34.88,Default,,0,0,0,karaoke,{\k21}Lie {\k16}be{\k16}side{\k16}~{\k16}~{\k16}~{\k21}~ {\k97}me
+Comment: 1,0:02:34.95,0:02:37.27,Default,,0,0,0,karaoke,{\k21}I {\k43}just {\k43}need{\k27}~ {\k10}to {\k76}say
+Comment: 1,0:02:37.28,0:02:39.07,Default,,0,0,0,karaoke,{\k21}What {\k21}can {\k38}I {\k32}take{\k54}~?
+Comment: 1,0:02:39.08,0:02:40.81,Default,,0,0,0,karaoke,{\k16}I {\k21}just {\k32}want {\k10}to {\k81}be
+Comment: 1,0:02:40.81,0:02:44.28,Default,,0,0,0,karaoke,{\k16}I {\k27}know {\k21}that {\k43}i {\k43}would {\k43}not {\k38}e{\k21}ver {\k43}touch {\k38}you
+Comment: 1,0:02:44.29,0:02:45.21,Default,,0,0,0,karaoke,{\k43}Hold {\k38}you
+Comment: 1,0:02:45.22,0:02:46.08,Default,,0,0,0,karaoke,{\k43}Feel {\k32}you
+Comment: 1,0:02:46.09,0:02:48.90,Default,,0,0,0,karaoke,{\k38}E{\k48}ver {\k184}hold
+Comment: 1,0:02:48.91,0:02:51.24,Default,,0,0,0,karaoke,{\k16}Ne{\k27}ver {\k16}a{\k43}gain{\k38}~{\k81}~
+Comment: 1,0:02:51.30,0:02:53.03,Default,,0,0,0,karaoke,{\k38}Yeah{\k43}~{\k81}~
+Comment: 1,0:02:53.04,0:02:54.77,Default,,0,0,0,karaoke,{\k38}Yeah{\k43}~{\k81}~
+Comment: 1,0:02:54.78,0:02:58.25,Default,,0,0,0,karaoke,{\k38}Yeah{\k43}~{\k119}~{\k32}~{\k32}~{\k70}~
+Comment: 1,0:02:58.26,0:02:59.99,Default,,0,0,0,karaoke,{\k38}Yeah{\k43}~{\k81}~
+Comment: 1,0:03:00.00,0:03:01.78,Default,,0,0,0,karaoke,{\k38}Yeah{\k43}~{\k86}~
+Comment: 1,0:03:01.79,0:03:05.21,Default,,0,0,0,karaoke,{\k38}Yeah{\k38}~{\k114}~{\k32}~{\k32}~{\k76}~
+Comment: 1,0:03:05.22,0:03:06.95,Default,,0,0,0,karaoke,{\k38}Yeah{\k38}~{\k86}~
+Comment: 1,0:03:06.96,0:03:08.69,Default,,0,0,0,karaoke,{\k38}Yeah{\k43}~{\k81}~
+Comment: 1,0:03:08.70,0:03:12.16,Default,,0,0,0,karaoke,{\k38}Yeah{\k38}~{\k119}~{\k32}~{\k32}~{\k76}~
+Comment: 1,0:03:12.17,0:03:13.90,Default,,0,0,0,karaoke,{\k38}Yeah{\k43}~{\k81}~
+Comment: 1,0:03:13.91,0:03:15.64,Default,,0,0,0,karaoke,{\k38}Yeah{\k43}~{\k81}~
+Comment: 1,0:03:15.65,0:03:21.40,Default,,0,0,0,karaoke,{\k43}Yeah{\k43}~{\k266}~{\k21}~{\k108}~{\k81}~
+Dialogue: 1,0:00:00.30,0:00:03.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k10}the {\k32}fuck {\k32}is {\k21}this {\k59}world
+Dialogue: 1,0:00:02.20,0:00:04.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Run{\k21}ning {\k21}to{\k21}~? {\k16}you {\k16}did{\k21}n’t{\k43}~
+Dialogue: 1,0:00:04.10,0:00:06.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Leave {\k10}a {\k16}mes{\k32}sage {\k16}at {\k16}least {\k59}I
+Dialogue: 1,0:00:05.95,0:00:08.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Could {\k10}have {\k10}Heard {\k10}your {\k27}voice {\k21}one {\k27}last {\k27}time{\k32}~.
+Dialogue: 1,0:00:07.85,0:00:10.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Dai{\k16}ly {\k21}mine{\k38}field {\k27}this {\k59}could
+Dialogue: 1,0:00:09.75,0:00:12.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Be {\k21}my {\k27}time {\k21}’bout {\k86}you?
+Dialogue: 1,0:00:11.65,0:00:14.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Would {\k16}you {\k27}hit {\k103}me?
+Dialogue: 1,0:00:13.56,0:00:16.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Would {\k16}you {\k38}hit {\k76}me?
+Dialogue: 1,0:00:15.13,0:00:20.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k157}Ohhh{\k179}~{\k146}~
+Dialogue: 1,0:00:22.58,0:00:32.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k141}Whoa{\k130}~{\k16}~{\k27}~{\k168}~{\k21}~{\k135}~ {\k250}ow!
+Dialogue: 1,0:00:37.14,0:00:39.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}All {\k10}the {\k38}bills {\k16}go {\k27}by {\k43}and
+Dialogue: 1,0:00:38.77,0:00:41.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I{\k10}ni{\k16}tia{\k38}tives {\k16}are {\k21}ta{\k27}ken {\k32}up
+Dialogue: 1,0:00:40.62,0:00:43.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}By {\k10}the {\k21}mid{\k92}dle
+Dialogue: 1,0:00:42.31,0:00:45.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}There {\k16}ain’t {\k10}gon{\k16}na {\k21}be {\k10}a{\k10}ny {\k10}mid{\k10}dle {\k10}a{\k10}ny {\k38}more
+Dialogue: 1,0:00:44.26,0:00:46.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k10}the {\k32}cross {\k21}I’m {\k21}bea{\k32}ring {\k32}home
+Dialogue: 1,0:00:46.06,0:00:48.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ain’t {\k10}in{\k16}di{\k16}ca{\k27}tive {\k21}of {\k21}my {\k32}place
+Dialogue: 1,0:00:47.80,0:00:50.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Left {\k10}the {\k114}porch
+Dialogue: 1,0:00:49.64,0:00:51.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Left {\k10}the {\k32}porch{\k65}~
+Dialogue: 1,0:00:51.00,0:00:56.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k157}Ohhh{\k184}~{\k152}~
+Dialogue: 1,0:00:58.88,0:01:01.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hear {\k38}my {\k27}name{\k92}~
+Dialogue: 1,0:01:01.11,0:01:04.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Take {\k21}a {\k43}good {\k32}look{\k76}~
+Dialogue: 1,0:01:03.56,0:01:06.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}This {\k38}could {\k43}be{\k32}~ {\k16}the {\k27}day{\k54}~
+Dialogue: 1,0:01:06.00,0:01:09.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Hold {\k38}my {\k38}hand{\k81}~
+Dialogue: 1,0:01:08.23,0:01:11.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Walk {\k16}be{\k38}side {\k54}me{\k86}~
+Dialogue: 1,0:01:10.62,0:01:24.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k48}just {\k38}need{\k27}~ {\k21}to {\k179}say{\k135}~{\k21}~{\k21}~{\k190}~{\k255}~{\k304}~
+Dialogue: 1,0:02:10.02,0:02:12.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Uh {\k92}huh
+Dialogue: 1,0:02:11.98,0:02:14.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Uh {\k38}huh {\k76}yeah
+Dialogue: 1,0:02:13.50,0:02:15.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Uh {\k97}huh
+Dialogue: 1,0:02:15.30,0:02:17.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Uh {\k114}huh
+Dialogue: 1,0:02:16.93,0:02:19.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Uh {\k43}huh {\k92}yeah
+Dialogue: 1,0:02:18.83,0:02:21.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Uh {\k103}huh
+Dialogue: 1,0:02:20.89,0:02:22.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k108}Huh!
+Dialogue: 1,0:02:22.20,0:02:25.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Hear {\k43}my {\k27}name{\k92}~
+Dialogue: 1,0:02:24.43,0:02:27.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Take {\k16}a {\k38}good {\k38}look{\k97}~
+Dialogue: 1,0:02:26.87,0:02:30.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}This {\k48}could {\k43}be{\k27}~ {\k16}the {\k32}day{\k48}~
+Dialogue: 1,0:02:29.37,0:02:32.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Hold {\k43}my {\k21}hand{\k103}~
+Dialogue: 1,0:02:31.65,0:02:34.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Lie {\k16}be{\k16}side{\k16}~{\k16}~{\k16}~{\k21}~ {\k97}me
+Dialogue: 1,0:02:34.05,0:02:37.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k43}just {\k43}need{\k27}~ {\k10}to {\k76}say
+Dialogue: 1,0:02:36.38,0:02:39.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}What {\k21}can {\k38}I {\k32}take{\k54}~?
+Dialogue: 1,0:02:38.18,0:02:40.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k21}just {\k32}want {\k10}to {\k81}be
+Dialogue: 1,0:02:39.91,0:02:44.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k27}know {\k21}that {\k43}i {\k43}would {\k43}not {\k38}e{\k21}ver {\k43}touch {\k38}you
+Dialogue: 1,0:02:43.39,0:02:45.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Hold {\k38}you
+Dialogue: 1,0:02:44.32,0:02:46.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Feel {\k32}you
+Dialogue: 1,0:02:45.19,0:02:48.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}E{\k48}ver {\k184}hold
+Dialogue: 1,0:02:48.01,0:02:51.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ne{\k27}ver {\k16}a{\k43}gain{\k38}~{\k81}~
+Dialogue: 1,0:02:50.40,0:02:53.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yeah{\k43}~{\k81}~
+Dialogue: 1,0:02:52.14,0:02:54.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yeah{\k43}~{\k81}~
+Dialogue: 1,0:02:53.88,0:02:58.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yeah{\k43}~{\k119}~{\k32}~{\k32}~{\k70}~
+Dialogue: 1,0:02:57.36,0:02:59.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yeah{\k43}~{\k81}~
+Dialogue: 1,0:02:59.10,0:03:01.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yeah{\k43}~{\k86}~
+Dialogue: 1,0:03:00.89,0:03:05.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yeah{\k38}~{\k114}~{\k32}~{\k32}~{\k76}~
+Dialogue: 1,0:03:04.32,0:03:06.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yeah{\k38}~{\k86}~
+Dialogue: 1,0:03:06.06,0:03:08.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yeah{\k43}~{\k81}~
+Dialogue: 1,0:03:07.80,0:03:12.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yeah{\k38}~{\k119}~{\k32}~{\k32}~{\k76}~
+Dialogue: 1,0:03:11.27,0:03:13.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yeah{\k43}~{\k81}~
+Dialogue: 1,0:03:13.01,0:03:15.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yeah{\k43}~{\k81}~
+Dialogue: 1,0:03:14.75,0:03:21.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Yeah{\k43}~{\k266}~{\k21}~{\k108}~{\k81}~

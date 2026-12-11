@@ -1,0 +1,178 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Blackout
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:57.07,0:00:58.87,Default,,0,0,0,karaoke,{\k25}I’m {\k16}stuck {\k12}in {\k16}this {\k20}bed {\k25}you {\k16}made{\k37}~
+Comment: 1,0:00:58.90,0:01:00.67,Default,,0,0,0,karaoke,{\k20}A{\k20}lone {\k16}with {\k8}a {\k16}sink{\k25}ing {\k20}feel{\k37}ing
+Comment: 1,0:01:00.69,0:01:02.42,Default,,0,0,0,karaoke,{\k20}I {\k16}saw {\k16}through {\k12}the {\k20}words {\k20}you {\k54}said
+Comment: 1,0:01:02.44,0:01:04.25,Default,,0,0,0,karaoke,{\k12}To {\k12}the {\k20}se{\k25}crets {\k16}you’ve {\k25}been {\k16}keep{\k12}ing{\k29}~
+Comment: 1,0:01:04.23,0:01:05.83,Default,,0,0,0,karaoke,{\k16}It’s {\k12}writ{\k12}ten {\k25}up{\k20}on {\k20}your {\k41}face
+Comment: 1,0:01:05.82,0:01:07.75,Default,,0,0,0,karaoke,{\k20}All {\k20}the {\k16}lies {\k12}how {\k12}they {\k20}cut {\k25}so {\k16}deep{\k12}ly{\k25}~
+Comment: 1,0:01:07.73,0:01:09.08,Default,,0,0,0,karaoke,{\k20}You {\k20}can’t {\k12}get {\k16}e{\k20}nough {\k20}you {\k12}take
+Comment: 1,0:01:09.07,0:01:11.04,Default,,0,0,0,karaoke,{\k25}And {\k20}take {\k20}and {\k20}take {\k25}and {\k16}nev{\k20}er {\k37}say!
+Comment: 1,0:01:11.07,0:01:12.83,Default,,0,0,0,karaoke,{\k166}No!
+Comment: 1,0:01:13.07,0:01:14.87,Default,,0,0,0,karaoke,{\k25}You’ve {\k20}got{\k25}ta {\k16}get {\k20}it {\k29}in{\k33}side
+Comment: 1,0:01:14.86,0:01:16.58,Default,,0,0,0,karaoke,{\k25}You {\k20}push {\k25}it {\k41}back {\k50}down,
+Comment: 1,0:01:16.65,0:01:18.21,Default,,0,0,0,karaoke,{\k20}You {\k25}push {\k25}it {\k41}back {\k33}down
+Comment: 1,0:01:18.23,0:01:20.17,Default,,0,0,0,karaoke,{\k183}No!
+Comment: 1,0:01:20.19,0:01:22.17,Default,,0,0,0,karaoke,{\k25}You’ll {\k16}nev{\k25}er {\k20}get {\k20}it {\k25}in{\k54}side
+Comment: 1,0:01:22.19,0:01:23.54,Default,,0,0,0,karaoke,{\k20}Push {\k25}it {\k45}back {\k33}down,
+Comment: 1,0:01:23.52,0:01:26.67,Default,,0,0,0,karaoke,{\k50}Black {\k41}out, {\k20}blood {\k20}in {\k25}your {\k145}eye
+Comment: 1,0:01:29.07,0:01:30.83,Default,,0,0,0,karaoke,{\k25}You {\k16}say {\k12}that {\k12}it’s {\k20}not {\k25}your {\k54}fault
+Comment: 1,0:01:30.86,0:01:32.62,Default,,0,0,0,karaoke,{\k25}And {\k20}swear {\k12}that {\k8}I {\k20}am {\k25}mis{\k20}ta{\k33}ken
+Comment: 1,0:01:32.61,0:01:34.21,Default,,0,0,0,karaoke,{\k20}You {\k12}said {\k12}it’s {\k20}not {\k25}what {\k25}it {\k33}seems
+Comment: 1,0:01:34.19,0:01:36.21,Default,,0,0,0,karaoke,{\k20}No {\k12}re{\k33}morse {\k8}for {\k16}the {\k20}trust {\k25}you’re {\k20}break{\k33}ing
+Comment: 1,0:01:36.19,0:01:37.75,Default,,0,0,0,karaoke,{\k20}You {\k20}run {\k12}but {\k12}then {\k25}back {\k20}you {\k33}fall
+Comment: 1,0:01:37.73,0:01:39.75,Default,,0,0,0,karaoke,{\k20}Suf{\k16}fo{\k16}cate{\k12}~ {\k12}in {\k8}the {\k25}mess {\k20}you’re {\k20}mak{\k37}ing
+Comment: 1,0:01:39.77,0:01:41.08,Default,,0,0,0,karaoke,{\k20}You {\k20}can’t {\k8}get {\k12}e{\k20}nough {\k25}you {\k12}take
+Comment: 1,0:01:41.07,0:01:43.17,Default,,0,0,0,karaoke,{\k20}And {\k25}take {\k16}and {\k25}take {\k25}and {\k16}take {\k25}and {\k45}take!
+Comment: 1,0:01:43.52,0:01:44.79,Default,,0,0,0,karaoke,{\k25}Are {\k16}you {\k25}lis{\k20}ten{\k29}ing?
+Comment: 1,0:01:44.82,0:01:46.58,Default,,0,0,0,karaoke,{\k166}No!
+Comment: 1,0:01:46.86,0:01:48.67,Default,,0,0,0,karaoke,{\k25}You’ve {\k16}got{\k25}ta {\k20}get {\k20}it {\k25}in{\k37}side
+Comment: 1,0:01:48.65,0:01:50.37,Default,,0,0,0,karaoke,{\k20}You {\k25}push {\k25}it {\k41}back {\k50}down,
+Comment: 1,0:01:50.44,0:01:52.04,Default,,0,0,0,karaoke,{\k20}You {\k20}push {\k25}it {\k41}back {\k41}down
+Comment: 1,0:01:52.02,0:01:53.92,Default,,0,0,0,karaoke,{\k179}No!
+Comment: 1,0:01:53.94,0:01:55.96,Default,,0,0,0,karaoke,{\k25}You’ll {\k20}nev{\k25}er {\k20}get {\k20}it {\k25}in{\k54}side
+Comment: 1,0:01:55.98,0:01:57.46,Default,,0,0,0,karaoke,{\k20}Push {\k25}it {\k41}back {\k50}down,
+Comment: 1,0:01:57.52,0:01:59.17,Default,,0,0,0,karaoke,{\k25}You {\k20}push {\k25}it {\k41}back {\k41}down
+Comment: 1,0:01:59.19,0:02:01.04,Default,,0,0,0,karaoke,{\k175}No!
+Comment: 1,0:02:01.07,0:02:02.87,Default,,0,0,0,karaoke,{\k25}You’ve {\k20}got{\k25}ta {\k16}get {\k25}it {\k25}in{\k33}side
+Comment: 1,0:02:02.86,0:02:04.58,Default,,0,0,0,karaoke,{\k25}You {\k20}push {\k25}it {\k37}back {\k54}down,
+Comment: 1,0:02:04.65,0:02:06.21,Default,,0,0,0,karaoke,{\k20}You {\k25}push {\k25}it {\k41}back {\k33}down
+Comment: 1,0:02:06.23,0:02:07.92,Default,,0,0,0,karaoke,{\k158}No!
+Comment: 1,0:02:08.19,0:02:10.12,Default,,0,0,0,karaoke,{\k25}You’ll {\k16}nev{\k25}er {\k20}get {\k20}it {\k25}in{\k50}side
+Comment: 1,0:02:10.19,0:02:11.54,Default,,0,0,0,karaoke,{\k25}Push {\k25}it {\k41}back {\k33}down,
+Comment: 1,0:02:11.52,0:02:12.46,Default,,0,0,0,karaoke,{\k50}Black {\k33}out,
+Comment: 1,0:02:12.44,0:02:15.25,Default,,0,0,0,karaoke,{\k20}Blood {\k20}in {\k25}your {\k204}eye
+Comment: 1,0:02:23.82,0:02:26.71,Default,,0,0,0,karaoke,{\k20}Bla-{\k25}bla-{\k20}bla-{\k20}bla-{\k25}bla-{\k20}bla-{\k20}bla-{\k25}bla-{\k20}bla-{\k41}black {\k37}out
+Comment: 1,0:02:26.69,0:02:27.75,Default,,0,0,0,karaoke,{\k20}Blood {\k20}in {\k25}your {\k29}eye,
+Comment: 1,0:02:27.77,0:02:29.50,Default,,0,0,0,karaoke,{\k20}You {\k20}push {\k29}it {\k37}back {\k54}down
+Comment: 1,0:02:29.77,0:02:31.29,Default,,0,0,0,karaoke,{\k20}Push {\k29}it {\k12}back {\k12}d-{\k8}d-{\k58}down
+Comment: 1,0:02:31.32,0:02:33.79,Default,,0,0,0,karaoke,{\k29}You, {\k12}you, {\k25}you, {\k25}you, {\k20}you {\k25}push {\k25}it {\k37}back {\k37}down
+Comment: 1,0:02:33.77,0:02:34.92,Default,,0,0,0,karaoke,{\k25}Blood {\k20}in {\k25}your {\k33}eye,
+Comment: 1,0:02:34.94,0:02:36.25,Default,,0,0,0,karaoke,{\k41}Black {\k25}out, {\k41}black {\k12}out
+Comment: 1,0:02:36.23,0:02:38.42,Default,,0,0,0,karaoke,{\k8}B-{\k8}b-{\k29}black, {\k29}black {\k37}out, {\k25}blood {\k16}in {\k25}your {\k29}eye
+Comment: 1,0:02:38.44,0:02:40.92,Default,,0,0,0,karaoke,{\k50}Black {\k16}out, {\k29}black, {\k33}black, {\k29}black, {\k20}black, {\k29}black {\k29}out
+Comment: 1,0:02:40.90,0:02:42.46,Default,,0,0,0,karaoke,{\k25}Blood {\k20}in {\k37}your {\k37}you, {\k25}you,
+Comment: 1,0:02:42.44,0:02:43.62,Default,,0,0,0,karaoke,{\k20}You, {\k20}you, {\k25}you, {\k25}you, {\k16}you
+Comment: 1,0:02:43.61,0:02:45.75,Default,,0,0,0,karaoke,{\k29}Black {\k29}out, {\k25}black, {\k33}black {\k29}out, {\k29}black, {\k29}black
+Comment: 1,0:02:45.77,0:02:46.58,Default,,0,0,0,karaoke,{\k12}B-{\k12}b-{\k45}b
+Comment: 1,0:02:47.19,0:02:49.79,Default,,0,0,0,karaoke,{\k45}Black {\k37}out, {\k20}blood {\k20}in {\k25}your {\k25}eye, {\k45}black {\k29}out
+Comment: 1,0:02:49.77,0:02:51.58,Default,,0,0,0,karaoke,{\k25}Blood {\k16}in {\k25}your {\k25}eye, {\k50}black {\k29}out
+Comment: 1,0:02:51.57,0:02:53.37,Default,,0,0,0,karaoke,{\k20}Blood {\k20}in {\k25}your {\k29}eye, {\k41}black {\k33}out
+Comment: 1,0:02:53.36,0:02:55.12,Default,,0,0,0,karaoke,{\k20}Blood {\k20}in {\k25}your {\k25}eye, {\k45}black {\k29}out
+Comment: 1,0:02:55.11,0:02:58.67,Default,,0,0,0,karaoke,{\k25}Blood {\k16}in {\k25}your {\k25}eye, {\k50}black {\k204}out
+Comment: 1,0:03:02.27,0:03:04.37,Default,,0,0,0,karaoke,{\k12}Float{\k25}~{\k29}ing {\k133}down
+Comment: 1,0:03:04.61,0:03:08.12,Default,,0,0,0,karaoke,{\k25}As {\k25}col{\k45}ors {\k41}fill{\k20}~ {\k25}the {\k158}light
+Comment: 1,0:03:08.19,0:03:11.46,Default,,0,0,0,karaoke,{\k25}We {\k25}look {\k37}up {\k45}from {\k20}the{\k25}~ {\k137}ground
+Comment: 1,0:03:11.52,0:03:16.00,Default,,0,0,0,karaoke,{\k20}In {\k29}fields{\k41}~ {\k25}of {\k62}pa{\k29}per{\k229}white
+Comment: 1,0:03:16.19,0:03:18.75,Default,,0,0,0,karaoke,{\k25}And {\k16}float{\k25}~{\k29}ing {\k150}up
+Comment: 1,0:03:18.82,0:03:22.37,Default,,0,0,0,karaoke,{\k25}You {\k16}pass{\k29}~ {\k25}us {\k37}in{\k25}~ {\k25}the {\k162}night
+Comment: 1,0:03:22.40,0:03:25.67,Default,,0,0,0,karaoke,{\k20}A {\k33}fu{\k37}ture {\k12}gaz{\k33}~{\k20}ing{\k20}~ {\k137}out
+Comment: 1,0:03:25.69,0:03:30.33,Default,,0,0,0,karaoke,{\k29}A {\k25}past{\k41}~ {\k29}to {\k58}o{\k33}ver{\k237}write
+Comment: 1,0:03:30.36,0:03:34.00,Default,,0,0,0,karaoke,{\k29}So {\k66}come {\k20}down{\k237}~
+Comment: 1,0:03:34.19,0:03:37.67,Default,,0,0,0,karaoke,{\k41}Far {\k33}be{\k262}low
+Comment: 1,0:03:37.73,0:03:40.87,Default,,0,0,0,karaoke,{\k29}We’ve {\k41}been {\k29}wait{\k33}~{\k29}ing {\k58}to {\k29}col{\k54}lect
+Comment: 1,0:03:40.86,0:03:44.83,Default,,0,0,0,karaoke,{\k29}The {\k45}things {\k16}you{\k29}~ {\k266}know
+Comment: 1,0:03:44.90,0:03:48.37,Default,,0,0,0,karaoke,{\k20}Come{\k50}~ {\k20}down{\k245}~
+Comment: 1,0:03:48.44,0:03:51.87,Default,,0,0,0,karaoke,{\k41}Far {\k29}be{\k262}low
+Comment: 1,0:03:51.94,0:03:55.04,Default,,0,0,0,karaoke,{\k29}We’ve {\k37}been {\k29}wait{\k37}~{\k29}ing {\k62}to {\k25}col{\k50}lect
+Comment: 1,0:03:55.02,0:03:58.92,Default,,0,0,0,karaoke,{\k33}What {\k41}you’ve {\k41}let {\k262}go
+Comment: 1,0:03:59.11,0:04:05.83,Default,,0,0,0,karaoke,{\k66}Come {\k25}down{\k150}~{\k20}~{\k129}~{\k45}~ {\k179}oh{\k45}~
+Comment: 1,0:04:06.19,0:04:13.00,Default,,0,0,0,karaoke,{\k66}Come {\k29}down{\k145}~{\k25}~{\k125}~{\k41}~ {\k191}oh{\k45}~
+Comment: 1,0:04:13.32,0:04:20.21,Default,,0,0,0,karaoke,{\k66}Come {\k20}down{\k133}~{\k20}~{\k25}~{\k125}~{\k37}~ {\k250}oh
+Comment: 1,0:04:20.44,0:04:27.46,Default,,0,0,0,karaoke,{\k62}Come {\k25}down{\k145}~{\k29}~{\k125}~{\k37}~ {\k266}oh
+Comment: 1,0:04:27.52,0:04:34.62,Default,,0,0,0,karaoke,{\k66}Come {\k25}down{\k304}~{\k33}~ {\k270}oh
+Dialogue: 1,0:00:56.17,0:00:58.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k16}stuck {\k12}in {\k16}this {\k20}bed {\k25}you {\k16}made{\k37}~
+Dialogue: 1,0:00:58.00,0:01:00.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A{\k20}lone {\k16}with {\k8}a {\k16}sink{\k25}ing {\k20}feel{\k37}ing
+Dialogue: 1,0:00:59.79,0:01:02.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k16}saw {\k16}through {\k12}the {\k20}words {\k20}you {\k54}said
+Dialogue: 1,0:01:01.54,0:01:04.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}To {\k12}the {\k20}se{\k25}crets {\k16}you’ve {\k25}been {\k16}keep{\k12}ing{\k29}~
+Dialogue: 1,0:01:03.33,0:01:05.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k12}writ{\k12}ten {\k25}up{\k20}on {\k20}your {\k41}face
+Dialogue: 1,0:01:04.92,0:01:07.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}All {\k20}the {\k16}lies {\k12}how {\k12}they {\k20}cut {\k25}so {\k16}deep{\k12}ly{\k25}~
+Dialogue: 1,0:01:06.83,0:01:09.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k20}can’t {\k12}get {\k16}e{\k20}nough {\k20}you {\k12}take
+Dialogue: 1,0:01:08.17,0:01:11.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k20}take {\k20}and {\k20}take {\k25}and {\k16}nev{\k20}er {\k37}say!
+Dialogue: 1,0:01:10.17,0:01:12.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k166}No!
+Dialogue: 1,0:01:12.17,0:01:14.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’ve {\k20}got{\k25}ta {\k16}get {\k20}it {\k29}in{\k33}side
+Dialogue: 1,0:01:13.96,0:01:16.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k20}push {\k25}it {\k41}back {\k50}down,
+Dialogue: 1,0:01:15.75,0:01:18.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k25}push {\k25}it {\k41}back {\k33}down
+Dialogue: 1,0:01:17.33,0:01:20.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k183}No!
+Dialogue: 1,0:01:19.29,0:01:22.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’ll {\k16}nev{\k25}er {\k20}get {\k20}it {\k25}in{\k54}side
+Dialogue: 1,0:01:21.29,0:01:23.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Push {\k25}it {\k45}back {\k33}down,
+Dialogue: 1,0:01:22.62,0:01:26.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Black {\k41}out, {\k20}blood {\k20}in {\k25}your {\k145}eye
+Dialogue: 1,0:01:28.17,0:01:30.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k16}say {\k12}that {\k12}it’s {\k20}not {\k25}your {\k54}fault
+Dialogue: 1,0:01:29.96,0:01:32.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k20}swear {\k12}that {\k8}I {\k20}am {\k25}mis{\k20}ta{\k33}ken
+Dialogue: 1,0:01:31.71,0:01:34.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k12}said {\k12}it’s {\k20}not {\k25}what {\k25}it {\k33}seems
+Dialogue: 1,0:01:33.29,0:01:36.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}No {\k12}re{\k33}morse {\k8}for {\k16}the {\k20}trust {\k25}you’re {\k20}break{\k33}ing
+Dialogue: 1,0:01:35.29,0:01:37.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k20}run {\k12}but {\k12}then {\k25}back {\k20}you {\k33}fall
+Dialogue: 1,0:01:36.83,0:01:39.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Suf{\k16}fo{\k16}cate{\k12}~ {\k12}in {\k8}the {\k25}mess {\k20}you’re {\k20}mak{\k37}ing
+Dialogue: 1,0:01:38.87,0:01:41.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k20}can’t {\k8}get {\k12}e{\k20}nough {\k25}you {\k12}take
+Dialogue: 1,0:01:40.17,0:01:43.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k25}take {\k16}and {\k25}take {\k25}and {\k16}take {\k25}and {\k45}take!
+Dialogue: 1,0:01:42.62,0:01:44.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Are {\k16}you {\k25}lis{\k20}ten{\k29}ing?
+Dialogue: 1,0:01:43.92,0:01:46.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k166}No!
+Dialogue: 1,0:01:45.96,0:01:48.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’ve {\k16}got{\k25}ta {\k20}get {\k20}it {\k25}in{\k37}side
+Dialogue: 1,0:01:47.75,0:01:50.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k25}push {\k25}it {\k41}back {\k50}down,
+Dialogue: 1,0:01:49.54,0:01:52.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k20}push {\k25}it {\k41}back {\k41}down
+Dialogue: 1,0:01:51.12,0:01:53.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k179}No!
+Dialogue: 1,0:01:53.04,0:01:55.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’ll {\k20}nev{\k25}er {\k20}get {\k20}it {\k25}in{\k54}side
+Dialogue: 1,0:01:55.08,0:01:57.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Push {\k25}it {\k41}back {\k50}down,
+Dialogue: 1,0:01:56.62,0:01:59.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k20}push {\k25}it {\k41}back {\k41}down
+Dialogue: 1,0:01:58.29,0:02:01.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k175}No!
+Dialogue: 1,0:02:00.17,0:02:02.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’ve {\k20}got{\k25}ta {\k16}get {\k25}it {\k25}in{\k33}side
+Dialogue: 1,0:02:01.96,0:02:04.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k20}push {\k25}it {\k37}back {\k54}down,
+Dialogue: 1,0:02:03.75,0:02:06.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k25}push {\k25}it {\k41}back {\k33}down
+Dialogue: 1,0:02:05.33,0:02:07.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k158}No!
+Dialogue: 1,0:02:07.29,0:02:10.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’ll {\k16}nev{\k25}er {\k20}get {\k20}it {\k25}in{\k50}side
+Dialogue: 1,0:02:09.29,0:02:11.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Push {\k25}it {\k41}back {\k33}down,
+Dialogue: 1,0:02:10.62,0:02:12.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Black {\k33}out,
+Dialogue: 1,0:02:11.54,0:02:15.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Blood {\k20}in {\k25}your {\k204}eye
+Dialogue: 1,0:02:22.92,0:02:26.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Bla-{\k25}bla-{\k20}bla-{\k20}bla-{\k25}bla-{\k20}bla-{\k20}bla-{\k25}bla-{\k20}bla-{\k41}black {\k37}out
+Dialogue: 1,0:02:25.79,0:02:27.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Blood {\k20}in {\k25}your {\k29}eye,
+Dialogue: 1,0:02:26.87,0:02:29.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k20}push {\k29}it {\k37}back {\k54}down
+Dialogue: 1,0:02:28.87,0:02:31.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Push {\k29}it {\k12}back {\k12}d-{\k8}d-{\k58}down
+Dialogue: 1,0:02:30.42,0:02:33.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You, {\k12}you, {\k25}you, {\k25}you, {\k20}you {\k25}push {\k25}it {\k37}back {\k37}down
+Dialogue: 1,0:02:32.87,0:02:34.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Blood {\k20}in {\k25}your {\k33}eye,
+Dialogue: 1,0:02:34.04,0:02:36.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Black {\k25}out, {\k41}black {\k12}out
+Dialogue: 1,0:02:35.33,0:02:38.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}B-{\k8}b-{\k29}black, {\k29}black {\k37}out, {\k25}blood {\k16}in {\k25}your {\k29}eye
+Dialogue: 1,0:02:37.54,0:02:40.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Black {\k16}out, {\k29}black, {\k33}black, {\k29}black, {\k20}black, {\k29}black {\k29}out
+Dialogue: 1,0:02:40.00,0:02:42.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Blood {\k20}in {\k37}your {\k37}you, {\k25}you,
+Dialogue: 1,0:02:41.54,0:02:43.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You, {\k20}you, {\k25}you, {\k25}you, {\k16}you
+Dialogue: 1,0:02:42.71,0:02:45.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Black {\k29}out, {\k25}black, {\k33}black {\k29}out, {\k29}black, {\k29}black
+Dialogue: 1,0:02:44.87,0:02:46.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}B-{\k12}b-{\k45}b
+Dialogue: 1,0:02:46.29,0:02:49.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Black {\k37}out, {\k20}blood {\k20}in {\k25}your {\k25}eye, {\k45}black {\k29}out
+Dialogue: 1,0:02:48.87,0:02:51.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Blood {\k16}in {\k25}your {\k25}eye, {\k50}black {\k29}out
+Dialogue: 1,0:02:50.67,0:02:53.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Blood {\k20}in {\k25}your {\k29}eye, {\k41}black {\k33}out
+Dialogue: 1,0:02:52.46,0:02:55.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Blood {\k20}in {\k25}your {\k25}eye, {\k45}black {\k29}out
+Dialogue: 1,0:02:54.21,0:02:58.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Blood {\k16}in {\k25}your {\k25}eye, {\k50}black {\k204}out
+Dialogue: 1,0:03:01.37,0:03:04.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Float{\k25}~{\k29}ing {\k133}down
+Dialogue: 1,0:03:03.71,0:03:08.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}As {\k25}col{\k45}ors {\k41}fill{\k20}~ {\k25}the {\k158}light
+Dialogue: 1,0:03:07.29,0:03:11.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We {\k25}look {\k37}up {\k45}from {\k20}the{\k25}~ {\k137}ground
+Dialogue: 1,0:03:10.62,0:03:16.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k29}fields{\k41}~ {\k25}of {\k62}pa{\k29}per{\k229}white
+Dialogue: 1,0:03:15.29,0:03:18.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k16}float{\k25}~{\k29}ing {\k150}up
+Dialogue: 1,0:03:17.92,0:03:22.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k16}pass{\k29}~ {\k25}us {\k37}in{\k25}~ {\k25}the {\k162}night
+Dialogue: 1,0:03:21.50,0:03:25.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A {\k33}fu{\k37}ture {\k12}gaz{\k33}~{\k20}ing{\k20}~ {\k137}out
+Dialogue: 1,0:03:24.79,0:03:30.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}A {\k25}past{\k41}~ {\k29}to {\k58}o{\k33}ver{\k237}write
+Dialogue: 1,0:03:29.46,0:03:34.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}So {\k66}come {\k20}down{\k237}~
+Dialogue: 1,0:03:33.29,0:03:37.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Far {\k33}be{\k262}low
+Dialogue: 1,0:03:36.83,0:03:40.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}We’ve {\k41}been {\k29}wait{\k33}~{\k29}ing {\k58}to {\k29}col{\k54}lect
+Dialogue: 1,0:03:39.96,0:03:44.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}The {\k45}things {\k16}you{\k29}~ {\k266}know
+Dialogue: 1,0:03:44.00,0:03:48.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Come{\k50}~ {\k20}down{\k245}~
+Dialogue: 1,0:03:47.54,0:03:51.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Far {\k29}be{\k262}low
+Dialogue: 1,0:03:51.04,0:03:55.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}We’ve {\k37}been {\k29}wait{\k37}~{\k29}ing {\k62}to {\k25}col{\k50}lect
+Dialogue: 1,0:03:54.12,0:03:58.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}What {\k41}you’ve {\k41}let {\k262}go
+Dialogue: 1,0:03:58.21,0:04:05.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Come {\k25}down{\k150}~{\k20}~{\k129}~{\k45}~ {\k179}oh{\k45}~
+Dialogue: 1,0:04:05.29,0:04:13.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Come {\k29}down{\k145}~{\k25}~{\k125}~{\k41}~ {\k191}oh{\k45}~
+Dialogue: 1,0:04:12.42,0:04:20.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Come {\k20}down{\k133}~{\k20}~{\k25}~{\k125}~{\k37}~ {\k250}oh
+Dialogue: 1,0:04:19.54,0:04:27.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}Come {\k25}down{\k145}~{\k29}~{\k125}~{\k37}~ {\k266}oh
+Dialogue: 1,0:04:26.62,0:04:34.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Come {\k25}down{\k304}~{\k33}~ {\k270}oh

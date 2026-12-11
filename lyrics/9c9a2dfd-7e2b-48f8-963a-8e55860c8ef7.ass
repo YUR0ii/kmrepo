@@ -1,0 +1,112 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Aerials
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:41.40,0:00:44.20,Default,,0,0,0,karaoke,{\k74}Life {\k37}is {\k18}a {\k55}wa{\k18}ter{\k65}fall,
+Comment: 1,0:00:44.19,0:00:45.55,Default,,0,0,0,karaoke,{\k18}We’re {\k37}one {\k18}in {\k18}the {\k18}riv{\k13}er
+Comment: 1,0:00:45.49,0:00:50.06,Default,,0,0,0,karaoke,{\k18}And {\k37}one {\k18}a{\k37}gain {\k18}af{\k18}ter {\k18}the {\k37}fa{\k242}~ll.
+Comment: 1,0:00:53.31,0:00:54.53,Default,,0,0,0,karaoke,{\k18}Swi{\k18}mming {\k18}through {\k27}the {\k27}void,
+Comment: 1,0:00:54.52,0:00:56.21,Default,,0,0,0,karaoke,{\k18}We {\k55}hear {\k18}the {\k37}wo{\k27}~rd.
+Comment: 1,0:00:56.20,0:00:57.51,Default,,0,0,0,karaoke,{\k18}We {\k37}lose {\k18}our{\k46}selves,
+Comment: 1,0:00:57.50,0:01:01.98,Default,,0,0,0,karaoke,{\k18}But {\k18}we {\k46}find {\k18}it {\k65}a{\k27}~{\k242}~ll,
+Comment: 1,0:01:05.23,0:01:06.63,Default,,0,0,0,karaoke,{\k27}’Cause {\k18}we {\k37}are {\k18}the {\k27}ones,
+Comment: 1,0:01:06.63,0:01:08.50,Default,,0,0,0,karaoke,{\k18}That {\k46}want {\k27}to {\k37}pla{\k46}~y.
+Comment: 1,0:01:08.49,0:01:09.61,Default,,0,0,0,karaoke,{\k18}Al{\k18}ways {\k18}want {\k18}to {\k27}go,
+Comment: 1,0:01:09.61,0:01:13.62,Default,,0,0,0,karaoke,{\k18}But {\k18}you {\k18}ne{\k18}ver {\k18}want {\k18}to {\k18}sta{\k18}~{\k18}~{\k223}~y.
+Comment: 1,0:01:17.24,0:01:20.60,Default,,0,0,0,karaoke,{\k18}And {\k27}we {\k37}are {\k18}the {\k37}ones {\k18}that {\k65}want {\k18}to {\k37}choo{\k46}~se.
+Comment: 1,0:01:20.59,0:01:21.72,Default,,0,0,0,karaoke,{\k18}Al{\k18}ways {\k18}want {\k18}to {\k27}play,
+Comment: 1,0:01:21.71,0:01:27.03,Default,,0,0,0,karaoke,{\k18}But {\k18}you {\k18}ne{\k18}ver {\k18}want {\k18}to {\k18}lo{\k18}~{\k18}~{\k37}~{\k316}~se.
+Comment: 1,0:01:35.68,0:01:41.18,Default,,0,0,0,karaoke,{\k55}Ae{\k55}ri{\k186}als, {\k55}in {\k55}the {\k130}sky,
+Comment: 1,0:01:41.73,0:01:44.34,Default,,0,0,0,karaoke,{\k55}When {\k55}you {\k55}lose {\k55}small {\k27}mind,
+Comment: 1,0:01:44.34,0:01:47.32,Default,,0,0,0,karaoke,{\k37}You {\k55}free {\k55}your {\k139}life.
+Comment: 1,0:01:47.60,0:01:50.40,Default,,0,0,0,karaoke,{\k74}Life {\k37}is {\k18}a {\k55}wa{\k27}ter{\k55}fall,
+Comment: 1,0:01:50.39,0:01:51.79,Default,,0,0,0,karaoke,{\k27}We {\k37}drink {\k18}from {\k18}the {\k18}ri{\k9}ver,
+Comment: 1,0:01:51.79,0:01:56.54,Default,,0,0,0,karaoke,{\k18}Then {\k18}we {\k18}turn {\k18}a{\k18}round {\k18}and {\k18}put {\k18}up {\k18}our {\k37}wa{\k260}~lls.
+Comment: 1,0:01:59.61,0:02:00.73,Default,,0,0,0,karaoke,{\k18}Swi{\k18}mming {\k18}through {\k18}the {\k27}void,
+Comment: 1,0:02:00.72,0:02:02.50,Default,,0,0,0,karaoke,{\k18}We {\k55}hear {\k18}the {\k37}wo{\k37}~rd.
+Comment: 1,0:02:02.49,0:02:03.80,Default,,0,0,0,karaoke,{\k18}We {\k37}lose {\k18}our{\k46}selves,
+Comment: 1,0:02:03.80,0:02:08.27,Default,,0,0,0,karaoke,{\k18}But {\k18}we {\k37}find {\k18}it {\k83}a{\k27}~{\k232}~ll,
+Comment: 1,0:02:11.53,0:02:12.84,Default,,0,0,0,karaoke,{\k18}’Cause {\k18}we {\k37}are {\k18}the {\k27}ones,
+Comment: 1,0:02:12.83,0:02:14.79,Default,,0,0,0,karaoke,{\k18}That {\k65}want {\k18}to {\k37}pla{\k46}~y.
+Comment: 1,0:02:14.78,0:02:15.82,Default,,0,0,0,karaoke,{\k18}Al{\k18}ways {\k18}want {\k18}to {\k18}go,
+Comment: 1,0:02:15.81,0:02:20.01,Default,,0,0,0,karaoke,{\k18}But {\k18}you {\k27}ne{\k18}ver {\k18}want {\k18}to {\k18}sta{\k18}~{\k27}~{\k223}~y.
+Comment: 1,0:02:23.72,0:02:26.80,Default,,0,0,0,karaoke,{\k27}We {\k37}are {\k18}the {\k37}ones, {\k18}that {\k55}want {\k18}to {\k37}choo{\k46}~se.
+Comment: 1,0:02:26.80,0:02:28.01,Default,,0,0,0,karaoke,{\k18}Al{\k27}ways {\k18}want {\k18}to {\k27}play,
+Comment: 1,0:02:28.01,0:02:32.90,Default,,0,0,0,karaoke,{\k18}But {\k18}you {\k18}ne{\k18}ver {\k18}want {\k18}to {\k18}lo{\k37}~{\k311}~se.
+Comment: 1,0:02:32.94,0:02:37.60,Default,,0,0,0,karaoke,{\k214}Ohhh{\k242}~ !
+Comment: 1,0:02:47.19,0:02:52.92,Default,,0,0,0,karaoke,{\k55}Ae{\k55}ri{\k176}als, {\k55}in {\k55}the {\k162}sky,
+Comment: 1,0:02:52.96,0:02:55.53,Default,,0,0,0,karaoke,{\k55}When {\k55}you {\k55}lose {\k55}small {\k23}mind,
+Comment: 1,0:02:55.47,0:02:58.79,Default,,0,0,0,karaoke,{\k46}You {\k55}free {\k46}your {\k172}life.
+Comment: 1,0:02:58.83,0:03:04.42,Default,,0,0,0,karaoke,{\k55}Ae{\k55}ri{\k186}als, {\k55}so {\k55}up {\k139}high,
+Comment: 1,0:03:04.69,0:03:10.38,Default,,0,0,0,karaoke,{\k55}When {\k55}you {\k55}free {\k55}your {\k37}eyes, {\k37}e{\k55}ter{\k55}nal {\k148}prize.
+Comment: 1,0:03:10.65,0:03:15.96,Default,,0,0,0,karaoke,{\k55}Ae{\k55}ri{\k176}als, {\k55}in {\k55}the {\k121}sky,
+Comment: 1,0:03:16.61,0:03:19.04,Default,,0,0,0,karaoke,{\k46}When {\k55}you {\k55}lose {\k46}small {\k27}mind,
+Comment: 1,0:03:19.03,0:03:21.92,Default,,0,0,0,karaoke,{\k46}You {\k55}free {\k46}your {\k130}life.
+Comment: 1,0:03:22.38,0:03:27.88,Default,,0,0,0,karaoke,{\k65}Ae{\k55}ri{\k176}als, {\k65}so {\k46}up {\k130}high,
+Comment: 1,0:03:28.34,0:03:33.75,Default,,0,0,0,karaoke,{\k55}When {\k55}you {\k55}free {\k46}your {\k37}eyes, {\k37}e{\k55}ter{\k65}nal {\k121}prize.
+Comment: 1,0:03:34.21,0:03:36.73,Default,,0,0,0,karaoke,{\k55}Oh, {\k55}Oh, {\k130}Oh!
+Comment: 1,0:03:37.09,0:03:39.71,Default,,0,0,0,karaoke,{\k55}Oh, {\k55}Oh, {\k139}Oh!
+Comment: 1,0:03:40.07,0:03:45.39,Default,,0,0,0,karaoke,{\k55}Oh, {\k55}Oh, {\k55}Oh, {\k55}Oh, {\k37}Oh, {\k37}Oh, {\k55}Oh, {\k55}Oh, {\k111}Oh!
+Comment: 1,0:03:45.94,0:03:48.46,Default,,0,0,0,karaoke,{\k65}Oh, {\k55}Oh, {\k121}Oh!
+Comment: 1,0:03:48.92,0:03:51.25,Default,,0,0,0,karaoke,{\k55}Oh, {\k55}Oh, {\k111}Oh!
+Comment: 1,0:03:51.90,0:03:56.56,Default,,0,0,0,karaoke,{\k55}Oh, {\k55}Oh, {\k46}Oh, {\k55}Oh, {\k37}Oh, {\k37}Oh, {\k55}Oh, {\k55}Oh, {\k55}Oh!
+Dialogue: 1,0:00:40.50,0:00:44.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Life {\k37}is {\k18}a {\k55}wa{\k18}ter{\k65}fall,
+Dialogue: 1,0:00:43.29,0:00:45.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We’re {\k37}one {\k18}in {\k18}the {\k18}riv{\k13}er
+Dialogue: 1,0:00:44.59,0:00:50.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k37}one {\k18}a{\k37}gain {\k18}af{\k18}ter {\k18}the {\k37}fa{\k242}~ll.
+Dialogue: 1,0:00:52.41,0:00:54.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Swi{\k18}mming {\k18}through {\k27}the {\k27}void,
+Dialogue: 1,0:00:53.62,0:00:56.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k55}hear {\k18}the {\k37}wo{\k27}~rd.
+Dialogue: 1,0:00:55.30,0:00:57.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k37}lose {\k18}our{\k46}selves,
+Dialogue: 1,0:00:56.60,0:01:01.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k18}we {\k46}find {\k18}it {\k65}a{\k27}~{\k242}~ll,
+Dialogue: 1,0:01:04.33,0:01:06.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}’Cause {\k18}we {\k37}are {\k18}the {\k27}ones,
+Dialogue: 1,0:01:05.73,0:01:08.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}That {\k46}want {\k27}to {\k37}pla{\k46}~y.
+Dialogue: 1,0:01:07.59,0:01:09.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Al{\k18}ways {\k18}want {\k18}to {\k27}go,
+Dialogue: 1,0:01:08.71,0:01:13.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k18}you {\k18}ne{\k18}ver {\k18}want {\k18}to {\k18}sta{\k18}~{\k18}~{\k223}~y.
+Dialogue: 1,0:01:16.34,0:01:20.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k27}we {\k37}are {\k18}the {\k37}ones {\k18}that {\k65}want {\k18}to {\k37}choo{\k46}~se.
+Dialogue: 1,0:01:19.69,0:01:21.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Al{\k18}ways {\k18}want {\k18}to {\k27}play,
+Dialogue: 1,0:01:20.81,0:01:27.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k18}you {\k18}ne{\k18}ver {\k18}want {\k18}to {\k18}lo{\k18}~{\k18}~{\k37}~{\k316}~se.
+Dialogue: 1,0:01:34.78,0:01:41.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Ae{\k55}ri{\k186}als, {\k55}in {\k55}the {\k130}sky,
+Dialogue: 1,0:01:40.83,0:01:44.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}When {\k55}you {\k55}lose {\k55}small {\k27}mind,
+Dialogue: 1,0:01:43.44,0:01:47.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}You {\k55}free {\k55}your {\k139}life.
+Dialogue: 1,0:01:46.70,0:01:50.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Life {\k37}is {\k18}a {\k55}wa{\k27}ter{\k55}fall,
+Dialogue: 1,0:01:49.49,0:01:51.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}We {\k37}drink {\k18}from {\k18}the {\k18}ri{\k9}ver,
+Dialogue: 1,0:01:50.89,0:01:56.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Then {\k18}we {\k18}turn {\k18}a{\k18}round {\k18}and {\k18}put {\k18}up {\k18}our {\k37}wa{\k260}~lls.
+Dialogue: 1,0:01:58.71,0:02:00.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Swi{\k18}mming {\k18}through {\k18}the {\k27}void,
+Dialogue: 1,0:01:59.82,0:02:02.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k55}hear {\k18}the {\k37}wo{\k37}~rd.
+Dialogue: 1,0:02:01.59,0:02:03.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k37}lose {\k18}our{\k46}selves,
+Dialogue: 1,0:02:02.90,0:02:08.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k18}we {\k37}find {\k18}it {\k83}a{\k27}~{\k232}~ll,
+Dialogue: 1,0:02:10.63,0:02:12.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}’Cause {\k18}we {\k37}are {\k18}the {\k27}ones,
+Dialogue: 1,0:02:11.93,0:02:14.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}That {\k65}want {\k18}to {\k37}pla{\k46}~y.
+Dialogue: 1,0:02:13.88,0:02:15.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Al{\k18}ways {\k18}want {\k18}to {\k18}go,
+Dialogue: 1,0:02:14.91,0:02:20.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k18}you {\k27}ne{\k18}ver {\k18}want {\k18}to {\k18}sta{\k18}~{\k27}~{\k223}~y.
+Dialogue: 1,0:02:22.82,0:02:26.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}We {\k37}are {\k18}the {\k37}ones, {\k18}that {\k55}want {\k18}to {\k37}choo{\k46}~se.
+Dialogue: 1,0:02:25.90,0:02:28.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Al{\k27}ways {\k18}want {\k18}to {\k27}play,
+Dialogue: 1,0:02:27.11,0:02:32.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k18}you {\k18}ne{\k18}ver {\k18}want {\k18}to {\k18}lo{\k37}~{\k311}~se.
+Dialogue: 1,0:02:32.04,0:02:37.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k214}Ohhh{\k242}~ !
+Dialogue: 1,0:02:46.29,0:02:52.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Ae{\k55}ri{\k176}als, {\k55}in {\k55}the {\k162}sky,
+Dialogue: 1,0:02:52.06,0:02:55.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}When {\k55}you {\k55}lose {\k55}small {\k23}mind,
+Dialogue: 1,0:02:54.57,0:02:58.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}You {\k55}free {\k46}your {\k172}life.
+Dialogue: 1,0:02:57.93,0:03:04.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Ae{\k55}ri{\k186}als, {\k55}so {\k55}up {\k139}high,
+Dialogue: 1,0:03:03.79,0:03:10.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}When {\k55}you {\k55}free {\k55}your {\k37}eyes, {\k37}e{\k55}ter{\k55}nal {\k148}prize.
+Dialogue: 1,0:03:09.75,0:03:15.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Ae{\k55}ri{\k176}als, {\k55}in {\k55}the {\k121}sky,
+Dialogue: 1,0:03:15.71,0:03:19.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}When {\k55}you {\k55}lose {\k46}small {\k27}mind,
+Dialogue: 1,0:03:18.13,0:03:21.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}You {\k55}free {\k46}your {\k130}life.
+Dialogue: 1,0:03:21.48,0:03:27.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Ae{\k55}ri{\k176}als, {\k65}so {\k46}up {\k130}high,
+Dialogue: 1,0:03:27.44,0:03:33.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}When {\k55}you {\k55}free {\k46}your {\k37}eyes, {\k37}e{\k55}ter{\k65}nal {\k121}prize.
+Dialogue: 1,0:03:33.31,0:03:36.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Oh, {\k55}Oh, {\k130}Oh!
+Dialogue: 1,0:03:36.19,0:03:39.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Oh, {\k55}Oh, {\k139}Oh!
+Dialogue: 1,0:03:39.17,0:03:45.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Oh, {\k55}Oh, {\k55}Oh, {\k55}Oh, {\k37}Oh, {\k37}Oh, {\k55}Oh, {\k55}Oh, {\k111}Oh!
+Dialogue: 1,0:03:45.04,0:03:48.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Oh, {\k55}Oh, {\k121}Oh!
+Dialogue: 1,0:03:48.02,0:03:51.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Oh, {\k55}Oh, {\k111}Oh!
+Dialogue: 1,0:03:51.00,0:03:56.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Oh, {\k55}Oh, {\k46}Oh, {\k55}Oh, {\k37}Oh, {\k37}Oh, {\k55}Oh, {\k55}Oh, {\k55}Oh!

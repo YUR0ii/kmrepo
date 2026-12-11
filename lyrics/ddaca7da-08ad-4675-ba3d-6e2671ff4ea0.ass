@@ -1,0 +1,122 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Big Freeze
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.21,0:00:16.79,Default,,0,0,0,karaoke,{\k148}Healed?
+Comment: 1,0:00:17.73,0:00:21.90,Default,,0,0,0,karaoke,{\k25}Or {\k19}are {\k38}you {\k103}still {\k51}just {\k51}reel{\k116}ing?
+Comment: 1,0:00:22.77,0:00:24.49,Default,,0,0,0,karaoke,{\k25}Are {\k19}you {\k116}fine?
+Comment: 1,0:00:25.29,0:00:30.05,Default,,0,0,0,karaoke,{\k19}Have {\k19}you {\k77}found {\k25}a {\k45}way{\k84}~ {\k19}to {\k32}es{\k142}cape?
+Comment: 1,0:00:31.05,0:00:32.76,Default,,0,0,0,karaoke,{\k25}Are {\k19}you {\k116}here
+Comment: 1,0:00:33.83,0:00:38.32,Default,,0,0,0,karaoke,{\k84}Just {\k25}be{\k90}cause {\k45}I {\k45}need {\k148}you?
+Comment: 1,0:00:39.32,0:00:42.91,Default,,0,0,0,karaoke,{\k25}Can {\k32}we {\k232}hole {\k58}up?
+Comment: 1,0:00:42.94,0:00:47.83,Default,,0,0,0,karaoke,{\k25}A {\k45}big {\k90}freeze {\k45}is {\k51}head{\k51}ing {\k51}our {\k116}way
+Comment: 1,0:00:48.31,0:00:49.57,Default,,0,0,0,karaoke,{\k116}We
+Comment: 1,0:00:50.70,0:00:54.68,Default,,0,0,0,karaoke,{\k25}Are {\k25}on {\k19}a {\k84}hid{\k32}ing {\k38}to {\k45}no{\k116}where
+Comment: 1,0:00:55.87,0:00:57.65,Default,,0,0,0,karaoke,{\k25}We {\k19}still {\k122}hope
+Comment: 1,0:00:58.39,0:01:02.96,Default,,0,0,0,karaoke,{\k19}But {\k19}our {\k77}dreams {\k38}are {\k38}not{\k64}~ {\k38}the {\k148}same
+Comment: 1,0:01:03.05,0:01:04.44,Default,,0,0,0,karaoke,{\k129}No
+Comment: 1,0:01:04.60,0:01:06.25,Default,,0,0,0,karaoke,{\k25}And {\k129}I
+Comment: 1,0:01:06.80,0:01:11.43,Default,,0,0,0,karaoke,{\k25}I {\k64}lost {\k38}be{\k77}fore {\k38}I {\k58}start{\k148}ed
+Comment: 1,0:01:12.36,0:01:20.15,Default,,0,0,0,karaoke,{\k25}I’m {\k25}col{\k168}laps{\k25}~{\k45}~{\k84}ing {\k38}in {\k25}stel{\k25}lar {\k77}clouds{\k38}~ {\k25}of {\k161}gas
+Comment: 1,0:01:21.41,0:01:24.36,Default,,0,0,0,karaoke,{\k103}Hear{\k25}~ {\k155}me
+Comment: 1,0:01:24.77,0:01:29.27,Default,,0,0,0,karaoke,{\k51}What {\k103}words {\k25}just {\k77}can’t {\k38}con{\k142}vey
+Comment: 1,0:01:29.69,0:01:32.63,Default,,0,0,0,karaoke,{\k103}Feel{\k25}~ {\k155}me
+Comment: 1,0:01:33.05,0:01:37.87,Default,,0,0,0,karaoke,{\k51}Don’t {\k96}let {\k32}the {\k38}sun {\k38}in {\k25}your {\k77}heart {\k25}de{\k84}cay
+Comment: 1,0:01:37.96,0:01:39.55,Default,,0,0,0,karaoke,{\k148}Fight
+Comment: 1,0:01:40.49,0:01:44.53,Default,,0,0,0,karaoke,{\k25}Or {\k19}will {\k32}you {\k103}show {\k51}me {\k45}mer{\k116}cy?
+Comment: 1,0:01:45.59,0:01:47.24,Default,,0,0,0,karaoke,{\k25}We’ve {\k19}ex{\k109}pelled
+Comment: 1,0:01:48.05,0:01:52.68,Default,,0,0,0,karaoke,{\k38}The {\k38}good{\k45}ness {\k58}from{\k77}~ {\k51}our {\k142}hearts
+Comment: 1,0:01:53.74,0:01:55.52,Default,,0,0,0,karaoke,{\k25}Are {\k25}you {\k116}here
+Comment: 1,0:01:56.58,0:02:01.02,Default,,0,0,0,karaoke,{\k77}Just {\k25}to {\k77}prove {\k64}you’re {\k38}win{\k148}ning?
+Comment: 1,0:02:02.02,0:02:05.61,Default,,0,0,0,karaoke,{\k25}Can {\k32}we {\k232}hole {\k58}up
+Comment: 1,0:02:05.64,0:02:10.52,Default,,0,0,0,karaoke,{\k25}And {\k64}ride {\k64}out {\k25}this {\k25}e{\k51}lec{\k51}tri{\k51}cal {\k116}storm?
+Comment: 1,0:02:11.07,0:02:12.33,Default,,0,0,0,karaoke,{\k116}We
+Comment: 1,0:02:13.52,0:02:17.89,Default,,0,0,0,karaoke,{\k19}Des{\k45}troyed {\k122}some{\k51}thing {\k32}beau{\k25}ti{\k129}ful
+Comment: 1,0:02:18.57,0:02:20.35,Default,,0,0,0,karaoke,{\k25}We {\k19}have {\k122}faith
+Comment: 1,0:02:21.09,0:02:25.71,Default,,0,0,0,karaoke,{\k19}But {\k25}our {\k64}truths {\k38}are {\k38}not{\k71}~ {\k19}the {\k84}same{\k19}~{\k71}~
+Comment: 1,0:02:25.81,0:02:26.81,Default,,0,0,0,karaoke,{\k90}No
+Comment: 1,0:02:26.84,0:02:28.82,Default,,0,0,0,karaoke,{\k45}Don’t {\k38}give {\k103}up
+Comment: 1,0:02:29.43,0:02:34.18,Default,,0,0,0,karaoke,{\k25}Don’t {\k77}let {\k25}the {\k77}ma{\k38}gic {\k71}leave {\k148}us
+Comment: 1,0:02:35.25,0:02:38.71,Default,,0,0,0,karaoke,{\k19}Stop {\k19}the {\k155}lone{\k51}li{\k25}est {\k64}force
+Comment: 1,0:02:38.74,0:02:39.74,Default,,0,0,0,karaoke,{\k19}Be{\k19}co{\k51}ming
+Comment: 1,0:02:39.77,0:02:43.04,Default,,0,0,0,karaoke,{\k116}King {\k25}of {\k19}the {\k19}u{\k19}ni{\k116}verse
+Comment: 1,0:02:44.17,0:02:47.12,Default,,0,0,0,karaoke,{\k103}Hear{\k25}~ {\k155}me
+Comment: 1,0:02:47.53,0:02:52.03,Default,,0,0,0,karaoke,{\k51}What {\k103}words {\k38}just {\k64}can’t {\k38}con{\k142}vey
+Comment: 1,0:02:52.45,0:02:55.39,Default,,0,0,0,karaoke,{\k103}Feel{\k25}~ {\k155}me
+Comment: 1,0:02:55.81,0:03:02.18,Default,,0,0,0,karaoke,{\k51}Don’t {\k96}let {\k32}the {\k38}sun {\k38}in {\k25}your {\k77}heart {\k25}de{\k239}cay
+Comment: 1,0:03:24.77,0:03:26.75,Default,,0,0,0,karaoke,{\k45}Don’t {\k38}give {\k103}up
+Comment: 1,0:03:27.36,0:03:32.12,Default,,0,0,0,karaoke,{\k38}Don’t {\k64}let {\k38}the {\k64}ma{\k51}gic {\k58}leave {\k148}us
+Comment: 1,0:03:33.05,0:03:40.26,Default,,0,0,0,karaoke,{\k25}We’re {\k25}col{\k168}lap{\k25}~{\k45}~{\k84}sing {\k38}in {\k25}stel{\k38}lar {\k64}clouds{\k38}~ {\k38}of {\k90}gas
+Comment: 1,0:03:40.29,0:03:43.24,Default,,0,0,0,karaoke,{\k284}Yeah
+Comment: 1,0:03:50.38,0:03:51.90,Default,,0,0,0,karaoke,{\k19}Woah{\k19}~{\k103}~
+Comment: 1,0:03:52.06,0:03:53.32,Default,,0,0,0,karaoke,{\k116}Hu
+Comment: 1,0:03:53.74,0:03:57.46,Default,,0,0,0,karaoke,{\k116}Oh{\k38}~{\k38}~{\k38}~ {\k129}hu
+Comment: 1,0:03:58.65,0:04:01.60,Default,,0,0,0,karaoke,{\k103}Hear{\k25}~ {\k155}me
+Comment: 1,0:04:02.02,0:04:06.51,Default,,0,0,0,karaoke,{\k51}What {\k103}words {\k38}just {\k64}can’t {\k38}con{\k142}vey
+Comment: 1,0:04:06.93,0:04:09.87,Default,,0,0,0,karaoke,{\k103}Feel{\k25}~ {\k155}me
+Comment: 1,0:04:10.29,0:04:14.72,Default,,0,0,0,karaoke,{\k51}Don’t {\k96}let {\k32}the {\k38}sun {\k38}in {\k38}our {\k64}hearts {\k25}de{\k45}cay
+Dialogue: 1,0:00:14.31,0:00:16.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k148}Healed?
+Dialogue: 1,0:00:16.83,0:00:21.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Or {\k19}are {\k38}you {\k103}still {\k51}just {\k51}reel{\k116}ing?
+Dialogue: 1,0:00:21.87,0:00:24.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Are {\k19}you {\k116}fine?
+Dialogue: 1,0:00:24.39,0:00:30.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Have {\k19}you {\k77}found {\k25}a {\k45}way{\k84}~ {\k19}to {\k32}es{\k142}cape?
+Dialogue: 1,0:00:30.15,0:00:32.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Are {\k19}you {\k116}here
+Dialogue: 1,0:00:32.93,0:00:38.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k84}Just {\k25}be{\k90}cause {\k45}I {\k45}need {\k148}you?
+Dialogue: 1,0:00:38.42,0:00:42.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Can {\k32}we {\k232}hole {\k58}up?
+Dialogue: 1,0:00:42.04,0:00:47.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A {\k45}big {\k90}freeze {\k45}is {\k51}head{\k51}ing {\k51}our {\k116}way
+Dialogue: 1,0:00:47.41,0:00:49.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k116}We
+Dialogue: 1,0:00:49.80,0:00:54.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Are {\k25}on {\k19}a {\k84}hid{\k32}ing {\k38}to {\k45}no{\k116}where
+Dialogue: 1,0:00:54.97,0:00:57.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We {\k19}still {\k122}hope
+Dialogue: 1,0:00:57.49,0:01:02.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}But {\k19}our {\k77}dreams {\k38}are {\k38}not{\k64}~ {\k38}the {\k148}same
+Dialogue: 1,0:01:02.15,0:01:04.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k129}No
+Dialogue: 1,0:01:03.70,0:01:06.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k129}I
+Dialogue: 1,0:01:05.90,0:01:11.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k64}lost {\k38}be{\k77}fore {\k38}I {\k58}start{\k148}ed
+Dialogue: 1,0:01:11.46,0:01:20.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}col{\k168}laps{\k25}~{\k45}~{\k84}ing {\k38}in {\k25}stel{\k25}lar {\k77}clouds{\k38}~ {\k25}of {\k161}gas
+Dialogue: 1,0:01:20.51,0:01:24.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Hear{\k25}~ {\k155}me
+Dialogue: 1,0:01:23.87,0:01:29.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}What {\k103}words {\k25}just {\k77}can’t {\k38}con{\k142}vey
+Dialogue: 1,0:01:28.79,0:01:32.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Feel{\k25}~ {\k155}me
+Dialogue: 1,0:01:32.15,0:01:37.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Don’t {\k96}let {\k32}the {\k38}sun {\k38}in {\k25}your {\k77}heart {\k25}de{\k84}cay
+Dialogue: 1,0:01:37.06,0:01:39.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k148}Fight
+Dialogue: 1,0:01:39.59,0:01:44.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Or {\k19}will {\k32}you {\k103}show {\k51}me {\k45}mer{\k116}cy?
+Dialogue: 1,0:01:44.69,0:01:47.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We’ve {\k19}ex{\k109}pelled
+Dialogue: 1,0:01:47.15,0:01:52.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}The {\k38}good{\k45}ness {\k58}from{\k77}~ {\k51}our {\k142}hearts
+Dialogue: 1,0:01:52.84,0:01:55.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Are {\k25}you {\k116}here
+Dialogue: 1,0:01:55.68,0:02:01.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k77}Just {\k25}to {\k77}prove {\k64}you’re {\k38}win{\k148}ning?
+Dialogue: 1,0:02:01.12,0:02:05.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Can {\k32}we {\k232}hole {\k58}up
+Dialogue: 1,0:02:04.74,0:02:10.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k64}ride {\k64}out {\k25}this {\k25}e{\k51}lec{\k51}tri{\k51}cal {\k116}storm?
+Dialogue: 1,0:02:10.17,0:02:12.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k116}We
+Dialogue: 1,0:02:12.62,0:02:17.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Des{\k45}troyed {\k122}some{\k51}thing {\k32}beau{\k25}ti{\k129}ful
+Dialogue: 1,0:02:17.67,0:02:20.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We {\k19}have {\k122}faith
+Dialogue: 1,0:02:20.19,0:02:25.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}But {\k25}our {\k64}truths {\k38}are {\k38}not{\k71}~ {\k19}the {\k84}same{\k19}~{\k71}~
+Dialogue: 1,0:02:24.91,0:02:26.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}No
+Dialogue: 1,0:02:25.94,0:02:28.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Don’t {\k38}give {\k103}up
+Dialogue: 1,0:02:28.53,0:02:34.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Don’t {\k77}let {\k25}the {\k77}ma{\k38}gic {\k71}leave {\k148}us
+Dialogue: 1,0:02:34.35,0:02:38.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Stop {\k19}the {\k155}lone{\k51}li{\k25}est {\k64}force
+Dialogue: 1,0:02:37.84,0:02:39.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Be{\k19}co{\k51}ming
+Dialogue: 1,0:02:38.87,0:02:43.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k116}King {\k25}of {\k19}the {\k19}u{\k19}ni{\k116}verse
+Dialogue: 1,0:02:43.27,0:02:47.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Hear{\k25}~ {\k155}me
+Dialogue: 1,0:02:46.63,0:02:52.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}What {\k103}words {\k38}just {\k64}can’t {\k38}con{\k142}vey
+Dialogue: 1,0:02:51.55,0:02:55.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Feel{\k25}~ {\k155}me
+Dialogue: 1,0:02:54.91,0:03:02.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Don’t {\k96}let {\k32}the {\k38}sun {\k38}in {\k25}your {\k77}heart {\k25}de{\k239}cay
+Dialogue: 1,0:03:23.87,0:03:26.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Don’t {\k38}give {\k103}up
+Dialogue: 1,0:03:26.46,0:03:32.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Don’t {\k64}let {\k38}the {\k64}ma{\k51}gic {\k58}leave {\k148}us
+Dialogue: 1,0:03:32.15,0:03:40.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We’re {\k25}col{\k168}lap{\k25}~{\k45}~{\k84}sing {\k38}in {\k25}stel{\k38}lar {\k64}clouds{\k38}~ {\k38}of {\k90}gas
+Dialogue: 1,0:03:39.39,0:03:43.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k284}Yeah
+Dialogue: 1,0:03:49.48,0:03:51.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Woah{\k19}~{\k103}~
+Dialogue: 1,0:03:51.16,0:03:53.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k116}Hu
+Dialogue: 1,0:03:52.84,0:03:57.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k116}Oh{\k38}~{\k38}~{\k38}~ {\k129}hu
+Dialogue: 1,0:03:57.75,0:04:01.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Hear{\k25}~ {\k155}me
+Dialogue: 1,0:04:01.12,0:04:06.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}What {\k103}words {\k38}just {\k64}can’t {\k38}con{\k142}vey
+Dialogue: 1,0:04:06.03,0:04:09.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Feel{\k25}~ {\k155}me
+Dialogue: 1,0:04:09.39,0:04:14.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Don’t {\k96}let {\k32}the {\k38}sun {\k38}in {\k38}our {\k64}hearts {\k25}de{\k45}cay

@@ -1,0 +1,150 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Look Around
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:10.50,0:00:12.93,Default,,0,0,0,karaoke,{\k233}Woo!
+Comment: 1,0:00:18.40,0:00:19.41,Default,,0,0,0,karaoke,{\k52}Stiff {\k37}club
+Comment: 1,0:00:19.42,0:00:21.36,Default,,0,0,0,karaoke,{\k30}It’s {\k26}my {\k30}na{\k26}ture {\k30}cus{\k22}tom {\k18}love
+Comment: 1,0:00:21.34,0:00:22.72,Default,,0,0,0,karaoke,{\k11}Is {\k15}the {\k22}no{\k30}men{\k26}cla{\k22}ture
+Comment: 1,0:00:22.70,0:00:23.77,Default,,0,0,0,karaoke,{\k52}Turn {\k45}down
+Comment: 1,0:00:23.75,0:00:25.66,Default,,0,0,0,karaoke,{\k26}Mass {\k30}con{\k26}fu{\k26}sion {\k22}hit {\k26}the {\k22}road
+Comment: 1,0:00:25.63,0:00:27.01,Default,,0,0,0,karaoke,{\k15}’Cause {\k15}we {\k22}just {\k26}keep {\k26}cruis{\k22}ing
+Comment: 1,0:00:26.99,0:00:28.07,Default,,0,0,0,karaoke,{\k15}Dou{\k11}ble {\k30}my {\k41}fun
+Comment: 1,0:00:28.08,0:00:29.99,Default,,0,0,0,karaoke,{\k15}Dou{\k11}ble {\k26}my {\k26}vi{\k30}sion {\k26}long {\k30}hard {\k15}look
+Comment: 1,0:00:29.96,0:00:31.30,Default,,0,0,0,karaoke,{\k11}At {\k15}my {\k26}last {\k26}de{\k26}ci{\k18}sion
+Comment: 1,0:00:31.28,0:00:32.32,Default,,0,0,0,karaoke,{\k26}Hus{\k26}tle {\k41}here
+Comment: 1,0:00:32.33,0:00:33.38,Default,,0,0,0,karaoke,{\k26}Hus{\k26}tle {\k41}there
+Comment: 1,0:00:33.39,0:00:35.75,Default,,0,0,0,karaoke,{\k15}Hus{\k15}tle {\k22}me {\k26}bitch {\k11}and {\k15}you {\k30}best {\k26}be{\k64}ware
+Comment: 1,0:00:35.76,0:00:37.97,Default,,0,0,0,karaoke,{\k33}It’s {\k26}e{\k11}mo{\k45}~{\k22}tion{\k30}al{\k41}~
+Comment: 1,0:00:37.98,0:00:40.12,Default,,0,0,0,karaoke,{\k26}And {\k33}I {\k15}told{\k37}~ {\k26}you {\k26}so{\k37}~
+Comment: 1,0:00:40.13,0:00:42.04,Default,,0,0,0,karaoke,{\k30}But {\k26}you {\k11}had{\k41}~ {\k26}to {\k45}know
+Comment: 1,0:00:42.05,0:00:44.18,Default,,0,0,0,karaoke,{\k11}So{\k41}~ {\k15}I{\k37}~ {\k15}told{\k15}~{\k26}~ {\k41}you
+Comment: 1,0:00:44.20,0:00:45.27,Default,,0,0,0,karaoke,{\k52}Soft {\k45}walk
+Comment: 1,0:00:45.29,0:00:48.51,Default,,0,0,0,karaoke,{\k22}To {\k26}ho{\k30}ri{\k26}zon {\k26}one {\k26}big {\k30}crash {\k26}that {\k22}no {\k30}one {\k26}dies {\k18}in
+Comment: 1,0:00:48.49,0:00:50.62,Default,,0,0,0,karaoke,{\k15}This {\k11}is {\k11}for {\k15}the {\k30}folks {\k26}in {\k11}Fa{\k15}~{\k22}yette{\k45}ville
+Comment: 1,0:00:50.60,0:00:53.30,Default,,0,0,0,karaoke,{\k7}It{\k18}’ll {\k30}come {\k26}true {\k7}if {\k18}you {\k11}say{\k11}~ {\k26}it {\k26}will{\k75}~
+Comment: 1,0:00:53.27,0:00:57.51,Default,,0,0,0,karaoke,{\k11}Look {\k15}a{\k11}round{\k67}~, {\k15}look {\k11}a{\k15}round{\k71}~, {\k11}look {\k15}a{\k11}round{\k37}~{\k120}~
+Comment: 1,0:00:57.56,0:01:01.77,Default,,0,0,0,karaoke,{\k11}All {\k15}a{\k15}round{\k64}~, {\k15}all {\k11}a{\k15}round{\k67}~, {\k11}all {\k15}a{\k11}round{\k37}~{\k120}~
+Comment: 1,0:01:01.82,0:01:05.98,Default,,0,0,0,karaoke,{\k15}Look {\k11}a{\k15}round{\k64}~, {\k15}look {\k11}a{\k15}round{\k67}~, {\k15}look {\k11}a{\k15}round{\k37}~{\k112}~
+Comment: 1,0:01:06.04,0:01:11.86,Default,,0,0,0,karaoke,{\k11}All {\k15}a{\k15}round{\k64}~, {\k15}all {\k11}a{\k15}round{\k67}~, {\k15}all {\k11}a{\k15}round{\k33}~{\k282}~
+Comment: 1,0:01:18.65,0:01:20.78,Default,,0,0,0,karaoke,{\k26}It’s {\k30}e{\k15}mo{\k37}~{\k30}tion{\k26}al{\k37}~
+Comment: 1,0:01:20.80,0:01:22.93,Default,,0,0,0,karaoke,{\k26}And {\k26}I {\k15}told{\k41}~ {\k26}you {\k26}so{\k41}~
+Comment: 1,0:01:22.94,0:01:24.77,Default,,0,0,0,karaoke,{\k26}But {\k26}you {\k15}had{\k41}~ {\k26}to {\k37}know
+Comment: 1,0:01:24.79,0:01:26.96,Default,,0,0,0,karaoke,{\k15}So{\k41}~ {\k11}I{\k45}~ {\k22}told{\k30}~ {\k41}you
+Comment: 1,0:01:26.97,0:01:28.01,Default,,0,0,0,karaoke,{\k56}Please {\k37}don’t
+Comment: 1,0:01:28.03,0:01:29.41,Default,,0,0,0,karaoke,{\k26}Look {\k30}right {\k26}through {\k26}me {\k18}hurts
+Comment: 1,0:01:29.38,0:01:31.29,Default,,0,0,0,karaoke,{\k30}My {\k26}heart {\k11}when {\k15}you {\k26}do {\k26}that {\k22}to {\k22}me
+Comment: 1,0:01:31.26,0:01:32.31,Default,,0,0,0,karaoke,{\k56}Street {\k37}life
+Comment: 1,0:01:32.32,0:01:34.23,Default,,0,0,0,karaoke,{\k26}Out {\k26}my {\k26}win{\k30}dow {\k11}cit{\k11}y {\k26}made {\k22}breeze
+Comment: 1,0:01:34.20,0:01:35.58,Default,,0,0,0,karaoke,{\k7}Gon{\k18}na {\k26}stroke {\k30}my {\k26}skin {\k18}though
+Comment: 1,0:01:35.56,0:01:37.73,Default,,0,0,0,karaoke,{\k11}Just {\k15}a {\k15}lot {\k11}of {\k26}words {\k15}on {\k11}an {\k26}old {\k30}brick {\k15}wall{\k30}~
+Comment: 1,0:01:37.70,0:01:39.80,Default,,0,0,0,karaoke,{\k11}Rob {\k15}a {\k11}lot {\k15}of {\k30}banks {\k11}got {\k11}a {\k15}ped{\k11}i{\k30}gree {\k37}scrawl
+Comment: 1,0:01:39.77,0:01:41.91,Default,,0,0,0,karaoke,{\k26}Put {\k26}my {\k26}peg {\k30}in{\k26}to {\k26}your {\k41}square
+Comment: 1,0:01:41.92,0:01:44.54,Default,,0,0,0,karaoke,{\k11}Run {\k15}a{\k22}round {\k30}like {\k26}we {\k26}just {\k30}don’t {\k90}care
+Comment: 1,0:01:44.56,0:01:48.68,Default,,0,0,0,karaoke,{\k15}Look {\k11}a{\k15}round{\k67}~, {\k11}look {\k15}a{\k15}round{\k67}~, {\k15}look {\k11}a{\k15}round{\k33}~{\k109}~
+Comment: 1,0:01:48.85,0:01:53.01,Default,,0,0,0,karaoke,{\k11}All {\k15}a{\k11}round{\k67}~, {\k11}all {\k15}a{\k11}round{\k67}~, {\k11}all {\k15}a{\k11}round{\k37}~{\k120}~
+Comment: 1,0:01:53.07,0:01:57.23,Default,,0,0,0,karaoke,{\k11}Look {\k15}a{\k11}round{\k67}~, {\k11}look {\k15}a{\k11}round{\k71}~, {\k11}look {\k15}a{\k11}round{\k37}~{\k116}~
+Comment: 1,0:01:57.28,0:02:01.45,Default,,0,0,0,karaoke,{\k15}All {\k11}a{\k15}round{\k41}~, {\k52}oh {\k11}yeah{\k37}~{\k52}~{\k52}~, {\k116}ah
+Comment: 1,0:02:02.59,0:02:03.60,Default,,0,0,0,karaoke,{\k90}Rrr
+Comment: 1,0:02:04.74,0:02:06.98,Default,,0,0,0,karaoke,{\k214}Woo
+Comment: 1,0:02:09.56,0:02:13.69,Default,,0,0,0,karaoke,{\k218}Ooh{\k75}~{\k109}~
+Comment: 1,0:02:13.85,0:02:17.98,Default,,0,0,0,karaoke,{\k218}Ooh{\k75}~{\k109}~
+Comment: 1,0:02:18.14,0:02:22.27,Default,,0,0,0,karaoke,{\k218}Ooh{\k75}~{\k109}~
+Comment: 1,0:02:22.47,0:02:26.49,Default,,0,0,0,karaoke,{\k214}Ooh{\k71}~{\k105}~
+Comment: 1,0:02:26.65,0:02:28.79,Default,,0,0,0,karaoke,{\k15}Ooh {\k30}boo {\k11}I {\k26}got{\k15}ta {\k22}get {\k11}a {\k15}gon{\k11}na {\k26}get {\k18}ya
+Comment: 1,0:02:28.76,0:02:30.86,Default,,0,0,0,karaoke,{\k11}Ooh {\k30}boo {\k15}I {\k26}got{\k11}ta {\k22}get {\k15}a {\k11}gon{\k11}na {\k26}get {\k18}ya
+Comment: 1,0:02:30.83,0:02:32.97,Default,,0,0,0,karaoke,{\k15}Ooh {\k26}boo {\k15}I {\k26}got{\k11}ta {\k22}get {\k15}a {\k11}gon{\k11}na {\k26}get {\k22}ya
+Comment: 1,0:02:32.94,0:02:35.00,Default,,0,0,0,karaoke,{\k11}Ooh {\k30}boo {\k11}I {\k26}got{\k15}ta {\k18}get {\k15}a {\k11}gon{\k15}na {\k22}get {\k18}ya
+Comment: 1,0:02:34.97,0:02:37.11,Default,,0,0,0,karaoke,{\k15}Ooh {\k30}boo {\k11}I {\k26}got{\k11}ta {\k26}get {\k11}a {\k15}gon{\k11}na {\k26}get {\k18}ya
+Comment: 1,0:02:37.08,0:02:39.14,Default,,0,0,0,karaoke,{\k11}Ooh {\k30}boo {\k11}I {\k26}got{\k15}ta {\k22}get {\k11}a {\k11}gon{\k15}na {\k22}get {\k18}ya
+Comment: 1,0:02:39.12,0:02:41.21,Default,,0,0,0,karaoke,{\k15}Ooh {\k26}boo {\k15}I {\k26}got{\k11}ta {\k22}get {\k15}a {\k11}gon{\k15}na {\k22}get {\k18}ya
+Comment: 1,0:02:41.19,0:02:43.55,Default,,0,0,0,karaoke,{\k15}Ooh {\k26}boo {\k15}I {\k26}got{\k11}ta {\k22}get {\k15}a {\k11}gon{\k15}na {\k22}get {\k45}ya
+Comment: 1,0:02:43.79,0:02:47.99,Default,,0,0,0,karaoke,{\k15}Look {\k11}a{\k15}round{\k67}~, {\k11}look {\k15}a{\k11}round{\k71}~, {\k11}look {\k15}a{\k11}round{\k37}~{\k116}~
+Comment: 1,0:02:48.04,0:02:52.17,Default,,0,0,0,karaoke,{\k11}All {\k15}a{\k11}round{\k67}~, {\k11}all {\k15}a{\k11}round{\k67}~, {\k11}all {\k11}a{\k15}round{\k33}~{\k120}~
+Comment: 1,0:02:52.22,0:02:56.27,Default,,0,0,0,karaoke,{\k11}Look {\k15}a{\k11}round{\k67}~, {\k11}look {\k15}a{\k11}round{\k67}~, {\k15}look {\k11}a{\k15}round{\k37}~{\k105}~
+Comment: 1,0:02:56.44,0:03:00.38,Default,,0,0,0,karaoke,{\k11}All {\k15}a{\k11}round{\k45}~, {\k48}oh {\k11}yeah{\k37}~{\k52}~{\k30}~{\k48}~, {\k71}now
+Comment: 1,0:03:00.58,0:03:02.79,Default,,0,0,0,karaoke,{\k26}When {\k26}I’m {\k30}feel{\k26}ing{\k30}~ {\k26}small{\k26}~{\k18}~
+Comment: 1,0:03:02.76,0:03:04.82,Default,,0,0,0,karaoke,{\k26}And {\k26}I’m {\k22}hit{\k26}ting {\k26}a {\k26}wall{\k26}~{\k15}~
+Comment: 1,0:03:04.80,0:03:08.85,Default,,0,0,0,karaoke,{\k26}Wan{\k26}na {\k26}be {\k26}with {\k26}it {\k26}all{\k52}~ {\k30}a{\k18}round{\k33}~{\k101}~
+Comment: 1,0:03:09.01,0:03:11.19,Default,,0,0,0,karaoke,{\k26}When {\k26}I’m {\k26}feel{\k26}ing{\k30}~ {\k26}small{\k26}~{\k18}~
+Comment: 1,0:03:11.16,0:03:13.26,Default,,0,0,0,karaoke,{\k26}And {\k26}I’m {\k26}hit{\k26}ting {\k26}a {\k22}wall{\k26}~{\k18}~
+Comment: 1,0:03:13.23,0:03:17.96,Default,,0,0,0,karaoke,{\k26}Wan{\k26}na {\k26}feel {\k26}it{\k26}~ {\k26}all{\k52}~ {\k30}a{\k22}round{\k33}~{\k94}~, {\k71}yeah
+Dialogue: 1,0:00:09.60,0:00:12.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k233}Woo!
+Dialogue: 1,0:00:17.50,0:00:19.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Stiff {\k37}club
+Dialogue: 1,0:00:18.52,0:00:21.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It’s {\k26}my {\k30}na{\k26}ture {\k30}cus{\k22}tom {\k18}love
+Dialogue: 1,0:00:20.44,0:00:22.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Is {\k15}the {\k22}no{\k30}men{\k26}cla{\k22}ture
+Dialogue: 1,0:00:21.80,0:00:23.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Turn {\k45}down
+Dialogue: 1,0:00:22.85,0:00:25.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Mass {\k30}con{\k26}fu{\k26}sion {\k22}hit {\k26}the {\k22}road
+Dialogue: 1,0:00:24.73,0:00:27.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cause {\k15}we {\k22}just {\k26}keep {\k26}cruis{\k22}ing
+Dialogue: 1,0:00:26.09,0:00:28.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dou{\k11}ble {\k30}my {\k41}fun
+Dialogue: 1,0:00:27.18,0:00:29.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dou{\k11}ble {\k26}my {\k26}vi{\k30}sion {\k26}long {\k30}hard {\k15}look
+Dialogue: 1,0:00:29.06,0:00:31.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}At {\k15}my {\k26}last {\k26}de{\k26}ci{\k18}sion
+Dialogue: 1,0:00:30.38,0:00:32.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hus{\k26}tle {\k41}here
+Dialogue: 1,0:00:31.43,0:00:33.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hus{\k26}tle {\k41}there
+Dialogue: 1,0:00:32.49,0:00:35.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hus{\k15}tle {\k22}me {\k26}bitch {\k11}and {\k15}you {\k30}best {\k26}be{\k64}ware
+Dialogue: 1,0:00:34.86,0:00:37.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}It’s {\k26}e{\k11}mo{\k45}~{\k22}tion{\k30}al{\k41}~
+Dialogue: 1,0:00:37.08,0:00:40.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k33}I {\k15}told{\k37}~ {\k26}you {\k26}so{\k37}~
+Dialogue: 1,0:00:39.23,0:00:42.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}But {\k26}you {\k11}had{\k41}~ {\k26}to {\k45}know
+Dialogue: 1,0:00:41.15,0:00:44.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}So{\k41}~ {\k15}I{\k37}~ {\k15}told{\k15}~{\k26}~ {\k41}you
+Dialogue: 1,0:00:43.30,0:00:45.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Soft {\k45}walk
+Dialogue: 1,0:00:44.39,0:00:48.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k26}ho{\k30}ri{\k26}zon {\k26}one {\k26}big {\k30}crash {\k26}that {\k22}no {\k30}one {\k26}dies {\k18}in
+Dialogue: 1,0:00:47.59,0:00:50.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k11}is {\k11}for {\k15}the {\k30}folks {\k26}in {\k11}Fa{\k15}~{\k22}yette{\k45}ville
+Dialogue: 1,0:00:49.70,0:00:53.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}It{\k18}’ll {\k30}come {\k26}true {\k7}if {\k18}you {\k11}say{\k11}~ {\k26}it {\k26}will{\k75}~
+Dialogue: 1,0:00:52.37,0:00:57.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Look {\k15}a{\k11}round{\k67}~, {\k15}look {\k11}a{\k15}round{\k71}~, {\k11}look {\k15}a{\k11}round{\k37}~{\k120}~
+Dialogue: 1,0:00:56.66,0:01:01.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}All {\k15}a{\k15}round{\k64}~, {\k15}all {\k11}a{\k15}round{\k67}~, {\k11}all {\k15}a{\k11}round{\k37}~{\k120}~
+Dialogue: 1,0:01:00.92,0:01:05.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Look {\k11}a{\k15}round{\k64}~, {\k15}look {\k11}a{\k15}round{\k67}~, {\k15}look {\k11}a{\k15}round{\k37}~{\k112}~
+Dialogue: 1,0:01:05.14,0:01:11.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}All {\k15}a{\k15}round{\k64}~, {\k15}all {\k11}a{\k15}round{\k67}~, {\k15}all {\k11}a{\k15}round{\k33}~{\k282}~
+Dialogue: 1,0:01:17.75,0:01:20.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It’s {\k30}e{\k15}mo{\k37}~{\k30}tion{\k26}al{\k37}~
+Dialogue: 1,0:01:19.90,0:01:22.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}I {\k15}told{\k41}~ {\k26}you {\k26}so{\k41}~
+Dialogue: 1,0:01:22.04,0:01:24.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k26}you {\k15}had{\k41}~ {\k26}to {\k37}know
+Dialogue: 1,0:01:23.89,0:01:26.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So{\k41}~ {\k11}I{\k45}~ {\k22}told{\k30}~ {\k41}you
+Dialogue: 1,0:01:26.07,0:01:28.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Please {\k37}don’t
+Dialogue: 1,0:01:27.13,0:01:29.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look {\k30}right {\k26}through {\k26}me {\k18}hurts
+Dialogue: 1,0:01:28.48,0:01:31.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}My {\k26}heart {\k11}when {\k15}you {\k26}do {\k26}that {\k22}to {\k22}me
+Dialogue: 1,0:01:30.36,0:01:32.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Street {\k37}life
+Dialogue: 1,0:01:31.42,0:01:34.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Out {\k26}my {\k26}win{\k30}dow {\k11}cit{\k11}y {\k26}made {\k22}breeze
+Dialogue: 1,0:01:33.30,0:01:35.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Gon{\k18}na {\k26}stroke {\k30}my {\k26}skin {\k18}though
+Dialogue: 1,0:01:34.66,0:01:37.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Just {\k15}a {\k15}lot {\k11}of {\k26}words {\k15}on {\k11}an {\k26}old {\k30}brick {\k15}wall{\k30}~
+Dialogue: 1,0:01:36.80,0:01:39.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Rob {\k15}a {\k11}lot {\k15}of {\k30}banks {\k11}got {\k11}a {\k15}ped{\k11}i{\k30}gree {\k37}scrawl
+Dialogue: 1,0:01:38.87,0:01:41.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Put {\k26}my {\k26}peg {\k30}in{\k26}to {\k26}your {\k41}square
+Dialogue: 1,0:01:41.02,0:01:44.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Run {\k15}a{\k22}round {\k30}like {\k26}we {\k26}just {\k30}don’t {\k90}care
+Dialogue: 1,0:01:43.66,0:01:48.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Look {\k11}a{\k15}round{\k67}~, {\k11}look {\k15}a{\k15}round{\k67}~, {\k15}look {\k11}a{\k15}round{\k33}~{\k109}~
+Dialogue: 1,0:01:47.95,0:01:53.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}All {\k15}a{\k11}round{\k67}~, {\k11}all {\k15}a{\k11}round{\k67}~, {\k11}all {\k15}a{\k11}round{\k37}~{\k120}~
+Dialogue: 1,0:01:52.17,0:01:57.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Look {\k15}a{\k11}round{\k67}~, {\k11}look {\k15}a{\k11}round{\k71}~, {\k11}look {\k15}a{\k11}round{\k37}~{\k116}~
+Dialogue: 1,0:01:56.38,0:02:01.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}All {\k11}a{\k15}round{\k41}~, {\k52}oh {\k11}yeah{\k37}~{\k52}~{\k52}~, {\k116}ah
+Dialogue: 1,0:02:01.69,0:02:03.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Rrr
+Dialogue: 1,0:02:03.84,0:02:06.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k214}Woo
+Dialogue: 1,0:02:08.66,0:02:13.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k218}Ooh{\k75}~{\k109}~
+Dialogue: 1,0:02:12.95,0:02:17.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k218}Ooh{\k75}~{\k109}~
+Dialogue: 1,0:02:17.24,0:02:22.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k218}Ooh{\k75}~{\k109}~
+Dialogue: 1,0:02:21.57,0:02:26.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k214}Ooh{\k71}~{\k105}~
+Dialogue: 1,0:02:25.75,0:02:28.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k30}boo {\k11}I {\k26}got{\k15}ta {\k22}get {\k11}a {\k15}gon{\k11}na {\k26}get {\k18}ya
+Dialogue: 1,0:02:27.86,0:02:30.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ooh {\k30}boo {\k15}I {\k26}got{\k11}ta {\k22}get {\k15}a {\k11}gon{\k11}na {\k26}get {\k18}ya
+Dialogue: 1,0:02:29.93,0:02:32.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k26}boo {\k15}I {\k26}got{\k11}ta {\k22}get {\k15}a {\k11}gon{\k11}na {\k26}get {\k22}ya
+Dialogue: 1,0:02:32.04,0:02:35.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ooh {\k30}boo {\k11}I {\k26}got{\k15}ta {\k18}get {\k15}a {\k11}gon{\k15}na {\k22}get {\k18}ya
+Dialogue: 1,0:02:34.07,0:02:37.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k30}boo {\k11}I {\k26}got{\k11}ta {\k26}get {\k11}a {\k15}gon{\k11}na {\k26}get {\k18}ya
+Dialogue: 1,0:02:36.18,0:02:39.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ooh {\k30}boo {\k11}I {\k26}got{\k15}ta {\k22}get {\k11}a {\k11}gon{\k15}na {\k22}get {\k18}ya
+Dialogue: 1,0:02:38.22,0:02:41.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k26}boo {\k15}I {\k26}got{\k11}ta {\k22}get {\k15}a {\k11}gon{\k15}na {\k22}get {\k18}ya
+Dialogue: 1,0:02:40.29,0:02:43.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k26}boo {\k15}I {\k26}got{\k11}ta {\k22}get {\k15}a {\k11}gon{\k15}na {\k22}get {\k45}ya
+Dialogue: 1,0:02:42.89,0:02:47.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Look {\k11}a{\k15}round{\k67}~, {\k11}look {\k15}a{\k11}round{\k71}~, {\k11}look {\k15}a{\k11}round{\k37}~{\k116}~
+Dialogue: 1,0:02:47.14,0:02:52.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}All {\k15}a{\k11}round{\k67}~, {\k11}all {\k15}a{\k11}round{\k67}~, {\k11}all {\k11}a{\k15}round{\k33}~{\k120}~
+Dialogue: 1,0:02:51.32,0:02:56.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Look {\k15}a{\k11}round{\k67}~, {\k11}look {\k15}a{\k11}round{\k67}~, {\k15}look {\k11}a{\k15}round{\k37}~{\k105}~
+Dialogue: 1,0:02:55.54,0:03:00.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}All {\k15}a{\k11}round{\k45}~, {\k48}oh {\k11}yeah{\k37}~{\k52}~{\k30}~{\k48}~, {\k71}now
+Dialogue: 1,0:02:59.68,0:03:02.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}When {\k26}I’m {\k30}feel{\k26}ing{\k30}~ {\k26}small{\k26}~{\k18}~
+Dialogue: 1,0:03:01.86,0:03:04.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}I’m {\k22}hit{\k26}ting {\k26}a {\k26}wall{\k26}~{\k15}~
+Dialogue: 1,0:03:03.90,0:03:08.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Wan{\k26}na {\k26}be {\k26}with {\k26}it {\k26}all{\k52}~ {\k30}a{\k18}round{\k33}~{\k101}~
+Dialogue: 1,0:03:08.11,0:03:11.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}When {\k26}I’m {\k26}feel{\k26}ing{\k30}~ {\k26}small{\k26}~{\k18}~
+Dialogue: 1,0:03:10.26,0:03:13.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}I’m {\k26}hit{\k26}ting {\k26}a {\k22}wall{\k26}~{\k18}~
+Dialogue: 1,0:03:12.33,0:03:17.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Wan{\k26}na {\k26}feel {\k26}it{\k26}~ {\k26}all{\k52}~ {\k30}a{\k22}round{\k33}~{\k94}~, {\k71}yeah

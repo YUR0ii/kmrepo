@@ -1,0 +1,158 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Deacon Blues
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.83,0:00:16.83,Default,,0,0,0,karaoke,{\k32}This {\k32}is {\k32}the {\k92}day
+Comment: 1,0:00:16.93,0:00:20.58,Default,,0,0,0,karaoke,{\k32}Of {\k32}the {\k32}ex{\k78}pand{\k26}ing {\k151}man
+Comment: 1,0:00:22.79,0:00:25.12,Default,,0,0,0,karaoke,{\k26}That {\k46}shape {\k32}is {\k26}my {\k92}shade
+Comment: 1,0:00:25.15,0:00:29.27,Default,,0,0,0,karaoke,{\k39}There {\k39}where {\k26}I {\k78}used {\k26}to {\k190}stand
+Comment: 1,0:00:31.47,0:00:35.39,Default,,0,0,0,karaoke,{\k39}It {\k32}seems {\k59}like {\k46}on{\k32}ly {\k52}yes{\k26}ter{\k92}day
+Comment: 1,0:00:35.42,0:00:38.35,Default,,0,0,0,karaoke,{\k26}I {\k26}gazed {\k19}through {\k26}the {\k52}glass{\k13}~{\k13}~{\k105}~
+Comment: 1,0:00:38.51,0:00:40.45,Default,,0,0,0,karaoke,{\k26}At {\k39}ram{\k118}blers
+Comment: 1,0:00:40.61,0:00:42.56,Default,,0,0,0,karaoke,{\k26}Wild {\k39}gam{\k118}blers
+Comment: 1,0:00:42.72,0:00:45.85,Default,,0,0,0,karaoke,{\k26}That’s {\k39}all {\k26}in {\k32}the {\k177}past
+Comment: 1,0:00:47.79,0:00:49.86,Default,,0,0,0,karaoke,{\k26}You {\k39}call {\k32}me {\k32}a {\k65}fool
+Comment: 1,0:00:49.89,0:00:54.00,Default,,0,0,0,karaoke,{\k26}You {\k39}say {\k32}it’s {\k26}a {\k78}cra{\k26}zy {\k171}scheme
+Comment: 1,0:00:56.47,0:00:58.21,Default,,0,0,0,karaoke,{\k32}This {\k32}one’s {\k32}for {\k65}real
+Comment: 1,0:00:58.25,0:01:02.42,Default,,0,0,0,karaoke,{\k26}I {\k39}al{\k32}rea{\k32}dy {\k78}bought {\k26}the {\k171}dream
+Comment: 1,0:01:04.56,0:01:08.08,Default,,0,0,0,karaoke,{\k26}So {\k39}use{\k32}less {\k59}to {\k52}ask {\k26}me {\k105}why
+Comment: 1,0:01:08.44,0:01:12.23,Default,,0,0,0,karaoke,{\k26}Throw {\k26}a {\k52}kiss {\k26}and {\k78}say {\k26}good{\k131}bye
+Comment: 1,0:01:12.79,0:01:16.04,Default,,0,0,0,karaoke,{\k32}I’ll {\k46}make {\k32}it {\k59}this {\k144}time
+Comment: 1,0:01:17.06,0:01:20.91,Default,,0,0,0,karaoke,{\k26}I’m {\k26}rea{\k26}dy {\k52}to {\k52}cross {\k52}that {\k26}fine{\k26}~ {\k85}line
+Comment: 1,0:01:20.94,0:01:24.46,Default,,0,0,0,karaoke,{\k26}Learn {\k26}to {\k78}work {\k26}the {\k52}sax{\k26}o{\k105}phone
+Comment: 1,0:01:25.68,0:01:28.68,Default,,0,0,0,karaoke,{\k26}I {\k46}play {\k52}just {\k26}what {\k26}I {\k111}feel
+Comment: 1,0:01:28.77,0:01:30.85,Default,,0,0,0,karaoke,{\k52}Drink {\k52}Scotch {\k26}whis{\k65}key
+Comment: 1,0:01:30.88,0:01:33.41,Default,,0,0,0,karaoke,{\k52}All {\k52}night {\k19}long{\k118}~
+Comment: 1,0:01:34.50,0:01:37.23,Default,,0,0,0,karaoke,{\k26}And {\k78}die {\k26}be{\k72}hind {\k26}the {\k32}wheel
+Comment: 1,0:01:37.26,0:01:41.44,Default,,0,0,0,karaoke,{\k26}They {\k26}got {\k26}a {\k52}name {\k26}for {\k26}the {\k26}win{\k26}ners {\k26}in {\k26}the {\k26}world{\k92}~
+Comment: 1,0:01:42.26,0:01:45.12,Default,,0,0,0,karaoke,{\k26}I {\k26}want {\k26}a {\k52}name {\k26}when {\k26}I {\k92}lose
+Comment: 1,0:01:45.15,0:01:50.19,Default,,0,0,0,karaoke,{\k26}They {\k52}call {\k26}Al{\k26}a{\k26}bam{\k26}a {\k46}the {\k52}Crim{\k52}son {\k26}Tide{\k131}~
+Comment: 1,0:01:51.34,0:01:56.17,Default,,0,0,0,karaoke,{\k78}Call {\k26}me {\k78}Dea{\k26}con {\k263}Blues
+Comment: 1,0:02:06.93,0:02:09.07,Default,,0,0,0,karaoke,{\k32}My {\k39}back {\k32}to {\k32}the {\k65}wall
+Comment: 1,0:02:09.10,0:02:13.08,Default,,0,0,0,karaoke,{\k26}A {\k39}vic{\k32}tim {\k26}of {\k78}laugh{\k26}ing {\k157}chance
+Comment: 1,0:02:15.61,0:02:17.43,Default,,0,0,0,karaoke,{\k32}This {\k39}is {\k26}for {\k72}me
+Comment: 1,0:02:17.52,0:02:21.44,Default,,0,0,0,karaoke,{\k19}The {\k32}es{\k39}sence {\k26}of {\k78}true {\k26}ro{\k157}mance
+Comment: 1,0:02:23.97,0:02:27.82,Default,,0,0,0,karaoke,{\k39}Shar{\k26}ing {\k32}the {\k59}things {\k26}we {\k72}know {\k26}and {\k92}love
+Comment: 1,0:02:27.85,0:02:30.85,Default,,0,0,0,karaoke,{\k26}With {\k26}those {\k26}of {\k26}my {\k52}kind{\k13}~{\k13}~{\k105}~
+Comment: 1,0:02:31.01,0:02:32.69,Default,,0,0,0,karaoke,{\k26}Li{\k39}ba{\k92}tions
+Comment: 1,0:02:33.05,0:02:34.79,Default,,0,0,0,karaoke,{\k26}Sen{\k39}sa{\k98}tions
+Comment: 1,0:02:35.15,0:02:38.15,Default,,0,0,0,karaoke,{\k26}That {\k39}stag{\k32}ger {\k26}the {\k164}mind
+Comment: 1,0:02:40.29,0:02:42.62,Default,,0,0,0,karaoke,{\k26}I {\k39}crawl {\k39}like {\k26}a {\k32}vi{\k59}per
+Comment: 1,0:02:42.65,0:02:46.57,Default,,0,0,0,karaoke,{\k39}Through {\k39}these {\k26}sub{\k78}ur{\k26}ban {\k171}streets
+Comment: 1,0:02:48.64,0:02:50.98,Default,,0,0,0,karaoke,{\k32}Make {\k39}love {\k32}to {\k32}these {\k26}wo{\k59}men
+Comment: 1,0:02:51.01,0:02:54.53,Default,,0,0,0,karaoke,{\k39}Lan{\k32}guid {\k26}and {\k85}bit{\k26}ter{\k131}sweet
+Comment: 1,0:02:57.00,0:03:00.85,Default,,0,0,0,karaoke,{\k26}I {\k46}rise {\k32}when {\k52}the {\k52}sun {\k26}goes {\k26}down{\k111}~
+Comment: 1,0:03:00.94,0:03:04.60,Default,,0,0,0,karaoke,{\k26}Cov{\k26}er {\k52}e{\k26}very {\k78}game {\k26}in {\k118}town
+Comment: 1,0:03:05.42,0:03:08.54,Default,,0,0,0,karaoke,{\k26}A {\k39}world {\k32}of {\k52}my {\k151}own
+Comment: 1,0:03:09.56,0:03:13.35,Default,,0,0,0,karaoke,{\k26}I’ll {\k26}make {\k26}it {\k46}my {\k52}home {\k52}sweet {\k26}home{\k26}~{\k26}~{\k59}~
+Comment: 1,0:03:13.38,0:03:14.66,Default,,0,0,0,karaoke,{\k26}Learn {\k26}to {\k65}work
+Comment: 1,0:03:14.69,0:03:17.10,Default,,0,0,0,karaoke,{\k26}The {\k52}sax{\k26}o{\k125}phone
+Comment: 1,0:03:18.11,0:03:21.04,Default,,0,0,0,karaoke,{\k26}I’ll {\k19}play{\k26}~ {\k52}just {\k26}what {\k26}I {\k105}feel
+Comment: 1,0:03:21.14,0:03:23.15,Default,,0,0,0,karaoke,{\k52}Drink {\k52}Scotch {\k26}whis{\k59}key
+Comment: 1,0:03:23.18,0:03:25.85,Default,,0,0,0,karaoke,{\k52}All {\k52}night {\k26}long{\k125}~
+Comment: 1,0:03:26.86,0:03:29.60,Default,,0,0,0,karaoke,{\k26}And {\k72}die {\k26}be{\k78}hind {\k26}the {\k32}wheel
+Comment: 1,0:03:29.63,0:03:33.74,Default,,0,0,0,karaoke,{\k26}They {\k26}got {\k26}a {\k52}name {\k26}for {\k26}the {\k26}win{\k26}ners {\k26}in {\k26}the {\k26}world{\k85}~
+Comment: 1,0:03:34.56,0:03:37.36,Default,,0,0,0,karaoke,{\k26}I {\k26}want {\k26}a {\k52}name {\k26}when {\k26}I {\k85}lose
+Comment: 1,0:03:37.46,0:03:42.36,Default,,0,0,0,karaoke,{\k26}They {\k52}call {\k26}Al{\k26}a{\k26}bam{\k26}a {\k46}the {\k52}Crim{\k52}son {\k26}Tide{\k118}~
+Comment: 1,0:03:43.64,0:03:48.48,Default,,0,0,0,karaoke,{\k78}Call {\k26}me {\k72}Dea{\k26}con {\k269}Blues
+Comment: 1,0:04:52.98,0:04:55.06,Default,,0,0,0,karaoke,{\k39}This {\k32}is {\k32}the {\k92}night
+Comment: 1,0:04:55.09,0:04:58.74,Default,,0,0,0,karaoke,{\k39}Of {\k26}the {\k32}ex{\k78}pand{\k26}ing {\k151}man
+Comment: 1,0:05:00.88,0:05:03.15,Default,,0,0,0,karaoke,{\k32}I {\k39}take {\k32}one {\k32}last {\k78}drag
+Comment: 1,0:05:03.25,0:05:06.96,Default,,0,0,0,karaoke,{\k39}As {\k39}I {\k26}ap{\k78}proach {\k26}the {\k151}stand
+Comment: 1,0:05:09.23,0:05:12.89,Default,,0,0,0,karaoke,{\k26}I {\k46}cried {\k26}when {\k59}I {\k46}wrote {\k26}this {\k26}song{\k98}~
+Comment: 1,0:05:12.98,0:05:16.64,Default,,0,0,0,karaoke,{\k26}Sue {\k26}me {\k26}if {\k52}I {\k26}played{\k59}~ {\k26}too {\k111}long
+Comment: 1,0:05:17.46,0:05:20.65,Default,,0,0,0,karaoke,{\k32}This {\k39}bro{\k32}ther {\k52}is {\k151}free
+Comment: 1,0:05:21.60,0:05:25.12,Default,,0,0,0,karaoke,{\k26}I’ll {\k26}be {\k26}what {\k46}I {\k52}want {\k52}to {\k26}be{\k52}~{\k32}~
+Comment: 1,0:05:25.15,0:05:26.64,Default,,0,0,0,karaoke,{\k26}I {\k26}learned {\k26}to {\k59}work
+Comment: 1,0:05:26.67,0:05:28.94,Default,,0,0,0,karaoke,{\k26}The {\k52}sax{\k26}o{\k111}phone
+Comment: 1,0:05:30.09,0:05:33.08,Default,,0,0,0,karaoke,{\k26}I {\k26}play{\k19}~ {\k52}just {\k26}what {\k26}I {\k111}feel
+Comment: 1,0:05:33.18,0:05:35.19,Default,,0,0,0,karaoke,{\k52}Drink {\k52}Scotch {\k19}whis{\k65}key
+Comment: 1,0:05:35.22,0:05:37.75,Default,,0,0,0,karaoke,{\k52}All {\k52}night {\k26}long{\k111}~
+Comment: 1,0:05:38.84,0:05:41.57,Default,,0,0,0,karaoke,{\k26}And {\k72}die {\k26}be{\k78}hind {\k26}the {\k32}wheel
+Comment: 1,0:05:41.60,0:05:45.85,Default,,0,0,0,karaoke,{\k26}They {\k26}got {\k26}a {\k52}name {\k26}for {\k19}the {\k26}win{\k26}ners {\k26}in {\k26}the {\k26}world{\k105}~
+Comment: 1,0:05:46.47,0:05:49.27,Default,,0,0,0,karaoke,{\k26}I {\k26}want {\k26}a {\k52}name {\k26}when {\k26}I {\k85}lose
+Comment: 1,0:05:49.30,0:05:54.46,Default,,0,0,0,karaoke,{\k26}They {\k52}call {\k26}Al{\k26}a{\k26}bam{\k26}a {\k52}the {\k46}Crim{\k52}son {\k26}Tide{\k144}~
+Comment: 1,0:05:55.48,0:05:58.28,Default,,0,0,0,karaoke,{\k78}Call {\k26}me {\k72}Dea{\k26}con {\k65}Blues
+Dialogue: 1,0:00:13.93,0:00:16.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}This {\k32}is {\k32}the {\k92}day
+Dialogue: 1,0:00:16.03,0:00:20.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Of {\k32}the {\k32}ex{\k78}pand{\k26}ing {\k151}man
+Dialogue: 1,0:00:21.89,0:00:25.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That {\k46}shape {\k32}is {\k26}my {\k92}shade
+Dialogue: 1,0:00:24.25,0:00:29.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}There {\k39}where {\k26}I {\k78}used {\k26}to {\k190}stand
+Dialogue: 1,0:00:30.57,0:00:35.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}It {\k32}seems {\k59}like {\k46}on{\k32}ly {\k52}yes{\k26}ter{\k92}day
+Dialogue: 1,0:00:34.52,0:00:38.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}gazed {\k19}through {\k26}the {\k52}glass{\k13}~{\k13}~{\k105}~
+Dialogue: 1,0:00:37.61,0:00:40.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}At {\k39}ram{\k118}blers
+Dialogue: 1,0:00:39.71,0:00:42.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Wild {\k39}gam{\k118}blers
+Dialogue: 1,0:00:41.82,0:00:45.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That’s {\k39}all {\k26}in {\k32}the {\k177}past
+Dialogue: 1,0:00:46.89,0:00:49.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k39}call {\k32}me {\k32}a {\k65}fool
+Dialogue: 1,0:00:48.99,0:00:54.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k39}say {\k32}it’s {\k26}a {\k78}cra{\k26}zy {\k171}scheme
+Dialogue: 1,0:00:55.57,0:00:58.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}This {\k32}one’s {\k32}for {\k65}real
+Dialogue: 1,0:00:57.35,0:01:02.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k39}al{\k32}rea{\k32}dy {\k78}bought {\k26}the {\k171}dream
+Dialogue: 1,0:01:03.66,0:01:08.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}So {\k39}use{\k32}less {\k59}to {\k52}ask {\k26}me {\k105}why
+Dialogue: 1,0:01:07.54,0:01:12.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Throw {\k26}a {\k52}kiss {\k26}and {\k78}say {\k26}good{\k131}bye
+Dialogue: 1,0:01:11.89,0:01:16.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’ll {\k46}make {\k32}it {\k59}this {\k144}time
+Dialogue: 1,0:01:16.16,0:01:20.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’m {\k26}rea{\k26}dy {\k52}to {\k52}cross {\k52}that {\k26}fine{\k26}~ {\k85}line
+Dialogue: 1,0:01:20.04,0:01:24.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Learn {\k26}to {\k78}work {\k26}the {\k52}sax{\k26}o{\k105}phone
+Dialogue: 1,0:01:24.78,0:01:28.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k46}play {\k52}just {\k26}what {\k26}I {\k111}feel
+Dialogue: 1,0:01:27.87,0:01:30.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Drink {\k52}Scotch {\k26}whis{\k65}key
+Dialogue: 1,0:01:29.98,0:01:33.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}All {\k52}night {\k19}long{\k118}~
+Dialogue: 1,0:01:33.60,0:01:37.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k78}die {\k26}be{\k72}hind {\k26}the {\k32}wheel
+Dialogue: 1,0:01:36.36,0:01:41.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They {\k26}got {\k26}a {\k52}name {\k26}for {\k26}the {\k26}win{\k26}ners {\k26}in {\k26}the {\k26}world{\k92}~
+Dialogue: 1,0:01:41.36,0:01:45.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}want {\k26}a {\k52}name {\k26}when {\k26}I {\k92}lose
+Dialogue: 1,0:01:44.25,0:01:50.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They {\k52}call {\k26}Al{\k26}a{\k26}bam{\k26}a {\k46}the {\k52}Crim{\k52}son {\k26}Tide{\k131}~
+Dialogue: 1,0:01:50.44,0:01:56.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Call {\k26}me {\k78}Dea{\k26}con {\k263}Blues
+Dialogue: 1,0:02:06.03,0:02:09.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}My {\k39}back {\k32}to {\k32}the {\k65}wall
+Dialogue: 1,0:02:08.20,0:02:13.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A {\k39}vic{\k32}tim {\k26}of {\k78}laugh{\k26}ing {\k157}chance
+Dialogue: 1,0:02:14.71,0:02:17.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}This {\k39}is {\k26}for {\k72}me
+Dialogue: 1,0:02:16.62,0:02:21.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k32}es{\k39}sence {\k26}of {\k78}true {\k26}ro{\k157}mance
+Dialogue: 1,0:02:23.07,0:02:27.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Shar{\k26}ing {\k32}the {\k59}things {\k26}we {\k72}know {\k26}and {\k92}love
+Dialogue: 1,0:02:26.95,0:02:30.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}With {\k26}those {\k26}of {\k26}my {\k52}kind{\k13}~{\k13}~{\k105}~
+Dialogue: 1,0:02:30.11,0:02:32.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Li{\k39}ba{\k92}tions
+Dialogue: 1,0:02:32.15,0:02:34.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Sen{\k39}sa{\k98}tions
+Dialogue: 1,0:02:34.25,0:02:38.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That {\k39}stag{\k32}ger {\k26}the {\k164}mind
+Dialogue: 1,0:02:39.39,0:02:42.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k39}crawl {\k39}like {\k26}a {\k32}vi{\k59}per
+Dialogue: 1,0:02:41.75,0:02:46.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Through {\k39}these {\k26}sub{\k78}ur{\k26}ban {\k171}streets
+Dialogue: 1,0:02:47.74,0:02:50.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Make {\k39}love {\k32}to {\k32}these {\k26}wo{\k59}men
+Dialogue: 1,0:02:50.11,0:02:54.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Lan{\k32}guid {\k26}and {\k85}bit{\k26}ter{\k131}sweet
+Dialogue: 1,0:02:56.10,0:03:00.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k46}rise {\k32}when {\k52}the {\k52}sun {\k26}goes {\k26}down{\k111}~
+Dialogue: 1,0:03:00.04,0:03:04.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Cov{\k26}er {\k52}e{\k26}very {\k78}game {\k26}in {\k118}town
+Dialogue: 1,0:03:04.52,0:03:08.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A {\k39}world {\k32}of {\k52}my {\k151}own
+Dialogue: 1,0:03:08.66,0:03:13.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’ll {\k26}make {\k26}it {\k46}my {\k52}home {\k52}sweet {\k26}home{\k26}~{\k26}~{\k59}~
+Dialogue: 1,0:03:12.48,0:03:14.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Learn {\k26}to {\k65}work
+Dialogue: 1,0:03:13.79,0:03:17.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k52}sax{\k26}o{\k125}phone
+Dialogue: 1,0:03:17.21,0:03:21.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’ll {\k19}play{\k26}~ {\k52}just {\k26}what {\k26}I {\k105}feel
+Dialogue: 1,0:03:20.24,0:03:23.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Drink {\k52}Scotch {\k26}whis{\k59}key
+Dialogue: 1,0:03:22.28,0:03:25.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}All {\k52}night {\k26}long{\k125}~
+Dialogue: 1,0:03:25.96,0:03:29.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k72}die {\k26}be{\k78}hind {\k26}the {\k32}wheel
+Dialogue: 1,0:03:28.73,0:03:33.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They {\k26}got {\k26}a {\k52}name {\k26}for {\k26}the {\k26}win{\k26}ners {\k26}in {\k26}the {\k26}world{\k85}~
+Dialogue: 1,0:03:33.66,0:03:37.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}want {\k26}a {\k52}name {\k26}when {\k26}I {\k85}lose
+Dialogue: 1,0:03:36.56,0:03:42.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They {\k52}call {\k26}Al{\k26}a{\k26}bam{\k26}a {\k46}the {\k52}Crim{\k52}son {\k26}Tide{\k118}~
+Dialogue: 1,0:03:42.74,0:03:48.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Call {\k26}me {\k72}Dea{\k26}con {\k269}Blues
+Dialogue: 1,0:04:52.08,0:04:55.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}This {\k32}is {\k32}the {\k92}night
+Dialogue: 1,0:04:54.19,0:04:58.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Of {\k26}the {\k32}ex{\k78}pand{\k26}ing {\k151}man
+Dialogue: 1,0:04:59.98,0:05:03.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k39}take {\k32}one {\k32}last {\k78}drag
+Dialogue: 1,0:05:02.35,0:05:06.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}As {\k39}I {\k26}ap{\k78}proach {\k26}the {\k151}stand
+Dialogue: 1,0:05:08.33,0:05:12.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k46}cried {\k26}when {\k59}I {\k46}wrote {\k26}this {\k26}song{\k98}~
+Dialogue: 1,0:05:12.08,0:05:16.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Sue {\k26}me {\k26}if {\k52}I {\k26}played{\k59}~ {\k26}too {\k111}long
+Dialogue: 1,0:05:16.56,0:05:20.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}This {\k39}bro{\k32}ther {\k52}is {\k151}free
+Dialogue: 1,0:05:20.70,0:05:25.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’ll {\k26}be {\k26}what {\k46}I {\k52}want {\k52}to {\k26}be{\k52}~{\k32}~
+Dialogue: 1,0:05:24.25,0:05:26.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}learned {\k26}to {\k59}work
+Dialogue: 1,0:05:25.77,0:05:28.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k52}sax{\k26}o{\k111}phone
+Dialogue: 1,0:05:29.19,0:05:33.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}play{\k19}~ {\k52}just {\k26}what {\k26}I {\k111}feel
+Dialogue: 1,0:05:32.28,0:05:35.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Drink {\k52}Scotch {\k19}whis{\k65}key
+Dialogue: 1,0:05:34.32,0:05:37.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}All {\k52}night {\k26}long{\k111}~
+Dialogue: 1,0:05:37.94,0:05:41.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k72}die {\k26}be{\k78}hind {\k26}the {\k32}wheel
+Dialogue: 1,0:05:40.70,0:05:45.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They {\k26}got {\k26}a {\k52}name {\k26}for {\k19}the {\k26}win{\k26}ners {\k26}in {\k26}the {\k26}world{\k105}~
+Dialogue: 1,0:05:45.57,0:05:49.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}want {\k26}a {\k52}name {\k26}when {\k26}I {\k85}lose
+Dialogue: 1,0:05:48.40,0:05:54.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They {\k52}call {\k26}Al{\k26}a{\k26}bam{\k26}a {\k52}the {\k46}Crim{\k52}son {\k26}Tide{\k144}~
+Dialogue: 1,0:05:54.58,0:05:58.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Call {\k26}me {\k72}Dea{\k26}con {\k65}Blues

@@ -1,0 +1,96 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Island In The Sun
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:04.60,0:00:06.46,Default,,0,0,0,karaoke,{\k52}Hip {\k124}hip
+Comment: 1,0:00:08.78,0:00:10.65,Default,,0,0,0,karaoke,{\k52}Hip {\k124}hip
+Comment: 1,0:00:12.97,0:00:14.83,Default,,0,0,0,karaoke,{\k52}Hip {\k124}hip
+Comment: 1,0:00:17.15,0:00:18.69,Default,,0,0,0,karaoke,{\k52}Hip {\k91}hip
+Comment: 1,0:00:19.25,0:00:23.40,Default,,0,0,0,karaoke,{\k26}When {\k26}you’re {\k78}on {\k26}a {\k78}ho{\k26}li{\k143}day
+Comment: 1,0:00:23.43,0:00:27.52,Default,,0,0,0,karaoke,{\k26}You {\k26}can’t {\k78}find {\k26}the {\k78}words {\k26}to {\k137}say
+Comment: 1,0:00:27.62,0:00:31.77,Default,,0,0,0,karaoke,{\k26}All {\k26}the {\k78}things {\k26}that {\k78}come {\k26}to {\k143}you
+Comment: 1,0:00:31.80,0:00:35.89,Default,,0,0,0,karaoke,{\k26}And {\k26}I {\k78}want {\k26}to {\k78}feel {\k26}it {\k137}too
+Comment: 1,0:00:35.99,0:00:40.08,Default,,0,0,0,karaoke,{\k26}On {\k26}an {\k78}is{\k26}land {\k78}in {\k26}the {\k137}sun
+Comment: 1,0:00:40.18,0:00:44.27,Default,,0,0,0,karaoke,{\k26}We’ll {\k26}be {\k78}playin’ {\k26}and {\k78}ha{\k26}vin’ {\k137}fun
+Comment: 1,0:00:44.36,0:00:47.54,Default,,0,0,0,karaoke,{\k26}And {\k26}it {\k52}makes {\k52}me {\k52}feel {\k52}so {\k45}fine
+Comment: 1,0:00:47.50,0:00:52.51,Default,,0,0,0,karaoke,{\k52}I {\k52}can’t {\k52}con{\k52}trol {\k52}my {\k228}brain
+Comment: 1,0:00:54.83,0:00:56.69,Default,,0,0,0,karaoke,{\k52}Hip {\k124}hip
+Comment: 1,0:00:59.01,0:01:00.55,Default,,0,0,0,karaoke,{\k52}Hip {\k91}hip
+Comment: 1,0:01:01.10,0:01:05.26,Default,,0,0,0,karaoke,{\k26}When {\k26}you’re {\k78}on {\k26}a {\k78}gol{\k26}den {\k143}sea
+Comment: 1,0:01:05.29,0:01:09.38,Default,,0,0,0,karaoke,{\k26}You {\k26}don’t {\k78}need {\k26}no {\k78}me{\k26}mo{\k137}ry
+Comment: 1,0:01:09.48,0:01:13.63,Default,,0,0,0,karaoke,{\k26}Just {\k26}a {\k78}place {\k26}to {\k78}call {\k26}your {\k143}own
+Comment: 1,0:01:13.66,0:01:17.75,Default,,0,0,0,karaoke,{\k26}As {\k26}we {\k78}drift {\k26}in{\k78}to {\k26}the {\k137}zone
+Comment: 1,0:01:17.85,0:01:21.94,Default,,0,0,0,karaoke,{\k26}On {\k26}an {\k78}is{\k26}land {\k78}in {\k26}the {\k137}sun
+Comment: 1,0:01:22.03,0:01:26.12,Default,,0,0,0,karaoke,{\k26}We’ll {\k26}be {\k78}playin’ {\k26}and {\k78}ha{\k26}vin’ {\k137}fun
+Comment: 1,0:01:26.22,0:01:29.39,Default,,0,0,0,karaoke,{\k26}And {\k26}it {\k52}makes {\k52}me {\k52}feel {\k52}so {\k45}fine
+Comment: 1,0:01:29.36,0:01:33.78,Default,,0,0,0,karaoke,{\k52}I {\k52}can’t {\k52}con{\k52}trol {\k52}my {\k170}brain
+Comment: 1,0:01:33.81,0:01:37.96,Default,,0,0,0,karaoke,{\k52}We’ll {\k52}run {\k52}a{\k78}way {\k26}to{\k26}ge{\k117}ther
+Comment: 1,0:01:37.99,0:01:42.15,Default,,0,0,0,karaoke,{\k52}We’ll {\k52}spend {\k52}some {\k78}time {\k26}for{\k26}e{\k117}ver
+Comment: 1,0:01:42.18,0:01:48.69,Default,,0,0,0,karaoke,{\k52}We’ll {\k52}ne{\k52}ver {\k52}feel {\k52}bad {\k52}a{\k52}ny{\k78}mo{\k13}~{\k13}~{\k170}~re
+Comment: 1,0:01:49.24,0:01:51.11,Default,,0,0,0,karaoke,{\k52}Hip {\k124}hip
+Comment: 1,0:01:53.43,0:01:55.29,Default,,0,0,0,karaoke,{\k52}Hip {\k124}hip
+Comment: 1,0:01:57.61,0:02:00.46,Default,,0,0,0,karaoke,{\k52}Hip {\k222}hip
+Comment: 1,0:02:16.45,0:02:20.54,Default,,0,0,0,karaoke,{\k26}On {\k26}an {\k78}is{\k26}land {\k78}in {\k26}the {\k137}sun
+Comment: 1,0:02:20.64,0:02:24.73,Default,,0,0,0,karaoke,{\k26}We’ll {\k26}be {\k78}playin’ {\k26}and {\k78}ha{\k26}vin’ {\k137}fun
+Comment: 1,0:02:24.82,0:02:28.00,Default,,0,0,0,karaoke,{\k26}And {\k26}it {\k52}makes {\k52}me {\k52}feel {\k52}so {\k45}fine
+Comment: 1,0:02:27.96,0:02:32.38,Default,,0,0,0,karaoke,{\k52}I {\k52}can’t {\k52}con{\k52}trol {\k52}my {\k170}brain
+Comment: 1,0:02:32.41,0:02:36.57,Default,,0,0,0,karaoke,{\k52}We’ll {\k52}run {\k52}a{\k78}way {\k26}to{\k26}ge{\k117}ther
+Comment: 1,0:02:36.60,0:02:40.75,Default,,0,0,0,karaoke,{\k52}We’ll {\k52}spend {\k52}some {\k78}time {\k26}for{\k26}e{\k117}ver
+Comment: 1,0:02:40.78,0:02:47.29,Default,,0,0,0,karaoke,{\k52}We’ll {\k52}ne{\k52}ver {\k52}feel {\k52}bad {\k52}a{\k52}ny{\k78}mo{\k13}~{\k13}~{\k170}~re
+Comment: 1,0:02:47.85,0:02:49.71,Default,,0,0,0,karaoke,{\k52}Hip {\k124}hip
+Comment: 1,0:02:52.03,0:02:58.08,Default,,0,0,0,karaoke,{\k26}We{\k26}~’ll {\k52}ne{\k52}ver {\k52}feel {\k52}bad {\k52}a{\k52}ny{\k52}mo{\k26}~{\k150}~re
+Comment: 1,0:03:00.14,0:03:02.27,Default,,0,0,0,karaoke,{\k52}No {\k150}no
+Comment: 1,0:03:04.59,0:03:10.64,Default,,0,0,0,karaoke,{\k26}We{\k26}~’ll {\k52}ne{\k52}ver {\k52}feel {\k52}bad {\k52}a{\k52}ny{\k52}mo{\k26}~{\k150}~re
+Comment: 1,0:03:12.70,0:03:13.85,Default,,0,0,0,karaoke,{\k52}No {\k52}no
+Dialogue: 1,0:00:03.70,0:00:06.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hip {\k124}hip
+Dialogue: 1,0:00:07.88,0:00:10.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hip {\k124}hip
+Dialogue: 1,0:00:12.07,0:00:14.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hip {\k124}hip
+Dialogue: 1,0:00:16.25,0:00:18.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hip {\k91}hip
+Dialogue: 1,0:00:18.35,0:00:23.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}When {\k26}you’re {\k78}on {\k26}a {\k78}ho{\k26}li{\k143}day
+Dialogue: 1,0:00:22.53,0:00:27.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k26}can’t {\k78}find {\k26}the {\k78}words {\k26}to {\k137}say
+Dialogue: 1,0:00:26.72,0:00:31.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}All {\k26}the {\k78}things {\k26}that {\k78}come {\k26}to {\k143}you
+Dialogue: 1,0:00:30.90,0:00:35.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}I {\k78}want {\k26}to {\k78}feel {\k26}it {\k137}too
+Dialogue: 1,0:00:35.09,0:00:40.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}On {\k26}an {\k78}is{\k26}land {\k78}in {\k26}the {\k137}sun
+Dialogue: 1,0:00:39.28,0:00:44.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’ll {\k26}be {\k78}playin’ {\k26}and {\k78}ha{\k26}vin’ {\k137}fun
+Dialogue: 1,0:00:43.46,0:00:47.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}it {\k52}makes {\k52}me {\k52}feel {\k52}so {\k45}fine
+Dialogue: 1,0:00:46.60,0:00:52.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I {\k52}can’t {\k52}con{\k52}trol {\k52}my {\k228}brain
+Dialogue: 1,0:00:53.93,0:00:56.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hip {\k124}hip
+Dialogue: 1,0:00:58.11,0:01:00.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hip {\k91}hip
+Dialogue: 1,0:01:00.20,0:01:05.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}When {\k26}you’re {\k78}on {\k26}a {\k78}gol{\k26}den {\k143}sea
+Dialogue: 1,0:01:04.39,0:01:09.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k26}don’t {\k78}need {\k26}no {\k78}me{\k26}mo{\k137}ry
+Dialogue: 1,0:01:08.58,0:01:13.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Just {\k26}a {\k78}place {\k26}to {\k78}call {\k26}your {\k143}own
+Dialogue: 1,0:01:12.76,0:01:17.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}As {\k26}we {\k78}drift {\k26}in{\k78}to {\k26}the {\k137}zone
+Dialogue: 1,0:01:16.95,0:01:21.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}On {\k26}an {\k78}is{\k26}land {\k78}in {\k26}the {\k137}sun
+Dialogue: 1,0:01:21.13,0:01:26.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’ll {\k26}be {\k78}playin’ {\k26}and {\k78}ha{\k26}vin’ {\k137}fun
+Dialogue: 1,0:01:25.32,0:01:29.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}it {\k52}makes {\k52}me {\k52}feel {\k52}so {\k45}fine
+Dialogue: 1,0:01:28.46,0:01:33.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I {\k52}can’t {\k52}con{\k52}trol {\k52}my {\k170}brain
+Dialogue: 1,0:01:32.91,0:01:37.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}We’ll {\k52}run {\k52}a{\k78}way {\k26}to{\k26}ge{\k117}ther
+Dialogue: 1,0:01:37.09,0:01:42.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}We’ll {\k52}spend {\k52}some {\k78}time {\k26}for{\k26}e{\k117}ver
+Dialogue: 1,0:01:41.28,0:01:48.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}We’ll {\k52}ne{\k52}ver {\k52}feel {\k52}bad {\k52}a{\k52}ny{\k78}mo{\k13}~{\k13}~{\k170}~re
+Dialogue: 1,0:01:48.34,0:01:51.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hip {\k124}hip
+Dialogue: 1,0:01:52.53,0:01:55.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hip {\k124}hip
+Dialogue: 1,0:01:56.71,0:02:00.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hip {\k222}hip
+Dialogue: 1,0:02:15.55,0:02:20.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}On {\k26}an {\k78}is{\k26}land {\k78}in {\k26}the {\k137}sun
+Dialogue: 1,0:02:19.74,0:02:24.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’ll {\k26}be {\k78}playin’ {\k26}and {\k78}ha{\k26}vin’ {\k137}fun
+Dialogue: 1,0:02:23.92,0:02:28.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}it {\k52}makes {\k52}me {\k52}feel {\k52}so {\k45}fine
+Dialogue: 1,0:02:27.06,0:02:32.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I {\k52}can’t {\k52}con{\k52}trol {\k52}my {\k170}brain
+Dialogue: 1,0:02:31.51,0:02:36.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}We’ll {\k52}run {\k52}a{\k78}way {\k26}to{\k26}ge{\k117}ther
+Dialogue: 1,0:02:35.70,0:02:40.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}We’ll {\k52}spend {\k52}some {\k78}time {\k26}for{\k26}e{\k117}ver
+Dialogue: 1,0:02:39.88,0:02:47.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}We’ll {\k52}ne{\k52}ver {\k52}feel {\k52}bad {\k52}a{\k52}ny{\k78}mo{\k13}~{\k13}~{\k170}~re
+Dialogue: 1,0:02:46.95,0:02:49.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hip {\k124}hip
+Dialogue: 1,0:02:51.13,0:02:58.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We{\k26}~’ll {\k52}ne{\k52}ver {\k52}feel {\k52}bad {\k52}a{\k52}ny{\k52}mo{\k26}~{\k150}~re
+Dialogue: 1,0:02:59.24,0:03:02.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}No {\k150}no
+Dialogue: 1,0:03:03.69,0:03:10.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We{\k26}~’ll {\k52}ne{\k52}ver {\k52}feel {\k52}bad {\k52}a{\k52}ny{\k52}mo{\k26}~{\k150}~re
+Dialogue: 1,0:03:11.80,0:03:13.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}No {\k52}no

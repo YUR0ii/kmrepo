@@ -1,0 +1,92 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Strawberry Fields Forever
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:10.98,0:00:13.55,Default,,0,0,0,karaoke,{\k32}Let {\k32}me {\k40}take {\k64}you {\k76}down,
+Comment: 1,0:00:13.57,0:00:16.59,Default,,0,0,0,karaoke,{\k32}’Cause {\k32}I’m {\k40}go{\k64}in’ {\k121}to
+Comment: 1,0:00:16.81,0:00:19.75,Default,,0,0,0,karaoke,{\k48}Straw{\k40}ber{\k48}ry {\k145}fields.
+Comment: 1,0:00:22.08,0:00:24.20,Default,,0,0,0,karaoke,{\k40}No{\k32}thing {\k56}is {\k72}real
+Comment: 1,0:00:25.64,0:00:28.74,Default,,0,0,0,karaoke,{\k32}And {\k40}no{\k24}thing {\k32}to {\k32}get {\k24}hung {\k24}a{\k89}bout.
+Comment: 1,0:00:30.02,0:00:33.85,Default,,0,0,0,karaoke,{\k48}Straw{\k32}ber{\k32}ry {\k32}fie{\k40}~lds {\k32}for{\k32}e{\k121}ver.
+Comment: 1,0:00:34.80,0:00:39.52,Default,,0,0,0,karaoke,{\k40}Li{\k48}ving {\k40}is {\k56}ea{\k48}sy {\k32}with {\k97}eyes {\k97}closed.
+Comment: 1,0:00:40.39,0:00:44.14,Default,,0,0,0,karaoke,{\k32}Mis{\k32}un{\k32}der{\k40}stan{\k32}ding {\k32}all {\k40}you {\k121}see.
+Comment: 1,0:00:45.82,0:00:48.43,Default,,0,0,0,karaoke,{\k16}It’s {\k24}get{\k32}ting {\k48}hard {\k32}to {\k40}be {\k32}some{\k24}one,
+Comment: 1,0:00:48.41,0:00:50.22,Default,,0,0,0,karaoke,{\k16}But {\k16}it {\k32}all {\k16}wo{\k24}~rks {\k64}out.
+Comment: 1,0:00:51.09,0:00:55.00,Default,,0,0,0,karaoke,{\k32}It {\k24}doe{\k40}sn’t {\k24}mat{\k32}ter {\k48}much {\k40}to {\k137}me.
+Comment: 1,0:00:56.76,0:00:59.41,Default,,0,0,0,karaoke,{\k32}Let {\k40}me {\k40}take {\k64}you {\k76}down,
+Comment: 1,0:00:59.44,0:01:05.53,Default,,0,0,0,karaoke,{\k32}’Cause {\k32}I’m {\k32}go{\k81}in’ {\k129}to {\k48}straw{\k32}ber{\k48}ry {\k162}fields.
+Comment: 1,0:01:07.30,0:01:09.83,Default,,0,0,0,karaoke,{\k48}No{\k40}thing {\k64}is {\k89}real
+Comment: 1,0:01:10.70,0:01:13.31,Default,,0,0,0,karaoke,{\k24}And {\k24}no{\k40}thing {\k24}to {\k24}get {\k24}hung {\k16}a{\k72}bout.
+Comment: 1,0:01:14.59,0:01:19.02,Default,,0,0,0,karaoke,{\k32}Straw{\k32}ber{\k32}ry {\k24}fie{\k40}~lds {\k24}for{\k32}e{\k214}ver.
+Comment: 1,0:01:21.56,0:01:26.44,Default,,0,0,0,karaoke,{\k48}No {\k48}one, {\k56}I {\k56}think, {\k32}is {\k32}in {\k113}my {\k89}tree.
+Comment: 1,0:01:27.15,0:01:30.98,Default,,0,0,0,karaoke,{\k32}I {\k24}mean {\k32}it {\k40}must {\k32}be {\k32}high {\k32}or {\k16}lo{\k16}~{\k113}~w.
+Comment: 1,0:01:32.34,0:01:34.87,Default,,0,0,0,karaoke,{\k24}That {\k24}is {\k24}you {\k56}can’t, {\k16}you {\k48}know, {\k32}tune {\k16}in,
+Comment: 1,0:01:34.85,0:01:36.73,Default,,0,0,0,karaoke,{\k16}But {\k16}it’s {\k32}a{\k16}~{\k24}~ll {\k72}right,
+Comment: 1,0:01:37.36,0:01:41.35,Default,,0,0,0,karaoke,{\k24}That {\k24}is, {\k32}I {\k40}think, {\k32}it’s {\k40}not {\k56}too {\k137}bad.
+Comment: 1,0:01:42.63,0:01:45.20,Default,,0,0,0,karaoke,{\k32}Let {\k32}me {\k40}take {\k56}you {\k85}down,
+Comment: 1,0:01:45.22,0:01:51.16,Default,,0,0,0,karaoke,{\k32}’Cause {\k32}I’m {\k40}go{\k81}in’ {\k121}to {\k48}straw{\k40}ber{\k40}ry {\k145}fields.
+Comment: 1,0:01:53.08,0:01:55.37,Default,,0,0,0,karaoke,{\k48}No{\k40}thing {\k56}is {\k72}real
+Comment: 1,0:01:56.40,0:01:59.02,Default,,0,0,0,karaoke,{\k32}And {\k24}no{\k32}thing {\k24}to {\k32}get {\k16}hung {\k16}a{\k72}bout.
+Comment: 1,0:02:00.29,0:02:04.73,Default,,0,0,0,karaoke,{\k40}Straw{\k24}ber{\k32}ry {\k32}fie{\k32}~lds {\k24}for{\k32}e{\k214}ver.
+Comment: 1,0:02:07.43,0:02:12.23,Default,,0,0,0,karaoke,{\k48}Al{\k72}ways {\k64}know {\k48}some{\k89}times {\k32}think {\k48}it’s {\k64}me,
+Comment: 1,0:02:13.02,0:02:16.93,Default,,0,0,0,karaoke,{\k24}But {\k24}you {\k24}know, {\k32}I {\k32}know {\k24}and {\k24}it’s {\k32}a {\k24}drea{\k24}~{\k113}~m.
+Comment: 1,0:02:18.12,0:02:20.17,Default,,0,0,0,karaoke,{\k40}I {\k24}think, {\k24}I {\k40}know, {\k24}I {\k40}mean
+Comment: 1,0:02:20.15,0:02:22.60,Default,,0,0,0,karaoke,{\k32}Ah {\k32}yes, {\k16}but {\k16}it’s {\k24}a{\k16}~{\k24}~ll {\k72}wrong.
+Comment: 1,0:02:23.31,0:02:26.81,Default,,0,0,0,karaoke,{\k16}That {\k24}is, {\k40}I {\k32}think, {\k48}I {\k16}dis{\k32}a{\k129}gree.
+Comment: 1,0:02:28.41,0:02:31.11,Default,,0,0,0,karaoke,{\k32}Let {\k40}me {\k40}take {\k64}you {\k81}down,
+Comment: 1,0:02:31.17,0:02:37.10,Default,,0,0,0,karaoke,{\k32}’Cause {\k32}I’m {\k40}go{\k72}in’ {\k137}to {\k48}straw{\k40}ber{\k40}ry {\k137}fields.
+Comment: 1,0:02:39.19,0:02:41.48,Default,,0,0,0,karaoke,{\k40}No{\k40}thing {\k56}is {\k81}real
+Comment: 1,0:02:42.51,0:02:45.29,Default,,0,0,0,karaoke,{\k32}And {\k32}no{\k32}thing {\k24}to {\k32}get {\k16}hung {\k24}a{\k72}bout.
+Comment: 1,0:02:46.57,0:02:49.58,Default,,0,0,0,karaoke,{\k32}Straw{\k32}ber{\k40}ry {\k24}fie{\k32}~lds {\k32}for{\k40}e{\k56}ver.
+Comment: 1,0:02:51.02,0:02:53.96,Default,,0,0,0,karaoke,{\k32}Straw{\k32}ber{\k32}ry {\k32}fie{\k32}~lds {\k32}for{\k32}e{\k56}ver.
+Comment: 1,0:02:54.75,0:02:57.53,Default,,0,0,0,karaoke,{\k40}Straw{\k32}ber{\k32}ry {\k32}fie{\k40}~lds {\k24}for{\k40}e{\k24}ver.
+Dialogue: 1,0:00:10.08,0:00:13.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Let {\k32}me {\k40}take {\k64}you {\k76}down,
+Dialogue: 1,0:00:12.67,0:00:16.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}’Cause {\k32}I’m {\k40}go{\k64}in’ {\k121}to
+Dialogue: 1,0:00:15.91,0:00:19.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Straw{\k40}ber{\k48}ry {\k145}fields.
+Dialogue: 1,0:00:21.18,0:00:24.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}No{\k32}thing {\k56}is {\k72}real
+Dialogue: 1,0:00:24.74,0:00:28.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k40}no{\k24}thing {\k32}to {\k32}get {\k24}hung {\k24}a{\k89}bout.
+Dialogue: 1,0:00:29.12,0:00:33.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Straw{\k32}ber{\k32}ry {\k32}fie{\k40}~lds {\k32}for{\k32}e{\k121}ver.
+Dialogue: 1,0:00:33.90,0:00:39.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Li{\k48}ving {\k40}is {\k56}ea{\k48}sy {\k32}with {\k97}eyes {\k97}closed.
+Dialogue: 1,0:00:39.49,0:00:44.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Mis{\k32}un{\k32}der{\k40}stan{\k32}ding {\k32}all {\k40}you {\k121}see.
+Dialogue: 1,0:00:44.92,0:00:48.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k24}get{\k32}ting {\k48}hard {\k32}to {\k40}be {\k32}some{\k24}one,
+Dialogue: 1,0:00:47.51,0:00:50.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}But {\k16}it {\k32}all {\k16}wo{\k24}~rks {\k64}out.
+Dialogue: 1,0:00:50.19,0:00:55.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}It {\k24}doe{\k40}sn’t {\k24}mat{\k32}ter {\k48}much {\k40}to {\k137}me.
+Dialogue: 1,0:00:55.86,0:00:59.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Let {\k40}me {\k40}take {\k64}you {\k76}down,
+Dialogue: 1,0:00:58.54,0:01:05.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}’Cause {\k32}I’m {\k32}go{\k81}in’ {\k129}to {\k48}straw{\k32}ber{\k48}ry {\k162}fields.
+Dialogue: 1,0:01:06.40,0:01:09.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}No{\k40}thing {\k64}is {\k89}real
+Dialogue: 1,0:01:09.80,0:01:13.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}no{\k40}thing {\k24}to {\k24}get {\k24}hung {\k16}a{\k72}bout.
+Dialogue: 1,0:01:13.69,0:01:19.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Straw{\k32}ber{\k32}ry {\k24}fie{\k40}~lds {\k24}for{\k32}e{\k214}ver.
+Dialogue: 1,0:01:20.66,0:01:26.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}No {\k48}one, {\k56}I {\k56}think, {\k32}is {\k32}in {\k113}my {\k89}tree.
+Dialogue: 1,0:01:26.25,0:01:30.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k24}mean {\k32}it {\k40}must {\k32}be {\k32}high {\k32}or {\k16}lo{\k16}~{\k113}~w.
+Dialogue: 1,0:01:31.44,0:01:34.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}That {\k24}is {\k24}you {\k56}can’t, {\k16}you {\k48}know, {\k32}tune {\k16}in,
+Dialogue: 1,0:01:33.95,0:01:36.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}But {\k16}it’s {\k32}a{\k16}~{\k24}~ll {\k72}right,
+Dialogue: 1,0:01:36.46,0:01:41.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}That {\k24}is, {\k32}I {\k40}think, {\k32}it’s {\k40}not {\k56}too {\k137}bad.
+Dialogue: 1,0:01:41.73,0:01:45.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Let {\k32}me {\k40}take {\k56}you {\k85}down,
+Dialogue: 1,0:01:44.32,0:01:51.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}’Cause {\k32}I’m {\k40}go{\k81}in’ {\k121}to {\k48}straw{\k40}ber{\k40}ry {\k145}fields.
+Dialogue: 1,0:01:52.18,0:01:55.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}No{\k40}thing {\k56}is {\k72}real
+Dialogue: 1,0:01:55.50,0:01:59.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k24}no{\k32}thing {\k24}to {\k32}get {\k16}hung {\k16}a{\k72}bout.
+Dialogue: 1,0:01:59.39,0:02:04.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Straw{\k24}ber{\k32}ry {\k32}fie{\k32}~lds {\k24}for{\k32}e{\k214}ver.
+Dialogue: 1,0:02:06.53,0:02:12.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Al{\k72}ways {\k64}know {\k48}some{\k89}times {\k32}think {\k48}it’s {\k64}me,
+Dialogue: 1,0:02:12.12,0:02:16.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}you {\k24}know, {\k32}I {\k32}know {\k24}and {\k24}it’s {\k32}a {\k24}drea{\k24}~{\k113}~m.
+Dialogue: 1,0:02:17.22,0:02:20.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}I {\k24}think, {\k24}I {\k40}know, {\k24}I {\k40}mean
+Dialogue: 1,0:02:19.25,0:02:22.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Ah {\k32}yes, {\k16}but {\k16}it’s {\k24}a{\k16}~{\k24}~ll {\k72}wrong.
+Dialogue: 1,0:02:22.41,0:02:26.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}That {\k24}is, {\k40}I {\k32}think, {\k48}I {\k16}dis{\k32}a{\k129}gree.
+Dialogue: 1,0:02:27.51,0:02:31.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Let {\k40}me {\k40}take {\k64}you {\k81}down,
+Dialogue: 1,0:02:30.27,0:02:37.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}’Cause {\k32}I’m {\k40}go{\k72}in’ {\k137}to {\k48}straw{\k40}ber{\k40}ry {\k137}fields.
+Dialogue: 1,0:02:38.29,0:02:41.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}No{\k40}thing {\k56}is {\k81}real
+Dialogue: 1,0:02:41.61,0:02:45.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k32}no{\k32}thing {\k24}to {\k32}get {\k16}hung {\k24}a{\k72}bout.
+Dialogue: 1,0:02:45.67,0:02:49.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Straw{\k32}ber{\k40}ry {\k24}fie{\k32}~lds {\k32}for{\k40}e{\k56}ver.
+Dialogue: 1,0:02:50.12,0:02:53.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Straw{\k32}ber{\k32}ry {\k32}fie{\k32}~lds {\k32}for{\k32}e{\k56}ver.
+Dialogue: 1,0:02:53.85,0:02:57.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Straw{\k32}ber{\k32}ry {\k32}fie{\k40}~lds {\k24}for{\k40}e{\k24}ver.

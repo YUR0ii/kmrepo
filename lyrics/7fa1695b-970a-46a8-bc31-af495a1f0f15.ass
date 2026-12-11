@@ -1,0 +1,86 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Until It’s Gone
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:22.36,0:00:26.50,Default,,0,0,0,karaoke,{\k26}A {\k26}fi{\k26}~re {\k26}needs {\k26}a {\k19}space{\k58}~ {\k52}to{\k26}~ {\k117}burn
+Comment: 1,0:00:26.53,0:00:30.22,Default,,0,0,0,karaoke,{\k26}A {\k26}breath {\k26}to {\k26}build {\k26}a {\k228}glow
+Comment: 1,0:00:30.70,0:00:34.78,Default,,0,0,0,karaoke,{\k26}I’ve {\k26}heard {\k26}it {\k26}said {\k26}a {\k78}thou{\k52}san{\k26}~d {\k110}times
+Comment: 1,0:00:34.88,0:00:38.89,Default,,0,0,0,karaoke,{\k26}But {\k52}now {\k19}I{\k32}~ {\k260}know
+Comment: 1,0:00:39.31,0:00:43.39,Default,,0,0,0,karaoke,{\k52}That {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got {\k84}~
+Comment: 1,0:00:43.49,0:00:47.63,Default,,0,0,0,karaoke,{\k52}Oh {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got{\k91}~
+Comment: 1,0:00:47.66,0:00:51.54,Default,,0,0,0,karaoke,{\k52}No {\k52}you {\k52}don’t {\k26}know{\k26}~ {\k26}what {\k52}you’ve {\k26}got{\k65}~
+Comment: 1,0:00:51.57,0:00:58.13,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k52}it’s {\k541}gone
+Comment: 1,0:00:59.92,0:01:08.17,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k52}it’s {\k443}gone{\k52}~{\k52}~{\k52}~{\k26}~{\k84}~
+Comment: 1,0:01:08.27,0:01:12.15,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k52}it’s {\k273}gone!
+Comment: 1,0:01:21.83,0:01:25.98,Default,,0,0,0,karaoke,{\k26}I {\k26}thought {\k26}I {\k26}kept {\k26}you {\k78}save {\k52}an{\k26}~d {\k117}sound
+Comment: 1,0:01:26.01,0:01:29.82,Default,,0,0,0,karaoke,{\k26}I {\k26}thought {\k26}I {\k26}made {\k26}you {\k241}strong
+Comment: 1,0:01:30.18,0:01:34.32,Default,,0,0,0,karaoke,{\k26}But {\k26}some{\k26}thing {\k26}made {\k26}me {\k26}re{\k52}~{\k52}a{\k26}~{\k117}lize
+Comment: 1,0:01:34.36,0:01:37.91,Default,,0,0,0,karaoke,{\k26}That {\k52}I {\k52}was {\k215}wrong
+Comment: 1,0:01:38.53,0:01:42.67,Default,,0,0,0,karaoke,{\k26}’Cause {\k26}fin{\k26}ding {\k26}what {\k26}you {\k78}got {\k52}some{\k26}~{\k117}times
+Comment: 1,0:01:42.70,0:01:46.72,Default,,0,0,0,karaoke,{\k26}Is {\k26}fin{\k26}ding {\k26}it {\k26}a{\k260}lone
+Comment: 1,0:01:46.88,0:01:51.02,Default,,0,0,0,karaoke,{\k26}And {\k26}I {\k26}can {\k26}fin{\k26}ally {\k78}see {\k52}your{\k26}~ {\k117}light
+Comment: 1,0:01:51.05,0:01:54.93,Default,,0,0,0,karaoke,{\k26}When {\k52}I {\k52}let {\k247}go
+Comment: 1,0:01:55.49,0:01:59.37,Default,,0,0,0,karaoke,{\k52}’Cause {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got{\k65}~
+Comment: 1,0:01:59.40,0:02:07.72,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k78}it’s {\k417}go{\k52}~{\k26}~{\k78}~{\k26}~{\k91}~ne
+Comment: 1,0:02:07.75,0:02:16.06,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k52}it’s {\k443}go{\k52}~{\k26}~{\k78}~{\k26}~{\k91}~ne
+Comment: 1,0:02:16.09,0:02:19.98,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k52}it’s {\k273}gone!
+Comment: 1,0:02:32.79,0:02:36.93,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k52}it’s {\k208}gone{\k91}~
+Comment: 1,0:02:36.96,0:02:41.11,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k52}it’s {\k208}gone{\k91}~
+Comment: 1,0:02:41.14,0:02:45.28,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k52}it’s {\k208}gone{\k91}~
+Comment: 1,0:02:45.31,0:02:53.56,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k78}it’s {\k417}go{\k52}~{\k26}~{\k78}~{\k26}~{\k84}~ne
+Comment: 1,0:02:53.66,0:03:02.24,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k52}it’s {\k443}go{\k52}~{\k26}~{\k78}~{\k26}~{\k117}~ne
+Comment: 1,0:03:02.27,0:03:06.41,Default,,0,0,0,karaoke,{\k52}’Cause {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got{\k91}~
+Comment: 1,0:03:06.44,0:03:10.59,Default,,0,0,0,karaoke,{\k52}Oh {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got{\k91}~
+Comment: 1,0:03:10.62,0:03:14.76,Default,,0,0,0,karaoke,{\k52}No {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got{\k91}~
+Comment: 1,0:03:14.79,0:03:18.93,Default,,0,0,0,karaoke,{\k52}It’s {\k52}your {\k52}bat{\k52}tle {\k26}to {\k52}be {\k26}fough{\k91}~t!
+Comment: 1,0:03:18.96,0:03:22.85,Default,,0,0,0,karaoke,{\k52}No {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k91}got!
+Comment: 1,0:03:22.88,0:03:26.76,Default,,0,0,0,karaoke,{\k26}Un{\k26}til {\k52}it’s {\k273}gone!
+Comment: 1,0:03:29.66,0:03:32.63,Default,,0,0,0,karaoke,{\k26}’Til {\k52}it’s {\k208}gone!!
+Comment: 1,0:03:32.79,0:03:36.28,Default,,0,0,0,karaoke,{\k26}’Til {\k52}it’s {\k260}gone!!!
+Dialogue: 1,0:00:21.46,0:00:26.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A {\k26}fi{\k26}~re {\k26}needs {\k26}a {\k19}space{\k58}~ {\k52}to{\k26}~ {\k117}burn
+Dialogue: 1,0:00:25.63,0:00:30.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A {\k26}breath {\k26}to {\k26}build {\k26}a {\k228}glow
+Dialogue: 1,0:00:29.80,0:00:34.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’ve {\k26}heard {\k26}it {\k26}said {\k26}a {\k78}thou{\k52}san{\k26}~d {\k110}times
+Dialogue: 1,0:00:33.98,0:00:38.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k52}now {\k19}I{\k32}~ {\k260}know
+Dialogue: 1,0:00:38.41,0:00:43.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}That {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got {\k84}~
+Dialogue: 1,0:00:42.59,0:00:47.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Oh {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got{\k91}~
+Dialogue: 1,0:00:46.76,0:00:51.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}No {\k52}you {\k52}don’t {\k26}know{\k26}~ {\k26}what {\k52}you’ve {\k26}got{\k65}~
+Dialogue: 1,0:00:50.67,0:00:58.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k52}it’s {\k541}gone
+Dialogue: 1,0:00:59.02,0:01:08.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k52}it’s {\k443}gone{\k52}~{\k52}~{\k52}~{\k26}~{\k84}~
+Dialogue: 1,0:01:07.37,0:01:12.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k52}it’s {\k273}gone!
+Dialogue: 1,0:01:20.93,0:01:25.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}thought {\k26}I {\k26}kept {\k26}you {\k78}save {\k52}an{\k26}~d {\k117}sound
+Dialogue: 1,0:01:25.11,0:01:29.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}thought {\k26}I {\k26}made {\k26}you {\k241}strong
+Dialogue: 1,0:01:29.28,0:01:34.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k26}some{\k26}thing {\k26}made {\k26}me {\k26}re{\k52}~{\k52}a{\k26}~{\k117}lize
+Dialogue: 1,0:01:33.46,0:01:37.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That {\k52}I {\k52}was {\k215}wrong
+Dialogue: 1,0:01:37.63,0:01:42.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Cause {\k26}fin{\k26}ding {\k26}what {\k26}you {\k78}got {\k52}some{\k26}~{\k117}times
+Dialogue: 1,0:01:41.80,0:01:46.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Is {\k26}fin{\k26}ding {\k26}it {\k26}a{\k260}lone
+Dialogue: 1,0:01:45.98,0:01:51.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}I {\k26}can {\k26}fin{\k26}ally {\k78}see {\k52}your{\k26}~ {\k117}light
+Dialogue: 1,0:01:50.15,0:01:54.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}When {\k52}I {\k52}let {\k247}go
+Dialogue: 1,0:01:54.59,0:01:59.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}’Cause {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got{\k65}~
+Dialogue: 1,0:01:58.50,0:02:07.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k78}it’s {\k417}go{\k52}~{\k26}~{\k78}~{\k26}~{\k91}~ne
+Dialogue: 1,0:02:06.85,0:02:16.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k52}it’s {\k443}go{\k52}~{\k26}~{\k78}~{\k26}~{\k91}~ne
+Dialogue: 1,0:02:15.19,0:02:19.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k52}it’s {\k273}gone!
+Dialogue: 1,0:02:31.89,0:02:36.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k52}it’s {\k208}gone{\k91}~
+Dialogue: 1,0:02:36.06,0:02:41.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k52}it’s {\k208}gone{\k91}~
+Dialogue: 1,0:02:40.24,0:02:45.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k52}it’s {\k208}gone{\k91}~
+Dialogue: 1,0:02:44.41,0:02:53.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k78}it’s {\k417}go{\k52}~{\k26}~{\k78}~{\k26}~{\k84}~ne
+Dialogue: 1,0:02:52.76,0:03:02.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k52}it’s {\k443}go{\k52}~{\k26}~{\k78}~{\k26}~{\k117}~ne
+Dialogue: 1,0:03:01.37,0:03:06.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}’Cause {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got{\k91}~
+Dialogue: 1,0:03:05.54,0:03:10.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Oh {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got{\k91}~
+Dialogue: 1,0:03:09.72,0:03:14.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}No {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k26}got{\k91}~
+Dialogue: 1,0:03:13.89,0:03:18.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}It’s {\k52}your {\k52}bat{\k52}tle {\k26}to {\k52}be {\k26}fough{\k91}~t!
+Dialogue: 1,0:03:18.06,0:03:22.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}No {\k52}you {\k52}don’t {\k52}know {\k26}what {\k52}you’ve {\k91}got!
+Dialogue: 1,0:03:21.98,0:03:26.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k26}til {\k52}it’s {\k273}gone!
+Dialogue: 1,0:03:28.76,0:03:32.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Til {\k52}it’s {\k208}gone!!
+Dialogue: 1,0:03:31.89,0:03:36.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Til {\k52}it’s {\k260}gone!!!

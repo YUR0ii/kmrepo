@@ -1,0 +1,90 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Ace Of Spades
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.36,0:00:14.83,Default,,0,0,0,karaoke,{\k21}If {\k21}you {\k21}like {\k21}to {\k31}gam{\k21}ble
+Comment: 1,0:00:14.83,0:00:16.57,Default,,0,0,0,karaoke,{\k21}I {\k21}tell {\k21}you {\k21}I’m {\k21}your {\k58}man
+Comment: 1,0:00:16.58,0:00:18.26,Default,,0,0,0,karaoke,{\k21}You {\k42}win {\k42}some {\k31}lose {\k21}some
+Comment: 1,0:00:18.27,0:00:22.12,Default,,0,0,0,karaoke,{\k21}It’s {\k31}all {\k21}the {\k42}same {\k21}to {\k21}me{\k216}~
+Comment: 1,0:00:26.61,0:00:28.46,Default,,0,0,0,karaoke,{\k21}The {\k21}plea{\k21}sure {\k21}is {\k21}to {\k68}play
+Comment: 1,0:00:28.51,0:00:31.15,Default,,0,0,0,karaoke,{\k21}Makes {\k21}no {\k21}dif{\k21}ference {\k21}what {\k21}you {\k10}say{\k116}~
+Comment: 1,0:00:33.58,0:00:35.22,Default,,0,0,0,karaoke,{\k21}I {\k21}don’t {\k21}share {\k21}your {\k68}greed
+Comment: 1,0:00:35.22,0:00:36.59,Default,,0,0,0,karaoke,{\k10}The {\k21}on{\k21}ly {\k21}card {\k21}I {\k31}need
+Comment: 1,0:00:36.59,0:00:38.54,Default,,0,0,0,karaoke,{\k26}Is {\k21}the {\k31}Ace {\k21}of {\k10}Spades{\k73}~
+Comment: 1,0:00:38.55,0:00:41.87,Default,,0,0,0,karaoke,{\k21}The {\k31}Ace {\k21}of {\k10}Spades{\k237}~
+Comment: 1,0:00:43.88,0:00:45.62,Default,,0,0,0,karaoke,{\k21}Play{\k21}ing {\k21}for {\k21}the {\k31}high {\k47}one
+Comment: 1,0:00:45.63,0:00:47.31,Default,,0,0,0,karaoke,{\k21}Danc{\k21}ing {\k21}with {\k21}the {\k21}dev{\k52}il
+Comment: 1,0:00:47.32,0:00:48.79,Default,,0,0,0,karaoke,{\k21}Go{\k21}ing {\k21}with {\k21}the {\k52}flow
+Comment: 1,0:00:48.80,0:00:52.70,Default,,0,0,0,karaoke,{\k31}It’s {\k31}all {\k26}a {\k36}game {\k21}to {\k232}me
+Comment: 1,0:00:57.40,0:00:59.14,Default,,0,0,0,karaoke,{\k26}Se{\k21}ven {\k21}or {\k21}e{\k21}le{\k52}ven
+Comment: 1,0:00:59.15,0:01:01.89,Default,,0,0,0,karaoke,{\k42}Snake {\k31}eyes {\k31}watch{\k21}ing {\k10}you{\k126}~
+Comment: 1,0:01:04.27,0:01:05.96,Default,,0,0,0,karaoke,{\k21}Dou{\k21}ble {\k21}up {\k21}or {\k73}quit
+Comment: 1,0:01:06.01,0:01:07.49,Default,,0,0,0,karaoke,{\k21}Dou{\k21}ble {\k21}stake {\k21}or {\k52}split
+Comment: 1,0:01:07.49,0:01:09.18,Default,,0,0,0,karaoke,{\k21}The {\k31}Ace {\k21}of {\k10}Spades{\k73}~
+Comment: 1,0:01:09.18,0:01:12.61,Default,,0,0,0,karaoke,{\k21}The {\k31}Ace {\k31}of {\k21}Spades{\k227}~
+Comment: 1,0:01:17.58,0:01:19.26,Default,,0,0,0,karaoke,{\k21}You {\k21}know {\k21}I’m {\k21}born {\k21}to {\k52}lose
+Comment: 1,0:01:19.27,0:01:21.01,Default,,0,0,0,karaoke,{\k21}And {\k21}gam{\k10}bl{\k31}ing’s {\k21}for {\k10}fools{\k47}~
+Comment: 1,0:01:21.01,0:01:21.91,Default,,0,0,0,karaoke,{\k21}But {\k21}that’s {\k10}the {\k26}way
+Comment: 1,0:01:21.86,0:01:23.01,Default,,0,0,0,karaoke,{\k21}I {\k21}like {\k21}it {\k21}ba{\k21}by
+Comment: 1,0:01:22.97,0:01:24.07,Default,,0,0,0,karaoke,{\k21}I {\k21}don’t {\k21}wan{\k10}na {\k26}live
+Comment: 1,0:01:24.02,0:01:26.71,Default,,0,0,0,karaoke,{\k21}For{\k21}ev{\k216}er
+Comment: 1,0:01:29.46,0:01:33.42,Default,,0,0,0,karaoke,{\k21}And {\k21}don’t {\k21}for{\k21}get {\k21}the {\k42}Jo{\k237}ker
+Comment: 1,0:01:58.20,0:01:59.78,Default,,0,0,0,karaoke,{\k21}Push{\k21}ing {\k21}up {\k21}the {\k31}an{\k31}te
+Comment: 1,0:01:59.78,0:02:01.89,Default,,0,0,0,karaoke,{\k21}I {\k21}know {\k21}you {\k21}wan{\k21}na {\k31}see {\k63}me
+Comment: 1,0:02:01.95,0:02:03.16,Default,,0,0,0,karaoke,{\k21}Read {\k21}’em {\k21}and {\k47}weep
+Comment: 1,0:02:03.16,0:02:07.01,Default,,0,0,0,karaoke,{\k21}The {\k31}dead {\k31}man’s {\k42}hand {\k21}a{\k10}gain{\k216}~
+Comment: 1,0:02:11.66,0:02:13.61,Default,,0,0,0,karaoke,{\k21}I {\k21}see {\k21}it {\k21}in {\k21}your {\k79}eyes
+Comment: 1,0:02:13.67,0:02:16.41,Default,,0,0,0,karaoke,{\k31}Take {\k31}one {\k31}look {\k31}and {\k137}die
+Comment: 1,0:02:18.48,0:02:20.27,Default,,0,0,0,karaoke,{\k21}The {\k21}on{\k21}ly {\k21}thing {\k21}you {\k63}see
+Comment: 1,0:02:20.27,0:02:21.96,Default,,0,0,0,karaoke,{\k21}You {\k21}know {\k21}it’s {\k21}gon{\k21}na {\k52}be
+Comment: 1,0:02:21.96,0:02:23.65,Default,,0,0,0,karaoke,{\k21}The {\k31}Ace {\k31}of {\k10}Spades{\k63}~
+Comment: 1,0:02:23.65,0:02:25.23,Default,,0,0,0,karaoke,{\k21}The {\k36}Ace {\k26}of {\k10}Spades{\k52}~
+Dialogue: 1,0:00:12.46,0:00:14.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k21}you {\k21}like {\k21}to {\k31}gam{\k21}ble
+Dialogue: 1,0:00:13.93,0:00:16.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}tell {\k21}you {\k21}I’m {\k21}your {\k58}man
+Dialogue: 1,0:00:15.68,0:00:18.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k42}win {\k42}some {\k31}lose {\k21}some
+Dialogue: 1,0:00:17.37,0:00:22.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}It’s {\k31}all {\k21}the {\k42}same {\k21}to {\k21}me{\k216}~
+Dialogue: 1,0:00:25.71,0:00:28.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k21}plea{\k21}sure {\k21}is {\k21}to {\k68}play
+Dialogue: 1,0:00:27.61,0:00:31.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Makes {\k21}no {\k21}dif{\k21}ference {\k21}what {\k21}you {\k10}say{\k116}~
+Dialogue: 1,0:00:32.68,0:00:35.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}don’t {\k21}share {\k21}your {\k68}greed
+Dialogue: 1,0:00:34.32,0:00:36.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}The {\k21}on{\k21}ly {\k21}card {\k21}I {\k31}need
+Dialogue: 1,0:00:35.69,0:00:38.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Is {\k21}the {\k31}Ace {\k21}of {\k10}Spades{\k73}~
+Dialogue: 1,0:00:37.65,0:00:41.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k31}Ace {\k21}of {\k10}Spades{\k237}~
+Dialogue: 1,0:00:42.98,0:00:45.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Play{\k21}ing {\k21}for {\k21}the {\k31}high {\k47}one
+Dialogue: 1,0:00:44.73,0:00:47.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Danc{\k21}ing {\k21}with {\k21}the {\k21}dev{\k52}il
+Dialogue: 1,0:00:46.42,0:00:48.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Go{\k21}ing {\k21}with {\k21}the {\k52}flow
+Dialogue: 1,0:00:47.90,0:00:52.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}It’s {\k31}all {\k26}a {\k36}game {\k21}to {\k232}me
+Dialogue: 1,0:00:56.50,0:00:59.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Se{\k21}ven {\k21}or {\k21}e{\k21}le{\k52}ven
+Dialogue: 1,0:00:58.25,0:01:01.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Snake {\k31}eyes {\k31}watch{\k21}ing {\k10}you{\k126}~
+Dialogue: 1,0:01:03.37,0:01:05.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Dou{\k21}ble {\k21}up {\k21}or {\k73}quit
+Dialogue: 1,0:01:05.11,0:01:07.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Dou{\k21}ble {\k21}stake {\k21}or {\k52}split
+Dialogue: 1,0:01:06.59,0:01:09.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k31}Ace {\k21}of {\k10}Spades{\k73}~
+Dialogue: 1,0:01:08.28,0:01:12.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k31}Ace {\k31}of {\k21}Spades{\k227}~
+Dialogue: 1,0:01:16.68,0:01:19.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}know {\k21}I’m {\k21}born {\k21}to {\k52}lose
+Dialogue: 1,0:01:18.37,0:01:21.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}gam{\k10}bl{\k31}ing’s {\k21}for {\k10}fools{\k47}~
+Dialogue: 1,0:01:20.11,0:01:21.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k21}that’s {\k10}the {\k26}way
+Dialogue: 1,0:01:20.96,0:01:23.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}like {\k21}it {\k21}ba{\k21}by
+Dialogue: 1,0:01:22.07,0:01:24.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}don’t {\k21}wan{\k10}na {\k26}live
+Dialogue: 1,0:01:23.12,0:01:26.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}For{\k21}ev{\k216}er
+Dialogue: 1,0:01:28.56,0:01:33.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}don’t {\k21}for{\k21}get {\k21}the {\k42}Jo{\k237}ker
+Dialogue: 1,0:01:57.30,0:01:59.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Push{\k21}ing {\k21}up {\k21}the {\k31}an{\k31}te
+Dialogue: 1,0:01:58.88,0:02:01.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}know {\k21}you {\k21}wan{\k21}na {\k31}see {\k63}me
+Dialogue: 1,0:02:01.05,0:02:03.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Read {\k21}’em {\k21}and {\k47}weep
+Dialogue: 1,0:02:02.26,0:02:07.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k31}dead {\k31}man’s {\k42}hand {\k21}a{\k10}gain{\k216}~
+Dialogue: 1,0:02:10.76,0:02:13.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}see {\k21}it {\k21}in {\k21}your {\k79}eyes
+Dialogue: 1,0:02:12.77,0:02:16.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Take {\k31}one {\k31}look {\k31}and {\k137}die
+Dialogue: 1,0:02:17.58,0:02:20.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k21}on{\k21}ly {\k21}thing {\k21}you {\k63}see
+Dialogue: 1,0:02:19.37,0:02:21.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}know {\k21}it’s {\k21}gon{\k21}na {\k52}be
+Dialogue: 1,0:02:21.06,0:02:23.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k31}Ace {\k31}of {\k10}Spades{\k63}~
+Dialogue: 1,0:02:22.75,0:02:25.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k36}Ace {\k26}of {\k10}Spades{\k52}~

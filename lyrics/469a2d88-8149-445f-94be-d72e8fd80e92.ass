@@ -1,0 +1,98 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: I’ve Just Seen A Face
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.69,0:00:14.45,Default,,0,0,0,karaoke,{\k24}I’ve {\k24}just {\k24}seen {\k12}a {\k31}face, {\k31}I {\k31}can’t {\k12}for{\k12}~{\k24}get {\k12}the {\k24}time
+Comment: 1,0:00:14.48,0:00:17.49,Default,,0,0,0,karaoke,{\k12}Or{\k12}~ {\k24}place {\k24}where {\k12}we {\k37}just {\k24}met, {\k31}she’s {\k24}just {\k12}the {\k37}girl {\k24}for {\k12}me
+Comment: 1,0:00:17.52,0:00:20.66,Default,,0,0,0,karaoke,{\k12}And {\k37}I {\k24}want {\k12}all{\k12}~ {\k18}the {\k12}world{\k24}~ {\k12}to {\k24}see {\k31}we’ve {\k80}met
+Comment: 1,0:00:20.81,0:00:23.70,Default,,0,0,0,karaoke,{\k49}Mm {\k49}mm {\k49}mm {\k18}mm {\k24}mm {\k86}mm
+Comment: 1,0:00:23.85,0:00:25.50,Default,,0,0,0,karaoke,{\k12}Had {\k24}it {\k31}been {\k31}a{\k12}no{\k18}ther {\k24}day
+Comment: 1,0:00:25.52,0:00:27.48,Default,,0,0,0,karaoke,{\k12}I{\k12}~ {\k24}might {\k24}have {\k24}looked {\k24}the {\k12}o{\k31}ther {\k18}way
+Comment: 1,0:00:27.51,0:00:29.65,Default,,0,0,0,karaoke,{\k24}And {\k24}I’d {\k24}have {\k12}ne{\k31}ver {\k37}been {\k12}a{\k37}ware
+Comment: 1,0:00:29.68,0:00:32.63,Default,,0,0,0,karaoke,{\k12}But {\k24}as {\k12}it {\k24}is {\k12}I{\k24}~ {\k24}dream {\k12}of {\k31}her {\k18}to{\k86}night
+Comment: 1,0:00:32.78,0:00:35.67,Default,,0,0,0,karaoke,{\k49}Da {\k49}da {\k49}da {\k18}da {\k24}da {\k86}da
+Comment: 1,0:00:35.76,0:00:38.96,Default,,0,0,0,karaoke,{\k37}Fall{\k86}ing, {\k24}yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k68}lling
+Comment: 1,0:00:38.98,0:00:41.01,Default,,0,0,0,karaoke,{\k24}And {\k12}she {\k43}keeps {\k12}ca{\k24}~{\k74}lling
+Comment: 1,0:00:41.03,0:00:42.87,Default,,0,0,0,karaoke,{\k24}Me {\k24}back {\k12}a{\k111}gain
+Comment: 1,0:00:43.76,0:00:45.54,Default,,0,0,0,karaoke,{\k24}I {\k31}have {\k12}ne{\k24}ver {\k12}known{\k24}~ {\k12}the {\k24}like
+Comment: 1,0:00:45.56,0:00:47.77,Default,,0,0,0,karaoke,{\k12}Of{\k12}~ {\k24}this, {\k24}I’ve {\k12}been {\k24}a{\k37}lone {\k12}and {\k18}I {\k31}have
+Comment: 1,0:00:47.80,0:00:49.63,Default,,0,0,0,karaoke,{\k24}Missed {\k24}things {\k24}and {\k24}kept {\k12}out {\k31}of {\k31}sight
+Comment: 1,0:00:49.66,0:00:52.67,Default,,0,0,0,karaoke,{\k12}For {\k12}o{\k24}ther {\k37}girls {\k24}were {\k12}ne{\k24}ver {\k31}quite {\k31}like {\k80}this
+Comment: 1,0:00:52.82,0:00:55.65,Default,,0,0,0,karaoke,{\k49}Da {\k49}da {\k43}da {\k24}da {\k12}da {\k93}da
+Comment: 1,0:00:55.74,0:00:58.94,Default,,0,0,0,karaoke,{\k37}Fall{\k86}ing, {\k24}yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k68}lling
+Comment: 1,0:00:58.96,0:01:00.92,Default,,0,0,0,karaoke,{\k24}And {\k12}she {\k43}keeps {\k12}ca{\k18}~{\k74}lling
+Comment: 1,0:01:00.95,0:01:04.65,Default,,0,0,0,karaoke,{\k24}Me {\k24}back {\k12}a{\k297}gain
+Comment: 1,0:01:15.59,0:01:16.81,Default,,0,0,0,karaoke,{\k37}Fall{\k74}ing
+Comment: 1,0:01:16.83,0:01:18.79,Default,,0,0,0,karaoke,{\k24}Yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k68}lling
+Comment: 1,0:01:18.82,0:01:20.78,Default,,0,0,0,karaoke,{\k24}And {\k12}she {\k37}keeps {\k12}ca{\k24}~{\k74}lling
+Comment: 1,0:01:20.80,0:01:22.76,Default,,0,0,0,karaoke,{\k24}Me {\k24}back {\k12}a{\k124}gain
+Comment: 1,0:01:23.53,0:01:24.63,Default,,0,0,0,karaoke,{\k24}I’ve {\k24}just {\k24}seen {\k12}a {\k12}face
+Comment: 1,0:01:24.65,0:01:26.24,Default,,0,0,0,karaoke,{\k37}I {\k24}can’t {\k12}for{\k12}~{\k24}get {\k12}the {\k24}time
+Comment: 1,0:01:26.26,0:01:27.73,Default,,0,0,0,karaoke,{\k12}Or{\k12}~ {\k24}place {\k24}where {\k12}we {\k37}just {\k12}met
+Comment: 1,0:01:27.75,0:01:29.28,Default,,0,0,0,karaoke,{\k24}She’s {\k24}just {\k12}the {\k37}girl {\k24}for {\k18}me
+Comment: 1,0:01:29.30,0:01:32.38,Default,,0,0,0,karaoke,{\k12}And {\k37}I {\k24}want {\k12}all{\k12}~ {\k12}the {\k37}world {\k12}to {\k31}see {\k24}we’ve {\k80}met
+Comment: 1,0:01:32.53,0:01:35.36,Default,,0,0,0,karaoke,{\k49}Mm {\k49}mm {\k49}mm {\k12}da {\k24}da {\k86}da
+Comment: 1,0:01:35.45,0:01:38.65,Default,,0,0,0,karaoke,{\k37}Fall{\k86}ing, {\k24}yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k68}lling
+Comment: 1,0:01:38.67,0:01:40.70,Default,,0,0,0,karaoke,{\k24}And {\k12}she {\k43}keeps {\k12}ca{\k24}~{\k74}lling
+Comment: 1,0:01:40.72,0:01:42.43,Default,,0,0,0,karaoke,{\k24}Me {\k24}back {\k12}a{\k99}gain
+Comment: 1,0:01:43.33,0:01:44.60,Default,,0,0,0,karaoke,{\k55}Fall{\k62}ing
+Comment: 1,0:01:44.63,0:01:46.65,Default,,0,0,0,karaoke,{\k24}Yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k74}lling
+Comment: 1,0:01:46.68,0:01:48.64,Default,,0,0,0,karaoke,{\k24}And {\k12}she {\k37}keeps {\k12}ca{\k24}~{\k74}lling
+Comment: 1,0:01:48.66,0:01:50.87,Default,,0,0,0,karaoke,{\k24}Me {\k24}back {\k12}a{\k148}gain
+Comment: 1,0:01:51.33,0:01:52.55,Default,,0,0,0,karaoke,{\k24}Oh, {\k43}fall{\k43}ing
+Comment: 1,0:01:52.57,0:01:54.53,Default,,0,0,0,karaoke,{\k24}Yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k68}lling
+Comment: 1,0:01:54.56,0:01:56.52,Default,,0,0,0,karaoke,{\k24}And {\k12}she {\k37}keeps {\k12}ca{\k24}~{\k74}lling
+Comment: 1,0:01:56.54,0:01:58.07,Default,,0,0,0,karaoke,{\k24}Me {\k24}back {\k18}a{\k74}gain.
+Dialogue: 1,0:00:10.79,0:00:14.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’ve {\k24}just {\k24}seen {\k12}a {\k31}face, {\k31}I {\k31}can’t {\k12}for{\k12}~{\k24}get {\k12}the {\k24}time
+Dialogue: 1,0:00:13.58,0:00:17.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Or{\k12}~ {\k24}place {\k24}where {\k12}we {\k37}just {\k24}met, {\k31}she’s {\k24}just {\k12}the {\k37}girl {\k24}for {\k12}me
+Dialogue: 1,0:00:16.62,0:00:20.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k37}I {\k24}want {\k12}all{\k12}~ {\k18}the {\k12}world{\k24}~ {\k12}to {\k24}see {\k31}we’ve {\k80}met
+Dialogue: 1,0:00:19.91,0:00:23.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Mm {\k49}mm {\k49}mm {\k18}mm {\k24}mm {\k86}mm
+Dialogue: 1,0:00:22.95,0:00:25.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Had {\k24}it {\k31}been {\k31}a{\k12}no{\k18}ther {\k24}day
+Dialogue: 1,0:00:24.62,0:00:27.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I{\k12}~ {\k24}might {\k24}have {\k24}looked {\k24}the {\k12}o{\k31}ther {\k18}way
+Dialogue: 1,0:00:26.61,0:00:29.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}I’d {\k24}have {\k12}ne{\k31}ver {\k37}been {\k12}a{\k37}ware
+Dialogue: 1,0:00:28.78,0:00:32.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k24}as {\k12}it {\k24}is {\k12}I{\k24}~ {\k24}dream {\k12}of {\k31}her {\k18}to{\k86}night
+Dialogue: 1,0:00:31.88,0:00:35.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Da {\k49}da {\k49}da {\k18}da {\k24}da {\k86}da
+Dialogue: 1,0:00:34.86,0:00:38.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Fall{\k86}ing, {\k24}yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k68}lling
+Dialogue: 1,0:00:38.08,0:00:41.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k12}she {\k43}keeps {\k12}ca{\k24}~{\k74}lling
+Dialogue: 1,0:00:40.13,0:00:42.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Me {\k24}back {\k12}a{\k111}gain
+Dialogue: 1,0:00:42.86,0:00:45.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k31}have {\k12}ne{\k24}ver {\k12}known{\k24}~ {\k12}the {\k24}like
+Dialogue: 1,0:00:44.66,0:00:47.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Of{\k12}~ {\k24}this, {\k24}I’ve {\k12}been {\k24}a{\k37}lone {\k12}and {\k18}I {\k31}have
+Dialogue: 1,0:00:46.90,0:00:49.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Missed {\k24}things {\k24}and {\k24}kept {\k12}out {\k31}of {\k31}sight
+Dialogue: 1,0:00:48.76,0:00:52.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}For {\k12}o{\k24}ther {\k37}girls {\k24}were {\k12}ne{\k24}ver {\k31}quite {\k31}like {\k80}this
+Dialogue: 1,0:00:51.92,0:00:55.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Da {\k49}da {\k43}da {\k24}da {\k12}da {\k93}da
+Dialogue: 1,0:00:54.84,0:00:58.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Fall{\k86}ing, {\k24}yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k68}lling
+Dialogue: 1,0:00:58.06,0:01:00.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k12}she {\k43}keeps {\k12}ca{\k18}~{\k74}lling
+Dialogue: 1,0:01:00.05,0:01:04.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Me {\k24}back {\k12}a{\k297}gain
+Dialogue: 1,0:01:14.69,0:01:16.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Fall{\k74}ing
+Dialogue: 1,0:01:15.93,0:01:18.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k68}lling
+Dialogue: 1,0:01:17.92,0:01:20.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k12}she {\k37}keeps {\k12}ca{\k24}~{\k74}lling
+Dialogue: 1,0:01:19.90,0:01:22.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Me {\k24}back {\k12}a{\k124}gain
+Dialogue: 1,0:01:22.63,0:01:24.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’ve {\k24}just {\k24}seen {\k12}a {\k12}face
+Dialogue: 1,0:01:23.75,0:01:26.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k24}can’t {\k12}for{\k12}~{\k24}get {\k12}the {\k24}time
+Dialogue: 1,0:01:25.36,0:01:27.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Or{\k12}~ {\k24}place {\k24}where {\k12}we {\k37}just {\k12}met
+Dialogue: 1,0:01:26.85,0:01:29.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}just {\k12}the {\k37}girl {\k24}for {\k18}me
+Dialogue: 1,0:01:28.40,0:01:32.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k37}I {\k24}want {\k12}all{\k12}~ {\k12}the {\k37}world {\k12}to {\k31}see {\k24}we’ve {\k80}met
+Dialogue: 1,0:01:31.63,0:01:35.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Mm {\k49}mm {\k49}mm {\k12}da {\k24}da {\k86}da
+Dialogue: 1,0:01:34.55,0:01:38.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Fall{\k86}ing, {\k24}yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k68}lling
+Dialogue: 1,0:01:37.77,0:01:40.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k12}she {\k43}keeps {\k12}ca{\k24}~{\k74}lling
+Dialogue: 1,0:01:39.82,0:01:42.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Me {\k24}back {\k12}a{\k99}gain
+Dialogue: 1,0:01:42.43,0:01:44.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Fall{\k62}ing
+Dialogue: 1,0:01:43.73,0:01:46.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k74}lling
+Dialogue: 1,0:01:45.78,0:01:48.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k12}she {\k37}keeps {\k12}ca{\k24}~{\k74}lling
+Dialogue: 1,0:01:47.76,0:01:50.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Me {\k24}back {\k12}a{\k148}gain
+Dialogue: 1,0:01:50.43,0:01:52.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Oh, {\k43}fall{\k43}ing
+Dialogue: 1,0:01:51.67,0:01:54.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Yes, {\k18}I {\k37}am {\k12}fa{\k24}~{\k68}lling
+Dialogue: 1,0:01:53.66,0:01:56.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k12}she {\k37}keeps {\k12}ca{\k24}~{\k74}lling
+Dialogue: 1,0:01:55.64,0:01:58.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Me {\k24}back {\k18}a{\k74}gain.

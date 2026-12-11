@@ -1,0 +1,120 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Stranger In Moscow
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:34.25,0:00:37.87,Default,,0,0,0,karaoke,{\k46}I {\k23}was {\k69}wan{\k23}de{\k23}rin’ {\k46}in {\k23}the {\k98}rain
+Comment: 1,0:00:37.94,0:00:41.50,Default,,0,0,0,karaoke,{\k46}Mask {\k23}of {\k69}life {\k46}fee{\k23}lin’ {\k46}in{\k92}sane
+Comment: 1,0:00:41.63,0:00:45.26,Default,,0,0,0,karaoke,{\k46}Swift {\k23}and {\k69}sud{\k23}den {\k69}fall {\k23}from {\k98}grace
+Comment: 1,0:00:45.33,0:00:48.89,Default,,0,0,0,karaoke,{\k23}Sun{\k46}ny {\k69}days {\k46}seem {\k46}far {\k23}a{\k92}way
+Comment: 1,0:00:49.02,0:00:52.64,Default,,0,0,0,karaoke,{\k46}Krem{\k23}lin’s {\k46}sha{\k46}dow {\k46}be{\k23}lit{\k23}tlin’ {\k98}me
+Comment: 1,0:00:52.72,0:00:56.34,Default,,0,0,0,karaoke,{\k23}Sta{\k46}lin’s {\k63}tomb {\k46}won’t {\k51}let {\k23}me {\k98}be
+Comment: 1,0:00:56.47,0:01:00.03,Default,,0,0,0,karaoke,{\k46}On {\k23}and {\k63}on {\k23}and {\k69}on {\k23}it {\k98}came
+Comment: 1,0:01:00.11,0:01:02.86,Default,,0,0,0,karaoke,{\k46}Wish {\k23}the {\k46}rain {\k23}would {\k46}just {\k46}let {\k34}me
+Comment: 1,0:01:02.88,0:01:06.10,Default,,0,0,0,karaoke,{\k92}How {\k28}does {\k40}it {\k150}feel
+Comment: 1,0:01:07.03,0:01:09.44,Default,,0,0,0,karaoke,{\k46}How {\k23}does {\k46}it {\k115}feel
+Comment: 1,0:01:10.27,0:01:13.08,Default,,0,0,0,karaoke,{\k92}How {\k23}does {\k46}it {\k109}feel
+Comment: 1,0:01:13.96,0:01:15.39,Default,,0,0,0,karaoke,{\k23}When {\k23}you’re {\k23}a{\k23}lone{\k40}~
+Comment: 1,0:01:15.35,0:01:20.01,Default,,0,0,0,karaoke,{\k23}And {\k23}you’re {\k92}cold {\k46}in{\k271}side
+Comment: 1,0:01:22.27,0:01:25.90,Default,,0,0,0,karaoke,{\k46}Here {\k23}a{\k69}ban{\k23}doned {\k69}in {\k23}my {\k98}fame
+Comment: 1,0:01:25.97,0:01:29.65,Default,,0,0,0,karaoke,{\k46}Ar{\k23}ma{\k69}ged{\k46}don {\k46}of {\k23}the {\k103}brain
+Comment: 1,0:01:29.66,0:01:33.29,Default,,0,0,0,karaoke,{\k46}K{\k23}G{\k69}B {\k23}was {\k69}dog{\k23}gin’ {\k98}me
+Comment: 1,0:01:33.36,0:01:36.92,Default,,0,0,0,karaoke,{\k46}Take {\k23}my {\k51}name {\k23}and {\k46}just {\k40}let {\k23}me {\k92}be
+Comment: 1,0:01:37.28,0:01:40.62,Default,,0,0,0,karaoke,{\k23}Then {\k23}a {\k23}beg{\k23}ger {\k69}boy {\k46}called {\k23}my {\k92}name
+Comment: 1,0:01:40.75,0:01:44.31,Default,,0,0,0,karaoke,{\k23}Hap{\k46}py {\k63}days {\k51}will {\k46}drown {\k23}the {\k92}pain
+Comment: 1,0:01:44.44,0:01:48.01,Default,,0,0,0,karaoke,{\k46}On {\k23}and {\k63}on {\k23}and {\k69}on {\k23}it {\k98}came
+Comment: 1,0:01:48.14,0:01:50.89,Default,,0,0,0,karaoke,{\k46}Take {\k23}my {\k46}name {\k23}and {\k46}just {\k23}let {\k23}me {\k34}be
+Comment: 1,0:01:50.91,0:01:54.12,Default,,0,0,0,karaoke,{\k92}How {\k23}does {\k46}it {\k150}feel
+Comment: 1,0:01:55.06,0:01:57.47,Default,,0,0,0,karaoke,{\k46}How {\k23}does {\k46}it {\k115}feel
+Comment: 1,0:01:58.30,0:02:01.51,Default,,0,0,0,karaoke,{\k92}How {\k23}does {\k46}it {\k150}feel
+Comment: 1,0:02:02.45,0:02:05.32,Default,,0,0,0,karaoke,{\k46}How {\k23}does {\k46}it {\k161}feel
+Comment: 1,0:02:05.69,0:02:08.90,Default,,0,0,0,karaoke,{\k86}How {\k23}does {\k51}it {\k150}feel
+Comment: 1,0:02:09.84,0:02:12.25,Default,,0,0,0,karaoke,{\k46}How {\k23}does {\k46}it {\k115}feel
+Comment: 1,0:02:13.02,0:02:15.83,Default,,0,0,0,karaoke,{\k92}How {\k28}does {\k40}it {\k109}feel
+Comment: 1,0:02:16.77,0:02:18.20,Default,,0,0,0,karaoke,{\k23}When {\k23}you’re {\k23}a{\k23}lone{\k40}~
+Comment: 1,0:02:18.16,0:02:23.80,Default,,0,0,0,karaoke,{\k23}And {\k23}you’re {\k92}cold {\k46}in{\k369}side
+Comment: 1,0:02:53.72,0:02:56.93,Default,,0,0,0,karaoke,{\k86}How {\k23}does {\k51}it {\k150}feel
+Comment: 1,0:02:57.87,0:03:00.28,Default,,0,0,0,karaoke,{\k46}How {\k23}does {\k46}it {\k115}feel
+Comment: 1,0:03:01.05,0:03:04.26,Default,,0,0,0,karaoke,{\k92}How {\k23}does {\k46}it {\k150}feel
+Comment: 1,0:03:05.26,0:03:08.13,Default,,0,0,0,karaoke,{\k46}How {\k23}does {\k46}it {\k161}feel
+Comment: 1,0:03:08.49,0:03:11.71,Default,,0,0,0,karaoke,{\k92}How {\k23}does {\k46}it {\k150}feel
+Comment: 1,0:03:12.65,0:03:15.06,Default,,0,0,0,karaoke,{\k46}How {\k23}does {\k46}it {\k115}feel
+Comment: 1,0:03:15.83,0:03:18.64,Default,,0,0,0,karaoke,{\k92}How {\k23}does {\k46}it {\k109}feel
+Comment: 1,0:03:19.58,0:03:21.01,Default,,0,0,0,karaoke,{\k23}When {\k23}you’re {\k23}a{\k23}lone{\k40}~
+Comment: 1,0:03:20.96,0:03:25.22,Default,,0,0,0,karaoke,{\k23}And {\k23}you’re {\k92}cold {\k46}in{\k230}side
+Comment: 1,0:03:25.58,0:03:28.68,Default,,0,0,0,karaoke,{\k46}Like {\k34}stran{\k11}ger {\k28}in {\k28}Mos{\k17}cow{\k132}~
+Comment: 1,0:03:29.56,0:03:31.86,Default,,0,0,0,karaoke,{\k40}Lord {\k23}have {\k34}mer{\k11}cy{\k11}~{\k11}~{\k86}~
+Comment: 1,0:03:32.97,0:03:36.07,Default,,0,0,0,karaoke,{\k46}Like {\k34}stran{\k11}ger {\k23}in {\k28}Mos{\k23}cow{\k132}~
+Comment: 1,0:03:36.95,0:03:39.25,Default,,0,0,0,karaoke,{\k40}Lord {\k23}have {\k34}mer{\k11}cy{\k11}~{\k11}~{\k86}~
+Comment: 1,0:03:40.07,0:03:43.23,Default,,0,0,0,karaoke,{\k46}We’re {\k28}talk{\k40}in’ {\k75}dan{\k115}ger
+Comment: 1,0:03:43.82,0:03:46.75,Default,,0,0,0,karaoke,{\k40}We’re {\k28}talk{\k46}in’ {\k34}dan{\k17}ger {\k11}ba{\k28}~{\k75}by
+Comment: 1,0:03:47.75,0:03:52.18,Default,,0,0,0,karaoke,{\k46}Like {\k34}stran{\k11}ger {\k23}in {\k28}Mos{\k17}cow{\k271}~
+Comment: 1,0:03:54.85,0:03:58.01,Default,,0,0,0,karaoke,{\k46}We’re {\k28}talk{\k40}in’ {\k75}dan{\k115}ger
+Comment: 1,0:03:58.60,0:04:01.70,Default,,0,0,0,karaoke,{\k40}We’re {\k28}talk{\k46}in’ {\k34}dan{\k23}ger {\k11}ba{\k40}~ {\k75}by
+Comment: 1,0:04:02.53,0:04:06.96,Default,,0,0,0,karaoke,{\k46}Like {\k34}stran{\k11}ger {\k23}in {\k28}Mos{\k17}cow{\k271}~
+Comment: 1,0:04:09.69,0:04:12.73,Default,,0,0,0,karaoke,{\k46}I’m {\k23}live {\k40}in {\k69}lone{\k115}ly
+Comment: 1,0:04:13.38,0:04:16.77,Default,,0,0,0,karaoke,{\k40}I’m {\k23}live {\k51}in {\k34}lone{\k17}ly {\k17}ba{\k28}~ {\k115}by
+Comment: 1,0:04:17.77,0:04:19.77,Default,,0,0,0,karaoke,{\k34}Stran{\k11}ger {\k23}in {\k28}Mos{\k17}cow{\k75}~
+Dialogue: 1,0:00:33.35,0:00:37.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I {\k23}was {\k69}wan{\k23}de{\k23}rin’ {\k46}in {\k23}the {\k98}rain
+Dialogue: 1,0:00:37.04,0:00:41.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Mask {\k23}of {\k69}life {\k46}fee{\k23}lin’ {\k46}in{\k92}sane
+Dialogue: 1,0:00:40.73,0:00:45.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Swift {\k23}and {\k69}sud{\k23}den {\k69}fall {\k23}from {\k98}grace
+Dialogue: 1,0:00:44.43,0:00:48.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Sun{\k46}ny {\k69}days {\k46}seem {\k46}far {\k23}a{\k92}way
+Dialogue: 1,0:00:48.12,0:00:52.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Krem{\k23}lin’s {\k46}sha{\k46}dow {\k46}be{\k23}lit{\k23}tlin’ {\k98}me
+Dialogue: 1,0:00:51.82,0:00:56.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Sta{\k46}lin’s {\k63}tomb {\k46}won’t {\k51}let {\k23}me {\k98}be
+Dialogue: 1,0:00:55.57,0:01:00.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}On {\k23}and {\k63}on {\k23}and {\k69}on {\k23}it {\k98}came
+Dialogue: 1,0:00:59.21,0:01:02.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Wish {\k23}the {\k46}rain {\k23}would {\k46}just {\k46}let {\k34}me
+Dialogue: 1,0:01:01.98,0:01:06.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}How {\k28}does {\k40}it {\k150}feel
+Dialogue: 1,0:01:06.13,0:01:09.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}How {\k23}does {\k46}it {\k115}feel
+Dialogue: 1,0:01:09.37,0:01:13.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}How {\k23}does {\k46}it {\k109}feel
+Dialogue: 1,0:01:13.06,0:01:15.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}When {\k23}you’re {\k23}a{\k23}lone{\k40}~
+Dialogue: 1,0:01:14.45,0:01:20.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}you’re {\k92}cold {\k46}in{\k271}side
+Dialogue: 1,0:01:21.37,0:01:25.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Here {\k23}a{\k69}ban{\k23}doned {\k69}in {\k23}my {\k98}fame
+Dialogue: 1,0:01:25.07,0:01:29.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Ar{\k23}ma{\k69}ged{\k46}don {\k46}of {\k23}the {\k103}brain
+Dialogue: 1,0:01:28.76,0:01:33.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}K{\k23}G{\k69}B {\k23}was {\k69}dog{\k23}gin’ {\k98}me
+Dialogue: 1,0:01:32.46,0:01:36.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Take {\k23}my {\k51}name {\k23}and {\k46}just {\k40}let {\k23}me {\k92}be
+Dialogue: 1,0:01:36.38,0:01:40.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Then {\k23}a {\k23}beg{\k23}ger {\k69}boy {\k46}called {\k23}my {\k92}name
+Dialogue: 1,0:01:39.85,0:01:44.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hap{\k46}py {\k63}days {\k51}will {\k46}drown {\k23}the {\k92}pain
+Dialogue: 1,0:01:43.54,0:01:48.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}On {\k23}and {\k63}on {\k23}and {\k69}on {\k23}it {\k98}came
+Dialogue: 1,0:01:47.24,0:01:50.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Take {\k23}my {\k46}name {\k23}and {\k46}just {\k23}let {\k23}me {\k34}be
+Dialogue: 1,0:01:50.01,0:01:54.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}How {\k23}does {\k46}it {\k150}feel
+Dialogue: 1,0:01:54.16,0:01:57.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}How {\k23}does {\k46}it {\k115}feel
+Dialogue: 1,0:01:57.40,0:02:01.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}How {\k23}does {\k46}it {\k150}feel
+Dialogue: 1,0:02:01.55,0:02:05.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}How {\k23}does {\k46}it {\k161}feel
+Dialogue: 1,0:02:04.79,0:02:08.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}How {\k23}does {\k51}it {\k150}feel
+Dialogue: 1,0:02:08.94,0:02:12.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}How {\k23}does {\k46}it {\k115}feel
+Dialogue: 1,0:02:12.12,0:02:15.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}How {\k28}does {\k40}it {\k109}feel
+Dialogue: 1,0:02:15.87,0:02:18.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}When {\k23}you’re {\k23}a{\k23}lone{\k40}~
+Dialogue: 1,0:02:17.26,0:02:23.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}you’re {\k92}cold {\k46}in{\k369}side
+Dialogue: 1,0:02:52.82,0:02:56.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}How {\k23}does {\k51}it {\k150}feel
+Dialogue: 1,0:02:56.97,0:03:00.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}How {\k23}does {\k46}it {\k115}feel
+Dialogue: 1,0:03:00.15,0:03:04.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}How {\k23}does {\k46}it {\k150}feel
+Dialogue: 1,0:03:04.36,0:03:08.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}How {\k23}does {\k46}it {\k161}feel
+Dialogue: 1,0:03:07.59,0:03:11.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}How {\k23}does {\k46}it {\k150}feel
+Dialogue: 1,0:03:11.75,0:03:15.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}How {\k23}does {\k46}it {\k115}feel
+Dialogue: 1,0:03:14.93,0:03:18.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}How {\k23}does {\k46}it {\k109}feel
+Dialogue: 1,0:03:18.68,0:03:21.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}When {\k23}you’re {\k23}a{\k23}lone{\k40}~
+Dialogue: 1,0:03:20.06,0:03:25.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}you’re {\k92}cold {\k46}in{\k230}side
+Dialogue: 1,0:03:24.68,0:03:28.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Like {\k34}stran{\k11}ger {\k28}in {\k28}Mos{\k17}cow{\k132}~
+Dialogue: 1,0:03:28.66,0:03:31.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Lord {\k23}have {\k34}mer{\k11}cy{\k11}~{\k11}~{\k86}~
+Dialogue: 1,0:03:32.07,0:03:36.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Like {\k34}stran{\k11}ger {\k23}in {\k28}Mos{\k23}cow{\k132}~
+Dialogue: 1,0:03:36.05,0:03:39.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Lord {\k23}have {\k34}mer{\k11}cy{\k11}~{\k11}~{\k86}~
+Dialogue: 1,0:03:39.17,0:03:43.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}We’re {\k28}talk{\k40}in’ {\k75}dan{\k115}ger
+Dialogue: 1,0:03:42.92,0:03:46.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}We’re {\k28}talk{\k46}in’ {\k34}dan{\k17}ger {\k11}ba{\k28}~{\k75}by
+Dialogue: 1,0:03:46.85,0:03:52.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Like {\k34}stran{\k11}ger {\k23}in {\k28}Mos{\k17}cow{\k271}~
+Dialogue: 1,0:03:53.95,0:03:58.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}We’re {\k28}talk{\k40}in’ {\k75}dan{\k115}ger
+Dialogue: 1,0:03:57.70,0:04:01.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}We’re {\k28}talk{\k46}in’ {\k34}dan{\k23}ger {\k11}ba{\k40}~ {\k75}by
+Dialogue: 1,0:04:01.63,0:04:06.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Like {\k34}stran{\k11}ger {\k23}in {\k28}Mos{\k17}cow{\k271}~
+Dialogue: 1,0:04:08.79,0:04:12.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’m {\k23}live {\k40}in {\k69}lone{\k115}ly
+Dialogue: 1,0:04:12.48,0:04:16.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}I’m {\k23}live {\k51}in {\k34}lone{\k17}ly {\k17}ba{\k28}~ {\k115}by
+Dialogue: 1,0:04:16.87,0:04:19.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Stran{\k11}ger {\k23}in {\k28}Mos{\k17}cow{\k75}~

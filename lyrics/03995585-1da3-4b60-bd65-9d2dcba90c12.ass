@@ -1,0 +1,92 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Here, There And Everywhere
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.03,0:00:03.88,Default,,0,0,0,karaoke,{\k36}To {\k27}lead {\k36}a {\k27}bet{\k27}ter {\k119}life
+Comment: 1,0:00:04.51,0:00:08.97,Default,,0,0,0,karaoke,{\k36}I {\k36}need {\k45}my {\k36}love {\k18}to {\k45}be {\k27}here{\k188}~
+Comment: 1,0:00:10.11,0:00:12.13,Default,,0,0,0,karaoke,{\k192}Here
+Comment: 1,0:00:13.04,0:00:17.96,Default,,0,0,0,karaoke,{\k36}Mak{\k36}ing {\k36}each {\k73}day {\k36}of {\k36}the {\k224}year
+Comment: 1,0:00:18.91,0:00:20.76,Default,,0,0,0,karaoke,{\k36}Chang{\k36}ing {\k36}my {\k64}life
+Comment: 1,0:00:20.75,0:00:24.43,Default,,0,0,0,karaoke,{\k36}With {\k36}a {\k73}wave {\k36}of {\k36}her {\k137}hand
+Comment: 1,0:00:24.79,0:00:26.86,Default,,0,0,0,karaoke,{\k36}No{\k36}bo{\k36}dy {\k87}can
+Comment: 1,0:00:26.90,0:00:32.36,Default,,0,0,0,karaoke,{\k36}De{\k73}ny {\k36}that {\k36}there’s {\k73}some{\k73}thing {\k206}there
+Comment: 1,0:00:33.50,0:00:35.53,Default,,0,0,0,karaoke,{\k192}There
+Comment: 1,0:00:36.35,0:00:40.76,Default,,0,0,0,karaoke,{\k36}Run{\k36}ning {\k36}my {\k73}hands {\k36}through {\k36}her {\k174}hair
+Comment: 1,0:00:42.13,0:00:44.24,Default,,0,0,0,karaoke,{\k36}Both {\k36}of {\k36}us {\k64}think{\k27}ing
+Comment: 1,0:00:44.24,0:00:47.82,Default,,0,0,0,karaoke,{\k36}How {\k73}good {\k36}it {\k36}can {\k18}be{\k146}~
+Comment: 1,0:00:47.91,0:00:50.35,Default,,0,0,0,karaoke,{\k36}Some{\k36}one {\k36}is {\k18}speak{\k18}~{\k87}ing
+Comment: 1,0:00:50.38,0:00:54.89,Default,,0,0,0,karaoke,{\k36}But {\k36}she {\k36}does{\k36}n’t {\k73}know {\k64}he’s {\k155}there
+Comment: 1,0:00:55.52,0:00:58.65,Default,,0,0,0,karaoke,{\k27}I {\k36}want {\k36}her {\k36}ev{\k27}’ry{\k137}where
+Comment: 1,0:00:58.73,0:01:00.85,Default,,0,0,0,karaoke,{\k18}And {\k55}if {\k36}she’s {\k18}be{\k55}side {\k18}me
+Comment: 1,0:01:00.84,0:01:04.34,Default,,0,0,0,karaoke,{\k36}I {\k36}know {\k36}I {\k36}need {\k36}ne{\k36}ver {\k119}care
+Comment: 1,0:01:05.15,0:01:06.63,Default,,0,0,0,karaoke,{\k36}But {\k18}to {\k55}love {\k27}her
+Comment: 1,0:01:06.62,0:01:10.48,Default,,0,0,0,karaoke,{\k36}Is {\k18}to {\k45}meet {\k45}her {\k55}ev{\k55}’ry{\k119}where
+Comment: 1,0:01:10.93,0:01:15.35,Default,,0,0,0,karaoke,{\k36}Know{\k36}ing {\k36}that {\k73}love {\k36}is {\k36}to {\k174}share
+Comment: 1,0:01:16.71,0:01:18.92,Default,,0,0,0,karaoke,{\k36}Each {\k36}one {\k36}be{\k73}liev{\k27}ing
+Comment: 1,0:01:18.91,0:01:22.13,Default,,0,0,0,karaoke,{\k36}That {\k64}love {\k36}ne{\k36}ver {\k18}dies{\k119}~
+Comment: 1,0:01:22.49,0:01:25.02,Default,,0,0,0,karaoke,{\k36}Watch{\k36}ing {\k36}her {\k18}eyes{\k114}~
+Comment: 1,0:01:25.06,0:01:29.66,Default,,0,0,0,karaoke,{\k36}And {\k36}hop{\k36}ing {\k36}I’m {\k73}al{\k73}ways {\k155}there
+Comment: 1,0:01:30.20,0:01:33.33,Default,,0,0,0,karaoke,{\k27}I {\k36}want {\k36}her {\k36}ev{\k27}’ry{\k137}where
+Comment: 1,0:01:33.41,0:01:35.53,Default,,0,0,0,karaoke,{\k18}And {\k55}if {\k36}she’s {\k18}be{\k55}side {\k18}me
+Comment: 1,0:01:35.52,0:01:39.01,Default,,0,0,0,karaoke,{\k36}I {\k36}know {\k36}I {\k36}need {\k36}ne{\k36}ver {\k119}care
+Comment: 1,0:01:39.92,0:01:41.40,Default,,0,0,0,karaoke,{\k36}But {\k18}to {\k45}love {\k36}her
+Comment: 1,0:01:41.39,0:01:45.35,Default,,0,0,0,karaoke,{\k36}Is {\k18}to {\k36}meet {\k45}her {\k55}ev{\k55}’ry{\k137}where
+Comment: 1,0:01:45.70,0:01:50.62,Default,,0,0,0,karaoke,{\k36}Know{\k36}ing {\k36}that {\k73}love {\k36}is {\k36}to {\k224}share
+Comment: 1,0:01:51.58,0:01:53.79,Default,,0,0,0,karaoke,{\k36}Each {\k36}one {\k36}be{\k73}liev{\k27}ing
+Comment: 1,0:01:53.78,0:01:57.00,Default,,0,0,0,karaoke,{\k36}That {\k64}love {\k36}ne{\k36}ver {\k18}dies{\k119}~
+Comment: 1,0:01:57.36,0:01:59.89,Default,,0,0,0,karaoke,{\k36}Watch{\k36}ing {\k36}her {\k18}eyes{\k114}~
+Comment: 1,0:01:59.92,0:02:04.52,Default,,0,0,0,karaoke,{\k36}And {\k36}hop{\k36}ing {\k36}I’m {\k73}al{\k73}ways {\k155}there
+Comment: 1,0:02:04.97,0:02:07.91,Default,,0,0,0,karaoke,{\k36}And {\k36}will {\k36}be {\k174}there
+Comment: 1,0:02:08.64,0:02:11.40,Default,,0,0,0,karaoke,{\k36}And {\k73}ev{\k18}’ry{\k27}~{\k110}where
+Comment: 1,0:02:11.94,0:02:14.47,Default,,0,0,0,karaoke,{\k146}Here, {\k96}there
+Comment: 1,0:02:14.51,0:02:18.00,Default,,0,0,0,karaoke,{\k36}And {\k73}ev{\k45}’ry{\k183}where.
+Dialogue: 1,0:00:00.13,0:00:03.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To {\k27}lead {\k36}a {\k27}bet{\k27}ter {\k119}life
+Dialogue: 1,0:00:03.61,0:00:08.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I {\k36}need {\k45}my {\k36}love {\k18}to {\k45}be {\k27}here{\k188}~
+Dialogue: 1,0:00:09.21,0:00:12.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k192}Here
+Dialogue: 1,0:00:12.14,0:00:17.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Mak{\k36}ing {\k36}each {\k73}day {\k36}of {\k36}the {\k224}year
+Dialogue: 1,0:00:18.01,0:00:20.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Chang{\k36}ing {\k36}my {\k64}life
+Dialogue: 1,0:00:19.85,0:00:24.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}With {\k36}a {\k73}wave {\k36}of {\k36}her {\k137}hand
+Dialogue: 1,0:00:23.89,0:00:26.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}No{\k36}bo{\k36}dy {\k87}can
+Dialogue: 1,0:00:26.00,0:00:32.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}De{\k73}ny {\k36}that {\k36}there’s {\k73}some{\k73}thing {\k206}there
+Dialogue: 1,0:00:32.60,0:00:35.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k192}There
+Dialogue: 1,0:00:35.45,0:00:40.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Run{\k36}ning {\k36}my {\k73}hands {\k36}through {\k36}her {\k174}hair
+Dialogue: 1,0:00:41.23,0:00:44.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Both {\k36}of {\k36}us {\k64}think{\k27}ing
+Dialogue: 1,0:00:43.34,0:00:47.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}How {\k73}good {\k36}it {\k36}can {\k18}be{\k146}~
+Dialogue: 1,0:00:47.01,0:00:50.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Some{\k36}one {\k36}is {\k18}speak{\k18}~{\k87}ing
+Dialogue: 1,0:00:49.48,0:00:54.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}But {\k36}she {\k36}does{\k36}n’t {\k73}know {\k64}he’s {\k155}there
+Dialogue: 1,0:00:54.62,0:00:58.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k36}want {\k36}her {\k36}ev{\k27}’ry{\k137}where
+Dialogue: 1,0:00:57.83,0:01:00.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k55}if {\k36}she’s {\k18}be{\k55}side {\k18}me
+Dialogue: 1,0:00:59.94,0:01:04.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I {\k36}know {\k36}I {\k36}need {\k36}ne{\k36}ver {\k119}care
+Dialogue: 1,0:01:04.25,0:01:06.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}But {\k18}to {\k55}love {\k27}her
+Dialogue: 1,0:01:05.72,0:01:10.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Is {\k18}to {\k45}meet {\k45}her {\k55}ev{\k55}’ry{\k119}where
+Dialogue: 1,0:01:10.03,0:01:15.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Know{\k36}ing {\k36}that {\k73}love {\k36}is {\k36}to {\k174}share
+Dialogue: 1,0:01:15.81,0:01:18.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Each {\k36}one {\k36}be{\k73}liev{\k27}ing
+Dialogue: 1,0:01:18.01,0:01:22.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}That {\k64}love {\k36}ne{\k36}ver {\k18}dies{\k119}~
+Dialogue: 1,0:01:21.59,0:01:25.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Watch{\k36}ing {\k36}her {\k18}eyes{\k114}~
+Dialogue: 1,0:01:24.16,0:01:29.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k36}hop{\k36}ing {\k36}I’m {\k73}al{\k73}ways {\k155}there
+Dialogue: 1,0:01:29.30,0:01:33.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k36}want {\k36}her {\k36}ev{\k27}’ry{\k137}where
+Dialogue: 1,0:01:32.51,0:01:35.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k55}if {\k36}she’s {\k18}be{\k55}side {\k18}me
+Dialogue: 1,0:01:34.62,0:01:39.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I {\k36}know {\k36}I {\k36}need {\k36}ne{\k36}ver {\k119}care
+Dialogue: 1,0:01:39.02,0:01:41.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}But {\k18}to {\k45}love {\k36}her
+Dialogue: 1,0:01:40.49,0:01:45.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Is {\k18}to {\k36}meet {\k45}her {\k55}ev{\k55}’ry{\k137}where
+Dialogue: 1,0:01:44.80,0:01:50.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Know{\k36}ing {\k36}that {\k73}love {\k36}is {\k36}to {\k224}share
+Dialogue: 1,0:01:50.68,0:01:53.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Each {\k36}one {\k36}be{\k73}liev{\k27}ing
+Dialogue: 1,0:01:52.88,0:01:57.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}That {\k64}love {\k36}ne{\k36}ver {\k18}dies{\k119}~
+Dialogue: 1,0:01:56.46,0:01:59.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Watch{\k36}ing {\k36}her {\k18}eyes{\k114}~
+Dialogue: 1,0:01:59.02,0:02:04.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k36}hop{\k36}ing {\k36}I’m {\k73}al{\k73}ways {\k155}there
+Dialogue: 1,0:02:04.07,0:02:07.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k36}will {\k36}be {\k174}there
+Dialogue: 1,0:02:07.74,0:02:11.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k73}ev{\k18}’ry{\k27}~{\k110}where
+Dialogue: 1,0:02:11.04,0:02:14.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k146}Here, {\k96}there
+Dialogue: 1,0:02:13.61,0:02:18.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k73}ev{\k45}’ry{\k183}where.

@@ -1,0 +1,120 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Maxwell’s Silver Hammer
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.83,0:00:02.75,Default,,0,0,0,karaoke,{\k49}Joan {\k49}was {\k26}quiz{\k22}zi{\k34}cal
+Comment: 1,0:00:02.72,0:00:04.53,Default,,0,0,0,karaoke,{\k30}Stu{\k18}died {\k26}’pa{\k18}ta{\k22}phy{\k22}si{\k30}cal
+Comment: 1,0:00:04.51,0:00:07.34,Default,,0,0,0,karaoke,{\k53}Sci{\k45}ence {\k45}in {\k34}the {\k94}home
+Comment: 1,0:00:08.22,0:00:11.85,Default,,0,0,0,karaoke,{\k41}Late {\k49}nights {\k45}all {\k30}a{\k18}lone{\k30}~ {\k11}with {\k30}a {\k41}test {\k53}tube
+Comment: 1,0:00:11.91,0:00:14.59,Default,,0,0,0,karaoke,{\k15}Oh{\k72}~ {\k34}uh {\k7}oh{\k34}~ {\k94}oh
+Comment: 1,0:00:15.55,0:00:17.36,Default,,0,0,0,karaoke,{\k45}Max{\k45}well {\k34}E{\k11}di{\k34}son
+Comment: 1,0:00:17.37,0:00:19.21,Default,,0,0,0,karaoke,{\k34}Ma{\k11}jo{\k30}ring {\k15}in {\k30}me{\k18}di{\k34}cine
+Comment: 1,0:00:19.19,0:00:21.91,Default,,0,0,0,karaoke,{\k49}Calls {\k41}her {\k45}on {\k34}the {\k91}phone
+Comment: 1,0:00:22.91,0:00:26.50,Default,,0,0,0,karaoke,{\k22}Can {\k68}I {\k45}take {\k30}you {\k11}out{\k34}~ {\k15}to {\k30}the {\k37}pic{\k53}tures
+Comment: 1,0:00:26.55,0:00:29.50,Default,,0,0,0,karaoke,{\k91}Joan{\k34}~{\k11}~{\k30}~{\k117}~?
+Comment: 1,0:00:30.08,0:00:33.67,Default,,0,0,0,karaoke,{\k15}But {\k45}as {\k45}she’s {\k30}get{\k41}ting {\k45}rea{\k18}dy {\k30}to {\k75}go
+Comment: 1,0:00:33.69,0:00:36.63,Default,,0,0,0,karaoke,{\k15}A {\k45}knock {\k49}comes {\k41}on {\k30}the {\k53}door{\k49}~
+Comment: 1,0:00:37.48,0:00:40.69,Default,,0,0,0,karaoke,{\k41}Bang {\k49}bang {\k41}Max{\k49}well’s {\k18}sil{\k26}~{\k30}ver {\k18}ham{\k26}~{\k7}mer
+Comment: 1,0:00:40.67,0:00:44.15,Default,,0,0,0,karaoke,{\k41}Came {\k79}down {\k15}up{\k30}on {\k45}her {\k125}head
+Comment: 1,0:00:44.73,0:00:47.94,Default,,0,0,0,karaoke,{\k45}Clang {\k45}clang {\k45}Max{\k45}well’s {\k22}sil{\k22}~{\k30}ver {\k45}ham{\k7}mer
+Comment: 1,0:00:47.92,0:00:52.53,Default,,0,0,0,karaoke,{\k45}Made {\k45}sure {\k49}that {\k26}she {\k15}was{\k30}~ {\k239}dead
+Comment: 1,0:00:59.45,0:01:01.30,Default,,0,0,0,karaoke,{\k45}Back {\k45}in {\k34}school {\k15}a{\k34}gain
+Comment: 1,0:01:01.27,0:01:03.16,Default,,0,0,0,karaoke,{\k34}Max{\k15}well {\k30}plays {\k15}the {\k30}fool {\k11}a{\k41}gain
+Comment: 1,0:01:03.17,0:01:05.70,Default,,0,0,0,karaoke,{\k41}Tea{\k45}cher {\k45}gets {\k30}an{\k79}noyed
+Comment: 1,0:01:06.77,0:01:10.29,Default,,0,0,0,karaoke,{\k26}Wi{\k64}shing {\k45}to {\k30}a{\k18}void{\k26}~ {\k15}an {\k45}un{\k30}plea{\k37}sant
+Comment: 1,0:01:10.27,0:01:13.14,Default,,0,0,0,karaoke,{\k15}Scene{\k87}~{\k30}~{\k18}~{\k30}~{\k94}~
+Comment: 1,0:01:14.06,0:01:15.91,Default,,0,0,0,karaoke,{\k26}She {\k49}tells {\k11}Max{\k34}~ {\k15}to {\k37}stay
+Comment: 1,0:01:15.88,0:01:17.69,Default,,0,0,0,karaoke,{\k26}When {\k15}the {\k34}class {\k11}has {\k30}gone {\k15}a{\k37}way
+Comment: 1,0:01:17.70,0:01:20.50,Default,,0,0,0,karaoke,{\k49}So {\k45}he {\k45}waits {\k30}be{\k98}hind
+Comment: 1,0:01:21.38,0:01:25.09,Default,,0,0,0,karaoke,{\k30}Wri{\k64}ting {\k41}fif{\k30}ty {\k49}times {\k15}I {\k41}must {\k45}not {\k41}be
+Comment: 1,0:01:25.10,0:01:28.12,Default,,0,0,0,karaoke,{\k87}So{\k30}~{\k11}~{\k34}~{\k129}~
+Comment: 1,0:01:28.56,0:01:32.15,Default,,0,0,0,karaoke,{\k18}But {\k49}when {\k18}she {\k64}turns {\k26}her {\k49}back {\k15}on {\k30}the {\k75}boy
+Comment: 1,0:01:32.16,0:01:34.95,Default,,0,0,0,karaoke,{\k18}He {\k41}creeps {\k49}up {\k45}from {\k26}be{\k15}hind{\k72}~
+Comment: 1,0:01:35.96,0:01:39.17,Default,,0,0,0,karaoke,{\k41}Bang {\k45}bang {\k49}Max{\k41}well’s {\k22}sil{\k22}~{\k34}ver {\k15}ham{\k22}~{\k15}mer
+Comment: 1,0:01:39.14,0:01:42.58,Default,,0,0,0,karaoke,{\k41}Came {\k75}down {\k15}up{\k30}on {\k45}her {\k125}head
+Comment: 1,0:01:43.13,0:01:46.34,Default,,0,0,0,karaoke,{\k45}Clang {\k45}clang {\k45}Max{\k15}well’s{\k30}~ {\k15}sil{\k30}~{\k26}ver {\k45}ham{\k11}mer
+Comment: 1,0:01:46.31,0:01:51.39,Default,,0,0,0,karaoke,{\k41}Made {\k49}sure {\k45}that {\k30}she {\k45}was {\k284}dead
+Comment: 1,0:01:56.10,0:01:59.39,Default,,0,0,0,karaoke,{\k11}Do {\k37}do {\k11}do {\k45}do {\k212}do
+Comment: 1,0:02:12.31,0:02:14.19,Default,,0,0,0,karaoke,{\k45}P{\k45}C {\k34}Thir{\k15}ty {\k37}one
+Comment: 1,0:02:14.17,0:02:16.01,Default,,0,0,0,karaoke,{\k30}Said {\k18}we {\k26}caught {\k15}a {\k30}dir{\k15}ty {\k37}one
+Comment: 1,0:02:15.99,0:02:18.63,Default,,0,0,0,karaoke,{\k45}Max{\k45}well {\k49}stands {\k22}a{\k91}lone
+Comment: 1,0:02:19.63,0:02:23.34,Default,,0,0,0,karaoke,{\k11}Pain{\k37}~{\k45}ting {\k45}tes{\k26}ti{\k45}mo{\k18}ni{\k41}al {\k11}pic{\k37}~{\k37}tures
+Comment: 1,0:02:23.35,0:02:25.99,Default,,0,0,0,karaoke,{\k11}Oh{\k75}~ {\k34}oh {\k11}oh{\k30}~ {\k91}oh
+Comment: 1,0:02:26.99,0:02:28.80,Default,,0,0,0,karaoke,{\k45}Rose {\k41}and {\k30}Va{\k15}le{\k37}rie
+Comment: 1,0:02:28.81,0:02:30.62,Default,,0,0,0,karaoke,{\k30}Screa{\k15}ming {\k30}from {\k15}the {\k26}gal{\k15}le{\k37}ry
+Comment: 1,0:02:30.64,0:02:33.39,Default,,0,0,0,karaoke,{\k22}Say{\k22}~ {\k41}he {\k49}must {\k45}go {\k83}free
+Comment: 1,0:02:34.13,0:02:37.94,Default,,0,0,0,karaoke,{\k18}The {\k41}judge {\k45}does {\k49}not {\k26}a{\k45}gree {\k15}and {\k30}he {\k60}tells {\k37}them
+Comment: 1,0:02:37.92,0:02:40.72,Default,,0,0,0,karaoke,{\k15}So{\k75}~{\k34}~{\k15}~{\k30}~{\k98}~
+Comment: 1,0:02:41.45,0:02:44.81,Default,,0,0,0,karaoke,{\k15}But {\k45}as {\k26}the {\k64}words {\k30}are {\k45}lea{\k15}ving {\k30}his {\k53}lips
+Comment: 1,0:02:45.09,0:02:47.81,Default,,0,0,0,karaoke,{\k11}A {\k45}noise {\k49}comes {\k45}from {\k26}be{\k83}hind
+Comment: 1,0:02:48.85,0:02:52.06,Default,,0,0,0,karaoke,{\k45}Bang {\k45}bang {\k45}Max{\k41}well’s {\k22}sil{\k22}~{\k34}ver {\k11}ham{\k34}~{\k7}mer
+Comment: 1,0:02:52.04,0:02:55.10,Default,,0,0,0,karaoke,{\k41}Came {\k72}down {\k15}up{\k34}on {\k41}his {\k91}head
+Comment: 1,0:02:56.02,0:02:59.19,Default,,0,0,0,karaoke,{\k41}Clang {\k45}clang {\k45}Max{\k45}well’s {\k18}sil{\k26}~{\k30}ver {\k45}ham{\k7}mer
+Comment: 1,0:02:59.17,0:03:01.89,Default,,0,0,0,karaoke,{\k45}Made {\k45}sure {\k45}that {\k26}he {\k41}was {\k56}dead
+Comment: 1,0:03:01.86,0:03:05.49,Default,,0,0,0,karaoke,{\k41}Whoa {\k26}whoa{\k18}~ {\k26}whoa{\k18}~{\k220}~
+Comment: 1,0:03:08.81,0:03:12.02,Default,,0,0,0,karaoke,{\k15}Do {\k26}do {\k18}do {\k41}do {\k208}do
+Comment: 1,0:03:17.46,0:03:22.08,Default,,0,0,0,karaoke,{\k91}Sil{\k98}ver {\k87}ham{\k91}mer {\k83}man
+Dialogue: 1,0:00:00.00,0:00:02.75,Default,,0,0,0,fx,{\k7\fad(300,200)}{\k49}Joan {\k49}was {\k26}quiz{\k22}zi{\k34}cal
+Dialogue: 1,0:00:01.82,0:00:04.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Stu{\k18}died {\k26}’pa{\k18}ta{\k22}phy{\k22}si{\k30}cal
+Dialogue: 1,0:00:03.61,0:00:07.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Sci{\k45}ence {\k45}in {\k34}the {\k94}home
+Dialogue: 1,0:00:07.32,0:00:11.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Late {\k49}nights {\k45}all {\k30}a{\k18}lone{\k30}~ {\k11}with {\k30}a {\k41}test {\k53}tube
+Dialogue: 1,0:00:11.01,0:00:14.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k72}~ {\k34}uh {\k7}oh{\k34}~ {\k94}oh
+Dialogue: 1,0:00:14.65,0:00:17.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Max{\k45}well {\k34}E{\k11}di{\k34}son
+Dialogue: 1,0:00:16.47,0:00:19.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ma{\k11}jo{\k30}ring {\k15}in {\k30}me{\k18}di{\k34}cine
+Dialogue: 1,0:00:18.29,0:00:21.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Calls {\k41}her {\k45}on {\k34}the {\k91}phone
+Dialogue: 1,0:00:22.01,0:00:26.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Can {\k68}I {\k45}take {\k30}you {\k11}out{\k34}~ {\k15}to {\k30}the {\k37}pic{\k53}tures
+Dialogue: 1,0:00:25.65,0:00:29.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}Joan{\k34}~{\k11}~{\k30}~{\k117}~?
+Dialogue: 1,0:00:29.18,0:00:33.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k45}as {\k45}she’s {\k30}get{\k41}ting {\k45}rea{\k18}dy {\k30}to {\k75}go
+Dialogue: 1,0:00:32.79,0:00:36.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A {\k45}knock {\k49}comes {\k41}on {\k30}the {\k53}door{\k49}~
+Dialogue: 1,0:00:36.58,0:00:40.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Bang {\k49}bang {\k41}Max{\k49}well’s {\k18}sil{\k26}~{\k30}ver {\k18}ham{\k26}~{\k7}mer
+Dialogue: 1,0:00:39.77,0:00:44.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Came {\k79}down {\k15}up{\k30}on {\k45}her {\k125}head
+Dialogue: 1,0:00:43.83,0:00:47.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Clang {\k45}clang {\k45}Max{\k45}well’s {\k22}sil{\k22}~{\k30}ver {\k45}ham{\k7}mer
+Dialogue: 1,0:00:47.02,0:00:52.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Made {\k45}sure {\k49}that {\k26}she {\k15}was{\k30}~ {\k239}dead
+Dialogue: 1,0:00:58.55,0:01:01.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Back {\k45}in {\k34}school {\k15}a{\k34}gain
+Dialogue: 1,0:01:00.37,0:01:03.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Max{\k15}well {\k30}plays {\k15}the {\k30}fool {\k11}a{\k41}gain
+Dialogue: 1,0:01:02.27,0:01:05.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Tea{\k45}cher {\k45}gets {\k30}an{\k79}noyed
+Dialogue: 1,0:01:05.87,0:01:10.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Wi{\k64}shing {\k45}to {\k30}a{\k18}void{\k26}~ {\k15}an {\k45}un{\k30}plea{\k37}sant
+Dialogue: 1,0:01:09.37,0:01:13.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Scene{\k87}~{\k30}~{\k18}~{\k30}~{\k94}~
+Dialogue: 1,0:01:13.16,0:01:15.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}She {\k49}tells {\k11}Max{\k34}~ {\k15}to {\k37}stay
+Dialogue: 1,0:01:14.98,0:01:17.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}When {\k15}the {\k34}class {\k11}has {\k30}gone {\k15}a{\k37}way
+Dialogue: 1,0:01:16.80,0:01:20.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}So {\k45}he {\k45}waits {\k30}be{\k98}hind
+Dialogue: 1,0:01:20.48,0:01:25.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wri{\k64}ting {\k41}fif{\k30}ty {\k49}times {\k15}I {\k41}must {\k45}not {\k41}be
+Dialogue: 1,0:01:24.20,0:01:28.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}So{\k30}~{\k11}~{\k34}~{\k129}~
+Dialogue: 1,0:01:27.66,0:01:32.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k49}when {\k18}she {\k64}turns {\k26}her {\k49}back {\k15}on {\k30}the {\k75}boy
+Dialogue: 1,0:01:31.26,0:01:34.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}He {\k41}creeps {\k49}up {\k45}from {\k26}be{\k15}hind{\k72}~
+Dialogue: 1,0:01:35.06,0:01:39.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Bang {\k45}bang {\k49}Max{\k41}well’s {\k22}sil{\k22}~{\k34}ver {\k15}ham{\k22}~{\k15}mer
+Dialogue: 1,0:01:38.24,0:01:42.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Came {\k75}down {\k15}up{\k30}on {\k45}her {\k125}head
+Dialogue: 1,0:01:42.23,0:01:46.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Clang {\k45}clang {\k45}Max{\k15}well’s{\k30}~ {\k15}sil{\k30}~{\k26}ver {\k45}ham{\k11}mer
+Dialogue: 1,0:01:45.41,0:01:51.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Made {\k49}sure {\k45}that {\k30}she {\k45}was {\k284}dead
+Dialogue: 1,0:01:55.20,0:01:59.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Do {\k37}do {\k11}do {\k45}do {\k212}do
+Dialogue: 1,0:02:11.41,0:02:14.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}P{\k45}C {\k34}Thir{\k15}ty {\k37}one
+Dialogue: 1,0:02:13.27,0:02:16.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Said {\k18}we {\k26}caught {\k15}a {\k30}dir{\k15}ty {\k37}one
+Dialogue: 1,0:02:15.09,0:02:18.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Max{\k45}well {\k49}stands {\k22}a{\k91}lone
+Dialogue: 1,0:02:18.73,0:02:23.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Pain{\k37}~{\k45}ting {\k45}tes{\k26}ti{\k45}mo{\k18}ni{\k41}al {\k11}pic{\k37}~{\k37}tures
+Dialogue: 1,0:02:22.45,0:02:25.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k75}~ {\k34}oh {\k11}oh{\k30}~ {\k91}oh
+Dialogue: 1,0:02:26.09,0:02:28.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Rose {\k41}and {\k30}Va{\k15}le{\k37}rie
+Dialogue: 1,0:02:27.91,0:02:30.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Screa{\k15}ming {\k30}from {\k15}the {\k26}gal{\k15}le{\k37}ry
+Dialogue: 1,0:02:29.74,0:02:33.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Say{\k22}~ {\k41}he {\k49}must {\k45}go {\k83}free
+Dialogue: 1,0:02:33.23,0:02:37.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k41}judge {\k45}does {\k49}not {\k26}a{\k45}gree {\k15}and {\k30}he {\k60}tells {\k37}them
+Dialogue: 1,0:02:37.02,0:02:40.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So{\k75}~{\k34}~{\k15}~{\k30}~{\k98}~
+Dialogue: 1,0:02:40.55,0:02:44.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k45}as {\k26}the {\k64}words {\k30}are {\k45}lea{\k15}ving {\k30}his {\k53}lips
+Dialogue: 1,0:02:44.19,0:02:47.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k45}noise {\k49}comes {\k45}from {\k26}be{\k83}hind
+Dialogue: 1,0:02:47.95,0:02:52.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Bang {\k45}bang {\k45}Max{\k41}well’s {\k22}sil{\k22}~{\k34}ver {\k11}ham{\k34}~{\k7}mer
+Dialogue: 1,0:02:51.14,0:02:55.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Came {\k72}down {\k15}up{\k34}on {\k41}his {\k91}head
+Dialogue: 1,0:02:55.12,0:02:59.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Clang {\k45}clang {\k45}Max{\k45}well’s {\k18}sil{\k26}~{\k30}ver {\k45}ham{\k7}mer
+Dialogue: 1,0:02:58.27,0:03:01.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Made {\k45}sure {\k45}that {\k26}he {\k41}was {\k56}dead
+Dialogue: 1,0:03:00.96,0:03:05.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Whoa {\k26}whoa{\k18}~ {\k26}whoa{\k18}~{\k220}~
+Dialogue: 1,0:03:07.91,0:03:12.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Do {\k26}do {\k18}do {\k41}do {\k208}do
+Dialogue: 1,0:03:16.56,0:03:22.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}Sil{\k98}ver {\k87}ham{\k91}mer {\k83}man

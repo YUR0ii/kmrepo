@@ -1,0 +1,102 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Fillip
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:31.76,0:00:33.58,Default,,0,0,0,karaoke,{\k23}It’s {\k23}hap{\k23}pen{\k23}ing {\k77}soon
+Comment: 1,0:00:33.66,0:00:35.49,Default,,0,0,0,karaoke,{\k23}It’s {\k23}hap{\k23}pen{\k23}ing {\k77}soon
+Comment: 1,0:00:35.56,0:00:39.30,Default,,0,0,0,karaoke,{\k23}Its {\k23}scent {\k23}has {\k23}been {\k47}blow{\k47}ing {\k23}in {\k23}my {\k23}di{\k23}rec{\k77}tion
+Comment: 1,0:00:39.37,0:00:41.20,Default,,0,0,0,karaoke,{\k23}To {\k23}me {\k23}it {\k23}is {\k77}new
+Comment: 1,0:00:41.28,0:00:43.16,Default,,0,0,0,karaoke,{\k23}To {\k23}me {\k23}it {\k23}is {\k83}new
+Comment: 1,0:00:43.18,0:00:46.80,Default,,0,0,0,karaoke,{\k23}And {\k23}it’s {\k23}not {\k23}gon{\k35}na {\k47}change {\k23}for {\k23}a{\k23}ny{\k29}bo{\k71}dy
+Comment: 1,0:00:46.87,0:00:48.76,Default,,0,0,0,karaoke,{\k23}And {\k23}it’s {\k23}gon{\k29}na {\k77}be
+Comment: 1,0:00:48.78,0:00:52.09,Default,,0,0,0,karaoke,{\k23}Our {\k47}last {\k35}me{\k47}mo{\k71}ry{\k95}~
+Comment: 1,0:00:52.11,0:00:54.89,Default,,0,0,0,karaoke,{\k23}And {\k23}its {\k47}led {\k59}me {\k113}on
+Comment: 1,0:00:54.97,0:00:56.56,Default,,0,0,0,karaoke,{\k17}And{\k29}~ {\k101}on
+Comment: 1,0:00:56.64,0:01:01.68,Default,,0,0,0,karaoke,{\k47}To {\k83}you{\k363}~
+Comment: 1,0:01:09.55,0:01:11.44,Default,,0,0,0,karaoke,{\k23}It’s {\k23}got {\k23}to {\k23}be {\k83}here
+Comment: 1,0:01:11.46,0:01:13.34,Default,,0,0,0,karaoke,{\k23}It’s {\k23}got {\k23}to {\k23}be {\k83}there
+Comment: 1,0:01:13.36,0:01:15.19,Default,,0,0,0,karaoke,{\k23}Its {\k23}got {\k23}to {\k23}be {\k47}now {\k29}or
+Comment: 1,0:01:15.21,0:01:17.09,Default,,0,0,0,karaoke,{\k23}I’ll {\k23}lose {\k23}for {\k23}e{\k83}ver
+Comment: 1,0:01:17.11,0:01:19.00,Default,,0,0,0,karaoke,{\k23}To {\k23}me {\k23}it {\k23}is {\k83}strange
+Comment: 1,0:01:19.02,0:01:20.90,Default,,0,0,0,karaoke,{\k23}This {\k23}feel{\k23}ing {\k23}is {\k83}strange
+Comment: 1,0:01:20.92,0:01:24.59,Default,,0,0,0,karaoke,{\k23}But {\k23}it’s {\k23}not {\k23}gon{\k35}na {\k47}change {\k29}for {\k23}a{\k17}ny{\k29}bo{\k77}dy
+Comment: 1,0:01:24.67,0:01:26.56,Default,,0,0,0,karaoke,{\k23}And {\k23}it’s {\k23}gon{\k29}na {\k77}be
+Comment: 1,0:01:26.58,0:01:29.89,Default,,0,0,0,karaoke,{\k23}Our {\k47}last {\k35}me{\k47}mo{\k71}ry{\k95}~
+Comment: 1,0:01:29.91,0:01:32.69,Default,,0,0,0,karaoke,{\k23}And {\k23}its {\k47}led {\k59}me {\k113}on
+Comment: 1,0:01:32.77,0:01:34.36,Default,,0,0,0,karaoke,{\k17}And{\k29}~ {\k101}on
+Comment: 1,0:01:34.43,0:01:39.47,Default,,0,0,0,karaoke,{\k47}To {\k83}you{\k363}~
+Comment: 1,0:01:47.95,0:01:55.78,Default,,0,0,0,karaoke,{\k125}Ac{\k130}cuse {\k517}me
+Comment: 1,0:01:58.06,0:02:01.20,Default,,0,0,0,karaoke,{\k119}Trust {\k184}me
+Comment: 1,0:02:01.28,0:02:09.83,Default,,0,0,0,karaoke,{\k130}I {\k130}ne{\k95}ver {\k488}knew
+Comment: 1,0:02:10.56,0:02:17.21,Default,,0,0,0,karaoke,{\k83}That {\k232}you {\k65}were {\k65}the {\k208}one
+Comment: 1,0:02:17.71,0:02:24.06,Default,,0,0,0,karaoke,{\k261}You {\k65}were {\k59}the {\k238}one
+Comment: 1,0:02:24.67,0:02:32.15,Default,,0,0,0,karaoke,{\k160}Oooh{\k83}~{\k125}~{\k53}~{\k315}~
+Comment: 1,0:02:55.15,0:02:57.03,Default,,0,0,0,karaoke,{\k23}And {\k23}it’s {\k23}gon{\k29}na {\k77}be
+Comment: 1,0:02:57.05,0:03:00.37,Default,,0,0,0,karaoke,{\k23}Our {\k47}last {\k35}me{\k47}mo{\k83}ry{\k83}~
+Comment: 1,0:03:00.39,0:03:03.16,Default,,0,0,0,karaoke,{\k23}And {\k23}its {\k47}led {\k59}me {\k113}on
+Comment: 1,0:03:03.24,0:03:04.83,Default,,0,0,0,karaoke,{\k17}And{\k29}~ {\k101}on
+Comment: 1,0:03:04.91,0:03:09.83,Default,,0,0,0,karaoke,{\k59}To {\k208}you{\k83}~{\k130}~
+Comment: 1,0:03:10.27,0:03:12.15,Default,,0,0,0,karaoke,{\k23}And {\k23}it’s {\k23}gon{\k29}na {\k77}be
+Comment: 1,0:03:12.17,0:03:15.49,Default,,0,0,0,karaoke,{\k23}Our {\k47}last {\k35}me{\k47}mo{\k71}ry{\k95}~
+Comment: 1,0:03:15.51,0:03:18.28,Default,,0,0,0,karaoke,{\k23}And {\k23}its {\k47}led {\k59}me {\k113}on
+Comment: 1,0:03:18.36,0:03:19.95,Default,,0,0,0,karaoke,{\k17}And{\k29}~ {\k101}on
+Comment: 1,0:03:20.03,0:03:23.58,Default,,0,0,0,karaoke,{\k47}To {\k83}you{\k214}~
+Comment: 1,0:03:24.85,0:03:28.40,Default,,0,0,0,karaoke,{\k160}Oh{\k184}~
+Comment: 1,0:03:28.78,0:03:30.72,Default,,0,0,0,karaoke,{\k47}Oh{\k136}~
+Comment: 1,0:03:30.80,0:03:35.66,Default,,0,0,0,karaoke,{\k35}Oh{\k35}~{\k23}~{\k47}~{\k35}~{\k35}~{\k59}~{\k202}~
+Comment: 1,0:03:35.80,0:03:39.59,Default,,0,0,0,karaoke,{\k238}Oh{\k130}~
+Dialogue: 1,0:00:30.86,0:00:33.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}hap{\k23}pen{\k23}ing {\k77}soon
+Dialogue: 1,0:00:32.76,0:00:35.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}hap{\k23}pen{\k23}ing {\k77}soon
+Dialogue: 1,0:00:34.66,0:00:39.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Its {\k23}scent {\k23}has {\k23}been {\k47}blow{\k47}ing {\k23}in {\k23}my {\k23}di{\k23}rec{\k77}tion
+Dialogue: 1,0:00:38.47,0:00:41.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k23}me {\k23}it {\k23}is {\k77}new
+Dialogue: 1,0:00:40.38,0:00:43.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k23}me {\k23}it {\k23}is {\k83}new
+Dialogue: 1,0:00:42.28,0:00:46.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}it’s {\k23}not {\k23}gon{\k35}na {\k47}change {\k23}for {\k23}a{\k23}ny{\k29}bo{\k71}dy
+Dialogue: 1,0:00:45.97,0:00:48.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}it’s {\k23}gon{\k29}na {\k77}be
+Dialogue: 1,0:00:47.88,0:00:52.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Our {\k47}last {\k35}me{\k47}mo{\k71}ry{\k95}~
+Dialogue: 1,0:00:51.21,0:00:54.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}its {\k47}led {\k59}me {\k113}on
+Dialogue: 1,0:00:54.07,0:00:56.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And{\k29}~ {\k101}on
+Dialogue: 1,0:00:55.74,0:01:01.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}To {\k83}you{\k363}~
+Dialogue: 1,0:01:08.65,0:01:11.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}got {\k23}to {\k23}be {\k83}here
+Dialogue: 1,0:01:10.56,0:01:13.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}got {\k23}to {\k23}be {\k83}there
+Dialogue: 1,0:01:12.46,0:01:15.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Its {\k23}got {\k23}to {\k23}be {\k47}now {\k29}or
+Dialogue: 1,0:01:14.31,0:01:17.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’ll {\k23}lose {\k23}for {\k23}e{\k83}ver
+Dialogue: 1,0:01:16.21,0:01:19.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k23}me {\k23}it {\k23}is {\k83}strange
+Dialogue: 1,0:01:18.12,0:01:20.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}This {\k23}feel{\k23}ing {\k23}is {\k83}strange
+Dialogue: 1,0:01:20.02,0:01:24.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k23}it’s {\k23}not {\k23}gon{\k35}na {\k47}change {\k29}for {\k23}a{\k17}ny{\k29}bo{\k77}dy
+Dialogue: 1,0:01:23.77,0:01:26.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}it’s {\k23}gon{\k29}na {\k77}be
+Dialogue: 1,0:01:25.68,0:01:29.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Our {\k47}last {\k35}me{\k47}mo{\k71}ry{\k95}~
+Dialogue: 1,0:01:29.01,0:01:32.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}its {\k47}led {\k59}me {\k113}on
+Dialogue: 1,0:01:31.87,0:01:34.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And{\k29}~ {\k101}on
+Dialogue: 1,0:01:33.53,0:01:39.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}To {\k83}you{\k363}~
+Dialogue: 1,0:01:47.05,0:01:55.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k125}Ac{\k130}cuse {\k517}me
+Dialogue: 1,0:01:57.16,0:02:01.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k119}Trust {\k184}me
+Dialogue: 1,0:02:00.38,0:02:09.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k130}I {\k130}ne{\k95}ver {\k488}knew
+Dialogue: 1,0:02:09.66,0:02:17.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}That {\k232}you {\k65}were {\k65}the {\k208}one
+Dialogue: 1,0:02:16.81,0:02:24.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k261}You {\k65}were {\k59}the {\k238}one
+Dialogue: 1,0:02:23.77,0:02:32.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k160}Oooh{\k83}~{\k125}~{\k53}~{\k315}~
+Dialogue: 1,0:02:54.25,0:02:57.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}it’s {\k23}gon{\k29}na {\k77}be
+Dialogue: 1,0:02:56.15,0:03:00.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Our {\k47}last {\k35}me{\k47}mo{\k83}ry{\k83}~
+Dialogue: 1,0:02:59.49,0:03:03.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}its {\k47}led {\k59}me {\k113}on
+Dialogue: 1,0:03:02.34,0:03:04.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And{\k29}~ {\k101}on
+Dialogue: 1,0:03:04.01,0:03:09.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}To {\k208}you{\k83}~{\k130}~
+Dialogue: 1,0:03:09.37,0:03:12.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}it’s {\k23}gon{\k29}na {\k77}be
+Dialogue: 1,0:03:11.27,0:03:15.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Our {\k47}last {\k35}me{\k47}mo{\k71}ry{\k95}~
+Dialogue: 1,0:03:14.61,0:03:18.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}its {\k47}led {\k59}me {\k113}on
+Dialogue: 1,0:03:17.46,0:03:19.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And{\k29}~ {\k101}on
+Dialogue: 1,0:03:19.13,0:03:23.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}To {\k83}you{\k214}~
+Dialogue: 1,0:03:23.95,0:03:28.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k160}Oh{\k184}~
+Dialogue: 1,0:03:27.88,0:03:30.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Oh{\k136}~
+Dialogue: 1,0:03:29.90,0:03:35.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh{\k35}~{\k23}~{\k47}~{\k35}~{\k35}~{\k59}~{\k202}~
+Dialogue: 1,0:03:34.90,0:03:39.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k238}Oh{\k130}~

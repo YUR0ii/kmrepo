@@ -1,0 +1,80 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Nowhere Man
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.50,0:00:04.49,Default,,0,0,0,karaoke,{\k53}He’s {\k49}a {\k16}rea{\k33}~{\k53}~l {\k20}no{\k24}~{\k16}where{\k37}~ {\k82}man
+Comment: 1,0:00:04.56,0:00:08.39,Default,,0,0,0,karaoke,{\k33}Sit{\k49}ting {\k16}in{\k45}~ {\k49}his {\k37}no{\k20}~{\k20}where{\k24}~ {\k74}land
+Comment: 1,0:00:08.74,0:00:12.45,Default,,0,0,0,karaoke,{\k24}Ma{\k49}king {\k24}all{\k49}~ {\k53}his {\k20}no{\k16}~{\k20}where{\k29}~ {\k70}plans
+Comment: 1,0:00:12.51,0:00:15.18,Default,,0,0,0,karaoke,{\k33}For {\k29}no{\k29}~{\k41}bo{\k124}dy
+Comment: 1,0:00:16.74,0:00:20.40,Default,,0,0,0,karaoke,{\k29}Does{\k45}n’t {\k24}have{\k49}~ {\k41}a {\k53}point {\k29}of {\k82}view
+Comment: 1,0:00:20.72,0:00:24.34,Default,,0,0,0,karaoke,{\k49}Knows {\k45}not {\k16}where{\k37}~ {\k49}he’s {\k33}go{\k41}ing {\k78}to
+Comment: 1,0:00:24.65,0:00:30.43,Default,,0,0,0,karaoke,{\k29}Is{\k45}n’t {\k74}he {\k29}a {\k49}bit {\k16}like{\k29}~ {\k66}you {\k49}and {\k29}me{\k29}~{\k120}~?
+Comment: 1,0:00:31.61,0:00:35.44,Default,,0,0,0,karaoke,{\k24}No{\k45}where {\k145}man {\k16}please{\k49}~ {\k24}li{\k66}sten
+Comment: 1,0:00:35.51,0:00:39.46,Default,,0,0,0,karaoke,{\k29}You {\k45}don’t {\k91}know {\k49}what {\k16}you’re{\k49}~{\k20}~ {\k16}mis{\k66}sing
+Comment: 1,0:00:39.78,0:00:42.07,Default,,0,0,0,karaoke,{\k33}No{\k53}where {\k132}man
+Comment: 1,0:00:42.14,0:00:48.21,Default,,0,0,0,karaoke,{\k33}The {\k45}world{\k20}~{\k20}~{\k78}~ {\k24}is {\k12}at{\k24}~ {\k20}your{\k29}~ {\k20}com{\k16}mand{\k248}~
+Comment: 1,0:01:04.06,0:01:07.72,Default,,0,0,0,karaoke,{\k49}He’s {\k45}as {\k16}blind{\k37}~ {\k53}as {\k29}he {\k20}can{\k24}~ {\k78}be
+Comment: 1,0:01:08.00,0:01:11.66,Default,,0,0,0,karaoke,{\k49}Just {\k53}sees {\k16}what{\k29}~ {\k29}he{\k24}~ {\k45}wants {\k29}to {\k78}see
+Comment: 1,0:01:12.01,0:01:17.96,Default,,0,0,0,karaoke,{\k33}No{\k41}where {\k20}man{\k45}~ {\k53}can {\k45}you {\k16}see{\k33}~ {\k58}me {\k49}at {\k16}all{\k29}~{\k140}~?
+Comment: 1,0:01:18.93,0:01:22.85,Default,,0,0,0,karaoke,{\k37}No{\k41}where {\k140}man {\k16}don’t{\k33}~{\k33}~ {\k16}wor{\k62}ry
+Comment: 1,0:01:22.91,0:01:26.82,Default,,0,0,0,karaoke,{\k29}Take {\k41}your {\k153}time {\k16}don’t{\k49}~ {\k29}hur{\k62}ry
+Comment: 1,0:01:26.89,0:01:29.27,Default,,0,0,0,karaoke,{\k33}Leave {\k37}it {\k157}all
+Comment: 1,0:01:29.54,0:01:34.78,Default,,0,0,0,karaoke,{\k33}Till {\k41}some{\k24}bo{\k20}dy {\k91}else {\k53}lends {\k16}you {\k33}a {\k16}hand{\k182}~
+Comment: 1,0:01:35.84,0:01:39.42,Default,,0,0,0,karaoke,{\k29}Does{\k58}n’t {\k20}have{\k33}~ {\k45}a {\k45}point {\k29}of {\k87}view
+Comment: 1,0:01:39.69,0:01:43.32,Default,,0,0,0,karaoke,{\k53}Knows {\k41}not {\k20}where{\k33}~ {\k49}he’s {\k33}go{\k20}ing{\k20}~ {\k78}to
+Comment: 1,0:01:43.67,0:01:49.61,Default,,0,0,0,karaoke,{\k29}Is{\k45}n’t {\k12}he{\k62}~ {\k29}a {\k49}bit {\k20}like{\k29}~ {\k70}you {\k49}and {\k20}me{\k37}~{\k128}~?
+Comment: 1,0:01:50.67,0:01:54.50,Default,,0,0,0,karaoke,{\k29}No{\k37}where {\k149}man {\k16}please{\k49}~ {\k24}li{\k66}sten
+Comment: 1,0:01:54.53,0:01:58.44,Default,,0,0,0,karaoke,{\k20}You {\k49}don’t {\k111}know {\k37}what {\k41}you’re{\k29}~ {\k29}mis{\k62}sing
+Comment: 1,0:01:58.46,0:02:00.35,Default,,0,0,0,karaoke,{\k37}No{\k37}where {\k103}man
+Comment: 1,0:02:01.24,0:02:06.15,Default,,0,0,0,karaoke,{\k33}The {\k45}world{\k16}~{\k16}~{\k82}~ {\k24}is {\k12}at{\k29}~ {\k16}your{\k20}~ {\k24}com{\k16}mand{\k140}~
+Comment: 1,0:02:07.41,0:02:11.29,Default,,0,0,0,karaoke,{\k45}He’s {\k49}a {\k12}re{\k33}~{\k53}al {\k20}no{\k29}~{\k20}where{\k29}~ {\k82}man
+Comment: 1,0:02:11.35,0:02:15.10,Default,,0,0,0,karaoke,{\k20}Sit{\k53}ting {\k16}in{\k49}~ {\k53}his {\k24}no{\k29}~{\k12}where{\k33}~ {\k70}land
+Comment: 1,0:02:15.37,0:02:19.03,Default,,0,0,0,karaoke,{\k24}Ma{\k45}king {\k20}all{\k49}~ {\k53}his {\k20}no{\k24}~{\k12}where{\k37}~ {\k66}plans
+Comment: 1,0:02:19.06,0:02:21.69,Default,,0,0,0,karaoke,{\k33}For {\k24}no{\k33}~{\k37}bo{\k124}dy
+Comment: 1,0:02:23.24,0:02:26.95,Default,,0,0,0,karaoke,{\k24}Ma{\k49}king {\k16}all{\k53}~ {\k53}his {\k20}no{\k24}~{\k16}where{\k33}~ {\k66}plans
+Comment: 1,0:02:26.97,0:02:29.48,Default,,0,0,0,karaoke,{\k41}For {\k16}no{\k24}~{\k41}bo{\k116}dy
+Comment: 1,0:02:31.16,0:02:35.94,Default,,0,0,0,karaoke,{\k24}Ma{\k49}king {\k70}all {\k49}his {\k37}no{\k45}where {\k66}plans {\k49}for {\k29}no{\k24}bo{\k20}dy
+Dialogue: 1,0:00:00.00,0:00:04.49,Default,,0,0,0,fx,{\k40\fad(300,200)}{\k53}He’s {\k49}a {\k16}rea{\k33}~{\k53}~l {\k20}no{\k24}~{\k16}where{\k37}~ {\k82}man
+Dialogue: 1,0:00:03.66,0:00:08.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Sit{\k49}ting {\k16}in{\k45}~ {\k49}his {\k37}no{\k20}~{\k20}where{\k24}~ {\k74}land
+Dialogue: 1,0:00:07.84,0:00:12.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ma{\k49}king {\k24}all{\k49}~ {\k53}his {\k20}no{\k16}~{\k20}where{\k29}~ {\k70}plans
+Dialogue: 1,0:00:11.61,0:00:15.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}For {\k29}no{\k29}~{\k41}bo{\k124}dy
+Dialogue: 1,0:00:15.84,0:00:20.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Does{\k45}n’t {\k24}have{\k49}~ {\k41}a {\k53}point {\k29}of {\k82}view
+Dialogue: 1,0:00:19.82,0:00:24.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Knows {\k45}not {\k16}where{\k37}~ {\k49}he’s {\k33}go{\k41}ing {\k78}to
+Dialogue: 1,0:00:23.75,0:00:30.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Is{\k45}n’t {\k74}he {\k29}a {\k49}bit {\k16}like{\k29}~ {\k66}you {\k49}and {\k29}me{\k29}~{\k120}~?
+Dialogue: 1,0:00:30.71,0:00:35.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No{\k45}where {\k145}man {\k16}please{\k49}~ {\k24}li{\k66}sten
+Dialogue: 1,0:00:34.61,0:00:39.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You {\k45}don’t {\k91}know {\k49}what {\k16}you’re{\k49}~{\k20}~ {\k16}mis{\k66}sing
+Dialogue: 1,0:00:38.88,0:00:42.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}No{\k53}where {\k132}man
+Dialogue: 1,0:00:41.24,0:00:48.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k45}world{\k20}~{\k20}~{\k78}~ {\k24}is {\k12}at{\k24}~ {\k20}your{\k29}~ {\k20}com{\k16}mand{\k248}~
+Dialogue: 1,0:01:03.16,0:01:07.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}He’s {\k45}as {\k16}blind{\k37}~ {\k53}as {\k29}he {\k20}can{\k24}~ {\k78}be
+Dialogue: 1,0:01:07.10,0:01:11.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Just {\k53}sees {\k16}what{\k29}~ {\k29}he{\k24}~ {\k45}wants {\k29}to {\k78}see
+Dialogue: 1,0:01:11.11,0:01:17.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}No{\k41}where {\k20}man{\k45}~ {\k53}can {\k45}you {\k16}see{\k33}~ {\k58}me {\k49}at {\k16}all{\k29}~{\k140}~?
+Dialogue: 1,0:01:18.03,0:01:22.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}No{\k41}where {\k140}man {\k16}don’t{\k33}~{\k33}~ {\k16}wor{\k62}ry
+Dialogue: 1,0:01:22.01,0:01:26.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Take {\k41}your {\k153}time {\k16}don’t{\k49}~ {\k29}hur{\k62}ry
+Dialogue: 1,0:01:25.99,0:01:29.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Leave {\k37}it {\k157}all
+Dialogue: 1,0:01:28.64,0:01:34.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Till {\k41}some{\k24}bo{\k20}dy {\k91}else {\k53}lends {\k16}you {\k33}a {\k16}hand{\k182}~
+Dialogue: 1,0:01:34.94,0:01:39.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Does{\k58}n’t {\k20}have{\k33}~ {\k45}a {\k45}point {\k29}of {\k87}view
+Dialogue: 1,0:01:38.79,0:01:43.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Knows {\k41}not {\k20}where{\k33}~ {\k49}he’s {\k33}go{\k20}ing{\k20}~ {\k78}to
+Dialogue: 1,0:01:42.77,0:01:49.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Is{\k45}n’t {\k12}he{\k62}~ {\k29}a {\k49}bit {\k20}like{\k29}~ {\k70}you {\k49}and {\k20}me{\k37}~{\k128}~?
+Dialogue: 1,0:01:49.77,0:01:54.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}No{\k37}where {\k149}man {\k16}please{\k49}~ {\k24}li{\k66}sten
+Dialogue: 1,0:01:53.63,0:01:58.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k49}don’t {\k111}know {\k37}what {\k41}you’re{\k29}~ {\k29}mis{\k62}sing
+Dialogue: 1,0:01:57.56,0:02:00.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}No{\k37}where {\k103}man
+Dialogue: 1,0:02:00.34,0:02:06.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k45}world{\k16}~{\k16}~{\k82}~ {\k24}is {\k12}at{\k29}~ {\k16}your{\k20}~ {\k24}com{\k16}mand{\k140}~
+Dialogue: 1,0:02:06.51,0:02:11.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}He’s {\k49}a {\k12}re{\k33}~{\k53}al {\k20}no{\k29}~{\k20}where{\k29}~ {\k82}man
+Dialogue: 1,0:02:10.45,0:02:15.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Sit{\k53}ting {\k16}in{\k49}~ {\k53}his {\k24}no{\k29}~{\k12}where{\k33}~ {\k70}land
+Dialogue: 1,0:02:14.47,0:02:19.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ma{\k45}king {\k20}all{\k49}~ {\k53}his {\k20}no{\k24}~{\k12}where{\k37}~ {\k66}plans
+Dialogue: 1,0:02:18.16,0:02:21.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}For {\k24}no{\k33}~{\k37}bo{\k124}dy
+Dialogue: 1,0:02:22.34,0:02:26.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ma{\k49}king {\k16}all{\k53}~ {\k53}his {\k20}no{\k24}~{\k16}where{\k33}~ {\k66}plans
+Dialogue: 1,0:02:26.07,0:02:29.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}For {\k16}no{\k24}~{\k41}bo{\k116}dy
+Dialogue: 1,0:02:30.26,0:02:35.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ma{\k49}king {\k70}all {\k49}his {\k37}no{\k45}where {\k66}plans {\k49}for {\k29}no{\k24}bo{\k20}dy

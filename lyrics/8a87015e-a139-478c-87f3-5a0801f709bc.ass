@@ -1,0 +1,140 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Psycho Killer
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:24.65,0:00:27.97,Default,,0,0,0,karaoke,{\k22}I {\k11}can’t{\k37}~ {\k26}seem {\k26}to {\k45}face {\k26}up {\k22}to {\k26}the {\k75}facts
+Comment: 1,0:00:28.51,0:00:30.51,Default,,0,0,0,karaoke,{\k22}I’m {\k30}tense {\k15}and {\k34}ner{\k22}vous {\k22}and {\k41}I
+Comment: 1,0:00:30.52,0:00:31.98,Default,,0,0,0,karaoke,{\k30}Can’t {\k18}re{\k87}lax
+Comment: 1,0:00:32.41,0:00:35.85,Default,,0,0,0,karaoke,{\k26}I {\k45}can’t {\k49}sleep {\k22}’cause {\k26}my {\k26}bed’s {\k49}on {\k87}fire
+Comment: 1,0:00:36.58,0:00:40.25,Default,,0,0,0,karaoke,{\k15}Don’t{\k34}~ {\k26}touch {\k18}me {\k22}I’m {\k22}a {\k30}real {\k49}live {\k136}wire
+Comment: 1,0:00:40.90,0:00:42.52,Default,,0,0,0,karaoke,{\k26}Psy{\k26}cho {\k22}kil{\k75}ler
+Comment: 1,0:00:42.84,0:00:44.07,Default,,0,0,0,karaoke,{\k26}Qu’est-ce {\k22}que {\k64}c’est?
+Comment: 1,0:00:44.09,0:00:48.13,Default,,0,0,0,karaoke,{\k22}Fa {\k22}fa {\k26}fa {\k11}fa{\k37}~ {\k22}fa {\k22}fa {\k26}fa {\k26}fa {\k45}fa {\k49}fa, {\k26}bet{\k53}ter
+Comment: 1,0:00:48.18,0:00:53.55,Default,,0,0,0,karaoke,{\k34}Run {\k41}run {\k49}run {\k64}run {\k30}run {\k45}run {\k34}run {\k41}a{\k185}way
+Comment: 1,0:00:53.56,0:00:57.98,Default,,0,0,0,karaoke,{\k83}Oh{\k15}~ {\k75}oh{\k18}~ {\k94}oh, {\k26}psy{\k26}cho {\k22}kil{\k68}ler
+Comment: 1,0:00:58.37,0:00:59.54,Default,,0,0,0,karaoke,{\k26}Qu’est-ce {\k22}que {\k56}c’est?
+Comment: 1,0:00:59.59,0:01:03.63,Default,,0,0,0,karaoke,{\k22}Fa {\k22}fa {\k26}fa {\k49}fa {\k26}fa {\k22}fa {\k22}fa {\k26}fa {\k45}fa {\k49}fa, {\k26}bet{\k53}ter
+Comment: 1,0:01:03.68,0:01:05.71,Default,,0,0,0,karaoke,{\k37}Run {\k41}run {\k49}run {\k64}run
+Comment: 1,0:01:05.69,0:01:09.50,Default,,0,0,0,karaoke,{\k30}Run {\k41}run {\k30}run {\k45}a{\k223}way
+Comment: 1,0:01:09.55,0:01:19.39,Default,,0,0,0,karaoke,{\k53}Oh {\k49}oh {\k45}oh {\k18}oh{\k170}~, {\k34}ay {\k7}ay{\k26}~ {\k7}ay{\k34}~ {\k11}ay{\k34}~ {\k7}ay{\k34}~ {\k439}woo
+Comment: 1,0:01:22.86,0:01:24.62,Default,,0,0,0,karaoke,{\k41}You {\k22}start {\k15}a {\k22}con{\k18}ver{\k26}sa{\k18}tion
+Comment: 1,0:01:24.60,0:01:26.52,Default,,0,0,0,karaoke,{\k26}You {\k22}can’t {\k22}e{\k22}ven {\k11}fin{\k26}ish {\k49}it
+Comment: 1,0:01:26.76,0:01:28.34,Default,,0,0,0,karaoke,{\k26}You’re {\k26}talk{\k11}ing {\k15}a {\k68}lot
+Comment: 1,0:01:28.39,0:01:30.76,Default,,0,0,0,karaoke,{\k18}But {\k18}you’re {\k41}not {\k15}say{\k15}ing {\k11}a{\k30}ny{\k75}thing
+Comment: 1,0:01:30.81,0:01:32.66,Default,,0,0,0,karaoke,{\k18}When {\k22}I {\k18}have {\k22}no{\k11}thing {\k18}to {\k60}say
+Comment: 1,0:01:32.67,0:01:34.17,Default,,0,0,0,karaoke,{\k18}My {\k26}lips {\k26}are {\k68}sealed
+Comment: 1,0:01:34.53,0:01:35.96,Default,,0,0,0,karaoke,{\k22}Say {\k26}some{\k22}thing {\k60}once
+Comment: 1,0:01:36.39,0:01:37.85,Default,,0,0,0,karaoke,{\k26}Why {\k18}say {\k11}it {\k18}a{\k60}gain?
+Comment: 1,0:01:39.15,0:01:40.77,Default,,0,0,0,karaoke,{\k30}Psy{\k26}cho {\k26}kil{\k68}ler
+Comment: 1,0:01:41.12,0:01:42.32,Default,,0,0,0,karaoke,{\k26}Qu’est-ce {\k26}que {\k56}c’est?
+Comment: 1,0:01:42.37,0:01:46.38,Default,,0,0,0,karaoke,{\k22}Fa {\k26}fa {\k26}fa {\k45}fa {\k26}fa {\k22}fa {\k26}fa {\k26}fa {\k45}fa {\k49}fa, {\k22}bet{\k49}ter
+Comment: 1,0:01:46.39,0:01:48.50,Default,,0,0,0,karaoke,{\k45}Run {\k41}run {\k45}run {\k68}run
+Comment: 1,0:01:48.48,0:01:52.21,Default,,0,0,0,karaoke,{\k30}Run {\k45}run {\k26}run {\k45}a{\k216}way
+Comment: 1,0:01:52.45,0:01:54.03,Default,,0,0,0,karaoke,{\k26}Oh{\k22}~ {\k45}oh {\k53}oh
+Comment: 1,0:01:54.84,0:01:56.76,Default,,0,0,0,karaoke,{\k26}Psy{\k26}cho {\k26}kil{\k102}ler
+Comment: 1,0:01:56.81,0:01:57.97,Default,,0,0,0,karaoke,{\k26}Qu’est-ce {\k22}que {\k7}c’est?{\k49}~
+Comment: 1,0:01:58.03,0:02:02.14,Default,,0,0,0,karaoke,{\k22}Fa {\k26}fa {\k22}fa {\k49}fa {\k26}fa {\k22}fa {\k26}fa {\k22}fa {\k49}fa {\k49}fa, {\k22}bet{\k60}ter
+Comment: 1,0:02:02.19,0:02:07.98,Default,,0,0,0,karaoke,{\k34}Run {\k45}run {\k45}run {\k68}run {\k30}run {\k45}run {\k26}run {\k45}a{\k227}way
+Comment: 1,0:02:08.03,0:02:13.85,Default,,0,0,0,karaoke,{\k49}Oh {\k56}oh {\k45}oh {\k18}oh{\k170}~, {\k34}ay {\k7}ay{\k22}~ {\k11}ay{\k26}~ {\k11}ay{\k30}~ {\k15}ay{\k72}~
+Comment: 1,0:02:13.90,0:02:15.94,Default,,0,0,0,karaoke,{\k45}Ce {\k49}que {\k45}j’ai {\k53}fait
+Comment: 1,0:02:16.67,0:02:18.89,Default,,0,0,0,karaoke,{\k30}Ce {\k26}soir{\k26}~ {\k128}là
+Comment: 1,0:02:21.67,0:02:22.19,Default,,0,0,0,karaoke,{\k41}Ce
+Comment: 1,0:02:22.17,0:02:23.21,Default,,0,0,0,karaoke,{\k49}Qu’elle {\k45}a
+Comment: 1,0:02:23.19,0:02:23.90,Default,,0,0,0,karaoke,{\k60}Dit
+Comment: 1,0:02:24.48,0:02:26.81,Default,,0,0,0,karaoke,{\k37}Ce {\k18}soir{\k26}~ {\k140}là
+Comment: 1,0:02:29.44,0:02:30.87,Default,,0,0,0,karaoke,{\k22}Ré{\k22}a{\k30}li{\k56}sant
+Comment: 1,0:02:30.92,0:02:32.76,Default,,0,0,0,karaoke,{\k26}Mon {\k45}es{\k102}poir
+Comment: 1,0:02:33.38,0:02:34.92,Default,,0,0,0,karaoke,{\k22}Je {\k41}me {\k79}lance
+Comment: 1,0:02:35.35,0:02:40.72,Default,,0,0,0,karaoke,{\k30}Vers {\k37}la {\k49}gloire {\k34}o{\k30}kay{\k344}~
+Comment: 1,0:02:40.89,0:02:44.17,Default,,0,0,0,karaoke,{\k26}Ya {\k26}ya {\k22}ya {\k22}ya {\k22}ya {\k26}ya {\k22}ya {\k22}ya {\k26}ya {\k22}ya {\k22}ya {\k53}ya
+Comment: 1,0:02:44.91,0:02:48.30,Default,,0,0,0,karaoke,{\k30}We {\k30}are {\k45}vain {\k41}and {\k30}we {\k53}are {\k98}blind
+Comment: 1,0:02:48.58,0:02:50.58,Default,,0,0,0,karaoke,{\k26}I {\k49}hate {\k22}peo{\k22}ple {\k22}when {\k45}they’re
+Comment: 1,0:02:50.55,0:02:52.32,Default,,0,0,0,karaoke,{\k41}Not {\k30}po{\k41}lite{\k53}~
+Comment: 1,0:02:53.13,0:02:54.82,Default,,0,0,0,karaoke,{\k26}Psy{\k30}cho {\k22}kil{\k79}ler
+Comment: 1,0:02:55.06,0:02:56.30,Default,,0,0,0,karaoke,{\k26}Qu’est-ce {\k26}que {\k60}c’est?
+Comment: 1,0:02:56.31,0:03:00.43,Default,,0,0,0,karaoke,{\k26}Fa {\k22}fa {\k26}fa {\k22}fa{\k22}~ {\k26}fa {\k22}fa {\k26}fa {\k26}fa {\k45}fa {\k49}fa, {\k26}bet{\k56}ter
+Comment: 1,0:03:00.48,0:03:02.44,Default,,0,0,0,karaoke,{\k34}Run {\k41}run {\k41}run {\k68}run
+Comment: 1,0:03:02.45,0:03:06.00,Default,,0,0,0,karaoke,{\k26}Run {\k41}run {\k26}run {\k49}a{\k200}way
+Comment: 1,0:03:06.32,0:03:08.16,Default,,0,0,0,karaoke,{\k34}Oh{\k11}~{\k26}~ {\k45}oh {\k56}oh
+Comment: 1,0:03:08.74,0:03:10.40,Default,,0,0,0,karaoke,{\k22}Psy{\k30}cho {\k22}kil{\k79}ler
+Comment: 1,0:03:10.68,0:03:11.91,Default,,0,0,0,karaoke,{\k26}Qu’est-ce {\k26}que {\k60}c’est?
+Comment: 1,0:03:11.93,0:03:16.01,Default,,0,0,0,karaoke,{\k22}Fa {\k22}fa {\k30}fa {\k49}fa {\k22}fa {\k22}fa {\k26}fa {\k22}fa {\k49}fa {\k45}fa, {\k26}bet{\k56}ter
+Comment: 1,0:03:16.06,0:03:18.01,Default,,0,0,0,karaoke,{\k30}Run {\k45}run {\k45}run {\k64}run
+Comment: 1,0:03:18.03,0:03:21.88,Default,,0,0,0,karaoke,{\k30}Run {\k41}run {\k30}run {\k45}a{\k227}way
+Comment: 1,0:03:21.93,0:03:25.25,Default,,0,0,0,karaoke,{\k49}Oh {\k53}oh {\k45}oh {\k174}oh
+Comment: 1,0:03:25.23,0:03:33.02,Default,,0,0,0,karaoke,{\k34}Ay {\k7}ay{\k26}~ {\k7}ay{\k26}~ {\k11}ay{\k30}~ {\k7}ay{\k56}~ {\k560}woo
+Comment: 1,0:04:10.63,0:04:12.47,Default,,0,0,0,karaoke,{\k45}Hoy {\k49}hey {\k49}hey {\k30}ha
+Dialogue: 1,0:00:23.75,0:00:27.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k11}can’t{\k37}~ {\k26}seem {\k26}to {\k45}face {\k26}up {\k22}to {\k26}the {\k75}facts
+Dialogue: 1,0:00:27.61,0:00:30.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k30}tense {\k15}and {\k34}ner{\k22}vous {\k22}and {\k41}I
+Dialogue: 1,0:00:29.62,0:00:31.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Can’t {\k18}re{\k87}lax
+Dialogue: 1,0:00:31.51,0:00:35.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k45}can’t {\k49}sleep {\k22}’cause {\k26}my {\k26}bed’s {\k49}on {\k87}fire
+Dialogue: 1,0:00:35.68,0:00:40.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Don’t{\k34}~ {\k26}touch {\k18}me {\k22}I’m {\k22}a {\k30}real {\k49}live {\k136}wire
+Dialogue: 1,0:00:40.00,0:00:42.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Psy{\k26}cho {\k22}kil{\k75}ler
+Dialogue: 1,0:00:41.94,0:00:44.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Qu’est-ce {\k22}que {\k64}c’est?
+Dialogue: 1,0:00:43.19,0:00:48.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fa {\k22}fa {\k26}fa {\k11}fa{\k37}~ {\k22}fa {\k22}fa {\k26}fa {\k26}fa {\k45}fa {\k49}fa, {\k26}bet{\k53}ter
+Dialogue: 1,0:00:47.28,0:00:53.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Run {\k41}run {\k49}run {\k64}run {\k30}run {\k45}run {\k34}run {\k41}a{\k185}way
+Dialogue: 1,0:00:52.66,0:00:57.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}Oh{\k15}~ {\k75}oh{\k18}~ {\k94}oh, {\k26}psy{\k26}cho {\k22}kil{\k68}ler
+Dialogue: 1,0:00:57.47,0:00:59.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Qu’est-ce {\k22}que {\k56}c’est?
+Dialogue: 1,0:00:58.69,0:01:03.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fa {\k22}fa {\k26}fa {\k49}fa {\k26}fa {\k22}fa {\k22}fa {\k26}fa {\k45}fa {\k49}fa, {\k26}bet{\k53}ter
+Dialogue: 1,0:01:02.78,0:01:05.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Run {\k41}run {\k49}run {\k64}run
+Dialogue: 1,0:01:04.79,0:01:09.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Run {\k41}run {\k30}run {\k45}a{\k223}way
+Dialogue: 1,0:01:08.65,0:01:19.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Oh {\k49}oh {\k45}oh {\k18}oh{\k170}~, {\k34}ay {\k7}ay{\k26}~ {\k7}ay{\k34}~ {\k11}ay{\k34}~ {\k7}ay{\k34}~ {\k439}woo
+Dialogue: 1,0:01:21.96,0:01:24.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You {\k22}start {\k15}a {\k22}con{\k18}ver{\k26}sa{\k18}tion
+Dialogue: 1,0:01:23.70,0:01:26.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k22}can’t {\k22}e{\k22}ven {\k11}fin{\k26}ish {\k49}it
+Dialogue: 1,0:01:25.86,0:01:28.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You’re {\k26}talk{\k11}ing {\k15}a {\k68}lot
+Dialogue: 1,0:01:27.49,0:01:30.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k18}you’re {\k41}not {\k15}say{\k15}ing {\k11}a{\k30}ny{\k75}thing
+Dialogue: 1,0:01:29.91,0:01:32.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}When {\k22}I {\k18}have {\k22}no{\k11}thing {\k18}to {\k60}say
+Dialogue: 1,0:01:31.77,0:01:34.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}My {\k26}lips {\k26}are {\k68}sealed
+Dialogue: 1,0:01:33.63,0:01:35.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Say {\k26}some{\k22}thing {\k60}once
+Dialogue: 1,0:01:35.49,0:01:37.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Why {\k18}say {\k11}it {\k18}a{\k60}gain?
+Dialogue: 1,0:01:38.25,0:01:40.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Psy{\k26}cho {\k26}kil{\k68}ler
+Dialogue: 1,0:01:40.22,0:01:42.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Qu’est-ce {\k26}que {\k56}c’est?
+Dialogue: 1,0:01:41.47,0:01:46.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fa {\k26}fa {\k26}fa {\k45}fa {\k26}fa {\k22}fa {\k26}fa {\k26}fa {\k45}fa {\k49}fa, {\k22}bet{\k49}ter
+Dialogue: 1,0:01:45.49,0:01:48.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Run {\k41}run {\k45}run {\k68}run
+Dialogue: 1,0:01:47.58,0:01:52.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Run {\k45}run {\k26}run {\k45}a{\k216}way
+Dialogue: 1,0:01:51.55,0:01:54.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Oh{\k22}~ {\k45}oh {\k53}oh
+Dialogue: 1,0:01:53.94,0:01:56.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Psy{\k26}cho {\k26}kil{\k102}ler
+Dialogue: 1,0:01:55.91,0:01:57.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Qu’est-ce {\k22}que {\k7}c’est?{\k49}~
+Dialogue: 1,0:01:57.13,0:02:02.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fa {\k26}fa {\k22}fa {\k49}fa {\k26}fa {\k22}fa {\k26}fa {\k22}fa {\k49}fa {\k49}fa, {\k22}bet{\k60}ter
+Dialogue: 1,0:02:01.29,0:02:07.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Run {\k45}run {\k45}run {\k68}run {\k30}run {\k45}run {\k26}run {\k45}a{\k227}way
+Dialogue: 1,0:02:07.13,0:02:13.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Oh {\k56}oh {\k45}oh {\k18}oh{\k170}~, {\k34}ay {\k7}ay{\k22}~ {\k11}ay{\k26}~ {\k11}ay{\k30}~ {\k15}ay{\k72}~
+Dialogue: 1,0:02:13.00,0:02:15.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ce {\k49}que {\k45}j’ai {\k53}fait
+Dialogue: 1,0:02:15.77,0:02:18.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ce {\k26}soir{\k26}~ {\k128}là
+Dialogue: 1,0:02:20.77,0:02:22.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ce
+Dialogue: 1,0:02:21.27,0:02:23.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Qu’elle {\k45}a
+Dialogue: 1,0:02:22.29,0:02:23.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Dit
+Dialogue: 1,0:02:23.58,0:02:26.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Ce {\k18}soir{\k26}~ {\k140}là
+Dialogue: 1,0:02:28.54,0:02:30.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ré{\k22}a{\k30}li{\k56}sant
+Dialogue: 1,0:02:30.02,0:02:32.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Mon {\k45}es{\k102}poir
+Dialogue: 1,0:02:32.48,0:02:34.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Je {\k41}me {\k79}lance
+Dialogue: 1,0:02:34.45,0:02:40.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Vers {\k37}la {\k49}gloire {\k34}o{\k30}kay{\k344}~
+Dialogue: 1,0:02:39.99,0:02:44.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ya {\k26}ya {\k22}ya {\k22}ya {\k22}ya {\k26}ya {\k22}ya {\k22}ya {\k26}ya {\k22}ya {\k22}ya {\k53}ya
+Dialogue: 1,0:02:44.01,0:02:48.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We {\k30}are {\k45}vain {\k41}and {\k30}we {\k53}are {\k98}blind
+Dialogue: 1,0:02:47.68,0:02:50.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k49}hate {\k22}peo{\k22}ple {\k22}when {\k45}they’re
+Dialogue: 1,0:02:49.65,0:02:52.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Not {\k30}po{\k41}lite{\k53}~
+Dialogue: 1,0:02:52.23,0:02:54.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Psy{\k30}cho {\k22}kil{\k79}ler
+Dialogue: 1,0:02:54.16,0:02:56.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Qu’est-ce {\k26}que {\k60}c’est?
+Dialogue: 1,0:02:55.41,0:03:00.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Fa {\k22}fa {\k26}fa {\k22}fa{\k22}~ {\k26}fa {\k22}fa {\k26}fa {\k26}fa {\k45}fa {\k49}fa, {\k26}bet{\k56}ter
+Dialogue: 1,0:02:59.58,0:03:02.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Run {\k41}run {\k41}run {\k68}run
+Dialogue: 1,0:03:01.55,0:03:06.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Run {\k41}run {\k26}run {\k49}a{\k200}way
+Dialogue: 1,0:03:05.42,0:03:08.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Oh{\k11}~{\k26}~ {\k45}oh {\k56}oh
+Dialogue: 1,0:03:07.84,0:03:10.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Psy{\k30}cho {\k22}kil{\k79}ler
+Dialogue: 1,0:03:09.78,0:03:11.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Qu’est-ce {\k26}que {\k60}c’est?
+Dialogue: 1,0:03:11.03,0:03:16.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fa {\k22}fa {\k30}fa {\k49}fa {\k22}fa {\k22}fa {\k26}fa {\k22}fa {\k49}fa {\k45}fa, {\k26}bet{\k56}ter
+Dialogue: 1,0:03:15.16,0:03:18.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Run {\k45}run {\k45}run {\k64}run
+Dialogue: 1,0:03:17.13,0:03:21.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Run {\k41}run {\k30}run {\k45}a{\k227}way
+Dialogue: 1,0:03:21.03,0:03:25.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Oh {\k53}oh {\k45}oh {\k174}oh
+Dialogue: 1,0:03:24.33,0:03:33.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ay {\k7}ay{\k26}~ {\k7}ay{\k26}~ {\k11}ay{\k30}~ {\k7}ay{\k56}~ {\k560}woo
+Dialogue: 1,0:04:09.73,0:04:12.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Hoy {\k49}hey {\k49}hey {\k30}ha

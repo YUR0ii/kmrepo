@@ -1,0 +1,88 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Countdown To Extinction
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:22.22,0:00:25.92,Default,,0,0,0,karaoke,{\k29}En{\k69}dang{\k23}ered {\k46}spec{\k46}ies {\k69}caged {\k23}in {\k52}fright
+Comment: 1,0:00:25.94,0:00:29.70,Default,,0,0,0,karaoke,{\k29}Shot {\k40}in {\k40}cold {\k81}blood {\k23}no {\k52}chance {\k40}to {\k58}fight
+Comment: 1,0:00:29.72,0:00:33.43,Default,,0,0,0,karaoke,{\k23}The {\k63}stage {\k23}is {\k46}set {\k46}now {\k75}pay {\k23}the {\k58}price
+Comment: 1,0:00:33.44,0:00:37.09,Default,,0,0,0,karaoke,{\k23}And {\k46}eg{\k46}o {\k87}boost {\k52}don’t {\k40}think {\k58}twice
+Comment: 1,0:00:37.11,0:00:40.81,Default,,0,0,0,karaoke,{\k52}Tech{\k46}no{\k23}lo{\k46}gy {\k46}the {\k46}bat{\k17}tle’s {\k46}un{\k34}fair
+Comment: 1,0:00:40.83,0:00:44.89,Default,,0,0,0,karaoke,{\k23}You {\k69}pull {\k23}the {\k29}ham{\k46}mer {\k23}with{\k69}out {\k17}a {\k93}care
+Comment: 1,0:00:44.96,0:00:48.26,Default,,0,0,0,karaoke,{\k52}Squeeze {\k23}the {\k46}trig{\k23}ger {\k23}that {\k52}makes {\k46}you {\k52}man
+Comment: 1,0:00:48.28,0:00:54.14,Default,,0,0,0,karaoke,{\k34}Pseu{\k58}do{\k23}sa{\k29}fa{\k58}ri {\k17}the {\k34}hunt {\k46}is {\k273}canned
+Comment: 1,0:00:58.52,0:01:00.36,Default,,0,0,0,karaoke,{\k29}The {\k52}hunt {\k34}is {\k58}canned
+Comment: 1,0:01:00.38,0:01:05.36,Default,,0,0,0,karaoke,{\k69}All {\k46}are {\k46}gone{\k58}~ {\k46}all {\k46}but {\k174}one
+Comment: 1,0:01:06.95,0:01:13.39,Default,,0,0,0,karaoke,{\k81}No {\k75}con{\k63}test {\k34}no{\k40}~{\k58}where {\k75}to {\k203}run
+Comment: 1,0:01:15.27,0:01:20.31,Default,,0,0,0,karaoke,{\k69}No {\k69}more {\k40}left{\k34}~ {\k46}on{\k46}ly {\k186}one
+Comment: 1,0:01:22.66,0:01:31.13,Default,,0,0,0,karaoke,{\k81}This {\k63}is {\k40}it{\k52}~ {\k23}this {\k23}is {\k46}the {\k69}count{\k69}down {\k75}to {\k58}ex{\k52}tinc{\k52}tion{\k127}~
+Comment: 1,0:01:33.42,0:01:36.72,Default,,0,0,0,karaoke,{\k52}Tell {\k23}the {\k46}truth {\k46}you {\k58}would{\k40}n’t {\k52}dare
+Comment: 1,0:01:36.74,0:01:40.79,Default,,0,0,0,karaoke,{\k40}The {\k46}skin {\k29}and {\k46}tro{\k40}phy {\k52}oh {\k46}so {\k93}rare
+Comment: 1,0:01:40.87,0:01:44.40,Default,,0,0,0,karaoke,{\k69}Si{\k52}lence {\k46}speaks {\k46}lou{\k23}der {\k40}than {\k63}words
+Comment: 1,0:01:44.41,0:01:48.06,Default,,0,0,0,karaoke,{\k17}Ig{\k52}nore {\k23}the {\k63}guilt {\k23}and {\k46}take {\k46}your {\k81}turn
+Comment: 1,0:01:48.08,0:01:51.73,Default,,0,0,0,karaoke,{\k52}Li{\k46}ars {\k46}a{\k46}na{\k40}gram {\k46}is {\k75}lairs
+Comment: 1,0:01:51.74,0:01:55.68,Default,,0,0,0,karaoke,{\k75}Man {\k23}you {\k23}were {\k29}ne{\k40}ver {\k46}e{\k46}ven {\k98}there
+Comment: 1,0:01:55.76,0:01:59.23,Default,,0,0,0,karaoke,{\k46}Killed {\k29}a {\k40}few {\k46}feet {\k69}from {\k23}the {\k46}ca{\k34}ges
+Comment: 1,0:01:59.25,0:02:05.34,Default,,0,0,0,karaoke,{\k93}Point {\k93}blank {\k23}you’re {\k29}so {\k52}cou{\k34}rage{\k273}ous
+Comment: 1,0:02:07.86,0:02:10.58,Default,,0,0,0,karaoke,{\k46}So {\k23}cou{\k46}rage{\k145}ous
+Comment: 1,0:02:11.23,0:02:16.04,Default,,0,0,0,karaoke,{\k58}All {\k52}are {\k46}gone{\k40}~ {\k52}all {\k46}but {\k174}one
+Comment: 1,0:02:17.69,0:02:24.19,Default,,0,0,0,karaoke,{\k87}No {\k69}con{\k63}test {\k40}no{\k34}~{\k52}where {\k87}to {\k203}run
+Comment: 1,0:02:25.95,0:02:31.05,Default,,0,0,0,karaoke,{\k75}No {\k63}more {\k40}left{\k40}~ {\k46}on{\k40}ly {\k191}one
+Comment: 1,0:02:33.51,0:02:35.76,Default,,0,0,0,karaoke,{\k63}This {\k69}is {\k34}it{\k46}~
+Comment: 1,0:02:35.78,0:02:44.32,Default,,0,0,0,karaoke,{\k23}This {\k23}is {\k52}the {\k63}count{\k75}down {\k63}to {\k69}ex{\k40}tinc{\k58}tion{\k372}~
+Comment: 1,0:02:55.85,0:02:57.52,Default,,0,0,0,karaoke,{\k17}One {\k23}hour {\k29}from {\k87}now
+Comment: 1,0:02:57.65,0:02:59.67,Default,,0,0,0,karaoke,{\k11}An{\k17}o{\k23}ther {\k23}spe{\k34}cies {\k17}of {\k23}life {\k40}form
+Comment: 1,0:02:59.69,0:03:04.21,Default,,0,0,0,karaoke,{\k40}Will {\k17}dis{\k11}ap{\k139}pear {\k29}of {\k17}the {\k46}face {\k17}of {\k17}the {\k17}pla{\k87}net
+Comment: 1,0:03:04.98,0:03:10.38,Default,,0,0,0,karaoke,{\k11}For{\k23}e{\k110}ver {\k23}and {\k17}the {\k29}rate {\k40}is {\k11}ac{\k17}cel{\k11}e{\k23}ra{\k209}ting
+Comment: 1,0:03:40.47,0:03:45.34,Default,,0,0,0,karaoke,{\k69}All {\k52}are {\k52}gone{\k40}~ {\k40}all {\k46}but {\k174}one
+Comment: 1,0:03:46.99,0:03:54.18,Default,,0,0,0,karaoke,{\k98}No {\k63}con{\k63}test {\k29}no{\k46}~{\k46}where {\k116}to {\k244}run
+Comment: 1,0:03:55.30,0:04:00.35,Default,,0,0,0,karaoke,{\k75}No {\k46}more {\k46}left{\k52}~ {\k46}on{\k40}ly {\k186}one
+Comment: 1,0:04:02.81,0:04:05.12,Default,,0,0,0,karaoke,{\k75}This {\k63}is {\k34}it{\k46}~
+Comment: 1,0:04:05.14,0:04:10.47,Default,,0,0,0,karaoke,{\k17}This {\k23}is {\k52}the {\k58}count{\k81}down {\k63}to {\k75}ex{\k46}tinc{\k52}tion {\k52}~
+Dialogue: 1,0:00:21.32,0:00:25.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}En{\k69}dang{\k23}ered {\k46}spec{\k46}ies {\k69}caged {\k23}in {\k52}fright
+Dialogue: 1,0:00:25.04,0:00:29.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Shot {\k40}in {\k40}cold {\k81}blood {\k23}no {\k52}chance {\k40}to {\k58}fight
+Dialogue: 1,0:00:28.82,0:00:33.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k63}stage {\k23}is {\k46}set {\k46}now {\k75}pay {\k23}the {\k58}price
+Dialogue: 1,0:00:32.54,0:00:37.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k46}eg{\k46}o {\k87}boost {\k52}don’t {\k40}think {\k58}twice
+Dialogue: 1,0:00:36.21,0:00:40.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Tech{\k46}no{\k23}lo{\k46}gy {\k46}the {\k46}bat{\k17}tle’s {\k46}un{\k34}fair
+Dialogue: 1,0:00:39.93,0:00:44.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k69}pull {\k23}the {\k29}ham{\k46}mer {\k23}with{\k69}out {\k17}a {\k93}care
+Dialogue: 1,0:00:44.06,0:00:48.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Squeeze {\k23}the {\k46}trig{\k23}ger {\k23}that {\k52}makes {\k46}you {\k52}man
+Dialogue: 1,0:00:47.38,0:00:54.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Pseu{\k58}do{\k23}sa{\k29}fa{\k58}ri {\k17}the {\k34}hunt {\k46}is {\k273}canned
+Dialogue: 1,0:00:57.62,0:01:00.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}The {\k52}hunt {\k34}is {\k58}canned
+Dialogue: 1,0:00:59.48,0:01:05.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}All {\k46}are {\k46}gone{\k58}~ {\k46}all {\k46}but {\k174}one
+Dialogue: 1,0:01:06.05,0:01:13.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}No {\k75}con{\k63}test {\k34}no{\k40}~{\k58}where {\k75}to {\k203}run
+Dialogue: 1,0:01:14.37,0:01:20.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}No {\k69}more {\k40}left{\k34}~ {\k46}on{\k46}ly {\k186}one
+Dialogue: 1,0:01:21.76,0:01:31.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}This {\k63}is {\k40}it{\k52}~ {\k23}this {\k23}is {\k46}the {\k69}count{\k69}down {\k75}to {\k58}ex{\k52}tinc{\k52}tion{\k127}~
+Dialogue: 1,0:01:32.52,0:01:36.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Tell {\k23}the {\k46}truth {\k46}you {\k58}would{\k40}n’t {\k52}dare
+Dialogue: 1,0:01:35.84,0:01:40.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}The {\k46}skin {\k29}and {\k46}tro{\k40}phy {\k52}oh {\k46}so {\k93}rare
+Dialogue: 1,0:01:39.97,0:01:44.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Si{\k52}lence {\k46}speaks {\k46}lou{\k23}der {\k40}than {\k63}words
+Dialogue: 1,0:01:43.51,0:01:48.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ig{\k52}nore {\k23}the {\k63}guilt {\k23}and {\k46}take {\k46}your {\k81}turn
+Dialogue: 1,0:01:47.18,0:01:51.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Li{\k46}ars {\k46}a{\k46}na{\k40}gram {\k46}is {\k75}lairs
+Dialogue: 1,0:01:50.84,0:01:55.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Man {\k23}you {\k23}were {\k29}ne{\k40}ver {\k46}e{\k46}ven {\k98}there
+Dialogue: 1,0:01:54.86,0:01:59.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Killed {\k29}a {\k40}few {\k46}feet {\k69}from {\k23}the {\k46}ca{\k34}ges
+Dialogue: 1,0:01:58.35,0:02:05.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Point {\k93}blank {\k23}you’re {\k29}so {\k52}cou{\k34}rage{\k273}ous
+Dialogue: 1,0:02:06.96,0:02:10.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}So {\k23}cou{\k46}rage{\k145}ous
+Dialogue: 1,0:02:10.33,0:02:16.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}All {\k52}are {\k46}gone{\k40}~ {\k52}all {\k46}but {\k174}one
+Dialogue: 1,0:02:16.79,0:02:24.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}No {\k69}con{\k63}test {\k40}no{\k34}~{\k52}where {\k87}to {\k203}run
+Dialogue: 1,0:02:25.05,0:02:31.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}No {\k63}more {\k40}left{\k40}~ {\k46}on{\k40}ly {\k191}one
+Dialogue: 1,0:02:32.61,0:02:35.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}This {\k69}is {\k34}it{\k46}~
+Dialogue: 1,0:02:34.88,0:02:44.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}This {\k23}is {\k52}the {\k63}count{\k75}down {\k63}to {\k69}ex{\k40}tinc{\k58}tion{\k372}~
+Dialogue: 1,0:02:54.95,0:02:57.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}One {\k23}hour {\k29}from {\k87}now
+Dialogue: 1,0:02:56.75,0:02:59.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}An{\k17}o{\k23}ther {\k23}spe{\k34}cies {\k17}of {\k23}life {\k40}form
+Dialogue: 1,0:02:58.79,0:03:04.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Will {\k17}dis{\k11}ap{\k139}pear {\k29}of {\k17}the {\k46}face {\k17}of {\k17}the {\k17}pla{\k87}net
+Dialogue: 1,0:03:04.08,0:03:10.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}For{\k23}e{\k110}ver {\k23}and {\k17}the {\k29}rate {\k40}is {\k11}ac{\k17}cel{\k11}e{\k23}ra{\k209}ting
+Dialogue: 1,0:03:39.57,0:03:45.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}All {\k52}are {\k52}gone{\k40}~ {\k40}all {\k46}but {\k174}one
+Dialogue: 1,0:03:46.09,0:03:54.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k98}No {\k63}con{\k63}test {\k29}no{\k46}~{\k46}where {\k116}to {\k244}run
+Dialogue: 1,0:03:54.40,0:04:00.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}No {\k46}more {\k46}left{\k52}~ {\k46}on{\k40}ly {\k186}one
+Dialogue: 1,0:04:01.91,0:04:05.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}This {\k63}is {\k34}it{\k46}~
+Dialogue: 1,0:04:04.24,0:04:10.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}This {\k23}is {\k52}the {\k58}count{\k81}down {\k63}to {\k75}ex{\k46}tinc{\k52}tion {\k52}~

@@ -1,0 +1,170 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Blood On The Dance Floor
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:36.96,0:00:39.05,Default,,0,0,0,karaoke,{\k27}She {\k27}got {\k27}your {\k41}num{\k75}ber!
+Comment: 1,0:00:39.16,0:00:41.18,Default,,0,0,0,karaoke,{\k27}She {\k27}know {\k27}your {\k110}game!
+Comment: 1,0:00:41.36,0:00:43.45,Default,,0,0,0,karaoke,{\k27}Look {\k27}what {\k27}you’re {\k41}un{\k75}der!
+Comment: 1,0:00:43.56,0:00:45.59,Default,,0,0,0,karaoke,{\k27}It’s {\k27}so {\k34}in{\k103}sane!
+Comment: 1,0:00:45.76,0:00:47.86,Default,,0,0,0,karaoke,{\k27}Since {\k27}you {\k27}se{\k41}duced {\k75}her
+Comment: 1,0:00:47.96,0:00:49.99,Default,,0,0,0,karaoke,{\k27}How {\k27}does {\k27}it {\k110}feel?
+Comment: 1,0:00:50.17,0:00:52.26,Default,,0,0,0,karaoke,{\k27}To {\k27}know {\k27}that {\k41}wo{\k75}man
+Comment: 1,0:00:52.37,0:00:54.05,Default,,0,0,0,karaoke,{\k27}Is {\k27}out {\k27}to {\k75}kill!
+Comment: 1,0:00:54.16,0:00:56.25,Default,,0,0,0,karaoke,{\k27}Eve{\k13}ry {\k27}night’s {\k27}stance {\k27}is {\k13}like {\k13}takin’ {\k27}a {\k13}cha{\k6}~nce!
+Comment: 1,0:00:56.22,0:00:57.77,Default,,0,0,0,karaoke,{\k13}It’s {\k27}not {\k13}a{\k13}bout {\k13}love {\k27}and {\k27}ro{\k6}mance
+Comment: 1,0:00:57.73,0:01:00.93,Default,,0,0,0,karaoke,{\k13}And {\k13}now {\k13}you’re {\k13}gon{\k13}na {\k13}get {\k227}it!
+Comment: 1,0:01:02.96,0:01:05.54,Default,,0,0,0,karaoke,{\k27}Eve{\k13}ry {\k27}hot {\k27}man {\k27}is {\k27}out {\k27}ta{\k13}kin’ {\k27}a {\k27}chance!
+Comment: 1,0:01:05.58,0:01:06.85,Default,,0,0,0,karaoke,{\k27}It’s {\k13}not {\k13}a{\k13}bout {\k13}love {\k13}and {\k13}ro{\k6}mance
+Comment: 1,0:01:06.82,0:01:08.98,Default,,0,0,0,karaoke,{\k13}And {\k13}now {\k13}you {\k13}do {\k13}re{\k27}gret {\k110}it!
+Comment: 1,0:01:11.91,0:01:13.87,Default,,0,0,0,karaoke,{\k27}To {\k13}es{\k27}cape {\k27}the {\k27}world {\k27}I’ve {\k27}got {\k6}to
+Comment: 1,0:01:13.84,0:01:15.86,Default,,0,0,0,karaoke,{\k20}En{\k20}joy {\k27}that {\k27}sim{\k27}ple {\k68}dance!
+Comment: 1,0:01:15.90,0:01:17.79,Default,,0,0,0,karaoke,{\k27}And {\k27}it {\k27}seemed {\k27}that {\k13}eve{\k13}ry{\k27}thing {\k13}was
+Comment: 1,0:01:17.83,0:01:19.85,Default,,0,0,0,karaoke,{\k27}On {\k27}my {\k137}side!
+Comment: 1,0:01:20.85,0:01:23.02,Default,,0,0,0,karaoke,{\k27}She {\k27}seemed {\k27}sin{\k27}cere {\k27}like {\k27}it {\k27}was {\k13}love
+Comment: 1,0:01:23.06,0:01:24.67,Default,,0,0,0,karaoke,{\k27}And {\k27}true {\k27}ro{\k68}mance!
+Comment: 1,0:01:24.71,0:01:26.73,Default,,0,0,0,karaoke,{\k27}And {\k27}now {\k27}she’s {\k27}out {\k27}to {\k27}get {\k27}me
+Comment: 1,0:01:26.77,0:01:28.25,Default,,0,0,0,karaoke,{\k13}But, {\k27}I {\k41}just {\k27}can’t {\k13}take {\k13}it!
+Comment: 1,0:01:28.29,0:01:29.35,Default,,0,0,0,karaoke,{\k41}Just {\k27}can’t {\k13}break {\k13}it!
+Comment: 1,0:01:29.39,0:01:31.55,Default,,0,0,0,karaoke,{\k41}Su{\k27}sie {\k27}got {\k27}your {\k41}num{\k41}ber
+Comment: 1,0:01:31.59,0:01:33.75,Default,,0,0,0,karaoke,{\k41}And Su{\k27}sie {\k27}ain’t {\k27}your {\k82}friend!
+Comment: 1,0:01:33.79,0:01:35.75,Default,,0,0,0,karaoke,{\k41}Look {\k27}who {\k27}took {\k27}you {\k41}un{\k20}der
+Comment: 1,0:01:35.72,0:01:38.09,Default,,0,0,0,karaoke,{\k27}With {\k27}se{\k27}ven {\k27}in{\k34}ches {\k82}in!
+Comment: 1,0:01:38.12,0:01:40.29,Default,,0,0,0,karaoke,{\k41}Blood {\k27}is {\k27}on {\k27}the {\k41}dance {\k41}floor!
+Comment: 1,0:01:40.33,0:01:42.49,Default,,0,0,0,karaoke,{\k41}Blood {\k27}is {\k27}on {\k27}the {\k82}knife!
+Comment: 1,0:01:42.53,0:01:44.42,Default,,0,0,0,karaoke,{\k41}Su{\k27}sie {\k27}got {\k27}your {\k41}num{\k13}ber
+Comment: 1,0:01:44.46,0:01:48.48,Default,,0,0,0,karaoke,{\k27}And {\k41}Su{\k27}sie {\k27}says {\k27}it’s {\k240}right!
+Comment: 1,0:01:51.61,0:01:53.71,Default,,0,0,0,karaoke,{\k27}She {\k27}got {\k27}your {\k41}num{\k75}ber!
+Comment: 1,0:01:53.81,0:01:55.84,Default,,0,0,0,karaoke,{\k27}How {\k27}does {\k27}it {\k110}feel?
+Comment: 1,0:01:56.01,0:01:58.11,Default,,0,0,0,karaoke,{\k27}To {\k27}know {\k27}the {\k41}stran{\k75}ger
+Comment: 1,0:01:58.22,0:02:00.24,Default,,0,0,0,karaoke,{\k13}Is {\k13}a{\k27}bout {\k27}to {\k110}kill!
+Comment: 1,0:02:00.42,0:02:02.65,Default,,0,0,0,karaoke,{\k27}She {\k27}got {\k27}your {\k41}ba{\k89}by!
+Comment: 1,0:02:02.76,0:02:04.58,Default,,0,0,0,karaoke,{\k13}It {\k34}hap{\k27}pened {\k96}fast!
+Comment: 1,0:02:04.96,0:02:07.06,Default,,0,0,0,karaoke,{\k27}If {\k27}you {\k27}could {\k41}on{\k75}ly
+Comment: 1,0:02:07.16,0:02:08.84,Default,,0,0,0,karaoke,{\k20}E{\k27}rase {\k27}the {\k82}past!
+Comment: 1,0:02:08.95,0:02:09.74,Default,,0,0,0,karaoke,{\k13}Eve{\k13}ry {\k27}night’s {\k13}stance
+Comment: 1,0:02:09.71,0:02:10.91,Default,,0,0,0,karaoke,{\k13}Is {\k20}like {\k20}ta{\k20}kin’ {\k13}a {\k20}chance!
+Comment: 1,0:02:10.88,0:02:12.70,Default,,0,0,0,karaoke,{\k13}It’s {\k13}not {\k27}a{\k27}bout {\k20}love {\k13}and {\k13}ro{\k41}mance
+Comment: 1,0:02:12.73,0:02:15.86,Default,,0,0,0,karaoke,{\k20}And {\k13}now {\k13}you’re {\k13}gon{\k13}na {\k13}get {\k213}it!
+Comment: 1,0:02:18.31,0:02:20.20,Default,,0,0,0,karaoke,{\k20}Eve{\k13}ry {\k13}hot {\k20}man {\k20}is {\k20}out {\k13}ta{\k20}kin’ {\k27}a {\k6}chance!
+Comment: 1,0:02:20.17,0:02:21.64,Default,,0,0,0,karaoke,{\k20}It’s {\k13}not {\k13}a{\k13}bout {\k34}love {\k20}and {\k13}ro{\k6}mance
+Comment: 1,0:02:21.61,0:02:23.78,Default,,0,0,0,karaoke,{\k13}And {\k20}now {\k13}you {\k13}do {\k13}re{\k20}gret {\k110}it!
+Comment: 1,0:02:26.63,0:02:28.59,Default,,0,0,0,karaoke,{\k20}To {\k20}es{\k20}cape {\k27}the {\k27}world {\k27}I’ve {\k27}got {\k13}to
+Comment: 1,0:02:28.56,0:02:30.59,Default,,0,0,0,karaoke,{\k13}En{\k27}joy {\k27}this {\k20}sim{\k27}ple {\k75}dance!
+Comment: 1,0:02:30.62,0:02:32.24,Default,,0,0,0,karaoke,{\k27}And {\k27}seemed {\k27}that {\k27}eve{\k27}ry{\k13}thing
+Comment: 1,0:02:32.28,0:02:34.58,Default,,0,0,0,karaoke,{\k27}Was {\k27}on {\k27}my {\k137}side!
+Comment: 1,0:02:35.58,0:02:37.19,Default,,0,0,0,karaoke,{\k27}It {\k27}seemed {\k27}sin{\k27}cere {\k27}will {\k13}it
+Comment: 1,0:02:37.23,0:02:39.39,Default,,0,0,0,karaoke,{\k27}Will {\k27}love {\k27}and {\k27}true {\k27}ro{\k68}mance?
+Comment: 1,0:02:39.43,0:02:41.46,Default,,0,0,0,karaoke,{\k27}And {\k27}now {\k27}she’s {\k27}out {\k27}to {\k27}get {\k27}me!
+Comment: 1,0:02:41.50,0:02:42.97,Default,,0,0,0,karaoke,{\k13}But {\k27}I {\k41}just {\k27}can’t {\k13}take {\k13}it!
+Comment: 1,0:02:43.01,0:02:44.07,Default,,0,0,0,karaoke,{\k41}Just {\k20}can’t {\k20}break {\k13}it!
+Comment: 1,0:02:44.11,0:02:46.07,Default,,0,0,0,karaoke,{\k41}Su{\k27}sie {\k27}got {\k27}your {\k34}num{\k27}ber
+Comment: 1,0:02:46.04,0:02:48.48,Default,,0,0,0,karaoke,{\k27}And {\k41}Su{\k27}sie {\k27}ain’t {\k27}your {\k82}friend!
+Comment: 1,0:02:48.51,0:02:50.68,Default,,0,0,0,karaoke,{\k41}Look {\k27}who {\k27}took {\k27}you {\k41}un{\k41}der
+Comment: 1,0:02:50.72,0:02:52.88,Default,,0,0,0,karaoke,{\k41}Se{\k27}ven {\k27}in{\k27}ches {\k82}in!
+Comment: 1,0:02:52.92,0:02:55.08,Default,,0,0,0,karaoke,{\k41}Blood {\k27}is {\k27}on {\k27}the {\k41}dance {\k41}floor!
+Comment: 1,0:02:55.12,0:02:57.28,Default,,0,0,0,karaoke,{\k41}Blood {\k27}is {\k27}on {\k27}the {\k82}knife!
+Comment: 1,0:02:57.32,0:02:59.49,Default,,0,0,0,karaoke,{\k41}Su{\k27}sie {\k27}got {\k27}your {\k41}num{\k41}ber!
+Comment: 1,0:02:59.52,0:03:01.69,Default,,0,0,0,karaoke,{\k41}Su{\k27}sie {\k27}says {\k27}it’s {\k82}right!
+Comment: 1,0:03:01.73,0:03:03.89,Default,,0,0,0,karaoke,{\k41}Su{\k27}sie {\k27}got {\k27}your {\k41}num{\k41}ber!
+Comment: 1,0:03:03.93,0:03:06.02,Default,,0,0,0,karaoke,{\k41}Su{\k27}sie {\k27}ain’t {\k27}your {\k75}friend!
+Comment: 1,0:03:06.13,0:03:08.29,Default,,0,0,0,karaoke,{\k41}Look {\k27}who {\k27}took {\k27}you {\k48}un{\k34}der!
+Comment: 1,0:03:08.33,0:03:10.50,Default,,0,0,0,karaoke,{\k41}Se{\k27}ven {\k27}in{\k27}ches {\k82}in!
+Comment: 1,0:03:10.53,0:03:12.70,Default,,0,0,0,karaoke,{\k41}Blood {\k27}is {\k27}on {\k27}the {\k41}dance {\k41}floor!
+Comment: 1,0:03:12.73,0:03:14.90,Default,,0,0,0,karaoke,{\k41}Blood {\k27}is {\k27}on {\k27}the {\k82}knife!
+Comment: 1,0:03:14.94,0:03:17.10,Default,,0,0,0,karaoke,{\k41}Su{\k27}sie {\k27}got {\k27}your {\k41}num{\k41}ber!
+Comment: 1,0:03:17.14,0:03:19.03,Default,,0,0,0,karaoke,{\k34}Su{\k27}sie {\k34}says {\k20}it’s {\k34}ri{\k27}~ght!
+Comment: 1,0:03:19.07,0:03:21.02,Default,,0,0,0,karaoke,{\k20}Da{\k27}~nce {\k137}floor!
+Comment: 1,0:03:22.09,0:03:25.63,Default,,0,0,0,karaoke,{\k27}It {\k41}was {\k34}blood {\k20}on {\k20}the {\k20}Da{\k27}~nce {\k151}floor!
+Comment: 1,0:03:26.63,0:03:29.90,Default,,0,0,0,karaoke,{\k20}It {\k27}was {\k41}blood {\k20}on {\k20}the {\k34}dance {\k151}floor!
+Comment: 1,0:03:30.97,0:03:34.10,Default,,0,0,0,karaoke,{\k27}It {\k27}was {\k61}blood {\k13}o{\k13}~n {\k13}the {\k27}dance {\k116}floor!
+Comment: 1,0:03:34.27,0:03:35.75,Default,,0,0,0,karaoke,{\k20}And {\k20}I {\k41}just {\k27}can’t {\k20}take {\k6}it!
+Comment: 1,0:03:35.72,0:03:36.99,Default,,0,0,0,karaoke,{\k13}The {\k34}girl {\k27}won’t {\k27}break {\k13}it!
+Dialogue: 1,0:00:36.06,0:00:39.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}She {\k27}got {\k27}your {\k41}num{\k75}ber!
+Dialogue: 1,0:00:38.26,0:00:41.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}She {\k27}know {\k27}your {\k110}game!
+Dialogue: 1,0:00:40.46,0:00:43.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Look {\k27}what {\k27}you’re {\k41}un{\k75}der!
+Dialogue: 1,0:00:42.66,0:00:45.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}It’s {\k27}so {\k34}in{\k103}sane!
+Dialogue: 1,0:00:44.86,0:00:47.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Since {\k27}you {\k27}se{\k41}duced {\k75}her
+Dialogue: 1,0:00:47.06,0:00:49.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}How {\k27}does {\k27}it {\k110}feel?
+Dialogue: 1,0:00:49.27,0:00:52.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}To {\k27}know {\k27}that {\k41}wo{\k75}man
+Dialogue: 1,0:00:51.47,0:00:54.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Is {\k27}out {\k27}to {\k75}kill!
+Dialogue: 1,0:00:53.26,0:00:56.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Eve{\k13}ry {\k27}night’s {\k27}stance {\k27}is {\k13}like {\k13}takin’ {\k27}a {\k13}cha{\k6}~nce!
+Dialogue: 1,0:00:55.32,0:00:57.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}It’s {\k27}not {\k13}a{\k13}bout {\k13}love {\k27}and {\k27}ro{\k6}mance
+Dialogue: 1,0:00:56.83,0:01:00.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}now {\k13}you’re {\k13}gon{\k13}na {\k13}get {\k227}it!
+Dialogue: 1,0:01:02.06,0:01:05.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Eve{\k13}ry {\k27}hot {\k27}man {\k27}is {\k27}out {\k27}ta{\k13}kin’ {\k27}a {\k27}chance!
+Dialogue: 1,0:01:04.68,0:01:06.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}It’s {\k13}not {\k13}a{\k13}bout {\k13}love {\k13}and {\k13}ro{\k6}mance
+Dialogue: 1,0:01:05.92,0:01:08.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}now {\k13}you {\k13}do {\k13}re{\k27}gret {\k110}it!
+Dialogue: 1,0:01:11.01,0:01:13.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}To {\k13}es{\k27}cape {\k27}the {\k27}world {\k27}I’ve {\k27}got {\k6}to
+Dialogue: 1,0:01:12.94,0:01:15.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}En{\k20}joy {\k27}that {\k27}sim{\k27}ple {\k68}dance!
+Dialogue: 1,0:01:15.00,0:01:17.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}it {\k27}seemed {\k27}that {\k13}eve{\k13}ry{\k27}thing {\k13}was
+Dialogue: 1,0:01:16.93,0:01:19.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}On {\k27}my {\k137}side!
+Dialogue: 1,0:01:19.95,0:01:23.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}She {\k27}seemed {\k27}sin{\k27}cere {\k27}like {\k27}it {\k27}was {\k13}love
+Dialogue: 1,0:01:22.16,0:01:24.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}true {\k27}ro{\k68}mance!
+Dialogue: 1,0:01:23.81,0:01:26.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}now {\k27}she’s {\k27}out {\k27}to {\k27}get {\k27}me
+Dialogue: 1,0:01:25.87,0:01:28.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}But, {\k27}I {\k41}just {\k27}can’t {\k13}take {\k13}it!
+Dialogue: 1,0:01:27.39,0:01:29.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Just {\k27}can’t {\k13}break {\k13}it!
+Dialogue: 1,0:01:28.49,0:01:31.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Su{\k27}sie {\k27}got {\k27}your {\k41}num{\k41}ber
+Dialogue: 1,0:01:30.69,0:01:33.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And Su{\k27}sie {\k27}ain’t {\k27}your {\k82}friend!
+Dialogue: 1,0:01:32.89,0:01:35.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Look {\k27}who {\k27}took {\k27}you {\k41}un{\k20}der
+Dialogue: 1,0:01:34.82,0:01:38.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}With {\k27}se{\k27}ven {\k27}in{\k34}ches {\k82}in!
+Dialogue: 1,0:01:37.22,0:01:40.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Blood {\k27}is {\k27}on {\k27}the {\k41}dance {\k41}floor!
+Dialogue: 1,0:01:39.43,0:01:42.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Blood {\k27}is {\k27}on {\k27}the {\k82}knife!
+Dialogue: 1,0:01:41.63,0:01:44.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Su{\k27}sie {\k27}got {\k27}your {\k41}num{\k13}ber
+Dialogue: 1,0:01:43.56,0:01:48.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k41}Su{\k27}sie {\k27}says {\k27}it’s {\k240}right!
+Dialogue: 1,0:01:50.71,0:01:53.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}She {\k27}got {\k27}your {\k41}num{\k75}ber!
+Dialogue: 1,0:01:52.91,0:01:55.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}How {\k27}does {\k27}it {\k110}feel?
+Dialogue: 1,0:01:55.11,0:01:58.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}To {\k27}know {\k27}the {\k41}stran{\k75}ger
+Dialogue: 1,0:01:57.32,0:02:00.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Is {\k13}a{\k27}bout {\k27}to {\k110}kill!
+Dialogue: 1,0:01:59.52,0:02:02.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}She {\k27}got {\k27}your {\k41}ba{\k89}by!
+Dialogue: 1,0:02:01.86,0:02:04.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}It {\k34}hap{\k27}pened {\k96}fast!
+Dialogue: 1,0:02:04.06,0:02:07.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}If {\k27}you {\k27}could {\k41}on{\k75}ly
+Dialogue: 1,0:02:06.26,0:02:08.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}E{\k27}rase {\k27}the {\k82}past!
+Dialogue: 1,0:02:08.05,0:02:09.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Eve{\k13}ry {\k27}night’s {\k13}stance
+Dialogue: 1,0:02:08.81,0:02:10.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Is {\k20}like {\k20}ta{\k20}kin’ {\k13}a {\k20}chance!
+Dialogue: 1,0:02:09.98,0:02:12.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}It’s {\k13}not {\k27}a{\k27}bout {\k20}love {\k13}and {\k13}ro{\k41}mance
+Dialogue: 1,0:02:11.83,0:02:15.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k13}now {\k13}you’re {\k13}gon{\k13}na {\k13}get {\k213}it!
+Dialogue: 1,0:02:17.41,0:02:20.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Eve{\k13}ry {\k13}hot {\k20}man {\k20}is {\k20}out {\k13}ta{\k20}kin’ {\k27}a {\k6}chance!
+Dialogue: 1,0:02:19.27,0:02:21.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k13}not {\k13}a{\k13}bout {\k34}love {\k20}and {\k13}ro{\k6}mance
+Dialogue: 1,0:02:20.71,0:02:23.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k20}now {\k13}you {\k13}do {\k13}re{\k20}gret {\k110}it!
+Dialogue: 1,0:02:25.73,0:02:28.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To {\k20}es{\k20}cape {\k27}the {\k27}world {\k27}I’ve {\k27}got {\k13}to
+Dialogue: 1,0:02:27.66,0:02:30.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}En{\k27}joy {\k27}this {\k20}sim{\k27}ple {\k75}dance!
+Dialogue: 1,0:02:29.72,0:02:32.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}seemed {\k27}that {\k27}eve{\k27}ry{\k13}thing
+Dialogue: 1,0:02:31.38,0:02:34.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Was {\k27}on {\k27}my {\k137}side!
+Dialogue: 1,0:02:34.68,0:02:37.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}It {\k27}seemed {\k27}sin{\k27}cere {\k27}will {\k13}it
+Dialogue: 1,0:02:36.33,0:02:39.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Will {\k27}love {\k27}and {\k27}true {\k27}ro{\k68}mance?
+Dialogue: 1,0:02:38.53,0:02:41.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}now {\k27}she’s {\k27}out {\k27}to {\k27}get {\k27}me!
+Dialogue: 1,0:02:40.60,0:02:42.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}But {\k27}I {\k41}just {\k27}can’t {\k13}take {\k13}it!
+Dialogue: 1,0:02:42.11,0:02:44.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Just {\k20}can’t {\k20}break {\k13}it!
+Dialogue: 1,0:02:43.21,0:02:46.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Su{\k27}sie {\k27}got {\k27}your {\k34}num{\k27}ber
+Dialogue: 1,0:02:45.14,0:02:48.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k41}Su{\k27}sie {\k27}ain’t {\k27}your {\k82}friend!
+Dialogue: 1,0:02:47.61,0:02:50.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Look {\k27}who {\k27}took {\k27}you {\k41}un{\k41}der
+Dialogue: 1,0:02:49.82,0:02:52.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Se{\k27}ven {\k27}in{\k27}ches {\k82}in!
+Dialogue: 1,0:02:52.02,0:02:55.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Blood {\k27}is {\k27}on {\k27}the {\k41}dance {\k41}floor!
+Dialogue: 1,0:02:54.22,0:02:57.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Blood {\k27}is {\k27}on {\k27}the {\k82}knife!
+Dialogue: 1,0:02:56.42,0:02:59.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Su{\k27}sie {\k27}got {\k27}your {\k41}num{\k41}ber!
+Dialogue: 1,0:02:58.62,0:03:01.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Su{\k27}sie {\k27}says {\k27}it’s {\k82}right!
+Dialogue: 1,0:03:00.83,0:03:03.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Su{\k27}sie {\k27}got {\k27}your {\k41}num{\k41}ber!
+Dialogue: 1,0:03:03.03,0:03:06.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Su{\k27}sie {\k27}ain’t {\k27}your {\k75}friend!
+Dialogue: 1,0:03:05.23,0:03:08.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Look {\k27}who {\k27}took {\k27}you {\k48}un{\k34}der!
+Dialogue: 1,0:03:07.43,0:03:10.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Se{\k27}ven {\k27}in{\k27}ches {\k82}in!
+Dialogue: 1,0:03:09.63,0:03:12.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Blood {\k27}is {\k27}on {\k27}the {\k41}dance {\k41}floor!
+Dialogue: 1,0:03:11.83,0:03:14.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Blood {\k27}is {\k27}on {\k27}the {\k82}knife!
+Dialogue: 1,0:03:14.04,0:03:17.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Su{\k27}sie {\k27}got {\k27}your {\k41}num{\k41}ber!
+Dialogue: 1,0:03:16.24,0:03:19.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Su{\k27}sie {\k34}says {\k20}it’s {\k34}ri{\k27}~ght!
+Dialogue: 1,0:03:18.17,0:03:21.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Da{\k27}~nce {\k137}floor!
+Dialogue: 1,0:03:21.19,0:03:25.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}It {\k41}was {\k34}blood {\k20}on {\k20}the {\k20}Da{\k27}~nce {\k151}floor!
+Dialogue: 1,0:03:25.73,0:03:29.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It {\k27}was {\k41}blood {\k20}on {\k20}the {\k34}dance {\k151}floor!
+Dialogue: 1,0:03:30.07,0:03:34.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}It {\k27}was {\k61}blood {\k13}o{\k13}~n {\k13}the {\k27}dance {\k116}floor!
+Dialogue: 1,0:03:33.37,0:03:35.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}I {\k41}just {\k27}can’t {\k20}take {\k6}it!
+Dialogue: 1,0:03:34.82,0:03:36.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}The {\k34}girl {\k27}won’t {\k27}break {\k13}it!

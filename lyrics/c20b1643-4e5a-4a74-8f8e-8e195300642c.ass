@@ -1,0 +1,64 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: For You Blue
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:09.99,0:00:13.18,Default,,0,0,0,karaoke,{\k17}Be{\k29}cause {\k46}you’re {\k46}sweet {\k46}and {\k29}lo{\k23}vely, {\k69}girl
+Comment: 1,0:00:13.66,0:00:15.68,Default,,0,0,0,karaoke,{\k17}I {\k29}love {\k145}you
+Comment: 1,0:00:17.39,0:00:20.58,Default,,0,0,0,karaoke,{\k17}Be{\k34}cause {\k46}you’re {\k40}sweet {\k40}and {\k29}lo{\k23}vely, {\k75}girl
+Comment: 1,0:00:20.65,0:00:22.45,Default,,0,0,0,karaoke,{\k46}It’s {\k122}true
+Comment: 1,0:00:24.91,0:00:29.97,Default,,0,0,0,karaoke,{\k17}I {\k29}love {\k46}you {\k17}more{\k29}~ {\k46}than {\k29}e{\k34}ver, {\k23}girl{\k40}~, {\k23}I {\k34}do{\k122}~
+Comment: 1,0:00:32.37,0:00:35.97,Default,,0,0,0,karaoke,{\k17}I {\k29}want {\k46}you {\k46}in {\k46}the {\k34}mor{\k34}ning, {\k93}girl
+Comment: 1,0:00:36.10,0:00:38.13,Default,,0,0,0,karaoke,{\k17}I {\k29}love {\k145}you
+Comment: 1,0:00:39.84,0:00:44.89,Default,,0,0,0,karaoke,{\k17}I {\k29}want {\k46}you {\k46}at {\k40}the {\k40}mo{\k40}ment {\k23}I{\k40}~ {\k46}feel {\k122}blue
+Comment: 1,0:00:47.30,0:00:53.40,Default,,0,0,0,karaoke,{\k17}I’m {\k29}li{\k46}ving {\k17}ev{\k34}~{\k40}ery {\k40}mo{\k34}ment, {\k23}girl{\k40}~, {\k23}for {\k29}you{\k221}~
+Comment: 1,0:01:00.53,0:01:01.86,Default,,0,0,0,karaoke,{\k122}Walk
+Comment: 1,0:01:04.26,0:01:06.11,Default,,0,0,0,karaoke,{\k46}Walk, {\k46}cat, {\k81}walk
+Comment: 1,0:01:07.12,0:01:10.72,Default,,0,0,0,karaoke,{\k58}Go, {\k17}John{\k52}ny, {\k221}go
+Comment: 1,0:01:13.88,0:01:17.60,Default,,0,0,0,karaoke,{\k23}Same {\k23}old {\k23}the {\k23}twelve {\k46}bar {\k221}blues
+Comment: 1,0:01:28.81,0:01:33.17,Default,,0,0,0,karaoke,{\k23}El{\k29}more {\k34}James {\k29}got {\k11}no{\k17}thing {\k11}on {\k34}this, {\k23}ba{\k209}by
+Comment: 1,0:01:39.54,0:01:42.73,Default,,0,0,0,karaoke,{\k17}I’ve {\k29}loved {\k46}you {\k46}from {\k46}the {\k40}mo{\k81}ment
+Comment: 1,0:01:43.21,0:01:45.35,Default,,0,0,0,karaoke,{\k23}I {\k29}saw {\k151}you
+Comment: 1,0:01:47.00,0:01:52.06,Default,,0,0,0,karaoke,{\k17}You {\k29}looked {\k46}at {\k46}me, {\k46}that’s {\k46}all {\k46}you {\k23}had{\k29}~ {\k46}to {\k116}do
+Comment: 1,0:01:54.46,0:01:59.34,Default,,0,0,0,karaoke,{\k17}I {\k29}feel {\k46}it {\k46}now, {\k46}I {\k46}hope {\k40}you {\k34}feel {\k34}it {\k23}too{\k110}~
+Comment: 1,0:02:01.87,0:02:05.06,Default,,0,0,0,karaoke,{\k17}Be{\k29}cause {\k46}you’re {\k46}sweet {\k46}and {\k23}lo{\k23}vely, {\k75}girl
+Comment: 1,0:02:05.60,0:02:07.62,Default,,0,0,0,karaoke,{\k17}I {\k29}love {\k145}you
+Comment: 1,0:02:09.33,0:02:12.64,Default,,0,0,0,karaoke,{\k17}Be{\k34}cause {\k46}you’re {\k40}sweet {\k46}and {\k29}lo{\k34}vely, {\k23}girl{\k46}~
+Comment: 1,0:02:12.65,0:02:14.44,Default,,0,0,0,karaoke,{\k46}It’s {\k122}true
+Comment: 1,0:02:16.85,0:02:21.44,Default,,0,0,0,karaoke,{\k17}I {\k29}love {\k46}you {\k17}more{\k29}~ {\k46}than {\k23}e{\k46}ver, {\k23}girl{\k34}~, {\k23}I {\k34}do{\k75}~
+Comment: 1,0:02:22.68,0:02:23.89,Default,,0,0,0,karaoke,{\k23}Rhy{\k23}thm {\k29}and {\k34}blues.
+Dialogue: 1,0:00:09.09,0:00:13.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be{\k29}cause {\k46}you’re {\k46}sweet {\k46}and {\k29}lo{\k23}vely, {\k69}girl
+Dialogue: 1,0:00:12.76,0:00:15.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k29}love {\k145}you
+Dialogue: 1,0:00:16.49,0:00:20.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be{\k34}cause {\k46}you’re {\k40}sweet {\k40}and {\k29}lo{\k23}vely, {\k75}girl
+Dialogue: 1,0:00:19.75,0:00:22.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}It’s {\k122}true
+Dialogue: 1,0:00:24.01,0:00:29.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k29}love {\k46}you {\k17}more{\k29}~ {\k46}than {\k29}e{\k34}ver, {\k23}girl{\k40}~, {\k23}I {\k34}do{\k122}~
+Dialogue: 1,0:00:31.47,0:00:35.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k29}want {\k46}you {\k46}in {\k46}the {\k34}mor{\k34}ning, {\k93}girl
+Dialogue: 1,0:00:35.20,0:00:38.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k29}love {\k145}you
+Dialogue: 1,0:00:38.94,0:00:44.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k29}want {\k46}you {\k46}at {\k40}the {\k40}mo{\k40}ment {\k23}I{\k40}~ {\k46}feel {\k122}blue
+Dialogue: 1,0:00:46.40,0:00:53.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m {\k29}li{\k46}ving {\k17}ev{\k34}~{\k40}ery {\k40}mo{\k34}ment, {\k23}girl{\k40}~, {\k23}for {\k29}you{\k221}~
+Dialogue: 1,0:00:59.63,0:01:01.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k122}Walk
+Dialogue: 1,0:01:03.36,0:01:06.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Walk, {\k46}cat, {\k81}walk
+Dialogue: 1,0:01:06.22,0:01:10.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Go, {\k17}John{\k52}ny, {\k221}go
+Dialogue: 1,0:01:12.98,0:01:17.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Same {\k23}old {\k23}the {\k23}twelve {\k46}bar {\k221}blues
+Dialogue: 1,0:01:27.91,0:01:33.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}El{\k29}more {\k34}James {\k29}got {\k11}no{\k17}thing {\k11}on {\k34}this, {\k23}ba{\k209}by
+Dialogue: 1,0:01:38.64,0:01:42.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’ve {\k29}loved {\k46}you {\k46}from {\k46}the {\k40}mo{\k81}ment
+Dialogue: 1,0:01:42.31,0:01:45.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k29}saw {\k151}you
+Dialogue: 1,0:01:46.10,0:01:52.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k29}looked {\k46}at {\k46}me, {\k46}that’s {\k46}all {\k46}you {\k23}had{\k29}~ {\k46}to {\k116}do
+Dialogue: 1,0:01:53.56,0:01:59.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k29}feel {\k46}it {\k46}now, {\k46}I {\k46}hope {\k40}you {\k34}feel {\k34}it {\k23}too{\k110}~
+Dialogue: 1,0:02:00.97,0:02:05.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be{\k29}cause {\k46}you’re {\k46}sweet {\k46}and {\k23}lo{\k23}vely, {\k75}girl
+Dialogue: 1,0:02:04.70,0:02:07.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k29}love {\k145}you
+Dialogue: 1,0:02:08.43,0:02:12.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be{\k34}cause {\k46}you’re {\k40}sweet {\k46}and {\k29}lo{\k34}vely, {\k23}girl{\k46}~
+Dialogue: 1,0:02:11.75,0:02:14.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}It’s {\k122}true
+Dialogue: 1,0:02:15.95,0:02:21.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k29}love {\k46}you {\k17}more{\k29}~ {\k46}than {\k23}e{\k46}ver, {\k23}girl{\k34}~, {\k23}I {\k34}do{\k75}~
+Dialogue: 1,0:02:21.78,0:02:23.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Rhy{\k23}thm {\k29}and {\k34}blues.

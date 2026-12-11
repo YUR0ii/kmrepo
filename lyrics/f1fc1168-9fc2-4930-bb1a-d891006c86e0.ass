@@ -1,0 +1,124 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Last Song
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.50,0:00:10.54,Default,,0,0,0,karaoke,{\k135}Here {\k22}we {\k135}are
+Comment: 1,0:00:11.12,0:00:14.39,Default,,0,0,0,karaoke,{\k45}Mi{\k45}dair {\k22}off {\k22}of {\k22}the {\k158}cliff
+Comment: 1,0:00:14.74,0:00:18.47,Default,,0,0,0,karaoke,{\k45}Star{\k45}ing {\k22}down {\k22}at {\k22}the {\k67}end {\k22}a{\k113}gain
+Comment: 1,0:00:18.82,0:00:20.85,Default,,0,0,0,karaoke,{\k22}But {\k67}then {\k22}a{\k79}gain
+Comment: 1,0:00:20.86,0:00:25.27,Default,,0,0,0,karaoke,{\k22}May{\k22}be {\k67}we’re {\k113}fi{\k22}nal{\k22}ly, {\k158}on
+Comment: 1,0:00:25.39,0:00:28.10,Default,,0,0,0,karaoke,{\k22}The {\k45}road {\k22}that’s {\k22}head{\k22}ing {\k22}a{\k67}way{\k33}~
+Comment: 1,0:00:28.11,0:00:29.91,Default,,0,0,0,karaoke,{\k22}From {\k22}all {\k22}your {\k22}com{\k45}plain{\k33}ing
+Comment: 1,0:00:29.92,0:00:32.97,Default,,0,0,0,karaoke,{\k22}Of {\k22}hear{\k22}ing {\k22}the {\k67}same{\k22}~ {\k113}song
+Comment: 1,0:00:34.00,0:00:37.67,Default,,0,0,0,karaoke,{\k22}But {\k22}ba{\k22}by {\k22}we’ll {\k22}hear {\k22}it {\k22}when {\k22}I’m {\k175}gone
+Comment: 1,0:00:38.98,0:00:41.80,Default,,0,0,0,karaoke,{\k22}It’s {\k45}time {\k22}to {\k22}turn{\k22}~ {\k135}on
+Comment: 1,0:00:42.61,0:00:45.20,Default,,0,0,0,karaoke,{\k22}The {\k22}last{\k45}~ {\k158}song
+Comment: 1,0:00:45.55,0:00:49.85,Default,,0,0,0,karaoke,{\k158}Ooh{\k260}~
+Comment: 1,0:00:49.86,0:00:52.45,Default,,0,0,0,karaoke,{\k22}The {\k22}last{\k45}~ {\k158}song
+Comment: 1,0:00:52.80,0:00:57.26,Default,,0,0,0,karaoke,{\k158}Ooh{\k181}~{\k96}~
+Comment: 1,0:00:57.33,0:00:59.36,Default,,0,0,0,karaoke,{\k22}Why {\k22}if {\k22}you {\k45}was{\k22}ted{\k22}~ {\k33}love
+Comment: 1,0:00:59.37,0:01:01.17,Default,,0,0,0,karaoke,{\k22}And {\k22}our {\k22}love{\k22}~ {\k22}in{\k22}~ {\k33}time
+Comment: 1,0:01:01.19,0:01:04.23,Default,,0,0,0,karaoke,{\k22}Di{\k22}sap{\k22}pea{\k226}red
+Comment: 1,0:01:04.81,0:01:07.06,Default,,0,0,0,karaoke,{\k22}And {\k22}the {\k22}sad{\k22}~ {\k22}song{\k22}~ {\k45}ends {\k33}up
+Comment: 1,0:01:07.08,0:01:10.97,Default,,0,0,0,karaoke,{\k22}Be{\k22}ing {\k22}the {\k22}last{\k22}~ {\k22}song{\k22}~ {\k22}you’ll {\k22}e{\k22}ver {\k152}hear
+Comment: 1,0:01:12.74,0:01:16.01,Default,,0,0,0,karaoke,{\k135}It {\k22}was {\k158}ours
+Comment: 1,0:01:16.36,0:01:19.41,Default,,0,0,0,karaoke,{\k45}But {\k45}I’d {\k22}do {\k22}it {\k22}a{\k22}gain{\k113}~
+Comment: 1,0:01:19.99,0:01:23.71,Default,,0,0,0,karaoke,{\k45}Hol{\k45}ding {\k22}hands {\k22}with {\k22}my {\k22}friend{\k22}~{\k22}~ {\k22}a{\k113}gain
+Comment: 1,0:01:24.07,0:01:26.49,Default,,0,0,0,karaoke,{\k22}But {\k67}then {\k22}a{\k67}gain{\k50}~
+Comment: 1,0:01:26.56,0:01:30.62,Default,,0,0,0,karaoke,{\k22}May{\k22}be {\k45}we’re {\k113}gave {\k45}our {\k22}all{\k90}~{\k33}~
+Comment: 1,0:01:30.64,0:01:33.29,Default,,0,0,0,karaoke,{\k22}A {\k45}song {\k22}we’ll {\k22}ne{\k22}ver {\k22}for{\k22}get{\k73}~
+Comment: 1,0:01:33.35,0:01:35.15,Default,,0,0,0,karaoke,{\k22}May{\k22}be {\k22}let {\k22}them {\k45}play {\k33}it
+Comment: 1,0:01:35.17,0:01:38.21,Default,,0,0,0,karaoke,{\k22}May{\k22}be{\k22}~ {\k22}it’ll {\k67}save {\k22}the {\k113}world
+Comment: 1,0:01:39.47,0:01:43.42,Default,,0,0,0,karaoke,{\k22}They {\k22}gon’ {\k22}miss {\k22}hear{\k22}ing {\k22}it {\k22}when {\k22}it’s {\k90}gone{\k113}~
+Comment: 1,0:01:43.55,0:01:47.05,Default,,0,0,0,karaoke,{\k22}But {\k22}it’s {\k22}time {\k22}to {\k22}turn{\k22}~ {\k45}up{\k11}~{\k11}~{\k22}~{\k11}~{\k33}~{\k67}~
+Comment: 1,0:01:47.17,0:01:48.07,Default,,0,0,0,karaoke,{\k22}Ooh{\k22}~{\k22}~{\k11}~
+Comment: 1,0:01:48.08,0:01:50.96,Default,,0,0,0,karaoke,{\k22}The {\k22}last{\k45}~ {\k113}song{\k11}~{\k62}~
+Comment: 1,0:01:51.03,0:01:55.32,Default,,0,0,0,karaoke,{\k158}Ooh{\k260}~
+Comment: 1,0:01:55.33,0:01:57.92,Default,,0,0,0,karaoke,{\k22}The {\k22}last{\k45}~ {\k158}song
+Comment: 1,0:01:58.27,0:02:02.79,Default,,0,0,0,karaoke,{\k158}Ooh{\k226}~{\k56}~
+Comment: 1,0:02:02.81,0:02:04.83,Default,,0,0,0,karaoke,{\k22}Why {\k22}if {\k22}we {\k45}left {\k22}e{\k22}~{\k33}very
+Comment: 1,0:02:04.84,0:02:06.64,Default,,0,0,0,karaoke,{\k22}Mo{\k22}~{\k45}ment {\k22}that{\k22}~ {\k33}we
+Comment: 1,0:02:06.66,0:02:09.70,Default,,0,0,0,karaoke,{\k22}Could{\k22}~ {\k22}spare{\k67}~{\k22}~{\k67}~{\k67}~
+Comment: 1,0:02:10.28,0:02:12.53,Default,,0,0,0,karaoke,{\k22}And {\k22}the {\k22}per{\k22}fect {\k22}song {\k22}will {\k45}end {\k33}up
+Comment: 1,0:02:12.55,0:02:16.67,Default,,0,0,0,karaoke,{\k22}Be{\k22}ing {\k22}the {\k22}last{\k22}~ {\k22}song{\k22}~ {\k22}you’ll {\k22}e{\k22}ver {\k175}hear
+Comment: 1,0:02:18.21,0:02:21.60,Default,,0,0,0,karaoke,{\k22}You’ll {\k22}ne{\k22}ver {\k45}know {\k22}when {\k22}the {\k45}songs {\k22}gon{\k22}na {\k22}play{\k22}~{\k33}~
+Comment: 1,0:02:21.61,0:02:25.22,Default,,0,0,0,karaoke,{\k22}The {\k22}last {\k22}song {\k22}you’ll {\k45}hear {\k22}is {\k22}the {\k45}one {\k22}you{\k22}~ {\k22}made{\k22}~{\k33}~
+Comment: 1,0:02:25.23,0:02:27.71,Default,,0,0,0,karaoke,{\k22}This {\k45}song {\k22}was {\k22}beau{\k22}ti{\k101}ful
+Comment: 1,0:02:27.73,0:02:32.13,Default,,0,0,0,karaoke,{\k22}That’s {\k22}why {\k22}I {\k22}stra{\k22}ted {\k22}sing{\k22}ing {\k271}it
+Comment: 1,0:02:32.48,0:02:37.34,Default,,0,0,0,karaoke,{\k22}But {\k22}this {\k22}song {\k22}is {\k45}our {\k22}song {\k22}ia {\k45}play{\k22}ing {\k22}un{\k45}til{\k22}~ {\k22}the {\k113}end
+Comment: 1,0:02:37.92,0:02:43.29,Default,,0,0,0,karaoke,{\k22}E{\k22}ven {\k22}if {\k45}the {\k22}last{\k45}~ {\k124}song{\k11}~{\k209}~
+Comment: 1,0:03:08.05,0:03:10.64,Default,,0,0,0,karaoke,{\k22}The {\k22}last{\k45}~ {\k158}song
+Comment: 1,0:03:11.00,0:03:15.29,Default,,0,0,0,karaoke,{\k158}Ooh{\k260}~
+Comment: 1,0:03:15.30,0:03:17.89,Default,,0,0,0,karaoke,{\k22}The {\k22}last{\k45}~ {\k158}song
+Comment: 1,0:03:18.24,0:03:22.71,Default,,0,0,0,karaoke,{\k158}Ooh{\k181}~{\k96}~
+Comment: 1,0:03:22.78,0:03:24.80,Default,,0,0,0,karaoke,{\k22}Why {\k22}if {\k22}you {\k45}was{\k22}ted{\k22}~ {\k33}love
+Comment: 1,0:03:24.81,0:03:26.61,Default,,0,0,0,karaoke,{\k22}And {\k22}our {\k22}love{\k22}~ {\k22}in{\k22}~ {\k33}time
+Comment: 1,0:03:26.63,0:03:29.67,Default,,0,0,0,karaoke,{\k22}Di{\k22}sap{\k22}pea{\k226}red
+Comment: 1,0:03:30.25,0:03:32.50,Default,,0,0,0,karaoke,{\k22}And {\k22}the {\k22}per{\k22}fect {\k22}song {\k22}will {\k45}end {\k33}up
+Comment: 1,0:03:32.52,0:03:35.67,Default,,0,0,0,karaoke,{\k22}Be{\k22}ing {\k22}the {\k22}last{\k22}~ {\k22}song{\k22}~ {\k22}you’ll {\k22}e{\k22}ver {\k79}hear
+Dialogue: 1,0:00:06.60,0:00:10.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k135}Here {\k22}we {\k135}are
+Dialogue: 1,0:00:10.22,0:00:14.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Mi{\k45}dair {\k22}off {\k22}of {\k22}the {\k158}cliff
+Dialogue: 1,0:00:13.84,0:00:18.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Star{\k45}ing {\k22}down {\k22}at {\k22}the {\k67}end {\k22}a{\k113}gain
+Dialogue: 1,0:00:17.92,0:00:20.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k67}then {\k22}a{\k79}gain
+Dialogue: 1,0:00:19.96,0:00:25.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}May{\k22}be {\k67}we’re {\k113}fi{\k22}nal{\k22}ly, {\k158}on
+Dialogue: 1,0:00:24.49,0:00:28.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k45}road {\k22}that’s {\k22}head{\k22}ing {\k22}a{\k67}way{\k33}~
+Dialogue: 1,0:00:27.21,0:00:29.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}From {\k22}all {\k22}your {\k22}com{\k45}plain{\k33}ing
+Dialogue: 1,0:00:29.02,0:00:32.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Of {\k22}hear{\k22}ing {\k22}the {\k67}same{\k22}~ {\k113}song
+Dialogue: 1,0:00:33.10,0:00:37.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}ba{\k22}by {\k22}we’ll {\k22}hear {\k22}it {\k22}when {\k22}I’m {\k175}gone
+Dialogue: 1,0:00:38.08,0:00:41.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It’s {\k45}time {\k22}to {\k22}turn{\k22}~ {\k135}on
+Dialogue: 1,0:00:41.71,0:00:45.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}last{\k45}~ {\k158}song
+Dialogue: 1,0:00:44.65,0:00:49.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k158}Ooh{\k260}~
+Dialogue: 1,0:00:48.96,0:00:52.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}last{\k45}~ {\k158}song
+Dialogue: 1,0:00:51.90,0:00:57.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k158}Ooh{\k181}~{\k96}~
+Dialogue: 1,0:00:56.43,0:00:59.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Why {\k22}if {\k22}you {\k45}was{\k22}ted{\k22}~ {\k33}love
+Dialogue: 1,0:00:58.47,0:01:01.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}our {\k22}love{\k22}~ {\k22}in{\k22}~ {\k33}time
+Dialogue: 1,0:01:00.29,0:01:04.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Di{\k22}sap{\k22}pea{\k226}red
+Dialogue: 1,0:01:03.91,0:01:07.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}the {\k22}sad{\k22}~ {\k22}song{\k22}~ {\k45}ends {\k33}up
+Dialogue: 1,0:01:06.18,0:01:10.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be{\k22}ing {\k22}the {\k22}last{\k22}~ {\k22}song{\k22}~ {\k22}you’ll {\k22}e{\k22}ver {\k152}hear
+Dialogue: 1,0:01:11.84,0:01:16.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k135}It {\k22}was {\k158}ours
+Dialogue: 1,0:01:15.46,0:01:19.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}But {\k45}I’d {\k22}do {\k22}it {\k22}a{\k22}gain{\k113}~
+Dialogue: 1,0:01:19.09,0:01:23.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Hol{\k45}ding {\k22}hands {\k22}with {\k22}my {\k22}friend{\k22}~{\k22}~ {\k22}a{\k113}gain
+Dialogue: 1,0:01:23.17,0:01:26.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k67}then {\k22}a{\k67}gain{\k50}~
+Dialogue: 1,0:01:25.66,0:01:30.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}May{\k22}be {\k45}we’re {\k113}gave {\k45}our {\k22}all{\k90}~{\k33}~
+Dialogue: 1,0:01:29.74,0:01:33.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k45}song {\k22}we’ll {\k22}ne{\k22}ver {\k22}for{\k22}get{\k73}~
+Dialogue: 1,0:01:32.45,0:01:35.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}May{\k22}be {\k22}let {\k22}them {\k45}play {\k33}it
+Dialogue: 1,0:01:34.27,0:01:38.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}May{\k22}be{\k22}~ {\k22}it’ll {\k67}save {\k22}the {\k113}world
+Dialogue: 1,0:01:38.57,0:01:43.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}They {\k22}gon’ {\k22}miss {\k22}hear{\k22}ing {\k22}it {\k22}when {\k22}it’s {\k90}gone{\k113}~
+Dialogue: 1,0:01:42.65,0:01:47.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}it’s {\k22}time {\k22}to {\k22}turn{\k22}~ {\k45}up{\k11}~{\k11}~{\k22}~{\k11}~{\k33}~{\k67}~
+Dialogue: 1,0:01:46.27,0:01:48.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ooh{\k22}~{\k22}~{\k11}~
+Dialogue: 1,0:01:47.18,0:01:50.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}last{\k45}~ {\k113}song{\k11}~{\k62}~
+Dialogue: 1,0:01:50.13,0:01:55.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k158}Ooh{\k260}~
+Dialogue: 1,0:01:54.43,0:01:57.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}last{\k45}~ {\k158}song
+Dialogue: 1,0:01:57.37,0:02:02.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k158}Ooh{\k226}~{\k56}~
+Dialogue: 1,0:02:01.91,0:02:04.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Why {\k22}if {\k22}we {\k45}left {\k22}e{\k22}~{\k33}very
+Dialogue: 1,0:02:03.94,0:02:06.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Mo{\k22}~{\k45}ment {\k22}that{\k22}~ {\k33}we
+Dialogue: 1,0:02:05.76,0:02:09.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Could{\k22}~ {\k22}spare{\k67}~{\k22}~{\k67}~{\k67}~
+Dialogue: 1,0:02:09.38,0:02:12.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}the {\k22}per{\k22}fect {\k22}song {\k22}will {\k45}end {\k33}up
+Dialogue: 1,0:02:11.65,0:02:16.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be{\k22}ing {\k22}the {\k22}last{\k22}~ {\k22}song{\k22}~ {\k22}you’ll {\k22}e{\k22}ver {\k175}hear
+Dialogue: 1,0:02:17.31,0:02:21.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’ll {\k22}ne{\k22}ver {\k45}know {\k22}when {\k22}the {\k45}songs {\k22}gon{\k22}na {\k22}play{\k22}~{\k33}~
+Dialogue: 1,0:02:20.71,0:02:25.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}last {\k22}song {\k22}you’ll {\k45}hear {\k22}is {\k22}the {\k45}one {\k22}you{\k22}~ {\k22}made{\k22}~{\k33}~
+Dialogue: 1,0:02:24.33,0:02:27.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}This {\k45}song {\k22}was {\k22}beau{\k22}ti{\k101}ful
+Dialogue: 1,0:02:26.83,0:02:32.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That’s {\k22}why {\k22}I {\k22}stra{\k22}ted {\k22}sing{\k22}ing {\k271}it
+Dialogue: 1,0:02:31.58,0:02:37.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}this {\k22}song {\k22}is {\k45}our {\k22}song {\k22}ia {\k45}play{\k22}ing {\k22}un{\k45}til{\k22}~ {\k22}the {\k113}end
+Dialogue: 1,0:02:37.02,0:02:43.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}E{\k22}ven {\k22}if {\k45}the {\k22}last{\k45}~ {\k124}song{\k11}~{\k209}~
+Dialogue: 1,0:03:07.15,0:03:10.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}last{\k45}~ {\k158}song
+Dialogue: 1,0:03:10.10,0:03:15.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k158}Ooh{\k260}~
+Dialogue: 1,0:03:14.40,0:03:17.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}last{\k45}~ {\k158}song
+Dialogue: 1,0:03:17.34,0:03:22.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k158}Ooh{\k181}~{\k96}~
+Dialogue: 1,0:03:21.88,0:03:24.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Why {\k22}if {\k22}you {\k45}was{\k22}ted{\k22}~ {\k33}love
+Dialogue: 1,0:03:23.91,0:03:26.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}our {\k22}love{\k22}~ {\k22}in{\k22}~ {\k33}time
+Dialogue: 1,0:03:25.73,0:03:29.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Di{\k22}sap{\k22}pea{\k226}red
+Dialogue: 1,0:03:29.35,0:03:32.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}the {\k22}per{\k22}fect {\k22}song {\k22}will {\k45}end {\k33}up
+Dialogue: 1,0:03:31.62,0:03:35.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be{\k22}ing {\k22}the {\k22}last{\k22}~ {\k22}song{\k22}~ {\k22}you’ll {\k22}e{\k22}ver {\k79}hear

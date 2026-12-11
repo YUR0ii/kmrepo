@@ -1,0 +1,162 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Sweating Bullets
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:49.72,0:00:50.75,Default,,0,0,0,karaoke,{\k22}Hel{\k30}lo {\k41}me
+Comment: 1,0:00:50.92,0:00:52.37,Default,,0,0,0,karaoke,{\k18}Meet {\k33}the {\k41}real {\k41}me
+Comment: 1,0:00:52.61,0:00:54.85,Default,,0,0,0,karaoke,{\k18}And {\k37}my {\k22}mis{\k63}fit’s {\k18}way {\k11}of {\k41}life
+Comment: 1,0:00:55.50,0:00:57.85,Default,,0,0,0,karaoke,{\k11}A {\k41}dark {\k56}black {\k56}past {\k18}is {\k41}my
+Comment: 1,0:00:58.50,0:01:00.59,Default,,0,0,0,karaoke,{\k45}Most {\k30}val{\k30}ued {\k22}pos{\k30}ses{\k41}sion
+Comment: 1,0:01:01.40,0:01:04.05,Default,,0,0,0,karaoke,{\k45}Hind{\k30}sight {\k26}is {\k33}al{\k18}ways {\k11}twen{\k26}ty-{\k22}twen{\k41}ty
+Comment: 1,0:01:04.29,0:01:06.94,Default,,0,0,0,karaoke,{\k11}But {\k15}loo{\k26}king {\k37}back {\k22}it’s {\k22}still {\k22}a {\k33}bit {\k22}fuz{\k41}zy
+Comment: 1,0:01:07.14,0:01:09.72,Default,,0,0,0,karaoke,{\k18}You {\k18}speak {\k18}of {\k22}mu{\k11}tu{\k7}al{\k7}ly {\k18}as{\k33}sured {\k22}de{\k26}struc{\k41}tion?
+Comment: 1,0:01:10.18,0:01:12.72,Default,,0,0,0,karaoke,{\k41}Nice {\k22}stor{\k41}y {\k15}tell {\k11}it {\k15}to {\k15}Read{\k26}er’s {\k15}Di{\k41}gest!
+Comment: 1,0:01:12.78,0:01:14.64,Default,,0,0,0,karaoke,{\k37}Feel {\k37}in’ {\k22}par{\k26}a{\k15}noid{\k37}~
+Comment: 1,0:01:14.62,0:01:17.95,Default,,0,0,0,karaoke,{\k37}True {\k26}en{\k30}e{\k52}my {\k37}or {\k33}false {\k22}friend{\k82}~?
+Comment: 1,0:01:18.22,0:01:21.18,Default,,0,0,0,karaoke,{\k33}Anx{\k33}i{\k45}e{\k37}ty’s {\k18}at{\k30}tack{\k33}in’ {\k52}me
+Comment: 1,0:01:21.15,0:01:23.77,Default,,0,0,0,karaoke,{\k33}My {\k37}air {\k37}is {\k22}get{\k37}ting {\k82}thin
+Comment: 1,0:01:24.31,0:01:27.00,Default,,0,0,0,karaoke,{\k15}Oh, {\k33}I’m {\k37}in {\k26}trou{\k33}ble {\k18}for{\k26}~ {\k22}the {\k45}things
+Comment: 1,0:01:26.97,0:01:29.51,Default,,0,0,0,karaoke,{\k7}I{\k30}~ {\k26}have{\k30}n’t {\k33}got {\k37}to {\k78}yet
+Comment: 1,0:01:29.86,0:01:32.29,Default,,0,0,0,karaoke,{\k37}I’m {\k37}chomp{\k33}ing {\k37}at {\k22}the {\k41}bit{\k22}~
+Comment: 1,0:01:32.27,0:01:35.22,Default,,0,0,0,karaoke,{\k41}And {\k45}my {\k45}palms {\k30}are {\k18}get{\k48}ting {\k56}wet
+Comment: 1,0:01:35.23,0:01:38.75,Default,,0,0,0,karaoke,{\k30}Sweat{\k48}ing {\k30}bul{\k232}lets
+Comment: 1,0:01:39.18,0:01:41.53,Default,,0,0,0,karaoke,{\k26}Hel{\k26}lo {\k33}me {\k56}it’s {\k26}me {\k15}a{\k41}gain
+Comment: 1,0:01:42.11,0:01:44.91,Default,,0,0,0,karaoke,{\k15}You {\k26}can {\k26}sub{\k37}due, {\k22}but {\k30}nev{\k18}er {\k48}tame {\k45}me
+Comment: 1,0:01:44.96,0:01:47.69,Default,,0,0,0,karaoke,{\k18}It {\k30}gives {\k30}me {\k30}a {\k33}mi{\k60}graine {\k18}head{\k41}ache
+Comment: 1,0:01:48.04,0:01:50.21,Default,,0,0,0,karaoke,{\k15}Sink{\k41}in’ {\k45}down {\k11}to {\k33}your {\k18}lev{\k41}el
+Comment: 1,0:01:50.82,0:01:52.08,Default,,0,0,0,karaoke,{\k33}Yeah, {\k30}just {\k22}keep {\k30}on
+Comment: 1,0:01:52.06,0:01:53.51,Default,,0,0,0,karaoke,{\k18}Think{\k18}in’ {\k26}it’s {\k30}my {\k41}fault
+Comment: 1,0:01:53.71,0:01:54.60,Default,,0,0,0,karaoke,{\k22}And {\k11}stay {\k18}an {\k26}inch
+Comment: 1,0:01:54.61,0:01:56.59,Default,,0,0,0,karaoke,{\k18}Or {\k26}two {\k11}out{\k11}ta {\k22}kick{\k26}ing {\k30}dis{\k41}tance
+Comment: 1,0:01:56.87,0:01:59.11,Default,,0,0,0,karaoke,{\k41}Man{\k33}kind {\k48}has {\k26}got {\k22}to {\k41}know
+Comment: 1,0:01:59.57,0:02:01.44,Default,,0,0,0,karaoke,{\k48}His {\k22}lim{\k18}i{\k45}ta{\k41}tions
+Comment: 1,0:02:02.24,0:02:04.40,Default,,0,0,0,karaoke,{\k37}Feel {\k33}in’ {\k37}claus{\k18}tro{\k48}pho{\k30}bic
+Comment: 1,0:02:04.42,0:02:07.41,Default,,0,0,0,karaoke,{\k37}Like {\k30}the {\k41}walls {\k37}are {\k37}clos{\k22}in’ {\k82}in
+Comment: 1,0:02:07.95,0:02:10.23,Default,,0,0,0,karaoke,{\k48}Blood {\k33}stains {\k30}on {\k33}my {\k18}hands{\k52}~
+Comment: 1,0:02:10.24,0:02:13.19,Default,,0,0,0,karaoke,{\k7}And{\k26}~ {\k37}I {\k37}don’t {\k37}know {\k26}where {\k33}I’ve {\k78}been
+Comment: 1,0:02:13.69,0:02:16.46,Default,,0,0,0,karaoke,{\k15}Oh, {\k37}I’m {\k37}in {\k22}trou{\k37}ble {\k48}for {\k18}the {\k48}things
+Comment: 1,0:02:16.43,0:02:18.86,Default,,0,0,0,karaoke,{\k37}I {\k15}have{\k41}n’t {\k30}got {\k33}to {\k75}yet
+Comment: 1,0:02:19.33,0:02:21.79,Default,,0,0,0,karaoke,{\k41}I’m {\k33}sharp{\k33}en{\k7}ing{\k30}~ {\k22}the {\k18}axe{\k48}~
+Comment: 1,0:02:21.77,0:02:24.76,Default,,0,0,0,karaoke,{\k45}And {\k37}my {\k45}palms {\k37}are {\k15}get{\k48}ting {\k30}wet{\k30}~
+Comment: 1,0:02:24.73,0:02:30.13,Default,,0,0,0,karaoke,{\k30}Sweat{\k45}ing {\k33}bul{\k420}lets
+Comment: 1,0:03:33.43,0:03:35.59,Default,,0,0,0,karaoke,{\k22}I {\k15}hear {\k22}it {\k7}in {\k41}here, {\k22}I {\k15}hear {\k22}it {\k11}in {\k26}here
+Comment: 1,0:03:35.57,0:03:36.68,Default,,0,0,0,karaoke,{\k22}I {\k15}hear {\k22}it {\k7}in {\k33}here
+Comment: 1,0:03:36.69,0:03:39.54,Default,,0,0,0,karaoke,{\k18}I {\k18}hear {\k18}it {\k11}in {\k37}here, {\k22}I {\k15}hear {\k18}it {\k11}in {\k101}here
+Comment: 1,0:03:41.65,0:03:44.57,Default,,0,0,0,karaoke,{\k30}Blood {\k26}stains {\k15}on {\k22}my {\k56}eh {\k41}hoah-{\k48}ck {\k41}hands
+Comment: 1,0:03:45.56,0:03:47.35,Default,,0,0,0,karaoke,{\k26}Blood {\k30}stains {\k11}on {\k101}my
+Comment: 1,0:03:49.65,0:03:51.55,Default,,0,0,0,karaoke,{\k11}The {\k11}big {\k37}axe, {\k7}the {\k15}big {\k41}axe, {\k7}the {\k11}big {\k37}axe
+Comment: 1,0:03:51.57,0:03:53.55,Default,,0,0,0,karaoke,{\k7}The {\k11}big {\k45}axe, {\k11}the {\k11}big {\k45}axe, {\k7}the {\k15}big {\k33}axe
+Comment: 1,0:03:53.56,0:03:56.51,Default,,0,0,0,karaoke,{\k7}The {\k15}big {\k41}axe, {\k7}the {\k11}big {\k202}axe
+Comment: 1,0:04:03.96,0:04:06.28,Default,,0,0,0,karaoke,{\k150}Sweat, {\k30}sweat{\k41}ing
+Comment: 1,0:04:07.15,0:04:09.51,Default,,0,0,0,karaoke,{\k37}Sweat{\k116}ing, {\k30}sweat{\k41}ing
+Comment: 1,0:04:10.20,0:04:12.40,Default,,0,0,0,karaoke,{\k30}Sweat{\k116}ing, {\k22}sweat{\k41}ing
+Comment: 1,0:04:13.50,0:04:16.15,Default,,0,0,0,karaoke,{\k33}Well, {\k26}me {\k30}its {\k41}nice {\k26}talk{\k22}in’ {\k7}to {\k26}my{\k41}self
+Comment: 1,0:04:16.43,0:04:18.60,Default,,0,0,0,karaoke,{\k33}A {\k26}cred{\k18}it {\k30}to {\k22}de{\k33}men{\k41}tia
+Comment: 1,0:04:19.28,0:04:22.13,Default,,0,0,0,karaoke,{\k37}Some {\k30}day {\k26}you {\k33}too {\k26}will {\k26}know {\k41}my {\k52}pain
+Comment: 1,0:04:22.18,0:04:24.30,Default,,0,0,0,karaoke,{\k37}And {\k45}smile {\k18}its {\k33}“black{\k26}tooth {\k41}grin”
+Comment: 1,0:04:24.92,0:04:27.38,Default,,0,0,0,karaoke,{\k26}If {\k30}the {\k56}war {\k18}in{\k33}side {\k30}my {\k41}head
+Comment: 1,0:04:27.89,0:04:30.16,Default,,0,0,0,karaoke,{\k15}Won’t {\k18}take {\k18}a {\k26}day {\k22}off {\k45}I’ll {\k30}be {\k41}dead
+Comment: 1,0:04:30.78,0:04:33.28,Default,,0,0,0,karaoke,{\k37}My {\k26}ic{\k26}y {\k22}fing{\k33}ers {\k30}claw {\k22}your {\k41}back
+Comment: 1,0:04:33.63,0:04:35.35,Default,,0,0,0,karaoke,{\k33}Here {\k22}I {\k33}come {\k30}a{\k41}gain
+Comment: 1,0:04:36.37,0:04:38.24,Default,,0,0,0,karaoke,{\k37}Feel {\k33}in’ {\k18}par{\k41}a{\k7}noid{\k37}~
+Comment: 1,0:04:38.21,0:04:41.54,Default,,0,0,0,karaoke,{\k37}True {\k26}en{\k26}e{\k56}my {\k37}or {\k33}false {\k18}friend{\k86}~?
+Comment: 1,0:04:41.82,0:04:44.62,Default,,0,0,0,karaoke,{\k37}Anx{\k37}i{\k37}e{\k41}ty’s {\k15}at{\k33}tack{\k45}in’ {\k22}me
+Comment: 1,0:04:44.60,0:04:47.51,Default,,0,0,0,karaoke,{\k15}And {\k41}my {\k33}air {\k33}is {\k22}get{\k30}ting {\k105}thin
+Comment: 1,0:04:48.02,0:04:50.18,Default,,0,0,0,karaoke,{\k37}Feel{\k30}in’ {\k41}claus{\k22}tro{\k48}pho{\k26}bic
+Comment: 1,0:04:50.16,0:04:53.19,Default,,0,0,0,karaoke,{\k37}Like {\k15}the {\k60}walls {\k37}are {\k33}clos{\k22}ing {\k86}in
+Comment: 1,0:04:53.76,0:04:55.97,Default,,0,0,0,karaoke,{\k45}Blood {\k33}stains {\k37}on {\k26}my {\k22}hands{\k45}~
+Comment: 1,0:04:55.94,0:04:58.97,Default,,0,0,0,karaoke,{\k7}And{\k33}~ {\k41}I {\k33}don’t {\k33}know {\k26}where {\k33}I’ve {\k82}been
+Comment: 1,0:04:59.92,0:05:02.43,Default,,0,0,0,karaoke,{\k45}Once {\k37}you’ve {\k22}com{\k33}mit{\k7}~{\k26}ted {\k7}me{\k60}~
+Comment: 1,0:05:02.78,0:05:05.35,Default,,0,0,0,karaoke,{\k15}Now{\k37}~ {\k33}you’ve {\k18}ac{\k26}quit{\k7}~{\k45}ted {\k63}me
+Comment: 1,0:05:05.74,0:05:08.25,Default,,0,0,0,karaoke,{\k7}Claim{\k41}~{\k30}ing {\k26}val{\k37}i{\k33}di{\k15}ty{\k48}~
+Comment: 1,0:05:08.75,0:05:10.99,Default,,0,0,0,karaoke,{\k7}For{\k26}~ {\k37}your {\k26}stu{\k33}pid{\k37}i{\k45}ty
+Comment: 1,0:05:10.96,0:05:13.39,Default,,0,0,0,karaoke,{\k33}I’m {\k33}chomp{\k37}ing {\k37}at {\k30}the {\k60}bit
+Comment: 1,0:05:13.74,0:05:16.43,Default,,0,0,0,karaoke,{\k11}I’m{\k33}~ {\k37}sharp{\k33}en{\k33}ing {\k30}the {\k78}axe
+Comment: 1,0:05:16.75,0:05:19.51,Default,,0,0,0,karaoke,{\k37}Oh, {\k33}here {\k7}I{\k33}~ {\k33}come {\k22}a{\k97}gain
+Comment: 1,0:05:19.56,0:05:22.11,Default,,0,0,0,karaoke,{\k41}Whoa{\k7}~{\k195}~!
+Comment: 1,0:05:22.08,0:05:25.97,Default,,0,0,0,karaoke,{\k26}Sweat{\k56}ing {\k30}bul{\k262}lets{\k3}~
+Dialogue: 1,0:00:48.82,0:00:50.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hel{\k30}lo {\k41}me
+Dialogue: 1,0:00:50.02,0:00:52.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Meet {\k33}the {\k41}real {\k41}me
+Dialogue: 1,0:00:51.71,0:00:54.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k37}my {\k22}mis{\k63}fit’s {\k18}way {\k11}of {\k41}life
+Dialogue: 1,0:00:54.60,0:00:57.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k41}dark {\k56}black {\k56}past {\k18}is {\k41}my
+Dialogue: 1,0:00:57.60,0:01:00.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Most {\k30}val{\k30}ued {\k22}pos{\k30}ses{\k41}sion
+Dialogue: 1,0:01:00.50,0:01:04.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Hind{\k30}sight {\k26}is {\k33}al{\k18}ways {\k11}twen{\k26}ty-{\k22}twen{\k41}ty
+Dialogue: 1,0:01:03.39,0:01:06.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k15}loo{\k26}king {\k37}back {\k22}it’s {\k22}still {\k22}a {\k33}bit {\k22}fuz{\k41}zy
+Dialogue: 1,0:01:06.24,0:01:09.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k18}speak {\k18}of {\k22}mu{\k11}tu{\k7}al{\k7}ly {\k18}as{\k33}sured {\k22}de{\k26}struc{\k41}tion?
+Dialogue: 1,0:01:09.28,0:01:12.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Nice {\k22}stor{\k41}y {\k15}tell {\k11}it {\k15}to {\k15}Read{\k26}er’s {\k15}Di{\k41}gest!
+Dialogue: 1,0:01:11.88,0:01:14.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Feel {\k37}in’ {\k22}par{\k26}a{\k15}noid{\k37}~
+Dialogue: 1,0:01:13.72,0:01:17.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}True {\k26}en{\k30}e{\k52}my {\k37}or {\k33}false {\k22}friend{\k82}~?
+Dialogue: 1,0:01:17.32,0:01:21.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Anx{\k33}i{\k45}e{\k37}ty’s {\k18}at{\k30}tack{\k33}in’ {\k52}me
+Dialogue: 1,0:01:20.25,0:01:23.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}My {\k37}air {\k37}is {\k22}get{\k37}ting {\k82}thin
+Dialogue: 1,0:01:23.41,0:01:27.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh, {\k33}I’m {\k37}in {\k26}trou{\k33}ble {\k18}for{\k26}~ {\k22}the {\k45}things
+Dialogue: 1,0:01:26.07,0:01:29.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I{\k30}~ {\k26}have{\k30}n’t {\k33}got {\k37}to {\k78}yet
+Dialogue: 1,0:01:28.96,0:01:32.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I’m {\k37}chomp{\k33}ing {\k37}at {\k22}the {\k41}bit{\k22}~
+Dialogue: 1,0:01:31.37,0:01:35.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k45}my {\k45}palms {\k30}are {\k18}get{\k48}ting {\k56}wet
+Dialogue: 1,0:01:34.33,0:01:38.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Sweat{\k48}ing {\k30}bul{\k232}lets
+Dialogue: 1,0:01:38.28,0:01:41.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hel{\k26}lo {\k33}me {\k56}it’s {\k26}me {\k15}a{\k41}gain
+Dialogue: 1,0:01:41.21,0:01:44.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k26}can {\k26}sub{\k37}due, {\k22}but {\k30}nev{\k18}er {\k48}tame {\k45}me
+Dialogue: 1,0:01:44.06,0:01:47.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It {\k30}gives {\k30}me {\k30}a {\k33}mi{\k60}graine {\k18}head{\k41}ache
+Dialogue: 1,0:01:47.14,0:01:50.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Sink{\k41}in’ {\k45}down {\k11}to {\k33}your {\k18}lev{\k41}el
+Dialogue: 1,0:01:49.92,0:01:52.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Yeah, {\k30}just {\k22}keep {\k30}on
+Dialogue: 1,0:01:51.16,0:01:53.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Think{\k18}in’ {\k26}it’s {\k30}my {\k41}fault
+Dialogue: 1,0:01:52.81,0:01:54.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k11}stay {\k18}an {\k26}inch
+Dialogue: 1,0:01:53.71,0:01:56.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Or {\k26}two {\k11}out{\k11}ta {\k22}kick{\k26}ing {\k30}dis{\k41}tance
+Dialogue: 1,0:01:55.97,0:01:59.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Man{\k33}kind {\k48}has {\k26}got {\k22}to {\k41}know
+Dialogue: 1,0:01:58.67,0:02:01.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}His {\k22}lim{\k18}i{\k45}ta{\k41}tions
+Dialogue: 1,0:02:01.34,0:02:04.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Feel {\k33}in’ {\k37}claus{\k18}tro{\k48}pho{\k30}bic
+Dialogue: 1,0:02:03.52,0:02:07.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Like {\k30}the {\k41}walls {\k37}are {\k37}clos{\k22}in’ {\k82}in
+Dialogue: 1,0:02:07.05,0:02:10.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Blood {\k33}stains {\k30}on {\k33}my {\k18}hands{\k52}~
+Dialogue: 1,0:02:09.34,0:02:13.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And{\k26}~ {\k37}I {\k37}don’t {\k37}know {\k26}where {\k33}I’ve {\k78}been
+Dialogue: 1,0:02:12.79,0:02:16.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh, {\k37}I’m {\k37}in {\k22}trou{\k37}ble {\k48}for {\k18}the {\k48}things
+Dialogue: 1,0:02:15.53,0:02:18.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k15}have{\k41}n’t {\k30}got {\k33}to {\k75}yet
+Dialogue: 1,0:02:18.43,0:02:21.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’m {\k33}sharp{\k33}en{\k7}ing{\k30}~ {\k22}the {\k18}axe{\k48}~
+Dialogue: 1,0:02:20.87,0:02:24.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}And {\k37}my {\k45}palms {\k37}are {\k15}get{\k48}ting {\k30}wet{\k30}~
+Dialogue: 1,0:02:23.83,0:02:30.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Sweat{\k45}ing {\k33}bul{\k420}lets
+Dialogue: 1,0:03:32.53,0:03:35.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k15}hear {\k22}it {\k7}in {\k41}here, {\k22}I {\k15}hear {\k22}it {\k11}in {\k26}here
+Dialogue: 1,0:03:34.67,0:03:36.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k15}hear {\k22}it {\k7}in {\k33}here
+Dialogue: 1,0:03:35.79,0:03:39.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}hear {\k18}it {\k11}in {\k37}here, {\k22}I {\k15}hear {\k18}it {\k11}in {\k101}here
+Dialogue: 1,0:03:40.75,0:03:44.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Blood {\k26}stains {\k15}on {\k22}my {\k56}eh {\k41}hoah-{\k48}ck {\k41}hands
+Dialogue: 1,0:03:44.66,0:03:47.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Blood {\k30}stains {\k11}on {\k101}my
+Dialogue: 1,0:03:48.75,0:03:51.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}The {\k11}big {\k37}axe, {\k7}the {\k15}big {\k41}axe, {\k7}the {\k11}big {\k37}axe
+Dialogue: 1,0:03:50.67,0:03:53.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}The {\k11}big {\k45}axe, {\k11}the {\k11}big {\k45}axe, {\k7}the {\k15}big {\k33}axe
+Dialogue: 1,0:03:52.66,0:03:56.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}The {\k15}big {\k41}axe, {\k7}the {\k11}big {\k202}axe
+Dialogue: 1,0:04:03.06,0:04:06.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}Sweat, {\k30}sweat{\k41}ing
+Dialogue: 1,0:04:06.25,0:04:09.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Sweat{\k116}ing, {\k30}sweat{\k41}ing
+Dialogue: 1,0:04:09.30,0:04:12.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Sweat{\k116}ing, {\k22}sweat{\k41}ing
+Dialogue: 1,0:04:12.60,0:04:16.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Well, {\k26}me {\k30}its {\k41}nice {\k26}talk{\k22}in’ {\k7}to {\k26}my{\k41}self
+Dialogue: 1,0:04:15.53,0:04:18.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}A {\k26}cred{\k18}it {\k30}to {\k22}de{\k33}men{\k41}tia
+Dialogue: 1,0:04:18.38,0:04:22.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Some {\k30}day {\k26}you {\k33}too {\k26}will {\k26}know {\k41}my {\k52}pain
+Dialogue: 1,0:04:21.28,0:04:24.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k45}smile {\k18}its {\k33}“black{\k26}tooth {\k41}grin”
+Dialogue: 1,0:04:24.02,0:04:27.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}If {\k30}the {\k56}war {\k18}in{\k33}side {\k30}my {\k41}head
+Dialogue: 1,0:04:26.99,0:04:30.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Won’t {\k18}take {\k18}a {\k26}day {\k22}off {\k45}I’ll {\k30}be {\k41}dead
+Dialogue: 1,0:04:29.88,0:04:33.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}My {\k26}ic{\k26}y {\k22}fing{\k33}ers {\k30}claw {\k22}your {\k41}back
+Dialogue: 1,0:04:32.73,0:04:35.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Here {\k22}I {\k33}come {\k30}a{\k41}gain
+Dialogue: 1,0:04:35.47,0:04:38.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Feel {\k33}in’ {\k18}par{\k41}a{\k7}noid{\k37}~
+Dialogue: 1,0:04:37.31,0:04:41.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}True {\k26}en{\k26}e{\k56}my {\k37}or {\k33}false {\k18}friend{\k86}~?
+Dialogue: 1,0:04:40.92,0:04:44.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Anx{\k37}i{\k37}e{\k41}ty’s {\k15}at{\k33}tack{\k45}in’ {\k22}me
+Dialogue: 1,0:04:43.70,0:04:47.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k41}my {\k33}air {\k33}is {\k22}get{\k30}ting {\k105}thin
+Dialogue: 1,0:04:47.12,0:04:50.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Feel{\k30}in’ {\k41}claus{\k22}tro{\k48}pho{\k26}bic
+Dialogue: 1,0:04:49.26,0:04:53.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Like {\k15}the {\k60}walls {\k37}are {\k33}clos{\k22}ing {\k86}in
+Dialogue: 1,0:04:52.86,0:04:55.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Blood {\k33}stains {\k37}on {\k26}my {\k22}hands{\k45}~
+Dialogue: 1,0:04:55.04,0:04:58.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And{\k33}~ {\k41}I {\k33}don’t {\k33}know {\k26}where {\k33}I’ve {\k82}been
+Dialogue: 1,0:04:59.02,0:05:02.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Once {\k37}you’ve {\k22}com{\k33}mit{\k7}~{\k26}ted {\k7}me{\k60}~
+Dialogue: 1,0:05:01.88,0:05:05.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Now{\k37}~ {\k33}you’ve {\k18}ac{\k26}quit{\k7}~{\k45}ted {\k63}me
+Dialogue: 1,0:05:04.84,0:05:08.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Claim{\k41}~{\k30}ing {\k26}val{\k37}i{\k33}di{\k15}ty{\k48}~
+Dialogue: 1,0:05:07.85,0:05:10.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}For{\k26}~ {\k37}your {\k26}stu{\k33}pid{\k37}i{\k45}ty
+Dialogue: 1,0:05:10.06,0:05:13.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’m {\k33}chomp{\k37}ing {\k37}at {\k30}the {\k60}bit
+Dialogue: 1,0:05:12.84,0:05:16.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I’m{\k33}~ {\k37}sharp{\k33}en{\k33}ing {\k30}the {\k78}axe
+Dialogue: 1,0:05:15.85,0:05:19.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Oh, {\k33}here {\k7}I{\k33}~ {\k33}come {\k22}a{\k97}gain
+Dialogue: 1,0:05:18.66,0:05:22.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Whoa{\k7}~{\k195}~!
+Dialogue: 1,0:05:21.18,0:05:25.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Sweat{\k56}ing {\k30}bul{\k262}lets{\k3}~

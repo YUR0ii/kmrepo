@@ -1,0 +1,202 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Party Rock Anthem
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:43.00,0:01:44.77,Default,,0,0,0,karaoke,{\k23}Par{\k23}ty {\k121}Rock
+Comment: 1,0:01:46.92,0:01:48.23,Default,,0,0,0,karaoke,{\k121}Yeah
+Comment: 1,0:01:50.61,0:01:51.81,Default,,0,0,0,karaoke,{\k109}Whoo
+Comment: 1,0:01:53.84,0:01:54.86,Default,,0,0,0,karaoke,{\k23}Let’s {\k69}go
+Comment: 1,0:01:55.00,0:01:58.56,Default,,0,0,0,karaoke,{\k23}Par{\k23}ty {\k23}Rock {\k23}is {\k23}in {\k23}the {\k69}house {\k23}to{\k115}night
+Comment: 1,0:01:58.69,0:02:02.25,Default,,0,0,0,karaoke,{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Comment: 1,0:02:02.61,0:02:05.94,Default,,0,0,0,karaoke,{\k23}And {\k23}we {\k23}gon’ {\k23}make {\k23}you {\k69}lose {\k23}yo {\k115}mind
+Comment: 1,0:02:06.07,0:02:09.63,Default,,0,0,0,karaoke,{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Comment: 1,0:02:09.76,0:02:13.33,Default,,0,0,0,karaoke,{\k23}Par{\k23}ty {\k23}Rock {\k23}is {\k23}in {\k23}the {\k69}house {\k23}to{\k115}night
+Comment: 1,0:02:13.46,0:02:17.02,Default,,0,0,0,karaoke,{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Comment: 1,0:02:17.38,0:02:20.71,Default,,0,0,0,karaoke,{\k23}And {\k23}we {\k23}gon’ {\k23}make {\k23}you {\k69}lose {\k23}yo {\k115}mind
+Comment: 1,0:02:20.84,0:02:22.79,Default,,0,0,0,karaoke,{\k23}We {\k23}just {\k23}wan{\k23}na {\k23}see {\k69}ya
+Comment: 1,0:02:23.61,0:02:26.02,Default,,0,0,0,karaoke,{\k23}(Shake {\k207}that)
+Comment: 1,0:02:39.07,0:02:40.67,Default,,0,0,0,karaoke,{\k11}In {\k11}the {\k46}club {\k23}Par{\k11}ty {\k46}Rock
+Comment: 1,0:02:40.69,0:02:41.48,Default,,0,0,0,karaoke,{\k11}Loo{\k11}kin’ {\k11}for {\k11}ya {\k23}girl
+Comment: 1,0:02:41.50,0:02:42.69,Default,,0,0,0,karaoke,{\k11}She {\k23}on {\k17}my {\k57}jock
+Comment: 1,0:02:42.76,0:02:44.36,Default,,0,0,0,karaoke,{\k23}Non{\k23}stop {\k11}when {\k11}we {\k11}get {\k11}in {\k11}the {\k46}spot
+Comment: 1,0:02:44.38,0:02:46.38,Default,,0,0,0,karaoke,{\k11}Boo{\k11}ty {\k11}mo{\k11}vin’ {\k23}weight {\k11}like {\k11}she {\k23}own {\k11}the {\k63}block
+Comment: 1,0:02:46.46,0:02:47.83,Default,,0,0,0,karaoke,{\k11}Where {\k11}the {\k34}drank {\k11}I {\k23}got’s {\k11}to {\k23}know
+Comment: 1,0:02:47.84,0:02:49.90,Default,,0,0,0,karaoke,{\k23}Tight {\k23}jeans {\k23}tat{\k23}too {\k11}’cause {\k11}I’m {\k23}rock {\k11}n’ {\k46}roll
+Comment: 1,0:02:49.92,0:02:51.75,Default,,0,0,0,karaoke,{\k23}Half {\k23}black {\k23}half {\k23}white {\k23}do{\k11}mi{\k46}no
+Comment: 1,0:02:51.76,0:02:53.36,Default,,0,0,0,karaoke,{\k23}Gang {\k11}of {\k11}mo{\k46}ney {\k23}O{\k11}prah {\k23}doe
+Comment: 1,0:02:53.38,0:02:54.23,Default,,0,0,0,karaoke,{\k75}Yo
+Comment: 1,0:02:54.30,0:02:56.60,Default,,0,0,0,karaoke,{\k23}I’m {\k23}run{\k23}nin’ {\k23}through {\k23}these {\k46}hoes {\k23}like {\k23}dra{\k11}no
+Comment: 1,0:02:56.61,0:03:00.29,Default,,0,0,0,karaoke,{\k23}I {\k23}got {\k23}that {\k23}de{\k23}vi{\k46}lish {\k46}flow {\k23}rock {\k23}n’ {\k46}roll {\k23}no {\k23}ha{\k11}lo
+Comment: 1,0:03:00.30,0:03:01.79,Default,,0,0,0,karaoke,{\k23}We {\k23}Par{\k23}ty {\k69}Rock
+Comment: 1,0:03:01.92,0:03:04.21,Default,,0,0,0,karaoke,{\k46}Yeah {\k23}that’s {\k23}the {\k23}crew {\k23}that {\k23}I’m {\k46}rep{\k11}pin’
+Comment: 1,0:03:04.23,0:03:08.13,Default,,0,0,0,karaoke,{\k23}On {\k23}a {\k46}rise {\k23}to {\k23}the {\k46}top {\k46}no {\k23}Led {\k23}in {\k23}our {\k46}Zeppe{\k34}lin
+Comment: 1,0:03:08.15,0:03:08.77,Default,,0,0,0,karaoke,{\k51}Hey
+Comment: 1,0:03:08.84,0:03:12.40,Default,,0,0,0,karaoke,{\k23}Par{\k23}ty {\k23}Rock {\k23}is {\k23}in {\k23}the {\k69}house {\k23}to{\k115}night
+Comment: 1,0:03:12.53,0:03:16.10,Default,,0,0,0,karaoke,{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Comment: 1,0:03:16.46,0:03:19.79,Default,,0,0,0,karaoke,{\k23}And {\k23}we {\k23}gon’ {\k23}make {\k23}you {\k69}lose {\k23}yo {\k115}mind
+Comment: 1,0:03:19.92,0:03:23.48,Default,,0,0,0,karaoke,{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Comment: 1,0:03:23.61,0:03:27.17,Default,,0,0,0,karaoke,{\k23}Par{\k23}ty {\k23}Rock {\k23}is {\k23}in {\k23}the {\k69}house {\k23}to{\k115}night
+Comment: 1,0:03:27.30,0:03:30.86,Default,,0,0,0,karaoke,{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Comment: 1,0:03:31.23,0:03:34.56,Default,,0,0,0,karaoke,{\k23}And {\k23}we {\k23}gon’ {\k23}make {\k23}you {\k69}lose {\k23}yo {\k115}mind
+Comment: 1,0:03:34.69,0:03:36.63,Default,,0,0,0,karaoke,{\k23}We {\k23}just {\k23}wan{\k23}na {\k23}see {\k69}ya
+Comment: 1,0:03:37.46,0:03:38.48,Default,,0,0,0,karaoke,{\k23}(Shake {\k69}that)
+Comment: 1,0:03:39.76,0:03:43.33,Default,,0,0,0,karaoke,{\k23}Eve{\k23}ry{\k23}day {\k23}I’m {\k23}shuf{\k23}f{\k207}lin’
+Comment: 1,0:03:54.53,0:03:57.86,Default,,0,0,0,karaoke,{\k23}Shuf{\k23}f{\k23}lin’, {\k23}shuf{\k23}f{\k207}lin’
+Comment: 1,0:04:09.30,0:04:11.25,Default,,0,0,0,karaoke,{\k23}Shuf{\k23}f{\k23}lin’, {\k23}shuf{\k23}f{\k69}lin’
+Comment: 1,0:04:11.61,0:04:12.58,Default,,0,0,0,karaoke,{\k11}Step {\k23}up {\k51}fast
+Comment: 1,0:04:12.65,0:04:13.21,Default,,0,0,0,karaoke,{\k11}And {\k11}be {\k11}the {\k11}first
+Comment: 1,0:04:13.23,0:04:14.88,Default,,0,0,0,karaoke,{\k11}Girl {\k11}to {\k23}make {\k23}me {\k11}throw {\k23}this {\k51}cash
+Comment: 1,0:04:14.96,0:04:16.44,Default,,0,0,0,karaoke,{\k11}We {\k11}get{\k11}tin’ {\k11}mo{\k34}ney {\k23}don’t {\k11}be {\k23}mad
+Comment: 1,0:04:16.46,0:04:18.52,Default,,0,0,0,karaoke,{\k23}Now {\k92}stop, {\k11}ha{\k11}tin’ {\k11}is {\k46}bad
+Comment: 1,0:04:18.53,0:04:19.79,Default,,0,0,0,karaoke,{\k23}One {\k23}mo {\k23}shot {\k11}for {\k34}us
+Comment: 1,0:04:19.80,0:04:20.36,Default,,0,0,0,karaoke,{\k11}(A{\k11}no{\k11}ther {\k11}round)
+Comment: 1,0:04:20.38,0:04:21.63,Default,,0,0,0,karaoke,{\k23}Please {\k23}fill {\k23}up {\k11}my {\k34}cup
+Comment: 1,0:04:21.65,0:04:22.21,Default,,0,0,0,karaoke,{\k11}(Don’t {\k11}mess {\k11}a{\k11}round)
+Comment: 1,0:04:22.23,0:04:23.36,Default,,0,0,0,karaoke,{\k23}We {\k23}just {\k23}wan{\k11}na {\k23}see
+Comment: 1,0:04:23.38,0:04:24.06,Default,,0,0,0,karaoke,{\k11}(Ya {\k11}shake {\k11}it {\k23}now)
+Comment: 1,0:04:24.07,0:04:25.79,Default,,0,0,0,karaoke,{\k23}Now {\k23}you {\k23}home {\k11}with {\k80}me
+Comment: 1,0:04:25.92,0:04:27.75,Default,,0,0,0,karaoke,{\k34}Get {\k57}up, {\k34}get {\k46}down,
+Comment: 1,0:04:27.76,0:04:29.60,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Comment: 1,0:04:29.61,0:04:31.44,Default,,0,0,0,karaoke,{\k34}Get {\k57}up, {\k34}get {\k46}down,
+Comment: 1,0:04:31.46,0:04:33.29,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Comment: 1,0:04:33.30,0:04:35.13,Default,,0,0,0,karaoke,{\k34}Get {\k57}up, {\k34}get {\k46}down,
+Comment: 1,0:04:35.15,0:04:36.98,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Comment: 1,0:04:37.00,0:04:38.83,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Comment: 1,0:04:38.84,0:04:40.67,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Comment: 1,0:04:40.69,0:04:42.52,Default,,0,0,0,karaoke,{\k34}Get {\k57}up, {\k34}get {\k46}up,
+Comment: 1,0:04:42.53,0:04:44.36,Default,,0,0,0,karaoke,{\k34}Get {\k57}up, {\k34}get {\k46}up,
+Comment: 1,0:04:44.38,0:04:46.21,Default,,0,0,0,karaoke,{\k34}Get {\k57}up, {\k34}get {\k46}up,
+Comment: 1,0:04:46.23,0:04:48.06,Default,,0,0,0,karaoke,{\k34}Get {\k57}up, {\k34}get {\k46}up,
+Comment: 1,0:04:48.07,0:04:48.98,Default,,0,0,0,karaoke,{\k34}Get {\k46}up,
+Comment: 1,0:04:49.00,0:04:50.83,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Comment: 1,0:04:50.84,0:04:51.75,Default,,0,0,0,karaoke,{\k23}To {\k11}the {\k46}sound
+Comment: 1,0:04:51.76,0:04:52.67,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k11}up
+Comment: 1,0:04:52.69,0:04:53.60,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k11}up
+Comment: 1,0:04:53.61,0:04:54.52,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k11}up
+Comment: 1,0:04:54.53,0:04:55.85,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k51}up
+Comment: 1,0:04:55.92,0:04:59.48,Default,,0,0,0,karaoke,{\k23}Par{\k23}ty {\k23}Rock {\k23}is {\k23}in {\k23}the {\k69}house {\k23}to{\k115}night
+Comment: 1,0:04:59.61,0:05:03.17,Default,,0,0,0,karaoke,{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Comment: 1,0:05:03.53,0:05:06.86,Default,,0,0,0,karaoke,{\k23}And {\k23}we {\k23}gon’ {\k23}make {\k23}you {\k69}lose {\k23}yo {\k115}mind
+Comment: 1,0:05:07.00,0:05:11.36,Default,,0,0,0,karaoke,{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good, {\k46}good, {\k46}good {\k103}time
+Comment: 1,0:05:12.07,0:05:12.98,Default,,0,0,0,karaoke,{\k69}Oh {\k11}oh,
+Comment: 1,0:05:13.00,0:05:14.48,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k69}up,
+Comment: 1,0:05:15.76,0:05:18.17,Default,,0,0,0,karaoke,{\k69}Oh {\k69}oh {\k23}oh {\k69}oh
+Comment: 1,0:05:19.46,0:05:20.42,Default,,0,0,0,karaoke,{\k69}Oh {\k17}oh
+Comment: 1,0:05:20.38,0:05:21.86,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k69}up,
+Comment: 1,0:05:23.15,0:05:24.11,Default,,0,0,0,karaoke,{\k69}Oh {\k17}oh
+Comment: 1,0:05:24.07,0:05:25.56,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k69}up,
+Comment: 1,0:05:25.92,0:05:26.77,Default,,0,0,0,karaoke,{\k23}(Shake {\k51}that)
+Comment: 1,0:05:26.84,0:05:29.88,Default,,0,0,0,karaoke,{\k23}Eve{\k23}ry{\k23}day {\k23}I’m {\k46}shuf{\k23}f{\k23}~{\k109}lin’
+Comment: 1,0:05:31.46,0:05:33.35,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo, {\k23}put {\k109}yo
+Comment: 1,0:05:35.15,0:05:37.04,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo, {\k23}put {\k109}yo
+Comment: 1,0:05:38.84,0:05:40.73,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo, {\k23}put {\k109}yo
+Comment: 1,0:05:43.00,0:05:44.42,Default,,0,0,0,karaoke,{\k23}Hands {\k109}up
+Comment: 1,0:05:46.23,0:05:48.11,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo, {\k23}put {\k109}yo
+Comment: 1,0:05:50.15,0:05:51.81,Default,,0,0,0,karaoke,{\k23}Yo {\k23}hands {\k109}up
+Comment: 1,0:05:53.84,0:05:55.50,Default,,0,0,0,karaoke,{\k23}Yo {\k23}hands {\k109}up
+Comment: 1,0:05:57.30,0:05:58.21,Default,,0,0,0,karaoke,{\k23}Put {\k23}yo {\k23}hands {\k11}up
+Dialogue: 1,0:01:42.10,0:01:44.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Par{\k23}ty {\k121}Rock
+Dialogue: 1,0:01:46.02,0:01:48.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}Yeah
+Dialogue: 1,0:01:49.71,0:01:51.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k109}Whoo
+Dialogue: 1,0:01:52.94,0:01:54.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Let’s {\k69}go
+Dialogue: 1,0:01:54.10,0:01:58.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Par{\k23}ty {\k23}Rock {\k23}is {\k23}in {\k23}the {\k69}house {\k23}to{\k115}night
+Dialogue: 1,0:01:57.79,0:02:02.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Dialogue: 1,0:02:01.71,0:02:05.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}we {\k23}gon’ {\k23}make {\k23}you {\k69}lose {\k23}yo {\k115}mind
+Dialogue: 1,0:02:05.17,0:02:09.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Dialogue: 1,0:02:08.86,0:02:13.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Par{\k23}ty {\k23}Rock {\k23}is {\k23}in {\k23}the {\k69}house {\k23}to{\k115}night
+Dialogue: 1,0:02:12.56,0:02:17.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Dialogue: 1,0:02:16.48,0:02:20.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}we {\k23}gon’ {\k23}make {\k23}you {\k69}lose {\k23}yo {\k115}mind
+Dialogue: 1,0:02:19.94,0:02:22.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k23}just {\k23}wan{\k23}na {\k23}see {\k69}ya
+Dialogue: 1,0:02:22.71,0:02:26.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}(Shake {\k207}that)
+Dialogue: 1,0:02:38.17,0:02:40.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}In {\k11}the {\k46}club {\k23}Par{\k11}ty {\k46}Rock
+Dialogue: 1,0:02:39.79,0:02:41.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Loo{\k11}kin’ {\k11}for {\k11}ya {\k23}girl
+Dialogue: 1,0:02:40.60,0:02:42.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}She {\k23}on {\k17}my {\k57}jock
+Dialogue: 1,0:02:41.86,0:02:44.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Non{\k23}stop {\k11}when {\k11}we {\k11}get {\k11}in {\k11}the {\k46}spot
+Dialogue: 1,0:02:43.48,0:02:46.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Boo{\k11}ty {\k11}mo{\k11}vin’ {\k23}weight {\k11}like {\k11}she {\k23}own {\k11}the {\k63}block
+Dialogue: 1,0:02:45.56,0:02:47.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Where {\k11}the {\k34}drank {\k11}I {\k23}got’s {\k11}to {\k23}know
+Dialogue: 1,0:02:46.94,0:02:49.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Tight {\k23}jeans {\k23}tat{\k23}too {\k11}’cause {\k11}I’m {\k23}rock {\k11}n’ {\k46}roll
+Dialogue: 1,0:02:49.02,0:02:51.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Half {\k23}black {\k23}half {\k23}white {\k23}do{\k11}mi{\k46}no
+Dialogue: 1,0:02:50.86,0:02:53.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Gang {\k11}of {\k11}mo{\k46}ney {\k23}O{\k11}prah {\k23}doe
+Dialogue: 1,0:02:52.48,0:02:54.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Yo
+Dialogue: 1,0:02:53.40,0:02:56.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}run{\k23}nin’ {\k23}through {\k23}these {\k46}hoes {\k23}like {\k23}dra{\k11}no
+Dialogue: 1,0:02:55.71,0:03:00.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}got {\k23}that {\k23}de{\k23}vi{\k46}lish {\k46}flow {\k23}rock {\k23}n’ {\k46}roll {\k23}no {\k23}ha{\k11}lo
+Dialogue: 1,0:02:59.40,0:03:01.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k23}Par{\k23}ty {\k69}Rock
+Dialogue: 1,0:03:01.02,0:03:04.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Yeah {\k23}that’s {\k23}the {\k23}crew {\k23}that {\k23}I’m {\k46}rep{\k11}pin’
+Dialogue: 1,0:03:03.33,0:03:08.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}On {\k23}a {\k46}rise {\k23}to {\k23}the {\k46}top {\k46}no {\k23}Led {\k23}in {\k23}our {\k46}Zeppe{\k34}lin
+Dialogue: 1,0:03:07.25,0:03:08.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Hey
+Dialogue: 1,0:03:07.94,0:03:12.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Par{\k23}ty {\k23}Rock {\k23}is {\k23}in {\k23}the {\k69}house {\k23}to{\k115}night
+Dialogue: 1,0:03:11.63,0:03:16.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Dialogue: 1,0:03:15.56,0:03:19.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}we {\k23}gon’ {\k23}make {\k23}you {\k69}lose {\k23}yo {\k115}mind
+Dialogue: 1,0:03:19.02,0:03:23.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Dialogue: 1,0:03:22.71,0:03:27.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Par{\k23}ty {\k23}Rock {\k23}is {\k23}in {\k23}the {\k69}house {\k23}to{\k115}night
+Dialogue: 1,0:03:26.40,0:03:30.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Dialogue: 1,0:03:30.33,0:03:34.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}we {\k23}gon’ {\k23}make {\k23}you {\k69}lose {\k23}yo {\k115}mind
+Dialogue: 1,0:03:33.79,0:03:36.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k23}just {\k23}wan{\k23}na {\k23}see {\k69}ya
+Dialogue: 1,0:03:36.56,0:03:38.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}(Shake {\k69}that)
+Dialogue: 1,0:03:38.86,0:03:43.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eve{\k23}ry{\k23}day {\k23}I’m {\k23}shuf{\k23}f{\k207}lin’
+Dialogue: 1,0:03:53.63,0:03:57.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Shuf{\k23}f{\k23}lin’, {\k23}shuf{\k23}f{\k207}lin’
+Dialogue: 1,0:04:08.40,0:04:11.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Shuf{\k23}f{\k23}lin’, {\k23}shuf{\k23}f{\k69}lin’
+Dialogue: 1,0:04:10.71,0:04:12.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Step {\k23}up {\k51}fast
+Dialogue: 1,0:04:11.75,0:04:13.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}be {\k11}the {\k11}first
+Dialogue: 1,0:04:12.33,0:04:14.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Girl {\k11}to {\k23}make {\k23}me {\k11}throw {\k23}this {\k51}cash
+Dialogue: 1,0:04:14.06,0:04:16.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}We {\k11}get{\k11}tin’ {\k11}mo{\k34}ney {\k23}don’t {\k11}be {\k23}mad
+Dialogue: 1,0:04:15.56,0:04:18.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Now {\k92}stop, {\k11}ha{\k11}tin’ {\k11}is {\k46}bad
+Dialogue: 1,0:04:17.63,0:04:19.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}One {\k23}mo {\k23}shot {\k11}for {\k34}us
+Dialogue: 1,0:04:18.90,0:04:20.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}(A{\k11}no{\k11}ther {\k11}round)
+Dialogue: 1,0:04:19.48,0:04:21.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Please {\k23}fill {\k23}up {\k11}my {\k34}cup
+Dialogue: 1,0:04:20.75,0:04:22.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}(Don’t {\k11}mess {\k11}a{\k11}round)
+Dialogue: 1,0:04:21.33,0:04:23.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k23}just {\k23}wan{\k11}na {\k23}see
+Dialogue: 1,0:04:22.48,0:04:24.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}(Ya {\k11}shake {\k11}it {\k23}now)
+Dialogue: 1,0:04:23.17,0:04:25.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Now {\k23}you {\k23}home {\k11}with {\k80}me
+Dialogue: 1,0:04:25.02,0:04:27.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Get {\k57}up, {\k34}get {\k46}down,
+Dialogue: 1,0:04:26.86,0:04:29.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Dialogue: 1,0:04:28.71,0:04:31.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Get {\k57}up, {\k34}get {\k46}down,
+Dialogue: 1,0:04:30.56,0:04:33.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Dialogue: 1,0:04:32.40,0:04:35.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Get {\k57}up, {\k34}get {\k46}down,
+Dialogue: 1,0:04:34.25,0:04:36.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Dialogue: 1,0:04:36.10,0:04:38.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Dialogue: 1,0:04:37.94,0:04:40.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Dialogue: 1,0:04:39.79,0:04:42.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Get {\k57}up, {\k34}get {\k46}up,
+Dialogue: 1,0:04:41.63,0:04:44.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Get {\k57}up, {\k34}get {\k46}up,
+Dialogue: 1,0:04:43.48,0:04:46.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Get {\k57}up, {\k34}get {\k46}up,
+Dialogue: 1,0:04:45.33,0:04:48.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Get {\k57}up, {\k34}get {\k46}up,
+Dialogue: 1,0:04:47.17,0:04:48.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Get {\k46}up,
+Dialogue: 1,0:04:48.10,0:04:50.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k23}up {\k23}to {\k11}the {\k46}sound
+Dialogue: 1,0:04:49.94,0:04:51.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k11}the {\k46}sound
+Dialogue: 1,0:04:50.86,0:04:52.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k11}up
+Dialogue: 1,0:04:51.79,0:04:53.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k11}up
+Dialogue: 1,0:04:52.71,0:04:54.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k11}up
+Dialogue: 1,0:04:53.63,0:04:55.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k51}up
+Dialogue: 1,0:04:55.02,0:04:59.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Par{\k23}ty {\k23}Rock {\k23}is {\k23}in {\k23}the {\k69}house {\k23}to{\k115}night
+Dialogue: 1,0:04:58.71,0:05:03.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good {\k115}time
+Dialogue: 1,0:05:02.63,0:05:06.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}we {\k23}gon’ {\k23}make {\k23}you {\k69}lose {\k23}yo {\k115}mind
+Dialogue: 1,0:05:06.10,0:05:11.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eve{\k23}ry{\k23}bo{\k23}dy {\k46}just {\k23}have {\k23}a {\k46}good, {\k46}good, {\k46}good {\k103}time
+Dialogue: 1,0:05:11.17,0:05:12.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Oh {\k11}oh,
+Dialogue: 1,0:05:12.10,0:05:14.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k69}up,
+Dialogue: 1,0:05:14.86,0:05:18.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Oh {\k69}oh {\k23}oh {\k69}oh
+Dialogue: 1,0:05:18.56,0:05:20.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Oh {\k17}oh
+Dialogue: 1,0:05:19.48,0:05:21.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k69}up,
+Dialogue: 1,0:05:22.25,0:05:24.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Oh {\k17}oh
+Dialogue: 1,0:05:23.17,0:05:25.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k69}up,
+Dialogue: 1,0:05:25.02,0:05:26.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}(Shake {\k51}that)
+Dialogue: 1,0:05:25.94,0:05:29.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eve{\k23}ry{\k23}day {\k23}I’m {\k46}shuf{\k23}f{\k23}~{\k109}lin’
+Dialogue: 1,0:05:30.56,0:05:33.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo, {\k23}put {\k109}yo
+Dialogue: 1,0:05:34.25,0:05:37.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo, {\k23}put {\k109}yo
+Dialogue: 1,0:05:37.94,0:05:40.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo, {\k23}put {\k109}yo
+Dialogue: 1,0:05:42.10,0:05:44.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hands {\k109}up
+Dialogue: 1,0:05:45.33,0:05:48.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo, {\k23}put {\k109}yo
+Dialogue: 1,0:05:49.25,0:05:51.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Yo {\k23}hands {\k109}up
+Dialogue: 1,0:05:52.94,0:05:55.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Yo {\k23}hands {\k109}up
+Dialogue: 1,0:05:56.40,0:05:58.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k23}yo {\k23}hands {\k11}up

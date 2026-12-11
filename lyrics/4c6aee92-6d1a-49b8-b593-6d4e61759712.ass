@@ -1,0 +1,106 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Welcome Home (Sanitarium)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:11.68,0:01:14.26,Default,,0,0,0,karaoke,{\k30}Wel{\k34}come {\k34}to {\k30}where {\k30}time {\k34}stands {\k53}still,
+Comment: 1,0:01:14.28,0:01:17.82,Default,,0,0,0,karaoke,{\k30}No {\k30}one {\k34}leaves {\k15}and {\k15}no{\k34}~ {\k57}one {\k126}will.
+Comment: 1,0:01:18.07,0:01:20.31,Default,,0,0,0,karaoke,{\k15}Moon {\k30}is {\k45}full, {\k15}ne{\k19}ver {\k30}seems {\k19}to {\k38}change,
+Comment: 1,0:01:20.28,0:01:24.06,Default,,0,0,0,karaoke,{\k30}Just {\k34}la{\k30}beled {\k30}men{\k15}tal{\k15}ly{\k34}~ {\k61}de{\k114}ranged.
+Comment: 1,0:01:24.42,0:01:26.85,Default,,0,0,0,karaoke,{\k30}Dream {\k19}the {\k45}same {\k34}thing {\k30}e{\k19}evry {\k53}night,
+Comment: 1,0:01:26.83,0:01:30.26,Default,,0,0,0,karaoke,{\k15}I {\k34}see {\k30}our {\k30}free{\k19}dom {\k11}i{\k30}~n {\k65}my {\k95}sight.
+Comment: 1,0:01:30.81,0:01:33.05,Default,,0,0,0,karaoke,{\k30}No {\k30}locked {\k34}doors, {\k30}no {\k19}win{\k30}dows {\k38}barred,
+Comment: 1,0:01:33.03,0:01:36.95,Default,,0,0,0,karaoke,{\k30}No {\k34}things {\k15}to {\k34}make {\k30}my {\k15}bra{\k34}~in {\k15}see{\k45}~m {\k126}scarred.
+Comment: 1,0:01:37.16,0:01:39.52,Default,,0,0,0,karaoke,{\k30}Sleep {\k30}my {\k34}friend {\k30}and {\k15}you {\k30}will {\k53}see
+Comment: 1,0:01:39.49,0:01:43.04,Default,,0,0,0,karaoke,{\k15}That {\k34}dream {\k30}is {\k30}my {\k26}re{\k34}a{\k65}li{\k107}ty.
+Comment: 1,0:01:43.09,0:01:45.60,Default,,0,0,0,karaoke,{\k30}They {\k30}keep {\k19}me {\k30}locked {\k34}up {\k26}in {\k30}this {\k38}cage,
+Comment: 1,0:01:45.58,0:01:48.05,Default,,0,0,0,karaoke,{\k15}Can’t {\k15}they {\k30}see {\k30}it’s {\k30}why {\k30}my {\k30}brain {\k53}says:
+Comment: 1,0:01:48.07,0:01:52.53,Default,,0,0,0,karaoke,{\k133}“Ra{\k19}~{\k191}~{\k19}~{\k15}~{\k11}~{\k45}~ge”
+Comment: 1,0:01:53.15,0:01:56.62,Default,,0,0,0,karaoke,{\k61}Sa{\k53}ni{\k30}ta{\k15}ri{\k45}um,{\k11}~{\k11}~{\k107}~
+Comment: 1,0:01:57.82,0:02:00.64,Default,,0,0,0,karaoke,{\k61}Leave {\k61}me {\k149}be
+Comment: 1,0:02:02.61,0:02:05.46,Default,,0,0,0,karaoke,{\k57}Sa{\k53}ni{\k34}ta{\k15}ri{\k45}um,{\k11}~{\k11}~{\k45}~
+Comment: 1,0:02:06.70,0:02:10.36,Default,,0,0,0,karaoke,{\k30}Just {\k30}leave {\k19}me {\k15}a{\k30}lo{\k11}~{\k11}~{\k206}~ne
+Comment: 1,0:02:36.66,0:02:39.17,Default,,0,0,0,karaoke,{\k30}Build {\k34}my {\k34}fear {\k19}of {\k30}what’s {\k30}out {\k61}there,
+Comment: 1,0:02:39.23,0:02:42.69,Default,,0,0,0,karaoke,{\k30}Can{\k34}not {\k34}breathe {\k15}the {\k11}o{\k34}~{\k61}pen {\k114}air.
+Comment: 1,0:02:43.05,0:02:45.45,Default,,0,0,0,karaoke,{\k30}Whis{\k34}per {\k34}things {\k15}in{\k30}to {\k30}my {\k53}brain,
+Comment: 1,0:02:45.46,0:02:49.20,Default,,0,0,0,karaoke,{\k15}As{\k30}su{\k34}ring {\k30}me {\k15}that {\k15}I{\k34}~’m {\k15}i{\k45}~n{\k126}sane.
+Comment: 1,0:02:49.25,0:02:51.84,Default,,0,0,0,karaoke,{\k19}They {\k30}think {\k30}our {\k34}heads {\k15}are {\k30}in {\k30}their {\k57}hands,
+Comment: 1,0:02:51.85,0:02:55.44,Default,,0,0,0,karaoke,{\k15}But {\k30}vi’{\k30}lent {\k30}use {\k34}brings {\k34}vi’{\k61}lent {\k110}plans.
+Comment: 1,0:02:55.83,0:02:58.19,Default,,0,0,0,karaoke,{\k30}Keep {\k34}him {\k30}tied, {\k15}it {\k30}makes {\k30}him {\k53}well,
+Comment: 1,0:02:58.21,0:03:01.94,Default,,0,0,0,karaoke,{\k15}He’s {\k34}get{\k30}ting {\k15}bet{\k45}ter, {\k34}can’t {\k15}you{\k49}~ {\k122}tell?
+Comment: 1,0:03:02.19,0:03:04.62,Default,,0,0,0,karaoke,{\k30}No {\k30}more {\k30}can {\k19}they {\k34}keep {\k30}us {\k57}in.
+Comment: 1,0:03:04.67,0:03:08.06,Default,,0,0,0,karaoke,{\k30}Lis{\k30}ten, {\k15}damn {\k49}it, {\k34}we {\k15}wi{\k45}~ll {\k107}win.
+Comment: 1,0:03:08.12,0:03:10.63,Default,,0,0,0,karaoke,{\k30}They {\k15}see {\k30}it {\k45}right, {\k34}they {\k15}see {\k30}it {\k38}well,
+Comment: 1,0:03:10.60,0:03:13.11,Default,,0,0,0,karaoke,{\k15}But {\k15}they {\k30}think {\k30}this {\k30}saves {\k30}us {\k30}from {\k30}ou{\k26}~r
+Comment: 1,0:03:13.09,0:03:17.06,Default,,0,0,0,karaoke,{\k133}Hell{\k15}~{\k237}~
+Comment: 1,0:03:18.14,0:03:21.61,Default,,0,0,0,karaoke,{\k57}Sa{\k57}ni{\k30}ta{\k15}ri{\k45}um,{\k11}~{\k11}~{\k107}~
+Comment: 1,0:03:22.81,0:03:25.59,Default,,0,0,0,karaoke,{\k57}Leave {\k61}me {\k149}be
+Comment: 1,0:03:27.56,0:03:30.41,Default,,0,0,0,karaoke,{\k57}Sa{\k61}ni{\k30}ta{\k15}ri{\k42}um,{\k11}~{\k11}~{\k45}~
+Comment: 1,0:03:31.65,0:03:35.16,Default,,0,0,0,karaoke,{\k30}Just {\k30}leave {\k15}me {\k15}a{\k248}lone
+Comment: 1,0:03:37.54,0:03:41.24,Default,,0,0,0,karaoke,{\k22}Sa{\k22}ni{\k26}ta{\k30}ri{\k256}um
+Comment: 1,0:03:43.28,0:03:46.90,Default,,0,0,0,karaoke,{\k26}Just {\k26}leave {\k19}me {\k15}a{\k34}lo{\k7}~{\k7}~{\k7}~{\k206}~ne
+Comment: 1,0:04:08.08,0:04:09.94,Default,,0,0,0,karaoke,{\k15}Fear {\k26}of {\k26}liv{\k22}ing {\k15}o{\k68}~n,
+Comment: 1,0:04:10.26,0:04:12.46,Default,,0,0,0,karaoke,{\k15}Na{\k30}tives {\k26}get{\k22}ting {\k11}re{\k22}~st{\k22}less {\k57}now,
+Comment: 1,0:04:12.48,0:04:14.34,Default,,0,0,0,karaoke,{\k11}Mu{\k11}ti{\k15}ny {\k30}in {\k30}the {\k76}air.
+Comment: 1,0:04:14.70,0:04:16.44,Default,,0,0,0,karaoke,{\k26}Got {\k15}some {\k26}death {\k26}to {\k68}do,
+Comment: 1,0:04:16.92,0:04:18.78,Default,,0,0,0,karaoke,{\k19}Mir{\k22}ror {\k26}stares {\k34}back {\k72}hard.
+Comment: 1,0:04:19.14,0:04:21.34,Default,,0,0,0,karaoke,{\k26}Kill, {\k15}it’s {\k26}such {\k26}a {\k26}friend{\k26}ly {\k61}word,
+Comment: 1,0:04:21.36,0:04:23.06,Default,,0,0,0,karaoke,{\k22}Seems {\k15}the {\k26}on{\k26}ly {\k68}way
+Comment: 1,0:04:23.35,0:04:25.78,Default,,0,0,0,karaoke,{\k19}For {\k22}reach{\k15}ing {\k26}out {\k30}a{\k118}gain,
+Comment: 1,0:04:25.76,0:04:26.62,Default,,0,0,0,karaoke,{\k76}Yeah!
+Dialogue: 1,0:01:10.78,0:01:14.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wel{\k34}come {\k34}to {\k30}where {\k30}time {\k34}stands {\k53}still,
+Dialogue: 1,0:01:13.38,0:01:17.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}No {\k30}one {\k34}leaves {\k15}and {\k15}no{\k34}~ {\k57}one {\k126}will.
+Dialogue: 1,0:01:17.17,0:01:20.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Moon {\k30}is {\k45}full, {\k15}ne{\k19}ver {\k30}seems {\k19}to {\k38}change,
+Dialogue: 1,0:01:19.38,0:01:24.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Just {\k34}la{\k30}beled {\k30}men{\k15}tal{\k15}ly{\k34}~ {\k61}de{\k114}ranged.
+Dialogue: 1,0:01:23.52,0:01:26.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dream {\k19}the {\k45}same {\k34}thing {\k30}e{\k19}evry {\k53}night,
+Dialogue: 1,0:01:25.93,0:01:30.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k34}see {\k30}our {\k30}free{\k19}dom {\k11}i{\k30}~n {\k65}my {\k95}sight.
+Dialogue: 1,0:01:29.91,0:01:33.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}No {\k30}locked {\k34}doors, {\k30}no {\k19}win{\k30}dows {\k38}barred,
+Dialogue: 1,0:01:32.13,0:01:36.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}No {\k34}things {\k15}to {\k34}make {\k30}my {\k15}bra{\k34}~in {\k15}see{\k45}~m {\k126}scarred.
+Dialogue: 1,0:01:36.26,0:01:39.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Sleep {\k30}my {\k34}friend {\k30}and {\k15}you {\k30}will {\k53}see
+Dialogue: 1,0:01:38.59,0:01:43.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}That {\k34}dream {\k30}is {\k30}my {\k26}re{\k34}a{\k65}li{\k107}ty.
+Dialogue: 1,0:01:42.19,0:01:45.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}They {\k30}keep {\k19}me {\k30}locked {\k34}up {\k26}in {\k30}this {\k38}cage,
+Dialogue: 1,0:01:44.68,0:01:48.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Can’t {\k15}they {\k30}see {\k30}it’s {\k30}why {\k30}my {\k30}brain {\k53}says:
+Dialogue: 1,0:01:47.17,0:01:52.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}“Ra{\k19}~{\k191}~{\k19}~{\k15}~{\k11}~{\k45}~ge”
+Dialogue: 1,0:01:52.25,0:01:56.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Sa{\k53}ni{\k30}ta{\k15}ri{\k45}um,{\k11}~{\k11}~{\k107}~
+Dialogue: 1,0:01:56.92,0:02:00.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Leave {\k61}me {\k149}be
+Dialogue: 1,0:02:01.71,0:02:05.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Sa{\k53}ni{\k34}ta{\k15}ri{\k45}um,{\k11}~{\k11}~{\k45}~
+Dialogue: 1,0:02:05.80,0:02:10.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Just {\k30}leave {\k19}me {\k15}a{\k30}lo{\k11}~{\k11}~{\k206}~ne
+Dialogue: 1,0:02:35.76,0:02:39.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Build {\k34}my {\k34}fear {\k19}of {\k30}what’s {\k30}out {\k61}there,
+Dialogue: 1,0:02:38.33,0:02:42.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Can{\k34}not {\k34}breathe {\k15}the {\k11}o{\k34}~{\k61}pen {\k114}air.
+Dialogue: 1,0:02:42.15,0:02:45.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whis{\k34}per {\k34}things {\k15}in{\k30}to {\k30}my {\k53}brain,
+Dialogue: 1,0:02:44.56,0:02:49.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}As{\k30}su{\k34}ring {\k30}me {\k15}that {\k15}I{\k34}~’m {\k15}i{\k45}~n{\k126}sane.
+Dialogue: 1,0:02:48.35,0:02:51.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}They {\k30}think {\k30}our {\k34}heads {\k15}are {\k30}in {\k30}their {\k57}hands,
+Dialogue: 1,0:02:50.95,0:02:55.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k30}vi’{\k30}lent {\k30}use {\k34}brings {\k34}vi’{\k61}lent {\k110}plans.
+Dialogue: 1,0:02:54.93,0:02:58.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Keep {\k34}him {\k30}tied, {\k15}it {\k30}makes {\k30}him {\k53}well,
+Dialogue: 1,0:02:57.31,0:03:01.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}He’s {\k34}get{\k30}ting {\k15}bet{\k45}ter, {\k34}can’t {\k15}you{\k49}~ {\k122}tell?
+Dialogue: 1,0:03:01.29,0:03:04.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}No {\k30}more {\k30}can {\k19}they {\k34}keep {\k30}us {\k57}in.
+Dialogue: 1,0:03:03.77,0:03:08.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Lis{\k30}ten, {\k15}damn {\k49}it, {\k34}we {\k15}wi{\k45}~ll {\k107}win.
+Dialogue: 1,0:03:07.22,0:03:10.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}They {\k15}see {\k30}it {\k45}right, {\k34}they {\k15}see {\k30}it {\k38}well,
+Dialogue: 1,0:03:09.70,0:03:13.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}they {\k30}think {\k30}this {\k30}saves {\k30}us {\k30}from {\k30}ou{\k26}~r
+Dialogue: 1,0:03:12.19,0:03:17.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Hell{\k15}~{\k237}~
+Dialogue: 1,0:03:17.24,0:03:21.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Sa{\k57}ni{\k30}ta{\k15}ri{\k45}um,{\k11}~{\k11}~{\k107}~
+Dialogue: 1,0:03:21.91,0:03:25.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Leave {\k61}me {\k149}be
+Dialogue: 1,0:03:26.66,0:03:30.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Sa{\k61}ni{\k30}ta{\k15}ri{\k42}um,{\k11}~{\k11}~{\k45}~
+Dialogue: 1,0:03:30.75,0:03:35.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Just {\k30}leave {\k15}me {\k15}a{\k248}lone
+Dialogue: 1,0:03:36.64,0:03:41.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Sa{\k22}ni{\k26}ta{\k30}ri{\k256}um
+Dialogue: 1,0:03:42.38,0:03:46.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Just {\k26}leave {\k19}me {\k15}a{\k34}lo{\k7}~{\k7}~{\k7}~{\k206}~ne
+Dialogue: 1,0:04:07.18,0:04:09.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Fear {\k26}of {\k26}liv{\k22}ing {\k15}o{\k68}~n,
+Dialogue: 1,0:04:09.36,0:04:12.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Na{\k30}tives {\k26}get{\k22}ting {\k11}re{\k22}~st{\k22}less {\k57}now,
+Dialogue: 1,0:04:11.58,0:04:14.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Mu{\k11}ti{\k15}ny {\k30}in {\k30}the {\k76}air.
+Dialogue: 1,0:04:13.80,0:04:16.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Got {\k15}some {\k26}death {\k26}to {\k68}do,
+Dialogue: 1,0:04:16.02,0:04:18.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Mir{\k22}ror {\k26}stares {\k34}back {\k72}hard.
+Dialogue: 1,0:04:18.24,0:04:21.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Kill, {\k15}it’s {\k26}such {\k26}a {\k26}friend{\k26}ly {\k61}word,
+Dialogue: 1,0:04:20.46,0:04:23.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Seems {\k15}the {\k26}on{\k26}ly {\k68}way
+Dialogue: 1,0:04:22.45,0:04:25.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}For {\k22}reach{\k15}ing {\k26}out {\k30}a{\k118}gain,
+Dialogue: 1,0:04:24.86,0:04:26.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k76}Yeah!

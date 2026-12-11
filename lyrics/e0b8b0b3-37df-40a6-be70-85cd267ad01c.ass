@@ -1,0 +1,98 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Night Before
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.93,0:00:14.62,Default,,0,0,0,karaoke,{\k35}We {\k17}said {\k52}our {\k35}good{\k70}byes{\k17}~{\k30}~
+Comment: 1,0:00:14.61,0:00:17.56,Default,,0,0,0,karaoke,{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Comment: 1,0:00:17.55,0:00:20.29,Default,,0,0,0,karaoke,{\k35}Love {\k17}was {\k52}in {\k39}your {\k70}eyes{\k17}~{\k30}~
+Comment: 1,0:00:20.28,0:00:23.23,Default,,0,0,0,karaoke,{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Comment: 1,0:00:23.22,0:00:26.00,Default,,0,0,0,karaoke,{\k35}Now {\k17}to{\k52}day {\k35}I {\k127}find
+Comment: 1,0:00:26.04,0:00:28.82,Default,,0,0,0,karaoke,{\k17}You {\k35}have {\k52}changed {\k21}your {\k140}mind
+Comment: 1,0:00:28.89,0:00:33.52,Default,,0,0,0,karaoke,{\k35}Treat {\k17}me {\k57}like {\k17}you {\k17}did{\k17}~{\k17}~ {\k17}the {\k52}night {\k17}be{\k184}fore
+Comment: 1,0:00:34.56,0:00:37.21,Default,,0,0,0,karaoke,{\k35}Were {\k35}you {\k17}tel{\k52}ling {\k70}lies{\k17}~{\k26}~
+Comment: 1,0:00:37.20,0:00:40.20,Default,,0,0,0,karaoke,{\k123}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Comment: 1,0:00:40.19,0:00:42.88,Default,,0,0,0,karaoke,{\k17}Was {\k52}I {\k17}so {\k52}un{\k70}wise{\k17}~{\k30}~
+Comment: 1,0:00:42.87,0:00:45.92,Default,,0,0,0,karaoke,{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k87}fore
+Comment: 1,0:00:45.90,0:00:48.47,Default,,0,0,0,karaoke,{\k17}When {\k35}I {\k52}held {\k17}you {\k123}near
+Comment: 1,0:00:48.72,0:00:51.50,Default,,0,0,0,karaoke,{\k17}You {\k35}were {\k52}so {\k35}sin{\k127}cere
+Comment: 1,0:00:51.57,0:00:55.81,Default,,0,0,0,karaoke,{\k35}Treat {\k17}me {\k52}like {\k17}you {\k17}did{\k17}~{\k17}~ {\k17}the {\k52}night {\k17}be{\k149}fore
+Comment: 1,0:00:57.20,0:00:59.63,Default,,0,0,0,karaoke,{\k35}Last {\k35}night {\k17}is {\k35}the {\k35}night {\k35}I {\k39}will
+Comment: 1,0:00:59.62,0:01:02.31,Default,,0,0,0,karaoke,{\k35}Re{\k35}mem{\k70}ber {\k21}you {\k96}by
+Comment: 1,0:01:02.78,0:01:05.39,Default,,0,0,0,karaoke,{\k17}When {\k35}I {\k35}think {\k35}of {\k52}things {\k21}we {\k52}did
+Comment: 1,0:01:05.38,0:01:08.33,Default,,0,0,0,karaoke,{\k17}It {\k35}makes {\k39}me {\k17}wan{\k35}na {\k140}cry
+Comment: 1,0:01:08.32,0:01:11.02,Default,,0,0,0,karaoke,{\k35}We {\k17}said {\k52}our {\k35}good{\k70}byes{\k21}~{\k26}~
+Comment: 1,0:01:11.00,0:01:14.00,Default,,0,0,0,karaoke,{\k123}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Comment: 1,0:01:13.99,0:01:16.69,Default,,0,0,0,karaoke,{\k35}Love {\k17}was {\k52}in {\k35}your {\k70}eyes{\k17}~{\k30}~
+Comment: 1,0:01:16.67,0:01:19.63,Default,,0,0,0,karaoke,{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Comment: 1,0:01:19.62,0:01:22.44,Default,,0,0,0,karaoke,{\k35}Now {\k17}to{\k48}day {\k35}I {\k136}find
+Comment: 1,0:01:22.52,0:01:25.30,Default,,0,0,0,karaoke,{\k17}You {\k35}have {\k52}changed {\k21}your {\k140}mind
+Comment: 1,0:01:25.38,0:01:30.18,Default,,0,0,0,karaoke,{\k35}Treat {\k17}me {\k52}like {\k17}you {\k17}did{\k17}~{\k17}~ {\k17}the {\k52}night {\k21}be{\k105}fore{\k35}~{\k61}~
+Comment: 1,0:01:30.52,0:01:33.48,Default,,0,0,0,karaoke,{\k285}Yes!
+Comment: 1,0:01:42.39,0:01:45.13,Default,,0,0,0,karaoke,{\k17}When {\k52}I {\k35}held {\k21}you {\k136}near
+Comment: 1,0:01:45.20,0:01:47.94,Default,,0,0,0,karaoke,{\k17}You {\k35}were {\k52}so {\k35}sin{\k123}cere
+Comment: 1,0:01:48.02,0:01:52.60,Default,,0,0,0,karaoke,{\k35}Treat {\k17}me {\k52}like {\k17}you {\k17}did{\k17}~{\k17}~ {\k17}the {\k52}night {\k17}be{\k184}fore
+Comment: 1,0:01:53.64,0:01:56.12,Default,,0,0,0,karaoke,{\k35}Last {\k35}night {\k17}is {\k35}the {\k35}night {\k39}I {\k39}will
+Comment: 1,0:01:56.10,0:01:58.67,Default,,0,0,0,karaoke,{\k35}Re{\k35}mem{\k70}ber {\k17}you {\k87}by
+Comment: 1,0:01:59.22,0:02:01.83,Default,,0,0,0,karaoke,{\k17}When {\k35}I {\k70}think {\k17}of {\k35}things {\k21}we {\k52}did
+Comment: 1,0:02:01.82,0:02:04.78,Default,,0,0,0,karaoke,{\k17}It {\k35}makes {\k35}me {\k17}wan{\k39}na {\k140}cry
+Comment: 1,0:02:04.81,0:02:07.50,Default,,0,0,0,karaoke,{\k35}Were {\k35}you {\k17}tel{\k52}ling {\k70}lies{\k17}~{\k30}~
+Comment: 1,0:02:07.49,0:02:10.45,Default,,0,0,0,karaoke,{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Comment: 1,0:02:10.43,0:02:13.13,Default,,0,0,0,karaoke,{\k17}Was {\k52}I {\k17}so {\k52}un{\k70}wise{\k17}~{\k30}~
+Comment: 1,0:02:13.12,0:02:16.12,Default,,0,0,0,karaoke,{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k83}fore
+Comment: 1,0:02:16.10,0:02:18.75,Default,,0,0,0,karaoke,{\k17}When {\k52}I {\k35}held {\k17}you {\k131}near
+Comment: 1,0:02:18.96,0:02:21.61,Default,,0,0,0,karaoke,{\k17}You {\k35}were {\k52}so {\k35}sin{\k114}cere
+Comment: 1,0:02:21.82,0:02:25.96,Default,,0,0,0,karaoke,{\k35}Treat {\k17}me {\k52}like {\k17}you {\k17}did{\k17}~{\k17}~ {\k17}the {\k52}night {\k17}be{\k140}fore
+Comment: 1,0:02:26.43,0:02:28.34,Default,,0,0,0,karaoke,{\k17}Like {\k17}the {\k17}night {\k39}be{\k87}fore.
+Dialogue: 1,0:00:11.03,0:00:14.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}We {\k17}said {\k52}our {\k35}good{\k70}byes{\k17}~{\k30}~
+Dialogue: 1,0:00:13.71,0:00:17.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Dialogue: 1,0:00:16.65,0:00:20.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Love {\k17}was {\k52}in {\k39}your {\k70}eyes{\k17}~{\k30}~
+Dialogue: 1,0:00:19.38,0:00:23.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Dialogue: 1,0:00:22.32,0:00:26.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Now {\k17}to{\k52}day {\k35}I {\k127}find
+Dialogue: 1,0:00:25.14,0:00:28.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k35}have {\k52}changed {\k21}your {\k140}mind
+Dialogue: 1,0:00:27.99,0:00:33.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Treat {\k17}me {\k57}like {\k17}you {\k17}did{\k17}~{\k17}~ {\k17}the {\k52}night {\k17}be{\k184}fore
+Dialogue: 1,0:00:33.66,0:00:37.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Were {\k35}you {\k17}tel{\k52}ling {\k70}lies{\k17}~{\k26}~
+Dialogue: 1,0:00:36.30,0:00:40.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k123}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Dialogue: 1,0:00:39.29,0:00:42.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Was {\k52}I {\k17}so {\k52}un{\k70}wise{\k17}~{\k30}~
+Dialogue: 1,0:00:41.97,0:00:45.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k87}fore
+Dialogue: 1,0:00:45.00,0:00:48.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k35}I {\k52}held {\k17}you {\k123}near
+Dialogue: 1,0:00:47.82,0:00:51.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k35}were {\k52}so {\k35}sin{\k127}cere
+Dialogue: 1,0:00:50.67,0:00:55.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Treat {\k17}me {\k52}like {\k17}you {\k17}did{\k17}~{\k17}~ {\k17}the {\k52}night {\k17}be{\k149}fore
+Dialogue: 1,0:00:56.30,0:00:59.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Last {\k35}night {\k17}is {\k35}the {\k35}night {\k35}I {\k39}will
+Dialogue: 1,0:00:58.72,0:01:02.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Re{\k35}mem{\k70}ber {\k21}you {\k96}by
+Dialogue: 1,0:01:01.88,0:01:05.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k35}I {\k35}think {\k35}of {\k52}things {\k21}we {\k52}did
+Dialogue: 1,0:01:04.48,0:01:08.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It {\k35}makes {\k39}me {\k17}wan{\k35}na {\k140}cry
+Dialogue: 1,0:01:07.42,0:01:11.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}We {\k17}said {\k52}our {\k35}good{\k70}byes{\k21}~{\k26}~
+Dialogue: 1,0:01:10.10,0:01:14.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k123}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Dialogue: 1,0:01:13.09,0:01:16.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Love {\k17}was {\k52}in {\k35}your {\k70}eyes{\k17}~{\k30}~
+Dialogue: 1,0:01:15.77,0:01:19.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Dialogue: 1,0:01:18.72,0:01:22.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Now {\k17}to{\k48}day {\k35}I {\k136}find
+Dialogue: 1,0:01:21.62,0:01:25.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k35}have {\k52}changed {\k21}your {\k140}mind
+Dialogue: 1,0:01:24.48,0:01:30.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Treat {\k17}me {\k52}like {\k17}you {\k17}did{\k17}~{\k17}~ {\k17}the {\k52}night {\k21}be{\k105}fore{\k35}~{\k61}~
+Dialogue: 1,0:01:29.62,0:01:33.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k285}Yes!
+Dialogue: 1,0:01:41.49,0:01:45.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k52}I {\k35}held {\k21}you {\k136}near
+Dialogue: 1,0:01:44.30,0:01:47.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k35}were {\k52}so {\k35}sin{\k123}cere
+Dialogue: 1,0:01:47.12,0:01:52.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Treat {\k17}me {\k52}like {\k17}you {\k17}did{\k17}~{\k17}~ {\k17}the {\k52}night {\k17}be{\k184}fore
+Dialogue: 1,0:01:52.74,0:01:56.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Last {\k35}night {\k17}is {\k35}the {\k35}night {\k39}I {\k39}will
+Dialogue: 1,0:01:55.20,0:01:58.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Re{\k35}mem{\k70}ber {\k17}you {\k87}by
+Dialogue: 1,0:01:58.32,0:02:01.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k35}I {\k70}think {\k17}of {\k35}things {\k21}we {\k52}did
+Dialogue: 1,0:02:00.92,0:02:04.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It {\k35}makes {\k35}me {\k17}wan{\k39}na {\k140}cry
+Dialogue: 1,0:02:03.91,0:02:07.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Were {\k35}you {\k17}tel{\k52}ling {\k70}lies{\k17}~{\k30}~
+Dialogue: 1,0:02:06.59,0:02:10.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k79}fore
+Dialogue: 1,0:02:09.53,0:02:13.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Was {\k52}I {\k17}so {\k52}un{\k70}wise{\k17}~{\k30}~
+Dialogue: 1,0:02:12.22,0:02:16.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}Ah, {\k35}the {\k35}night {\k17}be{\k83}fore
+Dialogue: 1,0:02:15.20,0:02:18.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k52}I {\k35}held {\k17}you {\k131}near
+Dialogue: 1,0:02:18.06,0:02:21.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k35}were {\k52}so {\k35}sin{\k114}cere
+Dialogue: 1,0:02:20.92,0:02:25.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Treat {\k17}me {\k52}like {\k17}you {\k17}did{\k17}~{\k17}~ {\k17}the {\k52}night {\k17}be{\k140}fore
+Dialogue: 1,0:02:25.53,0:02:28.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Like {\k17}the {\k17}night {\k39}be{\k87}fore.

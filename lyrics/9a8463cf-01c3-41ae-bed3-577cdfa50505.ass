@@ -1,0 +1,102 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: A Hard Day’s Night
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:02.64,0:00:05.76,Default,,0,0,0,karaoke,{\k21}It’s {\k21}been {\k21}a {\k91}hard {\k59}day’s {\k86}night
+Comment: 1,0:00:06.04,0:00:09.38,Default,,0,0,0,karaoke,{\k21}And {\k21}I’ve {\k21}been {\k21}wor{\k80}kin’ {\k26}like {\k21}a {\k16}do{\k21}~{\k70}~g
+Comment: 1,0:00:09.44,0:00:12.56,Default,,0,0,0,karaoke,{\k21}It’s {\k16}been {\k26}a {\k80}hard {\k70}day’s {\k86}night
+Comment: 1,0:00:12.84,0:00:16.18,Default,,0,0,0,karaoke,{\k21}I {\k21}should {\k26}be {\k21}slee{\k80}pin’ {\k21}like {\k21}a {\k16}lo{\k21}~{\k70}~g
+Comment: 1,0:00:16.30,0:00:17.96,Default,,0,0,0,karaoke,{\k16}But {\k21}when {\k21}I {\k21}get {\k26}home {\k16}to {\k32}you
+Comment: 1,0:00:17.97,0:00:19.69,Default,,0,0,0,karaoke,{\k21}I {\k21}find {\k21}the {\k26}things {\k16}that {\k21}you {\k32}do
+Comment: 1,0:00:19.70,0:00:22.98,Default,,0,0,0,karaoke,{\k21}Will {\k21}make {\k21}me {\k21}fee{\k59}~l {\k32}a{\k37}~l{\k102}right
+Comment: 1,0:00:23.10,0:00:26.44,Default,,0,0,0,karaoke,{\k21}You {\k26}know {\k21}I {\k80}work {\k64}all {\k107}day
+Comment: 1,0:00:26.50,0:00:30.11,Default,,0,0,0,karaoke,{\k26}To {\k21}get {\k21}you {\k21}mo{\k80}ney, {\k26}to {\k21}buy {\k21}you {\k16}thi{\k91}~ngs
+Comment: 1,0:00:30.23,0:00:33.30,Default,,0,0,0,karaoke,{\k21}And {\k21}it’s {\k16}worth {\k21}it {\k26}just {\k21}to {\k26}hear {\k37}you {\k102}say
+Comment: 1,0:00:33.41,0:00:36.75,Default,,0,0,0,karaoke,{\k21}You’re {\k21}gon{\k21}na {\k26}give {\k80}me {\k21}eve{\k21}ry{\k21}thi{\k86}~ng
+Comment: 1,0:00:36.81,0:00:38.59,Default,,0,0,0,karaoke,{\k26}So {\k26}why {\k16}on {\k21}earth {\k21}should {\k21}I {\k32}moan
+Comment: 1,0:00:38.60,0:00:40.32,Default,,0,0,0,karaoke,{\k26}’Cause {\k16}when {\k21}I {\k21}get {\k21}you {\k16}a{\k37}lone
+Comment: 1,0:00:40.32,0:00:43.50,Default,,0,0,0,karaoke,{\k16}You {\k26}know {\k21}I’ll {\k26}be{\k59}~ {\k21}o{\k43}~{\k91}kay
+Comment: 1,0:00:43.62,0:00:46.09,Default,,0,0,0,karaoke,{\k21}When {\k48}I’m {\k167}home
+Comment: 1,0:00:46.16,0:00:49.39,Default,,0,0,0,karaoke,{\k21}Eve{\k26}ry{\k16}thing {\k48}seems {\k21}to {\k21}be{\k21}~ {\k134}right
+Comment: 1,0:00:50.48,0:00:52.74,Default,,0,0,0,karaoke,{\k26}When {\k48}I’m {\k140}home
+Comment: 1,0:00:53.12,0:00:56.30,Default,,0,0,0,karaoke,{\k16}Fee{\k26}ling {\k26}you {\k37}hol{\k16}ding {\k48}me {\k134}tight
+Comment: 1,0:00:56.41,0:00:57.70,Default,,0,0,0,karaoke,{\k80}Tight, {\k37}yeah
+Comment: 1,0:00:57.66,0:01:01.00,Default,,0,0,0,karaoke,{\k26}It’s {\k16}been {\k21}a {\k86}hard {\k59}day’s {\k113}night
+Comment: 1,0:01:01.11,0:01:04.45,Default,,0,0,0,karaoke,{\k21}And {\k21}I’ve {\k21}been {\k21}wor{\k86}kin’ {\k21}like {\k21}a {\k16}do{\k21}~{\k70}~g
+Comment: 1,0:01:04.51,0:01:07.91,Default,,0,0,0,karaoke,{\k26}It’s {\k21}been {\k21}a {\k97}hard {\k59}day’s {\k102}night
+Comment: 1,0:01:08.02,0:01:11.42,Default,,0,0,0,karaoke,{\k21}I {\k21}should {\k21}be {\k26}slee{\k80}pin’ {\k26}like {\k21}a {\k16}lo{\k21}~{\k70}~g
+Comment: 1,0:01:11.53,0:01:13.25,Default,,0,0,0,karaoke,{\k21}But {\k21}when {\k21}I {\k21}get {\k26}home {\k16}to {\k32}you
+Comment: 1,0:01:13.26,0:01:15.04,Default,,0,0,0,karaoke,{\k21}I {\k21}find {\k21}the {\k26}things {\k16}that {\k26}you {\k32}do
+Comment: 1,0:01:15.04,0:01:19.62,Default,,0,0,0,karaoke,{\k21}Will {\k21}make {\k21}me {\k21}fee{\k59}~l {\k32}a{\k37}~l{\k232}right
+Comment: 1,0:01:32.32,0:01:34.15,Default,,0,0,0,karaoke,{\k26}So {\k26}why {\k21}on {\k21}earth {\k21}should {\k37}I {\k16}moan
+Comment: 1,0:01:34.10,0:01:35.82,Default,,0,0,0,karaoke,{\k26}’Cause {\k21}when {\k21}I {\k21}get {\k21}you {\k21}a{\k26}lone
+Comment: 1,0:01:35.78,0:01:39.06,Default,,0,0,0,karaoke,{\k26}You {\k26}know {\k32}I {\k16}fee{\k43}~l {\k37}o{\k43}~{\k91}kay
+Comment: 1,0:01:39.13,0:01:41.66,Default,,0,0,0,karaoke,{\k26}When {\k43}I’m {\k172}home
+Comment: 1,0:01:41.72,0:01:45.54,Default,,0,0,0,karaoke,{\k21}Eve{\k26}ry{\k21}thing {\k48}seems {\k21}to {\k16}be{\k26}~ {\k188}right
+Comment: 1,0:01:46.04,0:01:48.62,Default,,0,0,0,karaoke,{\k26}When {\k48}I’m {\k172}home
+Comment: 1,0:01:48.68,0:01:51.75,Default,,0,0,0,karaoke,{\k21}Fee{\k21}ling {\k21}you {\k43}hol{\k21}din’ {\k43}me {\k124}tight
+Comment: 1,0:01:51.87,0:01:53.26,Default,,0,0,0,karaoke,{\k91}Tight, {\k37}yeah
+Comment: 1,0:01:53.27,0:01:56.56,Default,,0,0,0,karaoke,{\k21}It’s {\k16}been {\k21}a {\k91}hard {\k59}day’s {\k107}night
+Comment: 1,0:01:56.67,0:02:00.07,Default,,0,0,0,karaoke,{\k26}And {\k21}I’ve {\k21}been {\k26}wor{\k75}kin’ {\k26}like {\k21}a {\k16}do{\k21}~{\k70}~g
+Comment: 1,0:02:00.13,0:02:03.52,Default,,0,0,0,karaoke,{\k26}It’s {\k21}been {\k21}a {\k86}hard {\k64}day’s {\k107}night
+Comment: 1,0:02:03.64,0:02:07.03,Default,,0,0,0,karaoke,{\k21}I {\k21}should {\k21}be {\k26}slee{\k80}pin’ {\k32}like {\k21}a {\k16}lo{\k21}~{\k64}~g
+Comment: 1,0:02:07.10,0:02:08.81,Default,,0,0,0,karaoke,{\k21}But {\k21}when {\k21}I {\k21}get {\k26}home {\k21}to {\k26}you
+Comment: 1,0:02:08.82,0:02:10.60,Default,,0,0,0,karaoke,{\k26}I {\k21}find {\k21}the {\k21}things {\k21}that {\k21}you {\k32}do
+Comment: 1,0:02:10.60,0:02:13.84,Default,,0,0,0,karaoke,{\k26}Will {\k16}make {\k26}me {\k21}fee{\k59}~l {\k32}a{\k37}~l{\k91}right
+Comment: 1,0:02:14.17,0:02:17.29,Default,,0,0,0,karaoke,{\k21}You {\k21}know {\k21}I {\k21}fee{\k64}~l {\k32}a{\k32}~l{\k86}right
+Comment: 1,0:02:17.68,0:02:21.18,Default,,0,0,0,karaoke,{\k21}You {\k21}know {\k21}I {\k86}feel {\k64}al{\k124}right
+Dialogue: 1,0:00:01.74,0:00:05.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}It’s {\k21}been {\k21}a {\k91}hard {\k59}day’s {\k86}night
+Dialogue: 1,0:00:05.14,0:00:09.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}I’ve {\k21}been {\k21}wor{\k80}kin’ {\k26}like {\k21}a {\k16}do{\k21}~{\k70}~g
+Dialogue: 1,0:00:08.54,0:00:12.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}It’s {\k16}been {\k26}a {\k80}hard {\k70}day’s {\k86}night
+Dialogue: 1,0:00:11.94,0:00:16.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}should {\k26}be {\k21}slee{\k80}pin’ {\k21}like {\k21}a {\k16}lo{\k21}~{\k70}~g
+Dialogue: 1,0:00:15.40,0:00:17.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}But {\k21}when {\k21}I {\k21}get {\k26}home {\k16}to {\k32}you
+Dialogue: 1,0:00:17.07,0:00:19.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}find {\k21}the {\k26}things {\k16}that {\k21}you {\k32}do
+Dialogue: 1,0:00:18.80,0:00:22.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Will {\k21}make {\k21}me {\k21}fee{\k59}~l {\k32}a{\k37}~l{\k102}right
+Dialogue: 1,0:00:22.20,0:00:26.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k26}know {\k21}I {\k80}work {\k64}all {\k107}day
+Dialogue: 1,0:00:25.60,0:00:30.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To {\k21}get {\k21}you {\k21}mo{\k80}ney, {\k26}to {\k21}buy {\k21}you {\k16}thi{\k91}~ngs
+Dialogue: 1,0:00:29.33,0:00:33.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}it’s {\k16}worth {\k21}it {\k26}just {\k21}to {\k26}hear {\k37}you {\k102}say
+Dialogue: 1,0:00:32.51,0:00:36.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You’re {\k21}gon{\k21}na {\k26}give {\k80}me {\k21}eve{\k21}ry{\k21}thi{\k86}~ng
+Dialogue: 1,0:00:35.91,0:00:38.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}So {\k26}why {\k16}on {\k21}earth {\k21}should {\k21}I {\k32}moan
+Dialogue: 1,0:00:37.70,0:00:40.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Cause {\k16}when {\k21}I {\k21}get {\k21}you {\k16}a{\k37}lone
+Dialogue: 1,0:00:39.42,0:00:43.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k26}know {\k21}I’ll {\k26}be{\k59}~ {\k21}o{\k43}~{\k91}kay
+Dialogue: 1,0:00:42.72,0:00:46.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}When {\k48}I’m {\k167}home
+Dialogue: 1,0:00:45.26,0:00:49.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Eve{\k26}ry{\k16}thing {\k48}seems {\k21}to {\k21}be{\k21}~ {\k134}right
+Dialogue: 1,0:00:49.58,0:00:52.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}When {\k48}I’m {\k140}home
+Dialogue: 1,0:00:52.22,0:00:56.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Fee{\k26}ling {\k26}you {\k37}hol{\k16}ding {\k48}me {\k134}tight
+Dialogue: 1,0:00:55.51,0:00:57.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}Tight, {\k37}yeah
+Dialogue: 1,0:00:56.76,0:01:01.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It’s {\k16}been {\k21}a {\k86}hard {\k59}day’s {\k113}night
+Dialogue: 1,0:01:00.21,0:01:04.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}I’ve {\k21}been {\k21}wor{\k86}kin’ {\k21}like {\k21}a {\k16}do{\k21}~{\k70}~g
+Dialogue: 1,0:01:03.61,0:01:07.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It’s {\k21}been {\k21}a {\k97}hard {\k59}day’s {\k102}night
+Dialogue: 1,0:01:07.12,0:01:11.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}should {\k21}be {\k26}slee{\k80}pin’ {\k26}like {\k21}a {\k16}lo{\k21}~{\k70}~g
+Dialogue: 1,0:01:10.63,0:01:13.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k21}when {\k21}I {\k21}get {\k26}home {\k16}to {\k32}you
+Dialogue: 1,0:01:12.36,0:01:15.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}find {\k21}the {\k26}things {\k16}that {\k26}you {\k32}do
+Dialogue: 1,0:01:14.14,0:01:19.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Will {\k21}make {\k21}me {\k21}fee{\k59}~l {\k32}a{\k37}~l{\k232}right
+Dialogue: 1,0:01:31.42,0:01:34.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}So {\k26}why {\k21}on {\k21}earth {\k21}should {\k37}I {\k16}moan
+Dialogue: 1,0:01:33.20,0:01:35.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Cause {\k21}when {\k21}I {\k21}get {\k21}you {\k21}a{\k26}lone
+Dialogue: 1,0:01:34.88,0:01:39.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k26}know {\k32}I {\k16}fee{\k43}~l {\k37}o{\k43}~{\k91}kay
+Dialogue: 1,0:01:38.23,0:01:41.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}When {\k43}I’m {\k172}home
+Dialogue: 1,0:01:40.82,0:01:45.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Eve{\k26}ry{\k21}thing {\k48}seems {\k21}to {\k16}be{\k26}~ {\k188}right
+Dialogue: 1,0:01:45.14,0:01:48.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}When {\k48}I’m {\k172}home
+Dialogue: 1,0:01:47.78,0:01:51.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Fee{\k21}ling {\k21}you {\k43}hol{\k21}din’ {\k43}me {\k124}tight
+Dialogue: 1,0:01:50.97,0:01:53.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}Tight, {\k37}yeah
+Dialogue: 1,0:01:52.37,0:01:56.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}It’s {\k16}been {\k21}a {\k91}hard {\k59}day’s {\k107}night
+Dialogue: 1,0:01:55.77,0:02:00.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k21}I’ve {\k21}been {\k26}wor{\k75}kin’ {\k26}like {\k21}a {\k16}do{\k21}~{\k70}~g
+Dialogue: 1,0:01:59.23,0:02:03.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It’s {\k21}been {\k21}a {\k86}hard {\k64}day’s {\k107}night
+Dialogue: 1,0:02:02.74,0:02:07.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}should {\k21}be {\k26}slee{\k80}pin’ {\k32}like {\k21}a {\k16}lo{\k21}~{\k64}~g
+Dialogue: 1,0:02:06.20,0:02:08.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k21}when {\k21}I {\k21}get {\k26}home {\k21}to {\k26}you
+Dialogue: 1,0:02:07.92,0:02:10.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k21}find {\k21}the {\k21}things {\k21}that {\k21}you {\k32}do
+Dialogue: 1,0:02:09.70,0:02:13.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Will {\k16}make {\k26}me {\k21}fee{\k59}~l {\k32}a{\k37}~l{\k91}right
+Dialogue: 1,0:02:13.27,0:02:17.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}know {\k21}I {\k21}fee{\k64}~l {\k32}a{\k32}~l{\k86}right
+Dialogue: 1,0:02:16.78,0:02:21.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k21}know {\k21}I {\k86}feel {\k64}al{\k124}right

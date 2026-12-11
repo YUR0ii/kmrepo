@@ -1,0 +1,46 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Hop, Skip And A Jump (Demo)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.51,0:00:03.18,Default,,0,0,0,karaoke,{\k21}It’s {\k43}not {\k16}ve{\k27}ry {\k48}far
+Comment: 1,0:00:03.19,0:00:04.92,Default,,0,0,0,karaoke,{\k27}Just {\k21}move {\k16}your {\k27}lit{\k21}tle {\k48}rump
+Comment: 1,0:00:04.93,0:00:06.55,Default,,0,0,0,karaoke,{\k16}You {\k10}can {\k21}make {\k21}it {\k21}if {\k16}you {\k27}tr{\k16}y
+Comment: 1,0:00:06.51,0:00:08.29,Default,,0,0,0,karaoke,{\k21}With {\k16}a {\k16}Hop, {\k32}Skip {\k21}and {\k16}a {\k43}Jump
+Comment: 1,0:00:08.30,0:00:09.76,Default,,0,0,0,karaoke,{\k21}Oh {\k38}no, {\k21}not {\k10}a {\k43}song
+Comment: 1,0:00:09.71,0:00:11.06,Default,,0,0,0,karaoke,{\k10}We {\k10}don’t {\k16}have {\k32}time {\k16}for {\k38}this
+Comment: 1,0:00:11.07,0:00:12.75,Default,,0,0,0,karaoke,{\k16}A {\k16}Hop, {\k32}Skip {\k21}and {\k16}a {\k54}Jump
+Comment: 1,0:00:12.76,0:00:14.49,Default,,0,0,0,karaoke,{\k21}Just {\k21}move {\k21}your {\k21}lit{\k21}tle {\k54}rump
+Comment: 1,0:00:14.50,0:00:16.34,Default,,0,0,0,karaoke,{\k21}Take {\k21}to {\k21}the {\k27}air, {\k16}You’ll {\k21}make {\k21}it {\k21}there
+Comment: 1,0:00:16.29,0:00:17.97,Default,,0,0,0,karaoke,{\k10}With {\k10}a {\k16}Hop, {\k27}Skip {\k21}and {\k16}a {\k54}Jump
+Comment: 1,0:00:17.98,0:00:19.71,Default,,0,0,0,karaoke,{\k16}A {\k21}Hop, {\k27}Skip {\k21}and {\k21}a {\k54}Jump
+Comment: 1,0:00:19.72,0:00:21.45,Default,,0,0,0,karaoke,{\k16}A {\k21}Hop, {\k27}Skip {\k21}and {\k21}a {\k54}Jump
+Comment: 1,0:00:21.45,0:00:23.19,Default,,0,0,0,karaoke,{\k16}A {\k21}Hop, {\k27}Skip {\k21}and {\k21}a {\k54}Jump
+Comment: 1,0:00:23.19,0:00:24.93,Default,,0,0,0,karaoke,{\k16}A {\k21}Hop, {\k32}Skip {\k21}and {\k16}a {\k54}Jump
+Comment: 1,0:00:24.93,0:00:26.45,Default,,0,0,0,karaoke,{\k16}A {\k21}Hop, {\k32}Skip {\k21}and {\k16}a {\k32}Jump
+Dialogue: 1,0:00:00.61,0:00:03.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}It’s {\k43}not {\k16}ve{\k27}ry {\k48}far
+Dialogue: 1,0:00:02.29,0:00:04.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Just {\k21}move {\k16}your {\k27}lit{\k21}tle {\k48}rump
+Dialogue: 1,0:00:04.03,0:00:06.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k10}can {\k21}make {\k21}it {\k21}if {\k16}you {\k27}tr{\k16}y
+Dialogue: 1,0:00:05.61,0:00:08.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}With {\k16}a {\k16}Hop, {\k32}Skip {\k21}and {\k16}a {\k43}Jump
+Dialogue: 1,0:00:07.40,0:00:09.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k38}no, {\k21}not {\k10}a {\k43}song
+Dialogue: 1,0:00:08.81,0:00:11.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}We {\k10}don’t {\k16}have {\k32}time {\k16}for {\k38}this
+Dialogue: 1,0:00:10.17,0:00:12.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A {\k16}Hop, {\k32}Skip {\k21}and {\k16}a {\k54}Jump
+Dialogue: 1,0:00:11.86,0:00:14.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Just {\k21}move {\k21}your {\k21}lit{\k21}tle {\k54}rump
+Dialogue: 1,0:00:13.60,0:00:16.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Take {\k21}to {\k21}the {\k27}air, {\k16}You’ll {\k21}make {\k21}it {\k21}there
+Dialogue: 1,0:00:15.39,0:00:17.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}With {\k10}a {\k16}Hop, {\k27}Skip {\k21}and {\k16}a {\k54}Jump
+Dialogue: 1,0:00:17.08,0:00:19.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A {\k21}Hop, {\k27}Skip {\k21}and {\k21}a {\k54}Jump
+Dialogue: 1,0:00:18.82,0:00:21.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A {\k21}Hop, {\k27}Skip {\k21}and {\k21}a {\k54}Jump
+Dialogue: 1,0:00:20.55,0:00:23.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A {\k21}Hop, {\k27}Skip {\k21}and {\k21}a {\k54}Jump
+Dialogue: 1,0:00:22.29,0:00:24.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A {\k21}Hop, {\k32}Skip {\k21}and {\k16}a {\k54}Jump
+Dialogue: 1,0:00:24.03,0:00:26.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A {\k21}Hop, {\k32}Skip {\k21}and {\k16}a {\k32}Jump

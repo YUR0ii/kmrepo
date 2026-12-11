@@ -1,0 +1,74 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Tell Me Why
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:06.11,0:00:10.27,Default,,0,0,0,karaoke,{\k44}Tell {\k39}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k22}you {\k105}cried
+Comment: 1,0:00:10.34,0:00:14.79,Default,,0,0,0,karaoke,{\k39}And {\k39}why {\k27}you {\k50}lied{\k39}~{\k44}~ {\k11}to{\k22}~ {\k33}me{\k128}~
+Comment: 1,0:00:15.24,0:00:19.47,Default,,0,0,0,karaoke,{\k44}Tell {\k44}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k22}you {\k105}cried
+Comment: 1,0:00:19.59,0:00:23.87,Default,,0,0,0,karaoke,{\k39}And {\k39}why {\k22}you {\k50}lied{\k39}~{\k39}~ {\k11}to{\k27}~ {\k150}me
+Comment: 1,0:00:24.83,0:00:27.88,Default,,0,0,0,karaoke,{\k11}Well, {\k27}I {\k33}gave {\k11}you {\k27}ev{\k11}’ry{\k33}thing {\k33}I {\k33}had{\k72}~
+Comment: 1,0:00:27.95,0:00:30.84,Default,,0,0,0,karaoke,{\k27}But {\k11}you {\k27}left {\k11}me {\k27}sit{\k11}ting {\k27}on {\k39}my {\k94}own
+Comment: 1,0:00:30.96,0:00:34.07,Default,,0,0,0,karaoke,{\k11}Did {\k22}you {\k39}have {\k11}to {\k27}treat {\k11}me, {\k33}oh, {\k33}so {\k33}bad{\k78}~
+Comment: 1,0:00:34.14,0:00:36.80,Default,,0,0,0,karaoke,{\k22}All {\k11}I {\k27}do {\k11}is {\k27}hang {\k11}my {\k27}head {\k39}and {\k78}moan
+Comment: 1,0:00:36.87,0:00:40.92,Default,,0,0,0,karaoke,{\k39}Tell {\k39}me {\k72}why{\k39}~{\k39}~{\k39}~ {\k22}you {\k105}cried
+Comment: 1,0:00:41.05,0:00:45.55,Default,,0,0,0,karaoke,{\k39}And {\k39}why {\k22}you {\k55}lied{\k39}~{\k44}~ {\k11}to{\k22}~ {\k33}me{\k133}~
+Comment: 1,0:00:46.01,0:00:50.23,Default,,0,0,0,karaoke,{\k44}Tell {\k39}me {\k83}why{\k39}~{\k39}~{\k39}~ {\k22}you {\k105}cried
+Comment: 1,0:00:50.35,0:00:54.58,Default,,0,0,0,karaoke,{\k39}And {\k39}why {\k22}you {\k55}lied{\k39}~{\k39}~ {\k11}to{\k27}~ {\k139}me
+Comment: 1,0:00:55.65,0:00:58.81,Default,,0,0,0,karaoke,{\k11}If {\k27}it’s {\k39}some{\k11}thing {\k27}that {\k11}I’ve {\k27}said {\k39}or {\k39}done{\k72}~
+Comment: 1,0:00:58.88,0:01:01.77,Default,,0,0,0,karaoke,{\k27}Tell {\k11}me {\k27}what {\k11}and {\k27}I’ll {\k11}a{\k27}po{\k33}lo{\k100}gize
+Comment: 1,0:01:01.83,0:01:05.00,Default,,0,0,0,karaoke,{\k11}But {\k27}if {\k16}you {\k27}don’t {\k11}I {\k27}real{\k16}ly {\k27}can’t {\k33}go {\k11}on{\k22}~{\k72}~
+Comment: 1,0:01:05.12,0:01:07.90,Default,,0,0,0,karaoke,{\k22}Hold{\k16}ing {\k39}back {\k39}these {\k27}tears {\k11}in {\k27}my {\k83}eyes
+Comment: 1,0:01:07.96,0:01:12.08,Default,,0,0,0,karaoke,{\k22}Tell {\k44}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k27}you {\k111}cried
+Comment: 1,0:01:12.20,0:01:16.53,Default,,0,0,0,karaoke,{\k39}And {\k39}why {\k22}you {\k50}lied{\k39}~{\k44}~ {\k11}to{\k22}~ {\k33}me{\k122}~
+Comment: 1,0:01:17.10,0:01:21.44,Default,,0,0,0,karaoke,{\k50}Tell {\k39}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k27}you {\k111}cried
+Comment: 1,0:01:21.56,0:01:25.67,Default,,0,0,0,karaoke,{\k39}And {\k39}why {\k22}you {\k50}lied{\k39}~{\k39}~ {\k11}to{\k22}~ {\k139}me
+Comment: 1,0:01:26.86,0:01:29.97,Default,,0,0,0,karaoke,{\k33}Well, {\k11}I {\k27}beg {\k11}you {\k27}on {\k16}my {\k27}bend{\k33}ed {\k39}knees{\k72}~
+Comment: 1,0:01:30.03,0:01:32.97,Default,,0,0,0,karaoke,{\k27}If {\k11}you’ll {\k27}on{\k11}ly {\k27}lis{\k16}ten {\k22}to {\k39}my {\k100}pleas
+Comment: 1,0:01:33.04,0:01:36.26,Default,,0,0,0,karaoke,{\k39}Is {\k11}there {\k27}a{\k11}ny{\k27}thing {\k11}that {\k44}I {\k39}can {\k11}do{\k11}~{\k16}~{\k61}~
+Comment: 1,0:01:36.33,0:01:37.88,Default,,0,0,0,karaoke,{\k22}’Cause {\k16}I’m {\k27}real{\k11}ly {\k39}can’t {\k22}stand {\k5}it
+Comment: 1,0:01:37.89,0:01:41.22,Default,,0,0,0,karaoke,{\k27}I’m {\k50}so {\k39}in {\k39}love {\k39}with {\k128}you
+Comment: 1,0:01:42.18,0:01:46.35,Default,,0,0,0,karaoke,{\k39}Tell {\k39}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k22}you {\k111}cried
+Comment: 1,0:01:46.47,0:01:51.09,Default,,0,0,0,karaoke,{\k39}And {\k39}why {\k27}you {\k50}lied{\k39}~{\k44}~ {\k11}to{\k22}~ {\k33}me{\k144}~
+Comment: 1,0:01:51.49,0:01:55.77,Default,,0,0,0,karaoke,{\k44}Tell {\k44}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k27}you {\k105}cried
+Comment: 1,0:01:55.89,0:01:59.95,Default,,0,0,0,karaoke,{\k39}And {\k39}why {\k27}you {\k50}lied{\k39}~{\k44}~ {\k11}to{\k33}~ {\k111}me.
+Dialogue: 1,0:00:05.21,0:00:10.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Tell {\k39}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k22}you {\k105}cried
+Dialogue: 1,0:00:09.44,0:00:14.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k39}why {\k27}you {\k50}lied{\k39}~{\k44}~ {\k11}to{\k22}~ {\k33}me{\k128}~
+Dialogue: 1,0:00:14.34,0:00:19.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Tell {\k44}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k22}you {\k105}cried
+Dialogue: 1,0:00:18.69,0:00:23.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k39}why {\k22}you {\k50}lied{\k39}~{\k39}~ {\k11}to{\k27}~ {\k150}me
+Dialogue: 1,0:00:23.93,0:00:27.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Well, {\k27}I {\k33}gave {\k11}you {\k27}ev{\k11}’ry{\k33}thing {\k33}I {\k33}had{\k72}~
+Dialogue: 1,0:00:27.05,0:00:30.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k11}you {\k27}left {\k11}me {\k27}sit{\k11}ting {\k27}on {\k39}my {\k94}own
+Dialogue: 1,0:00:30.06,0:00:34.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Did {\k22}you {\k39}have {\k11}to {\k27}treat {\k11}me, {\k33}oh, {\k33}so {\k33}bad{\k78}~
+Dialogue: 1,0:00:33.24,0:00:36.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}All {\k11}I {\k27}do {\k11}is {\k27}hang {\k11}my {\k27}head {\k39}and {\k78}moan
+Dialogue: 1,0:00:35.97,0:00:40.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Tell {\k39}me {\k72}why{\k39}~{\k39}~{\k39}~ {\k22}you {\k105}cried
+Dialogue: 1,0:00:40.15,0:00:45.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k39}why {\k22}you {\k55}lied{\k39}~{\k44}~ {\k11}to{\k22}~ {\k33}me{\k133}~
+Dialogue: 1,0:00:45.11,0:00:50.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Tell {\k39}me {\k83}why{\k39}~{\k39}~{\k39}~ {\k22}you {\k105}cried
+Dialogue: 1,0:00:49.45,0:00:54.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k39}why {\k22}you {\k55}lied{\k39}~{\k39}~ {\k11}to{\k27}~ {\k139}me
+Dialogue: 1,0:00:54.75,0:00:58.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}If {\k27}it’s {\k39}some{\k11}thing {\k27}that {\k11}I’ve {\k27}said {\k39}or {\k39}done{\k72}~
+Dialogue: 1,0:00:57.98,0:01:01.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k11}me {\k27}what {\k11}and {\k27}I’ll {\k11}a{\k27}po{\k33}lo{\k100}gize
+Dialogue: 1,0:01:00.93,0:01:05.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k27}if {\k16}you {\k27}don’t {\k11}I {\k27}real{\k16}ly {\k27}can’t {\k33}go {\k11}on{\k22}~{\k72}~
+Dialogue: 1,0:01:04.22,0:01:07.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hold{\k16}ing {\k39}back {\k39}these {\k27}tears {\k11}in {\k27}my {\k83}eyes
+Dialogue: 1,0:01:07.06,0:01:12.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Tell {\k44}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k27}you {\k111}cried
+Dialogue: 1,0:01:11.30,0:01:16.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k39}why {\k22}you {\k50}lied{\k39}~{\k44}~ {\k11}to{\k22}~ {\k33}me{\k122}~
+Dialogue: 1,0:01:16.20,0:01:21.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Tell {\k39}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k27}you {\k111}cried
+Dialogue: 1,0:01:20.66,0:01:25.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k39}why {\k22}you {\k50}lied{\k39}~{\k39}~ {\k11}to{\k22}~ {\k139}me
+Dialogue: 1,0:01:25.96,0:01:29.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Well, {\k11}I {\k27}beg {\k11}you {\k27}on {\k16}my {\k27}bend{\k33}ed {\k39}knees{\k72}~
+Dialogue: 1,0:01:29.13,0:01:32.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}If {\k11}you’ll {\k27}on{\k11}ly {\k27}lis{\k16}ten {\k22}to {\k39}my {\k100}pleas
+Dialogue: 1,0:01:32.14,0:01:36.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Is {\k11}there {\k27}a{\k11}ny{\k27}thing {\k11}that {\k44}I {\k39}can {\k11}do{\k11}~{\k16}~{\k61}~
+Dialogue: 1,0:01:35.43,0:01:37.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k16}I’m {\k27}real{\k11}ly {\k39}can’t {\k22}stand {\k5}it
+Dialogue: 1,0:01:36.99,0:01:41.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I’m {\k50}so {\k39}in {\k39}love {\k39}with {\k128}you
+Dialogue: 1,0:01:41.28,0:01:46.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Tell {\k39}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k22}you {\k111}cried
+Dialogue: 1,0:01:45.57,0:01:51.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k39}why {\k27}you {\k50}lied{\k39}~{\k44}~ {\k11}to{\k22}~ {\k33}me{\k144}~
+Dialogue: 1,0:01:50.59,0:01:55.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Tell {\k44}me {\k78}why{\k39}~{\k39}~{\k39}~ {\k27}you {\k105}cried
+Dialogue: 1,0:01:54.99,0:01:59.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k39}why {\k27}you {\k50}lied{\k39}~{\k44}~ {\k11}to{\k33}~ {\k111}me.

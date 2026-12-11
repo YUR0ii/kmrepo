@@ -1,0 +1,166 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Chandelier
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.69,0:00:12.84,Default,,0,0,0,karaoke,{\k26}Par{\k19}ty {\k59}girls
+Comment: 1,0:00:12.87,0:00:13.82,Default,,0,0,0,karaoke,{\k26}Don’t {\k26}get {\k32}hurt
+Comment: 1,0:00:13.79,0:00:15.21,Default,,0,0,0,karaoke,{\k26}Can’t {\k26}feel {\k19}a{\k19}ny{\k39}thing,
+Comment: 1,0:00:15.24,0:00:16.52,Default,,0,0,0,karaoke,{\k26}When {\k26}will {\k26}I {\k39}learn
+Comment: 1,0:00:16.55,0:00:18.23,Default,,0,0,0,karaoke,{\k32}I {\k19}push {\k26}it {\k78}down,
+Comment: 1,0:00:18.26,0:00:20.93,Default,,0,0,0,karaoke,{\k19}Push {\k26}it {\k46}do{\k26}~{\k138}~wn
+Comment: 1,0:00:22.74,0:00:24.81,Default,,0,0,0,karaoke,{\k19}I’m {\k19}the {\k39}one {\k26}for {\k13}“a {\k19}good {\k32}time {\k26}call”
+Comment: 1,0:00:24.77,0:00:26.12,Default,,0,0,0,karaoke,{\k39}Phone’s {\k26}blow{\k26}in’ {\k32}up,
+Comment: 1,0:00:26.16,0:00:27.57,Default,,0,0,0,karaoke,{\k19}Ring{\k19}in’ {\k32}my {\k32}door{\k26}bell
+Comment: 1,0:00:27.54,0:00:29.22,Default,,0,0,0,karaoke,{\k39}I {\k26}feel {\k19}the {\k72}love,
+Comment: 1,0:00:29.25,0:00:31.91,Default,,0,0,0,karaoke,{\k39}Feel {\k19}the {\k26}lo{\k39}~{\k131}~ve
+Comment: 1,0:00:33.52,0:00:34.48,Default,,0,0,0,karaoke,{\k26}1, {\k26}2, {\k32}3
+Comment: 1,0:00:34.51,0:00:36.25,Default,,0,0,0,karaoke,{\k26}1, {\k26}2, {\k39}3 {\k72}drink
+Comment: 1,0:00:36.28,0:00:37.24,Default,,0,0,0,karaoke,{\k26}1, {\k26}2, {\k32}3
+Comment: 1,0:00:37.27,0:00:38.95,Default,,0,0,0,karaoke,{\k26}1, {\k26}2, {\k39}3 {\k65}drink
+Comment: 1,0:00:38.98,0:00:40.00,Default,,0,0,0,karaoke,{\k26}1, {\k26}2, {\k39}3
+Comment: 1,0:00:40.03,0:00:41.65,Default,,0,0,0,karaoke,{\k26}1, {\k26}2, {\k39}3 {\k59}drink
+Comment: 1,0:00:41.68,0:00:44.48,Default,,0,0,0,karaoke,{\k32}Throw {\k26}’em {\k65}back, {\k26}till {\k32}I {\k19}lose {\k19}cou{\k46}~nt
+Comment: 1,0:00:44.51,0:00:52.30,Default,,0,0,0,karaoke,{\k223}I’m {\k32}gon{\k32}na {\k124}swi{\k32}~{\k46}~ng {\k26}from {\k32}the {\k26}chan{\k19}de{\k26}lie{\k144}~r
+Comment: 1,0:00:52.33,0:00:55.53,Default,,0,0,0,karaoke,{\k19}From {\k26}the {\k26}chan{\k19}de{\k26}lie{\k138}~{\k52}~r
+Comment: 1,0:00:55.56,0:00:59.47,Default,,0,0,0,karaoke,{\k223}I’m {\k26}gon{\k26}na {\k105}live
+Comment: 1,0:00:59.57,0:01:03.35,Default,,0,0,0,karaoke,{\k52}Like {\k26}to{\k46}mor{\k19}row {\k32}doe{\k19}sn’t {\k26}e{\k98}xi{\k46}~st
+Comment: 1,0:01:03.38,0:01:06.58,Default,,0,0,0,karaoke,{\k19}Like {\k19}it {\k32}doe{\k19}sn’t {\k32}e{\k124}xi{\k59}~st
+Comment: 1,0:01:06.61,0:01:10.65,Default,,0,0,0,karaoke,{\k217}I’m {\k26}gon{\k39}na {\k111}fly
+Comment: 1,0:01:10.69,0:01:14.34,Default,,0,0,0,karaoke,{\k72}Like {\k39}a{\k26}~ {\k26}bi{\k26}~rd {\k26}through {\k19}the {\k59}ni{\k59}~ght
+Comment: 1,0:01:14.37,0:01:17.49,Default,,0,0,0,karaoke,{\k26}Feel {\k19}my {\k39}tears {\k26}as {\k26}they {\k46}dry{\k46}~{\k72}~
+Comment: 1,0:01:17.59,0:01:25.45,Default,,0,0,0,karaoke,{\k223}I’m {\k39}gon{\k39}na {\k118}swi{\k32}~{\k32}~ng {\k46}from {\k19}the {\k32}chan{\k19}de{\k26}lie{\k144}~r
+Comment: 1,0:01:25.48,0:01:29.40,Default,,0,0,0,karaoke,{\k19}From {\k26}the {\k26}chan{\k19}de{\k19}lie{\k144}~{\k124}~r
+Comment: 1,0:01:30.15,0:01:32.89,Default,,0,0,0,karaoke,{\k26}Won’t {\k32}look {\k46}down {\k19}won’t {\k19}o{\k19}pen {\k26}my {\k72}eyes
+Comment: 1,0:01:32.92,0:01:35.65,Default,,0,0,0,karaoke,{\k32}Keep {\k19}my {\k32}glass {\k19}full {\k19}un{\k19}til {\k26}mor{\k19}ning {\k72}light,
+Comment: 1,0:01:35.68,0:01:38.41,Default,,0,0,0,karaoke,{\k32}’Cause {\k26}I’m {\k19}just {\k19}hol{\k26}ding {\k26}on {\k19}for {\k19}to{\k32}ni{\k39}~ght
+Comment: 1,0:01:38.44,0:01:41.17,Default,,0,0,0,karaoke,{\k26}Help {\k19}me, {\k26}I’m {\k26}hol{\k26}ding {\k26}on {\k19}for {\k32}dear {\k59}life
+Comment: 1,0:01:41.20,0:01:43.87,Default,,0,0,0,karaoke,{\k32}Won’t {\k26}look {\k39}down {\k26}won’t {\k13}o{\k26}pen {\k26}my {\k65}eyes
+Comment: 1,0:01:43.90,0:01:46.76,Default,,0,0,0,karaoke,{\k32}Keep {\k19}my {\k32}glass {\k26}full {\k19}un{\k26}til {\k19}mor{\k26}ning {\k72}light,
+Comment: 1,0:01:46.80,0:01:49.33,Default,,0,0,0,karaoke,{\k19}’Cause {\k26}I’m {\k19}just {\k26}hol{\k26}ding {\k26}on {\k19}for {\k19}to{\k26}ni{\k32}~ght
+Comment: 1,0:01:49.36,0:01:50.97,Default,,0,0,0,karaoke,{\k26}On {\k19}for {\k19}to{\k26}ni{\k59}~ght
+Comment: 1,0:01:51.07,0:01:52.09,Default,,0,0,0,karaoke,{\k19}Sun {\k19}is {\k52}up,
+Comment: 1,0:01:52.12,0:01:53.08,Default,,0,0,0,karaoke,{\k19}I’m {\k19}a {\k46}mess
+Comment: 1,0:01:53.11,0:01:54.46,Default,,0,0,0,karaoke,{\k19}Got{\k19}ta {\k19}get {\k26}out {\k39}now,
+Comment: 1,0:01:54.49,0:01:55.84,Default,,0,0,0,karaoke,{\k19}Got{\k19}ta {\k26}run {\k32}from {\k26}this
+Comment: 1,0:01:55.87,0:01:57.35,Default,,0,0,0,karaoke,{\k32}Here {\k39}comes {\k26}the {\k39}shame,
+Comment: 1,0:01:57.39,0:02:00.51,Default,,0,0,0,karaoke,{\k26}Here {\k32}comes {\k32}the {\k46}sha{\k39}~{\k124}~me
+Comment: 1,0:02:01.73,0:02:02.81,Default,,0,0,0,karaoke,{\k26}1, {\k32}2, {\k39}3
+Comment: 1,0:02:02.84,0:02:04.52,Default,,0,0,0,karaoke,{\k32}1, {\k26}2, {\k39}3 {\k59}drink
+Comment: 1,0:02:04.55,0:02:05.58,Default,,0,0,0,karaoke,{\k26}1, {\k26}2, {\k39}3
+Comment: 1,0:02:05.61,0:02:07.29,Default,,0,0,0,karaoke,{\k26}1, {\k26}2, {\k39}3 {\k65}drink
+Comment: 1,0:02:07.32,0:02:08.40,Default,,0,0,0,karaoke,{\k26}1, {\k26}2, {\k46}3
+Comment: 1,0:02:08.44,0:02:09.98,Default,,0,0,0,karaoke,{\k26}1, {\k26}2, {\k39}3 {\k52}drink
+Comment: 1,0:02:10.01,0:02:12.81,Default,,0,0,0,karaoke,{\k26}Throw {\k32}’em {\k59}back {\k26}till {\k26}I {\k32}lose {\k26}cou{\k19}~{\k19}~nt
+Comment: 1,0:02:12.84,0:02:20.57,Default,,0,0,0,karaoke,{\k223}I’m {\k32}gon{\k32}na {\k118}swi{\k32}~{\k46}~ng {\k32}from {\k26}the {\k26}chan{\k26}de{\k26}lie{\k138}~r
+Comment: 1,0:02:20.60,0:02:23.93,Default,,0,0,0,karaoke,{\k26}From {\k19}the {\k26}chan{\k26}de{\k26}lie{\k131}~{\k65}~r
+Comment: 1,0:02:23.96,0:02:31.62,Default,,0,0,0,karaoke,{\k210}I’m {\k26}gon{\k26}na {\k131}live {\k52}like {\k26}to{\k39}mor{\k26}row {\k26}doe{\k26}sn’t {\k19}e{\k98}xi{\k46}~st
+Comment: 1,0:02:31.65,0:02:34.85,Default,,0,0,0,karaoke,{\k26}Like {\k26}it {\k26}doe{\k26}sn’t {\k32}e{\k118}xi{\k52}~st
+Comment: 1,0:02:34.88,0:02:42.61,Default,,0,0,0,karaoke,{\k223}I’m {\k26}gon{\k26}na {\k92}fly{\k26}~ {\k78}like {\k39}a{\k32}~ {\k32}bi{\k19}~rd {\k26}through {\k19}the {\k65}ni{\k52}~ght
+Comment: 1,0:02:42.64,0:02:45.76,Default,,0,0,0,karaoke,{\k26}Feel {\k26}my {\k26}tears {\k26}as {\k26}they {\k52}dry{\k46}~{\k72}~
+Comment: 1,0:02:45.86,0:02:53.66,Default,,0,0,0,karaoke,{\k230}I’m {\k26}gon{\k32}na {\k124}swi{\k39}~{\k39}~ng {\k32}from {\k26}the {\k26}chan{\k26}de{\k26}lie{\k138}~r
+Comment: 1,0:02:53.69,0:02:57.80,Default,,0,0,0,karaoke,{\k26}From {\k26}the {\k26}chan{\k26}de{\k26}lie{\k124}~{\k144}~r
+Comment: 1,0:02:58.42,0:03:01.16,Default,,0,0,0,karaoke,{\k26}Won’t {\k26}look {\k46}down {\k26}won’t {\k19}o{\k19}pen {\k19}my {\k78}eyes
+Comment: 1,0:03:01.19,0:03:03.85,Default,,0,0,0,karaoke,{\k26}Keep {\k26}my {\k19}glass {\k26}full {\k19}un{\k19}til {\k26}mor{\k26}ning {\k39}li{\k26}~ght
+Comment: 1,0:03:03.88,0:03:06.68,Default,,0,0,0,karaoke,{\k26}’Cause {\k26}I’m {\k32}just {\k19}hol{\k19}ding {\k32}on {\k19}for {\k19}to{\k46}ni{\k26}~ght
+Comment: 1,0:03:06.71,0:03:09.44,Default,,0,0,0,karaoke,{\k26}Help {\k26}me, {\k26}I’m {\k19}hol{\k19}ding {\k26}on {\k19}for {\k26}dear {\k39}li{\k32}~fe
+Comment: 1,0:03:09.47,0:03:12.14,Default,,0,0,0,karaoke,{\k26}Won’t {\k26}look {\k46}down {\k26}won’t {\k19}o{\k19}pen {\k19}my {\k72}eyes
+Comment: 1,0:03:12.17,0:03:14.90,Default,,0,0,0,karaoke,{\k26}Keep {\k26}my {\k26}glass {\k26}full {\k19}un{\k26}til {\k19}mor{\k26}ning {\k39}li{\k26}~ght
+Comment: 1,0:03:14.93,0:03:17.47,Default,,0,0,0,karaoke,{\k26}’Cause {\k19}I’m {\k26}just {\k26}hol{\k19}ding {\k26}on {\k26}for {\k19}to{\k39}ni{\k13}~ght
+Comment: 1,0:03:17.50,0:03:18.85,Default,,0,0,0,karaoke,{\k32}On {\k26}for {\k19}to{\k32}ni{\k13}~ght
+Comment: 1,0:03:18.82,0:03:20.43,Default,,0,0,0,karaoke,{\k39}On {\k26}for {\k19}to{\k32}ni{\k32}~ght
+Comment: 1,0:03:20.46,0:03:23.19,Default,,0,0,0,karaoke,{\k32}’Cause {\k19}I’m {\k19}just {\k26}hol{\k26}ding {\k32}on {\k19}for {\k19}to{\k65}night
+Comment: 1,0:03:23.22,0:03:25.76,Default,,0,0,0,karaoke,{\k32}Come, {\k19}I’m {\k26}just {\k26}hol{\k26}ding {\k19}on {\k19}for {\k19}to{\k39}ni{\k13}~ght
+Comment: 1,0:03:25.72,0:03:27.14,Default,,0,0,0,karaoke,{\k39}On {\k26}for {\k19}to{\k39}ni{\k6}~ght
+Comment: 1,0:03:27.10,0:03:28.78,Default,,0,0,0,karaoke,{\k39}On {\k26}for {\k19}to{\k39}ni{\k32}~ght
+Comment: 1,0:03:28.81,0:03:31.41,Default,,0,0,0,karaoke,{\k26}’Cause {\k19}I’m {\k26}just {\k26}hol{\k19}ding {\k26}on {\k19}for {\k19}to{\k39}ni{\k26}~ght
+Comment: 1,0:03:31.44,0:03:34.31,Default,,0,0,0,karaoke,{\k26}’Cause {\k19}I’m {\k32}just {\k32}hol{\k19}ding {\k26}on {\k19}for {\k19}to{\k78}night
+Comment: 1,0:03:34.34,0:03:36.74,Default,,0,0,0,karaoke,{\k26}Come, {\k19}I’m {\k32}just {\k19}hol{\k19}ding {\k19}on {\k19}for {\k19}to{\k39}ni{\k13}~ght
+Comment: 1,0:03:36.77,0:03:38.19,Default,,0,0,0,karaoke,{\k39}On {\k19}for {\k19}to{\k39}ni{\k13}~ght
+Comment: 1,0:03:38.22,0:03:39.63,Default,,0,0,0,karaoke,{\k32}On {\k19}for {\k19}to{\k39}ni{\k19}~ght
+Dialogue: 1,0:00:10.79,0:00:12.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Par{\k19}ty {\k59}girls
+Dialogue: 1,0:00:11.97,0:00:13.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Don’t {\k26}get {\k32}hurt
+Dialogue: 1,0:00:12.89,0:00:15.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Can’t {\k26}feel {\k19}a{\k19}ny{\k39}thing,
+Dialogue: 1,0:00:14.34,0:00:16.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}When {\k26}will {\k26}I {\k39}learn
+Dialogue: 1,0:00:15.65,0:00:18.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k19}push {\k26}it {\k78}down,
+Dialogue: 1,0:00:17.36,0:00:20.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Push {\k26}it {\k46}do{\k26}~{\k138}~wn
+Dialogue: 1,0:00:21.84,0:00:24.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k19}the {\k39}one {\k26}for {\k13}“a {\k19}good {\k32}time {\k26}call”
+Dialogue: 1,0:00:23.87,0:00:26.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Phone’s {\k26}blow{\k26}in’ {\k32}up,
+Dialogue: 1,0:00:25.26,0:00:27.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ring{\k19}in’ {\k32}my {\k32}door{\k26}bell
+Dialogue: 1,0:00:26.64,0:00:29.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I {\k26}feel {\k19}the {\k72}love,
+Dialogue: 1,0:00:28.35,0:00:31.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Feel {\k19}the {\k26}lo{\k39}~{\k131}~ve
+Dialogue: 1,0:00:32.62,0:00:34.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}1, {\k26}2, {\k32}3
+Dialogue: 1,0:00:33.61,0:00:36.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}1, {\k26}2, {\k39}3 {\k72}drink
+Dialogue: 1,0:00:35.38,0:00:37.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}1, {\k26}2, {\k32}3
+Dialogue: 1,0:00:36.37,0:00:38.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}1, {\k26}2, {\k39}3 {\k65}drink
+Dialogue: 1,0:00:38.08,0:00:40.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}1, {\k26}2, {\k39}3
+Dialogue: 1,0:00:39.13,0:00:41.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}1, {\k26}2, {\k39}3 {\k59}drink
+Dialogue: 1,0:00:40.78,0:00:44.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Throw {\k26}’em {\k65}back, {\k26}till {\k32}I {\k19}lose {\k19}cou{\k46}~nt
+Dialogue: 1,0:00:43.61,0:00:52.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k223}I’m {\k32}gon{\k32}na {\k124}swi{\k32}~{\k46}~ng {\k26}from {\k32}the {\k26}chan{\k19}de{\k26}lie{\k144}~r
+Dialogue: 1,0:00:51.43,0:00:55.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}From {\k26}the {\k26}chan{\k19}de{\k26}lie{\k138}~{\k52}~r
+Dialogue: 1,0:00:54.66,0:00:59.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k223}I’m {\k26}gon{\k26}na {\k105}live
+Dialogue: 1,0:00:58.67,0:01:03.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Like {\k26}to{\k46}mor{\k19}row {\k32}doe{\k19}sn’t {\k26}e{\k98}xi{\k46}~st
+Dialogue: 1,0:01:02.48,0:01:06.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Like {\k19}it {\k32}doe{\k19}sn’t {\k32}e{\k124}xi{\k59}~st
+Dialogue: 1,0:01:05.71,0:01:10.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k217}I’m {\k26}gon{\k39}na {\k111}fly
+Dialogue: 1,0:01:09.79,0:01:14.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Like {\k39}a{\k26}~ {\k26}bi{\k26}~rd {\k26}through {\k19}the {\k59}ni{\k59}~ght
+Dialogue: 1,0:01:13.47,0:01:17.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Feel {\k19}my {\k39}tears {\k26}as {\k26}they {\k46}dry{\k46}~{\k72}~
+Dialogue: 1,0:01:16.69,0:01:25.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k223}I’m {\k39}gon{\k39}na {\k118}swi{\k32}~{\k32}~ng {\k46}from {\k19}the {\k32}chan{\k19}de{\k26}lie{\k144}~r
+Dialogue: 1,0:01:24.58,0:01:29.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}From {\k26}the {\k26}chan{\k19}de{\k19}lie{\k144}~{\k124}~r
+Dialogue: 1,0:01:29.25,0:01:32.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Won’t {\k32}look {\k46}down {\k19}won’t {\k19}o{\k19}pen {\k26}my {\k72}eyes
+Dialogue: 1,0:01:32.02,0:01:35.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Keep {\k19}my {\k32}glass {\k19}full {\k19}un{\k19}til {\k26}mor{\k19}ning {\k72}light,
+Dialogue: 1,0:01:34.78,0:01:38.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}’Cause {\k26}I’m {\k19}just {\k19}hol{\k26}ding {\k26}on {\k19}for {\k19}to{\k32}ni{\k39}~ght
+Dialogue: 1,0:01:37.54,0:01:41.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Help {\k19}me, {\k26}I’m {\k26}hol{\k26}ding {\k26}on {\k19}for {\k32}dear {\k59}life
+Dialogue: 1,0:01:40.30,0:01:43.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Won’t {\k26}look {\k39}down {\k26}won’t {\k13}o{\k26}pen {\k26}my {\k65}eyes
+Dialogue: 1,0:01:43.00,0:01:46.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Keep {\k19}my {\k32}glass {\k26}full {\k19}un{\k26}til {\k19}mor{\k26}ning {\k72}light,
+Dialogue: 1,0:01:45.90,0:01:49.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}’Cause {\k26}I’m {\k19}just {\k26}hol{\k26}ding {\k26}on {\k19}for {\k19}to{\k26}ni{\k32}~ght
+Dialogue: 1,0:01:48.46,0:01:50.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}On {\k19}for {\k19}to{\k26}ni{\k59}~ght
+Dialogue: 1,0:01:50.17,0:01:52.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Sun {\k19}is {\k52}up,
+Dialogue: 1,0:01:51.22,0:01:53.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k19}a {\k46}mess
+Dialogue: 1,0:01:52.21,0:01:54.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Got{\k19}ta {\k19}get {\k26}out {\k39}now,
+Dialogue: 1,0:01:53.59,0:01:55.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Got{\k19}ta {\k26}run {\k32}from {\k26}this
+Dialogue: 1,0:01:54.97,0:01:57.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Here {\k39}comes {\k26}the {\k39}shame,
+Dialogue: 1,0:01:56.49,0:02:00.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Here {\k32}comes {\k32}the {\k46}sha{\k39}~{\k124}~me
+Dialogue: 1,0:02:00.83,0:02:02.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}1, {\k32}2, {\k39}3
+Dialogue: 1,0:02:01.94,0:02:04.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}1, {\k26}2, {\k39}3 {\k59}drink
+Dialogue: 1,0:02:03.65,0:02:05.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}1, {\k26}2, {\k39}3
+Dialogue: 1,0:02:04.71,0:02:07.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}1, {\k26}2, {\k39}3 {\k65}drink
+Dialogue: 1,0:02:06.42,0:02:08.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}1, {\k26}2, {\k46}3
+Dialogue: 1,0:02:07.54,0:02:09.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}1, {\k26}2, {\k39}3 {\k52}drink
+Dialogue: 1,0:02:09.11,0:02:12.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Throw {\k32}’em {\k59}back {\k26}till {\k26}I {\k32}lose {\k26}cou{\k19}~{\k19}~nt
+Dialogue: 1,0:02:11.94,0:02:20.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k223}I’m {\k32}gon{\k32}na {\k118}swi{\k32}~{\k46}~ng {\k32}from {\k26}the {\k26}chan{\k26}de{\k26}lie{\k138}~r
+Dialogue: 1,0:02:19.70,0:02:23.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}From {\k19}the {\k26}chan{\k26}de{\k26}lie{\k131}~{\k65}~r
+Dialogue: 1,0:02:23.06,0:02:31.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k210}I’m {\k26}gon{\k26}na {\k131}live {\k52}like {\k26}to{\k39}mor{\k26}row {\k26}doe{\k26}sn’t {\k19}e{\k98}xi{\k46}~st
+Dialogue: 1,0:02:30.75,0:02:34.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Like {\k26}it {\k26}doe{\k26}sn’t {\k32}e{\k118}xi{\k52}~st
+Dialogue: 1,0:02:33.98,0:02:42.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k223}I’m {\k26}gon{\k26}na {\k92}fly{\k26}~ {\k78}like {\k39}a{\k32}~ {\k32}bi{\k19}~rd {\k26}through {\k19}the {\k65}ni{\k52}~ght
+Dialogue: 1,0:02:41.74,0:02:45.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Feel {\k26}my {\k26}tears {\k26}as {\k26}they {\k52}dry{\k46}~{\k72}~
+Dialogue: 1,0:02:44.96,0:02:53.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k230}I’m {\k26}gon{\k32}na {\k124}swi{\k39}~{\k39}~ng {\k32}from {\k26}the {\k26}chan{\k26}de{\k26}lie{\k138}~r
+Dialogue: 1,0:02:52.79,0:02:57.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}From {\k26}the {\k26}chan{\k26}de{\k26}lie{\k124}~{\k144}~r
+Dialogue: 1,0:02:57.52,0:03:01.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Won’t {\k26}look {\k46}down {\k26}won’t {\k19}o{\k19}pen {\k19}my {\k78}eyes
+Dialogue: 1,0:03:00.29,0:03:03.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Keep {\k26}my {\k19}glass {\k26}full {\k19}un{\k19}til {\k26}mor{\k26}ning {\k39}li{\k26}~ght
+Dialogue: 1,0:03:02.98,0:03:06.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Cause {\k26}I’m {\k32}just {\k19}hol{\k19}ding {\k32}on {\k19}for {\k19}to{\k46}ni{\k26}~ght
+Dialogue: 1,0:03:05.81,0:03:09.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Help {\k26}me, {\k26}I’m {\k19}hol{\k19}ding {\k26}on {\k19}for {\k26}dear {\k39}li{\k32}~fe
+Dialogue: 1,0:03:08.57,0:03:12.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Won’t {\k26}look {\k46}down {\k26}won’t {\k19}o{\k19}pen {\k19}my {\k72}eyes
+Dialogue: 1,0:03:11.27,0:03:14.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Keep {\k26}my {\k26}glass {\k26}full {\k19}un{\k26}til {\k19}mor{\k26}ning {\k39}li{\k26}~ght
+Dialogue: 1,0:03:14.03,0:03:17.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Cause {\k19}I’m {\k26}just {\k26}hol{\k19}ding {\k26}on {\k26}for {\k19}to{\k39}ni{\k13}~ght
+Dialogue: 1,0:03:16.60,0:03:18.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}On {\k26}for {\k19}to{\k32}ni{\k13}~ght
+Dialogue: 1,0:03:17.92,0:03:20.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}On {\k26}for {\k19}to{\k32}ni{\k32}~ght
+Dialogue: 1,0:03:19.56,0:03:23.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}’Cause {\k19}I’m {\k19}just {\k26}hol{\k26}ding {\k32}on {\k19}for {\k19}to{\k65}night
+Dialogue: 1,0:03:22.32,0:03:25.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Come, {\k19}I’m {\k26}just {\k26}hol{\k26}ding {\k19}on {\k19}for {\k19}to{\k39}ni{\k13}~ght
+Dialogue: 1,0:03:24.82,0:03:27.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}On {\k26}for {\k19}to{\k39}ni{\k6}~ght
+Dialogue: 1,0:03:26.20,0:03:28.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}On {\k26}for {\k19}to{\k39}ni{\k32}~ght
+Dialogue: 1,0:03:27.91,0:03:31.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Cause {\k19}I’m {\k26}just {\k26}hol{\k19}ding {\k26}on {\k19}for {\k19}to{\k39}ni{\k26}~ght
+Dialogue: 1,0:03:30.54,0:03:34.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Cause {\k19}I’m {\k32}just {\k32}hol{\k19}ding {\k26}on {\k19}for {\k19}to{\k78}night
+Dialogue: 1,0:03:33.44,0:03:36.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Come, {\k19}I’m {\k32}just {\k19}hol{\k19}ding {\k19}on {\k19}for {\k19}to{\k39}ni{\k13}~ght
+Dialogue: 1,0:03:35.87,0:03:38.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}On {\k19}for {\k19}to{\k39}ni{\k13}~ght
+Dialogue: 1,0:03:37.32,0:03:39.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}On {\k19}for {\k19}to{\k39}ni{\k19}~ght

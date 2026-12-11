@@ -1,0 +1,98 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Poney Pokey
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.54,0:00:02.51,Default,,0,0,0,karaoke,{\k45}You {\k22}reach {\k18}your {\k22}right {\k30}hoof {\k48}in
+Comment: 1,0:00:02.49,0:00:04.42,Default,,0,0,0,karaoke,{\k30}You {\k26}reach {\k18}your {\k26}right {\k26}hoof {\k56}out
+Comment: 1,0:00:04.40,0:00:06.04,Default,,0,0,0,karaoke,{\k26}You {\k26}reach {\k18}your {\k18}right {\k26}hoof {\k37}in
+Comment: 1,0:00:06.01,0:00:08.06,Default,,0,0,0,karaoke,{\k22}And {\k15}you {\k30}shake {\k30}it {\k18}all {\k15}a{\k63}bout
+Comment: 1,0:00:08.04,0:00:09.64,Default,,0,0,0,karaoke,{\k22}You {\k26}do {\k15}the {\k26}Po{\k18}ny {\k26}Po{\k15}key
+Comment: 1,0:00:09.57,0:00:11.85,Default,,0,0,0,karaoke,{\k26}Meet{\k26}ing {\k26}lots {\k18}of {\k22}folks {\k18}with {\k78}clout
+Comment: 1,0:00:11.86,0:00:14.66,Default,,0,0,0,karaoke,{\k30}That’s {\k45}what {\k15}I’m {\k22}talk{\k33}ing {\k33}a{\k90}bout
+Comment: 1,0:00:15.09,0:00:17.10,Default,,0,0,0,karaoke,{\k37}You {\k30}step {\k26}your {\k22}left {\k26}hoof {\k48}in
+Comment: 1,0:00:17.07,0:00:18.90,Default,,0,0,0,karaoke,{\k18}You {\k33}pull {\k18}it {\k22}right {\k33}back {\k45}out
+Comment: 1,0:00:18.87,0:00:20.51,Default,,0,0,0,karaoke,{\k18}You {\k33}step {\k18}your {\k30}left {\k26}hoof {\k26}in
+Comment: 1,0:00:20.49,0:00:22.61,Default,,0,0,0,karaoke,{\k22}But {\k30}you {\k18}bet{\k22}ter {\k33}help {\k18}him {\k56}out
+Comment: 1,0:00:22.59,0:00:24.22,Default,,0,0,0,karaoke,{\k18}You {\k30}do {\k18}the {\k22}Po{\k18}ny {\k26}Po{\k18}key
+Comment: 1,0:00:24.16,0:00:26.44,Default,,0,0,0,karaoke,{\k22}But {\k26}you’d {\k22}find {\k15}a {\k26}diff{\k26}’rent {\k78}route
+Comment: 1,0:00:26.45,0:00:29.06,Default,,0,0,0,karaoke,{\k26}That’s {\k41}what {\k26}it’s {\k45}all {\k37}a{\k75}bout
+Comment: 1,0:00:29.64,0:00:31.61,Default,,0,0,0,karaoke,{\k41}You {\k26}kick {\k22}your {\k22}back {\k26}left {\k48}in
+Comment: 1,0:00:31.59,0:00:33.56,Default,,0,0,0,karaoke,{\k26}You {\k22}pull {\k22}your {\k30}back {\k30}left {\k56}out
+Comment: 1,0:00:33.54,0:00:35.10,Default,,0,0,0,karaoke,{\k22}You {\k22}reach {\k18}your {\k22}back {\k30}left {\k30}in
+Comment: 1,0:00:35.04,0:00:37.16,Default,,0,0,0,karaoke,{\k30}Just {\k22}be {\k26}brave {\k18}and {\k18}have {\k22}no {\k63}doubt
+Comment: 1,0:00:37.14,0:00:38.77,Default,,0,0,0,karaoke,{\k22}You {\k22}do {\k18}the {\k26}Po{\k18}ny {\k26}Po{\k18}key
+Comment: 1,0:00:38.71,0:00:40.95,Default,,0,0,0,karaoke,{\k22}Feel{\k18}ing {\k22}like {\k30}you’re {\k18}gon{\k18}na {\k82}pout
+Comment: 1,0:00:40.96,0:00:43.65,Default,,0,0,0,karaoke,{\k30}That’s {\k37}what {\k22}I’m {\k22}sing{\k26}ing {\k41}a{\k78}bout
+Comment: 1,0:00:44.15,0:00:46.16,Default,,0,0,0,karaoke,{\k41}You {\k33}tilt {\k15}your {\k45}head {\k56}in
+Comment: 1,0:00:46.14,0:00:48.04,Default,,0,0,0,karaoke,{\k22}You {\k30}tilt {\k18}your {\k45}head {\k63}out
+Comment: 1,0:00:48.01,0:00:49.57,Default,,0,0,0,karaoke,{\k22}You {\k26}tilt {\k18}your {\k41}head {\k37}in
+Comment: 1,0:00:49.55,0:00:51.67,Default,,0,0,0,karaoke,{\k22}Then {\k18}you {\k26}shake {\k26}it {\k30}all {\k15}a{\k63}bout
+Comment: 1,0:00:51.65,0:00:53.40,Default,,0,0,0,karaoke,{\k22}You {\k26}do {\k18}the {\k26}Po{\k26}ny {\k18}Po{\k26}key
+Comment: 1,0:00:53.34,0:00:55.27,Default,,0,0,0,karaoke,{\k18}E{\k18}ven {\k18}though {\k26}your {\k30}date’s {\k15}a {\k56}lout
+Comment: 1,0:00:55.25,0:00:58.27,Default,,0,0,0,karaoke,{\k30}You’re {\k22}be{\k71}tter {\k41}off {\k45}with{\k82}out
+Comment: 1,0:00:58.66,0:01:00.75,Default,,0,0,0,karaoke,{\k45}You {\k37}stomp {\k15}your {\k18}whole {\k33}self {\k48}in
+Comment: 1,0:01:00.72,0:01:02.51,Default,,0,0,0,karaoke,{\k18}You {\k30}stomp {\k22}your {\k22}whole {\k30}self {\k45}out
+Comment: 1,0:01:02.49,0:01:04.16,Default,,0,0,0,karaoke,{\k26}You {\k30}stomp {\k18}your {\k18}whole {\k37}self {\k26}in
+Comment: 1,0:01:04.14,0:01:06.19,Default,,0,0,0,karaoke,{\k26}And {\k15}you {\k30}stomp {\k18}your{\k26}self {\k18}a{\k60}bout
+Comment: 1,0:01:06.16,0:01:07.91,Default,,0,0,0,karaoke,{\k26}You {\k26}do {\k15}the {\k26}Po{\k18}ny {\k30}Po{\k22}key
+Comment: 1,0:01:07.85,0:01:09.45,Default,,0,0,0,karaoke,{\k18}And {\k18}you {\k33}give {\k15}a {\k18}litt{\k18}le {\k26}shout
+Comment: 1,0:01:09.39,0:01:10.16,Default,,0,0,0,karaoke,{\k26}COME {\k41}OUT!
+Comment: 1,0:01:10.10,0:01:12.82,Default,,0,0,0,karaoke,{\k26}That’s {\k45}what {\k18}I’m {\k18}talk{\k26}ing {\k37}a{\k90}bout
+Comment: 1,0:01:13.40,0:01:15.34,Default,,0,0,0,karaoke,{\k30}You {\k22}do {\k22}the {\k22}Po{\k18}ny {\k26}Po{\k41}key
+Comment: 1,0:01:15.31,0:01:17.14,Default,,0,0,0,karaoke,{\k22}You {\k18}do {\k18}the {\k26}Po{\k18}ny {\k26}Po{\k41}key
+Comment: 1,0:01:17.11,0:01:18.82,Default,,0,0,0,karaoke,{\k22}You {\k26}do {\k22}the {\k18}Po{\k18}ny {\k22}Po{\k30}key
+Comment: 1,0:01:18.80,0:01:21.71,Default,,0,0,0,karaoke,{\k33}And {\k33}that’s {\k41}what {\k26}it’s {\k41}all {\k37}a{\k67}bout
+Comment: 1,0:01:21.69,0:01:22.57,Default,,0,0,0,karaoke,{\k78}YEAH!
+Dialogue: 1,0:00:00.00,0:00:02.51,Default,,0,0,0,fx,{\k36\fad(300,200)}{\k45}You {\k22}reach {\k18}your {\k22}right {\k30}hoof {\k48}in
+Dialogue: 1,0:00:01.59,0:00:04.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}You {\k26}reach {\k18}your {\k26}right {\k26}hoof {\k56}out
+Dialogue: 1,0:00:03.50,0:00:06.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k26}reach {\k18}your {\k18}right {\k26}hoof {\k37}in
+Dialogue: 1,0:00:05.11,0:00:08.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k15}you {\k30}shake {\k30}it {\k18}all {\k15}a{\k63}bout
+Dialogue: 1,0:00:07.14,0:00:09.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k26}do {\k15}the {\k26}Po{\k18}ny {\k26}Po{\k15}key
+Dialogue: 1,0:00:08.67,0:00:11.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Meet{\k26}ing {\k26}lots {\k18}of {\k22}folks {\k18}with {\k78}clout
+Dialogue: 1,0:00:10.96,0:00:14.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}That’s {\k45}what {\k15}I’m {\k22}talk{\k33}ing {\k33}a{\k90}bout
+Dialogue: 1,0:00:14.19,0:00:17.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}You {\k30}step {\k26}your {\k22}left {\k26}hoof {\k48}in
+Dialogue: 1,0:00:16.17,0:00:18.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k33}pull {\k18}it {\k22}right {\k33}back {\k45}out
+Dialogue: 1,0:00:17.97,0:00:20.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k33}step {\k18}your {\k30}left {\k26}hoof {\k26}in
+Dialogue: 1,0:00:19.59,0:00:22.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k30}you {\k18}bet{\k22}ter {\k33}help {\k18}him {\k56}out
+Dialogue: 1,0:00:21.69,0:00:24.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k30}do {\k18}the {\k22}Po{\k18}ny {\k26}Po{\k18}key
+Dialogue: 1,0:00:23.26,0:00:26.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k26}you’d {\k22}find {\k15}a {\k26}diff{\k26}’rent {\k78}route
+Dialogue: 1,0:00:25.55,0:00:29.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That’s {\k41}what {\k26}it’s {\k45}all {\k37}a{\k75}bout
+Dialogue: 1,0:00:28.74,0:00:31.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You {\k26}kick {\k22}your {\k22}back {\k26}left {\k48}in
+Dialogue: 1,0:00:30.69,0:00:33.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k22}pull {\k22}your {\k30}back {\k30}left {\k56}out
+Dialogue: 1,0:00:32.64,0:00:35.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}reach {\k18}your {\k22}back {\k30}left {\k30}in
+Dialogue: 1,0:00:34.14,0:00:37.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Just {\k22}be {\k26}brave {\k18}and {\k18}have {\k22}no {\k63}doubt
+Dialogue: 1,0:00:36.24,0:00:38.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}do {\k18}the {\k26}Po{\k18}ny {\k26}Po{\k18}key
+Dialogue: 1,0:00:37.81,0:00:40.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Feel{\k18}ing {\k22}like {\k30}you’re {\k18}gon{\k18}na {\k82}pout
+Dialogue: 1,0:00:40.06,0:00:43.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}That’s {\k37}what {\k22}I’m {\k22}sing{\k26}ing {\k41}a{\k78}bout
+Dialogue: 1,0:00:43.25,0:00:46.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You {\k33}tilt {\k15}your {\k45}head {\k56}in
+Dialogue: 1,0:00:45.24,0:00:48.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k30}tilt {\k18}your {\k45}head {\k63}out
+Dialogue: 1,0:00:47.11,0:00:49.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k26}tilt {\k18}your {\k41}head {\k37}in
+Dialogue: 1,0:00:48.65,0:00:51.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Then {\k18}you {\k26}shake {\k26}it {\k30}all {\k15}a{\k63}bout
+Dialogue: 1,0:00:50.75,0:00:53.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k26}do {\k18}the {\k26}Po{\k26}ny {\k18}Po{\k26}key
+Dialogue: 1,0:00:52.44,0:00:55.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}E{\k18}ven {\k18}though {\k26}your {\k30}date’s {\k15}a {\k56}lout
+Dialogue: 1,0:00:54.35,0:00:58.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}You’re {\k22}be{\k71}tter {\k41}off {\k45}with{\k82}out
+Dialogue: 1,0:00:57.76,0:01:00.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}You {\k37}stomp {\k15}your {\k18}whole {\k33}self {\k48}in
+Dialogue: 1,0:00:59.82,0:01:02.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k30}stomp {\k22}your {\k22}whole {\k30}self {\k45}out
+Dialogue: 1,0:01:01.59,0:01:04.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k30}stomp {\k18}your {\k18}whole {\k37}self {\k26}in
+Dialogue: 1,0:01:03.24,0:01:06.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k15}you {\k30}stomp {\k18}your{\k26}self {\k18}a{\k60}bout
+Dialogue: 1,0:01:05.26,0:01:07.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k26}do {\k15}the {\k26}Po{\k18}ny {\k30}Po{\k22}key
+Dialogue: 1,0:01:06.95,0:01:09.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}you {\k33}give {\k15}a {\k18}litt{\k18}le {\k26}shout
+Dialogue: 1,0:01:08.49,0:01:10.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}COME {\k41}OUT!
+Dialogue: 1,0:01:09.20,0:01:12.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That’s {\k45}what {\k18}I’m {\k18}talk{\k26}ing {\k37}a{\k90}bout
+Dialogue: 1,0:01:12.50,0:01:15.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}You {\k22}do {\k22}the {\k22}Po{\k18}ny {\k26}Po{\k41}key
+Dialogue: 1,0:01:14.41,0:01:17.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k18}do {\k18}the {\k26}Po{\k18}ny {\k26}Po{\k41}key
+Dialogue: 1,0:01:16.21,0:01:18.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k26}do {\k22}the {\k18}Po{\k18}ny {\k22}Po{\k30}key
+Dialogue: 1,0:01:17.90,0:01:21.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k33}that’s {\k41}what {\k26}it’s {\k41}all {\k37}a{\k67}bout
+Dialogue: 1,0:01:20.79,0:01:22.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}YEAH!

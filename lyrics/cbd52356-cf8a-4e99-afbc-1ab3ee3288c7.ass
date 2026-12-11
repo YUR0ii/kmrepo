@@ -1,0 +1,110 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Live To Rise
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:27.16,0:00:31.54,Default,,0,0,0,karaoke,{\k17}What {\k35}if {\k47}all {\k41}you {\k35}un{\k71}der{\k178}stand
+Comment: 1,0:00:31.92,0:00:37.61,Default,,0,0,0,karaoke,{\k17}Could {\k41}fit {\k35}in{\k29}to {\k23}the {\k47}cen{\k41}ter {\k35}of {\k71}our {\k214}hand?
+Comment: 1,0:00:38.58,0:00:42.61,Default,,0,0,0,karaoke,{\k35}Then {\k17}you {\k53}found {\k35}it {\k23}was{\k47}n’t {\k178}you
+Comment: 1,0:00:43.23,0:00:49.22,Default,,0,0,0,karaoke,{\k35}Who {\k35}held {\k23}the {\k41}sum {\k23}of {\k47}ev{\k41}ery{\k35}thing {\k71}you {\k232}knew
+Comment: 1,0:00:50.01,0:00:52.61,Default,,0,0,0,karaoke,{\k35}We’re {\k35}in{\k35}sane {\k35}but {\k35}not {\k17}a{\k53}lone
+Comment: 1,0:00:52.63,0:00:58.92,Default,,0,0,0,karaoke,{\k23}You {\k35}hold {\k71}on {\k35}and {\k65}let {\k113}go{\k273}~
+Comment: 1,0:01:03.58,0:01:08.33,Default,,0,0,0,karaoke,{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k35}will {\k71}live {\k35}to {\k142}rise
+Comment: 1,0:01:09.30,0:01:13.21,Default,,0,0,0,karaoke,{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k29}will {\k41}live {\k65}and {\k65}die
+Comment: 1,0:01:13.23,0:01:15.23,Default,,0,0,0,karaoke,{\k35}And{\k35}~ {\k119}then
+Comment: 1,0:01:15.37,0:01:17.85,Default,,0,0,0,karaoke,{\k35}Ig{\k71}nite {\k35}a{\k95}gain
+Comment: 1,0:01:17.87,0:01:22.73,Default,,0,0,0,karaoke,{\k35}Like {\k35}the {\k71}sun {\k35}we {\k35}will {\k71}live {\k35}to {\k65}rise{\k89}~
+Comment: 1,0:01:23.23,0:01:27.43,Default,,0,0,0,karaoke,{\k71}A{\k339}gain
+Comment: 1,0:01:30.37,0:01:34.64,Default,,0,0,0,karaoke,{\k35}What {\k35}if {\k17}the {\k53}one {\k35}thing {\k17}that {\k53}I {\k166}missed
+Comment: 1,0:01:35.37,0:01:41.01,Default,,0,0,0,karaoke,{\k35}Was {\k29}e{\k23}very{\k35}thing {\k35}I {\k53}need {\k35}to {\k47}pass {\k59}the {\k196}test?
+Comment: 1,0:01:42.16,0:01:46.72,Default,,0,0,0,karaoke,{\k17}If {\k35}I {\k47}fail {\k41}what {\k23}hap{\k47}pens {\k232}then?
+Comment: 1,0:01:46.86,0:01:53.15,Default,,0,0,0,karaoke,{\k29}Can {\k35}I {\k35}still {\k23}count {\k35}on {\k41}you{\k41}~ {\k35}as {\k71}a {\k267}friend?
+Comment: 1,0:01:53.58,0:01:56.42,Default,,0,0,0,karaoke,{\k35}We’re {\k35}in{\k35}sane {\k35}but {\k35}not {\k17}a{\k77}lone
+Comment: 1,0:01:56.44,0:02:04.22,Default,,0,0,0,karaoke,{\k35}Hold {\k71}on {\k35}and {\k71}let {\k107}go{\k107}~{\k339}~
+Comment: 1,0:02:07.16,0:02:11.90,Default,,0,0,0,karaoke,{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k35}will {\k71}live {\k35}to {\k142}rise
+Comment: 1,0:02:12.87,0:02:16.78,Default,,0,0,0,karaoke,{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k29}will {\k41}live {\k65}and {\k65}die
+Comment: 1,0:02:16.80,0:02:18.80,Default,,0,0,0,karaoke,{\k35}And{\k35}~ {\k119}then
+Comment: 1,0:02:18.94,0:02:21.42,Default,,0,0,0,karaoke,{\k35}Ig{\k71}nite {\k35}a{\k95}gain
+Comment: 1,0:02:21.44,0:02:26.30,Default,,0,0,0,karaoke,{\k35}Like {\k35}the {\k71}sun {\k35}we {\k35}will {\k71}live {\k35}to {\k65}rise{\k89}~
+Comment: 1,0:02:26.80,0:02:29.04,Default,,0,0,0,karaoke,{\k71}A{\k142}gain
+Comment: 1,0:02:29.66,0:02:32.79,Default,,0,0,0,karaoke,{\k71}A{\k232}gain
+Comment: 1,0:02:35.43,0:02:39.52,Default,,0,0,0,karaoke,{\k71}A{\k327}gain
+Comment: 1,0:02:42.21,0:02:44.52,Default,,0,0,0,karaoke,{\k47}Warm {\k53}my {\k119}face
+Comment: 1,0:02:44.95,0:02:47.31,Default,,0,0,0,karaoke,{\k53}Warm {\k59}your {\k113}face
+Comment: 1,0:02:47.93,0:02:50.17,Default,,0,0,0,karaoke,{\k53}Warm {\k47}my {\k113}face
+Comment: 1,0:02:50.73,0:02:53.15,Default,,0,0,0,karaoke,{\k53}Warm {\k53}your {\k125}face
+Comment: 1,0:02:53.64,0:02:55.89,Default,,0,0,0,karaoke,{\k53}Warm {\k47}my {\k113}face
+Comment: 1,0:02:56.44,0:02:58.74,Default,,0,0,0,karaoke,{\k53}Warm {\k53}your {\k113}face
+Comment: 1,0:02:59.36,0:03:01.60,Default,,0,0,0,karaoke,{\k53}Warm {\k47}my {\k113}face
+Comment: 1,0:03:02.16,0:03:04.52,Default,,0,0,0,karaoke,{\k47}Warm {\k59}your {\k119}face
+Comment: 1,0:03:05.07,0:03:07.37,Default,,0,0,0,karaoke,{\k53}Warm {\k47}my {\k119}face
+Comment: 1,0:03:07.87,0:03:11.54,Default,,0,0,0,karaoke,{\k53}Warm {\k53}your {\k250}face
+Comment: 1,0:03:41.44,0:03:46.24,Default,,0,0,0,karaoke,{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k35}will {\k71}live {\k35}to {\k65}rise{\k83}~
+Comment: 1,0:03:47.16,0:03:51.06,Default,,0,0,0,karaoke,{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k29}will {\k41}live {\k65}and {\k65}die
+Comment: 1,0:03:51.08,0:03:53.09,Default,,0,0,0,karaoke,{\k35}And{\k35}~ {\k119}then
+Comment: 1,0:03:53.23,0:03:56.42,Default,,0,0,0,karaoke,{\k35}Ig{\k71}nite {\k35}a{\k166}gain
+Comment: 1,0:03:58.58,0:04:03.39,Default,,0,0,0,karaoke,{\k35}Like {\k35}the {\k71}sun {\k35}we {\k35}will {\k71}live {\k35}to {\k65}rise{\k83}~
+Comment: 1,0:04:04.30,0:04:08.21,Default,,0,0,0,karaoke,{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k35}will {\k41}live {\k65}and {\k59}die
+Comment: 1,0:04:08.23,0:04:10.23,Default,,0,0,0,karaoke,{\k35}And{\k35}~ {\k35}then{\k83}~
+Comment: 1,0:04:10.37,0:04:12.79,Default,,0,0,0,karaoke,{\k35}Ig{\k71}nite {\k35}a{\k89}gain
+Comment: 1,0:04:12.87,0:04:17.73,Default,,0,0,0,karaoke,{\k35}Like {\k35}the {\k71}sun {\k35}we {\k35}will {\k71}live {\k35}to {\k65}rise{\k89}~
+Comment: 1,0:04:18.23,0:04:21.90,Default,,0,0,0,karaoke,{\k71}A{\k285}gain
+Comment: 1,0:04:24.12,0:04:26.36,Default,,0,0,0,karaoke,{\k35}A{\k35}~{\k142}gain
+Dialogue: 1,0:00:26.26,0:00:31.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}What {\k35}if {\k47}all {\k41}you {\k35}un{\k71}der{\k178}stand
+Dialogue: 1,0:00:31.02,0:00:37.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Could {\k41}fit {\k35}in{\k29}to {\k23}the {\k47}cen{\k41}ter {\k35}of {\k71}our {\k214}hand?
+Dialogue: 1,0:00:37.68,0:00:42.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Then {\k17}you {\k53}found {\k35}it {\k23}was{\k47}n’t {\k178}you
+Dialogue: 1,0:00:42.33,0:00:49.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Who {\k35}held {\k23}the {\k41}sum {\k23}of {\k47}ev{\k41}ery{\k35}thing {\k71}you {\k232}knew
+Dialogue: 1,0:00:49.11,0:00:52.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}We’re {\k35}in{\k35}sane {\k35}but {\k35}not {\k17}a{\k53}lone
+Dialogue: 1,0:00:51.73,0:00:58.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k35}hold {\k71}on {\k35}and {\k65}let {\k113}go{\k273}~
+Dialogue: 1,0:01:02.68,0:01:08.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k35}will {\k71}live {\k35}to {\k142}rise
+Dialogue: 1,0:01:08.40,0:01:13.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k29}will {\k41}live {\k65}and {\k65}die
+Dialogue: 1,0:01:12.33,0:01:15.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}And{\k35}~ {\k119}then
+Dialogue: 1,0:01:14.47,0:01:17.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Ig{\k71}nite {\k35}a{\k95}gain
+Dialogue: 1,0:01:16.97,0:01:22.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k35}the {\k71}sun {\k35}we {\k35}will {\k71}live {\k35}to {\k65}rise{\k89}~
+Dialogue: 1,0:01:22.33,0:01:27.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}A{\k339}gain
+Dialogue: 1,0:01:29.47,0:01:34.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}What {\k35}if {\k17}the {\k53}one {\k35}thing {\k17}that {\k53}I {\k166}missed
+Dialogue: 1,0:01:34.47,0:01:41.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Was {\k29}e{\k23}very{\k35}thing {\k35}I {\k53}need {\k35}to {\k47}pass {\k59}the {\k196}test?
+Dialogue: 1,0:01:41.26,0:01:46.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}If {\k35}I {\k47}fail {\k41}what {\k23}hap{\k47}pens {\k232}then?
+Dialogue: 1,0:01:45.96,0:01:53.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can {\k35}I {\k35}still {\k23}count {\k35}on {\k41}you{\k41}~ {\k35}as {\k71}a {\k267}friend?
+Dialogue: 1,0:01:52.68,0:01:56.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}We’re {\k35}in{\k35}sane {\k35}but {\k35}not {\k17}a{\k77}lone
+Dialogue: 1,0:01:55.54,0:02:04.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Hold {\k71}on {\k35}and {\k71}let {\k107}go{\k107}~{\k339}~
+Dialogue: 1,0:02:06.26,0:02:11.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k35}will {\k71}live {\k35}to {\k142}rise
+Dialogue: 1,0:02:11.97,0:02:16.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k29}will {\k41}live {\k65}and {\k65}die
+Dialogue: 1,0:02:15.90,0:02:18.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}And{\k35}~ {\k119}then
+Dialogue: 1,0:02:18.04,0:02:21.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Ig{\k71}nite {\k35}a{\k95}gain
+Dialogue: 1,0:02:20.54,0:02:26.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k35}the {\k71}sun {\k35}we {\k35}will {\k71}live {\k35}to {\k65}rise{\k89}~
+Dialogue: 1,0:02:25.90,0:02:29.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}A{\k142}gain
+Dialogue: 1,0:02:28.76,0:02:32.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}A{\k232}gain
+Dialogue: 1,0:02:34.53,0:02:39.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}A{\k327}gain
+Dialogue: 1,0:02:41.31,0:02:44.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Warm {\k53}my {\k119}face
+Dialogue: 1,0:02:44.05,0:02:47.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Warm {\k59}your {\k113}face
+Dialogue: 1,0:02:47.03,0:02:50.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Warm {\k47}my {\k113}face
+Dialogue: 1,0:02:49.83,0:02:53.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Warm {\k53}your {\k125}face
+Dialogue: 1,0:02:52.74,0:02:55.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Warm {\k47}my {\k113}face
+Dialogue: 1,0:02:55.54,0:02:58.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Warm {\k53}your {\k113}face
+Dialogue: 1,0:02:58.46,0:03:01.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Warm {\k47}my {\k113}face
+Dialogue: 1,0:03:01.26,0:03:04.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Warm {\k59}your {\k119}face
+Dialogue: 1,0:03:04.17,0:03:07.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Warm {\k47}my {\k119}face
+Dialogue: 1,0:03:06.97,0:03:11.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Warm {\k53}your {\k250}face
+Dialogue: 1,0:03:40.54,0:03:46.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k35}will {\k71}live {\k35}to {\k65}rise{\k83}~
+Dialogue: 1,0:03:46.26,0:03:51.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k29}will {\k41}live {\k65}and {\k65}die
+Dialogue: 1,0:03:50.18,0:03:53.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}And{\k35}~ {\k119}then
+Dialogue: 1,0:03:52.33,0:03:56.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Ig{\k71}nite {\k35}a{\k166}gain
+Dialogue: 1,0:03:57.68,0:04:03.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k35}the {\k71}sun {\k35}we {\k35}will {\k71}live {\k35}to {\k65}rise{\k83}~
+Dialogue: 1,0:04:03.40,0:04:08.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k35}the {\k35}sun{\k35}~ {\k35}we {\k35}will {\k41}live {\k65}and {\k59}die
+Dialogue: 1,0:04:07.33,0:04:10.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}And{\k35}~ {\k35}then{\k83}~
+Dialogue: 1,0:04:09.47,0:04:12.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Ig{\k71}nite {\k35}a{\k89}gain
+Dialogue: 1,0:04:11.97,0:04:17.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k35}the {\k71}sun {\k35}we {\k35}will {\k71}live {\k35}to {\k65}rise{\k89}~
+Dialogue: 1,0:04:17.33,0:04:21.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}A{\k285}gain
+Dialogue: 1,0:04:23.22,0:04:26.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}A{\k35}~{\k142}gain

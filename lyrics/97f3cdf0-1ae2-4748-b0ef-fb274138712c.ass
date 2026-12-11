@@ -1,0 +1,94 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Today
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:00.22,0:01:03.75,Default,,0,0,0,karaoke,{\k36}To{\k72}day {\k36}is {\k36}the {\k36}grea{\k36}~{\k90}test
+Comment: 1,0:01:03.83,0:01:05.92,Default,,0,0,0,karaoke,{\k36}Day {\k18}I’ve {\k36}e{\k18}ver {\k90}known
+Comment: 1,0:01:06.00,0:01:09.40,Default,,0,0,0,karaoke,{\k54}Can’t {\k54}live {\k36}for {\k36}to{\k36}mo{\k36}~r{\k76}row
+Comment: 1,0:01:09.43,0:01:11.70,Default,,0,0,0,karaoke,{\k18}To{\k36}mor{\k18}row’s {\k36}much {\k18}too {\k90}long
+Comment: 1,0:01:11.78,0:01:16.49,Default,,0,0,0,karaoke,{\k36}I’ll {\k108}burn {\k36}my {\k36}eye{\k36}~s {\k207}out
+Comment: 1,0:01:17.65,0:01:22.91,Default,,0,0,0,karaoke,{\k36}Be{\k36}fo{\k36}~re {\k72}I {\k36}ge{\k36}~t {\k262}out
+Comment: 1,0:01:23.44,0:01:27.78,Default,,0,0,0,karaoke,{\k45}I {\k63}wan{\k72}ted {\k243}more
+Comment: 1,0:01:29.22,0:01:34.65,Default,,0,0,0,karaoke,{\k36}Than {\k72}life {\k72}could {\k108}e{\k36}ver {\k36}gra{\k72}~nt {\k99}me
+Comment: 1,0:01:35.00,0:01:38.81,Default,,0,0,0,karaoke,{\k54}Bored {\k90}by {\k36}the {\k189}chore
+Comment: 1,0:01:40.79,0:01:44.32,Default,,0,0,0,karaoke,{\k54}Of {\k54}sa{\k72}ving {\k162}face
+Comment: 1,0:01:46.57,0:01:50.10,Default,,0,0,0,karaoke,{\k36}To{\k72}day {\k36}is {\k36}the {\k36}grea{\k36}~{\k90}test
+Comment: 1,0:01:50.18,0:01:52.36,Default,,0,0,0,karaoke,{\k36}Day {\k18}I’ve {\k36}e{\k18}ver {\k99}known
+Comment: 1,0:01:52.35,0:01:55.75,Default,,0,0,0,karaoke,{\k54}Can’t {\k54}wait {\k36}for {\k36}to{\k36}mo{\k36}~r{\k76}row
+Comment: 1,0:01:55.79,0:01:58.06,Default,,0,0,0,karaoke,{\k18}I {\k36}might {\k18}not {\k36}have {\k18}that {\k90}long
+Comment: 1,0:01:58.14,0:02:02.94,Default,,0,0,0,karaoke,{\k36}I’ll {\k108}tear {\k36}my {\k36}hea{\k36}~rt {\k216}out
+Comment: 1,0:02:03.92,0:02:08.27,Default,,0,0,0,karaoke,{\k36}Be{\k36}fo{\k36}re {\k72}I {\k36}ge{\k36}~t {\k171}out
+Comment: 1,0:02:09.70,0:02:12.51,Default,,0,0,0,karaoke,{\k36}Pink {\k72}rib{\k72}bon {\k90}scars
+Comment: 1,0:02:12.96,0:02:15.41,Default,,0,0,0,karaoke,{\k18}That {\k54}ne{\k36}ver {\k36}for{\k90}get
+Comment: 1,0:02:15.49,0:02:18.21,Default,,0,0,0,karaoke,{\k54}I {\k63}tried {\k63}so {\k81}hard
+Comment: 1,0:02:18.74,0:02:21.19,Default,,0,0,0,karaoke,{\k18}To {\k54}cleanse {\k36}these {\k36}re{\k90}grets
+Comment: 1,0:02:21.27,0:02:23.99,Default,,0,0,0,karaoke,{\k45}My {\k63}an{\k72}gel {\k81}wings
+Comment: 1,0:02:24.88,0:02:27.06,Default,,0,0,0,karaoke,{\k36}Bruised {\k36}and {\k36}re{\k36}strai{\k63}~ned
+Comment: 1,0:02:27.05,0:02:31.13,Default,,0,0,0,karaoke,{\k54}My {\k54}bel{\k81}ly {\k207}stings
+Comment: 1,0:02:32.84,0:02:34.92,Default,,0,0,0,karaoke,{\k36}To{\k36}day{\k36}~ {\k90}is
+Comment: 1,0:02:35.82,0:02:38.27,Default,,0,0,0,karaoke,{\k36}To{\k36}day{\k36}~ {\k36}i{\k90}~s
+Comment: 1,0:02:38.62,0:02:40.98,Default,,0,0,0,karaoke,{\k36}To{\k36}day{\k36}~ {\k117}is
+Comment: 1,0:02:41.60,0:02:43.78,Default,,0,0,0,karaoke,{\k36}The {\k36}grea{\k36}~{\k99}test
+Comment: 1,0:02:43.86,0:02:49.20,Default,,0,0,0,karaoke,{\k63}Day{\k36}~{\k72}~{\k72}~{\k63}~{\k36}~{\k36}~{\k36}~{\k108}~
+Comment: 1,0:02:49.55,0:02:54.98,Default,,0,0,0,karaoke,{\k103}Ooh {\k40}oh {\k36}oh {\k99}oh {\k253}oh
+Comment: 1,0:02:58.50,0:03:02.57,Default,,0,0,0,karaoke,{\k36}I {\k36}want {\k36}to {\k36}tu{\k36}~rn {\k36}you {\k180}on
+Comment: 1,0:03:04.28,0:03:09.80,Default,,0,0,0,karaoke,{\k36}I {\k36}want {\k36}to {\k36}tu{\k36}~rn {\k36}you {\k216}o{\k36}~{\k72}~n
+Comment: 1,0:03:10.06,0:03:14.50,Default,,0,0,0,karaoke,{\k36}I {\k36}want {\k36}to {\k36}tu{\k36}~rn {\k36}you {\k216}on
+Comment: 1,0:03:15.85,0:03:18.57,Default,,0,0,0,karaoke,{\k36}I {\k36}want {\k36}to {\k36}tu{\k36}~rn {\k81}you
+Comment: 1,0:03:19.10,0:03:23.09,Default,,0,0,0,karaoke,{\k36}To{\k72}day {\k36}is {\k36}the {\k36}grea{\k36}~{\k135}test
+Comment: 1,0:03:24.88,0:03:28.69,Default,,0,0,0,karaoke,{\k36}To{\k72}day {\k36}is {\k36}the {\k72}grea{\k36}te{\k81}~st
+Comment: 1,0:03:29.22,0:03:30.68,Default,,0,0,0,karaoke,{\k18}Day{\k18}~{\k99}~
+Comment: 1,0:03:30.67,0:03:34.47,Default,,0,0,0,karaoke,{\k36}To{\k72}day {\k36}is {\k36}the {\k36}grea{\k36}~{\k117}test
+Comment: 1,0:03:35.00,0:03:38.00,Default,,0,0,0,karaoke,{\k36}Day {\k108}that {\k36}I {\k108}have
+Comment: 1,0:03:38.26,0:03:43.24,Default,,0,0,0,karaoke,{\k36}E{\k144}ver {\k72}real{\k72}ly {\k162}known
+Dialogue: 1,0:00:59.32,0:01:03.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To{\k72}day {\k36}is {\k36}the {\k36}grea{\k36}~{\k90}test
+Dialogue: 1,0:01:02.93,0:01:05.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Day {\k18}I’ve {\k36}e{\k18}ver {\k90}known
+Dialogue: 1,0:01:05.10,0:01:09.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Can’t {\k54}live {\k36}for {\k36}to{\k36}mo{\k36}~r{\k76}row
+Dialogue: 1,0:01:08.53,0:01:11.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To{\k36}mor{\k18}row’s {\k36}much {\k18}too {\k90}long
+Dialogue: 1,0:01:10.88,0:01:16.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’ll {\k108}burn {\k36}my {\k36}eye{\k36}~s {\k207}out
+Dialogue: 1,0:01:16.75,0:01:22.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Be{\k36}fo{\k36}~re {\k72}I {\k36}ge{\k36}~t {\k262}out
+Dialogue: 1,0:01:22.54,0:01:27.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I {\k63}wan{\k72}ted {\k243}more
+Dialogue: 1,0:01:28.32,0:01:34.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Than {\k72}life {\k72}could {\k108}e{\k36}ver {\k36}gra{\k72}~nt {\k99}me
+Dialogue: 1,0:01:34.10,0:01:38.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Bored {\k90}by {\k36}the {\k189}chore
+Dialogue: 1,0:01:39.89,0:01:44.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Of {\k54}sa{\k72}ving {\k162}face
+Dialogue: 1,0:01:45.67,0:01:50.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To{\k72}day {\k36}is {\k36}the {\k36}grea{\k36}~{\k90}test
+Dialogue: 1,0:01:49.28,0:01:52.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Day {\k18}I’ve {\k36}e{\k18}ver {\k99}known
+Dialogue: 1,0:01:51.45,0:01:55.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Can’t {\k54}wait {\k36}for {\k36}to{\k36}mo{\k36}~r{\k76}row
+Dialogue: 1,0:01:54.89,0:01:58.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k36}might {\k18}not {\k36}have {\k18}that {\k90}long
+Dialogue: 1,0:01:57.24,0:02:02.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’ll {\k108}tear {\k36}my {\k36}hea{\k36}~rt {\k216}out
+Dialogue: 1,0:02:03.02,0:02:08.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Be{\k36}fo{\k36}re {\k72}I {\k36}ge{\k36}~t {\k171}out
+Dialogue: 1,0:02:08.80,0:02:12.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Pink {\k72}rib{\k72}bon {\k90}scars
+Dialogue: 1,0:02:12.06,0:02:15.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}That {\k54}ne{\k36}ver {\k36}for{\k90}get
+Dialogue: 1,0:02:14.59,0:02:18.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}I {\k63}tried {\k63}so {\k81}hard
+Dialogue: 1,0:02:17.84,0:02:21.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k54}cleanse {\k36}these {\k36}re{\k90}grets
+Dialogue: 1,0:02:20.37,0:02:23.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}My {\k63}an{\k72}gel {\k81}wings
+Dialogue: 1,0:02:23.98,0:02:27.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Bruised {\k36}and {\k36}re{\k36}strai{\k63}~ned
+Dialogue: 1,0:02:26.15,0:02:31.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}My {\k54}bel{\k81}ly {\k207}stings
+Dialogue: 1,0:02:31.94,0:02:34.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To{\k36}day{\k36}~ {\k90}is
+Dialogue: 1,0:02:34.92,0:02:38.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To{\k36}day{\k36}~ {\k36}i{\k90}~s
+Dialogue: 1,0:02:37.72,0:02:40.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To{\k36}day{\k36}~ {\k117}is
+Dialogue: 1,0:02:40.70,0:02:43.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}The {\k36}grea{\k36}~{\k99}test
+Dialogue: 1,0:02:42.96,0:02:49.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Day{\k36}~{\k72}~{\k72}~{\k63}~{\k36}~{\k36}~{\k36}~{\k108}~
+Dialogue: 1,0:02:48.65,0:02:54.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Ooh {\k40}oh {\k36}oh {\k99}oh {\k253}oh
+Dialogue: 1,0:02:57.60,0:03:02.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I {\k36}want {\k36}to {\k36}tu{\k36}~rn {\k36}you {\k180}on
+Dialogue: 1,0:03:03.38,0:03:09.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I {\k36}want {\k36}to {\k36}tu{\k36}~rn {\k36}you {\k216}o{\k36}~{\k72}~n
+Dialogue: 1,0:03:09.16,0:03:14.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I {\k36}want {\k36}to {\k36}tu{\k36}~rn {\k36}you {\k216}on
+Dialogue: 1,0:03:14.95,0:03:18.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I {\k36}want {\k36}to {\k36}tu{\k36}~rn {\k81}you
+Dialogue: 1,0:03:18.20,0:03:23.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To{\k72}day {\k36}is {\k36}the {\k36}grea{\k36}~{\k135}test
+Dialogue: 1,0:03:23.98,0:03:28.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To{\k72}day {\k36}is {\k36}the {\k72}grea{\k36}te{\k81}~st
+Dialogue: 1,0:03:28.32,0:03:30.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Day{\k18}~{\k99}~
+Dialogue: 1,0:03:29.77,0:03:34.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To{\k72}day {\k36}is {\k36}the {\k36}grea{\k36}~{\k117}test
+Dialogue: 1,0:03:34.10,0:03:38.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Day {\k108}that {\k36}I {\k108}have
+Dialogue: 1,0:03:37.36,0:03:43.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}E{\k144}ver {\k72}real{\k72}ly {\k162}known

@@ -1,0 +1,114 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Two Of Us
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:18.89,0:00:22.08,Default,,0,0,0,karaoke,{\k26}Two {\k26}of {\k53}us {\k53}ri{\k26}ding {\k26}no{\k26}~{\k67}where
+Comment: 1,0:00:22.11,0:00:24.23,Default,,0,0,0,karaoke,{\k53}Spend{\k33}ing {\k47}some{\k67}one’s
+Comment: 1,0:00:24.27,0:00:27.86,Default,,0,0,0,karaoke,{\k107}Hard-{\k107}earned {\k134}pay
+Comment: 1,0:00:28.64,0:00:31.83,Default,,0,0,0,karaoke,{\k26}You {\k26}and {\k53}me {\k53}sun{\k26}day {\k20}driv{\k33}~{\k67}ing
+Comment: 1,0:00:31.87,0:00:33.99,Default,,0,0,0,karaoke,{\k53}Not {\k26}ar{\k53}riv{\k67}ing
+Comment: 1,0:00:34.02,0:00:39.77,Default,,0,0,0,karaoke,{\k107}On {\k107}our {\k107}way {\k107}back {\k26}home{\k107}~
+Comment: 1,0:00:40.41,0:00:42.73,Default,,0,0,0,karaoke,{\k13}We’re {\k20}on {\k26}our {\k53}way {\k107}home
+Comment: 1,0:00:43.44,0:00:45.96,Default,,0,0,0,karaoke,{\k26}We’re {\k26}on {\k26}our {\k53}way {\k107}home
+Comment: 1,0:00:46.67,0:00:51.14,Default,,0,0,0,karaoke,{\k26}We’re {\k26}go{\k26}ing {\k356}home
+Comment: 1,0:00:58.37,0:01:01.56,Default,,0,0,0,karaoke,{\k26}Two {\k26}of {\k53}us {\k53}send{\k26}ing {\k26}post{\k26}~{\k67}cards
+Comment: 1,0:01:01.60,0:01:03.78,Default,,0,0,0,karaoke,{\k53}Writ{\k33}ing {\k47}let{\k73}ters
+Comment: 1,0:01:03.82,0:01:07.28,Default,,0,0,0,karaoke,{\k107}On {\k107}my {\k121}wall
+Comment: 1,0:01:08.12,0:01:11.38,Default,,0,0,0,karaoke,{\k26}You {\k26}and {\k53}me {\k60}burn{\k26}ing {\k53}match{\k67}es
+Comment: 1,0:01:11.42,0:01:13.54,Default,,0,0,0,karaoke,{\k53}Lift{\k26}ing {\k53}latch{\k67}es
+Comment: 1,0:01:13.57,0:01:19.32,Default,,0,0,0,karaoke,{\k107}On {\k107}our {\k107}way {\k107}back {\k26}home{\k107}~
+Comment: 1,0:01:19.89,0:01:22.42,Default,,0,0,0,karaoke,{\k26}We’re {\k26}on {\k26}our {\k53}way {\k107}home
+Comment: 1,0:01:23.12,0:01:25.64,Default,,0,0,0,karaoke,{\k26}We’re {\k26}on {\k26}our {\k53}way {\k107}home
+Comment: 1,0:01:26.42,0:01:29.88,Default,,0,0,0,karaoke,{\k26}We’re {\k26}go{\k26}ing {\k255}home
+Comment: 1,0:01:31.53,0:01:35.73,Default,,0,0,0,karaoke,{\k26}You {\k53}and {\k80}I {\k53}have {\k26}me{\k26}mo{\k141}ries
+Comment: 1,0:01:35.90,0:01:40.04,Default,,0,0,0,karaoke,{\k53}Long{\k26}er {\k80}than {\k33}the {\k20}road{\k60}~ {\k26}that {\k53}stret{\k47}ches
+Comment: 1,0:01:40.07,0:01:43.81,Default,,0,0,0,karaoke,{\k53}Out {\k26}a{\k161}head{\k121}~
+Comment: 1,0:01:44.65,0:01:45.69,Default,,0,0,0,karaoke,{\k26}Two {\k26}of {\k40}us
+Comment: 1,0:01:45.72,0:01:47.91,Default,,0,0,0,karaoke,{\k53}Wear{\k26}ing {\k26}rain{\k26}~{\k73}coats
+Comment: 1,0:01:48.01,0:01:50.13,Default,,0,0,0,karaoke,{\k53}Stand{\k26}ing {\k26}so{\k26}~{\k67}lo
+Comment: 1,0:01:50.16,0:01:53.63,Default,,0,0,0,karaoke,{\k107}In {\k107}the {\k121}sun
+Comment: 1,0:01:54.54,0:01:57.80,Default,,0,0,0,karaoke,{\k26}You {\k26}and {\k60}me {\k53}chas{\k26}ing {\k26}pa{\k26}~{\k67}per
+Comment: 1,0:01:57.83,0:01:59.95,Default,,0,0,0,karaoke,{\k53}Get{\k26}ing {\k26}no{\k26}~{\k67}where
+Comment: 1,0:02:00.05,0:02:03.25,Default,,0,0,0,karaoke,{\k107}On {\k107}our {\k26}way{\k67}~
+Comment: 1,0:02:03.28,0:02:05.80,Default,,0,0,0,karaoke,{\k107}Back {\k26}home{\k107}~
+Comment: 1,0:02:06.31,0:02:08.90,Default,,0,0,0,karaoke,{\k26}We’re {\k26}on {\k33}our {\k53}way {\k107}home
+Comment: 1,0:02:09.67,0:02:12.19,Default,,0,0,0,karaoke,{\k26}We’re {\k26}on {\k26}our {\k53}way {\k107}home
+Comment: 1,0:02:12.97,0:02:16.50,Default,,0,0,0,karaoke,{\k26}We’re {\k26}go{\k33}ing {\k255}home
+Comment: 1,0:02:18.21,0:02:22.35,Default,,0,0,0,karaoke,{\k26}You {\k60}and {\k73}I {\k67}have {\k26}me{\k26}mo{\k121}ries
+Comment: 1,0:02:22.72,0:02:26.79,Default,,0,0,0,karaoke,{\k53}Long{\k26}er {\k80}than {\k33}the {\k20}road{\k53}~ {\k26}that {\k53}stret{\k47}ches
+Comment: 1,0:02:26.82,0:02:30.42,Default,,0,0,0,karaoke,{\k53}Out {\k47}a{\k141}head{\k107}~
+Comment: 1,0:02:31.46,0:02:34.66,Default,,0,0,0,karaoke,{\k26}Two {\k26}of {\k53}us {\k53}wear{\k26}ing {\k26}rain{\k26}~{\k67}coats
+Comment: 1,0:02:34.76,0:02:36.94,Default,,0,0,0,karaoke,{\k53}Stand{\k26}ing {\k26}so{\k26}~{\k73}lo
+Comment: 1,0:02:37.05,0:02:40.51,Default,,0,0,0,karaoke,{\k107}In {\k107}the {\k121}sun
+Comment: 1,0:02:41.42,0:02:42.53,Default,,0,0,0,karaoke,{\k26}You {\k26}and {\k47}me
+Comment: 1,0:02:42.56,0:02:44.68,Default,,0,0,0,karaoke,{\k53}Chas{\k26}ing {\k26}pa{\k26}~{\k67}per
+Comment: 1,0:02:44.78,0:02:46.90,Default,,0,0,0,karaoke,{\k53}Get{\k26}ing {\k26}no{\k26}~{\k67}where
+Comment: 1,0:02:47.00,0:02:50.26,Default,,0,0,0,karaoke,{\k107}On {\k114}our {\k94}way
+Comment: 1,0:02:50.30,0:02:52.82,Default,,0,0,0,karaoke,{\k107}Back {\k26}home{\k107}~
+Comment: 1,0:02:53.39,0:02:55.98,Default,,0,0,0,karaoke,{\k26}We’re {\k26}on {\k33}our {\k53}way {\k107}home
+Comment: 1,0:02:56.75,0:02:59.34,Default,,0,0,0,karaoke,{\k26}We’re {\k26}on {\k33}our {\k53}way {\k107}home
+Comment: 1,0:03:00.12,0:03:04.79,Default,,0,0,0,karaoke,{\k26}We’re {\k26}go{\k33}ing {\k369}home
+Comment: 1,0:03:07.58,0:03:10.31,Default,,0,0,0,karaoke,{\k20}We’re {\k13}go{\k20}ing {\k208}home
+Comment: 1,0:03:14.24,0:03:17.77,Default,,0,0,0,karaoke,{\k53}~{\k80}~ {\k20}~{\k13}~{\k20}~{\k26}~{\k60}~{\k67}~
+Comment: 1,0:03:17.81,0:03:22.01,Default,,0,0,0,karaoke,{\k13}~{\k20}~{\k20}~{\k26}~{\k53}~{\k80}~ {\k20}~{\k13}~{\k20}~{\k26}~{\k53}~{\k60}~
+Dialogue: 1,0:00:17.99,0:00:22.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Two {\k26}of {\k53}us {\k53}ri{\k26}ding {\k26}no{\k26}~{\k67}where
+Dialogue: 1,0:00:21.21,0:00:24.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Spend{\k33}ing {\k47}some{\k67}one’s
+Dialogue: 1,0:00:23.37,0:00:27.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}Hard-{\k107}earned {\k134}pay
+Dialogue: 1,0:00:27.74,0:00:31.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k26}and {\k53}me {\k53}sun{\k26}day {\k20}driv{\k33}~{\k67}ing
+Dialogue: 1,0:00:30.97,0:00:33.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Not {\k26}ar{\k53}riv{\k67}ing
+Dialogue: 1,0:00:33.12,0:00:39.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}On {\k107}our {\k107}way {\k107}back {\k26}home{\k107}~
+Dialogue: 1,0:00:39.51,0:00:42.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}We’re {\k20}on {\k26}our {\k53}way {\k107}home
+Dialogue: 1,0:00:42.54,0:00:45.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k26}on {\k26}our {\k53}way {\k107}home
+Dialogue: 1,0:00:45.77,0:00:51.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k26}go{\k26}ing {\k356}home
+Dialogue: 1,0:00:57.47,0:01:01.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Two {\k26}of {\k53}us {\k53}send{\k26}ing {\k26}post{\k26}~{\k67}cards
+Dialogue: 1,0:01:00.70,0:01:03.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Writ{\k33}ing {\k47}let{\k73}ters
+Dialogue: 1,0:01:02.92,0:01:07.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}On {\k107}my {\k121}wall
+Dialogue: 1,0:01:07.22,0:01:11.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k26}and {\k53}me {\k60}burn{\k26}ing {\k53}match{\k67}es
+Dialogue: 1,0:01:10.52,0:01:13.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Lift{\k26}ing {\k53}latch{\k67}es
+Dialogue: 1,0:01:12.67,0:01:19.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}On {\k107}our {\k107}way {\k107}back {\k26}home{\k107}~
+Dialogue: 1,0:01:18.99,0:01:22.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k26}on {\k26}our {\k53}way {\k107}home
+Dialogue: 1,0:01:22.22,0:01:25.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k26}on {\k26}our {\k53}way {\k107}home
+Dialogue: 1,0:01:25.52,0:01:29.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k26}go{\k26}ing {\k255}home
+Dialogue: 1,0:01:30.63,0:01:35.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k53}and {\k80}I {\k53}have {\k26}me{\k26}mo{\k141}ries
+Dialogue: 1,0:01:35.00,0:01:40.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Long{\k26}er {\k80}than {\k33}the {\k20}road{\k60}~ {\k26}that {\k53}stret{\k47}ches
+Dialogue: 1,0:01:39.17,0:01:43.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Out {\k26}a{\k161}head{\k121}~
+Dialogue: 1,0:01:43.75,0:01:45.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Two {\k26}of {\k40}us
+Dialogue: 1,0:01:44.82,0:01:47.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Wear{\k26}ing {\k26}rain{\k26}~{\k73}coats
+Dialogue: 1,0:01:47.11,0:01:50.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Stand{\k26}ing {\k26}so{\k26}~{\k67}lo
+Dialogue: 1,0:01:49.26,0:01:53.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}In {\k107}the {\k121}sun
+Dialogue: 1,0:01:53.64,0:01:57.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k26}and {\k60}me {\k53}chas{\k26}ing {\k26}pa{\k26}~{\k67}per
+Dialogue: 1,0:01:56.93,0:01:59.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Get{\k26}ing {\k26}no{\k26}~{\k67}where
+Dialogue: 1,0:01:59.15,0:02:03.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}On {\k107}our {\k26}way{\k67}~
+Dialogue: 1,0:02:02.38,0:02:05.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}Back {\k26}home{\k107}~
+Dialogue: 1,0:02:05.41,0:02:08.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k26}on {\k33}our {\k53}way {\k107}home
+Dialogue: 1,0:02:08.77,0:02:12.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k26}on {\k26}our {\k53}way {\k107}home
+Dialogue: 1,0:02:12.07,0:02:16.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k26}go{\k33}ing {\k255}home
+Dialogue: 1,0:02:17.31,0:02:22.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k60}and {\k73}I {\k67}have {\k26}me{\k26}mo{\k121}ries
+Dialogue: 1,0:02:21.82,0:02:26.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Long{\k26}er {\k80}than {\k33}the {\k20}road{\k53}~ {\k26}that {\k53}stret{\k47}ches
+Dialogue: 1,0:02:25.92,0:02:30.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Out {\k47}a{\k141}head{\k107}~
+Dialogue: 1,0:02:30.56,0:02:34.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Two {\k26}of {\k53}us {\k53}wear{\k26}ing {\k26}rain{\k26}~{\k67}coats
+Dialogue: 1,0:02:33.86,0:02:36.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Stand{\k26}ing {\k26}so{\k26}~{\k73}lo
+Dialogue: 1,0:02:36.15,0:02:40.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}In {\k107}the {\k121}sun
+Dialogue: 1,0:02:40.52,0:02:42.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k26}and {\k47}me
+Dialogue: 1,0:02:41.66,0:02:44.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Chas{\k26}ing {\k26}pa{\k26}~{\k67}per
+Dialogue: 1,0:02:43.88,0:02:46.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Get{\k26}ing {\k26}no{\k26}~{\k67}where
+Dialogue: 1,0:02:46.10,0:02:50.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}On {\k114}our {\k94}way
+Dialogue: 1,0:02:49.40,0:02:52.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}Back {\k26}home{\k107}~
+Dialogue: 1,0:02:52.49,0:02:55.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k26}on {\k33}our {\k53}way {\k107}home
+Dialogue: 1,0:02:55.85,0:02:59.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k26}on {\k33}our {\k53}way {\k107}home
+Dialogue: 1,0:02:59.22,0:03:04.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k26}go{\k33}ing {\k369}home
+Dialogue: 1,0:03:06.68,0:03:10.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}We’re {\k13}go{\k20}ing {\k208}home
+Dialogue: 1,0:03:13.34,0:03:17.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}~{\k80}~ {\k20}~{\k13}~{\k20}~{\k26}~{\k60}~{\k67}~
+Dialogue: 1,0:03:16.91,0:03:22.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}~{\k20}~{\k20}~{\k26}~{\k53}~{\k80}~ {\k20}~{\k13}~{\k20}~{\k26}~{\k53}~{\k60}~

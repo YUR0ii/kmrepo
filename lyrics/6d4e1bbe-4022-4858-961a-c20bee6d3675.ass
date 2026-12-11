@@ -1,0 +1,100 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Valentine’s Day
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.09,0:00:07.21,Default,,0,0,0,karaoke,{\k27}My {\k13}in{\k41}~{\k55}side’s {\k55}all {\k55}turned {\k27}to {\k124}ash,
+Comment: 1,0:00:07.80,0:00:10.06,Default,,0,0,0,karaoke,{\k55}So {\k159}slow
+Comment: 1,0:00:11.97,0:00:16.37,Default,,0,0,0,karaoke,{\k27}And {\k27}blew {\k27}a{\k55}way {\k55}as {\k55}I {\k27}coll{\k152}apsed
+Comment: 1,0:00:16.76,0:00:19.15,Default,,0,0,0,karaoke,{\k48}So {\k180}cold
+Comment: 1,0:00:20.85,0:00:25.11,Default,,0,0,0,karaoke,{\k27}A {\k55}black {\k55}wind {\k55}took {\k55}them {\k27}a{\k138}way,
+Comment: 1,0:00:25.57,0:00:27.96,Default,,0,0,0,karaoke,{\k55}From {\k173}sight
+Comment: 1,0:00:29.73,0:00:34.00,Default,,0,0,0,karaoke,{\k27}And {\k27}held {\k27}the {\k55}dark{\k55}ness {\k55}o{\k27}ver {\k138}day,
+Comment: 1,0:00:34.45,0:00:36.29,Default,,0,0,0,karaoke,{\k55}That {\k117}night
+Comment: 1,0:00:36.40,0:00:40.73,Default,,0,0,0,karaoke,{\k27}And {\k27}the {\k55}clouds {\k55}a{\k55}bove {\k55}move {\k55}clo{\k90}ser
+Comment: 1,0:00:40.84,0:00:44.82,Default,,0,0,0,karaoke,{\k27}Look{\k27}ing {\k55}so {\k55}dis{\k55}sa{\k55}tis{\k111}fied
+Comment: 1,0:00:45.28,0:00:47.46,Default,,0,0,0,karaoke,{\k27}But {\k34}the {\k48}heart{\k55}less {\k41}wind
+Comment: 1,0:00:47.50,0:00:50.79,Default,,0,0,0,karaoke,{\k55}Kept {\k55}blow{\k55}ing, {\k55}blow{\k97}ing
+Comment: 1,0:00:51.94,0:00:56.34,Default,,0,0,0,karaoke,{\k27}I {\k27}used {\k27}to {\k55}be {\k55}my {\k55}own {\k27}pro{\k55}tect{\k97}ion
+Comment: 1,0:00:56.38,0:00:58.91,Default,,0,0,0,karaoke,{\k27}But {\k55}not {\k159}now
+Comment: 1,0:01:00.82,0:01:05.43,Default,,0,0,0,karaoke,{\k27}’Cause {\k55}my {\k55}path {\k55}has {\k55}lost {\k27}di{\k55}rect{\k117}ion,
+Comment: 1,0:01:05.54,0:01:07.86,Default,,0,0,0,karaoke,{\k55}Some{\k166}how
+Comment: 1,0:01:09.71,0:01:14.04,Default,,0,0,0,karaoke,{\k27}A {\k55}black {\k55}wind {\k55}took {\k55}you {\k27}a{\k145}way,
+Comment: 1,0:01:14.42,0:01:17.02,Default,,0,0,0,karaoke,{\k55}From {\k194}sight
+Comment: 1,0:01:18.59,0:01:23.13,Default,,0,0,0,karaoke,{\k27}And {\k27}held {\k27}the {\k55}dark{\k55}ness {\k55}o{\k27}ver {\k166}day,
+Comment: 1,0:01:23.31,0:01:25.14,Default,,0,0,0,karaoke,{\k55}That {\k117}night
+Comment: 1,0:01:25.25,0:01:29.65,Default,,0,0,0,karaoke,{\k27}And {\k27}the {\k55}clouds {\k55}a{\k55}bove {\k55}move {\k55}clo{\k97}ser
+Comment: 1,0:01:29.69,0:01:33.96,Default,,0,0,0,karaoke,{\k27}Look{\k27}ing {\k55}so {\k55}dis{\k55}sat{\k55}is{\k138}fied
+Comment: 1,0:01:34.13,0:01:38.47,Default,,0,0,0,karaoke,{\k27}And {\k27}the {\k55}ground {\k55}be{\k55}low {\k55}grew {\k55}col{\k90}der
+Comment: 1,0:01:38.57,0:01:42.84,Default,,0,0,0,karaoke,{\k27}As {\k27}they {\k55}put {\k55}you {\k55}down {\k55}in{\k138}side
+Comment: 1,0:01:43.02,0:01:45.20,Default,,0,0,0,karaoke,{\k27}But {\k34}the {\k48}heart{\k55}less {\k41}wind
+Comment: 1,0:01:45.24,0:01:49.85,Default,,0,0,0,karaoke,{\k55}Kept {\k55}blow{\k62}ing, {\k48}blow{\k229}ing
+Comment: 1,0:02:06.89,0:02:09.07,Default,,0,0,0,karaoke,{\k27}So {\k55}now {\k27}you’re {\k97}gone
+Comment: 1,0:02:09.11,0:02:11.50,Default,,0,0,0,karaoke,{\k27}And {\k55}I {\k27}was {\k117}wrong
+Comment: 1,0:02:11.61,0:02:15.73,Default,,0,0,0,karaoke,{\k27}I {\k27}ne{\k27}ver {\k13}knew{\k41}~ {\k55}what {\k55}it {\k55}was {\k97}like
+Comment: 1,0:02:15.77,0:02:18.72,Default,,0,0,0,karaoke,{\k27}To {\k55}be {\k27}a{\k173}lone
+Comment: 1,0:02:18.82,0:02:23.23,Default,,0,0,0,karaoke,{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k263}Day
+Comment: 1,0:02:23.27,0:02:27.67,Default,,0,0,0,karaoke,{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k111}Day{\k152}~
+Comment: 1,0:02:27.71,0:02:32.11,Default,,0,0,0,karaoke,{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k263}Day
+Comment: 1,0:02:32.15,0:02:37.11,Default,,0,0,0,karaoke,{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k111}Day{\k208}~
+Comment: 1,0:02:38.53,0:02:42.94,Default,,0,0,0,karaoke,{\k27}I {\k27}used {\k27}to {\k55}be {\k55}my {\k55}own {\k27}pro{\k55}tec{\k97}tion
+Comment: 1,0:02:42.97,0:02:45.85,Default,,0,0,0,karaoke,{\k27}But {\k55}not {\k194}now
+Comment: 1,0:02:47.42,0:02:52.03,Default,,0,0,0,karaoke,{\k27}’Cause {\k55}my {\k55}mind {\k55}has {\k55}lost {\k27}di{\k55}rec{\k117}tion
+Comment: 1,0:02:52.13,0:02:54.25,Default,,0,0,0,karaoke,{\k55}Some{\k145}how
+Comment: 1,0:02:54.35,0:02:58.76,Default,,0,0,0,karaoke,{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k263}Day
+Comment: 1,0:02:58.80,0:03:03.20,Default,,0,0,0,karaoke,{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k111}Day{\k152}~
+Comment: 1,0:03:03.24,0:03:07.64,Default,,0,0,0,karaoke,{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k263}Day
+Comment: 1,0:03:07.68,0:03:12.64,Default,,0,0,0,karaoke,{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k111}Day{\k208}~
+Dialogue: 1,0:00:02.19,0:00:07.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}My {\k13}in{\k41}~{\k55}side’s {\k55}all {\k55}turned {\k27}to {\k124}ash,
+Dialogue: 1,0:00:06.90,0:00:10.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}So {\k159}slow
+Dialogue: 1,0:00:11.07,0:00:16.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}blew {\k27}a{\k55}way {\k55}as {\k55}I {\k27}coll{\k152}apsed
+Dialogue: 1,0:00:15.86,0:00:19.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}So {\k180}cold
+Dialogue: 1,0:00:19.95,0:00:25.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}A {\k55}black {\k55}wind {\k55}took {\k55}them {\k27}a{\k138}way,
+Dialogue: 1,0:00:24.67,0:00:27.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}From {\k173}sight
+Dialogue: 1,0:00:28.83,0:00:34.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}held {\k27}the {\k55}dark{\k55}ness {\k55}o{\k27}ver {\k138}day,
+Dialogue: 1,0:00:33.55,0:00:36.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}That {\k117}night
+Dialogue: 1,0:00:35.50,0:00:40.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}the {\k55}clouds {\k55}a{\k55}bove {\k55}move {\k55}clo{\k90}ser
+Dialogue: 1,0:00:39.94,0:00:44.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Look{\k27}ing {\k55}so {\k55}dis{\k55}sa{\k55}tis{\k111}fied
+Dialogue: 1,0:00:44.38,0:00:47.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k34}the {\k48}heart{\k55}less {\k41}wind
+Dialogue: 1,0:00:46.60,0:00:50.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Kept {\k55}blow{\k55}ing, {\k55}blow{\k97}ing
+Dialogue: 1,0:00:51.04,0:00:56.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k27}used {\k27}to {\k55}be {\k55}my {\k55}own {\k27}pro{\k55}tect{\k97}ion
+Dialogue: 1,0:00:55.48,0:00:58.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k55}not {\k159}now
+Dialogue: 1,0:00:59.92,0:01:05.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}’Cause {\k55}my {\k55}path {\k55}has {\k55}lost {\k27}di{\k55}rect{\k117}ion,
+Dialogue: 1,0:01:04.64,0:01:07.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Some{\k166}how
+Dialogue: 1,0:01:08.81,0:01:14.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}A {\k55}black {\k55}wind {\k55}took {\k55}you {\k27}a{\k145}way,
+Dialogue: 1,0:01:13.52,0:01:17.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}From {\k194}sight
+Dialogue: 1,0:01:17.69,0:01:23.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}held {\k27}the {\k55}dark{\k55}ness {\k55}o{\k27}ver {\k166}day,
+Dialogue: 1,0:01:22.41,0:01:25.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}That {\k117}night
+Dialogue: 1,0:01:24.35,0:01:29.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}the {\k55}clouds {\k55}a{\k55}bove {\k55}move {\k55}clo{\k97}ser
+Dialogue: 1,0:01:28.79,0:01:33.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Look{\k27}ing {\k55}so {\k55}dis{\k55}sat{\k55}is{\k138}fied
+Dialogue: 1,0:01:33.23,0:01:38.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k27}the {\k55}ground {\k55}be{\k55}low {\k55}grew {\k55}col{\k90}der
+Dialogue: 1,0:01:37.67,0:01:42.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}As {\k27}they {\k55}put {\k55}you {\k55}down {\k55}in{\k138}side
+Dialogue: 1,0:01:42.12,0:01:45.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k34}the {\k48}heart{\k55}less {\k41}wind
+Dialogue: 1,0:01:44.34,0:01:49.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Kept {\k55}blow{\k62}ing, {\k48}blow{\k229}ing
+Dialogue: 1,0:02:05.99,0:02:09.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}So {\k55}now {\k27}you’re {\k97}gone
+Dialogue: 1,0:02:08.21,0:02:11.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k55}I {\k27}was {\k117}wrong
+Dialogue: 1,0:02:10.71,0:02:15.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k27}ne{\k27}ver {\k13}knew{\k41}~ {\k55}what {\k55}it {\k55}was {\k97}like
+Dialogue: 1,0:02:14.87,0:02:18.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}To {\k55}be {\k27}a{\k173}lone
+Dialogue: 1,0:02:17.92,0:02:23.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k263}Day
+Dialogue: 1,0:02:22.37,0:02:27.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k111}Day{\k152}~
+Dialogue: 1,0:02:26.81,0:02:32.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k263}Day
+Dialogue: 1,0:02:31.25,0:02:37.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k111}Day{\k208}~
+Dialogue: 1,0:02:37.63,0:02:42.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k27}used {\k27}to {\k55}be {\k55}my {\k55}own {\k27}pro{\k55}tec{\k97}tion
+Dialogue: 1,0:02:42.07,0:02:45.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k55}not {\k194}now
+Dialogue: 1,0:02:46.52,0:02:52.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}’Cause {\k55}my {\k55}mind {\k55}has {\k55}lost {\k27}di{\k55}rec{\k117}tion
+Dialogue: 1,0:02:51.23,0:02:54.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Some{\k145}how
+Dialogue: 1,0:02:53.45,0:02:58.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k263}Day
+Dialogue: 1,0:02:57.90,0:03:03.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k111}Day{\k152}~
+Dialogue: 1,0:03:02.34,0:03:07.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k263}Day
+Dialogue: 1,0:03:06.78,0:03:12.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}On {\k27}a {\k27}Va{\k27}len{\k55}tine’s {\k111}Day{\k208}~

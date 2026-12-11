@@ -1,0 +1,94 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Better Man
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:39.90,0:00:43.27,Default,,0,0,0,karaoke,{\k42}Wai{\k147}tin’, {\k42}wat{\k21}chin’ {\k31}the {\k42}clock,
+Comment: 1,0:00:43.28,0:00:47.50,Default,,0,0,0,karaoke,{\k42}It’s {\k63}four {\k21}o’{\k63}clock, {\k42}it’s {\k42}got {\k52}to {\k42}sto{\k42}~p
+Comment: 1,0:00:47.50,0:00:50.98,Default,,0,0,0,karaoke,{\k52}Tell {\k137}him, {\k52}take {\k52}no {\k42}more,
+Comment: 1,0:00:50.99,0:00:54.36,Default,,0,0,0,karaoke,{\k42}She {\k42}prac{\k52}ti{\k42}ces {\k52}her {\k42}spee{\k52}~ch
+Comment: 1,0:00:54.37,0:00:58.38,Default,,0,0,0,karaoke,{\k21}He {\k31}o{\k42}pens {\k21}the {\k95}door, {\k31}she {\k52}rolls {\k42}o{\k52}ver
+Comment: 1,0:00:58.38,0:01:04.19,Default,,0,0,0,karaoke,{\k21}Pre{\k21}tends {\k52}to {\k42}sleep {\k31}as {\k52}he {\k21}looks {\k52}her {\k42}o{\k232}ver
+Comment: 1,0:01:05.14,0:01:09.41,Default,,0,0,0,karaoke,{\k21}She {\k52}lies {\k52}and {\k52}says {\k21}she’s {\k21}in {\k52}lo{\k31}~ve {\k21}with {\k89}him,
+Comment: 1,0:01:09.47,0:01:11.90,Default,,0,0,0,karaoke,{\k42}Can’t {\k42}find {\k31}a {\k10}bet{\k21}ter {\k84}man
+Comment: 1,0:01:13.17,0:01:17.55,Default,,0,0,0,karaoke,{\k31}She {\k52}dreams {\k52}in {\k21}co{\k31}lor, {\k42}she {\k73}dreams {\k31}in {\k31}re{\k58}~d
+Comment: 1,0:01:17.61,0:01:20.88,Default,,0,0,0,karaoke,{\k42}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k84}ma{\k95}~n
+Comment: 1,0:01:21.51,0:01:25.42,Default,,0,0,0,karaoke,{\k52}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k169}ma{\k63}~n
+Comment: 1,0:01:25.42,0:01:30.65,Default,,0,0,0,karaoke,{\k52}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k95}ma{\k269}~n
+Comment: 1,0:01:33.56,0:01:37.09,Default,,0,0,0,karaoke,{\k42}Oh{\k63}~{\k237}~
+Comment: 1,0:01:43.38,0:01:46.86,Default,,0,0,0,karaoke,{\k42}Tal{\k158}kin’ {\k42}to {\k42}her{\k52}self,
+Comment: 1,0:01:46.87,0:01:50.66,Default,,0,0,0,karaoke,{\k42}There’s {\k42}no {\k52}one {\k52}else {\k42}who {\k42}nee{\k42}~ds {\k21}to {\k31}know
+Comment: 1,0:01:50.67,0:01:56.16,Default,,0,0,0,karaoke,{\k52}She {\k42}te{\k31}~lls {\k21}her{\k52}se{\k105}~lf {\k63}oh{\k21}~{\k147}~
+Comment: 1,0:01:58.91,0:02:02.39,Default,,0,0,0,karaoke,{\k52}Me{\k10}mo{\k42}ries {\k42}back {\k52}when {\k21}she{\k42}~ {\k31}was {\k42}bold
+Comment: 1,0:02:02.40,0:02:05.77,Default,,0,0,0,karaoke,{\k42}And {\k31}stro{\k31}~ng {\k31}and {\k42}wai{\k52}ting {\k31}fo{\k31}~r {\k31}the
+Comment: 1,0:02:05.78,0:02:09.68,Default,,0,0,0,karaoke,{\k73}World {\k52}to{\k73}~ {\k21}come {\k52}a{\k42}lo{\k63}~ng
+Comment: 1,0:02:09.68,0:02:15.70,Default,,0,0,0,karaoke,{\k21}Swears {\k52}she {\k42}knew {\k21}it, {\k21}now {\k31}she {\k21}swears {\k52}he’s {\k42}go{\k179}~{\k105}~ne
+Comment: 1,0:02:15.81,0:02:19.87,Default,,0,0,0,karaoke,{\k21}She {\k42}lies {\k52}and {\k52}says {\k21}she’s {\k21}in {\k42}lo{\k31}~ve {\k21}with {\k89}him,
+Comment: 1,0:02:19.93,0:02:22.46,Default,,0,0,0,karaoke,{\k42}Can’t {\k21}fi{\k31}~nd {\k21}a {\k10}bet{\k10}ter {\k105}man
+Comment: 1,0:02:23.31,0:02:27.53,Default,,0,0,0,karaoke,{\k42}She {\k42}dreams {\k42}in {\k21}co{\k31}lor, {\k42}she {\k31}drea{\k52}~ms {\k31}in {\k73}red,
+Comment: 1,0:02:27.54,0:02:30.38,Default,,0,0,0,karaoke,{\k42}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k42}ma{\k95}~n
+Comment: 1,0:02:31.13,0:02:35.19,Default,,0,0,0,karaoke,{\k21}She {\k42}lies {\k52}and {\k52}says {\k21}she {\k21}sti{\k21}~ll {\k52}loves {\k21}hi{\k89}~m
+Comment: 1,0:02:35.25,0:02:37.78,Default,,0,0,0,karaoke,{\k42}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k105}man
+Comment: 1,0:02:38.84,0:02:42.90,Default,,0,0,0,karaoke,{\k21}She {\k52}dreams {\k52}in {\k21}co{\k21}lor, {\k52}she {\k21}drea{\k42}~ms {\k21}in {\k31}re{\k58}~d
+Comment: 1,0:02:42.96,0:02:46.54,Default,,0,0,0,karaoke,{\k42}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k95}ma{\k116}~n
+Comment: 1,0:02:46.66,0:02:50.51,Default,,0,0,0,karaoke,{\k42}Can’t {\k31}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k227}man
+Comment: 1,0:02:50.56,0:02:55.58,Default,,0,0,0,karaoke,{\k42}Can’t {\k21}fi{\k52}~nd {\k10}a {\k10}bet{\k10}ter {\k95}ma{\k248}~n
+Comment: 1,0:03:03.56,0:03:07.25,Default,,0,0,0,karaoke,{\k21}She {\k42}loved {\k21}hi{\k21}~{\k10}~{\k21}~{\k126}~m {\k95}yeah
+Comment: 1,0:03:07.36,0:03:11.10,Default,,0,0,0,karaoke,{\k21}She {\k52}don’t {\k52}want {\k42}to {\k52}leave {\k42}this {\k21}way{\k21}~{\k58}~
+Comment: 1,0:03:11.16,0:03:14.75,Default,,0,0,0,karaoke,{\k21}She {\k52}feeds {\k21}hi{\k52}~{\k126}~m {\k73}yeah
+Comment: 1,0:03:14.75,0:03:18.92,Default,,0,0,0,karaoke,{\k52}That’s {\k42}why {\k42}she’ll {\k31}be {\k21}back {\k21}a{\k73}gai{\k121}~n
+Comment: 1,0:03:18.98,0:03:22.83,Default,,0,0,0,karaoke,{\k52}Can’t {\k52}find {\k21}a {\k21}bet{\k21}ter {\k31}ma{\k174}~n
+Comment: 1,0:03:22.89,0:03:26.74,Default,,0,0,0,karaoke,{\k52}Can’t {\k42}find {\k21}a {\k21}bet{\k21}ter {\k31}ma{\k184}~n
+Comment: 1,0:03:26.80,0:03:30.54,Default,,0,0,0,karaoke,{\k42}Can’t {\k42}find {\k21}a {\k21}bet{\k21}ter {\k31}ma{\k184}~n
+Comment: 1,0:03:30.60,0:03:32.92,Default,,0,0,0,karaoke,{\k42}Can’t {\k42}find {\k21}a {\k21}bet{\k95}ter
+Comment: 1,0:03:33.56,0:03:42.42,Default,,0,0,0,karaoke,{\k73}Ma{\k707}~{\k95}~n
+Dialogue: 1,0:00:39.00,0:00:43.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Wai{\k147}tin’, {\k42}wat{\k21}chin’ {\k31}the {\k42}clock,
+Dialogue: 1,0:00:42.38,0:00:47.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}It’s {\k63}four {\k21}o’{\k63}clock, {\k42}it’s {\k42}got {\k52}to {\k42}sto{\k42}~p
+Dialogue: 1,0:00:46.60,0:00:50.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Tell {\k137}him, {\k52}take {\k52}no {\k42}more,
+Dialogue: 1,0:00:50.09,0:00:54.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}She {\k42}prac{\k52}ti{\k42}ces {\k52}her {\k42}spee{\k52}~ch
+Dialogue: 1,0:00:53.47,0:00:58.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}He {\k31}o{\k42}pens {\k21}the {\k95}door, {\k31}she {\k52}rolls {\k42}o{\k52}ver
+Dialogue: 1,0:00:57.48,0:01:04.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Pre{\k21}tends {\k52}to {\k42}sleep {\k31}as {\k52}he {\k21}looks {\k52}her {\k42}o{\k232}ver
+Dialogue: 1,0:01:04.24,0:01:09.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}She {\k52}lies {\k52}and {\k52}says {\k21}she’s {\k21}in {\k52}lo{\k31}~ve {\k21}with {\k89}him,
+Dialogue: 1,0:01:08.57,0:01:11.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Can’t {\k42}find {\k31}a {\k10}bet{\k21}ter {\k84}man
+Dialogue: 1,0:01:12.27,0:01:17.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}She {\k52}dreams {\k52}in {\k21}co{\k31}lor, {\k42}she {\k73}dreams {\k31}in {\k31}re{\k58}~d
+Dialogue: 1,0:01:16.71,0:01:20.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k84}ma{\k95}~n
+Dialogue: 1,0:01:20.61,0:01:25.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k169}ma{\k63}~n
+Dialogue: 1,0:01:24.52,0:01:30.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k95}ma{\k269}~n
+Dialogue: 1,0:01:32.66,0:01:37.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Oh{\k63}~{\k237}~
+Dialogue: 1,0:01:42.48,0:01:46.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Tal{\k158}kin’ {\k42}to {\k42}her{\k52}self,
+Dialogue: 1,0:01:45.97,0:01:50.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}There’s {\k42}no {\k52}one {\k52}else {\k42}who {\k42}nee{\k42}~ds {\k21}to {\k31}know
+Dialogue: 1,0:01:49.77,0:01:56.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}She {\k42}te{\k31}~lls {\k21}her{\k52}se{\k105}~lf {\k63}oh{\k21}~{\k147}~
+Dialogue: 1,0:01:58.01,0:02:02.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Me{\k10}mo{\k42}ries {\k42}back {\k52}when {\k21}she{\k42}~ {\k31}was {\k42}bold
+Dialogue: 1,0:02:01.50,0:02:05.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}And {\k31}stro{\k31}~ng {\k31}and {\k42}wai{\k52}ting {\k31}fo{\k31}~r {\k31}the
+Dialogue: 1,0:02:04.88,0:02:09.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}World {\k52}to{\k73}~ {\k21}come {\k52}a{\k42}lo{\k63}~ng
+Dialogue: 1,0:02:08.78,0:02:15.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Swears {\k52}she {\k42}knew {\k21}it, {\k21}now {\k31}she {\k21}swears {\k52}he’s {\k42}go{\k179}~{\k105}~ne
+Dialogue: 1,0:02:14.91,0:02:19.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}She {\k42}lies {\k52}and {\k52}says {\k21}she’s {\k21}in {\k42}lo{\k31}~ve {\k21}with {\k89}him,
+Dialogue: 1,0:02:19.03,0:02:22.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Can’t {\k21}fi{\k31}~nd {\k21}a {\k10}bet{\k10}ter {\k105}man
+Dialogue: 1,0:02:22.41,0:02:27.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}She {\k42}dreams {\k42}in {\k21}co{\k31}lor, {\k42}she {\k31}drea{\k52}~ms {\k31}in {\k73}red,
+Dialogue: 1,0:02:26.64,0:02:30.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k42}ma{\k95}~n
+Dialogue: 1,0:02:30.23,0:02:35.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}She {\k42}lies {\k52}and {\k52}says {\k21}she {\k21}sti{\k21}~ll {\k52}loves {\k21}hi{\k89}~m
+Dialogue: 1,0:02:34.35,0:02:37.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k105}man
+Dialogue: 1,0:02:37.94,0:02:42.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}She {\k52}dreams {\k52}in {\k21}co{\k21}lor, {\k52}she {\k21}drea{\k42}~ms {\k21}in {\k31}re{\k58}~d
+Dialogue: 1,0:02:42.06,0:02:46.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Can’t {\k21}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k95}ma{\k116}~n
+Dialogue: 1,0:02:45.76,0:02:50.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Can’t {\k31}fi{\k42}~nd {\k10}a {\k10}bet{\k10}ter {\k227}man
+Dialogue: 1,0:02:49.66,0:02:55.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Can’t {\k21}fi{\k52}~nd {\k10}a {\k10}bet{\k10}ter {\k95}ma{\k248}~n
+Dialogue: 1,0:03:02.66,0:03:07.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}She {\k42}loved {\k21}hi{\k21}~{\k10}~{\k21}~{\k126}~m {\k95}yeah
+Dialogue: 1,0:03:06.46,0:03:11.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}She {\k52}don’t {\k52}want {\k42}to {\k52}leave {\k42}this {\k21}way{\k21}~{\k58}~
+Dialogue: 1,0:03:10.26,0:03:14.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}She {\k52}feeds {\k21}hi{\k52}~{\k126}~m {\k73}yeah
+Dialogue: 1,0:03:13.85,0:03:18.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}That’s {\k42}why {\k42}she’ll {\k31}be {\k21}back {\k21}a{\k73}gai{\k121}~n
+Dialogue: 1,0:03:18.08,0:03:22.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Can’t {\k52}find {\k21}a {\k21}bet{\k21}ter {\k31}ma{\k174}~n
+Dialogue: 1,0:03:21.99,0:03:26.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Can’t {\k42}find {\k21}a {\k21}bet{\k21}ter {\k31}ma{\k184}~n
+Dialogue: 1,0:03:25.90,0:03:30.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Can’t {\k42}find {\k21}a {\k21}bet{\k21}ter {\k31}ma{\k184}~n
+Dialogue: 1,0:03:29.70,0:03:32.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Can’t {\k42}find {\k21}a {\k21}bet{\k95}ter
+Dialogue: 1,0:03:32.66,0:03:42.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Ma{\k707}~{\k95}~n

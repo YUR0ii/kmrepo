@@ -1,0 +1,172 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Zombieboy
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.35,0:00:02.29,Default,,0,0,0,karaoke,{\k24}We {\k12}ab{\k24}out {\k12}to {\k24}be {\k24}up {\k24}all {\k36}night
+Comment: 1,0:00:02.31,0:00:04.01,Default,,0,0,0,karaoke,{\k24}Wak{\k12}ing {\k36}up {\k24}a {\k24}zom{\k36}bie
+Comment: 1,0:00:04.03,0:00:05.98,Default,,0,0,0,karaoke,{\k24}So {\k24}put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Comment: 1,0:00:06.00,0:00:09.05,Default,,0,0,0,karaoke,{\k24}You {\k24}zom{\k12}bie{\k233}boy
+Comment: 1,0:00:16.08,0:00:17.72,Default,,0,0,0,karaoke,{\k24}See {\k24}you {\k18}ov{\k18}er {\k67}there
+Comment: 1,0:00:17.80,0:00:19.75,Default,,0,0,0,karaoke,{\k12}In {\k12}the {\k24}back {\k49}of {\k24}this {\k24}par{\k36}ty
+Comment: 1,0:00:19.77,0:00:21.65,Default,,0,0,0,karaoke,{\k12}And {\k12}your {\k24}girl{\k24}friend {\k18}is{\k18}n’t {\k67}here
+Comment: 1,0:00:21.73,0:00:23.80,Default,,0,0,0,karaoke,{\k12}Yeah, {\k12}your {\k24}girl{\k24}friend {\k18}is{\k18}n’t {\k86}here
+Comment: 1,0:00:23.95,0:00:25.65,Default,,0,0,0,karaoke,{\k24}Boy {\k24}in{\k18}side {\k18}a {\k73}cage
+Comment: 1,0:00:25.67,0:00:27.61,Default,,0,0,0,karaoke,{\k12}Look{\k12}in’ {\k24}an{\k49}gry {\k24}and {\k24}tir{\k36}ed
+Comment: 1,0:00:27.64,0:00:29.52,Default,,0,0,0,karaoke,{\k24}Like {\k24}you’ve {\k24}been {\k18}up {\k18}for {\k67}days
+Comment: 1,0:00:29.60,0:00:31.55,Default,,0,0,0,karaoke,{\k24}Like {\k24}you’ve {\k24}been {\k18}up {\k18}for {\k73}days
+Comment: 1,0:00:32.06,0:00:34.01,Default,,0,0,0,karaoke,{\k24}’Cuz {\k24}your {\k24}an {\k24}an{\k49}im{\k36}al
+Comment: 1,0:00:34.03,0:00:35.23,Default,,0,0,0,karaoke,{\k24}An {\k24}an{\k24}im{\k24}al {\k12}~
+Comment: 1,0:00:35.26,0:00:39.17,Default,,0,0,0,karaoke,{\k24}And {\k24}you’re {\k24}clos{\k24}~{\k49}ing {\k24}in {\k24}on {\k24}~ {\k24}me {\k24}~ {\k110}~
+Comment: 1,0:00:39.93,0:00:41.87,Default,,0,0,0,karaoke,{\k24}Yeah, {\k24}your {\k24}an {\k24}an{\k49}im{\k36}al
+Comment: 1,0:00:41.90,0:00:43.10,Default,,0,0,0,karaoke,{\k24}An {\k24}an{\k24}im{\k24}al {\k12}~
+Comment: 1,0:00:43.12,0:00:46.97,Default,,0,0,0,karaoke,{\k24}And {\k24}it {\k24}just {\k24}~ {\k49}can’t {\k24}be {\k24}this {\k24}~ {\k153}way
+Comment: 1,0:00:47.06,0:00:49.00,Default,,0,0,0,karaoke,{\k24}Oh, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Comment: 1,0:00:49.03,0:00:51.40,Default,,0,0,0,karaoke,{\k24}And {\k24}my {\k24}hands {\k49}are {\k104}tied
+Comment: 1,0:00:51.48,0:00:52.94,Default,,0,0,0,karaoke,{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Comment: 1,0:00:52.96,0:00:54.84,Default,,0,0,0,karaoke,{\k24}From {\k24}your {\k24}zom{\k24}bie {\k79}bite
+Comment: 1,0:00:54.93,0:00:56.87,Default,,0,0,0,karaoke,{\k24}No, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Comment: 1,0:00:56.89,0:00:59.33,Default,,0,0,0,karaoke,{\k24}But {\k24}the {\k24}feel{\k49}ing’s {\k36}right {\k12}~ {\k61}~
+Comment: 1,0:00:59.35,0:01:00.80,Default,,0,0,0,karaoke,{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Comment: 1,0:01:00.83,0:01:02.89,Default,,0,0,0,karaoke,{\k24}From {\k24}your {\k24}zom{\k24}bie {\k98}bite
+Comment: 1,0:01:03.29,0:01:05.23,Default,,0,0,0,karaoke,{\k24}We {\k12}ab{\k24}out {\k12}to {\k24}be {\k24}up {\k24}all {\k36}night
+Comment: 1,0:01:05.25,0:01:06.95,Default,,0,0,0,karaoke,{\k24}Wak{\k12}ing {\k36}up {\k24}a {\k24}zom{\k36}bie
+Comment: 1,0:01:06.97,0:01:08.92,Default,,0,0,0,karaoke,{\k24}So {\k24}put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Comment: 1,0:01:08.94,0:01:10.64,Default,,0,0,0,karaoke,{\k24}You {\k24}zom{\k12}bie{\k98}boy
+Comment: 1,0:01:11.15,0:01:12.79,Default,,0,0,0,karaoke,{\k24}Think {\k24}you’re {\k18}real{\k18}ly {\k67}sly
+Comment: 1,0:01:12.87,0:01:14.82,Default,,0,0,0,karaoke,{\k12}Like {\k12}a {\k24}li{\k49}on {\k12}on {\k12}the {\k24}hunt {\k36}for
+Comment: 1,0:01:14.84,0:01:16.72,Default,,0,0,0,karaoke,{\k24}This {\k18}kit{\k30}ten {\k12}ov{\k24}er {\k67}here
+Comment: 1,0:01:16.81,0:01:18.87,Default,,0,0,0,karaoke,{\k24}This {\k18}kit{\k30}ten {\k12}ov{\k24}er {\k86}here
+Comment: 1,0:01:19.02,0:01:20.72,Default,,0,0,0,karaoke,{\k24}Bar {\k24}is {\k18}real{\k18}ly {\k73}dry
+Comment: 1,0:01:20.74,0:01:22.69,Default,,0,0,0,karaoke,{\k12}And {\k12}you {\k24}star{\k49}in’ {\k12}at {\k12}the {\k24}sun{\k36}rise
+Comment: 1,0:01:22.71,0:01:24.59,Default,,0,0,0,karaoke,{\k12}Like {\k12}you’re {\k24}thir{\k24}sty {\k18}ov{\k18}er {\k67}there
+Comment: 1,0:01:24.68,0:01:26.68,Default,,0,0,0,karaoke,{\k12}Like {\k12}you’re {\k24}thir{\k24}sty {\k18}ov{\k18}er {\k79}there
+Comment: 1,0:01:27.13,0:01:29.08,Default,,0,0,0,karaoke,{\k24}’Cuz {\k24}your {\k24}an {\k24}an{\k49}im{\k36}al
+Comment: 1,0:01:29.10,0:01:30.31,Default,,0,0,0,karaoke,{\k24}An {\k24}an{\k24}im{\k24}al {\k12}~
+Comment: 1,0:01:30.33,0:01:34.24,Default,,0,0,0,karaoke,{\k24}And {\k24}you’re {\k24}clos{\k24}~{\k49}ing {\k24}in {\k24}on {\k24}~ {\k24}me {\k24}~ {\k110}~
+Comment: 1,0:01:35.00,0:01:36.95,Default,,0,0,0,karaoke,{\k24}Yeah, {\k24}your {\k24}an {\k24}an{\k49}im{\k36}al
+Comment: 1,0:01:36.97,0:01:38.17,Default,,0,0,0,karaoke,{\k24}An {\k24}an{\k24}im{\k24}al {\k12}~
+Comment: 1,0:01:38.20,0:01:42.11,Default,,0,0,0,karaoke,{\k24}And {\k24}it {\k24}just {\k24}~ {\k49}can’t {\k24}be {\k49}this {\k12}~ {\k73}way {\k73}~
+Comment: 1,0:01:42.13,0:01:44.08,Default,,0,0,0,karaoke,{\k24}Oh, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Comment: 1,0:01:44.10,0:01:46.47,Default,,0,0,0,karaoke,{\k24}And {\k24}my {\k24}hands {\k49}are {\k104}tied
+Comment: 1,0:01:46.56,0:01:48.01,Default,,0,0,0,karaoke,{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Comment: 1,0:01:48.03,0:01:49.91,Default,,0,0,0,karaoke,{\k24}From {\k24}your {\k24}zom{\k24}bie {\k79}bite
+Comment: 1,0:01:50.00,0:01:51.94,Default,,0,0,0,karaoke,{\k24}No, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Comment: 1,0:01:51.97,0:01:54.40,Default,,0,0,0,karaoke,{\k24}But {\k24}the {\k24}feel{\k49}ing’s {\k36}right {\k12}~ {\k61}~
+Comment: 1,0:01:54.42,0:01:55.88,Default,,0,0,0,karaoke,{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Comment: 1,0:01:55.90,0:01:59.32,Default,,0,0,0,karaoke,{\k24}From {\k24}your {\k24}zom{\k24}bie {\k233}bite
+Comment: 1,0:02:02.29,0:02:03.99,Default,,0,0,0,karaoke,{\k24}Put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Comment: 1,0:02:04.01,0:02:07.06,Default,,0,0,0,karaoke,{\k24}You {\k24}zom{\k12}bie{\k233}boy
+Comment: 1,0:02:10.16,0:02:11.86,Default,,0,0,0,karaoke,{\k24}Put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Comment: 1,0:02:11.88,0:02:13.70,Default,,0,0,0,karaoke,{\k24}You {\k24}zom{\k12}bie{\k110}boy
+Comment: 1,0:02:13.85,0:02:17.27,Default,,0,0,0,karaoke,{\k24}I {\k49}don’t {\k49}want {\k49}you {\k24}to {\k24}stay {\k110}~
+Comment: 1,0:02:17.29,0:02:21.20,Default,,0,0,0,karaoke,{\k24}But {\k24}I {\k24}can’t {\k49}watch {\k49}you {\k49}walk {\k24}aw{\k24}ay {\k110}~
+Comment: 1,0:02:21.22,0:02:25.13,Default,,0,0,0,karaoke,{\k24}I {\k24}think {\k24}ab{\k49}out {\k49}you {\k49}in {\k24}my {\k24}dreams {\k110}~
+Comment: 1,0:02:25.16,0:02:26.86,Default,,0,0,0,karaoke,{\k24}You’re {\k24}bet{\k24}ter {\k49}off {\k36}a
+Comment: 1,0:02:26.88,0:02:33.00,Default,,0,0,0,karaoke,{\k24}Fan{\k24}~{\k24}ta{\k196}sy {\k12}~ {\k184}~ {\k12}~ {\k122}~
+Comment: 1,0:02:33.52,0:02:36.08,Default,,0,0,0,karaoke,{\k24}Good{\k24}bye, {\k18}I’ll {\k30}see {\k24}you {\k24}in {\k24}my {\k73}dreams
+Comment: 1,0:02:37.20,0:02:39.15,Default,,0,0,0,karaoke,{\k24}Oh, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Comment: 1,0:02:39.17,0:02:41.55,Default,,0,0,0,karaoke,{\k24}And {\k24}my {\k24}hands {\k49}are {\k104}tied
+Comment: 1,0:02:41.63,0:02:43.08,Default,,0,0,0,karaoke,{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Comment: 1,0:02:43.11,0:02:44.99,Default,,0,0,0,karaoke,{\k24}From {\k24}your {\k24}zom{\k24}bie {\k79}bite
+Comment: 1,0:02:45.07,0:02:47.02,Default,,0,0,0,karaoke,{\k24}No, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Comment: 1,0:02:47.04,0:02:49.47,Default,,0,0,0,karaoke,{\k24}But {\k24}the {\k24}feel{\k49}ing’s {\k36}right {\k12}~ {\k61}~
+Comment: 1,0:02:49.50,0:02:50.95,Default,,0,0,0,karaoke,{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Comment: 1,0:02:50.97,0:02:53.04,Default,,0,0,0,karaoke,{\k24}From {\k24}your {\k24}zom{\k24}bie {\k98}bite
+Comment: 1,0:02:53.43,0:02:55.38,Default,,0,0,0,karaoke,{\k24}We {\k12}ab{\k24}out {\k12}to {\k24}be {\k24}up {\k24}all {\k36}night
+Comment: 1,0:02:55.40,0:02:57.10,Default,,0,0,0,karaoke,{\k24}Wak{\k12}ing {\k36}up {\k24}a {\k24}zom{\k36}bie
+Comment: 1,0:02:57.12,0:02:59.06,Default,,0,0,0,karaoke,{\k24}So {\k24}put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Comment: 1,0:02:59.09,0:03:00.78,Default,,0,0,0,karaoke,{\k24}You {\k24}zom{\k12}bie{\k98}boy
+Comment: 1,0:03:01.30,0:03:03.24,Default,,0,0,0,karaoke,{\k24}We {\k12}ab{\k24}out {\k12}to {\k24}be {\k24}up {\k24}all {\k36}night
+Comment: 1,0:03:03.27,0:03:04.96,Default,,0,0,0,karaoke,{\k24}Wak{\k12}ing {\k36}up {\k24}a {\k24}zom{\k36}bie
+Comment: 1,0:03:04.99,0:03:06.93,Default,,0,0,0,karaoke,{\k24}So {\k24}put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Comment: 1,0:03:06.95,0:03:08.04,Default,,0,0,0,karaoke,{\k24}You {\k24}zom{\k12}bie{\k36}boy
+Dialogue: 1,0:00:00.00,0:00:02.29,Default,,0,0,0,fx,{\k55\fad(300,200)}{\k24}We {\k12}ab{\k24}out {\k12}to {\k24}be {\k24}up {\k24}all {\k36}night
+Dialogue: 1,0:00:01.41,0:00:04.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wak{\k12}ing {\k36}up {\k24}a {\k24}zom{\k36}bie
+Dialogue: 1,0:00:03.13,0:00:05.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k24}put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Dialogue: 1,0:00:05.10,0:00:09.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}zom{\k12}bie{\k233}boy
+Dialogue: 1,0:00:15.18,0:00:17.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}See {\k24}you {\k18}ov{\k18}er {\k67}there
+Dialogue: 1,0:00:16.90,0:00:19.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}In {\k12}the {\k24}back {\k49}of {\k24}this {\k24}par{\k36}ty
+Dialogue: 1,0:00:18.87,0:00:21.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}your {\k24}girl{\k24}friend {\k18}is{\k18}n’t {\k67}here
+Dialogue: 1,0:00:20.83,0:00:23.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Yeah, {\k12}your {\k24}girl{\k24}friend {\k18}is{\k18}n’t {\k86}here
+Dialogue: 1,0:00:23.05,0:00:25.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Boy {\k24}in{\k18}side {\k18}a {\k73}cage
+Dialogue: 1,0:00:24.77,0:00:27.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Look{\k12}in’ {\k24}an{\k49}gry {\k24}and {\k24}tir{\k36}ed
+Dialogue: 1,0:00:26.74,0:00:29.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Like {\k24}you’ve {\k24}been {\k18}up {\k18}for {\k67}days
+Dialogue: 1,0:00:28.70,0:00:31.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Like {\k24}you’ve {\k24}been {\k18}up {\k18}for {\k73}days
+Dialogue: 1,0:00:31.16,0:00:34.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}’Cuz {\k24}your {\k24}an {\k24}an{\k49}im{\k36}al
+Dialogue: 1,0:00:33.13,0:00:35.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}An {\k24}an{\k24}im{\k24}al {\k12}~
+Dialogue: 1,0:00:34.36,0:00:39.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}you’re {\k24}clos{\k24}~{\k49}ing {\k24}in {\k24}on {\k24}~ {\k24}me {\k24}~ {\k110}~
+Dialogue: 1,0:00:39.03,0:00:41.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Yeah, {\k24}your {\k24}an {\k24}an{\k49}im{\k36}al
+Dialogue: 1,0:00:41.00,0:00:43.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}An {\k24}an{\k24}im{\k24}al {\k12}~
+Dialogue: 1,0:00:42.22,0:00:46.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}it {\k24}just {\k24}~ {\k49}can’t {\k24}be {\k24}this {\k24}~ {\k153}way
+Dialogue: 1,0:00:46.16,0:00:49.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Oh, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Dialogue: 1,0:00:48.13,0:00:51.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}my {\k24}hands {\k49}are {\k104}tied
+Dialogue: 1,0:00:50.58,0:00:52.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Dialogue: 1,0:00:52.06,0:00:54.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}From {\k24}your {\k24}zom{\k24}bie {\k79}bite
+Dialogue: 1,0:00:54.03,0:00:56.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Dialogue: 1,0:00:55.99,0:00:59.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}the {\k24}feel{\k49}ing’s {\k36}right {\k12}~ {\k61}~
+Dialogue: 1,0:00:58.45,0:01:00.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Dialogue: 1,0:00:59.93,0:01:02.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}From {\k24}your {\k24}zom{\k24}bie {\k98}bite
+Dialogue: 1,0:01:02.39,0:01:05.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k12}ab{\k24}out {\k12}to {\k24}be {\k24}up {\k24}all {\k36}night
+Dialogue: 1,0:01:04.35,0:01:06.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wak{\k12}ing {\k36}up {\k24}a {\k24}zom{\k36}bie
+Dialogue: 1,0:01:06.07,0:01:08.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k24}put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Dialogue: 1,0:01:08.04,0:01:10.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}zom{\k12}bie{\k98}boy
+Dialogue: 1,0:01:10.25,0:01:12.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Think {\k24}you’re {\k18}real{\k18}ly {\k67}sly
+Dialogue: 1,0:01:11.97,0:01:14.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Like {\k12}a {\k24}li{\k49}on {\k12}on {\k12}the {\k24}hunt {\k36}for
+Dialogue: 1,0:01:13.94,0:01:16.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This {\k18}kit{\k30}ten {\k12}ov{\k24}er {\k67}here
+Dialogue: 1,0:01:15.91,0:01:18.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This {\k18}kit{\k30}ten {\k12}ov{\k24}er {\k86}here
+Dialogue: 1,0:01:18.12,0:01:20.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Bar {\k24}is {\k18}real{\k18}ly {\k73}dry
+Dialogue: 1,0:01:19.84,0:01:22.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}you {\k24}star{\k49}in’ {\k12}at {\k12}the {\k24}sun{\k36}rise
+Dialogue: 1,0:01:21.81,0:01:24.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Like {\k12}you’re {\k24}thir{\k24}sty {\k18}ov{\k18}er {\k67}there
+Dialogue: 1,0:01:23.78,0:01:26.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Like {\k12}you’re {\k24}thir{\k24}sty {\k18}ov{\k18}er {\k79}there
+Dialogue: 1,0:01:26.23,0:01:29.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}’Cuz {\k24}your {\k24}an {\k24}an{\k49}im{\k36}al
+Dialogue: 1,0:01:28.20,0:01:30.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}An {\k24}an{\k24}im{\k24}al {\k12}~
+Dialogue: 1,0:01:29.43,0:01:34.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}you’re {\k24}clos{\k24}~{\k49}ing {\k24}in {\k24}on {\k24}~ {\k24}me {\k24}~ {\k110}~
+Dialogue: 1,0:01:34.10,0:01:36.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Yeah, {\k24}your {\k24}an {\k24}an{\k49}im{\k36}al
+Dialogue: 1,0:01:36.07,0:01:38.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}An {\k24}an{\k24}im{\k24}al {\k12}~
+Dialogue: 1,0:01:37.30,0:01:42.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}it {\k24}just {\k24}~ {\k49}can’t {\k24}be {\k49}this {\k12}~ {\k73}way {\k73}~
+Dialogue: 1,0:01:41.23,0:01:44.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Oh, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Dialogue: 1,0:01:43.20,0:01:46.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}my {\k24}hands {\k49}are {\k104}tied
+Dialogue: 1,0:01:45.66,0:01:48.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Dialogue: 1,0:01:47.13,0:01:49.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}From {\k24}your {\k24}zom{\k24}bie {\k79}bite
+Dialogue: 1,0:01:49.10,0:01:51.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Dialogue: 1,0:01:51.07,0:01:54.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}the {\k24}feel{\k49}ing’s {\k36}right {\k12}~ {\k61}~
+Dialogue: 1,0:01:53.52,0:01:55.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Dialogue: 1,0:01:55.00,0:01:59.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}From {\k24}your {\k24}zom{\k24}bie {\k233}bite
+Dialogue: 1,0:02:01.39,0:02:03.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Dialogue: 1,0:02:03.11,0:02:07.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}zom{\k12}bie{\k233}boy
+Dialogue: 1,0:02:09.26,0:02:11.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Dialogue: 1,0:02:10.98,0:02:13.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}zom{\k12}bie{\k110}boy
+Dialogue: 1,0:02:12.95,0:02:17.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k49}don’t {\k49}want {\k49}you {\k24}to {\k24}stay {\k110}~
+Dialogue: 1,0:02:16.39,0:02:21.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}I {\k24}can’t {\k49}watch {\k49}you {\k49}walk {\k24}aw{\k24}ay {\k110}~
+Dialogue: 1,0:02:20.32,0:02:25.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}think {\k24}ab{\k49}out {\k49}you {\k49}in {\k24}my {\k24}dreams {\k110}~
+Dialogue: 1,0:02:24.26,0:02:26.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’re {\k24}bet{\k24}ter {\k49}off {\k36}a
+Dialogue: 1,0:02:25.98,0:02:33.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Fan{\k24}~{\k24}ta{\k196}sy {\k12}~ {\k184}~ {\k12}~ {\k122}~
+Dialogue: 1,0:02:32.62,0:02:36.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Good{\k24}bye, {\k18}I’ll {\k30}see {\k24}you {\k24}in {\k24}my {\k73}dreams
+Dialogue: 1,0:02:36.30,0:02:39.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Oh, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Dialogue: 1,0:02:38.27,0:02:41.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}my {\k24}hands {\k49}are {\k104}tied
+Dialogue: 1,0:02:40.73,0:02:43.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Dialogue: 1,0:02:42.21,0:02:44.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}From {\k24}your {\k24}zom{\k24}bie {\k79}bite
+Dialogue: 1,0:02:44.17,0:02:47.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No, {\k24}I {\k49}can’t {\k49}see {\k36}straight
+Dialogue: 1,0:02:46.14,0:02:49.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}the {\k24}feel{\k49}ing’s {\k36}right {\k12}~ {\k61}~
+Dialogue: 1,0:02:48.60,0:02:50.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}could {\k24}be {\k24}your {\k36}type
+Dialogue: 1,0:02:50.07,0:02:53.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}From {\k24}your {\k24}zom{\k24}bie {\k98}bite
+Dialogue: 1,0:02:52.53,0:02:55.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k12}ab{\k24}out {\k12}to {\k24}be {\k24}up {\k24}all {\k36}night
+Dialogue: 1,0:02:54.50,0:02:57.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wak{\k12}ing {\k36}up {\k24}a {\k24}zom{\k36}bie
+Dialogue: 1,0:02:56.22,0:02:59.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k24}put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Dialogue: 1,0:02:58.19,0:03:00.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}zom{\k12}bie{\k98}boy
+Dialogue: 1,0:03:00.40,0:03:03.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k12}ab{\k24}out {\k12}to {\k24}be {\k24}up {\k24}all {\k36}night
+Dialogue: 1,0:03:02.37,0:03:04.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wak{\k12}ing {\k36}up {\k24}a {\k24}zom{\k36}bie
+Dialogue: 1,0:03:04.09,0:03:06.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k24}put {\k24}your {\k24}paws {\k24}all {\k24}ov{\k12}er {\k24}me
+Dialogue: 1,0:03:06.05,0:03:08.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}zom{\k12}bie{\k36}boy

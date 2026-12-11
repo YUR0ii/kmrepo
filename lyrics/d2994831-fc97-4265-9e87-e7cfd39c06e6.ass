@@ -1,0 +1,118 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Great Gig In The Sky
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:38.48,0:00:40.49,Default,,0,0,0,karaoke,{\k11}And {\k11}I {\k23}am {\k27}not {\k19}frigh{\k23}tened {\k7}of {\k15}dy{\k47}ing
+Comment: 1,0:00:41.19,0:00:43.84,Default,,0,0,0,karaoke,{\k7}A{\k19}ny {\k23}time {\k19}will {\k39}do, {\k11}I {\k23}don’t {\k107}mind
+Comment: 1,0:00:46.70,0:00:48.71,Default,,0,0,0,karaoke,{\k23}Why {\k11}should {\k23}I {\k19}be {\k23}frigh{\k15}tened {\k11}of {\k7}dy{\k51}ing?
+Comment: 1,0:00:49.29,0:00:53.38,Default,,0,0,0,karaoke,{\k7}There’s {\k15}no {\k19}rea{\k23}son {\k11}for {\k19}it, {\k7}you’ve {\k11}got{\k15}ta {\k23}go {\k27}some{\k211}time
+Comment: 1,0:01:07.53,0:01:12.97,Default,,0,0,0,karaoke,{\k31}Oh{\k67}~ {\k31}oh{\k51}~ {\k83}oh {\k11}ee {\k35}ah {\k47}eh{\k35}~ {\k19}ah{\k115}~
+Comment: 1,0:01:12.95,0:01:15.53,Default,,0,0,0,karaoke,{\k11}Oo{\k15}~{\k39}~ {\k31}oh {\k27}ah {\k59}oh {\k15}eh{\k43}~
+Comment: 1,0:01:15.59,0:01:18.08,Default,,0,0,0,karaoke,{\k31}Oh{\k31}~{\k39}~{\k47}~ {\k15}ah{\k71}~
+Comment: 1,0:01:18.06,0:01:20.99,Default,,0,0,0,karaoke,{\k47}Ah {\k23}ah{\k19}~{\k23}~ {\k19}ah{\k51}~ {\k27}ah {\k27}ah {\k39}ah
+Comment: 1,0:01:20.97,0:01:24.19,Default,,0,0,0,karaoke,{\k31}Oh {\k31}oh {\k27}ah {\k27}eh {\k23}eh {\k23}eh {\k23}oh {\k31}eh {\k15}oh{\k23}~{\k47}~
+Comment: 1,0:01:24.17,0:01:26.30,Default,,0,0,0,karaoke,{\k15}Ay{\k39}~ {\k23}ee {\k39}oh {\k31}ah {\k51}oh
+Comment: 1,0:01:26.32,0:01:28.73,Default,,0,0,0,karaoke,{\k15}Oh{\k31}~{\k51}~ {\k15}oh{\k27}~{\k87}~
+Comment: 1,0:01:28.79,0:01:32.80,Default,,0,0,0,karaoke,{\k23}Oh{\k31}~ {\k95}oh {\k143}ah {\k95}ah
+Comment: 1,0:01:32.78,0:01:36.84,Default,,0,0,0,karaoke,{\k23}Ah{\k23}~{\k23}~ {\k39}ah{\k35}~ {\k19}ah{\k67}~ {\k51}ah {\k23}ah {\k31}ah{\k51}~
+Comment: 1,0:01:36.85,0:01:40.35,Default,,0,0,0,karaoke,{\k79}Ah {\k71}ah {\k39}ah {\k23}ah{\k47}~ {\k75}ah
+Comment: 1,0:01:40.37,0:01:43.78,Default,,0,0,0,karaoke,{\k23}Ah{\k87}~ {\k63}ah {\k15}ah{\k63}~ {\k75}ah
+Comment: 1,0:01:43.76,0:01:45.69,Default,,0,0,0,karaoke,{\k19}Ah{\k39}~{\k71}~ {\k51}ah
+Comment: 1,0:01:45.71,0:01:48.93,Default,,0,0,0,karaoke,{\k11}Oh{\k15}~ {\k35}oh {\k39}oh {\k59}oh {\k27}oh{\k11}~{\k23}~ {\k39}oh {\k43}oh
+Comment: 1,0:01:48.91,0:01:51.92,Default,,0,0,0,karaoke,{\k55}Oh {\k23}oh{\k39}~ {\k35}oh {\k11}oh{\k19}~{\k15}~{\k87}~
+Comment: 1,0:01:51.94,0:01:55.91,Default,,0,0,0,karaoke,{\k47}Oh {\k31}oh{\k71}~ {\k31}oh{\k31}~ {\k15}oh{\k39}~ {\k15}oh{\k31}~{\k19}~{\k47}~
+Comment: 1,0:01:55.93,0:01:57.74,Default,,0,0,0,karaoke,{\k39}Oh{\k51}~ {\k11}oh{\k39}~{\k27}~
+Comment: 1,0:01:57.72,0:02:01.70,Default,,0,0,0,karaoke,{\k51}Oh {\k23}oh{\k35}~ {\k19}oh{\k15}~{\k15}~{\k39}~ {\k19}oh{\k23}~{\k19}~{\k35}~{\k11}~{\k71}~
+Comment: 1,0:02:01.76,0:02:03.89,Default,,0,0,0,karaoke,{\k19}Oh{\k11}~{\k15}~{\k11}~{\k55}~ {\k19}oh{\k15}~{\k15}~{\k35}~
+Comment: 1,0:02:03.91,0:02:06.32,Default,,0,0,0,karaoke,{\k15}Oh{\k15}~{\k11}~{\k11}~{\k39}~ {\k23}oh {\k11}oh{\k7}~{\k7}~{\k27}~{\k55}~
+Comment: 1,0:02:06.38,0:02:09.12,Default,,0,0,0,karaoke,{\k39}Oh {\k63}oh {\k23}ah{\k87}~{\k47}~
+Comment: 1,0:02:09.10,0:02:11.15,Default,,0,0,0,karaoke,{\k23}Oh{\k7}~{\k19}~{\k7}~{\k23}~{\k11}~{\k27}~{\k71}~
+Comment: 1,0:02:11.17,0:02:14.50,Default,,0,0,0,karaoke,{\k19}Ah{\k11}~{\k71}~ {\k47}ah{\k35}~ {\k75}ah{\k19}~{\k39}~
+Comment: 1,0:02:14.52,0:02:18.22,Default,,0,0,0,karaoke,{\k75}Ah{\k43}~ {\k71}ah{\k39}~ {\k47}ah{\k19}~{\k59}~
+Comment: 1,0:02:18.55,0:02:22.76,Default,,0,0,0,karaoke,{\k47}Ah {\k11}ah{\k71}~ {\k15}ah{\k15}~{\k15}~{\k23}~ {\k15}ah{\k71}~ {\k63}ah{\k15}~{\k39}~
+Comment: 1,0:02:22.78,0:02:27.63,Default,,0,0,0,karaoke,{\k35}Oh {\k31}oh {\k115}oh {\k39}oo {\k251}oo
+Comment: 1,0:02:32.80,0:02:40.24,Default,,0,0,0,karaoke,{\k47}Oo{\k63}~{\k47}~ {\k95}oo{\k131}~ {\k27}oo{\k71}~ {\k23}oo{\k83}~ {\k23}oo{\k115}~
+Comment: 1,0:02:40.30,0:02:43.00,Default,,0,0,0,karaoke,{\k15}Oh{\k15}~{\k47}~ {\k15}oh{\k31}~{\k131}~
+Comment: 1,0:02:42.98,0:02:46.35,Default,,0,0,0,karaoke,{\k15}Oh{\k23}~ {\k31}oh {\k63}oh {\k23}oh{\k23}~{\k143}~
+Comment: 1,0:02:47.13,0:02:54.29,Default,,0,0,0,karaoke,{\k31}Oh {\k31}oh {\k23}oh{\k39}~ {\k15}oh{\k23}~ {\k31}ah {\k15}oh {\k39}ah {\k23}oh{\k39}~{\k47}~{\k39}~ {\k163}ah {\k31}ah{\k15}~{\k87}~
+Comment: 1,0:02:54.99,0:02:57.56,Default,,0,0,0,karaoke,{\k11}Ah{\k11}~{\k119}~ {\k39}ah {\k63}ah
+Comment: 1,0:02:57.54,0:03:05.26,Default,,0,0,0,karaoke,{\k15}Ah{\k47}~ {\k15}ah{\k127}~ {\k23}ah{\k31}~ {\k23}oh {\k15}ah{\k63}~ {\k23}eh {\k11}eh{\k23}~ {\k11}eh{\k27}~ {\k11}eh{\k23}~ {\k11}eh {\k27}eh {\k31}eh {\k31}eh {\k27}eh {\k7}eh{\k23}~ {\k7}eh{\k19}~ {\k7}eh{\k59}~
+Comment: 1,0:03:05.72,0:03:11.93,Default,,0,0,0,karaoke,{\k15}Ah{\k35}~ {\k15}ah{\k19}~{\k23}~{\k91}~ {\k19}ah{\k147}~ {\k19}ah{\k87}~ {\k83}ah {\k47}ah
+Comment: 1,0:03:11.91,0:03:15.96,Default,,0,0,0,karaoke,{\k103}Ah {\k87}ah {\k87}ah {\k115}ah
+Comment: 1,0:03:16.14,0:03:21.62,Default,,0,0,0,karaoke,{\k15}Ah{\k19}~{\k31}~ {\k27}oh {\k15}ah{\k71}~ {\k15}oh{\k79}~ {\k31}oh{\k63}~{\k23}~{\k43}~{\k95}~
+Comment: 1,0:03:22.60,0:03:28.45,Default,,0,0,0,karaoke,{\k47}Oh{\k23}~{\k39}~{\k31}~{\k119}~ {\k135}oh {\k23}oh{\k151}~
+Comment: 1,0:03:28.47,0:03:36.23,Default,,0,0,0,karaoke,{\k47}Oh{\k247}~ {\k470}oo
+Comment: 1,0:03:37.72,0:03:39.50,Default,,0,0,0,karaoke,{\k23}Oh{\k51}~ {\k27}oh {\k31}oh{\k31}~
+Comment: 1,0:03:39.48,0:03:44.01,Default,,0,0,0,karaoke,{\k19}Oh{\k23}~ {\k27}oh{\k31}~ {\k95}ah {\k15}ah{\k15}~{\k11}~{\k63}~ {\k27}oo {\k27}oo {\k19}oo{\k7}~{\k51}~
+Comment: 1,0:03:44.03,0:03:45.89,Default,,0,0,0,karaoke,{\k11}Oh{\k19}~{\k15}~{\k91}~{\k35}~
+Comment: 1,0:03:45.87,0:03:50.16,Default,,0,0,0,karaoke,{\k35}Oh{\k19}~ {\k15}oo{\k87}~ {\k39}oo {\k55}oo {\k31}oo{\k31}~ {\k99}oo
+Comment: 1,0:03:51.01,0:03:54.86,Default,,0,0,0,karaoke,{\k59}Oh {\k19}oh{\k39}~ {\k19}oh{\k67}~{\k23}~ {\k143}oh
+Comment: 1,0:03:54.88,0:03:59.89,Default,,0,0,0,karaoke,{\k35}Oh{\k11}~ {\k23}oh{\k107}~ {\k47}ah {\k15}ah{\k143}~ {\k7}ah{\k35}~ {\k59}ah
+Comment: 1,0:04:01.39,0:04:05.72,Default,,0,0,0,karaoke,{\k11}Oh{\k99}~ {\k15}ah{\k59}~ {\k79}ah {\k11}oh{\k19}~{\k23}~{\k99}~
+Comment: 1,0:04:06.62,0:04:11.14,Default,,0,0,0,karaoke,{\k15}Ah{\k39}~ {\k47}ah {\k47}oh {\k47}oh {\k55}oh {\k79}oh {\k11}oh{\k15}~{\k79}~
+Comment: 1,0:04:12.00,0:04:15.37,Default,,0,0,0,karaoke,{\k11}Oh{\k187}~ {\k19}oh{\k107}~
+Comment: 1,0:04:16.51,0:04:25.83,Default,,0,0,0,karaoke,{\k23}Oh{\k83}~ {\k35}oh{\k23}~{\k43}~ {\k15}ah{\k103}~{\k131}~{\k71}~{\k95}~ {\k19}ah{\k95}~ {\k175}ah
+Comment: 1,0:04:27.13,0:04:28.26,Default,,0,0,0,karaoke,{\k27}Oh{\k31}~{\k23}~{\k19}~
+Dialogue: 1,0:00:37.58,0:00:40.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}I {\k23}am {\k27}not {\k19}frigh{\k23}tened {\k7}of {\k15}dy{\k47}ing
+Dialogue: 1,0:00:40.29,0:00:43.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}A{\k19}ny {\k23}time {\k19}will {\k39}do, {\k11}I {\k23}don’t {\k107}mind
+Dialogue: 1,0:00:45.80,0:00:48.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Why {\k11}should {\k23}I {\k19}be {\k23}frigh{\k15}tened {\k11}of {\k7}dy{\k51}ing?
+Dialogue: 1,0:00:48.39,0:00:53.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}There’s {\k15}no {\k19}rea{\k23}son {\k11}for {\k19}it, {\k7}you’ve {\k11}got{\k15}ta {\k23}go {\k27}some{\k211}time
+Dialogue: 1,0:01:06.63,0:01:12.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Oh{\k67}~ {\k31}oh{\k51}~ {\k83}oh {\k11}ee {\k35}ah {\k47}eh{\k35}~ {\k19}ah{\k115}~
+Dialogue: 1,0:01:12.05,0:01:15.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oo{\k15}~{\k39}~ {\k31}oh {\k27}ah {\k59}oh {\k15}eh{\k43}~
+Dialogue: 1,0:01:14.69,0:01:18.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Oh{\k31}~{\k39}~{\k47}~ {\k15}ah{\k71}~
+Dialogue: 1,0:01:17.16,0:01:20.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Ah {\k23}ah{\k19}~{\k23}~ {\k19}ah{\k51}~ {\k27}ah {\k27}ah {\k39}ah
+Dialogue: 1,0:01:20.07,0:01:24.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Oh {\k31}oh {\k27}ah {\k27}eh {\k23}eh {\k23}eh {\k23}oh {\k31}eh {\k15}oh{\k23}~{\k47}~
+Dialogue: 1,0:01:23.27,0:01:26.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ay{\k39}~ {\k23}ee {\k39}oh {\k31}ah {\k51}oh
+Dialogue: 1,0:01:25.42,0:01:28.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k31}~{\k51}~ {\k15}oh{\k27}~{\k87}~
+Dialogue: 1,0:01:27.89,0:01:32.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Oh{\k31}~ {\k95}oh {\k143}ah {\k95}ah
+Dialogue: 1,0:01:31.88,0:01:36.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ah{\k23}~{\k23}~ {\k39}ah{\k35}~ {\k19}ah{\k67}~ {\k51}ah {\k23}ah {\k31}ah{\k51}~
+Dialogue: 1,0:01:35.95,0:01:40.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Ah {\k71}ah {\k39}ah {\k23}ah{\k47}~ {\k75}ah
+Dialogue: 1,0:01:39.47,0:01:43.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ah{\k87}~ {\k63}ah {\k15}ah{\k63}~ {\k75}ah
+Dialogue: 1,0:01:42.86,0:01:45.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ah{\k39}~{\k71}~ {\k51}ah
+Dialogue: 1,0:01:44.81,0:01:48.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k15}~ {\k35}oh {\k39}oh {\k59}oh {\k27}oh{\k11}~{\k23}~ {\k39}oh {\k43}oh
+Dialogue: 1,0:01:48.01,0:01:51.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Oh {\k23}oh{\k39}~ {\k35}oh {\k11}oh{\k19}~{\k15}~{\k87}~
+Dialogue: 1,0:01:51.04,0:01:55.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Oh {\k31}oh{\k71}~ {\k31}oh{\k31}~ {\k15}oh{\k39}~ {\k15}oh{\k31}~{\k19}~{\k47}~
+Dialogue: 1,0:01:55.03,0:01:57.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Oh{\k51}~ {\k11}oh{\k39}~{\k27}~
+Dialogue: 1,0:01:56.82,0:02:01.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Oh {\k23}oh{\k35}~ {\k19}oh{\k15}~{\k15}~{\k39}~ {\k19}oh{\k23}~{\k19}~{\k35}~{\k11}~{\k71}~
+Dialogue: 1,0:02:00.86,0:02:03.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Oh{\k11}~{\k15}~{\k11}~{\k55}~ {\k19}oh{\k15}~{\k15}~{\k35}~
+Dialogue: 1,0:02:03.01,0:02:06.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k15}~{\k11}~{\k11}~{\k39}~ {\k23}oh {\k11}oh{\k7}~{\k7}~{\k27}~{\k55}~
+Dialogue: 1,0:02:05.48,0:02:09.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Oh {\k63}oh {\k23}ah{\k87}~{\k47}~
+Dialogue: 1,0:02:08.20,0:02:11.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Oh{\k7}~{\k19}~{\k7}~{\k23}~{\k11}~{\k27}~{\k71}~
+Dialogue: 1,0:02:10.27,0:02:14.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ah{\k11}~{\k71}~ {\k47}ah{\k35}~ {\k75}ah{\k19}~{\k39}~
+Dialogue: 1,0:02:13.62,0:02:18.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Ah{\k43}~ {\k71}ah{\k39}~ {\k47}ah{\k19}~{\k59}~
+Dialogue: 1,0:02:17.65,0:02:22.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Ah {\k11}ah{\k71}~ {\k15}ah{\k15}~{\k15}~{\k23}~ {\k15}ah{\k71}~ {\k63}ah{\k15}~{\k39}~
+Dialogue: 1,0:02:21.88,0:02:27.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k31}oh {\k115}oh {\k39}oo {\k251}oo
+Dialogue: 1,0:02:31.90,0:02:40.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Oo{\k63}~{\k47}~ {\k95}oo{\k131}~ {\k27}oo{\k71}~ {\k23}oo{\k83}~ {\k23}oo{\k115}~
+Dialogue: 1,0:02:39.40,0:02:43.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k15}~{\k47}~ {\k15}oh{\k31}~{\k131}~
+Dialogue: 1,0:02:42.08,0:02:46.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k23}~ {\k31}oh {\k63}oh {\k23}oh{\k23}~{\k143}~
+Dialogue: 1,0:02:46.23,0:02:54.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Oh {\k31}oh {\k23}oh{\k39}~ {\k15}oh{\k23}~ {\k31}ah {\k15}oh {\k39}ah {\k23}oh{\k39}~{\k47}~{\k39}~ {\k163}ah {\k31}ah{\k15}~{\k87}~
+Dialogue: 1,0:02:54.09,0:02:57.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ah{\k11}~{\k119}~ {\k39}ah {\k63}ah
+Dialogue: 1,0:02:56.64,0:03:05.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ah{\k47}~ {\k15}ah{\k127}~ {\k23}ah{\k31}~ {\k23}oh {\k15}ah{\k63}~ {\k23}eh {\k11}eh{\k23}~ {\k11}eh{\k27}~ {\k11}eh{\k23}~ {\k11}eh {\k27}eh {\k31}eh {\k31}eh {\k27}eh {\k7}eh{\k23}~ {\k7}eh{\k19}~ {\k7}eh{\k59}~
+Dialogue: 1,0:03:04.82,0:03:11.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ah{\k35}~ {\k15}ah{\k19}~{\k23}~{\k91}~ {\k19}ah{\k147}~ {\k19}ah{\k87}~ {\k83}ah {\k47}ah
+Dialogue: 1,0:03:11.01,0:03:15.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Ah {\k87}ah {\k87}ah {\k115}ah
+Dialogue: 1,0:03:15.24,0:03:21.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ah{\k19}~{\k31}~ {\k27}oh {\k15}ah{\k71}~ {\k15}oh{\k79}~ {\k31}oh{\k63}~{\k23}~{\k43}~{\k95}~
+Dialogue: 1,0:03:21.70,0:03:28.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Oh{\k23}~{\k39}~{\k31}~{\k119}~ {\k135}oh {\k23}oh{\k151}~
+Dialogue: 1,0:03:27.57,0:03:36.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Oh{\k247}~ {\k470}oo
+Dialogue: 1,0:03:36.82,0:03:39.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Oh{\k51}~ {\k27}oh {\k31}oh{\k31}~
+Dialogue: 1,0:03:38.58,0:03:44.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Oh{\k23}~ {\k27}oh{\k31}~ {\k95}ah {\k15}ah{\k15}~{\k11}~{\k63}~ {\k27}oo {\k27}oo {\k19}oo{\k7}~{\k51}~
+Dialogue: 1,0:03:43.13,0:03:45.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k19}~{\k15}~{\k91}~{\k35}~
+Dialogue: 1,0:03:44.97,0:03:50.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh{\k19}~ {\k15}oo{\k87}~ {\k39}oo {\k55}oo {\k31}oo{\k31}~ {\k99}oo
+Dialogue: 1,0:03:50.11,0:03:54.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Oh {\k19}oh{\k39}~ {\k19}oh{\k67}~{\k23}~ {\k143}oh
+Dialogue: 1,0:03:53.98,0:03:59.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh{\k11}~ {\k23}oh{\k107}~ {\k47}ah {\k15}ah{\k143}~ {\k7}ah{\k35}~ {\k59}ah
+Dialogue: 1,0:04:00.49,0:04:05.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k99}~ {\k15}ah{\k59}~ {\k79}ah {\k11}oh{\k19}~{\k23}~{\k99}~
+Dialogue: 1,0:04:05.72,0:04:11.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ah{\k39}~ {\k47}ah {\k47}oh {\k47}oh {\k55}oh {\k79}oh {\k11}oh{\k15}~{\k79}~
+Dialogue: 1,0:04:11.10,0:04:15.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k187}~ {\k19}oh{\k107}~
+Dialogue: 1,0:04:15.61,0:04:25.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Oh{\k83}~ {\k35}oh{\k23}~{\k43}~ {\k15}ah{\k103}~{\k131}~{\k71}~{\k95}~ {\k19}ah{\k95}~ {\k175}ah
+Dialogue: 1,0:04:26.23,0:04:28.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Oh{\k31}~{\k23}~{\k19}~

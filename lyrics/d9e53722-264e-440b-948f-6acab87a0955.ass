@@ -1,0 +1,74 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: I Don’t Want To Spoil The Party
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:10.00,0:00:14.25,Default,,0,0,0,karaoke,{\k31}I {\k31}don’t {\k31}want {\k15}to {\k47}spoil {\k15}the {\k47}par{\k31}ty {\k15}so {\k39}I’ll {\k47}go{\k15}~{\k47}~
+Comment: 1,0:00:14.93,0:00:19.19,Default,,0,0,0,karaoke,{\k31}I {\k31}would {\k31}hate {\k31}my {\k15}di{\k31}sap{\k47}point {\k47}ment {\k39}to {\k47}show{\k15}~{\k47}~
+Comment: 1,0:00:20.18,0:00:22.48,Default,,0,0,0,karaoke,{\k31}There’s {\k31}no{\k31}thing {\k31}for {\k23}me {\k70}here
+Comment: 1,0:00:22.85,0:00:24.87,Default,,0,0,0,karaoke,{\k15}So {\k31}I {\k31}will {\k15}di{\k31}sap{\k66}pear
+Comment: 1,0:00:24.89,0:00:29.14,Default,,0,0,0,karaoke,{\k15}If {\k31}she {\k15}turns{\k31}~ {\k31}up {\k15}while {\k31}I’m {\k15}gone{\k31}~, {\k31}please, {\k31}let {\k23}me {\k47}know{\k15}~{\k47}~
+Comment: 1,0:00:30.37,0:00:34.15,Default,,0,0,0,karaoke,{\k15}I’ve {\k15}had {\k23}a {\k31}drink {\k39}or {\k39}two {\k15}and {\k31}I {\k39}don’t {\k47}care{\k15}~{\k54}~
+Comment: 1,0:00:34.76,0:00:39.09,Default,,0,0,0,karaoke,{\k31}There’s {\k39}no {\k15}fun {\k47}in {\k15}what {\k31}I {\k39}do {\k31}if {\k31}she’s {\k31}not {\k47}there{\k15}~{\k47}~
+Comment: 1,0:00:40.17,0:00:42.31,Default,,0,0,0,karaoke,{\k15}I {\k31}won{\k31}der {\k31}what {\k31}went {\k62}wrong
+Comment: 1,0:00:42.68,0:00:44.73,Default,,0,0,0,karaoke,{\k15}I’ve {\k31}wait{\k15}ed {\k31}far {\k31}too {\k70}long
+Comment: 1,0:00:45.18,0:00:48.97,Default,,0,0,0,karaoke,{\k15}I {\k31}think {\k31}I’ll {\k31}take {\k15}a {\k15}walk{\k31}~ {\k31}and {\k31}look {\k23}for {\k47}her{\k15}~{\k47}~
+Comment: 1,0:00:49.65,0:00:52.34,Default,,0,0,0,karaoke,{\k31}Though {\k15}to{\k47}night {\k31}she’s {\k31}made {\k23}me {\k78}sad
+Comment: 1,0:00:52.86,0:00:57.20,Default,,0,0,0,karaoke,{\k125}I {\k125}still {\k117}love {\k54}her
+Comment: 1,0:00:57.17,0:00:59.86,Default,,0,0,0,karaoke,{\k15}If {\k39}I {\k39}find {\k15}her {\k47}I’ll {\k23}be {\k78}glad
+Comment: 1,0:01:00.31,0:01:04.68,Default,,0,0,0,karaoke,{\k125}I {\k125}still {\k117}love {\k58}her
+Comment: 1,0:01:04.70,0:01:09.03,Default,,0,0,0,karaoke,{\k31}I {\k23}don’t {\k31}want {\k31}to {\k31}spoil {\k23}the {\k39}par{\k39}ty {\k15}so {\k39}I’ll {\k47}go{\k15}~{\k54}~
+Comment: 1,0:01:09.71,0:01:14.04,Default,,0,0,0,karaoke,{\k31}I {\k31}would {\k31}hate {\k31}my {\k15}di{\k31}sap{\k47}point{\k54}ment {\k39}to {\k47}show{\k15}~{\k47}~
+Comment: 1,0:01:15.20,0:01:17.34,Default,,0,0,0,karaoke,{\k15}There’s {\k23}no{\k31}thing {\k39}for {\k23}me {\k70}here
+Comment: 1,0:01:17.71,0:01:19.73,Default,,0,0,0,karaoke,{\k15}So {\k31}I {\k31}will {\k23}di{\k31}sap{\k58}pear
+Comment: 1,0:01:19.74,0:01:25.76,Default,,0,0,0,karaoke,{\k15}If {\k31}she {\k15}turns{\k31}~ {\k31}up {\k15}while {\k39}I’m {\k15}gone{\k23}~, {\k31}please, {\k31}let {\k23}me {\k54}know{\k15}~{\k215}~
+Comment: 1,0:01:45.06,0:01:47.67,Default,,0,0,0,karaoke,{\k31}Though {\k15}to{\k47}night {\k31}she’s {\k31}made {\k15}me {\k78}sad
+Comment: 1,0:01:48.27,0:01:52.60,Default,,0,0,0,karaoke,{\k125}I {\k125}still {\k117}love {\k54}her
+Comment: 1,0:01:52.58,0:01:55.27,Default,,0,0,0,karaoke,{\k23}If {\k31}I {\k39}find {\k23}her {\k39}I’ll {\k23}be {\k78}glad
+Comment: 1,0:01:55.79,0:01:58.25,Default,,0,0,0,karaoke,{\k125}I {\k109}still
+Comment: 1,0:01:58.30,0:02:00.05,Default,,0,0,0,karaoke,{\k117}Love {\k47}her
+Comment: 1,0:02:00.03,0:02:04.52,Default,,0,0,0,karaoke,{\k15}You {\k15}know, {\k31}I’ve {\k39}had {\k31}a {\k31}drink {\k23}or {\k47}two {\k15}and {\k31}I {\k39}don’t {\k47}care{\k15}~{\k54}~
+Comment: 1,0:02:05.20,0:02:09.53,Default,,0,0,0,karaoke,{\k31}There’s {\k31}no {\k15}fun {\k47}in {\k15}what {\k31}I {\k47}do {\k31}if {\k31}she’s {\k31}not {\k47}there{\k15}~{\k47}~
+Comment: 1,0:02:10.76,0:02:12.74,Default,,0,0,0,karaoke,{\k15}I {\k31}won{\k15}der {\k31}what {\k31}went {\k62}wrong
+Comment: 1,0:02:13.27,0:02:15.33,Default,,0,0,0,karaoke,{\k15}I’ve {\k31}wait{\k15}ed {\k31}far {\k31}too {\k70}long
+Comment: 1,0:02:15.62,0:02:19.25,Default,,0,0,0,karaoke,{\k31}I {\k31}think {\k31}I’ll {\k31}take {\k23}a {\k39}walk {\k31}and {\k31}look {\k31}for {\k47}her{\k15}~{\k7}~.
+Dialogue: 1,0:00:09.10,0:00:14.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}don’t {\k31}want {\k15}to {\k47}spoil {\k15}the {\k47}par{\k31}ty {\k15}so {\k39}I’ll {\k47}go{\k15}~{\k47}~
+Dialogue: 1,0:00:14.03,0:00:19.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}would {\k31}hate {\k31}my {\k15}di{\k31}sap{\k47}point {\k47}ment {\k39}to {\k47}show{\k15}~{\k47}~
+Dialogue: 1,0:00:19.28,0:00:22.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}There’s {\k31}no{\k31}thing {\k31}for {\k23}me {\k70}here
+Dialogue: 1,0:00:21.95,0:00:24.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k31}I {\k31}will {\k15}di{\k31}sap{\k66}pear
+Dialogue: 1,0:00:23.99,0:00:29.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}If {\k31}she {\k15}turns{\k31}~ {\k31}up {\k15}while {\k31}I’m {\k15}gone{\k31}~, {\k31}please, {\k31}let {\k23}me {\k47}know{\k15}~{\k47}~
+Dialogue: 1,0:00:29.47,0:00:34.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’ve {\k15}had {\k23}a {\k31}drink {\k39}or {\k39}two {\k15}and {\k31}I {\k39}don’t {\k47}care{\k15}~{\k54}~
+Dialogue: 1,0:00:33.86,0:00:39.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}There’s {\k39}no {\k15}fun {\k47}in {\k15}what {\k31}I {\k39}do {\k31}if {\k31}she’s {\k31}not {\k47}there{\k15}~{\k47}~
+Dialogue: 1,0:00:39.27,0:00:42.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k31}won{\k31}der {\k31}what {\k31}went {\k62}wrong
+Dialogue: 1,0:00:41.78,0:00:44.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’ve {\k31}wait{\k15}ed {\k31}far {\k31}too {\k70}long
+Dialogue: 1,0:00:44.28,0:00:48.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k31}think {\k31}I’ll {\k31}take {\k15}a {\k15}walk{\k31}~ {\k31}and {\k31}look {\k23}for {\k47}her{\k15}~{\k47}~
+Dialogue: 1,0:00:48.75,0:00:52.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Though {\k15}to{\k47}night {\k31}she’s {\k31}made {\k23}me {\k78}sad
+Dialogue: 1,0:00:51.96,0:00:57.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k125}I {\k125}still {\k117}love {\k54}her
+Dialogue: 1,0:00:56.27,0:00:59.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}If {\k39}I {\k39}find {\k15}her {\k47}I’ll {\k23}be {\k78}glad
+Dialogue: 1,0:00:59.41,0:01:04.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k125}I {\k125}still {\k117}love {\k58}her
+Dialogue: 1,0:01:03.80,0:01:09.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k23}don’t {\k31}want {\k31}to {\k31}spoil {\k23}the {\k39}par{\k39}ty {\k15}so {\k39}I’ll {\k47}go{\k15}~{\k54}~
+Dialogue: 1,0:01:08.81,0:01:14.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}would {\k31}hate {\k31}my {\k15}di{\k31}sap{\k47}point{\k54}ment {\k39}to {\k47}show{\k15}~{\k47}~
+Dialogue: 1,0:01:14.30,0:01:17.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}There’s {\k23}no{\k31}thing {\k39}for {\k23}me {\k70}here
+Dialogue: 1,0:01:16.81,0:01:19.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k31}I {\k31}will {\k23}di{\k31}sap{\k58}pear
+Dialogue: 1,0:01:18.84,0:01:25.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}If {\k31}she {\k15}turns{\k31}~ {\k31}up {\k15}while {\k39}I’m {\k15}gone{\k23}~, {\k31}please, {\k31}let {\k23}me {\k54}know{\k15}~{\k215}~
+Dialogue: 1,0:01:44.16,0:01:47.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Though {\k15}to{\k47}night {\k31}she’s {\k31}made {\k15}me {\k78}sad
+Dialogue: 1,0:01:47.37,0:01:52.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k125}I {\k125}still {\k117}love {\k54}her
+Dialogue: 1,0:01:51.68,0:01:55.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k31}I {\k39}find {\k23}her {\k39}I’ll {\k23}be {\k78}glad
+Dialogue: 1,0:01:54.89,0:01:58.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k125}I {\k109}still
+Dialogue: 1,0:01:57.40,0:02:00.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k117}Love {\k47}her
+Dialogue: 1,0:01:59.13,0:02:04.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k15}know, {\k31}I’ve {\k39}had {\k31}a {\k31}drink {\k23}or {\k47}two {\k15}and {\k31}I {\k39}don’t {\k47}care{\k15}~{\k54}~
+Dialogue: 1,0:02:04.30,0:02:09.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}There’s {\k31}no {\k15}fun {\k47}in {\k15}what {\k31}I {\k47}do {\k31}if {\k31}she’s {\k31}not {\k47}there{\k15}~{\k47}~
+Dialogue: 1,0:02:09.86,0:02:12.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k31}won{\k15}der {\k31}what {\k31}went {\k62}wrong
+Dialogue: 1,0:02:12.37,0:02:15.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’ve {\k31}wait{\k15}ed {\k31}far {\k31}too {\k70}long
+Dialogue: 1,0:02:14.72,0:02:19.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}think {\k31}I’ll {\k31}take {\k23}a {\k39}walk {\k31}and {\k31}look {\k31}for {\k47}her{\k15}~{\k7}~.

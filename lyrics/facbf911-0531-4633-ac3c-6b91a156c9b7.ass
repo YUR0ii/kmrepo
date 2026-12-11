@@ -1,0 +1,184 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Catalyst
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:18.61,0:00:21.14,Default,,0,0,0,karaoke,{\k56}God {\k50}bless {\k43}us {\k18}e{\k43}ver{\k31}yone
+Comment: 1,0:00:21.11,0:00:22.71,Default,,0,0,0,karaoke,{\k25}We’re{\k25}~ {\k37}bro{\k31}ken {\k18}peo{\k12}ple
+Comment: 1,0:00:22.67,0:00:24.71,Default,,0,0,0,karaoke,{\k25}Li{\k25}ving {\k18}un{\k25}der {\k25}loa{\k37}ded {\k37}gun
+Comment: 1,0:00:24.73,0:00:26.64,Default,,0,0,0,karaoke,{\k18}And {\k25}it {\k37}can’t {\k31}be {\k37}out{\k31}fought
+Comment: 1,0:00:26.67,0:00:28.52,Default,,0,0,0,karaoke,{\k31}It {\k37}can’t {\k31}be {\k43}out{\k31}done
+Comment: 1,0:00:28.48,0:00:30.27,Default,,0,0,0,karaoke,{\k25}It {\k43}can’t {\k31}be {\k37}out {\k31}matched
+Comment: 1,0:00:30.29,0:00:31.96,Default,,0,0,0,karaoke,{\k25}It {\k37}can’t {\k25}be {\k37}out{\k31}run
+Comment: 1,0:00:31.92,0:00:32.96,Default,,0,0,0,karaoke,{\k93}No
+Comment: 1,0:00:32.98,0:00:35.46,Default,,0,0,0,karaoke,{\k43}God {\k43}bless {\k50}us {\k25}e{\k37}ver{\k37}yone
+Comment: 1,0:00:35.48,0:00:36.96,Default,,0,0,0,karaoke,{\k25}We’re{\k12}~ {\k37}bro{\k25}ken {\k25}peo{\k12}ple
+Comment: 1,0:00:36.92,0:00:38.96,Default,,0,0,0,karaoke,{\k25}Li{\k25}ving {\k18}un{\k25}der {\k31}loa{\k37}ded {\k31}gun
+Comment: 1,0:00:38.98,0:00:40.89,Default,,0,0,0,karaoke,{\k18}And {\k18}it {\k43}can’t {\k31}be {\k37}out{\k31}fought
+Comment: 1,0:00:40.92,0:00:42.64,Default,,0,0,0,karaoke,{\k25}It {\k37}can’t {\k31}be {\k37}out{\k31}done
+Comment: 1,0:00:42.67,0:00:44.46,Default,,0,0,0,karaoke,{\k31}It {\k37}can’t {\k31}be {\k37}out {\k31}matched
+Comment: 1,0:00:44.48,0:00:46.27,Default,,0,0,0,karaoke,{\k25}It {\k43}can’t {\k25}be {\k43}out{\k31}run
+Comment: 1,0:00:46.23,0:00:47.33,Default,,0,0,0,karaoke,{\k50}No{\k50}~
+Comment: 1,0:00:47.36,0:00:50.71,Default,,0,0,0,karaoke,{\k31}And {\k25}when {\k31}I {\k25}clo{\k43}~se {\k50}my {\k43}eyes {\k25}to{\k50}night
+Comment: 1,0:00:50.73,0:00:54.33,Default,,0,0,0,karaoke,{\k43}To {\k43}sym{\k31}pho{\k43}nies {\k43}of {\k37}blin{\k50}ding {\k25}li{\k31}~ght
+Comment: 1,0:00:54.36,0:00:56.77,Default,,0,0,0,karaoke,{\k37}God {\k50}bless {\k37}us {\k25}e{\k43}ver{\k37}yone
+Comment: 1,0:00:56.79,0:00:58.27,Default,,0,0,0,karaoke,{\k18}We’re{\k18}~ {\k37}bro{\k31}ken {\k18}peo{\k12}ple
+Comment: 1,0:00:58.29,0:01:00.39,Default,,0,0,0,karaoke,{\k18}Li{\k25}ving {\k18}un{\k25}der {\k25}loa{\k43}ded {\k43}gun
+Comment: 1,0:01:00.42,0:01:01.58,Default,,0,0,0,karaoke,{\k50}Oh{\k56}~
+Comment: 1,0:01:01.61,0:01:04.96,Default,,0,0,0,karaoke,{\k25}Like {\k25}me{\k43}mo{\k62}ries {\k43}in {\k43}cold {\k25}de{\k56}cay
+Comment: 1,0:01:04.98,0:01:08.52,Default,,0,0,0,karaoke,{\k43}Trans{\k37}mis{\k31}sions {\k43}e{\k37}cho{\k50}ing {\k43}a{\k56}way
+Comment: 1,0:01:08.54,0:01:12.08,Default,,0,0,0,karaoke,{\k37}Far {\k43}from {\k25}the {\k25}wo{\k43}~rld {\k25}of {\k43}you {\k37}and {\k62}I
+Comment: 1,0:01:12.11,0:01:20.27,Default,,0,0,0,karaoke,{\k43}Where {\k43}o{\k25}ceans {\k43}bleed {\k43}in{\k43}to {\k37}the {\k25}sky{\k500}~
+Comment: 1,0:01:29.79,0:01:32.33,Default,,0,0,0,karaoke,{\k43}God {\k56}save {\k43}us {\k25}e{\k37}ver{\k37}yone
+Comment: 1,0:01:32.36,0:01:33.14,Default,,0,0,0,karaoke,{\k18}Will {\k25}we {\k25}burn
+Comment: 1,0:01:33.17,0:01:35.83,Default,,0,0,0,karaoke,{\k25}In{\k25}side {\k18}the {\k18}fi{\k25}res {\k25}of {\k18}a {\k18}thou{\k37}sand {\k43}suns
+Comment: 1,0:01:35.86,0:01:37.77,Default,,0,0,0,karaoke,{\k25}For {\k18}the {\k43}sins {\k25}of {\k37}our {\k31}hand
+Comment: 1,0:01:37.79,0:01:39.58,Default,,0,0,0,karaoke,{\k25}The {\k43}sins {\k25}of {\k43}our {\k31}tongue
+Comment: 1,0:01:39.61,0:01:41.39,Default,,0,0,0,karaoke,{\k25}The {\k43}sins {\k25}of {\k37}our {\k25}fa{\k12}ther
+Comment: 1,0:01:41.36,0:01:43.08,Default,,0,0,0,karaoke,{\k25}The {\k43}sins {\k25}of {\k37}our {\k31}young
+Comment: 1,0:01:43.11,0:01:44.08,Default,,0,0,0,karaoke,{\k87}No
+Comment: 1,0:01:44.11,0:01:46.46,Default,,0,0,0,karaoke,{\k37}God {\k50}save {\k43}us {\k25}e{\k37}ver{\k31}yone
+Comment: 1,0:01:46.48,0:01:47.33,Default,,0,0,0,karaoke,{\k25}Will {\k18}we {\k31}burn
+Comment: 1,0:01:47.36,0:01:50.08,Default,,0,0,0,karaoke,{\k18}In{\k25}side {\k31}the {\k18}fi{\k25}res {\k25}of {\k18}a {\k25}thou{\k31}sand {\k43}suns
+Comment: 1,0:01:50.11,0:01:52.08,Default,,0,0,0,karaoke,{\k25}For {\k18}the {\k43}sins {\k25}of {\k43}our {\k31}hand
+Comment: 1,0:01:52.04,0:01:53.77,Default,,0,0,0,karaoke,{\k25}The {\k43}sins {\k25}of {\k37}our {\k31}tongue
+Comment: 1,0:01:53.79,0:01:55.58,Default,,0,0,0,karaoke,{\k25}The {\k43}sins {\k25}of {\k43}our {\k25}fa{\k6}ther
+Comment: 1,0:01:55.54,0:01:57.27,Default,,0,0,0,karaoke,{\k25}The {\k43}sins {\k25}of {\k43}our {\k25}young
+Comment: 1,0:01:57.29,0:01:58.58,Default,,0,0,0,karaoke,{\k56}No{\k62}~
+Comment: 1,0:01:58.61,0:02:01.83,Default,,0,0,0,karaoke,{\k18}And {\k25}when {\k37}I {\k25}clo{\k50}se {\k37}my {\k50}eyes {\k18}to{\k50}night
+Comment: 1,0:02:01.86,0:02:05.46,Default,,0,0,0,karaoke,{\k37}To {\k43}sym{\k31}pho{\k43}nies {\k43}of {\k43}blin{\k50}ding {\k18}li{\k37}~ght
+Comment: 1,0:02:05.42,0:02:07.77,Default,,0,0,0,karaoke,{\k43}God {\k50}save {\k43}us {\k25}e{\k31}ver{\k31}yone
+Comment: 1,0:02:07.79,0:02:08.64,Default,,0,0,0,karaoke,{\k25}Will {\k18}we {\k31}burn
+Comment: 1,0:02:08.67,0:02:11.52,Default,,0,0,0,karaoke,{\k25}In{\k18}side {\k31}the {\k25}fi{\k25}res {\k18}of {\k25}a {\k18}thou{\k37}sand {\k50}suns
+Comment: 1,0:02:11.54,0:02:12.64,Default,,0,0,0,karaoke,{\k50}Oh{\k50}~
+Comment: 1,0:02:12.67,0:02:16.08,Default,,0,0,0,karaoke,{\k31}Like {\k25}me{\k37}mo{\k68}ries {\k43}in {\k43}cold {\k18}de{\k62}cay
+Comment: 1,0:02:16.11,0:02:19.58,Default,,0,0,0,karaoke,{\k37}Trans{\k43}mis{\k31}sions {\k43}e{\k37}cho{\k50}ing {\k37}a{\k56}way
+Comment: 1,0:02:19.61,0:02:23.14,Default,,0,0,0,karaoke,{\k43}Far {\k50}from {\k25}the {\k18}wo{\k43}~rld {\k25}of {\k43}you {\k43}and {\k50}I
+Comment: 1,0:02:23.17,0:02:31.33,Default,,0,0,0,karaoke,{\k50}Where {\k37}o{\k31}ceans {\k37}bleed {\k37}in{\k50}to {\k43}the {\k31}sky{\k487}~
+Comment: 1,0:02:54.23,0:02:55.39,Default,,0,0,0,karaoke,{\k50}Oh{\k56}~
+Comment: 1,0:02:55.36,0:02:58.71,Default,,0,0,0,karaoke,{\k31}Like {\k25}me{\k43}mo{\k62}ries {\k43}in {\k43}cold {\k18}de{\k56}cay
+Comment: 1,0:02:58.73,0:03:02.27,Default,,0,0,0,karaoke,{\k43}Trans{\k43}mis{\k25}sions {\k43}e{\k43}cho{\k43}ing {\k43}a{\k56}way
+Comment: 1,0:03:02.29,0:03:05.89,Default,,0,0,0,karaoke,{\k43}Far {\k43}from {\k25}the {\k18}wo{\k43}~rld {\k25}of {\k43}you {\k43}and {\k62}I
+Comment: 1,0:03:05.92,0:03:14.02,Default,,0,0,0,karaoke,{\k43}Where {\k37}o{\k25}ceans {\k43}bleed {\k37}in{\k43}to {\k43}the {\k25}sky{\k500}~
+Comment: 1,0:03:22.36,0:03:25.89,Default,,0,0,0,karaoke,{\k37}Lift {\k25}me {\k206}u{\k75}~p
+Comment: 1,0:03:25.92,0:03:29.39,Default,,0,0,0,karaoke,{\k37}Let {\k25}me {\k200}go{\k75}~
+Comment: 1,0:03:29.42,0:03:32.96,Default,,0,0,0,karaoke,{\k37}Lift {\k31}me {\k200}u{\k75}~p
+Comment: 1,0:03:32.98,0:03:36.33,Default,,0,0,0,karaoke,{\k37}Let {\k31}me {\k125}go{\k25}~{\k25}~{\k81}~
+Comment: 1,0:03:36.48,0:03:40.02,Default,,0,0,0,karaoke,{\k37}Lift {\k25}me {\k200}u{\k81}~p
+Comment: 1,0:03:40.11,0:03:43.58,Default,,0,0,0,karaoke,{\k37}Let {\k31}me {\k193}go{\k75}~
+Comment: 1,0:03:43.61,0:03:47.21,Default,,0,0,0,karaoke,{\k37}Lift {\k31}me {\k200}u{\k81}~p
+Comment: 1,0:03:47.23,0:03:50.58,Default,,0,0,0,karaoke,{\k37}Let {\k31}me {\k125}go{\k25}~{\k25}~{\k81}~
+Comment: 1,0:03:50.67,0:03:54.14,Default,,0,0,0,karaoke,{\k43}Lift {\k31}me {\k262}up
+Comment: 1,0:03:54.23,0:03:57.64,Default,,0,0,0,karaoke,{\k37}Let {\k31}me {\k262}go
+Comment: 1,0:03:57.79,0:04:01.27,Default,,0,0,0,karaoke,{\k43}Lift {\k31}me {\k262}up
+Comment: 1,0:04:01.36,0:04:05.21,Default,,0,0,0,karaoke,{\k37}Let {\k31}me {\k306}go
+Comment: 1,0:04:06.36,0:04:08.71,Default,,0,0,0,karaoke,{\k43}God {\k37}bless {\k43}us {\k25}e{\k43}ver{\k31}yone
+Comment: 1,0:04:08.73,0:04:10.21,Default,,0,0,0,karaoke,{\k25}We’re{\k25}~ {\k31}bro{\k25}ken {\k18}peo{\k12}ple
+Comment: 1,0:04:10.17,0:04:12.33,Default,,0,0,0,karaoke,{\k31}Li{\k25}ving {\k18}un{\k25}der {\k31}loa{\k37}ded {\k37}gun
+Comment: 1,0:04:12.36,0:04:14.21,Default,,0,0,0,karaoke,{\k25}And {\k18}it {\k37}can’t {\k18}be {\k50}out{\k25}fought
+Comment: 1,0:04:14.23,0:04:15.96,Default,,0,0,0,karaoke,{\k31}It {\k50}can’t {\k18}be {\k43}out{\k18}done
+Comment: 1,0:04:15.98,0:04:17.77,Default,,0,0,0,karaoke,{\k31}It {\k43}can’t {\k31}be {\k37}out {\k25}matched
+Comment: 1,0:04:17.79,0:04:19.52,Default,,0,0,0,karaoke,{\k25}It {\k37}can’t {\k25}be {\k43}out{\k31}run
+Comment: 1,0:04:19.48,0:04:20.52,Default,,0,0,0,karaoke,{\k93}No
+Comment: 1,0:04:20.54,0:04:22.96,Default,,0,0,0,karaoke,{\k43}God {\k43}bless {\k50}us {\k25}e{\k37}ver{\k31}yone
+Comment: 1,0:04:22.98,0:04:24.52,Default,,0,0,0,karaoke,{\k25}We’re{\k25}~ {\k31}bro{\k25}ken {\k18}peo{\k18}ple
+Comment: 1,0:04:24.54,0:04:26.52,Default,,0,0,0,karaoke,{\k25}Li{\k18}ving {\k18}un{\k25}der {\k25}loa{\k43}ded {\k31}gun
+Comment: 1,0:04:26.54,0:04:28.52,Default,,0,0,0,karaoke,{\k25}And {\k25}it {\k37}can’t {\k31}be {\k31}out{\k37}fought
+Comment: 1,0:04:28.54,0:04:30.33,Default,,0,0,0,karaoke,{\k25}It {\k37}can’t {\k25}be {\k37}out{\k43}done
+Comment: 1,0:04:30.36,0:04:32.08,Default,,0,0,0,karaoke,{\k25}It {\k37}can’t {\k25}be {\k37}out {\k37}matched
+Comment: 1,0:04:32.11,0:04:33.83,Default,,0,0,0,karaoke,{\k25}It {\k43}can’t {\k25}be {\k37}out{\k31}run
+Dialogue: 1,0:00:17.71,0:00:21.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}God {\k50}bless {\k43}us {\k18}e{\k43}ver{\k31}yone
+Dialogue: 1,0:00:20.21,0:00:22.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We’re{\k25}~ {\k37}bro{\k31}ken {\k18}peo{\k12}ple
+Dialogue: 1,0:00:21.77,0:00:24.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Li{\k25}ving {\k18}un{\k25}der {\k25}loa{\k37}ded {\k37}gun
+Dialogue: 1,0:00:23.83,0:00:26.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k25}it {\k37}can’t {\k31}be {\k37}out{\k31}fought
+Dialogue: 1,0:00:25.77,0:00:28.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}It {\k37}can’t {\k31}be {\k43}out{\k31}done
+Dialogue: 1,0:00:27.58,0:00:30.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k43}can’t {\k31}be {\k37}out {\k31}matched
+Dialogue: 1,0:00:29.39,0:00:31.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k37}can’t {\k25}be {\k37}out{\k31}run
+Dialogue: 1,0:00:31.02,0:00:32.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}No
+Dialogue: 1,0:00:32.08,0:00:35.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}God {\k43}bless {\k50}us {\k25}e{\k37}ver{\k37}yone
+Dialogue: 1,0:00:34.58,0:00:36.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We’re{\k12}~ {\k37}bro{\k25}ken {\k25}peo{\k12}ple
+Dialogue: 1,0:00:36.02,0:00:38.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Li{\k25}ving {\k18}un{\k25}der {\k31}loa{\k37}ded {\k31}gun
+Dialogue: 1,0:00:38.08,0:00:40.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}it {\k43}can’t {\k31}be {\k37}out{\k31}fought
+Dialogue: 1,0:00:40.02,0:00:42.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k37}can’t {\k31}be {\k37}out{\k31}done
+Dialogue: 1,0:00:41.77,0:00:44.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}It {\k37}can’t {\k31}be {\k37}out {\k31}matched
+Dialogue: 1,0:00:43.58,0:00:46.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k43}can’t {\k25}be {\k43}out{\k31}run
+Dialogue: 1,0:00:45.33,0:00:47.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}No{\k50}~
+Dialogue: 1,0:00:46.46,0:00:50.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k25}when {\k31}I {\k25}clo{\k43}~se {\k50}my {\k43}eyes {\k25}to{\k50}night
+Dialogue: 1,0:00:49.83,0:00:54.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}To {\k43}sym{\k31}pho{\k43}nies {\k43}of {\k37}blin{\k50}ding {\k25}li{\k31}~ght
+Dialogue: 1,0:00:53.46,0:00:56.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}God {\k50}bless {\k37}us {\k25}e{\k43}ver{\k37}yone
+Dialogue: 1,0:00:55.89,0:00:58.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We’re{\k18}~ {\k37}bro{\k31}ken {\k18}peo{\k12}ple
+Dialogue: 1,0:00:57.39,0:01:00.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Li{\k25}ving {\k18}un{\k25}der {\k25}loa{\k43}ded {\k43}gun
+Dialogue: 1,0:00:59.52,0:01:01.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Oh{\k56}~
+Dialogue: 1,0:01:00.71,0:01:04.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Like {\k25}me{\k43}mo{\k62}ries {\k43}in {\k43}cold {\k25}de{\k56}cay
+Dialogue: 1,0:01:04.08,0:01:08.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Trans{\k37}mis{\k31}sions {\k43}e{\k37}cho{\k50}ing {\k43}a{\k56}way
+Dialogue: 1,0:01:07.64,0:01:12.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Far {\k43}from {\k25}the {\k25}wo{\k43}~rld {\k25}of {\k43}you {\k37}and {\k62}I
+Dialogue: 1,0:01:11.21,0:01:20.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Where {\k43}o{\k25}ceans {\k43}bleed {\k43}in{\k43}to {\k37}the {\k25}sky{\k500}~
+Dialogue: 1,0:01:28.89,0:01:32.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}God {\k56}save {\k43}us {\k25}e{\k37}ver{\k37}yone
+Dialogue: 1,0:01:31.46,0:01:33.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Will {\k25}we {\k25}burn
+Dialogue: 1,0:01:32.27,0:01:35.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}In{\k25}side {\k18}the {\k18}fi{\k25}res {\k25}of {\k18}a {\k18}thou{\k37}sand {\k43}suns
+Dialogue: 1,0:01:34.96,0:01:37.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}For {\k18}the {\k43}sins {\k25}of {\k37}our {\k31}hand
+Dialogue: 1,0:01:36.89,0:01:39.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The {\k43}sins {\k25}of {\k43}our {\k31}tongue
+Dialogue: 1,0:01:38.71,0:01:41.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The {\k43}sins {\k25}of {\k37}our {\k25}fa{\k12}ther
+Dialogue: 1,0:01:40.46,0:01:43.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The {\k43}sins {\k25}of {\k37}our {\k31}young
+Dialogue: 1,0:01:42.21,0:01:44.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}No
+Dialogue: 1,0:01:43.21,0:01:46.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}God {\k50}save {\k43}us {\k25}e{\k37}ver{\k31}yone
+Dialogue: 1,0:01:45.58,0:01:47.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Will {\k18}we {\k31}burn
+Dialogue: 1,0:01:46.46,0:01:50.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In{\k25}side {\k31}the {\k18}fi{\k25}res {\k25}of {\k18}a {\k25}thou{\k31}sand {\k43}suns
+Dialogue: 1,0:01:49.21,0:01:52.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}For {\k18}the {\k43}sins {\k25}of {\k43}our {\k31}hand
+Dialogue: 1,0:01:51.14,0:01:53.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The {\k43}sins {\k25}of {\k37}our {\k31}tongue
+Dialogue: 1,0:01:52.89,0:01:55.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The {\k43}sins {\k25}of {\k43}our {\k25}fa{\k6}ther
+Dialogue: 1,0:01:54.64,0:01:57.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The {\k43}sins {\k25}of {\k43}our {\k25}young
+Dialogue: 1,0:01:56.39,0:01:58.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}No{\k62}~
+Dialogue: 1,0:01:57.71,0:02:01.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k25}when {\k37}I {\k25}clo{\k50}se {\k37}my {\k50}eyes {\k18}to{\k50}night
+Dialogue: 1,0:02:00.96,0:02:05.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}To {\k43}sym{\k31}pho{\k43}nies {\k43}of {\k43}blin{\k50}ding {\k18}li{\k37}~ght
+Dialogue: 1,0:02:04.52,0:02:07.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}God {\k50}save {\k43}us {\k25}e{\k31}ver{\k31}yone
+Dialogue: 1,0:02:06.89,0:02:08.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Will {\k18}we {\k31}burn
+Dialogue: 1,0:02:07.77,0:02:11.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}In{\k18}side {\k31}the {\k25}fi{\k25}res {\k18}of {\k25}a {\k18}thou{\k37}sand {\k50}suns
+Dialogue: 1,0:02:10.64,0:02:12.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Oh{\k50}~
+Dialogue: 1,0:02:11.77,0:02:16.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Like {\k25}me{\k37}mo{\k68}ries {\k43}in {\k43}cold {\k18}de{\k62}cay
+Dialogue: 1,0:02:15.21,0:02:19.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Trans{\k43}mis{\k31}sions {\k43}e{\k37}cho{\k50}ing {\k37}a{\k56}way
+Dialogue: 1,0:02:18.71,0:02:23.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Far {\k50}from {\k25}the {\k18}wo{\k43}~rld {\k25}of {\k43}you {\k43}and {\k50}I
+Dialogue: 1,0:02:22.27,0:02:31.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Where {\k37}o{\k31}ceans {\k37}bleed {\k37}in{\k50}to {\k43}the {\k31}sky{\k487}~
+Dialogue: 1,0:02:53.33,0:02:55.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Oh{\k56}~
+Dialogue: 1,0:02:54.46,0:02:58.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Like {\k25}me{\k43}mo{\k62}ries {\k43}in {\k43}cold {\k18}de{\k56}cay
+Dialogue: 1,0:02:57.83,0:03:02.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Trans{\k43}mis{\k25}sions {\k43}e{\k43}cho{\k43}ing {\k43}a{\k56}way
+Dialogue: 1,0:03:01.39,0:03:05.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Far {\k43}from {\k25}the {\k18}wo{\k43}~rld {\k25}of {\k43}you {\k43}and {\k62}I
+Dialogue: 1,0:03:05.02,0:03:14.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Where {\k37}o{\k25}ceans {\k43}bleed {\k37}in{\k43}to {\k43}the {\k25}sky{\k500}~
+Dialogue: 1,0:03:21.46,0:03:25.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Lift {\k25}me {\k206}u{\k75}~p
+Dialogue: 1,0:03:25.02,0:03:29.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k25}me {\k200}go{\k75}~
+Dialogue: 1,0:03:28.52,0:03:32.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Lift {\k31}me {\k200}u{\k75}~p
+Dialogue: 1,0:03:32.08,0:03:36.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k31}me {\k125}go{\k25}~{\k25}~{\k81}~
+Dialogue: 1,0:03:35.58,0:03:40.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Lift {\k25}me {\k200}u{\k81}~p
+Dialogue: 1,0:03:39.21,0:03:43.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k31}me {\k193}go{\k75}~
+Dialogue: 1,0:03:42.71,0:03:47.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Lift {\k31}me {\k200}u{\k81}~p
+Dialogue: 1,0:03:46.33,0:03:50.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k31}me {\k125}go{\k25}~{\k25}~{\k81}~
+Dialogue: 1,0:03:49.77,0:03:54.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Lift {\k31}me {\k262}up
+Dialogue: 1,0:03:53.33,0:03:57.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k31}me {\k262}go
+Dialogue: 1,0:03:56.89,0:04:01.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Lift {\k31}me {\k262}up
+Dialogue: 1,0:04:00.46,0:04:05.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k31}me {\k306}go
+Dialogue: 1,0:04:05.46,0:04:08.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}God {\k37}bless {\k43}us {\k25}e{\k43}ver{\k31}yone
+Dialogue: 1,0:04:07.83,0:04:10.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We’re{\k25}~ {\k31}bro{\k25}ken {\k18}peo{\k12}ple
+Dialogue: 1,0:04:09.27,0:04:12.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Li{\k25}ving {\k18}un{\k25}der {\k31}loa{\k37}ded {\k37}gun
+Dialogue: 1,0:04:11.46,0:04:14.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k18}it {\k37}can’t {\k18}be {\k50}out{\k25}fought
+Dialogue: 1,0:04:13.33,0:04:15.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}It {\k50}can’t {\k18}be {\k43}out{\k18}done
+Dialogue: 1,0:04:15.08,0:04:17.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}It {\k43}can’t {\k31}be {\k37}out {\k25}matched
+Dialogue: 1,0:04:16.89,0:04:19.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k37}can’t {\k25}be {\k43}out{\k31}run
+Dialogue: 1,0:04:18.58,0:04:20.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}No
+Dialogue: 1,0:04:19.64,0:04:22.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}God {\k43}bless {\k50}us {\k25}e{\k37}ver{\k31}yone
+Dialogue: 1,0:04:22.08,0:04:24.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We’re{\k25}~ {\k31}bro{\k25}ken {\k18}peo{\k18}ple
+Dialogue: 1,0:04:23.64,0:04:26.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Li{\k18}ving {\k18}un{\k25}der {\k25}loa{\k43}ded {\k31}gun
+Dialogue: 1,0:04:25.64,0:04:28.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}it {\k37}can’t {\k31}be {\k31}out{\k37}fought
+Dialogue: 1,0:04:27.64,0:04:30.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k37}can’t {\k25}be {\k37}out{\k43}done
+Dialogue: 1,0:04:29.46,0:04:32.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k37}can’t {\k25}be {\k37}out {\k37}matched
+Dialogue: 1,0:04:31.21,0:04:33.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k43}can’t {\k25}be {\k37}out{\k31}run

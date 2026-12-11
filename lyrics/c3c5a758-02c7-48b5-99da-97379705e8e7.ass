@@ -1,0 +1,156 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: I’ve Got A Feeling
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.69,0:00:10.47,Default,,0,0,0,karaoke,{\k36}I’ve {\k13}got {\k22}a {\k18}feel{\k18}~{\k59}ing
+Comment: 1,0:00:11.15,0:00:15.21,Default,,0,0,0,karaoke,{\k13}A {\k18}feel{\k13}~{\k18}ing{\k22}~ {\k18}deep {\k45}in{\k82}side, {\k27}oh {\k13}yeah{\k18}~{\k104}~
+Comment: 1,0:00:16.43,0:00:17.63,Default,,0,0,0,karaoke,{\k27}Oh {\k13}yeah{\k13}~{\k54}~
+Comment: 1,0:00:17.98,0:00:19.00,Default,,0,0,0,karaoke,{\k22}That’s {\k68}right
+Comment: 1,0:00:20.40,0:00:22.23,Default,,0,0,0,karaoke,{\k36}I’ve {\k13}got {\k22}a {\k18}feel{\k22}~{\k59}ing
+Comment: 1,0:00:22.77,0:00:26.33,Default,,0,0,0,karaoke,{\k18}A {\k18}feel{\k27}ing{\k27}~ {\k18}I {\k22}can’t{\k31}~ {\k72}hide, {\k36}oh {\k18}no{\k13}~{\k41}~
+Comment: 1,0:00:26.37,0:00:27.11,Default,,0,0,0,karaoke,{\k63}No
+Comment: 1,0:00:28.06,0:00:29.98,Default,,0,0,0,karaoke,{\k41}Oh {\k141}no
+Comment: 1,0:00:31.02,0:00:32.26,Default,,0,0,0,karaoke,{\k31}Oh {\k13}no{\k13}~{\k54}~
+Comment: 1,0:00:32.84,0:00:36.50,Default,,0,0,0,karaoke,{\k22}Yeah{\k132}~{\k59}~ {\k141}yeah
+Comment: 1,0:00:36.54,0:00:39.65,Default,,0,0,0,karaoke,{\k36}I’ve {\k18}got {\k18}a {\k41}feel{\k72}ing {\k113}yeah
+Comment: 1,0:00:40.96,0:00:42.24,Default,,0,0,0,karaoke,{\k118}Ooh
+Comment: 1,0:00:43.83,0:00:45.85,Default,,0,0,0,karaoke,{\k36}Oh {\k41}please {\k18}be{\k18}lieve{\k13}~ {\k63}me
+Comment: 1,0:00:46.20,0:00:48.40,Default,,0,0,0,karaoke,{\k18}I’d {\k36}hate {\k18}to {\k13}miss{\k22}~ {\k18}the {\k82}train
+Comment: 1,0:00:48.62,0:00:49.99,Default,,0,0,0,karaoke,{\k31}Oh {\k13}yeah{\k13}~{\k68}~
+Comment: 1,0:00:50.08,0:00:50.90,Default,,0,0,0,karaoke,{\k72}Yeah
+Comment: 1,0:00:51.49,0:00:53.41,Default,,0,0,0,karaoke,{\k41}Oh {\k27}yeah{\k113}~
+Comment: 1,0:00:55.50,0:00:57.47,Default,,0,0,0,karaoke,{\k36}And {\k36}if {\k18}you {\k18}leave{\k13}~ {\k63}me
+Comment: 1,0:00:57.82,0:00:59.98,Default,,0,0,0,karaoke,{\k13}I {\k41}won’t {\k18}be {\k36}late {\k18}a{\k77}gain
+Comment: 1,0:01:00.20,0:01:01.98,Default,,0,0,0,karaoke,{\k31}Oh {\k13}no{\k18}~{\k104}~
+Comment: 1,0:01:02.93,0:01:04.81,Default,,0,0,0,karaoke,{\k45}Oh {\k132}no
+Comment: 1,0:01:06.03,0:01:07.27,Default,,0,0,0,karaoke,{\k31}Oh {\k18}no{\k13}~{\k50}~
+Comment: 1,0:01:07.67,0:01:11.01,Default,,0,0,0,karaoke,{\k27}Yeah{\k113}~{\k27}~ {\k100}yeah{\k54}~
+Comment: 1,0:01:11.32,0:01:14.38,Default,,0,0,0,karaoke,{\k36}I’ve {\k13}got {\k22}a {\k31}feel{\k63}ing {\k127}yeah
+Comment: 1,0:01:15.56,0:01:16.80,Default,,0,0,0,karaoke,{\k13}I {\k18}got {\k13}a {\k13}feel{\k54}ing
+Comment: 1,0:01:18.11,0:01:21.04,Default,,0,0,0,karaoke,{\k36}All {\k36}these {\k22}years {\k18}I’ve {\k31}been {\k22}wan{\k18}der{\k18}ing {\k18}a{\k59}round
+Comment: 1,0:01:21.07,0:01:23.91,Default,,0,0,0,karaoke,{\k13}Won{\k22}der{\k27}ing {\k41}how {\k36}come {\k22}no{\k13}bo{\k22}dy {\k27}told {\k45}me
+Comment: 1,0:01:23.94,0:01:25.50,Default,,0,0,0,karaoke,{\k18}All {\k22}that {\k27}I’ve {\k18}been {\k18}look{\k13}ing {\k13}for {\k13}was
+Comment: 1,0:01:25.49,0:01:29.42,Default,,0,0,0,karaoke,{\k13}Some{\k13}bo{\k18}dy {\k18}who {\k22}looked {\k36}like {\k259}you
+Comment: 1,0:01:32.70,0:01:33.53,Default,,0,0,0,karaoke,{\k72}Ooh
+Comment: 1,0:01:33.61,0:01:34.99,Default,,0,0,0,karaoke,{\k13}I’ve {\k13}got {\k9}a {\k22}feel{\k13}~{\k54}ing
+Comment: 1,0:01:35.52,0:01:37.67,Default,,0,0,0,karaoke,{\k18}That {\k31}keeps {\k18}me {\k31}on {\k22}my {\k82}toes
+Comment: 1,0:01:37.94,0:01:39.63,Default,,0,0,0,karaoke,{\k27}Oh {\k13}yeah{\k13}~{\k104}~
+Comment: 1,0:01:41.08,0:01:42.92,Default,,0,0,0,karaoke,{\k41}Oh {\k132}yeah
+Comment: 1,0:01:44.73,0:01:46.70,Default,,0,0,0,karaoke,{\k13}I’ve{\k22}~ {\k18}got {\k22}a {\k18}feel{\k13}~{\k77}ing
+Comment: 1,0:01:46.78,0:01:49.48,Default,,0,0,0,karaoke,{\k13}I {\k18}think {\k18}that {\k31}ev{\k22}ery{\k22}bo{\k13}~{\k18}dy {\k100}knows
+Comment: 1,0:01:49.52,0:01:51.17,Default,,0,0,0,karaoke,{\k27}Oh {\k13}yeah{\k13}~{\k100}~
+Comment: 1,0:01:52.44,0:01:54.31,Default,,0,0,0,karaoke,{\k31}Oh {\k145}yeah
+Comment: 1,0:01:55.35,0:01:56.64,Default,,0,0,0,karaoke,{\k31}Oh {\k18}yeah{\k18}~{\k50}~
+Comment: 1,0:01:56.99,0:02:00.19,Default,,0,0,0,karaoke,{\k127}Yeah{\k36}~ {\k145}yeah
+Comment: 1,0:02:00.69,0:02:03.75,Default,,0,0,0,karaoke,{\k31}I’ve {\k22}got {\k18}a {\k27}feel{\k63}ing {\k132}yeah
+Comment: 1,0:02:05.75,0:02:06.58,Default,,0,0,0,karaoke,{\k72}Yeah
+Comment: 1,0:02:07.89,0:02:10.31,Default,,0,0,0,karaoke,{\k18}Ev{\k18}ery{\k22}bo{\k22}dy {\k13}had {\k18}a {\k41}hard {\k18}year{\k59}~
+Comment: 1,0:02:10.81,0:02:13.23,Default,,0,0,0,karaoke,{\k18}Ev{\k22}ery{\k18}bo{\k13}dy {\k18}had {\k18}a {\k13}good{\k22}~ {\k86}time
+Comment: 1,0:02:13.72,0:02:16.24,Default,,0,0,0,karaoke,{\k18}Ev{\k18}ery{\k18}bo{\k13}dy {\k22}had {\k18}a {\k31}wet {\k27}dream{\k72}~
+Comment: 1,0:02:16.69,0:02:18.70,Default,,0,0,0,karaoke,{\k18}Ev{\k13}ery{\k13}bo{\k18}dy {\k22}saw {\k13}the {\k18}sun{\k18}~{\k54}shine
+Comment: 1,0:02:18.69,0:02:20.07,Default,,0,0,0,karaoke,{\k22}Oh {\k22}yeah{\k41}~ {\k13}oh {\k27}yeah
+Comment: 1,0:02:20.06,0:02:21.21,Default,,0,0,0,karaoke,{\k22}Oh {\k82}yeah
+Comment: 1,0:02:21.24,0:02:23.26,Default,,0,0,0,karaoke,{\k22}Oh{\k13}~{\k18}~ {\k136}yeah
+Comment: 1,0:02:24.25,0:02:25.17,Default,,0,0,0,karaoke,{\k82}Yeah
+Comment: 1,0:02:25.21,0:02:27.54,Default,,0,0,0,karaoke,{\k18}Ev{\k22}ery{\k18}bo{\k18}dy {\k13}had {\k18}a {\k41}good {\k18}year{\k54}~
+Comment: 1,0:02:28.13,0:02:30.69,Default,,0,0,0,karaoke,{\k13}Ev{\k22}ery{\k18}bo{\k13}dy {\k22}let {\k18}their {\k18}hair{\k22}~ {\k95}down
+Comment: 1,0:02:31.00,0:02:33.38,Default,,0,0,0,karaoke,{\k18}Ev{\k18}ery{\k18}bo{\k22}dy {\k13}pulled {\k18}their {\k36}socks {\k18}up{\k63}~
+Comment: 1,0:02:33.92,0:02:36.02,Default,,0,0,0,karaoke,{\k18}Ev{\k22}ery{\k13}bo{\k22}dy {\k22}put {\k18}the {\k22}fool{\k13}~ {\k45}down
+Comment: 1,0:02:36.01,0:02:38.71,Default,,0,0,0,karaoke,{\k22}Oh{\k13}~ {\k223}yeah
+Comment: 1,0:02:41.85,0:02:44.27,Default,,0,0,0,karaoke,{\k232}Yeah
+Comment: 1,0:02:46.41,0:02:48.28,Default,,0,0,0,karaoke,{\k104}Ooh {\k72}hoo
+Comment: 1,0:02:48.32,0:02:50.29,Default,,0,0,0,karaoke,{\k36}I’ve {\k22}got {\k18}a {\k22}feel{\k13}~{\k72}ing
+Comment: 1,0:02:50.74,0:02:54.17,Default,,0,0,0,karaoke,{\k18}A {\k18}feel{\k22}ing{\k36}~ {\k18}deep {\k36}in{\k82}side {\k41}oh {\k13}yeah{\k13}~{\k31}~
+Comment: 1,0:02:54.20,0:02:56.72,Default,,0,0,0,karaoke,{\k18}Ev{\k18}ery{\k18}bo{\k22}dy {\k18}had {\k13}a {\k36}wet {\k18}dream{\k77}~
+Comment: 1,0:02:57.12,0:02:59.41,Default,,0,0,0,karaoke,{\k13}Ev{\k22}ery{\k18}bo{\k13}dy {\k22}saw {\k13}the {\k36}sun{\k77}shine
+Comment: 1,0:02:59.99,0:03:01.87,Default,,0,0,0,karaoke,{\k36}I’ve {\k13}got {\k27}a {\k18}feel{\k13}~{\k68}ing
+Comment: 1,0:03:02.36,0:03:05.79,Default,,0,0,0,karaoke,{\k18}A {\k18}feel{\k22}ing{\k31}~ {\k18}I {\k27}can’t{\k27}~ {\k72}hide {\k31}oh {\k13}no{\k13}~{\k36}~
+Comment: 1,0:03:05.83,0:03:08.25,Default,,0,0,0,karaoke,{\k13}Ev{\k22}ery{\k13}bo{\k22}dy {\k13}pulled {\k13}their {\k45}socks {\k18}up{\k68}~
+Comment: 1,0:03:08.70,0:03:10.76,Default,,0,0,0,karaoke,{\k18}Ev{\k18}ery{\k18}bo{\k18}dy {\k13}put {\k22}their {\k36}foot {\k50}down
+Comment: 1,0:03:10.75,0:03:13.63,Default,,0,0,0,karaoke,{\k91}Yeah {\k186}yeah
+Comment: 1,0:03:14.58,0:03:16.73,Default,,0,0,0,karaoke,{\k18}I’ve {\k13}got {\k22}a {\k22}feel{\k22}ing{\k104}~
+Comment: 1,0:03:18.95,0:03:22.47,Default,,0,0,0,karaoke,{\k22}I {\k18}got {\k13}a {\k18}feel{\k18}ing{\k250}~
+Comment: 1,0:03:24.56,0:03:26.48,Default,,0,0,0,karaoke,{\k13}I’ve {\k22}got {\k13}a {\k22}feel{\k18}ing{\k91}~
+Comment: 1,0:03:26.52,0:03:28.31,Default,,0,0,0,karaoke,{\k27}Yeah {\k36}yeah{\k45}~ {\k13}yeah{\k18}~ {\k27}yeah
+Dialogue: 1,0:00:07.79,0:00:10.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’ve {\k13}got {\k22}a {\k18}feel{\k18}~{\k59}ing
+Dialogue: 1,0:00:10.25,0:00:15.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}A {\k18}feel{\k13}~{\k18}ing{\k22}~ {\k18}deep {\k45}in{\k82}side, {\k27}oh {\k13}yeah{\k18}~{\k104}~
+Dialogue: 1,0:00:15.53,0:00:17.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Oh {\k13}yeah{\k13}~{\k54}~
+Dialogue: 1,0:00:17.08,0:00:19.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That’s {\k68}right
+Dialogue: 1,0:00:19.50,0:00:22.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’ve {\k13}got {\k22}a {\k18}feel{\k22}~{\k59}ing
+Dialogue: 1,0:00:21.87,0:00:26.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k18}feel{\k27}ing{\k27}~ {\k18}I {\k22}can’t{\k31}~ {\k72}hide, {\k36}oh {\k18}no{\k13}~{\k41}~
+Dialogue: 1,0:00:25.47,0:00:27.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}No
+Dialogue: 1,0:00:27.16,0:00:29.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Oh {\k141}no
+Dialogue: 1,0:00:30.12,0:00:32.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Oh {\k13}no{\k13}~{\k54}~
+Dialogue: 1,0:00:31.94,0:00:36.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Yeah{\k132}~{\k59}~ {\k141}yeah
+Dialogue: 1,0:00:35.64,0:00:39.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’ve {\k18}got {\k18}a {\k41}feel{\k72}ing {\k113}yeah
+Dialogue: 1,0:00:40.06,0:00:42.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}Ooh
+Dialogue: 1,0:00:42.93,0:00:45.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Oh {\k41}please {\k18}be{\k18}lieve{\k13}~ {\k63}me
+Dialogue: 1,0:00:45.30,0:00:48.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’d {\k36}hate {\k18}to {\k13}miss{\k22}~ {\k18}the {\k82}train
+Dialogue: 1,0:00:47.72,0:00:49.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Oh {\k13}yeah{\k13}~{\k68}~
+Dialogue: 1,0:00:49.18,0:00:50.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Yeah
+Dialogue: 1,0:00:50.59,0:00:53.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Oh {\k27}yeah{\k113}~
+Dialogue: 1,0:00:54.60,0:00:57.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k36}if {\k18}you {\k18}leave{\k13}~ {\k63}me
+Dialogue: 1,0:00:56.92,0:00:59.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k41}won’t {\k18}be {\k36}late {\k18}a{\k77}gain
+Dialogue: 1,0:00:59.30,0:01:01.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Oh {\k13}no{\k18}~{\k104}~
+Dialogue: 1,0:01:02.03,0:01:04.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Oh {\k132}no
+Dialogue: 1,0:01:05.13,0:01:07.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Oh {\k18}no{\k13}~{\k50}~
+Dialogue: 1,0:01:06.77,0:01:11.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Yeah{\k113}~{\k27}~ {\k100}yeah{\k54}~
+Dialogue: 1,0:01:10.42,0:01:14.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’ve {\k13}got {\k22}a {\k31}feel{\k63}ing {\k127}yeah
+Dialogue: 1,0:01:14.66,0:01:16.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k18}got {\k13}a {\k13}feel{\k54}ing
+Dialogue: 1,0:01:17.21,0:01:21.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}All {\k36}these {\k22}years {\k18}I’ve {\k31}been {\k22}wan{\k18}der{\k18}ing {\k18}a{\k59}round
+Dialogue: 1,0:01:20.17,0:01:23.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Won{\k22}der{\k27}ing {\k41}how {\k36}come {\k22}no{\k13}bo{\k22}dy {\k27}told {\k45}me
+Dialogue: 1,0:01:23.04,0:01:25.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}All {\k22}that {\k27}I’ve {\k18}been {\k18}look{\k13}ing {\k13}for {\k13}was
+Dialogue: 1,0:01:24.59,0:01:29.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Some{\k13}bo{\k18}dy {\k18}who {\k22}looked {\k36}like {\k259}you
+Dialogue: 1,0:01:31.80,0:01:33.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Ooh
+Dialogue: 1,0:01:32.71,0:01:34.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I’ve {\k13}got {\k9}a {\k22}feel{\k13}~{\k54}ing
+Dialogue: 1,0:01:34.62,0:01:37.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}That {\k31}keeps {\k18}me {\k31}on {\k22}my {\k82}toes
+Dialogue: 1,0:01:37.04,0:01:39.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Oh {\k13}yeah{\k13}~{\k104}~
+Dialogue: 1,0:01:40.18,0:01:42.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Oh {\k132}yeah
+Dialogue: 1,0:01:43.83,0:01:46.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I’ve{\k22}~ {\k18}got {\k22}a {\k18}feel{\k13}~{\k77}ing
+Dialogue: 1,0:01:45.88,0:01:49.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k18}think {\k18}that {\k31}ev{\k22}ery{\k22}bo{\k13}~{\k18}dy {\k100}knows
+Dialogue: 1,0:01:48.62,0:01:51.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Oh {\k13}yeah{\k13}~{\k100}~
+Dialogue: 1,0:01:51.54,0:01:54.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Oh {\k145}yeah
+Dialogue: 1,0:01:54.45,0:01:56.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Oh {\k18}yeah{\k18}~{\k50}~
+Dialogue: 1,0:01:56.09,0:02:00.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k127}Yeah{\k36}~ {\k145}yeah
+Dialogue: 1,0:01:59.79,0:02:03.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I’ve {\k22}got {\k18}a {\k27}feel{\k63}ing {\k132}yeah
+Dialogue: 1,0:02:04.85,0:02:06.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Yeah
+Dialogue: 1,0:02:06.99,0:02:10.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ev{\k18}ery{\k22}bo{\k22}dy {\k13}had {\k18}a {\k41}hard {\k18}year{\k59}~
+Dialogue: 1,0:02:09.91,0:02:13.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ev{\k22}ery{\k18}bo{\k13}dy {\k18}had {\k18}a {\k13}good{\k22}~ {\k86}time
+Dialogue: 1,0:02:12.82,0:02:16.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ev{\k18}ery{\k18}bo{\k13}dy {\k22}had {\k18}a {\k31}wet {\k27}dream{\k72}~
+Dialogue: 1,0:02:15.79,0:02:18.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ev{\k13}ery{\k13}bo{\k18}dy {\k22}saw {\k13}the {\k18}sun{\k18}~{\k54}shine
+Dialogue: 1,0:02:17.79,0:02:20.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh {\k22}yeah{\k41}~ {\k13}oh {\k27}yeah
+Dialogue: 1,0:02:19.16,0:02:21.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh {\k82}yeah
+Dialogue: 1,0:02:20.34,0:02:23.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh{\k13}~{\k18}~ {\k136}yeah
+Dialogue: 1,0:02:23.35,0:02:25.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Yeah
+Dialogue: 1,0:02:24.31,0:02:27.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ev{\k22}ery{\k18}bo{\k18}dy {\k13}had {\k18}a {\k41}good {\k18}year{\k54}~
+Dialogue: 1,0:02:27.23,0:02:30.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ev{\k22}ery{\k18}bo{\k13}dy {\k22}let {\k18}their {\k18}hair{\k22}~ {\k95}down
+Dialogue: 1,0:02:30.10,0:02:33.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ev{\k18}ery{\k18}bo{\k22}dy {\k13}pulled {\k18}their {\k36}socks {\k18}up{\k63}~
+Dialogue: 1,0:02:33.02,0:02:36.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ev{\k22}ery{\k13}bo{\k22}dy {\k22}put {\k18}the {\k22}fool{\k13}~ {\k45}down
+Dialogue: 1,0:02:35.11,0:02:38.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh{\k13}~ {\k223}yeah
+Dialogue: 1,0:02:40.95,0:02:44.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k232}Yeah
+Dialogue: 1,0:02:45.51,0:02:48.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k104}Ooh {\k72}hoo
+Dialogue: 1,0:02:47.42,0:02:50.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’ve {\k22}got {\k18}a {\k22}feel{\k13}~{\k72}ing
+Dialogue: 1,0:02:49.84,0:02:54.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k18}feel{\k22}ing{\k36}~ {\k18}deep {\k36}in{\k82}side {\k41}oh {\k13}yeah{\k13}~{\k31}~
+Dialogue: 1,0:02:53.30,0:02:56.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ev{\k18}ery{\k18}bo{\k22}dy {\k18}had {\k13}a {\k36}wet {\k18}dream{\k77}~
+Dialogue: 1,0:02:56.22,0:02:59.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ev{\k22}ery{\k18}bo{\k13}dy {\k22}saw {\k13}the {\k36}sun{\k77}shine
+Dialogue: 1,0:02:59.09,0:03:01.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’ve {\k13}got {\k27}a {\k18}feel{\k13}~{\k68}ing
+Dialogue: 1,0:03:01.46,0:03:05.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k18}feel{\k22}ing{\k31}~ {\k18}I {\k27}can’t{\k27}~ {\k72}hide {\k31}oh {\k13}no{\k13}~{\k36}~
+Dialogue: 1,0:03:04.93,0:03:08.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ev{\k22}ery{\k13}bo{\k22}dy {\k13}pulled {\k13}their {\k45}socks {\k18}up{\k68}~
+Dialogue: 1,0:03:07.80,0:03:10.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ev{\k18}ery{\k18}bo{\k18}dy {\k13}put {\k22}their {\k36}foot {\k50}down
+Dialogue: 1,0:03:09.85,0:03:13.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}Yeah {\k186}yeah
+Dialogue: 1,0:03:13.68,0:03:16.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’ve {\k13}got {\k22}a {\k22}feel{\k22}ing{\k104}~
+Dialogue: 1,0:03:18.05,0:03:22.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k18}got {\k13}a {\k18}feel{\k18}ing{\k250}~
+Dialogue: 1,0:03:23.66,0:03:26.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I’ve {\k22}got {\k13}a {\k22}feel{\k18}ing{\k91}~
+Dialogue: 1,0:03:25.62,0:03:28.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Yeah {\k36}yeah{\k45}~ {\k13}yeah{\k18}~ {\k27}yeah

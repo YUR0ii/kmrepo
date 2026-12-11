@@ -1,0 +1,138 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Dragula
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:05.46,0:00:06.36,Default,,0,0,0,karaoke,{\k11}Su{\k15}per{\k11}sti{\k42}tion
+Comment: 1,0:00:06.37,0:00:06.93,Default,,0,0,0,karaoke,{\k45}Fear
+Comment: 1,0:00:06.95,0:00:09.61,Default,,0,0,0,karaoke,{\k22}And {\k11}jea{\k15}lou{\k206}sy
+Comment: 1,0:00:30.78,0:00:34.59,Default,,0,0,0,karaoke,{\k42}Dead {\k42}I {\k34}am {\k19}the {\k11}one{\k15}~, {\k26}ex{\k22}ter{\k49}mi{\k22}nat{\k22}~{\k22}ing {\k38}son
+Comment: 1,0:00:34.60,0:00:36.54,Default,,0,0,0,karaoke,{\k22}Slip{\k49}ping {\k45}through {\k22}the {\k19}trees{\k22}~
+Comment: 1,0:00:36.51,0:00:40.44,Default,,0,0,0,karaoke,{\k26}Stran{\k45}gl{\k19}ing{\k26}~ {\k26}the {\k237}breeze
+Comment: 1,0:00:46.11,0:00:50.00,Default,,0,0,0,karaoke,{\k49}Dead {\k22}I {\k45}am {\k22}the {\k49}sky, {\k26}watch{\k42}ing {\k26}an{\k22}~{\k26}gels {\k42}cry
+Comment: 1,0:00:49.98,0:00:51.87,Default,,0,0,0,karaoke,{\k22}While {\k45}they {\k45}slow{\k26}ly {\k19}turn{\k19}~
+Comment: 1,0:00:51.85,0:00:53.82,Default,,0,0,0,karaoke,{\k30}Con{\k45}quer{\k19}ing{\k22}~ {\k22}the {\k45}worm
+Comment: 1,0:00:53.80,0:00:55.51,Default,,0,0,0,karaoke,{\k45}Dig {\k19}through {\k30}the {\k22}dit{\k26}ches {\k15}and
+Comment: 1,0:00:55.48,0:00:57.46,Default,,0,0,0,karaoke,{\k30}Burn{\k42}~ {\k19}through {\k22}the {\k26}wit{\k26}ches {\k19}and
+Comment: 1,0:00:57.44,0:00:59.52,Default,,0,0,0,karaoke,{\k34}Slam{\k30}~ {\k22}in {\k22}the {\k26}back {\k22}of {\k38}my
+Comment: 1,0:00:59.54,0:01:01.47,Default,,0,0,0,karaoke,{\k26}Dra{\k45}gu{\k34}la{\k76}~
+Comment: 1,0:01:01.49,0:01:03.16,Default,,0,0,0,karaoke,{\k45}Dig {\k19}through {\k30}the {\k19}dit{\k26}ches {\k15}and
+Comment: 1,0:01:03.13,0:01:05.11,Default,,0,0,0,karaoke,{\k38}Burn{\k38}~ {\k19}through {\k22}the {\k26}wit{\k22}ches {\k19}and
+Comment: 1,0:01:05.08,0:01:07.21,Default,,0,0,0,karaoke,{\k42}Slam{\k26}~ {\k19}in {\k30}the {\k22}back {\k22}of {\k38}my
+Comment: 1,0:01:07.23,0:01:10.88,Default,,0,0,0,karaoke,{\k26}Dra{\k42}gu{\k34}la{\k252}~
+Comment: 1,0:01:16.83,0:01:20.68,Default,,0,0,0,karaoke,{\k49}Dead {\k30}I {\k38}am {\k26}the {\k19}pool{\k30}~, {\k22}spread{\k45}ing {\k22}from{\k22}~ {\k26}the {\k38}fool
+Comment: 1,0:01:20.65,0:01:22.55,Default,,0,0,0,karaoke,{\k22}Weak {\k45}and {\k49}want {\k22}you {\k19}need{\k19}~
+Comment: 1,0:01:22.53,0:01:26.45,Default,,0,0,0,karaoke,{\k30}No{\k45}where {\k19}as{\k26}~ {\k30}you {\k229}bleed
+Comment: 1,0:01:32.13,0:01:36.05,Default,,0,0,0,karaoke,{\k26}Dead {\k49}I {\k45}am {\k26}the {\k15}rat{\k30}~, {\k30}feast {\k42}up{\k22}on{\k26}~ {\k22}the {\k42}cat
+Comment: 1,0:01:36.03,0:01:39.91,Default,,0,0,0,karaoke,{\k22}Ten{\k45}der {\k49}is {\k26}the {\k19}fur{\k26}~, {\k38}dy{\k30}ing {\k22}as{\k26}~ {\k26}you {\k42}purr
+Comment: 1,0:01:39.89,0:01:41.56,Default,,0,0,0,karaoke,{\k45}Dig {\k19}through {\k26}the {\k22}dit{\k26}ches {\k15}and
+Comment: 1,0:01:41.54,0:01:43.51,Default,,0,0,0,karaoke,{\k38}Burn{\k38}~ {\k19}through {\k22}the {\k26}wit{\k22}ches {\k19}and
+Comment: 1,0:01:43.49,0:01:45.61,Default,,0,0,0,karaoke,{\k38}Slam{\k30}~ {\k19}in {\k30}the {\k22}back {\k19}of {\k42}my
+Comment: 1,0:01:45.63,0:01:47.56,Default,,0,0,0,karaoke,{\k26}Dra{\k42}gu{\k34}la{\k80}~
+Comment: 1,0:01:47.58,0:01:49.21,Default,,0,0,0,karaoke,{\k45}Dig {\k19}through {\k26}the {\k22}dit{\k26}ches {\k11}and
+Comment: 1,0:01:49.19,0:01:51.16,Default,,0,0,0,karaoke,{\k38}Burn{\k38}~ {\k22}through {\k19}the {\k30}wit{\k22}ches {\k15}and
+Comment: 1,0:01:51.14,0:01:53.30,Default,,0,0,0,karaoke,{\k38}Slam{\k30}~ {\k22}in {\k26}the {\k22}back {\k22}of {\k42}my
+Comment: 1,0:01:53.32,0:01:54.98,Default,,0,0,0,karaoke,{\k26}Dra{\k42}gu{\k38}la{\k49}~
+Comment: 1,0:01:54.96,0:02:00.11,Default,,0,0,0,karaoke,{\k26}A-{\k22}do {\k49}it {\k15}ba{\k26}~{\k34}by{\k42}~, {\k22}do {\k45}it {\k26}ba{\k19}~{\k45}by{\k126}~
+Comment: 1,0:02:02.65,0:02:06.96,Default,,0,0,0,karaoke,{\k22}A-{\k26}do {\k45}it {\k19}ba{\k26}~{\k30}by{\k42}~, {\k26}do {\k45}it {\k26}ba{\k19}~{\k42}by{\k45}~
+Comment: 1,0:02:06.93,0:02:12.62,Default,,0,0,0,karaoke,{\k26}A-{\k42}burn {\k53}like {\k45}an {\k26}a{\k45}ni{\k107}mal{\k210}~
+Comment: 1,0:02:18.25,0:02:22.10,Default,,0,0,0,karaoke,{\k22}Dead {\k49}I {\k45}am {\k22}the {\k11}life{\k38}~, {\k26}dig {\k45}in{\k22}to{\k22}~ {\k26}the {\k38}skin
+Comment: 1,0:02:22.08,0:02:27.80,Default,,0,0,0,karaoke,{\k26}Knuck{\k49}le {\k42}crack {\k22}the {\k49}bone, {\k22}twen{\k49}ty-{\k19}one{\k26}~ {\k22}to {\k229}win
+Comment: 1,0:02:33.59,0:02:37.44,Default,,0,0,0,karaoke,{\k22}Dead {\k53}I {\k42}am {\k26}the {\k15}dog{\k30}~, {\k26}hound {\k49}of {\k19}Hell{\k22}~ {\k26}you {\k38}cry
+Comment: 1,0:02:37.42,0:02:41.34,Default,,0,0,0,karaoke,{\k26}De{\k45}vil {\k45}on {\k30}your {\k11}back{\k30}~, {\k30}I {\k45}can {\k19}ne{\k22}~{\k30}ver {\k42}die
+Comment: 1,0:02:41.32,0:02:42.99,Default,,0,0,0,karaoke,{\k45}Dig {\k19}through {\k30}the {\k19}dit{\k26}ches {\k15}and
+Comment: 1,0:02:42.96,0:02:44.90,Default,,0,0,0,karaoke,{\k38}Burn{\k38}~ {\k19}through {\k22}the {\k26}wit{\k22}ches {\k15}and
+Comment: 1,0:02:44.88,0:02:47.04,Default,,0,0,0,karaoke,{\k45}Slam{\k26}~ {\k22}in {\k26}the {\k22}back {\k22}of {\k38}my
+Comment: 1,0:02:47.06,0:02:48.99,Default,,0,0,0,karaoke,{\k26}Dra{\k45}gu{\k34}la{\k76}~
+Comment: 1,0:02:49.01,0:02:50.67,Default,,0,0,0,karaoke,{\k42}Dig {\k22}through {\k26}the {\k22}dit{\k26}ches {\k15}and
+Comment: 1,0:02:50.65,0:02:52.63,Default,,0,0,0,karaoke,{\k38}Burn{\k34}~ {\k22}through {\k22}the {\k26}wit{\k22}ches {\k19}and
+Comment: 1,0:02:52.60,0:02:54.73,Default,,0,0,0,karaoke,{\k34}Slam{\k34}~ {\k19}in {\k26}the {\k26}back {\k19}of {\k42}my
+Comment: 1,0:02:54.74,0:02:56.45,Default,,0,0,0,karaoke,{\k26}Dra{\k42}gu{\k38}la{\k53}~
+Comment: 1,0:02:56.43,0:03:01.54,Default,,0,0,0,karaoke,{\k22}A-{\k22}do {\k49}it {\k15}ba{\k26}~{\k34}by{\k42}~, {\k22}do {\k45}it {\k22}ba{\k26}~{\k38}by{\k130}~,
+Comment: 1,0:03:04.08,0:03:06.28,Default,,0,0,0,karaoke,{\k26}A-{\k22}do {\k49}it {\k15}ba{\k26}~{\k30}by{\k38}~,
+Comment: 1,0:03:06.26,0:03:08.38,Default,,0,0,0,karaoke,{\k22}Do {\k45}it {\k26}ba{\k19}~{\k45}by{\k42}~
+Comment: 1,0:03:08.36,0:03:12.06,Default,,0,0,0,karaoke,{\k26}A-{\k45}burn {\k49}like {\k45}an {\k26}a{\k45}ni{\k99}mal{\k19}~
+Comment: 1,0:03:12.03,0:03:13.70,Default,,0,0,0,karaoke,{\k42}Dig {\k22}through {\k30}the {\k19}dit{\k26}ches {\k15}and
+Comment: 1,0:03:13.68,0:03:15.61,Default,,0,0,0,karaoke,{\k38}Burn{\k38}~ {\k19}through {\k22}the {\k26}wit{\k22}ches {\k15}and
+Comment: 1,0:03:15.59,0:03:17.72,Default,,0,0,0,karaoke,{\k45}Slam{\k26}~ {\k22}in {\k26}the {\k22}back {\k22}of {\k34}my
+Comment: 1,0:03:17.73,0:03:19.71,Default,,0,0,0,karaoke,{\k30}Dra{\k45}gu{\k34}la{\k76}~
+Comment: 1,0:03:19.72,0:03:21.39,Default,,0,0,0,karaoke,{\k45}Dig {\k19}through {\k26}the {\k22}dit{\k26}ches {\k15}and
+Comment: 1,0:03:21.36,0:03:23.30,Default,,0,0,0,karaoke,{\k38}Burn{\k34}~ {\k22}through {\k22}the {\k26}wit{\k22}ches {\k15}and
+Comment: 1,0:03:23.28,0:03:25.40,Default,,0,0,0,karaoke,{\k42}Slam{\k30}~ {\k19}in {\k26}the {\k26}back {\k19}of {\k38}my
+Comment: 1,0:03:25.42,0:03:29.11,Default,,0,0,0,karaoke,{\k30}Dra{\k42}gu{\k38}la{\k248}~
+Comment: 1,0:03:35.06,0:03:36.73,Default,,0,0,0,karaoke,{\k45}Dig {\k22}through {\k26}the {\k22}dit{\k22}ches {\k15}and
+Comment: 1,0:03:36.70,0:03:38.64,Default,,0,0,0,karaoke,{\k38}Burn{\k38}~ {\k19}through {\k22}the {\k26}wit{\k26}ches {\k11}and
+Comment: 1,0:03:38.62,0:03:40.82,Default,,0,0,0,karaoke,{\k45}Slam{\k26}~ {\k22}in {\k26}the {\k22}back {\k22}of {\k42}my
+Comment: 1,0:03:40.83,0:03:42.43,Default,,0,0,0,karaoke,{\k19}Dra{\k45}gu{\k34}la{\k49}~
+Dialogue: 1,0:00:04.56,0:00:06.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Su{\k15}per{\k11}sti{\k42}tion
+Dialogue: 1,0:00:05.47,0:00:06.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Fear
+Dialogue: 1,0:00:06.05,0:00:09.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k11}jea{\k15}lou{\k206}sy
+Dialogue: 1,0:00:29.88,0:00:34.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Dead {\k42}I {\k34}am {\k19}the {\k11}one{\k15}~, {\k26}ex{\k22}ter{\k49}mi{\k22}nat{\k22}~{\k22}ing {\k38}son
+Dialogue: 1,0:00:33.70,0:00:36.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Slip{\k49}ping {\k45}through {\k22}the {\k19}trees{\k22}~
+Dialogue: 1,0:00:35.61,0:00:40.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Stran{\k45}gl{\k19}ing{\k26}~ {\k26}the {\k237}breeze
+Dialogue: 1,0:00:45.21,0:00:50.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Dead {\k22}I {\k45}am {\k22}the {\k49}sky, {\k26}watch{\k42}ing {\k26}an{\k22}~{\k26}gels {\k42}cry
+Dialogue: 1,0:00:49.08,0:00:51.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}While {\k45}they {\k45}slow{\k26}ly {\k19}turn{\k19}~
+Dialogue: 1,0:00:50.95,0:00:53.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Con{\k45}quer{\k19}ing{\k22}~ {\k22}the {\k45}worm
+Dialogue: 1,0:00:52.90,0:00:55.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Dig {\k19}through {\k30}the {\k22}dit{\k26}ches {\k15}and
+Dialogue: 1,0:00:54.58,0:00:57.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Burn{\k42}~ {\k19}through {\k22}the {\k26}wit{\k26}ches {\k19}and
+Dialogue: 1,0:00:56.54,0:00:59.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Slam{\k30}~ {\k22}in {\k22}the {\k26}back {\k22}of {\k38}my
+Dialogue: 1,0:00:58.64,0:01:01.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Dra{\k45}gu{\k34}la{\k76}~
+Dialogue: 1,0:01:00.59,0:01:03.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Dig {\k19}through {\k30}the {\k19}dit{\k26}ches {\k15}and
+Dialogue: 1,0:01:02.23,0:01:05.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Burn{\k38}~ {\k19}through {\k22}the {\k26}wit{\k22}ches {\k19}and
+Dialogue: 1,0:01:04.18,0:01:07.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Slam{\k26}~ {\k19}in {\k30}the {\k22}back {\k22}of {\k38}my
+Dialogue: 1,0:01:06.33,0:01:10.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Dra{\k42}gu{\k34}la{\k252}~
+Dialogue: 1,0:01:15.93,0:01:20.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Dead {\k30}I {\k38}am {\k26}the {\k19}pool{\k30}~, {\k22}spread{\k45}ing {\k22}from{\k22}~ {\k26}the {\k38}fool
+Dialogue: 1,0:01:19.75,0:01:22.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Weak {\k45}and {\k49}want {\k22}you {\k19}need{\k19}~
+Dialogue: 1,0:01:21.63,0:01:26.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}No{\k45}where {\k19}as{\k26}~ {\k30}you {\k229}bleed
+Dialogue: 1,0:01:31.23,0:01:36.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Dead {\k49}I {\k45}am {\k26}the {\k15}rat{\k30}~, {\k30}feast {\k42}up{\k22}on{\k26}~ {\k22}the {\k42}cat
+Dialogue: 1,0:01:35.13,0:01:39.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ten{\k45}der {\k49}is {\k26}the {\k19}fur{\k26}~, {\k38}dy{\k30}ing {\k22}as{\k26}~ {\k26}you {\k42}purr
+Dialogue: 1,0:01:38.99,0:01:41.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Dig {\k19}through {\k26}the {\k22}dit{\k26}ches {\k15}and
+Dialogue: 1,0:01:40.64,0:01:43.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Burn{\k38}~ {\k19}through {\k22}the {\k26}wit{\k22}ches {\k19}and
+Dialogue: 1,0:01:42.59,0:01:45.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Slam{\k30}~ {\k19}in {\k30}the {\k22}back {\k19}of {\k42}my
+Dialogue: 1,0:01:44.73,0:01:47.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Dra{\k42}gu{\k34}la{\k80}~
+Dialogue: 1,0:01:46.68,0:01:49.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Dig {\k19}through {\k26}the {\k22}dit{\k26}ches {\k11}and
+Dialogue: 1,0:01:48.29,0:01:51.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Burn{\k38}~ {\k22}through {\k19}the {\k30}wit{\k22}ches {\k15}and
+Dialogue: 1,0:01:50.24,0:01:53.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Slam{\k30}~ {\k22}in {\k26}the {\k22}back {\k22}of {\k42}my
+Dialogue: 1,0:01:52.42,0:01:54.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Dra{\k42}gu{\k38}la{\k49}~
+Dialogue: 1,0:01:54.06,0:02:00.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A-{\k22}do {\k49}it {\k15}ba{\k26}~{\k34}by{\k42}~, {\k22}do {\k45}it {\k26}ba{\k19}~{\k45}by{\k126}~
+Dialogue: 1,0:02:01.75,0:02:06.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A-{\k26}do {\k45}it {\k19}ba{\k26}~{\k30}by{\k42}~, {\k26}do {\k45}it {\k26}ba{\k19}~{\k42}by{\k45}~
+Dialogue: 1,0:02:06.03,0:02:12.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A-{\k42}burn {\k53}like {\k45}an {\k26}a{\k45}ni{\k107}mal{\k210}~
+Dialogue: 1,0:02:17.35,0:02:22.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Dead {\k49}I {\k45}am {\k22}the {\k11}life{\k38}~, {\k26}dig {\k45}in{\k22}to{\k22}~ {\k26}the {\k38}skin
+Dialogue: 1,0:02:21.18,0:02:27.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Knuck{\k49}le {\k42}crack {\k22}the {\k49}bone, {\k22}twen{\k49}ty-{\k19}one{\k26}~ {\k22}to {\k229}win
+Dialogue: 1,0:02:32.69,0:02:37.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Dead {\k53}I {\k42}am {\k26}the {\k15}dog{\k30}~, {\k26}hound {\k49}of {\k19}Hell{\k22}~ {\k26}you {\k38}cry
+Dialogue: 1,0:02:36.52,0:02:41.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}De{\k45}vil {\k45}on {\k30}your {\k11}back{\k30}~, {\k30}I {\k45}can {\k19}ne{\k22}~{\k30}ver {\k42}die
+Dialogue: 1,0:02:40.42,0:02:42.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Dig {\k19}through {\k30}the {\k19}dit{\k26}ches {\k15}and
+Dialogue: 1,0:02:42.06,0:02:44.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Burn{\k38}~ {\k19}through {\k22}the {\k26}wit{\k22}ches {\k15}and
+Dialogue: 1,0:02:43.98,0:02:47.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Slam{\k26}~ {\k22}in {\k26}the {\k22}back {\k22}of {\k38}my
+Dialogue: 1,0:02:46.16,0:02:48.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Dra{\k45}gu{\k34}la{\k76}~
+Dialogue: 1,0:02:48.11,0:02:50.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Dig {\k22}through {\k26}the {\k22}dit{\k26}ches {\k15}and
+Dialogue: 1,0:02:49.75,0:02:52.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Burn{\k34}~ {\k22}through {\k22}the {\k26}wit{\k22}ches {\k19}and
+Dialogue: 1,0:02:51.70,0:02:54.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Slam{\k34}~ {\k19}in {\k26}the {\k26}back {\k19}of {\k42}my
+Dialogue: 1,0:02:53.84,0:02:56.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Dra{\k42}gu{\k38}la{\k53}~
+Dialogue: 1,0:02:55.53,0:03:01.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A-{\k22}do {\k49}it {\k15}ba{\k26}~{\k34}by{\k42}~, {\k22}do {\k45}it {\k22}ba{\k26}~{\k38}by{\k130}~,
+Dialogue: 1,0:03:03.18,0:03:06.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A-{\k22}do {\k49}it {\k15}ba{\k26}~{\k30}by{\k38}~,
+Dialogue: 1,0:03:05.36,0:03:08.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Do {\k45}it {\k26}ba{\k19}~{\k45}by{\k42}~
+Dialogue: 1,0:03:07.46,0:03:12.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A-{\k45}burn {\k49}like {\k45}an {\k26}a{\k45}ni{\k99}mal{\k19}~
+Dialogue: 1,0:03:11.13,0:03:13.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Dig {\k22}through {\k30}the {\k19}dit{\k26}ches {\k15}and
+Dialogue: 1,0:03:12.78,0:03:15.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Burn{\k38}~ {\k19}through {\k22}the {\k26}wit{\k22}ches {\k15}and
+Dialogue: 1,0:03:14.69,0:03:17.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Slam{\k26}~ {\k22}in {\k26}the {\k22}back {\k22}of {\k34}my
+Dialogue: 1,0:03:16.83,0:03:19.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dra{\k45}gu{\k34}la{\k76}~
+Dialogue: 1,0:03:18.82,0:03:21.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Dig {\k19}through {\k26}the {\k22}dit{\k26}ches {\k15}and
+Dialogue: 1,0:03:20.46,0:03:23.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Burn{\k34}~ {\k22}through {\k22}the {\k26}wit{\k22}ches {\k15}and
+Dialogue: 1,0:03:22.38,0:03:25.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Slam{\k30}~ {\k19}in {\k26}the {\k26}back {\k19}of {\k38}my
+Dialogue: 1,0:03:24.52,0:03:29.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dra{\k42}gu{\k38}la{\k248}~
+Dialogue: 1,0:03:34.16,0:03:36.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Dig {\k22}through {\k26}the {\k22}dit{\k22}ches {\k15}and
+Dialogue: 1,0:03:35.80,0:03:38.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Burn{\k38}~ {\k19}through {\k22}the {\k26}wit{\k26}ches {\k11}and
+Dialogue: 1,0:03:37.72,0:03:40.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Slam{\k26}~ {\k22}in {\k26}the {\k22}back {\k22}of {\k42}my
+Dialogue: 1,0:03:39.93,0:03:42.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Dra{\k45}gu{\k34}la{\k49}~

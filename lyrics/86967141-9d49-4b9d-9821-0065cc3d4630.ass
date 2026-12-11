@@ -1,0 +1,108 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: High Hopes
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:42.60,0:00:44.84,Default,,0,0,0,karaoke,{\k19}Be{\k39}yond {\k19}the {\k19}ho{\k49}ri{\k64}zon
+Comment: 1,0:00:44.89,0:00:48.08,Default,,0,0,0,karaoke,{\k19}Of {\k24}the {\k39}place {\k19}we {\k29}lived{\k34}~ {\k19}when {\k19}we {\k19}were {\k79}young
+Comment: 1,0:00:48.93,0:00:52.92,Default,,0,0,0,karaoke,{\k19}In {\k19}a {\k39}world {\k29}of {\k39}mag{\k39}nets {\k24}and {\k19}mir{\k19}a{\k134}cles
+Comment: 1,0:00:55.32,0:00:57.51,Default,,0,0,0,karaoke,{\k39}Our {\k39}thoughts {\k39}strayed {\k34}con{\k24}stant{\k29}ly
+Comment: 1,0:00:57.51,0:01:00.10,Default,,0,0,0,karaoke,{\k24}And {\k19}with{\k39}out {\k39}bound{\k14}a{\k109}ry
+Comment: 1,0:01:01.05,0:01:05.84,Default,,0,0,0,karaoke,{\k19}The {\k14}ring{\k64}ing {\k34}of {\k9}the {\k19}di{\k19}vi{\k24}sion {\k29}bell{\k49}~ {\k19}had {\k19}be{\k139}gun
+Comment: 1,0:01:08.09,0:01:10.63,Default,,0,0,0,karaoke,{\k19}A{\k49}long {\k19}the {\k59}Long {\k64}Road{\k29}~
+Comment: 1,0:01:10.63,0:01:13.12,Default,,0,0,0,karaoke,{\k19}And {\k39}on {\k39}down {\k24}the {\k39}Cause{\k74}way
+Comment: 1,0:01:14.42,0:01:18.36,Default,,0,0,0,karaoke,{\k19}Do {\k59}they {\k39}still {\k29}meet {\k54}there {\k14}by{\k24}~ {\k19}the {\k119}Cut
+Comment: 1,0:01:20.86,0:01:23.15,Default,,0,0,0,karaoke,{\k34}There {\k29}was {\k19}a {\k19}rag{\k24}ged {\k89}band
+Comment: 1,0:01:23.15,0:01:25.64,Default,,0,0,0,karaoke,{\k39}That {\k14}fol{\k24}lowed {\k19}in {\k39}our {\k29}foot{\k69}steps
+Comment: 1,0:01:26.84,0:01:31.28,Default,,0,0,0,karaoke,{\k14}Run{\k39}ning {\k19}be{\k39}fore {\k69}time {\k19}took {\k29}our {\k14}dreams{\k24}~ {\k19}a{\k139}way
+Comment: 1,0:01:33.63,0:01:36.32,Default,,0,0,0,karaoke,{\k24}Leav{\k44}ing {\k19}the {\k14}myr{\k14}i{\k34}ad {\k39}small {\k24}crea{\k39}tures
+Comment: 1,0:01:36.32,0:01:39.01,Default,,0,0,0,karaoke,{\k14}Try{\k14}ing {\k24}to {\k29}tie {\k39}us {\k14}to {\k19}the {\k39}ground{\k59}~
+Comment: 1,0:01:40.01,0:01:43.70,Default,,0,0,0,karaoke,{\k14}To {\k19}a {\k44}life {\k24}con{\k59}sumed {\k29}by{\k34}~ {\k24}slow {\k19}de{\k84}cay
+Comment: 1,0:01:45.00,0:01:48.64,Default,,0,0,0,karaoke,{\k19}The {\k39}grass {\k24}was {\k29}green{\k24}~{\k214}er
+Comment: 1,0:01:51.18,0:01:55.13,Default,,0,0,0,karaoke,{\k19}The {\k59}light {\k24}was {\k34}bright{\k24}~{\k219}er
+Comment: 1,0:01:57.57,0:02:01.66,Default,,0,0,0,karaoke,{\k39}With {\k39}friends{\k24}~ {\k19}sur{\k34}round{\k24}~{\k214}ed
+Comment: 1,0:02:03.96,0:02:07.85,Default,,0,0,0,karaoke,{\k19}The {\k59}nights {\k24}of {\k34}won{\k19}~{\k219}der
+Comment: 1,0:02:11.89,0:02:14.28,Default,,0,0,0,karaoke,{\k24}Look{\k14}ing {\k19}be{\k39}yond {\k19}the {\k34}em{\k74}bers
+Comment: 1,0:02:14.28,0:02:16.98,Default,,0,0,0,karaoke,{\k24}Of {\k19}bridg{\k34}es {\k24}glow{\k24}ing {\k24}be{\k34}hind {\k69}us
+Comment: 1,0:02:18.27,0:02:20.62,Default,,0,0,0,karaoke,{\k14}To {\k24}a {\k34}glimpse {\k19}of {\k24}how {\k19}green {\k24}it {\k19}was{\k14}~{\k24}~
+Comment: 1,0:02:20.62,0:02:22.96,Default,,0,0,0,karaoke,{\k19}On {\k14}the {\k19}oth{\k24}er {\k144}side
+Comment: 1,0:02:24.66,0:02:27.00,Default,,0,0,0,karaoke,{\k64}Steps {\k19}tak{\k24}en {\k14}for{\k24}~{\k74}wards
+Comment: 1,0:02:27.05,0:02:29.99,Default,,0,0,0,karaoke,{\k39}But {\k34}sleep{\k24}walk{\k29}ing {\k19}back {\k19}a{\k114}gain
+Comment: 1,0:02:31.09,0:02:35.28,Default,,0,0,0,karaoke,{\k59}Dragged {\k14}by {\k34}the {\k29}force {\k29}of {\k49}some {\k14}in{\k24}ner {\k149}tide
+Comment: 1,0:02:37.43,0:02:39.82,Default,,0,0,0,karaoke,{\k14}At {\k24}a {\k39}high{\k19}er {\k24}al{\k29}ti{\k54}tude{\k19}~
+Comment: 1,0:02:39.82,0:02:42.37,Default,,0,0,0,karaoke,{\k39}With {\k24}flag {\k44}un{\k134}furled
+Comment: 1,0:02:43.81,0:02:46.06,Default,,0,0,0,karaoke,{\k24}We {\k59}reached {\k14}the {\k14}diz{\k24}zy {\k34}heights{\k39}~
+Comment: 1,0:02:46.06,0:02:50.30,Default,,0,0,0,karaoke,{\k14}Of {\k39}that {\k44}dreamed {\k74}of {\k29}world{\k209}~
+Comment: 1,0:03:54.05,0:03:56.09,Default,,0,0,0,karaoke,{\k34}En{\k24}cum{\k34}bered {\k19}for{\k19}ev{\k59}er
+Comment: 1,0:03:56.19,0:03:59.04,Default,,0,0,0,karaoke,{\k19}By {\k19}de{\k54}sire {\k14}and {\k34}am{\k19}bi{\k109}tion
+Comment: 1,0:04:00.38,0:04:04.27,Default,,0,0,0,karaoke,{\k24}There’s {\k19}a {\k34}hun{\k54}ger {\k19}still {\k34}un{\k14}sat{\k29}is{\k144}fied
+Comment: 1,0:04:06.87,0:04:08.76,Default,,0,0,0,karaoke,{\k34}Our {\k19}wear{\k19}y {\k59}eyes{\k44}~
+Comment: 1,0:04:08.76,0:04:11.41,Default,,0,0,0,karaoke,{\k44}Still {\k64}stray {\k9}to {\k14}the {\k19}ho{\k34}ri{\k64}zon
+Comment: 1,0:04:12.41,0:04:14.80,Default,,0,0,0,karaoke,{\k24}Though {\k54}down {\k24}this {\k49}road {\k29}we’ve {\k44}been
+Comment: 1,0:04:14.80,0:04:16.90,Default,,0,0,0,karaoke,{\k34}So{\k24}~ {\k14}ma{\k24}ny {\k99}times
+Comment: 1,0:04:18.19,0:04:21.83,Default,,0,0,0,karaoke,{\k19}The {\k39}grass {\k24}was {\k34}green{\k19}~{\k214}er
+Comment: 1,0:04:24.38,0:04:28.32,Default,,0,0,0,karaoke,{\k19}The {\k24}light{\k34}~ {\k34}just {\k24}bright{\k29}~{\k214}er
+Comment: 1,0:04:30.76,0:04:34.60,Default,,0,0,0,karaoke,{\k19}The {\k54}taste {\k34}was {\k24}sweet{\k24}~{\k214}er
+Comment: 1,0:04:37.10,0:04:41.04,Default,,0,0,0,karaoke,{\k19}The {\k59}nights {\k29}of {\k34}won{\k24}~{\k214}der
+Comment: 1,0:04:43.53,0:04:47.62,Default,,0,0,0,karaoke,{\k34}With {\k29}friends{\k34}~ {\k19}sur{\k34}round{\k24}~{\k219}ed
+Comment: 1,0:04:49.87,0:04:54.06,Default,,0,0,0,karaoke,{\k19}The {\k29}dawn{\k29}~ {\k39}mist {\k39}glow{\k24}~{\k224}ing
+Comment: 1,0:04:56.30,0:05:00.29,Default,,0,0,0,karaoke,{\k24}The {\k29}wat{\k24}~{\k29}er {\k34}flow{\k24}~{\k219}ing
+Comment: 1,0:05:02.69,0:05:06.63,Default,,0,0,0,karaoke,{\k19}The {\k29}end{\k29}~{\k29}less {\k34}riv{\k24}~{\k214}er
+Comment: 1,0:05:09.22,0:05:11.37,Default,,0,0,0,karaoke,{\k24}For{\k39}ev{\k34}er {\k19}and {\k29}ev{\k29}~{\k24}er
+Dialogue: 1,0:00:41.70,0:00:44.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Be{\k39}yond {\k19}the {\k19}ho{\k49}ri{\k64}zon
+Dialogue: 1,0:00:43.99,0:00:48.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Of {\k24}the {\k39}place {\k19}we {\k29}lived{\k34}~ {\k19}when {\k19}we {\k19}were {\k79}young
+Dialogue: 1,0:00:48.03,0:00:52.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}In {\k19}a {\k39}world {\k29}of {\k39}mag{\k39}nets {\k24}and {\k19}mir{\k19}a{\k134}cles
+Dialogue: 1,0:00:54.42,0:00:57.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Our {\k39}thoughts {\k39}strayed {\k34}con{\k24}stant{\k29}ly
+Dialogue: 1,0:00:56.61,0:01:00.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k19}with{\k39}out {\k39}bound{\k14}a{\k109}ry
+Dialogue: 1,0:01:00.15,0:01:05.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k14}ring{\k64}ing {\k34}of {\k9}the {\k19}di{\k19}vi{\k24}sion {\k29}bell{\k49}~ {\k19}had {\k19}be{\k139}gun
+Dialogue: 1,0:01:07.19,0:01:10.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}A{\k49}long {\k19}the {\k59}Long {\k64}Road{\k29}~
+Dialogue: 1,0:01:09.73,0:01:13.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k39}on {\k39}down {\k24}the {\k39}Cause{\k74}way
+Dialogue: 1,0:01:13.52,0:01:18.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Do {\k59}they {\k39}still {\k29}meet {\k54}there {\k14}by{\k24}~ {\k19}the {\k119}Cut
+Dialogue: 1,0:01:19.96,0:01:23.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}There {\k29}was {\k19}a {\k19}rag{\k24}ged {\k89}band
+Dialogue: 1,0:01:22.25,0:01:25.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}That {\k14}fol{\k24}lowed {\k19}in {\k39}our {\k29}foot{\k69}steps
+Dialogue: 1,0:01:25.94,0:01:31.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Run{\k39}ning {\k19}be{\k39}fore {\k69}time {\k19}took {\k29}our {\k14}dreams{\k24}~ {\k19}a{\k139}way
+Dialogue: 1,0:01:32.73,0:01:36.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Leav{\k44}ing {\k19}the {\k14}myr{\k14}i{\k34}ad {\k39}small {\k24}crea{\k39}tures
+Dialogue: 1,0:01:35.42,0:01:39.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Try{\k14}ing {\k24}to {\k29}tie {\k39}us {\k14}to {\k19}the {\k39}ground{\k59}~
+Dialogue: 1,0:01:39.11,0:01:43.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}To {\k19}a {\k44}life {\k24}con{\k59}sumed {\k29}by{\k34}~ {\k24}slow {\k19}de{\k84}cay
+Dialogue: 1,0:01:44.10,0:01:48.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k39}grass {\k24}was {\k29}green{\k24}~{\k214}er
+Dialogue: 1,0:01:50.28,0:01:55.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k59}light {\k24}was {\k34}bright{\k24}~{\k219}er
+Dialogue: 1,0:01:56.67,0:02:01.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}With {\k39}friends{\k24}~ {\k19}sur{\k34}round{\k24}~{\k214}ed
+Dialogue: 1,0:02:03.06,0:02:07.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k59}nights {\k24}of {\k34}won{\k19}~{\k219}der
+Dialogue: 1,0:02:10.99,0:02:14.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Look{\k14}ing {\k19}be{\k39}yond {\k19}the {\k34}em{\k74}bers
+Dialogue: 1,0:02:13.38,0:02:16.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Of {\k19}bridg{\k34}es {\k24}glow{\k24}ing {\k24}be{\k34}hind {\k69}us
+Dialogue: 1,0:02:17.37,0:02:20.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}To {\k24}a {\k34}glimpse {\k19}of {\k24}how {\k19}green {\k24}it {\k19}was{\k14}~{\k24}~
+Dialogue: 1,0:02:19.72,0:02:22.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}On {\k14}the {\k19}oth{\k24}er {\k144}side
+Dialogue: 1,0:02:23.76,0:02:27.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Steps {\k19}tak{\k24}en {\k14}for{\k24}~{\k74}wards
+Dialogue: 1,0:02:26.15,0:02:29.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}But {\k34}sleep{\k24}walk{\k29}ing {\k19}back {\k19}a{\k114}gain
+Dialogue: 1,0:02:30.19,0:02:35.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Dragged {\k14}by {\k34}the {\k29}force {\k29}of {\k49}some {\k14}in{\k24}ner {\k149}tide
+Dialogue: 1,0:02:36.53,0:02:39.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}At {\k24}a {\k39}high{\k19}er {\k24}al{\k29}ti{\k54}tude{\k19}~
+Dialogue: 1,0:02:38.92,0:02:42.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}With {\k24}flag {\k44}un{\k134}furled
+Dialogue: 1,0:02:42.91,0:02:46.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k59}reached {\k14}the {\k14}diz{\k24}zy {\k34}heights{\k39}~
+Dialogue: 1,0:02:45.16,0:02:50.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Of {\k39}that {\k44}dreamed {\k74}of {\k29}world{\k209}~
+Dialogue: 1,0:03:53.15,0:03:56.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}En{\k24}cum{\k34}bered {\k19}for{\k19}ev{\k59}er
+Dialogue: 1,0:03:55.29,0:03:59.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}By {\k19}de{\k54}sire {\k14}and {\k34}am{\k19}bi{\k109}tion
+Dialogue: 1,0:03:59.48,0:04:04.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}There’s {\k19}a {\k34}hun{\k54}ger {\k19}still {\k34}un{\k14}sat{\k29}is{\k144}fied
+Dialogue: 1,0:04:05.97,0:04:08.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Our {\k19}wear{\k19}y {\k59}eyes{\k44}~
+Dialogue: 1,0:04:07.86,0:04:11.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Still {\k64}stray {\k9}to {\k14}the {\k19}ho{\k34}ri{\k64}zon
+Dialogue: 1,0:04:11.51,0:04:14.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Though {\k54}down {\k24}this {\k49}road {\k29}we’ve {\k44}been
+Dialogue: 1,0:04:13.90,0:04:16.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}So{\k24}~ {\k14}ma{\k24}ny {\k99}times
+Dialogue: 1,0:04:17.29,0:04:21.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k39}grass {\k24}was {\k34}green{\k19}~{\k214}er
+Dialogue: 1,0:04:23.48,0:04:28.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k24}light{\k34}~ {\k34}just {\k24}bright{\k29}~{\k214}er
+Dialogue: 1,0:04:29.86,0:04:34.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k54}taste {\k34}was {\k24}sweet{\k24}~{\k214}er
+Dialogue: 1,0:04:36.20,0:04:41.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k59}nights {\k29}of {\k34}won{\k24}~{\k214}der
+Dialogue: 1,0:04:42.63,0:04:47.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}With {\k29}friends{\k34}~ {\k19}sur{\k34}round{\k24}~{\k219}ed
+Dialogue: 1,0:04:48.97,0:04:54.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k29}dawn{\k29}~ {\k39}mist {\k39}glow{\k24}~{\k224}ing
+Dialogue: 1,0:04:55.40,0:05:00.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k29}wat{\k24}~{\k29}er {\k34}flow{\k24}~{\k219}ing
+Dialogue: 1,0:05:01.79,0:05:06.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k29}end{\k29}~{\k29}less {\k34}riv{\k24}~{\k214}er
+Dialogue: 1,0:05:08.32,0:05:11.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}For{\k39}ev{\k34}er {\k19}and {\k29}ev{\k29}~{\k24}er

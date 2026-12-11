@@ -1,0 +1,194 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Can’t Stop
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:34.22,0:00:36.83,Default,,0,0,0,karaoke,{\k32}Can’t {\k38}stop {\k16}ad{\k32}dic{\k16}ted {\k16}to {\k16}the {\k32}shin {\k49}dig
+Comment: 1,0:00:36.84,0:00:39.51,Default,,0,0,0,karaoke,{\k32}Chop {\k38}top {\k16}he {\k32}says {\k16}I’m {\k16}gon{\k16}na {\k32}win {\k54}big
+Comment: 1,0:00:39.52,0:00:41.81,Default,,0,0,0,karaoke,{\k32}Choose {\k32}not {\k16}a {\k32}life {\k16}of {\k16}i{\k16}mi{\k32}ta{\k21}tion
+Comment: 1,0:00:41.82,0:00:44.71,Default,,0,0,0,karaoke,{\k32}Dis{\k32}tant {\k32}cou{\k16}sin {\k32}to {\k16}the {\k16}re{\k16}ser{\k32}va{\k49}tion
+Comment: 1,0:00:44.77,0:00:47.39,Default,,0,0,0,karaoke,{\k32}De{\k32}funkt {\k16}the {\k32}pis{\k16}tol {\k16}that {\k16}you {\k32}pay {\k54}for
+Comment: 1,0:00:47.40,0:00:50.02,Default,,0,0,0,karaoke,{\k32}This {\k32}punk {\k16}the {\k32}fee{\k16}lin’ {\k16}that {\k16}you {\k32}stay {\k54}for
+Comment: 1,0:00:50.03,0:00:52.31,Default,,0,0,0,karaoke,{\k32}In {\k32}time {\k16}I {\k32}want {\k16}to {\k16}be {\k16}your {\k32}best {\k21}friend
+Comment: 1,0:00:52.32,0:00:55.21,Default,,0,0,0,karaoke,{\k32}East{\k32}side {\k32}love {\k16}is {\k32}li{\k16}ving {\k16}on {\k16}the {\k32}west{\k49}end
+Comment: 1,0:00:55.28,0:00:57.90,Default,,0,0,0,karaoke,{\k32}Knocked {\k32}out {\k16}but {\k32}boy {\k16}you {\k16}bet{\k16}ter {\k32}come {\k54}to
+Comment: 1,0:00:57.90,0:01:00.52,Default,,0,0,0,karaoke,{\k32}Don’t {\k32}die {\k16}you {\k32}know {\k16}the {\k16}truth {\k16}as {\k32}some {\k54}do
+Comment: 1,0:01:00.53,0:01:02.82,Default,,0,0,0,karaoke,{\k32}Go {\k32}write {\k16}your {\k32}mes{\k16}sage {\k16}on {\k16}the {\k32}pave{\k21}ment
+Comment: 1,0:01:02.83,0:01:03.80,Default,,0,0,0,karaoke,{\k32}Burn {\k32}so {\k21}bright
+Comment: 1,0:01:03.81,0:01:05.77,Default,,0,0,0,karaoke,{\k16}I {\k32}won{\k16}der {\k16}what {\k16}the {\k32}wave {\k54}meant
+Comment: 1,0:01:05.78,0:01:08.40,Default,,0,0,0,karaoke,{\k32}White {\k32}heat {\k16}is {\k32}screa{\k16}ming {\k16}in {\k16}the {\k32}jun{\k54}gle
+Comment: 1,0:01:08.41,0:01:11.03,Default,,0,0,0,karaoke,{\k32}Com{\k32}plete {\k16}the {\k32}mo{\k16}tion {\k16}if {\k16}you {\k32}stum{\k54}ble
+Comment: 1,0:01:11.04,0:01:13.32,Default,,0,0,0,karaoke,{\k32}Go {\k32}ask {\k16}the {\k32}dust {\k16}for {\k16}a{\k16}ny {\k32}an{\k21}swers
+Comment: 1,0:01:13.33,0:01:15.79,Default,,0,0,0,karaoke,{\k32}Come {\k32}back {\k32}strong {\k16}with {\k32}fif{\k16}ty {\k16}bel{\k16}ly {\k27}dan{\k10}cers
+Comment: 1,0:01:15.80,0:01:16.93,Default,,0,0,0,karaoke,{\k16}The {\k32}world {\k32}I {\k21}love
+Comment: 1,0:01:16.94,0:01:18.25,Default,,0,0,0,karaoke,{\k16}The {\k16}tea{\k32}~rs {\k32}I {\k21}drop
+Comment: 1,0:01:18.26,0:01:21.20,Default,,0,0,0,karaoke,{\k16}To {\k16}be{\k32}~ {\k32}part {\k32}of {\k16}the {\k49}wave {\k32}can’t {\k54}stop
+Comment: 1,0:01:21.21,0:01:23.72,Default,,0,0,0,karaoke,{\k32}E{\k32}ver {\k32}won{\k32}der {\k32}if {\k76}it’s
+Comment: 1,0:01:23.78,0:01:26.18,Default,,0,0,0,karaoke,{\k65}All {\k32}for {\k131}you
+Comment: 1,0:01:26.19,0:01:27.38,Default,,0,0,0,karaoke,{\k16}The {\k38}world {\k32}I {\k21}love
+Comment: 1,0:01:27.39,0:01:28.70,Default,,0,0,0,karaoke,{\k16}The {\k49}trains {\k32}I {\k21}hop
+Comment: 1,0:01:28.65,0:01:31.65,Default,,0,0,0,karaoke,{\k16}To {\k16}be{\k38}~ {\k32}part {\k32}of {\k16}the {\k49}wave {\k32}can’t {\k54}stop
+Comment: 1,0:01:31.66,0:01:37.18,Default,,0,0,0,karaoke,{\k32}Come {\k32}and {\k32}tell {\k32}me {\k32}when {\k32}i{\k65}~t’s {\k65}time {\k213}to
+Comment: 1,0:01:37.30,0:01:39.91,Default,,0,0,0,karaoke,{\k32}Sweet{\k32}heart {\k16}is {\k32}blee{\k16}ding {\k16}in {\k16}the {\k32}snow{\k54}cone
+Comment: 1,0:01:39.92,0:01:42.54,Default,,0,0,0,karaoke,{\k32}So {\k32}smart {\k16}she’s {\k32}lea{\k16}ding {\k16}me {\k16}to {\k32}o{\k54}zone
+Comment: 1,0:01:42.55,0:01:44.84,Default,,0,0,0,karaoke,{\k32}Mu{\k32}sic {\k16}the {\k32}great {\k16}com{\k16}mu{\k16}ni{\k32}ca{\k21}tor
+Comment: 1,0:01:44.85,0:01:47.74,Default,,0,0,0,karaoke,{\k32}Use {\k32}two {\k32}sticks {\k16}to {\k32}make {\k16}it {\k16}in {\k16}the {\k32}na{\k49}ture
+Comment: 1,0:01:47.80,0:01:50.42,Default,,0,0,0,karaoke,{\k32}I’ll {\k32}get {\k16}you {\k32}in{\k16}to {\k16}pe{\k16}ne{\k32}tra{\k54}tion
+Comment: 1,0:01:50.43,0:01:53.04,Default,,0,0,0,karaoke,{\k32}The {\k32}gen{\k16}der {\k32}of {\k16}a {\k16}ge{\k16}ne{\k32}ra{\k54}tion
+Comment: 1,0:01:53.05,0:01:55.29,Default,,0,0,0,karaoke,{\k32}The {\k32}birth {\k16}of {\k32}eve{\k16}ry {\k16}o{\k16}ther {\k27}na{\k21}tion
+Comment: 1,0:01:55.30,0:01:58.19,Default,,0,0,0,karaoke,{\k32}Worth {\k32}your {\k32}weight {\k16}the {\k32}gold {\k16}of {\k16}me{\k16}di{\k32}ta{\k49}tion
+Comment: 1,0:01:58.25,0:02:00.87,Default,,0,0,0,karaoke,{\k32}This {\k32}chap{\k16}ter’s {\k32}gon{\k16}na {\k16}be {\k16}a {\k32}close {\k54}one
+Comment: 1,0:02:00.88,0:02:02.02,Default,,0,0,0,karaoke,{\k32}Smoke {\k32}rings {\k16}I {\k21}know
+Comment: 1,0:02:02.03,0:02:03.44,Default,,0,0,0,karaoke,{\k16}You’re {\k16}gon{\k16}na {\k32}blow {\k49}one
+Comment: 1,0:02:03.45,0:02:05.74,Default,,0,0,0,karaoke,{\k32}All {\k32}on {\k16}a {\k32}space{\k16}ship {\k16}per{\k16}se{\k32}ve{\k21}ring
+Comment: 1,0:02:05.75,0:02:08.64,Default,,0,0,0,karaoke,{\k32}Use {\k32}my {\k32}hands {\k16}for {\k27}eve{\k16}ry{\k16}thing {\k16}but {\k32}stee{\k54}ring
+Comment: 1,0:02:08.65,0:02:11.21,Default,,0,0,0,karaoke,{\k32}Can’t {\k32}stop {\k16}the {\k32}spi{\k16}rits {\k16}when {\k16}they {\k32}need {\k49}you
+Comment: 1,0:02:11.22,0:02:13.83,Default,,0,0,0,karaoke,{\k32}Mop {\k32}tops {\k16}are {\k32}hap{\k16}py {\k16}when {\k16}they {\k32}feed {\k54}you
+Comment: 1,0:02:13.84,0:02:16.13,Default,,0,0,0,karaoke,{\k32}J. {\k32}but{\k16}ter{\k32}fly {\k16}is {\k16}in {\k16}the {\k32}tree{\k21}top
+Comment: 1,0:02:16.14,0:02:18.70,Default,,0,0,0,karaoke,{\k32}Birds {\k32}that {\k32}blow {\k16}the {\k27}mea{\k16}ning {\k16}in{\k16}to {\k32}be{\k21}bop
+Comment: 1,0:02:18.71,0:02:19.69,Default,,0,0,0,karaoke,{\k32}World {\k32}I {\k21}love
+Comment: 1,0:02:19.70,0:02:21.00,Default,,0,0,0,karaoke,{\k16}The {\k16}tea{\k32}~rs {\k32}I {\k21}drop
+Comment: 1,0:02:21.01,0:02:23.90,Default,,0,0,0,karaoke,{\k16}To {\k16}be{\k32}~ {\k32}part {\k32}of {\k16}the {\k49}wave {\k32}can’t {\k49}stop
+Comment: 1,0:02:23.91,0:02:26.47,Default,,0,0,0,karaoke,{\k32}E{\k32}ver {\k32}won{\k32}der {\k32}if {\k32}i{\k49}~t’s
+Comment: 1,0:02:26.54,0:02:28.93,Default,,0,0,0,karaoke,{\k65}All {\k32}for {\k131}you
+Comment: 1,0:02:29.00,0:02:30.14,Default,,0,0,0,karaoke,{\k16}The {\k32}world {\k32}I {\k21}love
+Comment: 1,0:02:30.09,0:02:31.45,Default,,0,0,0,karaoke,{\k16}The {\k54}trains {\k32}I {\k21}hop
+Comment: 1,0:02:31.41,0:02:34.40,Default,,0,0,0,karaoke,{\k16}To {\k16}be{\k38}~ {\k32}part {\k32}of {\k16}the {\k49}wave {\k32}can’t {\k54}stop
+Comment: 1,0:02:34.41,0:02:36.98,Default,,0,0,0,karaoke,{\k32}Come {\k32}and {\k32}tell {\k32}me {\k32}when {\k32}i{\k49}~t’s
+Comment: 1,0:02:36.99,0:02:39.77,Default,,0,0,0,karaoke,{\k65}Time {\k202}to
+Comment: 1,0:02:40.38,0:02:43.65,Default,,0,0,0,karaoke,{\k32}Wait {\k32}a {\k32}mi{\k32}nute {\k60}I’m {\k32}pas{\k32}sing {\k60}out
+Comment: 1,0:02:43.66,0:02:46.11,Default,,0,0,0,karaoke,{\k32}Win {\k32}o{\k32}~r {\k136}lose
+Comment: 1,0:02:46.61,0:02:49.45,Default,,0,0,0,karaoke,{\k32}Just {\k32}like {\k207}you
+Comment: 1,0:02:50.23,0:02:52.19,Default,,0,0,0,karaoke,{\k65}Far {\k65}more {\k32}shoc{\k21}king
+Comment: 1,0:02:52.20,0:02:57.00,Default,,0,0,0,karaoke,{\k32}Than {\k65}a{\k32}ny{\k65}thing {\k32}I {\k32}e{\k32}ver {\k32}kne{\k142}~w
+Comment: 1,0:02:57.12,0:02:59.68,Default,,0,0,0,karaoke,{\k32}How {\k32}’bout {\k180}you
+Comment: 1,0:03:00.73,0:03:02.74,Default,,0,0,0,karaoke,{\k65}Ten {\k65}more {\k32}rea{\k27}sons
+Comment: 1,0:03:02.75,0:03:07.34,Default,,0,0,0,karaoke,{\k32}Why {\k65}I {\k93}need {\k32}some{\k32}bo{\k32}dy {\k32}ne{\k125}~w
+Comment: 1,0:03:07.62,0:03:10.35,Default,,0,0,0,karaoke,{\k32}Just {\k32}like {\k196}you
+Comment: 1,0:03:11.34,0:03:13.19,Default,,0,0,0,karaoke,{\k54}Far {\k65}more {\k32}shoc{\k21}king
+Comment: 1,0:03:13.20,0:03:18.01,Default,,0,0,0,karaoke,{\k32}Than {\k65}a{\k32}ny{\k65}thing {\k32}I {\k32}e{\k32}ver {\k32}kne{\k142}~w
+Comment: 1,0:03:18.13,0:03:21.95,Default,,0,0,0,karaoke,{\k32}Right {\k32}on {\k306}cue
+Comment: 1,0:03:32.41,0:03:35.02,Default,,0,0,0,karaoke,{\k32}Can’t {\k38}stop {\k16}ad{\k32}dic{\k16}ted {\k16}to {\k16}the {\k32}shin {\k49}dig
+Comment: 1,0:03:35.03,0:03:37.65,Default,,0,0,0,karaoke,{\k32}Chop {\k38}top {\k16}he {\k27}says {\k16}I’m {\k16}gon{\k16}na {\k32}win {\k54}big
+Comment: 1,0:03:37.66,0:03:39.89,Default,,0,0,0,karaoke,{\k32}Choose {\k32}not {\k16}a {\k32}life {\k16}of {\k16}i{\k16}mi{\k32}ta{\k16}tion
+Comment: 1,0:03:39.90,0:03:42.74,Default,,0,0,0,karaoke,{\k32}Dis{\k32}tant {\k32}cou{\k16}sin {\k27}to {\k16}the {\k16}re{\k16}ser{\k32}va{\k49}tion
+Comment: 1,0:03:42.75,0:03:45.31,Default,,0,0,0,karaoke,{\k32}De{\k32}funkt {\k16}the {\k32}pis{\k16}tol {\k16}that {\k16}you {\k32}pay {\k49}for
+Comment: 1,0:03:45.32,0:03:47.88,Default,,0,0,0,karaoke,{\k32}This {\k32}punk {\k16}the {\k32}fee{\k16}lin’ {\k16}that {\k16}you {\k32}stay {\k49}for
+Comment: 1,0:03:47.89,0:03:50.12,Default,,0,0,0,karaoke,{\k32}In {\k32}time {\k16}I {\k32}want {\k16}to {\k16}be {\k16}your {\k32}best {\k16}friend
+Comment: 1,0:03:50.13,0:03:53.02,Default,,0,0,0,karaoke,{\k32}East{\k32}side {\k32}love {\k16}is {\k32}li{\k16}ving {\k16}on {\k16}the {\k32}west{\k49}end
+Comment: 1,0:03:53.03,0:03:55.60,Default,,0,0,0,karaoke,{\k32}Knocked {\k32}out {\k16}but {\k32}boy {\k16}you {\k16}bet{\k16}ter {\k32}come {\k49}to
+Comment: 1,0:03:55.60,0:03:58.17,Default,,0,0,0,karaoke,{\k32}Don’t {\k32}die {\k16}you {\k32}know {\k16}the {\k16}truth {\k16}as {\k32}some {\k49}do
+Comment: 1,0:03:58.18,0:04:00.46,Default,,0,0,0,karaoke,{\k32}Go {\k32}write {\k16}your {\k32}mes{\k16}sage {\k16}on {\k16}the {\k32}pave{\k21}ment
+Comment: 1,0:04:00.47,0:04:01.45,Default,,0,0,0,karaoke,{\k32}Burn {\k32}so {\k21}bright
+Comment: 1,0:04:01.40,0:04:03.36,Default,,0,0,0,karaoke,{\k16}I {\k32}won{\k16}der {\k16}what {\k16}the {\k32}wave {\k54}meant
+Comment: 1,0:04:03.37,0:04:05.94,Default,,0,0,0,karaoke,{\k32}Kick {\k27}start {\k16}the {\k32}gol{\k16}den {\k16}ge{\k16}ne{\k32}ra{\k54}tor
+Comment: 1,0:04:06.00,0:04:08.51,Default,,0,0,0,karaoke,{\k32}Sweet {\k27}talk {\k16}but {\k32}don’t {\k16}in{\k16}ti{\k16}mi{\k32}date {\k49}her
+Comment: 1,0:04:08.52,0:04:10.75,Default,,0,0,0,karaoke,{\k32}Can’t {\k32}stop {\k16}the {\k32}gods {\k16}from {\k16}en{\k16}gi{\k32}nee{\k16}ring
+Comment: 1,0:04:10.76,0:04:13.65,Default,,0,0,0,karaoke,{\k32}Feel {\k32}no {\k32}need {\k16}for {\k32}a{\k16}ny {\k16}in{\k16}ter{\k32}fe{\k49}ring
+Comment: 1,0:04:13.66,0:04:16.22,Default,,0,0,0,karaoke,{\k32}Your {\k32}i{\k16}mage {\k32}in {\k16}the {\k16}dic{\k16}tio{\k32}na{\k49}ry
+Comment: 1,0:04:16.23,0:04:18.79,Default,,0,0,0,karaoke,{\k32}This {\k32}life {\k16}is {\k32}more {\k16}than {\k16}or{\k16}di{\k32}na{\k49}ry
+Comment: 1,0:04:18.80,0:04:21.04,Default,,0,0,0,karaoke,{\k16}Can {\k16}I {\k32}get {\k16}two {\k27}may{\k16}be {\k16}e{\k16}ven {\k16}three {\k16}of {\k21}these
+Comment: 1,0:04:21.05,0:04:21.97,Default,,0,0,0,karaoke,{\k16}Co{\k16}min’ {\k16}from {\k16}the {\k16}space
+Comment: 1,0:04:21.98,0:04:23.94,Default,,0,0,0,karaoke,{\k16}To {\k32}teach {\k16}you {\k16}of {\k16}the {\k16}pli{\k16}e{\k54}dies
+Comment: 1,0:04:23.94,0:04:26.56,Default,,0,0,0,karaoke,{\k32}Can’t {\k32}stop {\k16}the {\k32}spi{\k16}rits {\k16}when {\k16}they {\k32}need {\k54}you
+Comment: 1,0:04:26.57,0:04:28.91,Default,,0,0,0,karaoke,{\k32}This {\k32}life {\k16}is {\k32}more {\k16}than {\k16}just {\k16}a {\k32}read-{\k27}thru
+Dialogue: 1,0:00:33.32,0:00:36.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Can’t {\k38}stop {\k16}ad{\k32}dic{\k16}ted {\k16}to {\k16}the {\k32}shin {\k49}dig
+Dialogue: 1,0:00:35.94,0:00:39.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Chop {\k38}top {\k16}he {\k32}says {\k16}I’m {\k16}gon{\k16}na {\k32}win {\k54}big
+Dialogue: 1,0:00:38.62,0:00:41.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Choose {\k32}not {\k16}a {\k32}life {\k16}of {\k16}i{\k16}mi{\k32}ta{\k21}tion
+Dialogue: 1,0:00:40.92,0:00:44.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Dis{\k32}tant {\k32}cou{\k16}sin {\k32}to {\k16}the {\k16}re{\k16}ser{\k32}va{\k49}tion
+Dialogue: 1,0:00:43.87,0:00:47.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}De{\k32}funkt {\k16}the {\k32}pis{\k16}tol {\k16}that {\k16}you {\k32}pay {\k54}for
+Dialogue: 1,0:00:46.50,0:00:50.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}This {\k32}punk {\k16}the {\k32}fee{\k16}lin’ {\k16}that {\k16}you {\k32}stay {\k54}for
+Dialogue: 1,0:00:49.13,0:00:52.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}In {\k32}time {\k16}I {\k32}want {\k16}to {\k16}be {\k16}your {\k32}best {\k21}friend
+Dialogue: 1,0:00:51.42,0:00:55.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}East{\k32}side {\k32}love {\k16}is {\k32}li{\k16}ving {\k16}on {\k16}the {\k32}west{\k49}end
+Dialogue: 1,0:00:54.38,0:00:57.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Knocked {\k32}out {\k16}but {\k32}boy {\k16}you {\k16}bet{\k16}ter {\k32}come {\k54}to
+Dialogue: 1,0:00:57.00,0:01:00.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Don’t {\k32}die {\k16}you {\k32}know {\k16}the {\k16}truth {\k16}as {\k32}some {\k54}do
+Dialogue: 1,0:00:59.63,0:01:02.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Go {\k32}write {\k16}your {\k32}mes{\k16}sage {\k16}on {\k16}the {\k32}pave{\k21}ment
+Dialogue: 1,0:01:01.93,0:01:03.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Burn {\k32}so {\k21}bright
+Dialogue: 1,0:01:02.91,0:01:05.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k32}won{\k16}der {\k16}what {\k16}the {\k32}wave {\k54}meant
+Dialogue: 1,0:01:04.88,0:01:08.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}White {\k32}heat {\k16}is {\k32}screa{\k16}ming {\k16}in {\k16}the {\k32}jun{\k54}gle
+Dialogue: 1,0:01:07.51,0:01:11.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Com{\k32}plete {\k16}the {\k32}mo{\k16}tion {\k16}if {\k16}you {\k32}stum{\k54}ble
+Dialogue: 1,0:01:10.14,0:01:13.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Go {\k32}ask {\k16}the {\k32}dust {\k16}for {\k16}a{\k16}ny {\k32}an{\k21}swers
+Dialogue: 1,0:01:12.43,0:01:15.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Come {\k32}back {\k32}strong {\k16}with {\k32}fif{\k16}ty {\k16}bel{\k16}ly {\k27}dan{\k10}cers
+Dialogue: 1,0:01:14.90,0:01:16.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k32}world {\k32}I {\k21}love
+Dialogue: 1,0:01:16.04,0:01:18.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k16}tea{\k32}~rs {\k32}I {\k21}drop
+Dialogue: 1,0:01:17.36,0:01:21.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}To {\k16}be{\k32}~ {\k32}part {\k32}of {\k16}the {\k49}wave {\k32}can’t {\k54}stop
+Dialogue: 1,0:01:20.31,0:01:23.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}E{\k32}ver {\k32}won{\k32}der {\k32}if {\k76}it’s
+Dialogue: 1,0:01:22.88,0:01:26.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}All {\k32}for {\k131}you
+Dialogue: 1,0:01:25.29,0:01:27.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k38}world {\k32}I {\k21}love
+Dialogue: 1,0:01:26.49,0:01:28.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k49}trains {\k32}I {\k21}hop
+Dialogue: 1,0:01:27.75,0:01:31.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}To {\k16}be{\k38}~ {\k32}part {\k32}of {\k16}the {\k49}wave {\k32}can’t {\k54}stop
+Dialogue: 1,0:01:30.76,0:01:37.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Come {\k32}and {\k32}tell {\k32}me {\k32}when {\k32}i{\k65}~t’s {\k65}time {\k213}to
+Dialogue: 1,0:01:36.40,0:01:39.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Sweet{\k32}heart {\k16}is {\k32}blee{\k16}ding {\k16}in {\k16}the {\k32}snow{\k54}cone
+Dialogue: 1,0:01:39.02,0:01:42.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}So {\k32}smart {\k16}she’s {\k32}lea{\k16}ding {\k16}me {\k16}to {\k32}o{\k54}zone
+Dialogue: 1,0:01:41.65,0:01:44.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Mu{\k32}sic {\k16}the {\k32}great {\k16}com{\k16}mu{\k16}ni{\k32}ca{\k21}tor
+Dialogue: 1,0:01:43.95,0:01:47.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Use {\k32}two {\k32}sticks {\k16}to {\k32}make {\k16}it {\k16}in {\k16}the {\k32}na{\k49}ture
+Dialogue: 1,0:01:46.90,0:01:50.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’ll {\k32}get {\k16}you {\k32}in{\k16}to {\k16}pe{\k16}ne{\k32}tra{\k54}tion
+Dialogue: 1,0:01:49.53,0:01:53.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}The {\k32}gen{\k16}der {\k32}of {\k16}a {\k16}ge{\k16}ne{\k32}ra{\k54}tion
+Dialogue: 1,0:01:52.15,0:01:55.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}The {\k32}birth {\k16}of {\k32}eve{\k16}ry {\k16}o{\k16}ther {\k27}na{\k21}tion
+Dialogue: 1,0:01:54.40,0:01:58.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Worth {\k32}your {\k32}weight {\k16}the {\k32}gold {\k16}of {\k16}me{\k16}di{\k32}ta{\k49}tion
+Dialogue: 1,0:01:57.35,0:02:00.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}This {\k32}chap{\k16}ter’s {\k32}gon{\k16}na {\k16}be {\k16}a {\k32}close {\k54}one
+Dialogue: 1,0:01:59.98,0:02:02.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Smoke {\k32}rings {\k16}I {\k21}know
+Dialogue: 1,0:02:01.13,0:02:03.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You’re {\k16}gon{\k16}na {\k32}blow {\k49}one
+Dialogue: 1,0:02:02.55,0:02:05.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}All {\k32}on {\k16}a {\k32}space{\k16}ship {\k16}per{\k16}se{\k32}ve{\k21}ring
+Dialogue: 1,0:02:04.85,0:02:08.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Use {\k32}my {\k32}hands {\k16}for {\k27}eve{\k16}ry{\k16}thing {\k16}but {\k32}stee{\k54}ring
+Dialogue: 1,0:02:07.75,0:02:11.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Can’t {\k32}stop {\k16}the {\k32}spi{\k16}rits {\k16}when {\k16}they {\k32}need {\k49}you
+Dialogue: 1,0:02:10.32,0:02:13.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Mop {\k32}tops {\k16}are {\k32}hap{\k16}py {\k16}when {\k16}they {\k32}feed {\k54}you
+Dialogue: 1,0:02:12.94,0:02:16.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}J. {\k32}but{\k16}ter{\k32}fly {\k16}is {\k16}in {\k16}the {\k32}tree{\k21}top
+Dialogue: 1,0:02:15.24,0:02:18.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Birds {\k32}that {\k32}blow {\k16}the {\k27}mea{\k16}ning {\k16}in{\k16}to {\k32}be{\k21}bop
+Dialogue: 1,0:02:17.81,0:02:19.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}World {\k32}I {\k21}love
+Dialogue: 1,0:02:18.80,0:02:21.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k16}tea{\k32}~rs {\k32}I {\k21}drop
+Dialogue: 1,0:02:20.11,0:02:23.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}To {\k16}be{\k32}~ {\k32}part {\k32}of {\k16}the {\k49}wave {\k32}can’t {\k49}stop
+Dialogue: 1,0:02:23.01,0:02:26.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}E{\k32}ver {\k32}won{\k32}der {\k32}if {\k32}i{\k49}~t’s
+Dialogue: 1,0:02:25.64,0:02:28.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}All {\k32}for {\k131}you
+Dialogue: 1,0:02:28.10,0:02:30.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k32}world {\k32}I {\k21}love
+Dialogue: 1,0:02:29.19,0:02:31.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k54}trains {\k32}I {\k21}hop
+Dialogue: 1,0:02:30.51,0:02:34.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}To {\k16}be{\k38}~ {\k32}part {\k32}of {\k16}the {\k49}wave {\k32}can’t {\k54}stop
+Dialogue: 1,0:02:33.51,0:02:36.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Come {\k32}and {\k32}tell {\k32}me {\k32}when {\k32}i{\k49}~t’s
+Dialogue: 1,0:02:36.09,0:02:39.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Time {\k202}to
+Dialogue: 1,0:02:39.48,0:02:43.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Wait {\k32}a {\k32}mi{\k32}nute {\k60}I’m {\k32}pas{\k32}sing {\k60}out
+Dialogue: 1,0:02:42.76,0:02:46.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Win {\k32}o{\k32}~r {\k136}lose
+Dialogue: 1,0:02:45.71,0:02:49.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Just {\k32}like {\k207}you
+Dialogue: 1,0:02:49.33,0:02:52.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Far {\k65}more {\k32}shoc{\k21}king
+Dialogue: 1,0:02:51.30,0:02:57.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Than {\k65}a{\k32}ny{\k65}thing {\k32}I {\k32}e{\k32}ver {\k32}kne{\k142}~w
+Dialogue: 1,0:02:56.22,0:02:59.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}How {\k32}’bout {\k180}you
+Dialogue: 1,0:02:59.83,0:03:02.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Ten {\k65}more {\k32}rea{\k27}sons
+Dialogue: 1,0:03:01.85,0:03:07.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Why {\k65}I {\k93}need {\k32}some{\k32}bo{\k32}dy {\k32}ne{\k125}~w
+Dialogue: 1,0:03:06.72,0:03:10.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Just {\k32}like {\k196}you
+Dialogue: 1,0:03:10.44,0:03:13.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Far {\k65}more {\k32}shoc{\k21}king
+Dialogue: 1,0:03:12.30,0:03:18.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Than {\k65}a{\k32}ny{\k65}thing {\k32}I {\k32}e{\k32}ver {\k32}kne{\k142}~w
+Dialogue: 1,0:03:17.23,0:03:21.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Right {\k32}on {\k306}cue
+Dialogue: 1,0:03:31.51,0:03:35.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Can’t {\k38}stop {\k16}ad{\k32}dic{\k16}ted {\k16}to {\k16}the {\k32}shin {\k49}dig
+Dialogue: 1,0:03:34.13,0:03:37.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Chop {\k38}top {\k16}he {\k27}says {\k16}I’m {\k16}gon{\k16}na {\k32}win {\k54}big
+Dialogue: 1,0:03:36.76,0:03:39.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Choose {\k32}not {\k16}a {\k32}life {\k16}of {\k16}i{\k16}mi{\k32}ta{\k16}tion
+Dialogue: 1,0:03:39.00,0:03:42.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Dis{\k32}tant {\k32}cou{\k16}sin {\k27}to {\k16}the {\k16}re{\k16}ser{\k32}va{\k49}tion
+Dialogue: 1,0:03:41.85,0:03:45.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}De{\k32}funkt {\k16}the {\k32}pis{\k16}tol {\k16}that {\k16}you {\k32}pay {\k49}for
+Dialogue: 1,0:03:44.42,0:03:47.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}This {\k32}punk {\k16}the {\k32}fee{\k16}lin’ {\k16}that {\k16}you {\k32}stay {\k49}for
+Dialogue: 1,0:03:46.99,0:03:50.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}In {\k32}time {\k16}I {\k32}want {\k16}to {\k16}be {\k16}your {\k32}best {\k16}friend
+Dialogue: 1,0:03:49.23,0:03:53.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}East{\k32}side {\k32}love {\k16}is {\k32}li{\k16}ving {\k16}on {\k16}the {\k32}west{\k49}end
+Dialogue: 1,0:03:52.13,0:03:55.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Knocked {\k32}out {\k16}but {\k32}boy {\k16}you {\k16}bet{\k16}ter {\k32}come {\k49}to
+Dialogue: 1,0:03:54.70,0:03:58.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Don’t {\k32}die {\k16}you {\k32}know {\k16}the {\k16}truth {\k16}as {\k32}some {\k49}do
+Dialogue: 1,0:03:57.28,0:04:00.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Go {\k32}write {\k16}your {\k32}mes{\k16}sage {\k16}on {\k16}the {\k32}pave{\k21}ment
+Dialogue: 1,0:03:59.57,0:04:01.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Burn {\k32}so {\k21}bright
+Dialogue: 1,0:04:00.50,0:04:03.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k32}won{\k16}der {\k16}what {\k16}the {\k32}wave {\k54}meant
+Dialogue: 1,0:04:02.47,0:04:05.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Kick {\k27}start {\k16}the {\k32}gol{\k16}den {\k16}ge{\k16}ne{\k32}ra{\k54}tor
+Dialogue: 1,0:04:05.10,0:04:08.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Sweet {\k27}talk {\k16}but {\k32}don’t {\k16}in{\k16}ti{\k16}mi{\k32}date {\k49}her
+Dialogue: 1,0:04:07.62,0:04:10.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Can’t {\k32}stop {\k16}the {\k32}gods {\k16}from {\k16}en{\k16}gi{\k32}nee{\k16}ring
+Dialogue: 1,0:04:09.86,0:04:13.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Feel {\k32}no {\k32}need {\k16}for {\k32}a{\k16}ny {\k16}in{\k16}ter{\k32}fe{\k49}ring
+Dialogue: 1,0:04:12.76,0:04:16.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Your {\k32}i{\k16}mage {\k32}in {\k16}the {\k16}dic{\k16}tio{\k32}na{\k49}ry
+Dialogue: 1,0:04:15.33,0:04:18.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}This {\k32}life {\k16}is {\k32}more {\k16}than {\k16}or{\k16}di{\k32}na{\k49}ry
+Dialogue: 1,0:04:17.90,0:04:21.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Can {\k16}I {\k32}get {\k16}two {\k27}may{\k16}be {\k16}e{\k16}ven {\k16}three {\k16}of {\k21}these
+Dialogue: 1,0:04:20.15,0:04:21.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Co{\k16}min’ {\k16}from {\k16}the {\k16}space
+Dialogue: 1,0:04:21.08,0:04:23.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}To {\k32}teach {\k16}you {\k16}of {\k16}the {\k16}pli{\k16}e{\k54}dies
+Dialogue: 1,0:04:23.04,0:04:26.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Can’t {\k32}stop {\k16}the {\k32}spi{\k16}rits {\k16}when {\k16}they {\k32}need {\k54}you
+Dialogue: 1,0:04:25.67,0:04:28.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}This {\k32}life {\k16}is {\k32}more {\k16}than {\k16}just {\k16}a {\k32}read-{\k27}thru

@@ -1,0 +1,120 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Fireflies
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:25.10,0:00:27.74,Default,,0,0,0,karaoke,{\k16}You {\k33}would {\k33}not {\k16}be{\k33}lieve {\k33}your {\k87}eyes
+Comment: 1,0:00:27.76,0:00:30.40,Default,,0,0,0,karaoke,{\k16}If {\k33}ten {\k16}mil{\k33}lion {\k33}fi{\k37}re{\k83}flies
+Comment: 1,0:00:30.43,0:00:34.20,Default,,0,0,0,karaoke,{\k33}Lit {\k33}up {\k16}the {\k33}world {\k16}as {\k33}I {\k16}fell {\k33}a{\k150}sleep
+Comment: 1,0:00:35.76,0:00:38.24,Default,,0,0,0,karaoke,{\k16}’Cause {\k33}they {\k33}fill {\k16}the {\k33}o{\k33}pen {\k70}air
+Comment: 1,0:00:38.26,0:00:40.45,Default,,0,0,0,karaoke,{\k16}And {\k33}leave {\k33}tear{\k33}drops {\k16}eve{\k33}ry{\k41}where
+Comment: 1,0:00:40.43,0:00:41.61,Default,,0,0,0,karaoke,{\k16}You’d {\k33}think {\k33}me {\k25}rude
+Comment: 1,0:00:41.60,0:00:45.11,Default,,0,0,0,karaoke,{\k33}But {\k33}I {\k16}would {\k33}just {\k33}stand {\k100}and {\k91}stare
+Comment: 1,0:00:46.43,0:00:50.36,Default,,0,0,0,karaoke,{\k33}I’d {\k33}like {\k16}to {\k33}make {\k16}my{\k33}~{\k33}self {\k16}be{\k166}lieve
+Comment: 1,0:00:50.43,0:00:56.53,Default,,0,0,0,karaoke,{\k33}That {\k33}pla{\k20}net {\k145}earth {\k133}turns {\k133}slow{\k100}ly
+Comment: 1,0:00:56.60,0:00:59.78,Default,,0,0,0,karaoke,{\k16}It’s {\k33}hard {\k16}to {\k33}say {\k16}that {\k33}I’d {\k16}ra{\k50}ther {\k33}stay {\k33}a{\k25}wake
+Comment: 1,0:00:59.76,0:01:01.65,Default,,0,0,0,karaoke,{\k16}When {\k50}I’m {\k33}a{\k79}sleep
+Comment: 1,0:01:01.93,0:01:06.95,Default,,0,0,0,karaoke,{\k16}’Cause {\k33}eve{\k33}ry{\k33}thing {\k33}is {\k16}ne{\k16}ver {\k50}as {\k33}it {\k16}see{\k116}~{\k16}~{\k75}~ms
+Comment: 1,0:01:07.76,0:01:10.36,Default,,0,0,0,karaoke,{\k16}’Cause {\k33}I’d {\k33}get {\k16}a {\k33}thou{\k33}sand {\k83}hugs
+Comment: 1,0:01:10.43,0:01:12.90,Default,,0,0,0,karaoke,{\k16}From {\k33}ten {\k16}thou{\k33}sand {\k33}light{\k33}ning {\k70}bugs
+Comment: 1,0:01:12.93,0:01:16.90,Default,,0,0,0,karaoke,{\k16}As {\k33}they {\k33}try {\k16}to {\k33}teach {\k50}me {\k33}how {\k20}to {\k150}dance
+Comment: 1,0:01:18.43,0:01:21.03,Default,,0,0,0,karaoke,{\k16}A {\k33}fox{\k33}trot {\k16}a{\k33}bove {\k33}my {\k83}head
+Comment: 1,0:01:21.10,0:01:23.11,Default,,0,0,0,karaoke,{\k16}A {\k33}sock {\k33}hop {\k16}be{\k33}neath {\k33}my {\k25}bed
+Comment: 1,0:01:23.10,0:01:27.53,Default,,0,0,0,karaoke,{\k16}A {\k33}dis{\k33}co {\k16}ba{\k33}~ll {\k16}is {\k33}just {\k16}hang{\k33}ing {\k37}by {\k29}a {\k133}thread
+Comment: 1,0:01:29.10,0:01:32.82,Default,,0,0,0,karaoke,{\k33}I’d {\k33}like {\k16}to {\k33}make {\k16}my{\k33}~{\k33}self {\k33}be{\k129}lieve
+Comment: 1,0:01:33.10,0:01:39.20,Default,,0,0,0,karaoke,{\k33}That {\k33}pla{\k20}net {\k150}earth {\k129}turns {\k133}slow{\k100}ly
+Comment: 1,0:01:39.26,0:01:42.45,Default,,0,0,0,karaoke,{\k16}It’s {\k33}hard {\k16}to {\k33}say {\k16}that {\k33}I’d {\k20}ra{\k45}ther {\k33}stay {\k33}a{\k25}wake
+Comment: 1,0:01:42.43,0:01:44.40,Default,,0,0,0,karaoke,{\k16}When {\k16}I{\k33}~’m {\k33}a{\k87}sleep
+Comment: 1,0:01:44.64,0:01:45.78,Default,,0,0,0,karaoke,{\k16}’Cause {\k33}eve{\k33}ry{\k20}thing
+Comment: 1,0:01:45.76,0:01:48.90,Default,,0,0,0,karaoke,{\k33}Is {\k16}ne{\k16}ver {\k54}as {\k29}it {\k16}see{\k137}~ms
+Comment: 1,0:01:48.93,0:01:51.82,Default,,0,0,0,karaoke,{\k16}When {\k16}I{\k16}~ {\k33}fall {\k33}a{\k162}sleep
+Comment: 1,0:01:53.14,0:01:56.95,Default,,0,0,0,karaoke,{\k29}Leave {\k33}my {\k33}door {\k20}o{\k50}pen {\k29}just {\k25}a {\k150}crack
+Comment: 1,0:01:58.30,0:02:02.11,Default,,0,0,0,karaoke,{\k16}’Cause {\k29}I {\k33}feel {\k33}like {\k20}such {\k20}an {\k25}in{\k33}som{\k20}ni{\k137}ac
+Comment: 1,0:02:03.76,0:02:07.57,Default,,0,0,0,karaoke,{\k33}Why {\k16}do {\k37}I {\k33}ti{\k33}re {\k16}of {\k29}coun{\k33}ting {\k137}sheep
+Comment: 1,0:02:08.93,0:02:12.82,Default,,0,0,0,karaoke,{\k16}When {\k33}I’m {\k33}far {\k33}too {\k20}ti{\k29}red {\k16}to {\k33}fall {\k33}a{\k129}sleep
+Comment: 1,0:02:14.43,0:02:17.07,Default,,0,0,0,karaoke,{\k16}To {\k33}ten {\k16}mil{\k33}lion {\k33}fi{\k33}re{\k87}flies
+Comment: 1,0:02:17.10,0:02:19.57,Default,,0,0,0,karaoke,{\k16}I’m {\k33}weird {\k16}’cause {\k33}I {\k33}hate {\k33}good{\k70}byes
+Comment: 1,0:02:19.60,0:02:20.95,Default,,0,0,0,karaoke,{\k16}I {\k33}got {\k33}mis{\k16}ty {\k25}eyes
+Comment: 1,0:02:20.93,0:02:23.61,Default,,0,0,0,karaoke,{\k16}As {\k33}they {\k50}said {\k50}fare{\k108}well
+Comment: 1,0:02:24.93,0:02:27.57,Default,,0,0,0,karaoke,{\k16}But {\k33}I’ll {\k33}know {\k33}where {\k20}se{\k29}veral {\k87}are
+Comment: 1,0:02:27.60,0:02:29.78,Default,,0,0,0,karaoke,{\k16}If {\k33}my {\k33}dreams {\k33}get {\k33}real {\k16}bi{\k41}zarre
+Comment: 1,0:02:29.76,0:02:34.20,Default,,0,0,0,karaoke,{\k16}’Cause {\k33}I’d {\k33}save {\k16}a {\k33}few {\k16}and {\k33}I’d {\k33}keep {\k16}them {\k16}in {\k33}a {\k150}jar
+Comment: 1,0:02:35.76,0:02:39.49,Default,,0,0,0,karaoke,{\k33}I’d {\k33}like {\k16}to {\k33}make {\k16}my{\k33}~{\k33}self {\k33}be{\k129}lieve
+Comment: 1,0:02:39.76,0:02:45.86,Default,,0,0,0,karaoke,{\k33}That {\k33}pla{\k25}net {\k150}earth {\k125}turns {\k133}slow{\k100}ly
+Comment: 1,0:02:45.93,0:02:49.11,Default,,0,0,0,karaoke,{\k16}It’s {\k33}hard {\k16}to {\k33}say {\k16}that {\k33}I’d {\k25}ra{\k41}ther {\k33}stay {\k33}a{\k25}wake
+Comment: 1,0:02:49.10,0:02:51.07,Default,,0,0,0,karaoke,{\k16}When {\k16}I{\k33}~’m {\k33}a{\k87}sleep
+Comment: 1,0:02:51.26,0:02:55.74,Default,,0,0,0,karaoke,{\k16}’Cause {\k33}eve{\k33}ry{\k33}thing {\k33}is {\k16}ne{\k16}ver {\k58}as {\k25}it {\k16}see{\k154}~ms
+Comment: 1,0:02:57.10,0:03:00.82,Default,,0,0,0,karaoke,{\k33}I’d {\k33}like {\k16}to {\k33}make {\k16}my{\k33}~{\k33}self {\k33}be{\k129}lieve
+Comment: 1,0:03:01.10,0:03:07.20,Default,,0,0,0,karaoke,{\k33}That {\k33}pla{\k25}net {\k145}earth {\k129}turns {\k133}slow{\k100}ly
+Comment: 1,0:03:07.26,0:03:10.45,Default,,0,0,0,karaoke,{\k16}It’s {\k33}hard {\k16}to {\k33}say {\k16}that {\k33}I’d {\k20}ra{\k45}ther {\k41}stay {\k16}a{\k33}wake
+Comment: 1,0:03:10.43,0:03:12.40,Default,,0,0,0,karaoke,{\k16}When {\k16}I{\k33}~’m {\k33}a{\k87}sleep
+Comment: 1,0:03:12.60,0:03:16.90,Default,,0,0,0,karaoke,{\k16}’Cause {\k33}eve{\k33}ry{\k33}thing {\k33}is {\k16}ne{\k16}ver {\k54}as {\k29}it {\k16}see{\k137}~ms
+Comment: 1,0:03:16.93,0:03:18.49,Default,,0,0,0,karaoke,{\k16}When {\k12}I{\k20}~ {\k33}fall {\k33}a{\k29}sleep
+Comment: 1,0:03:18.47,0:03:22.20,Default,,0,0,0,karaoke,{\k33}I’d {\k33}like {\k16}to {\k33}make {\k50}my{\k33}self {\k16}be{\k145}lieve
+Comment: 1,0:03:22.47,0:03:28.57,Default,,0,0,0,karaoke,{\k33}That {\k33}pla{\k20}net {\k145}earth {\k133}turns {\k133}slow{\k100}ly
+Comment: 1,0:03:28.64,0:03:31.82,Default,,0,0,0,karaoke,{\k16}It’s {\k33}hard {\k16}to {\k33}say {\k16}that {\k33}I’d {\k20}ra{\k45}ther {\k33}stay {\k25}a{\k33}wake
+Comment: 1,0:03:31.80,0:03:33.65,Default,,0,0,0,karaoke,{\k16}When {\k16}I{\k33}~’m {\k29}a{\k79}sleep
+Comment: 1,0:03:33.97,0:03:37.86,Default,,0,0,0,karaoke,{\k16}Be{\k33}cause {\k33}my {\k50}dreams {\k16}are {\k33}burs{\k33}ting {\k33}at {\k33}the {\k95}seams
+Dialogue: 1,0:00:24.20,0:00:27.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k33}would {\k33}not {\k16}be{\k33}lieve {\k33}your {\k87}eyes
+Dialogue: 1,0:00:26.86,0:00:30.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}If {\k33}ten {\k16}mil{\k33}lion {\k33}fi{\k37}re{\k83}flies
+Dialogue: 1,0:00:29.53,0:00:34.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Lit {\k33}up {\k16}the {\k33}world {\k16}as {\k33}I {\k16}fell {\k33}a{\k150}sleep
+Dialogue: 1,0:00:34.86,0:00:38.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k33}they {\k33}fill {\k16}the {\k33}o{\k33}pen {\k70}air
+Dialogue: 1,0:00:37.36,0:00:40.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k33}leave {\k33}tear{\k33}drops {\k16}eve{\k33}ry{\k41}where
+Dialogue: 1,0:00:39.53,0:00:41.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You’d {\k33}think {\k33}me {\k25}rude
+Dialogue: 1,0:00:40.70,0:00:45.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}But {\k33}I {\k16}would {\k33}just {\k33}stand {\k100}and {\k91}stare
+Dialogue: 1,0:00:45.53,0:00:50.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’d {\k33}like {\k16}to {\k33}make {\k16}my{\k33}~{\k33}self {\k16}be{\k166}lieve
+Dialogue: 1,0:00:49.53,0:00:56.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}That {\k33}pla{\k20}net {\k145}earth {\k133}turns {\k133}slow{\k100}ly
+Dialogue: 1,0:00:55.70,0:00:59.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k33}hard {\k16}to {\k33}say {\k16}that {\k33}I’d {\k16}ra{\k50}ther {\k33}stay {\k33}a{\k25}wake
+Dialogue: 1,0:00:58.86,0:01:01.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}When {\k50}I’m {\k33}a{\k79}sleep
+Dialogue: 1,0:01:01.03,0:01:06.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k33}eve{\k33}ry{\k33}thing {\k33}is {\k16}ne{\k16}ver {\k50}as {\k33}it {\k16}see{\k116}~{\k16}~{\k75}~ms
+Dialogue: 1,0:01:06.86,0:01:10.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k33}I’d {\k33}get {\k16}a {\k33}thou{\k33}sand {\k83}hugs
+Dialogue: 1,0:01:09.53,0:01:12.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}From {\k33}ten {\k16}thou{\k33}sand {\k33}light{\k33}ning {\k70}bugs
+Dialogue: 1,0:01:12.03,0:01:16.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}As {\k33}they {\k33}try {\k16}to {\k33}teach {\k50}me {\k33}how {\k20}to {\k150}dance
+Dialogue: 1,0:01:17.53,0:01:21.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A {\k33}fox{\k33}trot {\k16}a{\k33}bove {\k33}my {\k83}head
+Dialogue: 1,0:01:20.20,0:01:23.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A {\k33}sock {\k33}hop {\k16}be{\k33}neath {\k33}my {\k25}bed
+Dialogue: 1,0:01:22.20,0:01:27.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}A {\k33}dis{\k33}co {\k16}ba{\k33}~ll {\k16}is {\k33}just {\k16}hang{\k33}ing {\k37}by {\k29}a {\k133}thread
+Dialogue: 1,0:01:28.20,0:01:32.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’d {\k33}like {\k16}to {\k33}make {\k16}my{\k33}~{\k33}self {\k33}be{\k129}lieve
+Dialogue: 1,0:01:32.20,0:01:39.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}That {\k33}pla{\k20}net {\k150}earth {\k129}turns {\k133}slow{\k100}ly
+Dialogue: 1,0:01:38.36,0:01:42.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k33}hard {\k16}to {\k33}say {\k16}that {\k33}I’d {\k20}ra{\k45}ther {\k33}stay {\k33}a{\k25}wake
+Dialogue: 1,0:01:41.53,0:01:44.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}When {\k16}I{\k33}~’m {\k33}a{\k87}sleep
+Dialogue: 1,0:01:43.74,0:01:45.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k33}eve{\k33}ry{\k20}thing
+Dialogue: 1,0:01:44.86,0:01:48.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Is {\k16}ne{\k16}ver {\k54}as {\k29}it {\k16}see{\k137}~ms
+Dialogue: 1,0:01:48.03,0:01:51.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}When {\k16}I{\k16}~ {\k33}fall {\k33}a{\k162}sleep
+Dialogue: 1,0:01:52.24,0:01:56.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Leave {\k33}my {\k33}door {\k20}o{\k50}pen {\k29}just {\k25}a {\k150}crack
+Dialogue: 1,0:01:57.40,0:02:02.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k29}I {\k33}feel {\k33}like {\k20}such {\k20}an {\k25}in{\k33}som{\k20}ni{\k137}ac
+Dialogue: 1,0:02:02.86,0:02:07.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Why {\k16}do {\k37}I {\k33}ti{\k33}re {\k16}of {\k29}coun{\k33}ting {\k137}sheep
+Dialogue: 1,0:02:08.03,0:02:12.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}When {\k33}I’m {\k33}far {\k33}too {\k20}ti{\k29}red {\k16}to {\k33}fall {\k33}a{\k129}sleep
+Dialogue: 1,0:02:13.53,0:02:17.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}To {\k33}ten {\k16}mil{\k33}lion {\k33}fi{\k33}re{\k87}flies
+Dialogue: 1,0:02:16.20,0:02:19.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I’m {\k33}weird {\k16}’cause {\k33}I {\k33}hate {\k33}good{\k70}byes
+Dialogue: 1,0:02:18.70,0:02:20.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k33}got {\k33}mis{\k16}ty {\k25}eyes
+Dialogue: 1,0:02:20.03,0:02:23.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}As {\k33}they {\k50}said {\k50}fare{\k108}well
+Dialogue: 1,0:02:24.03,0:02:27.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}But {\k33}I’ll {\k33}know {\k33}where {\k20}se{\k29}veral {\k87}are
+Dialogue: 1,0:02:26.70,0:02:29.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}If {\k33}my {\k33}dreams {\k33}get {\k33}real {\k16}bi{\k41}zarre
+Dialogue: 1,0:02:28.86,0:02:34.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k33}I’d {\k33}save {\k16}a {\k33}few {\k16}and {\k33}I’d {\k33}keep {\k16}them {\k16}in {\k33}a {\k150}jar
+Dialogue: 1,0:02:34.86,0:02:39.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’d {\k33}like {\k16}to {\k33}make {\k16}my{\k33}~{\k33}self {\k33}be{\k129}lieve
+Dialogue: 1,0:02:38.86,0:02:45.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}That {\k33}pla{\k25}net {\k150}earth {\k125}turns {\k133}slow{\k100}ly
+Dialogue: 1,0:02:45.03,0:02:49.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k33}hard {\k16}to {\k33}say {\k16}that {\k33}I’d {\k25}ra{\k41}ther {\k33}stay {\k33}a{\k25}wake
+Dialogue: 1,0:02:48.20,0:02:51.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}When {\k16}I{\k33}~’m {\k33}a{\k87}sleep
+Dialogue: 1,0:02:50.36,0:02:55.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k33}eve{\k33}ry{\k33}thing {\k33}is {\k16}ne{\k16}ver {\k58}as {\k25}it {\k16}see{\k154}~ms
+Dialogue: 1,0:02:56.20,0:03:00.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’d {\k33}like {\k16}to {\k33}make {\k16}my{\k33}~{\k33}self {\k33}be{\k129}lieve
+Dialogue: 1,0:03:00.20,0:03:07.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}That {\k33}pla{\k25}net {\k145}earth {\k129}turns {\k133}slow{\k100}ly
+Dialogue: 1,0:03:06.36,0:03:10.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k33}hard {\k16}to {\k33}say {\k16}that {\k33}I’d {\k20}ra{\k45}ther {\k41}stay {\k16}a{\k33}wake
+Dialogue: 1,0:03:09.53,0:03:12.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}When {\k16}I{\k33}~’m {\k33}a{\k87}sleep
+Dialogue: 1,0:03:11.70,0:03:16.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k33}eve{\k33}ry{\k33}thing {\k33}is {\k16}ne{\k16}ver {\k54}as {\k29}it {\k16}see{\k137}~ms
+Dialogue: 1,0:03:16.03,0:03:18.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}When {\k12}I{\k20}~ {\k33}fall {\k33}a{\k29}sleep
+Dialogue: 1,0:03:17.57,0:03:22.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’d {\k33}like {\k16}to {\k33}make {\k50}my{\k33}self {\k16}be{\k145}lieve
+Dialogue: 1,0:03:21.57,0:03:28.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}That {\k33}pla{\k20}net {\k145}earth {\k133}turns {\k133}slow{\k100}ly
+Dialogue: 1,0:03:27.74,0:03:31.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}It’s {\k33}hard {\k16}to {\k33}say {\k16}that {\k33}I’d {\k20}ra{\k45}ther {\k33}stay {\k25}a{\k33}wake
+Dialogue: 1,0:03:30.90,0:03:33.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}When {\k16}I{\k33}~’m {\k29}a{\k79}sleep
+Dialogue: 1,0:03:33.07,0:03:37.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Be{\k33}cause {\k33}my {\k50}dreams {\k16}are {\k33}burs{\k33}ting {\k33}at {\k33}the {\k95}seams

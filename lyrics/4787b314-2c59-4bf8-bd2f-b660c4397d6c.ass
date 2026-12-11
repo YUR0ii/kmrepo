@@ -1,0 +1,48 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Thin Ice
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.66,0:00:11.89,Default,,0,0,0,karaoke,{\k25}Mom{\k21}ma {\k39}loves {\k32}her {\k72}ba{\k122}by
+Comment: 1,0:00:13.95,0:00:17.11,Default,,0,0,0,karaoke,{\k18}And {\k18}dad{\k18}dy {\k57}loves {\k28}you {\k165}too
+Comment: 1,0:00:18.95,0:00:23.27,Default,,0,0,0,karaoke,{\k10}And {\k28}the {\k50}sea {\k28}may {\k25}look {\k93}warm {\k14}to {\k25}you {\k144}babe
+Comment: 1,0:00:24.39,0:00:27.69,Default,,0,0,0,karaoke,{\k7}And {\k18}the {\k72}sky {\k21}may {\k36}look {\k165}blue
+Comment: 1,0:00:29.00,0:00:37.38,Default,,0,0,0,karaoke,{\k129}O~{\k140}o~{\k136}oh~{\k136}oh {\k284}babe
+Comment: 1,0:00:39.91,0:00:48.11,Default,,0,0,0,karaoke,{\k136}O~{\k133}o~{\k136}oh {\k90}ba{\k32}by {\k280}blue
+Comment: 1,0:00:50.75,0:01:01.07,Default,,0,0,0,karaoke,{\k129}O~{\k140}o~{\k136}o~{\k133}o~{\k133}o~{\k147}oh {\k201}babe
+Comment: 1,0:01:02.70,0:01:05.86,Default,,0,0,0,karaoke,{\k25}If {\k28}you {\k28}should {\k75}go {\k32}ska{\k115}ting
+Comment: 1,0:01:06.52,0:01:10.18,Default,,0,0,0,karaoke,{\k25}On {\k25}the {\k25}thin {\k57}ice {\k50}of {\k21}mo{\k25}dern {\k126}life
+Comment: 1,0:01:12.49,0:01:17.06,Default,,0,0,0,karaoke,{\k36}Drag{\k50}ging {\k21}be{\k54}hind {\k86}you {\k21}the {\k28}si{\k28}lent {\k32}re{\k86}proach
+Comment: 1,0:01:17.46,0:01:22.35,Default,,0,0,0,karaoke,{\k18}Of {\k21}a {\k36}mil{\k151}lion {\k39}tear {\k50}stained {\k21}eyes{\k140}~
+Comment: 1,0:01:23.37,0:01:27.93,Default,,0,0,0,karaoke,{\k36}Don’t {\k28}be {\k32}sur{\k100}prised, {\k14}when {\k43}a {\k39}crack {\k36}in {\k28}the {\k86}ice
+Comment: 1,0:01:28.70,0:01:32.18,Default,,0,0,0,karaoke,{\k39}Ap{\k100}pears {\k25}un{\k57}der {\k50}your {\k64}feet
+Comment: 1,0:01:33.52,0:01:39.06,Default,,0,0,0,karaoke,{\k32}You {\k28}slip {\k50}out {\k28}of {\k57}your {\k39}depht {\k86}and {\k25}out {\k21}of {\k39}your {\k133}mind
+Comment: 1,0:01:39.03,0:01:42.98,Default,,0,0,0,karaoke,{\k14}With {\k46}your {\k50}fear {\k21}flo{\k32}wing {\k50}out {\k21}be{\k57}hind {\k90}you
+Comment: 1,0:01:42.95,0:01:45.18,Default,,0,0,0,karaoke,{\k14}As {\k28}you {\k75}claw {\k46}the {\k18}thin {\k28}ice
+Dialogue: 1,0:00:07.76,0:00:11.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Mom{\k21}ma {\k39}loves {\k32}her {\k72}ba{\k122}by
+Dialogue: 1,0:00:13.05,0:00:17.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}dad{\k18}dy {\k57}loves {\k28}you {\k165}too
+Dialogue: 1,0:00:18.05,0:00:23.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}And {\k28}the {\k50}sea {\k28}may {\k25}look {\k93}warm {\k14}to {\k25}you {\k144}babe
+Dialogue: 1,0:00:23.49,0:00:27.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And {\k18}the {\k72}sky {\k21}may {\k36}look {\k165}blue
+Dialogue: 1,0:00:28.10,0:00:37.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k129}O~{\k140}o~{\k136}oh~{\k136}oh {\k284}babe
+Dialogue: 1,0:00:39.01,0:00:48.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k136}O~{\k133}o~{\k136}oh {\k90}ba{\k32}by {\k280}blue
+Dialogue: 1,0:00:49.85,0:01:01.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k129}O~{\k140}o~{\k136}o~{\k133}o~{\k133}o~{\k147}oh {\k201}babe
+Dialogue: 1,0:01:01.80,0:01:05.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}If {\k28}you {\k28}should {\k75}go {\k32}ska{\k115}ting
+Dialogue: 1,0:01:05.62,0:01:10.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}On {\k25}the {\k25}thin {\k57}ice {\k50}of {\k21}mo{\k25}dern {\k126}life
+Dialogue: 1,0:01:11.59,0:01:17.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Drag{\k50}ging {\k21}be{\k54}hind {\k86}you {\k21}the {\k28}si{\k28}lent {\k32}re{\k86}proach
+Dialogue: 1,0:01:16.56,0:01:22.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Of {\k21}a {\k36}mil{\k151}lion {\k39}tear {\k50}stained {\k21}eyes{\k140}~
+Dialogue: 1,0:01:22.47,0:01:27.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Don’t {\k28}be {\k32}sur{\k100}prised, {\k14}when {\k43}a {\k39}crack {\k36}in {\k28}the {\k86}ice
+Dialogue: 1,0:01:27.80,0:01:32.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Ap{\k100}pears {\k25}un{\k57}der {\k50}your {\k64}feet
+Dialogue: 1,0:01:32.62,0:01:39.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You {\k28}slip {\k50}out {\k28}of {\k57}your {\k39}depht {\k86}and {\k25}out {\k21}of {\k39}your {\k133}mind
+Dialogue: 1,0:01:38.13,0:01:42.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}With {\k46}your {\k50}fear {\k21}flo{\k32}wing {\k50}out {\k21}be{\k57}hind {\k90}you
+Dialogue: 1,0:01:42.05,0:01:45.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}As {\k28}you {\k75}claw {\k46}the {\k18}thin {\k28}ice

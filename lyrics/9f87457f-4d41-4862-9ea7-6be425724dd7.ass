@@ -1,0 +1,182 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: California King Bed
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:41.55,0:00:43.14,Default,,0,0,0,karaoke,{\k52}Chest {\k17}to {\k17}chest{\k61}~
+Comment: 1,0:00:44.37,0:00:46.50,Default,,0,0,0,karaoke,{\k52}Nose {\k17}to {\k17}nose{\k114}~
+Comment: 1,0:00:47.19,0:00:49.23,Default,,0,0,0,karaoke,{\k52}Palm {\k17}to {\k17}palm{\k105}~
+Comment: 1,0:00:49.31,0:00:51.26,Default,,0,0,0,karaoke,{\k17}We {\k17}were {\k17}al{\k17}~{\k35}ways {\k35}just {\k44}that
+Comment: 1,0:00:51.25,0:00:52.41,Default,,0,0,0,karaoke,{\k105}Close
+Comment: 1,0:00:52.84,0:00:54.44,Default,,0,0,0,karaoke,{\k52}Wrist {\k17}to {\k17}wrist{\k61}~
+Comment: 1,0:00:55.66,0:00:57.79,Default,,0,0,0,karaoke,{\k52}Toe {\k17}to {\k132}toe
+Comment: 1,0:00:58.48,0:01:00.79,Default,,0,0,0,karaoke,{\k35}Lips {\k35}that {\k52}felt {\k52}just {\k44}like
+Comment: 1,0:01:00.78,0:01:03.35,Default,,0,0,0,karaoke,{\k17}The {\k35}in{\k35}side {\k17}of {\k17}a {\k123}rose
+Comment: 1,0:01:03.60,0:01:04.85,Default,,0,0,0,karaoke,{\k17}So {\k35}how {\k35}come {\k26}when
+Comment: 1,0:01:04.84,0:01:08.73,Default,,0,0,0,karaoke,{\k35}I {\k35}reach {\k35}out {\k35}my {\k70}fin{\k167}gers
+Comment: 1,0:01:09.25,0:01:11.55,Default,,0,0,0,karaoke,{\k17}It {\k35}feels {\k35}like {\k17}more{\k17}~ {\k35}than {\k35}dis{\k26}tance
+Comment: 1,0:01:11.54,0:01:14.02,Default,,0,0,0,karaoke,{\k35}Bet{\k70}ween {\k132}us
+Comment: 1,0:01:14.36,0:01:17.55,Default,,0,0,0,karaoke,{\k35}In {\k35}this {\k70}Ca{\k70}li{\k35}for{\k35}~{\k26}nia
+Comment: 1,0:01:17.54,0:01:19.27,Default,,0,0,0,karaoke,{\k70}King {\k92}bed
+Comment: 1,0:01:19.31,0:01:20.73,Default,,0,0,0,karaoke,{\k70}We’re {\k61}ten
+Comment: 1,0:01:20.72,0:01:24.61,Default,,0,0,0,karaoke,{\k70}Thou{\k70}sand {\k35}miles{\k35}~ {\k35}a{\k132}part
+Comment: 1,0:01:24.95,0:01:26.38,Default,,0,0,0,karaoke,{\k70}I {\k61}bet
+Comment: 1,0:01:26.36,0:01:30.26,Default,,0,0,0,karaoke,{\k70}Ca{\k70}li{\k35}for{\k35}~{\k35}nia {\k70}wi{\k61}shing
+Comment: 1,0:01:30.25,0:01:32.37,Default,,0,0,0,karaoke,{\k70}On {\k70}these {\k61}stars
+Comment: 1,0:01:32.36,0:01:34.09,Default,,0,0,0,karaoke,{\k35}For {\k35}your {\k92}heart
+Comment: 1,0:01:34.13,0:01:35.37,Default,,0,0,0,karaoke,{\k35}For {\k17}me{\k61}~
+Comment: 1,0:01:35.89,0:01:38.90,Default,,0,0,0,karaoke,{\k35}My {\k17}Ca{\k35}li{\k35}for{\k17}nia {\k149}king
+Comment: 1,0:01:40.83,0:01:42.43,Default,,0,0,0,karaoke,{\k52}Eye {\k17}to {\k17}eye{\k61}~
+Comment: 1,0:01:43.66,0:01:45.26,Default,,0,0,0,karaoke,{\k52}Cheek {\k17}to {\k17}cheek{\k61}~
+Comment: 1,0:01:46.48,0:01:48.52,Default,,0,0,0,karaoke,{\k35}Side {\k35}by {\k17}side{\k105}~
+Comment: 1,0:01:48.60,0:01:51.78,Default,,0,0,0,karaoke,{\k17}You {\k17}were {\k35}slee{\k35}ping {\k35}next {\k52}to {\k17}me{\k97}~
+Comment: 1,0:01:52.12,0:01:54.87,Default,,0,0,0,karaoke,{\k35}Arm {\k35}to {\k52}arm{\k17}~{\k123}~
+Comment: 1,0:01:54.95,0:01:56.81,Default,,0,0,0,karaoke,{\k52}Dusk {\k17}to {\k17}dawn{\k35}~{\k52}~
+Comment: 1,0:01:57.07,0:01:57.78,Default,,0,0,0,karaoke,{\k17}With {\k44}the
+Comment: 1,0:01:57.77,0:01:59.50,Default,,0,0,0,karaoke,{\k35}Cur{\k35}tains {\k92}drawn
+Comment: 1,0:01:59.54,0:02:00.96,Default,,0,0,0,karaoke,{\k17}And {\k17}a {\k17}lit{\k17}tle {\k35}last {\k26}night
+Comment: 1,0:02:00.95,0:02:02.90,Default,,0,0,0,karaoke,{\k35}On {\k52}these {\k17}sheets{\k52}~{\k26}~
+Comment: 1,0:02:02.89,0:02:04.14,Default,,0,0,0,karaoke,{\k17}So {\k35}how {\k17}come{\k17}~ {\k26}when
+Comment: 1,0:02:04.12,0:02:08.02,Default,,0,0,0,karaoke,{\k35}I {\k35}reach {\k35}out {\k35}my {\k70}fin{\k167}gers
+Comment: 1,0:02:08.53,0:02:10.84,Default,,0,0,0,karaoke,{\k17}It {\k35}seems {\k35}like {\k35}more {\k35}than {\k35}dis{\k26}tance
+Comment: 1,0:02:10.83,0:02:13.66,Default,,0,0,0,karaoke,{\k35}Bet{\k70}ween {\k123}us{\k44}~
+Comment: 1,0:02:13.65,0:02:16.84,Default,,0,0,0,karaoke,{\k35}In {\k35}this {\k70}Ca{\k70}li{\k35}for{\k35}~{\k26}nia
+Comment: 1,0:02:16.83,0:02:18.56,Default,,0,0,0,karaoke,{\k70}King {\k92}bed
+Comment: 1,0:02:18.59,0:02:20.02,Default,,0,0,0,karaoke,{\k70}We’re {\k61}ten
+Comment: 1,0:02:20.00,0:02:23.90,Default,,0,0,0,karaoke,{\k70}Thou{\k70}sand {\k35}miles{\k35}~ {\k35}a{\k132}part
+Comment: 1,0:02:24.24,0:02:25.66,Default,,0,0,0,karaoke,{\k70}I {\k61}bet
+Comment: 1,0:02:25.65,0:02:29.54,Default,,0,0,0,karaoke,{\k70}Ca{\k70}li{\k35}for{\k35}~{\k35}nia {\k70}wi{\k61}shing
+Comment: 1,0:02:29.53,0:02:31.66,Default,,0,0,0,karaoke,{\k70}On {\k70}these {\k61}stars
+Comment: 1,0:02:31.65,0:02:33.38,Default,,0,0,0,karaoke,{\k35}For {\k35}your {\k92}heart
+Comment: 1,0:02:33.41,0:02:34.66,Default,,0,0,0,karaoke,{\k35}For {\k17}me{\k61}~
+Comment: 1,0:02:35.18,0:02:39.20,Default,,0,0,0,karaoke,{\k35}My {\k17}Ca{\k35}li{\k35}for{\k17}nia {\k251}king
+Comment: 1,0:02:59.53,0:03:00.60,Default,,0,0,0,karaoke,{\k17}Just {\k17}when {\k35}I {\k26}felt
+Comment: 1,0:03:00.59,0:03:02.54,Default,,0,0,0,karaoke,{\k35}Like {\k17}gi{\k17}ving {\k35}u{\k35}pon {\k44}us
+Comment: 1,0:03:02.53,0:03:03.60,Default,,0,0,0,karaoke,{\k17}You {\k17}turned {\k17}a{\k44}round
+Comment: 1,0:03:03.59,0:03:05.54,Default,,0,0,0,karaoke,{\k17}And {\k17}gave {\k17}me {\k35}one {\k35}last {\k61}touch
+Comment: 1,0:03:05.53,0:03:06.25,Default,,0,0,0,karaoke,{\k35}That {\k26}made
+Comment: 1,0:03:06.23,0:03:08.19,Default,,0,0,0,karaoke,{\k17}E{\k17}very{\k35}thing {\k35}feel {\k35}bet{\k44}ter
+Comment: 1,0:03:08.17,0:03:09.07,Default,,0,0,0,karaoke,{\k17}And {\k17}e{\k17}ven {\k26}then
+Comment: 1,0:03:09.06,0:03:10.83,Default,,0,0,0,karaoke,{\k35}My {\k35}eyes {\k35}got {\k35}bet{\k17}ter{\k8}~
+Comment: 1,0:03:10.82,0:03:11.54,Default,,0,0,0,karaoke,{\k17}So {\k17}con{\k26}fused
+Comment: 1,0:03:11.53,0:03:12.60,Default,,0,0,0,karaoke,{\k17}Wan{\k17}na {\k44}ask {\k17}you
+Comment: 1,0:03:12.59,0:03:14.14,Default,,0,0,0,karaoke,{\k17}If {\k26}you {\k44}love {\k17}me{\k39}~
+Comment: 1,0:03:14.17,0:03:16.48,Default,,0,0,0,karaoke,{\k17}But {\k17}I {\k17}don’t {\k17}wan{\k17}na {\k35}seem {\k35}so {\k61}weak
+Comment: 1,0:03:16.47,0:03:19.30,Default,,0,0,0,karaoke,{\k70}May{\k70}be {\k17}I’ve{\k17}~{\k35}~ {\k61}been
+Comment: 1,0:03:19.29,0:03:24.51,Default,,0,0,0,karaoke,{\k70}Ca{\k70}li{\k70}for{\k35}nia {\k70}drea{\k194}mer
+Comment: 1,0:03:24.58,0:03:26.71,Default,,0,0,0,karaoke,{\k17}Eh{\k17}~{\k17}~{\k17}~{\k17}~{\k17}~{\k97}~
+Comment: 1,0:03:27.05,0:03:30.24,Default,,0,0,0,karaoke,{\k35}In {\k35}this {\k70}Ca{\k70}li{\k35}for{\k35}~{\k26}nia
+Comment: 1,0:03:30.23,0:03:31.96,Default,,0,0,0,karaoke,{\k70}King {\k92}bed
+Comment: 1,0:03:32.00,0:03:33.42,Default,,0,0,0,karaoke,{\k70}We’re {\k61}ten
+Comment: 1,0:03:33.41,0:03:38.36,Default,,0,0,0,karaoke,{\k70}Thou{\k70}sand {\k35}miles{\k35}~ {\k35}a{\k105}part{\k35}~{\k35}~{\k61}~
+Comment: 1,0:03:38.35,0:03:39.02,Default,,0,0,0,karaoke,{\k57}Bet
+Comment: 1,0:03:39.05,0:03:42.95,Default,,0,0,0,karaoke,{\k70}Ca{\k70}li{\k35}for{\k35}~{\k35}nia {\k70}wi{\k61}shing
+Comment: 1,0:03:42.94,0:03:45.06,Default,,0,0,0,karaoke,{\k70}On {\k70}these {\k61}stars
+Comment: 1,0:03:45.05,0:03:46.78,Default,,0,0,0,karaoke,{\k35}For {\k35}your {\k92}heart
+Comment: 1,0:03:46.82,0:03:48.06,Default,,0,0,0,karaoke,{\k35}For {\k17}me{\k61}~
+Comment: 1,0:03:48.58,0:03:54.73,Default,,0,0,0,karaoke,{\k35}My {\k17}Ca{\k35}li{\k35}for{\k17}nia {\k35}king{\k88}~{\k17}~{\k322}~
+Comment: 1,0:03:59.87,0:04:06.02,Default,,0,0,0,karaoke,{\k35}My {\k17}Ca{\k35}li{\k35}for{\k17}nia {\k35}king{\k88}~{\k17}~{\k322}~
+Comment: 1,0:04:12.23,0:04:15.41,Default,,0,0,0,karaoke,{\k35}In {\k35}this {\k70}Ca{\k70}li{\k35}for{\k35}~{\k26}nia
+Comment: 1,0:04:15.40,0:04:17.13,Default,,0,0,0,karaoke,{\k70}King {\k92}bed
+Comment: 1,0:04:17.17,0:04:18.59,Default,,0,0,0,karaoke,{\k70}We’re {\k61}ten
+Comment: 1,0:04:18.58,0:04:22.47,Default,,0,0,0,karaoke,{\k70}Thou{\k70}sand {\k35}miles{\k35}~ {\k35}a{\k132}part
+Comment: 1,0:04:22.81,0:04:24.24,Default,,0,0,0,karaoke,{\k70}I {\k61}bet
+Comment: 1,0:04:24.22,0:04:28.12,Default,,0,0,0,karaoke,{\k70}Ca{\k70}li{\k35}for{\k35}~{\k35}nia {\k70}wi{\k61}shing
+Comment: 1,0:04:28.11,0:04:30.24,Default,,0,0,0,karaoke,{\k70}On {\k70}these {\k61}stars
+Comment: 1,0:04:30.22,0:04:31.96,Default,,0,0,0,karaoke,{\k35}For {\k35}your {\k92}heart
+Comment: 1,0:04:31.99,0:04:33.24,Default,,0,0,0,karaoke,{\k35}For {\k17}me{\k61}~
+Comment: 1,0:04:33.75,0:04:35.88,Default,,0,0,0,karaoke,{\k35}My {\k17}Ca{\k35}li{\k35}for{\k17}nia {\k61}king
+Dialogue: 1,0:00:40.65,0:00:43.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Chest {\k17}to {\k17}chest{\k61}~
+Dialogue: 1,0:00:43.47,0:00:46.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Nose {\k17}to {\k17}nose{\k114}~
+Dialogue: 1,0:00:46.29,0:00:49.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Palm {\k17}to {\k17}palm{\k105}~
+Dialogue: 1,0:00:48.41,0:00:51.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}We {\k17}were {\k17}al{\k17}~{\k35}ways {\k35}just {\k44}that
+Dialogue: 1,0:00:50.35,0:00:52.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}Close
+Dialogue: 1,0:00:51.94,0:00:54.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Wrist {\k17}to {\k17}wrist{\k61}~
+Dialogue: 1,0:00:54.76,0:00:57.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Toe {\k17}to {\k132}toe
+Dialogue: 1,0:00:57.58,0:01:00.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Lips {\k35}that {\k52}felt {\k52}just {\k44}like
+Dialogue: 1,0:00:59.88,0:01:03.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The {\k35}in{\k35}side {\k17}of {\k17}a {\k123}rose
+Dialogue: 1,0:01:02.70,0:01:04.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}So {\k35}how {\k35}come {\k26}when
+Dialogue: 1,0:01:03.94,0:01:08.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I {\k35}reach {\k35}out {\k35}my {\k70}fin{\k167}gers
+Dialogue: 1,0:01:08.35,0:01:11.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It {\k35}feels {\k35}like {\k17}more{\k17}~ {\k35}than {\k35}dis{\k26}tance
+Dialogue: 1,0:01:10.64,0:01:14.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Bet{\k70}ween {\k132}us
+Dialogue: 1,0:01:13.46,0:01:17.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}In {\k35}this {\k70}Ca{\k70}li{\k35}for{\k35}~{\k26}nia
+Dialogue: 1,0:01:16.64,0:01:19.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}King {\k92}bed
+Dialogue: 1,0:01:18.41,0:01:20.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}We’re {\k61}ten
+Dialogue: 1,0:01:19.82,0:01:24.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Thou{\k70}sand {\k35}miles{\k35}~ {\k35}a{\k132}part
+Dialogue: 1,0:01:24.05,0:01:26.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}I {\k61}bet
+Dialogue: 1,0:01:25.46,0:01:30.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Ca{\k70}li{\k35}for{\k35}~{\k35}nia {\k70}wi{\k61}shing
+Dialogue: 1,0:01:29.35,0:01:32.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}On {\k70}these {\k61}stars
+Dialogue: 1,0:01:31.46,0:01:34.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}For {\k35}your {\k92}heart
+Dialogue: 1,0:01:33.23,0:01:35.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}For {\k17}me{\k61}~
+Dialogue: 1,0:01:34.99,0:01:38.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}My {\k17}Ca{\k35}li{\k35}for{\k17}nia {\k149}king
+Dialogue: 1,0:01:39.93,0:01:42.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Eye {\k17}to {\k17}eye{\k61}~
+Dialogue: 1,0:01:42.76,0:01:45.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Cheek {\k17}to {\k17}cheek{\k61}~
+Dialogue: 1,0:01:45.58,0:01:48.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Side {\k35}by {\k17}side{\k105}~
+Dialogue: 1,0:01:47.70,0:01:51.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k17}were {\k35}slee{\k35}ping {\k35}next {\k52}to {\k17}me{\k97}~
+Dialogue: 1,0:01:51.22,0:01:54.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Arm {\k35}to {\k52}arm{\k17}~{\k123}~
+Dialogue: 1,0:01:54.05,0:01:56.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Dusk {\k17}to {\k17}dawn{\k35}~{\k52}~
+Dialogue: 1,0:01:56.17,0:01:57.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}With {\k44}the
+Dialogue: 1,0:01:56.87,0:01:59.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Cur{\k35}tains {\k92}drawn
+Dialogue: 1,0:01:58.64,0:02:00.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}a {\k17}lit{\k17}tle {\k35}last {\k26}night
+Dialogue: 1,0:02:00.05,0:02:02.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}On {\k52}these {\k17}sheets{\k52}~{\k26}~
+Dialogue: 1,0:02:01.99,0:02:04.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}So {\k35}how {\k17}come{\k17}~ {\k26}when
+Dialogue: 1,0:02:03.22,0:02:08.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I {\k35}reach {\k35}out {\k35}my {\k70}fin{\k167}gers
+Dialogue: 1,0:02:07.63,0:02:10.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It {\k35}seems {\k35}like {\k35}more {\k35}than {\k35}dis{\k26}tance
+Dialogue: 1,0:02:09.93,0:02:13.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Bet{\k70}ween {\k123}us{\k44}~
+Dialogue: 1,0:02:12.75,0:02:16.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}In {\k35}this {\k70}Ca{\k70}li{\k35}for{\k35}~{\k26}nia
+Dialogue: 1,0:02:15.93,0:02:18.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}King {\k92}bed
+Dialogue: 1,0:02:17.69,0:02:20.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}We’re {\k61}ten
+Dialogue: 1,0:02:19.10,0:02:23.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Thou{\k70}sand {\k35}miles{\k35}~ {\k35}a{\k132}part
+Dialogue: 1,0:02:23.34,0:02:25.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}I {\k61}bet
+Dialogue: 1,0:02:24.75,0:02:29.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Ca{\k70}li{\k35}for{\k35}~{\k35}nia {\k70}wi{\k61}shing
+Dialogue: 1,0:02:28.63,0:02:31.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}On {\k70}these {\k61}stars
+Dialogue: 1,0:02:30.75,0:02:33.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}For {\k35}your {\k92}heart
+Dialogue: 1,0:02:32.51,0:02:34.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}For {\k17}me{\k61}~
+Dialogue: 1,0:02:34.28,0:02:39.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}My {\k17}Ca{\k35}li{\k35}for{\k17}nia {\k251}king
+Dialogue: 1,0:02:58.63,0:03:00.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Just {\k17}when {\k35}I {\k26}felt
+Dialogue: 1,0:02:59.69,0:03:02.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k17}gi{\k17}ving {\k35}u{\k35}pon {\k44}us
+Dialogue: 1,0:03:01.63,0:03:03.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k17}turned {\k17}a{\k44}round
+Dialogue: 1,0:03:02.69,0:03:05.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}gave {\k17}me {\k35}one {\k35}last {\k61}touch
+Dialogue: 1,0:03:04.63,0:03:06.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}That {\k26}made
+Dialogue: 1,0:03:05.33,0:03:08.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}E{\k17}very{\k35}thing {\k35}feel {\k35}bet{\k44}ter
+Dialogue: 1,0:03:07.27,0:03:09.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}e{\k17}ven {\k26}then
+Dialogue: 1,0:03:08.16,0:03:10.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}My {\k35}eyes {\k35}got {\k35}bet{\k17}ter{\k8}~
+Dialogue: 1,0:03:09.92,0:03:11.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}So {\k17}con{\k26}fused
+Dialogue: 1,0:03:10.63,0:03:12.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Wan{\k17}na {\k44}ask {\k17}you
+Dialogue: 1,0:03:11.69,0:03:14.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}If {\k26}you {\k44}love {\k17}me{\k39}~
+Dialogue: 1,0:03:13.27,0:03:16.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}But {\k17}I {\k17}don’t {\k17}wan{\k17}na {\k35}seem {\k35}so {\k61}weak
+Dialogue: 1,0:03:15.57,0:03:19.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}May{\k70}be {\k17}I’ve{\k17}~{\k35}~ {\k61}been
+Dialogue: 1,0:03:18.39,0:03:24.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Ca{\k70}li{\k70}for{\k35}nia {\k70}drea{\k194}mer
+Dialogue: 1,0:03:23.68,0:03:26.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Eh{\k17}~{\k17}~{\k17}~{\k17}~{\k17}~{\k97}~
+Dialogue: 1,0:03:26.15,0:03:30.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}In {\k35}this {\k70}Ca{\k70}li{\k35}for{\k35}~{\k26}nia
+Dialogue: 1,0:03:29.33,0:03:31.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}King {\k92}bed
+Dialogue: 1,0:03:31.10,0:03:33.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}We’re {\k61}ten
+Dialogue: 1,0:03:32.51,0:03:38.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Thou{\k70}sand {\k35}miles{\k35}~ {\k35}a{\k105}part{\k35}~{\k35}~{\k61}~
+Dialogue: 1,0:03:37.45,0:03:39.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Bet
+Dialogue: 1,0:03:38.15,0:03:42.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Ca{\k70}li{\k35}for{\k35}~{\k35}nia {\k70}wi{\k61}shing
+Dialogue: 1,0:03:42.04,0:03:45.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}On {\k70}these {\k61}stars
+Dialogue: 1,0:03:44.15,0:03:46.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}For {\k35}your {\k92}heart
+Dialogue: 1,0:03:45.92,0:03:48.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}For {\k17}me{\k61}~
+Dialogue: 1,0:03:47.68,0:03:54.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}My {\k17}Ca{\k35}li{\k35}for{\k17}nia {\k35}king{\k88}~{\k17}~{\k322}~
+Dialogue: 1,0:03:58.97,0:04:06.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}My {\k17}Ca{\k35}li{\k35}for{\k17}nia {\k35}king{\k88}~{\k17}~{\k322}~
+Dialogue: 1,0:04:11.33,0:04:15.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}In {\k35}this {\k70}Ca{\k70}li{\k35}for{\k35}~{\k26}nia
+Dialogue: 1,0:04:14.50,0:04:17.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}King {\k92}bed
+Dialogue: 1,0:04:16.27,0:04:18.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}We’re {\k61}ten
+Dialogue: 1,0:04:17.68,0:04:22.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Thou{\k70}sand {\k35}miles{\k35}~ {\k35}a{\k132}part
+Dialogue: 1,0:04:21.91,0:04:24.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}I {\k61}bet
+Dialogue: 1,0:04:23.32,0:04:28.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Ca{\k70}li{\k35}for{\k35}~{\k35}nia {\k70}wi{\k61}shing
+Dialogue: 1,0:04:27.21,0:04:30.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}On {\k70}these {\k61}stars
+Dialogue: 1,0:04:29.32,0:04:31.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}For {\k35}your {\k92}heart
+Dialogue: 1,0:04:31.09,0:04:33.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}For {\k17}me{\k61}~
+Dialogue: 1,0:04:32.85,0:04:35.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}My {\k17}Ca{\k35}li{\k35}for{\k17}nia {\k61}king

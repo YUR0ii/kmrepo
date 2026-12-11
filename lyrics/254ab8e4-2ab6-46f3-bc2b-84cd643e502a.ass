@@ -1,0 +1,113 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Devil In Her Heart [DUET]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.28,0:00:12.67,Default2,,0,0,0,karaoke,{\k24}She’s {\k30}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k30}her {\k73}heart{\k12}~{\k12}~{\k246}~
+Comment: 1,0:00:11.59,0:00:16.49,Default,,0,0,0,karaoke,{\k24}But {\k24}her {\k24}eyes {\k24}they {\k24}tan{\k24}ta{\k73}lize{\k12}~{\k18}~{\k227}~
+Comment: 1,0:00:15.22,0:00:20.55,Default2,,0,0,0,karaoke,{\k24}She’s {\k24}gon{\k24}na {\k24}tear {\k24}your {\k30}heart {\k24}a{\k67}part{\k12}~{\k18}~{\k246}~
+Comment: 1,0:00:19.47,0:00:23.57,Default,,0,0,0,karaoke,{\k24}Oh, {\k24}her {\k24}lips {\k24}they {\k24}rea{\k24}lly {\k73}thrill{\k12}~{\k18}~ {\k147}me
+Comment: 1,0:00:24.89,0:00:31.64,Default2,,0,0,0,karaoke,{\k197}Ah{\k197}~{\k270}~
+Comment: 1,0:00:25.13,0:00:27.27,Default,,0,0,0,karaoke,{\k24}I’ll {\k24}take {\k24}my {\k49}chan{\k80}ces
+Comment: 1,0:00:27.35,0:00:29.11,Default,,0,0,0,karaoke,{\k24}For {\k24}ro{\k49}mance {\k24}is{\k43}~
+Comment: 1,0:00:29.14,0:00:32.38,Default,,0,0,0,karaoke,{\k30}So {\k36}im{\k30}por{\k36}tant {\k30}to {\k147}me
+Comment: 1,0:00:32.71,0:00:36.87,Default2,,0,0,0,karaoke,{\k197}Ah{\k209}~
+Comment: 1,0:00:32.95,0:00:34.90,Default,,0,0,0,karaoke,{\k24}She’ll {\k24}ne{\k30}ver {\k49}hurt {\k55}me
+Comment: 1,0:00:34.93,0:00:37.12,Default,,0,0,0,karaoke,{\k24}She {\k30}won’t {\k24}de{\k49}sert {\k80}me
+Comment: 1,0:00:37.20,0:00:41.43,Default,,0,0,0,karaoke,{\k24}She’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k24}to {\k12}me{\k18}~{\k234}~
+Comment: 1,0:00:37.20,0:00:40.81,Default2,,0,0,0,karaoke,{\k24}She’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k24}to {\k12}me{\k18}~{\k172}~
+Comment: 1,0:00:40.90,0:00:46.42,Default2,,0,0,0,karaoke,{\k24}She’s {\k24}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k30}her {\k73}heart{\k12}~{\k12}~{\k264}~
+Comment: 1,0:00:43.92,0:00:45.37,Default,,0,0,0,karaoke,{\k49}No{\k24}~ {\k24}no{\k36}~
+Comment: 1,0:00:45.39,0:00:50.24,Default,,0,0,0,karaoke,{\k24}This{\k24}~ {\k24}I {\k24}can’t {\k24}be{\k73}lieve{\k12}~{\k18}~{\k246}~
+Comment: 1,0:00:48.84,0:00:54.05,Default2,,0,0,0,karaoke,{\k24}She’s {\k24}gon{\k24}na {\k24}tear {\k24}your {\k24}heart {\k30}a{\k67}part{\k12}~{\k18}~{\k234}~
+Comment: 1,0:00:52.85,0:00:57.13,Default,,0,0,0,karaoke,{\k30}No {\k30}no, {\k24}nay {\k24}will {\k30}she {\k24}de{\k73}ceive{\k12}~{\k18}~{\k147}~
+Comment: 1,0:00:58.51,0:01:05.38,Default2,,0,0,0,karaoke,{\k197}Ah{\k197}~{\k283}~
+Comment: 1,0:00:58.76,0:01:02.55,Default,,0,0,0,karaoke,{\k24}I {\k24}can’t {\k24}be{\k24}lieve{\k24}~ {\k24}that {\k24}she’ll {\k18}e{\k24}ver, {\k18}e{\k24}ver {\k110}go
+Comment: 1,0:01:02.70,0:01:06.55,Default,,0,0,0,karaoke,{\k24}No, {\k24}when {\k24}she {\k49}hugs {\k24}me {\k30}and {\k24}says {\k12}she {\k30}loves {\k30}me {\k98}so
+Comment: 1,0:01:06.45,0:01:10.74,Default2,,0,0,0,karaoke,{\k197}Ah{\k221}~
+Comment: 1,0:01:06.70,0:01:08.65,Default,,0,0,0,karaoke,{\k24}She’ll {\k24}ne{\k24}ver {\k49}hurt {\k61}me
+Comment: 1,0:01:08.67,0:01:10.80,Default,,0,0,0,karaoke,{\k24}She {\k24}won’t {\k24}de{\k49}sert {\k80}me
+Comment: 1,0:01:10.89,0:01:15.11,Default,,0,0,0,karaoke,{\k24}Lis{\k30}ten, {\k49}can’t {\k49}you {\k12}see{\k12}~{\k234}~
+Comment: 1,0:01:10.89,0:01:14.56,Default2,,0,0,0,karaoke,{\k24}Lis{\k30}ten, {\k49}can’t {\k49}you {\k12}see{\k12}~{\k178}~
+Comment: 1,0:01:14.65,0:01:20.10,Default2,,0,0,0,karaoke,{\k24}She’s {\k24}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k30}her {\k73}heart{\k12}~{\k12}~{\k258}~
+Comment: 1,0:01:17.11,0:01:19.36,Default,,0,0,0,karaoke,{\k30}Oh, {\k24}no{\k24}~ {\k24}no{\k24}~ {\k24}no{\k61}~
+Comment: 1,0:01:19.39,0:01:23.98,Default,,0,0,0,karaoke,{\k24}This {\k24}I {\k24}can’t {\k24}be{\k73}lieve{\k12}~{\k18}~{\k246}~
+Comment: 1,0:01:22.59,0:01:27.92,Default2,,0,0,0,karaoke,{\k24}She’s {\k24}gon{\k24}na {\k24}tear {\k24}your {\k24}heart {\k30}a{\k67}part{\k12}~{\k18}~{\k246}~
+Comment: 1,0:01:26.59,0:01:31.86,Default,,0,0,0,karaoke,{\k30}No {\k36}no, {\k24}nay {\k24}will {\k30}she {\k24}de{\k73}ceive{\k12}~{\k12}~{\k246}~
+Comment: 1,0:01:32.75,0:01:34.51,Default2,,0,0,0,karaoke,{\k24}Don’t {\k24}take {\k49}chan{\k67}ces
+Comment: 1,0:01:34.54,0:01:36.67,Default2,,0,0,0,karaoke,{\k24}If {\k24}your {\k24}ro{\k49}mance {\k80}is
+Comment: 1,0:01:36.75,0:01:39.32,Default2,,0,0,0,karaoke,{\k24}So {\k24}im{\k30}por{\k43}tant {\k24}to {\k98}you
+Comment: 1,0:01:40.20,0:01:44.37,Default2,,0,0,0,karaoke,{\k197}Ah{\k209}~
+Comment: 1,0:01:40.45,0:01:42.46,Default,,0,0,0,karaoke,{\k24}She’ll {\k24}ne{\k24}ver {\k49}hurt {\k67}me
+Comment: 1,0:01:42.48,0:01:44.61,Default,,0,0,0,karaoke,{\k24}She {\k24}won’t {\k24}de{\k49}sert {\k80}me
+Comment: 1,0:01:44.70,0:01:48.80,Default,,0,0,0,karaoke,{\k24}She’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k24}to {\k12}me{\k18}~{\k221}~
+Comment: 1,0:01:44.70,0:01:48.31,Default2,,0,0,0,karaoke,{\k24}She’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k24}to {\k12}me{\k18}~{\k172}~
+Comment: 1,0:01:48.39,0:01:53.85,Default2,,0,0,0,karaoke,{\k24}She’s {\k24}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k30}her {\k73}heart{\k12}~{\k12}~{\k258}~
+Comment: 1,0:01:50.85,0:01:52.86,Default,,0,0,0,karaoke,{\k30}Oh, {\k24}no{\k24}~ {\k24}no{\k24}~ {\k24}no{\k36}~
+Comment: 1,0:01:52.89,0:01:57.73,Default,,0,0,0,karaoke,{\k24}No, {\k24}this {\k24}I {\k24}can’t {\k24}be{\k73}lieve{\k12}~{\k18}~{\k246}~
+Comment: 1,0:01:56.34,0:02:01.61,Default2,,0,0,0,karaoke,{\k24}She’s {\k24}gon{\k24}na {\k24}tear {\k24}your {\k24}heart {\k30}a{\k67}part{\k12}~{\k18}~{\k240}~
+Comment: 1,0:02:00.28,0:02:05.61,Default,,0,0,0,karaoke,{\k30}No {\k30}no, {\k36}nay {\k24}will {\k24}she {\k24}de{\k73}ceive{\k12}~{\k18}~{\k246}~
+Comment: 1,0:02:04.22,0:02:09.55,Default2,,0,0,0,karaoke,{\k24}She’s {\k24}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k24}her {\k73}heart{\k12}~{\k18}~{\k246}~
+Comment: 1,0:02:08.16,0:02:13.49,Default,,0,0,0,karaoke,{\k24}No, {\k24}she’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k30}to {\k24}me{\k320}~
+Comment: 1,0:02:12.10,0:02:15.59,Default2,,0,0,0,karaoke,{\k24}She’s {\k24}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k30}her {\k73}heart{\k12}~{\k12}~{\k61}~.
+Comment: 1,0:02:16.04,0:02:18.85,Default,,0,0,0,karaoke,{\k24}No, {\k24}she’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k24}to {\k24}me{\k73}~.
+Dialogue: 1,0:00:06.38,0:00:12.67,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k30}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k30}her {\k73}heart{\k12}~{\k12}~{\k246}~
+Dialogue: 1,0:00:10.69,0:00:16.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}her {\k24}eyes {\k24}they {\k24}tan{\k24}ta{\k73}lize{\k12}~{\k18}~{\k227}~
+Dialogue: 1,0:00:14.32,0:00:20.55,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}gon{\k24}na {\k24}tear {\k24}your {\k30}heart {\k24}a{\k67}part{\k12}~{\k18}~{\k246}~
+Dialogue: 1,0:00:18.57,0:00:23.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Oh, {\k24}her {\k24}lips {\k24}they {\k24}rea{\k24}lly {\k73}thrill{\k12}~{\k18}~ {\k147}me
+Dialogue: 1,0:00:23.99,0:00:31.64,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k197}Ah{\k197}~{\k270}~
+Dialogue: 1,0:00:24.23,0:00:27.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’ll {\k24}take {\k24}my {\k49}chan{\k80}ces
+Dialogue: 1,0:00:26.45,0:00:29.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}For {\k24}ro{\k49}mance {\k24}is{\k43}~
+Dialogue: 1,0:00:28.24,0:00:32.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}So {\k36}im{\k30}por{\k36}tant {\k30}to {\k147}me
+Dialogue: 1,0:00:31.81,0:00:36.87,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k197}Ah{\k209}~
+Dialogue: 1,0:00:32.05,0:00:34.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’ll {\k24}ne{\k30}ver {\k49}hurt {\k55}me
+Dialogue: 1,0:00:34.03,0:00:37.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k30}won’t {\k24}de{\k49}sert {\k80}me
+Dialogue: 1,0:00:36.30,0:00:41.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k24}to {\k12}me{\k18}~{\k234}~
+Dialogue: 1,0:00:36.30,0:00:40.81,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k24}to {\k12}me{\k18}~{\k172}~
+Dialogue: 1,0:00:40.00,0:00:46.42,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k30}her {\k73}heart{\k12}~{\k12}~{\k264}~
+Dialogue: 1,0:00:43.02,0:00:45.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}No{\k24}~ {\k24}no{\k36}~
+Dialogue: 1,0:00:44.49,0:00:50.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This{\k24}~ {\k24}I {\k24}can’t {\k24}be{\k73}lieve{\k12}~{\k18}~{\k246}~
+Dialogue: 1,0:00:47.94,0:00:54.05,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}gon{\k24}na {\k24}tear {\k24}your {\k24}heart {\k30}a{\k67}part{\k12}~{\k18}~{\k234}~
+Dialogue: 1,0:00:51.95,0:00:57.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}No {\k30}no, {\k24}nay {\k24}will {\k30}she {\k24}de{\k73}ceive{\k12}~{\k18}~{\k147}~
+Dialogue: 1,0:00:57.61,0:01:05.38,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k197}Ah{\k197}~{\k283}~
+Dialogue: 1,0:00:57.86,0:01:02.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}can’t {\k24}be{\k24}lieve{\k24}~ {\k24}that {\k24}she’ll {\k18}e{\k24}ver, {\k18}e{\k24}ver {\k110}go
+Dialogue: 1,0:01:01.80,0:01:06.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No, {\k24}when {\k24}she {\k49}hugs {\k24}me {\k30}and {\k24}says {\k12}she {\k30}loves {\k30}me {\k98}so
+Dialogue: 1,0:01:05.55,0:01:10.74,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k197}Ah{\k221}~
+Dialogue: 1,0:01:05.80,0:01:08.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’ll {\k24}ne{\k24}ver {\k49}hurt {\k61}me
+Dialogue: 1,0:01:07.77,0:01:10.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k24}won’t {\k24}de{\k49}sert {\k80}me
+Dialogue: 1,0:01:09.99,0:01:15.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Lis{\k30}ten, {\k49}can’t {\k49}you {\k12}see{\k12}~{\k234}~
+Dialogue: 1,0:01:09.99,0:01:14.56,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Lis{\k30}ten, {\k49}can’t {\k49}you {\k12}see{\k12}~{\k178}~
+Dialogue: 1,0:01:13.75,0:01:20.10,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k30}her {\k73}heart{\k12}~{\k12}~{\k258}~
+Dialogue: 1,0:01:16.21,0:01:19.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Oh, {\k24}no{\k24}~ {\k24}no{\k24}~ {\k24}no{\k61}~
+Dialogue: 1,0:01:18.49,0:01:23.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This {\k24}I {\k24}can’t {\k24}be{\k73}lieve{\k12}~{\k18}~{\k246}~
+Dialogue: 1,0:01:21.69,0:01:27.92,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}gon{\k24}na {\k24}tear {\k24}your {\k24}heart {\k30}a{\k67}part{\k12}~{\k18}~{\k246}~
+Dialogue: 1,0:01:25.69,0:01:31.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}No {\k36}no, {\k24}nay {\k24}will {\k30}she {\k24}de{\k73}ceive{\k12}~{\k12}~{\k246}~
+Dialogue: 1,0:01:31.85,0:01:34.51,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k24}take {\k49}chan{\k67}ces
+Dialogue: 1,0:01:33.64,0:01:36.67,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}If {\k24}your {\k24}ro{\k49}mance {\k80}is
+Dialogue: 1,0:01:35.85,0:01:39.32,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k24}im{\k30}por{\k43}tant {\k24}to {\k98}you
+Dialogue: 1,0:01:39.30,0:01:44.37,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k197}Ah{\k209}~
+Dialogue: 1,0:01:39.55,0:01:42.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’ll {\k24}ne{\k24}ver {\k49}hurt {\k67}me
+Dialogue: 1,0:01:41.58,0:01:44.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k24}won’t {\k24}de{\k49}sert {\k80}me
+Dialogue: 1,0:01:43.80,0:01:48.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k24}to {\k12}me{\k18}~{\k221}~
+Dialogue: 1,0:01:43.80,0:01:48.31,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k24}to {\k12}me{\k18}~{\k172}~
+Dialogue: 1,0:01:47.49,0:01:53.85,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k30}her {\k73}heart{\k12}~{\k12}~{\k258}~
+Dialogue: 1,0:01:49.95,0:01:52.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Oh, {\k24}no{\k24}~ {\k24}no{\k24}~ {\k24}no{\k36}~
+Dialogue: 1,0:01:51.99,0:01:57.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No, {\k24}this {\k24}I {\k24}can’t {\k24}be{\k73}lieve{\k12}~{\k18}~{\k246}~
+Dialogue: 1,0:01:55.44,0:02:01.61,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}gon{\k24}na {\k24}tear {\k24}your {\k24}heart {\k30}a{\k67}part{\k12}~{\k18}~{\k240}~
+Dialogue: 1,0:01:59.38,0:02:05.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}No {\k30}no, {\k36}nay {\k24}will {\k24}she {\k24}de{\k73}ceive{\k12}~{\k18}~{\k246}~
+Dialogue: 1,0:02:03.32,0:02:09.55,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k24}her {\k73}heart{\k12}~{\k18}~{\k246}~
+Dialogue: 1,0:02:07.26,0:02:13.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No, {\k24}she’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k30}to {\k24}me{\k320}~
+Dialogue: 1,0:02:11.20,0:02:15.59,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}got {\k24}a {\k24}de{\k24}vil {\k24}in {\k30}her {\k73}heart{\k12}~{\k12}~{\k61}~.
+Dialogue: 1,0:02:15.14,0:02:18.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No, {\k24}she’s {\k24}an {\k24}an{\k24}gel {\k24}sent {\k24}to {\k24}me{\k73}~.

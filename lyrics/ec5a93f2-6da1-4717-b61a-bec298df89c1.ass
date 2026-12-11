@@ -1,0 +1,138 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Do The Evolution
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.64,0:00:13.89,Default,,0,0,0,karaoke,{\k468}Woo {\k146}Woo
+Comment: 1,0:00:15.80,0:00:17.47,Default,,0,0,0,karaoke,{\k25}I’m {\k20}a{\k110}head
+Comment: 1,0:00:17.57,0:00:19.13,Default,,0,0,0,karaoke,{\k20}I’m {\k15}a {\k110}man
+Comment: 1,0:00:19.23,0:00:22.66,Default,,0,0,0,karaoke,{\k20}I’m {\k20}the {\k60}first {\k30}mam{\k15}mal {\k20}to {\k40}wear {\k50}pants {\k75}yeah
+Comment: 1,0:00:22.71,0:00:24.22,Default,,0,0,0,karaoke,{\k15}I’m {\k20}at {\k105}peace
+Comment: 1,0:00:24.32,0:00:25.89,Default,,0,0,0,karaoke,{\k20}With {\k25}my {\k100}lust
+Comment: 1,0:00:26.29,0:00:29.82,Default,,0,0,0,karaoke,{\k15}I {\k20}can {\k45}kill {\k25}cause {\k20}in {\k25}God {\k35}I {\k50}trust {\k105}yeah
+Comment: 1,0:00:30.32,0:00:32.89,Default,,0,0,0,karaoke,{\k20}It’s {\k25}e{\k20}vo{\k25}lu{\k45}tion {\k15}ba{\k95}by
+Comment: 1,0:00:33.75,0:00:36.22,Default,,0,0,0,karaoke,{\k236}Yeah
+Comment: 1,0:00:39.80,0:00:41.42,Default,,0,0,0,karaoke,{\k20}I’m {\k15}at {\k115}piece
+Comment: 1,0:00:41.47,0:00:42.98,Default,,0,0,0,karaoke,{\k20}I’m {\k20}the {\k100}man
+Comment: 1,0:00:43.38,0:00:46.61,Default,,0,0,0,karaoke,{\k20}Bu{\k25}ying {\k45}stocks {\k20}on {\k15}the {\k25}day {\k20}of {\k15}the {\k55}crash {\k70}yeah
+Comment: 1,0:00:46.66,0:00:48.17,Default,,0,0,0,karaoke,{\k15}On {\k20}the {\k105}loose
+Comment: 1,0:00:48.27,0:00:49.79,Default,,0,0,0,karaoke,{\k20}I’m {\k20}a {\k100}truck
+Comment: 1,0:00:50.24,0:00:53.62,Default,,0,0,0,karaoke,{\k20}All {\k15}the {\k25}rol{\k20}ling {\k25}hills {\k20}I’ll {\k25}flat{\k15}ten {\k20}em {\k40}out {\k100}yeah
+Comment: 1,0:00:54.42,0:00:57.60,Default,,0,0,0,karaoke,{\k45}It’s {\k45}herd {\k25}be{\k40}ha{\k151}vior
+Comment: 1,0:00:59.37,0:01:00.52,Default,,0,0,0,karaoke,{\k25}Uh {\k80}huh
+Comment: 1,0:01:01.18,0:01:04.21,Default,,0,0,0,karaoke,{\k20}It’s {\k20}e{\k15}vo{\k30}lu{\k30}tion {\k35}ba{\k141}by
+Comment: 1,0:01:06.17,0:01:08.64,Default,,0,0,0,karaoke,{\k236}Yeah
+Comment: 1,0:01:21.20,0:01:22.86,Default,,0,0,0,karaoke,{\k20}Ad{\k65}mire {\k70}me
+Comment: 1,0:01:22.86,0:01:24.63,Default,,0,0,0,karaoke,{\k25}Ad{\k40}mire {\k20}my {\k80}home
+Comment: 1,0:01:24.63,0:01:26.49,Default,,0,0,0,karaoke,{\k20}Ad{\k40}mire {\k40}my {\k75}song
+Comment: 1,0:01:26.49,0:01:29.62,Default,,0,0,0,karaoke,{\k25}Heres {\k40}my {\k236}coat
+Comment: 1,0:01:31.64,0:01:32.84,Default,,0,0,0,karaoke,{\k25}Yeah {\k85}yeah
+Comment: 1,0:01:33.35,0:01:34.61,Default,,0,0,0,karaoke,{\k20}Yeah {\k95}yeah
+Comment: 1,0:01:34.86,0:01:36.58,Default,,0,0,0,karaoke,{\k20}This {\k25}land {\k40}is {\k75}mine
+Comment: 1,0:01:36.58,0:01:38.24,Default,,0,0,0,karaoke,{\k25}This {\k20}land {\k45}is {\k65}free
+Comment: 1,0:01:38.24,0:01:44.89,Default,,0,0,0,karaoke,{\k25}I’ll {\k25}do {\k20}what {\k40}I {\k45}want {\k35}but {\k40}i{\k30}rres{\k35}pon{\k45}si{\k312}bly
+Comment: 1,0:01:48.93,0:01:51.95,Default,,0,0,0,karaoke,{\k30}It’s {\k15}e{\k20}vo{\k30}lu{\k40}tion {\k30}ba{\k126}by
+Comment: 1,0:01:52.31,0:01:54.83,Default,,0,0,0,karaoke,{\k242}Ah
+Comment: 1,0:01:58.56,0:02:00.17,Default,,0,0,0,karaoke,{\k25}I’m {\k20}a {\k105}thief
+Comment: 1,0:02:00.27,0:02:01.84,Default,,0,0,0,karaoke,{\k25}I’m {\k15}a {\k105}liar
+Comment: 1,0:02:01.94,0:02:05.01,Default,,0,0,0,karaoke,{\k30}There’s {\k15}my {\k50}church {\k35}I {\k25}sing {\k20}in {\k20}the {\k100}choir
+Comment: 1,0:02:05.01,0:02:11.77,Default,,0,0,0,karaoke,{\k171}Ha{\k166}lle{\k171}lu{\k156}jah
+Comment: 1,0:02:11.87,0:02:18.73,Default,,0,0,0,karaoke,{\k171}Ha{\k166}lle{\k161}lu{\k176}jah
+Comment: 1,0:02:19.28,0:02:21.05,Default,,0,0,0,karaoke,{\k25}Ad{\k65}mire {\k75}me
+Comment: 1,0:02:21.05,0:02:22.76,Default,,0,0,0,karaoke,{\k25}Ad{\k35}mire {\k45}my {\k55}home
+Comment: 1,0:02:22.76,0:02:24.47,Default,,0,0,0,karaoke,{\k25}Ad{\k35}mire {\k40}my {\k60}song
+Comment: 1,0:02:24.48,0:02:28.21,Default,,0,0,0,karaoke,{\k20}Ad{\k35}mire {\k45}my {\k262}clothes
+Comment: 1,0:02:31.28,0:02:32.79,Default,,0,0,0,karaoke,{\k20}Cause {\k20}we {\k100}know
+Comment: 1,0:02:33.20,0:02:36.42,Default,,0,0,0,karaoke,{\k25}A{\k35}ppe{\k85}tite {\k15}for {\k10}a {\k35}nigh{\k45}tly {\k60}feast
+Comment: 1,0:02:36.42,0:02:40.21,Default,,0,0,0,karaoke,{\k25}Those {\k20}ig{\k20}no{\k40}rant {\k25}in{\k40}dians {\k20}got {\k20}no{\k20}thin {\k25}on {\k110}me
+Comment: 1,0:02:41.52,0:02:43.08,Default,,0,0,0,karaoke,{\k25}No{\k121}thin
+Comment: 1,0:02:43.64,0:02:44.89,Default,,0,0,0,karaoke,{\k115}Why
+Comment: 1,0:02:45.35,0:02:46.66,Default,,0,0,0,karaoke,{\k15}Be{\k105}cause
+Comment: 1,0:02:47.06,0:02:50.69,Default,,0,0,0,karaoke,{\k20}It’s {\k20}e{\k25}vo{\k30}lu{\k40}tion {\k35}ba{\k181}by
+Comment: 1,0:02:53.06,0:02:56.59,Default,,0,0,0,karaoke,{\k342}Yeah
+Comment: 1,0:02:57.30,0:02:59.72,Default,,0,0,0,karaoke,{\k231}Oh
+Comment: 1,0:03:03.35,0:03:05.06,Default,,0,0,0,karaoke,{\k25}I {\k25}am {\k15}a{\k95}head
+Comment: 1,0:03:05.16,0:03:06.68,Default,,0,0,0,karaoke,{\k15}I {\k20}am {\k15}ad{\k90}vanced
+Comment: 1,0:03:06.73,0:03:10.10,Default,,0,0,0,karaoke,{\k25}I {\k25}am {\k15}the {\k40}first {\k25}mam{\k20}mal {\k20}to {\k40}make {\k45}plans {\k70}yeah
+Comment: 1,0:03:10.11,0:03:11.77,Default,,0,0,0,karaoke,{\k25}I {\k30}crawled {\k15}the {\k85}earth
+Comment: 1,0:03:11.82,0:03:13.68,Default,,0,0,0,karaoke,{\k25}But {\k25}now {\k25}I’m {\k15}hig{\k85}her
+Comment: 1,0:03:13.79,0:03:17.06,Default,,0,0,0,karaoke,{\k25}Twen{\k20}ty{\k40}ten {\k25}watch {\k20}it {\k40}go {\k20}to {\k126}fire
+Comment: 1,0:03:17.87,0:03:21.15,Default,,0,0,0,karaoke,{\k20}It’s {\k20}e{\k20}vo{\k30}lu{\k45}tion {\k35}ba{\k146}by
+Comment: 1,0:03:22.51,0:03:23.92,Default,,0,0,0,karaoke,{\k131}Ahhh
+Comment: 1,0:03:24.63,0:03:27.85,Default,,0,0,0,karaoke,{\k30}It’s {\k15}e{\k25}vo{\k30}lu{\k45}tion {\k25}ba{\k141}by
+Comment: 1,0:03:28.56,0:03:31.74,Default,,0,0,0,karaoke,{\k307}Ahhhh
+Comment: 1,0:03:31.74,0:03:35.16,Default,,0,0,0,karaoke,{\k25}Do {\k20}the {\k20}e{\k40}vo{\k45}lu{\k181}tion
+Comment: 1,0:03:36.63,0:03:38.34,Default,,0,0,0,karaoke,{\k15}Come {\k146}on
+Comment: 1,0:03:39.85,0:03:40.86,Default,,0,0,0,karaoke,{\k20}Come {\k25}on {\k15}come {\k30}on
+Dialogue: 1,0:00:06.74,0:00:13.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k468}Woo {\k146}Woo
+Dialogue: 1,0:00:14.90,0:00:17.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k20}a{\k110}head
+Dialogue: 1,0:00:16.67,0:00:19.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k15}a {\k110}man
+Dialogue: 1,0:00:18.33,0:00:22.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}the {\k60}first {\k30}mam{\k15}mal {\k20}to {\k40}wear {\k50}pants {\k75}yeah
+Dialogue: 1,0:00:21.81,0:00:24.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k20}at {\k105}peace
+Dialogue: 1,0:00:23.42,0:00:25.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}With {\k25}my {\k100}lust
+Dialogue: 1,0:00:25.39,0:00:29.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k20}can {\k45}kill {\k25}cause {\k20}in {\k25}God {\k35}I {\k50}trust {\k105}yeah
+Dialogue: 1,0:00:29.42,0:00:32.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k25}e{\k20}vo{\k25}lu{\k45}tion {\k15}ba{\k95}by
+Dialogue: 1,0:00:32.85,0:00:36.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k236}Yeah
+Dialogue: 1,0:00:38.90,0:00:41.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k15}at {\k115}piece
+Dialogue: 1,0:00:40.57,0:00:42.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}the {\k100}man
+Dialogue: 1,0:00:42.48,0:00:46.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Bu{\k25}ying {\k45}stocks {\k20}on {\k15}the {\k25}day {\k20}of {\k15}the {\k55}crash {\k70}yeah
+Dialogue: 1,0:00:45.76,0:00:48.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}On {\k20}the {\k105}loose
+Dialogue: 1,0:00:47.37,0:00:49.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}a {\k100}truck
+Dialogue: 1,0:00:49.34,0:00:53.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}All {\k15}the {\k25}rol{\k20}ling {\k25}hills {\k20}I’ll {\k25}flat{\k15}ten {\k20}em {\k40}out {\k100}yeah
+Dialogue: 1,0:00:53.52,0:00:57.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}It’s {\k45}herd {\k25}be{\k40}ha{\k151}vior
+Dialogue: 1,0:00:58.47,0:01:00.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Uh {\k80}huh
+Dialogue: 1,0:01:00.28,0:01:04.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}e{\k15}vo{\k30}lu{\k30}tion {\k35}ba{\k141}by
+Dialogue: 1,0:01:05.27,0:01:08.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k236}Yeah
+Dialogue: 1,0:01:20.30,0:01:22.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ad{\k65}mire {\k70}me
+Dialogue: 1,0:01:21.96,0:01:24.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ad{\k40}mire {\k20}my {\k80}home
+Dialogue: 1,0:01:23.73,0:01:26.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ad{\k40}mire {\k40}my {\k75}song
+Dialogue: 1,0:01:25.59,0:01:29.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Heres {\k40}my {\k236}coat
+Dialogue: 1,0:01:30.74,0:01:32.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Yeah {\k85}yeah
+Dialogue: 1,0:01:32.45,0:01:34.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Yeah {\k95}yeah
+Dialogue: 1,0:01:33.96,0:01:36.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}This {\k25}land {\k40}is {\k75}mine
+Dialogue: 1,0:01:35.68,0:01:38.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}This {\k20}land {\k45}is {\k65}free
+Dialogue: 1,0:01:37.34,0:01:44.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’ll {\k25}do {\k20}what {\k40}I {\k45}want {\k35}but {\k40}i{\k30}rres{\k35}pon{\k45}si{\k312}bly
+Dialogue: 1,0:01:48.03,0:01:51.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It’s {\k15}e{\k20}vo{\k30}lu{\k40}tion {\k30}ba{\k126}by
+Dialogue: 1,0:01:51.41,0:01:54.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k242}Ah
+Dialogue: 1,0:01:57.66,0:02:00.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k20}a {\k105}thief
+Dialogue: 1,0:01:59.37,0:02:01.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k15}a {\k105}liar
+Dialogue: 1,0:02:01.04,0:02:05.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}There’s {\k15}my {\k50}church {\k35}I {\k25}sing {\k20}in {\k20}the {\k100}choir
+Dialogue: 1,0:02:04.11,0:02:11.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k171}Ha{\k166}lle{\k171}lu{\k156}jah
+Dialogue: 1,0:02:10.97,0:02:18.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k171}Ha{\k166}lle{\k161}lu{\k176}jah
+Dialogue: 1,0:02:18.38,0:02:21.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ad{\k65}mire {\k75}me
+Dialogue: 1,0:02:20.15,0:02:22.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ad{\k35}mire {\k45}my {\k55}home
+Dialogue: 1,0:02:21.86,0:02:24.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ad{\k35}mire {\k40}my {\k60}song
+Dialogue: 1,0:02:23.58,0:02:28.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ad{\k35}mire {\k45}my {\k262}clothes
+Dialogue: 1,0:02:30.38,0:02:32.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Cause {\k20}we {\k100}know
+Dialogue: 1,0:02:32.30,0:02:36.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A{\k35}ppe{\k85}tite {\k15}for {\k10}a {\k35}nigh{\k45}tly {\k60}feast
+Dialogue: 1,0:02:35.52,0:02:40.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Those {\k20}ig{\k20}no{\k40}rant {\k25}in{\k40}dians {\k20}got {\k20}no{\k20}thin {\k25}on {\k110}me
+Dialogue: 1,0:02:40.62,0:02:43.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No{\k121}thin
+Dialogue: 1,0:02:42.74,0:02:44.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k115}Why
+Dialogue: 1,0:02:44.45,0:02:46.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Be{\k105}cause
+Dialogue: 1,0:02:46.16,0:02:50.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}e{\k25}vo{\k30}lu{\k40}tion {\k35}ba{\k181}by
+Dialogue: 1,0:02:52.16,0:02:56.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k342}Yeah
+Dialogue: 1,0:02:56.40,0:02:59.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k231}Oh
+Dialogue: 1,0:03:02.45,0:03:05.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}am {\k15}a{\k95}head
+Dialogue: 1,0:03:04.26,0:03:06.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k20}am {\k15}ad{\k90}vanced
+Dialogue: 1,0:03:05.83,0:03:10.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}am {\k15}the {\k40}first {\k25}mam{\k20}mal {\k20}to {\k40}make {\k45}plans {\k70}yeah
+Dialogue: 1,0:03:09.21,0:03:11.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k30}crawled {\k15}the {\k85}earth
+Dialogue: 1,0:03:10.92,0:03:13.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}now {\k25}I’m {\k15}hig{\k85}her
+Dialogue: 1,0:03:12.89,0:03:17.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Twen{\k20}ty{\k40}ten {\k25}watch {\k20}it {\k40}go {\k20}to {\k126}fire
+Dialogue: 1,0:03:16.97,0:03:21.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}e{\k20}vo{\k30}lu{\k45}tion {\k35}ba{\k146}by
+Dialogue: 1,0:03:21.61,0:03:23.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k131}Ahhh
+Dialogue: 1,0:03:23.73,0:03:27.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It’s {\k15}e{\k25}vo{\k30}lu{\k45}tion {\k25}ba{\k141}by
+Dialogue: 1,0:03:27.66,0:03:31.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k307}Ahhhh
+Dialogue: 1,0:03:30.84,0:03:35.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Do {\k20}the {\k20}e{\k40}vo{\k45}lu{\k181}tion
+Dialogue: 1,0:03:35.73,0:03:38.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Come {\k146}on
+Dialogue: 1,0:03:38.95,0:03:40.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Come {\k25}on {\k15}come {\k30}on

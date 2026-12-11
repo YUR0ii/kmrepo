@@ -1,0 +1,86 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Think Of Me
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.36,0:00:12.00,Default,,0,0,0,karaoke,{\k32}Think {\k50}of {\k151}me, {\k25}think {\k28}of {\k28}me {\k93}fond{\k43}ly
+Comment: 1,0:00:11.98,0:00:16.30,Default,,0,0,0,karaoke,{\k86}When {\k28}we’ve {\k57}said {\k57}good{\k191}bye.
+Comment: 1,0:00:16.34,0:00:21.53,Default,,0,0,0,karaoke,{\k39}Re{\k32}mem{\k32}ber {\k176}me {\k28}once {\k25}in {\k32}a {\k86}while, {\k54}please
+Comment: 1,0:00:21.51,0:00:25.94,Default,,0,0,0,karaoke,{\k75}Pro{\k28}mise {\k57}me {\k68}you’ll {\k202}try.
+Comment: 1,0:00:25.98,0:00:29.91,Default,,0,0,0,karaoke,{\k28}Then {\k32}you’ll {\k86}find, {\k28}that {\k28}once {\k28}a{\k28}gain {\k36}you {\k83}long,
+Comment: 1,0:00:29.88,0:00:34.24,Default,,0,0,0,karaoke,{\k28}To {\k28}take {\k39}your {\k57}heart {\k61}back {\k57}and {\k64}be {\k86}free,
+Comment: 1,0:00:34.21,0:00:39.66,Default,,0,0,0,karaoke,{\k57}If {\k57}you {\k28}e{\k39}ver {\k104}find {\k57}a {\k101}mo{\k86}ment,
+Comment: 1,0:00:39.95,0:00:47.85,Default,,0,0,0,karaoke,{\k90}Spare {\k86}a {\k86}thought {\k97}for {\k418}me.
+Comment: 1,0:01:03.10,0:01:06.91,Default,,0,0,0,karaoke,{\k28}We {\k28}ne{\k36}ver {\k79}said {\k21}our {\k28}love {\k28}was {\k28}e{\k28}ver{\k61}green
+Comment: 1,0:01:06.89,0:01:11.28,Default,,0,0,0,karaoke,{\k28}Or {\k36}as {\k54}un{\k54}chan{\k36}ging {\k61}as {\k61}the {\k97}sea,
+Comment: 1,0:01:11.51,0:01:16.84,Default,,0,0,0,karaoke,{\k46}But {\k54}if {\k28}you {\k39}can {\k101}still {\k61}re{\k101}mem{\k90}ber,
+Comment: 1,0:01:16.89,0:01:22.73,Default,,0,0,0,karaoke,{\k90}Stop {\k83}and {\k90}think {\k108}of {\k202}me.
+Comment: 1,0:01:22.91,0:01:31.25,Default,,0,0,0,karaoke,{\k122}Think {\k108}of {\k46}all {\k54}the {\k50}things {\k64}we’ve {\k108}shared {\k111}and {\k155}seen,
+Comment: 1,0:01:31.29,0:01:40.70,Default,,0,0,0,karaoke,{\k50}Don’t {\k25}think {\k32}a{\k108}bout {\k75}the {\k108}way {\k111}things {\k111}might {\k111}have {\k194}been.
+Comment: 1,0:01:41.33,0:01:46.05,Default,,0,0,0,karaoke,{\k28}Think {\k36}of {\k155}me, {\k28}think {\k28}of {\k32}me {\k90}wa{\k61}king
+Comment: 1,0:01:46.06,0:01:50.20,Default,,0,0,0,karaoke,{\k72}Si{\k28}lent {\k46}and {\k57}re{\k198}signed.
+Comment: 1,0:01:50.21,0:01:55.07,Default,,0,0,0,karaoke,{\k32}I{\k32}ma{\k32}gine {\k155}me, {\k32}try{\k32}ing {\k32}too {\k68}hard {\k57}to
+Comment: 1,0:01:55.04,0:01:59.26,Default,,0,0,0,karaoke,{\k72}Put {\k36}you {\k61}from {\k57}my {\k184}mind.
+Comment: 1,0:01:59.27,0:02:03.30,Default,,0,0,0,karaoke,{\k28}Re{\k32}call {\k28}those {\k83}days, {\k25}look {\k28}back {\k28}on {\k25}all {\k28}those {\k83}times,
+Comment: 1,0:02:03.31,0:02:07.89,Default,,0,0,0,karaoke,{\k28}Think {\k36}on {\k43}those {\k72}things {\k25}we’{\k28}~ll {\k50}ne{\k61}ver {\k101}do.
+Comment: 1,0:02:07.90,0:02:12.47,Default,,0,0,0,karaoke,{\k57}There {\k57}will {\k32}ne{\k28}ver {\k108}be {\k61}a {\k101}day
+Comment: 1,0:02:12.48,0:02:22.76,Default,,0,0,0,karaoke,{\k97}When {\k111}I {\k108}won’t {\k111}think {\k115}of {\k472}you.
+Comment: 1,0:02:26.81,0:02:28.10,Default,,0,0,0,karaoke,{\k28}Can {\k25}it {\k64}be?
+Comment: 1,0:02:29.02,0:02:32.65,Default,,0,0,0,karaoke,{\k25}Can {\k28}it {\k28}be {\k36}Chris{\k234}tine?
+Comment: 1,0:02:35.66,0:02:39.33,Default,,0,0,0,karaoke,{\k32}Long {\k21}a{\k68}go, {\k32}it {\k36}seems {\k28}so {\k28}long {\k25}a{\k83}go,
+Comment: 1,0:02:39.34,0:02:43.59,Default,,0,0,0,karaoke,{\k28}How {\k28}young {\k32}and {\k50}in{\k61}no{\k61}cent {\k43}we {\k108}were.
+Comment: 1,0:02:43.60,0:02:47.89,Default,,0,0,0,karaoke,{\k54}She {\k57}may {\k32}not {\k25}re{\k101}mem{\k50}ber {\k97}me
+Comment: 1,0:02:47.93,0:02:53.59,Default,,0,0,0,karaoke,{\k119}But {\k104}I {\k111}re{\k115}mem{\k104}ber...
+Comment: 1,0:02:53.56,0:02:57.17,Default,,0,0,0,karaoke,{\k32}Flow{\k36}ers {\k68}fade, {\k25}the {\k28}fruits {\k32}of {\k25}sum{\k32}mer {\k68}fade,
+Comment: 1,0:02:57.17,0:03:01.79,Default,,0,0,0,karaoke,{\k32}They {\k32}have {\k46}their {\k61}sea{\k64}son {\k54}so {\k61}do {\k97}we...
+Comment: 1,0:03:01.83,0:03:07.49,Default,,0,0,0,karaoke,{\k46}But {\k57}please {\k32}pro{\k28}mise {\k104}me {\k72}that {\k108}some{\k104}times
+Comment: 1,0:03:07.54,0:03:14.31,Default,,0,0,0,karaoke,{\k119}You {\k216}will {\k332}think
+Comment: 1,0:03:15.33,0:03:22.11,Default,,0,0,0,karaoke,{\k14}Ahh{\k14}~{\k25}~{\k32}~{\k25}~{\k39}~{\k184}~ {\k14}aah{\k14}~{\k21}~{\k25}~{\k32}~{\k43}~{\k180}~
+Comment: 1,0:03:22.30,0:03:25.29,Default,,0,0,0,karaoke,{\k28}Ahh{\k39}~{\k25}~{\k36}~{\k28}~{\k28}~{\k21}~{\k28}~{\k28}~{\k21}~
+Comment: 1,0:03:25.26,0:03:39.01,Default,,0,0,0,karaoke,{\k108}Ah{\k108}~{\k184}~ {\k119}ah{\k321}~{\k14}~{\k14}~{\k14}~ {\k57}of {\k422}me!
+Dialogue: 1,0:00:06.46,0:00:12.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Think {\k50}of {\k151}me, {\k25}think {\k28}of {\k28}me {\k93}fond{\k43}ly
+Dialogue: 1,0:00:11.08,0:00:16.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}When {\k28}we’ve {\k57}said {\k57}good{\k191}bye.
+Dialogue: 1,0:00:15.44,0:00:21.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Re{\k32}mem{\k32}ber {\k176}me {\k28}once {\k25}in {\k32}a {\k86}while, {\k54}please
+Dialogue: 1,0:00:20.61,0:00:25.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Pro{\k28}mise {\k57}me {\k68}you’ll {\k202}try.
+Dialogue: 1,0:00:25.08,0:00:29.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Then {\k32}you’ll {\k86}find, {\k28}that {\k28}once {\k28}a{\k28}gain {\k36}you {\k83}long,
+Dialogue: 1,0:00:28.98,0:00:34.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}To {\k28}take {\k39}your {\k57}heart {\k61}back {\k57}and {\k64}be {\k86}free,
+Dialogue: 1,0:00:33.31,0:00:39.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}If {\k57}you {\k28}e{\k39}ver {\k104}find {\k57}a {\k101}mo{\k86}ment,
+Dialogue: 1,0:00:39.05,0:00:47.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Spare {\k86}a {\k86}thought {\k97}for {\k418}me.
+Dialogue: 1,0:01:02.20,0:01:06.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}We {\k28}ne{\k36}ver {\k79}said {\k21}our {\k28}love {\k28}was {\k28}e{\k28}ver{\k61}green
+Dialogue: 1,0:01:05.99,0:01:11.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Or {\k36}as {\k54}un{\k54}chan{\k36}ging {\k61}as {\k61}the {\k97}sea,
+Dialogue: 1,0:01:10.61,0:01:16.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}But {\k54}if {\k28}you {\k39}can {\k101}still {\k61}re{\k101}mem{\k90}ber,
+Dialogue: 1,0:01:15.99,0:01:22.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Stop {\k83}and {\k90}think {\k108}of {\k202}me.
+Dialogue: 1,0:01:22.01,0:01:31.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k122}Think {\k108}of {\k46}all {\k54}the {\k50}things {\k64}we’ve {\k108}shared {\k111}and {\k155}seen,
+Dialogue: 1,0:01:30.39,0:01:40.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Don’t {\k25}think {\k32}a{\k108}bout {\k75}the {\k108}way {\k111}things {\k111}might {\k111}have {\k194}been.
+Dialogue: 1,0:01:40.43,0:01:46.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Think {\k36}of {\k155}me, {\k28}think {\k28}of {\k32}me {\k90}wa{\k61}king
+Dialogue: 1,0:01:45.16,0:01:50.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Si{\k28}lent {\k46}and {\k57}re{\k198}signed.
+Dialogue: 1,0:01:49.31,0:01:55.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I{\k32}ma{\k32}gine {\k155}me, {\k32}try{\k32}ing {\k32}too {\k68}hard {\k57}to
+Dialogue: 1,0:01:54.14,0:01:59.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Put {\k36}you {\k61}from {\k57}my {\k184}mind.
+Dialogue: 1,0:01:58.37,0:02:03.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Re{\k32}call {\k28}those {\k83}days, {\k25}look {\k28}back {\k28}on {\k25}all {\k28}those {\k83}times,
+Dialogue: 1,0:02:02.41,0:02:07.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Think {\k36}on {\k43}those {\k72}things {\k25}we’{\k28}~ll {\k50}ne{\k61}ver {\k101}do.
+Dialogue: 1,0:02:07.00,0:02:12.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}There {\k57}will {\k32}ne{\k28}ver {\k108}be {\k61}a {\k101}day
+Dialogue: 1,0:02:11.58,0:02:22.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k97}When {\k111}I {\k108}won’t {\k111}think {\k115}of {\k472}you.
+Dialogue: 1,0:02:25.91,0:02:28.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Can {\k25}it {\k64}be?
+Dialogue: 1,0:02:28.12,0:02:32.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Can {\k28}it {\k28}be {\k36}Chris{\k234}tine?
+Dialogue: 1,0:02:34.76,0:02:39.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Long {\k21}a{\k68}go, {\k32}it {\k36}seems {\k28}so {\k28}long {\k25}a{\k83}go,
+Dialogue: 1,0:02:38.44,0:02:43.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}How {\k28}young {\k32}and {\k50}in{\k61}no{\k61}cent {\k43}we {\k108}were.
+Dialogue: 1,0:02:42.70,0:02:47.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}She {\k57}may {\k32}not {\k25}re{\k101}mem{\k50}ber {\k97}me
+Dialogue: 1,0:02:47.03,0:02:53.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k119}But {\k104}I {\k111}re{\k115}mem{\k104}ber...
+Dialogue: 1,0:02:52.66,0:02:57.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Flow{\k36}ers {\k68}fade, {\k25}the {\k28}fruits {\k32}of {\k25}sum{\k32}mer {\k68}fade,
+Dialogue: 1,0:02:56.27,0:03:01.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}They {\k32}have {\k46}their {\k61}sea{\k64}son {\k54}so {\k61}do {\k97}we...
+Dialogue: 1,0:03:00.93,0:03:07.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}But {\k57}please {\k32}pro{\k28}mise {\k104}me {\k72}that {\k108}some{\k104}times
+Dialogue: 1,0:03:06.64,0:03:14.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k119}You {\k216}will {\k332}think
+Dialogue: 1,0:03:14.43,0:03:22.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ahh{\k14}~{\k25}~{\k32}~{\k25}~{\k39}~{\k184}~ {\k14}aah{\k14}~{\k21}~{\k25}~{\k32}~{\k43}~{\k180}~
+Dialogue: 1,0:03:21.40,0:03:25.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ahh{\k39}~{\k25}~{\k36}~{\k28}~{\k28}~{\k21}~{\k28}~{\k28}~{\k21}~
+Dialogue: 1,0:03:24.36,0:03:39.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k108}Ah{\k108}~{\k184}~ {\k119}ah{\k321}~{\k14}~{\k14}~{\k14}~ {\k57}of {\k422}me!

@@ -1,0 +1,142 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Cemetery Gates
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:16.79,0:00:17.94,Default,,0,0,0,karaoke,{\k105}Reverend...Reverend
+Comment: 1,0:00:20.61,0:00:23.30,Default,,0,0,0,karaoke,{\k41}Is {\k41}this {\k71}some {\k105}conspiracy?
+Comment: 1,0:00:24.62,0:00:27.39,Default,,0,0,0,karaoke,{\k108}Crucified {\k52}for {\k60}no {\k45}sins
+Comment: 1,0:00:28.75,0:00:31.89,Default,,0,0,0,karaoke,{\k45}An {\k168}image {\k45}beneath {\k45}me
+Comment: 1,0:00:32.84,0:00:35.67,Default,,0,0,0,karaoke,{\k26}Lost {\k78}within {\k33}our {\k26}plans {\k63}for {\k45}life
+Comment: 1,0:00:36.77,0:00:39.27,Default,,0,0,0,karaoke,{\k41}It {\k33}all {\k41}seems {\k75}so {\k48}unreal
+Comment: 1,0:00:40.71,0:00:43.81,Default,,0,0,0,karaoke,{\k33}I’m {\k33}a {\k33}man {\k41}cut {\k33}in {\k26}half {\k26}in {\k26}this {\k45}world
+Comment: 1,0:00:44.57,0:00:47.79,Default,,0,0,0,karaoke,{\k33}Left {\k26}in {\k41}my {\k210}misery...
+Comment: 1,0:02:07.71,0:02:10.36,Default,,0,0,0,karaoke,{\k41}The {\k56}reverend {\k22}he {\k30}turned {\k63}to {\k41}me
+Comment: 1,0:02:11.01,0:02:13.51,Default,,0,0,0,karaoke,{\k30}Without {\k30}a {\k26}tear {\k22}in {\k86}his {\k45}eyes
+Comment: 1,0:02:14.39,0:02:16.96,Default,,0,0,0,karaoke,{\k41}It’s {\k33}nothing {\k22}new {\k26}for {\k33}him {\k45}to {\k45}see
+Comment: 1,0:02:17.24,0:02:20.04,Default,,0,0,0,karaoke,{\k18}I {\k48}didn’t {\k63}ask {\k33}him {\k105}why
+Comment: 1,0:02:21.14,0:02:23.45,Default,,0,0,0,karaoke,{\k48}I {\k67}will {\k105}remember
+Comment: 1,0:02:24.62,0:02:26.45,Default,,0,0,0,karaoke,{\k30}The {\k41}love {\k37}our {\k26}souls {\k37}had
+Comment: 1,0:02:26.46,0:02:27.80,Default,,0,0,0,karaoke,{\k56}Sworn {\k22}to {\k45}make
+Comment: 1,0:02:28.04,0:02:30.50,Default,,0,0,0,karaoke,{\k22}Now {\k37}I {\k30}watch {\k45}the {\k56}falling {\k45}rain
+Comment: 1,0:02:31.26,0:02:33.16,Default,,0,0,0,karaoke,{\k30}All {\k22}my {\k37}mind {\k45}can {\k45}see
+Comment: 1,0:02:33.21,0:02:34.74,Default,,0,0,0,karaoke,{\k30}Now {\k41}is {\k56}your {\k15}(face)
+Comment: 1,0:02:34.71,0:02:35.52,Default,,0,0,0,karaoke,{\k22}Well {\k22}I {\k26}guess
+Comment: 1,0:02:35.50,0:02:37.06,Default,,0,0,0,karaoke,{\k41}You {\k33}took {\k26}my {\k45}youth
+Comment: 1,0:02:37.11,0:02:39.95,Default,,0,0,0,karaoke,{\k30}And {\k22}gave {\k52}it {\k63}all {\k105}away
+Comment: 1,0:02:41.09,0:02:42.50,Default,,0,0,0,karaoke,{\k18}Like {\k22}the {\k26}birth {\k22}of {\k41}a
+Comment: 1,0:02:42.51,0:02:43.77,Default,,0,0,0,karaoke,{\k82}New-found {\k33}joy
+Comment: 1,0:02:43.79,0:02:45.95,Default,,0,0,0,karaoke,{\k26}This {\k22}love {\k41}will {\k41}end {\k30}in {\k45}rage
+Comment: 1,0:02:47.39,0:02:48.76,Default,,0,0,0,karaoke,{\k18}And {\k26}when {\k41}she {\k41}died
+Comment: 1,0:02:48.96,0:02:50.19,Default,,0,0,0,karaoke,{\k30}I {\k30}couldn’t {\k52}cry
+Comment: 1,0:02:50.24,0:02:52.70,Default,,0,0,0,karaoke,{\k26}The {\k45}pride {\k75}within {\k45}my {\k45}soul
+Comment: 1,0:02:53.95,0:02:56.22,Default,,0,0,0,karaoke,{\k26}You {\k48}left {\k105}me {\k37}incomplete
+Comment: 1,0:02:56.24,0:03:01.29,Default,,0,0,0,karaoke,{\k123}All {\k75}alone {\k37}as {\k41}the {\k60}memories {\k48}now {\k108}unfold.
+Comment: 1,0:03:04.19,0:03:06.35,Default,,0,0,0,karaoke,{\k60}Believe {\k37}the {\k108}word
+Comment: 1,0:03:07.34,0:03:10.14,Default,,0,0,0,karaoke,{\k45}I {\k60}will {\k67}unlock {\k48}my {\k48}door
+Comment: 1,0:03:10.56,0:03:12.24,Default,,0,0,0,karaoke,{\k60}And {\k41}pass {\k56}the
+Comment: 1,0:03:12.29,0:03:15.31,Default,,0,0,0,karaoke,{\k82}Cemetery {\k210}gates
+Comment: 1,0:03:30.44,0:03:32.67,Default,,0,0,0,karaoke,{\k82}Sometimes {\k37}when {\k48}I’m {\k45}alone
+Comment: 1,0:03:33.66,0:03:35.82,Default,,0,0,0,karaoke,{\k26}I {\k75}wonder {\k105}aloud
+Comment: 1,0:03:37.19,0:03:39.50,Default,,0,0,0,karaoke,{\k41}If {\k56}you’re {\k33}watching {\k41}over {\k48}me
+Comment: 1,0:03:39.85,0:03:42.87,Default,,0,0,0,karaoke,{\k71}Some {\k82}place {\k33}far {\k105}abound
+Comment: 1,0:03:43.86,0:03:46.59,Default,,0,0,0,karaoke,{\k52}I {\k67}must {\k41}reverse {\k52}my {\k48}life
+Comment: 1,0:03:47.01,0:03:49.92,Default,,0,0,0,karaoke,{\k33}I {\k45}can’t {\k45}live {\k26}in {\k86}the {\k45}past
+Comment: 1,0:03:50.57,0:03:52.96,Default,,0,0,0,karaoke,{\k26}Then {\k48}set {\k48}my {\k56}soul {\k48}free
+Comment: 1,0:03:53.91,0:03:56.04,Default,,0,0,0,karaoke,{\k41}Belong {\k30}to {\k26}me {\k60}at {\k45}last
+Comment: 1,0:03:57.14,0:03:58.47,Default,,0,0,0,karaoke,{\k26}Through {\k67}all {\k30}those
+Comment: 1,0:03:58.49,0:03:59.56,Default,,0,0,0,karaoke,{\k52}Complex {\k45}years
+Comment: 1,0:03:59.76,0:04:01.89,Default,,0,0,0,karaoke,{\k30}I {\k41}thought {\k48}I {\k37}was {\k45}alone
+Comment: 1,0:04:03.40,0:04:06.16,Default,,0,0,0,karaoke,{\k30}I {\k71}didn’t {\k33}care {\k37}to {\k48}look {\k45}around
+Comment: 1,0:04:06.32,0:04:09.05,Default,,0,0,0,karaoke,{\k41}And {\k52}make {\k37}this {\k41}world {\k45}my {\k45}own
+Comment: 1,0:04:09.92,0:04:11.41,Default,,0,0,0,karaoke,{\k26}And {\k26}when {\k41}she {\k45}died
+Comment: 1,0:04:11.57,0:04:15.16,Default,,0,0,0,karaoke,{\k30}I {\k41}should’ve {\k60}cried {\k37}and {\k48}spared {\k37}myself {\k45}some {\k48}pain...
+Comment: 1,0:04:16.45,0:04:18.95,Default,,0,0,0,karaoke,{\k30}You {\k63}left {\k101}me {\k45}incomplete
+Comment: 1,0:04:20.01,0:04:23.67,Default,,0,0,0,karaoke,{\k30}All {\k52}alone {\k26}as {\k26}the {\k67}memories {\k48}still {\k105}remain
+Comment: 1,0:04:26.46,0:04:28.81,Default,,0,0,0,karaoke,{\k41}The {\k52}way {\k26}we {\k105}were
+Comment: 1,0:04:29.76,0:04:32.56,Default,,0,0,0,karaoke,{\k37}The {\k60}chance {\k45}to {\k41}save {\k41}my {\k45}soul
+Comment: 1,0:04:32.95,0:04:37.40,Default,,0,0,0,karaoke,{\k45}And {\k90}my {\k45}concern {\k56}is {\k45}now {\k48}in {\k105}vain
+Comment: 1,0:04:39.59,0:04:41.30,Default,,0,0,0,karaoke,{\k71}Believe {\k41}the {\k48}word
+Comment: 1,0:04:42.66,0:04:45.35,Default,,0,0,0,karaoke,{\k52}I {\k48}will {\k71}unlock {\k41}my {\k45}door
+Comment: 1,0:04:45.96,0:04:47.45,Default,,0,0,0,karaoke,{\k45}And {\k48}pass {\k45}the
+Comment: 1,0:04:47.46,0:04:54.46,Default,,0,0,0,karaoke,{\k480}Cemetery {\k210}gates
+Comment: 1,0:05:48.40,0:05:50.26,Default,,0,0,0,karaoke,{\k45}The {\k48}way {\k33}we {\k48}were
+Comment: 1,0:05:51.66,0:05:54.42,Default,,0,0,0,karaoke,{\k45}The {\k48}chance {\k41}to {\k37}save {\k48}my {\k45}soul
+Comment: 1,0:05:55.07,0:05:59.15,Default,,0,0,0,karaoke,{\k45}And {\k75}my {\k33}concern {\k52}is {\k37}now {\k48}in {\k105}vain
+Comment: 1,0:06:01.49,0:06:03.76,Default,,0,0,0,karaoke,{\k63}Believe {\k45}the {\k108}word
+Comment: 1,0:06:04.75,0:06:07.17,Default,,0,0,0,karaoke,{\k41}I {\k48}will {\k48}unlock {\k45}my {\k48}door
+Comment: 1,0:06:07.97,0:06:14.52,Default,,0,0,0,karaoke,{\k41}And {\k56}pass {\k67}the {\k465}Cemetery {\k15}Gates
+Dialogue: 1,0:00:15.89,0:00:17.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}Reverend...Reverend
+Dialogue: 1,0:00:19.71,0:00:23.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Is {\k41}this {\k71}some {\k105}conspiracy?
+Dialogue: 1,0:00:23.72,0:00:27.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k108}Crucified {\k52}for {\k60}no {\k45}sins
+Dialogue: 1,0:00:27.85,0:00:31.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}An {\k168}image {\k45}beneath {\k45}me
+Dialogue: 1,0:00:31.94,0:00:35.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Lost {\k78}within {\k33}our {\k26}plans {\k63}for {\k45}life
+Dialogue: 1,0:00:35.87,0:00:39.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It {\k33}all {\k41}seems {\k75}so {\k48}unreal
+Dialogue: 1,0:00:39.81,0:00:43.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’m {\k33}a {\k33}man {\k41}cut {\k33}in {\k26}half {\k26}in {\k26}this {\k45}world
+Dialogue: 1,0:00:43.67,0:00:47.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Left {\k26}in {\k41}my {\k210}misery...
+Dialogue: 1,0:02:06.81,0:02:10.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}The {\k56}reverend {\k22}he {\k30}turned {\k63}to {\k41}me
+Dialogue: 1,0:02:10.11,0:02:13.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Without {\k30}a {\k26}tear {\k22}in {\k86}his {\k45}eyes
+Dialogue: 1,0:02:13.49,0:02:16.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It’s {\k33}nothing {\k22}new {\k26}for {\k33}him {\k45}to {\k45}see
+Dialogue: 1,0:02:16.34,0:02:20.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k48}didn’t {\k63}ask {\k33}him {\k105}why
+Dialogue: 1,0:02:20.24,0:02:23.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k67}will {\k105}remember
+Dialogue: 1,0:02:23.72,0:02:26.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k41}love {\k37}our {\k26}souls {\k37}had
+Dialogue: 1,0:02:25.56,0:02:27.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Sworn {\k22}to {\k45}make
+Dialogue: 1,0:02:27.14,0:02:30.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Now {\k37}I {\k30}watch {\k45}the {\k56}falling {\k45}rain
+Dialogue: 1,0:02:30.36,0:02:33.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}All {\k22}my {\k37}mind {\k45}can {\k45}see
+Dialogue: 1,0:02:32.31,0:02:34.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Now {\k41}is {\k56}your {\k15}(face)
+Dialogue: 1,0:02:33.81,0:02:35.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well {\k22}I {\k26}guess
+Dialogue: 1,0:02:34.60,0:02:37.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You {\k33}took {\k26}my {\k45}youth
+Dialogue: 1,0:02:36.21,0:02:39.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k22}gave {\k52}it {\k63}all {\k105}away
+Dialogue: 1,0:02:40.19,0:02:42.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Like {\k22}the {\k26}birth {\k22}of {\k41}a
+Dialogue: 1,0:02:41.61,0:02:43.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}New-found {\k33}joy
+Dialogue: 1,0:02:42.89,0:02:45.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}This {\k22}love {\k41}will {\k41}end {\k30}in {\k45}rage
+Dialogue: 1,0:02:46.49,0:02:48.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k26}when {\k41}she {\k41}died
+Dialogue: 1,0:02:48.06,0:02:50.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k30}couldn’t {\k52}cry
+Dialogue: 1,0:02:49.34,0:02:52.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k45}pride {\k75}within {\k45}my {\k45}soul
+Dialogue: 1,0:02:53.05,0:02:56.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k48}left {\k105}me {\k37}incomplete
+Dialogue: 1,0:02:55.34,0:03:01.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k123}All {\k75}alone {\k37}as {\k41}the {\k60}memories {\k48}now {\k108}unfold.
+Dialogue: 1,0:03:03.29,0:03:06.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Believe {\k37}the {\k108}word
+Dialogue: 1,0:03:06.44,0:03:10.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I {\k60}will {\k67}unlock {\k48}my {\k48}door
+Dialogue: 1,0:03:09.66,0:03:12.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}And {\k41}pass {\k56}the
+Dialogue: 1,0:03:11.39,0:03:15.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Cemetery {\k210}gates
+Dialogue: 1,0:03:29.54,0:03:32.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Sometimes {\k37}when {\k48}I’m {\k45}alone
+Dialogue: 1,0:03:32.76,0:03:35.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k75}wonder {\k105}aloud
+Dialogue: 1,0:03:36.29,0:03:39.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}If {\k56}you’re {\k33}watching {\k41}over {\k48}me
+Dialogue: 1,0:03:38.95,0:03:42.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Some {\k82}place {\k33}far {\k105}abound
+Dialogue: 1,0:03:42.96,0:03:46.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I {\k67}must {\k41}reverse {\k52}my {\k48}life
+Dialogue: 1,0:03:46.11,0:03:49.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k45}can’t {\k45}live {\k26}in {\k86}the {\k45}past
+Dialogue: 1,0:03:49.67,0:03:52.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Then {\k48}set {\k48}my {\k56}soul {\k48}free
+Dialogue: 1,0:03:53.01,0:03:56.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Belong {\k30}to {\k26}me {\k60}at {\k45}last
+Dialogue: 1,0:03:56.24,0:03:58.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Through {\k67}all {\k30}those
+Dialogue: 1,0:03:57.59,0:03:59.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Complex {\k45}years
+Dialogue: 1,0:03:58.86,0:04:01.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k41}thought {\k48}I {\k37}was {\k45}alone
+Dialogue: 1,0:04:02.50,0:04:06.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k71}didn’t {\k33}care {\k37}to {\k48}look {\k45}around
+Dialogue: 1,0:04:05.42,0:04:09.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k52}make {\k37}this {\k41}world {\k45}my {\k45}own
+Dialogue: 1,0:04:09.02,0:04:11.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}when {\k41}she {\k45}died
+Dialogue: 1,0:04:10.67,0:04:15.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k41}should’ve {\k60}cried {\k37}and {\k48}spared {\k37}myself {\k45}some {\k48}pain...
+Dialogue: 1,0:04:15.55,0:04:18.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}You {\k63}left {\k101}me {\k45}incomplete
+Dialogue: 1,0:04:19.11,0:04:23.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}All {\k52}alone {\k26}as {\k26}the {\k67}memories {\k48}still {\k105}remain
+Dialogue: 1,0:04:25.56,0:04:28.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}The {\k52}way {\k26}we {\k105}were
+Dialogue: 1,0:04:28.86,0:04:32.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}The {\k60}chance {\k45}to {\k41}save {\k41}my {\k45}soul
+Dialogue: 1,0:04:32.05,0:04:37.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}And {\k90}my {\k45}concern {\k56}is {\k45}now {\k48}in {\k105}vain
+Dialogue: 1,0:04:38.69,0:04:41.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Believe {\k41}the {\k48}word
+Dialogue: 1,0:04:41.76,0:04:45.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I {\k48}will {\k71}unlock {\k41}my {\k45}door
+Dialogue: 1,0:04:45.06,0:04:47.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}And {\k48}pass {\k45}the
+Dialogue: 1,0:04:46.56,0:04:54.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k480}Cemetery {\k210}gates
+Dialogue: 1,0:05:47.50,0:05:50.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}The {\k48}way {\k33}we {\k48}were
+Dialogue: 1,0:05:50.76,0:05:54.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}The {\k48}chance {\k41}to {\k37}save {\k48}my {\k45}soul
+Dialogue: 1,0:05:54.17,0:05:59.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}And {\k75}my {\k33}concern {\k52}is {\k37}now {\k48}in {\k105}vain
+Dialogue: 1,0:06:00.59,0:06:03.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Believe {\k45}the {\k108}word
+Dialogue: 1,0:06:03.85,0:06:07.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k48}will {\k48}unlock {\k45}my {\k48}door
+Dialogue: 1,0:06:07.07,0:06:14.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k56}pass {\k67}the {\k465}Cemetery {\k15}Gates

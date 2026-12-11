@@ -1,0 +1,48 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Breathe (In The Air)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:02:15.73,0:02:21.57,Default,,0,0,0,karaoke,{\k69}Brea{\k129}the, {\k34}breathe {\k29}in {\k29}the {\k34}ai{\k244}r
+Comment: 1,0:02:23.82,0:02:27.92,Default,,0,0,0,karaoke,{\k44}Don’t {\k49}be {\k29}af{\k59}raid {\k29}to {\k24}c{\k24}a{\k19}r{\k114}e
+Comment: 1,0:02:30.81,0:02:35.36,Default,,0,0,0,karaoke,{\k134}Leave, {\k34}but {\k44}don’t {\k74}leave {\k24}m{\k129}e
+Comment: 1,0:02:37.46,0:02:43.30,Default,,0,0,0,karaoke,{\k34}Look {\k24}a{\k39}rou{\k184}nd, {\k44}choose {\k34}your {\k34}own {\k174}ground
+Comment: 1,0:02:45.20,0:02:48.45,Default,,0,0,0,karaoke,{\k29}Long {\k29}you {\k69}live {\k29}and {\k24}high {\k29}you {\k99}fly
+Comment: 1,0:02:48.80,0:02:52.10,Default,,0,0,0,karaoke,{\k39}Smiles {\k34}you’ll {\k54}give {\k39}and {\k34}tears {\k24}you’ll {\k89}cry
+Comment: 1,0:02:52.65,0:02:55.90,Default,,0,0,0,karaoke,{\k44}All {\k24}you {\k64}touch {\k29}and {\k24}all {\k34}you {\k89}see
+Comment: 1,0:02:56.25,0:02:59.74,Default,,0,0,0,karaoke,{\k24}Is {\k29}all {\k34}your {\k59}life {\k34}will {\k29}e{\k29}ver {\k94}be
+Comment: 1,0:03:01.14,0:03:05.74,Default,,0,0,0,karaoke,{\k29}Ru{\k154}n, {\k29}rab{\k39}bit, {\k24}ru{\k169}n
+Comment: 1,0:03:07.59,0:03:13.28,Default,,0,0,0,karaoke,{\k44}Dig {\k29}that {\k34}ho{\k114}le, {\k44}for{\k39}get {\k34}the {\k39}s{\k24}u{\k24}n{\k124}~
+Comment: 1,0:03:15.73,0:03:20.23,Default,,0,0,0,karaoke,{\k44}When, {\k39}at {\k74}last, {\k29}the {\k34}work {\k54}is {\k19}do{\k139}ne
+Comment: 1,0:03:22.38,0:03:27.87,Default,,0,0,0,karaoke,{\k44}Don’t {\k29}sit {\k64}down, {\k34}it’s {\k54}time {\k29}to {\k74}dig {\k24}a{\k19}no{\k19}ther {\k139}one
+Comment: 1,0:03:29.82,0:03:32.97,Default,,0,0,0,karaoke,{\k39}Long {\k24}you {\k74}live {\k24}and {\k34}high {\k19}you {\k84}fly
+Comment: 1,0:03:33.32,0:03:36.72,Default,,0,0,0,karaoke,{\k29}But {\k29}on{\k29}ly {\k54}if {\k34}you {\k34}ride {\k34}the {\k79}tide
+Comment: 1,0:03:37.37,0:03:40.66,Default,,0,0,0,karaoke,{\k34}Bal{\k29}anced {\k54}on {\k34}the {\k34}big{\k29}gest {\k99}wave
+Comment: 1,0:03:40.76,0:03:44.11,Default,,0,0,0,karaoke,{\k34}You {\k44}race {\k24}to{\k74}wards {\k19}an {\k34}ear{\k34}ly {\k54}grave
+Dialogue: 1,0:02:14.83,0:02:21.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Brea{\k129}the, {\k34}breathe {\k29}in {\k29}the {\k34}ai{\k244}r
+Dialogue: 1,0:02:22.92,0:02:27.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Don’t {\k49}be {\k29}af{\k59}raid {\k29}to {\k24}c{\k24}a{\k19}r{\k114}e
+Dialogue: 1,0:02:29.91,0:02:35.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k134}Leave, {\k34}but {\k44}don’t {\k74}leave {\k24}m{\k129}e
+Dialogue: 1,0:02:36.56,0:02:43.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Look {\k24}a{\k39}rou{\k184}nd, {\k44}choose {\k34}your {\k34}own {\k174}ground
+Dialogue: 1,0:02:44.30,0:02:48.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Long {\k29}you {\k69}live {\k29}and {\k24}high {\k29}you {\k99}fly
+Dialogue: 1,0:02:47.90,0:02:52.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Smiles {\k34}you’ll {\k54}give {\k39}and {\k34}tears {\k24}you’ll {\k89}cry
+Dialogue: 1,0:02:51.75,0:02:55.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}All {\k24}you {\k64}touch {\k29}and {\k24}all {\k34}you {\k89}see
+Dialogue: 1,0:02:55.35,0:02:59.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Is {\k29}all {\k34}your {\k59}life {\k34}will {\k29}e{\k29}ver {\k94}be
+Dialogue: 1,0:03:00.24,0:03:05.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Ru{\k154}n, {\k29}rab{\k39}bit, {\k24}ru{\k169}n
+Dialogue: 1,0:03:06.69,0:03:13.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Dig {\k29}that {\k34}ho{\k114}le, {\k44}for{\k39}get {\k34}the {\k39}s{\k24}u{\k24}n{\k124}~
+Dialogue: 1,0:03:14.83,0:03:20.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}When, {\k39}at {\k74}last, {\k29}the {\k34}work {\k54}is {\k19}do{\k139}ne
+Dialogue: 1,0:03:21.48,0:03:27.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Don’t {\k29}sit {\k64}down, {\k34}it’s {\k54}time {\k29}to {\k74}dig {\k24}a{\k19}no{\k19}ther {\k139}one
+Dialogue: 1,0:03:28.92,0:03:32.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Long {\k24}you {\k74}live {\k24}and {\k34}high {\k19}you {\k84}fly
+Dialogue: 1,0:03:32.42,0:03:36.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}But {\k29}on{\k29}ly {\k54}if {\k34}you {\k34}ride {\k34}the {\k79}tide
+Dialogue: 1,0:03:36.47,0:03:40.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Bal{\k29}anced {\k54}on {\k34}the {\k34}big{\k29}gest {\k99}wave
+Dialogue: 1,0:03:39.86,0:03:44.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You {\k44}race {\k24}to{\k74}wards {\k19}an {\k34}ear{\k34}ly {\k54}grave

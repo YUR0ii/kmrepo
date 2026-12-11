@@ -1,0 +1,188 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: P.Y.T. (Pretty Young Thing)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:02.24,0:00:03.40,Default,,0,0,0,karaoke,{\k11}You {\k11}know {\k82}you
+Comment: 1,0:00:03.77,0:00:06.11,Default,,0,0,0,karaoke,{\k11}You {\k11}make {\k11}me {\k35}feel {\k23}so {\k17}good {\k29}in{\k82}side
+Comment: 1,0:00:06.54,0:00:07.29,Default,,0,0,0,karaoke,{\k64}Heh!
+Comment: 1,0:00:07.37,0:00:09.82,Default,,0,0,0,karaoke,{\k11}I {\k11}al{\k11}ways {\k17}wan{\k11}ted {\k11}a {\k23}girl {\k17}just {\k29}like {\k88}you
+Comment: 1,0:00:09.96,0:00:11.71,Default,,0,0,0,karaoke,{\k11}Such {\k17}a {\k35}P.{\k23}Y.{\k76}T.
+Comment: 1,0:00:12.08,0:00:13.54,Default,,0,0,0,karaoke,{\k11}Pret{\k17}ty {\k35}young {\k70}thing
+Comment: 1,0:00:13.68,0:00:15.31,Default,,0,0,0,karaoke,{\k11}Ooh{\k17}~{\k11}~{\k112}~!
+Comment: 1,0:00:17.16,0:00:19.73,Default,,0,0,0,karaoke,{\k11}Whe{\k11}~re {\k23}did {\k23}you {\k35}come {\k11}fro{\k23}~m {\k58}la{\k47}dy?
+Comment: 1,0:00:19.75,0:00:21.86,Default,,0,0,0,karaoke,{\k29}And {\k29}ooh{\k11}~ {\k23}won’t {\k23}you {\k23}take {\k29}me {\k29}there?
+Comment: 1,0:00:21.87,0:00:22.56,Default,,0,0,0,karaoke,{\k11}Right {\k11}a{\k35}way
+Comment: 1,0:00:22.58,0:00:24.16,Default,,0,0,0,karaoke,{\k23}Won’t {\k23}you {\k29}ba{\k17}by{\k53}~?
+Comment: 1,0:00:24.23,0:00:26.81,Default,,0,0,0,karaoke,{\k23}Ten{\k23}de{\k11}ro{\k11}~{\k23}ni {\k23}you’ve {\k35}got {\k11}to{\k23}~ {\k58}be
+Comment: 1,0:00:26.83,0:00:27.99,Default,,0,0,0,karaoke,{\k23}Spark {\k23}my {\k11}na{\k11}~{\k23}~{\k11}ture
+Comment: 1,0:00:28.01,0:00:30.29,Default,,0,0,0,karaoke,{\k23}Su{\k29}gar {\k17}fly{\k11}~{\k17}~ {\k23}with {\k94}me
+Comment: 1,0:00:30.37,0:00:32.41,Default,,0,0,0,karaoke,{\k23}Don’t {\k23}you {\k29}know {\k17}no{\k11}~{\k17}~{\k11}~{\k58}~w
+Comment: 1,0:00:32.49,0:00:35.01,Default,,0,0,0,karaoke,{\k23}Is {\k23}the {\k11}pe{\k58}~r{\k23}fect {\k100}time
+Comment: 1,0:00:35.08,0:00:36.48,Default,,0,0,0,karaoke,{\k23}We {\k23}can {\k23}make {\k23}it {\k11}ri{\k23}~ght
+Comment: 1,0:00:36.50,0:00:38.07,Default,,0,0,0,karaoke,{\k23}Hit {\k23}the {\k23}ci{\k23}ty {\k53}lights
+Comment: 1,0:00:38.15,0:00:39.96,Default,,0,0,0,karaoke,{\k23}Then {\k23}to{\k11}ni{\k11}~{\k11}~{\k11}~{\k11}~{\k64}~ght
+Comment: 1,0:00:40.04,0:00:42.79,Default,,0,0,0,karaoke,{\k23}Ease {\k23}the {\k11}lo{\k58}~{\k23}vin’ {\k123}pain
+Comment: 1,0:00:42.87,0:00:45.27,Default,,0,0,0,karaoke,{\k23}Let {\k23}me {\k23}take {\k11}you {\k17}to {\k23}the {\k11}ma{\k17}~{\k76}~x
+Comment: 1,0:00:45.58,0:00:47.69,Default,,0,0,0,karaoke,{\k11}I{\k23}~ {\k23}want {\k23}to {\k11}lo{\k23}~ve {\k11}you{\k70}~
+Comment: 1,0:00:48.06,0:00:49.40,Default,,0,0,0,karaoke,{\k11}Pret{\k17}ty {\k41}young {\k11}thi{\k41}~ng
+Comment: 1,0:00:49.41,0:00:51.52,Default,,0,0,0,karaoke,{\k11}You{\k17}~ {\k23}need {\k23}some {\k11}lo{\k23}~{\k11}vi{\k76}~n’
+Comment: 1,0:00:51.83,0:00:53.23,Default,,0,0,0,karaoke,{\k11}Ten{\k17}der {\k17}lo{\k29}vin’ {\k11}ca{\k41}~re
+Comment: 1,0:00:53.25,0:00:56.24,Default,,0,0,0,karaoke,{\k23}And {\k11}I{\k35}~{\k23}~{\k35}~’ll {\k17}take {\k23}you {\k17}the{\k23}~{\k76}~re
+Comment: 1,0:00:56.37,0:00:57.42,Default,,0,0,0,karaoke,{\k17}Gi{\k23}~{\k53}~rl
+Comment: 1,0:00:57.49,0:00:58.77,Default,,0,0,0,karaoke,{\k11}Hoo{\k35}~{\k23}~{\k47}~!
+Comment: 1,0:00:58.79,0:01:00.96,Default,,0,0,0,karaoke,{\k11}I{\k23}~ {\k23}want {\k23}to {\k11}lo{\k23}~ve {\k11}you{\k76}~
+Comment: 1,0:01:01.27,0:01:02.55,Default,,0,0,0,karaoke,{\k11}Pret{\k17}ty {\k11}you{\k29}~ng {\k11}thi{\k35}~ng
+Comment: 1,0:01:02.57,0:01:04.73,Default,,0,0,0,karaoke,{\k11}You{\k23}~ {\k23}need {\k23}some {\k11}lo{\k23}~{\k11}vi{\k76}~n’
+Comment: 1,0:01:05.04,0:01:06.44,Default,,0,0,0,karaoke,{\k11}Ten{\k17}der {\k17}lo{\k29}vin’ {\k17}ca{\k35}~re
+Comment: 1,0:01:06.46,0:01:10.86,Default,,0,0,0,karaoke,{\k23}And {\k11}I{\k35}~{\k47}~’ll {\k23}take {\k23}you {\k11}the{\k17}~{\k17}~{\k218}~re
+Comment: 1,0:01:14.07,0:01:15.70,Default,,0,0,0,karaoke,{\k11}Ye{\k17}~s {\k29}I {\k11}wi{\k82}~ll
+Comment: 1,0:01:15.83,0:01:16.94,Default,,0,0,0,karaoke,{\k11}Ooh{\k17}~{\k70}~!
+Comment: 1,0:01:17.54,0:01:20.06,Default,,0,0,0,karaoke,{\k23}No{\k23}thin’ {\k23}can {\k35}stop {\k35}this {\k47}bur{\k53}nin’
+Comment: 1,0:01:20.14,0:01:22.24,Default,,0,0,0,karaoke,{\k29}De{\k35}si{\k29}re {\k23}to {\k23}be {\k23}with {\k35}you
+Comment: 1,0:01:22.26,0:01:22.95,Default,,0,0,0,karaoke,{\k11}Got{\k11}ta {\k35}get
+Comment: 1,0:01:22.97,0:01:24.49,Default,,0,0,0,karaoke,{\k23}To {\k23}you {\k23}ba{\k70}by
+Comment: 1,0:01:24.62,0:01:27.20,Default,,0,0,0,karaoke,{\k11}Wo{\k11}~n’t {\k23}you {\k29}come? {\k23}It’s {\k17}e{\k35}mer{\k35}gen{\k58}cy
+Comment: 1,0:01:27.22,0:01:29.32,Default,,0,0,0,karaoke,{\k23}Cool {\k23}my {\k23}fi{\k47}re {\k23}year{\k23}nin’, {\k23}ho{\k11}ney
+Comment: 1,0:01:29.34,0:01:30.62,Default,,0,0,0,karaoke,{\k23}Come {\k23}set {\k23}me {\k47}free
+Comment: 1,0:01:30.64,0:01:32.86,Default,,0,0,0,karaoke,{\k11}But {\k23}don’t {\k23}you {\k23}know {\k11}no{\k11}~{\k11}~{\k29}~{\k64}~w
+Comment: 1,0:01:32.88,0:01:35.40,Default,,0,0,0,karaoke,{\k23}Is {\k23}the {\k11}pe{\k58}~r{\k23}fect {\k100}time
+Comment: 1,0:01:35.47,0:01:36.87,Default,,0,0,0,karaoke,{\k23}We {\k23}can {\k23}dim {\k23}the {\k11}li{\k23}~ghts
+Comment: 1,0:01:36.89,0:01:38.46,Default,,0,0,0,karaoke,{\k23}Just {\k23}to {\k23}make {\k23}it {\k53}right
+Comment: 1,0:01:38.54,0:01:40.35,Default,,0,0,0,karaoke,{\k23}In {\k23}the {\k11}ni{\k35}~{\k11}~{\k64}~ght
+Comment: 1,0:01:40.37,0:01:43.30,Default,,0,0,0,karaoke,{\k29}Hit {\k23}the {\k11}lo{\k58}~{\k23}vin’ {\k17}spo{\k117}~t
+Comment: 1,0:01:43.43,0:01:45.95,Default,,0,0,0,karaoke,{\k17}I’ll {\k17}give {\k17}you {\k17}a{\k29}~ll {\k11}that {\k23}I’ve {\k17}go{\k11}~{\k76}~t
+Comment: 1,0:01:45.97,0:01:48.13,Default,,0,0,0,karaoke,{\k11}I{\k23}~ {\k23}want {\k23}to {\k11}lo{\k23}~ve {\k11}you{\k76}~
+Comment: 1,0:01:48.45,0:01:49.73,Default,,0,0,0,karaoke,{\k11}Pret{\k11}ty {\k11}you{\k29}~ng {\k11}thi{\k41}~ng
+Comment: 1,0:01:49.74,0:01:52.14,Default,,0,0,0,karaoke,{\k11}You{\k23}~ {\k23}need {\k23}some {\k58}lo{\k11}vi{\k11}~{\k11}~{\k11}~{\k41}~n’
+Comment: 1,0:01:52.16,0:01:53.56,Default,,0,0,0,karaoke,{\k11}Ten{\k17}der {\k17}lo{\k29}vin’ {\k53}care
+Comment: 1,0:01:53.58,0:01:56.86,Default,,0,0,0,karaoke,{\k29}And {\k11}I{\k53}~{\k53}~’ll {\k23}take {\k23}you {\k11}the{\k11}~{\k17}~{\k82}~re
+Comment: 1,0:01:57.18,0:01:58.34,Default,,0,0,0,karaoke,{\k23}Yes {\k11}I{\k17}~ {\k11}wi{\k41}~ll
+Comment: 1,0:01:58.35,0:01:59.16,Default,,0,0,0,karaoke,{\k29}Yes {\k41}I
+Comment: 1,0:01:59.18,0:02:01.52,Default,,0,0,0,karaoke,{\k11}I{\k17}~ {\k23}want {\k23}to {\k11}lo{\k53}~ve {\k11}you{\k70}~
+Comment: 1,0:02:01.66,0:02:02.94,Default,,0,0,0,karaoke,{\k11}Pret{\k11}ty {\k11}you{\k35}~ng {\k11}thi{\k35}~ng
+Comment: 1,0:02:02.95,0:02:05.24,Default,,0,0,0,karaoke,{\k11}You{\k23}~ {\k23}need {\k23}some {\k29}lo{\k11}vi{\k94}~n’
+Comment: 1,0:02:05.37,0:02:06.83,Default,,0,0,0,karaoke,{\k11}Ten{\k17}der {\k23}lo{\k23}vin’ {\k58}care
+Comment: 1,0:02:06.85,0:02:09.36,Default,,0,0,0,karaoke,{\k23}And {\k11}I{\k29}~{\k29}~’ll {\k23}take {\k23}you {\k11}the{\k11}~{\k17}~{\k58}~re
+Comment: 1,0:02:09.38,0:02:10.72,Default,,0,0,0,karaoke,{\k29}Yes {\k23}I {\k70}will
+Comment: 1,0:02:10.80,0:02:12.49,Default,,0,0,0,karaoke,{\k23}Hee{\k23}~{\k112}~!
+Comment: 1,0:02:15.10,0:02:17.44,Default,,0,0,0,karaoke,{\k224}Ooh!
+Comment: 1,0:02:22.59,0:02:23.93,Default,,0,0,0,karaoke,{\k123}Ooh!
+Comment: 1,0:02:26.43,0:02:28.00,Default,,0,0,0,karaoke,{\k23}Pret{\k23}ty {\k47}young {\k17}thi{\k35}~ngs
+Comment: 1,0:02:28.02,0:02:29.65,Default,,0,0,0,karaoke,{\k23}Re{\k23}peat {\k23}af{\k23}ter {\k58}me
+Comment: 1,0:02:29.67,0:02:32.60,Default,,0,0,0,karaoke,{\k47}Sing {\k47}na {\k47}na {\k23}na{\k117}~
+Comment: 1,0:02:33.68,0:02:35.96,Default,,0,0,0,karaoke,{\k17}Na{\k29}~ {\k23}na {\k11}na{\k11}~{\k23}~ {\k23}na{\k76}~
+Comment: 1,0:02:37.22,0:02:39.80,Default,,0,0,0,karaoke,{\k47}Sing, {\k53}na {\k41}na {\k23}na{\k82}~
+Comment: 1,0:02:40.99,0:02:42.86,Default,,0,0,0,karaoke,{\k23}Na {\k23}na {\k23}na {\k23}na {\k82}na
+Comment: 1,0:02:43.82,0:02:46.40,Default,,0,0,0,karaoke,{\k11}I{\k41}~{\k17}~{\k29}~’ll {\k11}ta{\k17}~ke {\k29}you {\k11}the{\k17}~{\k58}~re
+Comment: 1,0:02:46.42,0:02:48.05,Default,,0,0,0,karaoke,{\k11}Ta{\k11}~ke {\k17}you {\k17}the{\k94}~re
+Comment: 1,0:02:48.19,0:02:50.53,Default,,0,0,0,karaoke,{\k11}I{\k23}~ {\k23}want {\k23}to {\k11}lo{\k23}~ve {\k11}you{\k94}~
+Comment: 1,0:02:50.66,0:02:51.94,Default,,0,0,0,karaoke,{\k11}Pret{\k11}ty {\k11}you{\k41}~ng {\k11}thi{\k29}~ng
+Comment: 1,0:02:51.96,0:02:54.42,Default,,0,0,0,karaoke,{\k11}You{\k23}~ {\k23}need {\k23}some {\k11}lo{\k58}~{\k23}vi{\k58}~n’
+Comment: 1,0:02:54.44,0:02:55.84,Default,,0,0,0,karaoke,{\k11}Ten{\k11}der {\k23}lo{\k23}vin’ {\k58}care
+Comment: 1,0:02:55.85,0:02:59.02,Default,,0,0,0,karaoke,{\k35}And {\k11}I{\k23}~{\k23}~{\k23}~{\k23}~{\k47}~’ll {\k23}take {\k23}you {\k70}there
+Comment: 1,0:02:59.16,0:03:00.32,Default,,0,0,0,karaoke,{\k29}Take {\k23}you {\k11}the{\k41}~re
+Comment: 1,0:03:00.34,0:03:01.38,Default,,0,0,0,karaoke,{\k23}Take {\k23}you {\k47}there
+Comment: 1,0:03:01.40,0:03:03.74,Default,,0,0,0,karaoke,{\k11}I{\k23}~ {\k23}want {\k23}to {\k11}lo{\k23}~ve {\k11}you{\k94}~
+Comment: 1,0:03:03.87,0:03:05.15,Default,,0,0,0,karaoke,{\k11}Pret{\k11}ty {\k11}you{\k23}~ng {\k11}thi{\k47}~ng
+Comment: 1,0:03:05.17,0:03:07.63,Default,,0,0,0,karaoke,{\k11}You{\k23}~ {\k23}need {\k23}some {\k53}lo{\k11}vi{\k88}~n’
+Comment: 1,0:03:07.65,0:03:09.05,Default,,0,0,0,karaoke,{\k11}Ten{\k11}der {\k23}lo{\k23}vin’ {\k23}ca{\k35}~re
+Comment: 1,0:03:09.06,0:03:11.41,Default,,0,0,0,karaoke,{\k23}And {\k11}I{\k23}~{\k35}~’ll {\k23}take {\k23}you {\k23}the{\k58}~re
+Comment: 1,0:03:11.42,0:03:12.17,Default,,0,0,0,karaoke,{\k23}Take {\k23}you {\k17}there
+Dialogue: 1,0:00:01.34,0:00:03.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k11}know {\k82}you
+Dialogue: 1,0:00:02.87,0:00:06.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k11}make {\k11}me {\k35}feel {\k23}so {\k17}good {\k29}in{\k82}side
+Dialogue: 1,0:00:05.64,0:00:07.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Heh!
+Dialogue: 1,0:00:06.47,0:00:09.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I {\k11}al{\k11}ways {\k17}wan{\k11}ted {\k11}a {\k23}girl {\k17}just {\k29}like {\k88}you
+Dialogue: 1,0:00:09.06,0:00:11.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Such {\k17}a {\k35}P.{\k23}Y.{\k76}T.
+Dialogue: 1,0:00:11.18,0:00:13.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Pret{\k17}ty {\k35}young {\k70}thing
+Dialogue: 1,0:00:12.78,0:00:15.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ooh{\k17}~{\k11}~{\k112}~!
+Dialogue: 1,0:00:16.26,0:00:19.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Whe{\k11}~re {\k23}did {\k23}you {\k35}come {\k11}fro{\k23}~m {\k58}la{\k47}dy?
+Dialogue: 1,0:00:18.85,0:00:21.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k29}ooh{\k11}~ {\k23}won’t {\k23}you {\k23}take {\k29}me {\k29}there?
+Dialogue: 1,0:00:20.97,0:00:22.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Right {\k11}a{\k35}way
+Dialogue: 1,0:00:21.68,0:00:24.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Won’t {\k23}you {\k29}ba{\k17}by{\k53}~?
+Dialogue: 1,0:00:23.33,0:00:26.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ten{\k23}de{\k11}ro{\k11}~{\k23}ni {\k23}you’ve {\k35}got {\k11}to{\k23}~ {\k58}be
+Dialogue: 1,0:00:25.93,0:00:27.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Spark {\k23}my {\k11}na{\k11}~{\k23}~{\k11}ture
+Dialogue: 1,0:00:27.11,0:00:30.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Su{\k29}gar {\k17}fly{\k11}~{\k17}~ {\k23}with {\k94}me
+Dialogue: 1,0:00:29.47,0:00:32.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k23}you {\k29}know {\k17}no{\k11}~{\k17}~{\k11}~{\k58}~w
+Dialogue: 1,0:00:31.59,0:00:35.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Is {\k23}the {\k11}pe{\k58}~r{\k23}fect {\k100}time
+Dialogue: 1,0:00:34.18,0:00:36.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k23}can {\k23}make {\k23}it {\k11}ri{\k23}~ght
+Dialogue: 1,0:00:35.60,0:00:38.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hit {\k23}the {\k23}ci{\k23}ty {\k53}lights
+Dialogue: 1,0:00:37.25,0:00:39.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Then {\k23}to{\k11}ni{\k11}~{\k11}~{\k11}~{\k11}~{\k64}~ght
+Dialogue: 1,0:00:39.14,0:00:42.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ease {\k23}the {\k11}lo{\k58}~{\k23}vin’ {\k123}pain
+Dialogue: 1,0:00:41.97,0:00:45.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Let {\k23}me {\k23}take {\k11}you {\k17}to {\k23}the {\k11}ma{\k17}~{\k76}~x
+Dialogue: 1,0:00:44.68,0:00:47.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k23}~ {\k23}want {\k23}to {\k11}lo{\k23}~ve {\k11}you{\k70}~
+Dialogue: 1,0:00:47.16,0:00:49.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Pret{\k17}ty {\k41}young {\k11}thi{\k41}~ng
+Dialogue: 1,0:00:48.51,0:00:51.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You{\k17}~ {\k23}need {\k23}some {\k11}lo{\k23}~{\k11}vi{\k76}~n’
+Dialogue: 1,0:00:50.93,0:00:53.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ten{\k17}der {\k17}lo{\k29}vin’ {\k11}ca{\k41}~re
+Dialogue: 1,0:00:52.35,0:00:56.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k11}I{\k35}~{\k23}~{\k35}~’ll {\k17}take {\k23}you {\k17}the{\k23}~{\k76}~re
+Dialogue: 1,0:00:55.47,0:00:57.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Gi{\k23}~{\k53}~rl
+Dialogue: 1,0:00:56.59,0:00:58.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Hoo{\k35}~{\k23}~{\k47}~!
+Dialogue: 1,0:00:57.89,0:01:00.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k23}~ {\k23}want {\k23}to {\k11}lo{\k23}~ve {\k11}you{\k76}~
+Dialogue: 1,0:01:00.37,0:01:02.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Pret{\k17}ty {\k11}you{\k29}~ng {\k11}thi{\k35}~ng
+Dialogue: 1,0:01:01.67,0:01:04.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You{\k23}~ {\k23}need {\k23}some {\k11}lo{\k23}~{\k11}vi{\k76}~n’
+Dialogue: 1,0:01:04.14,0:01:06.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ten{\k17}der {\k17}lo{\k29}vin’ {\k17}ca{\k35}~re
+Dialogue: 1,0:01:05.56,0:01:10.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k11}I{\k35}~{\k47}~’ll {\k23}take {\k23}you {\k11}the{\k17}~{\k17}~{\k218}~re
+Dialogue: 1,0:01:13.17,0:01:15.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ye{\k17}~s {\k29}I {\k11}wi{\k82}~ll
+Dialogue: 1,0:01:14.93,0:01:16.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ooh{\k17}~{\k70}~!
+Dialogue: 1,0:01:16.64,0:01:20.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}No{\k23}thin’ {\k23}can {\k35}stop {\k35}this {\k47}bur{\k53}nin’
+Dialogue: 1,0:01:19.24,0:01:22.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}De{\k35}si{\k29}re {\k23}to {\k23}be {\k23}with {\k35}you
+Dialogue: 1,0:01:21.36,0:01:22.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Got{\k11}ta {\k35}get
+Dialogue: 1,0:01:22.07,0:01:24.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k23}you {\k23}ba{\k70}by
+Dialogue: 1,0:01:23.72,0:01:27.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Wo{\k11}~n’t {\k23}you {\k29}come? {\k23}It’s {\k17}e{\k35}mer{\k35}gen{\k58}cy
+Dialogue: 1,0:01:26.32,0:01:29.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Cool {\k23}my {\k23}fi{\k47}re {\k23}year{\k23}nin’, {\k23}ho{\k11}ney
+Dialogue: 1,0:01:28.44,0:01:30.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Come {\k23}set {\k23}me {\k47}free
+Dialogue: 1,0:01:29.74,0:01:32.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k23}don’t {\k23}you {\k23}know {\k11}no{\k11}~{\k11}~{\k29}~{\k64}~w
+Dialogue: 1,0:01:31.98,0:01:35.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Is {\k23}the {\k11}pe{\k58}~r{\k23}fect {\k100}time
+Dialogue: 1,0:01:34.57,0:01:36.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k23}can {\k23}dim {\k23}the {\k11}li{\k23}~ghts
+Dialogue: 1,0:01:35.99,0:01:38.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Just {\k23}to {\k23}make {\k23}it {\k53}right
+Dialogue: 1,0:01:37.64,0:01:40.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}the {\k11}ni{\k35}~{\k11}~{\k64}~ght
+Dialogue: 1,0:01:39.47,0:01:43.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Hit {\k23}the {\k11}lo{\k58}~{\k23}vin’ {\k17}spo{\k117}~t
+Dialogue: 1,0:01:42.53,0:01:45.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’ll {\k17}give {\k17}you {\k17}a{\k29}~ll {\k11}that {\k23}I’ve {\k17}go{\k11}~{\k76}~t
+Dialogue: 1,0:01:45.07,0:01:48.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k23}~ {\k23}want {\k23}to {\k11}lo{\k23}~ve {\k11}you{\k76}~
+Dialogue: 1,0:01:47.55,0:01:49.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Pret{\k11}ty {\k11}you{\k29}~ng {\k11}thi{\k41}~ng
+Dialogue: 1,0:01:48.84,0:01:52.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You{\k23}~ {\k23}need {\k23}some {\k58}lo{\k11}vi{\k11}~{\k11}~{\k11}~{\k41}~n’
+Dialogue: 1,0:01:51.26,0:01:53.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ten{\k17}der {\k17}lo{\k29}vin’ {\k53}care
+Dialogue: 1,0:01:52.68,0:01:56.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k11}I{\k53}~{\k53}~’ll {\k23}take {\k23}you {\k11}the{\k11}~{\k17}~{\k82}~re
+Dialogue: 1,0:01:56.28,0:01:58.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Yes {\k11}I{\k17}~ {\k11}wi{\k41}~ll
+Dialogue: 1,0:01:57.45,0:01:59.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Yes {\k41}I
+Dialogue: 1,0:01:58.28,0:02:01.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k17}~ {\k23}want {\k23}to {\k11}lo{\k53}~ve {\k11}you{\k70}~
+Dialogue: 1,0:02:00.76,0:02:02.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Pret{\k11}ty {\k11}you{\k35}~ng {\k11}thi{\k35}~ng
+Dialogue: 1,0:02:02.05,0:02:05.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You{\k23}~ {\k23}need {\k23}some {\k29}lo{\k11}vi{\k94}~n’
+Dialogue: 1,0:02:04.47,0:02:06.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ten{\k17}der {\k23}lo{\k23}vin’ {\k58}care
+Dialogue: 1,0:02:05.95,0:02:09.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k11}I{\k29}~{\k29}~’ll {\k23}take {\k23}you {\k11}the{\k11}~{\k17}~{\k58}~re
+Dialogue: 1,0:02:08.48,0:02:10.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Yes {\k23}I {\k70}will
+Dialogue: 1,0:02:09.90,0:02:12.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hee{\k23}~{\k112}~!
+Dialogue: 1,0:02:14.20,0:02:17.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k224}Ooh!
+Dialogue: 1,0:02:21.69,0:02:23.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k123}Ooh!
+Dialogue: 1,0:02:25.53,0:02:28.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Pret{\k23}ty {\k47}young {\k17}thi{\k35}~ngs
+Dialogue: 1,0:02:27.12,0:02:29.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Re{\k23}peat {\k23}af{\k23}ter {\k58}me
+Dialogue: 1,0:02:28.77,0:02:32.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Sing {\k47}na {\k47}na {\k23}na{\k117}~
+Dialogue: 1,0:02:32.78,0:02:35.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Na{\k29}~ {\k23}na {\k11}na{\k11}~{\k23}~ {\k23}na{\k76}~
+Dialogue: 1,0:02:36.32,0:02:39.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Sing, {\k53}na {\k41}na {\k23}na{\k82}~
+Dialogue: 1,0:02:40.09,0:02:42.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Na {\k23}na {\k23}na {\k23}na {\k82}na
+Dialogue: 1,0:02:42.92,0:02:46.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k41}~{\k17}~{\k29}~’ll {\k11}ta{\k17}~ke {\k29}you {\k11}the{\k17}~{\k58}~re
+Dialogue: 1,0:02:45.52,0:02:48.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ta{\k11}~ke {\k17}you {\k17}the{\k94}~re
+Dialogue: 1,0:02:47.29,0:02:50.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k23}~ {\k23}want {\k23}to {\k11}lo{\k23}~ve {\k11}you{\k94}~
+Dialogue: 1,0:02:49.76,0:02:51.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Pret{\k11}ty {\k11}you{\k41}~ng {\k11}thi{\k29}~ng
+Dialogue: 1,0:02:51.06,0:02:54.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You{\k23}~ {\k23}need {\k23}some {\k11}lo{\k58}~{\k23}vi{\k58}~n’
+Dialogue: 1,0:02:53.54,0:02:55.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ten{\k11}der {\k23}lo{\k23}vin’ {\k58}care
+Dialogue: 1,0:02:54.95,0:02:59.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}And {\k11}I{\k23}~{\k23}~{\k23}~{\k23}~{\k47}~’ll {\k23}take {\k23}you {\k70}there
+Dialogue: 1,0:02:58.26,0:03:00.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Take {\k23}you {\k11}the{\k41}~re
+Dialogue: 1,0:02:59.44,0:03:01.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Take {\k23}you {\k47}there
+Dialogue: 1,0:03:00.50,0:03:03.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k23}~ {\k23}want {\k23}to {\k11}lo{\k23}~ve {\k11}you{\k94}~
+Dialogue: 1,0:03:02.97,0:03:05.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Pret{\k11}ty {\k11}you{\k23}~ng {\k11}thi{\k47}~ng
+Dialogue: 1,0:03:04.27,0:03:07.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You{\k23}~ {\k23}need {\k23}some {\k53}lo{\k11}vi{\k88}~n’
+Dialogue: 1,0:03:06.75,0:03:09.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ten{\k11}der {\k23}lo{\k23}vin’ {\k23}ca{\k35}~re
+Dialogue: 1,0:03:08.16,0:03:11.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k11}I{\k23}~{\k35}~’ll {\k23}take {\k23}you {\k23}the{\k58}~re
+Dialogue: 1,0:03:10.52,0:03:12.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Take {\k23}you {\k17}there

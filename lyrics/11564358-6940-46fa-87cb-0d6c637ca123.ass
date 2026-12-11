@@ -1,0 +1,192 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Psychosocial
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:36.99,0:00:38.95,Default,,0,0,0,karaoke,{\k32}I {\k40}did {\k43}my {\k70}time
+Comment: 1,0:00:38.93,0:00:40.41,Default,,0,0,0,karaoke,{\k18}And {\k18}I {\k26}want {\k72}out
+Comment: 1,0:00:40.41,0:00:41.81,Default,,0,0,0,karaoke,{\k29}So {\k16}a{\k16}bu{\k67}sive
+Comment: 1,0:00:41.74,0:00:42.54,Default,,0,0,0,karaoke,{\k70}Fate
+Comment: 1,0:00:42.47,0:00:43.78,Default,,0,0,0,karaoke,{\k18}It {\k24}does{\k13}n’t {\k64}cut
+Comment: 1,0:00:43.76,0:00:45.78,Default,,0,0,0,karaoke,{\k13}The {\k32}soul {\k21}is {\k16}not {\k24}so {\k24}vi{\k59}brant
+Comment: 1,0:00:46.03,0:00:47.53,Default,,0,0,0,karaoke,{\k16}The {\k18}re{\k21}cko{\k83}ning
+Comment: 1,0:00:47.70,0:00:48.91,Default,,0,0,0,karaoke,{\k16}The {\k26}sick{\k18}e{\k48}ning
+Comment: 1,0:00:48.84,0:00:50.61,Default,,0,0,0,karaoke,{\k24}Back {\k24}at {\k21}you {\k21}sub{\k21}ver{\k53}sion
+Comment: 1,0:00:50.56,0:00:51.53,Default,,0,0,0,karaoke,{\k26}Pseu{\k16}do{\k24}sac{\k18}red
+Comment: 1,0:00:51.48,0:00:52.82,Default,,0,0,0,karaoke,{\k24}Pys{\k18}cho {\k21}vir{\k59}gin
+Comment: 1,0:00:52.97,0:00:54.63,Default,,0,0,0,karaoke,{\k24}Go {\k29}tell {\k18}your {\k21}clas{\k62}ses
+Comment: 1,0:00:54.77,0:00:56.49,Default,,0,0,0,karaoke,{\k24}Go {\k24}dig {\k18}you {\k94}graves
+Comment: 1,0:00:56.61,0:00:57.84,Default,,0,0,0,karaoke,{\k21}Then {\k18}fill {\k21}your {\k26}mouth {\k24}with
+Comment: 1,0:00:57.80,0:00:58.65,Default,,0,0,0,karaoke,{\k13}All {\k18}the {\k18}mo{\k24}ney
+Comment: 1,0:00:58.61,0:00:59.90,Default,,0,0,0,karaoke,{\k18}You {\k16}will {\k83}save
+Comment: 1,0:00:59.90,0:01:00.84,Default,,0,0,0,karaoke,{\k16}Sin{\k24}king {\k43}in
+Comment: 1,0:01:00.79,0:01:02.68,Default,,0,0,0,karaoke,{\k18}Get{\k18}ting {\k37}smal{\k18}ler {\k16}a{\k67}gain
+Comment: 1,0:01:02.63,0:01:03.70,Default,,0,0,0,karaoke,{\k32}Un{\k64}done
+Comment: 1,0:01:03.66,0:01:05.08,Default,,0,0,0,karaoke,{\k24}It {\k24}has {\k16}be{\k67}gun
+Comment: 1,0:01:05.03,0:01:07.05,Default,,0,0,0,karaoke,{\k21}I’m {\k24}not {\k18}the {\k21}on{\k18}ly {\k86}one
+Comment: 1,0:01:07.89,0:01:11.37,Default,,0,0,0,karaoke,{\k37}And {\k13}the {\k37}rain {\k21}will {\k40}kill {\k48}us {\k137}all
+Comment: 1,0:01:11.49,0:01:13.23,Default,,0,0,0,karaoke,{\k16}If {\k18}we {\k35}throw {\k26}our{\k67}selves
+Comment: 1,0:01:13.16,0:01:15.18,Default,,0,0,0,karaoke,{\k18}A{\k51}gainst {\k13}the {\k107}wall
+Comment: 1,0:01:15.16,0:01:18.17,Default,,0,0,0,karaoke,{\k21}But {\k24}no {\k48}one {\k45}else {\k37}can {\k113}see
+Comment: 1,0:01:18.26,0:01:19.52,Default,,0,0,0,karaoke,{\k24}The {\k18}pre{\k24}ser{\k21}va{\k26}tion
+Comment: 1,0:01:19.48,0:01:21.74,Default,,0,0,0,karaoke,{\k16}Of {\k16}the {\k32}mar{\k18}tyr {\k35}in {\k97}me
+Comment: 1,0:01:21.96,0:01:23.57,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Comment: 1,0:01:23.74,0:01:25.35,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Comment: 1,0:01:25.50,0:01:27.84,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k148}CIAL
+Comment: 1,0:01:29.03,0:01:30.64,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Comment: 1,0:01:30.87,0:01:32.48,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Comment: 1,0:01:32.60,0:01:34.18,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k72}CIAL
+Comment: 1,0:01:34.16,0:01:35.56,Default,,0,0,0,karaoke,{\k32}Oh {\k24}there {\k21}are {\k51}cracks
+Comment: 1,0:01:35.48,0:01:37.01,Default,,0,0,0,karaoke,{\k16}In {\k18}the {\k26}road {\k13}we {\k67}lay
+Comment: 1,0:01:36.97,0:01:38.80,Default,,0,0,0,karaoke,{\k24}From {\k24}when {\k18}the {\k21}de{\k24}vil {\k59}fell
+Comment: 1,0:01:38.75,0:01:41.20,Default,,0,0,0,karaoke,{\k13}The {\k24}se{\k29}crets {\k32}have {\k29}gone {\k105}mad
+Comment: 1,0:01:42.50,0:01:44.14,Default,,0,0,0,karaoke,{\k24}This {\k18}is {\k16}no{\k29}thing {\k64}new
+Comment: 1,0:01:44.10,0:01:45.90,Default,,0,0,0,karaoke,{\k16}But {\k26}would {\k16}we {\k26}kill {\k21}it {\k62}all
+Comment: 1,0:01:45.85,0:01:46.41,Default,,0,0,0,karaoke,{\k45}Fate
+Comment: 1,0:01:46.34,0:01:48.33,Default,,0,0,0,karaoke,{\k21}Was {\k32}all {\k26}we {\k107}had
+Comment: 1,0:01:49.41,0:01:51.19,Default,,0,0,0,karaoke,{\k13}Who {\k29}needs {\k13}a{\k21}no{\k21}ther {\k67}mess
+Comment: 1,0:01:51.17,0:01:52.48,Default,,0,0,0,karaoke,{\k16}We {\k18}could {\k29}start {\k16}o{\k40}ver
+Comment: 1,0:01:52.44,0:01:53.91,Default,,0,0,0,karaoke,{\k21}Just {\k24}look {\k26}me {\k16}in {\k26}the {\k21}eyes
+Comment: 1,0:01:53.87,0:01:55.86,Default,,0,0,0,karaoke,{\k16}And {\k29}say {\k29}I’m {\k113}wrong
+Comment: 1,0:01:56.27,0:01:58.50,Default,,0,0,0,karaoke,{\k24}Now {\k21}there’s {\k21}on{\k18}ly {\k24}em{\k16}pti{\k86}ness
+Comment: 1,0:01:58.48,0:02:00.39,Default,,0,0,0,karaoke,{\k21}But {\k21}I’m {\k18}mis{\k16}sing {\k29}some{\k72}thing
+Comment: 1,0:02:00.40,0:02:01.85,Default,,0,0,0,karaoke,{\k24}I {\k24}think {\k21}we’re {\k64}done
+Comment: 1,0:02:01.80,0:02:03.85,Default,,0,0,0,karaoke,{\k18}I’m {\k24}not {\k18}the {\k18}on{\k21}ly {\k91}one
+Comment: 1,0:02:04.72,0:02:08.19,Default,,0,0,0,karaoke,{\k37}And {\k13}the {\k37}rain {\k21}will {\k40}kill {\k48}us {\k137}all
+Comment: 1,0:02:08.20,0:02:10.08,Default,,0,0,0,karaoke,{\k16}If {\k18}we {\k35}throw {\k26}our{\k80}selves
+Comment: 1,0:02:10.01,0:02:12.00,Default,,0,0,0,karaoke,{\k18}A{\k51}gainst {\k13}the {\k105}wall
+Comment: 1,0:02:11.98,0:02:15.05,Default,,0,0,0,karaoke,{\k21}But {\k24}no {\k48}one {\k45}else {\k37}can {\k118}see
+Comment: 1,0:02:15.06,0:02:16.35,Default,,0,0,0,karaoke,{\k24}The {\k18}pre{\k24}ser{\k21}va{\k29}tion
+Comment: 1,0:02:16.30,0:02:18.56,Default,,0,0,0,karaoke,{\k16}Of {\k16}the {\k32}mar{\k18}tyr {\k35}in {\k97}me
+Comment: 1,0:02:18.76,0:02:20.37,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Comment: 1,0:02:20.51,0:02:22.12,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Comment: 1,0:02:22.32,0:02:24.66,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k148}CIAL
+Comment: 1,0:02:25.86,0:02:27.47,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Comment: 1,0:02:27.64,0:02:29.25,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Comment: 1,0:02:29.45,0:02:32.79,Default,,0,0,0,karaoke,{\k29}PSY{\k21}CHO{\k24}SO{\k248}CIAL
+Comment: 1,0:02:59.44,0:03:04.45,Default,,0,0,0,karaoke,{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k396}dead!
+Comment: 1,0:03:06.70,0:03:11.71,Default,,0,0,0,karaoke,{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k396}dead!
+Comment: 1,0:03:13.99,0:03:19.00,Default,,0,0,0,karaoke,{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k396}dead!
+Comment: 1,0:03:21.25,0:03:27.26,Default,,0,0,0,karaoke,{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k496}dead!
+Comment: 1,0:03:29.67,0:03:30.13,Default,,0,0,0,karaoke,{\k35}Fake
+Comment: 1,0:03:30.08,0:03:31.66,Default,,0,0,0,karaoke,{\k16}And {\k16}de{\k26}fense{\k24}less {\k64}lie
+Comment: 1,0:03:31.62,0:03:33.34,Default,,0,0,0,karaoke,{\k16}I {\k24}tried {\k18}to {\k26}tell {\k13}you {\k62}first
+Comment: 1,0:03:33.29,0:03:36.09,Default,,0,0,0,karaoke,{\k26}Your {\k24}hurt{\k18}ful {\k26}lies {\k18}are {\k18}gi{\k26}ving {\k107}out
+Comment: 1,0:03:36.88,0:03:38.09,Default,,0,0,0,karaoke,{\k21}Can’t {\k26}stop {\k16}the {\k21}kil{\k24}ling
+Comment: 1,0:03:38.04,0:03:39.44,Default,,0,0,0,karaoke,{\k18}I {\k24}can’t {\k37}help {\k26}if {\k21}it’s
+Comment: 1,0:03:39.39,0:03:40.65,Default,,0,0,0,karaoke,{\k16}Hun{\k16}ting {\k26}sea{\k56}son
+Comment: 1,0:03:40.63,0:03:42.27,Default,,0,0,0,karaoke,{\k29}Is {\k18}this {\k24}what {\k18}you {\k62}want?
+Comment: 1,0:03:42.23,0:03:44.24,Default,,0,0,0,karaoke,{\k21}I’m {\k24}not {\k18}the {\k21}on{\k18}ly {\k86}one
+Comment: 1,0:03:45.12,0:03:48.62,Default,,0,0,0,karaoke,{\k37}And {\k13}the {\k37}rain {\k21}will {\k40}kill {\k48}us {\k140}all
+Comment: 1,0:03:48.63,0:03:50.45,Default,,0,0,0,karaoke,{\k16}If {\k18}we {\k35}throw {\k26}our{\k75}selves
+Comment: 1,0:03:50.38,0:03:52.34,Default,,0,0,0,karaoke,{\k18}A{\k51}gainst {\k13}the {\k102}wall
+Comment: 1,0:03:52.32,0:03:55.34,Default,,0,0,0,karaoke,{\k21}But {\k24}no {\k48}one {\k45}else {\k37}can {\k113}see
+Comment: 1,0:03:55.48,0:03:56.77,Default,,0,0,0,karaoke,{\k24}The {\k18}pre{\k24}ser{\k21}va{\k29}tion
+Comment: 1,0:03:56.72,0:03:59.31,Default,,0,0,0,karaoke,{\k16}Of {\k16}the {\k32}mar{\k18}tyr {\k35}in {\k129}me
+Comment: 1,0:03:59.32,0:04:02.71,Default,,0,0,0,karaoke,{\k37}And {\k13}the {\k37}rain {\k13}will {\k40}kill {\k48}us {\k137}all
+Comment: 1,0:04:02.85,0:04:04.71,Default,,0,0,0,karaoke,{\k16}If {\k18}we {\k35}throw {\k26}our{\k78}selves
+Comment: 1,0:04:04.63,0:04:06.60,Default,,0,0,0,karaoke,{\k18}A{\k51}gainst {\k13}the {\k102}wall
+Comment: 1,0:04:06.58,0:04:09.59,Default,,0,0,0,karaoke,{\k21}But {\k24}no {\k48}one {\k45}else {\k37}can {\k113}see
+Comment: 1,0:04:09.71,0:04:11.00,Default,,0,0,0,karaoke,{\k24}The {\k18}pre{\k24}ser{\k21}va{\k29}tion
+Comment: 1,0:04:10.95,0:04:14.94,Default,,0,0,0,karaoke,{\k16}Of {\k16}the {\k32}mar{\k18}tyr {\k35}in {\k269}me
+Comment: 1,0:04:25.37,0:04:30.38,Default,,0,0,0,karaoke,{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k396}dead!
+Comment: 1,0:04:32.44,0:04:36.45,Default,,0,0,0,karaoke,{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k296}dead!
+Dialogue: 1,0:00:36.09,0:00:38.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k40}did {\k43}my {\k70}time
+Dialogue: 1,0:00:38.03,0:00:40.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}I {\k26}want {\k72}out
+Dialogue: 1,0:00:39.51,0:00:41.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}So {\k16}a{\k16}bu{\k67}sive
+Dialogue: 1,0:00:40.84,0:00:42.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Fate
+Dialogue: 1,0:00:41.57,0:00:43.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It {\k24}does{\k13}n’t {\k64}cut
+Dialogue: 1,0:00:42.86,0:00:45.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}The {\k32}soul {\k21}is {\k16}not {\k24}so {\k24}vi{\k59}brant
+Dialogue: 1,0:00:45.13,0:00:47.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k18}re{\k21}cko{\k83}ning
+Dialogue: 1,0:00:46.80,0:00:48.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k26}sick{\k18}e{\k48}ning
+Dialogue: 1,0:00:47.94,0:00:50.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Back {\k24}at {\k21}you {\k21}sub{\k21}ver{\k53}sion
+Dialogue: 1,0:00:49.66,0:00:51.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Pseu{\k16}do{\k24}sac{\k18}red
+Dialogue: 1,0:00:50.58,0:00:52.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Pys{\k18}cho {\k21}vir{\k59}gin
+Dialogue: 1,0:00:52.07,0:00:54.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Go {\k29}tell {\k18}your {\k21}clas{\k62}ses
+Dialogue: 1,0:00:53.87,0:00:56.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Go {\k24}dig {\k18}you {\k94}graves
+Dialogue: 1,0:00:55.71,0:00:57.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Then {\k18}fill {\k21}your {\k26}mouth {\k24}with
+Dialogue: 1,0:00:56.90,0:00:58.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}All {\k18}the {\k18}mo{\k24}ney
+Dialogue: 1,0:00:57.71,0:00:59.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k16}will {\k83}save
+Dialogue: 1,0:00:59.00,0:01:00.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Sin{\k24}king {\k43}in
+Dialogue: 1,0:00:59.89,0:01:02.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Get{\k18}ting {\k37}smal{\k18}ler {\k16}a{\k67}gain
+Dialogue: 1,0:01:01.73,0:01:03.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Un{\k64}done
+Dialogue: 1,0:01:02.76,0:01:05.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}It {\k24}has {\k16}be{\k67}gun
+Dialogue: 1,0:01:04.13,0:01:07.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k24}not {\k18}the {\k21}on{\k18}ly {\k86}one
+Dialogue: 1,0:01:06.99,0:01:11.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k13}the {\k37}rain {\k21}will {\k40}kill {\k48}us {\k137}all
+Dialogue: 1,0:01:10.59,0:01:13.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}If {\k18}we {\k35}throw {\k26}our{\k67}selves
+Dialogue: 1,0:01:12.26,0:01:15.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k51}gainst {\k13}the {\k107}wall
+Dialogue: 1,0:01:14.26,0:01:18.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k24}no {\k48}one {\k45}else {\k37}can {\k113}see
+Dialogue: 1,0:01:17.36,0:01:19.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k18}pre{\k24}ser{\k21}va{\k26}tion
+Dialogue: 1,0:01:18.58,0:01:21.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Of {\k16}the {\k32}mar{\k18}tyr {\k35}in {\k97}me
+Dialogue: 1,0:01:21.06,0:01:23.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Dialogue: 1,0:01:22.84,0:01:25.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Dialogue: 1,0:01:24.60,0:01:27.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k148}CIAL
+Dialogue: 1,0:01:28.13,0:01:30.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Dialogue: 1,0:01:29.97,0:01:32.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Dialogue: 1,0:01:31.70,0:01:34.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k72}CIAL
+Dialogue: 1,0:01:33.26,0:01:35.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Oh {\k24}there {\k21}are {\k51}cracks
+Dialogue: 1,0:01:34.58,0:01:37.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k18}the {\k26}road {\k13}we {\k67}lay
+Dialogue: 1,0:01:36.07,0:01:38.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}From {\k24}when {\k18}the {\k21}de{\k24}vil {\k59}fell
+Dialogue: 1,0:01:37.85,0:01:41.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}The {\k24}se{\k29}crets {\k32}have {\k29}gone {\k105}mad
+Dialogue: 1,0:01:41.60,0:01:44.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This {\k18}is {\k16}no{\k29}thing {\k64}new
+Dialogue: 1,0:01:43.20,0:01:45.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}But {\k26}would {\k16}we {\k26}kill {\k21}it {\k62}all
+Dialogue: 1,0:01:44.95,0:01:46.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Fate
+Dialogue: 1,0:01:45.44,0:01:48.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Was {\k32}all {\k26}we {\k107}had
+Dialogue: 1,0:01:48.51,0:01:51.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Who {\k29}needs {\k13}a{\k21}no{\k21}ther {\k67}mess
+Dialogue: 1,0:01:50.27,0:01:52.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}We {\k18}could {\k29}start {\k16}o{\k40}ver
+Dialogue: 1,0:01:51.54,0:01:53.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Just {\k24}look {\k26}me {\k16}in {\k26}the {\k21}eyes
+Dialogue: 1,0:01:52.97,0:01:55.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k29}say {\k29}I’m {\k113}wrong
+Dialogue: 1,0:01:55.37,0:01:58.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Now {\k21}there’s {\k21}on{\k18}ly {\k24}em{\k16}pti{\k86}ness
+Dialogue: 1,0:01:57.58,0:02:00.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k21}I’m {\k18}mis{\k16}sing {\k29}some{\k72}thing
+Dialogue: 1,0:01:59.50,0:02:01.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}think {\k21}we’re {\k64}done
+Dialogue: 1,0:02:00.90,0:02:03.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k24}not {\k18}the {\k18}on{\k21}ly {\k91}one
+Dialogue: 1,0:02:03.82,0:02:08.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k13}the {\k37}rain {\k21}will {\k40}kill {\k48}us {\k137}all
+Dialogue: 1,0:02:07.30,0:02:10.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}If {\k18}we {\k35}throw {\k26}our{\k80}selves
+Dialogue: 1,0:02:09.11,0:02:12.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k51}gainst {\k13}the {\k105}wall
+Dialogue: 1,0:02:11.08,0:02:15.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k24}no {\k48}one {\k45}else {\k37}can {\k118}see
+Dialogue: 1,0:02:14.16,0:02:16.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k18}pre{\k24}ser{\k21}va{\k29}tion
+Dialogue: 1,0:02:15.40,0:02:18.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Of {\k16}the {\k32}mar{\k18}tyr {\k35}in {\k97}me
+Dialogue: 1,0:02:17.86,0:02:20.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Dialogue: 1,0:02:19.61,0:02:22.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Dialogue: 1,0:02:21.42,0:02:24.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k148}CIAL
+Dialogue: 1,0:02:24.96,0:02:27.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Dialogue: 1,0:02:26.74,0:02:29.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k75}CIAL
+Dialogue: 1,0:02:28.55,0:02:32.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}PSY{\k21}CHO{\k24}SO{\k248}CIAL
+Dialogue: 1,0:02:58.54,0:03:04.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k396}dead!
+Dialogue: 1,0:03:05.80,0:03:11.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k396}dead!
+Dialogue: 1,0:03:13.09,0:03:19.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k396}dead!
+Dialogue: 1,0:03:20.35,0:03:27.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k496}dead!
+Dialogue: 1,0:03:28.77,0:03:30.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Fake
+Dialogue: 1,0:03:29.18,0:03:31.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k16}de{\k26}fense{\k24}less {\k64}lie
+Dialogue: 1,0:03:30.72,0:03:33.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k24}tried {\k18}to {\k26}tell {\k13}you {\k62}first
+Dialogue: 1,0:03:32.39,0:03:36.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Your {\k24}hurt{\k18}ful {\k26}lies {\k18}are {\k18}gi{\k26}ving {\k107}out
+Dialogue: 1,0:03:35.98,0:03:38.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Can’t {\k26}stop {\k16}the {\k21}kil{\k24}ling
+Dialogue: 1,0:03:37.14,0:03:39.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k24}can’t {\k37}help {\k26}if {\k21}it’s
+Dialogue: 1,0:03:38.49,0:03:40.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Hun{\k16}ting {\k26}sea{\k56}son
+Dialogue: 1,0:03:39.73,0:03:42.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Is {\k18}this {\k24}what {\k18}you {\k62}want?
+Dialogue: 1,0:03:41.33,0:03:44.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k24}not {\k18}the {\k21}on{\k18}ly {\k86}one
+Dialogue: 1,0:03:44.22,0:03:48.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k13}the {\k37}rain {\k21}will {\k40}kill {\k48}us {\k140}all
+Dialogue: 1,0:03:47.73,0:03:50.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}If {\k18}we {\k35}throw {\k26}our{\k75}selves
+Dialogue: 1,0:03:49.48,0:03:52.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k51}gainst {\k13}the {\k102}wall
+Dialogue: 1,0:03:51.42,0:03:55.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k24}no {\k48}one {\k45}else {\k37}can {\k113}see
+Dialogue: 1,0:03:54.58,0:03:56.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k18}pre{\k24}ser{\k21}va{\k29}tion
+Dialogue: 1,0:03:55.82,0:03:59.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Of {\k16}the {\k32}mar{\k18}tyr {\k35}in {\k129}me
+Dialogue: 1,0:03:58.42,0:04:02.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k13}the {\k37}rain {\k13}will {\k40}kill {\k48}us {\k137}all
+Dialogue: 1,0:04:01.95,0:04:04.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}If {\k18}we {\k35}throw {\k26}our{\k78}selves
+Dialogue: 1,0:04:03.73,0:04:06.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k51}gainst {\k13}the {\k102}wall
+Dialogue: 1,0:04:05.68,0:04:09.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k24}no {\k48}one {\k45}else {\k37}can {\k113}see
+Dialogue: 1,0:04:08.81,0:04:11.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k18}pre{\k24}ser{\k21}va{\k29}tion
+Dialogue: 1,0:04:10.05,0:04:14.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Of {\k16}the {\k32}mar{\k18}tyr {\k35}in {\k269}me
+Dialogue: 1,0:04:24.47,0:04:30.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k396}dead!
+Dialogue: 1,0:04:31.54,0:04:36.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k16}li {\k16}mits {\k21}of {\k21}the {\k296}dead!

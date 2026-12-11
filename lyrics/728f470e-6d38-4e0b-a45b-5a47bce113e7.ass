@@ -1,0 +1,66 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Wish You Were Here
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:35.14,0:01:36.59,Default,,0,0,0,karaoke,{\k24}So{\k24}~{\k86}~,
+Comment: 1,0:01:37.23,0:01:40.40,Default,,0,0,0,karaoke,{\k24}So {\k24}you {\k30}think {\k24}you {\k30}can {\k24}te{\k24}~{\k122}~ll
+Comment: 1,0:01:42.02,0:01:44.52,Default,,0,0,0,karaoke,{\k24}Hea{\k24}ven {\k30}from {\k43}he{\k116}~ll
+Comment: 1,0:01:45.71,0:01:48.58,Default,,0,0,0,karaoke,{\k49}Blue {\k24}skie{\k24}~s {\k30}from {\k147}pain
+Comment: 1,0:01:49.89,0:01:53.25,Default,,0,0,0,karaoke,{\k24}Can {\k30}you {\k30}tell {\k24}a {\k18}gree{\k36}~n {\k24}fie{\k24}~{\k24}~{\k86}~ld
+Comment: 1,0:01:53.89,0:01:57.37,Default,,0,0,0,karaoke,{\k18}From {\k30}a {\k92}cold {\k55}steel {\k24}rai{\k24}~{\k92}~l?
+Comment: 1,0:01:58.37,0:02:01.49,Default,,0,0,0,karaoke,{\k30}A {\k73}smile {\k18}from {\k24}a {\k43}vei{\k110}~l?
+Comment: 1,0:02:02.74,0:02:05.60,Default,,0,0,0,karaoke,{\k24}Do {\k24}you {\k24}think {\k24}you {\k30}can {\k147}tell?
+Comment: 1,0:02:06.79,0:02:10.03,Default,,0,0,0,karaoke,{\k24}Did {\k24}they {\k24}get {\k24}you {\k30}to {\k36}tra{\k30}~{\k24}~{\k92}~de
+Comment: 1,0:02:10.85,0:02:13.84,Default,,0,0,0,karaoke,{\k24}Your {\k55}he{\k49}roes {\k24}for {\k24}gho{\k110}~sts?
+Comment: 1,0:02:14.91,0:02:17.96,Default,,0,0,0,karaoke,{\k24}Hot {\k49}a{\k24}shes {\k30}for {\k43}tree{\k43}~{\k79}~s?
+Comment: 1,0:02:18.97,0:02:22.39,Default,,0,0,0,karaoke,{\k24}Hot {\k49}air {\k24}for {\k24}a {\k98}cool {\k24}bree{\k86}~ze?
+Comment: 1,0:02:22.96,0:02:25.77,Default,,0,0,0,karaoke,{\k24}Co{\k30}~ld {\k24}com{\k24}fort {\k24}for {\k24}cha{\k24}~{\k92}~nge
+Comment: 1,0:02:26.77,0:02:30.19,Default,,0,0,0,karaoke,{\k24}And {\k30}did {\k49}you{\k24}~ {\k43}ex{\k24}cha{\k24}~{\k110}~ge
+Comment: 1,0:02:30.34,0:02:33.76,Default,,0,0,0,karaoke,{\k24}A {\k30}walk {\k49}on {\k49}part {\k24}in {\k24}the {\k49}wa{\k79}~r
+Comment: 1,0:02:33.91,0:02:39.29,Default,,0,0,0,karaoke,{\k12}For {\k24}a {\k55}lead {\k79}role {\k24}in {\k30}a {\k43}ca{\k24}~{\k233}~ge
+Comment: 1,0:03:16.69,0:03:18.58,Default,,0,0,0,karaoke,{\k24}How {\k30}I {\k24}wi{\k24}~{\k73}~sh,
+Comment: 1,0:03:18.72,0:03:21.77,Default,,0,0,0,karaoke,{\k24}How {\k24}I {\k24}wish {\k24}you {\k24}where {\k24}he{\k24}~{\k122}~re
+Comment: 1,0:03:23.21,0:03:25.64,Default,,0,0,0,karaoke,{\k24}We’re {\k67}just {\k24}two{\k30}~ {\k49}lost {\k36}souls
+Comment: 1,0:03:25.67,0:03:28.47,Default,,0,0,0,karaoke,{\k24}Swim{\k24}ming {\k24}in {\k24}a {\k49}fish {\k24}bo{\k24}~{\k73}~wl,
+Comment: 1,0:03:28.62,0:03:31.36,Default,,0,0,0,karaoke,{\k24}Yea{\k24}~r {\k49}a{\k24}ter {\k141}year
+Comment: 1,0:03:32.55,0:03:35.73,Default,,0,0,0,karaoke,{\k24}Run{\k24}ning {\k30}o{\k18}ver {\k30}the {\k30}same {\k43}old {\k104}ground.
+Comment: 1,0:03:36.30,0:03:38.74,Default,,0,0,0,karaoke,{\k24}What {\k24}have {\k24}we {\k49}fou{\k24}~{\k24}~{\k61}~nd?
+Comment: 1,0:03:38.76,0:03:41.51,Default,,0,0,0,karaoke,{\k24}The {\k24}sa{\k24}~me {\k24}o{\k24}~ld {\k24}fea{\k24}~{\k92}~rs.
+Comment: 1,0:03:42.45,0:03:44.58,Default,,0,0,0,karaoke,{\k24}Wish {\k49}you{\k24}~ {\k30}were {\k24}he{\k24}~{\k24}~re.
+Dialogue: 1,0:01:34.24,0:01:36.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So{\k24}~{\k86}~,
+Dialogue: 1,0:01:36.33,0:01:40.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k24}you {\k30}think {\k24}you {\k30}can {\k24}te{\k24}~{\k122}~ll
+Dialogue: 1,0:01:41.12,0:01:44.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Hea{\k24}ven {\k30}from {\k43}he{\k116}~ll
+Dialogue: 1,0:01:44.81,0:01:48.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Blue {\k24}skie{\k24}~s {\k30}from {\k147}pain
+Dialogue: 1,0:01:48.99,0:01:53.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Can {\k30}you {\k30}tell {\k24}a {\k18}gree{\k36}~n {\k24}fie{\k24}~{\k24}~{\k86}~ld
+Dialogue: 1,0:01:52.99,0:01:57.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}From {\k30}a {\k92}cold {\k55}steel {\k24}rai{\k24}~{\k92}~l?
+Dialogue: 1,0:01:57.47,0:02:01.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A {\k73}smile {\k18}from {\k24}a {\k43}vei{\k110}~l?
+Dialogue: 1,0:02:01.84,0:02:05.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Do {\k24}you {\k24}think {\k24}you {\k30}can {\k147}tell?
+Dialogue: 1,0:02:05.89,0:02:10.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Did {\k24}they {\k24}get {\k24}you {\k30}to {\k36}tra{\k30}~{\k24}~{\k92}~de
+Dialogue: 1,0:02:09.95,0:02:13.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Your {\k55}he{\k49}roes {\k24}for {\k24}gho{\k110}~sts?
+Dialogue: 1,0:02:14.01,0:02:17.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Hot {\k49}a{\k24}shes {\k30}for {\k43}tree{\k43}~{\k79}~s?
+Dialogue: 1,0:02:18.07,0:02:22.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Hot {\k49}air {\k24}for {\k24}a {\k98}cool {\k24}bree{\k86}~ze?
+Dialogue: 1,0:02:22.06,0:02:25.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Co{\k30}~ld {\k24}com{\k24}fort {\k24}for {\k24}cha{\k24}~{\k92}~nge
+Dialogue: 1,0:02:25.87,0:02:30.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k30}did {\k49}you{\k24}~ {\k43}ex{\k24}cha{\k24}~{\k110}~ge
+Dialogue: 1,0:02:29.44,0:02:33.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}A {\k30}walk {\k49}on {\k49}part {\k24}in {\k24}the {\k49}wa{\k79}~r
+Dialogue: 1,0:02:33.01,0:02:39.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}For {\k24}a {\k55}lead {\k79}role {\k24}in {\k30}a {\k43}ca{\k24}~{\k233}~ge
+Dialogue: 1,0:03:15.79,0:03:18.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}How {\k30}I {\k24}wi{\k24}~{\k73}~sh,
+Dialogue: 1,0:03:17.82,0:03:21.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}How {\k24}I {\k24}wish {\k24}you {\k24}where {\k24}he{\k24}~{\k122}~re
+Dialogue: 1,0:03:22.31,0:03:25.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We’re {\k67}just {\k24}two{\k30}~ {\k49}lost {\k36}souls
+Dialogue: 1,0:03:24.77,0:03:28.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Swim{\k24}ming {\k24}in {\k24}a {\k49}fish {\k24}bo{\k24}~{\k73}~wl,
+Dialogue: 1,0:03:27.72,0:03:31.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Yea{\k24}~r {\k49}a{\k24}ter {\k141}year
+Dialogue: 1,0:03:31.65,0:03:35.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Run{\k24}ning {\k30}o{\k18}ver {\k30}the {\k30}same {\k43}old {\k104}ground.
+Dialogue: 1,0:03:35.40,0:03:38.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}What {\k24}have {\k24}we {\k49}fou{\k24}~{\k24}~{\k61}~nd?
+Dialogue: 1,0:03:37.86,0:03:41.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k24}sa{\k24}~me {\k24}o{\k24}~ld {\k24}fea{\k24}~{\k92}~rs.
+Dialogue: 1,0:03:41.55,0:03:44.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wish {\k49}you{\k24}~ {\k30}were {\k24}he{\k24}~{\k24}~re.

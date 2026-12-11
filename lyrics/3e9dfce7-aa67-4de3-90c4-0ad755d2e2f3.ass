@@ -1,0 +1,86 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: People Are Strange
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.99,0:00:04.03,Default,,0,0,0,karaoke,{\k11}Peo{\k26}~{\k19}ple {\k34}are {\k7}strange{\k11}~{\k83}~
+Comment: 1,0:00:04.08,0:00:06.20,Default,,0,0,0,karaoke,{\k7}When{\k22}~ {\k22}you’re {\k34}a {\k22}stran{\k30}~{\k60}ger
+Comment: 1,0:00:06.25,0:00:08.30,Default,,0,0,0,karaoke,{\k30}Fac{\k22}es {\k26}look {\k41}u{\k72}gly
+Comment: 1,0:00:08.35,0:00:09.97,Default,,0,0,0,karaoke,{\k7}When{\k19}~ {\k19}you’re {\k30}a{\k76}lone
+Comment: 1,0:00:10.41,0:00:12.45,Default,,0,0,0,karaoke,{\k7}Wom{\k22}~{\k26}en {\k30}seem {\k38}wick{\k68}ed
+Comment: 1,0:00:12.50,0:00:14.51,Default,,0,0,0,karaoke,{\k7}When{\k22}~ {\k19}you’re {\k30}un{\k49}want{\k60}ed
+Comment: 1,0:00:14.56,0:00:18.01,Default,,0,0,0,karaoke,{\k15}Streets{\k30}~ {\k26}are {\k7}un{\k15}~{\k30}~{\k26}e{\k26}ven{\k11}~{\k11}~{\k34}~ {\k19}when {\k30}you’re {\k11}down{\k38}~
+Comment: 1,0:00:18.03,0:00:19.58,Default,,0,0,0,karaoke,{\k19}When {\k49}you’re {\k76}strange
+Comment: 1,0:00:20.70,0:00:23.62,Default,,0,0,0,karaoke,{\k34}Fac{\k26}es {\k22}come {\k49}out {\k22}of {\k30}the {\k11}rain{\k83}~
+Comment: 1,0:00:24.09,0:00:25.60,Default,,0,0,0,karaoke,{\k19}When {\k34}you’re {\k87}strange
+Comment: 1,0:00:26.83,0:00:29.64,Default,,0,0,0,karaoke,{\k34}No {\k22}one {\k26}re{\k49}mem{\k26}bers {\k26}your {\k7}name{\k76}~
+Comment: 1,0:00:30.18,0:00:31.66,Default,,0,0,0,karaoke,{\k15}When {\k41}you’re {\k80}strange
+Comment: 1,0:00:32.28,0:00:33.75,Default,,0,0,0,karaoke,{\k19}When {\k34}you’re {\k83}strange
+Comment: 1,0:00:34.30,0:00:37.94,Default,,0,0,0,karaoke,{\k19}When {\k7}you’re{\k91}~ {\k15}strange{\k38}~{\k182}~
+Comment: 1,0:00:38.99,0:00:40.95,Default,,0,0,0,karaoke,{\k7}Peo{\k26}~{\k19}ple {\k30}are {\k7}strange{\k15}~{\k80}~
+Comment: 1,0:00:41.01,0:00:43.01,Default,,0,0,0,karaoke,{\k7}When{\k22}~ {\k19}you’re {\k34}a {\k19}stran{\k26}~{\k60}ger
+Comment: 1,0:00:43.07,0:00:44.92,Default,,0,0,0,karaoke,{\k30}Fac{\k22}es {\k26}look {\k41}u{\k53}gly
+Comment: 1,0:00:45.08,0:00:46.75,Default,,0,0,0,karaoke,{\k30}When {\k22}you’re {\k30}a{\k72}lone
+Comment: 1,0:00:47.10,0:00:48.96,Default,,0,0,0,karaoke,{\k26}Wom{\k26}en {\k30}seem {\k41}wick{\k49}ed
+Comment: 1,0:00:49.12,0:00:51.13,Default,,0,0,0,karaoke,{\k30}When {\k26}you’re {\k26}un{\k45}want{\k60}ed
+Comment: 1,0:00:51.18,0:00:56.43,Default,,0,0,0,karaoke,{\k41}Streets {\k38}are {\k11}un{\k7}~{\k26}~{\k26}e{\k19}ven{\k7}~{\k45}~ {\k19}when {\k30}you’re {\k19}down{\k7}~{\k7}~{\k205}~
+Comment: 1,0:01:10.46,0:01:12.47,Default,,0,0,0,karaoke,{\k19}When {\k60}you’re {\k110}strange
+Comment: 1,0:01:13.28,0:01:16.17,Default,,0,0,0,karaoke,{\k34}Fac{\k22}es {\k26}come {\k45}out {\k19}of {\k34}the {\k22}rain{\k72}~
+Comment: 1,0:01:16.64,0:01:18.07,Default,,0,0,0,karaoke,{\k22}When {\k30}you’re {\k80}strange
+Comment: 1,0:01:19.34,0:01:22.19,Default,,0,0,0,karaoke,{\k34}No {\k15}one {\k34}re{\k49}mem{\k26}bers {\k22}your {\k19}name{\k72}~
+Comment: 1,0:01:22.70,0:01:24.25,Default,,0,0,0,karaoke,{\k19}When {\k34}you’re {\k91}strange
+Comment: 1,0:01:24.72,0:01:26.30,Default,,0,0,0,karaoke,{\k19}When {\k30}you’re {\k99}strange
+Comment: 1,0:01:26.70,0:01:33.43,Default,,0,0,0,karaoke,{\k15}When {\k102}you’re {\k38}strange{\k163}~ {\k15}all{\k19}~ {\k7}right{\k38}~ {\k11}yeah{\k19}~{\k15}~{\k217}~
+Comment: 1,0:01:46.63,0:01:49.36,Default,,0,0,0,karaoke,{\k19}When {\k53}you’re {\k99}strange{\k91}~
+Comment: 1,0:01:49.33,0:01:52.22,Default,,0,0,0,karaoke,{\k38}Fac{\k19}es {\k26}come {\k49}out {\k22}of {\k30}the {\k19}rain{\k72}~
+Comment: 1,0:01:52.69,0:01:54.50,Default,,0,0,0,karaoke,{\k19}When {\k53}you’re {\k99}strange
+Comment: 1,0:01:55.39,0:01:58.31,Default,,0,0,0,karaoke,{\k34}No {\k15}one {\k30}re{\k49}mem{\k26}bers {\k26}your {\k15}name{\k83}~
+Comment: 1,0:01:58.71,0:02:00.30,Default,,0,0,0,karaoke,{\k19}When {\k34}you’re {\k95}strange
+Comment: 1,0:02:00.69,0:02:02.32,Default,,0,0,0,karaoke,{\k19}When {\k38}you’re {\k95}strange
+Comment: 1,0:02:02.75,0:02:05.86,Default,,0,0,0,karaoke,{\k19}When {\k118}you’re {\k26}strange{\k49}~{\k87}~
+Dialogue: 1,0:00:01.09,0:00:04.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Peo{\k26}~{\k19}ple {\k34}are {\k7}strange{\k11}~{\k83}~
+Dialogue: 1,0:00:03.18,0:00:06.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}When{\k22}~ {\k22}you’re {\k34}a {\k22}stran{\k30}~{\k60}ger
+Dialogue: 1,0:00:05.35,0:00:08.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Fac{\k22}es {\k26}look {\k41}u{\k72}gly
+Dialogue: 1,0:00:07.45,0:00:09.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}When{\k19}~ {\k19}you’re {\k30}a{\k76}lone
+Dialogue: 1,0:00:09.51,0:00:12.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Wom{\k22}~{\k26}en {\k30}seem {\k38}wick{\k68}ed
+Dialogue: 1,0:00:11.60,0:00:14.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}When{\k22}~ {\k19}you’re {\k30}un{\k49}want{\k60}ed
+Dialogue: 1,0:00:13.66,0:00:18.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Streets{\k30}~ {\k26}are {\k7}un{\k15}~{\k30}~{\k26}e{\k26}ven{\k11}~{\k11}~{\k34}~ {\k19}when {\k30}you’re {\k11}down{\k38}~
+Dialogue: 1,0:00:17.13,0:00:19.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k49}you’re {\k76}strange
+Dialogue: 1,0:00:19.80,0:00:23.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fac{\k26}es {\k22}come {\k49}out {\k22}of {\k30}the {\k11}rain{\k83}~
+Dialogue: 1,0:00:23.19,0:00:25.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k34}you’re {\k87}strange
+Dialogue: 1,0:00:25.93,0:00:29.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No {\k22}one {\k26}re{\k49}mem{\k26}bers {\k26}your {\k7}name{\k76}~
+Dialogue: 1,0:00:29.28,0:00:31.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}When {\k41}you’re {\k80}strange
+Dialogue: 1,0:00:31.38,0:00:33.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k34}you’re {\k83}strange
+Dialogue: 1,0:00:33.40,0:00:37.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k7}you’re{\k91}~ {\k15}strange{\k38}~{\k182}~
+Dialogue: 1,0:00:38.09,0:00:40.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Peo{\k26}~{\k19}ple {\k30}are {\k7}strange{\k15}~{\k80}~
+Dialogue: 1,0:00:40.11,0:00:43.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}When{\k22}~ {\k19}you’re {\k34}a {\k19}stran{\k26}~{\k60}ger
+Dialogue: 1,0:00:42.17,0:00:44.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Fac{\k22}es {\k26}look {\k41}u{\k53}gly
+Dialogue: 1,0:00:44.18,0:00:46.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k22}you’re {\k30}a{\k72}lone
+Dialogue: 1,0:00:46.20,0:00:48.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Wom{\k26}en {\k30}seem {\k41}wick{\k49}ed
+Dialogue: 1,0:00:48.22,0:00:51.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k26}you’re {\k26}un{\k45}want{\k60}ed
+Dialogue: 1,0:00:50.28,0:00:56.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Streets {\k38}are {\k11}un{\k7}~{\k26}~{\k26}e{\k19}ven{\k7}~{\k45}~ {\k19}when {\k30}you’re {\k19}down{\k7}~{\k7}~{\k205}~
+Dialogue: 1,0:01:09.56,0:01:12.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k60}you’re {\k110}strange
+Dialogue: 1,0:01:12.38,0:01:16.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fac{\k22}es {\k26}come {\k45}out {\k19}of {\k34}the {\k22}rain{\k72}~
+Dialogue: 1,0:01:15.74,0:01:18.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k30}you’re {\k80}strange
+Dialogue: 1,0:01:18.44,0:01:22.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No {\k15}one {\k34}re{\k49}mem{\k26}bers {\k22}your {\k19}name{\k72}~
+Dialogue: 1,0:01:21.80,0:01:24.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k34}you’re {\k91}strange
+Dialogue: 1,0:01:23.82,0:01:26.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k30}you’re {\k99}strange
+Dialogue: 1,0:01:25.80,0:01:33.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}When {\k102}you’re {\k38}strange{\k163}~ {\k15}all{\k19}~ {\k7}right{\k38}~ {\k11}yeah{\k19}~{\k15}~{\k217}~
+Dialogue: 1,0:01:45.73,0:01:49.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k53}you’re {\k99}strange{\k91}~
+Dialogue: 1,0:01:48.43,0:01:52.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Fac{\k19}es {\k26}come {\k49}out {\k22}of {\k30}the {\k19}rain{\k72}~
+Dialogue: 1,0:01:51.79,0:01:54.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k53}you’re {\k99}strange
+Dialogue: 1,0:01:54.49,0:01:58.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No {\k15}one {\k30}re{\k49}mem{\k26}bers {\k26}your {\k15}name{\k83}~
+Dialogue: 1,0:01:57.81,0:02:00.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k34}you’re {\k95}strange
+Dialogue: 1,0:01:59.79,0:02:02.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k38}you’re {\k95}strange
+Dialogue: 1,0:02:01.85,0:02:05.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k118}you’re {\k26}strange{\k49}~{\k87}~

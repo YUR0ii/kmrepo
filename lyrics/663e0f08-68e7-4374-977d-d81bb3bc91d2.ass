@@ -1,0 +1,94 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Damage, Inc
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:02:06.58,0:02:08.60,Default,,0,0,0,karaoke,{\k16}Deal{\k16}ing {\k16}out {\k16}the {\k16}a{\k16}gon{\k16}y {\k16}with{\k64}in
+Comment: 1,0:02:09.14,0:02:11.69,Default,,0,0,0,karaoke,{\k16}Charg{\k16}ing {\k16}hard {\k16}and {\k16}no {\k16}one’s {\k16}gon{\k16}na {\k64}give {\k52}in
+Comment: 1,0:02:11.71,0:02:13.73,Default,,0,0,0,karaoke,{\k16}Liv{\k16}ing {\k16}on {\k16}your {\k16}knees, {\k16}con{\k16}for{\k16}mi{\k64}ty
+Comment: 1,0:02:14.12,0:02:16.82,Default,,0,0,0,karaoke,{\k16}Or {\k16}dy{\k16}ing {\k8}on {\k16}your {\k16}feet {\k16}for {\k16}ho{\k24}nes{\k116}ty
+Comment: 1,0:02:16.76,0:02:18.79,Default,,0,0,0,karaoke,{\k16}In{\k32}bred, {\k16}our {\k16}bo{\k16}dies {\k16}work {\k16}as {\k64}one
+Comment: 1,0:02:19.33,0:02:21.96,Default,,0,0,0,karaoke,{\k16}Bloo{\k32}dy, {\k16}but {\k16}ne{\k16}ver {\k16}cry {\k16}sub{\k64}mis{\k60}sion
+Comment: 1,0:02:21.98,0:02:24.00,Default,,0,0,0,karaoke,{\k16}Fol{\k16}low{\k16}ing {\k16}our {\k16}in{\k16}stinct {\k16}not {\k16}a {\k64}trend
+Comment: 1,0:02:24.54,0:02:27.37,Default,,0,0,0,karaoke,{\k16}Go {\k16}a{\k24}gainst {\k16}the {\k16}grain {\k16}un{\k16}til {\k16}the {\k16}end{\k120}~
+Comment: 1,0:02:27.35,0:02:31.38,Default,,0,0,0,karaoke,{\k64}Blood {\k64}will {\k64}fol{\k64}low {\k136}blood
+Comment: 1,0:02:32.48,0:02:36.19,Default,,0,0,0,karaoke,{\k64}Dy{\k64}ing {\k64}time {\k64}is {\k104}here
+Comment: 1,0:02:36.17,0:02:39.44,Default,,0,0,0,karaoke,{\k24}Da{\k16}mage {\k16}In{\k16}cor{\k16}por{\k16}at{\k212}ed
+Comment: 1,0:02:42.35,0:02:44.30,Default,,0,0,0,karaoke,{\k16}Slam{\k16}ming {\k16}through, {\k16}don’t {\k16}fuck {\k8}with {\k16}ra{\k16}zor{\k64}back
+Comment: 1,0:02:44.84,0:02:45.38,Default,,0,0,0,karaoke,{\k16}Step{\k16}ping {\k12}out?
+Comment: 1,0:02:45.32,0:02:47.34,Default,,0,0,0,karaoke,{\k16}You’ll {\k16}feel {\k16}our {\k16}hell {\k16}on {\k64}your {\k48}back
+Comment: 1,0:02:47.32,0:02:49.51,Default,,0,0,0,karaoke,{\k24}Blood {\k16}fol{\k24}lows {\k16}blood {\k16}and {\k16}we {\k8}ma{\k16}ke {\k72}sure
+Comment: 1,0:02:49.89,0:02:52.56,Default,,0,0,0,karaoke,{\k16}Life{\k16}~ {\k16}ain’t {\k16}for {\k24}you {\k16}and {\k16}we’re {\k16}the {\k16}cu{\k104}re
+Comment: 1,0:02:52.54,0:02:54.64,Default,,0,0,0,karaoke,{\k32}Hones{\k24}ty {\k16}is {\k16}my {\k16}on{\k16}ly {\k16}ex{\k64}cuse
+Comment: 1,0:02:55.10,0:02:57.69,Default,,0,0,0,karaoke,{\k24}Try {\k16}to {\k16}rob {\k16}us {\k24}of it {\k16}but {\k16}its {\k64}no {\k56}use
+Comment: 1,0:02:57.67,0:02:59.70,Default,,0,0,0,karaoke,{\k16}Ste{\k8}am{\k16}rol{\k24}ler {\k16}ac{\k16}tion {\k16}crush{\k16}ing {\k64}all
+Comment: 1,0:03:00.32,0:03:03.07,Default,,0,0,0,karaoke,{\k16}Vic{\k16}tim {\k16}is {\k16}your {\k16}name {\k16}and {\k16}you {\k16}shall {\k16}fa{\k120}ll
+Comment: 1,0:03:03.05,0:03:07.32,Default,,0,0,0,karaoke,{\k64}Blood {\k64}will {\k64}fol{\k64}low {\k160}blood
+Comment: 1,0:03:08.18,0:03:12.05,Default,,0,0,0,karaoke,{\k64}Dy{\k64}ing {\k64}time {\k64}is {\k120}here
+Comment: 1,0:03:12.03,0:03:15.30,Default,,0,0,0,karaoke,{\k24}Da{\k16}mage {\k16}In{\k16}cor{\k16}por{\k16}at{\k212}ed
+Comment: 1,0:03:35.69,0:03:37.96,Default,,0,0,0,karaoke,{\k32}We {\k32}chew {\k24}and {\k32}spit {\k16}you {\k80}out
+Comment: 1,0:03:38.26,0:03:40.61,Default,,0,0,0,karaoke,{\k32}We {\k32}laugh, {\k32}you {\k16}scream {\k32}and {\k80}shout
+Comment: 1,0:03:40.91,0:03:43.25,Default,,0,0,0,karaoke,{\k32}All {\k32}flee, {\k32}with {\k32}fear {\k16}you {\k80}run
+Comment: 1,0:03:43.47,0:03:45.98,Default,,0,0,0,karaoke,{\k32}You’ll {\k32}know {\k32}just {\k32}where {\k32}we {\k32}come {\k48}from
+Comment: 1,0:03:45.96,0:03:49.15,Default,,0,0,0,karaoke,{\k16}Da{\k16}mage {\k16}In{\k16}cor{\k16}por{\k16}at{\k212}ed
+Comment: 1,0:04:52.94,0:04:54.96,Default,,0,0,0,karaoke,{\k16}Da{\k16}mage {\k16}jack{\k16}als {\k16}rip{\k16}ping {\k16}right {\k16}through {\k64}you
+Comment: 1,0:04:55.51,0:04:58.05,Default,,0,0,0,karaoke,{\k16}Sight {\k16}and {\k16}smell {\k16}of {\k16}this, {\k16}it {\k16}gets {\k16}me {\k64}go{\k52}in’
+Comment: 1,0:04:58.07,0:05:00.10,Default,,0,0,0,karaoke,{\k16}Know {\k16}just {\k16}how {\k16}to {\k16}get {\k16}just {\k16}what {\k16}we {\k64}want
+Comment: 1,0:05:00.64,0:05:03.39,Default,,0,0,0,karaoke,{\k16}Tear {\k24}it {\k16}from {\k16}your {\k8}so{\k16}ul {\k8}in {\k16}night{\k16}ly {\k128}hunt
+Comment: 1,0:05:03.37,0:05:05.55,Default,,0,0,0,karaoke,{\k16}Fuck {\k16}it {\k24}all {\k16}and {\k16}fuck{\k16}ing {\k24}no {\k80}regrets
+Comment: 1,0:05:05.93,0:05:08.60,Default,,0,0,0,karaoke,{\k16}Nev{\k32}er {\k16}happy {\k16}end{\k32}ings {\k16}on {\k16}these {\k56}dark {\k56}sets
+Comment: 1,0:05:08.58,0:05:10.85,Default,,0,0,0,karaoke,{\k16}All’s {\k32}fair {\k24}for {\k16}Da{\k16}mage {\k16}Inc{\k16}~ {\k16}you {\k64}see
+Comment: 1,0:05:11.15,0:05:13.97,Default,,0,0,0,karaoke,{\k16}Step {\k16}a {\k16}litt{\k16}le {\k16}clo{\k24}ser {\k16}if {\k16}you {\k16}plea{\k120}se
+Comment: 1,0:05:13.95,0:05:18.23,Default,,0,0,0,karaoke,{\k64}Blood {\k64}will {\k64}fol{\k64}low {\k160}blood
+Comment: 1,0:05:19.09,0:05:23.12,Default,,0,0,0,karaoke,{\k72}Dy{\k72}ing {\k72}time {\k64}is {\k112}here
+Comment: 1,0:05:23.10,0:05:24.48,Default,,0,0,0,karaoke,{\k24}Da{\k24}mage {\k16}In{\k16}cor{\k16}por{\k16}at{\k16}ed
+Dialogue: 1,0:02:05.68,0:02:08.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Deal{\k16}ing {\k16}out {\k16}the {\k16}a{\k16}gon{\k16}y {\k16}with{\k64}in
+Dialogue: 1,0:02:08.24,0:02:11.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Charg{\k16}ing {\k16}hard {\k16}and {\k16}no {\k16}one’s {\k16}gon{\k16}na {\k64}give {\k52}in
+Dialogue: 1,0:02:10.81,0:02:13.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Liv{\k16}ing {\k16}on {\k16}your {\k16}knees, {\k16}con{\k16}for{\k16}mi{\k64}ty
+Dialogue: 1,0:02:13.22,0:02:16.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Or {\k16}dy{\k16}ing {\k8}on {\k16}your {\k16}feet {\k16}for {\k16}ho{\k24}nes{\k116}ty
+Dialogue: 1,0:02:15.86,0:02:18.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In{\k32}bred, {\k16}our {\k16}bo{\k16}dies {\k16}work {\k16}as {\k64}one
+Dialogue: 1,0:02:18.43,0:02:21.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Bloo{\k32}dy, {\k16}but {\k16}ne{\k16}ver {\k16}cry {\k16}sub{\k64}mis{\k60}sion
+Dialogue: 1,0:02:21.08,0:02:24.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Fol{\k16}low{\k16}ing {\k16}our {\k16}in{\k16}stinct {\k16}not {\k16}a {\k64}trend
+Dialogue: 1,0:02:23.64,0:02:27.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Go {\k16}a{\k24}gainst {\k16}the {\k16}grain {\k16}un{\k16}til {\k16}the {\k16}end{\k120}~
+Dialogue: 1,0:02:26.45,0:02:31.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Blood {\k64}will {\k64}fol{\k64}low {\k136}blood
+Dialogue: 1,0:02:31.58,0:02:36.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Dy{\k64}ing {\k64}time {\k64}is {\k104}here
+Dialogue: 1,0:02:35.27,0:02:39.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Da{\k16}mage {\k16}In{\k16}cor{\k16}por{\k16}at{\k212}ed
+Dialogue: 1,0:02:41.45,0:02:44.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Slam{\k16}ming {\k16}through, {\k16}don’t {\k16}fuck {\k8}with {\k16}ra{\k16}zor{\k64}back
+Dialogue: 1,0:02:43.94,0:02:45.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Step{\k16}ping {\k12}out?
+Dialogue: 1,0:02:44.42,0:02:47.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You’ll {\k16}feel {\k16}our {\k16}hell {\k16}on {\k64}your {\k48}back
+Dialogue: 1,0:02:46.42,0:02:49.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Blood {\k16}fol{\k24}lows {\k16}blood {\k16}and {\k16}we {\k8}ma{\k16}ke {\k72}sure
+Dialogue: 1,0:02:48.99,0:02:52.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Life{\k16}~ {\k16}ain’t {\k16}for {\k24}you {\k16}and {\k16}we’re {\k16}the {\k16}cu{\k104}re
+Dialogue: 1,0:02:51.64,0:02:54.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Hones{\k24}ty {\k16}is {\k16}my {\k16}on{\k16}ly {\k16}ex{\k64}cuse
+Dialogue: 1,0:02:54.20,0:02:57.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Try {\k16}to {\k16}rob {\k16}us {\k24}of it {\k16}but {\k16}its {\k64}no {\k56}use
+Dialogue: 1,0:02:56.77,0:02:59.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ste{\k8}am{\k16}rol{\k24}ler {\k16}ac{\k16}tion {\k16}crush{\k16}ing {\k64}all
+Dialogue: 1,0:02:59.42,0:03:03.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Vic{\k16}tim {\k16}is {\k16}your {\k16}name {\k16}and {\k16}you {\k16}shall {\k16}fa{\k120}ll
+Dialogue: 1,0:03:02.15,0:03:07.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Blood {\k64}will {\k64}fol{\k64}low {\k160}blood
+Dialogue: 1,0:03:07.28,0:03:12.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Dy{\k64}ing {\k64}time {\k64}is {\k120}here
+Dialogue: 1,0:03:11.13,0:03:15.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Da{\k16}mage {\k16}In{\k16}cor{\k16}por{\k16}at{\k212}ed
+Dialogue: 1,0:03:34.79,0:03:37.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}We {\k32}chew {\k24}and {\k32}spit {\k16}you {\k80}out
+Dialogue: 1,0:03:37.36,0:03:40.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}We {\k32}laugh, {\k32}you {\k16}scream {\k32}and {\k80}shout
+Dialogue: 1,0:03:40.01,0:03:43.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}All {\k32}flee, {\k32}with {\k32}fear {\k16}you {\k80}run
+Dialogue: 1,0:03:42.57,0:03:45.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’ll {\k32}know {\k32}just {\k32}where {\k32}we {\k32}come {\k48}from
+Dialogue: 1,0:03:45.06,0:03:49.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Da{\k16}mage {\k16}In{\k16}cor{\k16}por{\k16}at{\k212}ed
+Dialogue: 1,0:04:52.04,0:04:54.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Da{\k16}mage {\k16}jack{\k16}als {\k16}rip{\k16}ping {\k16}right {\k16}through {\k64}you
+Dialogue: 1,0:04:54.61,0:04:58.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Sight {\k16}and {\k16}smell {\k16}of {\k16}this, {\k16}it {\k16}gets {\k16}me {\k64}go{\k52}in’
+Dialogue: 1,0:04:57.17,0:05:00.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Know {\k16}just {\k16}how {\k16}to {\k16}get {\k16}just {\k16}what {\k16}we {\k64}want
+Dialogue: 1,0:04:59.74,0:05:03.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Tear {\k24}it {\k16}from {\k16}your {\k8}so{\k16}ul {\k8}in {\k16}night{\k16}ly {\k128}hunt
+Dialogue: 1,0:05:02.47,0:05:05.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Fuck {\k16}it {\k24}all {\k16}and {\k16}fuck{\k16}ing {\k24}no {\k80}regrets
+Dialogue: 1,0:05:05.03,0:05:08.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Nev{\k32}er {\k16}happy {\k16}end{\k32}ings {\k16}on {\k16}these {\k56}dark {\k56}sets
+Dialogue: 1,0:05:07.68,0:05:10.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}All’s {\k32}fair {\k24}for {\k16}Da{\k16}mage {\k16}Inc{\k16}~ {\k16}you {\k64}see
+Dialogue: 1,0:05:10.25,0:05:13.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Step {\k16}a {\k16}litt{\k16}le {\k16}clo{\k24}ser {\k16}if {\k16}you {\k16}plea{\k120}se
+Dialogue: 1,0:05:13.05,0:05:18.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Blood {\k64}will {\k64}fol{\k64}low {\k160}blood
+Dialogue: 1,0:05:18.19,0:05:23.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Dy{\k72}ing {\k72}time {\k64}is {\k112}here
+Dialogue: 1,0:05:22.20,0:05:24.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Da{\k24}mage {\k16}In{\k16}cor{\k16}por{\k16}at{\k16}ed

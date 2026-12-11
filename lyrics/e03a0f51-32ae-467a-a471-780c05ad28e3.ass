@@ -1,0 +1,88 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: All Day And All Of The Night
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.44,0:00:09.12,Default,,0,0,0,karaoke,{\k21}I’m {\k65}not {\k21}con{\k49}tent
+Comment: 1,0:00:09.13,0:00:10.44,Default,,0,0,0,karaoke,{\k21}To {\k21}be {\k49}with {\k27}you
+Comment: 1,0:00:10.45,0:00:12.85,Default,,0,0,0,karaoke,{\k21}In {\k21}the {\k43}day{\k142}time
+Comment: 1,0:00:14.61,0:00:16.13,Default,,0,0,0,karaoke,{\k65}Girl, {\k21}I {\k54}want
+Comment: 1,0:00:16.14,0:00:17.50,Default,,0,0,0,karaoke,{\k21}To {\k21}be {\k43}with {\k38}you
+Comment: 1,0:00:17.51,0:00:19.74,Default,,0,0,0,karaoke,{\k21}All {\k21}of {\k38}the {\k131}time
+Comment: 1,0:00:21.34,0:00:24.40,Default,,0,0,0,karaoke,{\k21}The {\k43}on{\k43}ly {\k43}time {\k43}I {\k21}feel {\k43}al{\k32}right
+Comment: 1,0:00:24.41,0:00:28.50,Default,,0,0,0,karaoke,{\k21}Is {\k21}by {\k43}your {\k312}side
+Comment: 1,0:00:28.51,0:00:32.66,Default,,0,0,0,karaoke,{\k65}Girl, {\k21}I {\k65}want {\k21}to {\k21}be {\k43}with {\k43}you {\k21}all {\k21}of {\k43}the {\k32}time
+Comment: 1,0:00:32.67,0:00:35.45,Default,,0,0,0,karaoke,{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k93}night
+Comment: 1,0:00:36.12,0:00:38.96,Default,,0,0,0,karaoke,{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k98}night
+Comment: 1,0:00:39.57,0:00:42.30,Default,,0,0,0,karaoke,{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k87}night
+Comment: 1,0:00:42.36,0:00:43.94,Default,,0,0,0,karaoke,{\k71}I {\k21}be{\k54}lieve
+Comment: 1,0:00:43.95,0:00:45.25,Default,,0,0,0,karaoke,{\k21}That {\k21}you {\k43}and {\k32}me
+Comment: 1,0:00:45.26,0:00:47.61,Default,,0,0,0,karaoke,{\k38}Last {\k21}for{\k32}e{\k131}ver
+Comment: 1,0:00:49.26,0:00:51.00,Default,,0,0,0,karaoke,{\k21}Oh {\k65}yeah, {\k21}all {\k54}day
+Comment: 1,0:00:51.01,0:00:52.32,Default,,0,0,0,karaoke,{\k21}And {\k21}night{\k43}time {\k32}yours
+Comment: 1,0:00:52.33,0:00:54.62,Default,,0,0,0,karaoke,{\k43}Leave {\k21}me {\k21}ne{\k131}ver
+Comment: 1,0:00:56.27,0:00:59.32,Default,,0,0,0,karaoke,{\k21}The {\k43}on{\k21}ly {\k65}time {\k43}I {\k21}feel {\k43}al{\k32}right
+Comment: 1,0:00:59.33,0:01:03.43,Default,,0,0,0,karaoke,{\k21}Is {\k21}by {\k43}your {\k312}side
+Comment: 1,0:01:03.49,0:01:06.33,Default,,0,0,0,karaoke,{\k65}Girl, {\k21}I {\k65}want {\k21}to {\k21}be {\k43}with {\k32}you
+Comment: 1,0:01:06.34,0:01:08.52,Default,,0,0,0,karaoke,{\k21}All {\k21}of {\k43}the {\k43}time, {\k21}all {\k54}day
+Comment: 1,0:01:08.53,0:01:10.38,Default,,0,0,0,karaoke,{\k21}And {\k21}all {\k21}of {\k21}the {\k87}night
+Comment: 1,0:01:11.16,0:01:15.42,Default,,0,0,0,karaoke,{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k240}night
+Comment: 1,0:01:19.97,0:01:23.25,Default,,0,0,0,karaoke,{\k65}Oh, {\k21}come {\k229}on!
+Comment: 1,0:01:40.39,0:01:41.91,Default,,0,0,0,karaoke,{\k65}I {\k21}be{\k54}lieve
+Comment: 1,0:01:41.92,0:01:45.53,Default,,0,0,0,karaoke,{\k21}That {\k21}you {\k43}and {\k38}me {\k38}last {\k27}for{\k27}e{\k131}ver
+Comment: 1,0:01:47.18,0:01:48.92,Default,,0,0,0,karaoke,{\k21}Oh {\k65}yeah, {\k21}all {\k54}day
+Comment: 1,0:01:48.93,0:01:52.59,Default,,0,0,0,karaoke,{\k21}And {\k27}night{\k43}time {\k38}yours, {\k38}leave {\k27}me {\k21}ne{\k136}ver
+Comment: 1,0:01:54.19,0:01:57.24,Default,,0,0,0,karaoke,{\k21}The {\k43}on{\k43}ly {\k43}time {\k43}I {\k21}feel {\k43}al{\k32}right
+Comment: 1,0:01:57.25,0:02:01.46,Default,,0,0,0,karaoke,{\k21}Is {\k27}by {\k43}your {\k317}side
+Comment: 1,0:02:01.47,0:02:04.31,Default,,0,0,0,karaoke,{\k65}Girl, {\k21}I {\k65}want {\k21}to {\k27}be {\k38}with {\k32}you
+Comment: 1,0:02:04.31,0:02:06.49,Default,,0,0,0,karaoke,{\k21}All {\k21}of {\k43}the {\k43}time, {\k21}all {\k54}day
+Comment: 1,0:02:06.50,0:02:08.36,Default,,0,0,0,karaoke,{\k21}And {\k21}all {\k21}of {\k21}the {\k87}night
+Comment: 1,0:02:09.13,0:02:12.13,Default,,0,0,0,karaoke,{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k43}ni{\k71}~ght
+Comment: 1,0:02:12.64,0:02:14.82,Default,,0,0,0,karaoke,{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k32}night.
+Dialogue: 1,0:00:06.54,0:00:09.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k65}not {\k21}con{\k49}tent
+Dialogue: 1,0:00:08.23,0:00:10.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}To {\k21}be {\k49}with {\k27}you
+Dialogue: 1,0:00:09.55,0:00:12.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}In {\k21}the {\k43}day{\k142}time
+Dialogue: 1,0:00:13.71,0:00:16.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Girl, {\k21}I {\k54}want
+Dialogue: 1,0:00:15.24,0:00:17.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}To {\k21}be {\k43}with {\k38}you
+Dialogue: 1,0:00:16.61,0:00:19.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}All {\k21}of {\k38}the {\k131}time
+Dialogue: 1,0:00:20.44,0:00:24.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k43}on{\k43}ly {\k43}time {\k43}I {\k21}feel {\k43}al{\k32}right
+Dialogue: 1,0:00:23.51,0:00:28.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Is {\k21}by {\k43}your {\k312}side
+Dialogue: 1,0:00:27.61,0:00:32.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Girl, {\k21}I {\k65}want {\k21}to {\k21}be {\k43}with {\k43}you {\k21}all {\k21}of {\k43}the {\k32}time
+Dialogue: 1,0:00:31.77,0:00:35.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k93}night
+Dialogue: 1,0:00:35.22,0:00:38.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k98}night
+Dialogue: 1,0:00:38.67,0:00:42.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k87}night
+Dialogue: 1,0:00:41.46,0:00:43.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}I {\k21}be{\k54}lieve
+Dialogue: 1,0:00:43.05,0:00:45.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}That {\k21}you {\k43}and {\k32}me
+Dialogue: 1,0:00:44.36,0:00:47.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Last {\k21}for{\k32}e{\k131}ver
+Dialogue: 1,0:00:48.36,0:00:51.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k65}yeah, {\k21}all {\k54}day
+Dialogue: 1,0:00:50.11,0:00:52.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}night{\k43}time {\k32}yours
+Dialogue: 1,0:00:51.43,0:00:54.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Leave {\k21}me {\k21}ne{\k131}ver
+Dialogue: 1,0:00:55.37,0:00:59.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k43}on{\k21}ly {\k65}time {\k43}I {\k21}feel {\k43}al{\k32}right
+Dialogue: 1,0:00:58.43,0:01:03.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Is {\k21}by {\k43}your {\k312}side
+Dialogue: 1,0:01:02.59,0:01:06.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Girl, {\k21}I {\k65}want {\k21}to {\k21}be {\k43}with {\k32}you
+Dialogue: 1,0:01:05.44,0:01:08.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}All {\k21}of {\k43}the {\k43}time, {\k21}all {\k54}day
+Dialogue: 1,0:01:07.63,0:01:10.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}all {\k21}of {\k21}the {\k87}night
+Dialogue: 1,0:01:10.26,0:01:15.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k240}night
+Dialogue: 1,0:01:19.07,0:01:23.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Oh, {\k21}come {\k229}on!
+Dialogue: 1,0:01:39.49,0:01:41.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}I {\k21}be{\k54}lieve
+Dialogue: 1,0:01:41.02,0:01:45.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}That {\k21}you {\k43}and {\k38}me {\k38}last {\k27}for{\k27}e{\k131}ver
+Dialogue: 1,0:01:46.28,0:01:48.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k65}yeah, {\k21}all {\k54}day
+Dialogue: 1,0:01:48.03,0:01:52.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k27}night{\k43}time {\k38}yours, {\k38}leave {\k27}me {\k21}ne{\k136}ver
+Dialogue: 1,0:01:53.29,0:01:57.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k43}on{\k43}ly {\k43}time {\k43}I {\k21}feel {\k43}al{\k32}right
+Dialogue: 1,0:01:56.35,0:02:01.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Is {\k27}by {\k43}your {\k317}side
+Dialogue: 1,0:02:00.57,0:02:04.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Girl, {\k21}I {\k65}want {\k21}to {\k27}be {\k38}with {\k32}you
+Dialogue: 1,0:02:03.41,0:02:06.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}All {\k21}of {\k43}the {\k43}time, {\k21}all {\k54}day
+Dialogue: 1,0:02:05.60,0:02:08.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}all {\k21}of {\k21}the {\k87}night
+Dialogue: 1,0:02:08.23,0:02:12.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k43}ni{\k71}~ght
+Dialogue: 1,0:02:11.74,0:02:14.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}All {\k65}day {\k21}and {\k21}all {\k21}of {\k21}the {\k32}night.

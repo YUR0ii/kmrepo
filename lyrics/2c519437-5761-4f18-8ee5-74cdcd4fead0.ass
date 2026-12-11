@@ -1,0 +1,92 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Rock And Roll
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:23.29,0:00:27.74,Default,,0,0,0,karaoke,{\k17}It’s {\k13}been {\k13}a {\k39}long {\k30}time {\k21}since {\k17}I {\k17}rock {\k26}and {\k61}ro{\k43}lled{\k131}~
+Comment: 1,0:00:29.05,0:00:33.19,Default,,0,0,0,karaoke,{\k13}It’s {\k13}been {\k13}a {\k30}long {\k35}time {\k17}since {\k17}I {\k17}did {\k26}the {\k70}stro{\k149}~ll
+Comment: 1,0:00:34.06,0:00:35.70,Default,,0,0,0,karaoke,{\k57}Ooh {\k17}let {\k17}me {\k17}get {\k17}it {\k26}back
+Comment: 1,0:00:35.69,0:00:36.80,Default,,0,0,0,karaoke,{\k17}Let {\k17}me {\k17}get {\k17}it {\k30}back
+Comment: 1,0:00:36.79,0:00:38.60,Default,,0,0,0,karaoke,{\k17}Let {\k17}me {\k17}get {\k17}it {\k30}ba{\k70}~ck
+Comment: 1,0:00:38.90,0:00:42.87,Default,,0,0,0,karaoke,{\k17}Ba{\k17}by {\k17}where {\k35}I {\k39}come {\k17}fro{\k241}~m
+Comment: 1,0:00:45.76,0:00:48.11,Default,,0,0,0,karaoke,{\k17}It’s {\k17}been {\k17}a {\k30}long {\k39}time {\k17}been {\k17}a {\k35}long {\k30}time
+Comment: 1,0:00:48.09,0:00:52.55,Default,,0,0,0,karaoke,{\k17}Been {\k17}a {\k26}long {\k35}lone{\k21}ly {\k30}lone{\k26}ly {\k30}lone{\k26}ly {\k30}lone{\k17}ly {\k30}lone{\k35}ly {\k87}time
+Comment: 1,0:00:53.90,0:00:55.72,Default,,0,0,0,karaoke,{\k21}Yes {\k17}it {\k21}ha{\k109}~s
+Comment: 1,0:00:57.02,0:01:01.26,Default,,0,0,0,karaoke,{\k17}It’s {\k17}been {\k17}a {\k35}long {\k35}time {\k17}since {\k17}the {\k26}book {\k30}of {\k35}lo{\k21}~{\k140}ve
+Comment: 1,0:01:02.61,0:01:07.02,Default,,0,0,0,karaoke,{\k17}I {\k17}can’t {\k21}count {\k17}the {\k39}tears {\k13}of {\k13}a {\k35}life {\k21}with {\k30}no {\k26}lo{\k21}~{\k153}ve
+Comment: 1,0:01:08.46,0:01:09.48,Default,,0,0,0,karaoke,{\k17}Car{\k17}ry {\k17}me {\k39}back
+Comment: 1,0:01:09.47,0:01:10.54,Default,,0,0,0,karaoke,{\k17}Car{\k17}ry {\k17}me {\k43}back
+Comment: 1,0:01:10.57,0:01:11.82,Default,,0,0,0,karaoke,{\k17}Car{\k17}ry {\k17}me {\k61}back
+Comment: 1,0:01:12.68,0:01:15.12,Default,,0,0,0,karaoke,{\k17}Ba{\k17}by {\k17}where {\k35}I {\k39}come {\k17}fro{\k87}~m
+Comment: 1,0:01:15.89,0:01:18.37,Default,,0,0,0,karaoke,{\k17}Oh {\k21}uh {\k17}o{\k35}~h {\k17}o{\k21}~h {\k26}oh {\k79}uh
+Comment: 1,0:01:19.63,0:01:21.98,Default,,0,0,0,karaoke,{\k17}It’s {\k17}been {\k17}a {\k30}long {\k39}time {\k17}been {\k17}a {\k35}long {\k30}time
+Comment: 1,0:01:21.97,0:01:26.90,Default,,0,0,0,karaoke,{\k17}Been {\k17}a {\k26}long {\k35}lone{\k21}ly {\k30}lone{\k26}ly {\k30}lone{\k26}ly {\k30}lone{\k17}ly {\k30}lone{\k35}ly {\k136}time
+Comment: 1,0:01:28.65,0:01:37.77,Default,,0,0,0,karaoke,{\k83}Oh {\k162}oh {\k171}ah {\k96}ah {\k101}ah {\k285}ah
+Comment: 1,0:02:20.16,0:02:25.94,Default,,0,0,0,karaoke,{\k140}Ooh {\k30}seems {\k30}so {\k52}long {\k21}since {\k17}we {\k17}walked {\k17}in {\k17}the {\k35}moon{\k184}light
+Comment: 1,0:02:27.33,0:02:31.39,Default,,0,0,0,karaoke,{\k26}Ma{\k21}king {\k74}vows {\k26}that {\k21}just {\k26}can’t {\k35}work {\k162}right
+Comment: 1,0:02:33.05,0:02:34.16,Default,,0,0,0,karaoke,{\k17}O{\k17}pen {\k35}your {\k30}arms
+Comment: 1,0:02:34.15,0:02:35.22,Default,,0,0,0,karaoke,{\k17}O{\k17}pen {\k17}your {\k43}arms
+Comment: 1,0:02:35.21,0:02:36.80,Default,,0,0,0,karaoke,{\k17}O{\k17}pen {\k21}your {\k92}arms
+Comment: 1,0:02:37.27,0:02:39.66,Default,,0,0,0,karaoke,{\k21}Let {\k21}in {\k26}my {\k39}love {\k21}come {\k17}run{\k79}ning
+Comment: 1,0:02:40.62,0:02:42.17,Default,,0,0,0,karaoke,{\k26}In{\k118}~
+Comment: 1,0:02:44.27,0:02:46.57,Default,,0,0,0,karaoke,{\k17}It’s {\k17}been {\k17}a {\k35}long {\k35}time {\k17}been {\k17}a {\k35}long {\k26}time
+Comment: 1,0:02:46.51,0:02:52.59,Default,,0,0,0,karaoke,{\k17}Been {\k17}a {\k35}long {\k39}lone{\k21}ly {\k30}lone{\k26}ly {\k30}lone{\k30}ly {\k30}lone{\k21}ly {\k35}lone{\k30}ly {\k228}time
+Comment: 1,0:02:56.10,0:02:58.49,Default,,0,0,0,karaoke,{\k52}Ye{\k65}a{\k109}~h
+Comment: 1,0:02:58.92,0:03:00.95,Default,,0,0,0,karaoke,{\k48}Ye{\k52}a{\k92}~h
+Comment: 1,0:03:01.73,0:03:03.77,Default,,0,0,0,karaoke,{\k48}Ye{\k52}a{\k92}~h
+Comment: 1,0:03:04.55,0:03:08.25,Default,,0,0,0,karaoke,{\k48}Ye{\k52}a{\k259}~h
+Comment: 1,0:03:13.21,0:03:14.24,Default,,0,0,0,karaoke,{\k30}Uh {\k61}yeah
+Comment: 1,0:03:14.22,0:03:15.69,Default,,0,0,0,karaoke,{\k26}Uh {\k30}hu {\k79}yeah
+Comment: 1,0:03:15.98,0:03:17.01,Default,,0,0,0,karaoke,{\k35}Uh {\k57}yeah
+Comment: 1,0:03:17.04,0:03:18.28,Default,,0,0,0,karaoke,{\k26}Uh {\k30}hu {\k57}yeah
+Comment: 1,0:03:18.31,0:03:20.66,Default,,0,0,0,karaoke,{\k17}It’s {\k17}been {\k17}a {\k30}long {\k39}time {\k17}been {\k17}a {\k35}long {\k30}time
+Comment: 1,0:03:20.65,0:03:24.79,Default,,0,0,0,karaoke,{\k17}Been {\k17}a {\k26}long {\k35}lone{\k21}ly {\k30}lone{\k30}ly {\k30}lone{\k26}ly {\k30}lone{\k17}ly {\k30}lone{\k43}ly {\k43}time
+Dialogue: 1,0:00:22.39,0:00:27.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k13}been {\k13}a {\k39}long {\k30}time {\k21}since {\k17}I {\k17}rock {\k26}and {\k61}ro{\k43}lled{\k131}~
+Dialogue: 1,0:00:28.15,0:00:33.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}It’s {\k13}been {\k13}a {\k30}long {\k35}time {\k17}since {\k17}I {\k17}did {\k26}the {\k70}stro{\k149}~ll
+Dialogue: 1,0:00:33.16,0:00:35.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Ooh {\k17}let {\k17}me {\k17}get {\k17}it {\k26}back
+Dialogue: 1,0:00:34.79,0:00:36.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Let {\k17}me {\k17}get {\k17}it {\k30}back
+Dialogue: 1,0:00:35.89,0:00:38.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Let {\k17}me {\k17}get {\k17}it {\k30}ba{\k70}~ck
+Dialogue: 1,0:00:38.00,0:00:42.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ba{\k17}by {\k17}where {\k35}I {\k39}come {\k17}fro{\k241}~m
+Dialogue: 1,0:00:44.86,0:00:48.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k17}been {\k17}a {\k30}long {\k39}time {\k17}been {\k17}a {\k35}long {\k30}time
+Dialogue: 1,0:00:47.19,0:00:52.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Been {\k17}a {\k26}long {\k35}lone{\k21}ly {\k30}lone{\k26}ly {\k30}lone{\k26}ly {\k30}lone{\k17}ly {\k30}lone{\k35}ly {\k87}time
+Dialogue: 1,0:00:53.00,0:00:55.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Yes {\k17}it {\k21}ha{\k109}~s
+Dialogue: 1,0:00:56.12,0:01:01.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k17}been {\k17}a {\k35}long {\k35}time {\k17}since {\k17}the {\k26}book {\k30}of {\k35}lo{\k21}~{\k140}ve
+Dialogue: 1,0:01:01.71,0:01:07.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k17}can’t {\k21}count {\k17}the {\k39}tears {\k13}of {\k13}a {\k35}life {\k21}with {\k30}no {\k26}lo{\k21}~{\k153}ve
+Dialogue: 1,0:01:07.56,0:01:09.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Car{\k17}ry {\k17}me {\k39}back
+Dialogue: 1,0:01:08.57,0:01:10.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Car{\k17}ry {\k17}me {\k43}back
+Dialogue: 1,0:01:09.67,0:01:11.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Car{\k17}ry {\k17}me {\k61}back
+Dialogue: 1,0:01:11.78,0:01:15.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ba{\k17}by {\k17}where {\k35}I {\k39}come {\k17}fro{\k87}~m
+Dialogue: 1,0:01:14.99,0:01:18.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Oh {\k21}uh {\k17}o{\k35}~h {\k17}o{\k21}~h {\k26}oh {\k79}uh
+Dialogue: 1,0:01:18.73,0:01:21.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k17}been {\k17}a {\k30}long {\k39}time {\k17}been {\k17}a {\k35}long {\k30}time
+Dialogue: 1,0:01:21.07,0:01:26.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Been {\k17}a {\k26}long {\k35}lone{\k21}ly {\k30}lone{\k26}ly {\k30}lone{\k26}ly {\k30}lone{\k17}ly {\k30}lone{\k35}ly {\k136}time
+Dialogue: 1,0:01:27.75,0:01:37.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}Oh {\k162}oh {\k171}ah {\k96}ah {\k101}ah {\k285}ah
+Dialogue: 1,0:02:19.26,0:02:25.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k140}Ooh {\k30}seems {\k30}so {\k52}long {\k21}since {\k17}we {\k17}walked {\k17}in {\k17}the {\k35}moon{\k184}light
+Dialogue: 1,0:02:26.43,0:02:31.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ma{\k21}king {\k74}vows {\k26}that {\k21}just {\k26}can’t {\k35}work {\k162}right
+Dialogue: 1,0:02:32.15,0:02:34.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}O{\k17}pen {\k35}your {\k30}arms
+Dialogue: 1,0:02:33.25,0:02:35.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}O{\k17}pen {\k17}your {\k43}arms
+Dialogue: 1,0:02:34.31,0:02:36.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}O{\k17}pen {\k21}your {\k92}arms
+Dialogue: 1,0:02:36.37,0:02:39.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Let {\k21}in {\k26}my {\k39}love {\k21}come {\k17}run{\k79}ning
+Dialogue: 1,0:02:39.72,0:02:42.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}In{\k118}~
+Dialogue: 1,0:02:43.37,0:02:46.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k17}been {\k17}a {\k35}long {\k35}time {\k17}been {\k17}a {\k35}long {\k26}time
+Dialogue: 1,0:02:45.61,0:02:52.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Been {\k17}a {\k35}long {\k39}lone{\k21}ly {\k30}lone{\k26}ly {\k30}lone{\k30}ly {\k30}lone{\k21}ly {\k35}lone{\k30}ly {\k228}time
+Dialogue: 1,0:02:55.20,0:02:58.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Ye{\k65}a{\k109}~h
+Dialogue: 1,0:02:58.02,0:03:00.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Ye{\k52}a{\k92}~h
+Dialogue: 1,0:03:00.83,0:03:03.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Ye{\k52}a{\k92}~h
+Dialogue: 1,0:03:03.65,0:03:08.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Ye{\k52}a{\k259}~h
+Dialogue: 1,0:03:12.31,0:03:14.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Uh {\k61}yeah
+Dialogue: 1,0:03:13.32,0:03:15.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Uh {\k30}hu {\k79}yeah
+Dialogue: 1,0:03:15.08,0:03:17.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Uh {\k57}yeah
+Dialogue: 1,0:03:16.14,0:03:18.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Uh {\k30}hu {\k57}yeah
+Dialogue: 1,0:03:17.41,0:03:20.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k17}been {\k17}a {\k30}long {\k39}time {\k17}been {\k17}a {\k35}long {\k30}time
+Dialogue: 1,0:03:19.75,0:03:24.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Been {\k17}a {\k26}long {\k35}lone{\k21}ly {\k30}lone{\k30}ly {\k30}lone{\k26}ly {\k30}lone{\k17}ly {\k30}lone{\k43}ly {\k43}time

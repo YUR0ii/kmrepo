@@ -1,0 +1,84 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Day Tripper
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:19.10,0:00:21.32,Default,,0,0,0,karaoke,{\k16}Got {\k27}a {\k22}good {\k39}rea{\k106}son
+Comment: 1,0:00:22.33,0:00:25.00,Default,,0,0,0,karaoke,{\k22}For {\k22}ta{\k27}king {\k16}the {\k39}ea{\k22}sy {\k22}way {\k83}out
+Comment: 1,0:00:26.02,0:00:28.35,Default,,0,0,0,karaoke,{\k22}Got {\k27}a {\k22}good {\k22}rea{\k16}~{\k111}son
+Comment: 1,0:00:29.31,0:00:32.26,Default,,0,0,0,karaoke,{\k16}For {\k27}ta{\k22}king {\k22}the {\k39}ea{\k22}sy {\k27}way {\k39}out {\k67}now
+Comment: 1,0:00:32.33,0:00:35.78,Default,,0,0,0,karaoke,{\k22}She {\k22}was {\k22}a {\k33}day{\k78}~{\k22}~{\k33}~ {\k27}trip{\k72}per
+Comment: 1,0:00:36.46,0:00:38.85,Default,,0,0,0,karaoke,{\k33}One {\k33}way {\k39}tic{\k44}ket {\k78}yeah
+Comment: 1,0:00:39.31,0:00:42.65,Default,,0,0,0,karaoke,{\k22}It {\k22}took {\k16}me {\k33}so{\k78}~{\k22}~{\k39}~ {\k89}long
+Comment: 1,0:00:42.77,0:00:44.05,Default,,0,0,0,karaoke,{\k16}To {\k27}find {\k72}out
+Comment: 1,0:00:44.56,0:00:47.40,Default,,0,0,0,karaoke,{\k11}And {\k16}I {\k33}found {\k212}out
+Comment: 1,0:00:53.83,0:00:56.05,Default,,0,0,0,karaoke,{\k27}She’s {\k16}a {\k27}big {\k33}tea{\k106}ser
+Comment: 1,0:00:57.24,0:00:58.45,Default,,0,0,0,karaoke,{\k27}She {\k22}took {\k27}me {\k33}half
+Comment: 1,0:00:58.47,0:00:59.91,Default,,0,0,0,karaoke,{\k16}The {\k22}way {\k94}there
+Comment: 1,0:01:00.76,0:01:03.09,Default,,0,0,0,karaoke,{\k27}She’s {\k22}a {\k22}big {\k27}tea{\k16}~{\k106}ser
+Comment: 1,0:01:04.27,0:01:07.05,Default,,0,0,0,karaoke,{\k22}She {\k22}took {\k27}me {\k39}half {\k16}the {\k27}way {\k39}there {\k72}now
+Comment: 1,0:01:07.12,0:01:10.63,Default,,0,0,0,karaoke,{\k16}She {\k27}was {\k16}a {\k39}day{\k78}~{\k22}~{\k33}~ {\k27}trip{\k78}per
+Comment: 1,0:01:11.31,0:01:13.64,Default,,0,0,0,karaoke,{\k27}One {\k39}way {\k39}tic{\k39}ket {\k78}yeah
+Comment: 1,0:01:14.10,0:01:17.50,Default,,0,0,0,karaoke,{\k27}It {\k22}took {\k16}me {\k33}so{\k83}~{\k16}~{\k39}~ {\k89}long
+Comment: 1,0:01:17.62,0:01:19.01,Default,,0,0,0,karaoke,{\k16}To {\k27}find {\k83}out
+Comment: 1,0:01:19.41,0:01:22.30,Default,,0,0,0,karaoke,{\k11}And {\k16}I {\k33}found {\k217}out
+Comment: 1,0:01:32.36,0:01:37.55,Default,,0,0,0,karaoke,{\k178}Ah {\k173}ah {\k156}ah
+Comment: 1,0:01:37.61,0:01:44.75,Default,,0,0,0,karaoke,{\k189}Ah {\k161}ah {\k351}ah
+Comment: 1,0:01:49.73,0:01:52.12,Default,,0,0,0,karaoke,{\k44}Tried {\k22}to {\k16}please{\k27}~ {\k117}her
+Comment: 1,0:01:53.19,0:01:55.92,Default,,0,0,0,karaoke,{\k27}She {\k22}on{\k22}ly {\k44}played {\k22}one {\k27}night {\k94}stands
+Comment: 1,0:01:56.71,0:01:59.10,Default,,0,0,0,karaoke,{\k44}Tried {\k27}to {\k22}please{\k22}~ {\k111}her
+Comment: 1,0:02:00.23,0:02:03.07,Default,,0,0,0,karaoke,{\k27}She {\k16}on{\k27}ly {\k39}played {\k27}one {\k27}night {\k44}stands {\k61}now
+Comment: 1,0:02:03.13,0:02:06.59,Default,,0,0,0,karaoke,{\k16}She {\k27}was {\k16}a {\k39}day{\k78}~{\k22}~{\k33}~ {\k27}trip{\k72}per
+Comment: 1,0:02:07.27,0:02:09.66,Default,,0,0,0,karaoke,{\k33}Sun{\k33}day {\k44}dri{\k39}ver {\k78}yeah
+Comment: 1,0:02:10.17,0:02:13.51,Default,,0,0,0,karaoke,{\k22}It {\k22}took {\k22}me {\k117}so{\k27}~{\k27}~ {\k83}long
+Comment: 1,0:02:13.80,0:02:15.07,Default,,0,0,0,karaoke,{\k16}To {\k27}find {\k72}out
+Comment: 1,0:02:15.59,0:02:18.48,Default,,0,0,0,karaoke,{\k11}And {\k22}I {\k27}found {\k217}out
+Comment: 1,0:02:32.34,0:02:34.23,Default,,0,0,0,karaoke,{\k44}Day {\k22}trip{\k111}per
+Comment: 1,0:02:35.80,0:02:38.14,Default,,0,0,0,karaoke,{\k39}Day {\k27}trip{\k44}per {\k111}yeah
+Comment: 1,0:02:39.27,0:02:41.15,Default,,0,0,0,karaoke,{\k39}Day {\k33}trip{\k106}per
+Comment: 1,0:02:42.73,0:02:44.11,Default,,0,0,0,karaoke,{\k39}Day {\k27}trip{\k39}per {\k22}yeah
+Dialogue: 1,0:00:18.20,0:00:21.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Got {\k27}a {\k22}good {\k39}rea{\k106}son
+Dialogue: 1,0:00:21.43,0:00:25.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}For {\k22}ta{\k27}king {\k16}the {\k39}ea{\k22}sy {\k22}way {\k83}out
+Dialogue: 1,0:00:25.12,0:00:28.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Got {\k27}a {\k22}good {\k22}rea{\k16}~{\k111}son
+Dialogue: 1,0:00:28.41,0:00:32.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}For {\k27}ta{\k22}king {\k22}the {\k39}ea{\k22}sy {\k27}way {\k39}out {\k67}now
+Dialogue: 1,0:00:31.43,0:00:35.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She {\k22}was {\k22}a {\k33}day{\k78}~{\k22}~{\k33}~ {\k27}trip{\k72}per
+Dialogue: 1,0:00:35.56,0:00:38.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}One {\k33}way {\k39}tic{\k44}ket {\k78}yeah
+Dialogue: 1,0:00:38.41,0:00:42.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It {\k22}took {\k16}me {\k33}so{\k78}~{\k22}~{\k39}~ {\k89}long
+Dialogue: 1,0:00:41.87,0:00:44.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}To {\k27}find {\k72}out
+Dialogue: 1,0:00:43.66,0:00:47.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k16}I {\k33}found {\k212}out
+Dialogue: 1,0:00:52.93,0:00:56.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}She’s {\k16}a {\k27}big {\k33}tea{\k106}ser
+Dialogue: 1,0:00:56.34,0:00:58.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}She {\k22}took {\k27}me {\k33}half
+Dialogue: 1,0:00:57.57,0:00:59.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k22}way {\k94}there
+Dialogue: 1,0:00:59.86,0:01:03.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}She’s {\k22}a {\k22}big {\k27}tea{\k16}~{\k106}ser
+Dialogue: 1,0:01:03.37,0:01:07.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She {\k22}took {\k27}me {\k39}half {\k16}the {\k27}way {\k39}there {\k72}now
+Dialogue: 1,0:01:06.22,0:01:10.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}She {\k27}was {\k16}a {\k39}day{\k78}~{\k22}~{\k33}~ {\k27}trip{\k78}per
+Dialogue: 1,0:01:10.41,0:01:13.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}One {\k39}way {\k39}tic{\k39}ket {\k78}yeah
+Dialogue: 1,0:01:13.20,0:01:17.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}It {\k22}took {\k16}me {\k33}so{\k83}~{\k16}~{\k39}~ {\k89}long
+Dialogue: 1,0:01:16.72,0:01:19.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}To {\k27}find {\k83}out
+Dialogue: 1,0:01:18.51,0:01:22.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k16}I {\k33}found {\k217}out
+Dialogue: 1,0:01:31.46,0:01:37.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k178}Ah {\k173}ah {\k156}ah
+Dialogue: 1,0:01:36.71,0:01:44.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k189}Ah {\k161}ah {\k351}ah
+Dialogue: 1,0:01:48.83,0:01:52.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Tried {\k22}to {\k16}please{\k27}~ {\k117}her
+Dialogue: 1,0:01:52.29,0:01:55.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}She {\k22}on{\k22}ly {\k44}played {\k22}one {\k27}night {\k94}stands
+Dialogue: 1,0:01:55.81,0:01:59.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Tried {\k27}to {\k22}please{\k22}~ {\k111}her
+Dialogue: 1,0:01:59.33,0:02:03.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}She {\k16}on{\k27}ly {\k39}played {\k27}one {\k27}night {\k44}stands {\k61}now
+Dialogue: 1,0:02:02.23,0:02:06.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}She {\k27}was {\k16}a {\k39}day{\k78}~{\k22}~{\k33}~ {\k27}trip{\k72}per
+Dialogue: 1,0:02:06.37,0:02:09.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Sun{\k33}day {\k44}dri{\k39}ver {\k78}yeah
+Dialogue: 1,0:02:09.27,0:02:13.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It {\k22}took {\k22}me {\k117}so{\k27}~{\k27}~ {\k83}long
+Dialogue: 1,0:02:12.90,0:02:15.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}To {\k27}find {\k72}out
+Dialogue: 1,0:02:14.69,0:02:18.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k22}I {\k27}found {\k217}out
+Dialogue: 1,0:02:31.44,0:02:34.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Day {\k22}trip{\k111}per
+Dialogue: 1,0:02:34.90,0:02:38.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Day {\k27}trip{\k44}per {\k111}yeah
+Dialogue: 1,0:02:38.37,0:02:41.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Day {\k33}trip{\k106}per
+Dialogue: 1,0:02:41.83,0:02:44.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Day {\k27}trip{\k39}per {\k22}yeah

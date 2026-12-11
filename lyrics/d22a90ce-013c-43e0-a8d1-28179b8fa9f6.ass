@@ -1,0 +1,188 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Time Of Our Lives
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:41.88,0:00:45.66,Default,,0,0,0,karaoke,{\k24}I {\k24}knew {\k24}my {\k24}rent {\k24}was {\k24}gon’ {\k24}be {\k24}late {\k24}a{\k24}bout {\k24}a {\k24}week {\k12}a{\k66}go
+Comment: 1,0:00:45.75,0:00:49.54,Default,,0,0,0,karaoke,{\k24}I {\k24}worked {\k24}my {\k36}ass {\k72}off, {\k12}but {\k24}I {\k24}still {\k24}can’t {\k24}pay {\k18}it {\k60}though
+Comment: 1,0:00:49.62,0:00:51.47,Default,,0,0,0,karaoke,{\k24}But {\k24}I {\k24}got {\k24}just {\k12}e{\k66}nough
+Comment: 1,0:00:51.55,0:00:53.41,Default,,0,0,0,karaoke,{\k24}To {\k12}get {\k24}up {\k24}in {\k24}this {\k66}club
+Comment: 1,0:00:53.49,0:00:56.85,Default,,0,0,0,karaoke,{\k24}Have {\k24}me {\k24}a {\k36}good {\k84}time, {\k24}be{\k24}fore {\k24}my {\k24}time {\k12}is {\k24}up
+Comment: 1,0:00:56.88,0:00:58.06,Default,,0,0,0,karaoke,{\k48}Hey, {\k24}let’s {\k12}get {\k12}it {\k12}now
+Comment: 1,0:00:58.08,0:01:03.57,Default,,0,0,0,karaoke,{\k193}Ooh {\k24}I {\k24}want {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Comment: 1,0:01:03.65,0:01:04.84,Default,,0,0,0,karaoke,{\k108}Yeah
+Comment: 1,0:01:04.98,0:01:05.81,Default,,0,0,0,karaoke,{\k36}Oh {\k24}ba{\k12}by
+Comment: 1,0:01:05.83,0:01:11.31,Default,,0,0,0,karaoke,{\k193}Ooh {\k24}give {\k24}me {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Comment: 1,0:01:11.39,0:01:13.06,Default,,0,0,0,karaoke,{\k48}He, {\k48}he {\k60}he
+Comment: 1,0:01:13.08,0:01:14.88,Default,,0,0,0,karaoke,{\k24}This {\k12}is {\k12}the {\k24}last {\k48}$20 {\k24}I {\k24}got
+Comment: 1,0:01:14.90,0:01:16.93,Default,,0,0,0,karaoke,{\k12}But {\k12}I’m {\k12}a {\k12}have {\k12}a {\k24}good {\k24}time {\k24}bal{\k12}lin’ {\k12}or {\k36}out
+Comment: 1,0:01:16.96,0:01:18.75,Default,,0,0,0,karaoke,{\k12}Tell {\k12}the {\k24}bar{\k24}ten{\k24}der {\k12}line {\k12}up {\k24}some {\k24}shots
+Comment: 1,0:01:18.77,0:01:20.81,Default,,0,0,0,karaoke,{\k12}Cause {\k12}I’m {\k12}a {\k24}get {\k84}loose {\k12}to{\k36}night
+Comment: 1,0:01:20.83,0:01:22.74,Default,,0,0,0,karaoke,{\k24}She’s {\k24}on {\k48}fire, {\k24}she’s {\k24}so {\k36}hot
+Comment: 1,0:01:22.76,0:01:24.68,Default,,0,0,0,karaoke,{\k24}I’m {\k24}no {\k24}liar, {\k24}she {\k12}bur{\k12}ned {\k24}the {\k36}spot
+Comment: 1,0:01:24.70,0:01:26.61,Default,,0,0,0,karaoke,{\k12}Look {\k24}like {\k12}Ma{\k24}ri{\k12}ah, {\k12}I {\k12}took {\k12}a{\k12}no{\k12}ther {\k36}shot
+Comment: 1,0:01:26.63,0:01:29.03,Default,,0,0,0,karaoke,{\k24}Told {\k24}her {\k36}drop, {\k36}drop, {\k24}drop, {\k12}drop {\k12}it {\k12}like {\k12}it’s {\k36}hot
+Comment: 1,0:01:29.05,0:01:30.73,Default,,0,0,0,karaoke,{\k24}Dir{\k12}ty {\k60}talk, {\k24}dir{\k12}ty {\k24}dance
+Comment: 1,0:01:30.75,0:01:32.78,Default,,0,0,0,karaoke,{\k12}She {\k12}a {\k24}frea{\k12}ky {\k24}girl {\k12}and {\k12}I’m {\k12}a {\k24}frea{\k12}ky {\k36}man
+Comment: 1,0:01:32.80,0:01:34.66,Default,,0,0,0,karaoke,{\k12}She {\k12}on {\k12}the {\k24}re{\k48}bound, {\k12}broke {\k12}up {\k12}with {\k12}her {\k18}ex
+Comment: 1,0:01:34.62,0:01:37.50,Default,,0,0,0,karaoke,{\k24}And {\k24}I’m {\k24}like {\k24}Rod{\k24}man, {\k12}rea{\k12}dy {\k48}on {\k84}deck
+Comment: 1,0:01:37.64,0:01:41.37,Default,,0,0,0,karaoke,{\k12}I {\k12}told {\k12}her {\k12}wan{\k12}na {\k24}ride {\k108}out, {\k12}and {\k24}she {\k48}said {\k84}yes
+Comment: 1,0:01:41.51,0:01:43.79,Default,,0,0,0,karaoke,{\k12}We {\k12}did{\k12}n’t {\k12}go {\k12}to {\k84}church, {\k12}but {\k24}I {\k36}got...
+Comment: 1,0:01:43.81,0:01:47.60,Default,,0,0,0,karaoke,{\k24}I {\k24}knew {\k24}my {\k24}rent {\k24}was {\k24}gon’ {\k24}be {\k24}late {\k24}a{\k24}bout {\k24}a {\k24}week {\k12}a{\k66}go
+Comment: 1,0:01:47.68,0:01:51.47,Default,,0,0,0,karaoke,{\k24}I {\k24}worked {\k24}my {\k36}ass {\k72}off, {\k12}but {\k24}I {\k24}still {\k24}can’t {\k24}pay {\k18}it {\k60}though
+Comment: 1,0:01:51.55,0:01:53.41,Default,,0,0,0,karaoke,{\k24}But {\k24}I {\k24}got {\k24}just {\k12}e{\k66}nough
+Comment: 1,0:01:53.49,0:01:55.34,Default,,0,0,0,karaoke,{\k24}To {\k12}get {\k24}up {\k24}in {\k24}this {\k66}club
+Comment: 1,0:01:55.42,0:01:58.79,Default,,0,0,0,karaoke,{\k24}Have {\k24}me {\k24}a {\k36}good {\k84}time, {\k24}be{\k24}fore {\k24}my {\k24}time {\k12}is {\k24}up
+Comment: 1,0:01:58.81,0:02:00.00,Default,,0,0,0,karaoke,{\k48}Hey, {\k24}let’s {\k12}get {\k12}it {\k12}now
+Comment: 1,0:02:00.02,0:02:05.50,Default,,0,0,0,karaoke,{\k193}Ooh {\k24}I {\k24}want {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Comment: 1,0:02:05.58,0:02:06.77,Default,,0,0,0,karaoke,{\k108}Yeah
+Comment: 1,0:02:06.92,0:02:07.74,Default,,0,0,0,karaoke,{\k36}Oh {\k24}ba{\k12}by
+Comment: 1,0:02:07.76,0:02:13.25,Default,,0,0,0,karaoke,{\k193}Ooh {\k24}give {\k24}me {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Comment: 1,0:02:13.33,0:02:15.24,Default,,0,0,0,karaoke,{\k48}He, {\k48}he {\k84}he
+Comment: 1,0:02:15.38,0:02:16.93,Default,,0,0,0,karaoke,{\k12}To{\k24}night {\k12}I’m {\k12}a {\k24}lose {\k24}my {\k36}mind
+Comment: 1,0:02:16.96,0:02:18.87,Default,,0,0,0,karaoke,{\k12}Bet{\k12}ter {\k24}get {\k24}yours {\k12}cause {\k12}I’m {\k12}gon{\k12}na {\k24}get {\k36}mine
+Comment: 1,0:02:18.89,0:02:20.81,Default,,0,0,0,karaoke,{\k12}Par{\k12}ty {\k12}eve{\k12}ry {\k48}night {\k24}like {\k24}my {\k36}last
+Comment: 1,0:02:20.83,0:02:22.74,Default,,0,0,0,karaoke,{\k12}Mom{\k12}my {\k12}know {\k12}the {\k48}drill, {\k24}shake {\k24}that {\k36}ass
+Comment: 1,0:02:22.76,0:02:24.56,Default,,0,0,0,karaoke,{\k12}Go {\k12}a{\k24}head {\k12}ba{\k12}by {\k12}let {\k12}me {\k24}see {\k12}what {\k12}you {\k24}got
+Comment: 1,0:02:24.58,0:02:26.49,Default,,0,0,0,karaoke,{\k12}You {\k12}know {\k12}you {\k12}got {\k12}the {\k12}big{\k12}gest {\k12}boo{\k12}ty {\k24}in {\k24}this {\k24}spot
+Comment: 1,0:02:26.51,0:02:28.79,Default,,0,0,0,karaoke,{\k12}And {\k12}I {\k12}just {\k12}wan{\k12}na {\k24}see {\k24}that {\k36}thing {\k72}drop
+Comment: 1,0:02:28.81,0:02:30.60,Default,,0,0,0,karaoke,{\k12}From {\k12}the {\k24}back {\k12}to {\k12}the {\k24}front {\k12}to {\k12}the {\k48}top
+Comment: 1,0:02:30.63,0:02:32.42,Default,,0,0,0,karaoke,{\k12}You {\k24}know {\k24}me {\k24}I’m {\k24}off {\k12}in {\k12}the {\k36}cut
+Comment: 1,0:02:32.44,0:02:34.35,Default,,0,0,0,karaoke,{\k12}Al{\k12}ways {\k12}like {\k12}a {\k48}Squirrel, {\k12}loo{\k12}king {\k12}for {\k12}a {\k36}nut
+Comment: 1,0:02:34.38,0:02:36.11,Default,,0,0,0,karaoke,{\k12}This {\k24}isn’t {\k12}for {\k24}show {\k12}I’m {\k12}not {\k12}tal{\k12}king {\k24}’bout {\k18}luck
+Comment: 1,0:02:36.07,0:02:38.10,Default,,0,0,0,karaoke,{\k12}I’m {\k12}not {\k12}tal{\k12}king {\k24}’bout {\k24}love, {\k24}I’m {\k12}tal{\k12}king {\k24}’bout {\k24}lust
+Comment: 1,0:02:38.13,0:02:40.04,Default,,0,0,0,karaoke,{\k12}Now {\k24}let’s {\k24}get {\k48}loose, {\k24}have {\k24}some {\k24}fun
+Comment: 1,0:02:40.06,0:02:42.34,Default,,0,0,0,karaoke,{\k12}For{\k12}get {\k12}a{\k24}bout {\k24}bills {\k12}and {\k12}the {\k24}first {\k12}of {\k12}the {\k60}month
+Comment: 1,0:02:42.36,0:02:45.73,Default,,0,0,0,karaoke,{\k24}It’s {\k24}my {\k48}night, {\k24}your {\k48}night, {\k24}our {\k48}night, {\k24}let’s {\k24}turn {\k12}it {\k24}up
+Comment: 1,0:02:45.75,0:02:49.54,Default,,0,0,0,karaoke,{\k24}I {\k24}knew {\k24}my {\k24}rent {\k24}was {\k24}gon’ {\k24}be {\k24}late {\k24}a{\k24}bout {\k24}a {\k24}week {\k12}a{\k66}go
+Comment: 1,0:02:49.62,0:02:53.41,Default,,0,0,0,karaoke,{\k24}I {\k24}worked {\k24}my {\k36}ass {\k72}off, {\k12}but {\k24}I {\k24}still {\k24}can’t {\k24}pay {\k18}it {\k60}though
+Comment: 1,0:02:53.49,0:02:55.34,Default,,0,0,0,karaoke,{\k24}But {\k24}I {\k24}got {\k24}just {\k12}e{\k66}nough
+Comment: 1,0:02:55.42,0:02:57.28,Default,,0,0,0,karaoke,{\k24}To {\k12}get {\k24}up {\k24}in {\k24}this {\k66}club
+Comment: 1,0:02:57.36,0:03:00.73,Default,,0,0,0,karaoke,{\k24}Have {\k24}me {\k24}a {\k36}good {\k84}time, {\k24}be{\k24}fore {\k24}my {\k24}time {\k12}is {\k24}up
+Comment: 1,0:03:00.75,0:03:01.93,Default,,0,0,0,karaoke,{\k48}Hey, {\k24}let’s {\k12}get {\k12}it {\k12}now
+Comment: 1,0:03:01.96,0:03:07.44,Default,,0,0,0,karaoke,{\k193}Ooh {\k24}I {\k24}want {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Comment: 1,0:03:07.52,0:03:08.71,Default,,0,0,0,karaoke,{\k108}Yeah
+Comment: 1,0:03:08.85,0:03:09.68,Default,,0,0,0,karaoke,{\k36}Oh {\k24}ba{\k12}by
+Comment: 1,0:03:09.70,0:03:15.18,Default,,0,0,0,karaoke,{\k193}Ooh {\k24}give {\k24}me {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Comment: 1,0:03:15.26,0:03:17.30,Default,,0,0,0,karaoke,{\k48}He, {\k48}he {\k96}he
+Comment: 1,0:03:17.44,0:03:19.96,Default,,0,0,0,karaoke,{\k24}Eve{\k12}ry{\k24}bo{\k12}dy {\k12}go{\k24}ing {\k36}through {\k24}some{\k72}thing
+Comment: 1,0:03:20.95,0:03:23.95,Default,,0,0,0,karaoke,{\k12}I {\k24}said, {\k24}eve{\k12}ry{\k24}bo{\k12}dy {\k12}go{\k24}ing {\k36}through {\k24}some{\k84}thing
+Comment: 1,0:03:24.46,0:03:26.13,Default,,0,0,0,karaoke,{\k12}So {\k12}you {\k12}might {\k12}as {\k12}well {\k12}you {\k24}roll {\k12}it {\k48}up
+Comment: 1,0:03:26.15,0:03:30.24,Default,,0,0,0,karaoke,{\k24}Pour {\k12}it {\k60}up, {\k24}drink {\k12}it {\k60}up, {\k24}throw {\k12}it {\k24}up {\k12}to{\k133}night
+Comment: 1,0:03:32.56,0:03:35.56,Default,,0,0,0,karaoke,{\k12}I {\k24}said, {\k24}eve{\k12}ry{\k24}bo{\k12}dy {\k12}go{\k24}ing {\k36}through {\k24}some{\k84}thing
+Comment: 1,0:03:36.55,0:03:39.43,Default,,0,0,0,karaoke,{\k24}Said, {\k24}eve{\k12}ry{\k24}bo{\k12}dy {\k12}go{\k24}ing {\k36}through {\k24}some{\k84}thing
+Comment: 1,0:03:39.94,0:03:41.61,Default,,0,0,0,karaoke,{\k12}So {\k12}you {\k12}might {\k12}as {\k12}well {\k12}you {\k24}roll {\k12}it {\k48}up
+Comment: 1,0:03:41.63,0:03:45.36,Default,,0,0,0,karaoke,{\k24}Pour {\k12}it {\k60}up, {\k24}drink {\k12}it {\k60}up, {\k24}throw {\k12}it {\k24}up {\k12}to{\k96}night
+Comment: 1,0:03:46.23,0:03:50.26,Default,,0,0,0,karaoke,{\k96}Oh, {\k72}yeah {\k223}yeah
+Comment: 1,0:03:57.96,0:04:00.18,Default,,0,0,0,karaoke,{\k12}This {\k12}for {\k12}ev’{\k12}ry{\k12}bo{\k12}dy {\k24}going {\k24}through {\k24}tough {\k66}times
+Comment: 1,0:04:00.26,0:04:02.18,Default,,0,0,0,karaoke,{\k12}Be{\k24}lieve {\k24}me, {\k24}been {\k24}there, {\k24}done {\k48}that
+Comment: 1,0:04:02.20,0:04:04.54,Default,,0,0,0,karaoke,{\k12}But {\k12}eve{\k12}ry{\k12}day {\k12}a{\k24}bove {\k24}ground {\k12}is {\k12}a {\k24}great {\k36}day, {\k12}re{\k12}mem{\k6}ber...
+Comment: 1,0:04:04.50,0:04:08.29,Default,,0,0,0,karaoke,{\k24}I {\k24}knew {\k24}my {\k24}rent {\k24}was {\k24}gon’ {\k24}be {\k24}late {\k24}a{\k24}bout {\k24}a {\k24}week {\k12}a{\k66}go
+Comment: 1,0:04:08.37,0:04:12.16,Default,,0,0,0,karaoke,{\k24}I {\k24}worked {\k24}my {\k36}ass {\k72}off, {\k12}but {\k24}I {\k24}still {\k24}can’t {\k24}pay {\k18}it {\k60}though
+Comment: 1,0:04:12.24,0:04:14.09,Default,,0,0,0,karaoke,{\k24}But {\k24}I {\k24}got {\k24}just {\k12}e{\k66}nough
+Comment: 1,0:04:14.17,0:04:16.03,Default,,0,0,0,karaoke,{\k24}To {\k12}get {\k24}up {\k24}in {\k24}this {\k66}club
+Comment: 1,0:04:16.11,0:04:19.48,Default,,0,0,0,karaoke,{\k24}Have {\k24}me {\k24}a {\k36}good {\k84}time, {\k24}be{\k24}fore {\k24}my {\k24}time {\k12}is {\k24}up
+Comment: 1,0:04:19.50,0:04:20.68,Default,,0,0,0,karaoke,{\k48}Hey, {\k24}let’s {\k12}get {\k12}it {\k12}now
+Comment: 1,0:04:20.71,0:04:26.19,Default,,0,0,0,karaoke,{\k193}Ooh {\k24}I {\k24}want {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Comment: 1,0:04:26.27,0:04:27.46,Default,,0,0,0,karaoke,{\k108}Yeah
+Comment: 1,0:04:27.60,0:04:28.43,Default,,0,0,0,karaoke,{\k36}Oh {\k24}ba{\k12}by
+Comment: 1,0:04:28.45,0:04:33.93,Default,,0,0,0,karaoke,{\k193}Ooh {\k24}give {\k24}me {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Comment: 1,0:04:34.01,0:04:35.44,Default,,0,0,0,karaoke,{\k48}He, {\k48}he {\k36}he
+Comment: 1,0:04:35.46,0:04:36.23,Default,,0,0,0,karaoke,{\k24}Let’s {\k12}get {\k12}it {\k18}now
+Dialogue: 1,0:00:40.98,0:00:45.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}knew {\k24}my {\k24}rent {\k24}was {\k24}gon’ {\k24}be {\k24}late {\k24}a{\k24}bout {\k24}a {\k24}week {\k12}a{\k66}go
+Dialogue: 1,0:00:44.85,0:00:49.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}worked {\k24}my {\k36}ass {\k72}off, {\k12}but {\k24}I {\k24}still {\k24}can’t {\k24}pay {\k18}it {\k60}though
+Dialogue: 1,0:00:48.72,0:00:51.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}I {\k24}got {\k24}just {\k12}e{\k66}nough
+Dialogue: 1,0:00:50.65,0:00:53.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k12}get {\k24}up {\k24}in {\k24}this {\k66}club
+Dialogue: 1,0:00:52.59,0:00:56.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Have {\k24}me {\k24}a {\k36}good {\k84}time, {\k24}be{\k24}fore {\k24}my {\k24}time {\k12}is {\k24}up
+Dialogue: 1,0:00:55.98,0:00:58.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hey, {\k24}let’s {\k12}get {\k12}it {\k12}now
+Dialogue: 1,0:00:57.18,0:01:03.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k193}Ooh {\k24}I {\k24}want {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Dialogue: 1,0:01:02.75,0:01:04.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k108}Yeah
+Dialogue: 1,0:01:04.08,0:01:05.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Oh {\k24}ba{\k12}by
+Dialogue: 1,0:01:04.93,0:01:11.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k193}Ooh {\k24}give {\k24}me {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Dialogue: 1,0:01:10.49,0:01:13.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}He, {\k48}he {\k60}he
+Dialogue: 1,0:01:12.18,0:01:14.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This {\k12}is {\k12}the {\k24}last {\k48}$20 {\k24}I {\k24}got
+Dialogue: 1,0:01:14.00,0:01:16.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k12}I’m {\k12}a {\k12}have {\k12}a {\k24}good {\k24}time {\k24}bal{\k12}lin’ {\k12}or {\k36}out
+Dialogue: 1,0:01:16.06,0:01:18.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Tell {\k12}the {\k24}bar{\k24}ten{\k24}der {\k12}line {\k12}up {\k24}some {\k24}shots
+Dialogue: 1,0:01:17.87,0:01:20.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Cause {\k12}I’m {\k12}a {\k24}get {\k84}loose {\k12}to{\k36}night
+Dialogue: 1,0:01:19.93,0:01:22.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k24}on {\k48}fire, {\k24}she’s {\k24}so {\k36}hot
+Dialogue: 1,0:01:21.86,0:01:24.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}no {\k24}liar, {\k24}she {\k12}bur{\k12}ned {\k24}the {\k36}spot
+Dialogue: 1,0:01:23.80,0:01:26.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Look {\k24}like {\k12}Ma{\k24}ri{\k12}ah, {\k12}I {\k12}took {\k12}a{\k12}no{\k12}ther {\k36}shot
+Dialogue: 1,0:01:25.73,0:01:29.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Told {\k24}her {\k36}drop, {\k36}drop, {\k24}drop, {\k12}drop {\k12}it {\k12}like {\k12}it’s {\k36}hot
+Dialogue: 1,0:01:28.15,0:01:30.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Dir{\k12}ty {\k60}talk, {\k24}dir{\k12}ty {\k24}dance
+Dialogue: 1,0:01:29.85,0:01:32.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k12}a {\k24}frea{\k12}ky {\k24}girl {\k12}and {\k12}I’m {\k12}a {\k24}frea{\k12}ky {\k36}man
+Dialogue: 1,0:01:31.90,0:01:34.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k12}on {\k12}the {\k24}re{\k48}bound, {\k12}broke {\k12}up {\k12}with {\k12}her {\k18}ex
+Dialogue: 1,0:01:33.72,0:01:37.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}I’m {\k24}like {\k24}Rod{\k24}man, {\k12}rea{\k12}dy {\k48}on {\k84}deck
+Dialogue: 1,0:01:36.74,0:01:41.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k12}told {\k12}her {\k12}wan{\k12}na {\k24}ride {\k108}out, {\k12}and {\k24}she {\k48}said {\k84}yes
+Dialogue: 1,0:01:40.61,0:01:43.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We {\k12}did{\k12}n’t {\k12}go {\k12}to {\k84}church, {\k12}but {\k24}I {\k36}got...
+Dialogue: 1,0:01:42.91,0:01:47.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}knew {\k24}my {\k24}rent {\k24}was {\k24}gon’ {\k24}be {\k24}late {\k24}a{\k24}bout {\k24}a {\k24}week {\k12}a{\k66}go
+Dialogue: 1,0:01:46.78,0:01:51.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}worked {\k24}my {\k36}ass {\k72}off, {\k12}but {\k24}I {\k24}still {\k24}can’t {\k24}pay {\k18}it {\k60}though
+Dialogue: 1,0:01:50.65,0:01:53.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}I {\k24}got {\k24}just {\k12}e{\k66}nough
+Dialogue: 1,0:01:52.59,0:01:55.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k12}get {\k24}up {\k24}in {\k24}this {\k66}club
+Dialogue: 1,0:01:54.52,0:01:58.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Have {\k24}me {\k24}a {\k36}good {\k84}time, {\k24}be{\k24}fore {\k24}my {\k24}time {\k12}is {\k24}up
+Dialogue: 1,0:01:57.91,0:02:00.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hey, {\k24}let’s {\k12}get {\k12}it {\k12}now
+Dialogue: 1,0:01:59.12,0:02:05.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k193}Ooh {\k24}I {\k24}want {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Dialogue: 1,0:02:04.68,0:02:06.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k108}Yeah
+Dialogue: 1,0:02:06.02,0:02:07.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Oh {\k24}ba{\k12}by
+Dialogue: 1,0:02:06.86,0:02:13.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k193}Ooh {\k24}give {\k24}me {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Dialogue: 1,0:02:12.43,0:02:15.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}He, {\k48}he {\k84}he
+Dialogue: 1,0:02:14.48,0:02:16.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}To{\k24}night {\k12}I’m {\k12}a {\k24}lose {\k24}my {\k36}mind
+Dialogue: 1,0:02:16.06,0:02:18.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bet{\k12}ter {\k24}get {\k24}yours {\k12}cause {\k12}I’m {\k12}gon{\k12}na {\k24}get {\k36}mine
+Dialogue: 1,0:02:17.99,0:02:20.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Par{\k12}ty {\k12}eve{\k12}ry {\k48}night {\k24}like {\k24}my {\k36}last
+Dialogue: 1,0:02:19.93,0:02:22.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Mom{\k12}my {\k12}know {\k12}the {\k48}drill, {\k24}shake {\k24}that {\k36}ass
+Dialogue: 1,0:02:21.86,0:02:24.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Go {\k12}a{\k24}head {\k12}ba{\k12}by {\k12}let {\k12}me {\k24}see {\k12}what {\k12}you {\k24}got
+Dialogue: 1,0:02:23.68,0:02:26.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k12}know {\k12}you {\k12}got {\k12}the {\k12}big{\k12}gest {\k12}boo{\k12}ty {\k24}in {\k24}this {\k24}spot
+Dialogue: 1,0:02:25.61,0:02:28.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I {\k12}just {\k12}wan{\k12}na {\k24}see {\k24}that {\k36}thing {\k72}drop
+Dialogue: 1,0:02:27.91,0:02:30.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}From {\k12}the {\k24}back {\k12}to {\k12}the {\k24}front {\k12}to {\k12}the {\k48}top
+Dialogue: 1,0:02:29.73,0:02:32.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k24}know {\k24}me {\k24}I’m {\k24}off {\k12}in {\k12}the {\k36}cut
+Dialogue: 1,0:02:31.54,0:02:34.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Al{\k12}ways {\k12}like {\k12}a {\k48}Squirrel, {\k12}loo{\k12}king {\k12}for {\k12}a {\k36}nut
+Dialogue: 1,0:02:33.48,0:02:36.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}This {\k24}isn’t {\k12}for {\k24}show {\k12}I’m {\k12}not {\k12}tal{\k12}king {\k24}’bout {\k18}luck
+Dialogue: 1,0:02:35.17,0:02:38.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m {\k12}not {\k12}tal{\k12}king {\k24}’bout {\k24}love, {\k24}I’m {\k12}tal{\k12}king {\k24}’bout {\k24}lust
+Dialogue: 1,0:02:37.23,0:02:40.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Now {\k24}let’s {\k24}get {\k48}loose, {\k24}have {\k24}some {\k24}fun
+Dialogue: 1,0:02:39.16,0:02:42.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}For{\k12}get {\k12}a{\k24}bout {\k24}bills {\k12}and {\k12}the {\k24}first {\k12}of {\k12}the {\k60}month
+Dialogue: 1,0:02:41.46,0:02:45.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}It’s {\k24}my {\k48}night, {\k24}your {\k48}night, {\k24}our {\k48}night, {\k24}let’s {\k24}turn {\k12}it {\k24}up
+Dialogue: 1,0:02:44.85,0:02:49.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}knew {\k24}my {\k24}rent {\k24}was {\k24}gon’ {\k24}be {\k24}late {\k24}a{\k24}bout {\k24}a {\k24}week {\k12}a{\k66}go
+Dialogue: 1,0:02:48.72,0:02:53.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}worked {\k24}my {\k36}ass {\k72}off, {\k12}but {\k24}I {\k24}still {\k24}can’t {\k24}pay {\k18}it {\k60}though
+Dialogue: 1,0:02:52.59,0:02:55.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}I {\k24}got {\k24}just {\k12}e{\k66}nough
+Dialogue: 1,0:02:54.52,0:02:57.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k12}get {\k24}up {\k24}in {\k24}this {\k66}club
+Dialogue: 1,0:02:56.46,0:03:00.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Have {\k24}me {\k24}a {\k36}good {\k84}time, {\k24}be{\k24}fore {\k24}my {\k24}time {\k12}is {\k24}up
+Dialogue: 1,0:02:59.85,0:03:01.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hey, {\k24}let’s {\k12}get {\k12}it {\k12}now
+Dialogue: 1,0:03:01.06,0:03:07.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k193}Ooh {\k24}I {\k24}want {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Dialogue: 1,0:03:06.62,0:03:08.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k108}Yeah
+Dialogue: 1,0:03:07.95,0:03:09.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Oh {\k24}ba{\k12}by
+Dialogue: 1,0:03:08.80,0:03:15.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k193}Ooh {\k24}give {\k24}me {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Dialogue: 1,0:03:14.36,0:03:17.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}He, {\k48}he {\k96}he
+Dialogue: 1,0:03:16.54,0:03:19.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Eve{\k12}ry{\k24}bo{\k12}dy {\k12}go{\k24}ing {\k36}through {\k24}some{\k72}thing
+Dialogue: 1,0:03:20.05,0:03:23.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k24}said, {\k24}eve{\k12}ry{\k24}bo{\k12}dy {\k12}go{\k24}ing {\k36}through {\k24}some{\k84}thing
+Dialogue: 1,0:03:23.56,0:03:26.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}So {\k12}you {\k12}might {\k12}as {\k12}well {\k12}you {\k24}roll {\k12}it {\k48}up
+Dialogue: 1,0:03:25.25,0:03:30.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Pour {\k12}it {\k60}up, {\k24}drink {\k12}it {\k60}up, {\k24}throw {\k12}it {\k24}up {\k12}to{\k133}night
+Dialogue: 1,0:03:31.66,0:03:35.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k24}said, {\k24}eve{\k12}ry{\k24}bo{\k12}dy {\k12}go{\k24}ing {\k36}through {\k24}some{\k84}thing
+Dialogue: 1,0:03:35.65,0:03:39.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Said, {\k24}eve{\k12}ry{\k24}bo{\k12}dy {\k12}go{\k24}ing {\k36}through {\k24}some{\k84}thing
+Dialogue: 1,0:03:39.04,0:03:41.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}So {\k12}you {\k12}might {\k12}as {\k12}well {\k12}you {\k24}roll {\k12}it {\k48}up
+Dialogue: 1,0:03:40.73,0:03:45.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Pour {\k12}it {\k60}up, {\k24}drink {\k12}it {\k60}up, {\k24}throw {\k12}it {\k24}up {\k12}to{\k96}night
+Dialogue: 1,0:03:45.33,0:03:50.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k96}Oh, {\k72}yeah {\k223}yeah
+Dialogue: 1,0:03:57.06,0:04:00.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}This {\k12}for {\k12}ev’{\k12}ry{\k12}bo{\k12}dy {\k24}going {\k24}through {\k24}tough {\k66}times
+Dialogue: 1,0:03:59.36,0:04:02.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Be{\k24}lieve {\k24}me, {\k24}been {\k24}there, {\k24}done {\k48}that
+Dialogue: 1,0:04:01.30,0:04:04.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k12}eve{\k12}ry{\k12}day {\k12}a{\k24}bove {\k24}ground {\k12}is {\k12}a {\k24}great {\k36}day, {\k12}re{\k12}mem{\k6}ber...
+Dialogue: 1,0:04:03.60,0:04:08.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}knew {\k24}my {\k24}rent {\k24}was {\k24}gon’ {\k24}be {\k24}late {\k24}a{\k24}bout {\k24}a {\k24}week {\k12}a{\k66}go
+Dialogue: 1,0:04:07.47,0:04:12.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}worked {\k24}my {\k36}ass {\k72}off, {\k12}but {\k24}I {\k24}still {\k24}can’t {\k24}pay {\k18}it {\k60}though
+Dialogue: 1,0:04:11.34,0:04:14.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}I {\k24}got {\k24}just {\k12}e{\k66}nough
+Dialogue: 1,0:04:13.27,0:04:16.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k12}get {\k24}up {\k24}in {\k24}this {\k66}club
+Dialogue: 1,0:04:15.21,0:04:19.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Have {\k24}me {\k24}a {\k36}good {\k84}time, {\k24}be{\k24}fore {\k24}my {\k24}time {\k12}is {\k24}up
+Dialogue: 1,0:04:18.60,0:04:20.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hey, {\k24}let’s {\k12}get {\k12}it {\k12}now
+Dialogue: 1,0:04:19.81,0:04:26.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k193}Ooh {\k24}I {\k24}want {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Dialogue: 1,0:04:25.37,0:04:27.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k108}Yeah
+Dialogue: 1,0:04:26.70,0:04:28.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Oh {\k24}ba{\k12}by
+Dialogue: 1,0:04:27.55,0:04:33.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k193}Ooh {\k24}give {\k24}me {\k24}the {\k24}time{\k24}~ {\k24}of {\k24}my{\k24}~ {\k24}life{\k24}~{\k102}~
+Dialogue: 1,0:04:33.11,0:04:35.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}He, {\k48}he {\k36}he
+Dialogue: 1,0:04:34.56,0:04:36.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Let’s {\k12}get {\k12}it {\k18}now

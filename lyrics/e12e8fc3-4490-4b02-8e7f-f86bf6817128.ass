@@ -1,0 +1,104 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Joy To The World
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:06.10,0:00:09.40,Default,,0,0,0,karaoke,{\k15}Jeremiah{\k20}~{\k25}~{\k25}~ {\k50}was {\k20}a {\k50}bull {\k115}frog
+Comment: 1,0:00:10.00,0:00:12.85,Default,,0,0,0,karaoke,{\k20}Was {\k20}a {\k45}good {\k45}friend {\k25}of {\k120}mine
+Comment: 1,0:00:13.60,0:00:16.85,Default,,0,0,0,karaoke,{\k15}I {\k15}never{\k25}~ {\k25}understood{\k25}~{\k25}~ {\k20}a {\k25}single{\k25}~ {\k30}word {\k40}he {\k45}said
+Comment: 1,0:00:16.85,0:00:20.65,Default,,0,0,0,karaoke,{\k25}But {\k35}I {\k45}helped {\k55}him {\k25}drink {\k45}his {\k140}wine
+Comment: 1,0:00:20.90,0:00:24.25,Default,,0,0,0,karaoke,{\k15}And {\k25}he {\k20}always{\k25}~ {\k25}had {\k25}some {\k20}mighty{\k25}~ {\k50}fine {\k95}wine
+Comment: 1,0:00:24.70,0:00:25.15,Default,,0,0,0,karaoke,{\k25}Singin’{\k10}~
+Comment: 1,0:00:25.15,0:00:28.25,Default,,0,0,0,karaoke,{\k155}Joy {\k15}to {\k15}the {\k115}world
+Comment: 1,0:00:28.90,0:00:32.20,Default,,0,0,0,karaoke,{\k120}All {\k20}the {\k20}boys {\k30}and {\k20}girls{\k30}~, {\k80}now
+Comment: 1,0:00:32.65,0:00:36.35,Default,,0,0,0,karaoke,{\k45}Joy {\k25}to {\k25}the {\k20}fishes{\k25}~ {\k25}in {\k25}the {\k25}deep {\k45}blue {\k100}sea
+Comment: 1,0:00:36.40,0:00:39.20,Default,,0,0,0,karaoke,{\k70}Joy {\k10}to{\k20}~ {\k20}you {\k45}and {\k105}me
+Comment: 1,0:00:40.30,0:00:43.85,Default,,0,0,0,karaoke,{\k45}If {\k45}I {\k75}were {\k20}the {\k25}king {\k25}of {\k25}the {\k85}world
+Comment: 1,0:00:43.90,0:00:46.70,Default,,0,0,0,karaoke,{\k40}Tell {\k50}you {\k25}what {\k40}I’d {\k115}do
+Comment: 1,0:00:47.40,0:00:51.45,Default,,0,0,0,karaoke,{\k20}I’d {\k30}throw {\k25}away{\k20}~ {\k20}the {\k50}cars {\k25}and {\k20}the {\k55}bars {\k20}and {\k20}the {\k90}wars
+Comment: 1,0:00:51.45,0:00:54.15,Default,,0,0,0,karaoke,{\k20}Make{\k25}~ {\k45}sweet {\k45}love {\k25}to {\k100}you
+Comment: 1,0:00:54.25,0:00:55.20,Default,,0,0,0,karaoke,{\k15}Singin’{\k15}~ {\k55}now
+Comment: 1,0:00:55.20,0:00:58.35,Default,,0,0,0,karaoke,{\k135}Joy {\k25}to {\k20}the {\k125}world
+Comment: 1,0:00:58.90,0:01:02.00,Default,,0,0,0,karaoke,{\k125}All {\k20}the {\k25}boys {\k25}and {\k15}girls{\k15}~{\k75}~
+Comment: 1,0:01:02.70,0:01:06.45,Default,,0,0,0,karaoke,{\k50}Joy {\k20}to {\k25}the {\k25}fishes{\k25}~ {\k25}in {\k25}the {\k25}deep {\k45}blue {\k100}sea
+Comment: 1,0:01:06.55,0:01:10.70,Default,,0,0,0,karaoke,{\k75}Joy {\k10}to{\k10}~ {\k20}you {\k50}and {\k240}me
+Comment: 1,0:01:25.10,0:01:28.55,Default,,0,0,0,karaoke,{\k25}You {\k45}know {\k45}I {\k50}love {\k20}the {\k45}ladies{\k105}~
+Comment: 1,0:01:29.10,0:01:31.95,Default,,0,0,0,karaoke,{\k45}Love {\k45}to {\k45}have {\k45}my {\k95}fun
+Comment: 1,0:01:32.35,0:01:36.35,Default,,0,0,0,karaoke,{\k25}I’m {\k20}a {\k45}high {\k45}night {\k30}flier{\k20}~ {\k25}and {\k20}a {\k45}rainbow{\k40}~ {\k35}rider{\k40}~
+Comment: 1,0:01:36.35,0:01:39.25,Default,,0,0,0,karaoke,{\k20}A {\k45}straight-shootin’{\k25}~{\k25}~ {\k25}son {\k20}of {\k25}a {\k95}gun
+Comment: 1,0:01:39.65,0:01:43.15,Default,,0,0,0,karaoke,{\k20}I {\k20}said {\k25}a {\k50}straight {\k20}shootin’{\k30}~ {\k20}son {\k20}of {\k25}a {\k110}gun
+Comment: 1,0:01:44.15,0:01:47.30,Default,,0,0,0,karaoke,{\k145}Joy {\k20}to {\k25}the {\k115}world
+Comment: 1,0:01:47.95,0:01:51.00,Default,,0,0,0,karaoke,{\k120}All {\k20}the {\k25}boys {\k25}and {\k20}girls{\k85}~
+Comment: 1,0:01:51.75,0:01:55.40,Default,,0,0,0,karaoke,{\k45}Joy {\k20}to {\k25}the {\k25}fishes{\k25}~ {\k20}in {\k25}the {\k25}deep {\k45}blue {\k100}sea
+Comment: 1,0:01:55.50,0:01:58.25,Default,,0,0,0,karaoke,{\k75}Joy {\k20}to{\k10}~ {\k20}you {\k45}and {\k95}me
+Comment: 1,0:01:59.30,0:02:02.35,Default,,0,0,0,karaoke,{\k140}Joy {\k25}to {\k25}the {\k105}world
+Comment: 1,0:02:03.10,0:02:06.15,Default,,0,0,0,karaoke,{\k120}All {\k20}the {\k25}boys {\k25}and {\k20}girls{\k85}~
+Comment: 1,0:02:06.85,0:02:10.55,Default,,0,0,0,karaoke,{\k50}Joy {\k25}to {\k20}the {\k25}fishes{\k25}~ {\k20}in {\k25}the {\k30}deep {\k45}blue {\k95}sea
+Comment: 1,0:02:10.65,0:02:13.90,Default,,0,0,0,karaoke,{\k80}Joy {\k15}to{\k10}~ {\k20}you {\k45}and {\k145}me
+Comment: 1,0:02:15.15,0:02:18.15,Default,,0,0,0,karaoke,{\k115}Joy {\k40}to {\k20}the {\k115}world
+Comment: 1,0:02:18.90,0:02:21.95,Default,,0,0,0,karaoke,{\k105}All {\k20}the {\k30}boys {\k25}and {\k20}girls{\k95}~
+Comment: 1,0:02:22.55,0:02:25.70,Default,,0,0,0,karaoke,{\k130}Joy {\k40}to {\k20}the {\k115}world
+Comment: 1,0:02:26.45,0:02:29.30,Default,,0,0,0,karaoke,{\k110}Joy {\k20}to{\k20}~ {\k20}you {\k20}and {\k85}me
+Comment: 1,0:02:29.70,0:02:32.85,Default,,0,0,0,karaoke,{\k140}Joy {\k20}to {\k25}the {\k120}world
+Comment: 1,0:02:33.45,0:02:36.90,Default,,0,0,0,karaoke,{\k120}All {\k25}the {\k25}boys {\k25}and {\k20}girls{\k30}~, {\k90}now
+Comment: 1,0:02:37.20,0:02:41.00,Default,,0,0,0,karaoke,{\k55}Joy {\k25}to {\k20}the {\k25}fishes{\k25}~ {\k20}in {\k25}the {\k25}deep {\k45}blue {\k105}sea
+Comment: 1,0:02:41.10,0:02:43.90,Default,,0,0,0,karaoke,{\k75}Joy {\k10}to{\k10}~ {\k20}you {\k50}and {\k105}me
+Comment: 1,0:02:44.85,0:02:48.20,Default,,0,0,0,karaoke,{\k145}Joy {\k25}to {\k25}the {\k130}world
+Comment: 1,0:02:48.70,0:02:51.90,Default,,0,0,0,karaoke,{\k120}All {\k25}the {\k20}boys {\k25}and {\k20}girls{\k100}~
+Comment: 1,0:02:52.45,0:02:56.20,Default,,0,0,0,karaoke,{\k50}Joy {\k25}to {\k20}the {\k25}fishes{\k25}~ {\k20}in {\k25}the {\k25}deep {\k45}blue {\k105}sea
+Comment: 1,0:02:56.25,0:02:58.65,Default,,0,0,0,karaoke,{\k75}Joy {\k10}to{\k15}~ {\k15}you {\k45}and {\k70}me
+Dialogue: 1,0:00:05.20,0:00:09.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Jeremiah{\k20}~{\k25}~{\k25}~ {\k50}was {\k20}a {\k50}bull {\k115}frog
+Dialogue: 1,0:00:09.10,0:00:12.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Was {\k20}a {\k45}good {\k45}friend {\k25}of {\k120}mine
+Dialogue: 1,0:00:12.70,0:00:16.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}never{\k25}~ {\k25}understood{\k25}~{\k25}~ {\k20}a {\k25}single{\k25}~ {\k30}word {\k40}he {\k45}said
+Dialogue: 1,0:00:15.95,0:00:20.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k35}I {\k45}helped {\k55}him {\k25}drink {\k45}his {\k140}wine
+Dialogue: 1,0:00:20.00,0:00:24.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k25}he {\k20}always{\k25}~ {\k25}had {\k25}some {\k20}mighty{\k25}~ {\k50}fine {\k95}wine
+Dialogue: 1,0:00:23.80,0:00:25.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Singin’{\k10}~
+Dialogue: 1,0:00:24.25,0:00:28.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k155}Joy {\k15}to {\k15}the {\k115}world
+Dialogue: 1,0:00:28.00,0:00:32.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}All {\k20}the {\k20}boys {\k30}and {\k20}girls{\k30}~, {\k80}now
+Dialogue: 1,0:00:31.75,0:00:36.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Joy {\k25}to {\k25}the {\k20}fishes{\k25}~ {\k25}in {\k25}the {\k25}deep {\k45}blue {\k100}sea
+Dialogue: 1,0:00:35.50,0:00:39.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Joy {\k10}to{\k20}~ {\k20}you {\k45}and {\k105}me
+Dialogue: 1,0:00:39.40,0:00:43.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}If {\k45}I {\k75}were {\k20}the {\k25}king {\k25}of {\k25}the {\k85}world
+Dialogue: 1,0:00:43.00,0:00:46.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Tell {\k50}you {\k25}what {\k40}I’d {\k115}do
+Dialogue: 1,0:00:46.50,0:00:51.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’d {\k30}throw {\k25}away{\k20}~ {\k20}the {\k50}cars {\k25}and {\k20}the {\k55}bars {\k20}and {\k20}the {\k90}wars
+Dialogue: 1,0:00:50.55,0:00:54.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Make{\k25}~ {\k45}sweet {\k45}love {\k25}to {\k100}you
+Dialogue: 1,0:00:53.35,0:00:55.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Singin’{\k15}~ {\k55}now
+Dialogue: 1,0:00:54.30,0:00:58.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k135}Joy {\k25}to {\k20}the {\k125}world
+Dialogue: 1,0:00:58.00,0:01:02.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k125}All {\k20}the {\k25}boys {\k25}and {\k15}girls{\k15}~{\k75}~
+Dialogue: 1,0:01:01.80,0:01:06.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Joy {\k20}to {\k25}the {\k25}fishes{\k25}~ {\k25}in {\k25}the {\k25}deep {\k45}blue {\k100}sea
+Dialogue: 1,0:01:05.65,0:01:10.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Joy {\k10}to{\k10}~ {\k20}you {\k50}and {\k240}me
+Dialogue: 1,0:01:24.20,0:01:28.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k45}know {\k45}I {\k50}love {\k20}the {\k45}ladies{\k105}~
+Dialogue: 1,0:01:28.20,0:01:31.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Love {\k45}to {\k45}have {\k45}my {\k95}fun
+Dialogue: 1,0:01:31.45,0:01:36.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k20}a {\k45}high {\k45}night {\k30}flier{\k20}~ {\k25}and {\k20}a {\k45}rainbow{\k40}~ {\k35}rider{\k40}~
+Dialogue: 1,0:01:35.45,0:01:39.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A {\k45}straight-shootin’{\k25}~{\k25}~ {\k25}son {\k20}of {\k25}a {\k95}gun
+Dialogue: 1,0:01:38.75,0:01:43.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}said {\k25}a {\k50}straight {\k20}shootin’{\k30}~ {\k20}son {\k20}of {\k25}a {\k110}gun
+Dialogue: 1,0:01:43.25,0:01:47.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k145}Joy {\k20}to {\k25}the {\k115}world
+Dialogue: 1,0:01:47.05,0:01:51.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}All {\k20}the {\k25}boys {\k25}and {\k20}girls{\k85}~
+Dialogue: 1,0:01:50.85,0:01:55.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Joy {\k20}to {\k25}the {\k25}fishes{\k25}~ {\k20}in {\k25}the {\k25}deep {\k45}blue {\k100}sea
+Dialogue: 1,0:01:54.60,0:01:58.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Joy {\k20}to{\k10}~ {\k20}you {\k45}and {\k95}me
+Dialogue: 1,0:01:58.40,0:02:02.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k140}Joy {\k25}to {\k25}the {\k105}world
+Dialogue: 1,0:02:02.20,0:02:06.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}All {\k20}the {\k25}boys {\k25}and {\k20}girls{\k85}~
+Dialogue: 1,0:02:05.95,0:02:10.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Joy {\k25}to {\k20}the {\k25}fishes{\k25}~ {\k20}in {\k25}the {\k30}deep {\k45}blue {\k95}sea
+Dialogue: 1,0:02:09.75,0:02:13.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}Joy {\k15}to{\k10}~ {\k20}you {\k45}and {\k145}me
+Dialogue: 1,0:02:14.25,0:02:18.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k115}Joy {\k40}to {\k20}the {\k115}world
+Dialogue: 1,0:02:18.00,0:02:21.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}All {\k20}the {\k30}boys {\k25}and {\k20}girls{\k95}~
+Dialogue: 1,0:02:21.65,0:02:25.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k130}Joy {\k40}to {\k20}the {\k115}world
+Dialogue: 1,0:02:25.55,0:02:29.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k110}Joy {\k20}to{\k20}~ {\k20}you {\k20}and {\k85}me
+Dialogue: 1,0:02:28.80,0:02:32.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k140}Joy {\k20}to {\k25}the {\k120}world
+Dialogue: 1,0:02:32.55,0:02:36.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}All {\k25}the {\k25}boys {\k25}and {\k20}girls{\k30}~, {\k90}now
+Dialogue: 1,0:02:36.30,0:02:41.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Joy {\k25}to {\k20}the {\k25}fishes{\k25}~ {\k20}in {\k25}the {\k25}deep {\k45}blue {\k105}sea
+Dialogue: 1,0:02:40.20,0:02:43.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Joy {\k10}to{\k10}~ {\k20}you {\k50}and {\k105}me
+Dialogue: 1,0:02:43.95,0:02:48.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k145}Joy {\k25}to {\k25}the {\k130}world
+Dialogue: 1,0:02:47.80,0:02:51.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}All {\k25}the {\k20}boys {\k25}and {\k20}girls{\k100}~
+Dialogue: 1,0:02:51.55,0:02:56.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Joy {\k25}to {\k20}the {\k25}fishes{\k25}~ {\k20}in {\k25}the {\k25}deep {\k45}blue {\k105}sea
+Dialogue: 1,0:02:55.35,0:02:58.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Joy {\k10}to{\k15}~ {\k15}you {\k45}and {\k70}me

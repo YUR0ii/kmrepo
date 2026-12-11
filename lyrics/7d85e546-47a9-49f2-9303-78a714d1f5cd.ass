@@ -1,0 +1,132 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Time Stand Still
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:10.00,0:00:13.13,Default,,0,0,0,karaoke,{\k21}I {\k21}turn {\k43}my {\k43}back {\k21}to {\k27}the {\k124}wind
+Comment: 1,0:00:13.47,0:00:15.20,Default,,0,0,0,karaoke,{\k16}To {\k37}catch {\k32}my {\k75}breath
+Comment: 1,0:00:15.21,0:00:17.48,Default,,0,0,0,karaoke,{\k21}Be{\k27}fore {\k21}I {\k27}start {\k21}off {\k16}a{\k81}gain
+Comment: 1,0:00:18.25,0:00:21.60,Default,,0,0,0,karaoke,{\k21}Dri{\k27}ven {\k37}on {\k21}with{\k27}out {\k16}a {\k27}mo{\k21}ment {\k21}to {\k103}spend
+Comment: 1,0:00:21.72,0:00:23.01,Default,,0,0,0,karaoke,{\k21}To {\k32}pass {\k16}an {\k21}e{\k21}ven{\k5}ing
+Comment: 1,0:00:22.97,0:00:25.84,Default,,0,0,0,karaoke,{\k27}With {\k43}drink {\k21}and {\k21}a {\k27}frie{\k135}nd
+Comment: 1,0:00:27.36,0:00:30.72,Default,,0,0,0,karaoke,{\k27}I {\k21}let {\k32}my {\k48}skin {\k37}get {\k48}too {\k108}thin
+Comment: 1,0:00:30.84,0:00:32.57,Default,,0,0,0,karaoke,{\k27}I’d {\k21}like {\k21}to{\k21}~ {\k70}pause
+Comment: 1,0:00:32.57,0:00:35.50,Default,,0,0,0,karaoke,{\k27}No {\k21}matt{\k43}er {\k43}what {\k21}I {\k21}pre{\k103}tend
+Comment: 1,0:00:35.61,0:00:36.91,Default,,0,0,0,karaoke,{\k27}Like {\k21}some {\k21}pil{\k48}grim
+Comment: 1,0:00:36.92,0:00:38.97,Default,,0,0,0,karaoke,{\k27}Who {\k21}learns {\k21}to {\k21}trans{\k21}~{\k81}cend
+Comment: 1,0:00:39.09,0:00:44.18,Default,,0,0,0,karaoke,{\k43}Learns {\k27}to {\k21}live {\k21}as {\k21}if {\k21}each {\k43}step {\k21}was {\k21}the {\k21}end{\k233}~
+Comment: 1,0:00:54.29,0:00:55.63,Default,,0,0,0,karaoke,{\k27}I’m {\k21}not {\k21}look{\k21}ing {\k32}back
+Comment: 1,0:00:55.59,0:00:59.38,Default,,0,0,0,karaoke,{\k27}But {\k21}I {\k37}want {\k21}to {\k21}look {\k21}a{\k43}round {\k32}me {\k141}now
+Comment: 1,0:01:01.23,0:01:02.80,Default,,0,0,0,karaoke,{\k27}See {\k21}more {\k16}of {\k21}the {\k43}peo{\k16}ple
+Comment: 1,0:01:02.75,0:01:06.71,Default,,0,0,0,karaoke,{\k27}And {\k21}the {\k21}pla{\k21}ces {\k21}that {\k21}sur{\k37}round {\k16}me{\k27}~ {\k168}now
+Comment: 1,0:01:07.04,0:01:09.69,Default,,0,0,0,karaoke,{\k48}Time {\k43}Stand {\k162}still
+Comment: 1,0:01:11.87,0:01:16.64,Default,,0,0,0,karaoke,{\k43}Freeze {\k27}this {\k43}mo{\k43}ment {\k21}a {\k21}lit{\k21}tle {\k21}bit {\k43}lon{\k21}ger{\k157}~
+Comment: 1,0:01:18.17,0:01:23.21,Default,,0,0,0,karaoke,{\k48}Make {\k43}each {\k43}sen{\k43}sa{\k37}tion {\k21}a {\k21}lit{\k27}tle {\k21}bit {\k37}stron{\k21}ger{\k124}~
+Comment: 1,0:01:25.55,0:01:30.48,Default,,0,0,0,karaoke,{\k27}Ex{\k21}per{\k21}ien{\k37}ce {\k119}slips {\k21}~ {\k27}a{\k206}way
+Comment: 1,0:01:32.44,0:01:36.99,Default,,0,0,0,karaoke,{\k37}Ex{\k27}per{\k21}ien{\k37}ce {\k108}slips {\k27}~ {\k32}a{\k151}way
+Comment: 1,0:01:37.44,0:01:40.36,Default,,0,0,0,karaoke,{\k48}Time {\k48}Stands {\k184}still
+Comment: 1,0:01:41.99,0:01:44.70,Default,,0,0,0,karaoke,{\k21}I {\k27}turn {\k37}my {\k43}face {\k21}to {\k21}the {\k86}sun
+Comment: 1,0:01:45.47,0:01:47.36,Default,,0,0,0,karaoke,{\k21}I {\k37}Close {\k27}my {\k92}eyes
+Comment: 1,0:01:47.42,0:01:49.42,Default,,0,0,0,karaoke,{\k27}Let {\k21}my {\k21}de{\k21}fen{\k21}ces {\k75}down
+Comment: 1,0:01:50.24,0:01:54.04,Default,,0,0,0,karaoke,{\k27}All {\k27}those {\k37}wounds {\k27}that {\k21}I {\k43}can’t {\k21}get {\k21}un{\k141}wound
+Comment: 1,0:01:56.00,0:01:59.35,Default,,0,0,0,karaoke,{\k16}I {\k21}let {\k48}my {\k43}past {\k43}go {\k43}too {\k108}fast
+Comment: 1,0:01:59.47,0:02:01.53,Default,,0,0,0,karaoke,{\k21}No {\k43}time {\k21}to {\k108}pause
+Comment: 1,0:02:01.64,0:02:04.08,Default,,0,0,0,karaoke,{\k21}If {\k16}I {\k16}could {\k27}slow {\k27}it {\k21}all {\k103}down
+Comment: 1,0:02:04.19,0:02:05.43,Default,,0,0,0,karaoke,{\k21}Like {\k21}some {\k27}cap{\k43}tain
+Comment: 1,0:02:05.44,0:02:07.55,Default,,0,0,0,karaoke,{\k21}Whose {\k27}ship {\k27}runs {\k21}a{\k103}ground
+Comment: 1,0:02:07.94,0:02:12.65,Default,,0,0,0,karaoke,{\k21}I {\k16}can {\k27}wait {\k21}un{\k21}til {\k16}the {\k43}tide {\k27}comes {\k21}a{\k21}~{\k222}round
+Comment: 1,0:02:15.92,0:02:17.27,Default,,0,0,0,karaoke,{\k21}I’m {\k21}not {\k21}look{\k21}ing {\k37}back
+Comment: 1,0:02:17.22,0:02:21.12,Default,,0,0,0,karaoke,{\k27}But {\k21}I {\k37}want {\k21}to {\k21}look {\k21}a{\k43}round {\k32}me {\k151}now
+Comment: 1,0:02:22.87,0:02:24.43,Default,,0,0,0,karaoke,{\k27}See {\k21}more {\k21}of {\k21}the {\k32}peo{\k21}ple
+Comment: 1,0:02:24.44,0:02:28.56,Default,,0,0,0,karaoke,{\k21}And {\k21}the {\k21}pla{\k21}ces {\k21}that {\k21}sur{\k37}round {\k27}me{\k21}~ {\k21}now{\k162}~
+Comment: 1,0:02:30.41,0:02:35.12,Default,,0,0,0,karaoke,{\k37}Freeze {\k32}this {\k37}mo{\k43}ment {\k27}a {\k21}lit{\k21}tle {\k21}bit {\k43}lon{\k21}ger{\k151}~
+Comment: 1,0:02:36.76,0:02:41.80,Default,,0,0,0,karaoke,{\k43}Make {\k43}each {\k43}sen{\k43}sa{\k43}tion {\k21}a {\k27}lit{\k16}tle {\k21}bit {\k37}stron{\k27}ger{\k124}~
+Comment: 1,0:02:43.87,0:02:48.96,Default,,0,0,0,karaoke,{\k27}Make {\k43}each {\k48}im{\k37}pres{\k37}sion, {\k27}a {\k21}lit{\k21}tle {\k21}bit {\k43}stron{\k27}ger{\k141}~
+Comment: 1,0:02:51.03,0:02:55.64,Default,,0,0,0,karaoke,{\k48}Freeze {\k43}this {\k43}mo{\k37}tion {\k21}a {\k21}lit{\k27}tle {\k16}bit {\k43}lon{\k21}ger{\k124}~
+Comment: 1,0:02:57.98,0:03:02.75,Default,,0,0,0,karaoke,{\k27}The {\k21}in{\k21}no{\k48}cence {\k97}slips {\k32}~ {\k27}a{\k189}way
+Comment: 1,0:03:04.93,0:03:09.59,Default,,0,0,0,karaoke,{\k27}The {\k21}in{\k21}no{\k43}cence {\k108}slips {\k32}~ {\k27}a{\k173}way
+Comment: 1,0:03:09.92,0:03:11.98,Default,,0,0,0,karaoke,{\k43}Time {\k43}stand {\k108}still
+Comment: 1,0:03:12.96,0:03:16.81,Default,,0,0,0,karaoke,{\k43}Time {\k43}stand {\k287}still
+Comment: 1,0:03:50.96,0:03:52.25,Default,,0,0,0,karaoke,{\k21}I’m {\k21}not {\k21}look{\k21}ing {\k32}back
+Comment: 1,0:03:52.26,0:03:56.16,Default,,0,0,0,karaoke,{\k21}But {\k21}I {\k43}want {\k21}to {\k21}look {\k21}a{\k43}round {\k32}me {\k151}now
+Comment: 1,0:03:57.90,0:03:59.52,Default,,0,0,0,karaoke,{\k21}See {\k21}more {\k21}of {\k21}the {\k37}peo{\k27}ple
+Comment: 1,0:03:59.53,0:04:03.70,Default,,0,0,0,karaoke,{\k16}And {\k16}the {\k21}pla{\k27}ces {\k21}that {\k21}sur{\k27}round {\k37}me{\k27}~ {\k21}now{\k168}~
+Comment: 1,0:04:06.26,0:04:10.05,Default,,0,0,0,karaoke,{\k43}Time {\k48}stand {\k276}still
+Comment: 1,0:04:13.92,0:04:16.08,Default,,0,0,0,karaoke,{\k48}Sum{\k21}mer’s {\k21}go{\k43}ing {\k70}fast
+Comment: 1,0:04:16.09,0:04:19.12,Default,,0,0,0,karaoke,{\k48}Nights {\k21}grow{\k21}ing {\k43}col{\k21}~{\k135}der
+Comment: 1,0:04:20.86,0:04:22.65,Default,,0,0,0,karaoke,{\k48}Chil{\k21}dren {\k21}grow{\k43}ing {\k32}up
+Comment: 1,0:04:22.60,0:04:26.07,Default,,0,0,0,karaoke,{\k43}Old {\k43}friends {\k21}grow{\k21}ing {\k43}ol{\k27}~{\k135}der
+Comment: 1,0:04:28.25,0:04:33.01,Default,,0,0,0,karaoke,{\k54}Freeze {\k32}this {\k37}mo{\k43}ment {\k27}a {\k21}lit{\k21}tle {\k21}bit {\k37}lon{\k27}ger{\k141}~
+Comment: 1,0:04:34.76,0:04:39.85,Default,,0,0,0,karaoke,{\k48}Make {\k43}each {\k43}sen{\k43}sa{\k37}tion {\k21}a {\k21}lit{\k21}tle {\k21}bit {\k43}stron{\k151}ger
+Comment: 1,0:04:42.14,0:04:46.91,Default,,0,0,0,karaoke,{\k27}Ex{\k21}per{\k21}ien{\k37}ce {\k103}slips {\k37}~ {\k21}a{\k195}way
+Comment: 1,0:04:49.09,0:04:53.31,Default,,0,0,0,karaoke,{\k27}Ex{\k21}per{\k21}ien{\k43}ce {\k103}slips {\k27}~ {\k16}a{\k151}way
+Comment: 1,0:04:56.03,0:04:59.83,Default,,0,0,0,karaoke,{\k27}The {\k21}in{\k21}no{\k48}cence {\k97}slips {\k21}~ {\k43}a{\k86}way
+Dialogue: 1,0:00:09.10,0:00:13.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}turn {\k43}my {\k43}back {\k21}to {\k27}the {\k124}wind
+Dialogue: 1,0:00:12.57,0:00:15.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}To {\k37}catch {\k32}my {\k75}breath
+Dialogue: 1,0:00:14.31,0:00:17.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Be{\k27}fore {\k21}I {\k27}start {\k21}off {\k16}a{\k81}gain
+Dialogue: 1,0:00:17.35,0:00:21.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Dri{\k27}ven {\k37}on {\k21}with{\k27}out {\k16}a {\k27}mo{\k21}ment {\k21}to {\k103}spend
+Dialogue: 1,0:00:20.82,0:00:23.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}To {\k32}pass {\k16}an {\k21}e{\k21}ven{\k5}ing
+Dialogue: 1,0:00:22.07,0:00:25.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}With {\k43}drink {\k21}and {\k21}a {\k27}frie{\k135}nd
+Dialogue: 1,0:00:26.46,0:00:30.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k21}let {\k32}my {\k48}skin {\k37}get {\k48}too {\k108}thin
+Dialogue: 1,0:00:29.94,0:00:32.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I’d {\k21}like {\k21}to{\k21}~ {\k70}pause
+Dialogue: 1,0:00:31.67,0:00:35.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}No {\k21}matt{\k43}er {\k43}what {\k21}I {\k21}pre{\k103}tend
+Dialogue: 1,0:00:34.71,0:00:36.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Like {\k21}some {\k21}pil{\k48}grim
+Dialogue: 1,0:00:36.02,0:00:38.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Who {\k21}learns {\k21}to {\k21}trans{\k21}~{\k81}cend
+Dialogue: 1,0:00:38.19,0:00:44.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Learns {\k27}to {\k21}live {\k21}as {\k21}if {\k21}each {\k43}step {\k21}was {\k21}the {\k21}end{\k233}~
+Dialogue: 1,0:00:53.39,0:00:55.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I’m {\k21}not {\k21}look{\k21}ing {\k32}back
+Dialogue: 1,0:00:54.69,0:00:59.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k21}I {\k37}want {\k21}to {\k21}look {\k21}a{\k43}round {\k32}me {\k141}now
+Dialogue: 1,0:01:00.33,0:01:02.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}See {\k21}more {\k16}of {\k21}the {\k43}peo{\k16}ple
+Dialogue: 1,0:01:01.85,0:01:06.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k21}the {\k21}pla{\k21}ces {\k21}that {\k21}sur{\k37}round {\k16}me{\k27}~ {\k168}now
+Dialogue: 1,0:01:06.14,0:01:09.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Time {\k43}Stand {\k162}still
+Dialogue: 1,0:01:10.97,0:01:16.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Freeze {\k27}this {\k43}mo{\k43}ment {\k21}a {\k21}lit{\k21}tle {\k21}bit {\k43}lon{\k21}ger{\k157}~
+Dialogue: 1,0:01:17.27,0:01:23.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Make {\k43}each {\k43}sen{\k43}sa{\k37}tion {\k21}a {\k21}lit{\k27}tle {\k21}bit {\k37}stron{\k21}ger{\k124}~
+Dialogue: 1,0:01:24.65,0:01:30.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ex{\k21}per{\k21}ien{\k37}ce {\k119}slips {\k21}~ {\k27}a{\k206}way
+Dialogue: 1,0:01:31.54,0:01:36.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Ex{\k27}per{\k21}ien{\k37}ce {\k108}slips {\k27}~ {\k32}a{\k151}way
+Dialogue: 1,0:01:36.54,0:01:40.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Time {\k48}Stands {\k184}still
+Dialogue: 1,0:01:41.09,0:01:44.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k27}turn {\k37}my {\k43}face {\k21}to {\k21}the {\k86}sun
+Dialogue: 1,0:01:44.57,0:01:47.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k37}Close {\k27}my {\k92}eyes
+Dialogue: 1,0:01:46.52,0:01:49.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Let {\k21}my {\k21}de{\k21}fen{\k21}ces {\k75}down
+Dialogue: 1,0:01:49.34,0:01:54.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}All {\k27}those {\k37}wounds {\k27}that {\k21}I {\k43}can’t {\k21}get {\k21}un{\k141}wound
+Dialogue: 1,0:01:55.10,0:01:59.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k21}let {\k48}my {\k43}past {\k43}go {\k43}too {\k108}fast
+Dialogue: 1,0:01:58.57,0:02:01.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}No {\k43}time {\k21}to {\k108}pause
+Dialogue: 1,0:02:00.74,0:02:04.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}If {\k16}I {\k16}could {\k27}slow {\k27}it {\k21}all {\k103}down
+Dialogue: 1,0:02:03.29,0:02:05.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Like {\k21}some {\k27}cap{\k43}tain
+Dialogue: 1,0:02:04.54,0:02:07.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Whose {\k27}ship {\k27}runs {\k21}a{\k103}ground
+Dialogue: 1,0:02:07.04,0:02:12.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k16}can {\k27}wait {\k21}un{\k21}til {\k16}the {\k43}tide {\k27}comes {\k21}a{\k21}~{\k222}round
+Dialogue: 1,0:02:15.02,0:02:17.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k21}not {\k21}look{\k21}ing {\k37}back
+Dialogue: 1,0:02:16.32,0:02:21.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k21}I {\k37}want {\k21}to {\k21}look {\k21}a{\k43}round {\k32}me {\k151}now
+Dialogue: 1,0:02:21.97,0:02:24.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}See {\k21}more {\k21}of {\k21}the {\k32}peo{\k21}ple
+Dialogue: 1,0:02:23.54,0:02:28.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}the {\k21}pla{\k21}ces {\k21}that {\k21}sur{\k37}round {\k27}me{\k21}~ {\k21}now{\k162}~
+Dialogue: 1,0:02:29.51,0:02:35.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Freeze {\k32}this {\k37}mo{\k43}ment {\k27}a {\k21}lit{\k21}tle {\k21}bit {\k43}lon{\k21}ger{\k151}~
+Dialogue: 1,0:02:35.86,0:02:41.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Make {\k43}each {\k43}sen{\k43}sa{\k43}tion {\k21}a {\k27}lit{\k16}tle {\k21}bit {\k37}stron{\k27}ger{\k124}~
+Dialogue: 1,0:02:42.97,0:02:48.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Make {\k43}each {\k48}im{\k37}pres{\k37}sion, {\k27}a {\k21}lit{\k21}tle {\k21}bit {\k43}stron{\k27}ger{\k141}~
+Dialogue: 1,0:02:50.13,0:02:55.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Freeze {\k43}this {\k43}mo{\k37}tion {\k21}a {\k21}lit{\k27}tle {\k16}bit {\k43}lon{\k21}ger{\k124}~
+Dialogue: 1,0:02:57.08,0:03:02.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k21}in{\k21}no{\k48}cence {\k97}slips {\k32}~ {\k27}a{\k189}way
+Dialogue: 1,0:03:04.03,0:03:09.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k21}in{\k21}no{\k43}cence {\k108}slips {\k32}~ {\k27}a{\k173}way
+Dialogue: 1,0:03:09.02,0:03:11.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Time {\k43}stand {\k108}still
+Dialogue: 1,0:03:12.06,0:03:16.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Time {\k43}stand {\k287}still
+Dialogue: 1,0:03:50.06,0:03:52.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k21}not {\k21}look{\k21}ing {\k32}back
+Dialogue: 1,0:03:51.36,0:03:56.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k21}I {\k43}want {\k21}to {\k21}look {\k21}a{\k43}round {\k32}me {\k151}now
+Dialogue: 1,0:03:57.00,0:03:59.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}See {\k21}more {\k21}of {\k21}the {\k37}peo{\k27}ple
+Dialogue: 1,0:03:58.63,0:04:03.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k16}the {\k21}pla{\k27}ces {\k21}that {\k21}sur{\k27}round {\k37}me{\k27}~ {\k21}now{\k168}~
+Dialogue: 1,0:04:05.36,0:04:10.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Time {\k48}stand {\k276}still
+Dialogue: 1,0:04:13.02,0:04:16.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Sum{\k21}mer’s {\k21}go{\k43}ing {\k70}fast
+Dialogue: 1,0:04:15.19,0:04:19.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Nights {\k21}grow{\k21}ing {\k43}col{\k21}~{\k135}der
+Dialogue: 1,0:04:19.96,0:04:22.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Chil{\k21}dren {\k21}grow{\k43}ing {\k32}up
+Dialogue: 1,0:04:21.70,0:04:26.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Old {\k43}friends {\k21}grow{\k21}ing {\k43}ol{\k27}~{\k135}der
+Dialogue: 1,0:04:27.35,0:04:33.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Freeze {\k32}this {\k37}mo{\k43}ment {\k27}a {\k21}lit{\k21}tle {\k21}bit {\k37}lon{\k27}ger{\k141}~
+Dialogue: 1,0:04:33.86,0:04:39.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Make {\k43}each {\k43}sen{\k43}sa{\k37}tion {\k21}a {\k21}lit{\k21}tle {\k21}bit {\k43}stron{\k151}ger
+Dialogue: 1,0:04:41.24,0:04:46.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ex{\k21}per{\k21}ien{\k37}ce {\k103}slips {\k37}~ {\k21}a{\k195}way
+Dialogue: 1,0:04:48.19,0:04:53.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ex{\k21}per{\k21}ien{\k43}ce {\k103}slips {\k27}~ {\k16}a{\k151}way
+Dialogue: 1,0:04:55.13,0:04:59.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k21}in{\k21}no{\k48}cence {\k97}slips {\k21}~ {\k43}a{\k86}way

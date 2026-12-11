@@ -1,0 +1,94 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Dreams
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:34.92,0:00:38.28,Default,,0,0,0,karaoke,{\k99}Oh! {\k93}my {\k134}life
+Comment: 1,0:00:38.30,0:00:42.01,Default,,0,0,0,karaoke,{\k29}Is {\k29}chan{\k46}ging {\k34}e{\k23}ve{\k34}ry{\k163}day
+Comment: 1,0:00:42.03,0:00:47.49,Default,,0,0,0,karaoke,{\k34}In {\k29}eve{\k46}ry {\k40}pos{\k23}si{\k23}ble {\k34}way{\k303}~
+Comment: 1,0:00:49.61,0:00:53.32,Default,,0,0,0,karaoke,{\k34}And {\k87}oh! {\k93}my {\k145}dreams,
+Comment: 1,0:00:53.34,0:00:56.99,Default,,0,0,0,karaoke,{\k23}It’s {\k34}ne{\k40}ver {\k40}quite {\k23}as {\k29}it {\k163}seems,
+Comment: 1,0:00:57.30,0:01:01.42,Default,,0,0,0,karaoke,{\k40}Ne{\k34}ver {\k46}quite {\k29}as {\k17}it {\k40}see{\k192}~ms
+Comment: 1,0:01:03.66,0:01:07.43,Default,,0,0,0,karaoke,{\k23}I {\k29}know {\k40}I’ve {\k46}felt {\k46}like {\k52}this {\k46}be{\k81}fore,
+Comment: 1,0:01:07.50,0:01:11.57,Default,,0,0,0,karaoke,{\k23}But {\k23}now {\k34}I’m {\k46}fee{\k23}ling {\k29}it {\k40}e{\k46}ven {\k128}more
+Comment: 1,0:01:12.05,0:01:16.70,Default,,0,0,0,karaoke,{\k23}Be{\k34}cause {\k40}it {\k46}came {\k46}from {\k262}you
+Comment: 1,0:01:18.64,0:01:22.29,Default,,0,0,0,karaoke,{\k23}And {\k23}then {\k46}I {\k46}o{\k40}pen {\k52}up {\k46}and {\k75}see
+Comment: 1,0:01:22.37,0:01:26.32,Default,,0,0,0,karaoke,{\k23}The {\k23}per{\k40}son {\k52}fal{\k34}ling {\k52}here {\k52}is {\k104}me,
+Comment: 1,0:01:26.92,0:01:31.45,Default,,0,0,0,karaoke,{\k23}A {\k23}diffe{\k52}rent {\k58}way {\k40}to {\k244}be
+Comment: 1,0:01:33.39,0:01:35.47,Default,,0,0,0,karaoke,{\k116}La{\k81}~
+Comment: 1,0:01:35.60,0:01:38.85,Default,,0,0,0,karaoke,{\k34}La{\k29}~ {\k34}ra {\k122}ah{\k93}~
+Comment: 1,0:01:39.33,0:01:42.23,Default,,0,0,0,karaoke,{\k34}La {\k23}ra {\k23}la {\k99}ah{\k99}~
+Comment: 1,0:01:43.07,0:01:45.56,Default,,0,0,0,karaoke,{\k34}La{\k23}~ {\k46}ra {\k64}ah{\k69}~
+Comment: 1,0:01:45.63,0:01:49.23,Default,,0,0,0,karaoke,{\k11}La{\k29}~ {\k81}ah{\k93}~{\k134}~
+Comment: 1,0:01:49.59,0:01:53.02,Default,,0,0,0,karaoke,{\k93}I {\k93}want {\k145}more,
+Comment: 1,0:01:53.03,0:01:56.75,Default,,0,0,0,karaoke,{\k23}Im{\k34}pos{\k40}si{\k46}ble {\k23}to {\k23}ig{\k169}nore,
+Comment: 1,0:01:56.82,0:02:02.11,Default,,0,0,0,karaoke,{\k29}Im{\k29}pos{\k40}si{\k40}ble {\k29}to {\k23}ig{\k34}nore{\k291}~
+Comment: 1,0:02:04.29,0:02:08.00,Default,,0,0,0,karaoke,{\k34}And {\k93}they’ll {\k93}come {\k139}true,
+Comment: 1,0:02:08.07,0:02:11.67,Default,,0,0,0,karaoke,{\k29}Im{\k23}pos{\k34}si{\k40}ble {\k34}not {\k34}to {\k151}do,
+Comment: 1,0:02:11.69,0:02:16.04,Default,,0,0,0,karaoke,{\k29}Im{\k29}pos{\k40}si{\k46}ble {\k23}not {\k23}to {\k29}do{\k204}~
+Comment: 1,0:02:18.22,0:02:21.87,Default,,0,0,0,karaoke,{\k29}And {\k23}now {\k46}I {\k46}tell {\k46}you {\k46}o{\k52}pen{\k64}ly,
+Comment: 1,0:02:21.89,0:02:26.01,Default,,0,0,0,karaoke,{\k34}You {\k23}have {\k46}my {\k46}heart {\k64}and so {\k34}don’t {\k46}hurt {\k104}me
+Comment: 1,0:02:26.67,0:02:31.09,Default,,0,0,0,karaoke,{\k23}You’re {\k29}what {\k40}I {\k46}could{\k46}n’t {\k244}find
+Comment: 1,0:02:33.26,0:02:36.92,Default,,0,0,0,karaoke,{\k23}A {\k23}to{\k40}tal{\k58}ly {\k40}a{\k46}ma{\k40}zing {\k81}mind,
+Comment: 1,0:02:36.93,0:02:41.17,Default,,0,0,0,karaoke,{\k29}So {\k23}un{\k40}der{\k46}stan{\k40}ding {\k52}and {\k46}so {\k134}kind
+Comment: 1,0:02:41.60,0:02:46.18,Default,,0,0,0,karaoke,{\k23}You’re {\k23}eve{\k46}ry{\k58}thing {\k40}to {\k256}me
+Comment: 1,0:02:49.29,0:02:56.50,Default,,0,0,0,karaoke,{\k93}Oh! {\k93}my {\k163}life {\k23}is {\k29}chan{\k40}ging {\k46}e{\k23}ve{\k34}ry{\k163}day
+Comment: 1,0:02:56.52,0:03:01.23,Default,,0,0,0,karaoke,{\k23}In {\k29}eve{\k40}ry {\k46}pos{\k29}si{\k17}ble {\k34}way{\k239}~
+Comment: 1,0:03:03.98,0:03:07.70,Default,,0,0,0,karaoke,{\k34}And {\k87}oh, {\k87}my {\k151}dreams,
+Comment: 1,0:03:07.71,0:03:11.31,Default,,0,0,0,karaoke,{\k23}It’s {\k29}ne{\k40}ver {\k46}quite {\k29}as {\k29}it {\k151}seems,
+Comment: 1,0:03:11.44,0:03:14.28,Default,,0,0,0,karaoke,{\k29}’Cause {\k40}you’re {\k34}a {\k58}dream {\k34}to {\k75}me,
+Comment: 1,0:03:14.30,0:03:17.78,Default,,0,0,0,karaoke,{\k69}Dream {\k29}to {\k239}me
+Comment: 1,0:03:32.90,0:03:39.53,Default,,0,0,0,karaoke,{\k134}La{\k157}~ {\k23}la{\k17}~{\k34}~{\k29}~{\k29}~ {\k40}ra {\k81}la {\k75}ra{\k29}~
+Comment: 1,0:03:39.54,0:03:45.24,Default,,0,0,0,karaoke,{\k17}La{\k11}~{\k17}~{\k17}~{\k23}~{\k93}~ {\k23}la{\k11}~{\k11}~{\k23}~{\k29}~{\k46}~ {\k40}ah{\k192}~
+Comment: 1,0:03:47.24,0:03:54.22,Default,,0,0,0,karaoke,{\k151}La{\k145}~ {\k40}la{\k29}~{\k23}~{\k29}~{\k46}~ {\k23}rh {\k87}la {\k64}ra{\k46}~
+Comment: 1,0:03:54.23,0:03:58.94,Default,,0,0,0,karaoke,{\k17}La{\k11}~{\k17}~{\k17}~{\k23}~{\k93}~ {\k23}la{\k11}~{\k11}~{\k23}~{\k29}~{\k46}~ {\k40}ah{\k93}~
+Dialogue: 1,0:00:34.02,0:00:38.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k99}Oh! {\k93}my {\k134}life
+Dialogue: 1,0:00:37.40,0:00:42.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Is {\k29}chan{\k46}ging {\k34}e{\k23}ve{\k34}ry{\k163}day
+Dialogue: 1,0:00:41.13,0:00:47.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}In {\k29}eve{\k46}ry {\k40}pos{\k23}si{\k23}ble {\k34}way{\k303}~
+Dialogue: 1,0:00:48.71,0:00:53.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k87}oh! {\k93}my {\k145}dreams,
+Dialogue: 1,0:00:52.44,0:00:56.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k34}ne{\k40}ver {\k40}quite {\k23}as {\k29}it {\k163}seems,
+Dialogue: 1,0:00:56.40,0:01:01.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Ne{\k34}ver {\k46}quite {\k29}as {\k17}it {\k40}see{\k192}~ms
+Dialogue: 1,0:01:02.76,0:01:07.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k29}know {\k40}I’ve {\k46}felt {\k46}like {\k52}this {\k46}be{\k81}fore,
+Dialogue: 1,0:01:06.60,0:01:11.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k23}now {\k34}I’m {\k46}fee{\k23}ling {\k29}it {\k40}e{\k46}ven {\k128}more
+Dialogue: 1,0:01:11.15,0:01:16.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Be{\k34}cause {\k40}it {\k46}came {\k46}from {\k262}you
+Dialogue: 1,0:01:17.74,0:01:22.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}then {\k46}I {\k46}o{\k40}pen {\k52}up {\k46}and {\k75}see
+Dialogue: 1,0:01:21.47,0:01:26.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k23}per{\k40}son {\k52}fal{\k34}ling {\k52}here {\k52}is {\k104}me,
+Dialogue: 1,0:01:26.02,0:01:31.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k23}diffe{\k52}rent {\k58}way {\k40}to {\k244}be
+Dialogue: 1,0:01:32.49,0:01:35.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k116}La{\k81}~
+Dialogue: 1,0:01:34.70,0:01:38.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}La{\k29}~ {\k34}ra {\k122}ah{\k93}~
+Dialogue: 1,0:01:38.43,0:01:42.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}La {\k23}ra {\k23}la {\k99}ah{\k99}~
+Dialogue: 1,0:01:42.17,0:01:45.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}La{\k23}~ {\k46}ra {\k64}ah{\k69}~
+Dialogue: 1,0:01:44.73,0:01:49.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}La{\k29}~ {\k81}ah{\k93}~{\k134}~
+Dialogue: 1,0:01:48.69,0:01:53.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}I {\k93}want {\k145}more,
+Dialogue: 1,0:01:52.13,0:01:56.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Im{\k34}pos{\k40}si{\k46}ble {\k23}to {\k23}ig{\k169}nore,
+Dialogue: 1,0:01:55.92,0:02:02.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Im{\k29}pos{\k40}si{\k40}ble {\k29}to {\k23}ig{\k34}nore{\k291}~
+Dialogue: 1,0:02:03.39,0:02:08.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k93}they’ll {\k93}come {\k139}true,
+Dialogue: 1,0:02:07.17,0:02:11.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Im{\k23}pos{\k34}si{\k40}ble {\k34}not {\k34}to {\k151}do,
+Dialogue: 1,0:02:10.79,0:02:16.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Im{\k29}pos{\k40}si{\k46}ble {\k23}not {\k23}to {\k29}do{\k204}~
+Dialogue: 1,0:02:17.32,0:02:21.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k23}now {\k46}I {\k46}tell {\k46}you {\k46}o{\k52}pen{\k64}ly,
+Dialogue: 1,0:02:20.99,0:02:26.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You {\k23}have {\k46}my {\k46}heart {\k64}and so {\k34}don’t {\k46}hurt {\k104}me
+Dialogue: 1,0:02:25.77,0:02:31.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You’re {\k29}what {\k40}I {\k46}could{\k46}n’t {\k244}find
+Dialogue: 1,0:02:32.36,0:02:36.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k23}to{\k40}tal{\k58}ly {\k40}a{\k46}ma{\k40}zing {\k81}mind,
+Dialogue: 1,0:02:36.03,0:02:41.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}So {\k23}un{\k40}der{\k46}stan{\k40}ding {\k52}and {\k46}so {\k134}kind
+Dialogue: 1,0:02:40.70,0:02:46.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You’re {\k23}eve{\k46}ry{\k58}thing {\k40}to {\k256}me
+Dialogue: 1,0:02:48.39,0:02:56.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Oh! {\k93}my {\k163}life {\k23}is {\k29}chan{\k40}ging {\k46}e{\k23}ve{\k34}ry{\k163}day
+Dialogue: 1,0:02:55.62,0:03:01.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k29}eve{\k40}ry {\k46}pos{\k29}si{\k17}ble {\k34}way{\k239}~
+Dialogue: 1,0:03:03.08,0:03:07.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k87}oh, {\k87}my {\k151}dreams,
+Dialogue: 1,0:03:06.81,0:03:11.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k29}ne{\k40}ver {\k46}quite {\k29}as {\k29}it {\k151}seems,
+Dialogue: 1,0:03:10.54,0:03:14.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}’Cause {\k40}you’re {\k34}a {\k58}dream {\k34}to {\k75}me,
+Dialogue: 1,0:03:13.40,0:03:17.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Dream {\k29}to {\k239}me
+Dialogue: 1,0:03:32.00,0:03:39.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k134}La{\k157}~ {\k23}la{\k17}~{\k34}~{\k29}~{\k29}~ {\k40}ra {\k81}la {\k75}ra{\k29}~
+Dialogue: 1,0:03:38.64,0:03:45.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}La{\k11}~{\k17}~{\k17}~{\k23}~{\k93}~ {\k23}la{\k11}~{\k11}~{\k23}~{\k29}~{\k46}~ {\k40}ah{\k192}~
+Dialogue: 1,0:03:46.34,0:03:54.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k151}La{\k145}~ {\k40}la{\k29}~{\k23}~{\k29}~{\k46}~ {\k23}rh {\k87}la {\k64}ra{\k46}~
+Dialogue: 1,0:03:53.33,0:03:58.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}La{\k11}~{\k17}~{\k17}~{\k23}~{\k93}~ {\k23}la{\k11}~{\k11}~{\k23}~{\k29}~{\k46}~ {\k40}ah{\k93}~

@@ -1,0 +1,154 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Papercut
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:26.59,0:00:28.19,Default,,0,0,0,karaoke,{\k20}Why {\k10}does {\k10}it {\k20}feel {\k20}like {\k20}night {\k10}to{\k40}day?
+Comment: 1,0:00:28.19,0:00:29.79,Default,,0,0,0,karaoke,{\k10}Some{\k10}thing {\k20}in {\k20}here’s {\k20}not {\k20}right {\k10}to{\k40}day
+Comment: 1,0:00:29.79,0:00:31.39,Default,,0,0,0,karaoke,{\k10}Why {\k10}am {\k20}I {\k20}so {\k20}up{\k20}tight {\k10}to{\k40}day?
+Comment: 1,0:00:31.39,0:00:32.99,Default,,0,0,0,karaoke,{\k20}Pa{\k10}ra{\k20}no{\k20}ia’s {\k20}all {\k10}I {\k20}got {\k30}left
+Comment: 1,0:00:32.99,0:00:34.49,Default,,0,0,0,karaoke,{\k20}I {\k10}don’t {\k20}know {\k20}what {\k20}stressed {\k20}me {\k30}first
+Comment: 1,0:00:34.49,0:00:35.94,Default,,0,0,0,karaoke,{\k10}Or {\k20}how {\k20}the {\k10}pre{\k10}ssure {\k20}was {\k45}fed
+Comment: 1,0:00:35.99,0:00:37.39,Default,,0,0,0,karaoke,{\k20}But {\k20}I {\k20}know {\k20}just {\k10}what {\k10}it {\k20}feels {\k10}like
+Comment: 1,0:00:37.39,0:00:39.09,Default,,0,0,0,karaoke,{\k20}To {\k10}have {\k10}a {\k20}voice {\k10}in {\k10}the {\k20}back {\k10}of {\k10}my {\k40}head
+Comment: 1,0:00:39.09,0:00:40.49,Default,,0,0,0,karaoke,{\k10}It’s {\k10}like {\k10}a {\k20}face {\k10}that {\k10}I {\k20}hold {\k20}in{\k20}side
+Comment: 1,0:00:40.49,0:00:42.09,Default,,0,0,0,karaoke,{\k10}A {\k20}face {\k10}that {\k10}a{\k20}wakes {\k10}when {\k10}I {\k20}close {\k20}my {\k20}eyes
+Comment: 1,0:00:42.09,0:00:43.69,Default,,0,0,0,karaoke,{\k10}A {\k20}face {\k20}that {\k10}wa{\k10}tches {\k10}eve{\k10}ry {\k20}time {\k20}I {\k20}lie
+Comment: 1,0:00:43.69,0:00:45.24,Default,,0,0,0,karaoke,{\k10}A {\k20}face {\k10}that {\k20}laughs {\k10}eve{\k20}ry {\k20}time {\k20}I {\k15}fall
+Comment: 1,0:00:45.19,0:00:46.59,Default,,0,0,0,karaoke,{\k20}And {\k20}wa{\k20}tches {\k20}eve{\k20}ry{\k30}thing
+Comment: 1,0:00:46.59,0:00:48.74,Default,,0,0,0,karaoke,{\k10}So {\k10}I {\k20}know {\k20}that {\k10}when {\k10}it’s {\k20}time {\k20}to {\k20}sink {\k20}or {\k45}swim
+Comment: 1,0:00:48.79,0:00:50.59,Default,,0,0,0,karaoke,{\k10}That {\k10}the {\k20}face {\k20}in{\k20}side {\k20}is {\k20}hea{\k20}ring {\k30}me
+Comment: 1,0:00:50.59,0:00:51.59,Default,,0,0,0,karaoke,{\k20}Right {\k10}un{\k10}der{\k20}neath {\k20}my {\k10}skin
+Comment: 1,0:00:51.59,0:00:52.54,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k45}I’m
+Comment: 1,0:00:52.59,0:00:54.79,Default,,0,0,0,karaoke,{\k20}Pa{\k20}ra{\k40}noid {\k20}loo{\k20}kin’ {\k20}o{\k20}ver {\k20}my {\k30}back
+Comment: 1,0:00:54.79,0:00:55.74,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k45}a
+Comment: 1,0:00:55.79,0:00:57.99,Default,,0,0,0,karaoke,{\k40}Whirl{\k40}wind {\k40}in{\k20}side {\k20}of {\k20}my {\k30}head
+Comment: 1,0:00:57.99,0:00:58.94,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k45}I
+Comment: 1,0:00:58.99,0:01:01.19,Default,,0,0,0,karaoke,{\k40}Can’t {\k40}stop {\k20}what {\k20}I’m {\k20}hea{\k20}ring {\k20}with{\k30}in
+Comment: 1,0:01:01.19,0:01:03.74,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k20}the {\k30}face {\k30}in{\k40}side {\k40}is {\k45}right
+Comment: 1,0:01:03.79,0:01:04.99,Default,,0,0,0,karaoke,{\k20}Be{\k40}neath {\k40}my {\k10}skin
+Comment: 1,0:01:04.99,0:01:06.59,Default,,0,0,0,karaoke,{\k20}I {\k20}know {\k20}I’ve {\k10}got {\k10}a {\k20}face {\k20}in {\k30}me
+Comment: 1,0:01:06.59,0:01:08.19,Default,,0,0,0,karaoke,{\k20}Points {\k20}out {\k10}all {\k10}my {\k20}mis{\k20}takes {\k20}to {\k30}me
+Comment: 1,0:01:08.19,0:01:09.79,Default,,0,0,0,karaoke,{\k20}You’ve {\k10}got {\k10}a {\k20}face {\k10}on {\k10}the {\k20}in{\k20}side {\k30}too
+Comment: 1,0:01:09.79,0:01:11.39,Default,,0,0,0,karaoke,{\k20}Your {\k10}pa{\k10}ra{\k20}no{\k20}ia’s {\k10}pro{\k10}ba{\k20}bly {\k30}worse
+Comment: 1,0:01:11.39,0:01:12.79,Default,,0,0,0,karaoke,{\k10}I {\k10}don’t {\k20}know {\k20}what {\k20}set {\k10}me {\k20}off {\k20}first
+Comment: 1,0:01:12.79,0:01:14.19,Default,,0,0,0,karaoke,{\k10}But {\k10}I {\k20}know {\k10}what {\k15}I {\k30}can’t {\k35}stand
+Comment: 1,0:01:14.19,0:01:15.74,Default,,0,0,0,karaoke,{\k10}Eve{\k10}ry{\k10}bo{\k10}dy {\k20}acts {\k10}like {\k10}the {\k20}fact {\k10}of {\k10}the {\k10}mat{\k10}ter {\k5}is
+Comment: 1,0:01:15.69,0:01:17.09,Default,,0,0,0,karaoke,{\k10}I {\k15}can’t {\k15}add {\k30}up {\k10}to {\k15}what {\k20}you {\k15}can
+Comment: 1,0:01:17.09,0:01:18.94,Default,,0,0,0,karaoke,{\k10}But {\k10}eve{\k10}ry{\k10}bo{\k10}dy {\k10}has {\k10}a {\k10}face {\k10}that {\k20}they {\k20}hold {\k20}in{\k25}side
+Comment: 1,0:01:18.89,0:01:20.49,Default,,0,0,0,karaoke,{\k10}A {\k20}face {\k10}that {\k10}a{\k20}wakes {\k10}when {\k10}they {\k20}close {\k20}their {\k20}eyes
+Comment: 1,0:01:20.49,0:01:22.09,Default,,0,0,0,karaoke,{\k10}A {\k15}face {\k15}that {\k20}wa{\k10}tches {\k10}eve{\k10}ry {\k20}time {\k20}they {\k20}lie
+Comment: 1,0:01:22.09,0:01:23.59,Default,,0,0,0,karaoke,{\k10}A {\k20}face {\k20}that {\k20}laughs {\k10}eve{\k10}ry {\k20}time {\k20}they {\k10}fall
+Comment: 1,0:01:23.59,0:01:24.99,Default,,0,0,0,karaoke,{\k20}And {\k20}wa{\k20}tches {\k20}eve{\k20}ry{\k30}thing
+Comment: 1,0:01:24.99,0:01:27.14,Default,,0,0,0,karaoke,{\k10}So {\k10}you {\k20}know {\k20}that {\k10}when {\k10}it’s {\k20}time {\k20}to {\k20}sink {\k20}or {\k45}swim
+Comment: 1,0:01:27.19,0:01:28.99,Default,,0,0,0,karaoke,{\k10}That {\k10}the {\k20}face {\k20}in{\k20}side {\k10}is {\k20}wa{\k10}tching {\k20}you {\k30}too
+Comment: 1,0:01:28.99,0:01:29.99,Default,,0,0,0,karaoke,{\k20}Right {\k20}in{\k20}side {\k20}your {\k10}skin
+Comment: 1,0:01:29.99,0:01:30.94,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k45}I’m
+Comment: 1,0:01:30.99,0:01:33.19,Default,,0,0,0,karaoke,{\k20}Pa{\k20}ra{\k40}noid {\k20}loo{\k20}kin’ {\k20}o{\k20}ver {\k20}my {\k30}back
+Comment: 1,0:01:33.19,0:01:34.14,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k45}a
+Comment: 1,0:01:34.19,0:01:36.39,Default,,0,0,0,karaoke,{\k40}Whirl{\k40}wind {\k40}in{\k20}side {\k20}of {\k20}my {\k30}head
+Comment: 1,0:01:36.39,0:01:37.34,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k45}I
+Comment: 1,0:01:37.39,0:01:39.59,Default,,0,0,0,karaoke,{\k40}Can’t {\k40}stop {\k20}what {\k20}I’m {\k20}hea{\k20}ring {\k20}with{\k30}in
+Comment: 1,0:01:39.59,0:01:41.94,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k20}the {\k30}face {\k30}in{\k40}side {\k40}is {\k25}right
+Comment: 1,0:01:41.94,0:01:42.74,Default,,0,0,0,karaoke,{\k20}Be{\k20}neath {\k20}the {\k10}skin
+Comment: 1,0:01:42.74,0:01:44.49,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k25}I’m {\k20}pa{\k20}ra{\k60}noid
+Comment: 1,0:01:44.54,0:01:45.94,Default,,0,0,0,karaoke,{\k20}Loo{\k20}kin’ {\k20}o{\k20}ver {\k20}my {\k30}back
+Comment: 1,0:01:45.94,0:01:46.94,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k50}a
+Comment: 1,0:01:46.99,0:01:49.19,Default,,0,0,0,karaoke,{\k40}Whirl{\k40}wind {\k40}in{\k20}side {\k20}of {\k20}my {\k30}head
+Comment: 1,0:01:49.19,0:01:50.14,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k45}I
+Comment: 1,0:01:50.14,0:01:52.34,Default,,0,0,0,karaoke,{\k40}Can’t {\k40}stop {\k20}what {\k20}I’m {\k20}hea{\k20}ring {\k20}with{\k30}in
+Comment: 1,0:01:52.34,0:01:54.89,Default,,0,0,0,karaoke,{\k20}It’s {\k20}like {\k20}the {\k30}face {\k30}in{\k40}side {\k40}is {\k45}right
+Comment: 1,0:01:54.94,0:01:56.74,Default,,0,0,0,karaoke,{\k20}Be{\k40}neath {\k45}my {\k65}skin
+Comment: 1,0:01:56.74,0:01:59.24,Default,,0,0,0,karaoke,{\k20}The {\k20}face {\k20}in{\k20}side {\k20}is {\k20}right {\k20}be{\k20}neath {\k20}your {\k60}skin
+Comment: 1,0:01:59.94,0:02:02.44,Default,,0,0,0,karaoke,{\k20}The {\k20}face {\k20}in{\k20}side {\k20}is {\k20}right {\k20}be{\k20}neath {\k20}your {\k60}skin
+Comment: 1,0:02:03.14,0:02:06.14,Default,,0,0,0,karaoke,{\k20}The {\k20}face {\k20}in{\k20}side {\k20}is {\k20}right {\k20}be{\k20}neath {\k20}your {\k110}skin
+Comment: 1,0:02:08.49,0:02:16.24,Default,,0,0,0,karaoke,{\k40}The {\k240}sun {\k80}goes {\k405}down
+Comment: 1,0:02:18.29,0:02:21.19,Default,,0,0,0,karaoke,{\k20}I {\k40}feel {\k20}the {\k40}light {\k40}be{\k30}tray{\k30}~ {\k60}me
+Comment: 1,0:02:21.14,0:02:28.89,Default,,0,0,0,karaoke,{\k55}The {\k240}sun {\k75}goes {\k20}down{\k375}~
+Comment: 1,0:02:30.99,0:02:33.99,Default,,0,0,0,karaoke,{\k30}I {\k40}feel {\k20}the {\k40}light {\k40}be{\k30}tray{\k30}~ {\k60}me
+Comment: 1,0:02:33.99,0:02:41.79,Default,,0,0,0,karaoke,{\k50}The {\k240}sun{\k80}~{\k400}~
+Comment: 1,0:02:43.74,0:02:46.64,Default,,0,0,0,karaoke,{\k35}I {\k40}feel {\k15}the {\k45}light {\k40}be{\k30}tray{\k30}~ {\k45}me
+Comment: 1,0:02:46.64,0:02:54.79,Default,,0,0,0,karaoke,{\k65}The {\k240}sun{\k80}~{\k25}~{\k395}~
+Comment: 1,0:02:56.64,0:03:00.09,Default,,0,0,0,karaoke,{\k20}I {\k40}feel {\k20}the {\k45}light {\k40}be{\k25}tray{\k35}~ {\k110}me
+Comment: 1,0:03:00.09,0:03:05.24,Default,,0,0,0,karaoke,{\k20}Ah{\k160}~{\k145}~{\k180}~
+Comment: 1,0:03:05.24,0:03:07.64,Default,,0,0,0,karaoke,{\k25}Be{\k35}neath {\k20}my{\k25}~ {\k125}skin
+Dialogue: 1,0:00:25.69,0:00:28.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k10}does {\k10}it {\k20}feel {\k20}like {\k20}night {\k10}to{\k40}day?
+Dialogue: 1,0:00:27.29,0:00:29.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Some{\k10}thing {\k20}in {\k20}here’s {\k20}not {\k20}right {\k10}to{\k40}day
+Dialogue: 1,0:00:28.89,0:00:31.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Why {\k10}am {\k20}I {\k20}so {\k20}up{\k20}tight {\k10}to{\k40}day?
+Dialogue: 1,0:00:30.49,0:00:32.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Pa{\k10}ra{\k20}no{\k20}ia’s {\k20}all {\k10}I {\k20}got {\k30}left
+Dialogue: 1,0:00:32.09,0:00:34.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k10}don’t {\k20}know {\k20}what {\k20}stressed {\k20}me {\k30}first
+Dialogue: 1,0:00:33.59,0:00:35.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Or {\k20}how {\k20}the {\k10}pre{\k10}ssure {\k20}was {\k45}fed
+Dialogue: 1,0:00:35.09,0:00:37.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}I {\k20}know {\k20}just {\k10}what {\k10}it {\k20}feels {\k10}like
+Dialogue: 1,0:00:36.49,0:00:39.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To {\k10}have {\k10}a {\k20}voice {\k10}in {\k10}the {\k20}back {\k10}of {\k10}my {\k40}head
+Dialogue: 1,0:00:38.19,0:00:40.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}It’s {\k10}like {\k10}a {\k20}face {\k10}that {\k10}I {\k20}hold {\k20}in{\k20}side
+Dialogue: 1,0:00:39.59,0:00:42.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}A {\k20}face {\k10}that {\k10}a{\k20}wakes {\k10}when {\k10}I {\k20}close {\k20}my {\k20}eyes
+Dialogue: 1,0:00:41.19,0:00:43.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}A {\k20}face {\k20}that {\k10}wa{\k10}tches {\k10}eve{\k10}ry {\k20}time {\k20}I {\k20}lie
+Dialogue: 1,0:00:42.79,0:00:45.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}A {\k20}face {\k10}that {\k20}laughs {\k10}eve{\k20}ry {\k20}time {\k20}I {\k15}fall
+Dialogue: 1,0:00:44.29,0:00:46.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}wa{\k20}tches {\k20}eve{\k20}ry{\k30}thing
+Dialogue: 1,0:00:45.69,0:00:48.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}So {\k10}I {\k20}know {\k20}that {\k10}when {\k10}it’s {\k20}time {\k20}to {\k20}sink {\k20}or {\k45}swim
+Dialogue: 1,0:00:47.89,0:00:50.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}That {\k10}the {\k20}face {\k20}in{\k20}side {\k20}is {\k20}hea{\k20}ring {\k30}me
+Dialogue: 1,0:00:49.69,0:00:51.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Right {\k10}un{\k10}der{\k20}neath {\k20}my {\k10}skin
+Dialogue: 1,0:00:50.69,0:00:52.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k45}I’m
+Dialogue: 1,0:00:51.69,0:00:54.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Pa{\k20}ra{\k40}noid {\k20}loo{\k20}kin’ {\k20}o{\k20}ver {\k20}my {\k30}back
+Dialogue: 1,0:00:53.89,0:00:55.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k45}a
+Dialogue: 1,0:00:54.89,0:00:57.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Whirl{\k40}wind {\k40}in{\k20}side {\k20}of {\k20}my {\k30}head
+Dialogue: 1,0:00:57.09,0:00:58.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k45}I
+Dialogue: 1,0:00:58.09,0:01:01.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Can’t {\k40}stop {\k20}what {\k20}I’m {\k20}hea{\k20}ring {\k20}with{\k30}in
+Dialogue: 1,0:01:00.29,0:01:03.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k20}the {\k30}face {\k30}in{\k40}side {\k40}is {\k45}right
+Dialogue: 1,0:01:02.89,0:01:04.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Be{\k40}neath {\k40}my {\k10}skin
+Dialogue: 1,0:01:04.09,0:01:06.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}know {\k20}I’ve {\k10}got {\k10}a {\k20}face {\k20}in {\k30}me
+Dialogue: 1,0:01:05.69,0:01:08.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Points {\k20}out {\k10}all {\k10}my {\k20}mis{\k20}takes {\k20}to {\k30}me
+Dialogue: 1,0:01:07.29,0:01:09.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You’ve {\k10}got {\k10}a {\k20}face {\k10}on {\k10}the {\k20}in{\k20}side {\k30}too
+Dialogue: 1,0:01:08.89,0:01:11.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Your {\k10}pa{\k10}ra{\k20}no{\k20}ia’s {\k10}pro{\k10}ba{\k20}bly {\k30}worse
+Dialogue: 1,0:01:10.49,0:01:12.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I {\k10}don’t {\k20}know {\k20}what {\k20}set {\k10}me {\k20}off {\k20}first
+Dialogue: 1,0:01:11.89,0:01:14.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}But {\k10}I {\k20}know {\k10}what {\k15}I {\k30}can’t {\k35}stand
+Dialogue: 1,0:01:13.29,0:01:15.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Eve{\k10}ry{\k10}bo{\k10}dy {\k20}acts {\k10}like {\k10}the {\k20}fact {\k10}of {\k10}the {\k10}mat{\k10}ter {\k5}is
+Dialogue: 1,0:01:14.79,0:01:17.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I {\k15}can’t {\k15}add {\k30}up {\k10}to {\k15}what {\k20}you {\k15}can
+Dialogue: 1,0:01:16.19,0:01:18.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}But {\k10}eve{\k10}ry{\k10}bo{\k10}dy {\k10}has {\k10}a {\k10}face {\k10}that {\k20}they {\k20}hold {\k20}in{\k25}side
+Dialogue: 1,0:01:17.99,0:01:20.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}A {\k20}face {\k10}that {\k10}a{\k20}wakes {\k10}when {\k10}they {\k20}close {\k20}their {\k20}eyes
+Dialogue: 1,0:01:19.59,0:01:22.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}A {\k15}face {\k15}that {\k20}wa{\k10}tches {\k10}eve{\k10}ry {\k20}time {\k20}they {\k20}lie
+Dialogue: 1,0:01:21.19,0:01:23.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}A {\k20}face {\k20}that {\k20}laughs {\k10}eve{\k10}ry {\k20}time {\k20}they {\k10}fall
+Dialogue: 1,0:01:22.69,0:01:24.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}wa{\k20}tches {\k20}eve{\k20}ry{\k30}thing
+Dialogue: 1,0:01:24.09,0:01:27.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}So {\k10}you {\k20}know {\k20}that {\k10}when {\k10}it’s {\k20}time {\k20}to {\k20}sink {\k20}or {\k45}swim
+Dialogue: 1,0:01:26.29,0:01:28.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}That {\k10}the {\k20}face {\k20}in{\k20}side {\k10}is {\k20}wa{\k10}tching {\k20}you {\k30}too
+Dialogue: 1,0:01:28.09,0:01:29.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Right {\k20}in{\k20}side {\k20}your {\k10}skin
+Dialogue: 1,0:01:29.09,0:01:30.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k45}I’m
+Dialogue: 1,0:01:30.09,0:01:33.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Pa{\k20}ra{\k40}noid {\k20}loo{\k20}kin’ {\k20}o{\k20}ver {\k20}my {\k30}back
+Dialogue: 1,0:01:32.29,0:01:34.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k45}a
+Dialogue: 1,0:01:33.29,0:01:36.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Whirl{\k40}wind {\k40}in{\k20}side {\k20}of {\k20}my {\k30}head
+Dialogue: 1,0:01:35.49,0:01:37.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k45}I
+Dialogue: 1,0:01:36.49,0:01:39.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Can’t {\k40}stop {\k20}what {\k20}I’m {\k20}hea{\k20}ring {\k20}with{\k30}in
+Dialogue: 1,0:01:38.69,0:01:41.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k20}the {\k30}face {\k30}in{\k40}side {\k40}is {\k25}right
+Dialogue: 1,0:01:41.04,0:01:42.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Be{\k20}neath {\k20}the {\k10}skin
+Dialogue: 1,0:01:41.84,0:01:44.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k25}I’m {\k20}pa{\k20}ra{\k60}noid
+Dialogue: 1,0:01:43.64,0:01:45.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Loo{\k20}kin’ {\k20}o{\k20}ver {\k20}my {\k30}back
+Dialogue: 1,0:01:45.04,0:01:46.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k50}a
+Dialogue: 1,0:01:46.09,0:01:49.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Whirl{\k40}wind {\k40}in{\k20}side {\k20}of {\k20}my {\k30}head
+Dialogue: 1,0:01:48.29,0:01:50.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k45}I
+Dialogue: 1,0:01:49.24,0:01:52.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Can’t {\k40}stop {\k20}what {\k20}I’m {\k20}hea{\k20}ring {\k20}with{\k30}in
+Dialogue: 1,0:01:51.44,0:01:54.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}like {\k20}the {\k30}face {\k30}in{\k40}side {\k40}is {\k45}right
+Dialogue: 1,0:01:54.04,0:01:56.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Be{\k40}neath {\k45}my {\k65}skin
+Dialogue: 1,0:01:55.84,0:01:59.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}face {\k20}in{\k20}side {\k20}is {\k20}right {\k20}be{\k20}neath {\k20}your {\k60}skin
+Dialogue: 1,0:01:59.04,0:02:02.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}face {\k20}in{\k20}side {\k20}is {\k20}right {\k20}be{\k20}neath {\k20}your {\k60}skin
+Dialogue: 1,0:02:02.24,0:02:06.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}face {\k20}in{\k20}side {\k20}is {\k20}right {\k20}be{\k20}neath {\k20}your {\k110}skin
+Dialogue: 1,0:02:07.59,0:02:16.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}The {\k240}sun {\k80}goes {\k405}down
+Dialogue: 1,0:02:17.39,0:02:21.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k40}feel {\k20}the {\k40}light {\k40}be{\k30}tray{\k30}~ {\k60}me
+Dialogue: 1,0:02:20.24,0:02:28.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}The {\k240}sun {\k75}goes {\k20}down{\k375}~
+Dialogue: 1,0:02:30.09,0:02:33.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k40}feel {\k20}the {\k40}light {\k40}be{\k30}tray{\k30}~ {\k60}me
+Dialogue: 1,0:02:33.09,0:02:41.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}The {\k240}sun{\k80}~{\k400}~
+Dialogue: 1,0:02:42.84,0:02:46.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I {\k40}feel {\k15}the {\k45}light {\k40}be{\k30}tray{\k30}~ {\k45}me
+Dialogue: 1,0:02:45.74,0:02:54.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}The {\k240}sun{\k80}~{\k25}~{\k395}~
+Dialogue: 1,0:02:55.74,0:03:00.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k40}feel {\k20}the {\k45}light {\k40}be{\k25}tray{\k35}~ {\k110}me
+Dialogue: 1,0:02:59.19,0:03:05.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ah{\k160}~{\k145}~{\k180}~
+Dialogue: 1,0:03:04.34,0:03:07.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Be{\k35}neath {\k20}my{\k25}~ {\k125}skin

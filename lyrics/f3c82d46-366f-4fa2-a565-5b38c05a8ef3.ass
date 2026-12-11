@@ -1,0 +1,142 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Runnin’ Down A Dream
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:22.60,0:00:24.65,Default,,0,0,0,karaoke,{\k11}It {\k18}was {\k18}a {\k18}beau{\k22}ti{\k30}ful {\k75}day
+Comment: 1,0:00:25.78,0:00:27.65,Default,,0,0,0,karaoke,{\k15}The {\k33}sun {\k33}beat {\k93}down
+Comment: 1,0:00:28.22,0:00:30.23,Default,,0,0,0,karaoke,{\k11}I {\k18}had {\k18}the {\k18}ra{\k18}di{\k30}o {\k75}on
+Comment: 1,0:00:30.85,0:00:33.12,Default,,0,0,0,karaoke,{\k18}I {\k33}was {\k37}driv{\k127}in’
+Comment: 1,0:00:34.34,0:00:35.97,Default,,0,0,0,karaoke,{\k37}Trees {\k33}went {\k82}by
+Comment: 1,0:00:36.85,0:00:39.05,Default,,0,0,0,karaoke,{\k11}Me {\k26}and {\k30}Del {\k37}were {\k30}sing{\k75}in’
+Comment: 1,0:00:39.66,0:00:41.07,Default,,0,0,0,karaoke,{\k11}Lit{\k18}tle {\k15}Run{\k18}a{\k67}way
+Comment: 1,0:00:42.06,0:00:43.74,Default,,0,0,0,karaoke,{\k18}I {\k33}was {\k37}fly{\k67}in’
+Comment: 1,0:00:45.25,0:00:47.68,Default,,0,0,0,karaoke,{\k18}Yeah{\k15}~ {\k18}run{\k48}nin’ {\k18}down{\k22}~ {\k15}a {\k75}dream
+Comment: 1,0:00:48.25,0:00:50.49,Default,,0,0,0,karaoke,{\k15}That {\k18}nev{\k15}er {\k37}would {\k33}come {\k18}to {\k75}me
+Comment: 1,0:00:51.06,0:00:53.23,Default,,0,0,0,karaoke,{\k37}Work{\k15}in’ {\k18}on {\k18}a {\k33}mys{\k15}ter{\k67}y
+Comment: 1,0:00:54.06,0:00:56.19,Default,,0,0,0,karaoke,{\k15}Go{\k18}in’ {\k33}wher{\k22}ev{\k7}er {\k22}it {\k82}leads
+Comment: 1,0:00:56.84,0:01:00.47,Default,,0,0,0,karaoke,{\k22}Run{\k48}nin’ {\k18}down{\k18}~ {\k15}a {\k228}dream
+Comment: 1,0:01:03.70,0:01:05.53,Default,,0,0,0,karaoke,{\k18}I {\k33}felt {\k37}so {\k82}good
+Comment: 1,0:01:06.44,0:01:08.57,Default,,0,0,0,karaoke,{\k22}Like {\k30}a{\k18}ny{\k15}thing {\k22}was {\k22}pos{\k11}si{\k60}ble
+Comment: 1,0:01:09.22,0:01:11.01,Default,,0,0,0,karaoke,{\k37}Hit {\k37}cruise {\k26}con{\k67}trol
+Comment: 1,0:01:11.58,0:01:13.97,Default,,0,0,0,karaoke,{\k11}And {\k33}rubbed {\k22}my{\k15}~ {\k146}eyes
+Comment: 1,0:01:15.07,0:01:17.08,Default,,0,0,0,karaoke,{\k15}The {\k37}last {\k37}three {\k101}days
+Comment: 1,0:01:17.69,0:01:19.82,Default,,0,0,0,karaoke,{\k18}The {\k33}rain {\k18}was {\k37}un{\k15}stop{\k18}pa{\k60}ble
+Comment: 1,0:01:20.51,0:01:22.45,Default,,0,0,0,karaoke,{\k15}It {\k18}was {\k30}al{\k41}ways {\k78}cold
+Comment: 1,0:01:22.95,0:01:24.73,Default,,0,0,0,karaoke,{\k33}No {\k15}sun{\k30}~{\k90}shine
+Comment: 1,0:01:26.21,0:01:28.45,Default,,0,0,0,karaoke,{\k11}Yeah{\k22}~ {\k18}run{\k52}nin’ {\k15}down{\k22}~ {\k15}a {\k56}dream
+Comment: 1,0:01:29.21,0:01:31.49,Default,,0,0,0,karaoke,{\k15}That {\k22}nev{\k15}er {\k37}would {\k33}come {\k15}to {\k78}me
+Comment: 1,0:01:32.02,0:01:34.11,Default,,0,0,0,karaoke,{\k37}Work{\k15}in’ {\k15}on {\k18}a {\k37}mys{\k15}ter{\k60}y
+Comment: 1,0:01:34.87,0:01:37.34,Default,,0,0,0,karaoke,{\k11}I’m {\k11}go{\k26}in’ {\k33}wher{\k18}ev{\k15}er {\k18}it {\k101}leads
+Comment: 1,0:01:37.69,0:01:41.43,Default,,0,0,0,karaoke,{\k15}I’m {\k18}run{\k52}nin’ {\k18}down{\k18}~ {\k15}a {\k225}dream
+Comment: 1,0:01:44.40,0:01:49.15,Default,,0,0,0,karaoke,{\k15}Ooh {\k22}woo{\k243}~ {\k18}ooh {\k18}woo{\k146}~
+Comment: 1,0:01:50.06,0:01:51.97,Default,,0,0,0,karaoke,{\k11}Ooh {\k22}woo{\k146}~
+Comment: 1,0:01:52.88,0:01:57.63,Default,,0,0,0,karaoke,{\k18}Ooh {\k18}woo{\k240}~ {\k18}ooh {\k18}woo{\k150}~
+Comment: 1,0:01:58.92,0:02:00.78,Default,,0,0,0,karaoke,{\k37}I {\k37}rolled {\k101}on
+Comment: 1,0:02:01.65,0:02:03.48,Default,,0,0,0,karaoke,{\k18}The {\k33}sky {\k33}grew {\k86}dark
+Comment: 1,0:02:04.17,0:02:05.96,Default,,0,0,0,karaoke,{\k15}I {\k18}put {\k18}the {\k15}ped{\k15}al {\k86}down
+Comment: 1,0:02:06.64,0:02:08.62,Default,,0,0,0,karaoke,{\k11}To {\k26}make {\k48}some {\k101}time
+Comment: 1,0:02:09.91,0:02:11.99,Default,,0,0,0,karaoke,{\k41}There’s {\k33}some{\k41}thing {\k82}good
+Comment: 1,0:02:12.76,0:02:14.66,Default,,0,0,0,karaoke,{\k18}Wait{\k18}in’ {\k30}down {\k33}this {\k78}road
+Comment: 1,0:02:15.57,0:02:17.10,Default,,0,0,0,karaoke,{\k33}I’m {\k18}pick{\k15}in’ {\k75}up
+Comment: 1,0:02:17.90,0:02:19.80,Default,,0,0,0,karaoke,{\k15}What{\k18}ev{\k15}er {\k37}is {\k93}mine
+Comment: 1,0:02:21.27,0:02:23.58,Default,,0,0,0,karaoke,{\k15}I’m{\k18}~ {\k18}run{\k52}nin’ {\k18}down{\k15}~ {\k18}a {\k63}dream
+Comment: 1,0:02:24.27,0:02:26.59,Default,,0,0,0,karaoke,{\k15}That {\k22}nev{\k15}er {\k33}would {\k37}come {\k18}to {\k78}me
+Comment: 1,0:02:27.09,0:02:29.17,Default,,0,0,0,karaoke,{\k37}Work{\k15}in’ {\k15}on {\k22}a {\k33}mys{\k15}ter{\k60}y
+Comment: 1,0:02:29.90,0:02:32.36,Default,,0,0,0,karaoke,{\k18}I’m {\k11}go{\k22}in’ {\k37}wher{\k15}ev{\k15}er {\k22}it {\k93}leads
+Comment: 1,0:02:32.79,0:02:36.56,Default,,0,0,0,karaoke,{\k11}I’m {\k22}run{\k48}nin’ {\k18}down{\k18}~ {\k15}a {\k232}dream
+Comment: 1,0:02:39.39,0:02:42.04,Default,,0,0,0,karaoke,{\k11}Yeah{\k41}~ {\k18}run{\k56}nin’ {\k15}down{\k22}~ {\k15}a {\k75}dream
+Comment: 1,0:02:42.61,0:02:44.78,Default,,0,0,0,karaoke,{\k15}That {\k18}nev{\k18}er {\k33}would {\k33}come {\k18}to {\k67}me
+Comment: 1,0:02:45.46,0:02:47.52,Default,,0,0,0,karaoke,{\k33}Work{\k15}in’ {\k18}on {\k18}a {\k33}mys{\k18}ter{\k56}y
+Comment: 1,0:02:48.28,0:02:50.67,Default,,0,0,0,karaoke,{\k15}I’m {\k15}go{\k18}in’ {\k41}wher{\k15}ev{\k15}er {\k18}it {\k90}leads
+Comment: 1,0:02:51.13,0:02:54.90,Default,,0,0,0,karaoke,{\k18}I’m {\k15}run{\k56}nin’ {\k18}down{\k15}~ {\k15}a {\k228}dream
+Comment: 1,0:02:57.73,0:03:02.56,Default,,0,0,0,karaoke,{\k288}Oh {\k18}ooh {\k22}woo{\k142}~
+Comment: 1,0:03:03.47,0:03:05.44,Default,,0,0,0,karaoke,{\k15}Ooh {\k22}woo{\k150}~
+Comment: 1,0:03:05.76,0:03:06.31,Default,,0,0,0,karaoke,{\k45}Hey!
+Comment: 1,0:03:06.28,0:03:09.87,Default,,0,0,0,karaoke,{\k18}Ooh {\k22}woo{\k307}~
+Comment: 1,0:03:11.95,0:03:16.70,Default,,0,0,0,karaoke,{\k15}Ooh {\k18}woo{\k243}~ {\k15}ooh {\k22}woo{\k150}~
+Comment: 1,0:03:17.53,0:03:21.05,Default,,0,0,0,karaoke,{\k15}Ooh {\k22}woo{\k303}~
+Comment: 1,0:03:23.24,0:03:28.02,Default,,0,0,0,karaoke,{\k15}Ooh {\k22}woo{\k247}~ {\k11}ooh {\k22}woo{\k150}~
+Comment: 1,0:03:28.86,0:03:32.45,Default,,0,0,0,karaoke,{\k18}Ooh {\k18}woo{\k311}~
+Comment: 1,0:03:34.49,0:03:39.28,Default,,0,0,0,karaoke,{\k18}Ooh {\k18}woo{\k247}~ {\k15}ooh {\k18}woo{\k150}~
+Comment: 1,0:03:40.15,0:03:43.70,Default,,0,0,0,karaoke,{\k15}Ooh {\k18}woo{\k311}~
+Comment: 1,0:03:45.78,0:03:50.49,Default,,0,0,0,karaoke,{\k15}Ooh {\k22}woo{\k240}~ {\k18}ooh {\k22}woo{\k142}~
+Comment: 1,0:03:51.37,0:03:54.92,Default,,0,0,0,karaoke,{\k18}Ooh {\k22}woo{\k303}~
+Comment: 1,0:03:57.11,0:04:01.89,Default,,0,0,0,karaoke,{\k15}Ooh {\k22}woo{\k243}~ {\k11}ooh {\k26}woo{\k150}~
+Comment: 1,0:04:02.77,0:04:06.28,Default,,0,0,0,karaoke,{\k15}Ooh {\k22}woo{\k303}~
+Comment: 1,0:04:08.40,0:04:13.18,Default,,0,0,0,karaoke,{\k15}Ooh {\k26}woo{\k240}~ {\k15}ooh {\k26}woo{\k146}~
+Comment: 1,0:04:14.02,0:04:15.62,Default,,0,0,0,karaoke,{\k15}Ooh {\k26}woo{\k108}~
+Dialogue: 1,0:00:21.70,0:00:24.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k18}was {\k18}a {\k18}beau{\k22}ti{\k30}ful {\k75}day
+Dialogue: 1,0:00:24.88,0:00:27.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k33}sun {\k33}beat {\k93}down
+Dialogue: 1,0:00:27.32,0:00:30.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I {\k18}had {\k18}the {\k18}ra{\k18}di{\k30}o {\k75}on
+Dialogue: 1,0:00:29.95,0:00:33.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k33}was {\k37}driv{\k127}in’
+Dialogue: 1,0:00:33.44,0:00:35.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Trees {\k33}went {\k82}by
+Dialogue: 1,0:00:35.95,0:00:39.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Me {\k26}and {\k30}Del {\k37}were {\k30}sing{\k75}in’
+Dialogue: 1,0:00:38.76,0:00:41.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Lit{\k18}tle {\k15}Run{\k18}a{\k67}way
+Dialogue: 1,0:00:41.16,0:00:43.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k33}was {\k37}fly{\k67}in’
+Dialogue: 1,0:00:44.35,0:00:47.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Yeah{\k15}~ {\k18}run{\k48}nin’ {\k18}down{\k22}~ {\k15}a {\k75}dream
+Dialogue: 1,0:00:47.35,0:00:50.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}That {\k18}nev{\k15}er {\k37}would {\k33}come {\k18}to {\k75}me
+Dialogue: 1,0:00:50.16,0:00:53.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Work{\k15}in’ {\k18}on {\k18}a {\k33}mys{\k15}ter{\k67}y
+Dialogue: 1,0:00:53.16,0:00:56.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Go{\k18}in’ {\k33}wher{\k22}ev{\k7}er {\k22}it {\k82}leads
+Dialogue: 1,0:00:55.94,0:01:00.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Run{\k48}nin’ {\k18}down{\k18}~ {\k15}a {\k228}dream
+Dialogue: 1,0:01:02.80,0:01:05.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k33}felt {\k37}so {\k82}good
+Dialogue: 1,0:01:05.54,0:01:08.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Like {\k30}a{\k18}ny{\k15}thing {\k22}was {\k22}pos{\k11}si{\k60}ble
+Dialogue: 1,0:01:08.32,0:01:11.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Hit {\k37}cruise {\k26}con{\k67}trol
+Dialogue: 1,0:01:10.68,0:01:13.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k33}rubbed {\k22}my{\k15}~ {\k146}eyes
+Dialogue: 1,0:01:14.17,0:01:17.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k37}last {\k37}three {\k101}days
+Dialogue: 1,0:01:16.79,0:01:19.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k33}rain {\k18}was {\k37}un{\k15}stop{\k18}pa{\k60}ble
+Dialogue: 1,0:01:19.61,0:01:22.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It {\k18}was {\k30}al{\k41}ways {\k78}cold
+Dialogue: 1,0:01:22.05,0:01:24.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}No {\k15}sun{\k30}~{\k90}shine
+Dialogue: 1,0:01:25.31,0:01:28.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Yeah{\k22}~ {\k18}run{\k52}nin’ {\k15}down{\k22}~ {\k15}a {\k56}dream
+Dialogue: 1,0:01:28.31,0:01:31.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}That {\k22}nev{\k15}er {\k37}would {\k33}come {\k15}to {\k78}me
+Dialogue: 1,0:01:31.12,0:01:34.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Work{\k15}in’ {\k15}on {\k18}a {\k37}mys{\k15}ter{\k60}y
+Dialogue: 1,0:01:33.97,0:01:37.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I’m {\k11}go{\k26}in’ {\k33}wher{\k18}ev{\k15}er {\k18}it {\k101}leads
+Dialogue: 1,0:01:36.79,0:01:41.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k18}run{\k52}nin’ {\k18}down{\k18}~ {\k15}a {\k225}dream
+Dialogue: 1,0:01:43.50,0:01:49.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k22}woo{\k243}~ {\k18}ooh {\k18}woo{\k146}~
+Dialogue: 1,0:01:49.16,0:01:51.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ooh {\k22}woo{\k146}~
+Dialogue: 1,0:01:51.98,0:01:57.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ooh {\k18}woo{\k240}~ {\k18}ooh {\k18}woo{\k150}~
+Dialogue: 1,0:01:58.02,0:02:00.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}rolled {\k101}on
+Dialogue: 1,0:02:00.75,0:02:03.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k33}sky {\k33}grew {\k86}dark
+Dialogue: 1,0:02:03.27,0:02:05.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k18}put {\k18}the {\k15}ped{\k15}al {\k86}down
+Dialogue: 1,0:02:05.74,0:02:08.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}To {\k26}make {\k48}some {\k101}time
+Dialogue: 1,0:02:09.01,0:02:11.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}There’s {\k33}some{\k41}thing {\k82}good
+Dialogue: 1,0:02:11.86,0:02:14.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Wait{\k18}in’ {\k30}down {\k33}this {\k78}road
+Dialogue: 1,0:02:14.67,0:02:17.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’m {\k18}pick{\k15}in’ {\k75}up
+Dialogue: 1,0:02:17.00,0:02:19.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}What{\k18}ev{\k15}er {\k37}is {\k93}mine
+Dialogue: 1,0:02:20.37,0:02:23.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m{\k18}~ {\k18}run{\k52}nin’ {\k18}down{\k15}~ {\k18}a {\k63}dream
+Dialogue: 1,0:02:23.37,0:02:26.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}That {\k22}nev{\k15}er {\k33}would {\k37}come {\k18}to {\k78}me
+Dialogue: 1,0:02:26.19,0:02:29.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Work{\k15}in’ {\k15}on {\k22}a {\k33}mys{\k15}ter{\k60}y
+Dialogue: 1,0:02:29.00,0:02:32.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k11}go{\k22}in’ {\k37}wher{\k15}ev{\k15}er {\k22}it {\k93}leads
+Dialogue: 1,0:02:31.89,0:02:36.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I’m {\k22}run{\k48}nin’ {\k18}down{\k18}~ {\k15}a {\k232}dream
+Dialogue: 1,0:02:38.49,0:02:42.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Yeah{\k41}~ {\k18}run{\k56}nin’ {\k15}down{\k22}~ {\k15}a {\k75}dream
+Dialogue: 1,0:02:41.71,0:02:44.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}That {\k18}nev{\k18}er {\k33}would {\k33}come {\k18}to {\k67}me
+Dialogue: 1,0:02:44.56,0:02:47.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Work{\k15}in’ {\k18}on {\k18}a {\k33}mys{\k18}ter{\k56}y
+Dialogue: 1,0:02:47.38,0:02:50.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k15}go{\k18}in’ {\k41}wher{\k15}ev{\k15}er {\k18}it {\k90}leads
+Dialogue: 1,0:02:50.23,0:02:54.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k15}run{\k56}nin’ {\k18}down{\k15}~ {\k15}a {\k228}dream
+Dialogue: 1,0:02:56.83,0:03:02.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k288}Oh {\k18}ooh {\k22}woo{\k142}~
+Dialogue: 1,0:03:02.57,0:03:05.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k22}woo{\k150}~
+Dialogue: 1,0:03:04.86,0:03:06.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Hey!
+Dialogue: 1,0:03:05.38,0:03:09.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ooh {\k22}woo{\k307}~
+Dialogue: 1,0:03:11.05,0:03:16.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k18}woo{\k243}~ {\k15}ooh {\k22}woo{\k150}~
+Dialogue: 1,0:03:16.63,0:03:21.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k22}woo{\k303}~
+Dialogue: 1,0:03:22.34,0:03:28.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k22}woo{\k247}~ {\k11}ooh {\k22}woo{\k150}~
+Dialogue: 1,0:03:27.96,0:03:32.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ooh {\k18}woo{\k311}~
+Dialogue: 1,0:03:33.59,0:03:39.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ooh {\k18}woo{\k247}~ {\k15}ooh {\k18}woo{\k150}~
+Dialogue: 1,0:03:39.25,0:03:43.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k18}woo{\k311}~
+Dialogue: 1,0:03:44.88,0:03:50.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k22}woo{\k240}~ {\k18}ooh {\k22}woo{\k142}~
+Dialogue: 1,0:03:50.47,0:03:54.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ooh {\k22}woo{\k303}~
+Dialogue: 1,0:03:56.21,0:04:01.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k22}woo{\k243}~ {\k11}ooh {\k26}woo{\k150}~
+Dialogue: 1,0:04:01.87,0:04:06.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k22}woo{\k303}~
+Dialogue: 1,0:04:07.50,0:04:13.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k26}woo{\k240}~ {\k15}ooh {\k26}woo{\k146}~
+Dialogue: 1,0:04:13.12,0:04:15.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh {\k26}woo{\k108}~

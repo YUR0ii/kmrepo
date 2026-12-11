@@ -1,0 +1,167 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Play The Game [DUET]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.30,0:00:19.61,Default,,0,0,0,karaoke,{\k38}O{\k38}pen {\k38}up {\k38}your {\k38}mind {\k28}and
+Comment: 1,0:00:19.61,0:00:23.32,Default,,0,0,0,karaoke,{\k38}Let {\k38}me {\k77}step {\k38}in{\k168}side
+Comment: 1,0:00:23.41,0:00:25.30,Default,,0,0,0,karaoke,{\k38}Rest {\k38}your {\k38}wea{\k19}ry {\k43}head
+Comment: 1,0:00:25.29,0:00:28.67,Default,,0,0,0,karaoke,{\k38}And {\k38}let {\k38}your {\k72}heart {\k43}de{\k96}cide
+Comment: 1,0:00:28.67,0:00:31.85,Default,,0,0,0,karaoke,{\k38}It’s {\k14}so{\k24}~ {\k154}ea{\k77}sy
+Comment: 1,0:00:29.44,0:00:33.34,Default2,,0,0,0,karaoke,{\k154}Ea{\k226}sy
+Comment: 1,0:00:32.47,0:00:34.69,Default,,0,0,0,karaoke,{\k38}When {\k19}you {\k57}know {\k38}the {\k57}rules
+Comment: 1,0:00:34.74,0:00:38.45,Default,,0,0,0,karaoke,{\k38}It’s {\k38}so {\k154}ea{\k130}sy
+Comment: 1,0:00:35.51,0:00:39.90,Default2,,0,0,0,karaoke,{\k154}Ea{\k274}sy
+Comment: 1,0:00:38.54,0:00:40.48,Default,,0,0,0,karaoke,{\k38}All {\k19}you {\k57}have {\k19}to {\k48}do
+Comment: 1,0:00:40.47,0:00:42.40,Default,,0,0,0,karaoke,{\k38}Is {\k38}fall {\k19}in {\k86}love
+Comment: 1,0:00:42.40,0:00:44.14,Default,,0,0,0,karaoke,{\k38}Play {\k19}the {\k106}game
+Comment: 1,0:00:42.40,0:00:44.14,Default2,,0,0,0,karaoke,{\k38}Play {\k19}the {\k106}game
+Comment: 1,0:00:44.66,0:00:48.81,Default,,0,0,0,karaoke,{\k19}E{\k19}very{\k19}bo{\k19}dy {\k38}play {\k19}the {\k269}game
+Comment: 1,0:00:45.44,0:00:50.79,Default2,,0,0,0,karaoke,{\k38}Play {\k19}the {\k467}game
+Comment: 1,0:00:48.81,0:00:50.64,Default,,0,0,0,karaoke,{\k48}O{\k19}~f {\k19}lo{\k86}~ve
+Comment: 1,0:00:51.60,0:00:54.55,Default,,0,0,0,karaoke,{\k24}Yeah{\k9}~{\k9}~{\k240}~
+Comment: 1,0:01:03.26,0:01:05.68,Default,,0,0,0,karaoke,{\k38}When {\k38}you’re {\k38}fee{\k38}lin’ {\k43}down {\k33}and
+Comment: 1,0:01:05.62,0:01:09.19,Default,,0,0,0,karaoke,{\k38}Your {\k38}re{\k38}sis{\k43}tance {\k33}is {\k154}low
+Comment: 1,0:01:09.48,0:01:12.09,Default,,0,0,0,karaoke,{\k38}Light {\k38}a{\k38}no{\k38}ther {\k14}ci{\k19}ga{\k62}rette
+Comment: 1,0:01:12.13,0:01:14.78,Default,,0,0,0,karaoke,{\k38}And {\k38}let {\k38}your{\k38}self {\k101}go
+Comment: 1,0:01:12.52,0:01:15.27,Default2,,0,0,0,karaoke,{\k38}Let {\k38}your{\k38}self {\k149}go
+Comment: 1,0:01:14.78,0:01:17.92,Default,,0,0,0,karaoke,{\k38}This {\k19}i{\k19}~s {\k159}your {\k67}life
+Comment: 1,0:01:15.55,0:01:18.40,Default2,,0,0,0,karaoke,{\k159}Your {\k115}life
+Comment: 1,0:01:18.68,0:01:20.90,Default,,0,0,0,karaoke,{\k38}Don’t {\k38}play {\k38}hard {\k19}to {\k77}get
+Comment: 1,0:01:21.00,0:01:24.81,Default,,0,0,0,karaoke,{\k38}It’s {\k38}a {\k154}free {\k139}world
+Comment: 1,0:01:21.00,0:01:26.06,Default2,,0,0,0,karaoke,{\k38}It’s {\k38}a {\k154}free {\k265}world
+Comment: 1,0:01:24.85,0:01:26.73,Default,,0,0,0,karaoke,{\k38}All {\k19}you {\k53}have {\k19}to {\k48}do
+Comment: 1,0:01:26.68,0:01:28.66,Default,,0,0,0,karaoke,{\k38}Is {\k38}fall {\k19}in {\k33}lo{\k9}~{\k48}~ve
+Comment: 1,0:01:28.66,0:01:30.49,Default,,0,0,0,karaoke,{\k38}Play {\k19}the {\k115}game
+Comment: 1,0:01:28.66,0:01:30.49,Default2,,0,0,0,karaoke,{\k38}Play {\k19}the {\k115}game
+Comment: 1,0:01:30.97,0:01:35.21,Default,,0,0,0,karaoke,{\k19}E{\k19}very{\k19}bo{\k19}dy {\k38}play {\k19}the {\k279}game
+Comment: 1,0:01:31.74,0:01:36.37,Default2,,0,0,0,karaoke,{\k38}Play {\k19}the {\k395}game
+Comment: 1,0:01:35.21,0:01:36.90,Default,,0,0,0,karaoke,{\k38}Of {\k38}lo{\k81}~ve
+Comment: 1,0:01:37.33,0:01:40.80,Default,,0,0,0,karaoke,{\k19}Oo{\k19}~{\k38}~{\k19}~h {\k240}yeah
+Comment: 1,0:01:45.33,0:01:49.43,Default,,0,0,0,karaoke,{\k38}My {\k38}game {\k38}of {\k38}love {\k38}has {\k38}just {\k38}be{\k130}gun
+Comment: 1,0:01:49.52,0:01:51.45,Default,,0,0,0,karaoke,{\k38}Love {\k38}runs {\k38}from {\k38}my {\k28}head
+Comment: 1,0:01:49.52,0:01:51.45,Default2,,0,0,0,karaoke,{\k38}Love {\k38}runs {\k38}from {\k38}my {\k28}head
+Comment: 1,0:01:51.45,0:01:52.99,Default,,0,0,0,karaoke,{\k38}Down {\k19}to {\k38}my {\k48}toes
+Comment: 1,0:01:51.45,0:01:53.91,Default2,,0,0,0,karaoke,{\k38}Down {\k19}to {\k38}my {\k139}toes
+Comment: 1,0:01:52.99,0:01:54.92,Default,,0,0,0,karaoke,{\k38}My {\k38}love {\k38}is {\k38}pum{\k28}ping
+Comment: 1,0:01:54.92,0:01:56.99,Default,,0,0,0,karaoke,{\k19}Through {\k38}my {\k139}veins
+Comment: 1,0:01:56.46,0:01:58.20,Default2,,0,0,0,karaoke,{\k38}Play {\k19}the {\k106}game
+Comment: 1,0:01:57.28,0:02:00.22,Default,,0,0,0,karaoke,{\k33}Dri{\k33}ving {\k19}me {\k38}in{\k159}sane
+Comment: 1,0:01:58.72,0:02:01.76,Default2,,0,0,0,karaoke,{\k77}Ah {\k77}ah {\k72}ah {\k67}ah
+Comment: 1,0:02:01.37,0:02:03.93,Default,,0,0,0,karaoke,{\k38}Come {\k38}play {\k19}the {\k48}game, {\k38}play {\k24}the {\k38}game
+Comment: 1,0:02:01.76,0:02:03.93,Default2,,0,0,0,karaoke,{\k38}Play {\k19}the {\k48}game, {\k38}play {\k24}the {\k38}game
+Comment: 1,0:02:03.93,0:02:08.94,Default,,0,0,0,karaoke,{\k38}Play {\k19}the {\k57}game, {\k38}play {\k19}the {\k318}game
+Comment: 1,0:02:03.93,0:02:08.90,Default2,,0,0,0,karaoke,{\k38}Play {\k19}the {\k53}game, {\k38}play {\k19}the {\k318}game
+Comment: 1,0:02:35.20,0:02:37.08,Default,,0,0,0,karaoke,{\k38}Play {\k19}the {\k120}game
+Comment: 1,0:02:35.20,0:02:37.08,Default2,,0,0,0,karaoke,{\k38}Play {\k19}the {\k120}game
+Comment: 1,0:02:37.51,0:02:41.76,Default,,0,0,0,karaoke,{\k19}E{\k19}very{\k19}bo{\k19}dy {\k38}play {\k24}the {\k274}game
+Comment: 1,0:02:38.28,0:02:42.72,Default2,,0,0,0,karaoke,{\k38}Play {\k24}the {\k371}game
+Comment: 1,0:02:41.75,0:02:44.36,Default,,0,0,0,karaoke,{\k77}O{\k24}~f {\k19}lo{\k130}~ve
+Comment: 1,0:02:44.45,0:02:47.64,Default,,0,0,0,karaoke,{\k38}This {\k38}is {\k154}your {\k77}life
+Comment: 1,0:02:45.22,0:02:48.12,Default2,,0,0,0,karaoke,{\k154}Your {\k125}life
+Comment: 1,0:02:48.26,0:02:51.15,Default,,0,0,0,karaoke,{\k38}Don’t {\k38}play {\k38}hard {\k19}to {\k144}get
+Comment: 1,0:02:50.57,0:02:55.68,Default2,,0,0,0,karaoke,{\k38}It’s {\k38}a {\k154}free {\k269}world
+Comment: 1,0:02:52.11,0:02:54.29,Default,,0,0,0,karaoke,{\k77}Free {\k130}world
+Comment: 1,0:02:54.33,0:02:56.26,Default,,0,0,0,karaoke,{\k38}All {\k38}you {\k38}have {\k19}to {\k48}do
+Comment: 1,0:02:56.21,0:02:58.48,Default,,0,0,0,karaoke,{\k38}Is {\k38}fall {\k19}in {\k24}lo{\k9}~{\k86}~ve
+Comment: 1,0:02:58.14,0:02:59.78,Default2,,0,0,0,karaoke,{\k38}Play {\k19}the {\k96}game
+Comment: 1,0:02:59.24,0:03:00.79,Default,,0,0,0,karaoke,{\k53}Yeah{\k91}~
+Comment: 1,0:03:01.17,0:03:06.62,Default,,0,0,0,karaoke,{\k38}Play {\k19}the {\k187}ga{\k62}~{\k67}~{\k159}~me
+Comment: 1,0:03:01.17,0:03:05.32,Default2,,0,0,0,karaoke,{\k38}Play {\k19}the {\k346}game
+Comment: 1,0:03:06.62,0:03:07.97,Default,,0,0,0,karaoke,{\k57}Of {\k38}lo{\k28}~ve
+Comment: 1,0:03:07.97,0:03:10.48,Default,,0,0,0,karaoke,{\k154}Your {\k86}life
+Comment: 1,0:03:07.97,0:03:10.96,Default2,,0,0,0,karaoke,{\k154}Your {\k134}life
+Comment: 1,0:03:11.05,0:03:13.94,Default,,0,0,0,karaoke,{\k57}Don’t {\k38}play {\k28}hard {\k24}to {\k130}get
+Comment: 1,0:03:13.36,0:03:18.33,Default2,,0,0,0,karaoke,{\k38}It’s {\k38}a {\k149}free {\k260}world
+Comment: 1,0:03:14.91,0:03:17.08,Default,,0,0,0,karaoke,{\k72}Free {\k134}world
+Comment: 1,0:03:17.17,0:03:19.05,Default,,0,0,0,karaoke,{\k38}All {\k19}you {\k53}have {\k19}to {\k48}do
+Comment: 1,0:03:19.05,0:03:20.98,Default,,0,0,0,karaoke,{\k38}Is {\k38}fall {\k19}in {\k86}love
+Comment: 1,0:03:20.98,0:03:22.28,Default,,0,0,0,karaoke,{\k38}Play {\k19}the {\k62}game
+Comment: 1,0:03:20.98,0:03:22.28,Default2,,0,0,0,karaoke,{\k38}Play {\k19}the {\k62}game
+Dialogue: 1,0:00:16.40,0:00:19.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}O{\k38}pen {\k38}up {\k38}your {\k38}mind {\k28}and
+Dialogue: 1,0:00:18.71,0:00:23.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Let {\k38}me {\k77}step {\k38}in{\k168}side
+Dialogue: 1,0:00:22.51,0:00:25.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Rest {\k38}your {\k38}wea{\k19}ry {\k43}head
+Dialogue: 1,0:00:24.39,0:00:28.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}And {\k38}let {\k38}your {\k72}heart {\k43}de{\k96}cide
+Dialogue: 1,0:00:27.77,0:00:31.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k14}so{\k24}~ {\k154}ea{\k77}sy
+Dialogue: 1,0:00:28.54,0:00:33.34,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k154}Ea{\k226}sy
+Dialogue: 1,0:00:31.57,0:00:34.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}When {\k19}you {\k57}know {\k38}the {\k57}rules
+Dialogue: 1,0:00:33.84,0:00:38.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k38}so {\k154}ea{\k130}sy
+Dialogue: 1,0:00:34.61,0:00:39.90,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k154}Ea{\k274}sy
+Dialogue: 1,0:00:37.64,0:00:40.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}All {\k19}you {\k57}have {\k19}to {\k48}do
+Dialogue: 1,0:00:39.57,0:00:42.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Is {\k38}fall {\k19}in {\k86}love
+Dialogue: 1,0:00:41.50,0:00:44.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k106}game
+Dialogue: 1,0:00:41.50,0:00:44.14,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k106}game
+Dialogue: 1,0:00:43.76,0:00:48.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}E{\k19}very{\k19}bo{\k19}dy {\k38}play {\k19}the {\k269}game
+Dialogue: 1,0:00:44.54,0:00:50.79,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k467}game
+Dialogue: 1,0:00:47.91,0:00:50.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}O{\k19}~f {\k19}lo{\k86}~ve
+Dialogue: 1,0:00:50.70,0:00:54.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Yeah{\k9}~{\k9}~{\k240}~
+Dialogue: 1,0:01:02.36,0:01:05.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}When {\k38}you’re {\k38}fee{\k38}lin’ {\k43}down {\k33}and
+Dialogue: 1,0:01:04.72,0:01:09.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Your {\k38}re{\k38}sis{\k43}tance {\k33}is {\k154}low
+Dialogue: 1,0:01:08.58,0:01:12.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Light {\k38}a{\k38}no{\k38}ther {\k14}ci{\k19}ga{\k62}rette
+Dialogue: 1,0:01:11.23,0:01:14.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}And {\k38}let {\k38}your{\k38}self {\k101}go
+Dialogue: 1,0:01:11.62,0:01:15.27,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Let {\k38}your{\k38}self {\k149}go
+Dialogue: 1,0:01:13.88,0:01:17.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}This {\k19}i{\k19}~s {\k159}your {\k67}life
+Dialogue: 1,0:01:14.65,0:01:18.40,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k159}Your {\k115}life
+Dialogue: 1,0:01:17.78,0:01:20.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Don’t {\k38}play {\k38}hard {\k19}to {\k77}get
+Dialogue: 1,0:01:20.10,0:01:24.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k38}a {\k154}free {\k139}world
+Dialogue: 1,0:01:20.10,0:01:26.06,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k38}a {\k154}free {\k265}world
+Dialogue: 1,0:01:23.95,0:01:26.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}All {\k19}you {\k53}have {\k19}to {\k48}do
+Dialogue: 1,0:01:25.78,0:01:28.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Is {\k38}fall {\k19}in {\k33}lo{\k9}~{\k48}~ve
+Dialogue: 1,0:01:27.76,0:01:30.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k115}game
+Dialogue: 1,0:01:27.76,0:01:30.49,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k115}game
+Dialogue: 1,0:01:30.07,0:01:35.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}E{\k19}very{\k19}bo{\k19}dy {\k38}play {\k19}the {\k279}game
+Dialogue: 1,0:01:30.84,0:01:36.37,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k395}game
+Dialogue: 1,0:01:34.31,0:01:36.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Of {\k38}lo{\k81}~ve
+Dialogue: 1,0:01:36.43,0:01:40.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Oo{\k19}~{\k38}~{\k19}~h {\k240}yeah
+Dialogue: 1,0:01:44.43,0:01:49.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}My {\k38}game {\k38}of {\k38}love {\k38}has {\k38}just {\k38}be{\k130}gun
+Dialogue: 1,0:01:48.62,0:01:51.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Love {\k38}runs {\k38}from {\k38}my {\k28}head
+Dialogue: 1,0:01:48.62,0:01:51.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Love {\k38}runs {\k38}from {\k38}my {\k28}head
+Dialogue: 1,0:01:50.55,0:01:52.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Down {\k19}to {\k38}my {\k48}toes
+Dialogue: 1,0:01:50.55,0:01:53.91,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Down {\k19}to {\k38}my {\k139}toes
+Dialogue: 1,0:01:52.09,0:01:54.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}My {\k38}love {\k38}is {\k38}pum{\k28}ping
+Dialogue: 1,0:01:54.02,0:01:56.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Through {\k38}my {\k139}veins
+Dialogue: 1,0:01:55.56,0:01:58.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k106}game
+Dialogue: 1,0:01:56.38,0:02:00.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Dri{\k33}ving {\k19}me {\k38}in{\k159}sane
+Dialogue: 1,0:01:57.82,0:02:01.76,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k77}Ah {\k77}ah {\k72}ah {\k67}ah
+Dialogue: 1,0:02:00.47,0:02:03.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Come {\k38}play {\k19}the {\k48}game, {\k38}play {\k24}the {\k38}game
+Dialogue: 1,0:02:00.86,0:02:03.93,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k48}game, {\k38}play {\k24}the {\k38}game
+Dialogue: 1,0:02:03.03,0:02:08.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k57}game, {\k38}play {\k19}the {\k318}game
+Dialogue: 1,0:02:03.03,0:02:08.90,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k53}game, {\k38}play {\k19}the {\k318}game
+Dialogue: 1,0:02:34.30,0:02:37.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k120}game
+Dialogue: 1,0:02:34.30,0:02:37.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k120}game
+Dialogue: 1,0:02:36.61,0:02:41.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}E{\k19}very{\k19}bo{\k19}dy {\k38}play {\k24}the {\k274}game
+Dialogue: 1,0:02:37.38,0:02:42.72,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k24}the {\k371}game
+Dialogue: 1,0:02:40.85,0:02:44.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k77}O{\k24}~f {\k19}lo{\k130}~ve
+Dialogue: 1,0:02:43.55,0:02:47.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}This {\k38}is {\k154}your {\k77}life
+Dialogue: 1,0:02:44.32,0:02:48.12,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k154}Your {\k125}life
+Dialogue: 1,0:02:47.36,0:02:51.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Don’t {\k38}play {\k38}hard {\k19}to {\k144}get
+Dialogue: 1,0:02:49.67,0:02:55.68,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k38}a {\k154}free {\k269}world
+Dialogue: 1,0:02:51.21,0:02:54.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k77}Free {\k130}world
+Dialogue: 1,0:02:53.43,0:02:56.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}All {\k38}you {\k38}have {\k19}to {\k48}do
+Dialogue: 1,0:02:55.31,0:02:58.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Is {\k38}fall {\k19}in {\k24}lo{\k9}~{\k86}~ve
+Dialogue: 1,0:02:57.24,0:02:59.78,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k96}game
+Dialogue: 1,0:02:58.34,0:03:00.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Yeah{\k91}~
+Dialogue: 1,0:03:00.27,0:03:06.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k187}ga{\k62}~{\k67}~{\k159}~me
+Dialogue: 1,0:03:00.27,0:03:05.32,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k346}game
+Dialogue: 1,0:03:05.72,0:03:07.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Of {\k38}lo{\k28}~ve
+Dialogue: 1,0:03:07.07,0:03:10.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k154}Your {\k86}life
+Dialogue: 1,0:03:07.07,0:03:10.96,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k154}Your {\k134}life
+Dialogue: 1,0:03:10.15,0:03:13.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Don’t {\k38}play {\k28}hard {\k24}to {\k130}get
+Dialogue: 1,0:03:12.46,0:03:18.33,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k38}a {\k149}free {\k260}world
+Dialogue: 1,0:03:14.01,0:03:17.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Free {\k134}world
+Dialogue: 1,0:03:16.27,0:03:19.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}All {\k19}you {\k53}have {\k19}to {\k48}do
+Dialogue: 1,0:03:18.15,0:03:20.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Is {\k38}fall {\k19}in {\k86}love
+Dialogue: 1,0:03:20.08,0:03:22.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k62}game
+Dialogue: 1,0:03:20.08,0:03:22.28,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Play {\k19}the {\k62}game

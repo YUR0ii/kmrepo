@@ -1,0 +1,147 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Unshatter [DUET]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.75,0:00:06.64,Default,,0,0,0,karaoke,{\k20}And {\k41}we’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k31}ther
+Comment: 1,0:00:06.64,0:00:12.07,Default,,0,0,0,karaoke,{\k20}I {\k20}shoul{\k20}da {\k41}known {\k20}bet{\k20}ter, {\k41}you’re {\k62}ly{\k20}~{\k20}~{\k243}~in’
+Comment: 1,0:00:16.99,0:00:20.24,Default2,,0,0,0,karaoke,{\k20}May{\k20}be {\k20}I {\k10}made {\k10}it {\k20}more {\k20}com{\k20}pli{\k20}ca{\k20}ted {\k20}than {\k20}it {\k20}had {\k20}to {\k46}be
+Comment: 1,0:00:19.26,0:00:20.86,Default,,0,0,0,karaoke,{\k20}Had {\k20}to {\k108}be
+Comment: 1,0:00:20.30,0:00:23.55,Default2,,0,0,0,karaoke,{\k10}May{\k10}be {\k20}I’m {\k20}mis{\k20}ta{\k20}ken, {\k20}but {\k20}it’s {\k20}ta{\k20}king {\k20}some{\k20}thing {\k20}out {\k20}of {\k46}me
+Comment: 1,0:00:22.57,0:00:23.76,Default,,0,0,0,karaoke,{\k20}Out {\k20}of {\k67}me
+Comment: 1,0:00:23.61,0:00:26.86,Default2,,0,0,0,karaoke,{\k10}May{\k10}be {\k20}I’m {\k20}too {\k20}pa{\k20}tient {\k20}’cause {\k20}I {\k20}wai{\k20}ted {\k20}un{\k20}til {\k20}now {\k20}to {\k46}see
+Comment: 1,0:00:25.06,0:00:27.07,Default,,0,0,0,karaoke,{\k20}Wai{\k20}ted {\k20}un{\k20}til {\k20}now {\k20}to {\k67}see
+Comment: 1,0:00:26.92,0:00:30.17,Default2,,0,0,0,karaoke,{\k20}Take {\k20}what {\k20}you {\k10}say {\k10}and {\k20}I’ll {\k20}ru{\k20}mi{\k20}nate {\k20}a{\k20}way {\k20}re{\k20}a{\k20}li{\k46}ty
+Comment: 1,0:00:27.95,0:00:30.17,Default,,0,0,0,karaoke,{\k20}Ru{\k20}mi{\k20}nate {\k20}a{\k20}way {\k20}re{\k20}a{\k20}li{\k46}ty
+Comment: 1,0:00:30.23,0:00:33.12,Default,,0,0,0,karaoke,{\k20}But {\k41}we’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k31}ther
+Comment: 1,0:00:30.23,0:00:34.88,Default2,,0,0,0,karaoke,{\k20}But {\k41}we’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k206}ther
+Comment: 1,0:00:33.12,0:00:37.21,Default,,0,0,0,karaoke,{\k20}I {\k20}shoul{\k20}da {\k41}known {\k20}bet{\k20}ter, {\k41}you’re {\k62}ly{\k20}~{\k129}~in’
+Comment: 1,0:00:37.47,0:00:44.03,Default,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pic{\k41}ture {\k20}I {\k20}was {\k20}try{\k20}na {\k41}see {\k41}my{\k41}self {\k108}in
+Comment: 1,0:00:37.47,0:00:43.67,Default2,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k196}~
+Comment: 1,0:00:44.09,0:00:50.09,Default,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pro{\k41}mise {\k20}that {\k20}I {\k20}coul{\k20}dn’t {\k41}help {\k41}be{\k62}lieve{\k31}~
+Comment: 1,0:00:44.09,0:00:51.74,Default2,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k341}~
+Comment: 1,0:00:50.09,0:00:52.83,Default,,0,0,0,karaoke,{\k20}I {\k41}don’t {\k41}know {\k20}how {\k20}it {\k41}got {\k41}so {\k36}cold
+Comment: 1,0:00:52.78,0:00:57.22,Default,,0,0,0,karaoke,{\k20}But {\k20}my {\k41}chest {\k20}is {\k20}a {\k41}hole {\k20}and {\k20}the {\k41}whole {\k41}world {\k41}fell {\k103}in
+Comment: 1,0:00:57.33,0:01:03.74,Default,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter {\k103}me{\k20}~{\k20}~{\k237}~
+Comment: 1,0:00:57.33,0:01:03.22,Default2,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter, {\k331}me
+Comment: 1,0:01:03.33,0:01:06.64,Default2,,0,0,0,karaoke,{\k10}I {\k10}was {\k20}wai{\k20}tin’ {\k20}pa{\k20}tient{\k20}ly, {\k20}sa{\k20}vin’ {\k20}judg{\k20}ment {\k20}for {\k41}too {\k51}long
+Comment: 1,0:01:05.61,0:01:07.31,Default,,0,0,0,karaoke,{\k41}Too {\k118}long
+Comment: 1,0:01:06.64,0:01:09.95,Default2,,0,0,0,karaoke,{\k10}When {\k10}the {\k20}he{\k20}si{\k20}ta{\k20}tion {\k20}would {\k20}set {\k20}the {\k20}stage {\k20}that {\k20}I’d {\k41}lose {\k51}on
+Comment: 1,0:01:08.92,0:01:10.62,Default,,0,0,0,karaoke,{\k41}Lose {\k118}on
+Comment: 1,0:01:09.95,0:01:13.26,Default2,,0,0,0,karaoke,{\k10}You {\k10}were {\k20}on{\k20}ly {\k20}ai{\k20}min’ {\k20}to {\k20}pass {\k20}the {\k20}blame {\k20}and {\k20}then {\k41}move {\k51}on
+Comment: 1,0:01:12.23,0:01:13.93,Default,,0,0,0,karaoke,{\k41}Move {\k118}on
+Comment: 1,0:01:13.26,0:01:16.72,Default2,,0,0,0,karaoke,{\k10}You {\k10}just {\k20}turned {\k20}the {\k20}ta{\k20}bles {\k20}and {\k20}made {\k20}my {\k20}right {\k20}to {\k20}a {\k41}new {\k67}wrong
+Comment: 1,0:01:15.54,0:01:16.57,Default,,0,0,0,karaoke,{\k41}New {\k51}wrong
+Comment: 1,0:01:16.57,0:01:19.47,Default,,0,0,0,karaoke,{\k20}But {\k41}we’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k31}ther
+Comment: 1,0:01:16.78,0:01:21.22,Default2,,0,0,0,karaoke,{\k41}We’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k206}ther
+Comment: 1,0:01:19.47,0:01:23.55,Default,,0,0,0,karaoke,{\k20}I {\k20}shoul{\k20}da {\k41}known {\k20}bet{\k20}ter, {\k41}you’re {\k62}ly{\k20}~{\k20}~{\k108}~in’
+Comment: 1,0:01:23.81,0:01:30.38,Default,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pic{\k41}ture {\k20}I {\k20}was {\k20}try{\k20}na {\k41}see {\k41}my{\k41}self {\k108}in
+Comment: 1,0:01:23.81,0:01:30.02,Default2,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k196}~
+Comment: 1,0:01:30.43,0:01:36.43,Default,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pro{\k41}mise {\k20}that {\k20}I {\k20}coul{\k20}dn’t {\k41}help {\k41}be{\k62}lieve{\k31}~
+Comment: 1,0:01:30.43,0:01:38.09,Default2,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k341}~
+Comment: 1,0:01:36.43,0:01:39.17,Default,,0,0,0,karaoke,{\k20}I {\k41}don’t {\k41}know {\k20}how {\k20}it {\k41}got {\k41}so {\k36}cold
+Comment: 1,0:01:39.12,0:01:43.57,Default,,0,0,0,karaoke,{\k20}But {\k20}my {\k41}chest {\k20}is {\k20}a {\k41}hole {\k20}and {\k20}the {\k41}whole {\k41}world {\k41}fell {\k103}in
+Comment: 1,0:01:43.68,0:01:50.40,Default,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter {\k103}me{\k20}~{\k20}~{\k124}~{\k20}~{\k124}~
+Comment: 1,0:01:43.68,0:01:51.33,Default2,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter, {\k506}me
+Comment: 1,0:01:50.50,0:01:52.10,Default,,0,0,0,karaoke,{\k20}You {\k41}don’t {\k41}know {\k46}me
+Comment: 1,0:01:52.16,0:01:53.76,Default,,0,0,0,karaoke,{\k20}You {\k41}don’t {\k41}know {\k46}me
+Comment: 1,0:01:53.81,0:01:57.02,Default,,0,0,0,karaoke,{\k20}I {\k41}don’t {\k41}owe {\k41}you {\k20}a{\k20}ny{\k41}thing, {\k82}go
+Comment: 1,0:01:57.12,0:01:58.72,Default,,0,0,0,karaoke,{\k20}You {\k41}don’t {\k41}know {\k46}me
+Comment: 1,0:01:58.78,0:02:00.38,Default,,0,0,0,karaoke,{\k20}You {\k41}don’t {\k41}know {\k46}me
+Comment: 1,0:02:00.43,0:02:02.24,Default,,0,0,0,karaoke,{\k20}I {\k41}don’t {\k41}owe {\k67}you—
+Comment: 1,0:02:02.71,0:02:04.83,Default,,0,0,0,karaoke,{\k201}Go!
+Comment: 1,0:02:07.06,0:02:11.66,Default,,0,0,0,karaoke,{\k20}I {\k41}don’t {\k41}owe {\k20}you{\k20}~ {\k20}a{\k20}ny{\k263}thing
+Comment: 1,0:02:13.68,0:02:16.98,Default,,0,0,0,karaoke,{\k20}I {\k41}don’t {\k41}owe {\k20}you{\k20}~ {\k20}a{\k20}ny{\k41}thing, {\k93}go!
+Comment: 1,0:02:16.99,0:02:18.64,Default,,0,0,0,karaoke,{\k20}You {\k41}don’t {\k41}know {\k51}me
+Comment: 1,0:02:18.64,0:02:20.29,Default,,0,0,0,karaoke,{\k20}You {\k41}don’t {\k41}know {\k51}me
+Comment: 1,0:02:20.30,0:02:23.60,Default,,0,0,0,karaoke,{\k20}I {\k41}don’t {\k41}owe {\k41}you {\k20}a{\k20}ny{\k41}thing, {\k93}you
+Comment: 1,0:02:23.61,0:02:25.26,Default,,0,0,0,karaoke,{\k20}You {\k41}don’t {\k41}know {\k51}me
+Comment: 1,0:02:25.26,0:02:26.86,Default,,0,0,0,karaoke,{\k20}You {\k41}don’t {\k41}know {\k46}me
+Comment: 1,0:02:26.87,0:02:31.05,Default,,0,0,0,karaoke,{\k25}I {\k41}don’t {\k82}owe {\k258}you
+Comment: 1,0:02:31.06,0:02:33.95,Default,,0,0,0,karaoke,{\k20}And {\k41}we’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k31}ther
+Comment: 1,0:02:33.95,0:02:38.03,Default,,0,0,0,karaoke,{\k20}I {\k20}shoul{\k20}da {\k41}known {\k20}bet{\k20}ter, {\k41}you’re {\k62}ly{\k20}~{\k20}~{\k108}~in’
+Comment: 1,0:02:38.30,0:02:44.86,Default,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pic{\k41}ture {\k20}I {\k20}was {\k20}try{\k20}na {\k41}see {\k41}my{\k41}self {\k108}in
+Comment: 1,0:02:38.30,0:02:44.50,Default2,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k196}~
+Comment: 1,0:02:44.92,0:02:50.91,Default,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pro{\k41}mise {\k20}that {\k20}I {\k20}coul{\k20}dn’t {\k41}help {\k41}be{\k62}lieve{\k31}~
+Comment: 1,0:02:44.92,0:02:52.57,Default2,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k341}~
+Comment: 1,0:02:50.92,0:02:53.66,Default,,0,0,0,karaoke,{\k20}I {\k41}don’t {\k41}know {\k20}how {\k20}it {\k41}got {\k41}so {\k36}cold
+Comment: 1,0:02:53.61,0:02:58.05,Default,,0,0,0,karaoke,{\k20}But {\k20}my {\k41}chest {\k20}is {\k20}a {\k41}hole {\k20}and {\k20}the {\k41}whole {\k41}world {\k41}fell {\k103}in
+Comment: 1,0:02:58.16,0:03:10.72,Default,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter {\k103}me{\k20}~{\k20}~{\k124}~{\k20}~{\k708}~
+Comment: 1,0:02:58.16,0:03:03.84,Default2,,0,0,0,karaoke,{\k82}Un{\k82}shat{\k82}ter, {\k310}me
+Dialogue: 1,0:00:02.85,0:00:06.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k41}we’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k31}ther
+Dialogue: 1,0:00:05.74,0:00:12.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}shoul{\k20}da {\k41}known {\k20}bet{\k20}ter, {\k41}you’re {\k62}ly{\k20}~{\k20}~{\k243}~in’
+Dialogue: 1,0:00:16.09,0:00:20.24,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k20}May{\k20}be {\k20}I {\k10}made {\k10}it {\k20}more {\k20}com{\k20}pli{\k20}ca{\k20}ted {\k20}than {\k20}it {\k20}had {\k20}to {\k46}be
+Dialogue: 1,0:00:18.36,0:00:20.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Had {\k20}to {\k108}be
+Dialogue: 1,0:00:19.40,0:00:23.55,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k10}May{\k10}be {\k20}I’m {\k20}mis{\k20}ta{\k20}ken, {\k20}but {\k20}it’s {\k20}ta{\k20}king {\k20}some{\k20}thing {\k20}out {\k20}of {\k46}me
+Dialogue: 1,0:00:21.67,0:00:23.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Out {\k20}of {\k67}me
+Dialogue: 1,0:00:22.71,0:00:26.86,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k10}May{\k10}be {\k20}I’m {\k20}too {\k20}pa{\k20}tient {\k20}’cause {\k20}I {\k20}wai{\k20}ted {\k20}un{\k20}til {\k20}now {\k20}to {\k46}see
+Dialogue: 1,0:00:24.16,0:00:27.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Wai{\k20}ted {\k20}un{\k20}til {\k20}now {\k20}to {\k67}see
+Dialogue: 1,0:00:26.02,0:00:30.17,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Take {\k20}what {\k20}you {\k10}say {\k10}and {\k20}I’ll {\k20}ru{\k20}mi{\k20}nate {\k20}a{\k20}way {\k20}re{\k20}a{\k20}li{\k46}ty
+Dialogue: 1,0:00:27.05,0:00:30.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ru{\k20}mi{\k20}nate {\k20}a{\k20}way {\k20}re{\k20}a{\k20}li{\k46}ty
+Dialogue: 1,0:00:29.33,0:00:33.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k41}we’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k31}ther
+Dialogue: 1,0:00:29.33,0:00:34.88,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k41}we’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k206}ther
+Dialogue: 1,0:00:32.22,0:00:37.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}shoul{\k20}da {\k41}known {\k20}bet{\k20}ter, {\k41}you’re {\k62}ly{\k20}~{\k129}~in’
+Dialogue: 1,0:00:36.57,0:00:44.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pic{\k41}ture {\k20}I {\k20}was {\k20}try{\k20}na {\k41}see {\k41}my{\k41}self {\k108}in
+Dialogue: 1,0:00:36.57,0:00:43.67,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k196}~
+Dialogue: 1,0:00:43.19,0:00:50.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pro{\k41}mise {\k20}that {\k20}I {\k20}coul{\k20}dn’t {\k41}help {\k41}be{\k62}lieve{\k31}~
+Dialogue: 1,0:00:43.19,0:00:51.74,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k341}~
+Dialogue: 1,0:00:49.19,0:00:52.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}don’t {\k41}know {\k20}how {\k20}it {\k41}got {\k41}so {\k36}cold
+Dialogue: 1,0:00:51.88,0:00:57.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}my {\k41}chest {\k20}is {\k20}a {\k41}hole {\k20}and {\k20}the {\k41}whole {\k41}world {\k41}fell {\k103}in
+Dialogue: 1,0:00:56.43,0:01:03.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter {\k103}me{\k20}~{\k20}~{\k237}~
+Dialogue: 1,0:00:56.43,0:01:03.22,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter, {\k331}me
+Dialogue: 1,0:01:02.43,0:01:06.64,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I {\k10}was {\k20}wai{\k20}tin’ {\k20}pa{\k20}tient{\k20}ly, {\k20}sa{\k20}vin’ {\k20}judg{\k20}ment {\k20}for {\k41}too {\k51}long
+Dialogue: 1,0:01:04.71,0:01:07.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Too {\k118}long
+Dialogue: 1,0:01:05.74,0:01:09.95,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k10}When {\k10}the {\k20}he{\k20}si{\k20}ta{\k20}tion {\k20}would {\k20}set {\k20}the {\k20}stage {\k20}that {\k20}I’d {\k41}lose {\k51}on
+Dialogue: 1,0:01:08.02,0:01:10.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Lose {\k118}on
+Dialogue: 1,0:01:09.05,0:01:13.26,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k10}You {\k10}were {\k20}on{\k20}ly {\k20}ai{\k20}min’ {\k20}to {\k20}pass {\k20}the {\k20}blame {\k20}and {\k20}then {\k41}move {\k51}on
+Dialogue: 1,0:01:11.33,0:01:13.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Move {\k118}on
+Dialogue: 1,0:01:12.36,0:01:16.72,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k10}You {\k10}just {\k20}turned {\k20}the {\k20}ta{\k20}bles {\k20}and {\k20}made {\k20}my {\k20}right {\k20}to {\k20}a {\k41}new {\k67}wrong
+Dialogue: 1,0:01:14.64,0:01:16.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}New {\k51}wrong
+Dialogue: 1,0:01:15.67,0:01:19.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k41}we’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k31}ther
+Dialogue: 1,0:01:15.88,0:01:21.22,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k41}We’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k206}ther
+Dialogue: 1,0:01:18.57,0:01:23.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}shoul{\k20}da {\k41}known {\k20}bet{\k20}ter, {\k41}you’re {\k62}ly{\k20}~{\k20}~{\k108}~in’
+Dialogue: 1,0:01:22.91,0:01:30.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pic{\k41}ture {\k20}I {\k20}was {\k20}try{\k20}na {\k41}see {\k41}my{\k41}self {\k108}in
+Dialogue: 1,0:01:22.91,0:01:30.02,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k196}~
+Dialogue: 1,0:01:29.53,0:01:36.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pro{\k41}mise {\k20}that {\k20}I {\k20}coul{\k20}dn’t {\k41}help {\k41}be{\k62}lieve{\k31}~
+Dialogue: 1,0:01:29.53,0:01:38.09,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k341}~
+Dialogue: 1,0:01:35.53,0:01:39.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}don’t {\k41}know {\k20}how {\k20}it {\k41}got {\k41}so {\k36}cold
+Dialogue: 1,0:01:38.22,0:01:43.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}my {\k41}chest {\k20}is {\k20}a {\k41}hole {\k20}and {\k20}the {\k41}whole {\k41}world {\k41}fell {\k103}in
+Dialogue: 1,0:01:42.78,0:01:50.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter {\k103}me{\k20}~{\k20}~{\k124}~{\k20}~{\k124}~
+Dialogue: 1,0:01:42.78,0:01:51.33,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter, {\k506}me
+Dialogue: 1,0:01:49.60,0:01:52.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k41}don’t {\k41}know {\k46}me
+Dialogue: 1,0:01:51.26,0:01:53.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k41}don’t {\k41}know {\k46}me
+Dialogue: 1,0:01:52.91,0:01:57.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}don’t {\k41}owe {\k41}you {\k20}a{\k20}ny{\k41}thing, {\k82}go
+Dialogue: 1,0:01:56.22,0:01:58.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k41}don’t {\k41}know {\k46}me
+Dialogue: 1,0:01:57.88,0:02:00.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k41}don’t {\k41}know {\k46}me
+Dialogue: 1,0:01:59.53,0:02:02.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}don’t {\k41}owe {\k67}you—
+Dialogue: 1,0:02:01.81,0:02:04.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k201}Go!
+Dialogue: 1,0:02:06.16,0:02:11.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}don’t {\k41}owe {\k20}you{\k20}~ {\k20}a{\k20}ny{\k263}thing
+Dialogue: 1,0:02:12.78,0:02:16.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}don’t {\k41}owe {\k20}you{\k20}~ {\k20}a{\k20}ny{\k41}thing, {\k93}go!
+Dialogue: 1,0:02:16.09,0:02:18.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k41}don’t {\k41}know {\k51}me
+Dialogue: 1,0:02:17.74,0:02:20.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k41}don’t {\k41}know {\k51}me
+Dialogue: 1,0:02:19.40,0:02:23.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}don’t {\k41}owe {\k41}you {\k20}a{\k20}ny{\k41}thing, {\k93}you
+Dialogue: 1,0:02:22.71,0:02:25.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k41}don’t {\k41}know {\k51}me
+Dialogue: 1,0:02:24.36,0:02:26.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k41}don’t {\k41}know {\k46}me
+Dialogue: 1,0:02:25.97,0:02:31.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k41}don’t {\k82}owe {\k258}you
+Dialogue: 1,0:02:30.16,0:02:33.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k41}we’ll {\k20}ne{\k20}ver {\k20}e{\k20}ver {\k20}put {\k20}it {\k20}back {\k20}to{\k20}ge{\k31}ther
+Dialogue: 1,0:02:33.05,0:02:38.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}shoul{\k20}da {\k41}known {\k20}bet{\k20}ter, {\k41}you’re {\k62}ly{\k20}~{\k20}~{\k108}~in’
+Dialogue: 1,0:02:37.40,0:02:44.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pic{\k41}ture {\k20}I {\k20}was {\k20}try{\k20}na {\k41}see {\k41}my{\k41}self {\k108}in
+Dialogue: 1,0:02:37.40,0:02:44.50,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k196}~
+Dialogue: 1,0:02:44.02,0:02:50.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k62}ter {\k20}the {\k41}pro{\k41}mise {\k20}that {\k20}I {\k20}coul{\k20}dn’t {\k41}help {\k41}be{\k62}lieve{\k31}~
+Dialogue: 1,0:02:44.02,0:02:52.57,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter, {\k165}ah{\k341}~
+Dialogue: 1,0:02:50.02,0:02:53.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}don’t {\k41}know {\k20}how {\k20}it {\k41}got {\k41}so {\k36}cold
+Dialogue: 1,0:02:52.71,0:02:58.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}my {\k41}chest {\k20}is {\k20}a {\k41}hole {\k20}and {\k20}the {\k41}whole {\k41}world {\k41}fell {\k103}in
+Dialogue: 1,0:02:57.26,0:03:10.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter {\k103}me{\k20}~{\k20}~{\k124}~{\k20}~{\k708}~
+Dialogue: 1,0:02:57.26,0:03:03.84,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Un{\k82}shat{\k82}ter, {\k310}me

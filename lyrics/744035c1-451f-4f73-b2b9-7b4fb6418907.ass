@@ -1,0 +1,98 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Don’t Bother Me
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:05.11,0:00:07.97,Default,,0,0,0,karaoke,{\k35}Since {\k17}she’s {\k35}been {\k17}gone{\k35}~ {\k17}I{\k17}~ {\k21}want {\k35}no {\k17}one{\k26}~
+Comment: 1,0:00:07.96,0:00:10.08,Default,,0,0,0,karaoke,{\k35}To {\k35}talk {\k17}to {\k17}me{\k96}~
+Comment: 1,0:00:10.76,0:00:13.67,Default,,0,0,0,karaoke,{\k39}It’s {\k17}not {\k35}the {\k17}same{\k35}~ {\k17}but {\k17}I {\k21}am {\k35}to {\k17}blame{\k26}~
+Comment: 1,0:00:13.66,0:00:15.91,Default,,0,0,0,karaoke,{\k35}It’s {\k35}plane {\k17}to{\k21}~ {\k105}see
+Comment: 1,0:00:16.47,0:00:17.93,Default,,0,0,0,karaoke,{\k17}So{\k17}~ {\k21}go {\k35}a{\k43}way
+Comment: 1,0:00:17.92,0:00:21.09,Default,,0,0,0,karaoke,{\k35}Leave {\k17}me {\k35}a{\k52}lone, {\k17}don’t{\k17}~ {\k17}bo{\k35}ther {\k78}me
+Comment: 1,0:00:22.13,0:00:23.59,Default,,0,0,0,karaoke,{\k39}I {\k21}can’t {\k30}be{\k17}lieve{\k26}~
+Comment: 1,0:00:23.58,0:00:27.01,Default,,0,0,0,karaoke,{\k35}That {\k17}she {\k35}would {\k17}leave{\k35}~ {\k35}me {\k17}all {\k35}my {\k17}own{\k87}~
+Comment: 1,0:00:27.79,0:00:29.20,Default,,0,0,0,karaoke,{\k35}It’s {\k17}just {\k35}not {\k17}right{\k26}~
+Comment: 1,0:00:29.19,0:00:32.63,Default,,0,0,0,karaoke,{\k17}When{\k17}~ {\k17}eve{\k35}ry {\k17}night{\k35}~ {\k35}I’m {\k35}all {\k17}a{\k17}~{\k17}lone{\k70}~
+Comment: 1,0:00:33.45,0:00:36.27,Default,,0,0,0,karaoke,{\k17}I’ve{\k17}~ {\k21}got {\k35}no {\k65}time {\k17}for {\k17}you {\k35}right {\k43}now
+Comment: 1,0:00:36.26,0:00:38.07,Default,,0,0,0,karaoke,{\k17}Don’t{\k17}~ {\k17}bo{\k39}ther {\k78}me
+Comment: 1,0:00:39.02,0:00:44.17,Default,,0,0,0,karaoke,{\k35}I {\k35}know {\k39}I’ll {\k70}ne{\k70}ver {\k70}be {\k17}the{\k52}~ {\k114}same
+Comment: 1,0:00:44.64,0:00:49.74,Default,,0,0,0,karaoke,{\k35}If {\k35}I {\k35}don’t {\k70}get {\k70}her {\k70}back {\k17}a{\k52}~{\k114}gain
+Comment: 1,0:00:50.25,0:00:55.79,Default,,0,0,0,karaoke,{\k35}Be{\k35}cause {\k35}I {\k17}know{\k87}~ {\k35}she’ll {\k87}al{\k17}ways{\k35}~ {\k157}be
+Comment: 1,0:00:56.57,0:01:01.41,Default,,0,0,0,karaoke,{\k17}The{\k17}~ {\k105}on{\k17}ly{\k17}~ {\k87}girl {\k17}for{\k35}~ {\k157}me
+Comment: 1,0:01:01.48,0:01:04.35,Default,,0,0,0,karaoke,{\k35}But {\k17}’till {\k35}she’s {\k17}here{\k35}~, {\k35}please, {\k21}don’t {\k35}come {\k17}near{\k26}~
+Comment: 1,0:01:04.34,0:01:06.45,Default,,0,0,0,karaoke,{\k35}Just {\k17}stay {\k35}a{\k17}way{\k96}~
+Comment: 1,0:01:07.10,0:01:09.92,Default,,0,0,0,karaoke,{\k35}I’ll {\k21}let {\k30}you {\k17}know{\k35}~ {\k35}when {\k17}she’s {\k35}come {\k17}home{\k26}~
+Comment: 1,0:01:09.91,0:01:12.11,Default,,0,0,0,karaoke,{\k35}Un{\k17}til {\k17}that{\k17}~ {\k17}day{\k105}~
+Comment: 1,0:01:12.76,0:01:14.18,Default,,0,0,0,karaoke,{\k17}Don’t{\k17}~ {\k17}come {\k35}a{\k43}round
+Comment: 1,0:01:14.16,0:01:15.58,Default,,0,0,0,karaoke,{\k35}Leave {\k17}me {\k35}a{\k43}lone
+Comment: 1,0:01:15.57,0:01:18.92,Default,,0,0,0,karaoke,{\k17}Don’t{\k17}~ {\k17}bo{\k35}ther {\k236}me
+Comment: 1,0:01:29.48,0:01:32.34,Default,,0,0,0,karaoke,{\k17}I’ve{\k17}~ {\k21}got {\k35}no {\k65}time {\k17}for {\k17}you {\k35}right {\k48}now
+Comment: 1,0:01:32.33,0:01:34.14,Default,,0,0,0,karaoke,{\k17}Don’t{\k17}~ {\k17}bo{\k39}ther {\k78}me
+Comment: 1,0:01:35.14,0:01:40.28,Default,,0,0,0,karaoke,{\k35}I {\k35}know {\k39}I’ll {\k70}ne{\k70}ver {\k70}be {\k17}the{\k52}~ {\k114}same
+Comment: 1,0:01:40.75,0:01:45.85,Default,,0,0,0,karaoke,{\k35}If {\k35}I {\k35}don’t {\k70}get {\k70}her {\k70}back {\k17}a{\k52}~{\k114}gain
+Comment: 1,0:01:46.32,0:01:52.30,Default,,0,0,0,karaoke,{\k35}Be{\k35}cause {\k35}I {\k17}know{\k87}~ {\k35}she’ll {\k87}al{\k17}ways{\k35}~ {\k201}be
+Comment: 1,0:01:52.64,0:01:57.04,Default,,0,0,0,karaoke,{\k17}The{\k17}~ {\k105}on{\k17}ly{\k17}~ {\k87}girl {\k17}for{\k35}~ {\k114}me
+Comment: 1,0:01:57.51,0:01:58.93,Default,,0,0,0,karaoke,{\k35}But {\k17}’till {\k35}she’s {\k17}here{\k26}~
+Comment: 1,0:01:58.92,0:02:00.33,Default,,0,0,0,karaoke,{\k35}Please, {\k21}don’t {\k30}come {\k17}near{\k26}~
+Comment: 1,0:02:00.32,0:02:02.44,Default,,0,0,0,karaoke,{\k35}Just {\k17}stay {\k35}a{\k17}way{\k96}~
+Comment: 1,0:02:03.13,0:02:04.55,Default,,0,0,0,karaoke,{\k35}I’ll {\k21}let {\k30}you {\k17}know{\k26}~
+Comment: 1,0:02:04.53,0:02:05.95,Default,,0,0,0,karaoke,{\k35}When {\k21}she’s {\k30}come {\k17}home{\k26}~
+Comment: 1,0:02:05.94,0:02:08.06,Default,,0,0,0,karaoke,{\k35}Un{\k17}til {\k35}that {\k17}day{\k96}~
+Comment: 1,0:02:08.79,0:02:10.25,Default,,0,0,0,karaoke,{\k17}Don’t{\k17}~ {\k17}come {\k39}a{\k43}round
+Comment: 1,0:02:10.24,0:02:11.70,Default,,0,0,0,karaoke,{\k35}Leave {\k17}me {\k35}a{\k48}lone
+Comment: 1,0:02:11.68,0:02:13.50,Default,,0,0,0,karaoke,{\k17}Don’t{\k17}~ {\k17}bo{\k35}ther {\k83}me
+Comment: 1,0:02:14.49,0:02:16.48,Default,,0,0,0,karaoke,{\k17}Don’t{\k17}~ {\k21}bo{\k35}ther {\k96}me
+Comment: 1,0:02:17.30,0:02:19.20,Default,,0,0,0,karaoke,{\k17}Don’t{\k17}~ {\k17}bo{\k35}ther {\k92}me
+Comment: 1,0:02:20.06,0:02:21.57,Default,,0,0,0,karaoke,{\k35}Don’t {\k17}bo{\k35}ther {\k17}me{\k35}~.
+Dialogue: 1,0:00:04.21,0:00:07.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Since {\k17}she’s {\k35}been {\k17}gone{\k35}~ {\k17}I{\k17}~ {\k21}want {\k35}no {\k17}one{\k26}~
+Dialogue: 1,0:00:07.06,0:00:10.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}To {\k35}talk {\k17}to {\k17}me{\k96}~
+Dialogue: 1,0:00:09.86,0:00:13.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}It’s {\k17}not {\k35}the {\k17}same{\k35}~ {\k17}but {\k17}I {\k21}am {\k35}to {\k17}blame{\k26}~
+Dialogue: 1,0:00:12.76,0:00:15.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k35}plane {\k17}to{\k21}~ {\k105}see
+Dialogue: 1,0:00:15.57,0:00:17.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}So{\k17}~ {\k21}go {\k35}a{\k43}way
+Dialogue: 1,0:00:17.02,0:00:21.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Leave {\k17}me {\k35}a{\k52}lone, {\k17}don’t{\k17}~ {\k17}bo{\k35}ther {\k78}me
+Dialogue: 1,0:00:21.23,0:00:23.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I {\k21}can’t {\k30}be{\k17}lieve{\k26}~
+Dialogue: 1,0:00:22.68,0:00:27.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}That {\k17}she {\k35}would {\k17}leave{\k35}~ {\k35}me {\k17}all {\k35}my {\k17}own{\k87}~
+Dialogue: 1,0:00:26.89,0:00:29.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k17}just {\k35}not {\k17}right{\k26}~
+Dialogue: 1,0:00:28.29,0:00:32.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When{\k17}~ {\k17}eve{\k35}ry {\k17}night{\k35}~ {\k35}I’m {\k35}all {\k17}a{\k17}~{\k17}lone{\k70}~
+Dialogue: 1,0:00:32.55,0:00:36.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’ve{\k17}~ {\k21}got {\k35}no {\k65}time {\k17}for {\k17}you {\k35}right {\k43}now
+Dialogue: 1,0:00:35.36,0:00:38.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Don’t{\k17}~ {\k17}bo{\k39}ther {\k78}me
+Dialogue: 1,0:00:38.12,0:00:44.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I {\k35}know {\k39}I’ll {\k70}ne{\k70}ver {\k70}be {\k17}the{\k52}~ {\k114}same
+Dialogue: 1,0:00:43.74,0:00:49.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k35}I {\k35}don’t {\k70}get {\k70}her {\k70}back {\k17}a{\k52}~{\k114}gain
+Dialogue: 1,0:00:49.35,0:00:55.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Be{\k35}cause {\k35}I {\k17}know{\k87}~ {\k35}she’ll {\k87}al{\k17}ways{\k35}~ {\k157}be
+Dialogue: 1,0:00:55.67,0:01:01.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The{\k17}~ {\k105}on{\k17}ly{\k17}~ {\k87}girl {\k17}for{\k35}~ {\k157}me
+Dialogue: 1,0:01:00.58,0:01:04.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}But {\k17}’till {\k35}she’s {\k17}here{\k35}~, {\k35}please, {\k21}don’t {\k35}come {\k17}near{\k26}~
+Dialogue: 1,0:01:03.44,0:01:06.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Just {\k17}stay {\k35}a{\k17}way{\k96}~
+Dialogue: 1,0:01:06.20,0:01:09.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’ll {\k21}let {\k30}you {\k17}know{\k35}~ {\k35}when {\k17}she’s {\k35}come {\k17}home{\k26}~
+Dialogue: 1,0:01:09.01,0:01:12.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Un{\k17}til {\k17}that{\k17}~ {\k17}day{\k105}~
+Dialogue: 1,0:01:11.86,0:01:14.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Don’t{\k17}~ {\k17}come {\k35}a{\k43}round
+Dialogue: 1,0:01:13.26,0:01:15.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Leave {\k17}me {\k35}a{\k43}lone
+Dialogue: 1,0:01:14.67,0:01:18.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Don’t{\k17}~ {\k17}bo{\k35}ther {\k236}me
+Dialogue: 1,0:01:28.58,0:01:32.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’ve{\k17}~ {\k21}got {\k35}no {\k65}time {\k17}for {\k17}you {\k35}right {\k48}now
+Dialogue: 1,0:01:31.43,0:01:34.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Don’t{\k17}~ {\k17}bo{\k39}ther {\k78}me
+Dialogue: 1,0:01:34.24,0:01:40.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I {\k35}know {\k39}I’ll {\k70}ne{\k70}ver {\k70}be {\k17}the{\k52}~ {\k114}same
+Dialogue: 1,0:01:39.85,0:01:45.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k35}I {\k35}don’t {\k70}get {\k70}her {\k70}back {\k17}a{\k52}~{\k114}gain
+Dialogue: 1,0:01:45.42,0:01:52.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Be{\k35}cause {\k35}I {\k17}know{\k87}~ {\k35}she’ll {\k87}al{\k17}ways{\k35}~ {\k201}be
+Dialogue: 1,0:01:51.74,0:01:57.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The{\k17}~ {\k105}on{\k17}ly{\k17}~ {\k87}girl {\k17}for{\k35}~ {\k114}me
+Dialogue: 1,0:01:56.61,0:01:58.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}But {\k17}’till {\k35}she’s {\k17}here{\k26}~
+Dialogue: 1,0:01:58.02,0:02:00.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Please, {\k21}don’t {\k30}come {\k17}near{\k26}~
+Dialogue: 1,0:01:59.42,0:02:02.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Just {\k17}stay {\k35}a{\k17}way{\k96}~
+Dialogue: 1,0:02:02.23,0:02:04.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’ll {\k21}let {\k30}you {\k17}know{\k26}~
+Dialogue: 1,0:02:03.63,0:02:05.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}When {\k21}she’s {\k30}come {\k17}home{\k26}~
+Dialogue: 1,0:02:05.04,0:02:08.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Un{\k17}til {\k35}that {\k17}day{\k96}~
+Dialogue: 1,0:02:07.89,0:02:10.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Don’t{\k17}~ {\k17}come {\k39}a{\k43}round
+Dialogue: 1,0:02:09.34,0:02:11.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Leave {\k17}me {\k35}a{\k48}lone
+Dialogue: 1,0:02:10.78,0:02:13.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Don’t{\k17}~ {\k17}bo{\k35}ther {\k83}me
+Dialogue: 1,0:02:13.59,0:02:16.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Don’t{\k17}~ {\k21}bo{\k35}ther {\k96}me
+Dialogue: 1,0:02:16.40,0:02:19.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Don’t{\k17}~ {\k17}bo{\k35}ther {\k92}me
+Dialogue: 1,0:02:19.16,0:02:21.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Don’t {\k17}bo{\k35}ther {\k17}me{\k35}~.

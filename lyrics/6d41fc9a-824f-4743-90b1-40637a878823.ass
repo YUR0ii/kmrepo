@@ -1,0 +1,122 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Carmen
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.46,0:00:14.59,Default,,0,0,0,karaoke,{\k39}L’a{\k39}mour {\k19}est {\k24}comme {\k24}l’oi{\k24}seau {\k14}de {\k39}Twit{\k74}ter
+Comment: 1,0:00:14.64,0:00:17.77,Default,,0,0,0,karaoke,{\k24}On {\k14}est {\k14}bleu {\k19}de {\k34}lui {\k19}seu{\k14}le{\k24}ment {\k14}pour {\k14}qua{\k19}rante {\k24}huit {\k59}heures
+Comment: 1,0:00:17.82,0:00:21.01,Default,,0,0,0,karaoke,{\k19}D’a{\k19}bord {\k19}on {\k24}s’af{\k19}fi{\k44}lie {\k19}en{\k19}sui{\k19}te {\k14}on {\k14}se {\k19}fol{\k49}low
+Comment: 1,0:00:21.01,0:00:24.09,Default,,0,0,0,karaoke,{\k19}On {\k14}en {\k19}de{\k24}vient {\k19}fê{\k74}lé {\k14}et {\k19}on {\k9}fi{\k19}nit {\k14}so{\k44}lo
+Comment: 1,0:00:24.09,0:00:25.34,Default,,0,0,0,karaoke,{\k14}Prends {\k14}gar{\k34}de {\k14}à {\k34}toi
+Comment: 1,0:00:25.29,0:00:27.03,Default,,0,0,0,karaoke,{\k14}Et {\k14}à {\k14}tous {\k29}ceux {\k19}qui {\k19}vous {\k24}li{\k24}ke
+Comment: 1,0:00:27.03,0:00:30.41,Default,,0,0,0,karaoke,{\k14}Les {\k14}sou{\k14}ri{\k14}res {\k14}en {\k34}plas{\k24}ti{\k14}ques {\k14}sont {\k14}sou{\k19}vent {\k9}des {\k19}coups {\k44}d’hash{\k54}tag
+Comment: 1,0:00:30.41,0:00:31.81,Default,,0,0,0,karaoke,{\k14}Prends {\k14}gar{\k34}de {\k14}à {\k49}toi
+Comment: 1,0:00:31.81,0:00:34.44,Default,,0,0,0,karaoke,{\k14}Ah {\k19}les {\k24}a{\k39}mis {\k24}les {\k39}potes {\k14}ou {\k14}les {\k14}fol{\k14}lo{\k29}wers
+Comment: 1,0:00:34.44,0:00:36.83,Default,,0,0,0,karaoke,{\k19}Vous {\k19}faites {\k14}er{\k29}reur {\k14}vous {\k9}a{\k14}vez {\k19}jus{\k14}te {\k19}la {\k9}co{\k39}te
+Comment: 1,0:00:36.83,0:00:38.43,Default,,0,0,0,karaoke,{\k14}Prends {\k14}gar{\k19}de {\k14}à {\k84}toi
+Comment: 1,0:00:38.92,0:00:40.17,Default,,0,0,0,karaoke,{\k19}Si {\k14}tu {\k79}t’aimes
+Comment: 1,0:00:40.22,0:00:41.71,Default,,0,0,0,karaoke,{\k19}Gar{\k14}de {\k14}à {\k89}moi
+Comment: 1,0:00:42.11,0:00:43.15,Default,,0,0,0,karaoke,{\k19}Si {\k19}je {\k54}m’aime
+Comment: 1,0:00:43.15,0:00:47.63,Default,,0,0,0,karaoke,{\k24}Gar{\k14}de {\k44}à {\k104}nous {\k24}gar{\k14}de {\k24}à {\k79}eux {\k24}gar{\k14}de {\k24}à {\k39}vous
+Comment: 1,0:00:47.58,0:00:49.37,Default,,0,0,0,karaoke,{\k14}Et {\k19}puis {\k19}cha{\k29}cun {\k24}pour {\k59}soi
+Comment: 1,0:00:49.37,0:00:53.00,Default,,0,0,0,karaoke,{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Comment: 1,0:00:53.05,0:00:55.74,Default,,0,0,0,karaoke,{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Comment: 1,0:00:55.74,0:00:59.37,Default,,0,0,0,karaoke,{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Comment: 1,0:00:59.42,0:01:02.11,Default,,0,0,0,karaoke,{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Comment: 1,0:01:02.11,0:01:05.74,Default,,0,0,0,karaoke,{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Comment: 1,0:01:05.79,0:01:08.48,Default,,0,0,0,karaoke,{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Comment: 1,0:01:08.43,0:01:12.06,Default,,0,0,0,karaoke,{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Comment: 1,0:01:12.11,0:01:15.79,Default,,0,0,0,karaoke,{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k119}somme
+Comment: 1,0:01:18.63,0:01:21.52,Default,,0,0,0,karaoke,{\k24}L’a{\k49}mour {\k19}est {\k14}en{\k29}fant {\k19}de {\k14}la {\k14}con{\k14}som{\k24}ma{\k49}tion
+Comment: 1,0:01:21.52,0:01:24.55,Default,,0,0,0,karaoke,{\k19}Il {\k29}vou{\k44}dra {\k24}tou{\k19}jours {\k24}tou{\k19}jours {\k24}tou{\k19}jours {\k19}plus {\k14}de {\k29}choix
+Comment: 1,0:01:24.55,0:01:28.09,Default,,0,0,0,karaoke,{\k19}Vou{\k14}lez {\k19}vou{\k19}lez {\k29}vous {\k19}des {\k19}sen{\k19}ti{\k19}ments {\k14}tom{\k19}bés {\k14}du {\k24}ca{\k84}mion
+Comment: 1,0:01:28.13,0:01:31.17,Default,,0,0,0,karaoke,{\k14}L’of{\k19}fre {\k14}et {\k14}la {\k14}de{\k29}man{\k19}de {\k19}pour {\k14}u{\k24}nique {\k9}et {\k14}seu{\k19}le {\k59}loi
+Comment: 1,0:01:31.17,0:01:32.41,Default,,0,0,0,karaoke,{\k14}Prends {\k14}gar{\k19}de {\k14}à {\k49}toi
+Comment: 1,0:01:32.41,0:01:34.40,Default,,0,0,0,karaoke,{\k19}Mais {\k14}j’en {\k14}con{\k14}nais {\k9}dé{\k19}jà {\k14}les {\k29}dan{\k29}gers {\k19}moi
+Comment: 1,0:01:34.35,0:01:37.59,Default,,0,0,0,karaoke,{\k19}J ai {\k24}gar{\k19}dé {\k19}mon {\k14}tic{\k19}ket {\k14}et {\k24}s’il {\k19}le {\k24}faut {\k14}j’vais {\k14}l’é{\k24}chan{\k34}ger {\k19}moi
+Comment: 1,0:01:37.59,0:01:38.83,Default,,0,0,0,karaoke,{\k14}Prends {\k14}gar{\k34}de {\k14}à {\k34}toi
+Comment: 1,0:01:38.78,0:01:40.92,Default,,0,0,0,karaoke,{\k14}Et {\k19}s’il {\k14}le {\k34}faut {\k9}j’i{\k24}rais {\k19}m’ven{\k34}ger {\k29}moi
+Comment: 1,0:01:40.92,0:01:42.91,Default,,0,0,0,karaoke,{\k24}Cet {\k14}oi{\k19}seau {\k14}d’mal{\k24}heur {\k19}j’le {\k19}mets {\k19}en {\k19}ca{\k9}ge
+Comment: 1,0:01:42.86,0:01:44.11,Default,,0,0,0,karaoke,{\k9}J’le {\k14}fait {\k29}chan{\k34}ter {\k24}moi
+Comment: 1,0:01:44.11,0:01:45.70,Default,,0,0,0,karaoke,{\k14}Prends {\k14}gar{\k19}de {\k14}à {\k84}toi
+Comment: 1,0:01:46.20,0:01:47.44,Default,,0,0,0,karaoke,{\k19}Si {\k14}tu {\k79}t’aimes
+Comment: 1,0:01:47.49,0:01:48.98,Default,,0,0,0,karaoke,{\k19}Gar{\k14}de {\k14}à {\k89}moi
+Comment: 1,0:01:49.38,0:01:50.43,Default,,0,0,0,karaoke,{\k19}Si {\k19}je {\k54}m’aime
+Comment: 1,0:01:50.43,0:01:54.91,Default,,0,0,0,karaoke,{\k24}Gar{\k14}de {\k44}à {\k104}nous {\k24}gar{\k14}de {\k24}à {\k79}eux {\k24}gar{\k14}de {\k24}à {\k39}vous
+Comment: 1,0:01:54.86,0:01:56.65,Default,,0,0,0,karaoke,{\k14}Et {\k19}puis {\k19}cha{\k29}cun {\k24}pour {\k59}soi
+Comment: 1,0:01:56.65,0:02:00.28,Default,,0,0,0,karaoke,{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Comment: 1,0:02:00.33,0:02:03.02,Default,,0,0,0,karaoke,{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Comment: 1,0:02:03.02,0:02:06.65,Default,,0,0,0,karaoke,{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Comment: 1,0:02:06.70,0:02:09.39,Default,,0,0,0,karaoke,{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Comment: 1,0:02:09.39,0:02:13.02,Default,,0,0,0,karaoke,{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Comment: 1,0:02:13.07,0:02:15.75,Default,,0,0,0,karaoke,{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Comment: 1,0:02:15.70,0:02:19.34,Default,,0,0,0,karaoke,{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Comment: 1,0:02:19.39,0:02:22.32,Default,,0,0,0,karaoke,{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k44}somme
+Comment: 1,0:02:22.32,0:02:25.66,Default,,0,0,0,karaoke,{\k14}Un {\k34}jour {\k19}t’a{\k54}chè{\k44}tes {\k14}un {\k34}jour {\k24}tu {\k79}aimes
+Comment: 1,0:02:25.71,0:02:28.89,Default,,0,0,0,karaoke,{\k14}Un {\k34}jour {\k24}tu {\k49}jettes {\k24}mais {\k24}un {\k34}jour {\k29}tu {\k69}payes
+Comment: 1,0:02:28.89,0:02:32.13,Default,,0,0,0,karaoke,{\k14}Un {\k34}jour {\k24}tu {\k24}ver{\k89}ras {\k19}on {\k44}s’aime{\k59}ra
+Comment: 1,0:02:32.13,0:02:37.20,Default,,0,0,0,karaoke,{\k29}Mais {\k29}a{\k24}vant {\k19}on {\k24}crè{\k9}ve{\k24}ra {\k69}tous {\k89}comme {\k29}des {\k144}rats
+Dialogue: 1,0:00:10.56,0:00:14.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}L’a{\k39}mour {\k19}est {\k24}comme {\k24}l’oi{\k24}seau {\k14}de {\k39}Twit{\k74}ter
+Dialogue: 1,0:00:13.74,0:00:17.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}On {\k14}est {\k14}bleu {\k19}de {\k34}lui {\k19}seu{\k14}le{\k24}ment {\k14}pour {\k14}qua{\k19}rante {\k24}huit {\k59}heures
+Dialogue: 1,0:00:16.92,0:00:21.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}D’a{\k19}bord {\k19}on {\k24}s’af{\k19}fi{\k44}lie {\k19}en{\k19}sui{\k19}te {\k14}on {\k14}se {\k19}fol{\k49}low
+Dialogue: 1,0:00:20.11,0:00:24.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}On {\k14}en {\k19}de{\k24}vient {\k19}fê{\k74}lé {\k14}et {\k19}on {\k9}fi{\k19}nit {\k14}so{\k44}lo
+Dialogue: 1,0:00:23.19,0:00:25.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Prends {\k14}gar{\k34}de {\k14}à {\k34}toi
+Dialogue: 1,0:00:24.39,0:00:27.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k14}à {\k14}tous {\k29}ceux {\k19}qui {\k19}vous {\k24}li{\k24}ke
+Dialogue: 1,0:00:26.13,0:00:30.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Les {\k14}sou{\k14}ri{\k14}res {\k14}en {\k34}plas{\k24}ti{\k14}ques {\k14}sont {\k14}sou{\k19}vent {\k9}des {\k19}coups {\k44}d’hash{\k54}tag
+Dialogue: 1,0:00:29.51,0:00:31.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Prends {\k14}gar{\k34}de {\k14}à {\k49}toi
+Dialogue: 1,0:00:30.91,0:00:34.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ah {\k19}les {\k24}a{\k39}mis {\k24}les {\k39}potes {\k14}ou {\k14}les {\k14}fol{\k14}lo{\k29}wers
+Dialogue: 1,0:00:33.54,0:00:36.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Vous {\k19}faites {\k14}er{\k29}reur {\k14}vous {\k9}a{\k14}vez {\k19}jus{\k14}te {\k19}la {\k9}co{\k39}te
+Dialogue: 1,0:00:35.93,0:00:38.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Prends {\k14}gar{\k19}de {\k14}à {\k84}toi
+Dialogue: 1,0:00:38.02,0:00:40.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Si {\k14}tu {\k79}t’aimes
+Dialogue: 1,0:00:39.32,0:00:41.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Gar{\k14}de {\k14}à {\k89}moi
+Dialogue: 1,0:00:41.21,0:00:43.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Si {\k19}je {\k54}m’aime
+Dialogue: 1,0:00:42.25,0:00:47.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Gar{\k14}de {\k44}à {\k104}nous {\k24}gar{\k14}de {\k24}à {\k79}eux {\k24}gar{\k14}de {\k24}à {\k39}vous
+Dialogue: 1,0:00:46.68,0:00:49.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k19}puis {\k19}cha{\k29}cun {\k24}pour {\k59}soi
+Dialogue: 1,0:00:48.47,0:00:53.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Dialogue: 1,0:00:52.15,0:00:55.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Dialogue: 1,0:00:54.84,0:00:59.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Dialogue: 1,0:00:58.52,0:01:02.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Dialogue: 1,0:01:01.21,0:01:05.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Dialogue: 1,0:01:04.89,0:01:08.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Dialogue: 1,0:01:07.53,0:01:12.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Dialogue: 1,0:01:11.21,0:01:15.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k119}somme
+Dialogue: 1,0:01:17.73,0:01:21.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}L’a{\k49}mour {\k19}est {\k14}en{\k29}fant {\k19}de {\k14}la {\k14}con{\k14}som{\k24}ma{\k49}tion
+Dialogue: 1,0:01:20.62,0:01:24.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Il {\k29}vou{\k44}dra {\k24}tou{\k19}jours {\k24}tou{\k19}jours {\k24}tou{\k19}jours {\k19}plus {\k14}de {\k29}choix
+Dialogue: 1,0:01:23.65,0:01:28.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Vou{\k14}lez {\k19}vou{\k19}lez {\k29}vous {\k19}des {\k19}sen{\k19}ti{\k19}ments {\k14}tom{\k19}bés {\k14}du {\k24}ca{\k84}mion
+Dialogue: 1,0:01:27.23,0:01:31.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}L’of{\k19}fre {\k14}et {\k14}la {\k14}de{\k29}man{\k19}de {\k19}pour {\k14}u{\k24}nique {\k9}et {\k14}seu{\k19}le {\k59}loi
+Dialogue: 1,0:01:30.27,0:01:32.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Prends {\k14}gar{\k19}de {\k14}à {\k49}toi
+Dialogue: 1,0:01:31.51,0:01:34.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Mais {\k14}j’en {\k14}con{\k14}nais {\k9}dé{\k19}jà {\k14}les {\k29}dan{\k29}gers {\k19}moi
+Dialogue: 1,0:01:33.45,0:01:37.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}J ai {\k24}gar{\k19}dé {\k19}mon {\k14}tic{\k19}ket {\k14}et {\k24}s’il {\k19}le {\k24}faut {\k14}j’vais {\k14}l’é{\k24}chan{\k34}ger {\k19}moi
+Dialogue: 1,0:01:36.69,0:01:38.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Prends {\k14}gar{\k34}de {\k14}à {\k34}toi
+Dialogue: 1,0:01:37.88,0:01:40.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k19}s’il {\k14}le {\k34}faut {\k9}j’i{\k24}rais {\k19}m’ven{\k34}ger {\k29}moi
+Dialogue: 1,0:01:40.02,0:01:42.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Cet {\k14}oi{\k19}seau {\k14}d’mal{\k24}heur {\k19}j’le {\k19}mets {\k19}en {\k19}ca{\k9}ge
+Dialogue: 1,0:01:41.96,0:01:44.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}J’le {\k14}fait {\k29}chan{\k34}ter {\k24}moi
+Dialogue: 1,0:01:43.21,0:01:45.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Prends {\k14}gar{\k19}de {\k14}à {\k84}toi
+Dialogue: 1,0:01:45.30,0:01:47.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Si {\k14}tu {\k79}t’aimes
+Dialogue: 1,0:01:46.59,0:01:48.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Gar{\k14}de {\k14}à {\k89}moi
+Dialogue: 1,0:01:48.48,0:01:50.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Si {\k19}je {\k54}m’aime
+Dialogue: 1,0:01:49.53,0:01:54.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Gar{\k14}de {\k44}à {\k104}nous {\k24}gar{\k14}de {\k24}à {\k79}eux {\k24}gar{\k14}de {\k24}à {\k39}vous
+Dialogue: 1,0:01:53.96,0:01:56.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k19}puis {\k19}cha{\k29}cun {\k24}pour {\k59}soi
+Dialogue: 1,0:01:55.75,0:02:00.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Dialogue: 1,0:01:59.43,0:02:03.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Dialogue: 1,0:02:02.12,0:02:06.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Dialogue: 1,0:02:05.80,0:02:09.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Dialogue: 1,0:02:08.49,0:02:13.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Dialogue: 1,0:02:12.17,0:02:15.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k19}somme
+Dialogue: 1,0:02:14.80,0:02:19.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Et {\k19}c’est {\k34}comme {\k19}ça {\k19}qu’on {\k59}s’aime {\k64}s’aime {\k54}s’aime {\k64}s’aime
+Dialogue: 1,0:02:18.49,0:02:22.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Comme {\k14}ça {\k19}con{\k59}somme {\k59}somme {\k59}somme {\k44}somme
+Dialogue: 1,0:02:21.42,0:02:25.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Un {\k34}jour {\k19}t’a{\k54}chè{\k44}tes {\k14}un {\k34}jour {\k24}tu {\k79}aimes
+Dialogue: 1,0:02:24.81,0:02:28.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Un {\k34}jour {\k24}tu {\k49}jettes {\k24}mais {\k24}un {\k34}jour {\k29}tu {\k69}payes
+Dialogue: 1,0:02:27.99,0:02:32.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Un {\k34}jour {\k24}tu {\k24}ver{\k89}ras {\k19}on {\k44}s’aime{\k59}ra
+Dialogue: 1,0:02:31.23,0:02:37.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Mais {\k29}a{\k24}vant {\k19}on {\k24}crè{\k9}ve{\k24}ra {\k69}tous {\k89}comme {\k29}des {\k144}rats

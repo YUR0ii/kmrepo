@@ -1,0 +1,96 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Buddy Holly
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:36.42,0:00:40.28,Default,,0,0,0,karaoke,{\k26}What’s {\k26}with {\k26}these {\k71}ho{\k48}mies {\k22}dis{\k22}sin’ {\k33}my {\k97}girl?
+Comment: 1,0:00:40.33,0:00:43.67,Default,,0,0,0,karaoke,{\k30}Why {\k22}do {\k26}they {\k71}got{\k48}ta {\k37}fro{\k18}~{\k67}~nt?
+Comment: 1,0:00:44.32,0:00:48.26,Default,,0,0,0,karaoke,{\k26}What {\k26}did {\k26}we {\k71}e{\k45}ver {\k26}do {\k26}to {\k26}these {\k109}guys?
+Comment: 1,0:00:48.31,0:00:51.95,Default,,0,0,0,karaoke,{\k26}That {\k22}made {\k30}them {\k52}so {\k41}vi{\k26}o{\k15}le{\k11}~{\k127}~nt
+Comment: 1,0:00:53.50,0:00:56.24,Default,,0,0,0,karaoke,{\k22}But {\k22}you {\k79}know {\k26}I’m {\k11}you{\k15}~{\k86}~rs
+Comment: 1,0:00:57.46,0:01:01.74,Default,,0,0,0,karaoke,{\k26}And {\k26}I {\k75}know {\k22}you’re {\k7}mi{\k15}~{\k244}~ne
+Comment: 1,0:01:04.12,0:01:08.59,Default,,0,0,0,karaoke,{\k52}Oo {\k48}ee {\k52}oo, {\k26}I {\k22}look {\k22}just {\k26}like {\k26}Bud{\k26}dy {\k45}Hol{\k86}ly
+Comment: 1,0:01:08.60,0:01:12.05,Default,,0,0,0,karaoke,{\k48}Oh, {\k48}oh, {\k26}and {\k26}you’re {\k22}Ma{\k26}ry {\k26}Ty{\k26}ler {\k82}Moore
+Comment: 1,0:01:12.10,0:01:16.08,Default,,0,0,0,karaoke,{\k48}I {\k48}don’t {\k52}care {\k22}what {\k22}they {\k26}say {\k22}a{\k26}bout {\k26}us {\k11}a{\k11}ny{\k67}way
+Comment: 1,0:01:16.09,0:01:20.22,Default,,0,0,0,karaoke,{\k45}I {\k48}don’t {\k30}care {\k48}’bout {\k229}that
+Comment: 1,0:01:27.98,0:01:31.96,Default,,0,0,0,karaoke,{\k22}Don’t {\k26}you {\k26}e{\k75}ver {\k45}fear, {\k26}I’m {\k22}a{\k26}~l{\k75}ways {\k41}near
+Comment: 1,0:01:31.94,0:01:35.39,Default,,0,0,0,karaoke,{\k26}I {\k22}know {\k22}that {\k18}you{\k60}~ {\k48}need {\k37}he{\k15}~{\k82}~lp
+Comment: 1,0:01:35.89,0:01:39.60,Default,,0,0,0,karaoke,{\k26}Your {\k22}tongue {\k30}is {\k71}twis{\k45}ted, {\k30}your {\k26}eyes {\k26}are {\k82}slit
+Comment: 1,0:01:39.88,0:01:43.74,Default,,0,0,0,karaoke,{\k26}You {\k22}need {\k26}a {\k75}guar{\k26}di{\k37}a{\k15}~{\k146}~n
+Comment: 1,0:01:45.04,0:01:47.85,Default,,0,0,0,karaoke,{\k22}And {\k33}you {\k67}know {\k30}I’m {\k11}you{\k11}~{\k94}~rs
+Comment: 1,0:01:49.03,0:01:53.53,Default,,0,0,0,karaoke,{\k22}And {\k26}I {\k75}know {\k26}you’re {\k26}mi{\k263}~ne
+Comment: 1,0:01:55.69,0:02:00.12,Default,,0,0,0,karaoke,{\k52}Oo {\k48}ee {\k52}oo, {\k26}I {\k22}look {\k22}just {\k26}like {\k26}Bud{\k26}dy {\k45}Hol{\k82}ly
+Comment: 1,0:02:00.17,0:02:03.62,Default,,0,0,0,karaoke,{\k48}Oh, {\k48}oh, {\k26}and {\k26}you’re {\k22}Ma{\k26}ry {\k26}Ty{\k26}ler {\k82}Moore
+Comment: 1,0:02:03.63,0:02:07.61,Default,,0,0,0,karaoke,{\k48}I {\k48}don’t {\k52}care {\k22}what {\k22}they {\k26}say {\k22}a{\k26}bout {\k26}us {\k11}a{\k11}ny{\k67}way
+Comment: 1,0:02:07.62,0:02:10.17,Default,,0,0,0,karaoke,{\k45}I {\k48}don’t {\k30}care {\k48}’bout {\k71}that
+Comment: 1,0:02:11.61,0:02:15.78,Default,,0,0,0,karaoke,{\k45}I {\k48}don’t {\k30}care {\k48}’bout {\k233}that
+Comment: 1,0:02:21.81,0:02:22.82,Default,,0,0,0,karaoke,{\k52}Bang! {\k37}Bang!
+Comment: 1,0:02:22.79,0:02:23.83,Default,,0,0,0,karaoke,{\k18}Knock {\k18}on {\k15}the {\k41}door
+Comment: 1,0:02:23.81,0:02:25.79,Default,,0,0,0,karaoke,{\k11}’No{\k15}ther {\k22}big {\k22}bang {\k15}get {\k22}down {\k18}on {\k18}the {\k41}floor
+Comment: 1,0:02:25.77,0:02:26.81,Default,,0,0,0,karaoke,{\k48}Oh {\k45}no
+Comment: 1,0:02:26.78,0:02:27.71,Default,,0,0,0,karaoke,{\k11}What {\k7}do {\k18}we {\k45}do?
+Comment: 1,0:02:27.72,0:02:29.70,Default,,0,0,0,karaoke,{\k26}Don’t {\k22}look {\k26}now {\k11}but {\k11}I {\k30}lost {\k22}my {\k37}shoe
+Comment: 1,0:02:29.72,0:02:31.70,Default,,0,0,0,karaoke,{\k26}I {\k22}can’t {\k22}run {\k15}and {\k30}I {\k30}can’t {\k41}kick
+Comment: 1,0:02:31.71,0:02:33.66,Default,,0,0,0,karaoke,{\k11}What’s {\k11}the {\k15}mat{\k11}ter {\k26}babe, {\k15}are {\k11}you {\k15}fee{\k30}lin’ {\k37}sick?
+Comment: 1,0:02:33.67,0:02:34.75,Default,,0,0,0,karaoke,{\k15}What’s {\k11}the {\k11}mat{\k11}ter, {\k11}what’s {\k15}the {\k11}mat{\k11}ter,
+Comment: 1,0:02:34.72,0:02:35.65,Default,,0,0,0,karaoke,{\k7}What’s {\k15}the {\k11}mat{\k11}ter {\k37}you?
+Comment: 1,0:02:35.63,0:02:37.46,Default,,0,0,0,karaoke,{\k15}What’s {\k11}the {\k11}mat{\k15}ter {\k22}babe, {\k18}are {\k11}you {\k22}fee{\k26}lin’ {\k18}blue?
+Comment: 1,0:02:37.40,0:02:43.22,Default,,0,0,0,karaoke,{\k26}Oh {\k71}oh {\k52}oh {\k45}oh {\k26}oh {\k48}oh {\k30}oh {\k271}oh
+Comment: 1,0:02:53.47,0:02:57.90,Default,,0,0,0,karaoke,{\k52}Oo {\k48}ee {\k52}oo, {\k22}I {\k22}look {\k22}just {\k26}like {\k22}Bud{\k26}dy {\k52}Hol{\k82}ly
+Comment: 1,0:02:57.95,0:03:01.40,Default,,0,0,0,karaoke,{\k48}Oh, {\k48}oh, {\k26}and {\k26}you’re {\k22}Ma{\k26}ry {\k26}Ty{\k26}ler {\k82}Moore
+Comment: 1,0:03:01.41,0:03:05.39,Default,,0,0,0,karaoke,{\k48}I {\k52}don’t {\k45}care {\k26}what {\k26}they {\k22}say {\k26}a{\k22}bout {\k26}us {\k11}a{\k11}ny{\k67}way
+Comment: 1,0:03:05.40,0:03:08.02,Default,,0,0,0,karaoke,{\k48}I {\k48}don’t {\k30}care {\k48}’bout {\k75}that
+Comment: 1,0:03:09.35,0:03:12.01,Default,,0,0,0,karaoke,{\k48}I {\k52}don’t {\k30}care {\k48}’bout {\k75}that
+Comment: 1,0:03:13.31,0:03:15.97,Default,,0,0,0,karaoke,{\k48}I {\k52}don’t {\k30}care {\k48}’bout {\k75}that
+Comment: 1,0:03:17.26,0:03:19.54,Default,,0,0,0,karaoke,{\k48}I {\k52}don’t {\k30}care {\k48}’bout {\k37}that
+Dialogue: 1,0:00:35.52,0:00:40.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What’s {\k26}with {\k26}these {\k71}ho{\k48}mies {\k22}dis{\k22}sin’ {\k33}my {\k97}girl?
+Dialogue: 1,0:00:39.43,0:00:43.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Why {\k22}do {\k26}they {\k71}got{\k48}ta {\k37}fro{\k18}~{\k67}~nt?
+Dialogue: 1,0:00:43.42,0:00:48.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What {\k26}did {\k26}we {\k71}e{\k45}ver {\k26}do {\k26}to {\k26}these {\k109}guys?
+Dialogue: 1,0:00:47.41,0:00:51.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That {\k22}made {\k30}them {\k52}so {\k41}vi{\k26}o{\k15}le{\k11}~{\k127}~nt
+Dialogue: 1,0:00:52.60,0:00:56.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}you {\k79}know {\k26}I’m {\k11}you{\k15}~{\k86}~rs
+Dialogue: 1,0:00:56.56,0:01:01.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}I {\k75}know {\k22}you’re {\k7}mi{\k15}~{\k244}~ne
+Dialogue: 1,0:01:03.22,0:01:08.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Oo {\k48}ee {\k52}oo, {\k26}I {\k22}look {\k22}just {\k26}like {\k26}Bud{\k26}dy {\k45}Hol{\k86}ly
+Dialogue: 1,0:01:07.70,0:01:12.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Oh, {\k48}oh, {\k26}and {\k26}you’re {\k22}Ma{\k26}ry {\k26}Ty{\k26}ler {\k82}Moore
+Dialogue: 1,0:01:11.20,0:01:16.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k48}don’t {\k52}care {\k22}what {\k22}they {\k26}say {\k22}a{\k26}bout {\k26}us {\k11}a{\k11}ny{\k67}way
+Dialogue: 1,0:01:15.19,0:01:20.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I {\k48}don’t {\k30}care {\k48}’bout {\k229}that
+Dialogue: 1,0:01:27.08,0:01:31.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Don’t {\k26}you {\k26}e{\k75}ver {\k45}fear, {\k26}I’m {\k22}a{\k26}~l{\k75}ways {\k41}near
+Dialogue: 1,0:01:31.04,0:01:35.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k22}know {\k22}that {\k18}you{\k60}~ {\k48}need {\k37}he{\k15}~{\k82}~lp
+Dialogue: 1,0:01:34.99,0:01:39.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Your {\k22}tongue {\k30}is {\k71}twis{\k45}ted, {\k30}your {\k26}eyes {\k26}are {\k82}slit
+Dialogue: 1,0:01:38.98,0:01:43.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k22}need {\k26}a {\k75}guar{\k26}di{\k37}a{\k15}~{\k146}~n
+Dialogue: 1,0:01:44.14,0:01:47.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k33}you {\k67}know {\k30}I’m {\k11}you{\k11}~{\k94}~rs
+Dialogue: 1,0:01:48.13,0:01:53.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k26}I {\k75}know {\k26}you’re {\k26}mi{\k263}~ne
+Dialogue: 1,0:01:54.79,0:02:00.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Oo {\k48}ee {\k52}oo, {\k26}I {\k22}look {\k22}just {\k26}like {\k26}Bud{\k26}dy {\k45}Hol{\k82}ly
+Dialogue: 1,0:01:59.27,0:02:03.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Oh, {\k48}oh, {\k26}and {\k26}you’re {\k22}Ma{\k26}ry {\k26}Ty{\k26}ler {\k82}Moore
+Dialogue: 1,0:02:02.73,0:02:07.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k48}don’t {\k52}care {\k22}what {\k22}they {\k26}say {\k22}a{\k26}bout {\k26}us {\k11}a{\k11}ny{\k67}way
+Dialogue: 1,0:02:06.72,0:02:10.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I {\k48}don’t {\k30}care {\k48}’bout {\k71}that
+Dialogue: 1,0:02:10.71,0:02:15.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I {\k48}don’t {\k30}care {\k48}’bout {\k233}that
+Dialogue: 1,0:02:20.91,0:02:22.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Bang! {\k37}Bang!
+Dialogue: 1,0:02:21.89,0:02:23.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Knock {\k18}on {\k15}the {\k41}door
+Dialogue: 1,0:02:22.91,0:02:25.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’No{\k15}ther {\k22}big {\k22}bang {\k15}get {\k22}down {\k18}on {\k18}the {\k41}floor
+Dialogue: 1,0:02:24.87,0:02:26.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Oh {\k45}no
+Dialogue: 1,0:02:25.88,0:02:27.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}What {\k7}do {\k18}we {\k45}do?
+Dialogue: 1,0:02:26.82,0:02:29.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Don’t {\k22}look {\k26}now {\k11}but {\k11}I {\k30}lost {\k22}my {\k37}shoe
+Dialogue: 1,0:02:28.82,0:02:31.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k22}can’t {\k22}run {\k15}and {\k30}I {\k30}can’t {\k41}kick
+Dialogue: 1,0:02:30.81,0:02:33.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}What’s {\k11}the {\k15}mat{\k11}ter {\k26}babe, {\k15}are {\k11}you {\k15}fee{\k30}lin’ {\k37}sick?
+Dialogue: 1,0:02:32.77,0:02:34.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}What’s {\k11}the {\k11}mat{\k11}ter, {\k11}what’s {\k15}the {\k11}mat{\k11}ter,
+Dialogue: 1,0:02:33.82,0:02:35.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}What’s {\k15}the {\k11}mat{\k11}ter {\k37}you?
+Dialogue: 1,0:02:34.73,0:02:37.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}What’s {\k11}the {\k11}mat{\k15}ter {\k22}babe, {\k18}are {\k11}you {\k22}fee{\k26}lin’ {\k18}blue?
+Dialogue: 1,0:02:36.50,0:02:43.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Oh {\k71}oh {\k52}oh {\k45}oh {\k26}oh {\k48}oh {\k30}oh {\k271}oh
+Dialogue: 1,0:02:52.57,0:02:57.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Oo {\k48}ee {\k52}oo, {\k22}I {\k22}look {\k22}just {\k26}like {\k22}Bud{\k26}dy {\k52}Hol{\k82}ly
+Dialogue: 1,0:02:57.05,0:03:01.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Oh, {\k48}oh, {\k26}and {\k26}you’re {\k22}Ma{\k26}ry {\k26}Ty{\k26}ler {\k82}Moore
+Dialogue: 1,0:03:00.51,0:03:05.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k52}don’t {\k45}care {\k26}what {\k26}they {\k22}say {\k26}a{\k22}bout {\k26}us {\k11}a{\k11}ny{\k67}way
+Dialogue: 1,0:03:04.50,0:03:08.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k48}don’t {\k30}care {\k48}’bout {\k75}that
+Dialogue: 1,0:03:08.45,0:03:12.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k52}don’t {\k30}care {\k48}’bout {\k75}that
+Dialogue: 1,0:03:12.41,0:03:15.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k52}don’t {\k30}care {\k48}’bout {\k75}that
+Dialogue: 1,0:03:16.36,0:03:19.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k52}don’t {\k30}care {\k48}’bout {\k37}that

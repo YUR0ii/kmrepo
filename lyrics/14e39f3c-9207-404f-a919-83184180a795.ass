@@ -1,0 +1,76 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Hysteria
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:43.61,0:00:46.44,Default,,0,0,0,karaoke,{\k32}It’s {\k32}bu{\k32}~g{\k32}ging {\k32}me{\k112}~
+Comment: 1,0:00:46.50,0:00:48.75,Default,,0,0,0,karaoke,{\k32}Gra{\k32}~t{\k32}ing {\k32}me{\k85}~
+Comment: 1,0:00:48.76,0:00:53.15,Default,,0,0,0,karaoke,{\k32}And {\k32}twi{\k32}~st{\k32}ing {\k64}me {\k64}a{\k16}rou{\k16}~{\k32}~{\k107}~nd
+Comment: 1,0:00:53.27,0:00:56.75,Default,,0,0,0,karaoke,{\k53}Yeah, {\k42}I’m {\k32}e{\k32}~nd{\k32}less{\k32}ly{\k112}~
+Comment: 1,0:00:56.81,0:00:59.00,Default,,0,0,0,karaoke,{\k32}Ca{\k32}~v{\k37}ing {\k107}in
+Comment: 1,0:00:59.06,0:01:03.08,Default,,0,0,0,karaoke,{\k32}And {\k32}turn{\k32}~{\k37}ing {\k59}in{\k64}side {\k134}out
+Comment: 1,0:01:03.41,0:01:06.14,Default,,0,0,0,karaoke,{\k16}’Cause {\k32}I {\k32}want {\k32}it {\k150}now
+Comment: 1,0:01:06.15,0:01:10.00,Default,,0,0,0,karaoke,{\k32}I {\k42}want {\k53}it {\k32}no{\k214}~w
+Comment: 1,0:01:10.06,0:01:13.71,Default,,0,0,0,karaoke,{\k32}Give {\k32}me {\k32}your {\k53}heart {\k37}and {\k59}your {\k64}sou{\k42}~l
+Comment: 1,0:01:13.71,0:01:16.39,Default,,0,0,0,karaoke,{\k16}And {\k32}I’m {\k32}break{\k32}ing {\k144}out
+Comment: 1,0:01:16.45,0:01:20.25,Default,,0,0,0,karaoke,{\k32}I’m {\k48}break{\k48}ing {\k32}ou{\k209}~t
+Comment: 1,0:01:20.31,0:01:26.80,Default,,0,0,0,karaoke,{\k32}Last {\k32}chance {\k32}to {\k42}lose {\k53}con{\k445}trol
+Comment: 1,0:01:34.48,0:01:37.96,Default,,0,0,0,karaoke,{\k48}Yeah {\k48}it’s {\k32}ho{\k32}~ld{\k32}ing {\k144}me
+Comment: 1,0:01:38.02,0:01:40.27,Default,,0,0,0,karaoke,{\k32}Mo{\k32}~rph{\k42}ing {\k107}me
+Comment: 1,0:01:40.28,0:01:44.72,Default,,0,0,0,karaoke,{\k32}And {\k32}fo{\k32}~rc{\k32}ing {\k64}me {\k64}to {\k32}stri{\k32}~{\k112}~ve
+Comment: 1,0:01:44.79,0:01:48.27,Default,,0,0,0,karaoke,{\k53}To {\k42}be {\k32}e{\k32}~nd{\k32}less{\k144}ly
+Comment: 1,0:01:48.33,0:01:50.52,Default,,0,0,0,karaoke,{\k32}Co{\k32}~ld {\k32}with{\k112}in
+Comment: 1,0:01:50.58,0:01:54.81,Default,,0,0,0,karaoke,{\k32}And {\k32}drea{\k32}~m{\k32}ing {\k64}I’m {\k64}a{\k32}li{\k123}~ve
+Comment: 1,0:01:54.93,0:01:57.60,Default,,0,0,0,karaoke,{\k16}’Cause {\k32}I {\k32}want {\k32}it {\k144}now
+Comment: 1,0:01:57.67,0:02:01.47,Default,,0,0,0,karaoke,{\k37}I {\k42}want {\k48}it {\k32}no{\k209}~w
+Comment: 1,0:02:01.53,0:02:05.17,Default,,0,0,0,karaoke,{\k32}Give {\k32}me {\k32}your {\k48}heart {\k42}and {\k64}your {\k59}sou{\k42}~l
+Comment: 1,0:02:05.18,0:02:07.91,Default,,0,0,0,karaoke,{\k21}I’m {\k32}not {\k32}break{\k32}ing {\k144}down
+Comment: 1,0:02:07.97,0:02:11.77,Default,,0,0,0,karaoke,{\k37}I’m {\k42}break{\k48}ing {\k241}out
+Comment: 1,0:02:11.83,0:02:17.89,Default,,0,0,0,karaoke,{\k32}Last {\k32}chance {\k32}to {\k16}lo{\k37}~se {\k42}con{\k402}trol
+Comment: 1,0:03:07.11,0:03:09.79,Default,,0,0,0,karaoke,{\k16}And {\k32}I {\k32}want {\k32}you {\k144}now
+Comment: 1,0:03:09.79,0:03:13.60,Default,,0,0,0,karaoke,{\k37}I {\k42}want {\k53}you {\k236}now
+Comment: 1,0:03:13.66,0:03:17.35,Default,,0,0,0,karaoke,{\k32}I {\k32}feel {\k37}my {\k42}heart {\k48}im{\k75}plo{\k91}~de
+Comment: 1,0:03:17.36,0:03:20.04,Default,,0,0,0,karaoke,{\k16}And {\k32}I’m {\k32}break{\k32}ing {\k144}out
+Comment: 1,0:03:20.10,0:03:23.90,Default,,0,0,0,karaoke,{\k32}Es{\k16}ca{\k37}~p{\k42}ing {\k241}now
+Comment: 1,0:03:23.96,0:03:28.09,Default,,0,0,0,karaoke,{\k32}Feel{\k32}ing {\k32}my {\k53}faith {\k42}e{\k209}rode
+Dialogue: 1,0:00:42.71,0:00:46.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}It’s {\k32}bu{\k32}~g{\k32}ging {\k32}me{\k112}~
+Dialogue: 1,0:00:45.60,0:00:48.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Gra{\k32}~t{\k32}ing {\k32}me{\k85}~
+Dialogue: 1,0:00:47.86,0:00:53.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k32}twi{\k32}~st{\k32}ing {\k64}me {\k64}a{\k16}rou{\k16}~{\k32}~{\k107}~nd
+Dialogue: 1,0:00:52.37,0:00:56.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Yeah, {\k42}I’m {\k32}e{\k32}~nd{\k32}less{\k32}ly{\k112}~
+Dialogue: 1,0:00:55.91,0:00:59.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Ca{\k32}~v{\k37}ing {\k107}in
+Dialogue: 1,0:00:58.16,0:01:03.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k32}turn{\k32}~{\k37}ing {\k59}in{\k64}side {\k134}out
+Dialogue: 1,0:01:02.51,0:01:06.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k32}I {\k32}want {\k32}it {\k150}now
+Dialogue: 1,0:01:05.25,0:01:10.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k42}want {\k53}it {\k32}no{\k214}~w
+Dialogue: 1,0:01:09.16,0:01:13.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Give {\k32}me {\k32}your {\k53}heart {\k37}and {\k59}your {\k64}sou{\k42}~l
+Dialogue: 1,0:01:12.81,0:01:16.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k32}I’m {\k32}break{\k32}ing {\k144}out
+Dialogue: 1,0:01:15.55,0:01:20.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’m {\k48}break{\k48}ing {\k32}ou{\k209}~t
+Dialogue: 1,0:01:19.41,0:01:26.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Last {\k32}chance {\k32}to {\k42}lose {\k53}con{\k445}trol
+Dialogue: 1,0:01:33.58,0:01:37.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Yeah {\k48}it’s {\k32}ho{\k32}~ld{\k32}ing {\k144}me
+Dialogue: 1,0:01:37.12,0:01:40.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Mo{\k32}~rph{\k42}ing {\k107}me
+Dialogue: 1,0:01:39.38,0:01:44.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k32}fo{\k32}~rc{\k32}ing {\k64}me {\k64}to {\k32}stri{\k32}~{\k112}~ve
+Dialogue: 1,0:01:43.89,0:01:48.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}To {\k42}be {\k32}e{\k32}~nd{\k32}less{\k144}ly
+Dialogue: 1,0:01:47.43,0:01:50.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Co{\k32}~ld {\k32}with{\k112}in
+Dialogue: 1,0:01:49.68,0:01:54.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k32}drea{\k32}~m{\k32}ing {\k64}I’m {\k64}a{\k32}li{\k123}~ve
+Dialogue: 1,0:01:54.03,0:01:57.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}’Cause {\k32}I {\k32}want {\k32}it {\k144}now
+Dialogue: 1,0:01:56.77,0:02:01.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k42}want {\k48}it {\k32}no{\k209}~w
+Dialogue: 1,0:02:00.63,0:02:05.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Give {\k32}me {\k32}your {\k48}heart {\k42}and {\k64}your {\k59}sou{\k42}~l
+Dialogue: 1,0:02:04.28,0:02:07.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’m {\k32}not {\k32}break{\k32}ing {\k144}down
+Dialogue: 1,0:02:07.07,0:02:11.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I’m {\k42}break{\k48}ing {\k241}out
+Dialogue: 1,0:02:10.93,0:02:17.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Last {\k32}chance {\k32}to {\k16}lo{\k37}~se {\k42}con{\k402}trol
+Dialogue: 1,0:03:06.21,0:03:09.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k32}I {\k32}want {\k32}you {\k144}now
+Dialogue: 1,0:03:08.89,0:03:13.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k42}want {\k53}you {\k236}now
+Dialogue: 1,0:03:12.76,0:03:17.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k32}feel {\k37}my {\k42}heart {\k48}im{\k75}plo{\k91}~de
+Dialogue: 1,0:03:16.46,0:03:20.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k32}I’m {\k32}break{\k32}ing {\k144}out
+Dialogue: 1,0:03:19.20,0:03:23.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Es{\k16}ca{\k37}~p{\k42}ing {\k241}now
+Dialogue: 1,0:03:23.06,0:03:28.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Feel{\k32}ing {\k32}my {\k53}faith {\k42}e{\k209}rode

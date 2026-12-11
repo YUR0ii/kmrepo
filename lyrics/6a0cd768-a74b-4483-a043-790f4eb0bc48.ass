@@ -1,0 +1,250 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Watch N’ Learn
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.34,0:00:03.85,Default,,0,0,0,karaoke,{\k35}Won’t {\k53}say {\k35}a {\k53}thing{\k62}~
+Comment: 1,0:00:03.84,0:00:06.53,Default,,0,0,0,karaoke,{\k17}A{\k35}bout {\k17}the {\k17}way{\k17}~ {\k35}you {\k53}look{\k17}~ {\k44}me
+Comment: 1,0:00:06.51,0:00:09.56,Default,,0,0,0,karaoke,{\k17}Ex{\k17}cept {\k17}for {\k35}I {\k53}like {\k35}the {\k53}way{\k62}~
+Comment: 1,0:00:09.55,0:00:12.42,Default,,0,0,0,karaoke,{\k17}I {\k35}love {\k17}the {\k17}way{\k17}~ {\k35}you {\k71}touch {\k62}me
+Comment: 1,0:00:12.41,0:00:14.21,Default,,0,0,0,karaoke,{\k17}If {\k17}I {\k17}turn {\k17}it {\k17}leave {\k17}it, {\k17}turn {\k17}it {\k26}up
+Comment: 1,0:00:14.20,0:00:15.28,Default,,0,0,0,karaoke,{\k17}Then {\k17}I {\k17}drop {\k17}it, {\k17}drop {\k8}it
+Comment: 1,0:00:15.27,0:00:16.35,Default,,0,0,0,karaoke,{\k17}Tell {\k17}ya {\k17}ma{\k17}king {\k17}fa{\k8}ces
+Comment: 1,0:00:16.34,0:00:17.42,Default,,0,0,0,karaoke,{\k17}All {\k17}the {\k17}love {\k17}you {\k17}want {\k8}it
+Comment: 1,0:00:17.41,0:00:18.14,Default,,0,0,0,karaoke,{\k17}Tell {\k17}me {\k17}stop {\k8}it
+Comment: 1,0:00:18.12,0:00:19.92,Default,,0,0,0,karaoke,{\k17}I’m{\k17}ma {\k17}do {\k17}it, {\k17}do {\k17}it, {\k17}do {\k17}it {\k26}till
+Comment: 1,0:00:19.91,0:00:20.99,Default,,0,0,0,karaoke,{\k17}You {\k17}can’t {\k17}take {\k17}no {\k26}more
+Comment: 1,0:00:20.98,0:00:23.85,Default,,0,0,0,karaoke,{\k17}Till {\k17}my {\k35}lip{\k35}stick {\k35}ain’t {\k35}up {\k17}on {\k17}my {\k17}face {\k17}no {\k26}more
+Comment: 1,0:00:23.84,0:00:25.28,Default,,0,0,0,karaoke,{\k17}I’m{\k17}ma {\k17}do {\k17}it, {\k17}do {\k17}it, {\k17}do {\k8}it
+Comment: 1,0:00:25.27,0:00:27.42,Default,,0,0,0,karaoke,{\k17}On {\k17}the {\k35}bed, {\k17}on {\k17}the {\k35}floor, {\k17}on {\k17}the {\k26}couch
+Comment: 1,0:00:27.41,0:00:29.57,Default,,0,0,0,karaoke,{\k17}On{\k17}ly {\k17}’cause {\k17}your {\k17}lips {\k17}say {\k17}make {\k17}it {\k17}to {\k17}my {\k26}mouth
+Comment: 1,0:00:29.56,0:00:32.38,Default,,0,0,0,karaoke,{\k17}Just {\k17}be{\k17}cause {\k17}I {\k35}can’t {\k53}kiss {\k17}back{\k17}~{\k17}~{\k58}~
+Comment: 1,0:00:32.41,0:00:35.28,Default,,0,0,0,karaoke,{\k17}Does{\k17}n’t {\k17}mean {\k17}you {\k35}can’t {\k35}kiss {\k53}that{\k17}~{\k62}~
+Comment: 1,0:00:35.27,0:00:36.71,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Comment: 1,0:00:36.70,0:00:38.10,Default,,0,0,0,karaoke,{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Comment: 1,0:00:38.13,0:00:39.57,Default,,0,0,0,karaoke,{\k35}Slow {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Comment: 1,0:00:39.56,0:00:40.95,Default,,0,0,0,karaoke,{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Comment: 1,0:00:40.99,0:00:42.43,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Comment: 1,0:00:42.42,0:00:43.81,Default,,0,0,0,karaoke,{\k35}Turn {\k17}me{\k17}~ {\k17}out{\k40}~
+Comment: 1,0:00:43.85,0:00:45.11,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k8}by
+Comment: 1,0:00:45.10,0:00:46.71,Default,,0,0,0,karaoke,{\k17}It’s {\k35}your {\k35}turn {\k17}now{\k44}~
+Comment: 1,0:00:46.70,0:00:47.61,Default,,0,0,0,karaoke,{\k17}Turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:00:47.60,0:00:49.04,Default,,0,0,0,karaoke,{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:00:49.02,0:00:50.46,Default,,0,0,0,karaoke,{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:00:50.45,0:00:51.89,Default,,0,0,0,karaoke,{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:00:51.88,0:00:53.32,Default,,0,0,0,karaoke,{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:00:53.31,0:00:54.75,Default,,0,0,0,karaoke,{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}how{\k26}~
+Comment: 1,0:00:54.74,0:00:56.31,Default,,0,0,0,karaoke,{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k40}~
+Comment: 1,0:00:56.35,0:00:57.88,Default,,0,0,0,karaoke,{\k35}Eh, {\k17}eh, {\k17}eh, {\k71}eh
+Comment: 1,0:00:58.13,0:01:00.02,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Comment: 1,0:01:00.99,0:01:02.88,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Comment: 1,0:01:03.31,0:01:04.75,Default,,0,0,0,karaoke,{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:01:04.74,0:01:06.18,Default,,0,0,0,karaoke,{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:01:06.17,0:01:07.75,Default,,0,0,0,karaoke,{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}how{\k40}~
+Comment: 1,0:01:07.78,0:01:09.31,Default,,0,0,0,karaoke,{\k35}I’ll {\k17}stay{\k17}~{\k71}~
+Comment: 1,0:01:09.92,0:01:12.43,Default,,0,0,0,karaoke,{\k35}Don’t {\k53}ask {\k35}me {\k53}if{\k62}~
+Comment: 1,0:01:12.42,0:01:15.60,Default,,0,0,0,karaoke,{\k17}You {\k35}were {\k17}the {\k17}first{\k17}~ {\k35}to {\k53}sleep{\k17}~ {\k53}here{\k40}~
+Comment: 1,0:01:15.64,0:01:18.15,Default,,0,0,0,karaoke,{\k35}’Cause {\k53}if {\k35}he {\k53}did{\k62}~
+Comment: 1,0:01:18.14,0:01:21.01,Default,,0,0,0,karaoke,{\k17}You {\k35}would{\k17}n’t {\k17}e{\k17}~{\k35}ven {\k71}be {\k62}here
+Comment: 1,0:01:21.00,0:01:22.79,Default,,0,0,0,karaoke,{\k17}If {\k17}I {\k17}turn {\k17}it {\k17}leave {\k17}it, {\k17}turn {\k17}it {\k26}up
+Comment: 1,0:01:22.78,0:01:23.87,Default,,0,0,0,karaoke,{\k17}Then {\k17}I {\k17}drop {\k17}it, {\k17}drop {\k8}it
+Comment: 1,0:01:23.85,0:01:24.94,Default,,0,0,0,karaoke,{\k17}Tell {\k17}ya {\k17}ma{\k17}king {\k17}fa{\k8}ces
+Comment: 1,0:01:24.93,0:01:26.01,Default,,0,0,0,karaoke,{\k17}All {\k17}the {\k17}love {\k17}you {\k17}want {\k8}it
+Comment: 1,0:01:26.00,0:01:26.72,Default,,0,0,0,karaoke,{\k17}Tell {\k17}me {\k17}stop {\k8}it
+Comment: 1,0:01:26.71,0:01:28.51,Default,,0,0,0,karaoke,{\k17}I’m{\k17}ma {\k17}do {\k17}it, {\k17}do {\k17}it, {\k17}do {\k17}it {\k26}till
+Comment: 1,0:01:28.50,0:01:29.58,Default,,0,0,0,karaoke,{\k17}You {\k17}can’t {\k17}take {\k17}no {\k26}more
+Comment: 1,0:01:29.57,0:01:32.44,Default,,0,0,0,karaoke,{\k17}Till {\k17}my {\k35}lip{\k35}stick {\k35}ain’t {\k35}up {\k17}on {\k17}my {\k17}face {\k17}no {\k26}more
+Comment: 1,0:01:32.43,0:01:33.87,Default,,0,0,0,karaoke,{\k17}I’m{\k17}ma {\k17}do {\k17}it, {\k17}do {\k17}it, {\k17}do {\k8}it
+Comment: 1,0:01:33.86,0:01:36.01,Default,,0,0,0,karaoke,{\k17}On {\k17}the {\k35}bed, {\k17}on {\k17}the {\k35}floor, {\k17}on {\k17}the {\k26}couch
+Comment: 1,0:01:36.00,0:01:38.15,Default,,0,0,0,karaoke,{\k17}On{\k17}ly {\k17}’cause {\k17}your {\k17}lips {\k17}say {\k17}make {\k17}it {\k17}to {\k17}my {\k26}mouth
+Comment: 1,0:01:38.14,0:01:40.97,Default,,0,0,0,karaoke,{\k17}Just {\k17}be{\k17}cause {\k17}I {\k35}can’t {\k53}kiss {\k17}back{\k17}~{\k17}~{\k58}~
+Comment: 1,0:01:41.00,0:01:43.87,Default,,0,0,0,karaoke,{\k17}Does{\k17}n’t {\k17}mean {\k17}you {\k35}can’t {\k35}kiss {\k53}that{\k17}~{\k62}~
+Comment: 1,0:01:43.86,0:01:45.30,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Comment: 1,0:01:45.29,0:01:46.68,Default,,0,0,0,karaoke,{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Comment: 1,0:01:46.72,0:01:48.16,Default,,0,0,0,karaoke,{\k35}Slow {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Comment: 1,0:01:48.15,0:01:49.54,Default,,0,0,0,karaoke,{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Comment: 1,0:01:49.58,0:01:51.01,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Comment: 1,0:01:51.00,0:01:52.40,Default,,0,0,0,karaoke,{\k35}Turn {\k17}me{\k17}~ {\k17}out{\k40}~
+Comment: 1,0:01:52.43,0:01:53.69,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k8}by
+Comment: 1,0:01:53.68,0:01:55.30,Default,,0,0,0,karaoke,{\k17}It’s {\k35}your {\k35}turn {\k17}now{\k44}~
+Comment: 1,0:01:55.29,0:01:56.19,Default,,0,0,0,karaoke,{\k17}Turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:01:56.18,0:01:57.62,Default,,0,0,0,karaoke,{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:01:57.61,0:01:59.05,Default,,0,0,0,karaoke,{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:01:59.04,0:02:00.48,Default,,0,0,0,karaoke,{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:02:00.47,0:02:01.91,Default,,0,0,0,karaoke,{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:02:01.90,0:02:03.34,Default,,0,0,0,karaoke,{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}how{\k26}~
+Comment: 1,0:02:03.33,0:02:04.90,Default,,0,0,0,karaoke,{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k40}~
+Comment: 1,0:02:04.94,0:02:06.46,Default,,0,0,0,karaoke,{\k35}Eh, {\k17}eh, {\k17}eh, {\k71}eh
+Comment: 1,0:02:06.72,0:02:08.61,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Comment: 1,0:02:09.58,0:02:11.47,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Comment: 1,0:02:11.90,0:02:13.34,Default,,0,0,0,karaoke,{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:02:13.33,0:02:14.77,Default,,0,0,0,karaoke,{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:02:14.76,0:02:16.33,Default,,0,0,0,karaoke,{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}how{\k40}~
+Comment: 1,0:02:16.37,0:02:17.76,Default,,0,0,0,karaoke,{\k35}I’ll {\k17}stay{\k17}~{\k58}~
+Comment: 1,0:02:17.80,0:02:18.48,Default,,0,0,0,karaoke,{\k58}Oh
+Comment: 1,0:02:18.51,0:02:22.81,Default,,0,0,0,karaoke,{\k35}Come {\k35}put {\k35}my {\k35}love {\k17}a{\k35}gainst {\k35}your {\k17}case{\k17}~{\k17}~{\k89}~{\k17}~{\k26}~
+Comment: 1,0:02:22.80,0:02:24.55,Default,,0,0,0,karaoke,{\k35}Oh {\k35}na, {\k35}na, {\k58}na
+Comment: 1,0:02:24.58,0:02:25.84,Default,,0,0,0,karaoke,{\k35}La, {\k35}la, {\k44}la,
+Comment: 1,0:02:25.83,0:02:28.48,Default,,0,0,0,karaoke,{\k35}Just {\k35}like {\k17}this{\k17}~{\k89}~{\k58}~
+Comment: 1,0:02:28.51,0:02:29.95,Default,,0,0,0,karaoke,{\k17}No, {\k17}no, {\k35}don’t {\k35}be {\k17}shy{\k8}~
+Comment: 1,0:02:29.94,0:02:31.38,Default,,0,0,0,karaoke,{\k17}Ba{\k17}by {\k35}all {\k35}I {\k17}need{\k8}~
+Comment: 1,0:02:31.37,0:02:32.81,Default,,0,0,0,karaoke,{\k35}All {\k17}do{\k17}ing {\k35}on {\k26}me
+Comment: 1,0:02:32.80,0:02:35.31,Default,,0,0,0,karaoke,{\k17}Like {\k17}you {\k35}aimed {\k35}to {\k35}please{\k17}~{\k17}~{\k35}~{\k26}~
+Comment: 1,0:02:35.30,0:02:37.45,Default,,0,0,0,karaoke,{\k17}Show {\k17}me {\k35}how {\k35}much {\k35}you {\k35}mean {\k26}it
+Comment: 1,0:02:37.44,0:02:38.53,Default,,0,0,0,karaoke,{\k35}By {\k35}the {\k26}way
+Comment: 1,0:02:38.52,0:02:41.03,Default,,0,0,0,karaoke,{\k35}That {\k35}you {\k17}please{\k53}~ {\k35}me {\k17}ba{\k17}~{\k26}by
+Comment: 1,0:02:41.02,0:02:42.46,Default,,0,0,0,karaoke,{\k17}I’m{\k17}ma {\k17}do {\k17}it, {\k17}do {\k17}it, {\k17}do {\k8}it
+Comment: 1,0:02:42.44,0:02:44.60,Default,,0,0,0,karaoke,{\k17}On {\k17}the {\k35}bed, {\k17}on {\k17}the {\k35}floor, {\k17}on {\k17}the {\k26}couch
+Comment: 1,0:02:44.59,0:02:46.74,Default,,0,0,0,karaoke,{\k17}On{\k17}ly {\k17}’cause {\k17}your {\k17}lips {\k17}say {\k17}make {\k17}it {\k17}to {\k17}my {\k26}mouth
+Comment: 1,0:02:46.73,0:02:49.56,Default,,0,0,0,karaoke,{\k17}Just {\k17}be{\k17}cause {\k17}I {\k35}can’t {\k53}kiss {\k17}back{\k17}~{\k17}~{\k58}~
+Comment: 1,0:02:49.59,0:02:52.46,Default,,0,0,0,karaoke,{\k17}Does{\k17}n’t {\k17}mean {\k17}you {\k35}can’t {\k35}kiss {\k53}that{\k17}~{\k62}~
+Comment: 1,0:02:52.45,0:02:53.89,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Comment: 1,0:02:53.88,0:02:55.27,Default,,0,0,0,karaoke,{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Comment: 1,0:02:55.30,0:02:56.74,Default,,0,0,0,karaoke,{\k35}Slow {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Comment: 1,0:02:56.73,0:02:58.13,Default,,0,0,0,karaoke,{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Comment: 1,0:02:58.16,0:02:59.60,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Comment: 1,0:02:59.59,0:03:00.99,Default,,0,0,0,karaoke,{\k35}Turn {\k17}me{\k17}~ {\k17}out{\k40}~
+Comment: 1,0:03:01.02,0:03:02.28,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k8}by
+Comment: 1,0:03:02.27,0:03:03.89,Default,,0,0,0,karaoke,{\k17}It’s {\k35}your {\k35}turn {\k17}now{\k44}~
+Comment: 1,0:03:03.88,0:03:04.78,Default,,0,0,0,karaoke,{\k17}Turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:03:04.77,0:03:06.21,Default,,0,0,0,karaoke,{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:03:06.20,0:03:07.64,Default,,0,0,0,karaoke,{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:03:07.63,0:03:09.07,Default,,0,0,0,karaoke,{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:03:09.06,0:03:10.50,Default,,0,0,0,karaoke,{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:03:10.49,0:03:11.93,Default,,0,0,0,karaoke,{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}how{\k26}~
+Comment: 1,0:03:11.92,0:03:13.49,Default,,0,0,0,karaoke,{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k40}~
+Comment: 1,0:03:13.52,0:03:15.05,Default,,0,0,0,karaoke,{\k35}Eh, {\k17}eh, {\k17}eh, {\k71}eh
+Comment: 1,0:03:15.31,0:03:17.20,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Comment: 1,0:03:18.17,0:03:20.05,Default,,0,0,0,karaoke,{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Comment: 1,0:03:20.49,0:03:21.93,Default,,0,0,0,karaoke,{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:03:21.92,0:03:23.36,Default,,0,0,0,karaoke,{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Comment: 1,0:03:23.35,0:03:24.92,Default,,0,0,0,karaoke,{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}how{\k40}~
+Comment: 1,0:03:24.95,0:03:26.04,Default,,0,0,0,karaoke,{\k35}I’ll {\k17}stay{\k17}~{\k26}~.
+Dialogue: 1,0:00:00.44,0:00:03.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Won’t {\k53}say {\k35}a {\k53}thing{\k62}~
+Dialogue: 1,0:00:02.94,0:00:06.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A{\k35}bout {\k17}the {\k17}way{\k17}~ {\k35}you {\k53}look{\k17}~ {\k44}me
+Dialogue: 1,0:00:05.61,0:00:09.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ex{\k17}cept {\k17}for {\k35}I {\k53}like {\k35}the {\k53}way{\k62}~
+Dialogue: 1,0:00:08.65,0:00:12.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k35}love {\k17}the {\k17}way{\k17}~ {\k35}you {\k71}touch {\k62}me
+Dialogue: 1,0:00:11.51,0:00:14.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}If {\k17}I {\k17}turn {\k17}it {\k17}leave {\k17}it, {\k17}turn {\k17}it {\k26}up
+Dialogue: 1,0:00:13.30,0:00:15.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Then {\k17}I {\k17}drop {\k17}it, {\k17}drop {\k8}it
+Dialogue: 1,0:00:14.37,0:00:16.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Tell {\k17}ya {\k17}ma{\k17}king {\k17}fa{\k8}ces
+Dialogue: 1,0:00:15.44,0:00:17.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}All {\k17}the {\k17}love {\k17}you {\k17}want {\k8}it
+Dialogue: 1,0:00:16.51,0:00:18.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Tell {\k17}me {\k17}stop {\k8}it
+Dialogue: 1,0:00:17.22,0:00:19.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m{\k17}ma {\k17}do {\k17}it, {\k17}do {\k17}it, {\k17}do {\k17}it {\k26}till
+Dialogue: 1,0:00:19.01,0:00:20.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k17}can’t {\k17}take {\k17}no {\k26}more
+Dialogue: 1,0:00:20.08,0:00:23.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Till {\k17}my {\k35}lip{\k35}stick {\k35}ain’t {\k35}up {\k17}on {\k17}my {\k17}face {\k17}no {\k26}more
+Dialogue: 1,0:00:22.94,0:00:25.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m{\k17}ma {\k17}do {\k17}it, {\k17}do {\k17}it, {\k17}do {\k8}it
+Dialogue: 1,0:00:24.37,0:00:27.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}On {\k17}the {\k35}bed, {\k17}on {\k17}the {\k35}floor, {\k17}on {\k17}the {\k26}couch
+Dialogue: 1,0:00:26.51,0:00:29.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}On{\k17}ly {\k17}’cause {\k17}your {\k17}lips {\k17}say {\k17}make {\k17}it {\k17}to {\k17}my {\k26}mouth
+Dialogue: 1,0:00:28.66,0:00:32.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Just {\k17}be{\k17}cause {\k17}I {\k35}can’t {\k53}kiss {\k17}back{\k17}~{\k17}~{\k58}~
+Dialogue: 1,0:00:31.51,0:00:35.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Does{\k17}n’t {\k17}mean {\k17}you {\k35}can’t {\k35}kiss {\k53}that{\k17}~{\k62}~
+Dialogue: 1,0:00:34.37,0:00:36.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Dialogue: 1,0:00:35.80,0:00:38.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Dialogue: 1,0:00:37.23,0:00:39.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Slow {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Dialogue: 1,0:00:38.66,0:00:40.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Dialogue: 1,0:00:40.09,0:00:42.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Dialogue: 1,0:00:41.52,0:00:43.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Turn {\k17}me{\k17}~ {\k17}out{\k40}~
+Dialogue: 1,0:00:42.95,0:00:45.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k8}by
+Dialogue: 1,0:00:44.20,0:00:46.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k35}your {\k35}turn {\k17}now{\k44}~
+Dialogue: 1,0:00:45.80,0:00:47.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:00:46.70,0:00:49.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:00:48.12,0:00:50.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:00:49.55,0:00:51.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:00:50.98,0:00:53.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:00:52.41,0:00:54.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}how{\k26}~
+Dialogue: 1,0:00:53.84,0:00:56.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k40}~
+Dialogue: 1,0:00:55.45,0:00:57.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Eh, {\k17}eh, {\k17}eh, {\k71}eh
+Dialogue: 1,0:00:57.23,0:01:00.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Dialogue: 1,0:01:00.09,0:01:02.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Dialogue: 1,0:01:02.41,0:01:04.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:01:03.84,0:01:06.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:01:05.27,0:01:07.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}how{\k40}~
+Dialogue: 1,0:01:06.88,0:01:09.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’ll {\k17}stay{\k17}~{\k71}~
+Dialogue: 1,0:01:09.02,0:01:12.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Don’t {\k53}ask {\k35}me {\k53}if{\k62}~
+Dialogue: 1,0:01:11.52,0:01:15.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k35}were {\k17}the {\k17}first{\k17}~ {\k35}to {\k53}sleep{\k17}~ {\k53}here{\k40}~
+Dialogue: 1,0:01:14.74,0:01:18.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}’Cause {\k53}if {\k35}he {\k53}did{\k62}~
+Dialogue: 1,0:01:17.24,0:01:21.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k35}would{\k17}n’t {\k17}e{\k17}~{\k35}ven {\k71}be {\k62}here
+Dialogue: 1,0:01:20.10,0:01:22.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}If {\k17}I {\k17}turn {\k17}it {\k17}leave {\k17}it, {\k17}turn {\k17}it {\k26}up
+Dialogue: 1,0:01:21.88,0:01:23.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Then {\k17}I {\k17}drop {\k17}it, {\k17}drop {\k8}it
+Dialogue: 1,0:01:22.95,0:01:24.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Tell {\k17}ya {\k17}ma{\k17}king {\k17}fa{\k8}ces
+Dialogue: 1,0:01:24.03,0:01:26.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}All {\k17}the {\k17}love {\k17}you {\k17}want {\k8}it
+Dialogue: 1,0:01:25.10,0:01:26.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Tell {\k17}me {\k17}stop {\k8}it
+Dialogue: 1,0:01:25.81,0:01:28.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m{\k17}ma {\k17}do {\k17}it, {\k17}do {\k17}it, {\k17}do {\k17}it {\k26}till
+Dialogue: 1,0:01:27.60,0:01:29.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k17}can’t {\k17}take {\k17}no {\k26}more
+Dialogue: 1,0:01:28.67,0:01:32.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Till {\k17}my {\k35}lip{\k35}stick {\k35}ain’t {\k35}up {\k17}on {\k17}my {\k17}face {\k17}no {\k26}more
+Dialogue: 1,0:01:31.53,0:01:33.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m{\k17}ma {\k17}do {\k17}it, {\k17}do {\k17}it, {\k17}do {\k8}it
+Dialogue: 1,0:01:32.96,0:01:36.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}On {\k17}the {\k35}bed, {\k17}on {\k17}the {\k35}floor, {\k17}on {\k17}the {\k26}couch
+Dialogue: 1,0:01:35.10,0:01:38.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}On{\k17}ly {\k17}’cause {\k17}your {\k17}lips {\k17}say {\k17}make {\k17}it {\k17}to {\k17}my {\k26}mouth
+Dialogue: 1,0:01:37.24,0:01:40.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Just {\k17}be{\k17}cause {\k17}I {\k35}can’t {\k53}kiss {\k17}back{\k17}~{\k17}~{\k58}~
+Dialogue: 1,0:01:40.10,0:01:43.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Does{\k17}n’t {\k17}mean {\k17}you {\k35}can’t {\k35}kiss {\k53}that{\k17}~{\k62}~
+Dialogue: 1,0:01:42.96,0:01:45.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Dialogue: 1,0:01:44.39,0:01:46.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Dialogue: 1,0:01:45.82,0:01:48.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Slow {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Dialogue: 1,0:01:47.25,0:01:49.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Dialogue: 1,0:01:48.68,0:01:51.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Dialogue: 1,0:01:50.10,0:01:52.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Turn {\k17}me{\k17}~ {\k17}out{\k40}~
+Dialogue: 1,0:01:51.53,0:01:53.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k8}by
+Dialogue: 1,0:01:52.78,0:01:55.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k35}your {\k35}turn {\k17}now{\k44}~
+Dialogue: 1,0:01:54.39,0:01:56.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:01:55.28,0:01:57.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:01:56.71,0:01:59.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:01:58.14,0:02:00.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:01:59.57,0:02:01.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:02:01.00,0:02:03.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}how{\k26}~
+Dialogue: 1,0:02:02.43,0:02:04.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k40}~
+Dialogue: 1,0:02:04.04,0:02:06.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Eh, {\k17}eh, {\k17}eh, {\k71}eh
+Dialogue: 1,0:02:05.82,0:02:08.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Dialogue: 1,0:02:08.68,0:02:11.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Dialogue: 1,0:02:11.00,0:02:13.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:02:12.43,0:02:14.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:02:13.86,0:02:16.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}how{\k40}~
+Dialogue: 1,0:02:15.47,0:02:17.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’ll {\k17}stay{\k17}~{\k58}~
+Dialogue: 1,0:02:16.90,0:02:18.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Oh
+Dialogue: 1,0:02:17.61,0:02:22.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Come {\k35}put {\k35}my {\k35}love {\k17}a{\k35}gainst {\k35}your {\k17}case{\k17}~{\k17}~{\k89}~{\k17}~{\k26}~
+Dialogue: 1,0:02:21.90,0:02:24.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k35}na, {\k35}na, {\k58}na
+Dialogue: 1,0:02:23.68,0:02:25.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}La, {\k35}la, {\k44}la,
+Dialogue: 1,0:02:24.93,0:02:28.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Just {\k35}like {\k17}this{\k17}~{\k89}~{\k58}~
+Dialogue: 1,0:02:27.61,0:02:29.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}No, {\k17}no, {\k35}don’t {\k35}be {\k17}shy{\k8}~
+Dialogue: 1,0:02:29.04,0:02:31.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ba{\k17}by {\k35}all {\k35}I {\k17}need{\k8}~
+Dialogue: 1,0:02:30.47,0:02:32.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}All {\k17}do{\k17}ing {\k35}on {\k26}me
+Dialogue: 1,0:02:31.90,0:02:35.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Like {\k17}you {\k35}aimed {\k35}to {\k35}please{\k17}~{\k17}~{\k35}~{\k26}~
+Dialogue: 1,0:02:34.40,0:02:37.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Show {\k17}me {\k35}how {\k35}much {\k35}you {\k35}mean {\k26}it
+Dialogue: 1,0:02:36.54,0:02:38.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}By {\k35}the {\k26}way
+Dialogue: 1,0:02:37.62,0:02:41.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}That {\k35}you {\k17}please{\k53}~ {\k35}me {\k17}ba{\k17}~{\k26}by
+Dialogue: 1,0:02:40.12,0:02:42.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m{\k17}ma {\k17}do {\k17}it, {\k17}do {\k17}it, {\k17}do {\k8}it
+Dialogue: 1,0:02:41.54,0:02:44.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}On {\k17}the {\k35}bed, {\k17}on {\k17}the {\k35}floor, {\k17}on {\k17}the {\k26}couch
+Dialogue: 1,0:02:43.69,0:02:46.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}On{\k17}ly {\k17}’cause {\k17}your {\k17}lips {\k17}say {\k17}make {\k17}it {\k17}to {\k17}my {\k26}mouth
+Dialogue: 1,0:02:45.83,0:02:49.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Just {\k17}be{\k17}cause {\k17}I {\k35}can’t {\k53}kiss {\k17}back{\k17}~{\k17}~{\k58}~
+Dialogue: 1,0:02:48.69,0:02:52.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Does{\k17}n’t {\k17}mean {\k17}you {\k35}can’t {\k35}kiss {\k53}that{\k17}~{\k62}~
+Dialogue: 1,0:02:51.55,0:02:53.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Dialogue: 1,0:02:52.98,0:02:55.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Dialogue: 1,0:02:54.40,0:02:56.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Slow {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Dialogue: 1,0:02:55.83,0:02:58.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Just {\k17}like{\k17}~ {\k17}that{\k40}~
+Dialogue: 1,0:02:57.26,0:02:59.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k26}by
+Dialogue: 1,0:02:58.69,0:03:00.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Turn {\k17}me{\k17}~ {\k17}out{\k40}~
+Dialogue: 1,0:03:00.12,0:03:02.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k8}by
+Dialogue: 1,0:03:01.37,0:03:03.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k35}your {\k35}turn {\k17}now{\k44}~
+Dialogue: 1,0:03:02.98,0:03:04.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:03:03.87,0:03:06.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:03:05.30,0:03:07.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:03:06.73,0:03:09.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It’s {\k17}your {\k17}turn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:03:08.16,0:03:10.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:03:09.59,0:03:11.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}how{\k26}~
+Dialogue: 1,0:03:11.02,0:03:13.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Watch {\k17}n’ {\k17}learn{\k17}~ {\k17}now{\k40}~
+Dialogue: 1,0:03:12.62,0:03:15.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Eh, {\k17}eh, {\k17}eh, {\k71}eh
+Dialogue: 1,0:03:14.41,0:03:17.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Dialogue: 1,0:03:17.27,0:03:20.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}ba{\k17}by, {\k17}ba{\k17}~{\k71}by
+Dialogue: 1,0:03:19.59,0:03:21.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:03:21.02,0:03:23.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}now{\k26}~
+Dialogue: 1,0:03:22.45,0:03:24.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k17}you {\k17}learn{\k17}~ {\k17}how{\k40}~
+Dialogue: 1,0:03:24.05,0:03:26.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’ll {\k17}stay{\k17}~{\k26}~.

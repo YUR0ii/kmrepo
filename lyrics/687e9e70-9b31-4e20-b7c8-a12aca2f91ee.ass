@@ -1,0 +1,114 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Penny Lane
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.18,0:00:04.14,Default,,0,0,0,karaoke,{\k13}In {\k13}Pen{\k19}ny {\k39}Lane
+Comment: 1,0:00:04.17,0:00:07.40,Default,,0,0,0,karaoke,{\k13}There {\k19}is {\k19}a {\k53}bar{\k19}ber {\k13}show{\k33}ing {\k19}pho{\k13}to{\k106}graphs
+Comment: 1,0:00:07.50,0:00:11.59,Default,,0,0,0,karaoke,{\k13}Of {\k19}eve{\k19}ry {\k59}head {\k13}he’s {\k33}had {\k13}the {\k39}plea{\k19}sure {\k13}to{\k26}~ {\k126}know
+Comment: 1,0:00:11.76,0:00:15.58,Default,,0,0,0,karaoke,{\k19}And {\k33}all {\k19}the {\k33}peo{\k19}ple {\k46}that {\k39}come {\k53}and {\k106}go
+Comment: 1,0:00:15.95,0:00:18.77,Default,,0,0,0,karaoke,{\k19}Stop {\k33}and {\k46}say {\k19}hel{\k152}lo
+Comment: 1,0:00:20.47,0:00:24.49,Default,,0,0,0,karaoke,{\k26}On {\k19}the {\k39}cor{\k13}ner {\k19}is {\k19}a {\k46}ban{\k19}ker {\k19}with {\k26}a {\k13}mo{\k19}tor{\k106}car
+Comment: 1,0:00:24.59,0:00:28.75,Default,,0,0,0,karaoke,{\k13}The {\k13}lit{\k19}tle {\k53}chil{\k19}dren {\k19}laugh {\k19}at {\k53}him {\k19}be{\k26}hind {\k19}his {\k126}back
+Comment: 1,0:00:28.92,0:00:32.54,Default,,0,0,0,karaoke,{\k33}And {\k19}the {\k33}ban{\k19}ker {\k33}ne{\k19}ver {\k53}wears {\k33}a {\k106}mac
+Comment: 1,0:00:32.98,0:00:35.40,Default,,0,0,0,karaoke,{\k19}In {\k33}the {\k39}pou{\k19}ring {\k119}rain
+Comment: 1,0:00:35.84,0:00:37.33,Default,,0,0,0,karaoke,{\k13}Ve{\k33}ry {\k93}strange
+Comment: 1,0:00:37.43,0:00:40.99,Default,,0,0,0,karaoke,{\k19}Pen{\k19}ny {\k106}Lane {\k19}is {\k33}in {\k53}my {\k93}ears
+Comment: 1,0:00:41.02,0:00:43.92,Default,,0,0,0,karaoke,{\k19}And {\k26}in {\k19}my{\k46}~ {\k166}eyes
+Comment: 1,0:00:46.41,0:00:50.97,Default,,0,0,0,karaoke,{\k79}There {\k19}be{\k39}neath {\k46}the {\k99}blue {\k19}sub{\k33}ur{\k66}ban {\k39}skies
+Comment: 1,0:00:51.00,0:00:54.10,Default,,0,0,0,karaoke,{\k53}I {\k53}sit {\k53}and {\k53}mean{\k53}while {\k33}back
+Comment: 1,0:00:54.13,0:00:55.03,Default,,0,0,0,karaoke,{\k13}In {\k13}Pen{\k19}ny {\k33}Lane
+Comment: 1,0:00:55.06,0:00:58.29,Default,,0,0,0,karaoke,{\k19}There {\k26}is {\k13}a {\k46}fire{\k26}man {\k13}with {\k19}an {\k19}hou{\k26}~r{\k99}glass
+Comment: 1,0:00:58.39,0:01:02.34,Default,,0,0,0,karaoke,{\k13}And {\k13}in {\k19}his {\k53}poc{\k19}ket {\k13}is {\k19}a {\k53}por{\k19}trait {\k19}of {\k19}the {\k119}Queen
+Comment: 1,0:01:02.51,0:01:06.27,Default,,0,0,0,karaoke,{\k19}He {\k33}likes {\k19}to {\k33}keep {\k19}his {\k33}fi{\k19}re {\k33}en{\k46}gine {\k106}clean
+Comment: 1,0:01:06.97,0:01:09.79,Default,,0,0,0,karaoke,{\k13}It’s {\k19}a {\k39}clean {\k19}ma{\k179}chine
+Comment: 1,0:01:11.22,0:01:13.52,Default,,0,0,0,karaoke,{\k53}Ah {\k166}ah
+Comment: 1,0:01:15.41,0:01:17.71,Default,,0,0,0,karaoke,{\k53}Ah {\k166}ah
+Comment: 1,0:01:19.67,0:01:21.63,Default,,0,0,0,karaoke,{\k53}Ah {\k133}ah
+Comment: 1,0:01:22.60,0:01:25.76,Default,,0,0,0,karaoke,{\k13}Ah{\k39}~ {\k13}ah{\k239}~
+Comment: 1,0:01:28.05,0:01:31.61,Default,,0,0,0,karaoke,{\k19}Pen{\k19}ny {\k106}Lane {\k19}is {\k33}in {\k53}my {\k93}ears
+Comment: 1,0:01:31.65,0:01:35.54,Default,,0,0,0,karaoke,{\k19}And {\k26}in {\k19}my{\k46}~ {\k266}eyes
+Comment: 1,0:01:38.03,0:01:41.72,Default,,0,0,0,karaoke,{\k19}A {\k33}four {\k46}of {\k46}fish {\k53}and {\k53}fin{\k53}ger {\k53}pies
+Comment: 1,0:01:41.76,0:01:44.85,Default,,0,0,0,karaoke,{\k53}In {\k53}sum{\k53}mer, {\k53}mean{\k53}while {\k33}back
+Comment: 1,0:01:44.88,0:01:47.24,Default,,0,0,0,karaoke,{\k13}Be{\k33}hind {\k13}the {\k39}shel{\k13}ter {\k39}in {\k13}the {\k13}mid{\k19}dle {\k26}of
+Comment: 1,0:01:47.28,0:01:48.97,Default,,0,0,0,karaoke,{\k19}The {\k19}round{\k26}a{\k93}bout
+Comment: 1,0:01:49.07,0:01:51.37,Default,,0,0,0,karaoke,{\k13}The {\k13}pret{\k19}ty {\k53}nurse {\k19}is {\k13}sel{\k26}ling {\k26}pop{\k33}pies
+Comment: 1,0:01:51.40,0:01:53.10,Default,,0,0,0,karaoke,{\k13}From {\k19}a {\k126}tray
+Comment: 1,0:01:53.26,0:01:57.49,Default,,0,0,0,karaoke,{\k19}And {\k33}tho’ {\k19}she {\k33}feels {\k19}as {\k33}if {\k19}she’s {\k33}in {\k53}a {\k46}play{\k19}~{\k79}~
+Comment: 1,0:01:57.52,0:02:00.48,Default,,0,0,0,karaoke,{\k19}She {\k33}is, {\k19}a{\k33}ny{\k179}way
+Comment: 1,0:02:01.91,0:02:02.74,Default,,0,0,0,karaoke,{\k13}Pen{\k19}ny {\k39}Lane
+Comment: 1,0:02:02.78,0:02:05.87,Default,,0,0,0,karaoke,{\k19}The {\k33}bar{\k19}ber {\k39}shaves {\k13}a{\k19}no{\k19}ther {\k19}cus{\k19}to{\k93}mer
+Comment: 1,0:02:05.90,0:02:09.99,Default,,0,0,0,karaoke,{\k19}We {\k33}see {\k19}the {\k33}ban{\k19}ker {\k13}sit{\k19}ting, {\k46}wai{\k19}ting {\k19}for {\k33}a {\k119}trim
+Comment: 1,0:02:10.16,0:02:13.92,Default,,0,0,0,karaoke,{\k19}And {\k33}then {\k19}the {\k33}fi{\k13}re{\k59}man {\k33}ru{\k46}shes {\k106}in
+Comment: 1,0:02:14.35,0:02:16.84,Default,,0,0,0,karaoke,{\k19}From {\k33}the {\k39}pou{\k26}ring {\k119}rain
+Comment: 1,0:02:17.21,0:02:18.71,Default,,0,0,0,karaoke,{\k13}Ve{\k33}ry {\k93}strange
+Comment: 1,0:02:18.81,0:02:22.37,Default,,0,0,0,karaoke,{\k19}Pen{\k19}ny {\k106}Lane {\k19}is {\k33}in {\k53}my {\k93}ears
+Comment: 1,0:02:22.40,0:02:25.29,Default,,0,0,0,karaoke,{\k19}And {\k26}in {\k19}my{\k46}~ {\k166}eyes
+Comment: 1,0:02:27.85,0:02:30.75,Default,,0,0,0,karaoke,{\k79}There {\k19}be{\k39}neath {\k46}the {\k93}blue
+Comment: 1,0:02:30.78,0:02:32.48,Default,,0,0,0,karaoke,{\k19}Sub{\k33}ur{\k66}ban {\k39}skies
+Comment: 1,0:02:32.51,0:02:35.74,Default,,0,0,0,karaoke,{\k53}I {\k53}sit {\k53}and {\k53}mean{\k53}while {\k46}back
+Comment: 1,0:02:35.77,0:02:39.26,Default,,0,0,0,karaoke,{\k13}Pen{\k13}ny {\k106}Lane {\k19}is {\k39}in {\k46}my {\k99}ears
+Comment: 1,0:02:39.29,0:02:42.19,Default,,0,0,0,karaoke,{\k19}And {\k26}in {\k19}my{\k46}~ {\k166}eyes
+Comment: 1,0:02:44.68,0:02:47.58,Default,,0,0,0,karaoke,{\k86}There {\k19}be{\k39}neath {\k46}the {\k86}blue
+Comment: 1,0:02:47.61,0:02:50.24,Default,,0,0,0,karaoke,{\k19}Sub{\k33}ur{\k59}ban {\k139}skies
+Comment: 1,0:02:52.00,0:02:53.43,Default,,0,0,0,karaoke,{\k19}Pen{\k19}ny {\k19}La{\k19}~{\k53}~ne.
+Dialogue: 1,0:00:02.28,0:00:04.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}In {\k13}Pen{\k19}ny {\k39}Lane
+Dialogue: 1,0:00:03.27,0:00:07.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}There {\k19}is {\k19}a {\k53}bar{\k19}ber {\k13}show{\k33}ing {\k19}pho{\k13}to{\k106}graphs
+Dialogue: 1,0:00:06.60,0:00:11.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Of {\k19}eve{\k19}ry {\k59}head {\k13}he’s {\k33}had {\k13}the {\k39}plea{\k19}sure {\k13}to{\k26}~ {\k126}know
+Dialogue: 1,0:00:10.86,0:00:15.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k33}all {\k19}the {\k33}peo{\k19}ple {\k46}that {\k39}come {\k53}and {\k106}go
+Dialogue: 1,0:00:15.05,0:00:18.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Stop {\k33}and {\k46}say {\k19}hel{\k152}lo
+Dialogue: 1,0:00:19.57,0:00:24.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}On {\k19}the {\k39}cor{\k13}ner {\k19}is {\k19}a {\k46}ban{\k19}ker {\k19}with {\k26}a {\k13}mo{\k19}tor{\k106}car
+Dialogue: 1,0:00:23.69,0:00:28.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}The {\k13}lit{\k19}tle {\k53}chil{\k19}dren {\k19}laugh {\k19}at {\k53}him {\k19}be{\k26}hind {\k19}his {\k126}back
+Dialogue: 1,0:00:28.02,0:00:32.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k19}the {\k33}ban{\k19}ker {\k33}ne{\k19}ver {\k53}wears {\k33}a {\k106}mac
+Dialogue: 1,0:00:32.08,0:00:35.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}In {\k33}the {\k39}pou{\k19}ring {\k119}rain
+Dialogue: 1,0:00:34.94,0:00:37.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ve{\k33}ry {\k93}strange
+Dialogue: 1,0:00:36.53,0:00:40.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Pen{\k19}ny {\k106}Lane {\k19}is {\k33}in {\k53}my {\k93}ears
+Dialogue: 1,0:00:40.12,0:00:43.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k26}in {\k19}my{\k46}~ {\k166}eyes
+Dialogue: 1,0:00:45.51,0:00:50.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}There {\k19}be{\k39}neath {\k46}the {\k99}blue {\k19}sub{\k33}ur{\k66}ban {\k39}skies
+Dialogue: 1,0:00:50.10,0:00:54.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I {\k53}sit {\k53}and {\k53}mean{\k53}while {\k33}back
+Dialogue: 1,0:00:53.23,0:00:55.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}In {\k13}Pen{\k19}ny {\k33}Lane
+Dialogue: 1,0:00:54.16,0:00:58.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}There {\k26}is {\k13}a {\k46}fire{\k26}man {\k13}with {\k19}an {\k19}hou{\k26}~r{\k99}glass
+Dialogue: 1,0:00:57.49,0:01:02.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}in {\k19}his {\k53}poc{\k19}ket {\k13}is {\k19}a {\k53}por{\k19}trait {\k19}of {\k19}the {\k119}Queen
+Dialogue: 1,0:01:01.61,0:01:06.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}He {\k33}likes {\k19}to {\k33}keep {\k19}his {\k33}fi{\k19}re {\k33}en{\k46}gine {\k106}clean
+Dialogue: 1,0:01:06.07,0:01:09.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}It’s {\k19}a {\k39}clean {\k19}ma{\k179}chine
+Dialogue: 1,0:01:10.32,0:01:13.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Ah {\k166}ah
+Dialogue: 1,0:01:14.51,0:01:17.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Ah {\k166}ah
+Dialogue: 1,0:01:18.77,0:01:21.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Ah {\k133}ah
+Dialogue: 1,0:01:21.70,0:01:25.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ah{\k39}~ {\k13}ah{\k239}~
+Dialogue: 1,0:01:27.15,0:01:31.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Pen{\k19}ny {\k106}Lane {\k19}is {\k33}in {\k53}my {\k93}ears
+Dialogue: 1,0:01:30.75,0:01:35.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k26}in {\k19}my{\k46}~ {\k266}eyes
+Dialogue: 1,0:01:37.13,0:01:41.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}A {\k33}four {\k46}of {\k46}fish {\k53}and {\k53}fin{\k53}ger {\k53}pies
+Dialogue: 1,0:01:40.86,0:01:44.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}In {\k53}sum{\k53}mer, {\k53}mean{\k53}while {\k33}back
+Dialogue: 1,0:01:43.98,0:01:47.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Be{\k33}hind {\k13}the {\k39}shel{\k13}ter {\k39}in {\k13}the {\k13}mid{\k19}dle {\k26}of
+Dialogue: 1,0:01:46.38,0:01:48.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k19}round{\k26}a{\k93}bout
+Dialogue: 1,0:01:48.17,0:01:51.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}The {\k13}pret{\k19}ty {\k53}nurse {\k19}is {\k13}sel{\k26}ling {\k26}pop{\k33}pies
+Dialogue: 1,0:01:50.50,0:01:53.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}From {\k19}a {\k126}tray
+Dialogue: 1,0:01:52.36,0:01:57.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k33}tho’ {\k19}she {\k33}feels {\k19}as {\k33}if {\k19}she’s {\k33}in {\k53}a {\k46}play{\k19}~{\k79}~
+Dialogue: 1,0:01:56.62,0:02:00.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}She {\k33}is, {\k19}a{\k33}ny{\k179}way
+Dialogue: 1,0:02:01.01,0:02:02.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Pen{\k19}ny {\k39}Lane
+Dialogue: 1,0:02:01.88,0:02:05.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k33}bar{\k19}ber {\k39}shaves {\k13}a{\k19}no{\k19}ther {\k19}cus{\k19}to{\k93}mer
+Dialogue: 1,0:02:05.00,0:02:09.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}We {\k33}see {\k19}the {\k33}ban{\k19}ker {\k13}sit{\k19}ting, {\k46}wai{\k19}ting {\k19}for {\k33}a {\k119}trim
+Dialogue: 1,0:02:09.26,0:02:13.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k33}then {\k19}the {\k33}fi{\k13}re{\k59}man {\k33}ru{\k46}shes {\k106}in
+Dialogue: 1,0:02:13.45,0:02:16.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}From {\k33}the {\k39}pou{\k26}ring {\k119}rain
+Dialogue: 1,0:02:16.31,0:02:18.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ve{\k33}ry {\k93}strange
+Dialogue: 1,0:02:17.91,0:02:22.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Pen{\k19}ny {\k106}Lane {\k19}is {\k33}in {\k53}my {\k93}ears
+Dialogue: 1,0:02:21.50,0:02:25.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k26}in {\k19}my{\k46}~ {\k166}eyes
+Dialogue: 1,0:02:26.95,0:02:30.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}There {\k19}be{\k39}neath {\k46}the {\k93}blue
+Dialogue: 1,0:02:29.88,0:02:32.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Sub{\k33}ur{\k66}ban {\k39}skies
+Dialogue: 1,0:02:31.61,0:02:35.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I {\k53}sit {\k53}and {\k53}mean{\k53}while {\k46}back
+Dialogue: 1,0:02:34.87,0:02:39.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Pen{\k13}ny {\k106}Lane {\k19}is {\k39}in {\k46}my {\k99}ears
+Dialogue: 1,0:02:38.39,0:02:42.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k26}in {\k19}my{\k46}~ {\k166}eyes
+Dialogue: 1,0:02:43.78,0:02:47.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}There {\k19}be{\k39}neath {\k46}the {\k86}blue
+Dialogue: 1,0:02:46.71,0:02:50.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Sub{\k33}ur{\k59}ban {\k139}skies
+Dialogue: 1,0:02:51.10,0:02:53.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Pen{\k19}ny {\k19}La{\k19}~{\k53}~ne.

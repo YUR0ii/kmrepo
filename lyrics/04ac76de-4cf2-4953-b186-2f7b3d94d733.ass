@@ -1,0 +1,90 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Free Bird
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:08.90,0:01:15.19,Default,,0,0,0,karaoke,{\k22}If {\k34}I{\k45}~ {\k49}leave{\k60}~ {\k52}here {\k15}to{\k86}mor{\k253}row
+Comment: 1,0:01:17.13,0:01:22.71,Default,,0,0,0,karaoke,{\k26}Would {\k22}you{\k52}~ {\k49}still {\k26}re{\k56}mem{\k22}ber{\k26}~ {\k264}me?
+Comment: 1,0:01:25.07,0:01:26.34,Default,,0,0,0,karaoke,{\k18}For {\k30}I {\k22}must{\k45}~
+Comment: 1,0:01:26.35,0:01:31.21,Default,,0,0,0,karaoke,{\k41}Be{\k56}~ {\k34}tra{\k15}vel{\k26}ing {\k102}on {\k200}now
+Comment: 1,0:01:32.93,0:01:34.23,Default,,0,0,0,karaoke,{\k22}’Cause {\k30}there’s {\k26}too {\k18}ma{\k22}ny
+Comment: 1,0:01:34.21,0:01:38.54,Default,,0,0,0,karaoke,{\k83}Pla{\k22}ces {\k22}I’ve{\k26}~ {\k26}got {\k26}to {\k215}see
+Comment: 1,0:01:41.31,0:01:42.58,Default,,0,0,0,karaoke,{\k22}But {\k26}if {\k22}I{\k45}~
+Comment: 1,0:01:42.56,0:01:47.80,Default,,0,0,0,karaoke,{\k56}Stay{\k56}~ {\k22}here {\k22}with{\k26}~ {\k105}you {\k222}girl
+Comment: 1,0:01:49.74,0:01:50.78,Default,,0,0,0,karaoke,{\k26}Things{\k26}~ {\k41}just
+Comment: 1,0:01:50.80,0:01:55.62,Default,,0,0,0,karaoke,{\k18}Could{\k83}n’t {\k26}be{\k22}~ {\k26}the {\k294}same
+Comment: 1,0:01:57.64,0:02:03.63,Default,,0,0,0,karaoke,{\k22}’Cause {\k26}I’m {\k18}as{\k56}~ {\k52}free{\k52}~ {\k49}as {\k22}a {\k105}bird {\k181}now
+Comment: 1,0:02:06.02,0:02:10.85,Default,,0,0,0,karaoke,{\k52}And {\k26}this {\k18}bird{\k56}~ {\k49}you {\k30}can{\k49}not {\k56}change{\k18}~{\k113}~
+Comment: 1,0:02:11.09,0:02:14.10,Default,,0,0,0,karaoke,{\k26}Oh{\k22}~{\k26}~{\k22}~{\k26}~{\k22}~{\k26}~{\k117}~
+Comment: 1,0:02:14.07,0:02:19.57,Default,,0,0,0,karaoke,{\k45}And {\k22}a {\k22}bird{\k52}~ {\k45}you {\k26}can{\k45}not {\k49}change{\k22}~{\k207}~
+Comment: 1,0:02:21.67,0:02:28.60,Default,,0,0,0,karaoke,{\k52}And {\k26}this {\k22}bird{\k45}~ {\k45}you {\k30}can{\k41}not {\k219}change{\k200}~
+Comment: 1,0:02:29.07,0:02:37.41,Default,,0,0,0,karaoke,{\k22}Ah, {\k94}Lord {\k102}knows {\k26}I {\k15}can’t{\k26}~ {\k192}change{\k22}~{\k321}~
+Comment: 1,0:03:09.42,0:03:12.28,Default,,0,0,0,karaoke,{\k41}Bye{\k34}~, {\k56}bye, {\k49}ba{\k18}by {\k34}it’s {\k11}been{\k30}~
+Comment: 1,0:03:12.30,0:03:16.02,Default,,0,0,0,karaoke,{\k41}Sweet {\k151}love {\k26}yeah{\k75}~, {\k18}yeah{\k49}~
+Comment: 1,0:03:17.51,0:03:18.25,Default,,0,0,0,karaoke,{\k26}Though {\k37}this
+Comment: 1,0:03:18.27,0:03:22.86,Default,,0,0,0,karaoke,{\k75}Feel{\k30}ing {\k26}I{\k26}~ {\k22}can’t{\k26}~ {\k241}change
+Comment: 1,0:03:25.37,0:03:31.78,Default,,0,0,0,karaoke,{\k22}But {\k26}please {\k26}don’t{\k52}~ {\k49}take{\k52}~ {\k26}it {\k22}so{\k22}~ {\k105}bad{\k222}ly
+Comment: 1,0:03:33.15,0:03:39.49,Default,,0,0,0,karaoke,{\k26}’Cause {\k22}the {\k26}Lord{\k79}~ {\k98}knows {\k26}I’m{\k30}~ {\k18}to {\k294}blame
+Comment: 1,0:03:41.43,0:03:48.55,Default,,0,0,0,karaoke,{\k22}But {\k26}if {\k30}I{\k49}~ {\k49}stay{\k49}~ {\k26}here {\k18}with{\k30}~ {\k102}you {\k298}girl
+Comment: 1,0:03:49.70,0:03:50.67,Default,,0,0,0,karaoke,{\k26}Things{\k26}~ {\k34}just
+Comment: 1,0:03:50.68,0:03:55.47,Default,,0,0,0,karaoke,{\k26}Could{\k75}n’t {\k26}be{\k22}~ {\k22}the {\k294}same
+Comment: 1,0:03:57.48,0:04:03.82,Default,,0,0,0,karaoke,{\k22}’Cause {\k26}I’m {\k26}as{\k52}~ {\k49}free{\k52}~ {\k49}as {\k22}a {\k109}bird {\k211}now
+Comment: 1,0:04:05.80,0:04:10.62,Default,,0,0,0,karaoke,{\k18}And{\k30}~ {\k30}this {\k22}bird{\k52}~ {\k45}you’ll {\k26}ne{\k49}ver {\k52}change{\k22}~{\k120}~
+Comment: 1,0:04:10.78,0:04:13.79,Default,,0,0,0,karaoke,{\k26}Oh{\k22}~{\k26}~{\k22}~{\k26}~{\k22}~{\k26}~{\k117}~
+Comment: 1,0:04:13.77,0:04:19.27,Default,,0,0,0,karaoke,{\k41}And {\k26}a {\k22}bird{\k49}~ {\k49}you {\k22}can{\k45}not {\k45}change{\k22}~{\k215}~
+Comment: 1,0:04:21.33,0:04:27.96,Default,,0,0,0,karaoke,{\k45}And {\k26}this {\k22}bird{\k45}~ {\k49}you {\k26}can{\k45}not {\k211}change{\k181}~
+Comment: 1,0:04:28.62,0:04:35.48,Default,,0,0,0,karaoke,{\k22}Ah, {\k90}Lord {\k94}knows {\k30}I {\k18}can’t{\k22}~ {\k211}change{\k185}~
+Comment: 1,0:04:36.29,0:04:38.09,Default,,0,0,0,karaoke,{\k90}Lord {\k34}help {\k45}me
+Comment: 1,0:04:38.14,0:04:39.11,Default,,0,0,0,karaoke,{\k26}I {\k26}can’t{\k34}~
+Comment: 1,0:04:39.08,0:04:43.00,Default,,0,0,0,karaoke,{\k22}Change{\k22}~{\k22}~{\k22}~{\k22}~{\k18}~{\k22}~{\k22}~{\k22}~{\k18}~{\k22}~{\k18}~{\k22}~{\k22}~{\k22}~{\k52}~
+Comment: 1,0:04:44.03,0:04:48.48,Default,,0,0,0,karaoke,{\k22}Lord{\k90}~{\k15}~ {\k15}I{\k26}~ {\k18}can’t{\k30}~ {\k83}change{\k132}~
+Comment: 1,0:04:48.79,0:04:52.56,Default,,0,0,0,karaoke,{\k18}Won’t {\k22}you {\k11}fly{\k139}~{\k15}~{\k102}~{\k22}~{\k11}~{\k22}~?
+Comment: 1,0:04:52.53,0:04:55.69,Default,,0,0,0,karaoke,{\k18}Free{\k124}~ {\k18}bird{\k60}~, {\k18}yeah{\k22}~{\k18}~{\k22}~
+Dialogue: 1,0:01:08.00,0:01:15.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}If {\k34}I{\k45}~ {\k49}leave{\k60}~ {\k52}here {\k15}to{\k86}mor{\k253}row
+Dialogue: 1,0:01:16.23,0:01:22.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Would {\k22}you{\k52}~ {\k49}still {\k26}re{\k56}mem{\k22}ber{\k26}~ {\k264}me?
+Dialogue: 1,0:01:24.17,0:01:26.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}For {\k30}I {\k22}must{\k45}~
+Dialogue: 1,0:01:25.45,0:01:31.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Be{\k56}~ {\k34}tra{\k15}vel{\k26}ing {\k102}on {\k200}now
+Dialogue: 1,0:01:32.03,0:01:34.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k30}there’s {\k26}too {\k18}ma{\k22}ny
+Dialogue: 1,0:01:33.31,0:01:38.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}Pla{\k22}ces {\k22}I’ve{\k26}~ {\k26}got {\k26}to {\k215}see
+Dialogue: 1,0:01:40.41,0:01:42.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k26}if {\k22}I{\k45}~
+Dialogue: 1,0:01:41.66,0:01:47.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Stay{\k56}~ {\k22}here {\k22}with{\k26}~ {\k105}you {\k222}girl
+Dialogue: 1,0:01:48.84,0:01:50.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Things{\k26}~ {\k41}just
+Dialogue: 1,0:01:49.90,0:01:55.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Could{\k83}n’t {\k26}be{\k22}~ {\k26}the {\k294}same
+Dialogue: 1,0:01:56.74,0:02:03.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k26}I’m {\k18}as{\k56}~ {\k52}free{\k52}~ {\k49}as {\k22}a {\k105}bird {\k181}now
+Dialogue: 1,0:02:05.12,0:02:10.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}And {\k26}this {\k18}bird{\k56}~ {\k49}you {\k30}can{\k49}not {\k56}change{\k18}~{\k113}~
+Dialogue: 1,0:02:10.19,0:02:14.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Oh{\k22}~{\k26}~{\k22}~{\k26}~{\k22}~{\k26}~{\k117}~
+Dialogue: 1,0:02:13.17,0:02:19.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}And {\k22}a {\k22}bird{\k52}~ {\k45}you {\k26}can{\k45}not {\k49}change{\k22}~{\k207}~
+Dialogue: 1,0:02:20.77,0:02:28.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}And {\k26}this {\k22}bird{\k45}~ {\k45}you {\k30}can{\k41}not {\k219}change{\k200}~
+Dialogue: 1,0:02:28.17,0:02:37.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ah, {\k94}Lord {\k102}knows {\k26}I {\k15}can’t{\k26}~ {\k192}change{\k22}~{\k321}~
+Dialogue: 1,0:03:08.52,0:03:12.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Bye{\k34}~, {\k56}bye, {\k49}ba{\k18}by {\k34}it’s {\k11}been{\k30}~
+Dialogue: 1,0:03:11.40,0:03:16.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Sweet {\k151}love {\k26}yeah{\k75}~, {\k18}yeah{\k49}~
+Dialogue: 1,0:03:16.61,0:03:18.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Though {\k37}this
+Dialogue: 1,0:03:17.37,0:03:22.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Feel{\k30}ing {\k26}I{\k26}~ {\k22}can’t{\k26}~ {\k241}change
+Dialogue: 1,0:03:24.47,0:03:31.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k26}please {\k26}don’t{\k52}~ {\k49}take{\k52}~ {\k26}it {\k22}so{\k22}~ {\k105}bad{\k222}ly
+Dialogue: 1,0:03:32.25,0:03:39.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Cause {\k22}the {\k26}Lord{\k79}~ {\k98}knows {\k26}I’m{\k30}~ {\k18}to {\k294}blame
+Dialogue: 1,0:03:40.53,0:03:48.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k26}if {\k30}I{\k49}~ {\k49}stay{\k49}~ {\k26}here {\k18}with{\k30}~ {\k102}you {\k298}girl
+Dialogue: 1,0:03:48.80,0:03:50.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Things{\k26}~ {\k34}just
+Dialogue: 1,0:03:49.78,0:03:55.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Could{\k75}n’t {\k26}be{\k22}~ {\k22}the {\k294}same
+Dialogue: 1,0:03:56.58,0:04:03.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k26}I’m {\k26}as{\k52}~ {\k49}free{\k52}~ {\k49}as {\k22}a {\k109}bird {\k211}now
+Dialogue: 1,0:04:04.90,0:04:10.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And{\k30}~ {\k30}this {\k22}bird{\k52}~ {\k45}you’ll {\k26}ne{\k49}ver {\k52}change{\k22}~{\k120}~
+Dialogue: 1,0:04:09.88,0:04:13.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Oh{\k22}~{\k26}~{\k22}~{\k26}~{\k22}~{\k26}~{\k117}~
+Dialogue: 1,0:04:12.87,0:04:19.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k26}a {\k22}bird{\k49}~ {\k49}you {\k22}can{\k45}not {\k45}change{\k22}~{\k215}~
+Dialogue: 1,0:04:20.43,0:04:27.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}And {\k26}this {\k22}bird{\k45}~ {\k49}you {\k26}can{\k45}not {\k211}change{\k181}~
+Dialogue: 1,0:04:27.72,0:04:35.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ah, {\k90}Lord {\k94}knows {\k30}I {\k18}can’t{\k22}~ {\k211}change{\k185}~
+Dialogue: 1,0:04:35.39,0:04:38.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Lord {\k34}help {\k45}me
+Dialogue: 1,0:04:37.24,0:04:39.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}can’t{\k34}~
+Dialogue: 1,0:04:38.18,0:04:43.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Change{\k22}~{\k22}~{\k22}~{\k22}~{\k18}~{\k22}~{\k22}~{\k22}~{\k18}~{\k22}~{\k18}~{\k22}~{\k22}~{\k22}~{\k52}~
+Dialogue: 1,0:04:43.13,0:04:48.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lord{\k90}~{\k15}~ {\k15}I{\k26}~ {\k18}can’t{\k30}~ {\k83}change{\k132}~
+Dialogue: 1,0:04:47.89,0:04:52.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Won’t {\k22}you {\k11}fly{\k139}~{\k15}~{\k102}~{\k22}~{\k11}~{\k22}~?
+Dialogue: 1,0:04:51.63,0:04:55.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Free{\k124}~ {\k18}bird{\k60}~, {\k18}yeah{\k22}~{\k18}~{\k22}~

@@ -1,0 +1,64 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Piggies
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:05.55,0:00:08.22,Default,,0,0,0,karaoke,{\k20}Have {\k20}you {\k56}seen {\k32}the {\k20}lit{\k24}tle {\k24}pig{\k60}gies
+Comment: 1,0:00:08.20,0:00:10.31,Default,,0,0,0,karaoke,{\k28}Craw{\k20}ling {\k56}in {\k24}the {\k72}dirt
+Comment: 1,0:00:10.86,0:00:13.53,Default,,0,0,0,karaoke,{\k28}And {\k20}for {\k48}all {\k32}the {\k20}lit{\k28}tle {\k20}pig{\k60}gies
+Comment: 1,0:00:13.52,0:00:15.59,Default,,0,0,0,karaoke,{\k28}Life {\k32}is {\k24}get{\k44}ting {\k68}worse
+Comment: 1,0:00:16.21,0:00:18.32,Default,,0,0,0,karaoke,{\k32}Al{\k32}ways {\k20}ha{\k40}ving {\k76}dirt
+Comment: 1,0:00:18.51,0:00:23.44,Default,,0,0,0,karaoke,{\k40}To {\k64}play {\k68}a{\k68}round {\k241}in
+Comment: 1,0:00:26.96,0:00:29.64,Default,,0,0,0,karaoke,{\k20}Have {\k24}you {\k52}seen {\k36}the {\k16}big{\k28}ger {\k24}pig{\k56}gies
+Comment: 1,0:00:29.62,0:00:31.93,Default,,0,0,0,karaoke,{\k24}In {\k24}their {\k48}starched {\k36}white {\k88}shirts
+Comment: 1,0:00:32.27,0:00:34.95,Default,,0,0,0,karaoke,{\k20}You {\k24}will {\k52}find {\k32}the {\k20}big{\k28}ger {\k20}pig{\k60}gies
+Comment: 1,0:00:34.93,0:00:36.96,Default,,0,0,0,karaoke,{\k28}Stir{\k16}ring {\k48}up {\k20}the {\k80}dirt
+Comment: 1,0:00:37.59,0:00:39.90,Default,,0,0,0,karaoke,{\k32}Al{\k32}ways {\k36}have {\k36}clean {\k84}shirts
+Comment: 1,0:00:39.88,0:00:44.65,Default,,0,0,0,karaoke,{\k36}To {\k64}play {\k64}a{\k64}round {\k237}in
+Comment: 1,0:00:48.01,0:00:50.65,Default,,0,0,0,karaoke,{\k32}In {\k36}their {\k48}sties {\k16}with {\k32}all {\k32}their {\k16}back{\k40}ing
+Comment: 1,0:00:50.63,0:00:52.74,Default,,0,0,0,karaoke,{\k36}They{\k28}~ {\k64}don’t {\k72}care
+Comment: 1,0:00:52.72,0:00:55.96,Default,,0,0,0,karaoke,{\k48}What {\k32}goes {\k64}on {\k20}a{\k148}round
+Comment: 1,0:00:58.32,0:01:00.87,Default,,0,0,0,karaoke,{\k32}In {\k20}their {\k44}eyes {\k32}there’s {\k32}some{\k32}thing {\k20}lack{\k32}ing
+Comment: 1,0:01:00.85,0:01:05.34,Default,,0,0,0,karaoke,{\k32}What {\k32}they {\k32}need’s {\k32}a {\k32}damn {\k32}good {\k20}wack{\k225}ing
+Comment: 1,0:01:26.49,0:01:29.09,Default,,0,0,0,karaoke,{\k32}Ev’{\k32}ry{\k32}where {\k32}there’s {\k32}lots {\k32}of {\k16}pig{\k40}gies
+Comment: 1,0:01:29.07,0:01:31.14,Default,,0,0,0,karaoke,{\k16}Li{\k44}ving {\k16}pig{\k32}gy {\k88}lives
+Comment: 1,0:01:31.61,0:01:34.20,Default,,0,0,0,karaoke,{\k32}You {\k32}can {\k32}see {\k32}them {\k32}out {\k32}for {\k16}din{\k40}ner
+Comment: 1,0:01:34.18,0:01:36.17,Default,,0,0,0,karaoke,{\k32}With {\k32}their {\k16}pig{\k40}gy {\k68}wives
+Comment: 1,0:01:36.76,0:01:38.99,Default,,0,0,0,karaoke,{\k32}Clutch{\k32}ing {\k32}forks {\k32}and {\k84}knives
+Comment: 1,0:01:39.01,0:01:43.58,Default,,0,0,0,karaoke,{\k36}To {\k64}eat {\k64}their {\k64}ba{\k217}con
+Comment: 1,0:01:53.63,0:01:54.33,Default,,0,0,0,karaoke,{\k20}One {\k20}more {\k20}time.
+Dialogue: 1,0:00:04.65,0:00:08.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Have {\k20}you {\k56}seen {\k32}the {\k20}lit{\k24}tle {\k24}pig{\k60}gies
+Dialogue: 1,0:00:07.30,0:00:10.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Craw{\k20}ling {\k56}in {\k24}the {\k72}dirt
+Dialogue: 1,0:00:09.96,0:00:13.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k20}for {\k48}all {\k32}the {\k20}lit{\k28}tle {\k20}pig{\k60}gies
+Dialogue: 1,0:00:12.62,0:00:15.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Life {\k32}is {\k24}get{\k44}ting {\k68}worse
+Dialogue: 1,0:00:15.31,0:00:18.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Al{\k32}ways {\k20}ha{\k40}ving {\k76}dirt
+Dialogue: 1,0:00:17.61,0:00:23.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}To {\k64}play {\k68}a{\k68}round {\k241}in
+Dialogue: 1,0:00:26.06,0:00:29.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Have {\k24}you {\k52}seen {\k36}the {\k16}big{\k28}ger {\k24}pig{\k56}gies
+Dialogue: 1,0:00:28.72,0:00:31.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}In {\k24}their {\k48}starched {\k36}white {\k88}shirts
+Dialogue: 1,0:00:31.37,0:00:34.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k24}will {\k52}find {\k32}the {\k20}big{\k28}ger {\k20}pig{\k60}gies
+Dialogue: 1,0:00:34.03,0:00:36.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Stir{\k16}ring {\k48}up {\k20}the {\k80}dirt
+Dialogue: 1,0:00:36.69,0:00:39.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Al{\k32}ways {\k36}have {\k36}clean {\k84}shirts
+Dialogue: 1,0:00:38.98,0:00:44.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To {\k64}play {\k64}a{\k64}round {\k237}in
+Dialogue: 1,0:00:47.11,0:00:50.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}In {\k36}their {\k48}sties {\k16}with {\k32}all {\k32}their {\k16}back{\k40}ing
+Dialogue: 1,0:00:49.73,0:00:52.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}They{\k28}~ {\k64}don’t {\k72}care
+Dialogue: 1,0:00:51.82,0:00:55.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}What {\k32}goes {\k64}on {\k20}a{\k148}round
+Dialogue: 1,0:00:57.42,0:01:00.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}In {\k20}their {\k44}eyes {\k32}there’s {\k32}some{\k32}thing {\k20}lack{\k32}ing
+Dialogue: 1,0:00:59.95,0:01:05.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}What {\k32}they {\k32}need’s {\k32}a {\k32}damn {\k32}good {\k20}wack{\k225}ing
+Dialogue: 1,0:01:25.59,0:01:29.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Ev’{\k32}ry{\k32}where {\k32}there’s {\k32}lots {\k32}of {\k16}pig{\k40}gies
+Dialogue: 1,0:01:28.17,0:01:31.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Li{\k44}ving {\k16}pig{\k32}gy {\k88}lives
+Dialogue: 1,0:01:30.71,0:01:34.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You {\k32}can {\k32}see {\k32}them {\k32}out {\k32}for {\k16}din{\k40}ner
+Dialogue: 1,0:01:33.28,0:01:36.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}With {\k32}their {\k16}pig{\k40}gy {\k68}wives
+Dialogue: 1,0:01:35.86,0:01:38.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Clutch{\k32}ing {\k32}forks {\k32}and {\k84}knives
+Dialogue: 1,0:01:38.11,0:01:43.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To {\k64}eat {\k64}their {\k64}ba{\k217}con
+Dialogue: 1,0:01:52.73,0:01:54.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}One {\k20}more {\k20}time.

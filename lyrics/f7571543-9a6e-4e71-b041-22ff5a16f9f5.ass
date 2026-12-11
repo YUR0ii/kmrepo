@@ -1,0 +1,204 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Scatman (Ski-Ba-Bop-Ba-Dop-Bop)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:05.84,0:00:07.15,Default,,0,0,0,karaoke,{\k22}I’m {\k22}the {\k44}Scat{\k33}man!
+Comment: 1,0:00:07.16,0:00:09.24,Default,,0,0,0,karaoke,{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Comment: 1,0:00:09.58,0:00:10.68,Default,,0,0,0,karaoke,{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Comment: 1,0:00:10.69,0:00:12.77,Default,,0,0,0,karaoke,{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Comment: 1,0:00:13.78,0:00:15.64,Default,,0,0,0,karaoke,{\k22}I’m {\k22}the {\k44}Scat{\k88}man!
+Comment: 1,0:00:16.64,0:00:17.74,Default,,0,0,0,karaoke,{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Comment: 1,0:00:17.75,0:00:19.83,Default,,0,0,0,karaoke,{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Comment: 1,0:00:20.17,0:00:21.26,Default,,0,0,0,karaoke,{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Comment: 1,0:00:21.28,0:00:23.36,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:00:23.48,0:00:24.79,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Comment: 1,0:00:24.80,0:00:26.89,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:00:27.01,0:00:28.27,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k55}dop,
+Comment: 1,0:00:28.33,0:00:30.42,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:00:30.54,0:00:31.85,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Comment: 1,0:00:31.86,0:00:33.95,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:00:34.07,0:00:37.15,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k209}bop,
+Comment: 1,0:00:42.45,0:00:44.04,Default,,0,0,0,karaoke,{\k11}Eve{\k11}ry{\k11}bo{\k11}dy {\k11}stutt{\k11}ers {\k22}one {\k11}way {\k11}or {\k11}the {\k22}o{\k5}ther,
+Comment: 1,0:00:43.99,0:00:45.69,Default,,0,0,0,karaoke,{\k11}So {\k22}check {\k22}out {\k11}my {\k11}mess{\k22}age {\k11}to {\k49}you!
+Comment: 1,0:00:45.76,0:00:46.63,Default,,0,0,0,karaoke,{\k11}As {\k11}a {\k11}matt{\k11}er {\k11}of {\k22}fact,
+Comment: 1,0:00:46.64,0:00:47.51,Default,,0,0,0,karaoke,{\k11}Don’t {\k11}let {\k11}no{\k11}thin’ {\k11}hold {\k11}you {\k11}back,
+Comment: 1,0:00:47.52,0:00:48.62,Default,,0,0,0,karaoke,{\k11}If {\k11}the {\k22}Scat{\k22}man {\k11}can {\k11}do {\k11}it,
+Comment: 1,0:00:48.63,0:00:49.50,Default,,0,0,0,karaoke,{\k22}So {\k22}can {\k33}you!
+Comment: 1,0:00:49.51,0:00:51.10,Default,,0,0,0,karaoke,{\k11}Eve{\k11}ry{\k11}bo{\k11}dy’s {\k11}say{\k11}in’, {\k11}that {\k11}the {\k22}Scat{\k22}man {\k11}stutt{\k5}ers,
+Comment: 1,0:00:51.05,0:00:52.92,Default,,0,0,0,karaoke,{\k11}But {\k22}does{\k11}n’t {\k11}ev{\k11}er {\k11}stutt{\k11}er, {\k11}when {\k11}he {\k66}sings!
+Comment: 1,0:00:52.93,0:00:54.57,Default,,0,0,0,karaoke,{\k11}But {\k11}what {\k11}you {\k22}don’t {\k22}know, {\k11}I’m {\k11}gon{\k11}na {\k11}tell {\k11}you {\k11}right {\k11}now,
+Comment: 1,0:00:54.58,0:00:56.23,Default,,0,0,0,karaoke,{\k11}That {\k11}the {\k11}stutt{\k11}er {\k11}and {\k11}the {\k22}scat {\k11}is {\k11}the {\k22}same {\k22}thing!
+Comment: 1,0:00:56.24,0:00:58.32,Default,,0,0,0,karaoke,{\k11}Yo, {\k11}I’m {\k22}the {\k22}Scat{\k132}man!
+Comment: 1,0:00:59.65,0:01:01.35,Default,,0,0,0,karaoke,{\k22}Where’s {\k22}the {\k44}Scat{\k71}man?
+Comment: 1,0:01:01.42,0:01:03.28,Default,,0,0,0,karaoke,{\k22}I’m {\k22}the {\k44}Scat{\k88}man!
+Comment: 1,0:01:03.62,0:01:05.21,Default,,0,0,0,karaoke,{\k11}Why {\k11}should {\k11}we {\k11}be {\k11}pleas{\k11}in’ {\k11}all {\k11}the {\k11}po{\k11}li{\k11}ti{\k11}cian {\k11}heath{\k5}ens,
+Comment: 1,0:01:05.17,0:01:07.03,Default,,0,0,0,karaoke,{\k11}Who {\k11}would {\k11}try {\k11}to {\k11}change {\k11}the {\k11}sea{\k11}sons, {\k11}if {\k22}they {\k55}could?
+Comment: 1,0:01:07.04,0:01:08.74,Default,,0,0,0,karaoke,{\k11}The {\k11}state {\k11}of {\k11}the {\k11}con{\k11}di{\k11}tion {\k11}in{\k22}sults {\k11}my {\k11}in{\k11}tu{\k11}i{\k5}tions,
+Comment: 1,0:01:08.70,0:01:10.67,Default,,0,0,0,karaoke,{\k11}And {\k11}it {\k11}on{\k11}ly {\k11}makes {\k11}me {\k11}cra{\k11}zy {\k11}and {\k11}my {\k22}heart {\k22}like {\k33}wood!
+Comment: 1,0:01:10.68,0:01:12.27,Default,,0,0,0,karaoke,{\k11}Eve{\k11}ry{\k11}bo{\k11}dy {\k11}stutt{\k11}ers {\k22}one {\k11}way {\k11}or {\k11}the {\k22}o{\k5}ther,
+Comment: 1,0:01:12.23,0:01:13.93,Default,,0,0,0,karaoke,{\k11}So {\k22}check {\k22}out {\k11}my {\k11}mess{\k22}age {\k11}to {\k49}you!
+Comment: 1,0:01:13.99,0:01:14.75,Default,,0,0,0,karaoke,{\k11}As {\k11}a {\k11}matt{\k11}er {\k11}of {\k11}fact,
+Comment: 1,0:01:14.76,0:01:15.75,Default,,0,0,0,karaoke,{\k11}Don’t {\k22}let {\k11}no{\k11}thin’ {\k11}hold {\k11}you {\k11}back,
+Comment: 1,0:01:15.76,0:01:17.51,Default,,0,0,0,karaoke,{\k11}If {\k11}the {\k22}Scat{\k11}man {\k11}can {\k11}do {\k11}it, {\k11}broth{\k11}er, {\k22}so {\k22}can {\k11}you,
+Comment: 1,0:01:17.52,0:01:19.16,Default,,0,0,0,karaoke,{\k11}I’m {\k22}the {\k22}Scat{\k99}man!
+Comment: 1,0:01:19.51,0:01:21.59,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:01:21.71,0:01:23.02,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Comment: 1,0:01:23.04,0:01:25.12,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:01:25.24,0:01:26.50,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k55}dop,
+Comment: 1,0:01:26.56,0:01:28.65,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:01:28.77,0:01:30.08,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Comment: 1,0:01:30.09,0:01:32.18,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:01:32.30,0:01:33.61,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Comment: 1,0:01:33.62,0:01:35.71,Default,,0,0,0,karaoke,{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Comment: 1,0:01:36.05,0:01:37.14,Default,,0,0,0,karaoke,{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Comment: 1,0:01:37.15,0:01:39.24,Default,,0,0,0,karaoke,{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Comment: 1,0:01:39.58,0:01:40.67,Default,,0,0,0,karaoke,{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Comment: 1,0:01:40.68,0:01:42.77,Default,,0,0,0,karaoke,{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Comment: 1,0:01:43.11,0:01:44.20,Default,,0,0,0,karaoke,{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Comment: 1,0:01:44.21,0:01:46.30,Default,,0,0,0,karaoke,{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Comment: 1,0:01:46.64,0:01:47.73,Default,,0,0,0,karaoke,{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Comment: 1,0:01:47.74,0:01:49.33,Default,,0,0,0,karaoke,{\k11}Eve{\k11}ry{\k11}bo{\k11}dy {\k11}stutt{\k11}ers {\k22}one {\k11}way {\k11}or {\k11}the {\k22}o{\k5}ther,
+Comment: 1,0:01:49.28,0:01:50.98,Default,,0,0,0,karaoke,{\k11}So {\k22}check {\k22}out {\k11}my {\k11}mess{\k22}age {\k11}to {\k49}you!
+Comment: 1,0:01:51.05,0:01:51.92,Default,,0,0,0,karaoke,{\k11}As {\k11}a {\k11}mat{\k11}ter {\k11}of {\k22}fact,
+Comment: 1,0:01:51.93,0:01:52.80,Default,,0,0,0,karaoke,{\k11}Don’t {\k11}let {\k11}no{\k11}thin’ {\k11}hold {\k11}you {\k11}back,
+Comment: 1,0:01:52.81,0:01:53.91,Default,,0,0,0,karaoke,{\k11}If {\k11}the {\k22}Scat{\k22}man {\k11}can {\k11}do {\k11}it,
+Comment: 1,0:01:53.92,0:01:54.68,Default,,0,0,0,karaoke,{\k22}So {\k22}can {\k22}you!
+Comment: 1,0:01:54.69,0:01:56.33,Default,,0,0,0,karaoke,{\k11}I {\k11}hear {\k11}you {\k22}all {\k22}ask {\k11}’bout {\k11}the {\k11}mean{\k11}ing {\k11}of {\k22}scat,
+Comment: 1,0:01:56.34,0:01:58.32,Default,,0,0,0,karaoke,{\k11}Well, {\k22}I’m {\k11}the {\k22}pro{\k22}fess{\k11}or, {\k11}and {\k11}all {\k11}I {\k11}can {\k22}tell {\k22}you,
+Comment: 1,0:01:58.33,0:01:59.03,Default,,0,0,0,karaoke,{\k11}Is {\k11}while {\k11}you’re {\k11}still {\k11}sleep{\k5}in’,
+Comment: 1,0:01:58.99,0:01:59.97,Default,,0,0,0,karaoke,{\k22}The {\k11}saints {\k11}are {\k22}still {\k11}weep{\k11}in’,
+Comment: 1,0:01:59.98,0:02:00.80,Default,,0,0,0,karaoke,{\k11}Cause {\k11}things, {\k22}you {\k22}call {\k5}dead,
+Comment: 1,0:02:00.75,0:02:02.84,Default,,0,0,0,karaoke,{\k11}Have{\k11}n’t {\k11}yet {\k11}had {\k11}the {\k22}chance {\k11}to {\k22}be {\k88}born,
+Comment: 1,0:02:03.18,0:02:04.93,Default,,0,0,0,karaoke,{\k22}I’m {\k22}the {\k33}Scat{\k88}man!
+Comment: 1,0:02:05.39,0:02:07.47,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:02:07.59,0:02:08.90,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Comment: 1,0:02:08.91,0:02:11.00,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:02:11.12,0:02:12.38,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k55}dop,
+Comment: 1,0:02:12.44,0:02:14.53,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:02:14.65,0:02:15.96,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Comment: 1,0:02:15.97,0:02:18.06,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:02:18.18,0:02:19.49,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Comment: 1,0:02:19.50,0:02:21.59,Default,,0,0,0,karaoke,{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Comment: 1,0:02:21.93,0:02:23.02,Default,,0,0,0,karaoke,{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Comment: 1,0:02:23.03,0:02:25.12,Default,,0,0,0,karaoke,{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Comment: 1,0:02:25.46,0:02:26.55,Default,,0,0,0,karaoke,{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Comment: 1,0:02:26.56,0:02:28.65,Default,,0,0,0,karaoke,{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Comment: 1,0:02:28.99,0:02:30.08,Default,,0,0,0,karaoke,{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Comment: 1,0:02:30.09,0:02:32.17,Default,,0,0,0,karaoke,{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Comment: 1,0:02:33.29,0:02:36.59,Default,,0,0,0,karaoke,{\k22}I’m {\k22}the {\k44}Scat{\k231}man!
+Comment: 1,0:02:39.35,0:02:42.65,Default,,0,0,0,karaoke,{\k22}Where’s {\k22}the {\k44}Scat{\k231}man!
+Comment: 1,0:02:47.29,0:02:50.70,Default,,0,0,0,karaoke,{\k22}I’m {\k22}the {\k44}Scat{\k242}man!
+Comment: 1,0:02:54.35,0:02:57.87,Default,,0,0,0,karaoke,{\k22}I’m {\k22}the {\k44}Scat{\k253}man!
+Comment: 1,0:03:00.97,0:03:03.39,Default,,0,0,0,karaoke,{\k44}Yeah, {\k22}I’m {\k22}the {\k44}Scat{\k99}man!
+Comment: 1,0:03:04.06,0:03:05.37,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Comment: 1,0:03:05.38,0:03:07.47,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Comment: 1,0:03:07.59,0:03:08.46,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k16}dop,
+Comment: 1,0:03:08.47,0:03:10.55,Default,,0,0,0,karaoke,{\k22}I’m {\k22}the {\k44}Scat{\k110}man!
+Comment: 1,0:03:11.12,0:03:12.43,Default,,0,0,0,karaoke,{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Comment: 1,0:03:12.44,0:03:13.97,Default,,0,0,0,karaoke,{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k11}bop …
+Dialogue: 1,0:00:04.94,0:00:07.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}the {\k44}Scat{\k33}man!
+Dialogue: 1,0:00:06.26,0:00:09.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Dialogue: 1,0:00:08.68,0:00:10.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Dialogue: 1,0:00:09.79,0:00:12.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Dialogue: 1,0:00:12.88,0:00:15.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}the {\k44}Scat{\k88}man!
+Dialogue: 1,0:00:15.74,0:00:17.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Dialogue: 1,0:00:16.85,0:00:19.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Dialogue: 1,0:00:19.27,0:00:21.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Dialogue: 1,0:00:20.38,0:00:23.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:00:22.58,0:00:24.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Dialogue: 1,0:00:23.90,0:00:26.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:00:26.11,0:00:28.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k55}dop,
+Dialogue: 1,0:00:27.43,0:00:30.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:00:29.64,0:00:31.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Dialogue: 1,0:00:30.96,0:00:33.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:00:33.17,0:00:37.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k209}bop,
+Dialogue: 1,0:00:41.55,0:00:44.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Eve{\k11}ry{\k11}bo{\k11}dy {\k11}stutt{\k11}ers {\k22}one {\k11}way {\k11}or {\k11}the {\k22}o{\k5}ther,
+Dialogue: 1,0:00:43.09,0:00:45.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}So {\k22}check {\k22}out {\k11}my {\k11}mess{\k22}age {\k11}to {\k49}you!
+Dialogue: 1,0:00:44.86,0:00:46.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}As {\k11}a {\k11}matt{\k11}er {\k11}of {\k22}fact,
+Dialogue: 1,0:00:45.74,0:00:47.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Don’t {\k11}let {\k11}no{\k11}thin’ {\k11}hold {\k11}you {\k11}back,
+Dialogue: 1,0:00:46.62,0:00:48.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}If {\k11}the {\k22}Scat{\k22}man {\k11}can {\k11}do {\k11}it,
+Dialogue: 1,0:00:47.73,0:00:49.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}So {\k22}can {\k33}you!
+Dialogue: 1,0:00:48.61,0:00:51.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Eve{\k11}ry{\k11}bo{\k11}dy’s {\k11}say{\k11}in’, {\k11}that {\k11}the {\k22}Scat{\k22}man {\k11}stutt{\k5}ers,
+Dialogue: 1,0:00:50.15,0:00:52.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k22}does{\k11}n’t {\k11}ev{\k11}er {\k11}stutt{\k11}er, {\k11}when {\k11}he {\k66}sings!
+Dialogue: 1,0:00:52.03,0:00:54.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k11}what {\k11}you {\k22}don’t {\k22}know, {\k11}I’m {\k11}gon{\k11}na {\k11}tell {\k11}you {\k11}right {\k11}now,
+Dialogue: 1,0:00:53.68,0:00:56.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}That {\k11}the {\k11}stutt{\k11}er {\k11}and {\k11}the {\k22}scat {\k11}is {\k11}the {\k22}same {\k22}thing!
+Dialogue: 1,0:00:55.34,0:00:58.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Yo, {\k11}I’m {\k22}the {\k22}Scat{\k132}man!
+Dialogue: 1,0:00:58.75,0:01:01.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Where’s {\k22}the {\k44}Scat{\k71}man?
+Dialogue: 1,0:01:00.52,0:01:03.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}the {\k44}Scat{\k88}man!
+Dialogue: 1,0:01:02.72,0:01:05.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Why {\k11}should {\k11}we {\k11}be {\k11}pleas{\k11}in’ {\k11}all {\k11}the {\k11}po{\k11}li{\k11}ti{\k11}cian {\k11}heath{\k5}ens,
+Dialogue: 1,0:01:04.27,0:01:07.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Who {\k11}would {\k11}try {\k11}to {\k11}change {\k11}the {\k11}sea{\k11}sons, {\k11}if {\k22}they {\k55}could?
+Dialogue: 1,0:01:06.14,0:01:08.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}The {\k11}state {\k11}of {\k11}the {\k11}con{\k11}di{\k11}tion {\k11}in{\k22}sults {\k11}my {\k11}in{\k11}tu{\k11}i{\k5}tions,
+Dialogue: 1,0:01:07.80,0:01:10.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}it {\k11}on{\k11}ly {\k11}makes {\k11}me {\k11}cra{\k11}zy {\k11}and {\k11}my {\k22}heart {\k22}like {\k33}wood!
+Dialogue: 1,0:01:09.78,0:01:12.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Eve{\k11}ry{\k11}bo{\k11}dy {\k11}stutt{\k11}ers {\k22}one {\k11}way {\k11}or {\k11}the {\k22}o{\k5}ther,
+Dialogue: 1,0:01:11.33,0:01:13.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}So {\k22}check {\k22}out {\k11}my {\k11}mess{\k22}age {\k11}to {\k49}you!
+Dialogue: 1,0:01:13.09,0:01:14.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}As {\k11}a {\k11}matt{\k11}er {\k11}of {\k11}fact,
+Dialogue: 1,0:01:13.86,0:01:15.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Don’t {\k22}let {\k11}no{\k11}thin’ {\k11}hold {\k11}you {\k11}back,
+Dialogue: 1,0:01:14.86,0:01:17.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}If {\k11}the {\k22}Scat{\k11}man {\k11}can {\k11}do {\k11}it, {\k11}broth{\k11}er, {\k22}so {\k22}can {\k11}you,
+Dialogue: 1,0:01:16.62,0:01:19.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I’m {\k22}the {\k22}Scat{\k99}man!
+Dialogue: 1,0:01:18.61,0:01:21.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:01:20.81,0:01:23.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Dialogue: 1,0:01:22.14,0:01:25.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:01:24.34,0:01:26.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k55}dop,
+Dialogue: 1,0:01:25.66,0:01:28.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:01:27.87,0:01:30.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Dialogue: 1,0:01:29.19,0:01:32.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:01:31.40,0:01:33.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Dialogue: 1,0:01:32.72,0:01:35.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Dialogue: 1,0:01:35.15,0:01:37.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Dialogue: 1,0:01:36.25,0:01:39.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Dialogue: 1,0:01:38.68,0:01:40.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Dialogue: 1,0:01:39.78,0:01:42.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Dialogue: 1,0:01:42.21,0:01:44.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Dialogue: 1,0:01:43.31,0:01:46.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Dialogue: 1,0:01:45.74,0:01:47.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Dialogue: 1,0:01:46.84,0:01:49.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Eve{\k11}ry{\k11}bo{\k11}dy {\k11}stutt{\k11}ers {\k22}one {\k11}way {\k11}or {\k11}the {\k22}o{\k5}ther,
+Dialogue: 1,0:01:48.38,0:01:50.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}So {\k22}check {\k22}out {\k11}my {\k11}mess{\k22}age {\k11}to {\k49}you!
+Dialogue: 1,0:01:50.15,0:01:51.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}As {\k11}a {\k11}mat{\k11}ter {\k11}of {\k22}fact,
+Dialogue: 1,0:01:51.03,0:01:52.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Don’t {\k11}let {\k11}no{\k11}thin’ {\k11}hold {\k11}you {\k11}back,
+Dialogue: 1,0:01:51.91,0:01:53.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}If {\k11}the {\k22}Scat{\k22}man {\k11}can {\k11}do {\k11}it,
+Dialogue: 1,0:01:53.02,0:01:54.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}So {\k22}can {\k22}you!
+Dialogue: 1,0:01:53.79,0:01:56.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I {\k11}hear {\k11}you {\k22}all {\k22}ask {\k11}’bout {\k11}the {\k11}mean{\k11}ing {\k11}of {\k22}scat,
+Dialogue: 1,0:01:55.44,0:01:58.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Well, {\k22}I’m {\k11}the {\k22}pro{\k22}fess{\k11}or, {\k11}and {\k11}all {\k11}I {\k11}can {\k22}tell {\k22}you,
+Dialogue: 1,0:01:57.43,0:01:59.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Is {\k11}while {\k11}you’re {\k11}still {\k11}sleep{\k5}in’,
+Dialogue: 1,0:01:58.09,0:01:59.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k11}saints {\k11}are {\k22}still {\k11}weep{\k11}in’,
+Dialogue: 1,0:01:59.08,0:02:00.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Cause {\k11}things, {\k22}you {\k22}call {\k5}dead,
+Dialogue: 1,0:01:59.85,0:02:02.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Have{\k11}n’t {\k11}yet {\k11}had {\k11}the {\k22}chance {\k11}to {\k22}be {\k88}born,
+Dialogue: 1,0:02:02.28,0:02:04.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}the {\k33}Scat{\k88}man!
+Dialogue: 1,0:02:04.49,0:02:07.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:02:06.69,0:02:08.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Dialogue: 1,0:02:08.01,0:02:11.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:02:10.22,0:02:12.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k55}dop,
+Dialogue: 1,0:02:11.54,0:02:14.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:02:13.75,0:02:15.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Dialogue: 1,0:02:15.07,0:02:18.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:02:17.28,0:02:19.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Dialogue: 1,0:02:18.60,0:02:21.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Dialogue: 1,0:02:21.03,0:02:23.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Dialogue: 1,0:02:22.13,0:02:25.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Dialogue: 1,0:02:24.56,0:02:26.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Dialogue: 1,0:02:25.66,0:02:28.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Dialogue: 1,0:02:28.09,0:02:30.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k11}dop {\k27}ba {\k38}dop,
+Dialogue: 1,0:02:29.19,0:02:32.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ski {\k11}ba {\k11}bop {\k11}da {\k22}bop {\k22}da {\k11}bop {\k27}da {\k66}bop,
+Dialogue: 1,0:02:32.39,0:02:36.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}the {\k44}Scat{\k231}man!
+Dialogue: 1,0:02:38.45,0:02:42.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Where’s {\k22}the {\k44}Scat{\k231}man!
+Dialogue: 1,0:02:46.39,0:02:50.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}the {\k44}Scat{\k242}man!
+Dialogue: 1,0:02:53.45,0:02:57.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}the {\k44}Scat{\k253}man!
+Dialogue: 1,0:03:00.07,0:03:03.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Yeah, {\k22}I’m {\k22}the {\k44}Scat{\k99}man!
+Dialogue: 1,0:03:03.16,0:03:05.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Dialogue: 1,0:03:04.48,0:03:07.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k66}bop,
+Dialogue: 1,0:03:06.69,0:03:08.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k16}dop,
+Dialogue: 1,0:03:07.57,0:03:10.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}the {\k44}Scat{\k110}man!
+Dialogue: 1,0:03:10.22,0:03:12.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba {\k22}dop {\k16}ba {\k27}dop {\k33}bop,
+Dialogue: 1,0:03:11.54,0:03:13.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ski {\k22}ba {\k22}dop {\k16}ba {\k27}dop {\k11}bop …

@@ -1,0 +1,108 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: From The Inside
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:27.52,0:00:30.45,Default,,0,0,0,karaoke,{\k31}I {\k15}don’t {\k47}know {\k31}who{\k31}~ {\k31}to {\k94}trust
+Comment: 1,0:00:30.67,0:00:32.31,Default,,0,0,0,karaoke,{\k31}No {\k31}sur{\k90}prise
+Comment: 1,0:00:32.25,0:00:34.83,Default,,0,0,0,karaoke,{\k15}Eve{\k15}ry{\k19}one {\k27}feels {\k15}so {\k31}far {\k15}a{\k31}way {\k19}from {\k55}me
+Comment: 1,0:00:35.08,0:00:37.98,Default,,0,0,0,karaoke,{\k31}Hea{\k15}vy {\k47}thoughts {\k31}si{\k31}~ft {\k31}through {\k90}dust
+Comment: 1,0:00:38.24,0:00:40.78,Default,,0,0,0,karaoke,{\k31}And {\k31}the {\k181}lies
+Comment: 1,0:00:40.80,0:00:44.17,Default,,0,0,0,karaoke,{\k27}Try{\k15}ing {\k31}not {\k15}to {\k31}break, {\k15}but {\k15}I’m {\k31}so {\k31}tired {\k15}of {\k31}this {\k15}de{\k47}ceit
+Comment: 1,0:00:44.23,0:00:47.72,Default,,0,0,0,karaoke,{\k15}Eve{\k15}ry {\k31}time {\k15}I {\k31}try {\k15}to {\k31}make {\k15}my{\k31}self {\k15}get {\k31}back {\k15}up {\k31}on {\k15}my {\k23}feet
+Comment: 1,0:00:47.70,0:00:49.85,Default,,0,0,0,karaoke,{\k15}All {\k15}I {\k15}e{\k15}ver {\k31}think {\k15}a{\k31}bout {\k15}is {\k47}this
+Comment: 1,0:00:49.91,0:00:51.51,Default,,0,0,0,karaoke,{\k15}All {\k15}the {\k31}ti{\k15}ring {\k31}time {\k15}be{\k23}tween
+Comment: 1,0:00:51.49,0:00:53.87,Default,,0,0,0,karaoke,{\k15}And {\k47}how {\k15}try{\k15}ing {\k15}to {\k31}put {\k15}my {\k31}trust {\k15}in {\k23}you
+Comment: 1,0:00:53.85,0:00:55.57,Default,,0,0,0,karaoke,{\k15}Just {\k31}takes {\k15}so {\k15}much {\k15}out {\k15}of {\k51}me
+Comment: 1,0:00:55.90,0:01:01.25,Default,,0,0,0,karaoke,{\k126}Take {\k31}e{\k31}very{\k126}thing {\k31}from {\k31}the {\k63}in{\k82}side
+Comment: 1,0:01:01.26,0:01:04.71,Default,,0,0,0,karaoke,{\k31}And {\k63}throw {\k31}it {\k63}all {\k31}a{\k114}way
+Comment: 1,0:01:04.73,0:01:08.54,Default,,0,0,0,karaoke,{\k31}’Cause {\k31}I {\k126}swear {\k31}for {\k31}the {\k63}last {\k55}time
+Comment: 1,0:01:08.52,0:01:12.48,Default,,0,0,0,karaoke,{\k31}I {\k31}won’t {\k63}trust {\k31}my{\k63}self {\k31}with {\k31}you{\k102}~
+Comment: 1,0:01:12.93,0:01:15.87,Default,,0,0,0,karaoke,{\k31}Ten{\k15}sion {\k47}has {\k31}buil{\k31}ding {\k31}in{\k94}side
+Comment: 1,0:01:16.09,0:01:17.69,Default,,0,0,0,karaoke,{\k31}Stea{\k31}di{\k86}ly
+Comment: 1,0:01:17.66,0:01:20.17,Default,,0,0,0,karaoke,{\k15}Eve{\k15}ry{\k15}one {\k31}feels {\k15}so {\k31}far {\k15}a{\k31}way {\k15}from {\k51}me
+Comment: 1,0:01:20.50,0:01:23.44,Default,,0,0,0,karaoke,{\k31}Hea{\k15}vy {\k47}thoughts {\k31}for{\k31}cing {\k31}their {\k94}way
+Comment: 1,0:01:23.66,0:01:25.89,Default,,0,0,0,karaoke,{\k31}Out {\k31}of {\k149}me
+Comment: 1,0:01:26.18,0:01:29.59,Default,,0,0,0,karaoke,{\k15}Try{\k31}ing {\k31}not {\k15}to {\k31}break, {\k15}but {\k15}I’m {\k31}so {\k31}tired {\k15}of {\k31}this {\k15}de{\k47}ceit
+Comment: 1,0:01:29.65,0:01:33.14,Default,,0,0,0,karaoke,{\k15}Eve{\k15}ry {\k31}time {\k15}I {\k31}try {\k15}to {\k31}make {\k15}my{\k31}self {\k15}get {\k31}back {\k15}up {\k31}on {\k15}my {\k23}feet
+Comment: 1,0:01:33.12,0:01:35.27,Default,,0,0,0,karaoke,{\k15}All {\k15}I {\k15}e{\k15}ver {\k31}think {\k15}a{\k31}bout {\k15}is {\k47}this
+Comment: 1,0:01:35.33,0:01:36.93,Default,,0,0,0,karaoke,{\k15}All {\k15}the {\k31}ti{\k15}ring {\k31}time {\k15}be{\k23}tween
+Comment: 1,0:01:36.90,0:01:39.29,Default,,0,0,0,karaoke,{\k15}And {\k47}how {\k15}try{\k15}ing {\k15}to {\k31}put {\k15}my {\k31}trust {\k15}in {\k23}you
+Comment: 1,0:01:39.27,0:01:40.95,Default,,0,0,0,karaoke,{\k15}Just {\k31}takes {\k15}so {\k15}much {\k15}out {\k15}of {\k47}me
+Comment: 1,0:01:41.32,0:01:46.66,Default,,0,0,0,karaoke,{\k126}Take {\k31}e{\k31}very{\k126}thing {\k31}from {\k31}the {\k63}in{\k82}side
+Comment: 1,0:01:46.68,0:01:50.17,Default,,0,0,0,karaoke,{\k31}And {\k63}throw {\k31}it {\k63}all {\k31}a{\k118}way
+Comment: 1,0:01:50.15,0:01:53.96,Default,,0,0,0,karaoke,{\k31}’Cause {\k31}I {\k126}swear {\k31}for {\k31}the {\k59}last {\k59}time
+Comment: 1,0:01:53.94,0:02:00.74,Default,,0,0,0,karaoke,{\k31}I {\k31}won’t {\k63}trust {\k31}my{\k63}self {\k31}with {\k417}you
+Comment: 1,0:02:01.51,0:02:05.47,Default,,0,0,0,karaoke,{\k31}I {\k31}won’t {\k43}waste {\k43}my{\k47}self {\k55}on {\k134}you
+Comment: 1,0:02:05.92,0:02:07.36,Default,,0,0,0,karaoke,{\k134}You
+Comment: 1,0:02:07.81,0:02:09.26,Default,,0,0,0,karaoke,{\k134}You
+Comment: 1,0:02:09.71,0:02:13.04,Default,,0,0,0,karaoke,{\k47}Waste {\k47}my{\k47}self {\k47}on {\k134}you
+Comment: 1,0:02:13.49,0:02:15.09,Default,,0,0,0,karaoke,{\k149}You
+Comment: 1,0:02:15.38,0:02:16.98,Default,,0,0,0,karaoke,{\k149}You
+Comment: 1,0:02:17.28,0:02:24.51,Default,,0,0,0,karaoke,{\k189}I {\k126}take {\k31}e{\k31}very{\k126}thing {\k31}from {\k31}the {\k63}in{\k82}side
+Comment: 1,0:02:24.53,0:02:28.02,Default,,0,0,0,karaoke,{\k31}And {\k63}throw {\k31}it {\k63}all {\k31}a{\k118}way
+Comment: 1,0:02:28.00,0:02:31.81,Default,,0,0,0,karaoke,{\k31}’Cause {\k31}I {\k126}swear {\k31}for {\k31}the {\k59}last {\k59}time
+Comment: 1,0:02:31.79,0:02:35.59,Default,,0,0,0,karaoke,{\k31}I {\k31}won’t {\k63}trust {\k31}my{\k63}self {\k31}with {\k118}you
+Comment: 1,0:02:35.57,0:02:39.38,Default,,0,0,0,karaoke,{\k31}E{\k31}very{\k126}thing {\k31}from {\k31}the {\k63}in{\k55}side
+Comment: 1,0:02:39.36,0:02:43.16,Default,,0,0,0,karaoke,{\k31}And {\k31}just {\k63}throw {\k31}it {\k63}all {\k31}a{\k118}way
+Comment: 1,0:02:43.14,0:02:46.95,Default,,0,0,0,karaoke,{\k31}’Cause {\k31}I {\k126}swear {\k31}for {\k31}the {\k63}last {\k55}time
+Comment: 1,0:02:46.93,0:02:50.81,Default,,0,0,0,karaoke,{\k31}I {\k31}won’t {\k63}trust {\k31}my{\k63}self {\k31}with {\k126}you
+Comment: 1,0:02:51.34,0:02:52.70,Default,,0,0,0,karaoke,{\k126}You
+Comment: 1,0:02:53.23,0:02:54.20,Default,,0,0,0,karaoke,{\k86}You
+Dialogue: 1,0:00:26.62,0:00:30.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k15}don’t {\k47}know {\k31}who{\k31}~ {\k31}to {\k94}trust
+Dialogue: 1,0:00:29.77,0:00:32.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}No {\k31}sur{\k90}prise
+Dialogue: 1,0:00:31.35,0:00:34.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Eve{\k15}ry{\k19}one {\k27}feels {\k15}so {\k31}far {\k15}a{\k31}way {\k19}from {\k55}me
+Dialogue: 1,0:00:34.18,0:00:37.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Hea{\k15}vy {\k47}thoughts {\k31}si{\k31}~ft {\k31}through {\k90}dust
+Dialogue: 1,0:00:37.34,0:00:40.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k31}the {\k181}lies
+Dialogue: 1,0:00:39.90,0:00:44.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Try{\k15}ing {\k31}not {\k15}to {\k31}break, {\k15}but {\k15}I’m {\k31}so {\k31}tired {\k15}of {\k31}this {\k15}de{\k47}ceit
+Dialogue: 1,0:00:43.33,0:00:47.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Eve{\k15}ry {\k31}time {\k15}I {\k31}try {\k15}to {\k31}make {\k15}my{\k31}self {\k15}get {\k31}back {\k15}up {\k31}on {\k15}my {\k23}feet
+Dialogue: 1,0:00:46.80,0:00:49.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}All {\k15}I {\k15}e{\k15}ver {\k31}think {\k15}a{\k31}bout {\k15}is {\k47}this
+Dialogue: 1,0:00:49.01,0:00:51.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}All {\k15}the {\k31}ti{\k15}ring {\k31}time {\k15}be{\k23}tween
+Dialogue: 1,0:00:50.59,0:00:53.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k47}how {\k15}try{\k15}ing {\k15}to {\k31}put {\k15}my {\k31}trust {\k15}in {\k23}you
+Dialogue: 1,0:00:52.95,0:00:55.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Just {\k31}takes {\k15}so {\k15}much {\k15}out {\k15}of {\k51}me
+Dialogue: 1,0:00:55.00,0:01:01.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k126}Take {\k31}e{\k31}very{\k126}thing {\k31}from {\k31}the {\k63}in{\k82}side
+Dialogue: 1,0:01:00.36,0:01:04.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k63}throw {\k31}it {\k63}all {\k31}a{\k114}way
+Dialogue: 1,0:01:03.83,0:01:08.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}’Cause {\k31}I {\k126}swear {\k31}for {\k31}the {\k63}last {\k55}time
+Dialogue: 1,0:01:07.62,0:01:12.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}won’t {\k63}trust {\k31}my{\k63}self {\k31}with {\k31}you{\k102}~
+Dialogue: 1,0:01:12.03,0:01:15.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Ten{\k15}sion {\k47}has {\k31}buil{\k31}ding {\k31}in{\k94}side
+Dialogue: 1,0:01:15.19,0:01:17.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Stea{\k31}di{\k86}ly
+Dialogue: 1,0:01:16.76,0:01:20.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Eve{\k15}ry{\k15}one {\k31}feels {\k15}so {\k31}far {\k15}a{\k31}way {\k15}from {\k51}me
+Dialogue: 1,0:01:19.60,0:01:23.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Hea{\k15}vy {\k47}thoughts {\k31}for{\k31}cing {\k31}their {\k94}way
+Dialogue: 1,0:01:22.76,0:01:25.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Out {\k31}of {\k149}me
+Dialogue: 1,0:01:25.28,0:01:29.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Try{\k31}ing {\k31}not {\k15}to {\k31}break, {\k15}but {\k15}I’m {\k31}so {\k31}tired {\k15}of {\k31}this {\k15}de{\k47}ceit
+Dialogue: 1,0:01:28.75,0:01:33.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Eve{\k15}ry {\k31}time {\k15}I {\k31}try {\k15}to {\k31}make {\k15}my{\k31}self {\k15}get {\k31}back {\k15}up {\k31}on {\k15}my {\k23}feet
+Dialogue: 1,0:01:32.22,0:01:35.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}All {\k15}I {\k15}e{\k15}ver {\k31}think {\k15}a{\k31}bout {\k15}is {\k47}this
+Dialogue: 1,0:01:34.43,0:01:36.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}All {\k15}the {\k31}ti{\k15}ring {\k31}time {\k15}be{\k23}tween
+Dialogue: 1,0:01:36.00,0:01:39.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k47}how {\k15}try{\k15}ing {\k15}to {\k31}put {\k15}my {\k31}trust {\k15}in {\k23}you
+Dialogue: 1,0:01:38.37,0:01:40.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Just {\k31}takes {\k15}so {\k15}much {\k15}out {\k15}of {\k47}me
+Dialogue: 1,0:01:40.42,0:01:46.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k126}Take {\k31}e{\k31}very{\k126}thing {\k31}from {\k31}the {\k63}in{\k82}side
+Dialogue: 1,0:01:45.78,0:01:50.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k63}throw {\k31}it {\k63}all {\k31}a{\k118}way
+Dialogue: 1,0:01:49.25,0:01:53.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}’Cause {\k31}I {\k126}swear {\k31}for {\k31}the {\k59}last {\k59}time
+Dialogue: 1,0:01:53.04,0:02:00.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}won’t {\k63}trust {\k31}my{\k63}self {\k31}with {\k417}you
+Dialogue: 1,0:02:00.61,0:02:05.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}won’t {\k43}waste {\k43}my{\k47}self {\k55}on {\k134}you
+Dialogue: 1,0:02:05.02,0:02:07.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k134}You
+Dialogue: 1,0:02:06.91,0:02:09.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k134}You
+Dialogue: 1,0:02:08.81,0:02:13.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Waste {\k47}my{\k47}self {\k47}on {\k134}you
+Dialogue: 1,0:02:12.59,0:02:15.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k149}You
+Dialogue: 1,0:02:14.48,0:02:16.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k149}You
+Dialogue: 1,0:02:16.38,0:02:24.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k189}I {\k126}take {\k31}e{\k31}very{\k126}thing {\k31}from {\k31}the {\k63}in{\k82}side
+Dialogue: 1,0:02:23.63,0:02:28.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k63}throw {\k31}it {\k63}all {\k31}a{\k118}way
+Dialogue: 1,0:02:27.10,0:02:31.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}’Cause {\k31}I {\k126}swear {\k31}for {\k31}the {\k59}last {\k59}time
+Dialogue: 1,0:02:30.89,0:02:35.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}won’t {\k63}trust {\k31}my{\k63}self {\k31}with {\k118}you
+Dialogue: 1,0:02:34.67,0:02:39.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}E{\k31}very{\k126}thing {\k31}from {\k31}the {\k63}in{\k55}side
+Dialogue: 1,0:02:38.46,0:02:43.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k31}just {\k63}throw {\k31}it {\k63}all {\k31}a{\k118}way
+Dialogue: 1,0:02:42.24,0:02:46.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}’Cause {\k31}I {\k126}swear {\k31}for {\k31}the {\k63}last {\k55}time
+Dialogue: 1,0:02:46.03,0:02:50.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}won’t {\k63}trust {\k31}my{\k63}self {\k31}with {\k126}you
+Dialogue: 1,0:02:50.44,0:02:52.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k126}You
+Dialogue: 1,0:02:52.33,0:02:54.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}You

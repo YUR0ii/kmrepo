@@ -1,0 +1,68 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: All My Loving
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.51,0:00:03.93,Default,,0,0,0,karaoke,{\k38}Close {\k33}your {\k81}eyes {\k28}and {\k38}I’ll {\k33}kiss {\k77}you
+Comment: 1,0:00:03.97,0:00:06.96,Default,,0,0,0,karaoke,{\k38}To{\k72}mor{\k33}row {\k33}I’ll {\k33}miss {\k77}you
+Comment: 1,0:00:07.01,0:00:11.83,Default,,0,0,0,karaoke,{\k38}Re{\k62}mem{\k52}ber {\k38}I’ll {\k62}al{\k9}ways{\k43}~ {\k38}be {\k125}true
+Comment: 1,0:00:12.79,0:00:15.78,Default,,0,0,0,karaoke,{\k33}And {\k43}then {\k77}while {\k33}I’m {\k24}a{\k77}way
+Comment: 1,0:00:15.82,0:00:19.15,Default,,0,0,0,karaoke,{\k38}I’ll {\k38}write {\k72}home {\k43}eve{\k24}ry {\k38}day{\k67}~
+Comment: 1,0:00:19.15,0:00:24.35,Default,,0,0,0,karaoke,{\k14}And {\k38}I’ll {\k77}send {\k38}all {\k38}my {\k24}lo{\k91}vin’ {\k24}to {\k19}you{\k144}~
+Comment: 1,0:00:25.07,0:00:28.54,Default,,0,0,0,karaoke,{\k38}I’ll {\k33}pre{\k86}tend {\k24}that {\k43}I’m {\k28}kis{\k81}sing
+Comment: 1,0:00:28.59,0:00:31.58,Default,,0,0,0,karaoke,{\k33}The {\k62}lips {\k52}I {\k38}am {\k24}mis{\k77}sing
+Comment: 1,0:00:31.62,0:00:36.92,Default,,0,0,0,karaoke,{\k38}And {\k67}hope {\k33}that {\k9}my{\k48}~ {\k62}dreams {\k9}will{\k38}~ {\k43}come {\k168}true
+Comment: 1,0:00:37.45,0:00:40.49,Default,,0,0,0,karaoke,{\k38}And {\k43}then {\k72}while {\k38}I’m {\k28}a{\k72}way
+Comment: 1,0:00:40.53,0:00:43.86,Default,,0,0,0,karaoke,{\k38}I’ll {\k38}write {\k77}home {\k38}eve{\k28}ry{\k38}day{\k62}~
+Comment: 1,0:00:43.91,0:00:49.06,Default,,0,0,0,karaoke,{\k14}And {\k38}I’ll {\k72}send {\k38}all {\k43}my {\k24}lo{\k91}vin’ {\k24}to {\k14}you{\k144}~
+Comment: 1,0:00:49.83,0:00:55.71,Default,,0,0,0,karaoke,{\k38}All {\k38}my {\k28}lo{\k115}vin’ {\k48}I {\k38}will {\k38}send {\k24}to {\k14}you{\k14}~{\k178}~
+Comment: 1,0:00:55.95,0:01:02.70,Default,,0,0,0,karaoke,{\k48}All {\k33}my {\k28}lo{\k115}vin’ {\k38}dar{\k38}ling {\k9}I’ll{\k43}~ {\k28}be {\k279}true
+Comment: 1,0:01:14.49,0:01:17.92,Default,,0,0,0,karaoke,{\k33}Close {\k24}your {\k9}eyes{\k81}~ {\k24}and {\k48}I’ll {\k28}kiss {\k81}you
+Comment: 1,0:01:17.91,0:01:20.95,Default,,0,0,0,karaoke,{\k38}To{\k72}mor{\k38}row {\k38}I’ll {\k33}miss {\k72}you
+Comment: 1,0:01:21.00,0:01:25.96,Default,,0,0,0,karaoke,{\k33}Re{\k67}mem{\k52}ber {\k43}I’ll {\k57}al{\k9}ways{\k48}~ {\k38}be {\k134}true
+Comment: 1,0:01:26.87,0:01:29.96,Default,,0,0,0,karaoke,{\k38}And {\k38}then {\k77}while {\k38}I’m {\k28}a{\k77}way
+Comment: 1,0:01:29.96,0:01:33.38,Default,,0,0,0,karaoke,{\k38}I’ll {\k38}write {\k77}home {\k43}eve{\k24}ry {\k38}day{\k72}~
+Comment: 1,0:01:33.38,0:01:38.58,Default,,0,0,0,karaoke,{\k9}And {\k43}I’ll {\k67}send {\k43}all {\k38}my {\k28}lo{\k86}vin’ {\k24}to {\k14}you{\k154}~
+Comment: 1,0:01:39.25,0:01:45.04,Default,,0,0,0,karaoke,{\k38}All {\k38}my {\k28}lo{\k115}vin’ {\k48}I {\k43}will {\k38}send {\k19}to {\k14}you{\k14}~{\k168}~
+Comment: 1,0:01:45.32,0:01:50.53,Default,,0,0,0,karaoke,{\k14}All{\k38}~ {\k38}my {\k28}lo{\k120}vin’ {\k33}dar{\k33}ling {\k14}I’ll{\k48}~ {\k24}be {\k115}true
+Comment: 1,0:01:51.58,0:01:54.09,Default,,0,0,0,karaoke,{\k9}All{\k43}~ {\k33}my {\k28}lo{\k125}vin’
+Comment: 1,0:01:54.62,0:01:57.13,Default,,0,0,0,karaoke,{\k19}All{\k14}~{\k19}~{\k52}~ {\k57}my {\k28}lo{\k48}vin’
+Comment: 1,0:01:57.12,0:02:00.07,Default,,0,0,0,karaoke,{\k38}Ooh {\k38}ooh, {\k9}all{\k19}~ {\k14}my{\k38}~ {\k28}lo{\k96}vin’
+Comment: 1,0:02:00.45,0:02:02.96,Default,,0,0,0,karaoke,{\k19}I {\k33}will {\k67}send {\k24}to {\k96}you
+Dialogue: 1,0:00:00.00,0:00:03.93,Default,,0,0,0,fx,{\k39\fad(300,200)}{\k38}Close {\k33}your {\k81}eyes {\k28}and {\k38}I’ll {\k33}kiss {\k77}you
+Dialogue: 1,0:00:03.07,0:00:06.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}To{\k72}mor{\k33}row {\k33}I’ll {\k33}miss {\k77}you
+Dialogue: 1,0:00:06.11,0:00:11.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Re{\k62}mem{\k52}ber {\k38}I’ll {\k62}al{\k9}ways{\k43}~ {\k38}be {\k125}true
+Dialogue: 1,0:00:11.89,0:00:15.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k43}then {\k77}while {\k33}I’m {\k24}a{\k77}way
+Dialogue: 1,0:00:14.92,0:00:19.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’ll {\k38}write {\k72}home {\k43}eve{\k24}ry {\k38}day{\k67}~
+Dialogue: 1,0:00:18.25,0:00:24.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k38}I’ll {\k77}send {\k38}all {\k38}my {\k24}lo{\k91}vin’ {\k24}to {\k19}you{\k144}~
+Dialogue: 1,0:00:24.17,0:00:28.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’ll {\k33}pre{\k86}tend {\k24}that {\k43}I’m {\k28}kis{\k81}sing
+Dialogue: 1,0:00:27.69,0:00:31.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k62}lips {\k52}I {\k38}am {\k24}mis{\k77}sing
+Dialogue: 1,0:00:30.72,0:00:36.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}And {\k67}hope {\k33}that {\k9}my{\k48}~ {\k62}dreams {\k9}will{\k38}~ {\k43}come {\k168}true
+Dialogue: 1,0:00:36.55,0:00:40.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}And {\k43}then {\k72}while {\k38}I’m {\k28}a{\k72}way
+Dialogue: 1,0:00:39.63,0:00:43.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’ll {\k38}write {\k77}home {\k38}eve{\k28}ry{\k38}day{\k62}~
+Dialogue: 1,0:00:43.01,0:00:49.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k38}I’ll {\k72}send {\k38}all {\k43}my {\k24}lo{\k91}vin’ {\k24}to {\k14}you{\k144}~
+Dialogue: 1,0:00:48.93,0:00:55.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}All {\k38}my {\k28}lo{\k115}vin’ {\k48}I {\k38}will {\k38}send {\k24}to {\k14}you{\k14}~{\k178}~
+Dialogue: 1,0:00:55.05,0:01:02.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}All {\k33}my {\k28}lo{\k115}vin’ {\k38}dar{\k38}ling {\k9}I’ll{\k43}~ {\k28}be {\k279}true
+Dialogue: 1,0:01:13.59,0:01:17.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Close {\k24}your {\k9}eyes{\k81}~ {\k24}and {\k48}I’ll {\k28}kiss {\k81}you
+Dialogue: 1,0:01:17.01,0:01:20.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}To{\k72}mor{\k38}row {\k38}I’ll {\k33}miss {\k72}you
+Dialogue: 1,0:01:20.10,0:01:25.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Re{\k67}mem{\k52}ber {\k43}I’ll {\k57}al{\k9}ways{\k48}~ {\k38}be {\k134}true
+Dialogue: 1,0:01:25.97,0:01:29.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}And {\k38}then {\k77}while {\k38}I’m {\k28}a{\k77}way
+Dialogue: 1,0:01:29.06,0:01:33.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’ll {\k38}write {\k77}home {\k43}eve{\k24}ry {\k38}day{\k72}~
+Dialogue: 1,0:01:32.48,0:01:38.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}And {\k43}I’ll {\k67}send {\k43}all {\k38}my {\k28}lo{\k86}vin’ {\k24}to {\k14}you{\k154}~
+Dialogue: 1,0:01:38.35,0:01:45.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}All {\k38}my {\k28}lo{\k115}vin’ {\k48}I {\k43}will {\k38}send {\k19}to {\k14}you{\k14}~{\k168}~
+Dialogue: 1,0:01:44.42,0:01:50.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}All{\k38}~ {\k38}my {\k28}lo{\k120}vin’ {\k33}dar{\k33}ling {\k14}I’ll{\k48}~ {\k24}be {\k115}true
+Dialogue: 1,0:01:50.68,0:01:54.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}All{\k43}~ {\k33}my {\k28}lo{\k125}vin’
+Dialogue: 1,0:01:53.72,0:01:57.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}All{\k14}~{\k19}~{\k52}~ {\k57}my {\k28}lo{\k48}vin’
+Dialogue: 1,0:01:56.22,0:02:00.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Ooh {\k38}ooh, {\k9}all{\k19}~ {\k14}my{\k38}~ {\k28}lo{\k96}vin’
+Dialogue: 1,0:01:59.55,0:02:02.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k33}will {\k67}send {\k24}to {\k96}you

@@ -1,0 +1,148 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Invisible Man
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.50,0:00:15.45,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k57}man,
+Comment: 1,0:00:15.55,0:00:18.47,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k25}vi{\k12}si{\k12}ble {\k12}vi{\k12}si{\k25}ble {\k51}man,
+Comment: 1,0:00:18.56,0:00:20.84,Default,,0,0,0,karaoke,{\k19}In{\k12}cre{\k12}di{\k25}ble {\k25}how {\k19}you {\k102}can,
+Comment: 1,0:00:21.96,0:00:25.33,Default,,0,0,0,karaoke,{\k32}See {\k51}right {\k25}through {\k217}me,
+Comment: 1,0:00:37.02,0:00:38.92,Default,,0,0,0,karaoke,{\k19}When {\k12}you {\k19}hear {\k25}a {\k102}sound,
+Comment: 1,0:00:39.01,0:00:40.84,Default,,0,0,0,karaoke,{\k19}That {\k12}you {\k12}just {\k25}can’t {\k102}place
+Comment: 1,0:00:41.00,0:00:43.02,Default,,0,0,0,karaoke,{\k25}Feel {\k25}some{\k32}thin’ {\k108}move
+Comment: 1,0:00:43.11,0:00:45.01,Default,,0,0,0,karaoke,{\k12}That {\k12}you {\k12}just {\k38}can’t {\k102}trace,
+Comment: 1,0:00:45.03,0:00:47.06,Default,,0,0,0,karaoke,{\k25}When {\k25}some{\k25}thing {\k115}sits
+Comment: 1,0:00:47.21,0:00:48.98,Default,,0,0,0,karaoke,{\k12}On {\k12}the {\k12}end {\k12}of {\k12}your {\k102}bed
+Comment: 1,0:00:49.01,0:00:50.84,Default,,0,0,0,karaoke,{\k25}Don’t {\k19}turn {\k19}a{\k108}round
+Comment: 1,0:00:51.00,0:00:52.44,Default,,0,0,0,karaoke,{\k12}When {\k12}you {\k25}hear {\k25}me {\k57}tread
+Comment: 1,0:00:52.47,0:00:54.49,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k64}man,
+Comment: 1,0:00:54.52,0:00:56.48,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k57}man,
+Comment: 1,0:00:56.57,0:00:59.11,Default,,0,0,0,karaoke,{\k19}In{\k12}cre{\k12}di{\k25}ble {\k25}how {\k19}you {\k128}can
+Comment: 1,0:01:00.03,0:01:02.06,Default,,0,0,0,karaoke,{\k25}See {\k51}right {\k25}through {\k89}me
+Comment: 1,0:01:02.53,0:01:04.49,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k57}man,
+Comment: 1,0:01:04.52,0:01:06.48,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k57}man,
+Comment: 1,0:01:06.51,0:01:09.24,Default,,0,0,0,karaoke,{\k25}It’s {\k12}cri{\k12}mi{\k25}nal {\k25}how {\k19}I {\k141}can
+Comment: 1,0:01:10.03,0:01:13.34,Default,,0,0,0,karaoke,{\k19}See {\k51}right {\k25}through {\k224}you
+Comment: 1,0:01:19.01,0:01:20.65,Default,,0,0,0,karaoke,{\k19}Now {\k19}I’m {\k12}in {\k32}your {\k70}room
+Comment: 1,0:01:20.67,0:01:22.89,Default,,0,0,0,karaoke,{\k32}And {\k32}I’m {\k19}in {\k25}your {\k102}bed
+Comment: 1,0:01:22.98,0:01:24.88,Default,,0,0,0,karaoke,{\k12}And {\k19}I’m {\k12}in {\k32}your {\k102}life
+Comment: 1,0:01:25.03,0:01:26.80,Default,,0,0,0,karaoke,{\k12}And {\k19}I’m {\k12}in {\k32}your {\k89}head
+Comment: 1,0:01:26.96,0:01:28.85,Default,,0,0,0,karaoke,{\k12}Like {\k12}the {\k32}C{\k25}I{\k96}A
+Comment: 1,0:01:29.01,0:01:30.97,Default,,0,0,0,karaoke,{\k12}Or {\k12}the {\k25}F{\k25}B{\k108}I
+Comment: 1,0:01:31.12,0:01:32.63,Default,,0,0,0,karaoke,{\k12}You’ll {\k12}ne{\k12}ver {\k25}get {\k76}close
+Comment: 1,0:01:32.73,0:01:34.49,Default,,0,0,0,karaoke,{\k19}Ne{\k12}ver {\k19}take {\k25}me {\k12}a{\k76}live
+Comment: 1,0:01:34.58,0:01:36.48,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k19}in{\k12}vi{\k12}si{\k19}ble {\k64}man,
+Comment: 1,0:01:36.57,0:01:38.47,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k19}in{\k12}vi{\k12}si{\k19}ble {\k64}man,
+Comment: 1,0:01:38.56,0:01:41.10,Default,,0,0,0,karaoke,{\k19}In{\k12}cre{\k12}di{\k25}ble {\k25}how {\k19}you {\k128}can
+Comment: 1,0:01:41.96,0:01:44.04,Default,,0,0,0,karaoke,{\k25}See {\k51}right {\k32}through {\k89}me
+Comment: 1,0:01:44.52,0:01:46.48,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k57}man
+Comment: 1,0:01:46.57,0:01:48.40,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k19}in{\k12}vi{\k12}si{\k19}ble {\k57}man
+Comment: 1,0:01:48.50,0:01:51.03,Default,,0,0,0,karaoke,{\k25}It’s {\k12}cri{\k12}mi{\k25}nal {\k32}how {\k19}I {\k115}can
+Comment: 1,0:01:52.02,0:01:53.27,Default,,0,0,0,karaoke,{\k25}See {\k44}right {\k25}through {\k19}you,
+Comment: 1,0:01:53.24,0:01:56.03,Default,,0,0,0,karaoke,{\k51}Hah, {\k51}hah, {\k44}hah, {\k32}hel{\k89}lo,
+Comment: 1,0:01:57.28,0:02:00.01,Default,,0,0,0,karaoke,{\k44}Hah, {\k51}hah, {\k51}hah, {\k32}o{\k83}kay,
+Comment: 1,0:02:01.25,0:02:02.76,Default,,0,0,0,karaoke,{\k51}Hah, {\k51}hah, {\k38}hah,
+Comment: 1,0:02:02.79,0:02:03.72,Default,,0,0,0,karaoke,{\k25}Hel{\k57}lo
+Comment: 1,0:02:03.75,0:02:04.68,Default,,0,0,0,karaoke,{\k25}Hel{\k57}lo
+Comment: 1,0:02:04.78,0:02:05.71,Default,,0,0,0,karaoke,{\k25}Hel{\k57}lo
+Comment: 1,0:02:05.80,0:02:06.74,Default,,0,0,0,karaoke,{\k25}Hel{\k57}lo,
+Comment: 1,0:02:06.76,0:02:08.72,Default,,0,0,0,karaoke,{\k25}Ne{\k25}ver {\k25}had {\k25}a {\k25}real {\k25}good {\k32}friend
+Comment: 1,0:02:08.75,0:02:10.77,Default,,0,0,0,karaoke,{\k25}Not {\k25}a {\k25}boy {\k25}or {\k25}a {\k64}girl
+Comment: 1,0:02:10.80,0:02:12.76,Default,,0,0,0,karaoke,{\k25}No {\k25}one {\k25}knows {\k25}what {\k25}I’ve {\k25}been {\k32}through
+Comment: 1,0:02:12.79,0:02:14.68,Default,,0,0,0,karaoke,{\k25}Let {\k25}my {\k25}nag {\k44}un{\k57}furl
+Comment: 1,0:02:14.78,0:02:16.74,Default,,0,0,0,karaoke,{\k25}So {\k25}I {\k25}make {\k44}my {\k64}mark
+Comment: 1,0:02:16.76,0:02:18.72,Default,,0,0,0,karaoke,{\k25}From {\k25}the {\k25}edge {\k25}of {\k25}the {\k57}world,
+Comment: 1,0:02:18.75,0:02:20.71,Default,,0,0,0,karaoke,{\k25}From {\k25}the {\k25}edge {\k25}of {\k25}the {\k57}world,
+Comment: 1,0:02:20.74,0:02:24.30,Default,,0,0,0,karaoke,{\k25}From {\k25}the {\k25}edge {\k25}of {\k25}the {\k217}world,
+Comment: 1,0:02:52.92,0:02:54.81,Default,,0,0,0,karaoke,{\k19}Now {\k19}I’m {\k19}on {\k25}your {\k96}track
+Comment: 1,0:02:54.97,0:02:56.86,Default,,0,0,0,karaoke,{\k19}And {\k12}I’m {\k25}in {\k25}your {\k96}mind,
+Comment: 1,0:02:57.02,0:02:58.79,Default,,0,0,0,karaoke,{\k19}And {\k12}I’m {\k19}on {\k25}your {\k89}back
+Comment: 1,0:02:58.82,0:03:00.58,Default,,0,0,0,karaoke,{\k19}But {\k12}don’t {\k12}no {\k12}look{\k12}king {\k19}be{\k76}hind
+Comment: 1,0:03:01.06,0:03:02.95,Default,,0,0,0,karaoke,{\k19}I’m {\k25}mea{\k32}nest {\k102}thought
+Comment: 1,0:03:03.05,0:03:04.88,Default,,0,0,0,karaoke,{\k12}I’m {\k12}your {\k19}da{\k25}rkest {\k102}fear
+Comment: 1,0:03:05.03,0:03:06.29,Default,,0,0,0,karaoke,{\k12}Put {\k12}I’ll {\k12}ne{\k12}ver {\k25}get {\k38}caught
+Comment: 1,0:03:06.32,0:03:08.53,Default,,0,0,0,karaoke,{\k19}You {\k70}can’t {\k25}shake {\k12}me, {\k32}shake {\k12}me {\k38}dear,
+Comment: 1,0:03:08.56,0:03:10.39,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k19}in{\k12}vi{\k12}si{\k19}ble {\k57}man,
+Comment: 1,0:03:10.48,0:03:12.44,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k19}ble {\k64}man
+Comment: 1,0:03:12.53,0:03:15.07,Default,,0,0,0,karaoke,{\k25}In{\k12}cre{\k12}di{\k25}ble {\k19}how {\k25}you {\k121}can
+Comment: 1,0:03:16.00,0:03:18.47,Default,,0,0,0,karaoke,{\k25}See {\k51}right {\k25}through {\k134}me
+Comment: 1,0:03:20.55,0:03:22.44,Default,,0,0,0,karaoke,{\k25}I’m {\k25}the {\k19}in{\k12}vi{\k12}si{\k19}ble {\k64}man
+Comment: 1,0:03:22.47,0:03:24.94,Default,,0,0,0,karaoke,{\k25}It’s {\k12}cri{\k12}mi{\k25}nal {\k25}how {\k25}I {\k108}can
+Comment: 1,0:03:26.00,0:03:27.38,Default,,0,0,0,karaoke,{\k25}See {\k51}right {\k32}through {\k19}you
+Dialogue: 1,0:00:12.60,0:00:15.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k57}man,
+Dialogue: 1,0:00:14.65,0:00:18.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k25}vi{\k12}si{\k12}ble {\k12}vi{\k12}si{\k25}ble {\k51}man,
+Dialogue: 1,0:00:17.66,0:00:20.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}In{\k12}cre{\k12}di{\k25}ble {\k25}how {\k19}you {\k102}can,
+Dialogue: 1,0:00:21.06,0:00:25.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}See {\k51}right {\k25}through {\k217}me,
+Dialogue: 1,0:00:36.12,0:00:38.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k12}you {\k19}hear {\k25}a {\k102}sound,
+Dialogue: 1,0:00:38.11,0:00:40.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}That {\k12}you {\k12}just {\k25}can’t {\k102}place
+Dialogue: 1,0:00:40.10,0:00:43.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Feel {\k25}some{\k32}thin’ {\k108}move
+Dialogue: 1,0:00:42.21,0:00:45.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}That {\k12}you {\k12}just {\k38}can’t {\k102}trace,
+Dialogue: 1,0:00:44.13,0:00:47.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}When {\k25}some{\k25}thing {\k115}sits
+Dialogue: 1,0:00:46.31,0:00:48.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}On {\k12}the {\k12}end {\k12}of {\k12}your {\k102}bed
+Dialogue: 1,0:00:48.11,0:00:50.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Don’t {\k19}turn {\k19}a{\k108}round
+Dialogue: 1,0:00:50.10,0:00:52.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}When {\k12}you {\k25}hear {\k25}me {\k57}tread
+Dialogue: 1,0:00:51.57,0:00:54.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k64}man,
+Dialogue: 1,0:00:53.62,0:00:56.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k57}man,
+Dialogue: 1,0:00:55.67,0:00:59.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}In{\k12}cre{\k12}di{\k25}ble {\k25}how {\k19}you {\k128}can
+Dialogue: 1,0:00:59.13,0:01:02.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}See {\k51}right {\k25}through {\k89}me
+Dialogue: 1,0:01:01.63,0:01:04.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k57}man,
+Dialogue: 1,0:01:03.62,0:01:06.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k57}man,
+Dialogue: 1,0:01:05.61,0:01:09.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It’s {\k12}cri{\k12}mi{\k25}nal {\k25}how {\k19}I {\k141}can
+Dialogue: 1,0:01:09.13,0:01:13.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}See {\k51}right {\k25}through {\k224}you
+Dialogue: 1,0:01:18.11,0:01:20.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Now {\k19}I’m {\k12}in {\k32}your {\k70}room
+Dialogue: 1,0:01:19.77,0:01:22.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k32}I’m {\k19}in {\k25}your {\k102}bed
+Dialogue: 1,0:01:22.08,0:01:24.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k19}I’m {\k12}in {\k32}your {\k102}life
+Dialogue: 1,0:01:24.13,0:01:26.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k19}I’m {\k12}in {\k32}your {\k89}head
+Dialogue: 1,0:01:26.06,0:01:28.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Like {\k12}the {\k32}C{\k25}I{\k96}A
+Dialogue: 1,0:01:28.11,0:01:30.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Or {\k12}the {\k25}F{\k25}B{\k108}I
+Dialogue: 1,0:01:30.22,0:01:32.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You’ll {\k12}ne{\k12}ver {\k25}get {\k76}close
+Dialogue: 1,0:01:31.83,0:01:34.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ne{\k12}ver {\k19}take {\k25}me {\k12}a{\k76}live
+Dialogue: 1,0:01:33.68,0:01:36.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k19}in{\k12}vi{\k12}si{\k19}ble {\k64}man,
+Dialogue: 1,0:01:35.67,0:01:38.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k19}in{\k12}vi{\k12}si{\k19}ble {\k64}man,
+Dialogue: 1,0:01:37.66,0:01:41.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}In{\k12}cre{\k12}di{\k25}ble {\k25}how {\k19}you {\k128}can
+Dialogue: 1,0:01:41.06,0:01:44.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}See {\k51}right {\k32}through {\k89}me
+Dialogue: 1,0:01:43.62,0:01:46.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k25}ble {\k57}man
+Dialogue: 1,0:01:45.67,0:01:48.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k19}in{\k12}vi{\k12}si{\k19}ble {\k57}man
+Dialogue: 1,0:01:47.60,0:01:51.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It’s {\k12}cri{\k12}mi{\k25}nal {\k32}how {\k19}I {\k115}can
+Dialogue: 1,0:01:51.12,0:01:53.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}See {\k44}right {\k25}through {\k19}you,
+Dialogue: 1,0:01:52.34,0:01:56.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Hah, {\k51}hah, {\k44}hah, {\k32}hel{\k89}lo,
+Dialogue: 1,0:01:56.38,0:02:00.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Hah, {\k51}hah, {\k51}hah, {\k32}o{\k83}kay,
+Dialogue: 1,0:02:00.35,0:02:02.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Hah, {\k51}hah, {\k38}hah,
+Dialogue: 1,0:02:01.89,0:02:03.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Hel{\k57}lo
+Dialogue: 1,0:02:02.85,0:02:04.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Hel{\k57}lo
+Dialogue: 1,0:02:03.88,0:02:05.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Hel{\k57}lo
+Dialogue: 1,0:02:04.90,0:02:06.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Hel{\k57}lo,
+Dialogue: 1,0:02:05.86,0:02:08.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ne{\k25}ver {\k25}had {\k25}a {\k25}real {\k25}good {\k32}friend
+Dialogue: 1,0:02:07.85,0:02:10.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Not {\k25}a {\k25}boy {\k25}or {\k25}a {\k64}girl
+Dialogue: 1,0:02:09.90,0:02:12.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No {\k25}one {\k25}knows {\k25}what {\k25}I’ve {\k25}been {\k32}through
+Dialogue: 1,0:02:11.89,0:02:14.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Let {\k25}my {\k25}nag {\k44}un{\k57}furl
+Dialogue: 1,0:02:13.88,0:02:16.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So {\k25}I {\k25}make {\k44}my {\k64}mark
+Dialogue: 1,0:02:15.86,0:02:18.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}From {\k25}the {\k25}edge {\k25}of {\k25}the {\k57}world,
+Dialogue: 1,0:02:17.85,0:02:20.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}From {\k25}the {\k25}edge {\k25}of {\k25}the {\k57}world,
+Dialogue: 1,0:02:19.84,0:02:24.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}From {\k25}the {\k25}edge {\k25}of {\k25}the {\k217}world,
+Dialogue: 1,0:02:52.02,0:02:54.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Now {\k19}I’m {\k19}on {\k25}your {\k96}track
+Dialogue: 1,0:02:54.07,0:02:56.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k12}I’m {\k25}in {\k25}your {\k96}mind,
+Dialogue: 1,0:02:56.12,0:02:58.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k12}I’m {\k19}on {\k25}your {\k89}back
+Dialogue: 1,0:02:57.92,0:03:00.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}But {\k12}don’t {\k12}no {\k12}look{\k12}king {\k19}be{\k76}hind
+Dialogue: 1,0:03:00.16,0:03:02.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k25}mea{\k32}nest {\k102}thought
+Dialogue: 1,0:03:02.15,0:03:04.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m {\k12}your {\k19}da{\k25}rkest {\k102}fear
+Dialogue: 1,0:03:04.13,0:03:06.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Put {\k12}I’ll {\k12}ne{\k12}ver {\k25}get {\k38}caught
+Dialogue: 1,0:03:05.42,0:03:08.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k70}can’t {\k25}shake {\k12}me, {\k32}shake {\k12}me {\k38}dear,
+Dialogue: 1,0:03:07.66,0:03:10.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k19}in{\k12}vi{\k12}si{\k19}ble {\k57}man,
+Dialogue: 1,0:03:09.58,0:03:12.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k25}in{\k12}vi{\k12}si{\k19}ble {\k64}man
+Dialogue: 1,0:03:11.63,0:03:15.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}In{\k12}cre{\k12}di{\k25}ble {\k19}how {\k25}you {\k121}can
+Dialogue: 1,0:03:15.10,0:03:18.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}See {\k51}right {\k25}through {\k134}me
+Dialogue: 1,0:03:19.65,0:03:22.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}the {\k19}in{\k12}vi{\k12}si{\k19}ble {\k64}man
+Dialogue: 1,0:03:21.57,0:03:24.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It’s {\k12}cri{\k12}mi{\k25}nal {\k25}how {\k25}I {\k108}can
+Dialogue: 1,0:03:25.10,0:03:27.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}See {\k51}right {\k32}through {\k19}you

@@ -1,0 +1,104 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Learning To Fly
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:34.39,0:00:36.30,Default,,0,0,0,karaoke,{\k31}In{\k27}to {\k27}the {\k31}dis{\k63}tance
+Comment: 1,0:00:36.88,0:00:38.71,Default,,0,0,0,karaoke,{\k18}A {\k13}rib{\k27}bon {\k45}of {\k13}black{\k54}~
+Comment: 1,0:00:40.11,0:00:41.84,Default,,0,0,0,karaoke,{\k36}Stretched {\k31}to {\k22}the {\k72}point
+Comment: 1,0:00:41.92,0:00:45.02,Default,,0,0,0,karaoke,{\k31}Of {\k40}no {\k36}turn{\k68}ing {\k13}back{\k109}~
+Comment: 1,0:00:46.06,0:00:47.88,Default,,0,0,0,karaoke,{\k9}A {\k49}flight {\k31}of {\k31}fan{\k49}cy
+Comment: 1,0:00:48.46,0:00:50.43,Default,,0,0,0,karaoke,{\k9}On {\k9}a {\k18}wind {\k77}swept {\k18}field{\k54}~
+Comment: 1,0:00:51.33,0:00:53.24,Default,,0,0,0,karaoke,{\k40}Stand{\k40}ing {\k27}a{\k72}lone
+Comment: 1,0:00:53.87,0:00:56.19,Default,,0,0,0,karaoke,{\k31}My {\k36}sens{\k77}es {\k77}reeled
+Comment: 1,0:00:57.41,0:00:59.24,Default,,0,0,0,karaoke,{\k9}A {\k31}fa{\k40}tal {\k18}at{\k22}trac{\k49}tion
+Comment: 1,0:00:59.73,0:01:01.83,Default,,0,0,0,karaoke,{\k31}Is {\k36}hold{\k27}ing {\k40}me {\k63}fast
+Comment: 1,0:01:01.86,0:01:04.64,Default,,0,0,0,karaoke,{\k68}How {\k45}can{\k22}~ {\k45}I {\k22}es{\k63}cape
+Comment: 1,0:01:04.72,0:01:07.59,Default,,0,0,0,karaoke,{\k27}Of {\k36}this {\k18}ir{\k18}re{\k45}sis{\k13}ti{\k49}ble {\k9}grasp{\k59}~?
+Comment: 1,0:01:09.04,0:01:13.54,Default,,0,0,0,karaoke,{\k31}Can’t {\k40}keep {\k36}my {\k77}eyes {\k31}from {\k18}the {\k72}cir{\k49}cling {\k18}sky{\k63}~
+Comment: 1,0:01:14.49,0:01:22.49,Default,,0,0,0,karaoke,{\k72}Tongue-{\k49}tied {\k22}and {\k31}twist{\k31}ed, {\k40}just {\k36}an {\k72}earth-{\k77}bound {\k31}mis{\k77}fit, {\k245}I
+Comment: 1,0:01:32.16,0:01:33.85,Default,,0,0,0,karaoke,{\k36}Ice {\k36}is {\k36}form{\k49}ing
+Comment: 1,0:01:34.34,0:01:36.53,Default,,0,0,0,karaoke,{\k27}On {\k18}the {\k22}tips {\k22}of {\k54}my {\k63}wings
+Comment: 1,0:01:37.92,0:01:40.02,Default,,0,0,0,karaoke,{\k49}Un{\k27}heed{\k27}ed {\k36}warn{\k59}ings
+Comment: 1,0:01:40.10,0:01:43.34,Default,,0,0,0,karaoke,{\k40}I {\k36}thought {\k36}I {\k31}thought {\k18}of {\k13}eve{\k40}~{\k22}ry{\k72}thing
+Comment: 1,0:01:43.74,0:01:45.52,Default,,0,0,0,karaoke,{\k36}No {\k31}nav{\k22}i{\k27}ga{\k49}tor
+Comment: 1,0:01:46.05,0:01:48.20,Default,,0,0,0,karaoke,{\k9}To {\k54}find {\k31}my {\k36}way {\k72}home
+Comment: 1,0:01:49.55,0:01:51.42,Default,,0,0,0,karaoke,{\k27}Un{\k45}lad{\k13}en{\k18}ed, {\k18}emp{\k54}ty
+Comment: 1,0:01:51.69,0:01:54.19,Default,,0,0,0,karaoke,{\k18}And {\k72}turned {\k31}to {\k118}stone
+Comment: 1,0:01:55.32,0:01:57.33,Default,,0,0,0,karaoke,{\k18}A {\k59}soul {\k27}in {\k36}ten{\k49}sion
+Comment: 1,0:01:57.77,0:01:59.73,Default,,0,0,0,karaoke,{\k9}That’s {\k40}learn{\k27}ing {\k40}to {\k68}fly
+Comment: 1,0:02:01.09,0:02:02.91,Default,,0,0,0,karaoke,{\k40}Con{\k31}di{\k22}tion {\k45}ground{\k31}ed
+Comment: 1,0:02:02.95,0:02:05.82,Default,,0,0,0,karaoke,{\k27}But {\k22}de{\k59}ter{\k31}mined {\k18}to {\k118}try
+Comment: 1,0:02:06.85,0:02:11.41,Default,,0,0,0,karaoke,{\k36}Can’t {\k36}keep {\k40}my {\k68}eyes {\k40}from {\k18}the {\k63}cir{\k54}cling {\k86}sky
+Comment: 1,0:02:12.30,0:02:20.26,Default,,0,0,0,karaoke,{\k77}Tongue-{\k40}tied {\k27}and {\k36}twist{\k31}ed, {\k36}just {\k36}an {\k72}earth-{\k68}bound {\k40}mis{\k72}fit, {\k245}I
+Comment: 1,0:02:53.32,0:02:54.92,Default,,0,0,0,karaoke,{\k9}A{\k59}bove {\k9}the {\k22}plan{\k49}et
+Comment: 1,0:02:55.32,0:02:57.69,Default,,0,0,0,karaoke,{\k27}On {\k9}a {\k31}wing {\k9}and {\k27}a {\k13}pray{\k109}er
+Comment: 1,0:02:58.95,0:03:00.77,Default,,0,0,0,karaoke,{\k36}My {\k31}grub{\k27}by {\k27}ha{\k49}lo
+Comment: 1,0:03:01.08,0:03:03.68,Default,,0,0,0,karaoke,{\k18}A {\k54}va{\k18}por {\k54}trail {\k9}in {\k9}the {\k13}emp{\k9}ty {\k63}air
+Comment: 1,0:03:04.63,0:03:09.18,Default,,0,0,0,karaoke,{\k9}A{\k68}cross {\k18}the {\k54}clouds {\k40}I {\k31}see {\k36}my {\k22}shad{\k90}ow {\k72}fly
+Comment: 1,0:03:10.48,0:03:12.26,Default,,0,0,0,karaoke,{\k49}Out {\k22}of {\k18}the {\k36}cor{\k40}ner
+Comment: 1,0:03:12.30,0:03:15.13,Default,,0,0,0,karaoke,{\k31}Of {\k40}my {\k45}wa{\k9}ter{\k22}ing {\k13}eye{\k109}~
+Comment: 1,0:03:16.30,0:03:17.99,Default,,0,0,0,karaoke,{\k18}A {\k49}dream {\k18}un{\k18}threat{\k54}ened
+Comment: 1,0:03:18.48,0:03:20.62,Default,,0,0,0,karaoke,{\k13}By {\k18}the {\k31}mor{\k77}ning {\k63}light
+Comment: 1,0:03:22.07,0:03:26.48,Default,,0,0,0,karaoke,{\k27}Could {\k45}blow {\k36}this {\k36}soul {\k36}right {\k36}through {\k22}the {\k36}roof {\k18}of {\k18}the {\k118}night
+Comment: 1,0:03:27.83,0:03:30.25,Default,,0,0,0,karaoke,{\k36}There’s {\k31}no {\k36}sen{\k36}sa{\k36}tion {\k54}to
+Comment: 1,0:03:30.33,0:03:32.20,Default,,0,0,0,karaoke,{\k9}Com{\k72}pare {\k36}with {\k59}this
+Comment: 1,0:03:32.88,0:03:35.52,Default,,0,0,0,karaoke,{\k22}Sus{\k54}pend{\k31}ed {\k59}an{\k18}i{\k13}ma{\k54}tion
+Comment: 1,0:03:36.01,0:03:38.52,Default,,0,0,0,karaoke,{\k18}A {\k36}state {\k72}of {\k113}bliss
+Comment: 1,0:03:39.46,0:03:44.06,Default,,0,0,0,karaoke,{\k31}Can’t {\k31}keep {\k36}my {\k77}eyes {\k31}from {\k22}the {\k72}cir{\k54}cling {\k22}sky{\k13}~{\k54}~
+Comment: 1,0:03:44.82,0:03:50.69,Default,,0,0,0,karaoke,{\k81}Tongue-{\k36}tied {\k27}and {\k31}twist{\k36}ed, {\k40}just {\k36}an {\k68}earth-{\k72}bound {\k36}mis{\k72}fit, {\k36}I
+Dialogue: 1,0:00:33.49,0:00:36.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}In{\k27}to {\k27}the {\k31}dis{\k63}tance
+Dialogue: 1,0:00:35.98,0:00:38.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k13}rib{\k27}bon {\k45}of {\k13}black{\k54}~
+Dialogue: 1,0:00:39.21,0:00:41.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Stretched {\k31}to {\k22}the {\k72}point
+Dialogue: 1,0:00:41.02,0:00:45.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Of {\k40}no {\k36}turn{\k68}ing {\k13}back{\k109}~
+Dialogue: 1,0:00:45.16,0:00:47.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}A {\k49}flight {\k31}of {\k31}fan{\k49}cy
+Dialogue: 1,0:00:47.56,0:00:50.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}On {\k9}a {\k18}wind {\k77}swept {\k18}field{\k54}~
+Dialogue: 1,0:00:50.43,0:00:53.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Stand{\k40}ing {\k27}a{\k72}lone
+Dialogue: 1,0:00:52.97,0:00:56.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}My {\k36}sens{\k77}es {\k77}reeled
+Dialogue: 1,0:00:56.51,0:00:59.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}A {\k31}fa{\k40}tal {\k18}at{\k22}trac{\k49}tion
+Dialogue: 1,0:00:58.83,0:01:01.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Is {\k36}hold{\k27}ing {\k40}me {\k63}fast
+Dialogue: 1,0:01:00.96,0:01:04.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}How {\k45}can{\k22}~ {\k45}I {\k22}es{\k63}cape
+Dialogue: 1,0:01:03.82,0:01:07.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Of {\k36}this {\k18}ir{\k18}re{\k45}sis{\k13}ti{\k49}ble {\k9}grasp{\k59}~?
+Dialogue: 1,0:01:08.14,0:01:13.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Can’t {\k40}keep {\k36}my {\k77}eyes {\k31}from {\k18}the {\k72}cir{\k49}cling {\k18}sky{\k63}~
+Dialogue: 1,0:01:13.59,0:01:22.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Tongue-{\k49}tied {\k22}and {\k31}twist{\k31}ed, {\k40}just {\k36}an {\k72}earth-{\k77}bound {\k31}mis{\k77}fit, {\k245}I
+Dialogue: 1,0:01:31.26,0:01:33.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Ice {\k36}is {\k36}form{\k49}ing
+Dialogue: 1,0:01:33.44,0:01:36.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}On {\k18}the {\k22}tips {\k22}of {\k54}my {\k63}wings
+Dialogue: 1,0:01:37.02,0:01:40.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Un{\k27}heed{\k27}ed {\k36}warn{\k59}ings
+Dialogue: 1,0:01:39.20,0:01:43.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}I {\k36}thought {\k36}I {\k31}thought {\k18}of {\k13}eve{\k40}~{\k22}ry{\k72}thing
+Dialogue: 1,0:01:42.84,0:01:45.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}No {\k31}nav{\k22}i{\k27}ga{\k49}tor
+Dialogue: 1,0:01:45.15,0:01:48.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}To {\k54}find {\k31}my {\k36}way {\k72}home
+Dialogue: 1,0:01:48.65,0:01:51.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Un{\k45}lad{\k13}en{\k18}ed, {\k18}emp{\k54}ty
+Dialogue: 1,0:01:50.79,0:01:54.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k72}turned {\k31}to {\k118}stone
+Dialogue: 1,0:01:54.42,0:01:57.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k59}soul {\k27}in {\k36}ten{\k49}sion
+Dialogue: 1,0:01:56.87,0:01:59.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}That’s {\k40}learn{\k27}ing {\k40}to {\k68}fly
+Dialogue: 1,0:02:00.19,0:02:02.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Con{\k31}di{\k22}tion {\k45}ground{\k31}ed
+Dialogue: 1,0:02:02.05,0:02:05.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k22}de{\k59}ter{\k31}mined {\k18}to {\k118}try
+Dialogue: 1,0:02:05.95,0:02:11.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Can’t {\k36}keep {\k40}my {\k68}eyes {\k40}from {\k18}the {\k63}cir{\k54}cling {\k86}sky
+Dialogue: 1,0:02:11.40,0:02:20.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k77}Tongue-{\k40}tied {\k27}and {\k36}twist{\k31}ed, {\k36}just {\k36}an {\k72}earth-{\k68}bound {\k40}mis{\k72}fit, {\k245}I
+Dialogue: 1,0:02:52.42,0:02:54.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}A{\k59}bove {\k9}the {\k22}plan{\k49}et
+Dialogue: 1,0:02:54.42,0:02:57.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}On {\k9}a {\k31}wing {\k9}and {\k27}a {\k13}pray{\k109}er
+Dialogue: 1,0:02:58.05,0:03:00.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}My {\k31}grub{\k27}by {\k27}ha{\k49}lo
+Dialogue: 1,0:03:00.18,0:03:03.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k54}va{\k18}por {\k54}trail {\k9}in {\k9}the {\k13}emp{\k9}ty {\k63}air
+Dialogue: 1,0:03:03.73,0:03:09.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}A{\k68}cross {\k18}the {\k54}clouds {\k40}I {\k31}see {\k36}my {\k22}shad{\k90}ow {\k72}fly
+Dialogue: 1,0:03:09.58,0:03:12.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Out {\k22}of {\k18}the {\k36}cor{\k40}ner
+Dialogue: 1,0:03:11.40,0:03:15.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Of {\k40}my {\k45}wa{\k9}ter{\k22}ing {\k13}eye{\k109}~
+Dialogue: 1,0:03:15.40,0:03:17.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k49}dream {\k18}un{\k18}threat{\k54}ened
+Dialogue: 1,0:03:17.58,0:03:20.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}By {\k18}the {\k31}mor{\k77}ning {\k63}light
+Dialogue: 1,0:03:21.17,0:03:26.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Could {\k45}blow {\k36}this {\k36}soul {\k36}right {\k36}through {\k22}the {\k36}roof {\k18}of {\k18}the {\k118}night
+Dialogue: 1,0:03:26.93,0:03:30.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}There’s {\k31}no {\k36}sen{\k36}sa{\k36}tion {\k54}to
+Dialogue: 1,0:03:29.43,0:03:32.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Com{\k72}pare {\k36}with {\k59}this
+Dialogue: 1,0:03:31.98,0:03:35.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Sus{\k54}pend{\k31}ed {\k59}an{\k18}i{\k13}ma{\k54}tion
+Dialogue: 1,0:03:35.11,0:03:38.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k36}state {\k72}of {\k113}bliss
+Dialogue: 1,0:03:38.56,0:03:44.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Can’t {\k31}keep {\k36}my {\k77}eyes {\k31}from {\k22}the {\k72}cir{\k54}cling {\k22}sky{\k13}~{\k54}~
+Dialogue: 1,0:03:43.92,0:03:50.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}Tongue-{\k36}tied {\k27}and {\k31}twist{\k36}ed, {\k40}just {\k36}an {\k68}earth-{\k72}bound {\k36}mis{\k72}fit, {\k36}I

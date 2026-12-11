@@ -1,0 +1,130 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Wait
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.10,0:00:02.51,Default,,0,0,0,karaoke,{\k26}It’s {\k11}been {\k34}a {\k18}long{\k56}~ {\k83}time
+Comment: 1,0:00:02.71,0:00:04.29,Default,,0,0,0,karaoke,{\k18}Now{\k53}~ {\k75}I’m
+Comment: 1,0:00:04.57,0:00:05.84,Default,,0,0,0,karaoke,{\k15}Com{\k26}ing {\k34}back {\k41}home
+Comment: 1,0:00:05.82,0:00:08.08,Default,,0,0,0,karaoke,{\k26}I’ve {\k11}been {\k34}a{\k15}way{\k53}~ {\k75}now
+Comment: 1,0:00:08.43,0:00:10.05,Default,,0,0,0,karaoke,{\k18}Oh{\k49}~ {\k83}how
+Comment: 1,0:00:10.29,0:00:11.87,Default,,0,0,0,karaoke,{\k30}I’ve {\k18}been {\k22}a{\k75}lone
+Comment: 1,0:00:12.15,0:00:12.93,Default,,0,0,0,karaoke,{\k68}Wait
+Comment: 1,0:00:13.55,0:00:16.72,Default,,0,0,0,karaoke,{\k22}Till {\k26}I {\k15}come{\k26}~ {\k15}back{\k37}~ {\k22}to {\k41}your {\k18}side{\k79}~
+Comment: 1,0:00:17.27,0:00:20.44,Default,,0,0,0,karaoke,{\k22}We’ll {\k26}for{\k11}get{\k34}~ {\k11}the{\k34}~ {\k22}tears{\k30}~ {\k22}we {\k90}cried
+Comment: 1,0:00:20.79,0:00:23.01,Default,,0,0,0,karaoke,{\k15}But {\k18}if {\k30}your {\k18}heart{\k53}~ {\k75}breaks
+Comment: 1,0:00:23.37,0:00:24.91,Default,,0,0,0,karaoke,{\k18}Don’t{\k53}~ {\k72}wait
+Comment: 1,0:00:25.26,0:00:26.62,Default,,0,0,0,karaoke,{\k34}Turn {\k18}me {\k18}a{\k53}way
+Comment: 1,0:00:26.59,0:00:28.78,Default,,0,0,0,karaoke,{\k15}And {\k15}if {\k34}your {\k18}heart’s{\k49}~ {\k75}strong
+Comment: 1,0:00:29.09,0:00:30.63,Default,,0,0,0,karaoke,{\k18}Hold{\k49}~ {\k75}on
+Comment: 1,0:00:30.99,0:00:32.53,Default,,0,0,0,karaoke,{\k26}I {\k22}won’t {\k22}de{\k72}lay
+Comment: 1,0:00:32.85,0:00:33.59,Default,,0,0,0,karaoke,{\k64}Wait
+Comment: 1,0:00:34.21,0:00:37.27,Default,,0,0,0,karaoke,{\k18}Till {\k22}I {\k18}come{\k30}~ {\k15}back{\k30}~ {\k26}to {\k41}your {\k15}side{\k75}~
+Comment: 1,0:00:37.85,0:00:41.06,Default,,0,0,0,karaoke,{\k22}We’ll {\k26}for{\k15}get{\k26}~ {\k15}the{\k34}~ {\k18}tears{\k30}~ {\k22}we {\k98}cried
+Comment: 1,0:00:41.30,0:00:42.95,Default,,0,0,0,karaoke,{\k26}I {\k15}feel {\k22}as {\k90}though
+Comment: 1,0:00:43.16,0:00:44.77,Default,,0,0,0,karaoke,{\k11}You {\k30}ought {\k15}to {\k94}know
+Comment: 1,0:00:44.98,0:00:46.36,Default,,0,0,0,karaoke,{\k15}That {\k22}I’ve {\k34}been {\k56}good
+Comment: 1,0:00:46.38,0:00:48.41,Default,,0,0,0,karaoke,{\k26}As {\k15}good {\k15}as {\k30}I {\k26}can {\k79}be
+Comment: 1,0:00:48.69,0:00:50.31,Default,,0,0,0,karaoke,{\k11}And {\k22}if {\k34}you {\k83}do
+Comment: 1,0:00:50.51,0:00:52.32,Default,,0,0,0,karaoke,{\k30}I’ll {\k26}trust {\k30}in {\k83}you
+Comment: 1,0:00:52.37,0:00:53.98,Default,,0,0,0,karaoke,{\k22}And {\k26}know {\k26}that {\k30}you{\k45}~
+Comment: 1,0:00:54.03,0:00:56.11,Default,,0,0,0,karaoke,{\k26}Will {\k34}wait {\k30}for {\k106}me
+Comment: 1,0:00:56.16,0:00:58.53,Default,,0,0,0,karaoke,{\k26}It’s {\k15}been {\k30}a {\k18}long{\k53}~ {\k83}time
+Comment: 1,0:00:58.73,0:01:00.31,Default,,0,0,0,karaoke,{\k18}Now{\k49}~ {\k79}I’m
+Comment: 1,0:01:00.55,0:01:01.91,Default,,0,0,0,karaoke,{\k18}Com{\k30}ing {\k30}back {\k45}home
+Comment: 1,0:01:01.92,0:01:04.14,Default,,0,0,0,karaoke,{\k18}I’ve {\k15}been {\k26}a{\k18}way{\k56}~ {\k75}now
+Comment: 1,0:01:04.46,0:01:06.07,Default,,0,0,0,karaoke,{\k22}Oh{\k45}~ {\k83}how
+Comment: 1,0:01:06.35,0:01:07.93,Default,,0,0,0,karaoke,{\k30}I’ve {\k15}been {\k26}a{\k75}lone
+Comment: 1,0:01:08.21,0:01:08.96,Default,,0,0,0,karaoke,{\k64}Wait
+Comment: 1,0:01:09.58,0:01:12.71,Default,,0,0,0,karaoke,{\k18}Till {\k30}I {\k11}come{\k34}~ {\k15}back{\k34}~ {\k22}to {\k41}your {\k18}side{\k75}~
+Comment: 1,0:01:13.29,0:01:16.50,Default,,0,0,0,karaoke,{\k22}We’ll {\k22}for{\k15}get{\k34}~ {\k15}the{\k26}~ {\k18}tears{\k30}~ {\k26}we’ve {\k98}cried
+Comment: 1,0:01:16.82,0:01:18.51,Default,,0,0,0,karaoke,{\k26}I {\k22}feel {\k11}as {\k98}though
+Comment: 1,0:01:18.75,0:01:20.52,Default,,0,0,0,karaoke,{\k11}You {\k30}ought {\k15}to {\k109}know
+Comment: 1,0:01:20.57,0:01:22.03,Default,,0,0,0,karaoke,{\k11}That {\k30}I’ve {\k22}been{\k18}~ {\k53}good
+Comment: 1,0:01:22.05,0:01:24.35,Default,,0,0,0,karaoke,{\k22}As {\k15}good {\k18}as {\k26}I {\k34}can {\k102}be
+Comment: 1,0:01:24.40,0:01:26.09,Default,,0,0,0,karaoke,{\k11}And {\k15}if {\k22}you {\k109}do
+Comment: 1,0:01:26.14,0:01:28.10,Default,,0,0,0,karaoke,{\k30}I’ll {\k30}trust {\k34}in {\k90}you
+Comment: 1,0:01:28.15,0:01:31.85,Default,,0,0,0,karaoke,{\k18}And {\k22}know{\k18}~ {\k30}that {\k75}you {\k26}will {\k34}wait {\k34}for {\k98}me
+Comment: 1,0:01:32.02,0:01:34.16,Default,,0,0,0,karaoke,{\k15}But {\k11}if {\k34}your {\k18}heart{\k53}~ {\k72}breaks
+Comment: 1,0:01:34.56,0:01:36.10,Default,,0,0,0,karaoke,{\k26}Don’t{\k45}~ {\k72}wait
+Comment: 1,0:01:36.41,0:01:37.76,Default,,0,0,0,karaoke,{\k37}Turn {\k18}me {\k18}a{\k49}way
+Comment: 1,0:01:37.74,0:01:40.04,Default,,0,0,0,karaoke,{\k18}And {\k11}if {\k34}your {\k22}heart’s{\k49}~ {\k83}strong
+Comment: 1,0:01:40.32,0:01:41.90,Default,,0,0,0,karaoke,{\k18}Hold{\k53}~ {\k75}on
+Comment: 1,0:01:42.21,0:01:43.79,Default,,0,0,0,karaoke,{\k26}I {\k22}won’t {\k26}de{\k72}lay
+Comment: 1,0:01:44.07,0:01:44.85,Default,,0,0,0,karaoke,{\k68}Wait
+Comment: 1,0:01:45.47,0:01:48.68,Default,,0,0,0,karaoke,{\k18}Till {\k22}I {\k15}come{\k34}~ {\k11}back{\k37}~ {\k22}to {\k45}your {\k18}side{\k83}~
+Comment: 1,0:01:49.19,0:01:52.40,Default,,0,0,0,karaoke,{\k18}We’ll {\k26}for{\k11}get{\k34}~ {\k15}the{\k30}~ {\k15}tears{\k34}~ {\k22}we’ve {\k102}cried
+Comment: 1,0:01:52.67,0:01:55.05,Default,,0,0,0,karaoke,{\k22}It’s {\k15}been {\k26}a {\k18}long{\k60}~ {\k83}time
+Comment: 1,0:01:55.33,0:01:56.87,Default,,0,0,0,karaoke,{\k64}Now {\k79}I’m
+Comment: 1,0:01:57.15,0:01:58.46,Default,,0,0,0,karaoke,{\k18}Com{\k22}ing {\k30}back {\k49}home
+Comment: 1,0:01:58.44,0:02:00.66,Default,,0,0,0,karaoke,{\k22}I’ve {\k15}been {\k18}a{\k18}way{\k53}~ {\k83}now
+Comment: 1,0:02:00.90,0:02:02.63,Default,,0,0,0,karaoke,{\k18}Oh{\k60}~ {\k83}how
+Comment: 1,0:02:02.83,0:02:06.53,Default,,0,0,0,karaoke,{\k79}I’ve {\k68}been {\k75}a{\k18}lone{\k117}~
+Dialogue: 1,0:00:00.00,0:00:02.51,Default,,0,0,0,fx,{\k80\fad(300,200)}{\k26}It’s {\k11}been {\k34}a {\k18}long{\k56}~ {\k83}time
+Dialogue: 1,0:00:01.81,0:00:04.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Now{\k53}~ {\k75}I’m
+Dialogue: 1,0:00:03.67,0:00:05.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Com{\k26}ing {\k34}back {\k41}home
+Dialogue: 1,0:00:04.92,0:00:08.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’ve {\k11}been {\k34}a{\k15}way{\k53}~ {\k75}now
+Dialogue: 1,0:00:07.53,0:00:10.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Oh{\k49}~ {\k83}how
+Dialogue: 1,0:00:09.39,0:00:11.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ve {\k18}been {\k22}a{\k75}lone
+Dialogue: 1,0:00:11.25,0:00:12.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Wait
+Dialogue: 1,0:00:12.65,0:00:16.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Till {\k26}I {\k15}come{\k26}~ {\k15}back{\k37}~ {\k22}to {\k41}your {\k18}side{\k79}~
+Dialogue: 1,0:00:16.37,0:00:20.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We’ll {\k26}for{\k11}get{\k34}~ {\k11}the{\k34}~ {\k22}tears{\k30}~ {\k22}we {\k90}cried
+Dialogue: 1,0:00:19.89,0:00:23.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k18}if {\k30}your {\k18}heart{\k53}~ {\k75}breaks
+Dialogue: 1,0:00:22.47,0:00:24.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Don’t{\k53}~ {\k72}wait
+Dialogue: 1,0:00:24.36,0:00:26.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Turn {\k18}me {\k18}a{\k53}way
+Dialogue: 1,0:00:25.69,0:00:28.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}if {\k34}your {\k18}heart’s{\k49}~ {\k75}strong
+Dialogue: 1,0:00:28.19,0:00:30.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hold{\k49}~ {\k75}on
+Dialogue: 1,0:00:30.09,0:00:32.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k22}won’t {\k22}de{\k72}lay
+Dialogue: 1,0:00:31.95,0:00:33.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Wait
+Dialogue: 1,0:00:33.31,0:00:37.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Till {\k22}I {\k18}come{\k30}~ {\k15}back{\k30}~ {\k26}to {\k41}your {\k15}side{\k75}~
+Dialogue: 1,0:00:36.95,0:00:41.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We’ll {\k26}for{\k15}get{\k26}~ {\k15}the{\k34}~ {\k18}tears{\k30}~ {\k22}we {\k98}cried
+Dialogue: 1,0:00:40.40,0:00:42.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k15}feel {\k22}as {\k90}though
+Dialogue: 1,0:00:42.26,0:00:44.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k30}ought {\k15}to {\k94}know
+Dialogue: 1,0:00:44.08,0:00:46.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}That {\k22}I’ve {\k34}been {\k56}good
+Dialogue: 1,0:00:45.48,0:00:48.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}As {\k15}good {\k15}as {\k30}I {\k26}can {\k79}be
+Dialogue: 1,0:00:47.79,0:00:50.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k22}if {\k34}you {\k83}do
+Dialogue: 1,0:00:49.61,0:00:52.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ll {\k26}trust {\k30}in {\k83}you
+Dialogue: 1,0:00:51.47,0:00:53.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k26}know {\k26}that {\k30}you{\k45}~
+Dialogue: 1,0:00:53.13,0:00:56.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Will {\k34}wait {\k30}for {\k106}me
+Dialogue: 1,0:00:55.26,0:00:58.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It’s {\k15}been {\k30}a {\k18}long{\k53}~ {\k83}time
+Dialogue: 1,0:00:57.83,0:01:00.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Now{\k49}~ {\k79}I’m
+Dialogue: 1,0:00:59.65,0:01:01.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Com{\k30}ing {\k30}back {\k45}home
+Dialogue: 1,0:01:01.02,0:01:04.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’ve {\k15}been {\k26}a{\k18}way{\k56}~ {\k75}now
+Dialogue: 1,0:01:03.56,0:01:06.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh{\k45}~ {\k83}how
+Dialogue: 1,0:01:05.45,0:01:07.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ve {\k15}been {\k26}a{\k75}lone
+Dialogue: 1,0:01:07.31,0:01:08.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Wait
+Dialogue: 1,0:01:08.68,0:01:12.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Till {\k30}I {\k11}come{\k34}~ {\k15}back{\k34}~ {\k22}to {\k41}your {\k18}side{\k75}~
+Dialogue: 1,0:01:12.39,0:01:16.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We’ll {\k22}for{\k15}get{\k34}~ {\k15}the{\k26}~ {\k18}tears{\k30}~ {\k26}we’ve {\k98}cried
+Dialogue: 1,0:01:15.92,0:01:18.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k22}feel {\k11}as {\k98}though
+Dialogue: 1,0:01:17.85,0:01:20.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k30}ought {\k15}to {\k109}know
+Dialogue: 1,0:01:19.67,0:01:22.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}That {\k30}I’ve {\k22}been{\k18}~ {\k53}good
+Dialogue: 1,0:01:21.15,0:01:24.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}As {\k15}good {\k18}as {\k26}I {\k34}can {\k102}be
+Dialogue: 1,0:01:23.50,0:01:26.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k15}if {\k22}you {\k109}do
+Dialogue: 1,0:01:25.24,0:01:28.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ll {\k30}trust {\k34}in {\k90}you
+Dialogue: 1,0:01:27.25,0:01:31.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k22}know{\k18}~ {\k30}that {\k75}you {\k26}will {\k34}wait {\k34}for {\k98}me
+Dialogue: 1,0:01:31.12,0:01:34.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k11}if {\k34}your {\k18}heart{\k53}~ {\k72}breaks
+Dialogue: 1,0:01:33.66,0:01:36.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Don’t{\k45}~ {\k72}wait
+Dialogue: 1,0:01:35.51,0:01:37.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Turn {\k18}me {\k18}a{\k49}way
+Dialogue: 1,0:01:36.84,0:01:40.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k11}if {\k34}your {\k22}heart’s{\k49}~ {\k83}strong
+Dialogue: 1,0:01:39.42,0:01:41.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hold{\k53}~ {\k75}on
+Dialogue: 1,0:01:41.31,0:01:43.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k22}won’t {\k26}de{\k72}lay
+Dialogue: 1,0:01:43.17,0:01:44.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Wait
+Dialogue: 1,0:01:44.57,0:01:48.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Till {\k22}I {\k15}come{\k34}~ {\k11}back{\k37}~ {\k22}to {\k45}your {\k18}side{\k83}~
+Dialogue: 1,0:01:48.29,0:01:52.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We’ll {\k26}for{\k11}get{\k34}~ {\k15}the{\k30}~ {\k15}tears{\k34}~ {\k22}we’ve {\k102}cried
+Dialogue: 1,0:01:51.77,0:01:55.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It’s {\k15}been {\k26}a {\k18}long{\k60}~ {\k83}time
+Dialogue: 1,0:01:54.43,0:01:56.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Now {\k79}I’m
+Dialogue: 1,0:01:56.25,0:01:58.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Com{\k22}ing {\k30}back {\k49}home
+Dialogue: 1,0:01:57.54,0:02:00.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ve {\k15}been {\k18}a{\k18}way{\k53}~ {\k83}now
+Dialogue: 1,0:02:00.00,0:02:02.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Oh{\k60}~ {\k83}how
+Dialogue: 1,0:02:01.93,0:02:06.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}I’ve {\k68}been {\k75}a{\k18}lone{\k117}~

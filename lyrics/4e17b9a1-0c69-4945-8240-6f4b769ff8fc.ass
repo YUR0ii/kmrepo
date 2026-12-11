@@ -1,0 +1,148 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Ballroom Blitz
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:09.34,0:00:11.91,Default,,0,0,0,karaoke,{\k13}Are {\k20}you {\k20}rea{\k27}dy, {\k75}Steve? {\k27}A{\k61}ha.
+Comment: 1,0:00:11.95,0:00:14.05,Default,,0,0,0,karaoke,{\k27}An{\k82}dy? {\k89}Yeah!
+Comment: 1,0:00:14.08,0:00:15.97,Default,,0,0,0,karaoke,{\k82}Mick? {\k27}O{\k68}K.
+Comment: 1,0:00:16.01,0:00:22.99,Default,,0,0,0,karaoke,{\k27}All{\k41}right, {\k34}fel{\k110}las, {\k34}let’s {\k440}go!
+Comment: 1,0:00:29.02,0:00:31.46,Default,,0,0,0,karaoke,{\k34}Oh {\k27}it’s {\k27}been {\k20}get{\k27}ting {\k34}so {\k61}hard
+Comment: 1,0:00:31.49,0:00:34.69,Default,,0,0,0,karaoke,{\k27}Liv{\k41}in’ {\k27}with {\k27}the {\k27}things {\k20}you {\k27}do {\k20}to {\k89}me.
+Comment: 1,0:00:35.69,0:00:36.96,Default,,0,0,0,karaoke,{\k27}A{\k89}ha
+Comment: 1,0:00:37.96,0:00:40.26,Default,,0,0,0,karaoke,{\k27}My {\k34}dreams {\k20}are {\k20}get{\k20}ting {\k41}so {\k55}strange
+Comment: 1,0:00:40.23,0:00:43.64,Default,,0,0,0,karaoke,{\k20}I’d {\k27}like {\k27}to {\k34}tell {\k20}you {\k27}ev{\k20}’ry{\k27}thing {\k34}I {\k89}see.
+Comment: 1,0:00:44.50,0:00:45.77,Default,,0,0,0,karaoke,{\k34}M{\k82}hm
+Comment: 1,0:00:45.94,0:00:49.00,Default,,0,0,0,karaoke,{\k68}Oh, {\k13}I {\k13}see {\k13}a {\k27}man {\k13}at {\k13}the {\k34}back {\k13}as {\k13}a {\k13}mat{\k13}ter {\k13}of {\k27}fact
+Comment: 1,0:00:48.97,0:00:51.07,Default,,0,0,0,karaoke,{\k13}His {\k41}eyes {\k34}are {\k20}red {\k13}as {\k34}the {\k41}sun.
+Comment: 1,0:00:51.10,0:00:53.34,Default,,0,0,0,karaoke,{\k20}And {\k13}a {\k20}girl {\k13}in {\k13}the {\k20}cor{\k13}ner {\k20}let {\k20}no {\k13}one {\k20}ig{\k13}nore {\k6}her
+Comment: 1,0:00:53.31,0:00:55.75,Default,,0,0,0,karaoke,{\k27}’Cause {\k27}she {\k34}thinks {\k27}she’s {\k20}the {\k20}pas{\k13}sio{\k27}nate {\k34}one.
+Comment: 1,0:00:55.72,0:00:59.32,Default,,0,0,0,karaoke,{\k116}Oh, {\k61}yeah! {\k20}It {\k13}was {\k20}like {\k41}light{\k75}ning,
+Comment: 1,0:00:59.43,0:01:01.53,Default,,0,0,0,karaoke,{\k13}Ev{\k13}’ry{\k13}bo{\k13}dy {\k27}was {\k41}fright{\k75}’ning
+Comment: 1,0:01:01.56,0:01:03.80,Default,,0,0,0,karaoke,{\k13}And {\k20}the {\k13}mu{\k20}sic {\k34}was {\k34}soo{\k75}thing,
+Comment: 1,0:01:03.84,0:01:05.86,Default,,0,0,0,karaoke,{\k13}And {\k13}they {\k27}all {\k20}star{\k27}ted {\k55}groo{\k34}ving.
+Comment: 1,0:01:05.83,0:01:08.82,Default,,0,0,0,karaoke,{\k103}Yeah, {\k55}yeah, {\k55}yeah, {\k55}yeah, {\k20}yeah!
+Comment: 1,0:01:08.79,0:01:11.09,Default,,0,0,0,karaoke,{\k13}And {\k13}the {\k27}man {\k13}at {\k13}the {\k27}back {\k20}said {\k20}ev{\k13}’ry{\k20}one {\k13}at{\k20}tack
+Comment: 1,0:01:11.06,0:01:13.23,Default,,0,0,0,karaoke,{\k13}And {\k13}it {\k13}turn’d {\k13}in{\k13}to {\k13}a {\k27}ball{\k27}room {\k68}blitz.
+Comment: 1,0:01:13.26,0:01:14.53,Default,,0,0,0,karaoke,{\k13}And {\k13}the {\k27}girl {\k13}in {\k13}the {\k13}cor{\k13}ner {\k6}said:
+Comment: 1,0:01:14.50,0:01:15.56,Default,,0,0,0,karaoke,{\k27}Boy, {\k13}I {\k13}wan{\k13}na {\k20}warn {\k6}ya,
+Comment: 1,0:01:15.53,0:01:17.29,Default,,0,0,0,karaoke,{\k20}It’ll {\k13}turn {\k13}in{\k13}to {\k20}a {\k20}ball{\k27}room {\k34}blitz.
+Comment: 1,0:01:17.32,0:01:19.07,Default,,0,0,0,karaoke,{\k41}Ball{\k27}room {\k96}blitz,
+Comment: 1,0:01:19.52,0:01:21.28,Default,,0,0,0,karaoke,{\k41}Ball{\k27}room {\k96}blitz,
+Comment: 1,0:01:21.73,0:01:23.55,Default,,0,0,0,karaoke,{\k41}Ball{\k27}room {\k103}blitz,
+Comment: 1,0:01:23.93,0:01:27.06,Default,,0,0,0,karaoke,{\k41}Ball{\k34}room {\k227}blitz!
+Comment: 1,0:01:34.94,0:01:37.93,Default,,0,0,0,karaoke,{\k27}A{\k41}ha, {\k27}I’m {\k20}reach{\k20}ing {\k34}out {\k20}for {\k34}some{\k61}thing
+Comment: 1,0:01:37.97,0:01:41.51,Default,,0,0,0,karaoke,{\k34}Touch{\k34}ing {\k20}no{\k34}thing’s {\k27}all {\k27}I {\k20}ev{\k20}er {\k123}do.
+Comment: 1,0:01:43.61,0:01:46.67,Default,,0,0,0,karaoke,{\k75}Oh, {\k41}I {\k27}soft{\k20}ly {\k34}call {\k20}you {\k27}o{\k48}ver
+Comment: 1,0:01:46.71,0:01:50.18,Default,,0,0,0,karaoke,{\k27}When {\k34}you {\k20}ap{\k34}pear {\k20}there’s {\k20}no{\k34}thing {\k34}left {\k20}of {\k89}you.
+Comment: 1,0:01:51.04,0:01:52.38,Default,,0,0,0,karaoke,{\k27}A{\k96}ha
+Comment: 1,0:01:53.38,0:01:55.48,Default,,0,0,0,karaoke,{\k13}Now {\k13}the {\k27}man {\k13}at {\k13}the {\k34}back {\k13}is {\k13}rea{\k13}dy {\k20}to {\k20}crack
+Comment: 1,0:01:55.45,0:01:57.61,Default,,0,0,0,karaoke,{\k20}As {\k13}he {\k13}rai{\k27}ses {\k13}his {\k27}hands {\k13}to {\k27}the {\k48}sky.
+Comment: 1,0:01:57.65,0:01:59.95,Default,,0,0,0,karaoke,{\k20}And {\k13}a {\k27}girl {\k13}in {\k13}the {\k20}cor{\k13}ner {\k13}is {\k20}ev{\k13}’ry{\k27}one’s {\k13}mour{\k6}ner
+Comment: 1,0:01:59.92,0:02:02.50,Default,,0,0,0,karaoke,{\k13}She {\k13}could {\k20}kill {\k13}you {\k13}with {\k20}a {\k34}wink {\k20}of {\k13}her {\k82}eye.
+Comment: 1,0:02:02.46,0:02:06.07,Default,,0,0,0,karaoke,{\k116}Oh, {\k61}yeah! {\k20}It {\k13}was {\k20}e{\k41}lec{\k75}tric,
+Comment: 1,0:02:06.11,0:02:08.21,Default,,0,0,0,karaoke,{\k20}So {\k27}fright{\k20}ful{\k13}ly {\k48}hec{\k68}tic
+Comment: 1,0:02:08.24,0:02:10.48,Default,,0,0,0,karaoke,{\k13}And {\k13}the {\k34}band {\k27}star{\k20}ted {\k34}leav{\k68}ing,
+Comment: 1,0:02:10.52,0:02:12.54,Default,,0,0,0,karaoke,{\k20}’Cause {\k20}they {\k27}all {\k34}stopp’d {\k48}breath{\k41}ing.
+Comment: 1,0:02:12.51,0:02:15.64,Default,,0,0,0,karaoke,{\k110}Yeah, {\k61}yeah, {\k55}yeah, {\k55}yeah, {\k20}yeah!
+Comment: 1,0:02:15.61,0:02:17.84,Default,,0,0,0,karaoke,{\k13}And {\k13}the {\k27}man {\k13}at {\k13}the {\k27}back {\k20}said {\k20}ev{\k13}’ry{\k13}one {\k13}at{\k20}tack
+Comment: 1,0:02:17.81,0:02:19.97,Default,,0,0,0,karaoke,{\k13}And {\k13}it {\k13}turn’d {\k13}in{\k13}to {\k13}a {\k27}ball{\k27}room {\k68}blitz.
+Comment: 1,0:02:20.01,0:02:21.28,Default,,0,0,0,karaoke,{\k13}And {\k13}the {\k27}girl {\k13}in {\k13}the {\k13}cor{\k13}ner {\k6}said:
+Comment: 1,0:02:21.32,0:02:22.31,Default,,0,0,0,karaoke,{\k27}Boy, {\k13}I {\k13}wan{\k13}na {\k13}warn {\k6}ya,
+Comment: 1,0:02:22.28,0:02:24.03,Default,,0,0,0,karaoke,{\k20}It’ll {\k20}turn {\k13}in{\k13}to {\k13}a {\k20}ball{\k34}room {\k27}blitz.
+Comment: 1,0:02:24.07,0:02:27.13,Default,,0,0,0,karaoke,{\k41}Ball{\k27}room {\k227}blitz!
+Comment: 1,0:02:44.58,0:02:48.12,Default,,0,0,0,karaoke,{\k110}Oh, {\k61}yeah! {\k20}It {\k13}was {\k20}like {\k41}light{\k75}ning,
+Comment: 1,0:02:48.16,0:02:50.25,Default,,0,0,0,karaoke,{\k13}Ev{\k13}’ry{\k13}bo{\k13}dy {\k27}was {\k48}fright{\k68}’ning
+Comment: 1,0:02:50.29,0:02:52.45,Default,,0,0,0,karaoke,{\k13}And {\k13}the {\k20}mu{\k20}sic {\k27}was {\k34}soo{\k75}thing,
+Comment: 1,0:02:52.49,0:02:54.52,Default,,0,0,0,karaoke,{\k13}And {\k20}they {\k20}all {\k27}star{\k27}ted {\k41}groo{\k41}ving.
+Comment: 1,0:02:54.56,0:02:57.62,Default,,0,0,0,karaoke,{\k103}Yeah, {\k55}yeah, {\k55}yeah, {\k61}yeah, {\k20}yeah!
+Comment: 1,0:02:57.58,0:02:59.82,Default,,0,0,0,karaoke,{\k13}And {\k13}the {\k27}man {\k13}at {\k13}the {\k27}back {\k20}said {\k20}ev{\k13}’ry{\k20}one {\k13}at{\k13}tack
+Comment: 1,0:02:59.79,0:03:01.95,Default,,0,0,0,karaoke,{\k13}And {\k13}it {\k13}turn’d {\k13}in{\k13}to {\k13}a {\k27}ball{\k27}room {\k68}blitz.
+Comment: 1,0:03:01.99,0:03:03.26,Default,,0,0,0,karaoke,{\k13}And {\k13}the {\k27}girl {\k13}in {\k13}the {\k13}cor{\k13}ner {\k6}said:
+Comment: 1,0:03:03.23,0:03:04.29,Default,,0,0,0,karaoke,{\k27}Boy, {\k13}I {\k13}wan{\k13}na {\k20}warn {\k6}ya,
+Comment: 1,0:03:04.26,0:03:06.01,Default,,0,0,0,karaoke,{\k27}It’ll {\k13}turn {\k13}in{\k13}to {\k13}a {\k20}ball{\k34}room {\k27}blitz.
+Comment: 1,0:03:06.05,0:03:07.80,Default,,0,0,0,karaoke,{\k41}Ball{\k27}room {\k96}blitz,
+Comment: 1,0:03:08.25,0:03:10.00,Default,,0,0,0,karaoke,{\k41}Ball{\k27}room {\k96}blitz,
+Comment: 1,0:03:10.45,0:03:12.27,Default,,0,0,0,karaoke,{\k41}Ball{\k27}room {\k103}blitz,
+Comment: 1,0:03:12.65,0:03:14.47,Default,,0,0,0,karaoke,{\k41}Ball{\k34}room {\k96}blitz!
+Comment: 1,0:03:15.54,0:03:17.71,Default,,0,0,0,karaoke,{\k55}It’s {\k55}it’s {\k27}ball{\k27}room {\k41}blitz,
+Comment: 1,0:03:17.75,0:03:19.91,Default,,0,0,0,karaoke,{\k55}It’s {\k55}it’s {\k27}ball{\k27}room {\k41}blitz,
+Comment: 1,0:03:19.95,0:03:22.11,Default,,0,0,0,karaoke,{\k55}It’s {\k55}it’s {\k27}ball{\k27}room {\k41}blitz.
+Comment: 1,0:03:22.15,0:03:24.25,Default,,0,0,0,karaoke,{\k82}Yeah, {\k13}it’s {\k13}a {\k27}ball{\k34}room {\k27}blitz.
+Dialogue: 1,0:00:08.44,0:00:11.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Are {\k20}you {\k20}rea{\k27}dy, {\k75}Steve? {\k27}A{\k61}ha.
+Dialogue: 1,0:00:11.05,0:00:14.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}An{\k82}dy? {\k89}Yeah!
+Dialogue: 1,0:00:13.18,0:00:15.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Mick? {\k27}O{\k68}K.
+Dialogue: 1,0:00:15.11,0:00:22.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}All{\k41}right, {\k34}fel{\k110}las, {\k34}let’s {\k440}go!
+Dialogue: 1,0:00:28.12,0:00:31.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Oh {\k27}it’s {\k27}been {\k20}get{\k27}ting {\k34}so {\k61}hard
+Dialogue: 1,0:00:30.59,0:00:34.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Liv{\k41}in’ {\k27}with {\k27}the {\k27}things {\k20}you {\k27}do {\k20}to {\k89}me.
+Dialogue: 1,0:00:34.79,0:00:36.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}A{\k89}ha
+Dialogue: 1,0:00:37.06,0:00:40.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}My {\k34}dreams {\k20}are {\k20}get{\k20}ting {\k41}so {\k55}strange
+Dialogue: 1,0:00:39.33,0:00:43.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’d {\k27}like {\k27}to {\k34}tell {\k20}you {\k27}ev{\k20}’ry{\k27}thing {\k34}I {\k89}see.
+Dialogue: 1,0:00:43.60,0:00:45.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}M{\k82}hm
+Dialogue: 1,0:00:45.04,0:00:49.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Oh, {\k13}I {\k13}see {\k13}a {\k27}man {\k13}at {\k13}the {\k34}back {\k13}as {\k13}a {\k13}mat{\k13}ter {\k13}of {\k27}fact
+Dialogue: 1,0:00:48.07,0:00:51.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}His {\k41}eyes {\k34}are {\k20}red {\k13}as {\k34}the {\k41}sun.
+Dialogue: 1,0:00:50.20,0:00:53.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k13}a {\k20}girl {\k13}in {\k13}the {\k20}cor{\k13}ner {\k20}let {\k20}no {\k13}one {\k20}ig{\k13}nore {\k6}her
+Dialogue: 1,0:00:52.41,0:00:55.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}’Cause {\k27}she {\k34}thinks {\k27}she’s {\k20}the {\k20}pas{\k13}sio{\k27}nate {\k34}one.
+Dialogue: 1,0:00:54.82,0:00:59.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k116}Oh, {\k61}yeah! {\k20}It {\k13}was {\k20}like {\k41}light{\k75}ning,
+Dialogue: 1,0:00:58.53,0:01:01.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ev{\k13}’ry{\k13}bo{\k13}dy {\k27}was {\k41}fright{\k75}’ning
+Dialogue: 1,0:01:00.66,0:01:03.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k20}the {\k13}mu{\k20}sic {\k34}was {\k34}soo{\k75}thing,
+Dialogue: 1,0:01:02.94,0:01:05.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}they {\k27}all {\k20}star{\k27}ted {\k55}groo{\k34}ving.
+Dialogue: 1,0:01:04.93,0:01:08.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Yeah, {\k55}yeah, {\k55}yeah, {\k55}yeah, {\k20}yeah!
+Dialogue: 1,0:01:07.89,0:01:11.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}the {\k27}man {\k13}at {\k13}the {\k27}back {\k20}said {\k20}ev{\k13}’ry{\k20}one {\k13}at{\k20}tack
+Dialogue: 1,0:01:10.16,0:01:13.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}it {\k13}turn’d {\k13}in{\k13}to {\k13}a {\k27}ball{\k27}room {\k68}blitz.
+Dialogue: 1,0:01:12.36,0:01:14.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}the {\k27}girl {\k13}in {\k13}the {\k13}cor{\k13}ner {\k6}said:
+Dialogue: 1,0:01:13.60,0:01:15.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Boy, {\k13}I {\k13}wan{\k13}na {\k20}warn {\k6}ya,
+Dialogue: 1,0:01:14.63,0:01:17.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’ll {\k13}turn {\k13}in{\k13}to {\k20}a {\k20}ball{\k27}room {\k34}blitz.
+Dialogue: 1,0:01:16.42,0:01:19.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ball{\k27}room {\k96}blitz,
+Dialogue: 1,0:01:18.62,0:01:21.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ball{\k27}room {\k96}blitz,
+Dialogue: 1,0:01:20.83,0:01:23.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ball{\k27}room {\k103}blitz,
+Dialogue: 1,0:01:23.03,0:01:27.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ball{\k34}room {\k227}blitz!
+Dialogue: 1,0:01:34.04,0:01:37.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}A{\k41}ha, {\k27}I’m {\k20}reach{\k20}ing {\k34}out {\k20}for {\k34}some{\k61}thing
+Dialogue: 1,0:01:37.07,0:01:41.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Touch{\k34}ing {\k20}no{\k34}thing’s {\k27}all {\k27}I {\k20}ev{\k20}er {\k123}do.
+Dialogue: 1,0:01:42.71,0:01:46.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Oh, {\k41}I {\k27}soft{\k20}ly {\k34}call {\k20}you {\k27}o{\k48}ver
+Dialogue: 1,0:01:45.81,0:01:50.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}When {\k34}you {\k20}ap{\k34}pear {\k20}there’s {\k20}no{\k34}thing {\k34}left {\k20}of {\k89}you.
+Dialogue: 1,0:01:50.14,0:01:52.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}A{\k96}ha
+Dialogue: 1,0:01:52.48,0:01:55.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Now {\k13}the {\k27}man {\k13}at {\k13}the {\k34}back {\k13}is {\k13}rea{\k13}dy {\k20}to {\k20}crack
+Dialogue: 1,0:01:54.55,0:01:57.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}As {\k13}he {\k13}rai{\k27}ses {\k13}his {\k27}hands {\k13}to {\k27}the {\k48}sky.
+Dialogue: 1,0:01:56.75,0:01:59.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k13}a {\k27}girl {\k13}in {\k13}the {\k20}cor{\k13}ner {\k13}is {\k20}ev{\k13}’ry{\k27}one’s {\k13}mour{\k6}ner
+Dialogue: 1,0:01:59.02,0:02:02.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}She {\k13}could {\k20}kill {\k13}you {\k13}with {\k20}a {\k34}wink {\k20}of {\k13}her {\k82}eye.
+Dialogue: 1,0:02:01.56,0:02:06.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k116}Oh, {\k61}yeah! {\k20}It {\k13}was {\k20}e{\k41}lec{\k75}tric,
+Dialogue: 1,0:02:05.21,0:02:08.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}So {\k27}fright{\k20}ful{\k13}ly {\k48}hec{\k68}tic
+Dialogue: 1,0:02:07.34,0:02:10.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}the {\k34}band {\k27}star{\k20}ted {\k34}leav{\k68}ing,
+Dialogue: 1,0:02:09.62,0:02:12.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}’Cause {\k20}they {\k27}all {\k34}stopp’d {\k48}breath{\k41}ing.
+Dialogue: 1,0:02:11.61,0:02:15.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k110}Yeah, {\k61}yeah, {\k55}yeah, {\k55}yeah, {\k20}yeah!
+Dialogue: 1,0:02:14.71,0:02:17.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}the {\k27}man {\k13}at {\k13}the {\k27}back {\k20}said {\k20}ev{\k13}’ry{\k13}one {\k13}at{\k20}tack
+Dialogue: 1,0:02:16.91,0:02:19.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}it {\k13}turn’d {\k13}in{\k13}to {\k13}a {\k27}ball{\k27}room {\k68}blitz.
+Dialogue: 1,0:02:19.11,0:02:21.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}the {\k27}girl {\k13}in {\k13}the {\k13}cor{\k13}ner {\k6}said:
+Dialogue: 1,0:02:20.42,0:02:22.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Boy, {\k13}I {\k13}wan{\k13}na {\k13}warn {\k6}ya,
+Dialogue: 1,0:02:21.38,0:02:24.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’ll {\k20}turn {\k13}in{\k13}to {\k13}a {\k20}ball{\k34}room {\k27}blitz.
+Dialogue: 1,0:02:23.17,0:02:27.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ball{\k27}room {\k227}blitz!
+Dialogue: 1,0:02:43.68,0:02:48.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k110}Oh, {\k61}yeah! {\k20}It {\k13}was {\k20}like {\k41}light{\k75}ning,
+Dialogue: 1,0:02:47.26,0:02:50.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ev{\k13}’ry{\k13}bo{\k13}dy {\k27}was {\k48}fright{\k68}’ning
+Dialogue: 1,0:02:49.39,0:02:52.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}the {\k20}mu{\k20}sic {\k27}was {\k34}soo{\k75}thing,
+Dialogue: 1,0:02:51.59,0:02:54.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k20}they {\k20}all {\k27}star{\k27}ted {\k41}groo{\k41}ving.
+Dialogue: 1,0:02:53.66,0:02:57.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k103}Yeah, {\k55}yeah, {\k55}yeah, {\k61}yeah, {\k20}yeah!
+Dialogue: 1,0:02:56.68,0:02:59.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}the {\k27}man {\k13}at {\k13}the {\k27}back {\k20}said {\k20}ev{\k13}’ry{\k20}one {\k13}at{\k13}tack
+Dialogue: 1,0:02:58.89,0:03:01.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}it {\k13}turn’d {\k13}in{\k13}to {\k13}a {\k27}ball{\k27}room {\k68}blitz.
+Dialogue: 1,0:03:01.09,0:03:03.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}the {\k27}girl {\k13}in {\k13}the {\k13}cor{\k13}ner {\k6}said:
+Dialogue: 1,0:03:02.33,0:03:04.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Boy, {\k13}I {\k13}wan{\k13}na {\k20}warn {\k6}ya,
+Dialogue: 1,0:03:03.36,0:03:06.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}It’ll {\k13}turn {\k13}in{\k13}to {\k13}a {\k20}ball{\k34}room {\k27}blitz.
+Dialogue: 1,0:03:05.15,0:03:07.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ball{\k27}room {\k96}blitz,
+Dialogue: 1,0:03:07.35,0:03:10.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ball{\k27}room {\k96}blitz,
+Dialogue: 1,0:03:09.55,0:03:12.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ball{\k27}room {\k103}blitz,
+Dialogue: 1,0:03:11.75,0:03:14.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ball{\k34}room {\k96}blitz!
+Dialogue: 1,0:03:14.64,0:03:17.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}It’s {\k55}it’s {\k27}ball{\k27}room {\k41}blitz,
+Dialogue: 1,0:03:16.85,0:03:19.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}It’s {\k55}it’s {\k27}ball{\k27}room {\k41}blitz,
+Dialogue: 1,0:03:19.05,0:03:22.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}It’s {\k55}it’s {\k27}ball{\k27}room {\k41}blitz.
+Dialogue: 1,0:03:21.25,0:03:24.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Yeah, {\k13}it’s {\k13}a {\k27}ball{\k34}room {\k27}blitz.

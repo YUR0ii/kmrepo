@@ -1,0 +1,82 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Temples of Syrinx
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:04:25.53,0:04:34.49,Default,,0,0,0,karaoke,{\k33}And {\k33}the {\k66}meek {\k88}shall {\k55}in{\k99}her{\k88}it {\k88}the {\k332}earth
+Comment: 1,0:04:48.24,0:04:50.45,Default,,0,0,0,karaoke,{\k44}We’ve {\k22}ta{\k22}ken {\k27}care {\k22}of {\k27}ever{\k22}y{\k22}thing
+Comment: 1,0:04:50.40,0:04:52.39,Default,,0,0,0,karaoke,{\k16}The {\k38}words {\k16}you {\k11}he{\k16}ar {\k16}the {\k27}songs {\k22}you {\k22}sing
+Comment: 1,0:04:52.40,0:04:55.77,Default,,0,0,0,karaoke,{\k16}The {\k22}pic{\k22}tures {\k22}that {\k22}give {\k22}pleas{\k22}ure {\k22}to {\k22}your {\k44}ey{\k88}es
+Comment: 1,0:04:55.84,0:04:57.93,Default,,0,0,0,karaoke,{\k38}Its {\k27}one {\k16}for {\k44}all {\k16}and {\k16}all {\k16}for {\k22}one
+Comment: 1,0:04:57.89,0:05:00.15,Default,,0,0,0,karaoke,{\k27}We {\k22}work {\k22}to{\k22}geth{\k22}er {\k22}com{\k22}mon {\k55}sons
+Comment: 1,0:05:00.10,0:05:03.14,Default,,0,0,0,karaoke,{\k27}Ne{\k22}ver {\k22}need {\k22}to {\k22}won{\k22}der {\k22}how {\k38}or {\k94}why
+Comment: 1,0:05:04.37,0:05:06.80,Default,,0,0,0,karaoke,{\k55}We {\k38}are {\k27}the {\k110}priests
+Comment: 1,0:05:06.86,0:05:08.62,Default,,0,0,0,karaoke,{\k27}Of {\k22}the {\k49}temp{\k66}les
+Comment: 1,0:05:08.69,0:05:10.79,Default,,0,0,0,karaoke,{\k60}Of {\k49}sy{\k88}rinx
+Comment: 1,0:05:11.41,0:05:14.22,Default,,0,0,0,karaoke,{\k22}Our{\k27}~ {\k49}great {\k27}com{\k49}put{\k94}ers
+Comment: 1,0:05:14.34,0:05:17.49,Default,,0,0,0,karaoke,{\k77}Fill {\k38}the {\k27}hall{\k22}o{\k22}wed {\k33}halls{\k83}~
+Comment: 1,0:05:18.67,0:05:20.93,Default,,0,0,0,karaoke,{\k16}We{\k27}~ {\k27}are {\k22}the {\k33}prie{\k88}sts
+Comment: 1,0:05:21.05,0:05:22.75,Default,,0,0,0,karaoke,{\k22}Of {\k16}the {\k44}temp{\k77}les
+Comment: 1,0:05:22.82,0:05:24.58,Default,,0,0,0,karaoke,{\k38}Of {\k38}sy{\k88}rinx
+Comment: 1,0:05:25.59,0:05:27.74,Default,,0,0,0,karaoke,{\k27}All {\k16}the {\k27}gifts {\k33}of {\k99}life
+Comment: 1,0:05:28.03,0:05:33.01,Default,,0,0,0,karaoke,{\k60}Are {\k49}held {\k44}with{\k27}in {\k33}our {\k33}walls{\k238}~
+Comment: 1,0:05:42.55,0:05:44.59,Default,,0,0,0,karaoke,{\k33}Look {\k16}a{\k33}round {\k27}this {\k27}world {\k16}we {\k38}made
+Comment: 1,0:05:44.60,0:05:46.42,Default,,0,0,0,karaoke,{\k16}E{\k16}quali{\k27}ty {\k16}o{\k16}ur {\k22}stock {\k16}in {\k22}tra{\k16}de
+Comment: 1,0:05:46.43,0:05:49.52,Default,,0,0,0,karaoke,{\k27}Come {\k16}and {\k16}join{\k22}~ {\k16}the {\k22}bro{\k16}ther{\k22}hood {\k27}of {\k27}man{\k83}~
+Comment: 1,0:05:49.97,0:05:52.23,Default,,0,0,0,karaoke,{\k27}Oh {\k22}what {\k16}a {\k38}nice {\k16}con{\k22}ten{\k16}ted {\k27}wor{\k27}ld
+Comment: 1,0:05:52.19,0:05:54.06,Default,,0,0,0,karaoke,{\k22}Let {\k16}the {\k27}ban{\k33}ners {\k22}be {\k27}un{\k27}furled
+Comment: 1,0:05:54.07,0:05:56.94,Default,,0,0,0,karaoke,{\k27}Hold {\k22}the {\k22}red {\k22}star {\k22}proud{\k22}ly {\k22}high {\k22}in {\k94}hand
+Comment: 1,0:05:58.28,0:06:00.60,Default,,0,0,0,karaoke,{\k49}We {\k44}are {\k27}the {\k99}priests
+Comment: 1,0:06:00.72,0:06:02.48,Default,,0,0,0,karaoke,{\k27}Of {\k22}the {\k44}temp{\k72}les
+Comment: 1,0:06:02.50,0:06:04.70,Default,,0,0,0,karaoke,{\k66}Of {\k44}sy{\k99}rinx
+Comment: 1,0:06:05.38,0:06:08.08,Default,,0,0,0,karaoke,{\k27}Our{\k22}~ {\k44}great {\k22}com{\k49}pu{\k94}ters
+Comment: 1,0:06:08.48,0:06:11.52,Default,,0,0,0,karaoke,{\k49}Fill {\k38}the {\k33}hall{\k16}o{\k16}wed {\k38}halls{\k99}~
+Comment: 1,0:06:12.41,0:06:14.79,Default,,0,0,0,karaoke,{\k27}We{\k22}~ {\k38}are {\k27}the {\k33}pries{\k77}ts
+Comment: 1,0:06:14.91,0:06:16.67,Default,,0,0,0,karaoke,{\k27}Of {\k22}the {\k44}temp{\k72}les
+Comment: 1,0:06:16.68,0:06:18.67,Default,,0,0,0,karaoke,{\k49}Of {\k44}sy{\k94}rinx
+Comment: 1,0:06:19.45,0:06:21.60,Default,,0,0,0,karaoke,{\k27}All {\k22}the {\k27}gifts {\k44}of {\k83}life
+Comment: 1,0:06:21.89,0:06:24.98,Default,,0,0,0,karaoke,{\k66}Are {\k49}held {\k44}with{\k22}in {\k44}our {\k38}walls{\k33}~
+Dialogue: 1,0:04:24.63,0:04:34.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k33}the {\k66}meek {\k88}shall {\k55}in{\k99}her{\k88}it {\k88}the {\k332}earth
+Dialogue: 1,0:04:47.34,0:04:50.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}We’ve {\k22}ta{\k22}ken {\k27}care {\k22}of {\k27}ever{\k22}y{\k22}thing
+Dialogue: 1,0:04:49.50,0:04:52.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k38}words {\k16}you {\k11}he{\k16}ar {\k16}the {\k27}songs {\k22}you {\k22}sing
+Dialogue: 1,0:04:51.50,0:04:55.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k22}pic{\k22}tures {\k22}that {\k22}give {\k22}pleas{\k22}ure {\k22}to {\k22}your {\k44}ey{\k88}es
+Dialogue: 1,0:04:54.94,0:04:57.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Its {\k27}one {\k16}for {\k44}all {\k16}and {\k16}all {\k16}for {\k22}one
+Dialogue: 1,0:04:56.99,0:05:00.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}We {\k22}work {\k22}to{\k22}geth{\k22}er {\k22}com{\k22}mon {\k55}sons
+Dialogue: 1,0:04:59.20,0:05:03.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ne{\k22}ver {\k22}need {\k22}to {\k22}won{\k22}der {\k22}how {\k38}or {\k94}why
+Dialogue: 1,0:05:03.47,0:05:06.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}We {\k38}are {\k27}the {\k110}priests
+Dialogue: 1,0:05:05.96,0:05:08.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Of {\k22}the {\k49}temp{\k66}les
+Dialogue: 1,0:05:07.79,0:05:10.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Of {\k49}sy{\k88}rinx
+Dialogue: 1,0:05:10.51,0:05:14.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Our{\k27}~ {\k49}great {\k27}com{\k49}put{\k94}ers
+Dialogue: 1,0:05:13.44,0:05:17.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k77}Fill {\k38}the {\k27}hall{\k22}o{\k22}wed {\k33}halls{\k83}~
+Dialogue: 1,0:05:17.77,0:05:20.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}We{\k27}~ {\k27}are {\k22}the {\k33}prie{\k88}sts
+Dialogue: 1,0:05:20.15,0:05:22.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Of {\k16}the {\k44}temp{\k77}les
+Dialogue: 1,0:05:21.92,0:05:24.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Of {\k38}sy{\k88}rinx
+Dialogue: 1,0:05:24.69,0:05:27.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}All {\k16}the {\k27}gifts {\k33}of {\k99}life
+Dialogue: 1,0:05:27.13,0:05:33.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Are {\k49}held {\k44}with{\k27}in {\k33}our {\k33}walls{\k238}~
+Dialogue: 1,0:05:41.65,0:05:44.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Look {\k16}a{\k33}round {\k27}this {\k27}world {\k16}we {\k38}made
+Dialogue: 1,0:05:43.70,0:05:46.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}E{\k16}quali{\k27}ty {\k16}o{\k16}ur {\k22}stock {\k16}in {\k22}tra{\k16}de
+Dialogue: 1,0:05:45.53,0:05:49.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Come {\k16}and {\k16}join{\k22}~ {\k16}the {\k22}bro{\k16}ther{\k22}hood {\k27}of {\k27}man{\k83}~
+Dialogue: 1,0:05:49.07,0:05:52.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Oh {\k22}what {\k16}a {\k38}nice {\k16}con{\k22}ten{\k16}ted {\k27}wor{\k27}ld
+Dialogue: 1,0:05:51.29,0:05:54.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Let {\k16}the {\k27}ban{\k33}ners {\k22}be {\k27}un{\k27}furled
+Dialogue: 1,0:05:53.17,0:05:56.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Hold {\k22}the {\k22}red {\k22}star {\k22}proud{\k22}ly {\k22}high {\k22}in {\k94}hand
+Dialogue: 1,0:05:57.38,0:06:00.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}We {\k44}are {\k27}the {\k99}priests
+Dialogue: 1,0:05:59.82,0:06:02.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Of {\k22}the {\k44}temp{\k72}les
+Dialogue: 1,0:06:01.60,0:06:04.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Of {\k44}sy{\k99}rinx
+Dialogue: 1,0:06:04.48,0:06:08.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Our{\k22}~ {\k44}great {\k22}com{\k49}pu{\k94}ters
+Dialogue: 1,0:06:07.58,0:06:11.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Fill {\k38}the {\k33}hall{\k16}o{\k16}wed {\k38}halls{\k99}~
+Dialogue: 1,0:06:11.51,0:06:14.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}We{\k22}~ {\k38}are {\k27}the {\k33}pries{\k77}ts
+Dialogue: 1,0:06:14.01,0:06:16.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Of {\k22}the {\k44}temp{\k72}les
+Dialogue: 1,0:06:15.78,0:06:18.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Of {\k44}sy{\k94}rinx
+Dialogue: 1,0:06:18.55,0:06:21.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}All {\k22}the {\k27}gifts {\k44}of {\k83}life
+Dialogue: 1,0:06:20.99,0:06:24.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Are {\k49}held {\k44}with{\k22}in {\k44}our {\k38}walls{\k33}~

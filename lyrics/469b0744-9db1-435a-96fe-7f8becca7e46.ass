@@ -1,0 +1,120 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Unnatural Selection
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:06.75,0:00:13.51,Default,,0,0,0,karaoke,{\k23}They’ll {\k55}laugh {\k32}as {\k55}they {\k163}watch {\k46}us {\k288}fall,
+Comment: 1,0:00:14.20,0:00:19.84,Default,,0,0,0,karaoke,{\k32}The {\k23}lu{\k23}cky {\k37}don’t {\k130}ca{\k37}~re {\k18}at {\k251}all,
+Comment: 1,0:00:19.93,0:00:25.20,Default,,0,0,0,karaoke,{\k186}No {\k158}chance {\k46}for {\k125}fate,
+Comment: 1,0:00:25.24,0:00:29.53,Default,,0,0,0,karaoke,{\k18}It’s {\k27}Un{\k41}na{\k23}tu{\k88}ral {\k37}Se{\k55}lec{\k125}tion,
+Comment: 1,0:00:29.62,0:00:37.36,Default,,0,0,0,karaoke,{\k102}I {\k74}want {\k60}the {\k526}truth
+Comment: 1,0:01:00.78,0:01:03.49,Default,,0,0,0,karaoke,{\k13}I {\k18}am {\k32}hun{\k18}gry{\k32}~{\k23}~ {\k23}for {\k23}some {\k32}un{\k18}re{\k23}~st,
+Comment: 1,0:01:03.48,0:01:06.47,Default,,0,0,0,karaoke,{\k18}I {\k18}wan{\k18}na {\k18}push {\k18}it {\k18}be{\k37}yond {\k18}a {\k18}peace{\k23}ful {\k37}pro{\k41}test,
+Comment: 1,0:01:06.47,0:01:11.50,Default,,0,0,0,karaoke,{\k18}I {\k18}wan{\k18}na {\k18}speak {\k18}in {\k18}a {\k37}lan{\k37}guage {\k18}that {\k18}they’{\k18}~ll {\k46}un{\k41}der{\k163}stand
+Comment: 1,0:01:12.66,0:01:15.42,Default,,0,0,0,karaoke,{\k18}De{\k23}di{\k41}ca{\k13}tio{\k18}~{\k27}~n, {\k18}to {\k23}a {\k32}new {\k18}a{\k27}~ge,
+Comment: 1,0:01:15.41,0:01:18.44,Default,,0,0,0,karaoke,{\k18}Is {\k18}this {\k18}the {\k18}end {\k18}of {\k23}des{\k37}truc{\k37}tion {\k18}and {\k37}ram{\k18}pa{\k27}~ge
+Comment: 1,0:01:18.44,0:01:23.43,Default,,0,0,0,karaoke,{\k13}A{\k18}no{\k18}ther {\k37}chance {\k18}to {\k18}e{\k23}rase {\k23}and {\k23}then {\k23}re{\k27}peat {\k13}i{\k27}~t {\k32}a{\k167}gain
+Comment: 1,0:01:24.17,0:01:30.14,Default,,0,0,0,karaoke,{\k79}Coun{\k74}ter {\k37}ba{\k37}lance {\k37}this {\k37}com{\k149}mo{\k135}tion,
+Comment: 1,0:01:30.18,0:01:39.45,Default,,0,0,0,karaoke,{\k74}We’re {\k69}not {\k37}drop{\k37}lets {\k37}in {\k37}the {\k153}o{\k149}cean {\k51}o{\k23}~{\k27}~ {\k23}~{\k41}~{\k153}cean
+Comment: 1,0:01:40.38,0:01:46.21,Default,,0,0,0,karaoke,{\k23}They’ll {\k27}laugh {\k23}as {\k55}they {\k93}watch {\k51}us {\k298}fall,
+Comment: 1,0:01:46.29,0:01:50.91,Default,,0,0,0,karaoke,{\k23}The {\k32}lu{\k27}cky {\k46}don’t {\k74}ca{\k41}~re {\k13}at {\k190}all,
+Comment: 1,0:01:51.00,0:01:55.01,Default,,0,0,0,karaoke,{\k149}No {\k121}chance {\k37}for {\k83}fate,
+Comment: 1,0:01:55.01,0:01:58.37,Default,,0,0,0,karaoke,{\k23}It’s {\k27}Un{\k37}na{\k23}tu{\k55}ral {\k37}Se {\k37}lec{\k83}tion,
+Comment: 1,0:01:58.36,0:02:02.98,Default,,0,0,0,karaoke,{\k74}I {\k46}want {\k41}the {\k288}truth
+Comment: 1,0:02:15.08,0:02:17.89,Default,,0,0,0,karaoke,{\k23}No {\k18}re{\k32}li{\k23}gio{\k32}~n {\k18}or {\k18}mi{\k18}~nd {\k37}vi{\k18}ru{\k27}~s,
+Comment: 1,0:02:17.88,0:02:20.91,Default,,0,0,0,karaoke,{\k18}Is {\k18}there {\k18}a {\k18}hope {\k18}that {\k23}the {\k13}fa{\k18}~cts {\k23}will {\k18}e{\k27}ver {\k32}find {\k41}us,
+Comment: 1,0:02:20.91,0:02:22.96,Default,,0,0,0,karaoke,{\k13}Just {\k37}make {\k18}sure {\k18}that {\k18}you {\k18}are {\k18}loo{\k18}king {\k32}out
+Comment: 1,0:02:22.96,0:02:25.80,Default,,0,0,0,karaoke,{\k27}For {\k41}num{\k41}ber {\k163}one
+Comment: 1,0:02:26.82,0:02:29.86,Default,,0,0,0,karaoke,{\k18}But {\k18}I {\k18}am {\k37}hun{\k18}gry{\k32}~{\k23}~ {\k23}for {\k18}some {\k32}un{\k18}re{\k32}~st,
+Comment: 1,0:02:29.85,0:02:32.79,Default,,0,0,0,karaoke,{\k18}Well {\k32}let’s {\k18}push {\k18}it {\k13}be{\k13}yo{\k9}~{\k18}~nd {\k18}a {\k18}peace{\k27}ful {\k32}pro{\k41}test,
+Comment: 1,0:02:32.79,0:02:34.66,Default,,0,0,0,karaoke,{\k18}I {\k18}wan{\k18}na {\k18}speak {\k18}in {\k18}a {\k37}lan{\k27}guage
+Comment: 1,0:02:34.65,0:02:37.59,Default,,0,0,0,karaoke,{\k18}That {\k18}you {\k27}will {\k37}un{\k41}der{\k139}stand
+Comment: 1,0:02:38.61,0:02:44.53,Default,,0,0,0,karaoke,{\k74}Coun{\k69}ter {\k41}ba{\k37}lance {\k37}this {\k37}com{\k149}mo{\k135}tion,
+Comment: 1,0:02:44.57,0:02:50.49,Default,,0,0,0,karaoke,{\k74}We’re {\k74}not {\k37}drop{\k37}lets {\k32}in {\k37}the {\k149}o{\k139}cean
+Comment: 1,0:02:50.53,0:02:53.71,Default,,0,0,0,karaoke,{\k51}O{\k23}~{\k27}~{\k23}~{\k41}~{\k139}cean
+Comment: 1,0:02:54.77,0:03:00.60,Default,,0,0,0,karaoke,{\k23}They’ll {\k32}laugh {\k23}as {\k32}they {\k18}wa{\k88}~tch {\k55}us {\k298}crawl,
+Comment: 1,0:03:00.64,0:03:05.31,Default,,0,0,0,karaoke,{\k23}The {\k27}lu{\k27}cky {\k60}don’t {\k60}sha{\k41}~re {\k13}at {\k18}a{\k23}~{\k158}~ll,
+Comment: 1,0:03:05.35,0:03:09.36,Default,,0,0,0,karaoke,{\k144}No {\k125}hope {\k41}for {\k79}fate,
+Comment: 1,0:03:09.35,0:03:12.71,Default,,0,0,0,karaoke,{\k23}It’s {\k18}a {\k37}ran{\k37}dom {\k55}chance {\k32}se{\k41}lec{\k79}tion,
+Comment: 1,0:03:12.71,0:03:17.28,Default,,0,0,0,karaoke,{\k79}I {\k46}want {\k37}the {\k284}truth
+Comment: 1,0:04:12.57,0:04:23.01,Default,,0,0,0,karaoke,{\k27}Try{\k279}~ {\k27}to {\k41}ri{\k116}de {\k41}ou{\k167}~t {\k46}the {\k284}storm,
+Comment: 1,0:04:24.35,0:04:28.88,Default,,0,0,0,karaoke,{\k37}Whilst {\k18}they’{\k27}~ll {\k37}make {\k27}you {\k18}be{\k23}lie{\k23}~{\k228}~ve,
+Comment: 1,0:04:29.48,0:04:36.05,Default,,0,0,0,karaoke,{\k23}That {\k41}they{\k93}~ {\k23}a{\k32}~re {\k88}the {\k41}spe{\k55}cial {\k246}ones,
+Comment: 1,0:04:36.88,0:04:42.25,Default,,0,0,0,karaoke,{\k41}(We {\k41}have {\k32}not {\k46}been {\k37}cho{\k46}~{\k279}sen),
+Comment: 1,0:05:06.47,0:05:17.42,Default,,0,0,0,karaoke,{\k23}I{\k288}~n{\k23}ju{\k69}~{\k69}~s{\k41}tice {\k18}i{\k18}~{\k107}~s {\k32}the {\k391}norm,
+Comment: 1,0:05:17.46,0:05:20.82,Default,,0,0,0,karaoke,{\k37}You {\k37}won’t {\k23}be {\k23}the {\k32}fi{\k172}~rst
+Comment: 1,0:05:20.91,0:05:29.95,Default,,0,0,0,karaoke,{\k46}And {\k27}you {\k27}kno{\k23}~{\k60}~w {\k27}you{\k23}~ {\k69}won’t {\k13}b{\k13}e{\k116}~ {\k32}the {\k409}last
+Comment: 1,0:05:34.42,0:05:40.39,Default,,0,0,0,karaoke,{\k83}Coun{\k74}ter {\k32}ba{\k37}lance {\k37}this {\k37}com{\k153}mo{\k130}tion,
+Comment: 1,0:05:40.47,0:05:46.35,Default,,0,0,0,karaoke,{\k74}We’re {\k74}not {\k32}drop{\k37}lets {\k37}in {\k37}the {\k149}o{\k135}cean
+Comment: 1,0:05:46.39,0:05:56.55,Default,,0,0,0,karaoke,{\k153}O{\k144}cean, {\k153}o{\k149}cean, {\k51}o{\k18}~{\k27}~{\k18}~{\k32}~{\k130}cea{\k125}~n
+Comment: 1,0:05:56.59,0:06:02.28,Default,,0,0,0,karaoke,{\k37}They’ll {\k27}laugh {\k32}as {\k41}they {\k23}wa{\k65}~{\k27}~tch {\k46}us {\k23}fa{\k27}~ {\k204}~ll,
+Comment: 1,0:06:02.32,0:06:07.31,Default,,0,0,0,karaoke,{\k18}And {\k23}the {\k32}lu{\k23}cky {\k27}they {\k41}don’t {\k51}ca{\k27}~re {\k23}at {\k13}a{\k13}~{\k190}~ll,
+Comment: 1,0:06:07.35,0:06:11.22,Default,,0,0,0,karaoke,{\k139}No {\k125}chance {\k37}for {\k74}fate,
+Comment: 1,0:06:11.22,0:06:14.58,Default,,0,0,0,karaoke,{\k23}It’s {\k37}Un{\k37}na{\k18}tu{\k51}ral {\k41}Se{\k37}lec{\k79}tion,
+Comment: 1,0:06:14.62,0:06:17.51,Default,,0,0,0,karaoke,{\k69}I {\k55}want {\k37}the {\k18}tru{\k9}~{\k88}~th
+Comment: 1,0:06:17.55,0:06:20.49,Default,,0,0,0,karaoke,{\k74}I {\k55}want {\k32}the {\k121}truth
+Comment: 1,0:06:20.53,0:06:23.43,Default,,0,0,0,karaoke,{\k74}I {\k46}want {\k41}the {\k116}truth
+Comment: 1,0:06:23.47,0:06:26.92,Default,,0,0,0,karaoke,{\k74}I {\k55}want {\k46}the {\k158}truth
+Dialogue: 1,0:00:05.85,0:00:13.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}They’ll {\k55}laugh {\k32}as {\k55}they {\k163}watch {\k46}us {\k288}fall,
+Dialogue: 1,0:00:13.30,0:00:19.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}The {\k23}lu{\k23}cky {\k37}don’t {\k130}ca{\k37}~re {\k18}at {\k251}all,
+Dialogue: 1,0:00:19.03,0:00:25.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k186}No {\k158}chance {\k46}for {\k125}fate,
+Dialogue: 1,0:00:24.34,0:00:29.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It’s {\k27}Un{\k41}na{\k23}tu{\k88}ral {\k37}Se{\k55}lec{\k125}tion,
+Dialogue: 1,0:00:28.72,0:00:37.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k102}I {\k74}want {\k60}the {\k526}truth
+Dialogue: 1,0:00:59.88,0:01:03.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k18}am {\k32}hun{\k18}gry{\k32}~{\k23}~ {\k23}for {\k23}some {\k32}un{\k18}re{\k23}~st,
+Dialogue: 1,0:01:02.58,0:01:06.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}wan{\k18}na {\k18}push {\k18}it {\k18}be{\k37}yond {\k18}a {\k18}peace{\k23}ful {\k37}pro{\k41}test,
+Dialogue: 1,0:01:05.57,0:01:11.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}wan{\k18}na {\k18}speak {\k18}in {\k18}a {\k37}lan{\k37}guage {\k18}that {\k18}they’{\k18}~ll {\k46}un{\k41}der{\k163}stand
+Dialogue: 1,0:01:11.76,0:01:15.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}De{\k23}di{\k41}ca{\k13}tio{\k18}~{\k27}~n, {\k18}to {\k23}a {\k32}new {\k18}a{\k27}~ge,
+Dialogue: 1,0:01:14.51,0:01:18.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Is {\k18}this {\k18}the {\k18}end {\k18}of {\k23}des{\k37}truc{\k37}tion {\k18}and {\k37}ram{\k18}pa{\k27}~ge
+Dialogue: 1,0:01:17.54,0:01:23.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}A{\k18}no{\k18}ther {\k37}chance {\k18}to {\k18}e{\k23}rase {\k23}and {\k23}then {\k23}re{\k27}peat {\k13}i{\k27}~t {\k32}a{\k167}gain
+Dialogue: 1,0:01:23.27,0:01:30.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Coun{\k74}ter {\k37}ba{\k37}lance {\k37}this {\k37}com{\k149}mo{\k135}tion,
+Dialogue: 1,0:01:29.28,0:01:39.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}We’re {\k69}not {\k37}drop{\k37}lets {\k37}in {\k37}the {\k153}o{\k149}cean {\k51}o{\k23}~{\k27}~ {\k23}~{\k41}~{\k153}cean
+Dialogue: 1,0:01:39.48,0:01:46.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}They’ll {\k27}laugh {\k23}as {\k55}they {\k93}watch {\k51}us {\k298}fall,
+Dialogue: 1,0:01:45.39,0:01:50.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k32}lu{\k27}cky {\k46}don’t {\k74}ca{\k41}~re {\k13}at {\k190}all,
+Dialogue: 1,0:01:50.10,0:01:55.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k149}No {\k121}chance {\k37}for {\k83}fate,
+Dialogue: 1,0:01:54.11,0:01:58.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k27}Un{\k37}na{\k23}tu{\k55}ral {\k37}Se {\k37}lec{\k83}tion,
+Dialogue: 1,0:01:57.46,0:02:02.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}I {\k46}want {\k41}the {\k288}truth
+Dialogue: 1,0:02:14.18,0:02:17.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}No {\k18}re{\k32}li{\k23}gio{\k32}~n {\k18}or {\k18}mi{\k18}~nd {\k37}vi{\k18}ru{\k27}~s,
+Dialogue: 1,0:02:16.98,0:02:20.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Is {\k18}there {\k18}a {\k18}hope {\k18}that {\k23}the {\k13}fa{\k18}~cts {\k23}will {\k18}e{\k27}ver {\k32}find {\k41}us,
+Dialogue: 1,0:02:20.01,0:02:22.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Just {\k37}make {\k18}sure {\k18}that {\k18}you {\k18}are {\k18}loo{\k18}king {\k32}out
+Dialogue: 1,0:02:22.06,0:02:25.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}For {\k41}num{\k41}ber {\k163}one
+Dialogue: 1,0:02:25.92,0:02:29.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k18}I {\k18}am {\k37}hun{\k18}gry{\k32}~{\k23}~ {\k23}for {\k18}some {\k32}un{\k18}re{\k32}~st,
+Dialogue: 1,0:02:28.95,0:02:32.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Well {\k32}let’s {\k18}push {\k18}it {\k13}be{\k13}yo{\k9}~{\k18}~nd {\k18}a {\k18}peace{\k27}ful {\k32}pro{\k41}test,
+Dialogue: 1,0:02:31.89,0:02:34.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}wan{\k18}na {\k18}speak {\k18}in {\k18}a {\k37}lan{\k27}guage
+Dialogue: 1,0:02:33.75,0:02:37.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}That {\k18}you {\k27}will {\k37}un{\k41}der{\k139}stand
+Dialogue: 1,0:02:37.71,0:02:44.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Coun{\k69}ter {\k41}ba{\k37}lance {\k37}this {\k37}com{\k149}mo{\k135}tion,
+Dialogue: 1,0:02:43.67,0:02:50.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}We’re {\k74}not {\k37}drop{\k37}lets {\k32}in {\k37}the {\k149}o{\k139}cean
+Dialogue: 1,0:02:49.63,0:02:53.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}O{\k23}~{\k27}~{\k23}~{\k41}~{\k139}cean
+Dialogue: 1,0:02:53.87,0:03:00.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}They’ll {\k32}laugh {\k23}as {\k32}they {\k18}wa{\k88}~tch {\k55}us {\k298}crawl,
+Dialogue: 1,0:02:59.74,0:03:05.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k27}lu{\k27}cky {\k60}don’t {\k60}sha{\k41}~re {\k13}at {\k18}a{\k23}~{\k158}~ll,
+Dialogue: 1,0:03:04.45,0:03:09.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k144}No {\k125}hope {\k41}for {\k79}fate,
+Dialogue: 1,0:03:08.45,0:03:12.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k18}a {\k37}ran{\k37}dom {\k55}chance {\k32}se{\k41}lec{\k79}tion,
+Dialogue: 1,0:03:11.81,0:03:17.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}I {\k46}want {\k37}the {\k284}truth
+Dialogue: 1,0:04:11.67,0:04:23.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Try{\k279}~ {\k27}to {\k41}ri{\k116}de {\k41}ou{\k167}~t {\k46}the {\k284}storm,
+Dialogue: 1,0:04:23.45,0:04:28.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Whilst {\k18}they’{\k27}~ll {\k37}make {\k27}you {\k18}be{\k23}lie{\k23}~{\k228}~ve,
+Dialogue: 1,0:04:28.58,0:04:36.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That {\k41}they{\k93}~ {\k23}a{\k32}~re {\k88}the {\k41}spe{\k55}cial {\k246}ones,
+Dialogue: 1,0:04:35.98,0:04:42.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}(We {\k41}have {\k32}not {\k46}been {\k37}cho{\k46}~{\k279}sen),
+Dialogue: 1,0:05:05.57,0:05:17.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I{\k288}~n{\k23}ju{\k69}~{\k69}~s{\k41}tice {\k18}i{\k18}~{\k107}~s {\k32}the {\k391}norm,
+Dialogue: 1,0:05:16.56,0:05:20.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}You {\k37}won’t {\k23}be {\k23}the {\k32}fi{\k172}~rst
+Dialogue: 1,0:05:20.01,0:05:29.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}And {\k27}you {\k27}kno{\k23}~{\k60}~w {\k27}you{\k23}~ {\k69}won’t {\k13}b{\k13}e{\k116}~ {\k32}the {\k409}last
+Dialogue: 1,0:05:33.52,0:05:40.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}Coun{\k74}ter {\k32}ba{\k37}lance {\k37}this {\k37}com{\k153}mo{\k130}tion,
+Dialogue: 1,0:05:39.57,0:05:46.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}We’re {\k74}not {\k32}drop{\k37}lets {\k37}in {\k37}the {\k149}o{\k135}cean
+Dialogue: 1,0:05:45.49,0:05:56.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k153}O{\k144}cean, {\k153}o{\k149}cean, {\k51}o{\k18}~{\k27}~{\k18}~{\k32}~{\k130}cea{\k125}~n
+Dialogue: 1,0:05:55.69,0:06:02.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}They’ll {\k27}laugh {\k32}as {\k41}they {\k23}wa{\k65}~{\k27}~tch {\k46}us {\k23}fa{\k27}~ {\k204}~ll,
+Dialogue: 1,0:06:01.42,0:06:07.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k23}the {\k32}lu{\k23}cky {\k27}they {\k41}don’t {\k51}ca{\k27}~re {\k23}at {\k13}a{\k13}~{\k190}~ll,
+Dialogue: 1,0:06:06.45,0:06:11.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k139}No {\k125}chance {\k37}for {\k74}fate,
+Dialogue: 1,0:06:10.32,0:06:14.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k37}Un{\k37}na{\k18}tu{\k51}ral {\k41}Se{\k37}lec{\k79}tion,
+Dialogue: 1,0:06:13.72,0:06:17.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}I {\k55}want {\k37}the {\k18}tru{\k9}~{\k88}~th
+Dialogue: 1,0:06:16.65,0:06:20.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}I {\k55}want {\k32}the {\k121}truth
+Dialogue: 1,0:06:19.63,0:06:23.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}I {\k46}want {\k41}the {\k116}truth
+Dialogue: 1,0:06:22.57,0:06:26.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}I {\k55}want {\k46}the {\k158}truth

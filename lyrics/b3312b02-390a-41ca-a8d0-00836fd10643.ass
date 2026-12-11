@@ -1,0 +1,130 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Under The Bridge
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:29.46,0:00:31.92,Default,,0,0,0,karaoke,{\k45}Some{\k41}times {\k41}I {\k37}fee{\k41}~l {\k30}like
+Comment: 1,0:00:31.89,0:00:35.22,Default,,0,0,0,karaoke,{\k37}I {\k11}do{\k30}~n’t {\k41}have {\k37}a {\k26}pa{\k41}~rt{\k97}ner
+Comment: 1,0:00:35.57,0:00:38.26,Default,,0,0,0,karaoke,{\k45}Some{\k41}times {\k33}I {\k33}fee{\k45}~l {\k60}like
+Comment: 1,0:00:38.27,0:00:40.39,Default,,0,0,0,karaoke,{\k11}My{\k30}~ {\k33}on{\k33}ly {\k15}frie{\k78}~nd
+Comment: 1,0:00:40.56,0:00:43.81,Default,,0,0,0,karaoke,{\k33}Is {\k26}the {\k45}ci{\k33}ty {\k33}I {\k75}live {\k67}in
+Comment: 1,0:00:43.82,0:00:46.96,Default,,0,0,0,karaoke,{\k18}The {\k52}Ci{\k37}ty {\k30}of {\k18}A{\k48}~n{\k97}gels
+Comment: 1,0:00:47.01,0:00:49.66,Default,,0,0,0,karaoke,{\k45}Lone{\k33}ly {\k33}as {\k15}I{\k56}~ {\k71}am
+Comment: 1,0:00:49.67,0:00:54.42,Default,,0,0,0,karaoke,{\k33}To{\k45}ge{\k37}ther {\k26}we {\k322}cry
+Comment: 1,0:00:58.52,0:01:01.66,Default,,0,0,0,karaoke,{\k33}I {\k45}drive {\k33}on {\k26}her {\k90}streets {\k75}’cause
+Comment: 1,0:01:01.71,0:01:04.36,Default,,0,0,0,karaoke,{\k48}She’s {\k37}my {\k33}com{\k18}pa{\k52}~{\k63}nion
+Comment: 1,0:01:04.37,0:01:07.21,Default,,0,0,0,karaoke,{\k26}I {\k48}walk {\k33}through {\k33}her {\k75}hills {\k56}’cause
+Comment: 1,0:01:07.22,0:01:09.76,Default,,0,0,0,karaoke,{\k33}She {\k41}knows {\k26}who {\k41}I {\k15}a{\k86}~m
+Comment: 1,0:01:10.07,0:01:13.06,Default,,0,0,0,karaoke,{\k37}She {\k41}sees {\k33}my {\k37}good {\k71}deeds {\k67}and
+Comment: 1,0:01:13.07,0:01:16.02,Default,,0,0,0,karaoke,{\k30}She {\k41}kis{\k41}ses {\k30}me {\k18}wi{\k48}~n{\k75}dy
+Comment: 1,0:01:16.18,0:01:18.76,Default,,0,0,0,karaoke,{\k56}I {\k30}ne{\k30}ver {\k15}wo{\k52}~r{\k63}ry
+Comment: 1,0:01:18.73,0:01:23.67,Default,,0,0,0,karaoke,{\k41}Now {\k37}that {\k37}is {\k33}a {\k333}lie
+Comment: 1,0:01:27.69,0:01:31.21,Default,,0,0,0,karaoke,{\k18}I {\k18}don’t {\k15}e{\k22}ver {\k33}wan{\k33}na {\k11}fee{\k187}~l
+Comment: 1,0:01:31.26,0:01:33.31,Default,,0,0,0,karaoke,{\k37}Like {\k33}I {\k37}did {\k33}that {\k52}day
+Comment: 1,0:01:33.36,0:01:36.87,Default,,0,0,0,karaoke,{\k18}Take {\k15}me {\k15}to {\k22}the {\k33}place {\k37}I {\k11}lo{\k187}~ve
+Comment: 1,0:01:36.92,0:01:38.97,Default,,0,0,0,karaoke,{\k37}Take {\k33}me {\k33}all {\k22}the {\k67}way
+Comment: 1,0:01:39.02,0:01:42.49,Default,,0,0,0,karaoke,{\k22}I {\k15}don’t {\k15}e{\k18}ver {\k33}wan{\k33}na {\k11}fee{\k187}~l
+Comment: 1,0:01:42.54,0:01:44.63,Default,,0,0,0,karaoke,{\k37}Like {\k33}I {\k37}did {\k37}that {\k52}day
+Comment: 1,0:01:44.68,0:01:48.19,Default,,0,0,0,karaoke,{\k18}Take {\k15}me {\k15}to {\k22}the {\k33}place {\k33}I {\k11}lo{\k191}~ve
+Comment: 1,0:01:48.24,0:01:53.18,Default,,0,0,0,karaoke,{\k37}Take {\k33}me {\k33}all {\k30}the {\k172}way, {\k176}yeah
+Comment: 1,0:01:53.57,0:01:57.04,Default,,0,0,0,karaoke,{\k11}Yeah{\k56}~ {\k270}yeah
+Comment: 1,0:02:01.48,0:02:04.32,Default,,0,0,0,karaoke,{\k30}It’s {\k37}hard {\k37}to {\k30}be{\k75}lieve {\k63}that
+Comment: 1,0:02:04.33,0:02:07.32,Default,,0,0,0,karaoke,{\k33}There’s {\k37}no{\k37}bo{\k33}dy {\k22}ou{\k48}~t {\k75}there
+Comment: 1,0:02:07.37,0:02:09.61,Default,,0,0,0,karaoke,{\k11}It’s {\k41}hard {\k37}to {\k30}be{\k93}lieve
+Comment: 1,0:02:10.07,0:02:12.46,Default,,0,0,0,karaoke,{\k33}That {\k37}I’m {\k33}all {\k33}a{\k15}lo{\k75}~ne
+Comment: 1,0:02:12.92,0:02:15.79,Default,,0,0,0,karaoke,{\k33}At {\k41}least {\k33}I {\k37}have {\k71}her {\k60}love
+Comment: 1,0:02:15.81,0:02:18.72,Default,,0,0,0,karaoke,{\k33}The {\k37}ci{\k33}ty {\k33}she {\k26}lo{\k45}~ves {\k71}me
+Comment: 1,0:02:18.92,0:02:21.46,Default,,0,0,0,karaoke,{\k45}Lone{\k33}ly {\k33}as {\k15}I{\k56}~ {\k60}am
+Comment: 1,0:02:21.43,0:02:25.92,Default,,0,0,0,karaoke,{\k33}To{\k45}ge{\k33}ther {\k26}we {\k300}cry
+Comment: 1,0:02:30.21,0:02:33.64,Default,,0,0,0,karaoke,{\k22}I {\k18}don’t {\k15}e{\k18}ver {\k33}wan{\k33}na {\k11}fee{\k180}~l
+Comment: 1,0:02:33.81,0:02:35.82,Default,,0,0,0,karaoke,{\k33}Like {\k30}I {\k37}did {\k33}that {\k56}day
+Comment: 1,0:02:35.87,0:02:39.31,Default,,0,0,0,karaoke,{\k15}Take {\k15}me {\k15}to {\k22}the {\k33}place {\k37}I {\k11}lo{\k183}~ve
+Comment: 1,0:02:39.36,0:02:41.41,Default,,0,0,0,karaoke,{\k37}Take {\k33}me {\k33}all {\k18}the {\k71}way
+Comment: 1,0:02:41.42,0:02:44.93,Default,,0,0,0,karaoke,{\k22}I {\k18}don’t {\k15}e{\k18}ver {\k33}wan{\k37}na {\k11}fee{\k183}~l
+Comment: 1,0:02:44.98,0:02:47.11,Default,,0,0,0,karaoke,{\k41}Like {\k33}I {\k37}did {\k37}that {\k52}day
+Comment: 1,0:02:47.16,0:02:50.44,Default,,0,0,0,karaoke,{\k15}Take {\k18}me {\k11}to {\k26}the {\k33}place {\k33}I {\k11}lo{\k168}~ve
+Comment: 1,0:02:50.72,0:02:57.94,Default,,0,0,0,karaoke,{\k33}Take {\k33}me {\k37}all {\k33}the {\k67}way{\k105}~, {\k108}yeah{\k63}~ {\k75}yeah{\k41}~ {\k15}yeah{\k97}~
+Comment: 1,0:02:58.37,0:03:03.12,Default,,0,0,0,karaoke,{\k71}Oh{\k33}~ {\k67}Lord {\k33}no {\k22}no{\k48}~ {\k71}yeah{\k33}~ {\k15}yeah{\k67}~
+Comment: 1,0:03:03.84,0:03:04.92,Default,,0,0,0,karaoke,{\k56}Lo{\k41}~ve
+Comment: 1,0:03:04.93,0:03:05.97,Default,,0,0,0,karaoke,{\k67}Me {\k26}I
+Comment: 1,0:03:05.94,0:03:09.76,Default,,0,0,0,karaoke,{\k18}Say{\k52}~ {\k52}yeah{\k52}~ {\k18}yeah{\k176}~
+Comment: 1,0:03:11.12,0:03:12.83,Default,,0,0,0,karaoke,{\k33}One {\k127}time
+Comment: 1,0:03:14.94,0:03:18.04,Default,,0,0,0,karaoke,{\k18}Un{\k15}der {\k15}the {\k52}bridge {\k37}down{\k22}to{\k138}~wn
+Comment: 1,0:03:18.06,0:03:20.41,Default,,0,0,0,karaoke,{\k30}Is {\k33}where {\k33}I {\k33}drew {\k33}some {\k60}blood
+Comment: 1,0:03:20.38,0:03:23.48,Default,,0,0,0,karaoke,{\k18}Un{\k15}der {\k15}the {\k52}bridge {\k37}down{\k18}to{\k142}~wn
+Comment: 1,0:03:23.53,0:03:25.77,Default,,0,0,0,karaoke,{\k30}I {\k41}could {\k30}not {\k30}get {\k22}e{\k60}nough
+Comment: 1,0:03:25.93,0:03:28.99,Default,,0,0,0,karaoke,{\k18}Un{\k15}der {\k15}the {\k52}bridge {\k33}down{\k22}to{\k138}~wn
+Comment: 1,0:03:29.01,0:03:31.39,Default,,0,0,0,karaoke,{\k33}For{\k33}got {\k37}a{\k30}bout {\k33}my {\k15}lo{\k45}~ve
+Comment: 1,0:03:31.37,0:03:34.36,Default,,0,0,0,karaoke,{\k18}Un{\k15}der {\k15}the {\k48}bridge {\k37}down{\k18}to{\k135}~wn
+Comment: 1,0:03:34.37,0:03:41.78,Default,,0,0,0,karaoke,{\k33}I {\k33}gave {\k33}my {\k37}life {\k30}a{\k176}way, {\k97}yeah{\k71}~ {\k52}yeah{\k48}~ {\k26}yeah{\k90}~
+Comment: 1,0:03:42.17,0:03:47.07,Default,,0,0,0,karaoke,{\k67}Oh{\k33}~ {\k67}Lord {\k33}no {\k37}no {\k30}no {\k56}yeah{\k45}~ {\k18}yeah{\k90}~
+Comment: 1,0:03:47.57,0:03:53.33,Default,,0,0,0,karaoke,{\k75}We{\k33}~ll {\k67}Lord {\k30}I {\k33}said {\k37}oh {\k67}yeah{\k33}~ {\k18}yeah{\k168}~
+Comment: 1,0:03:54.66,0:03:55.51,Default,,0,0,0,karaoke,{\k11}Where {\k33}I’ll {\k30}stay
+Dialogue: 1,0:00:28.56,0:00:31.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Some{\k41}times {\k41}I {\k37}fee{\k41}~l {\k30}like
+Dialogue: 1,0:00:30.99,0:00:35.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k11}do{\k30}~n’t {\k41}have {\k37}a {\k26}pa{\k41}~rt{\k97}ner
+Dialogue: 1,0:00:34.67,0:00:38.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Some{\k41}times {\k33}I {\k33}fee{\k45}~l {\k60}like
+Dialogue: 1,0:00:37.37,0:00:40.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}My{\k30}~ {\k33}on{\k33}ly {\k15}frie{\k78}~nd
+Dialogue: 1,0:00:39.66,0:00:43.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Is {\k26}the {\k45}ci{\k33}ty {\k33}I {\k75}live {\k67}in
+Dialogue: 1,0:00:42.92,0:00:46.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k52}Ci{\k37}ty {\k30}of {\k18}A{\k48}~n{\k97}gels
+Dialogue: 1,0:00:46.11,0:00:49.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Lone{\k33}ly {\k33}as {\k15}I{\k56}~ {\k71}am
+Dialogue: 1,0:00:48.77,0:00:54.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}To{\k45}ge{\k37}ther {\k26}we {\k322}cry
+Dialogue: 1,0:00:57.62,0:01:01.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k45}drive {\k33}on {\k26}her {\k90}streets {\k75}’cause
+Dialogue: 1,0:01:00.81,0:01:04.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}She’s {\k37}my {\k33}com{\k18}pa{\k52}~{\k63}nion
+Dialogue: 1,0:01:03.47,0:01:07.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k48}walk {\k33}through {\k33}her {\k75}hills {\k56}’cause
+Dialogue: 1,0:01:06.32,0:01:09.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}She {\k41}knows {\k26}who {\k41}I {\k15}a{\k86}~m
+Dialogue: 1,0:01:09.17,0:01:13.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}She {\k41}sees {\k33}my {\k37}good {\k71}deeds {\k67}and
+Dialogue: 1,0:01:12.17,0:01:16.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}She {\k41}kis{\k41}ses {\k30}me {\k18}wi{\k48}~n{\k75}dy
+Dialogue: 1,0:01:15.28,0:01:18.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}I {\k30}ne{\k30}ver {\k15}wo{\k52}~r{\k63}ry
+Dialogue: 1,0:01:17.83,0:01:23.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Now {\k37}that {\k37}is {\k33}a {\k333}lie
+Dialogue: 1,0:01:26.79,0:01:31.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}don’t {\k15}e{\k22}ver {\k33}wan{\k33}na {\k11}fee{\k187}~l
+Dialogue: 1,0:01:30.36,0:01:33.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Like {\k33}I {\k37}did {\k33}that {\k52}day
+Dialogue: 1,0:01:32.46,0:01:36.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Take {\k15}me {\k15}to {\k22}the {\k33}place {\k37}I {\k11}lo{\k187}~ve
+Dialogue: 1,0:01:36.02,0:01:38.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Take {\k33}me {\k33}all {\k22}the {\k67}way
+Dialogue: 1,0:01:38.12,0:01:42.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k15}don’t {\k15}e{\k18}ver {\k33}wan{\k33}na {\k11}fee{\k187}~l
+Dialogue: 1,0:01:41.64,0:01:44.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Like {\k33}I {\k37}did {\k37}that {\k52}day
+Dialogue: 1,0:01:43.78,0:01:48.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Take {\k15}me {\k15}to {\k22}the {\k33}place {\k33}I {\k11}lo{\k191}~ve
+Dialogue: 1,0:01:47.34,0:01:53.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Take {\k33}me {\k33}all {\k30}the {\k172}way, {\k176}yeah
+Dialogue: 1,0:01:52.67,0:01:57.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Yeah{\k56}~ {\k270}yeah
+Dialogue: 1,0:02:00.58,0:02:04.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It’s {\k37}hard {\k37}to {\k30}be{\k75}lieve {\k63}that
+Dialogue: 1,0:02:03.43,0:02:07.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}There’s {\k37}no{\k37}bo{\k33}dy {\k22}ou{\k48}~t {\k75}there
+Dialogue: 1,0:02:06.47,0:02:09.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It’s {\k41}hard {\k37}to {\k30}be{\k93}lieve
+Dialogue: 1,0:02:09.17,0:02:12.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}That {\k37}I’m {\k33}all {\k33}a{\k15}lo{\k75}~ne
+Dialogue: 1,0:02:12.02,0:02:15.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}At {\k41}least {\k33}I {\k37}have {\k71}her {\k60}love
+Dialogue: 1,0:02:14.91,0:02:18.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k37}ci{\k33}ty {\k33}she {\k26}lo{\k45}~ves {\k71}me
+Dialogue: 1,0:02:18.02,0:02:21.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Lone{\k33}ly {\k33}as {\k15}I{\k56}~ {\k60}am
+Dialogue: 1,0:02:20.53,0:02:25.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}To{\k45}ge{\k33}ther {\k26}we {\k300}cry
+Dialogue: 1,0:02:29.31,0:02:33.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k18}don’t {\k15}e{\k18}ver {\k33}wan{\k33}na {\k11}fee{\k180}~l
+Dialogue: 1,0:02:32.91,0:02:35.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Like {\k30}I {\k37}did {\k33}that {\k56}day
+Dialogue: 1,0:02:34.97,0:02:39.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Take {\k15}me {\k15}to {\k22}the {\k33}place {\k37}I {\k11}lo{\k183}~ve
+Dialogue: 1,0:02:38.46,0:02:41.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Take {\k33}me {\k33}all {\k18}the {\k71}way
+Dialogue: 1,0:02:40.52,0:02:44.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k18}don’t {\k15}e{\k18}ver {\k33}wan{\k37}na {\k11}fee{\k183}~l
+Dialogue: 1,0:02:44.08,0:02:47.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Like {\k33}I {\k37}did {\k37}that {\k52}day
+Dialogue: 1,0:02:46.26,0:02:50.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Take {\k18}me {\k11}to {\k26}the {\k33}place {\k33}I {\k11}lo{\k168}~ve
+Dialogue: 1,0:02:49.82,0:02:57.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Take {\k33}me {\k37}all {\k33}the {\k67}way{\k105}~, {\k108}yeah{\k63}~ {\k75}yeah{\k41}~ {\k15}yeah{\k97}~
+Dialogue: 1,0:02:57.47,0:03:03.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Oh{\k33}~ {\k67}Lord {\k33}no {\k22}no{\k48}~ {\k71}yeah{\k33}~ {\k15}yeah{\k67}~
+Dialogue: 1,0:03:02.94,0:03:04.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Lo{\k41}~ve
+Dialogue: 1,0:03:04.03,0:03:05.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Me {\k26}I
+Dialogue: 1,0:03:05.04,0:03:09.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Say{\k52}~ {\k52}yeah{\k52}~ {\k18}yeah{\k176}~
+Dialogue: 1,0:03:10.22,0:03:12.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}One {\k127}time
+Dialogue: 1,0:03:14.04,0:03:18.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Un{\k15}der {\k15}the {\k52}bridge {\k37}down{\k22}to{\k138}~wn
+Dialogue: 1,0:03:17.16,0:03:20.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Is {\k33}where {\k33}I {\k33}drew {\k33}some {\k60}blood
+Dialogue: 1,0:03:19.48,0:03:23.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Un{\k15}der {\k15}the {\k52}bridge {\k37}down{\k18}to{\k142}~wn
+Dialogue: 1,0:03:22.63,0:03:25.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k41}could {\k30}not {\k30}get {\k22}e{\k60}nough
+Dialogue: 1,0:03:25.03,0:03:28.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Un{\k15}der {\k15}the {\k52}bridge {\k33}down{\k22}to{\k138}~wn
+Dialogue: 1,0:03:28.11,0:03:31.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}For{\k33}got {\k37}a{\k30}bout {\k33}my {\k15}lo{\k45}~ve
+Dialogue: 1,0:03:30.47,0:03:34.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Un{\k15}der {\k15}the {\k48}bridge {\k37}down{\k18}to{\k135}~wn
+Dialogue: 1,0:03:33.47,0:03:41.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k33}gave {\k33}my {\k37}life {\k30}a{\k176}way, {\k97}yeah{\k71}~ {\k52}yeah{\k48}~ {\k26}yeah{\k90}~
+Dialogue: 1,0:03:41.27,0:03:47.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Oh{\k33}~ {\k67}Lord {\k33}no {\k37}no {\k30}no {\k56}yeah{\k45}~ {\k18}yeah{\k90}~
+Dialogue: 1,0:03:46.67,0:03:53.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}We{\k33}~ll {\k67}Lord {\k30}I {\k33}said {\k37}oh {\k67}yeah{\k33}~ {\k18}yeah{\k168}~
+Dialogue: 1,0:03:53.76,0:03:55.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Where {\k33}I’ll {\k30}stay

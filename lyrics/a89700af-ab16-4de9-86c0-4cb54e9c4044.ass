@@ -1,0 +1,172 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Friday
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.30,0:00:19.40,Default,,0,0,0,karaoke,{\k13}7{\k20}~ {\k26}A{\k20}M {\k13}wak{\k20}in’ {\k13}up {\k20}in {\k13}the {\k26}mor{\k13}ning
+Comment: 1,0:00:19.44,0:00:21.55,Default,,0,0,0,karaoke,{\k13}Got{\k20}ta {\k20}be {\k26}fresh, {\k13}got{\k20}ta {\k20}go {\k26}down{\k40}stairs
+Comment: 1,0:00:21.58,0:00:23.69,Default,,0,0,0,karaoke,{\k13}Got{\k13}ta {\k13}have {\k13}my {\k26}bowl, {\k13}got{\k13}ta {\k20}have {\k20}ce{\k20}re{\k33}al
+Comment: 1,0:00:23.72,0:00:25.90,Default,,0,0,0,karaoke,{\k13}See{\k13}in’ {\k13}ev{\k20}ery{\k20}thing, {\k20}the {\k33}time {\k26}is {\k33}go{\k13}in’
+Comment: 1,0:00:25.87,0:00:28.24,Default,,0,0,0,karaoke,{\k26}Tick{\k20}in’ {\k20}on {\k20}and {\k20}on, {\k13}ev{\k13}ery{\k13}bod{\k20}y’s {\k26}rush{\k33}in’
+Comment: 1,0:00:28.28,0:00:30.85,Default,,0,0,0,karaoke,{\k13}Got{\k13}ta {\k26}get {\k20}down {\k33}to {\k33}the {\k40}bus {\k66}stop
+Comment: 1,0:00:30.95,0:00:34.34,Default,,0,0,0,karaoke,{\k13}Got{\k13}ta {\k33}catch {\k26}my {\k46}bus, {\k20}I {\k26}see {\k33}my {\k33}fri{\k80}ends
+Comment: 1,0:00:34.44,0:00:36.55,Default,,0,0,0,karaoke,{\k26}Kick{\k26}in’ {\k26}in {\k33}the {\k46}front {\k40}seat
+Comment: 1,0:00:36.58,0:00:38.89,Default,,0,0,0,karaoke,{\k26}Sit{\k33}tin’ {\k26}in {\k26}the {\k40}back {\k66}seat
+Comment: 1,0:00:38.99,0:00:40.70,Default,,0,0,0,karaoke,{\k13}Got{\k13}ta {\k20}make {\k33}my {\k46}mind {\k33}up
+Comment: 1,0:00:40.73,0:00:43.98,Default,,0,0,0,karaoke,{\k40}Which {\k53}seat {\k53}can {\k60}I {\k107}take?
+Comment: 1,0:00:44.68,0:00:47.19,Default,,0,0,0,karaoke,{\k46}It’s {\k53}Fri{\k53}day, {\k53}Fri{\k33}day
+Comment: 1,0:00:47.23,0:00:49.60,Default,,0,0,0,karaoke,{\k13}Got{\k20}ta {\k26}get {\k26}down {\k26}on {\k40}Fri{\k33}day{\k40}~
+Comment: 1,0:00:49.64,0:00:53.75,Default,,0,0,0,karaoke,{\k20}Ev{\k20}ery{\k20}bod{\k20}y’s {\k13}look{\k13}in’ {\k33}for{\k20}ward {\k20}to {\k13}the {\k60}week{\k53}end, {\k53}week{\k40}end
+Comment: 1,0:00:53.79,0:00:55.83,Default,,0,0,0,karaoke,{\k46}Fri{\k46}day, {\k53}Fri{\k46}day
+Comment: 1,0:00:55.86,0:00:58.24,Default,,0,0,0,karaoke,{\k20}Get{\k33}tin’ {\k26}down {\k26}on {\k46}Fri{\k73}day
+Comment: 1,0:00:58.27,0:01:02.32,Default,,0,0,0,karaoke,{\k20}Ev{\k20}ery{\k20}bod{\k20}y’s {\k26}look{\k26}in’ {\k26}for{\k26}ward {\k46}to {\k53}the {\k60}week{\k46}end
+Comment: 1,0:01:02.36,0:01:04.40,Default,,0,0,0,karaoke,{\k20}Par{\k26}ty{\k26}in’, {\k20}par{\k26}ty{\k73}in’
+Comment: 1,0:01:04.50,0:01:06.48,Default,,0,0,0,karaoke,{\k20}Par{\k26}ty{\k33}in’, {\k26}par{\k20}ty{\k60}in’
+Comment: 1,0:01:06.58,0:01:08.55,Default,,0,0,0,karaoke,{\k53}Fun, {\k46}fun, {\k60}fun, {\k26}fun
+Comment: 1,0:01:08.59,0:01:11.16,Default,,0,0,0,karaoke,{\k33}Look{\k26}in’ {\k26}for{\k40}ward {\k20}to {\k26}the {\k33}week{\k40}end
+Comment: 1,0:01:11.13,0:01:12.97,Default,,0,0,0,karaoke,{\k13}7{\k13}:{\k13}4{\k13}5 {\k13}we{\k13}’re {\k13}dri{\k13}vin’ {\k13}on {\k13}the {\k26}high{\k13}way
+Comment: 1,0:01:12.94,0:01:15.11,Default,,0,0,0,karaoke,{\k13}Crui{\k20}sin’ {\k20}so {\k33}fast, {\k26}I {\k20}want {\k20}time {\k20}to {\k33}fly
+Comment: 1,0:01:15.15,0:01:17.32,Default,,0,0,0,karaoke,{\k53}Fun, {\k53}fun, {\k26}think {\k13}ab{\k20}out {\k40}fun
+Comment: 1,0:01:17.36,0:01:19.60,Default,,0,0,0,karaoke,{\k46}You {\k46}know {\k26}what {\k33}it {\k60}is
+Comment: 1,0:01:19.70,0:01:21.34,Default,,0,0,0,karaoke,{\k20}I {\k26}got {\k33}this, {\k26}you {\k26}got {\k20}this
+Comment: 1,0:01:21.31,0:01:23.82,Default,,0,0,0,karaoke,{\k26}My {\k26}friend {\k26}is {\k26}by {\k33}my {\k100}right
+Comment: 1,0:01:23.99,0:01:25.83,Default,,0,0,0,karaoke,{\k26}I {\k26}got {\k26}this, {\k26}you {\k26}got {\k40}this
+Comment: 1,0:01:25.86,0:01:28.04,Default,,0,0,0,karaoke,{\k46}Now {\k60}you {\k53}know {\k46}it
+Comment: 1,0:01:28.07,0:01:30.04,Default,,0,0,0,karaoke,{\k26}Kick{\k20}in’ {\k20}in {\k26}the {\k53}front {\k40}seat
+Comment: 1,0:01:30.08,0:01:32.46,Default,,0,0,0,karaoke,{\k26}Sit{\k26}tin’ {\k26}in {\k26}the {\k46}back {\k73}seat
+Comment: 1,0:01:32.56,0:01:34.26,Default,,0,0,0,karaoke,{\k13}Got{\k13}ta {\k26}make {\k26}my {\k46}mind {\k33}up
+Comment: 1,0:01:34.30,0:01:37.48,Default,,0,0,0,karaoke,{\k40}Which {\k46}seat {\k53}can {\k46}I {\k120}take?
+Comment: 1,0:01:38.25,0:01:40.83,Default,,0,0,0,karaoke,{\k46}It’s {\k46}Fri{\k53}day, {\k53}Fri{\k46}day
+Comment: 1,0:01:40.86,0:01:43.17,Default,,0,0,0,karaoke,{\k13}Got{\k13}ta {\k26}get {\k26}down {\k33}on {\k40}Fri{\k66}day
+Comment: 1,0:01:43.20,0:01:47.19,Default,,0,0,0,karaoke,{\k20}Ev{\k20}ery{\k20}bod{\k26}y’s {\k13}look{\k13}in’ {\k20}for{\k33}ward {\k13}to {\k20}the {\k46}week{\k53}end, {\k53}week{\k33}end
+Comment: 1,0:01:47.22,0:01:49.46,Default,,0,0,0,karaoke,{\k53}Fri{\k53}day, {\k60}Fri{\k46}day
+Comment: 1,0:01:49.50,0:01:51.81,Default,,0,0,0,karaoke,{\k20}Get{\k26}tin’ {\k26}down {\k26}on {\k53}Fri{\k66}day
+Comment: 1,0:01:51.84,0:01:55.82,Default,,0,0,0,karaoke,{\k13}Ev{\k20}ery{\k20}bod{\k26}y’s {\k26}look{\k26}in’ {\k26}for{\k26}ward {\k46}to {\k53}the {\k60}week{\k40}end
+Comment: 1,0:01:55.86,0:01:57.97,Default,,0,0,0,karaoke,{\k26}Par{\k20}ty{\k33}in’, {\k26}par{\k26}ty{\k66}in’
+Comment: 1,0:01:58.00,0:02:00.11,Default,,0,0,0,karaoke,{\k26}Par{\k20}ty{\k33}in’, {\k26}par{\k26}ty{\k66}in’
+Comment: 1,0:02:00.21,0:02:02.18,Default,,0,0,0,karaoke,{\k46}Fun, {\k53}fun, {\k53}fun, {\k33}fun
+Comment: 1,0:02:02.22,0:02:04.66,Default,,0,0,0,karaoke,{\k26}Look{\k33}in’ {\k26}for{\k26}ward {\k26}to {\k26}the {\k46}week{\k20}end
+Comment: 1,0:02:04.63,0:02:13.17,Default,,0,0,0,karaoke,{\k40}Yes{\k53}ter{\k46}day {\k26}was {\k53}Thurs{\k60}day, {\k46}Thurs{\k80}day {\k60}to{\k53}day {\k53}is{\k26}~ {\k53}Fri{\k53}day, {\k53}Fri{\k80}day
+Comment: 1,0:02:13.27,0:02:16.38,Default,,0,0,0,karaoke,{\k40}We, {\k40}we, {\k46}we, {\k33}so {\k26}ex{\k46}ci{\k66}ted
+Comment: 1,0:02:16.41,0:02:18.52,Default,,0,0,0,karaoke,{\k33}We {\k33}so {\k26}ex{\k40}ci{\k66}ted
+Comment: 1,0:02:18.56,0:02:21.67,Default,,0,0,0,karaoke,{\k26}We {\k33}gon{\k20}na {\k26}have {\k26}a {\k53}ball {\k53}to{\k60}day
+Comment: 1,0:02:21.70,0:02:23.88,Default,,0,0,0,karaoke,{\k26}To{\k40}mor{\k20}row {\k26}is {\k33}Sat{\k20}ur{\k40}day
+Comment: 1,0:02:23.91,0:02:27.03,Default,,0,0,0,karaoke,{\k26}And {\k33}Sun{\k53}day {\k26}comes {\k26}af{\k26}ter{\k107}wards
+Comment: 1,0:02:27.93,0:02:30.24,Default,,0,0,0,karaoke,{\k33}I {\k20}don’t {\k26}want {\k26}this {\k26}week{\k33}end {\k26}to {\k26}end
+Comment: 1,0:02:30.27,0:02:32.38,Default,,0,0,0,karaoke,{\k33}R{\k33}-B {\k20}Re{\k33}bec{\k26}ca {\k53}Black
+Comment: 1,0:02:32.48,0:02:35.20,Default,,0,0,0,karaoke,{\k20}So {\k20}chill{\k20}in’ {\k13}in {\k20}the {\k20}front{\k53}seat {\k13}in {\k20}the {\k26}back {\k33}seat
+Comment: 1,0:02:35.23,0:02:38.94,Default,,0,0,0,karaoke,{\k20}I’m {\k33}driv{\k26}in’, {\k20}crus{\k53}in’ {\k53}fast {\k53}lane, {\k26}swit{\k26}chin’ {\k46}lanes
+Comment: 1,0:02:38.98,0:02:40.75,Default,,0,0,0,karaoke,{\k13}Wit’ {\k13}a {\k20}car {\k13}up {\k13}on {\k13}my {\k80}side
+Comment: 1,0:02:40.92,0:02:43.30,Default,,0,0,0,karaoke,{\k13}Pass{\k20}in’ {\k26}by {\k20}is {\k20}a {\k26}school {\k26}bus {\k26}in {\k13}front {\k13}of {\k20}me
+Comment: 1,0:02:43.33,0:02:45.11,Default,,0,0,0,karaoke,{\k26}Makes {\k20}tick {\k26}tock, {\k26}tick {\k26}tock, {\k13}wan{\k13}na {\k13}scream
+Comment: 1,0:02:45.07,0:02:47.31,Default,,0,0,0,karaoke,{\k26}Check {\k20}my {\k26}time, {\k13}it’s {\k26}Fri{\k20}day, {\k20}it’s {\k20}a {\k20}week{\k20}end
+Comment: 1,0:02:47.35,0:02:49.26,Default,,0,0,0,karaoke,{\k13}We {\k13}gon{\k13}na {\k33}have {\k33}fun, {\k13}c’{\k26}mon, {\k13}c’{\k13}mon, {\k6}y’all
+Comment: 1,0:02:49.22,0:02:51.47,Default,,0,0,0,karaoke,{\k20}It’s {\k53}Fri{\k53}day, {\k53}Fri{\k33}day
+Comment: 1,0:02:51.50,0:02:53.88,Default,,0,0,0,karaoke,{\k13}Got{\k13}ta {\k33}get {\k26}down {\k26}on {\k53}Fri{\k60}day
+Comment: 1,0:02:53.91,0:02:57.96,Default,,0,0,0,karaoke,{\k13}Ev{\k20}ery{\k20}bod{\k33}y’s {\k13}look{\k13}in’ {\k26}for{\k26}ward {\k13}to {\k13}the {\k53}week{\k53}end, {\k53}week{\k40}end
+Comment: 1,0:02:57.99,0:03:00.10,Default,,0,0,0,karaoke,{\k53}Fri{\k53}day, {\k46}Fri{\k46}day
+Comment: 1,0:03:00.14,0:03:02.45,Default,,0,0,0,karaoke,{\k26}Get{\k26}tin’ {\k26}down {\k26}on {\k53}Fri{\k60}day
+Comment: 1,0:03:02.48,0:03:06.53,Default,,0,0,0,karaoke,{\k13}Ev{\k20}ery{\k26}bod{\k26}y’s {\k26}look{\k26}in’ {\k26}for{\k26}ward {\k53}to {\k53}the {\k53}week{\k40}end
+Comment: 1,0:03:06.57,0:03:08.61,Default,,0,0,0,karaoke,{\k26}Par{\k26}ty{\k26}in’, {\k26}par{\k26}ty{\k60}in’
+Comment: 1,0:03:08.71,0:03:10.75,Default,,0,0,0,karaoke,{\k26}Par{\k26}ty{\k26}in’, {\k26}par{\k26}ty{\k60}in’
+Comment: 1,0:03:10.85,0:03:12.96,Default,,0,0,0,karaoke,{\k53}Fun, {\k53}fun, {\k53}fun, {\k40}fun
+Comment: 1,0:03:12.99,0:03:14.70,Default,,0,0,0,karaoke,{\k26}Look{\k33}in’ {\k26}for{\k26}ward {\k26}to {\k20}the
+Comment: 1,0:03:14.67,0:03:17.18,Default,,0,0,0,karaoke,{\k53}It’s {\k53}Fri{\k40}day, {\k53}fri{\k40}day
+Comment: 1,0:03:17.21,0:03:19.59,Default,,0,0,0,karaoke,{\k13}Got{\k13}ta {\k26}get {\k33}down {\k26}on {\k53}Fri{\k60}day
+Comment: 1,0:03:19.62,0:03:23.61,Default,,0,0,0,karaoke,{\k13}Ev{\k20}ery{\k20}bod{\k26}y’s {\k13}look{\k13}in’ {\k26}for{\k26}ward {\k13}to {\k13}the {\k60}week{\k46}end, {\k66}week{\k26}end
+Comment: 1,0:03:23.64,0:03:25.75,Default,,0,0,0,karaoke,{\k53}Fri{\k53}day, {\k60}Fri{\k33}day
+Comment: 1,0:03:25.78,0:03:28.16,Default,,0,0,0,karaoke,{\k26}Get{\k26}tin’ {\k26}down {\k26}on {\k53}Fri{\k66}day
+Comment: 1,0:03:28.26,0:03:32.18,Default,,0,0,0,karaoke,{\k13}Ev{\k20}ery{\k20}bod{\k26}y’s {\k26}look{\k26}in’ {\k26}for{\k26}ward {\k53}to {\k53}the {\k53}week{\k33}end
+Comment: 1,0:03:32.21,0:03:34.32,Default,,0,0,0,karaoke,{\k26}Par{\k26}ty{\k33}in’, {\k26}par{\k26}ty{\k60}in’
+Comment: 1,0:03:34.42,0:03:36.46,Default,,0,0,0,karaoke,{\k26}Par{\k26}ty{\k26}in’, {\k26}par{\k26}ty{\k60}in’
+Comment: 1,0:03:36.56,0:03:38.67,Default,,0,0,0,karaoke,{\k53}Fun, {\k53}fun, {\k53}fun, {\k40}fun
+Comment: 1,0:03:38.71,0:03:41.48,Default,,0,0,0,karaoke,{\k26}Look{\k26}in’ {\k26}for{\k26}ward {\k26}to {\k26}the {\k53}week{\k53}end
+Dialogue: 1,0:00:16.40,0:00:19.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}7{\k20}~ {\k26}A{\k20}M {\k13}wak{\k20}in’ {\k13}up {\k20}in {\k13}the {\k26}mor{\k13}ning
+Dialogue: 1,0:00:18.54,0:00:21.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Got{\k20}ta {\k20}be {\k26}fresh, {\k13}got{\k20}ta {\k20}go {\k26}down{\k40}stairs
+Dialogue: 1,0:00:20.68,0:00:23.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Got{\k13}ta {\k13}have {\k13}my {\k26}bowl, {\k13}got{\k13}ta {\k20}have {\k20}ce{\k20}re{\k33}al
+Dialogue: 1,0:00:22.82,0:00:25.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}See{\k13}in’ {\k13}ev{\k20}ery{\k20}thing, {\k20}the {\k33}time {\k26}is {\k33}go{\k13}in’
+Dialogue: 1,0:00:24.97,0:00:28.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Tick{\k20}in’ {\k20}on {\k20}and {\k20}on, {\k13}ev{\k13}ery{\k13}bod{\k20}y’s {\k26}rush{\k33}in’
+Dialogue: 1,0:00:27.38,0:00:30.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Got{\k13}ta {\k26}get {\k20}down {\k33}to {\k33}the {\k40}bus {\k66}stop
+Dialogue: 1,0:00:30.05,0:00:34.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Got{\k13}ta {\k33}catch {\k26}my {\k46}bus, {\k20}I {\k26}see {\k33}my {\k33}fri{\k80}ends
+Dialogue: 1,0:00:33.54,0:00:36.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Kick{\k26}in’ {\k26}in {\k33}the {\k46}front {\k40}seat
+Dialogue: 1,0:00:35.68,0:00:38.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Sit{\k33}tin’ {\k26}in {\k26}the {\k40}back {\k66}seat
+Dialogue: 1,0:00:38.09,0:00:40.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Got{\k13}ta {\k20}make {\k33}my {\k46}mind {\k33}up
+Dialogue: 1,0:00:39.83,0:00:43.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Which {\k53}seat {\k53}can {\k60}I {\k107}take?
+Dialogue: 1,0:00:43.78,0:00:47.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}It’s {\k53}Fri{\k53}day, {\k53}Fri{\k33}day
+Dialogue: 1,0:00:46.33,0:00:49.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Got{\k20}ta {\k26}get {\k26}down {\k26}on {\k40}Fri{\k33}day{\k40}~
+Dialogue: 1,0:00:48.74,0:00:53.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ev{\k20}ery{\k20}bod{\k20}y’s {\k13}look{\k13}in’ {\k33}for{\k20}ward {\k20}to {\k13}the {\k60}week{\k53}end, {\k53}week{\k40}end
+Dialogue: 1,0:00:52.89,0:00:55.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Fri{\k46}day, {\k53}Fri{\k46}day
+Dialogue: 1,0:00:54.96,0:00:58.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Get{\k33}tin’ {\k26}down {\k26}on {\k46}Fri{\k73}day
+Dialogue: 1,0:00:57.37,0:01:02.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ev{\k20}ery{\k20}bod{\k20}y’s {\k26}look{\k26}in’ {\k26}for{\k26}ward {\k46}to {\k53}the {\k60}week{\k46}end
+Dialogue: 1,0:01:01.46,0:01:04.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Par{\k26}ty{\k26}in’, {\k20}par{\k26}ty{\k73}in’
+Dialogue: 1,0:01:03.60,0:01:06.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Par{\k26}ty{\k33}in’, {\k26}par{\k20}ty{\k60}in’
+Dialogue: 1,0:01:05.68,0:01:08.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Fun, {\k46}fun, {\k60}fun, {\k26}fun
+Dialogue: 1,0:01:07.69,0:01:11.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Look{\k26}in’ {\k26}for{\k40}ward {\k20}to {\k26}the {\k33}week{\k40}end
+Dialogue: 1,0:01:10.23,0:01:12.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}7{\k13}:{\k13}4{\k13}5 {\k13}we{\k13}’re {\k13}dri{\k13}vin’ {\k13}on {\k13}the {\k26}high{\k13}way
+Dialogue: 1,0:01:12.04,0:01:15.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Crui{\k20}sin’ {\k20}so {\k33}fast, {\k26}I {\k20}want {\k20}time {\k20}to {\k33}fly
+Dialogue: 1,0:01:14.25,0:01:17.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Fun, {\k53}fun, {\k26}think {\k13}ab{\k20}out {\k40}fun
+Dialogue: 1,0:01:16.46,0:01:19.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}You {\k46}know {\k26}what {\k33}it {\k60}is
+Dialogue: 1,0:01:18.80,0:01:21.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k26}got {\k33}this, {\k26}you {\k26}got {\k20}this
+Dialogue: 1,0:01:20.41,0:01:23.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}My {\k26}friend {\k26}is {\k26}by {\k33}my {\k100}right
+Dialogue: 1,0:01:23.09,0:01:25.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}got {\k26}this, {\k26}you {\k26}got {\k40}this
+Dialogue: 1,0:01:24.96,0:01:28.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Now {\k60}you {\k53}know {\k46}it
+Dialogue: 1,0:01:27.17,0:01:30.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Kick{\k20}in’ {\k20}in {\k26}the {\k53}front {\k40}seat
+Dialogue: 1,0:01:29.18,0:01:32.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Sit{\k26}tin’ {\k26}in {\k26}the {\k46}back {\k73}seat
+Dialogue: 1,0:01:31.66,0:01:34.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Got{\k13}ta {\k26}make {\k26}my {\k46}mind {\k33}up
+Dialogue: 1,0:01:33.40,0:01:37.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Which {\k46}seat {\k53}can {\k46}I {\k120}take?
+Dialogue: 1,0:01:37.35,0:01:40.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}It’s {\k46}Fri{\k53}day, {\k53}Fri{\k46}day
+Dialogue: 1,0:01:39.96,0:01:43.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Got{\k13}ta {\k26}get {\k26}down {\k33}on {\k40}Fri{\k66}day
+Dialogue: 1,0:01:42.30,0:01:47.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ev{\k20}ery{\k20}bod{\k26}y’s {\k13}look{\k13}in’ {\k20}for{\k33}ward {\k13}to {\k20}the {\k46}week{\k53}end, {\k53}week{\k33}end
+Dialogue: 1,0:01:46.32,0:01:49.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Fri{\k53}day, {\k60}Fri{\k46}day
+Dialogue: 1,0:01:48.60,0:01:51.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Get{\k26}tin’ {\k26}down {\k26}on {\k53}Fri{\k66}day
+Dialogue: 1,0:01:50.94,0:01:55.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ev{\k20}ery{\k20}bod{\k26}y’s {\k26}look{\k26}in’ {\k26}for{\k26}ward {\k46}to {\k53}the {\k60}week{\k40}end
+Dialogue: 1,0:01:54.96,0:01:57.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Par{\k20}ty{\k33}in’, {\k26}par{\k26}ty{\k66}in’
+Dialogue: 1,0:01:57.10,0:02:00.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Par{\k20}ty{\k33}in’, {\k26}par{\k26}ty{\k66}in’
+Dialogue: 1,0:01:59.31,0:02:02.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Fun, {\k53}fun, {\k53}fun, {\k33}fun
+Dialogue: 1,0:02:01.32,0:02:04.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look{\k33}in’ {\k26}for{\k26}ward {\k26}to {\k26}the {\k46}week{\k20}end
+Dialogue: 1,0:02:03.73,0:02:13.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Yes{\k53}ter{\k46}day {\k26}was {\k53}Thurs{\k60}day, {\k46}Thurs{\k80}day {\k60}to{\k53}day {\k53}is{\k26}~ {\k53}Fri{\k53}day, {\k53}Fri{\k80}day
+Dialogue: 1,0:02:12.37,0:02:16.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}We, {\k40}we, {\k46}we, {\k33}so {\k26}ex{\k46}ci{\k66}ted
+Dialogue: 1,0:02:15.51,0:02:18.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}We {\k33}so {\k26}ex{\k40}ci{\k66}ted
+Dialogue: 1,0:02:17.66,0:02:21.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We {\k33}gon{\k20}na {\k26}have {\k26}a {\k53}ball {\k53}to{\k60}day
+Dialogue: 1,0:02:20.80,0:02:23.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To{\k40}mor{\k20}row {\k26}is {\k33}Sat{\k20}ur{\k40}day
+Dialogue: 1,0:02:23.01,0:02:27.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k33}Sun{\k53}day {\k26}comes {\k26}af{\k26}ter{\k107}wards
+Dialogue: 1,0:02:27.03,0:02:30.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k20}don’t {\k26}want {\k26}this {\k26}week{\k33}end {\k26}to {\k26}end
+Dialogue: 1,0:02:29.37,0:02:32.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}R{\k33}-B {\k20}Re{\k33}bec{\k26}ca {\k53}Black
+Dialogue: 1,0:02:31.58,0:02:35.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}So {\k20}chill{\k20}in’ {\k13}in {\k20}the {\k20}front{\k53}seat {\k13}in {\k20}the {\k26}back {\k33}seat
+Dialogue: 1,0:02:34.33,0:02:38.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k33}driv{\k26}in’, {\k20}crus{\k53}in’ {\k53}fast {\k53}lane, {\k26}swit{\k26}chin’ {\k46}lanes
+Dialogue: 1,0:02:38.08,0:02:40.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Wit’ {\k13}a {\k20}car {\k13}up {\k13}on {\k13}my {\k80}side
+Dialogue: 1,0:02:40.02,0:02:43.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Pass{\k20}in’ {\k26}by {\k20}is {\k20}a {\k26}school {\k26}bus {\k26}in {\k13}front {\k13}of {\k20}me
+Dialogue: 1,0:02:42.43,0:02:45.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Makes {\k20}tick {\k26}tock, {\k26}tick {\k26}tock, {\k13}wan{\k13}na {\k13}scream
+Dialogue: 1,0:02:44.17,0:02:47.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Check {\k20}my {\k26}time, {\k13}it’s {\k26}Fri{\k20}day, {\k20}it’s {\k20}a {\k20}week{\k20}end
+Dialogue: 1,0:02:46.45,0:02:49.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}We {\k13}gon{\k13}na {\k33}have {\k33}fun, {\k13}c’{\k26}mon, {\k13}c’{\k13}mon, {\k6}y’all
+Dialogue: 1,0:02:48.32,0:02:51.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k53}Fri{\k53}day, {\k53}Fri{\k33}day
+Dialogue: 1,0:02:50.60,0:02:53.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Got{\k13}ta {\k33}get {\k26}down {\k26}on {\k53}Fri{\k60}day
+Dialogue: 1,0:02:53.01,0:02:57.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ev{\k20}ery{\k20}bod{\k33}y’s {\k13}look{\k13}in’ {\k26}for{\k26}ward {\k13}to {\k13}the {\k53}week{\k53}end, {\k53}week{\k40}end
+Dialogue: 1,0:02:57.09,0:03:00.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Fri{\k53}day, {\k46}Fri{\k46}day
+Dialogue: 1,0:02:59.24,0:03:02.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Get{\k26}tin’ {\k26}down {\k26}on {\k53}Fri{\k60}day
+Dialogue: 1,0:03:01.58,0:03:06.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ev{\k20}ery{\k26}bod{\k26}y’s {\k26}look{\k26}in’ {\k26}for{\k26}ward {\k53}to {\k53}the {\k53}week{\k40}end
+Dialogue: 1,0:03:05.67,0:03:08.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Par{\k26}ty{\k26}in’, {\k26}par{\k26}ty{\k60}in’
+Dialogue: 1,0:03:07.81,0:03:10.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Par{\k26}ty{\k26}in’, {\k26}par{\k26}ty{\k60}in’
+Dialogue: 1,0:03:09.95,0:03:12.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Fun, {\k53}fun, {\k53}fun, {\k40}fun
+Dialogue: 1,0:03:12.09,0:03:14.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look{\k33}in’ {\k26}for{\k26}ward {\k26}to {\k20}the
+Dialogue: 1,0:03:13.77,0:03:17.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}It’s {\k53}Fri{\k40}day, {\k53}fri{\k40}day
+Dialogue: 1,0:03:16.31,0:03:19.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Got{\k13}ta {\k26}get {\k33}down {\k26}on {\k53}Fri{\k60}day
+Dialogue: 1,0:03:18.72,0:03:23.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ev{\k20}ery{\k20}bod{\k26}y’s {\k13}look{\k13}in’ {\k26}for{\k26}ward {\k13}to {\k13}the {\k60}week{\k46}end, {\k66}week{\k26}end
+Dialogue: 1,0:03:22.74,0:03:25.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Fri{\k53}day, {\k60}Fri{\k33}day
+Dialogue: 1,0:03:24.88,0:03:28.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Get{\k26}tin’ {\k26}down {\k26}on {\k53}Fri{\k66}day
+Dialogue: 1,0:03:27.36,0:03:32.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Ev{\k20}ery{\k20}bod{\k26}y’s {\k26}look{\k26}in’ {\k26}for{\k26}ward {\k53}to {\k53}the {\k53}week{\k33}end
+Dialogue: 1,0:03:31.31,0:03:34.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Par{\k26}ty{\k33}in’, {\k26}par{\k26}ty{\k60}in’
+Dialogue: 1,0:03:33.52,0:03:36.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Par{\k26}ty{\k26}in’, {\k26}par{\k26}ty{\k60}in’
+Dialogue: 1,0:03:35.66,0:03:38.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Fun, {\k53}fun, {\k53}fun, {\k40}fun
+Dialogue: 1,0:03:37.81,0:03:41.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look{\k26}in’ {\k26}for{\k26}ward {\k26}to {\k26}the {\k53}week{\k53}end

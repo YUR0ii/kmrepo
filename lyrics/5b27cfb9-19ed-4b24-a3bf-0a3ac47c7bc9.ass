@@ -1,0 +1,78 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Yesterday
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:05.44,0:00:07.45,Default,,0,0,0,karaoke,{\k27}Yes{\k11}ter{\k152}day
+Comment: 1,0:00:08.48,0:00:13.07,Default,,0,0,0,karaoke,{\k31}All {\k35}my {\k19}trou{\k42}bles {\k35}seemed {\k42}so {\k62}far {\k27}a{\k152}way
+Comment: 1,0:00:13.40,0:00:17.25,Default,,0,0,0,karaoke,{\k15}Now {\k31}it {\k35}looks {\k23}as {\k19}thou{\k31}~gh {\k31}they’re {\k62}here {\k27}to {\k46}stay{\k50}~
+Comment: 1,0:00:17.31,0:00:22.61,Default,,0,0,0,karaoke,{\k42}Oh, {\k54}I {\k35}be{\k117}lieve {\k31}in {\k62}yes{\k11}te{\k19}~r{\k144}day
+Comment: 1,0:00:22.66,0:00:24.44,Default,,0,0,0,karaoke,{\k15}Sud{\k27}den{\k125}ly
+Comment: 1,0:00:25.71,0:00:29.87,Default,,0,0,0,karaoke,{\k31}I’m {\k35}not {\k31}half {\k15}the {\k42}man {\k35}I {\k35}used {\k23}to {\k156}be
+Comment: 1,0:00:30.63,0:00:34.44,Default,,0,0,0,karaoke,{\k19}There’s {\k23}a {\k27}sha{\k46}dow {\k27}hang{\k19}in’ {\k74}o{\k31}ver {\k101}me
+Comment: 1,0:00:34.61,0:00:36.94,Default,,0,0,0,karaoke,{\k42}Oh, {\k42}yes{\k11}te{\k23}~r{\k101}day
+Comment: 1,0:00:37.00,0:00:39.68,Default,,0,0,0,karaoke,{\k39}Came {\k58}sud{\k15}de{\k19}~n{\k125}ly
+Comment: 1,0:00:39.89,0:00:44.29,Default,,0,0,0,karaoke,{\k125}Why {\k121}she {\k66}had {\k58}to {\k58}go?
+Comment: 1,0:00:44.26,0:00:48.70,Default,,0,0,0,karaoke,{\k31}I {\k54}don’t {\k62}know, {\k15}she{\k23}~ {\k54}woul{\k31}dn’t {\k160}say
+Comment: 1,0:00:49.81,0:00:54.05,Default,,0,0,0,karaoke,{\k121}I {\k121}said {\k62}some{\k58}thing {\k50}wrong
+Comment: 1,0:00:54.03,0:00:55.69,Default,,0,0,0,karaoke,{\k42}Now {\k35}I {\k54}lo{\k23}~ng
+Comment: 1,0:00:55.67,0:00:59.64,Default,,0,0,0,karaoke,{\k23}For {\k70}yes{\k15}te{\k46}~r{\k230}day
+Comment: 1,0:00:59.65,0:01:01.86,Default,,0,0,0,karaoke,{\k31}Yes{\k15}ter{\k164}day
+Comment: 1,0:01:02.78,0:01:07.53,Default,,0,0,0,karaoke,{\k31}Love {\k35}was {\k23}such {\k19}an {\k50}ea{\k35}sy {\k78}game {\k23}to {\k167}play
+Comment: 1,0:01:07.94,0:01:09.56,Default,,0,0,0,karaoke,{\k15}Now {\k31}I {\k42}need {\k23}a {\k15}pla{\k23}~ce
+Comment: 1,0:01:09.54,0:01:11.71,Default,,0,0,0,karaoke,{\k31}To {\k15}hi{\k42}~de {\k31}a{\k46}way{\k39}~
+Comment: 1,0:01:11.72,0:01:14.48,Default,,0,0,0,karaoke,{\k35}Oh{\k15}~, {\k70}I {\k42}be{\k101}lieve
+Comment: 1,0:01:14.54,0:01:17.29,Default,,0,0,0,karaoke,{\k35}In {\k58}yes{\k35}ter{\k136}day
+Comment: 1,0:01:17.35,0:01:21.75,Default,,0,0,0,karaoke,{\k136}Why {\k117}she {\k62}had {\k62}to {\k50}go?
+Comment: 1,0:01:21.72,0:01:26.39,Default,,0,0,0,karaoke,{\k35}I {\k46}don’t {\k85}know, {\k15}she{\k23}~ {\k50}woul{\k35}dn’t {\k164}say
+Comment: 1,0:01:27.31,0:01:31.63,Default,,0,0,0,karaoke,{\k121}I {\k117}said {\k66}some{\k58}thing {\k58}wrong
+Comment: 1,0:01:31.61,0:01:37.33,Default,,0,0,0,karaoke,{\k31}Now {\k39}I {\k35}lo{\k50}~ng {\k15}fo{\k15}~r {\k62}yes{\k62}ter{\k70}day{\k62}~{\k62}~{\k54}~
+Comment: 1,0:01:37.31,0:01:39.36,Default,,0,0,0,karaoke,{\k31}Yes{\k15}ter{\k148}day
+Comment: 1,0:01:40.44,0:01:45.14,Default,,0,0,0,karaoke,{\k39}Love {\k31}was {\k23}such {\k19}an {\k50}ea{\k35}sy {\k15}ga{\k54}~me {\k23}to {\k167}play
+Comment: 1,0:01:45.51,0:01:47.10,Default,,0,0,0,karaoke,{\k11}No{\k11}~w {\k23}I {\k39}need {\k23}a {\k15}pla{\k23}~ce
+Comment: 1,0:01:47.08,0:01:49.32,Default,,0,0,0,karaoke,{\k31}To {\k15}hi{\k46}~de {\k31}a{\k35}way{\k54}~
+Comment: 1,0:01:49.50,0:01:52.02,Default,,0,0,0,karaoke,{\k39}Oh, {\k62}I {\k35}be{\k105}lieve
+Comment: 1,0:01:52.04,0:01:54.79,Default,,0,0,0,karaoke,{\k35}In {\k62}yes{\k11}te{\k23}~r{\k132}day
+Comment: 1,0:01:54.97,0:02:00.22,Default,,0,0,0,karaoke,{\k70}Hmm, {\k70}hmm, {\k70}hmm, {\k78}hmm, {\k78}hmm, {\k19}hmm{\k35}~ {\k93}hmm
+Dialogue: 1,0:00:04.54,0:00:07.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Yes{\k11}ter{\k152}day
+Dialogue: 1,0:00:07.58,0:00:13.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}All {\k35}my {\k19}trou{\k42}bles {\k35}seemed {\k42}so {\k62}far {\k27}a{\k152}way
+Dialogue: 1,0:00:12.50,0:00:17.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Now {\k31}it {\k35}looks {\k23}as {\k19}thou{\k31}~gh {\k31}they’re {\k62}here {\k27}to {\k46}stay{\k50}~
+Dialogue: 1,0:00:16.41,0:00:22.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Oh, {\k54}I {\k35}be{\k117}lieve {\k31}in {\k62}yes{\k11}te{\k19}~r{\k144}day
+Dialogue: 1,0:00:21.76,0:00:24.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Sud{\k27}den{\k125}ly
+Dialogue: 1,0:00:24.81,0:00:29.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I’m {\k35}not {\k31}half {\k15}the {\k42}man {\k35}I {\k35}used {\k23}to {\k156}be
+Dialogue: 1,0:00:29.73,0:00:34.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}There’s {\k23}a {\k27}sha{\k46}dow {\k27}hang{\k19}in’ {\k74}o{\k31}ver {\k101}me
+Dialogue: 1,0:00:33.71,0:00:36.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Oh, {\k42}yes{\k11}te{\k23}~r{\k101}day
+Dialogue: 1,0:00:36.10,0:00:39.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Came {\k58}sud{\k15}de{\k19}~n{\k125}ly
+Dialogue: 1,0:00:38.99,0:00:44.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k125}Why {\k121}she {\k66}had {\k58}to {\k58}go?
+Dialogue: 1,0:00:43.36,0:00:48.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k54}don’t {\k62}know, {\k15}she{\k23}~ {\k54}woul{\k31}dn’t {\k160}say
+Dialogue: 1,0:00:48.91,0:00:54.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}I {\k121}said {\k62}some{\k58}thing {\k50}wrong
+Dialogue: 1,0:00:53.13,0:00:55.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Now {\k35}I {\k54}lo{\k23}~ng
+Dialogue: 1,0:00:54.77,0:00:59.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}For {\k70}yes{\k15}te{\k46}~r{\k230}day
+Dialogue: 1,0:00:58.75,0:01:01.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Yes{\k15}ter{\k164}day
+Dialogue: 1,0:01:01.88,0:01:07.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Love {\k35}was {\k23}such {\k19}an {\k50}ea{\k35}sy {\k78}game {\k23}to {\k167}play
+Dialogue: 1,0:01:07.04,0:01:09.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Now {\k31}I {\k42}need {\k23}a {\k15}pla{\k23}~ce
+Dialogue: 1,0:01:08.64,0:01:11.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}To {\k15}hi{\k42}~de {\k31}a{\k46}way{\k39}~
+Dialogue: 1,0:01:10.82,0:01:14.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh{\k15}~, {\k70}I {\k42}be{\k101}lieve
+Dialogue: 1,0:01:13.64,0:01:17.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}In {\k58}yes{\k35}ter{\k136}day
+Dialogue: 1,0:01:16.45,0:01:21.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k136}Why {\k117}she {\k62}had {\k62}to {\k50}go?
+Dialogue: 1,0:01:20.82,0:01:26.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I {\k46}don’t {\k85}know, {\k15}she{\k23}~ {\k50}woul{\k35}dn’t {\k164}say
+Dialogue: 1,0:01:26.41,0:01:31.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}I {\k117}said {\k66}some{\k58}thing {\k58}wrong
+Dialogue: 1,0:01:30.71,0:01:37.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Now {\k39}I {\k35}lo{\k50}~ng {\k15}fo{\k15}~r {\k62}yes{\k62}ter{\k70}day{\k62}~{\k62}~{\k54}~
+Dialogue: 1,0:01:36.41,0:01:39.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Yes{\k15}ter{\k148}day
+Dialogue: 1,0:01:39.54,0:01:45.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Love {\k31}was {\k23}such {\k19}an {\k50}ea{\k35}sy {\k15}ga{\k54}~me {\k23}to {\k167}play
+Dialogue: 1,0:01:44.61,0:01:47.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}No{\k11}~w {\k23}I {\k39}need {\k23}a {\k15}pla{\k23}~ce
+Dialogue: 1,0:01:46.18,0:01:49.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}To {\k15}hi{\k46}~de {\k31}a{\k35}way{\k54}~
+Dialogue: 1,0:01:48.60,0:01:52.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Oh, {\k62}I {\k35}be{\k105}lieve
+Dialogue: 1,0:01:51.14,0:01:54.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}In {\k62}yes{\k11}te{\k23}~r{\k132}day
+Dialogue: 1,0:01:54.07,0:02:00.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Hmm, {\k70}hmm, {\k70}hmm, {\k78}hmm, {\k78}hmm, {\k19}hmm{\k35}~ {\k93}hmm

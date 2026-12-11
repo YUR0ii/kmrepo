@@ -1,0 +1,110 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Knights Of Cydonia
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:19.14,0:00:22.57,Default,,0,0,0,karaoke,{\k87}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:00:22.64,0:00:26.08,Default,,0,0,0,karaoke,{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:00:26.14,0:00:29.58,Default,,0,0,0,karaoke,{\k87}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:00:29.65,0:00:33.09,Default,,0,0,0,karaoke,{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:00:33.15,0:00:36.59,Default,,0,0,0,karaoke,{\k87}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:00:36.65,0:00:40.09,Default,,0,0,0,karaoke,{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:00:40.16,0:00:43.60,Default,,0,0,0,karaoke,{\k87}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:00:43.66,0:00:48.69,Default,,0,0,0,karaoke,{\k54}Ah {\k32}Ah {\k87}Ah {\k317}Ah
+Comment: 1,0:01:30.96,0:01:33.58,Default,,0,0,0,karaoke,{\k87}Ah {\k43}Ah {\k43}Ah {\k76}Ah
+Comment: 1,0:01:33.59,0:01:35.38,Default,,0,0,0,karaoke,{\k43}Ah {\k43}Ah {\k82}Ah
+Comment: 1,0:01:35.34,0:01:37.90,Default,,0,0,0,karaoke,{\k43}Ah {\k43}Ah {\k158}Ah
+Comment: 1,0:01:37.97,0:01:40.59,Default,,0,0,0,karaoke,{\k87}Ah {\k43}Ah {\k43}Ah {\k76}Ah
+Comment: 1,0:01:40.59,0:01:42.34,Default,,0,0,0,karaoke,{\k43}Ah {\k43}Ah {\k76}Ah
+Comment: 1,0:01:42.35,0:01:44.91,Default,,0,0,0,karaoke,{\k43}Ah {\k43}Ah {\k158}Ah
+Comment: 1,0:01:44.97,0:01:48.14,Default,,0,0,0,karaoke,{\k87}Ah {\k43}Ah {\k43}Ah {\k131}Ah
+Comment: 1,0:01:48.48,0:01:51.92,Default,,0,0,0,karaoke,{\k87}Ah {\k43}Ah {\k43}Ah {\k158}Ah
+Comment: 1,0:01:51.98,0:01:54.65,Default,,0,0,0,karaoke,{\k87}Ah {\k43}Ah {\k43}Ah {\k82}Ah
+Comment: 1,0:01:54.61,0:01:57.17,Default,,0,0,0,karaoke,{\k43}Ah {\k43}Ah{\k158}Ah
+Comment: 1,0:01:57.24,0:02:02.26,Default,,0,0,0,karaoke,{\k175}Ah {\k317}Ah
+Comment: 1,0:02:06.00,0:02:08.61,Default,,0,0,0,karaoke,{\k87}Come {\k43}ride {\k43}with {\k76}me,
+Comment: 1,0:02:08.62,0:02:12.67,Default,,0,0,0,karaoke,{\k43}Through {\k43}the {\k65}veins {\k43}of {\k38}his{\k27}to{\k131}ry,
+Comment: 1,0:02:12.78,0:02:15.79,Default,,0,0,0,karaoke,{\k38}I’ll {\k71}show {\k43}you {\k43}a {\k93}god
+Comment: 1,0:02:15.85,0:02:19.67,Default,,0,0,0,karaoke,{\k21}Who {\k32}falls {\k38}a{\k82}sleep {\k43}on {\k38}the {\k114}job.
+Comment: 1,0:02:19.74,0:02:23.12,Default,,0,0,0,karaoke,{\k27}And {\k87}how {\k60}can {\k49}we {\k104}win,
+Comment: 1,0:02:23.19,0:02:26.74,Default,,0,0,0,karaoke,{\k43}When {\k87}fools {\k49}can {\k43}be {\k120}kings,
+Comment: 1,0:02:27.02,0:02:29.64,Default,,0,0,0,karaoke,{\k87}Don’t {\k43}waste {\k54}your {\k49}ti{\k16}~me,
+Comment: 1,0:02:29.65,0:02:37.25,Default,,0,0,0,karaoke,{\k43}Or {\k71}time {\k147}will {\k175}waste {\k312}you,
+Comment: 1,0:02:41.03,0:02:44.47,Default,,0,0,0,karaoke,{\k87}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:02:44.54,0:02:47.98,Default,,0,0,0,karaoke,{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:02:48.04,0:02:51.53,Default,,0,0,0,karaoke,{\k87}Ah {\k87}Ah {\k164}Ah
+Comment: 1,0:02:51.54,0:02:54.98,Default,,0,0,0,karaoke,{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:02:55.05,0:02:58.54,Default,,0,0,0,karaoke,{\k87}Ah {\k87}Ah {\k164}Ah
+Comment: 1,0:02:58.55,0:03:01.99,Default,,0,0,0,karaoke,{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:03:02.05,0:03:05.49,Default,,0,0,0,karaoke,{\k87}Ah {\k87}Ah {\k158}Ah
+Comment: 1,0:03:05.56,0:03:10.59,Default,,0,0,0,karaoke,{\k54}Ah {\k32}Ah {\k87}Ah {\k317}Ah
+Comment: 1,0:03:17.71,0:03:23.61,Default,,0,0,0,karaoke,{\k43}No {\k43}one’s {\k43}gon{\k43}na {\k87}take {\k60}me {\k27}a{\k229}live,
+Comment: 1,0:03:24.45,0:03:30.57,Default,,0,0,0,karaoke,{\k21}The {\k43}time {\k43}has {\k43}come {\k43}to {\k87}make {\k87}things {\k229}right,
+Comment: 1,0:03:31.56,0:03:37.46,Default,,0,0,0,karaoke,{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k54}for {\k43}our {\k218}rights,
+Comment: 1,0:03:38.46,0:03:44.36,Default,,0,0,0,karaoke,{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k65}to {\k21}sur{\k229}vive,
+Comment: 1,0:03:45.41,0:03:51.32,Default,,0,0,0,karaoke,{\k43}No {\k43}one’s {\k43}gon{\k43}na {\k87}take {\k60}me {\k27}a{\k229}live,
+Comment: 1,0:03:52.15,0:03:58.27,Default,,0,0,0,karaoke,{\k21}The {\k43}time {\k43}has {\k43}come {\k43}to {\k87}make {\k87}things {\k229}right,
+Comment: 1,0:03:59.26,0:04:05.17,Default,,0,0,0,karaoke,{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k54}for {\k49}our {\k213}rights,
+Comment: 1,0:04:06.16,0:04:13.49,Default,,0,0,0,karaoke,{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k60}to {\k27}sur{\k372}vive
+Comment: 1,0:04:40.76,0:04:46.66,Default,,0,0,0,karaoke,{\k43}No {\k43}one’s {\k43}going {\k43}to {\k87}take {\k60}me {\k27}a{\k229}live,
+Comment: 1,0:04:47.49,0:04:53.61,Default,,0,0,0,karaoke,{\k21}The {\k43}time {\k43}has {\k43}come {\k43}to {\k87}make {\k87}things {\k229}right,
+Comment: 1,0:04:54.61,0:05:00.51,Default,,0,0,0,karaoke,{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k60}for {\k43}our {\k213}rights,
+Comment: 1,0:05:01.56,0:05:06.92,Default,,0,0,0,karaoke,{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k60}to {\k27}sur{\k175}vive.
+Dialogue: 1,0:00:18.24,0:00:22.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:00:21.74,0:00:26.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:00:25.24,0:00:29.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:00:28.75,0:00:33.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:00:32.25,0:00:36.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:00:35.75,0:00:40.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:00:39.26,0:00:43.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:00:42.76,0:00:48.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Ah {\k32}Ah {\k87}Ah {\k317}Ah
+Dialogue: 1,0:01:30.06,0:01:33.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k43}Ah {\k43}Ah {\k76}Ah
+Dialogue: 1,0:01:32.69,0:01:35.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Ah {\k43}Ah {\k82}Ah
+Dialogue: 1,0:01:34.44,0:01:37.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Ah {\k43}Ah {\k158}Ah
+Dialogue: 1,0:01:37.07,0:01:40.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k43}Ah {\k43}Ah {\k76}Ah
+Dialogue: 1,0:01:39.69,0:01:42.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Ah {\k43}Ah {\k76}Ah
+Dialogue: 1,0:01:41.45,0:01:44.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Ah {\k43}Ah {\k158}Ah
+Dialogue: 1,0:01:44.07,0:01:48.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k43}Ah {\k43}Ah {\k131}Ah
+Dialogue: 1,0:01:47.58,0:01:51.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k43}Ah {\k43}Ah {\k158}Ah
+Dialogue: 1,0:01:51.08,0:01:54.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k43}Ah {\k43}Ah {\k82}Ah
+Dialogue: 1,0:01:53.71,0:01:57.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Ah {\k43}Ah{\k158}Ah
+Dialogue: 1,0:01:56.34,0:02:02.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k175}Ah {\k317}Ah
+Dialogue: 1,0:02:05.10,0:02:08.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Come {\k43}ride {\k43}with {\k76}me,
+Dialogue: 1,0:02:07.72,0:02:12.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Through {\k43}the {\k65}veins {\k43}of {\k38}his{\k27}to{\k131}ry,
+Dialogue: 1,0:02:11.88,0:02:15.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’ll {\k71}show {\k43}you {\k43}a {\k93}god
+Dialogue: 1,0:02:14.95,0:02:19.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Who {\k32}falls {\k38}a{\k82}sleep {\k43}on {\k38}the {\k114}job.
+Dialogue: 1,0:02:18.84,0:02:23.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k87}how {\k60}can {\k49}we {\k104}win,
+Dialogue: 1,0:02:22.29,0:02:26.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}When {\k87}fools {\k49}can {\k43}be {\k120}kings,
+Dialogue: 1,0:02:26.12,0:02:29.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Don’t {\k43}waste {\k54}your {\k49}ti{\k16}~me,
+Dialogue: 1,0:02:28.75,0:02:37.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Or {\k71}time {\k147}will {\k175}waste {\k312}you,
+Dialogue: 1,0:02:40.13,0:02:44.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:02:43.64,0:02:47.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:02:47.14,0:02:51.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k87}Ah {\k164}Ah
+Dialogue: 1,0:02:50.64,0:02:54.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:02:54.15,0:02:58.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k87}Ah {\k164}Ah
+Dialogue: 1,0:02:57.65,0:03:01.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Ah {\k32}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:03:01.15,0:03:05.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Ah {\k87}Ah {\k158}Ah
+Dialogue: 1,0:03:04.66,0:03:10.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Ah {\k32}Ah {\k87}Ah {\k317}Ah
+Dialogue: 1,0:03:16.81,0:03:23.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k43}one’s {\k43}gon{\k43}na {\k87}take {\k60}me {\k27}a{\k229}live,
+Dialogue: 1,0:03:23.55,0:03:30.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k43}time {\k43}has {\k43}come {\k43}to {\k87}make {\k87}things {\k229}right,
+Dialogue: 1,0:03:30.66,0:03:37.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k54}for {\k43}our {\k218}rights,
+Dialogue: 1,0:03:37.56,0:03:44.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k65}to {\k21}sur{\k229}vive,
+Dialogue: 1,0:03:44.51,0:03:51.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k43}one’s {\k43}gon{\k43}na {\k87}take {\k60}me {\k27}a{\k229}live,
+Dialogue: 1,0:03:51.25,0:03:58.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k43}time {\k43}has {\k43}come {\k43}to {\k87}make {\k87}things {\k229}right,
+Dialogue: 1,0:03:58.36,0:04:05.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k54}for {\k49}our {\k213}rights,
+Dialogue: 1,0:04:05.26,0:04:13.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k60}to {\k27}sur{\k372}vive
+Dialogue: 1,0:04:39.86,0:04:46.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k43}one’s {\k43}going {\k43}to {\k87}take {\k60}me {\k27}a{\k229}live,
+Dialogue: 1,0:04:46.59,0:04:53.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k43}time {\k43}has {\k43}come {\k43}to {\k87}make {\k87}things {\k229}right,
+Dialogue: 1,0:04:53.71,0:05:00.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k60}for {\k43}our {\k213}rights,
+Dialogue: 1,0:05:00.66,0:05:06.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}You {\k43}and {\k43}I {\k43}must {\k87}fight {\k60}to {\k27}sur{\k175}vive.

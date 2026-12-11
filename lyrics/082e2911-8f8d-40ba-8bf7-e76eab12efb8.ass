@@ -1,0 +1,102 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Bounce
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.12,0:00:08.89,Default,,0,0,0,karaoke,{\k246}Jump! {\k246}Bounce! {\k251}Down! {\k123}Up!
+Comment: 1,0:00:10.08,0:00:10.39,Default,,0,0,0,karaoke,{\k21}Jump!
+Comment: 1,0:00:10.35,0:00:12.64,Default,,0,0,0,karaoke,{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Comment: 1,0:00:12.60,0:00:12.97,Default,,0,0,0,karaoke,{\k26}Bounce!
+Comment: 1,0:00:12.92,0:00:15.22,Default,,0,0,0,karaoke,{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Comment: 1,0:00:15.22,0:00:17.36,Default,,0,0,0,karaoke,{\k128}Down! {\k75}Up!
+Comment: 1,0:00:17.79,0:00:20.36,Default,,0,0,0,karaoke,{\k64}Jump! {\k58}Bounce! {\k64}Up! {\k58}Down!
+Comment: 1,0:00:20.42,0:00:21.75,Default,,0,0,0,karaoke,{\k21}I {\k16}went {\k32}out {\k16}on {\k16}a {\k21}date
+Comment: 1,0:00:21.76,0:00:23.04,Default,,0,0,0,karaoke,{\k16}With {\k16}a {\k26}girl, {\k16}a {\k21}bit {\k21}late.
+Comment: 1,0:00:23.04,0:00:24.32,Default,,0,0,0,karaoke,{\k16}She {\k26}had {\k16}so {\k10}ma{\k16}ny {\k32}friends,
+Comment: 1,0:00:24.33,0:00:25.55,Default,,0,0,0,karaoke,{\k16}Gli{\k21}ding {\k16}through {\k16}ma{\k16}ny {\k26}hands.
+Comment: 1,0:00:25.56,0:00:27.11,Default,,0,0,0,karaoke,{\k32}I {\k21}brought {\k32}my {\k16}po{\k26}go {\k16}stick,
+Comment: 1,0:00:27.12,0:00:28.34,Default,,0,0,0,karaoke,{\k16}Just {\k21}to {\k21}show {\k21}her {\k16}a {\k16}trick.
+Comment: 1,0:00:28.35,0:00:29.57,Default,,0,0,0,karaoke,{\k16}She {\k32}had {\k10}so {\k10}ma{\k16}ny {\k26}friends,
+Comment: 1,0:00:29.58,0:00:30.75,Default,,0,0,0,karaoke,{\k21}Gli{\k16}ding {\k16}through {\k16}ma{\k16}ny {\k21}hands.
+Comment: 1,0:00:30.76,0:00:31.07,Default,,0,0,0,karaoke,{\k21}Jump!
+Comment: 1,0:00:31.08,0:00:33.32,Default,,0,0,0,karaoke,{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k5}go
+Comment: 1,0:00:33.28,0:00:33.59,Default,,0,0,0,karaoke,{\k21}Bounce!
+Comment: 1,0:00:33.60,0:00:35.89,Default,,0,0,0,karaoke,{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Comment: 1,0:00:35.85,0:00:38.04,Default,,0,0,0,karaoke,{\k133}Down! {\k75}Up!
+Comment: 1,0:00:38.47,0:00:41.09,Default,,0,0,0,karaoke,{\k64}Jump! {\k58}Bounce! {\k64}Up! {\k64}Down!
+Comment: 1,0:00:41.15,0:00:42.48,Default,,0,0,0,karaoke,{\k16}Un{\k16}an{\k37}nounced {\k16}twi{\k10}ster {\k26}games,
+Comment: 1,0:00:42.49,0:00:43.77,Default,,0,0,0,karaoke,{\k21}All {\k16}play{\k21}ers {\k21}with {\k16}no {\k21}names.
+Comment: 1,0:00:43.78,0:00:45.11,Default,,0,0,0,karaoke,{\k16}They {\k21}lined {\k26}up {\k16}doub{\k21}le {\k21}quick,
+Comment: 1,0:00:45.12,0:00:46.29,Default,,0,0,0,karaoke,{\k16}But {\k16}just {\k16}one {\k16}po{\k21}go {\k21}stick.
+Comment: 1,0:00:46.29,0:00:47.57,Default,,0,0,0,karaoke,{\k16}Ev{\k16}ery{\k32}one {\k16}gets {\k16}to {\k21}play,
+Comment: 1,0:00:47.58,0:00:48.86,Default,,0,0,0,karaoke,{\k16}Run{\k16}a{\k32}way, {\k16}ex{\k21}pos{\k16}ee.
+Comment: 1,0:00:48.81,0:00:50.36,Default,,0,0,0,karaoke,{\k10}It {\k32}was {\k10}so {\k26}ex{\k21}o{\k42}tic,
+Comment: 1,0:00:50.42,0:00:51.54,Default,,0,0,0,karaoke,{\k10}But {\k16}just {\k16}one {\k16}po{\k26}go {\k16}stick.
+Comment: 1,0:00:51.54,0:00:51.86,Default,,0,0,0,karaoke,{\k21}Jump!
+Comment: 1,0:00:51.87,0:00:54.16,Default,,0,0,0,karaoke,{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Comment: 1,0:00:54.12,0:00:54.43,Default,,0,0,0,karaoke,{\k21}Bounce!
+Comment: 1,0:00:54.44,0:00:56.73,Default,,0,0,0,karaoke,{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Comment: 1,0:00:56.69,0:00:58.93,Default,,0,0,0,karaoke,{\k128}Down! {\k85}Up!
+Comment: 1,0:00:59.31,0:01:03.48,Default,,0,0,0,karaoke,{\k58}Jump! {\k64}Bounce! {\k64}Up! {\k219}Down!
+Comment: 1,0:01:33.17,0:01:37.39,Default,,0,0,0,karaoke,{\k53}Oh, {\k48}I {\k64}like {\k42}to {\k32}spread {\k21}you {\k42}ou{\k26}~{\k80}~t,
+Comment: 1,0:01:38.20,0:01:42.27,Default,,0,0,0,karaoke,{\k37}Touch{\k58}ing {\k32}who{\k37}ev{\k64}er’s {\k26}be{\k139}hind.
+Comment: 1,0:01:43.24,0:01:43.61,Default,,0,0,0,karaoke,{\k26}Jump!
+Comment: 1,0:01:43.62,0:01:45.91,Default,,0,0,0,karaoke,{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Comment: 1,0:01:45.87,0:01:46.13,Default,,0,0,0,karaoke,{\k16}Bounce!
+Comment: 1,0:01:46.08,0:01:48.38,Default,,0,0,0,karaoke,{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Comment: 1,0:01:48.38,0:01:50.41,Default,,0,0,0,karaoke,{\k117}Down! {\k75}Up!
+Comment: 1,0:01:50.85,0:01:53.04,Default,,0,0,0,karaoke,{\k64}Jump! {\k53}Bounce! {\k69}Up! {\k21}Down!
+Dialogue: 1,0:00:00.00,0:00:08.89,Default,,0,0,0,fx,{\k78\fad(300,200)}{\k246}Jump! {\k246}Bounce! {\k251}Down! {\k123}Up!
+Dialogue: 1,0:00:09.18,0:00:10.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Jump!
+Dialogue: 1,0:00:09.45,0:00:12.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Dialogue: 1,0:00:11.70,0:00:12.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Bounce!
+Dialogue: 1,0:00:12.02,0:00:15.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Dialogue: 1,0:00:14.32,0:00:17.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Down! {\k75}Up!
+Dialogue: 1,0:00:16.89,0:00:20.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Jump! {\k58}Bounce! {\k64}Up! {\k58}Down!
+Dialogue: 1,0:00:19.52,0:00:21.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k16}went {\k32}out {\k16}on {\k16}a {\k21}date
+Dialogue: 1,0:00:20.86,0:00:23.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}With {\k16}a {\k26}girl, {\k16}a {\k21}bit {\k21}late.
+Dialogue: 1,0:00:22.14,0:00:24.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}She {\k26}had {\k16}so {\k10}ma{\k16}ny {\k32}friends,
+Dialogue: 1,0:00:23.43,0:00:25.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Gli{\k21}ding {\k16}through {\k16}ma{\k16}ny {\k26}hands.
+Dialogue: 1,0:00:24.66,0:00:27.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k21}brought {\k32}my {\k16}po{\k26}go {\k16}stick,
+Dialogue: 1,0:00:26.22,0:00:28.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Just {\k21}to {\k21}show {\k21}her {\k16}a {\k16}trick.
+Dialogue: 1,0:00:27.45,0:00:29.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}She {\k32}had {\k10}so {\k10}ma{\k16}ny {\k26}friends,
+Dialogue: 1,0:00:28.68,0:00:30.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Gli{\k16}ding {\k16}through {\k16}ma{\k16}ny {\k21}hands.
+Dialogue: 1,0:00:29.86,0:00:31.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Jump!
+Dialogue: 1,0:00:30.18,0:00:33.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k5}go
+Dialogue: 1,0:00:32.38,0:00:33.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Bounce!
+Dialogue: 1,0:00:32.70,0:00:35.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Dialogue: 1,0:00:34.95,0:00:38.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Down! {\k75}Up!
+Dialogue: 1,0:00:37.57,0:00:41.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Jump! {\k58}Bounce! {\k64}Up! {\k64}Down!
+Dialogue: 1,0:00:40.25,0:00:42.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Un{\k16}an{\k37}nounced {\k16}twi{\k10}ster {\k26}games,
+Dialogue: 1,0:00:41.59,0:00:43.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}All {\k16}play{\k21}ers {\k21}with {\k16}no {\k21}names.
+Dialogue: 1,0:00:42.88,0:00:45.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}They {\k21}lined {\k26}up {\k16}doub{\k21}le {\k21}quick,
+Dialogue: 1,0:00:44.22,0:00:46.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}But {\k16}just {\k16}one {\k16}po{\k21}go {\k21}stick.
+Dialogue: 1,0:00:45.39,0:00:47.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ev{\k16}ery{\k32}one {\k16}gets {\k16}to {\k21}play,
+Dialogue: 1,0:00:46.68,0:00:48.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Run{\k16}a{\k32}way, {\k16}ex{\k21}pos{\k16}ee.
+Dialogue: 1,0:00:47.91,0:00:50.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}It {\k32}was {\k10}so {\k26}ex{\k21}o{\k42}tic,
+Dialogue: 1,0:00:49.52,0:00:51.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}But {\k16}just {\k16}one {\k16}po{\k26}go {\k16}stick.
+Dialogue: 1,0:00:50.64,0:00:51.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Jump!
+Dialogue: 1,0:00:50.97,0:00:54.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Dialogue: 1,0:00:53.22,0:00:54.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Bounce!
+Dialogue: 1,0:00:53.54,0:00:56.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Dialogue: 1,0:00:55.79,0:00:58.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Down! {\k85}Up!
+Dialogue: 1,0:00:58.41,0:01:03.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Jump! {\k64}Bounce! {\k64}Up! {\k219}Down!
+Dialogue: 1,0:01:32.27,0:01:37.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Oh, {\k48}I {\k64}like {\k42}to {\k32}spread {\k21}you {\k42}ou{\k26}~{\k80}~t,
+Dialogue: 1,0:01:37.30,0:01:42.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Touch{\k58}ing {\k32}who{\k37}ev{\k64}er’s {\k26}be{\k139}hind.
+Dialogue: 1,0:01:42.34,0:01:43.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Jump!
+Dialogue: 1,0:01:42.72,0:01:45.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Dialogue: 1,0:01:44.97,0:01:46.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Bounce!
+Dialogue: 1,0:01:45.18,0:01:48.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k16}go, {\k16}po{\k10}go
+Dialogue: 1,0:01:47.48,0:01:50.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k117}Down! {\k75}Up!
+Dialogue: 1,0:01:49.95,0:01:53.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Jump! {\k53}Bounce! {\k69}Up! {\k21}Down!

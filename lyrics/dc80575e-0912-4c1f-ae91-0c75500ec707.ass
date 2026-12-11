@@ -1,0 +1,96 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: My Generation
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:05.17,0:00:09.28,Default,,0,0,0,karaoke,{\k26}Peo{\k36}ple {\k46}try {\k20}to {\k20}put {\k20}us {\k31}d-{\k197}down
+Comment: 1,0:00:10.37,0:00:13.81,Default,,0,0,0,karaoke,{\k26}Just {\k20}be{\k52}cause {\k31}we {\k20}get {\k26}a{\k156}round
+Comment: 1,0:00:15.17,0:00:19.48,Default,,0,0,0,karaoke,{\k31}Things {\k41}they {\k31}do {\k20}look {\k31}aw{\k88}ful {\k31}c-{\k145}cold
+Comment: 1,0:00:20.01,0:00:23.44,Default,,0,0,0,karaoke,{\k20}I {\k20}hope {\k36}I {\k31}die {\k20}be{\k41}fore {\k26}get {\k135}old
+Comment: 1,0:00:24.07,0:00:26.52,Default,,0,0,0,karaoke,{\k15}This {\k20}is {\k20}my {\k15}ge{\k15}ne{\k41}ra{\k104}tion
+Comment: 1,0:00:26.57,0:00:30.21,Default,,0,0,0,karaoke,{\k10}This {\k10}is {\k46}my {\k15}ge{\k15}ne{\k31}ra{\k31}tion, {\k26}ba{\k166}by
+Comment: 1,0:00:30.27,0:00:31.78,Default,,0,0,0,karaoke,{\k20}Why {\k26}don’t {\k20}you {\k72}all
+Comment: 1,0:00:32.20,0:00:34.38,Default,,0,0,0,karaoke,{\k36}Fade {\k26}a{\k145}way
+Comment: 1,0:00:34.80,0:00:39.17,Default,,0,0,0,karaoke,{\k26}And {\k31}don’t {\k20}try{\k20}in’ {\k20}dig {\k31}what {\k20}we {\k88}all {\k166}say
+Comment: 1,0:00:39.80,0:00:42.14,Default,,0,0,0,karaoke,{\k26}I’m {\k26}not {\k20}try{\k20}in’ {\k31}cause {\k20}a {\k78}big
+Comment: 1,0:00:42.25,0:00:44.48,Default,,0,0,0,karaoke,{\k31}Sen{\k36}sa{\k145}tion
+Comment: 1,0:00:44.59,0:00:46.88,Default,,0,0,0,karaoke,{\k15}I’m {\k31}just {\k36}tal{\k31}kin’ {\k31}’bout {\k72}my
+Comment: 1,0:00:47.30,0:00:49.33,Default,,0,0,0,karaoke,{\k31}Ge{\k26}ne{\k31}ra{\k104}tion
+Comment: 1,0:00:49.38,0:00:51.15,Default,,0,0,0,karaoke,{\k31}My {\k15}ge{\k15}ne{\k31}ra{\k72}tion
+Comment: 1,0:00:51.68,0:00:56.57,Default,,0,0,0,karaoke,{\k31}My {\k20}ge{\k10}ne{\k41}ra{\k41}tion, {\k20}ba{\k312}by
+Comment: 1,0:01:19.96,0:01:21.57,Default,,0,0,0,karaoke,{\k20}Why {\k20}don’t {\k20}you {\k88}all
+Comment: 1,0:01:21.68,0:01:24.28,Default,,0,0,0,karaoke,{\k52}Fade {\k20}a{\k177}way
+Comment: 1,0:01:24.33,0:01:27.40,Default,,0,0,0,karaoke,{\k41}And {\k31}don’t {\k31}try {\k31}to {\k36}dig {\k26}what {\k26}we {\k72}all
+Comment: 1,0:01:28.71,0:01:29.59,Default,,0,0,0,karaoke,{\k78}Say
+Comment: 1,0:01:29.59,0:01:33.70,Default,,0,0,0,karaoke,{\k20}I’m {\k20}not {\k15}try’n {\k20}to {\k67}cause {\k20}a {\k31}big {\k41}sen{\k46}sa{\k114}tion
+Comment: 1,0:01:34.18,0:01:38.08,Default,,0,0,0,karaoke,{\k31}Just {\k31}tal{\k31}kin’ {\k31}bout {\k52}my {\k20}ge{\k20}ne{\k31}ra{\k130}tion
+Comment: 1,0:01:38.13,0:01:40.73,Default,,0,0,0,karaoke,{\k20}This {\k20}is {\k26}my {\k20}ge{\k20}ne{\k41}ra{\k98}tion
+Comment: 1,0:01:40.74,0:01:44.69,Default,,0,0,0,karaoke,{\k15}This {\k20}is {\k31}my {\k15}ge{\k15}ne{\k41}ra{\k41}tion, {\k31}ba{\k171}by
+Comment: 1,0:01:46.42,0:01:49.43,Default,,0,0,0,karaoke,{\k20}Ge{\k20}ne{\k31}ra{\k218}tion
+Comment: 1,0:01:51.42,0:01:53.60,Default,,0,0,0,karaoke,{\k15}Ge{\k15}ne{\k31}ra{\k145}tion
+Comment: 1,0:01:54.23,0:01:58.08,Default,,0,0,0,karaoke,{\k31}Peo{\k31}ple {\k57}try {\k20}to {\k26}put {\k52}us {\k156}down
+Comment: 1,0:01:59.33,0:02:02.97,Default,,0,0,0,karaoke,{\k31}Just {\k10}be{\k41}cause {\k72}we {\k31}get {\k20}a{\k145}round
+Comment: 1,0:02:04.02,0:02:07.97,Default,,0,0,0,karaoke,{\k41}Things {\k31}they {\k31}do {\k20}look {\k20}aw{\k93}ful {\k145}cold
+Comment: 1,0:02:08.86,0:02:12.45,Default,,0,0,0,karaoke,{\k15}I {\k31}hope {\k31}I {\k41}die {\k26}be{\k20}fore {\k20}I {\k26}get {\k135}old
+Comment: 1,0:02:13.19,0:02:15.32,Default,,0,0,0,karaoke,{\k10}It’s {\k31}my {\k20}ge{\k10}ne{\k41}ra{\k88}tion
+Comment: 1,0:02:15.32,0:02:18.86,Default,,0,0,0,karaoke,{\k15}This {\k20}is {\k31}my {\k15}ge{\k20}ne{\k31}ra{\k52}tion, {\k31}ba{\k125}by
+Comment: 1,0:02:20.22,0:02:25.11,Default,,0,0,0,karaoke,{\k20}In {\k31}my {\k20}in {\k104}my {\k31}ge{\k20}ne{\k20}ra{\k229}tion
+Comment: 1,0:02:50.32,0:02:51.78,Default,,0,0,0,karaoke,{\k20}Tal{\k20}kin’ {\k10}a{\k83}bout
+Comment: 1,0:02:52.98,0:02:54.90,Default,,0,0,0,karaoke,{\k26}My {\k15}ge{\k15}ne{\k41}ra{\k83}tion
+Comment: 1,0:02:55.58,0:02:57.40,Default,,0,0,0,karaoke,{\k26}My {\k20}ge{\k10}ne{\k31}ra{\k83}tion
+Comment: 1,0:02:57.77,0:03:01.15,Default,,0,0,0,karaoke,{\k15}This {\k20}is {\k36}my {\k15}ge{\k15}ne{\k36}ra{\k41}tion, {\k31}ba{\k114}by
+Comment: 1,0:03:01.83,0:03:04.07,Default,,0,0,0,karaoke,{\k15}This {\k31}is {\k31}my {\k10}ge{\k10}ne{\k31}ra{\k83}tion
+Comment: 1,0:03:04.54,0:03:06.78,Default,,0,0,0,karaoke,{\k15}This {\k20}is {\k31}my {\k10}ge{\k10}ne{\k41}ra{\k83}tion
+Comment: 1,0:03:07.14,0:03:09.38,Default,,0,0,0,karaoke,{\k15}This {\k20}is {\k31}my {\k10}ge{\k15}ne{\k36}ra{\k83}tion
+Comment: 1,0:03:09.85,0:03:12.19,Default,,0,0,0,karaoke,{\k15}This {\k20}is {\k31}my {\k15}ge{\k15}ne{\k36}ra{\k88}tion
+Dialogue: 1,0:00:04.27,0:00:09.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Peo{\k36}ple {\k46}try {\k20}to {\k20}put {\k20}us {\k31}d-{\k197}down
+Dialogue: 1,0:00:09.47,0:00:13.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Just {\k20}be{\k52}cause {\k31}we {\k20}get {\k26}a{\k156}round
+Dialogue: 1,0:00:14.27,0:00:19.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Things {\k41}they {\k31}do {\k20}look {\k31}aw{\k88}ful {\k31}c-{\k145}cold
+Dialogue: 1,0:00:19.11,0:00:23.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}hope {\k36}I {\k31}die {\k20}be{\k41}fore {\k26}get {\k135}old
+Dialogue: 1,0:00:23.17,0:00:26.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k20}is {\k20}my {\k15}ge{\k15}ne{\k41}ra{\k104}tion
+Dialogue: 1,0:00:25.67,0:00:30.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}This {\k10}is {\k46}my {\k15}ge{\k15}ne{\k31}ra{\k31}tion, {\k26}ba{\k166}by
+Dialogue: 1,0:00:29.37,0:00:31.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k26}don’t {\k20}you {\k72}all
+Dialogue: 1,0:00:31.30,0:00:34.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Fade {\k26}a{\k145}way
+Dialogue: 1,0:00:33.90,0:00:39.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k31}don’t {\k20}try{\k20}in’ {\k20}dig {\k31}what {\k20}we {\k88}all {\k166}say
+Dialogue: 1,0:00:38.90,0:00:42.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’m {\k26}not {\k20}try{\k20}in’ {\k31}cause {\k20}a {\k78}big
+Dialogue: 1,0:00:41.35,0:00:44.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Sen{\k36}sa{\k145}tion
+Dialogue: 1,0:00:43.69,0:00:46.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k31}just {\k36}tal{\k31}kin’ {\k31}’bout {\k72}my
+Dialogue: 1,0:00:46.40,0:00:49.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Ge{\k26}ne{\k31}ra{\k104}tion
+Dialogue: 1,0:00:48.48,0:00:51.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}My {\k15}ge{\k15}ne{\k31}ra{\k72}tion
+Dialogue: 1,0:00:50.78,0:00:56.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}My {\k20}ge{\k10}ne{\k41}ra{\k41}tion, {\k20}ba{\k312}by
+Dialogue: 1,0:01:19.06,0:01:21.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k20}don’t {\k20}you {\k88}all
+Dialogue: 1,0:01:20.78,0:01:24.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Fade {\k20}a{\k177}way
+Dialogue: 1,0:01:23.43,0:01:27.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k31}don’t {\k31}try {\k31}to {\k36}dig {\k26}what {\k26}we {\k72}all
+Dialogue: 1,0:01:27.81,0:01:29.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Say
+Dialogue: 1,0:01:28.69,0:01:33.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}not {\k15}try’n {\k20}to {\k67}cause {\k20}a {\k31}big {\k41}sen{\k46}sa{\k114}tion
+Dialogue: 1,0:01:33.28,0:01:38.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Just {\k31}tal{\k31}kin’ {\k31}bout {\k52}my {\k20}ge{\k20}ne{\k31}ra{\k130}tion
+Dialogue: 1,0:01:37.23,0:01:40.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}This {\k20}is {\k26}my {\k20}ge{\k20}ne{\k41}ra{\k98}tion
+Dialogue: 1,0:01:39.84,0:01:44.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k20}is {\k31}my {\k15}ge{\k15}ne{\k41}ra{\k41}tion, {\k31}ba{\k171}by
+Dialogue: 1,0:01:45.52,0:01:49.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ge{\k20}ne{\k31}ra{\k218}tion
+Dialogue: 1,0:01:50.52,0:01:53.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ge{\k15}ne{\k31}ra{\k145}tion
+Dialogue: 1,0:01:53.33,0:01:58.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Peo{\k31}ple {\k57}try {\k20}to {\k26}put {\k52}us {\k156}down
+Dialogue: 1,0:01:58.43,0:02:02.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Just {\k10}be{\k41}cause {\k72}we {\k31}get {\k20}a{\k145}round
+Dialogue: 1,0:02:03.12,0:02:07.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Things {\k31}they {\k31}do {\k20}look {\k20}aw{\k93}ful {\k145}cold
+Dialogue: 1,0:02:07.96,0:02:12.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k31}hope {\k31}I {\k41}die {\k26}be{\k20}fore {\k20}I {\k26}get {\k135}old
+Dialogue: 1,0:02:12.29,0:02:15.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}It’s {\k31}my {\k20}ge{\k10}ne{\k41}ra{\k88}tion
+Dialogue: 1,0:02:14.42,0:02:18.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k20}is {\k31}my {\k15}ge{\k20}ne{\k31}ra{\k52}tion, {\k31}ba{\k125}by
+Dialogue: 1,0:02:19.32,0:02:25.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k31}my {\k20}in {\k104}my {\k31}ge{\k20}ne{\k20}ra{\k229}tion
+Dialogue: 1,0:02:49.42,0:02:51.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Tal{\k20}kin’ {\k10}a{\k83}bout
+Dialogue: 1,0:02:52.08,0:02:54.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}My {\k15}ge{\k15}ne{\k41}ra{\k83}tion
+Dialogue: 1,0:02:54.68,0:02:57.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}My {\k20}ge{\k10}ne{\k31}ra{\k83}tion
+Dialogue: 1,0:02:56.87,0:03:01.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k20}is {\k36}my {\k15}ge{\k15}ne{\k36}ra{\k41}tion, {\k31}ba{\k114}by
+Dialogue: 1,0:03:00.93,0:03:04.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k31}is {\k31}my {\k10}ge{\k10}ne{\k31}ra{\k83}tion
+Dialogue: 1,0:03:03.64,0:03:06.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k20}is {\k31}my {\k10}ge{\k10}ne{\k41}ra{\k83}tion
+Dialogue: 1,0:03:06.24,0:03:09.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k20}is {\k31}my {\k10}ge{\k15}ne{\k36}ra{\k83}tion
+Dialogue: 1,0:03:08.95,0:03:12.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k20}is {\k31}my {\k15}ge{\k15}ne{\k36}ra{\k88}tion

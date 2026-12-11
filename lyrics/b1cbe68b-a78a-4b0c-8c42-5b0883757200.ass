@@ -1,0 +1,102 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Comfortably Numb
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.58,0:00:08.97,Default,,0,0,0,karaoke,{\k35}Hel{\k94}lo!
+Comment: 1,0:00:09.94,0:00:12.81,Default,,0,0,0,karaoke,{\k29}Is {\k23}there {\k23}an{\k23}y{\k23}bo{\k23}dy {\k35}in {\k94}there?
+Comment: 1,0:00:13.89,0:00:16.83,Default,,0,0,0,karaoke,{\k35}Just {\k29}nod {\k17}if {\k17}you {\k23}can {\k29}hear {\k129}me.
+Comment: 1,0:00:18.44,0:00:21.85,Default,,0,0,0,karaoke,{\k29}Is {\k23}there {\k41}an{\k17}y{\k70}one {\k147}home?
+Comment: 1,0:00:22.81,0:00:25.45,Default,,0,0,0,karaoke,{\k23}Come {\k41}on, {\k23}come {\k53}on {\k112}now
+Comment: 1,0:00:25.82,0:00:29.53,Default,,0,0,0,karaoke,{\k23}I {\k23}hear {\k23}you’re {\k29}feel{\k118}ing {\k141}down.
+Comment: 1,0:00:30.08,0:00:33.01,Default,,0,0,0,karaoke,{\k23}Well {\k23}I {\k70}can {\k53}ease {\k17}your {\k94}pain
+Comment: 1,0:00:33.09,0:00:36.79,Default,,0,0,0,karaoke,{\k29}Get {\k70}you {\k41}on {\k41}your {\k53}feet {\k23}a{\k100}gain.
+Comment: 1,0:00:37.93,0:00:39.21,Default,,0,0,0,karaoke,{\k29}Re{\k88}lax.
+Comment: 1,0:00:40.47,0:00:44.23,Default,,0,0,0,karaoke,{\k29}I’ll {\k29}need {\k17}some {\k17}in{\k23}form{\k47}a{\k100}tion {\k100}first.
+Comment: 1,0:00:45.37,0:00:48.07,Default,,0,0,0,karaoke,{\k47}Just {\k23}the {\k35}ba{\k41}sic {\k112}facts
+Comment: 1,0:00:48.74,0:00:51.91,Default,,0,0,0,karaoke,{\k23}Can {\k23}you {\k41}show {\k29}me {\k23}where {\k23}it {\k141}hurts?
+Comment: 1,0:00:53.40,0:00:58.64,Default,,0,0,0,karaoke,{\k35}There {\k35}is {\k47}no {\k76}pain {\k29}you {\k59}are {\k35}re{\k70}ced{\k11}i{\k11}n{\k100}g
+Comment: 1,0:01:00.96,0:01:06.20,Default,,0,0,0,karaoke,{\k29}A {\k64}dis{\k35}tant {\k35}ship {\k59}smoke {\k41}on {\k47}the {\k23}ho{\k53}ri{\k11}z{\k11}o{\k100}n
+Comment: 1,0:01:08.34,0:01:13.52,Default,,0,0,0,karaoke,{\k23}You {\k23}are {\k64}on{\k29}ly {\k64}com{\k29}ing {\k53}through {\k35}in {\k183}waves.
+Comment: 1,0:01:15.37,0:01:21.08,Default,,0,0,0,karaoke,{\k23}Your {\k70}lips {\k100}move {\k17}but {\k35}I {\k35}can’t {\k41}hear {\k29}what {\k35}you’re {\k41}say{\k129}ing.
+Comment: 1,0:01:22.99,0:01:28.82,Default,,0,0,0,karaoke,{\k17}When {\k94}I {\k23}was {\k23}a {\k118}child - {\k53}I {\k23}had {\k23}a {\k70}fe{\k124}ver.
+Comment: 1,0:01:30.49,0:01:36.32,Default,,0,0,0,karaoke,{\k23}My {\k76}hands {\k53}felt {\k47}just {\k88}like {\k70}two {\k29}bal{\k183}loons.
+Comment: 1,0:01:38.28,0:01:42.81,Default,,0,0,0,karaoke,{\k47}Now {\k23}I’ve {\k76}got {\k23}that {\k70}feel{\k29}ing {\k64}once {\k17}a{\k88}gain
+Comment: 1,0:01:42.89,0:01:47.48,Default,,0,0,0,karaoke,{\k41}I {\k35}can’t {\k23}ex{\k82}plain {\k23}you {\k23}would {\k53}not {\k59}un{\k29}der{\k76}stand.
+Comment: 1,0:01:47.50,0:01:51.43,Default,,0,0,0,karaoke,{\k29}This {\k23}is {\k35}not {\k53}how {\k59}I {\k183}am.
+Comment: 1,0:01:53.46,0:02:03.72,Default,,0,0,0,karaoke,{\k318}I{\k153}~ {\k41}have {\k23}be{\k135}come {\k17}com{\k11}fort{\k17}a{\k29}bly {\k265}numb.
+Comment: 1,0:02:35.21,0:02:44.29,Default,,0,0,0,karaoke,{\k301}I, {\k59}I, {\k100}I {\k47}have {\k29}be{\k112}come {\k23}com{\k41}fort{\k35}’bly {\k147}numb.
+Comment: 1,0:02:46.37,0:02:49.13,Default,,0,0,0,karaoke,{\k35}O. {\k47}K., {\k23}O. {\k47}K., {\k23}O. {\k88}K.
+Comment: 1,0:02:49.27,0:02:51.61,Default,,0,0,0,karaoke,{\k23}Just {\k17}a {\k29}lit{\k17}tle {\k47}pin{\k88}prick.
+Comment: 1,0:02:52.81,0:02:56.99,Default,,0,0,0,karaoke,{\k29}There’ll {\k23}be {\k35}no {\k35}more {\k135}aaaa{\k59}aaaa{\k88}ah!
+Comment: 1,0:02:57.06,0:03:00.00,Default,,0,0,0,karaoke,{\k29}But {\k17}you {\k23}may {\k47}feel {\k17}a {\k17}lit{\k53}tle {\k76}sick.
+Comment: 1,0:03:01.08,0:03:03.19,Default,,0,0,0,karaoke,{\k23}Can {\k23}you {\k29}stand {\k124}up?
+Comment: 1,0:03:04.21,0:03:08.03,Default,,0,0,0,karaoke,{\k17}I {\k29}do {\k17}bel{\k23}ieve {\k23}it’s {\k29}work{\k112}ing, {\k118}good!
+Comment: 1,0:03:08.11,0:03:11.93,Default,,0,0,0,karaoke,{\k29}That{\k17}’ll {\k29}keep {\k17}you {\k29}go{\k64}ing {\k47}through {\k35}the {\k100}show
+Comment: 1,0:03:12.65,0:03:15.71,Default,,0,0,0,karaoke,{\k23}Come {\k47}on {\k23}it’s {\k41}time {\k23}to {\k135}go.
+Comment: 1,0:03:17.08,0:03:22.38,Default,,0,0,0,karaoke,{\k29}There {\k41}is {\k47}no {\k76}pain, {\k29}you {\k59}are {\k35}re{\k64}ced{\k135}ing
+Comment: 1,0:03:24.64,0:03:29.94,Default,,0,0,0,karaoke,{\k23}A {\k70}dis{\k29}tant {\k41}ship {\k59}smoke {\k41}on {\k47}the {\k23}ho{\k53}ri{\k129}zon
+Comment: 1,0:03:31.96,0:03:37.20,Default,,0,0,0,karaoke,{\k29}You {\k23}are {\k64}on{\k35}ly {\k70}com{\k23}ing {\k47}through {\k41}in {\k177}waves.
+Comment: 1,0:03:38.99,0:03:44.82,Default,,0,0,0,karaoke,{\k29}Your {\k82}lips {\k82}move {\k17}but {\k41}I {\k47}can’t {\k29}hear {\k23}what {\k11}you{\k29}’re {\k53}say{\k124}ing.
+Comment: 1,0:03:46.67,0:03:49.49,Default,,0,0,0,karaoke,{\k17}When {\k100}I {\k23}was {\k17}a {\k112}child
+Comment: 1,0:03:49.62,0:03:52.91,Default,,0,0,0,karaoke,{\k41}I {\k35}caught {\k17}a {\k47}fleet{\k35}ing {\k141}glimpse
+Comment: 1,0:03:55.00,0:04:00.00,Default,,0,0,0,karaoke,{\k23}Out {\k59}of {\k29}the {\k70}cor{\k29}ner {\k41}of {\k53}my {\k183}eye
+Comment: 1,0:04:02.50,0:04:06.49,Default,,0,0,0,karaoke,{\k23}I {\k47}turn{\k23}ed {\k23}to {\k70}look {\k29}but {\k41}it {\k47}was {\k82}gone
+Comment: 1,0:04:06.51,0:04:11.22,Default,,0,0,0,karaoke,{\k29}I {\k23}can{\k41}not {\k41}put {\k53}my {\k59}fin{\k47}ger {\k64}on {\k29}it {\k70}now
+Comment: 1,0:04:11.24,0:04:13.11,Default,,0,0,0,karaoke,{\k29}The {\k53}child {\k17}is {\k76}grown
+Comment: 1,0:04:13.13,0:04:15.88,Default,,0,0,0,karaoke,{\k17}The {\k59}dream {\k23}is {\k165}gone.
+Comment: 1,0:04:17.20,0:04:25.51,Default,,0,0,0,karaoke,{\k312}I{\k70}~{\k82}~ {\k47}have {\k29}be{\k106}come {\k35}com{\k29}fort{\k35}’bly {\k70}numb.
+Dialogue: 1,0:00:06.68,0:00:08.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Hel{\k94}lo!
+Dialogue: 1,0:00:09.04,0:00:12.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Is {\k23}there {\k23}an{\k23}y{\k23}bo{\k23}dy {\k35}in {\k94}there?
+Dialogue: 1,0:00:12.99,0:00:16.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Just {\k29}nod {\k17}if {\k17}you {\k23}can {\k29}hear {\k129}me.
+Dialogue: 1,0:00:17.54,0:00:21.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Is {\k23}there {\k41}an{\k17}y{\k70}one {\k147}home?
+Dialogue: 1,0:00:21.91,0:00:25.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Come {\k41}on, {\k23}come {\k53}on {\k112}now
+Dialogue: 1,0:00:24.92,0:00:29.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}hear {\k23}you’re {\k29}feel{\k118}ing {\k141}down.
+Dialogue: 1,0:00:29.18,0:00:33.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Well {\k23}I {\k70}can {\k53}ease {\k17}your {\k94}pain
+Dialogue: 1,0:00:32.19,0:00:36.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Get {\k70}you {\k41}on {\k41}your {\k53}feet {\k23}a{\k100}gain.
+Dialogue: 1,0:00:37.03,0:00:39.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Re{\k88}lax.
+Dialogue: 1,0:00:39.57,0:00:44.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’ll {\k29}need {\k17}some {\k17}in{\k23}form{\k47}a{\k100}tion {\k100}first.
+Dialogue: 1,0:00:44.47,0:00:48.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Just {\k23}the {\k35}ba{\k41}sic {\k112}facts
+Dialogue: 1,0:00:47.84,0:00:51.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Can {\k23}you {\k41}show {\k29}me {\k23}where {\k23}it {\k141}hurts?
+Dialogue: 1,0:00:52.50,0:00:58.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}There {\k35}is {\k47}no {\k76}pain {\k29}you {\k59}are {\k35}re{\k70}ced{\k11}i{\k11}n{\k100}g
+Dialogue: 1,0:01:00.06,0:01:06.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}A {\k64}dis{\k35}tant {\k35}ship {\k59}smoke {\k41}on {\k47}the {\k23}ho{\k53}ri{\k11}z{\k11}o{\k100}n
+Dialogue: 1,0:01:07.44,0:01:13.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k23}are {\k64}on{\k29}ly {\k64}com{\k29}ing {\k53}through {\k35}in {\k183}waves.
+Dialogue: 1,0:01:14.47,0:01:21.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Your {\k70}lips {\k100}move {\k17}but {\k35}I {\k35}can’t {\k41}hear {\k29}what {\k35}you’re {\k41}say{\k129}ing.
+Dialogue: 1,0:01:22.09,0:01:28.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k94}I {\k23}was {\k23}a {\k118}child - {\k53}I {\k23}had {\k23}a {\k70}fe{\k124}ver.
+Dialogue: 1,0:01:29.59,0:01:36.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}My {\k76}hands {\k53}felt {\k47}just {\k88}like {\k70}two {\k29}bal{\k183}loons.
+Dialogue: 1,0:01:37.38,0:01:42.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Now {\k23}I’ve {\k76}got {\k23}that {\k70}feel{\k29}ing {\k64}once {\k17}a{\k88}gain
+Dialogue: 1,0:01:41.99,0:01:47.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k35}can’t {\k23}ex{\k82}plain {\k23}you {\k23}would {\k53}not {\k59}un{\k29}der{\k76}stand.
+Dialogue: 1,0:01:46.60,0:01:51.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}This {\k23}is {\k35}not {\k53}how {\k59}I {\k183}am.
+Dialogue: 1,0:01:52.56,0:02:03.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k318}I{\k153}~ {\k41}have {\k23}be{\k135}come {\k17}com{\k11}fort{\k17}a{\k29}bly {\k265}numb.
+Dialogue: 1,0:02:34.31,0:02:44.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k301}I, {\k59}I, {\k100}I {\k47}have {\k29}be{\k112}come {\k23}com{\k41}fort{\k35}’bly {\k147}numb.
+Dialogue: 1,0:02:45.47,0:02:49.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}O. {\k47}K., {\k23}O. {\k47}K., {\k23}O. {\k88}K.
+Dialogue: 1,0:02:48.37,0:02:51.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Just {\k17}a {\k29}lit{\k17}tle {\k47}pin{\k88}prick.
+Dialogue: 1,0:02:51.91,0:02:56.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}There’ll {\k23}be {\k35}no {\k35}more {\k135}aaaa{\k59}aaaa{\k88}ah!
+Dialogue: 1,0:02:56.16,0:03:00.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}But {\k17}you {\k23}may {\k47}feel {\k17}a {\k17}lit{\k53}tle {\k76}sick.
+Dialogue: 1,0:03:00.18,0:03:03.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Can {\k23}you {\k29}stand {\k124}up?
+Dialogue: 1,0:03:03.31,0:03:08.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k29}do {\k17}bel{\k23}ieve {\k23}it’s {\k29}work{\k112}ing, {\k118}good!
+Dialogue: 1,0:03:07.21,0:03:11.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}That{\k17}’ll {\k29}keep {\k17}you {\k29}go{\k64}ing {\k47}through {\k35}the {\k100}show
+Dialogue: 1,0:03:11.75,0:03:15.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Come {\k47}on {\k23}it’s {\k41}time {\k23}to {\k135}go.
+Dialogue: 1,0:03:16.18,0:03:22.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}There {\k41}is {\k47}no {\k76}pain, {\k29}you {\k59}are {\k35}re{\k64}ced{\k135}ing
+Dialogue: 1,0:03:23.74,0:03:29.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A {\k70}dis{\k29}tant {\k41}ship {\k59}smoke {\k41}on {\k47}the {\k23}ho{\k53}ri{\k129}zon
+Dialogue: 1,0:03:31.06,0:03:37.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You {\k23}are {\k64}on{\k35}ly {\k70}com{\k23}ing {\k47}through {\k41}in {\k177}waves.
+Dialogue: 1,0:03:38.09,0:03:44.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Your {\k82}lips {\k82}move {\k17}but {\k41}I {\k47}can’t {\k29}hear {\k23}what {\k11}you{\k29}’re {\k53}say{\k124}ing.
+Dialogue: 1,0:03:45.77,0:03:49.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k100}I {\k23}was {\k17}a {\k112}child
+Dialogue: 1,0:03:48.72,0:03:52.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k35}caught {\k17}a {\k47}fleet{\k35}ing {\k141}glimpse
+Dialogue: 1,0:03:54.10,0:04:00.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Out {\k59}of {\k29}the {\k70}cor{\k29}ner {\k41}of {\k53}my {\k183}eye
+Dialogue: 1,0:04:01.60,0:04:06.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k47}turn{\k23}ed {\k23}to {\k70}look {\k29}but {\k41}it {\k47}was {\k82}gone
+Dialogue: 1,0:04:05.61,0:04:11.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k23}can{\k41}not {\k41}put {\k53}my {\k59}fin{\k47}ger {\k64}on {\k29}it {\k70}now
+Dialogue: 1,0:04:10.34,0:04:13.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}The {\k53}child {\k17}is {\k76}grown
+Dialogue: 1,0:04:12.23,0:04:15.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The {\k59}dream {\k23}is {\k165}gone.
+Dialogue: 1,0:04:16.30,0:04:25.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k312}I{\k70}~{\k82}~ {\k47}have {\k29}be{\k106}come {\k35}com{\k29}fort{\k35}’bly {\k70}numb.

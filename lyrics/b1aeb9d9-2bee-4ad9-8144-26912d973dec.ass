@@ -1,0 +1,90 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Till There Was You
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.81,0:00:09.74,Default,,0,0,0,karaoke,{\k24}There {\k24}were {\k134}bells
+Comment: 1,0:00:09.77,0:00:11.83,Default,,0,0,0,karaoke,{\k18}On {\k30}the {\k147}hill
+Comment: 1,0:00:11.97,0:00:13.66,Default,,0,0,0,karaoke,{\k24}But {\k30}I {\k24}ne{\k79}ver
+Comment: 1,0:00:13.69,0:00:15.75,Default,,0,0,0,karaoke,{\k24}Heard {\k30}them {\k24}ring{\k116}ing
+Comment: 1,0:00:15.89,0:00:19.67,Default,,0,0,0,karaoke,{\k42}No, {\k49}I {\k18}ne{\k30}ver {\k61}heard {\k18}them {\k24}at {\k122}all
+Comment: 1,0:00:19.75,0:00:22.98,Default,,0,0,0,karaoke,{\k36}Till {\k30}there {\k36}was {\k208}you
+Comment: 1,0:00:23.49,0:00:25.24,Default,,0,0,0,karaoke,{\k24}There {\k30}were {\k110}birds
+Comment: 1,0:00:25.27,0:00:27.39,Default,,0,0,0,karaoke,{\k18}In {\k30}the {\k153}sky
+Comment: 1,0:00:27.53,0:00:29.23,Default,,0,0,0,karaoke,{\k24}But {\k30}I {\k18}ne{\k85}ver
+Comment: 1,0:00:29.25,0:00:31.43,Default,,0,0,0,karaoke,{\k36}Saw {\k30}them {\k24}wing{\k116}ing
+Comment: 1,0:00:31.52,0:00:35.35,Default,,0,0,0,karaoke,{\k42}No, {\k36}I {\k18}ne{\k30}ver {\k73}saw {\k12}them {\k24}at {\k134}all
+Comment: 1,0:00:35.44,0:00:38.48,Default,,0,0,0,karaoke,{\k36}Till {\k24}there {\k36}was {\k196}you
+Comment: 1,0:00:38.62,0:00:42.15,Default,,0,0,0,karaoke,{\k30}And {\k30}there {\k61}was {\k12}mu{\k49}~{\k159}sic
+Comment: 1,0:00:42.30,0:00:45.10,Default,,0,0,0,karaoke,{\k49}And {\k30}won{\k30}der{\k30}ful {\k18}ro{\k24}~{\k85}ses
+Comment: 1,0:00:45.18,0:00:47.18,Default,,0,0,0,karaoke,{\k18}They{\k49}~ {\k36}tell {\k85}me
+Comment: 1,0:00:47.20,0:00:50.98,Default,,0,0,0,karaoke,{\k49}In {\k98}sweet {\k18}fra{\k18}~{\k42}grant {\k18}me{\k122}dows
+Comment: 1,0:00:51.06,0:00:54.90,Default,,0,0,0,karaoke,{\k30}Of {\k165}dawn {\k12}and{\k42}~ {\k122}dew
+Comment: 1,0:00:54.98,0:00:56.61,Default,,0,0,0,karaoke,{\k24}There {\k30}was {\k98}love
+Comment: 1,0:00:56.70,0:00:58.88,Default,,0,0,0,karaoke,{\k30}All {\k30}a{\k147}round
+Comment: 1,0:00:58.97,0:01:00.60,Default,,0,0,0,karaoke,{\k24}But {\k30}I {\k24}ne{\k73}ver
+Comment: 1,0:01:00.62,0:01:02.80,Default,,0,0,0,karaoke,{\k24}Heard {\k30}it {\k30}sing{\k122}ing
+Comment: 1,0:01:02.89,0:01:06.66,Default,,0,0,0,karaoke,{\k42}No, {\k42}I {\k18}ne{\k36}ver {\k55}heard {\k18}it {\k24}at {\k128}all
+Comment: 1,0:01:06.75,0:01:11.14,Default,,0,0,0,karaoke,{\k42}Till {\k18}there {\k36}was {\k330}you
+Comment: 1,0:01:25.62,0:01:29.03,Default,,0,0,0,karaoke,{\k30}And {\k30}there {\k61}was {\k12}mu{\k55}~{\k140}sic
+Comment: 1,0:01:29.11,0:01:32.15,Default,,0,0,0,karaoke,{\k67}And {\k30}won{\k24}der{\k36}ful {\k18}ro{\k18}~{\k98}ses
+Comment: 1,0:01:32.23,0:01:33.99,Default,,0,0,0,karaoke,{\k18}They{\k49}~ {\k36}tell {\k61}me
+Comment: 1,0:01:34.07,0:01:38.09,Default,,0,0,0,karaoke,{\k42}In {\k116}sweet {\k36}fra{\k42}grant {\k18}me{\k134}dows
+Comment: 1,0:01:38.12,0:01:40.12,Default,,0,0,0,karaoke,{\k30}Of {\k159}dawn
+Comment: 1,0:01:40.20,0:01:41.77,Default,,0,0,0,karaoke,{\k12}And{\k42}~ {\k91}dew
+Comment: 1,0:01:41.79,0:01:43.55,Default,,0,0,0,karaoke,{\k18}There {\k30}was {\k116}love
+Comment: 1,0:01:43.63,0:01:45.69,Default,,0,0,0,karaoke,{\k18}All {\k24}a{\k153}round
+Comment: 1,0:01:45.77,0:01:47.65,Default,,0,0,0,karaoke,{\k30}But {\k36}I {\k24}ne{\k85}ver
+Comment: 1,0:01:47.67,0:01:49.98,Default,,0,0,0,karaoke,{\k30}Heard {\k30}it {\k30}sing{\k128}ing
+Comment: 1,0:01:50.06,0:01:53.84,Default,,0,0,0,karaoke,{\k42}No, {\k42}I {\k18}ne{\k30}ver {\k61}heard {\k18}it {\k18}at {\k134}all
+Comment: 1,0:01:53.92,0:01:57.33,Default,,0,0,0,karaoke,{\k36}Till {\k24}there {\k36}was {\k232}you
+Comment: 1,0:01:57.97,0:02:01.25,Default,,0,0,0,karaoke,{\k318}Till
+Comment: 1,0:02:01.28,0:02:07.75,Default,,0,0,0,karaoke,{\k67}There {\k30}was {\k539}you.
+Dialogue: 1,0:00:06.91,0:00:09.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}There {\k24}were {\k134}bells
+Dialogue: 1,0:00:08.87,0:00:11.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}On {\k30}the {\k147}hill
+Dialogue: 1,0:00:11.07,0:00:13.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k30}I {\k24}ne{\k79}ver
+Dialogue: 1,0:00:12.79,0:00:15.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Heard {\k30}them {\k24}ring{\k116}ing
+Dialogue: 1,0:00:14.99,0:00:19.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}No, {\k49}I {\k18}ne{\k30}ver {\k61}heard {\k18}them {\k24}at {\k122}all
+Dialogue: 1,0:00:18.85,0:00:22.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Till {\k30}there {\k36}was {\k208}you
+Dialogue: 1,0:00:22.59,0:00:25.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}There {\k30}were {\k110}birds
+Dialogue: 1,0:00:24.37,0:00:27.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k30}the {\k153}sky
+Dialogue: 1,0:00:26.63,0:00:29.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k30}I {\k18}ne{\k85}ver
+Dialogue: 1,0:00:28.35,0:00:31.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Saw {\k30}them {\k24}wing{\k116}ing
+Dialogue: 1,0:00:30.62,0:00:35.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}No, {\k36}I {\k18}ne{\k30}ver {\k73}saw {\k12}them {\k24}at {\k134}all
+Dialogue: 1,0:00:34.54,0:00:38.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Till {\k24}there {\k36}was {\k196}you
+Dialogue: 1,0:00:37.72,0:00:42.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k30}there {\k61}was {\k12}mu{\k49}~{\k159}sic
+Dialogue: 1,0:00:41.40,0:00:45.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}And {\k30}won{\k30}der{\k30}ful {\k18}ro{\k24}~{\k85}ses
+Dialogue: 1,0:00:44.28,0:00:47.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}They{\k49}~ {\k36}tell {\k85}me
+Dialogue: 1,0:00:46.30,0:00:50.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}In {\k98}sweet {\k18}fra{\k18}~{\k42}grant {\k18}me{\k122}dows
+Dialogue: 1,0:00:50.16,0:00:54.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Of {\k165}dawn {\k12}and{\k42}~ {\k122}dew
+Dialogue: 1,0:00:54.08,0:00:56.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}There {\k30}was {\k98}love
+Dialogue: 1,0:00:55.80,0:00:58.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}All {\k30}a{\k147}round
+Dialogue: 1,0:00:58.07,0:01:00.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k30}I {\k24}ne{\k73}ver
+Dialogue: 1,0:00:59.72,0:01:02.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Heard {\k30}it {\k30}sing{\k122}ing
+Dialogue: 1,0:01:01.99,0:01:06.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}No, {\k42}I {\k18}ne{\k36}ver {\k55}heard {\k18}it {\k24}at {\k128}all
+Dialogue: 1,0:01:05.85,0:01:11.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Till {\k18}there {\k36}was {\k330}you
+Dialogue: 1,0:01:24.72,0:01:29.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k30}there {\k61}was {\k12}mu{\k55}~{\k140}sic
+Dialogue: 1,0:01:28.21,0:01:32.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}And {\k30}won{\k24}der{\k36}ful {\k18}ro{\k18}~{\k98}ses
+Dialogue: 1,0:01:31.33,0:01:33.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}They{\k49}~ {\k36}tell {\k61}me
+Dialogue: 1,0:01:33.17,0:01:38.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}In {\k116}sweet {\k36}fra{\k42}grant {\k18}me{\k134}dows
+Dialogue: 1,0:01:37.22,0:01:40.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Of {\k159}dawn
+Dialogue: 1,0:01:39.30,0:01:41.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And{\k42}~ {\k91}dew
+Dialogue: 1,0:01:40.89,0:01:43.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}There {\k30}was {\k116}love
+Dialogue: 1,0:01:42.73,0:01:45.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}All {\k24}a{\k153}round
+Dialogue: 1,0:01:44.87,0:01:47.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}But {\k36}I {\k24}ne{\k85}ver
+Dialogue: 1,0:01:46.77,0:01:49.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Heard {\k30}it {\k30}sing{\k128}ing
+Dialogue: 1,0:01:49.16,0:01:53.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}No, {\k42}I {\k18}ne{\k30}ver {\k61}heard {\k18}it {\k18}at {\k134}all
+Dialogue: 1,0:01:53.02,0:01:57.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Till {\k24}there {\k36}was {\k232}you
+Dialogue: 1,0:01:57.07,0:02:01.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k318}Till
+Dialogue: 1,0:02:00.38,0:02:07.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}There {\k30}was {\k539}you.

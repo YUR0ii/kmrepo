@@ -1,0 +1,160 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Carousel
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:12.11,0:00:14.56,Default,,0,0,0,karaoke,{\k61}She’s {\k37}from {\k14}a{\k23}~ {\k99}world
+Comment: 1,0:00:14.80,0:00:17.92,Default,,0,0,0,karaoke,{\k33}Of {\k56}pop{\k42}corn {\k14}and{\k23}~ {\k18}can{\k14}~{\k18}~{\k80}dy
+Comment: 1,0:00:18.15,0:00:19.47,Default,,0,0,0,karaoke,{\k23}Po{\k14}ny{\k23}~ {\k14}rides{\k47}~
+Comment: 1,0:00:19.47,0:00:21.13,Default,,0,0,0,karaoke,{\k9}For{\k51}~ {\k14}a {\k18}dime{\k61}~
+Comment: 1,0:00:21.17,0:00:24.19,Default,,0,0,0,karaoke,{\k18}Lit{\k37}tle {\k42}chil{\k14}dren{\k23}~ {\k14}laugh{\k61}~{\k23}ing{\k56}~
+Comment: 1,0:00:24.24,0:00:26.74,Default,,0,0,0,karaoke,{\k23}I’m{\k33}~ {\k33}from {\k14}a{\k28}~ {\k108}world
+Comment: 1,0:00:26.83,0:00:28.54,Default,,0,0,0,karaoke,{\k37}Of {\k28}dis{\k28}ap{\k14}point{\k23}~{\k28}ments
+Comment: 1,0:00:28.53,0:00:31.23,Default,,0,0,0,karaoke,{\k9}And{\k23}~ {\k28}con{\k9}fu{\k23}~{\k23}~{\k18}sions{\k122}~
+Comment: 1,0:00:32.31,0:00:35.90,Default,,0,0,0,karaoke,{\k37}But {\k14}I{\k28}~ {\k9}want{\k23}~ {\k37}her {\k42}to {\k14}be{\k18}~ {\k18}mine{\k14}~{\k89}~
+Comment: 1,0:00:36.32,0:00:39.25,Default,,0,0,0,karaoke,{\k51}I {\k37}start{\k56}ed {\k9}talk{\k47}~{\k80}ing
+Comment: 1,0:00:39.29,0:00:42.27,Default,,0,0,0,karaoke,{\k14}She{\k47}~ {\k37}kept {\k18}on{\k37}~ {\k51}walk{\k80}ing
+Comment: 1,0:00:42.36,0:00:44.25,Default,,0,0,0,karaoke,{\k51}She {\k42}dis{\k37}ap{\k9}peared{\k37}~
+Comment: 1,0:00:44.25,0:00:46.66,Default,,0,0,0,karaoke,{\k33}In{\k14}to {\k28}the {\k9}crowd{\k28}~{\k9}~{\k9}~{\k14}~{\k14}~{\k70}~
+Comment: 1,0:00:46.66,0:00:48.03,Default,,0,0,0,karaoke,{\k9}Oh{\k47}~, {\k18}oh{\k51}~
+Comment: 1,0:00:48.02,0:00:50.20,Default,,0,0,0,karaoke,{\k14}I{\k18}~ {\k14}lost{\k42}~ {\k56}my {\k61}heart
+Comment: 1,0:00:50.24,0:00:53.22,Default,,0,0,0,karaoke,{\k61}On {\k51}the {\k9}car{\k47}~{\k56}ou{\k61}sel
+Comment: 1,0:00:53.26,0:00:56.24,Default,,0,0,0,karaoke,{\k56}To {\k56}a {\k14}cir{\k42}~{\k56}cus {\k61}girl
+Comment: 1,0:00:56.28,0:00:58.18,Default,,0,0,0,karaoke,{\k37}Who {\k37}left {\k33}my {\k14}heart{\k56}~
+Comment: 1,0:00:58.17,0:01:00.40,Default,,0,0,0,karaoke,{\k14}In{\k66}~ {\k66}piec{\k9}es{\k9}~{\k47}~
+Comment: 1,0:01:00.44,0:01:02.28,Default,,0,0,0,karaoke,{\k9}Lost{\k47}~ {\k56}my {\k61}heart
+Comment: 1,0:01:02.33,0:01:05.30,Default,,0,0,0,karaoke,{\k56}On {\k56}the {\k14}car{\k42}~{\k56}ou{\k61}sel
+Comment: 1,0:01:05.35,0:01:08.33,Default,,0,0,0,karaoke,{\k56}To {\k56}a {\k14}cir{\k42}~{\k56}cus {\k61}girl
+Comment: 1,0:01:08.37,0:01:11.20,Default,,0,0,0,karaoke,{\k37}Who {\k18}ran {\k18}a{\k14}way{\k117}~, {\k9}ooh{\k56}~
+Comment: 1,0:01:12.52,0:01:14.84,Default,,0,0,0,karaoke,{\k61}I {\k33}was {\k23}the {\k18}clown{\k9}~{\k75}~
+Comment: 1,0:01:15.16,0:01:18.33,Default,,0,0,0,karaoke,{\k42}And {\k56}she {\k37}was {\k14}the{\k18}~ {\k14}danc{\k42}~{\k80}er
+Comment: 1,0:01:18.61,0:01:21.54,Default,,0,0,0,karaoke,{\k18}We {\k18}both{\k14}~ {\k9}knew{\k9}~{\k28}~ {\k33}it {\k18}would{\k9}~{\k28}~{\k18}n’t{\k23}~ {\k51}work
+Comment: 1,0:01:21.58,0:01:24.56,Default,,0,0,0,karaoke,{\k23}But {\k33}we {\k42}took {\k37}our {\k18}chanc{\k56}~{\k14}es{\k9}~{\k51}~
+Comment: 1,0:01:24.65,0:01:27.21,Default,,0,0,0,karaoke,{\k23}What {\k33}I {\k37}can’t {\k14}re{\k23}~{\k113}call
+Comment: 1,0:01:27.29,0:01:30.60,Default,,0,0,0,karaoke,{\k33}Is {\k28}if {\k33}there {\k9}was{\k23}~ {\k23}a {\k9}girl{\k23}~{\k14}~ {\k18}at {\k9}all{\k94}~
+Comment: 1,0:01:30.93,0:01:31.92,Default,,0,0,0,karaoke,{\k9}Ah{\k80}~
+Comment: 1,0:01:32.77,0:01:36.60,Default,,0,0,0,karaoke,{\k18}Or {\k18}was {\k14}it{\k23}~ {\k9}my{\k28}~ {\k33}i{\k42}mag{\k14}i{\k23}~{\k33}na{\k14}tion{\k14}~{\k84}~?
+Comment: 1,0:01:36.69,0:01:39.71,Default,,0,0,0,karaoke,{\k61}I {\k37}still {\k37}re{\k18}~{\k37}mem{\k18}~{\k80}ber
+Comment: 1,0:01:39.75,0:01:42.50,Default,,0,0,0,karaoke,{\k51}All {\k37}of {\k56}those {\k9}fac{\k47}~{\k61}es
+Comment: 1,0:01:42.54,0:01:44.62,Default,,0,0,0,karaoke,{\k18}And {\k56}now {\k37}all {\k37}I {\k9}have{\k37}~
+Comment: 1,0:01:44.62,0:01:47.03,Default,,0,0,0,karaoke,{\k37}Is {\k18}mem{\k18}o{\k9}ries{\k28}~{\k9}~{\k9}~{\k14}~{\k9}~{\k75}~
+Comment: 1,0:01:47.02,0:01:48.40,Default,,0,0,0,karaoke,{\k9}Oh{\k23}~{\k28}~, {\k14}oh{\k51}~
+Comment: 1,0:01:48.39,0:01:50.57,Default,,0,0,0,karaoke,{\k18}I{\k23}~ {\k9}lost{\k42}~ {\k56}my {\k56}heart
+Comment: 1,0:01:50.61,0:01:53.64,Default,,0,0,0,karaoke,{\k61}On {\k56}the {\k9}car{\k47}~{\k56}ou{\k61}sel
+Comment: 1,0:01:53.68,0:01:56.66,Default,,0,0,0,karaoke,{\k56}To {\k56}a {\k14}cir{\k42}~{\k56}cus {\k61}girl
+Comment: 1,0:01:56.70,0:01:58.59,Default,,0,0,0,karaoke,{\k37}Who {\k37}left {\k37}my {\k9}heart{\k56}~
+Comment: 1,0:01:58.59,0:02:00.76,Default,,0,0,0,karaoke,{\k14}In{\k66}~ {\k56}piec{\k9}es{\k9}~{\k9}~{\k42}~
+Comment: 1,0:02:00.81,0:02:02.70,Default,,0,0,0,karaoke,{\k9}Lost{\k47}~ {\k61}my {\k61}heart
+Comment: 1,0:02:02.74,0:02:05.72,Default,,0,0,0,karaoke,{\k56}On {\k56}the {\k14}car{\k42}~{\k56}ou{\k61}sel
+Comment: 1,0:02:05.76,0:02:08.69,Default,,0,0,0,karaoke,{\k56}To {\k56}a {\k9}cir{\k42}~{\k56}cus {\k61}girl
+Comment: 1,0:02:08.73,0:02:11.86,Default,,0,0,0,karaoke,{\k42}Who {\k18}ran {\k18}a{\k9}way{\k122}~{\k18}~{\k14}~{\k56}~
+Comment: 1,0:02:12.94,0:02:18.04,Default,,0,0,0,karaoke,{\k14}Two{\k193}~ {\k33}dif{\k9}fer{\k51}ent {\k9}peo{\k47}~{\k141}ple
+Comment: 1,0:02:18.79,0:02:21.06,Default,,0,0,0,karaoke,{\k28}In {\k23}love{\k165}~
+Comment: 1,0:02:21.05,0:02:23.18,Default,,0,0,0,karaoke,{\k9}For{\k28}~ {\k14}an{\k18}~ {\k9}in{\k33}~{\k89}stant
+Comment: 1,0:02:23.27,0:02:27.24,Default,,0,0,0,karaoke,{\k28}To {\k33}see{\k23}~ {\k33}that {\k33}the {\k9}cir{\k28}~{\k37}cus {\k61}came {\k18}to{\k18}day{\k9}~{\k51}~
+Comment: 1,0:02:27.47,0:02:30.69,Default,,0,0,0,karaoke,{\k18}Some{\k18}~{\k14}times{\k23}~ {\k18}I {\k18}can {\k37}hear {\k18}the {\k18}cal{\k9}li{\k33}~{\k33}o{\k47}pe
+Comment: 1,0:02:30.68,0:02:37.20,Default,,0,0,0,karaoke,{\k18}And {\k51}I {\k23}can {\k37}hear {\k33}her {\k9}call{\k37}~{\k9}ing{\k23}~ {\k37}me{\k23}~{\k335}~
+Comment: 1,0:02:43.71,0:02:45.79,Default,,0,0,0,karaoke,{\k9}Don’t{\k18}~ {\k23}you {\k9}know{\k66}~? {\k9}Ooh{\k9}~{\k9}~{\k9}~{\k33}~
+Comment: 1,0:02:45.79,0:02:47.96,Default,,0,0,0,karaoke,{\k14}I{\k23}~ {\k9}lost{\k42}~ {\k61}my {\k56}heart
+Comment: 1,0:02:48.00,0:02:50.98,Default,,0,0,0,karaoke,{\k56}On {\k61}the {\k9}car{\k42}~{\k51}ou{\k66}sel
+Comment: 1,0:02:51.03,0:02:54.00,Default,,0,0,0,karaoke,{\k56}To {\k56}a {\k14}cir{\k42}~{\k56}cus {\k61}girl
+Comment: 1,0:02:54.09,0:02:55.99,Default,,0,0,0,karaoke,{\k33}Who {\k37}left {\k37}my {\k9}heart{\k61}~
+Comment: 1,0:02:55.98,0:02:58.21,Default,,0,0,0,karaoke,{\k9}In{\k66}~ {\k70}piec{\k9}es{\k14}~{\k9}~{\k33}~
+Comment: 1,0:02:58.20,0:03:00.05,Default,,0,0,0,karaoke,{\k9}Lost{\k47}~ {\k56}my {\k61}heart
+Comment: 1,0:03:00.09,0:03:03.07,Default,,0,0,0,karaoke,{\k56}On {\k56}the {\k14}car{\k42}~{\k56}ou{\k61}sel
+Comment: 1,0:03:03.11,0:03:06.09,Default,,0,0,0,karaoke,{\k56}To {\k56}a {\k9}cir{\k47}~{\k56}cus {\k61}girl
+Comment: 1,0:03:06.13,0:03:08.54,Default,,0,0,0,karaoke,{\k37}Who {\k18}ran {\k18}a{\k9}way{\k146}~
+Comment: 1,0:03:08.96,0:03:11.33,Default,,0,0,0,karaoke,{\k18}I{\k18}~ {\k33}lost {\k66}my {\k9}heart{\k14}~{\k9}~{\k56}~
+Comment: 1,0:03:11.94,0:03:14.02,Default,,0,0,0,karaoke,{\k18}I{\k18}~ {\k9}lost{\k18}~{\k51}~{\k14}~{\k9}~{\k56}~
+Comment: 1,0:03:14.96,0:03:16.99,Default,,0,0,0,karaoke,{\k23}I {\k9}lost{\k23}~ {\k23}my {\k113}heart
+Comment: 1,0:03:18.21,0:03:20.11,Default,,0,0,0,karaoke,{\k37}Who {\k37}left {\k37}my {\k9}heart{\k56}~
+Comment: 1,0:03:20.10,0:03:22.42,Default,,0,0,0,karaoke,{\k14}In{\k66}~ {\k56}piec{\k9}es{\k9}~{\k9}~{\k56}~
+Comment: 1,0:03:23.22,0:03:24.97,Default,,0,0,0,karaoke,{\k14}Lost{\k23}~ {\k23}my {\k9}heart{\k94}~
+Comment: 1,0:03:25.91,0:03:27.94,Default,,0,0,0,karaoke,{\k33}Lost {\k28}my {\k9}girl{\k122}~
+Comment: 1,0:03:30.30,0:03:32.61,Default,,0,0,0,karaoke,{\k37}Who {\k18}ran {\k14}a{\k9}way{\k56}~{\k18}~{\k14}~{\k51}~
+Comment: 1,0:03:33.13,0:03:35.73,Default,,0,0,0,karaoke,{\k14}I{\k18}~ {\k14}lost{\k51}~{\k70}~{\k14}~{\k14}~{\k51}~
+Comment: 1,0:03:36.10,0:03:37.99,Default,,0,0,0,karaoke,{\k23}I {\k9}lost{\k28}~ {\k18}my {\k14}girl{\k84}~
+Comment: 1,0:03:38.89,0:03:40.02,Default,,0,0,0,karaoke,{\k28}Ooh{\k9}~{\k18}~{\k9}~{\k37}~
+Dialogue: 1,0:00:11.21,0:00:14.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}She’s {\k37}from {\k14}a{\k23}~ {\k99}world
+Dialogue: 1,0:00:13.90,0:00:17.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Of {\k56}pop{\k42}corn {\k14}and{\k23}~ {\k18}can{\k14}~{\k18}~{\k80}dy
+Dialogue: 1,0:00:17.25,0:00:19.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Po{\k14}ny{\k23}~ {\k14}rides{\k47}~
+Dialogue: 1,0:00:18.57,0:00:21.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}For{\k51}~ {\k14}a {\k18}dime{\k61}~
+Dialogue: 1,0:00:20.27,0:00:24.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Lit{\k37}tle {\k42}chil{\k14}dren{\k23}~ {\k14}laugh{\k61}~{\k23}ing{\k56}~
+Dialogue: 1,0:00:23.34,0:00:26.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m{\k33}~ {\k33}from {\k14}a{\k28}~ {\k108}world
+Dialogue: 1,0:00:25.93,0:00:28.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Of {\k28}dis{\k28}ap{\k14}point{\k23}~{\k28}ments
+Dialogue: 1,0:00:27.63,0:00:31.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}And{\k23}~ {\k28}con{\k9}fu{\k23}~{\k23}~{\k18}sions{\k122}~
+Dialogue: 1,0:00:31.41,0:00:35.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}But {\k14}I{\k28}~ {\k9}want{\k23}~ {\k37}her {\k42}to {\k14}be{\k18}~ {\k18}mine{\k14}~{\k89}~
+Dialogue: 1,0:00:35.42,0:00:39.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}I {\k37}start{\k56}ed {\k9}talk{\k47}~{\k80}ing
+Dialogue: 1,0:00:38.39,0:00:42.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}She{\k47}~ {\k37}kept {\k18}on{\k37}~ {\k51}walk{\k80}ing
+Dialogue: 1,0:00:41.46,0:00:44.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}She {\k42}dis{\k37}ap{\k9}peared{\k37}~
+Dialogue: 1,0:00:43.35,0:00:46.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k14}to {\k28}the {\k9}crowd{\k28}~{\k9}~{\k9}~{\k14}~{\k14}~{\k70}~
+Dialogue: 1,0:00:45.76,0:00:48.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Oh{\k47}~, {\k18}oh{\k51}~
+Dialogue: 1,0:00:47.12,0:00:50.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I{\k18}~ {\k14}lost{\k42}~ {\k56}my {\k61}heart
+Dialogue: 1,0:00:49.34,0:00:53.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}On {\k51}the {\k9}car{\k47}~{\k56}ou{\k61}sel
+Dialogue: 1,0:00:52.36,0:00:56.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}To {\k56}a {\k14}cir{\k42}~{\k56}cus {\k61}girl
+Dialogue: 1,0:00:55.38,0:00:58.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Who {\k37}left {\k33}my {\k14}heart{\k56}~
+Dialogue: 1,0:00:57.27,0:01:00.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}In{\k66}~ {\k66}piec{\k9}es{\k9}~{\k47}~
+Dialogue: 1,0:00:59.54,0:01:02.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Lost{\k47}~ {\k56}my {\k61}heart
+Dialogue: 1,0:01:01.43,0:01:05.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}On {\k56}the {\k14}car{\k42}~{\k56}ou{\k61}sel
+Dialogue: 1,0:01:04.45,0:01:08.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}To {\k56}a {\k14}cir{\k42}~{\k56}cus {\k61}girl
+Dialogue: 1,0:01:07.47,0:01:11.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Who {\k18}ran {\k18}a{\k14}way{\k117}~, {\k9}ooh{\k56}~
+Dialogue: 1,0:01:11.62,0:01:14.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}I {\k33}was {\k23}the {\k18}clown{\k9}~{\k75}~
+Dialogue: 1,0:01:14.26,0:01:18.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}And {\k56}she {\k37}was {\k14}the{\k18}~ {\k14}danc{\k42}~{\k80}er
+Dialogue: 1,0:01:17.71,0:01:21.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k18}both{\k14}~ {\k9}knew{\k9}~{\k28}~ {\k33}it {\k18}would{\k9}~{\k28}~{\k18}n’t{\k23}~ {\k51}work
+Dialogue: 1,0:01:20.68,0:01:24.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k33}we {\k42}took {\k37}our {\k18}chanc{\k56}~{\k14}es{\k9}~{\k51}~
+Dialogue: 1,0:01:23.75,0:01:27.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}What {\k33}I {\k37}can’t {\k14}re{\k23}~{\k113}call
+Dialogue: 1,0:01:26.39,0:01:30.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Is {\k28}if {\k33}there {\k9}was{\k23}~ {\k23}a {\k9}girl{\k23}~{\k14}~ {\k18}at {\k9}all{\k94}~
+Dialogue: 1,0:01:30.03,0:01:31.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Ah{\k80}~
+Dialogue: 1,0:01:31.87,0:01:36.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Or {\k18}was {\k14}it{\k23}~ {\k9}my{\k28}~ {\k33}i{\k42}mag{\k14}i{\k23}~{\k33}na{\k14}tion{\k14}~{\k84}~?
+Dialogue: 1,0:01:35.79,0:01:39.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}I {\k37}still {\k37}re{\k18}~{\k37}mem{\k18}~{\k80}ber
+Dialogue: 1,0:01:38.85,0:01:42.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}All {\k37}of {\k56}those {\k9}fac{\k47}~{\k61}es
+Dialogue: 1,0:01:41.64,0:01:44.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k56}now {\k37}all {\k37}I {\k9}have{\k37}~
+Dialogue: 1,0:01:43.72,0:01:47.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Is {\k18}mem{\k18}o{\k9}ries{\k28}~{\k9}~{\k9}~{\k14}~{\k9}~{\k75}~
+Dialogue: 1,0:01:46.12,0:01:48.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Oh{\k23}~{\k28}~, {\k14}oh{\k51}~
+Dialogue: 1,0:01:47.49,0:01:50.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I{\k23}~ {\k9}lost{\k42}~ {\k56}my {\k56}heart
+Dialogue: 1,0:01:49.71,0:01:53.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}On {\k56}the {\k9}car{\k47}~{\k56}ou{\k61}sel
+Dialogue: 1,0:01:52.78,0:01:56.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}To {\k56}a {\k14}cir{\k42}~{\k56}cus {\k61}girl
+Dialogue: 1,0:01:55.80,0:01:58.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Who {\k37}left {\k37}my {\k9}heart{\k56}~
+Dialogue: 1,0:01:57.69,0:02:00.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}In{\k66}~ {\k56}piec{\k9}es{\k9}~{\k9}~{\k42}~
+Dialogue: 1,0:01:59.91,0:02:02.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Lost{\k47}~ {\k61}my {\k61}heart
+Dialogue: 1,0:02:01.84,0:02:05.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}On {\k56}the {\k14}car{\k42}~{\k56}ou{\k61}sel
+Dialogue: 1,0:02:04.86,0:02:08.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}To {\k56}a {\k9}cir{\k42}~{\k56}cus {\k61}girl
+Dialogue: 1,0:02:07.83,0:02:11.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Who {\k18}ran {\k18}a{\k9}way{\k122}~{\k18}~{\k14}~{\k56}~
+Dialogue: 1,0:02:12.04,0:02:18.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Two{\k193}~ {\k33}dif{\k9}fer{\k51}ent {\k9}peo{\k47}~{\k141}ple
+Dialogue: 1,0:02:17.89,0:02:21.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}In {\k23}love{\k165}~
+Dialogue: 1,0:02:20.15,0:02:23.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}For{\k28}~ {\k14}an{\k18}~ {\k9}in{\k33}~{\k89}stant
+Dialogue: 1,0:02:22.37,0:02:27.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}To {\k33}see{\k23}~ {\k33}that {\k33}the {\k9}cir{\k28}~{\k37}cus {\k61}came {\k18}to{\k18}day{\k9}~{\k51}~
+Dialogue: 1,0:02:26.57,0:02:30.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Some{\k18}~{\k14}times{\k23}~ {\k18}I {\k18}can {\k37}hear {\k18}the {\k18}cal{\k9}li{\k33}~{\k33}o{\k47}pe
+Dialogue: 1,0:02:29.78,0:02:37.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k51}I {\k23}can {\k37}hear {\k33}her {\k9}call{\k37}~{\k9}ing{\k23}~ {\k37}me{\k23}~{\k335}~
+Dialogue: 1,0:02:42.81,0:02:45.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Don’t{\k18}~ {\k23}you {\k9}know{\k66}~? {\k9}Ooh{\k9}~{\k9}~{\k9}~{\k33}~
+Dialogue: 1,0:02:44.89,0:02:47.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I{\k23}~ {\k9}lost{\k42}~ {\k61}my {\k56}heart
+Dialogue: 1,0:02:47.10,0:02:50.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}On {\k61}the {\k9}car{\k42}~{\k51}ou{\k66}sel
+Dialogue: 1,0:02:50.13,0:02:54.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}To {\k56}a {\k14}cir{\k42}~{\k56}cus {\k61}girl
+Dialogue: 1,0:02:53.19,0:02:55.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Who {\k37}left {\k37}my {\k9}heart{\k61}~
+Dialogue: 1,0:02:55.08,0:02:58.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}In{\k66}~ {\k70}piec{\k9}es{\k14}~{\k9}~{\k33}~
+Dialogue: 1,0:02:57.30,0:03:00.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Lost{\k47}~ {\k56}my {\k61}heart
+Dialogue: 1,0:02:59.19,0:03:03.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}On {\k56}the {\k14}car{\k42}~{\k56}ou{\k61}sel
+Dialogue: 1,0:03:02.21,0:03:06.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}To {\k56}a {\k9}cir{\k47}~{\k56}cus {\k61}girl
+Dialogue: 1,0:03:05.23,0:03:08.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Who {\k18}ran {\k18}a{\k9}way{\k146}~
+Dialogue: 1,0:03:08.06,0:03:11.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I{\k18}~ {\k33}lost {\k66}my {\k9}heart{\k14}~{\k9}~{\k56}~
+Dialogue: 1,0:03:11.04,0:03:14.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I{\k18}~ {\k9}lost{\k18}~{\k51}~{\k14}~{\k9}~{\k56}~
+Dialogue: 1,0:03:14.06,0:03:16.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k9}lost{\k23}~ {\k23}my {\k113}heart
+Dialogue: 1,0:03:17.31,0:03:20.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Who {\k37}left {\k37}my {\k9}heart{\k56}~
+Dialogue: 1,0:03:19.20,0:03:22.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}In{\k66}~ {\k56}piec{\k9}es{\k9}~{\k9}~{\k56}~
+Dialogue: 1,0:03:22.32,0:03:24.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Lost{\k23}~ {\k23}my {\k9}heart{\k94}~
+Dialogue: 1,0:03:25.01,0:03:27.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Lost {\k28}my {\k9}girl{\k122}~
+Dialogue: 1,0:03:29.40,0:03:32.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Who {\k18}ran {\k14}a{\k9}way{\k56}~{\k18}~{\k14}~{\k51}~
+Dialogue: 1,0:03:32.23,0:03:35.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}I{\k18}~ {\k14}lost{\k51}~{\k70}~{\k14}~{\k14}~{\k51}~
+Dialogue: 1,0:03:35.20,0:03:37.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k9}lost{\k28}~ {\k18}my {\k14}girl{\k84}~
+Dialogue: 1,0:03:37.99,0:03:40.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ooh{\k9}~{\k18}~{\k9}~{\k37}~

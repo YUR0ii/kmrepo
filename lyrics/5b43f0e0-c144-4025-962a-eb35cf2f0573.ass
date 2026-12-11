@@ -1,0 +1,276 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Just Dance
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.54,0:00:17.23,Default,,0,0,0,karaoke,{\k25}A {\k50}red {\k84}one
+Comment: 1,0:00:18.31,0:00:19.58,Default,,0,0,0,karaoke,{\k75}Kon{\k42}vict
+Comment: 1,0:00:19.57,0:00:21.22,Default,,0,0,0,karaoke,{\k25}Ga{\k25}~{\k25}ga{\k79}~
+Comment: 1,0:00:22.09,0:00:24.04,Default,,0,0,0,karaoke,{\k25}Oh{\k75}~ {\k84}eh
+Comment: 1,0:00:24.61,0:00:27.15,Default,,0,0,0,karaoke,{\k25}I’ve {\k25}had {\k25}a {\k25}lit{\k25}tle {\k25}bit {\k25}too {\k25}mu{\k42}~ch,
+Comment: 1,0:00:27.13,0:00:28.11,Default,,0,0,0,karaoke,{\k25}Mu{\k63}~ch.
+Comment: 1,0:00:28.64,0:00:30.93,Default,,0,0,0,karaoke,{\k25}All {\k25}of {\k25}the {\k25}peo{\k25}ple {\k25}start {\k25}to {\k25}ru{\k16}~sh,
+Comment: 1,0:00:30.91,0:00:32.65,Default,,0,0,0,karaoke,{\k25}Start {\k25}to {\k50}rush {\k63}by.
+Comment: 1,0:00:32.68,0:00:34.46,Default,,0,0,0,karaoke,{\k25}How {\k25}does {\k25}he {\k25}twist {\k25}the {\k42}dance?
+Comment: 1,0:00:34.44,0:00:36.64,Default,,0,0,0,karaoke,{\k25}Can’t {\k25}find {\k25}my {\k25}drink, {\k25}oh {\k84}man!
+Comment: 1,0:00:36.71,0:00:37.74,Default,,0,0,0,karaoke,{\k25}Where {\k25}are {\k25}my {\k16}keys?
+Comment: 1,0:00:37.72,0:00:39.25,Default,,0,0,0,karaoke,{\k25}I {\k25}lost {\k25}my {\k25}pho{\k42}~ne,
+Comment: 1,0:00:39.23,0:00:40.30,Default,,0,0,0,karaoke,{\k25}Pho{\k71}~ne.
+Comment: 1,0:00:41.00,0:00:44.79,Default,,0,0,0,karaoke,{\k100}What’s {\k100}go{\k50}ing {\k25}on {\k25}on {\k25}the {\k25}floo{\k16}~r?
+Comment: 1,0:00:44.78,0:00:46.56,Default,,0,0,0,karaoke,{\k25}I {\k25}love {\k25}this {\k25}re{\k25}cord, {\k25}ba{\k16}by,
+Comment: 1,0:00:46.54,0:00:49.08,Default,,0,0,0,karaoke,{\k25}But {\k25}I {\k25}can’t {\k25}see {\k25}straight {\k25}a{\k25}ny{\k25}mo{\k42}~re.
+Comment: 1,0:00:49.06,0:00:51.10,Default,,0,0,0,karaoke,{\k100}Keep {\k50}it {\k42}cool!
+Comment: 1,0:00:51.08,0:00:52.86,Default,,0,0,0,karaoke,{\k25}What’s {\k25}the {\k25}name {\k25}of {\k25}this {\k25}clu{\k16}~b?
+Comment: 1,0:00:52.85,0:00:54.12,Default,,0,0,0,karaoke,{\k25}I {\k25}can’t {\k25}re{\k25}mem{\k16}ber,
+Comment: 1,0:00:54.11,0:00:56.14,Default,,0,0,0,karaoke,{\k25}But {\k25}it’s {\k25}al{\k25}right, {\k25}I’m {\k25}al{\k42}right.
+Comment: 1,0:00:56.12,0:00:57.40,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k42}~nce
+Comment: 1,0:00:57.38,0:00:58.87,Default,,0,0,0,karaoke,{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Comment: 1,0:00:58.90,0:01:00.17,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:01:00.16,0:01:01.18,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k16}~nce
+Comment: 1,0:01:01.17,0:01:02.90,Default,,0,0,0,karaoke,{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Comment: 1,0:01:02.93,0:01:04.21,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:01:04.19,0:01:05.47,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k42}~nce
+Comment: 1,0:01:05.45,0:01:06.98,Default,,0,0,0,karaoke,{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k42}~y
+Comment: 1,0:01:06.96,0:01:09.42,Default,,0,0,0,karaoke,{\k50}Da {\k50}da {\k50}da {\k25}da{\k58}~nce
+Comment: 1,0:01:09.48,0:01:10.42,Default,,0,0,0,karaoke,{\k25}Da{\k58}~nce
+Comment: 1,0:01:10.49,0:01:11.27,Default,,0,0,0,karaoke,{\k25}Da{\k42}~nce
+Comment: 1,0:01:11.25,0:01:13.83,Default,,0,0,0,karaoke,{\k50}Ju-{\k25}ju-{\k25}ju-{\k50}just {\k25}da{\k71}~nce
+Comment: 1,0:01:15.03,0:01:17.57,Default,,0,0,0,karaoke,{\k25}Wish {\k25}I {\k25}could {\k25}shut {\k25}my {\k25}play{\k25}boy {\k25}mou{\k42}~th.
+Comment: 1,0:01:17.55,0:01:19.12,Default,,0,0,0,karaoke,{\k50}Oh {\k50}oh {\k25}oh{\k21}~
+Comment: 1,0:01:19.06,0:01:21.35,Default,,0,0,0,karaoke,{\k25}How’d {\k25}I {\k25}turn {\k25}my {\k25}shirt {\k25}in{\k25}side {\k25}ou{\k16}~t?
+Comment: 1,0:01:21.33,0:01:23.07,Default,,0,0,0,karaoke,{\k25}In{\k25}side {\k50}out, {\k63}right!
+Comment: 1,0:01:23.10,0:01:24.88,Default,,0,0,0,karaoke,{\k25}Con{\k25}trol {\k25}your {\k25}poi{\k25}son, {\k42}babe.
+Comment: 1,0:01:24.86,0:01:27.06,Default,,0,0,0,karaoke,{\k25}Ro{\k25}ses {\k25}have {\k33}thorns {\k33}they {\k67}say.
+Comment: 1,0:01:27.13,0:01:29.67,Default,,0,0,0,karaoke,{\k25}And {\k25}we’re {\k25}all {\k25}get{\k25}tin’ {\k25}hosed {\k25}to{\k25}ni{\k42}~ght!
+Comment: 1,0:01:29.65,0:01:31.43,Default,,0,0,0,karaoke,{\k50}Oh {\k50}oh {\k25}oh{\k42}~
+Comment: 1,0:01:31.42,0:01:35.21,Default,,0,0,0,karaoke,{\k100}What’s {\k100}go{\k50}ing {\k25}on {\k25}on {\k25}the {\k25}floo{\k16}~r?
+Comment: 1,0:01:35.20,0:01:36.98,Default,,0,0,0,karaoke,{\k25}I {\k25}love {\k25}this {\k25}re{\k25}cord, {\k25}ba{\k16}by,
+Comment: 1,0:01:36.96,0:01:39.50,Default,,0,0,0,karaoke,{\k25}But {\k25}I {\k25}can’t {\k25}see {\k25}straight {\k25}a{\k25}ny{\k25}mo{\k42}~re.
+Comment: 1,0:01:39.48,0:01:41.52,Default,,0,0,0,karaoke,{\k100}Keep {\k50}it {\k42}cool!
+Comment: 1,0:01:41.50,0:01:43.28,Default,,0,0,0,karaoke,{\k25}What’s {\k25}the {\k25}name {\k25}of {\k25}this {\k25}clu{\k16}~b?
+Comment: 1,0:01:43.27,0:01:44.54,Default,,0,0,0,karaoke,{\k25}I {\k25}can’t {\k25}re{\k25}mem{\k16}ber,
+Comment: 1,0:01:44.53,0:01:46.56,Default,,0,0,0,karaoke,{\k25}But {\k25}it’s {\k25}al{\k25}right, {\k25}I’m {\k25}al{\k42}right.
+Comment: 1,0:01:46.54,0:01:47.82,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k42}~nce
+Comment: 1,0:01:47.80,0:01:49.33,Default,,0,0,0,karaoke,{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k42}~y
+Comment: 1,0:01:49.32,0:01:50.59,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:01:50.58,0:01:51.60,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k16}~nce
+Comment: 1,0:01:51.59,0:01:53.32,Default,,0,0,0,karaoke,{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Comment: 1,0:01:53.35,0:01:54.63,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:01:54.61,0:01:55.89,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k42}~nce
+Comment: 1,0:01:55.87,0:01:57.36,Default,,0,0,0,karaoke,{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Comment: 1,0:01:57.38,0:01:59.84,Default,,0,0,0,karaoke,{\k50}Da {\k50}da {\k50}da {\k25}da{\k58}~nce
+Comment: 1,0:01:59.90,0:02:00.85,Default,,0,0,0,karaoke,{\k25}Da{\k58}~nce
+Comment: 1,0:02:00.91,0:02:01.69,Default,,0,0,0,karaoke,{\k25}Da{\k42}~nce
+Comment: 1,0:02:01.67,0:02:03.45,Default,,0,0,0,karaoke,{\k50}Ju-{\k25}ju-{\k25}ju-{\k67}just
+Comment: 1,0:02:03.94,0:02:05.47,Default,,0,0,0,karaoke,{\k12}When {\k12}I {\k25}come {\k25}through {\k12}on {\k12}the {\k25}dance{\k16}floor,
+Comment: 1,0:02:05.45,0:02:07.61,Default,,0,0,0,karaoke,{\k12}Chec{\k12}king {\k25}out {\k25}that {\k25}ca{\k25}ta{\k79}logue.
+Comment: 1,0:02:07.97,0:02:09.00,Default,,0,0,0,karaoke,{\k12}Can’t {\k12}be{\k25}lieve {\k25}my {\k16}eyes.
+Comment: 1,0:02:08.98,0:02:11.60,Default,,0,0,0,karaoke,{\k25}So {\k12}ma{\k12}ny {\k25}wo{\k25}men {\k25}with{\k25}out {\k25}a {\k75}flaw.
+Comment: 1,0:02:12.01,0:02:13.24,Default,,0,0,0,karaoke,{\k12}And {\k12}I {\k25}ain’t {\k25}gon’ {\k12}give {\k12}it {\k12}up,
+Comment: 1,0:02:13.22,0:02:14.29,Default,,0,0,0,karaoke,{\k12}Stea{\k12}dy {\k12}try’n {\k12}to {\k12}pick {\k12}it {\k21}up,
+Comment: 1,0:02:14.27,0:02:15.68,Default,,0,0,0,karaoke,{\k25}Like {\k25}a {\k79}call!
+Comment: 1,0:02:16.04,0:02:17.57,Default,,0,0,0,karaoke,{\k25}I’m {\k12}hit{\k12}tin’, {\k25}I’m {\k12}bea{\k12}tin’, {\k25}I {\k16}flex,
+Comment: 1,0:02:17.55,0:02:20.09,Default,,0,0,0,karaoke,{\k25}I {\k12}do {\k12}it {\k25}un{\k25}’til {\k25}to{\k50}morrow, {\k25}yea{\k42}~h!
+Comment: 1,0:02:20.07,0:02:21.35,Default,,0,0,0,karaoke,{\k25}Shor{\k25}ty, {\k25}I {\k25}can {\k16}see,
+Comment: 1,0:02:21.33,0:02:24.12,Default,,0,0,0,karaoke,{\k25}That {\k25}you {\k25}got {\k25}so {\k25}much {\k25}e{\k25}ner{\k25}gy{\k67}~.
+Comment: 1,0:02:24.11,0:02:26.39,Default,,0,0,0,karaoke,{\k25}The {\k25}way {\k25}you {\k25}twir{\k25}ling {\k25}up {\k25}them {\k42}hips.
+Comment: 1,0:02:26.38,0:02:27.90,Default,,0,0,0,karaoke,{\k50}Round {\k25}a{\k25}~nd {\k25}rou{\k16}~nd!
+Comment: 1,0:02:27.89,0:02:29.67,Default,,0,0,0,karaoke,{\k25}There {\k25}is {\k25}no {\k25}rea{\k25}son {\k25}at {\k16}all,
+Comment: 1,0:02:29.65,0:02:32.19,Default,,0,0,0,karaoke,{\k25}Why {\k25}you {\k25}can’t {\k25}be {\k25}here {\k25}with {\k25}me{\k67}~.
+Comment: 1,0:02:32.17,0:02:33.11,Default,,0,0,0,karaoke,{\k12}In {\k12}the {\k25}mean{\k25}time {\k8}stay
+Comment: 1,0:02:33.06,0:02:34.96,Default,,0,0,0,karaoke,{\k12}And {\k12}let {\k12}me {\k25}watch {\k25}you {\k25}break {\k25}it {\k42}down
+Comment: 1,0:02:34.95,0:02:36.22,Default,,0,0,0,karaoke,{\k50}And {\k25}da{\k42}~nce
+Comment: 1,0:02:36.21,0:02:37.74,Default,,0,0,0,karaoke,{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k42}~y
+Comment: 1,0:02:37.72,0:02:39.00,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:02:38.98,0:02:40.00,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k16}~nce
+Comment: 1,0:02:39.99,0:02:41.73,Default,,0,0,0,karaoke,{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Comment: 1,0:02:41.75,0:02:43.03,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:02:43.01,0:02:44.29,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k42}~nce
+Comment: 1,0:02:44.27,0:02:45.76,Default,,0,0,0,karaoke,{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Comment: 1,0:02:45.79,0:02:47.06,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:02:47.05,0:02:48.07,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k16}~nce
+Comment: 1,0:02:48.06,0:02:49.79,Default,,0,0,0,karaoke,{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Comment: 1,0:02:49.82,0:02:51.10,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:02:51.08,0:02:52.36,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k42}~nce
+Comment: 1,0:02:52.34,0:02:53.83,Default,,0,0,0,karaoke,{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Comment: 1,0:02:53.85,0:02:56.31,Default,,0,0,0,karaoke,{\k50}Da-{\k50}da-{\k50}da-{\k25}da{\k58}~nce
+Comment: 1,0:02:56.38,0:02:57.32,Default,,0,0,0,karaoke,{\k25}Da{\k58}~nce
+Comment: 1,0:02:57.38,0:02:58.16,Default,,0,0,0,karaoke,{\k25}Da{\k42}~nce
+Comment: 1,0:02:58.14,0:03:02.19,Default,,0,0,0,karaoke,{\k50}Ju-{\k25}ju-{\k25}ju-{\k50}just {\k25}da{\k218}~nce
+Comment: 1,0:03:07.97,0:03:10.00,Default,,0,0,0,karaoke,{\k25}Half {\k25}psy{\k25}cho{\k25}tic, {\k25}sick {\k25}hyp{\k25}no{\k16}tic,
+Comment: 1,0:03:09.99,0:03:11.27,Default,,0,0,0,karaoke,{\k25}I {\k25}got {\k25}my {\k25}blue{\k16}print
+Comment: 1,0:03:11.25,0:03:12.02,Default,,0,0,0,karaoke,{\k25}Sym{\k25}pho{\k16}nic.
+Comment: 1,0:03:12.01,0:03:14.04,Default,,0,0,0,karaoke,{\k25}Half {\k25}psy{\k25}cho{\k25}tic, {\k25}sick {\k25}hyp{\k25}no{\k16}tic,
+Comment: 1,0:03:14.02,0:03:16.06,Default,,0,0,0,karaoke,{\k25}Got {\k25}my {\k25}blue{\k25}print {\k25}e{\k25}lec{\k25}tro{\k16}nic.
+Comment: 1,0:03:16.04,0:03:18.07,Default,,0,0,0,karaoke,{\k25}Half {\k25}psy{\k25}cho{\k25}tic, {\k25}sick {\k25}hyp{\k25}no{\k16}tic,
+Comment: 1,0:03:18.06,0:03:20.09,Default,,0,0,0,karaoke,{\k25}Got {\k25}my {\k25}blue{\k25}print, {\k25}it’s {\k25}sym{\k25}pho{\k16}nic.
+Comment: 1,0:03:20.07,0:03:22.11,Default,,0,0,0,karaoke,{\k25}Half {\k25}psy{\k25}cho{\k25}tic, {\k25}sick {\k25}hyp{\k25}no{\k16}tic,
+Comment: 1,0:03:22.09,0:03:24.37,Default,,0,0,0,karaoke,{\k25}I {\k25}got {\k25}my {\k25}blue{\k25}print {\k25}e{\k25}lec{\k25}tro{\k16}nic.
+Comment: 1,0:03:24.36,0:03:25.34,Default,,0,0,0,karaoke,{\k25}Go{\k63}~!
+Comment: 1,0:03:25.37,0:03:27.15,Default,,0,0,0,karaoke,{\k25}Use {\k25}your {\k25}mus{\k25}cle, {\k25}carve {\k25}it {\k16}up
+Comment: 1,0:03:27.13,0:03:28.58,Default,,0,0,0,karaoke,{\k25}Work {\k25}it, {\k25}hus{\k58}tle!
+Comment: 1,0:03:28.60,0:03:29.42,Default,,0,0,0,karaoke,{\k29}I {\k25}got {\k16}it,
+Comment: 1,0:03:29.40,0:03:31.43,Default,,0,0,0,karaoke,{\k25}Just {\k25}stay {\k25}close {\k25}e{\k25}nough {\k25}to {\k25}get {\k16}it.
+Comment: 1,0:03:31.42,0:03:32.90,Default,,0,0,0,karaoke,{\k50}Don’t {\k25}slo{\k63}~w!
+Comment: 1,0:03:33.43,0:03:34.96,Default,,0,0,0,karaoke,{\k25}Drive {\k25}it, {\k25}clean {\k25}it, {\k25}lights {\k16}out,
+Comment: 1,0:03:34.95,0:03:36.73,Default,,0,0,0,karaoke,{\k25}Beat {\k25}it, {\k25}spend {\k25}the {\k25}last {\k42}dough.
+Comment: 1,0:03:36.71,0:03:38.74,Default,,0,0,0,karaoke,{\k25}I {\k25}got {\k25}it {\k25}in {\k25}your {\k25}Poc{\k42}ko!
+Comment: 1,0:03:38.73,0:03:40.76,Default,,0,0,0,karaoke,{\k25}I {\k25}got{\k25}ta {\k50}just {\k25}da{\k42}~nce
+Comment: 1,0:03:40.75,0:03:42.27,Default,,0,0,0,karaoke,{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k42}~y
+Comment: 1,0:03:42.26,0:03:43.53,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:03:43.52,0:03:44.54,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k16}~nce
+Comment: 1,0:03:44.53,0:03:46.27,Default,,0,0,0,karaoke,{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Comment: 1,0:03:46.29,0:03:47.57,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:03:47.55,0:03:48.83,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k42}~nce
+Comment: 1,0:03:48.81,0:03:50.30,Default,,0,0,0,karaoke,{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Comment: 1,0:03:50.32,0:03:51.60,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:03:51.59,0:03:52.61,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k16}~nce
+Comment: 1,0:03:52.59,0:03:54.33,Default,,0,0,0,karaoke,{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Comment: 1,0:03:54.36,0:03:55.64,Default,,0,0,0,karaoke,{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Comment: 1,0:03:55.62,0:03:56.90,Default,,0,0,0,karaoke,{\k50}Just {\k25}da{\k42}~nce
+Comment: 1,0:03:56.88,0:03:58.37,Default,,0,0,0,karaoke,{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Comment: 1,0:03:58.39,0:04:00.85,Default,,0,0,0,karaoke,{\k50}Da {\k50}da {\k50}da {\k25}da{\k58}~nce
+Comment: 1,0:04:00.91,0:04:01.85,Default,,0,0,0,karaoke,{\k25}Da{\k58}~nce
+Comment: 1,0:04:01.92,0:04:02.69,Default,,0,0,0,karaoke,{\k25}Da{\k42}~nce
+Comment: 1,0:04:02.68,0:04:04.75,Default,,0,0,0,karaoke,{\k50}Just {\k25}ju-{\k25}ju-{\k50}just {\k25}da{\k21}~nce
+Dialogue: 1,0:00:14.64,0:00:17.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A {\k50}red {\k84}one
+Dialogue: 1,0:00:17.41,0:00:19.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Kon{\k42}vict
+Dialogue: 1,0:00:18.67,0:00:21.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ga{\k25}~{\k25}ga{\k79}~
+Dialogue: 1,0:00:21.19,0:00:24.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Oh{\k75}~ {\k84}eh
+Dialogue: 1,0:00:23.71,0:00:27.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’ve {\k25}had {\k25}a {\k25}lit{\k25}tle {\k25}bit {\k25}too {\k25}mu{\k42}~ch,
+Dialogue: 1,0:00:26.23,0:00:28.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Mu{\k63}~ch.
+Dialogue: 1,0:00:27.74,0:00:30.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}All {\k25}of {\k25}the {\k25}peo{\k25}ple {\k25}start {\k25}to {\k25}ru{\k16}~sh,
+Dialogue: 1,0:00:30.01,0:00:32.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Start {\k25}to {\k50}rush {\k63}by.
+Dialogue: 1,0:00:31.78,0:00:34.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}How {\k25}does {\k25}he {\k25}twist {\k25}the {\k42}dance?
+Dialogue: 1,0:00:33.54,0:00:36.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Can’t {\k25}find {\k25}my {\k25}drink, {\k25}oh {\k84}man!
+Dialogue: 1,0:00:35.81,0:00:37.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Where {\k25}are {\k25}my {\k16}keys?
+Dialogue: 1,0:00:36.82,0:00:39.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}lost {\k25}my {\k25}pho{\k42}~ne,
+Dialogue: 1,0:00:38.33,0:00:40.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Pho{\k71}~ne.
+Dialogue: 1,0:00:40.10,0:00:44.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}What’s {\k100}go{\k50}ing {\k25}on {\k25}on {\k25}the {\k25}floo{\k16}~r?
+Dialogue: 1,0:00:43.88,0:00:46.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}love {\k25}this {\k25}re{\k25}cord, {\k25}ba{\k16}by,
+Dialogue: 1,0:00:45.64,0:00:49.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}I {\k25}can’t {\k25}see {\k25}straight {\k25}a{\k25}ny{\k25}mo{\k42}~re.
+Dialogue: 1,0:00:48.16,0:00:51.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}Keep {\k50}it {\k42}cool!
+Dialogue: 1,0:00:50.18,0:00:52.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}What’s {\k25}the {\k25}name {\k25}of {\k25}this {\k25}clu{\k16}~b?
+Dialogue: 1,0:00:51.95,0:00:54.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}can’t {\k25}re{\k25}mem{\k16}ber,
+Dialogue: 1,0:00:53.21,0:00:56.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}it’s {\k25}al{\k25}right, {\k25}I’m {\k25}al{\k42}right.
+Dialogue: 1,0:00:55.22,0:00:57.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k42}~nce
+Dialogue: 1,0:00:56.48,0:00:58.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Dialogue: 1,0:00:58.00,0:01:00.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:00:59.26,0:01:01.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k16}~nce
+Dialogue: 1,0:01:00.27,0:01:02.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Dialogue: 1,0:01:02.03,0:01:04.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:01:03.29,0:01:05.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k42}~nce
+Dialogue: 1,0:01:04.55,0:01:06.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k42}~y
+Dialogue: 1,0:01:06.06,0:01:09.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Da {\k50}da {\k50}da {\k25}da{\k58}~nce
+Dialogue: 1,0:01:08.58,0:01:10.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da{\k58}~nce
+Dialogue: 1,0:01:09.59,0:01:11.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da{\k42}~nce
+Dialogue: 1,0:01:10.35,0:01:13.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Ju-{\k25}ju-{\k25}ju-{\k50}just {\k25}da{\k71}~nce
+Dialogue: 1,0:01:14.13,0:01:17.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Wish {\k25}I {\k25}could {\k25}shut {\k25}my {\k25}play{\k25}boy {\k25}mou{\k42}~th.
+Dialogue: 1,0:01:16.65,0:01:19.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Oh {\k50}oh {\k25}oh{\k21}~
+Dialogue: 1,0:01:18.16,0:01:21.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}How’d {\k25}I {\k25}turn {\k25}my {\k25}shirt {\k25}in{\k25}side {\k25}ou{\k16}~t?
+Dialogue: 1,0:01:20.43,0:01:23.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}In{\k25}side {\k50}out, {\k63}right!
+Dialogue: 1,0:01:22.20,0:01:24.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Con{\k25}trol {\k25}your {\k25}poi{\k25}son, {\k42}babe.
+Dialogue: 1,0:01:23.96,0:01:27.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ro{\k25}ses {\k25}have {\k33}thorns {\k33}they {\k67}say.
+Dialogue: 1,0:01:26.23,0:01:29.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}we’re {\k25}all {\k25}get{\k25}tin’ {\k25}hosed {\k25}to{\k25}ni{\k42}~ght!
+Dialogue: 1,0:01:28.75,0:01:31.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Oh {\k50}oh {\k25}oh{\k42}~
+Dialogue: 1,0:01:30.52,0:01:35.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}What’s {\k100}go{\k50}ing {\k25}on {\k25}on {\k25}the {\k25}floo{\k16}~r?
+Dialogue: 1,0:01:34.30,0:01:36.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}love {\k25}this {\k25}re{\k25}cord, {\k25}ba{\k16}by,
+Dialogue: 1,0:01:36.06,0:01:39.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}I {\k25}can’t {\k25}see {\k25}straight {\k25}a{\k25}ny{\k25}mo{\k42}~re.
+Dialogue: 1,0:01:38.58,0:01:41.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}Keep {\k50}it {\k42}cool!
+Dialogue: 1,0:01:40.60,0:01:43.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}What’s {\k25}the {\k25}name {\k25}of {\k25}this {\k25}clu{\k16}~b?
+Dialogue: 1,0:01:42.37,0:01:44.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}can’t {\k25}re{\k25}mem{\k16}ber,
+Dialogue: 1,0:01:43.63,0:01:46.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}it’s {\k25}al{\k25}right, {\k25}I’m {\k25}al{\k42}right.
+Dialogue: 1,0:01:45.64,0:01:47.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k42}~nce
+Dialogue: 1,0:01:46.90,0:01:49.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k42}~y
+Dialogue: 1,0:01:48.42,0:01:50.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:01:49.68,0:01:51.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k16}~nce
+Dialogue: 1,0:01:50.69,0:01:53.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Dialogue: 1,0:01:52.45,0:01:54.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:01:53.71,0:01:55.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k42}~nce
+Dialogue: 1,0:01:54.97,0:01:57.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Dialogue: 1,0:01:56.48,0:01:59.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Da {\k50}da {\k50}da {\k25}da{\k58}~nce
+Dialogue: 1,0:01:59.00,0:02:00.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da{\k58}~nce
+Dialogue: 1,0:02:00.01,0:02:01.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da{\k42}~nce
+Dialogue: 1,0:02:00.77,0:02:03.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Ju-{\k25}ju-{\k25}ju-{\k67}just
+Dialogue: 1,0:02:03.04,0:02:05.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}When {\k12}I {\k25}come {\k25}through {\k12}on {\k12}the {\k25}dance{\k16}floor,
+Dialogue: 1,0:02:04.55,0:02:07.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Chec{\k12}king {\k25}out {\k25}that {\k25}ca{\k25}ta{\k79}logue.
+Dialogue: 1,0:02:07.07,0:02:09.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Can’t {\k12}be{\k25}lieve {\k25}my {\k16}eyes.
+Dialogue: 1,0:02:08.08,0:02:11.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So {\k12}ma{\k12}ny {\k25}wo{\k25}men {\k25}with{\k25}out {\k25}a {\k75}flaw.
+Dialogue: 1,0:02:11.11,0:02:13.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I {\k25}ain’t {\k25}gon’ {\k12}give {\k12}it {\k12}up,
+Dialogue: 1,0:02:12.32,0:02:14.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Stea{\k12}dy {\k12}try’n {\k12}to {\k12}pick {\k12}it {\k21}up,
+Dialogue: 1,0:02:13.37,0:02:15.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Like {\k25}a {\k79}call!
+Dialogue: 1,0:02:15.14,0:02:17.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k12}hit{\k12}tin’, {\k25}I’m {\k12}bea{\k12}tin’, {\k25}I {\k16}flex,
+Dialogue: 1,0:02:16.65,0:02:20.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k12}do {\k12}it {\k25}un{\k25}’til {\k25}to{\k50}morrow, {\k25}yea{\k42}~h!
+Dialogue: 1,0:02:19.17,0:02:21.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Shor{\k25}ty, {\k25}I {\k25}can {\k16}see,
+Dialogue: 1,0:02:20.43,0:02:24.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}That {\k25}you {\k25}got {\k25}so {\k25}much {\k25}e{\k25}ner{\k25}gy{\k67}~.
+Dialogue: 1,0:02:23.21,0:02:26.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The {\k25}way {\k25}you {\k25}twir{\k25}ling {\k25}up {\k25}them {\k42}hips.
+Dialogue: 1,0:02:25.48,0:02:27.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Round {\k25}a{\k25}~nd {\k25}rou{\k16}~nd!
+Dialogue: 1,0:02:26.99,0:02:29.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}There {\k25}is {\k25}no {\k25}rea{\k25}son {\k25}at {\k16}all,
+Dialogue: 1,0:02:28.75,0:02:32.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Why {\k25}you {\k25}can’t {\k25}be {\k25}here {\k25}with {\k25}me{\k67}~.
+Dialogue: 1,0:02:31.27,0:02:33.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}In {\k12}the {\k25}mean{\k25}time {\k8}stay
+Dialogue: 1,0:02:32.16,0:02:34.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}let {\k12}me {\k25}watch {\k25}you {\k25}break {\k25}it {\k42}down
+Dialogue: 1,0:02:34.05,0:02:36.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}And {\k25}da{\k42}~nce
+Dialogue: 1,0:02:35.31,0:02:37.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k42}~y
+Dialogue: 1,0:02:36.82,0:02:39.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:02:38.08,0:02:40.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k16}~nce
+Dialogue: 1,0:02:39.09,0:02:41.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Dialogue: 1,0:02:40.85,0:02:43.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:02:42.11,0:02:44.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k42}~nce
+Dialogue: 1,0:02:43.37,0:02:45.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Dialogue: 1,0:02:44.89,0:02:47.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:02:46.15,0:02:48.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k16}~nce
+Dialogue: 1,0:02:47.16,0:02:49.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Dialogue: 1,0:02:48.92,0:02:51.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:02:50.18,0:02:52.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k42}~nce
+Dialogue: 1,0:02:51.44,0:02:53.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Dialogue: 1,0:02:52.95,0:02:56.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Da-{\k50}da-{\k50}da-{\k25}da{\k58}~nce
+Dialogue: 1,0:02:55.48,0:02:57.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da{\k58}~nce
+Dialogue: 1,0:02:56.48,0:02:58.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da{\k42}~nce
+Dialogue: 1,0:02:57.24,0:03:02.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Ju-{\k25}ju-{\k25}ju-{\k50}just {\k25}da{\k218}~nce
+Dialogue: 1,0:03:07.07,0:03:10.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Half {\k25}psy{\k25}cho{\k25}tic, {\k25}sick {\k25}hyp{\k25}no{\k16}tic,
+Dialogue: 1,0:03:09.09,0:03:11.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}got {\k25}my {\k25}blue{\k16}print
+Dialogue: 1,0:03:10.35,0:03:12.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Sym{\k25}pho{\k16}nic.
+Dialogue: 1,0:03:11.11,0:03:14.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Half {\k25}psy{\k25}cho{\k25}tic, {\k25}sick {\k25}hyp{\k25}no{\k16}tic,
+Dialogue: 1,0:03:13.12,0:03:16.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Got {\k25}my {\k25}blue{\k25}print {\k25}e{\k25}lec{\k25}tro{\k16}nic.
+Dialogue: 1,0:03:15.14,0:03:18.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Half {\k25}psy{\k25}cho{\k25}tic, {\k25}sick {\k25}hyp{\k25}no{\k16}tic,
+Dialogue: 1,0:03:17.16,0:03:20.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Got {\k25}my {\k25}blue{\k25}print, {\k25}it’s {\k25}sym{\k25}pho{\k16}nic.
+Dialogue: 1,0:03:19.17,0:03:22.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Half {\k25}psy{\k25}cho{\k25}tic, {\k25}sick {\k25}hyp{\k25}no{\k16}tic,
+Dialogue: 1,0:03:21.19,0:03:24.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}got {\k25}my {\k25}blue{\k25}print {\k25}e{\k25}lec{\k25}tro{\k16}nic.
+Dialogue: 1,0:03:23.46,0:03:25.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Go{\k63}~!
+Dialogue: 1,0:03:24.47,0:03:27.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Use {\k25}your {\k25}mus{\k25}cle, {\k25}carve {\k25}it {\k16}up
+Dialogue: 1,0:03:26.23,0:03:28.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Work {\k25}it, {\k25}hus{\k58}tle!
+Dialogue: 1,0:03:27.70,0:03:29.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I {\k25}got {\k16}it,
+Dialogue: 1,0:03:28.50,0:03:31.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Just {\k25}stay {\k25}close {\k25}e{\k25}nough {\k25}to {\k25}get {\k16}it.
+Dialogue: 1,0:03:30.52,0:03:32.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Don’t {\k25}slo{\k63}~w!
+Dialogue: 1,0:03:32.53,0:03:34.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Drive {\k25}it, {\k25}clean {\k25}it, {\k25}lights {\k16}out,
+Dialogue: 1,0:03:34.05,0:03:36.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Beat {\k25}it, {\k25}spend {\k25}the {\k25}last {\k42}dough.
+Dialogue: 1,0:03:35.81,0:03:38.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}got {\k25}it {\k25}in {\k25}your {\k25}Poc{\k42}ko!
+Dialogue: 1,0:03:37.83,0:03:40.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}got{\k25}ta {\k50}just {\k25}da{\k42}~nce
+Dialogue: 1,0:03:39.85,0:03:42.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k42}~y
+Dialogue: 1,0:03:41.36,0:03:43.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:03:42.62,0:03:44.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k16}~nce
+Dialogue: 1,0:03:43.63,0:03:46.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Dialogue: 1,0:03:45.39,0:03:47.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:03:46.65,0:03:48.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k42}~nce
+Dialogue: 1,0:03:47.91,0:03:50.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Dialogue: 1,0:03:49.42,0:03:51.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:03:50.69,0:03:52.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k16}~nce
+Dialogue: 1,0:03:51.69,0:03:54.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Spin {\k25}that {\k25}re{\k25}cord, {\k63}babe
+Dialogue: 1,0:03:53.46,0:03:55.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da {\k25}da {\k25}doo {\k25}doo {\k16}do
+Dialogue: 1,0:03:54.72,0:03:56.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}da{\k42}~nce
+Dialogue: 1,0:03:55.98,0:03:58.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k12}na {\k25}be {\k25}o{\k25}ka{\k37}~y
+Dialogue: 1,0:03:57.49,0:04:00.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Da {\k50}da {\k50}da {\k25}da{\k58}~nce
+Dialogue: 1,0:04:00.01,0:04:01.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da{\k58}~nce
+Dialogue: 1,0:04:01.02,0:04:02.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Da{\k42}~nce
+Dialogue: 1,0:04:01.78,0:04:04.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}ju-{\k25}ju-{\k50}just {\k25}da{\k21}~nce

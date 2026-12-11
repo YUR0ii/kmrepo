@@ -1,0 +1,68 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Live And Let Die
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.74,0:00:07.63,Default,,0,0,0,karaoke,{\k24}When {\k19}you {\k29}were {\k19}you{\k82}~ng {\k9}a{\k19}~nd {\k38}your {\k14}hea{\k121}~rt
+Comment: 1,0:00:07.87,0:00:10.35,Default,,0,0,0,karaoke,{\k24}Was {\k14}an {\k9}o{\k34}~{\k34}pen {\k9}boo{\k111}~k
+Comment: 1,0:00:12.05,0:00:16.14,Default,,0,0,0,karaoke,{\k19}You {\k34}used {\k34}to {\k9}say{\k58}~{\k9}~{\k19}~ {\k19}live {\k29}and {\k9}le{\k43}~t {\k14}li{\k97}~ve
+Comment: 1,0:00:16.24,0:00:17.31,Default,,0,0,0,karaoke,{\k29}You {\k19}know {\k24}you {\k24}did
+Comment: 1,0:00:17.31,0:00:20.37,Default,,0,0,0,karaoke,{\k24}You {\k19}know {\k29}you {\k29}did, {\k24}you {\k24}know {\k24}you {\k43}di{\k77}~d
+Comment: 1,0:00:20.47,0:00:24.02,Default,,0,0,0,karaoke,{\k14}But {\k24}if {\k38}this {\k9}e{\k19}~{\k34}ver-{\k19}cha{\k43}~n{\k43}ging {\k19}wo{\k77}~rld
+Comment: 1,0:00:24.02,0:00:26.06,Default,,0,0,0,karaoke,{\k29}In {\k34}which {\k29}we {\k14}li{\k14}~ve {\k72}in
+Comment: 1,0:00:26.35,0:00:31.56,Default,,0,0,0,karaoke,{\k48}Makes {\k53}you {\k9}gi{\k38}~ve {\k53}in {\k14}a{\k38}~nd {\k252}cry
+Comment: 1,0:00:33.26,0:00:36.37,Default,,0,0,0,karaoke,{\k24}Say {\k19}live {\k29}and {\k9}le{\k38}~t {\k24}die{\k155}~!
+Comment: 1,0:00:38.41,0:00:41.24,Default,,0,0,0,karaoke,{\k19}Live {\k29}and {\k9}le{\k38}~t {\k29}die{\k145}~!
+Comment: 1,0:00:42.40,0:00:45.08,Default,,0,0,0,karaoke,{\k24}Live {\k24}and {\k14}le{\k34}~t {\k38}die{\k121}~!
+Comment: 1,0:00:46.29,0:00:50.14,Default,,0,0,0,karaoke,{\k24}Live {\k24}and {\k14}le{\k34}~t {\k29}die{\k248}~!
+Comment: 1,0:01:23.70,0:01:26.33,Default,,0,0,0,karaoke,{\k19}What {\k14}does {\k38}it {\k9}ma{\k9}~{\k24}~t{\k19}ter {\k38}to {\k14}ya{\k63}~
+Comment: 1,0:01:26.81,0:01:28.56,Default,,0,0,0,karaoke,{\k19}When {\k19}you’ve {\k19}got {\k19}a {\k9}jo{\k9}~{\k19}~b {\k19}to {\k29}do
+Comment: 1,0:01:28.56,0:01:30.61,Default,,0,0,0,karaoke,{\k19}You {\k19}got{\k19}ta {\k19}do {\k38}it {\k77}well
+Comment: 1,0:01:31.67,0:01:40.14,Default,,0,0,0,karaoke,{\k19}You {\k19}got{\k19}ta {\k19}give {\k19}the {\k19}o{\k19}ther {\k19}fel{\k19}low {\k661}hell!
+Comment: 1,0:01:59.93,0:02:03.58,Default,,0,0,0,karaoke,{\k24}You {\k29}used {\k34}to {\k9}say{\k77}~ {\k19}live {\k19}and {\k38}let {\k19}li{\k82}~ve
+Comment: 1,0:02:04.02,0:02:04.99,Default,,0,0,0,karaoke,{\k14}You {\k29}know {\k19}you {\k24}did
+Comment: 1,0:02:04.99,0:02:08.06,Default,,0,0,0,karaoke,{\k24}You {\k29}know {\k24}you {\k29}did, {\k19}you {\k24}know {\k24}you {\k38}di{\k82}~d
+Comment: 1,0:02:08.15,0:02:11.66,Default,,0,0,0,karaoke,{\k14}But {\k24}if {\k34}this {\k9}e{\k19}~{\k34}ver-{\k14}cha{\k48}~n{\k38}ging {\k14}wo{\k87}~rld
+Comment: 1,0:02:11.65,0:02:13.60,Default,,0,0,0,karaoke,{\k24}In {\k29}which {\k29}we {\k9}li{\k29}~ve {\k63}in
+Comment: 1,0:02:13.94,0:02:18.85,Default,,0,0,0,karaoke,{\k48}Makes {\k53}you {\k9}gi{\k38}~ve {\k53}in {\k14}a{\k48}~nd {\k214}cry
+Comment: 1,0:02:20.70,0:02:23.77,Default,,0,0,0,karaoke,{\k24}Say {\k24}live {\k24}and {\k14}le{\k34}~t {\k24}die{\k150}~!
+Comment: 1,0:02:25.86,0:02:28.68,Default,,0,0,0,karaoke,{\k19}Live {\k24}and {\k14}le{\k29}~t {\k24}die{\k160}~!
+Comment: 1,0:02:29.65,0:02:32.18,Default,,0,0,0,karaoke,{\k24}Live {\k24}and {\k14}le{\k29}~t {\k29}die{\k121}~!
+Comment: 1,0:02:33.44,0:02:35.29,Default,,0,0,0,karaoke,{\k24}Live {\k24}and {\k14}le{\k34}~t {\k24}die{\k53}~!
+Dialogue: 1,0:00:02.84,0:00:07.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}When {\k19}you {\k29}were {\k19}you{\k82}~ng {\k9}a{\k19}~nd {\k38}your {\k14}hea{\k121}~rt
+Dialogue: 1,0:00:06.97,0:00:10.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Was {\k14}an {\k9}o{\k34}~{\k34}pen {\k9}boo{\k111}~k
+Dialogue: 1,0:00:11.15,0:00:16.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k34}used {\k34}to {\k9}say{\k58}~{\k9}~{\k19}~ {\k19}live {\k29}and {\k9}le{\k43}~t {\k14}li{\k97}~ve
+Dialogue: 1,0:00:15.34,0:00:17.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You {\k19}know {\k24}you {\k24}did
+Dialogue: 1,0:00:16.41,0:00:20.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k19}know {\k29}you {\k29}did, {\k24}you {\k24}know {\k24}you {\k43}di{\k77}~d
+Dialogue: 1,0:00:19.57,0:00:24.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}But {\k24}if {\k38}this {\k9}e{\k19}~{\k34}ver-{\k19}cha{\k43}~n{\k43}ging {\k19}wo{\k77}~rld
+Dialogue: 1,0:00:23.12,0:00:26.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}In {\k34}which {\k29}we {\k14}li{\k14}~ve {\k72}in
+Dialogue: 1,0:00:25.45,0:00:31.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Makes {\k53}you {\k9}gi{\k38}~ve {\k53}in {\k14}a{\k38}~nd {\k252}cry
+Dialogue: 1,0:00:32.36,0:00:36.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Say {\k19}live {\k29}and {\k9}le{\k38}~t {\k24}die{\k155}~!
+Dialogue: 1,0:00:37.51,0:00:41.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Live {\k29}and {\k9}le{\k38}~t {\k29}die{\k145}~!
+Dialogue: 1,0:00:41.50,0:00:45.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Live {\k24}and {\k14}le{\k34}~t {\k38}die{\k121}~!
+Dialogue: 1,0:00:45.39,0:00:50.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Live {\k24}and {\k14}le{\k34}~t {\k29}die{\k248}~!
+Dialogue: 1,0:01:22.80,0:01:26.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}What {\k14}does {\k38}it {\k9}ma{\k9}~{\k24}~t{\k19}ter {\k38}to {\k14}ya{\k63}~
+Dialogue: 1,0:01:25.91,0:01:28.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k19}you’ve {\k19}got {\k19}a {\k9}jo{\k9}~{\k19}~b {\k19}to {\k29}do
+Dialogue: 1,0:01:27.66,0:01:30.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k19}got{\k19}ta {\k19}do {\k38}it {\k77}well
+Dialogue: 1,0:01:30.77,0:01:40.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k19}got{\k19}ta {\k19}give {\k19}the {\k19}o{\k19}ther {\k19}fel{\k19}low {\k661}hell!
+Dialogue: 1,0:01:59.03,0:02:03.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k29}used {\k34}to {\k9}say{\k77}~ {\k19}live {\k19}and {\k38}let {\k19}li{\k82}~ve
+Dialogue: 1,0:02:03.12,0:02:04.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}You {\k29}know {\k19}you {\k24}did
+Dialogue: 1,0:02:04.09,0:02:08.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k29}know {\k24}you {\k29}did, {\k19}you {\k24}know {\k24}you {\k38}di{\k82}~d
+Dialogue: 1,0:02:07.25,0:02:11.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}But {\k24}if {\k34}this {\k9}e{\k19}~{\k34}ver-{\k14}cha{\k48}~n{\k38}ging {\k14}wo{\k87}~rld
+Dialogue: 1,0:02:10.75,0:02:13.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}In {\k29}which {\k29}we {\k9}li{\k29}~ve {\k63}in
+Dialogue: 1,0:02:13.04,0:02:18.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Makes {\k53}you {\k9}gi{\k38}~ve {\k53}in {\k14}a{\k48}~nd {\k214}cry
+Dialogue: 1,0:02:19.80,0:02:23.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Say {\k24}live {\k24}and {\k14}le{\k34}~t {\k24}die{\k150}~!
+Dialogue: 1,0:02:24.96,0:02:28.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Live {\k24}and {\k14}le{\k29}~t {\k24}die{\k160}~!
+Dialogue: 1,0:02:28.75,0:02:32.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Live {\k24}and {\k14}le{\k29}~t {\k29}die{\k121}~!
+Dialogue: 1,0:02:32.54,0:02:35.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Live {\k24}and {\k14}le{\k34}~t {\k24}die{\k53}~!

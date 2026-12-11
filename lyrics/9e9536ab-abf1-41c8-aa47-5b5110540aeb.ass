@@ -1,0 +1,164 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Bombtrack
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:24.80,0:00:26.69,Default,,0,0,0,karaoke,{\k179}Ughh!
+Comment: 1,0:00:29.58,0:00:32.96,Default,,0,0,0,karaoke,{\k29}Hey {\k19}yo, {\k24}it’s {\k24}just {\k9}a{\k19}no{\k49}ther {\k49}bomb{\k99}track
+Comment: 1,0:00:33.76,0:00:36.65,Default,,0,0,0,karaoke,{\k278}Ughh!
+Comment: 1,0:00:42.12,0:00:45.51,Default,,0,0,0,karaoke,{\k34}Hey {\k14}yo, {\k24}it’s {\k24}just {\k9}a{\k19}no{\k49}ther {\k39}bomb{\k109}track
+Comment: 1,0:00:46.31,0:00:48.00,Default,,0,0,0,karaoke,{\k159}Yeah!
+Comment: 1,0:00:49.30,0:00:52.13,Default,,0,0,0,karaoke,{\k19}It {\k19}goes {\k19}a-{\k79}one, {\k79}two, {\k39}three, {\k14}and
+Comment: 1,0:00:52.08,0:00:54.08,Default,,0,0,0,karaoke,{\k19}It’s {\k19}just {\k19}a{\k19}no{\k19}ther {\k39}bomb{\k49}track
+Comment: 1,0:00:54.08,0:00:56.47,Default,,0,0,0,karaoke,{\k14}And {\k19}suc{\k14}kas {\k14}be {\k9}thin{\k14}kin’ {\k19}that {\k14}they {\k34}can {\k29}fade {\k39}this
+Comment: 1,0:00:56.47,0:00:58.86,Default,,0,0,0,karaoke,{\k19}But {\k19}I’{\k19}ma {\k24}drop {\k19}it {\k19}at {\k14}a {\k19}high{\k19}er {\k19}le{\k29}vel
+Comment: 1,0:00:58.86,0:01:01.10,Default,,0,0,0,karaoke,{\k24}’Cause {\k19}I’m {\k14}in{\k44}clined {\k14}to {\k39}stoop {\k54}down
+Comment: 1,0:01:01.05,0:01:02.64,Default,,0,0,0,karaoke,{\k29}Hand {\k14}out {\k29}some {\k29}beat{\k44}downs
+Comment: 1,0:01:02.64,0:01:04.73,Default,,0,0,0,karaoke,{\k29}Cold {\k19}run{\k19}na {\k39}train {\k24}on {\k29}punk {\k24}ho’s {\k9}that
+Comment: 1,0:01:04.68,0:01:06.23,Default,,0,0,0,karaoke,{\k19}Think {\k19}they {\k19}run {\k19}the {\k64}game
+Comment: 1,0:01:06.23,0:01:09.31,Default,,0,0,0,karaoke,{\k14}But {\k14}I {\k39}learned {\k49}to {\k29}burn {\k29}that {\k54}bridge {\k14}and {\k14}de{\k34}lete
+Comment: 1,0:01:09.31,0:01:12.15,Default,,0,0,0,karaoke,{\k44}Those {\k29}who {\k24}com{\k49}pete {\k19}at {\k9}a {\k9}le{\k14}vel {\k14}that’s {\k19}ob{\k19}so{\k14}lete
+Comment: 1,0:01:12.10,0:01:15.09,Default,,0,0,0,karaoke,{\k14}In{\k24}stead {\k14}I {\k24}warm {\k24}my {\k24}hands {\k9}u{\k19}pon {\k19}the {\k24}flames {\k14}of {\k14}the {\k54}flag
+Comment: 1,0:01:15.09,0:01:16.73,Default,,0,0,0,karaoke,{\k24}So {\k14}re{\k34}call {\k29}our {\k24}down{\k24}fall
+Comment: 1,0:01:16.68,0:01:18.83,Default,,0,0,0,karaoke,{\k19}And {\k19}the {\k19}busi{\k19}nes{\k19}ses {\k19}that {\k19}burned {\k19}us {\k44}all
+Comment: 1,0:01:18.78,0:01:22.16,Default,,0,0,0,karaoke,{\k24}See {\k34}through {\k14}the {\k34}news {\k14}and {\k19}the {\k34}views {\k19}that {\k19}twist {\k14}re{\k19}a{\k14}li{\k59}ty
+Comment: 1,0:01:22.16,0:01:23.71,Default,,0,0,0,karaoke,{\k9}E{\k29}nough, {\k19}I {\k19}call {\k19}the {\k44}bluff
+Comment: 1,0:01:23.71,0:01:25.15,Default,,0,0,0,karaoke,{\k19}For {\k9}Ma{\k14}ni{\k19}fest {\k19}Des{\k19}ti{\k29}ny
+Comment: 1,0:01:25.15,0:01:26.39,Default,,0,0,0,karaoke,{\k19}Land{\k24}lords {\k19}and {\k14}po{\k19}wer {\k14}whores
+Comment: 1,0:01:26.34,0:01:28.54,Default,,0,0,0,karaoke,{\k19}On {\k19}my {\k19}peo{\k19}ple {\k19}they {\k34}took {\k74}turns
+Comment: 1,0:01:28.54,0:01:30.13,Default,,0,0,0,karaoke,{\k19}Dis{\k19}pute {\k19}the {\k29}suits {\k14}I {\k19}ig{\k24}nite
+Comment: 1,0:01:30.13,0:01:31.67,Default,,0,0,0,karaoke,{\k19}And {\k19}then {\k19}watch {\k19}’em {\k64}burn
+Comment: 1,0:01:31.72,0:01:34.66,Default,,0,0,0,karaoke,{\k19}With {\k19}the {\k39}thoughts {\k19}from {\k19}a {\k19}mi{\k19}li{\k19}tant {\k104}mind
+Comment: 1,0:01:35.21,0:01:37.90,Default,,0,0,0,karaoke,{\k29}Hard{\k39}line, {\k29}hard{\k34}line {\k14}af{\k19}ter {\k39}hard{\k49}line
+Comment: 1,0:01:37.90,0:01:39.24,Default,,0,0,0,karaoke,{\k19}Land{\k29}lords {\k14}and {\k19}po{\k14}wer {\k24}whores
+Comment: 1,0:01:39.19,0:01:41.28,Default,,0,0,0,karaoke,{\k19}On {\k19}my {\k14}peo{\k19}ple {\k19}they {\k34}took {\k69}turns
+Comment: 1,0:01:41.28,0:01:42.93,Default,,0,0,0,karaoke,{\k19}Dis{\k19}pute {\k14}the {\k39}suits {\k14}I {\k19}ig{\k24}nite
+Comment: 1,0:01:42.88,0:01:44.37,Default,,0,0,0,karaoke,{\k19}And {\k19}then {\k24}watch {\k19}’em {\k54}burn!
+Comment: 1,0:01:44.37,0:01:47.36,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Comment: 1,0:01:47.46,0:01:50.55,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Comment: 1,0:01:50.65,0:01:53.63,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Comment: 1,0:01:53.73,0:01:56.07,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k34}burn!
+Comment: 1,0:01:56.02,0:01:59.91,Default,,0,0,0,karaoke,{\k19}Yes {\k19}ya {\k14}gon{\k29}na {\k64}burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Comment: 1,0:02:00.01,0:02:03.00,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Comment: 1,0:02:03.10,0:02:06.18,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Comment: 1,0:02:06.28,0:02:08.77,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k49}burn!
+Comment: 1,0:02:08.77,0:02:11.16,Default,,0,0,0,karaoke,{\k14}It {\k24}goes {\k19}a-{\k69}one, {\k79}two, {\k19}three
+Comment: 1,0:02:11.16,0:02:13.20,Default,,0,0,0,karaoke,{\k9}A{\k14}no{\k19}ther {\k19}fun{\k34}ky {\k9}ra{\k9}di{\k19}cal {\k29}bomb{\k24}track
+Comment: 1,0:02:13.15,0:02:15.89,Default,,0,0,0,karaoke,{\k29}Star{\k29}ted {\k19}as {\k9}a {\k29}sketch {\k14}in {\k14}my {\k39}note{\k74}book
+Comment: 1,0:02:15.94,0:02:18.63,Default,,0,0,0,karaoke,{\k19}And {\k19}now {\k39}dope {\k19}hooks {\k19}make {\k39}punks {\k19}take {\k9}a{\k14}no{\k19}ther {\k34}look
+Comment: 1,0:02:18.63,0:02:21.72,Default,,0,0,0,karaoke,{\k19}My {\k49}thoughts {\k19}ya {\k39}hear {\k19}and {\k19}ya {\k9}be{\k24}gin {\k19}to {\k34}fear, {\k39}fear
+Comment: 1,0:02:21.67,0:02:24.91,Default,,0,0,0,karaoke,{\k19}That {\k19}ya {\k19}card {\k19}will {\k19}get {\k59}pulled {\k24}if {\k19}you {\k14}in{\k14}ter{\k24}fe{\k24}~re-{\k29}fere
+Comment: 1,0:02:24.91,0:02:28.24,Default,,0,0,0,karaoke,{\k14}With {\k24}the {\k19}thoughts {\k19}from {\k19}a {\k14}mi{\k14}li{\k29}tant, {\k14}mi{\k14}li{\k24}tant {\k109}mind
+Comment: 1,0:02:28.69,0:02:31.58,Default,,0,0,0,karaoke,{\k39}Hard{\k49}line, {\k29}hard{\k34}line {\k14}af{\k19}ter {\k29}hard{\k59}line
+Comment: 1,0:02:31.58,0:02:32.92,Default,,0,0,0,karaoke,{\k19}Land{\k29}lords {\k19}and {\k14}po{\k19}wer {\k19}whores
+Comment: 1,0:02:32.87,0:02:34.97,Default,,0,0,0,karaoke,{\k19}On {\k14}my {\k14}peo{\k19}ple {\k24}they {\k29}took {\k74}turns
+Comment: 1,0:02:34.97,0:02:36.56,Default,,0,0,0,karaoke,{\k19}Dis{\k24}pute {\k14}the {\k29}suits {\k14}I {\k14}ig{\k29}nite
+Comment: 1,0:02:36.56,0:02:37.95,Default,,0,0,0,karaoke,{\k19}And {\k19}then {\k19}watch {\k19}’em {\k49}burn!
+Comment: 1,0:02:37.95,0:02:40.94,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Comment: 1,0:02:41.04,0:02:44.13,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Comment: 1,0:02:44.23,0:02:47.22,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Comment: 1,0:02:47.32,0:02:49.66,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k34}burn!
+Comment: 1,0:02:49.61,0:02:53.49,Default,,0,0,0,karaoke,{\k19}Yes {\k19}ya {\k14}gon{\k29}na {\k64}burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Comment: 1,0:02:53.59,0:02:56.58,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Comment: 1,0:02:56.68,0:02:59.77,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Comment: 1,0:02:59.86,0:03:04.35,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k248}burn!
+Comment: 1,0:03:07.53,0:03:12.21,Default,,0,0,0,karaoke,{\k458}Euurrrggghhhhh!
+Comment: 1,0:03:15.10,0:03:17.79,Default,,0,0,0,karaoke,{\k258}Uggh!
+Comment: 1,0:03:20.28,0:03:23.47,Default,,0,0,0,karaoke,{\k19}Hey {\k24}yo, {\k19}it’s {\k29}just {\k14}a{\k14}no{\k34}ther {\k49}bomb{\k99}track
+Comment: 1,0:03:24.46,0:03:25.96,Default,,0,0,0,karaoke,{\k139}Yeah!
+Comment: 1,0:03:27.45,0:03:29.94,Default,,0,0,0,karaoke,{\k239}Uggh!
+Comment: 1,0:03:32.13,0:03:33.43,Default,,0,0,0,karaoke,{\k24}Check {\k19}it {\k74}out!
+Comment: 1,0:03:34.13,0:03:37.11,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Comment: 1,0:03:37.21,0:03:39.55,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k34}burn!
+Comment: 1,0:03:39.50,0:03:43.49,Default,,0,0,0,karaoke,{\k19}Yes {\k19}ya {\k14}gon{\k29}na {\k64}burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Comment: 1,0:03:43.59,0:03:46.67,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Comment: 1,0:03:46.77,0:03:49.76,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Comment: 1,0:03:49.86,0:03:52.20,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k34}burn!
+Comment: 1,0:03:52.15,0:03:56.04,Default,,0,0,0,karaoke,{\k19}Yes {\k19}ya {\k14}gon{\k29}na {\k64}burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Comment: 1,0:03:56.14,0:03:59.07,Default,,0,0,0,karaoke,{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k94}burn!
+Comment: 1,0:03:59.12,0:03:59.92,Default,,0,0,0,karaoke,{\k69}Burn!
+Dialogue: 1,0:00:23.90,0:00:26.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k179}Ughh!
+Dialogue: 1,0:00:28.68,0:00:32.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Hey {\k19}yo, {\k24}it’s {\k24}just {\k9}a{\k19}no{\k49}ther {\k49}bomb{\k99}track
+Dialogue: 1,0:00:32.86,0:00:36.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k278}Ughh!
+Dialogue: 1,0:00:41.22,0:00:45.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Hey {\k14}yo, {\k24}it’s {\k24}just {\k9}a{\k19}no{\k49}ther {\k39}bomb{\k109}track
+Dialogue: 1,0:00:45.41,0:00:48.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k159}Yeah!
+Dialogue: 1,0:00:48.40,0:00:52.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}It {\k19}goes {\k19}a-{\k79}one, {\k79}two, {\k39}three, {\k14}and
+Dialogue: 1,0:00:51.18,0:00:54.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}It’s {\k19}just {\k19}a{\k19}no{\k19}ther {\k39}bomb{\k49}track
+Dialogue: 1,0:00:53.18,0:00:56.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k19}suc{\k14}kas {\k14}be {\k9}thin{\k14}kin’ {\k19}that {\k14}they {\k34}can {\k29}fade {\k39}this
+Dialogue: 1,0:00:55.57,0:00:58.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}But {\k19}I’{\k19}ma {\k24}drop {\k19}it {\k19}at {\k14}a {\k19}high{\k19}er {\k19}le{\k29}vel
+Dialogue: 1,0:00:57.96,0:01:01.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}’Cause {\k19}I’m {\k14}in{\k44}clined {\k14}to {\k39}stoop {\k54}down
+Dialogue: 1,0:01:00.15,0:01:02.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Hand {\k14}out {\k29}some {\k29}beat{\k44}downs
+Dialogue: 1,0:01:01.74,0:01:04.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Cold {\k19}run{\k19}na {\k39}train {\k24}on {\k29}punk {\k24}ho’s {\k9}that
+Dialogue: 1,0:01:03.78,0:01:06.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Think {\k19}they {\k19}run {\k19}the {\k64}game
+Dialogue: 1,0:01:05.33,0:01:09.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}But {\k14}I {\k39}learned {\k49}to {\k29}burn {\k29}that {\k54}bridge {\k14}and {\k14}de{\k34}lete
+Dialogue: 1,0:01:08.41,0:01:12.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Those {\k29}who {\k24}com{\k49}pete {\k19}at {\k9}a {\k9}le{\k14}vel {\k14}that’s {\k19}ob{\k19}so{\k14}lete
+Dialogue: 1,0:01:11.20,0:01:15.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}In{\k24}stead {\k14}I {\k24}warm {\k24}my {\k24}hands {\k9}u{\k19}pon {\k19}the {\k24}flames {\k14}of {\k14}the {\k54}flag
+Dialogue: 1,0:01:14.19,0:01:16.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k14}re{\k34}call {\k29}our {\k24}down{\k24}fall
+Dialogue: 1,0:01:15.78,0:01:18.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k19}the {\k19}busi{\k19}nes{\k19}ses {\k19}that {\k19}burned {\k19}us {\k44}all
+Dialogue: 1,0:01:17.88,0:01:22.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}See {\k34}through {\k14}the {\k34}news {\k14}and {\k19}the {\k34}views {\k19}that {\k19}twist {\k14}re{\k19}a{\k14}li{\k59}ty
+Dialogue: 1,0:01:21.26,0:01:23.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}E{\k29}nough, {\k19}I {\k19}call {\k19}the {\k44}bluff
+Dialogue: 1,0:01:22.81,0:01:25.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}For {\k9}Ma{\k14}ni{\k19}fest {\k19}Des{\k19}ti{\k29}ny
+Dialogue: 1,0:01:24.25,0:01:26.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Land{\k24}lords {\k19}and {\k14}po{\k19}wer {\k14}whores
+Dialogue: 1,0:01:25.44,0:01:28.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}On {\k19}my {\k19}peo{\k19}ple {\k19}they {\k34}took {\k74}turns
+Dialogue: 1,0:01:27.64,0:01:30.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Dis{\k19}pute {\k19}the {\k29}suits {\k14}I {\k19}ig{\k24}nite
+Dialogue: 1,0:01:29.23,0:01:31.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k19}then {\k19}watch {\k19}’em {\k64}burn
+Dialogue: 1,0:01:30.82,0:01:34.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}With {\k19}the {\k39}thoughts {\k19}from {\k19}a {\k19}mi{\k19}li{\k19}tant {\k104}mind
+Dialogue: 1,0:01:34.31,0:01:37.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Hard{\k39}line, {\k29}hard{\k34}line {\k14}af{\k19}ter {\k39}hard{\k49}line
+Dialogue: 1,0:01:37.00,0:01:39.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Land{\k29}lords {\k14}and {\k19}po{\k14}wer {\k24}whores
+Dialogue: 1,0:01:38.29,0:01:41.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}On {\k19}my {\k14}peo{\k19}ple {\k19}they {\k34}took {\k69}turns
+Dialogue: 1,0:01:40.38,0:01:42.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Dis{\k19}pute {\k14}the {\k39}suits {\k14}I {\k19}ig{\k24}nite
+Dialogue: 1,0:01:41.98,0:01:44.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k19}then {\k24}watch {\k19}’em {\k54}burn!
+Dialogue: 1,0:01:43.47,0:01:47.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Dialogue: 1,0:01:46.56,0:01:50.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Dialogue: 1,0:01:49.75,0:01:53.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Dialogue: 1,0:01:52.83,0:01:56.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k34}burn!
+Dialogue: 1,0:01:55.12,0:01:59.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Yes {\k19}ya {\k14}gon{\k29}na {\k64}burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Dialogue: 1,0:01:59.11,0:02:03.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Dialogue: 1,0:02:02.20,0:02:06.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Dialogue: 1,0:02:05.38,0:02:08.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k49}burn!
+Dialogue: 1,0:02:07.87,0:02:11.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}It {\k24}goes {\k19}a-{\k69}one, {\k79}two, {\k19}three
+Dialogue: 1,0:02:10.26,0:02:13.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}A{\k14}no{\k19}ther {\k19}fun{\k34}ky {\k9}ra{\k9}di{\k19}cal {\k29}bomb{\k24}track
+Dialogue: 1,0:02:12.25,0:02:15.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Star{\k29}ted {\k19}as {\k9}a {\k29}sketch {\k14}in {\k14}my {\k39}note{\k74}book
+Dialogue: 1,0:02:15.04,0:02:18.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k19}now {\k39}dope {\k19}hooks {\k19}make {\k39}punks {\k19}take {\k9}a{\k14}no{\k19}ther {\k34}look
+Dialogue: 1,0:02:17.73,0:02:21.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k49}thoughts {\k19}ya {\k39}hear {\k19}and {\k19}ya {\k9}be{\k24}gin {\k19}to {\k34}fear, {\k39}fear
+Dialogue: 1,0:02:20.77,0:02:24.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}That {\k19}ya {\k19}card {\k19}will {\k19}get {\k59}pulled {\k24}if {\k19}you {\k14}in{\k14}ter{\k24}fe{\k24}~re-{\k29}fere
+Dialogue: 1,0:02:24.01,0:02:28.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}With {\k24}the {\k19}thoughts {\k19}from {\k19}a {\k14}mi{\k14}li{\k29}tant, {\k14}mi{\k14}li{\k24}tant {\k109}mind
+Dialogue: 1,0:02:27.79,0:02:31.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Hard{\k49}line, {\k29}hard{\k34}line {\k14}af{\k19}ter {\k29}hard{\k59}line
+Dialogue: 1,0:02:30.68,0:02:32.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Land{\k29}lords {\k19}and {\k14}po{\k19}wer {\k19}whores
+Dialogue: 1,0:02:31.97,0:02:34.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}On {\k14}my {\k14}peo{\k19}ple {\k24}they {\k29}took {\k74}turns
+Dialogue: 1,0:02:34.07,0:02:36.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Dis{\k24}pute {\k14}the {\k29}suits {\k14}I {\k14}ig{\k29}nite
+Dialogue: 1,0:02:35.66,0:02:37.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k19}then {\k19}watch {\k19}’em {\k49}burn!
+Dialogue: 1,0:02:37.05,0:02:40.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Dialogue: 1,0:02:40.14,0:02:44.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Dialogue: 1,0:02:43.33,0:02:47.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Dialogue: 1,0:02:46.42,0:02:49.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k34}burn!
+Dialogue: 1,0:02:48.71,0:02:53.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Yes {\k19}ya {\k14}gon{\k29}na {\k64}burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Dialogue: 1,0:02:52.69,0:02:56.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Dialogue: 1,0:02:55.78,0:02:59.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Dialogue: 1,0:02:58.96,0:03:04.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k248}burn!
+Dialogue: 1,0:03:06.63,0:03:12.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k458}Euurrrggghhhhh!
+Dialogue: 1,0:03:14.20,0:03:17.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k258}Uggh!
+Dialogue: 1,0:03:19.38,0:03:23.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Hey {\k24}yo, {\k19}it’s {\k29}just {\k14}a{\k14}no{\k34}ther {\k49}bomb{\k99}track
+Dialogue: 1,0:03:23.56,0:03:25.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k139}Yeah!
+Dialogue: 1,0:03:26.55,0:03:29.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k239}Uggh!
+Dialogue: 1,0:03:31.23,0:03:33.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Check {\k19}it {\k74}out!
+Dialogue: 1,0:03:33.23,0:03:37.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Dialogue: 1,0:03:36.31,0:03:39.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k34}burn!
+Dialogue: 1,0:03:38.60,0:03:43.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Yes {\k19}ya {\k14}gon{\k29}na {\k64}burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Dialogue: 1,0:03:42.69,0:03:46.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k109}burn!
+Dialogue: 1,0:03:45.87,0:03:49.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Dialogue: 1,0:03:48.96,0:03:52.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k34}burn!
+Dialogue: 1,0:03:51.25,0:03:56.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Yes {\k19}ya {\k14}gon{\k29}na {\k64}burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k99}burn!
+Dialogue: 1,0:03:55.24,0:03:59.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Burn, {\k49}burn, {\k19}yes {\k19}ya {\k14}gon{\k24}na {\k94}burn!
+Dialogue: 1,0:03:58.22,0:03:59.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Burn!

@@ -1,0 +1,182 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: One Vision
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:28.42,0:00:31.39,Default,,0,0,0,karaoke,{\k18}Aye{\k268}~
+Comment: 1,0:00:45.48,0:00:46.33,Default,,0,0,0,karaoke,{\k75}Hey
+Comment: 1,0:00:46.42,0:00:48.02,Default,,0,0,0,karaoke,{\k50}One {\k100}man
+Comment: 1,0:00:48.48,0:00:50.45,Default,,0,0,0,karaoke,{\k50}One {\k137}goal
+Comment: 1,0:00:52.54,0:00:54.39,Default,,0,0,0,karaoke,{\k50}One {\k25}mis{\k100}sion
+Comment: 1,0:00:54.54,0:00:56.39,Default,,0,0,0,karaoke,{\k50}One {\k125}heart
+Comment: 1,0:00:56.54,0:00:58.52,Default,,0,0,0,karaoke,{\k50}One {\k137}soul
+Comment: 1,0:00:59.79,0:01:02.39,Default,,0,0,0,karaoke,{\k25}Just {\k50}one {\k50}so{\k25}lu{\k100}tion
+Comment: 1,0:01:02.54,0:01:04.33,Default,,0,0,0,karaoke,{\k50}One {\k118}flash
+Comment: 1,0:01:04.48,0:01:06.08,Default,,0,0,0,karaoke,{\k50}Of {\k100}light
+Comment: 1,0:01:06.23,0:01:10.14,Default,,0,0,0,karaoke,{\k37}Yeah{\k31}~{\k56}~, {\k50}one {\k25}Go{\k25}~d, {\k50}one {\k25}vi{\k81}sion
+Comment: 1,0:01:10.29,0:01:12.27,Default,,0,0,0,karaoke,{\k50}One {\k50}flesh, {\k50}one {\k37}bone
+Comment: 1,0:01:12.29,0:01:14.27,Default,,0,0,0,karaoke,{\k50}One {\k50}true {\k25}re{\k25}li{\k37}gion
+Comment: 1,0:01:14.29,0:01:16.27,Default,,0,0,0,karaoke,{\k50}One {\k50}voice, {\k50}one {\k37}hope
+Comment: 1,0:01:16.29,0:01:18.77,Default,,0,0,0,karaoke,{\k50}One {\k50}real {\k25}de{\k25}ci{\k87}sion
+Comment: 1,0:01:19.17,0:01:20.14,Default,,0,0,0,karaoke,{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Comment: 1,0:01:20.17,0:01:21.14,Default,,0,0,0,karaoke,{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Comment: 1,0:01:21.17,0:01:22.14,Default,,0,0,0,karaoke,{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Comment: 1,0:01:22.17,0:01:24.27,Default,,0,0,0,karaoke,{\k25}Gim{\k18}me {\k25}one {\k25}vi{\k25}sio{\k12}~{\k68}~n
+Comment: 1,0:01:24.35,0:01:25.52,Default,,0,0,0,karaoke,{\k25}Hey{\k81}~
+Comment: 1,0:01:26.67,0:01:28.27,Default,,0,0,0,karaoke,{\k43}No {\k25}wro{\k81}~ng
+Comment: 1,0:01:28.35,0:01:30.33,Default,,0,0,0,karaoke,{\k25}And {\k25}no{\k25}~ {\k25}ri{\k87}~ght
+Comment: 1,0:01:30.42,0:01:31.58,Default,,0,0,0,karaoke,{\k25}I’m {\k25}gon{\k18}na {\k25}tell {\k12}you
+Comment: 1,0:01:31.60,0:01:33.89,Default,,0,0,0,karaoke,{\k25}There’s {\k25}no {\k25}black {\k25}and {\k25}no {\k93}white
+Comment: 1,0:01:34.42,0:01:36.20,Default,,0,0,0,karaoke,{\k12}No{\k56}~ {\k100}blood
+Comment: 1,0:01:36.60,0:01:38.39,Default,,0,0,0,karaoke,{\k25}No{\k25}~ {\k118}stain
+Comment: 1,0:01:38.54,0:01:39.58,Default,,0,0,0,karaoke,{\k25}All {\k25}we {\k25}need {\k18}is
+Comment: 1,0:01:39.60,0:01:42.20,Default,,0,0,0,karaoke,{\k43}One {\k50}world {\k50}wide {\k25}vi{\k81}sion
+Comment: 1,0:01:42.35,0:01:44.33,Default,,0,0,0,karaoke,{\k50}One {\k50}flesh, {\k50}one {\k37}bone
+Comment: 1,0:01:44.35,0:01:46.33,Default,,0,0,0,karaoke,{\k50}One {\k50}true {\k25}re{\k25}li{\k37}gion
+Comment: 1,0:01:46.35,0:01:48.33,Default,,0,0,0,karaoke,{\k50}One {\k50}race, {\k50}one {\k37}hope
+Comment: 1,0:01:48.35,0:01:50.77,Default,,0,0,0,karaoke,{\k50}One {\k50}real {\k25}de{\k25}ci{\k81}sion
+Comment: 1,0:01:51.23,0:01:52.20,Default,,0,0,0,karaoke,{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Comment: 1,0:01:52.23,0:01:53.20,Default,,0,0,0,karaoke,{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Comment: 1,0:01:53.23,0:01:54.70,Default,,0,0,0,karaoke,{\k25}Woah{\k25}~ {\k25}oh {\k62}yeah
+Comment: 1,0:01:54.79,0:01:57.39,Default,,0,0,0,karaoke,{\k25}Oh {\k75}yeah, {\k25}oh {\k125}yeah
+Comment: 1,0:01:58.54,0:02:00.95,Default,,0,0,0,karaoke,{\k25}I{\k50}~ {\k25}had {\k31}a {\k100}dream
+Comment: 1,0:02:01.04,0:02:03.20,Default,,0,0,0,karaoke,{\k31}When {\k31}I {\k25}was {\k118}young
+Comment: 1,0:02:03.35,0:02:06.95,Default,,0,0,0,karaoke,{\k25}A {\k75}dream {\k25}of {\k18}sweet {\k18}il{\k18}lu{\k93}~{\k18}sio{\k56}~n
+Comment: 1,0:02:06.98,0:02:09.83,Default,,0,0,0,karaoke,{\k18}A {\k37}glimpse {\k31}of {\k37}hope {\k31}and {\k18}u{\k18}ni{\k81}ty
+Comment: 1,0:02:09.92,0:02:13.77,Default,,0,0,0,karaoke,{\k25}And {\k25}vi{\k18}sions {\k31}of {\k68}one {\k25}swee{\k43}~t {\k12}u{\k18}~{\k25}~{\k37}nio{\k12}~{\k31}~n
+Comment: 1,0:02:13.79,0:02:15.70,Default,,0,0,0,karaoke,{\k12}But {\k12}a {\k37}cold {\k31}wind {\k87}blows
+Comment: 1,0:02:15.73,0:02:17.20,Default,,0,0,0,karaoke,{\k12}And {\k12}a {\k37}dark {\k37}rain {\k37}falls
+Comment: 1,0:02:17.23,0:02:19.89,Default,,0,0,0,karaoke,{\k37}And {\k25}in {\k31}my {\k37}heart {\k37}it {\k87}shows
+Comment: 1,0:02:19.92,0:02:25.20,Default,,0,0,0,karaoke,{\k43}Look {\k31}what {\k31}they’ve {\k18}done {\k25}to {\k56}my {\k312}dream
+Comment: 1,0:02:25.17,0:02:27.70,Default,,0,0,0,karaoke,{\k243}Yeah
+Comment: 1,0:02:32.29,0:02:33.52,Default,,0,0,0,karaoke,{\k50}One {\k25}vi{\k37}sion
+Comment: 1,0:02:33.54,0:02:35.70,Default,,0,0,0,karaoke,{\k18}So {\k25}give {\k25}me {\k25}your {\k18}ha{\k93}~nds
+Comment: 1,0:02:35.67,0:02:37.20,Default,,0,0,0,karaoke,{\k25}Give {\k25}me {\k31}your {\k18}hea{\k43}~rts
+Comment: 1,0:02:37.23,0:02:38.70,Default,,0,0,0,karaoke,{\k25}I’m {\k18}rea{\k93}dy
+Comment: 1,0:02:38.85,0:02:41.95,Default,,0,0,0,karaoke,{\k25}There’s {\k25}on{\k25}ly {\k50}one {\k43}di{\k18}rec{\k12}tio{\k18}~{\k12}~{\k12}~{\k56}~n
+Comment: 1,0:02:42.04,0:02:43.70,Default,,0,0,0,karaoke,{\k43}One {\k25}wo{\k12}~{\k75}~rld
+Comment: 1,0:02:43.79,0:02:46.14,Default,,0,0,0,karaoke,{\k25}And {\k43}one {\k25}na{\k18}tio{\k18}~{\k18}~{\k75}~n
+Comment: 1,0:02:46.85,0:02:49.64,Default,,0,0,0,karaoke,{\k18}Yeah{\k100}~ {\k43}one {\k25}vi{\k81}sion
+Comment: 1,0:02:49.73,0:02:51.70,Default,,0,0,0,karaoke,{\k50}No {\k50}hate, {\k50}no {\k37}fight
+Comment: 1,0:02:51.73,0:02:54.08,Default,,0,0,0,karaoke,{\k50}Just {\k50}ex{\k56}ci{\k25}ta{\k25}~{\k18}tion
+Comment: 1,0:02:54.04,0:02:55.77,Default,,0,0,0,karaoke,{\k50}All {\k25}throu{\k25}~gh {\k25}the {\k37}night
+Comment: 1,0:02:55.79,0:02:57.58,Default,,0,0,0,karaoke,{\k25}It’s {\k25}a {\k50}ce{\k25}le{\k25}bra{\k18}tion
+Comment: 1,0:02:57.60,0:02:58.58,Default,,0,0,0,karaoke,{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Comment: 1,0:02:58.60,0:02:59.58,Default,,0,0,0,karaoke,{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Comment: 1,0:02:59.60,0:03:01.14,Default,,0,0,0,karaoke,{\k25}Woah{\k25}~{\k25}~ {\k25}woah{\k25}~{\k18}~
+Comment: 1,0:03:01.10,0:03:03.64,Default,,0,0,0,karaoke,{\k25}Yeah{\k218}~
+Comment: 1,0:03:06.04,0:03:07.52,Default,,0,0,0,karaoke,{\k50}One, {\k50}one, {\k37}one
+Comment: 1,0:03:07.54,0:03:11.39,Default,,0,0,0,karaoke,{\k50}One, {\k50}one, {\k50}one, {\k225}one
+Comment: 1,0:03:19.79,0:03:22.08,Default,,0,0,0,karaoke,{\k218}Hey
+Comment: 1,0:03:39.79,0:03:41.77,Default,,0,0,0,karaoke,{\k50}One {\k50}flesh, {\k50}one {\k37}bone
+Comment: 1,0:03:41.79,0:03:43.70,Default,,0,0,0,karaoke,{\k43}One {\k43}true {\k25}re{\k25}li{\k43}gion
+Comment: 1,0:03:43.73,0:03:45.58,Default,,0,0,0,karaoke,{\k43}One {\k50}voice, {\k43}one {\k37}hope
+Comment: 1,0:03:45.60,0:03:47.27,Default,,0,0,0,karaoke,{\k50}One {\k43}real {\k25}de{\k25}ci{\k12}sion
+Comment: 1,0:03:47.29,0:03:48.39,Default,,0,0,0,karaoke,{\k25}Gim{\k25}me {\k25}one {\k25}light
+Comment: 1,0:03:48.42,0:03:49.14,Default,,0,0,0,karaoke,{\k62}Yeah
+Comment: 1,0:03:49.17,0:03:50.33,Default,,0,0,0,karaoke,{\k25}Gim{\k25}me {\k25}one {\k31}hope
+Comment: 1,0:03:50.35,0:03:51.20,Default,,0,0,0,karaoke,{\k75}Hey
+Comment: 1,0:03:51.35,0:03:53.14,Default,,0,0,0,karaoke,{\k50}Just {\k25}gim{\k93}me
+Comment: 1,0:03:53.29,0:03:53.83,Default,,0,0,0,karaoke,{\k25}One {\k18}man
+Comment: 1,0:03:53.79,0:03:54.33,Default,,0,0,0,karaoke,{\k25}One {\k18}man
+Comment: 1,0:03:54.29,0:03:54.83,Default,,0,0,0,karaoke,{\k25}One {\k18}bar
+Comment: 1,0:03:54.79,0:03:55.27,Default,,0,0,0,karaoke,{\k18}One {\k18}life
+Comment: 1,0:03:55.23,0:03:55.70,Default,,0,0,0,karaoke,{\k18}One {\k18}day
+Comment: 1,0:03:55.67,0:03:56.14,Default,,0,0,0,karaoke,{\k18}Hey, {\k18}hey
+Comment: 1,0:03:56.10,0:03:57.27,Default,,0,0,0,karaoke,{\k25}Just {\k18}gim{\k25}me, {\k25}gim{\k12}me
+Comment: 1,0:03:57.23,0:03:58.20,Default,,0,0,0,karaoke,{\k25}Gim{\k25}me, {\k25}gim{\k12}me
+Comment: 1,0:03:58.23,0:03:59.33,Default,,0,0,0,karaoke,{\k50}Fried {\k25}chic{\k25}ken
+Dialogue: 1,0:00:27.52,0:00:31.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Aye{\k268}~
+Dialogue: 1,0:00:44.58,0:00:46.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hey
+Dialogue: 1,0:00:45.52,0:00:48.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k100}man
+Dialogue: 1,0:00:47.58,0:00:50.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k137}goal
+Dialogue: 1,0:00:51.64,0:00:54.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k25}mis{\k100}sion
+Dialogue: 1,0:00:53.64,0:00:56.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k125}heart
+Dialogue: 1,0:00:55.64,0:00:58.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k137}soul
+Dialogue: 1,0:00:58.89,0:01:02.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Just {\k50}one {\k50}so{\k25}lu{\k100}tion
+Dialogue: 1,0:01:01.64,0:01:04.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k118}flash
+Dialogue: 1,0:01:03.58,0:01:06.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Of {\k100}light
+Dialogue: 1,0:01:05.33,0:01:10.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Yeah{\k31}~{\k56}~, {\k50}one {\k25}Go{\k25}~d, {\k50}one {\k25}vi{\k81}sion
+Dialogue: 1,0:01:09.39,0:01:12.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k50}flesh, {\k50}one {\k37}bone
+Dialogue: 1,0:01:11.39,0:01:14.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k50}true {\k25}re{\k25}li{\k37}gion
+Dialogue: 1,0:01:13.39,0:01:16.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k50}voice, {\k50}one {\k37}hope
+Dialogue: 1,0:01:15.39,0:01:18.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k50}real {\k25}de{\k25}ci{\k87}sion
+Dialogue: 1,0:01:18.27,0:01:20.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Dialogue: 1,0:01:19.27,0:01:21.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Dialogue: 1,0:01:20.27,0:01:22.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Dialogue: 1,0:01:21.27,0:01:24.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Gim{\k18}me {\k25}one {\k25}vi{\k25}sio{\k12}~{\k68}~n
+Dialogue: 1,0:01:23.45,0:01:25.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Hey{\k81}~
+Dialogue: 1,0:01:25.77,0:01:28.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}No {\k25}wro{\k81}~ng
+Dialogue: 1,0:01:27.45,0:01:30.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}no{\k25}~ {\k25}ri{\k87}~ght
+Dialogue: 1,0:01:29.52,0:01:31.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}gon{\k18}na {\k25}tell {\k12}you
+Dialogue: 1,0:01:30.70,0:01:33.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}There’s {\k25}no {\k25}black {\k25}and {\k25}no {\k93}white
+Dialogue: 1,0:01:33.52,0:01:36.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}No{\k56}~ {\k100}blood
+Dialogue: 1,0:01:35.70,0:01:38.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No{\k25}~ {\k118}stain
+Dialogue: 1,0:01:37.64,0:01:39.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}All {\k25}we {\k25}need {\k18}is
+Dialogue: 1,0:01:38.70,0:01:42.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}One {\k50}world {\k50}wide {\k25}vi{\k81}sion
+Dialogue: 1,0:01:41.45,0:01:44.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k50}flesh, {\k50}one {\k37}bone
+Dialogue: 1,0:01:43.45,0:01:46.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k50}true {\k25}re{\k25}li{\k37}gion
+Dialogue: 1,0:01:45.45,0:01:48.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k50}race, {\k50}one {\k37}hope
+Dialogue: 1,0:01:47.45,0:01:50.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k50}real {\k25}de{\k25}ci{\k81}sion
+Dialogue: 1,0:01:50.33,0:01:52.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Dialogue: 1,0:01:51.33,0:01:53.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Dialogue: 1,0:01:52.33,0:01:54.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Woah{\k25}~ {\k25}oh {\k62}yeah
+Dialogue: 1,0:01:53.89,0:01:57.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Oh {\k75}yeah, {\k25}oh {\k125}yeah
+Dialogue: 1,0:01:57.64,0:02:00.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I{\k50}~ {\k25}had {\k31}a {\k100}dream
+Dialogue: 1,0:02:00.14,0:02:03.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}When {\k31}I {\k25}was {\k118}young
+Dialogue: 1,0:02:02.45,0:02:06.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A {\k75}dream {\k25}of {\k18}sweet {\k18}il{\k18}lu{\k93}~{\k18}sio{\k56}~n
+Dialogue: 1,0:02:06.08,0:02:09.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A {\k37}glimpse {\k31}of {\k37}hope {\k31}and {\k18}u{\k18}ni{\k81}ty
+Dialogue: 1,0:02:09.02,0:02:13.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}vi{\k18}sions {\k31}of {\k68}one {\k25}swee{\k43}~t {\k12}u{\k18}~{\k25}~{\k37}nio{\k12}~{\k31}~n
+Dialogue: 1,0:02:12.89,0:02:15.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k12}a {\k37}cold {\k31}wind {\k87}blows
+Dialogue: 1,0:02:14.83,0:02:17.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}a {\k37}dark {\k37}rain {\k37}falls
+Dialogue: 1,0:02:16.33,0:02:19.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k25}in {\k31}my {\k37}heart {\k37}it {\k87}shows
+Dialogue: 1,0:02:19.02,0:02:25.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Look {\k31}what {\k31}they’ve {\k18}done {\k25}to {\k56}my {\k312}dream
+Dialogue: 1,0:02:24.27,0:02:27.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k243}Yeah
+Dialogue: 1,0:02:31.39,0:02:33.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k25}vi{\k37}sion
+Dialogue: 1,0:02:32.64,0:02:35.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}So {\k25}give {\k25}me {\k25}your {\k18}ha{\k93}~nds
+Dialogue: 1,0:02:34.77,0:02:37.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Give {\k25}me {\k31}your {\k18}hea{\k43}~rts
+Dialogue: 1,0:02:36.33,0:02:38.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k18}rea{\k93}dy
+Dialogue: 1,0:02:37.95,0:02:41.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}There’s {\k25}on{\k25}ly {\k50}one {\k43}di{\k18}rec{\k12}tio{\k18}~{\k12}~{\k12}~{\k56}~n
+Dialogue: 1,0:02:41.14,0:02:43.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}One {\k25}wo{\k12}~{\k75}~rld
+Dialogue: 1,0:02:42.89,0:02:46.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k43}one {\k25}na{\k18}tio{\k18}~{\k18}~{\k75}~n
+Dialogue: 1,0:02:45.95,0:02:49.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Yeah{\k100}~ {\k43}one {\k25}vi{\k81}sion
+Dialogue: 1,0:02:48.83,0:02:51.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}No {\k50}hate, {\k50}no {\k37}fight
+Dialogue: 1,0:02:50.83,0:02:54.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k50}ex{\k56}ci{\k25}ta{\k25}~{\k18}tion
+Dialogue: 1,0:02:53.14,0:02:55.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}All {\k25}throu{\k25}~gh {\k25}the {\k37}night
+Dialogue: 1,0:02:54.89,0:02:57.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It’s {\k25}a {\k50}ce{\k25}le{\k25}bra{\k18}tion
+Dialogue: 1,0:02:56.70,0:02:58.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Dialogue: 1,0:02:57.70,0:02:59.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Woah{\k25}~ {\k25}woah{\k12}~
+Dialogue: 1,0:02:58.70,0:03:01.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Woah{\k25}~{\k25}~ {\k25}woah{\k25}~{\k18}~
+Dialogue: 1,0:03:00.20,0:03:03.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Yeah{\k218}~
+Dialogue: 1,0:03:05.14,0:03:07.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One, {\k50}one, {\k37}one
+Dialogue: 1,0:03:06.64,0:03:11.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One, {\k50}one, {\k50}one, {\k225}one
+Dialogue: 1,0:03:18.89,0:03:22.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k218}Hey
+Dialogue: 1,0:03:38.89,0:03:41.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k50}flesh, {\k50}one {\k37}bone
+Dialogue: 1,0:03:40.89,0:03:43.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}One {\k43}true {\k25}re{\k25}li{\k43}gion
+Dialogue: 1,0:03:42.83,0:03:45.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}One {\k50}voice, {\k43}one {\k37}hope
+Dialogue: 1,0:03:44.70,0:03:47.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k43}real {\k25}de{\k25}ci{\k12}sion
+Dialogue: 1,0:03:46.39,0:03:48.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Gim{\k25}me {\k25}one {\k25}light
+Dialogue: 1,0:03:47.52,0:03:49.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}Yeah
+Dialogue: 1,0:03:48.27,0:03:50.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Gim{\k25}me {\k25}one {\k31}hope
+Dialogue: 1,0:03:49.45,0:03:51.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hey
+Dialogue: 1,0:03:50.45,0:03:53.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Just {\k25}gim{\k93}me
+Dialogue: 1,0:03:52.39,0:03:53.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}One {\k18}man
+Dialogue: 1,0:03:52.89,0:03:54.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}One {\k18}man
+Dialogue: 1,0:03:53.39,0:03:54.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}One {\k18}bar
+Dialogue: 1,0:03:53.89,0:03:55.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}One {\k18}life
+Dialogue: 1,0:03:54.33,0:03:55.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}One {\k18}day
+Dialogue: 1,0:03:54.77,0:03:56.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hey, {\k18}hey
+Dialogue: 1,0:03:55.20,0:03:57.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Just {\k18}gim{\k25}me, {\k25}gim{\k12}me
+Dialogue: 1,0:03:56.33,0:03:58.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Gim{\k25}me, {\k25}gim{\k12}me
+Dialogue: 1,0:03:57.33,0:03:59.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Fried {\k25}chic{\k25}ken

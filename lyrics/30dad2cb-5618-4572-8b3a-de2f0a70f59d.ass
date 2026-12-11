@@ -1,0 +1,84 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: You Take My Breath Away
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:14.86,0:01:18.26,Default,,0,0,0,karaoke,{\k26}Look {\k33}in{\k30}to {\k30}my {\k63}eyes {\k26}and {\k37}you’ll {\k82}see
+Comment: 1,0:01:18.31,0:01:23.21,Default,,0,0,0,karaoke,{\k15}I’m {\k26}the {\k56}on{\k82}ly {\k300}one
+Comment: 1,0:01:24.91,0:01:27.59,Default,,0,0,0,karaoke,{\k37}You’ve {\k33}cap{\k26}tured {\k22}my{\k37}~ {\k101}love
+Comment: 1,0:01:27.94,0:01:30.29,Default,,0,0,0,karaoke,{\k30}Sto{\k22}len {\k30}my{\k45}~ {\k97}heart
+Comment: 1,0:01:30.49,0:01:34.49,Default,,0,0,0,karaoke,{\k52}Changed {\k22}my{\k33}~ {\k281}life
+Comment: 1,0:01:36.42,0:01:39.97,Default,,0,0,0,karaoke,{\k26}Eve{\k37}ry {\k37}time {\k33}you {\k67}make {\k33}a {\k108}move
+Comment: 1,0:01:40.02,0:01:42.74,Default,,0,0,0,karaoke,{\k26}You {\k26}de{\k56}stroy {\k52}my {\k101}mind
+Comment: 1,0:01:42.76,0:01:45.29,Default,,0,0,0,karaoke,{\k26}And {\k33}the {\k67}way {\k41}you {\k75}touch
+Comment: 1,0:01:45.83,0:01:53.06,Default,,0,0,0,karaoke,{\k30}I {\k56}lose {\k45}con{\k105}trol {\k75}and {\k45}shi{\k127}ver {\k22}deep {\k22}in{\k183}side
+Comment: 1,0:01:53.67,0:01:58.91,Default,,0,0,0,karaoke,{\k33}You {\k33}take {\k26}my {\k30}breath {\k15}a{\k375}way
+Comment: 1,0:02:02.74,0:02:06.22,Default,,0,0,0,karaoke,{\k56}You {\k33}can {\k18}re{\k82}duce {\k22}me {\k18}to {\k105}tears
+Comment: 1,0:02:06.27,0:02:11.32,Default,,0,0,0,karaoke,{\k15}With {\k22}a {\k78}sin{\k78}gle {\k300}sigh
+Comment: 1,0:02:12.72,0:02:15.44,Default,,0,0,0,karaoke,{\k33}Eve{\k33}ry {\k52}breath {\k33}that {\k26}you {\k82}take
+Comment: 1,0:02:15.49,0:02:17.99,Default,,0,0,0,karaoke,{\k15}A{\k37}ny {\k60}sound {\k26}that {\k33}you {\k67}make
+Comment: 1,0:02:18.01,0:02:22.31,Default,,0,0,0,karaoke,{\k18}Is {\k30}a {\k37}whis{\k26}per {\k30}in {\k45}my {\k232}ear
+Comment: 1,0:02:25.21,0:02:31.53,Default,,0,0,0,karaoke,{\k37}I {\k33}could {\k26}give {\k30}up {\k75}all {\k33}my {\k142}life {\k33}for {\k48}just {\k71}one {\k90}kiss
+Comment: 1,0:02:31.58,0:02:34.34,Default,,0,0,0,karaoke,{\k22}I {\k37}would {\k67}sure{\k30}ly {\k108}die
+Comment: 1,0:02:34.62,0:02:40.76,Default,,0,0,0,karaoke,{\k22}If {\k33}you {\k71}dis{\k75}miss {\k71}me {\k63}from {\k52}your {\k213}love
+Comment: 1,0:02:42.19,0:02:47.66,Default,,0,0,0,karaoke,{\k22}You {\k30}take {\k33}my {\k30}breath {\k22}a{\k397}way
+Comment: 1,0:02:52.84,0:02:55.76,Default,,0,0,0,karaoke,{\k41}So {\k60}please {\k60}don’t {\k120}go
+Comment: 1,0:02:56.74,0:03:00.56,Default,,0,0,0,karaoke,{\k37}Don’t {\k33}leave {\k30}me {\k52}here {\k52}all {\k48}by {\k41}my{\k75}self
+Comment: 1,0:03:00.57,0:03:06.41,Default,,0,0,0,karaoke,{\k30}I {\k33}get {\k30}e{\k30}ver {\k37}so {\k86}lone{\k56}ly {\k37}from {\k63}time {\k33}to {\k135}time
+Comment: 1,0:03:06.72,0:03:10.72,Default,,0,0,0,karaoke,{\k63}I {\k63}will {\k120}find {\k142}you
+Comment: 1,0:03:10.88,0:03:15.97,Default,,0,0,0,karaoke,{\k18}A{\k26}ny{\k30}where {\k33}you {\k41}go{\k60}~, {\k82}I’ll {\k22}be {\k33}right {\k41}be{\k30}hind {\k78}you
+Comment: 1,0:03:16.02,0:03:19.38,Default,,0,0,0,karaoke,{\k33}Right {\k30}un{\k30}til {\k26}the {\k48}ends {\k26}of {\k30}the {\k101}earth
+Comment: 1,0:03:19.58,0:03:26.02,Default,,0,0,0,karaoke,{\k37}I’ll {\k41}get {\k67}no {\k52}sleep {\k33}till {\k33}I {\k67}find {\k63}you {\k41}to {\k101}tell {\k93}you
+Comment: 1,0:03:26.07,0:03:30.86,Default,,0,0,0,karaoke,{\k67}That {\k67}you {\k258}just {\k30}take {\k30}my {\k15}breath
+Comment: 1,0:03:30.83,0:03:34.91,Default,,0,0,0,karaoke,{\k18}A{\k378}way
+Comment: 1,0:04:00.76,0:04:04.46,Default,,0,0,0,karaoke,{\k52}I {\k63}will {\k105}find {\k138}you
+Comment: 1,0:04:04.51,0:04:08.24,Default,,0,0,0,karaoke,{\k30}A{\k30}ny{\k37}where {\k33}you {\k75}go{\k157}~
+Comment: 1,0:04:09.64,0:04:13.08,Default,,0,0,0,karaoke,{\k33}Right {\k33}un{\k30}til {\k37}the {\k30}ends {\k33}of {\k33}the {\k101}earth
+Comment: 1,0:04:13.28,0:04:19.31,Default,,0,0,0,karaoke,{\k26}I’ll {\k45}get {\k63}no {\k60}sleep {\k26}till {\k33}I {\k67}find {\k71}you {\k30}to {\k97}tell {\k71}you
+Comment: 1,0:04:19.32,0:04:23.17,Default,,0,0,0,karaoke,{\k30}When {\k45}I’ve {\k78}found {\k221}you
+Comment: 1,0:04:23.78,0:04:27.41,Default,,0,0,0,karaoke,{\k33}I {\k48}love {\k270}you
+Dialogue: 1,0:01:13.96,0:01:18.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Look {\k33}in{\k30}to {\k30}my {\k63}eyes {\k26}and {\k37}you’ll {\k82}see
+Dialogue: 1,0:01:17.41,0:01:23.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k26}the {\k56}on{\k82}ly {\k300}one
+Dialogue: 1,0:01:24.01,0:01:27.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}You’ve {\k33}cap{\k26}tured {\k22}my{\k37}~ {\k101}love
+Dialogue: 1,0:01:27.04,0:01:30.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Sto{\k22}len {\k30}my{\k45}~ {\k97}heart
+Dialogue: 1,0:01:29.59,0:01:34.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Changed {\k22}my{\k33}~ {\k281}life
+Dialogue: 1,0:01:35.52,0:01:39.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Eve{\k37}ry {\k37}time {\k33}you {\k67}make {\k33}a {\k108}move
+Dialogue: 1,0:01:39.12,0:01:42.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You {\k26}de{\k56}stroy {\k52}my {\k101}mind
+Dialogue: 1,0:01:41.86,0:01:45.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k33}the {\k67}way {\k41}you {\k75}touch
+Dialogue: 1,0:01:44.93,0:01:53.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k56}lose {\k45}con{\k105}trol {\k75}and {\k45}shi{\k127}ver {\k22}deep {\k22}in{\k183}side
+Dialogue: 1,0:01:52.77,0:01:58.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}You {\k33}take {\k26}my {\k30}breath {\k15}a{\k375}way
+Dialogue: 1,0:02:01.84,0:02:06.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}You {\k33}can {\k18}re{\k82}duce {\k22}me {\k18}to {\k105}tears
+Dialogue: 1,0:02:05.37,0:02:11.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With {\k22}a {\k78}sin{\k78}gle {\k300}sigh
+Dialogue: 1,0:02:11.82,0:02:15.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Eve{\k33}ry {\k52}breath {\k33}that {\k26}you {\k82}take
+Dialogue: 1,0:02:14.59,0:02:17.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A{\k37}ny {\k60}sound {\k26}that {\k33}you {\k67}make
+Dialogue: 1,0:02:17.11,0:02:22.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Is {\k30}a {\k37}whis{\k26}per {\k30}in {\k45}my {\k232}ear
+Dialogue: 1,0:02:24.31,0:02:31.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k33}could {\k26}give {\k30}up {\k75}all {\k33}my {\k142}life {\k33}for {\k48}just {\k71}one {\k90}kiss
+Dialogue: 1,0:02:30.68,0:02:34.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k37}would {\k67}sure{\k30}ly {\k108}die
+Dialogue: 1,0:02:33.72,0:02:40.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}If {\k33}you {\k71}dis{\k75}miss {\k71}me {\k63}from {\k52}your {\k213}love
+Dialogue: 1,0:02:41.29,0:02:47.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k30}take {\k33}my {\k30}breath {\k22}a{\k397}way
+Dialogue: 1,0:02:51.94,0:02:55.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}So {\k60}please {\k60}don’t {\k120}go
+Dialogue: 1,0:02:55.84,0:03:00.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Don’t {\k33}leave {\k30}me {\k52}here {\k52}all {\k48}by {\k41}my{\k75}self
+Dialogue: 1,0:02:59.67,0:03:06.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k33}get {\k30}e{\k30}ver {\k37}so {\k86}lone{\k56}ly {\k37}from {\k63}time {\k33}to {\k135}time
+Dialogue: 1,0:03:05.82,0:03:10.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}will {\k120}find {\k142}you
+Dialogue: 1,0:03:09.98,0:03:15.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k26}ny{\k30}where {\k33}you {\k41}go{\k60}~, {\k82}I’ll {\k22}be {\k33}right {\k41}be{\k30}hind {\k78}you
+Dialogue: 1,0:03:15.12,0:03:19.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Right {\k30}un{\k30}til {\k26}the {\k48}ends {\k26}of {\k30}the {\k101}earth
+Dialogue: 1,0:03:18.68,0:03:26.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I’ll {\k41}get {\k67}no {\k52}sleep {\k33}till {\k33}I {\k67}find {\k63}you {\k41}to {\k101}tell {\k93}you
+Dialogue: 1,0:03:25.17,0:03:30.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}That {\k67}you {\k258}just {\k30}take {\k30}my {\k15}breath
+Dialogue: 1,0:03:29.93,0:03:34.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k378}way
+Dialogue: 1,0:03:59.86,0:04:04.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I {\k63}will {\k105}find {\k138}you
+Dialogue: 1,0:04:03.61,0:04:08.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A{\k30}ny{\k37}where {\k33}you {\k75}go{\k157}~
+Dialogue: 1,0:04:08.74,0:04:13.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Right {\k33}un{\k30}til {\k37}the {\k30}ends {\k33}of {\k33}the {\k101}earth
+Dialogue: 1,0:04:12.38,0:04:19.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’ll {\k45}get {\k63}no {\k60}sleep {\k26}till {\k33}I {\k67}find {\k71}you {\k30}to {\k97}tell {\k71}you
+Dialogue: 1,0:04:18.42,0:04:23.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k45}I’ve {\k78}found {\k221}you
+Dialogue: 1,0:04:22.88,0:04:27.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k48}love {\k270}you

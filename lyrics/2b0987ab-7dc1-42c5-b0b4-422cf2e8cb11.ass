@@ -1,0 +1,118 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Revolution
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:05.96,0:00:08.44,Default,,0,0,0,karaoke,{\k238}Aaahhh!
+Comment: 1,0:00:08.50,0:00:12.34,Default,,0,0,0,karaoke,{\k20}You {\k32}say {\k16}you {\k36}want {\k20}a {\k32}re{\k24}vo{\k28}~{\k41}lu{\k20}tion{\k36}~{\k49}~{\k12}~
+Comment: 1,0:00:12.32,0:00:14.97,Default,,0,0,0,karaoke,{\k36}Well{\k45}~{\k20}~ {\k24}you {\k53}know{\k16}~{\k57}~
+Comment: 1,0:00:16.22,0:00:19.45,Default,,0,0,0,karaoke,{\k16}We {\k28}all {\k20}wan{\k28}~{\k24}na {\k28}change {\k16}the {\k147}world
+Comment: 1,0:00:21.73,0:00:25.48,Default,,0,0,0,karaoke,{\k16}You {\k36}tell {\k20}me {\k28}that {\k20}it’s {\k28}e{\k20}vo{\k28}~{\k53}lu{\k16}tion{\k32}~{\k45}~{\k16}~
+Comment: 1,0:00:25.47,0:00:28.11,Default,,0,0,0,karaoke,{\k41}Well{\k45}~{\k16}~ {\k28}you {\k20}know{\k36}~{\k12}~{\k53}~
+Comment: 1,0:00:29.37,0:00:33.58,Default,,0,0,0,karaoke,{\k16}We {\k28}all {\k12}wan{\k36}~{\k16}na {\k32}change {\k16}the {\k82}wo{\k8}rld{\k16}~{\k143}~
+Comment: 1,0:00:35.37,0:00:39.16,Default,,0,0,0,karaoke,{\k20}But {\k24}when {\k24}you {\k32}talk {\k16}a{\k28}bout {\k24}de{\k32}struc{\k16}tion{\k32}~{\k49}~{\k16}~{\k49}~
+Comment: 1,0:00:39.56,0:00:43.48,Default,,0,0,0,karaoke,{\k32}Don’t {\k16}you {\k32}know {\k20}that {\k24}you {\k20}can {\k41}count {\k36}me {\k16}out{\k139}~?
+Comment: 1,0:00:44.69,0:00:46.68,Default,,0,0,0,karaoke,{\k16}Don’t {\k12}you {\k16}know {\k20}it’s {\k12}gon{\k16}na {\k16}be{\k78}~
+Comment: 1,0:00:47.24,0:00:49.27,Default,,0,0,0,karaoke,{\k12}All{\k32}~ {\k147}right?
+Comment: 1,0:00:51.18,0:00:53.17,Default,,0,0,0,karaoke,{\k16}All{\k28}~ {\k143}right
+Comment: 1,0:00:55.17,0:00:58.10,Default,,0,0,0,karaoke,{\k12}All{\k32}~ {\k238}right
+Comment: 1,0:01:01.78,0:01:05.45,Default,,0,0,0,karaoke,{\k16}You {\k32}say {\k24}you {\k28}got {\k20}a {\k28}real {\k16}so{\k28}~{\k49}lu{\k24}tion{\k28}~{\k45}~{\k12}~
+Comment: 1,0:01:05.44,0:01:08.04,Default,,0,0,0,karaoke,{\k41}Well{\k41}~{\k20}~ {\k28}you {\k53}know{\k16}~{\k49}~
+Comment: 1,0:01:09.30,0:01:12.23,Default,,0,0,0,karaoke,{\k16}We’d {\k28}all {\k12}love{\k36}~ {\k16}to {\k16}see {\k20}the {\k135}plan
+Comment: 1,0:01:14.76,0:01:18.52,Default,,0,0,0,karaoke,{\k16}You {\k32}ask {\k24}me {\k24}for {\k20}a {\k32}con{\k12}tri{\k36}~{\k45}bu{\k20}tion{\k36}~{\k49}~{\k12}~
+Comment: 1,0:01:18.50,0:01:21.06,Default,,0,0,0,karaoke,{\k32}Well{\k45}~{\k16}~ {\k28}you {\k24}know{\k32}~{\k12}~{\k53}~
+Comment: 1,0:01:22.32,0:01:26.32,Default,,0,0,0,karaoke,{\k20}We {\k24}all {\k16}do{\k36}~{\k16}ing {\k16}what {\k16}we {\k86}ca{\k8}~{\k16}~{\k131}~n
+Comment: 1,0:01:28.23,0:01:30.31,Default,,0,0,0,karaoke,{\k16}But {\k16}if {\k12}you {\k20}want {\k12}mo{\k16}ney {\k20}for {\k16}peo{\k12}ple {\k24}with {\k28}minds
+Comment: 1,0:01:30.29,0:01:31.95,Default,,0,0,0,karaoke,{\k45}That {\k49}hate{\k12}~{\k49}~
+Comment: 1,0:01:32.34,0:01:36.06,Default,,0,0,0,karaoke,{\k16}All {\k16}I {\k16}can {\k16}tell {\k16}you {\k20}is {\k12}bro{\k12}ther {\k20}you {\k32}have {\k36}to {\k16}wait{\k127}~
+Comment: 1,0:01:37.48,0:01:39.47,Default,,0,0,0,karaoke,{\k12}Don’t {\k12}you {\k20}know {\k16}it’s {\k12}gon{\k24}na {\k20}be{\k69}~
+Comment: 1,0:01:39.98,0:01:41.97,Default,,0,0,0,karaoke,{\k12}All{\k32}~ {\k143}right?
+Comment: 1,0:01:43.88,0:01:45.92,Default,,0,0,0,karaoke,{\k16}All{\k28}~ {\k147}right
+Comment: 1,0:01:47.83,0:01:49.86,Default,,0,0,0,karaoke,{\k16}All{\k28}~ {\k147}right
+Comment: 1,0:01:51.81,0:01:53.56,Default,,0,0,0,karaoke,{\k164}Ah
+Comment: 1,0:01:54.89,0:01:57.87,Default,,0,0,0,karaoke,{\k61}Eh {\k32}Uh {\k61}uh {\k45}uh {\k49}uh {\k36}uh
+Comment: 1,0:01:57.89,0:02:00.83,Default,,0,0,0,karaoke,{\k53}Uh {\k45}uh {\k49}uh {\k49}uh {\k49}uh {\k36}uh
+Comment: 1,0:02:00.85,0:02:06.50,Default,,0,0,0,karaoke,{\k49}Ah {\k45}ah {\k49}ah {\k49}ah {\k49}ah {\k49}ah {\k49}ah {\k213}ah
+Comment: 1,0:02:11.16,0:02:14.71,Default,,0,0,0,karaoke,{\k12}You {\k28}say {\k16}you’ll {\k32}change {\k16}the {\k36}Con{\k16}sti{\k32}~{\k41}tu{\k16}tion{\k36}~{\k49}~{\k8}~
+Comment: 1,0:02:14.69,0:02:17.34,Default,,0,0,0,karaoke,{\k41}Well{\k45}~{\k20}~ {\k20}you {\k24}know{\k32}~{\k16}~{\k53}~
+Comment: 1,0:02:18.51,0:02:21.61,Default,,0,0,0,karaoke,{\k20}We {\k28}all {\k12}wan{\k32}~{\k20}na {\k32}change {\k28}your {\k123}head
+Comment: 1,0:02:23.85,0:02:27.53,Default,,0,0,0,karaoke,{\k20}You {\k28}tell {\k20}me {\k28}it’s {\k20}the {\k32}in{\k12}sti{\k32}~{\k49}tu{\k20}tion{\k32}~{\k45}~{\k12}~
+Comment: 1,0:02:27.51,0:02:30.12,Default,,0,0,0,karaoke,{\k36}Well{\k45}~{\k24}~ {\k24}you {\k49}know{\k16}~{\k53}~
+Comment: 1,0:02:31.29,0:02:35.29,Default,,0,0,0,karaoke,{\k16}You {\k16}bet{\k16}ter {\k20}free {\k20}you {\k53}mind {\k20}in{\k73}ste{\k8}ad{\k16}~{\k127}~
+Comment: 1,0:02:37.20,0:02:38.86,Default,,0,0,0,karaoke,{\k16}But {\k16}if {\k12}you {\k16}go {\k24}car{\k12}ry{\k16}ing {\k16}pic{\k12}tures {\k12}of
+Comment: 1,0:02:38.85,0:02:41.04,Default,,0,0,0,karaoke,{\k32}Chair{\k16}man{\k28}~ {\k49}Mao{\k12}~{\k69}~
+Comment: 1,0:02:41.11,0:02:45.11,Default,,0,0,0,karaoke,{\k12}You {\k20}ain’t {\k16}gon{\k12}na {\k20}make {\k12}it {\k16}with {\k16}a{\k12}ny{\k24}one {\k28}a{\k41}ny{\k16}how{\k139}~
+Comment: 1,0:02:46.32,0:02:48.27,Default,,0,0,0,karaoke,{\k20}Don’t {\k16}you {\k24}know {\k12}it’s {\k12}gon{\k20}na {\k16}be{\k61}~
+Comment: 1,0:02:48.87,0:02:50.82,Default,,0,0,0,karaoke,{\k41}All {\k143}right?
+Comment: 1,0:02:52.81,0:02:54.72,Default,,0,0,0,karaoke,{\k12}All{\k32}~ {\k135}right
+Comment: 1,0:02:56.67,0:02:59.61,Default,,0,0,0,karaoke,{\k12}All{\k36}~ {\k234}right
+Comment: 1,0:03:02.71,0:03:04.00,Default,,0,0,0,karaoke,{\k45}All {\k8}right{\k12}~{\k53}~
+Comment: 1,0:03:04.64,0:03:05.98,Default,,0,0,0,karaoke,{\k45}All {\k24}right{\k53}~
+Comment: 1,0:03:06.62,0:03:07.95,Default,,0,0,0,karaoke,{\k49}All {\k12}right{\k12}~{\k49}~
+Comment: 1,0:03:08.55,0:03:09.88,Default,,0,0,0,karaoke,{\k36}All {\k32}right{\k53}~
+Comment: 1,0:03:10.44,0:03:11.81,Default,,0,0,0,karaoke,{\k49}All {\k12}right{\k16}~{\k49}~
+Comment: 1,0:03:12.41,0:03:13.74,Default,,0,0,0,karaoke,{\k45}All {\k24}right{\k53}~
+Comment: 1,0:03:14.38,0:03:15.67,Default,,0,0,0,karaoke,{\k41}All {\k78}right
+Comment: 1,0:03:15.86,0:03:17.03,Default,,0,0,0,karaoke,{\k53}All {\k53}right
+Dialogue: 1,0:00:05.06,0:00:08.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k238}Aaahhh!
+Dialogue: 1,0:00:07.60,0:00:12.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k32}say {\k16}you {\k36}want {\k20}a {\k32}re{\k24}vo{\k28}~{\k41}lu{\k20}tion{\k36}~{\k49}~{\k12}~
+Dialogue: 1,0:00:11.42,0:00:14.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Well{\k45}~{\k20}~ {\k24}you {\k53}know{\k16}~{\k57}~
+Dialogue: 1,0:00:15.32,0:00:19.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}We {\k28}all {\k20}wan{\k28}~{\k24}na {\k28}change {\k16}the {\k147}world
+Dialogue: 1,0:00:20.83,0:00:25.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k36}tell {\k20}me {\k28}that {\k20}it’s {\k28}e{\k20}vo{\k28}~{\k53}lu{\k16}tion{\k32}~{\k45}~{\k16}~
+Dialogue: 1,0:00:24.57,0:00:28.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Well{\k45}~{\k16}~ {\k28}you {\k20}know{\k36}~{\k12}~{\k53}~
+Dialogue: 1,0:00:28.47,0:00:33.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}We {\k28}all {\k12}wan{\k36}~{\k16}na {\k32}change {\k16}the {\k82}wo{\k8}rld{\k16}~{\k143}~
+Dialogue: 1,0:00:34.47,0:00:39.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k24}when {\k24}you {\k32}talk {\k16}a{\k28}bout {\k24}de{\k32}struc{\k16}tion{\k32}~{\k49}~{\k16}~{\k49}~
+Dialogue: 1,0:00:38.66,0:00:43.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Don’t {\k16}you {\k32}know {\k20}that {\k24}you {\k20}can {\k41}count {\k36}me {\k16}out{\k139}~?
+Dialogue: 1,0:00:43.79,0:00:46.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Don’t {\k12}you {\k16}know {\k20}it’s {\k12}gon{\k16}na {\k16}be{\k78}~
+Dialogue: 1,0:00:46.34,0:00:49.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}All{\k32}~ {\k147}right?
+Dialogue: 1,0:00:50.28,0:00:53.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}All{\k28}~ {\k143}right
+Dialogue: 1,0:00:54.27,0:00:58.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}All{\k32}~ {\k238}right
+Dialogue: 1,0:01:00.88,0:01:05.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k32}say {\k24}you {\k28}got {\k20}a {\k28}real {\k16}so{\k28}~{\k49}lu{\k24}tion{\k28}~{\k45}~{\k12}~
+Dialogue: 1,0:01:04.54,0:01:08.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Well{\k41}~{\k20}~ {\k28}you {\k53}know{\k16}~{\k49}~
+Dialogue: 1,0:01:08.40,0:01:12.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}We’d {\k28}all {\k12}love{\k36}~ {\k16}to {\k16}see {\k20}the {\k135}plan
+Dialogue: 1,0:01:13.86,0:01:18.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k32}ask {\k24}me {\k24}for {\k20}a {\k32}con{\k12}tri{\k36}~{\k45}bu{\k20}tion{\k36}~{\k49}~{\k12}~
+Dialogue: 1,0:01:17.60,0:01:21.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Well{\k45}~{\k16}~ {\k28}you {\k24}know{\k32}~{\k12}~{\k53}~
+Dialogue: 1,0:01:21.42,0:01:26.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}We {\k24}all {\k16}do{\k36}~{\k16}ing {\k16}what {\k16}we {\k86}ca{\k8}~{\k16}~{\k131}~n
+Dialogue: 1,0:01:27.33,0:01:30.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}But {\k16}if {\k12}you {\k20}want {\k12}mo{\k16}ney {\k20}for {\k16}peo{\k12}ple {\k24}with {\k28}minds
+Dialogue: 1,0:01:29.39,0:01:31.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}That {\k49}hate{\k12}~{\k49}~
+Dialogue: 1,0:01:31.44,0:01:36.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}All {\k16}I {\k16}can {\k16}tell {\k16}you {\k20}is {\k12}bro{\k12}ther {\k20}you {\k32}have {\k36}to {\k16}wait{\k127}~
+Dialogue: 1,0:01:36.58,0:01:39.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Don’t {\k12}you {\k20}know {\k16}it’s {\k12}gon{\k24}na {\k20}be{\k69}~
+Dialogue: 1,0:01:39.08,0:01:41.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}All{\k32}~ {\k143}right?
+Dialogue: 1,0:01:42.98,0:01:45.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}All{\k28}~ {\k147}right
+Dialogue: 1,0:01:46.93,0:01:49.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}All{\k28}~ {\k147}right
+Dialogue: 1,0:01:50.91,0:01:53.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k164}Ah
+Dialogue: 1,0:01:53.99,0:01:57.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Eh {\k32}Uh {\k61}uh {\k45}uh {\k49}uh {\k36}uh
+Dialogue: 1,0:01:56.99,0:02:00.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Uh {\k45}uh {\k49}uh {\k49}uh {\k49}uh {\k36}uh
+Dialogue: 1,0:01:59.95,0:02:06.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Ah {\k45}ah {\k49}ah {\k49}ah {\k49}ah {\k49}ah {\k49}ah {\k213}ah
+Dialogue: 1,0:02:10.26,0:02:14.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k28}say {\k16}you’ll {\k32}change {\k16}the {\k36}Con{\k16}sti{\k32}~{\k41}tu{\k16}tion{\k36}~{\k49}~{\k8}~
+Dialogue: 1,0:02:13.79,0:02:17.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Well{\k45}~{\k20}~ {\k20}you {\k24}know{\k32}~{\k16}~{\k53}~
+Dialogue: 1,0:02:17.61,0:02:21.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}We {\k28}all {\k12}wan{\k32}~{\k20}na {\k32}change {\k28}your {\k123}head
+Dialogue: 1,0:02:22.95,0:02:27.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k28}tell {\k20}me {\k28}it’s {\k20}the {\k32}in{\k12}sti{\k32}~{\k49}tu{\k20}tion{\k32}~{\k45}~{\k12}~
+Dialogue: 1,0:02:26.61,0:02:30.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Well{\k45}~{\k24}~ {\k24}you {\k49}know{\k16}~{\k53}~
+Dialogue: 1,0:02:30.39,0:02:35.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k16}bet{\k16}ter {\k20}free {\k20}you {\k53}mind {\k20}in{\k73}ste{\k8}ad{\k16}~{\k127}~
+Dialogue: 1,0:02:36.30,0:02:38.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}But {\k16}if {\k12}you {\k16}go {\k24}car{\k12}ry{\k16}ing {\k16}pic{\k12}tures {\k12}of
+Dialogue: 1,0:02:37.95,0:02:41.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Chair{\k16}man{\k28}~ {\k49}Mao{\k12}~{\k69}~
+Dialogue: 1,0:02:40.21,0:02:45.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k20}ain’t {\k16}gon{\k12}na {\k20}make {\k12}it {\k16}with {\k16}a{\k12}ny{\k24}one {\k28}a{\k41}ny{\k16}how{\k139}~
+Dialogue: 1,0:02:45.42,0:02:48.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Don’t {\k16}you {\k24}know {\k12}it’s {\k12}gon{\k20}na {\k16}be{\k61}~
+Dialogue: 1,0:02:47.97,0:02:50.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}All {\k143}right?
+Dialogue: 1,0:02:51.91,0:02:54.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}All{\k32}~ {\k135}right
+Dialogue: 1,0:02:55.77,0:02:59.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}All{\k36}~ {\k234}right
+Dialogue: 1,0:03:01.81,0:03:04.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}All {\k8}right{\k12}~{\k53}~
+Dialogue: 1,0:03:03.74,0:03:05.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}All {\k24}right{\k53}~
+Dialogue: 1,0:03:05.72,0:03:07.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}All {\k12}right{\k12}~{\k49}~
+Dialogue: 1,0:03:07.65,0:03:09.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}All {\k32}right{\k53}~
+Dialogue: 1,0:03:09.54,0:03:11.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}All {\k12}right{\k16}~{\k49}~
+Dialogue: 1,0:03:11.51,0:03:13.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}All {\k24}right{\k53}~
+Dialogue: 1,0:03:13.48,0:03:15.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}All {\k78}right
+Dialogue: 1,0:03:14.96,0:03:17.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}All {\k53}right

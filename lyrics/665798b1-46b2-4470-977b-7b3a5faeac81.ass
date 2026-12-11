@@ -1,0 +1,46 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Sun King
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:58.57,0:01:03.82,Default,,0,0,0,karaoke,{\k515}Ah
+Comment: 1,0:01:04.91,0:01:10.26,Default,,0,0,0,karaoke,{\k308}Here {\k216}come
+Comment: 1,0:01:10.34,0:01:16.47,Default,,0,0,0,karaoke,{\k82}The {\k317}Sun {\k202}King
+Comment: 1,0:01:17.57,0:01:23.00,Default,,0,0,0,karaoke,{\k312}Here {\k220}come
+Comment: 1,0:01:23.09,0:01:29.22,Default,,0,0,0,karaoke,{\k78}The {\k322}Sun {\k202}King
+Comment: 1,0:01:31.00,0:01:34.92,Default,,0,0,0,karaoke,{\k41}E{\k36}very{\k46}bo{\k64}dy’s {\k50}lau{\k142}ghing
+Comment: 1,0:01:37.40,0:01:41.32,Default,,0,0,0,karaoke,{\k36}E{\k36}very{\k46}bo{\k78}dy’s {\k41}hap{\k142}py
+Comment: 1,0:01:43.15,0:01:48.59,Default,,0,0,0,karaoke,{\k308}Here {\k225}come
+Comment: 1,0:01:48.67,0:01:54.52,Default,,0,0,0,karaoke,{\k82}The {\k312}Sun {\k179}King
+Comment: 1,0:01:55.85,0:01:59.95,Default,,0,0,0,karaoke,{\k50}Quan{\k50}do {\k23}pa{\k32}ra {\k36}mu{\k59}cho {\k27}mi {\k27}a{\k50}mo{\k41}re
+Comment: 1,0:01:59.94,0:02:04.83,Default,,0,0,0,karaoke,{\k32}De {\k27}fe{\k50}li{\k50}ce {\k27}co{\k32}ra{\k257}zón
+Comment: 1,0:02:08.55,0:02:12.65,Default,,0,0,0,karaoke,{\k55}Mun{\k50}do {\k27}pa{\k27}pa{\k50}raz{\k50}zi {\k23}mi {\k32}a{\k46}mo{\k36}re
+Comment: 1,0:02:12.64,0:02:17.62,Default,,0,0,0,karaoke,{\k32}Chick{\k27}a {\k50}fer{\k50}dy {\k27}pa{\k36}ra{\k262}sol
+Comment: 1,0:02:21.24,0:02:25.48,Default,,0,0,0,karaoke,{\k50}Cues{\k55}to {\k27}ob{\k27}ri{\k50}ga{\k50}do {\k27}tan{\k27}ta {\k50}mu{\k46}cho
+Comment: 1,0:02:25.48,0:02:28.34,Default,,0,0,0,karaoke,{\k27}Que {\k27}can {\k50}eat {\k46}it {\k27}ca{\k36}rou{\k59}sel
+Dialogue: 1,0:00:57.67,0:01:03.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k515}Ah
+Dialogue: 1,0:01:04.01,0:01:10.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k308}Here {\k216}come
+Dialogue: 1,0:01:09.44,0:01:16.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}The {\k317}Sun {\k202}King
+Dialogue: 1,0:01:16.67,0:01:23.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k312}Here {\k220}come
+Dialogue: 1,0:01:22.19,0:01:29.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}The {\k322}Sun {\k202}King
+Dialogue: 1,0:01:30.10,0:01:34.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}E{\k36}very{\k46}bo{\k64}dy’s {\k50}lau{\k142}ghing
+Dialogue: 1,0:01:36.50,0:01:41.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}E{\k36}very{\k46}bo{\k78}dy’s {\k41}hap{\k142}py
+Dialogue: 1,0:01:42.25,0:01:48.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k308}Here {\k225}come
+Dialogue: 1,0:01:47.77,0:01:54.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}The {\k312}Sun {\k179}King
+Dialogue: 1,0:01:54.95,0:01:59.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Quan{\k50}do {\k23}pa{\k32}ra {\k36}mu{\k59}cho {\k27}mi {\k27}a{\k50}mo{\k41}re
+Dialogue: 1,0:01:59.04,0:02:04.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}De {\k27}fe{\k50}li{\k50}ce {\k27}co{\k32}ra{\k257}zón
+Dialogue: 1,0:02:07.65,0:02:12.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Mun{\k50}do {\k27}pa{\k27}pa{\k50}raz{\k50}zi {\k23}mi {\k32}a{\k46}mo{\k36}re
+Dialogue: 1,0:02:11.74,0:02:17.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Chick{\k27}a {\k50}fer{\k50}dy {\k27}pa{\k36}ra{\k262}sol
+Dialogue: 1,0:02:20.34,0:02:25.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Cues{\k55}to {\k27}ob{\k27}ri{\k50}ga{\k50}do {\k27}tan{\k27}ta {\k50}mu{\k46}cho
+Dialogue: 1,0:02:24.58,0:02:28.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Que {\k27}can {\k50}eat {\k46}it {\k27}ca{\k36}rou{\k59}sel

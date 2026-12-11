@@ -1,0 +1,132 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Negative Creep
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:19.45,0:00:20.94,Default,,0,0,0,karaoke,{\k18}This {\k15}is {\k18}out {\k18}of {\k18}our {\k49}range
+Comment: 1,0:00:20.92,0:00:22.37,Default,,0,0,0,karaoke,{\k18}This {\k18}is {\k15}out {\k18}of {\k22}our {\k41}range
+Comment: 1,0:00:22.35,0:00:24.71,Default,,0,0,0,karaoke,{\k18}This {\k18}is {\k18}out {\k15}of {\k18}our {\k94}range, {\k41}oh
+Comment: 1,0:00:25.29,0:00:26.78,Default,,0,0,0,karaoke,{\k18}This {\k18}is {\k18}get{\k18}ting {\k18}to {\k45}be
+Comment: 1,0:00:26.80,0:00:28.25,Default,,0,0,0,karaoke,{\k15}This {\k18}is {\k18}get{\k18}ting {\k18}to {\k45}be
+Comment: 1,0:00:28.27,0:00:30.63,Default,,0,0,0,karaoke,{\k18}This {\k15}is {\k18}get{\k18}ting {\k18}to {\k94}be {\k41}drone
+Comment: 1,0:00:31.21,0:00:32.70,Default,,0,0,0,karaoke,{\k15}I’m {\k18}a {\k18}ne{\k15}ga{\k22}tive {\k49}creep
+Comment: 1,0:00:32.71,0:00:34.17,Default,,0,0,0,karaoke,{\k15}I’m {\k18}a {\k18}ne{\k15}ga{\k22}tive {\k45}creep
+Comment: 1,0:00:34.18,0:00:36.54,Default,,0,0,0,karaoke,{\k18}I’m {\k18}a {\k18}ne{\k15}ga{\k22}tive {\k37}creep {\k15}and {\k37}I’m {\k41}stoned
+Comment: 1,0:00:37.16,0:00:38.66,Default,,0,0,0,karaoke,{\k18}I’m {\k18}a {\k18}ne{\k18}ga{\k18}tive {\k45}creep
+Comment: 1,0:00:38.63,0:00:40.16,Default,,0,0,0,karaoke,{\k22}I’m {\k15}a {\k18}ne{\k18}ga{\k18}tive {\k49}creep
+Comment: 1,0:00:40.18,0:00:42.69,Default,,0,0,0,karaoke,{\k11}I’m {\k18}a {\k18}ne{\k18}ga{\k22}tive {\k49}creep, {\k101}oh
+Comment: 1,0:00:45.57,0:00:46.68,Default,,0,0,0,karaoke,{\k101}Oh
+Comment: 1,0:00:48.62,0:00:51.51,Default,,0,0,0,karaoke,{\k11}Dad{\k18}dy’s {\k18}lit{\k18}tle {\k37}girl {\k18}ain’t {\k18}a {\k37}girl {\k37}no {\k60}more
+Comment: 1,0:00:51.52,0:00:54.41,Default,,0,0,0,karaoke,{\k15}Dad{\k18}dy’s {\k15}lit{\k22}tle {\k33}girl {\k18}ain’t {\k18}a {\k37}girl {\k37}no {\k60}more
+Comment: 1,0:00:54.42,0:00:57.39,Default,,0,0,0,karaoke,{\k18}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k37}girl {\k18}ain’t {\k22}a {\k30}girl {\k37}no {\k67}more
+Comment: 1,0:00:57.40,0:01:00.25,Default,,0,0,0,karaoke,{\k11}Dad{\k18}dy’s {\k15}lit{\k22}tle {\k37}girl {\k18}ain’t {\k22}a {\k33}girl {\k33}no {\k60}more
+Comment: 1,0:01:00.27,0:01:03.19,Default,,0,0,0,karaoke,{\k18}Dad{\k22}dy’s {\k11}lit{\k18}tle {\k41}girl {\k18}ain’t {\k18}a {\k33}girl {\k33}no {\k64}more
+Comment: 1,0:01:03.21,0:01:06.17,Default,,0,0,0,karaoke,{\k18}Dad{\k18}dy’s {\k11}lit{\k26}tle {\k30}girl {\k22}ain’t {\k18}a {\k30}girl {\k33}no {\k75}more
+Comment: 1,0:01:06.37,0:01:07.83,Default,,0,0,0,karaoke,{\k18}This {\k15}is {\k18}out {\k18}of {\k18}our {\k45}range
+Comment: 1,0:01:07.81,0:01:09.30,Default,,0,0,0,karaoke,{\k18}This {\k18}is {\k18}out {\k15}of {\k18}our {\k49}range
+Comment: 1,0:01:09.28,0:01:11.49,Default,,0,0,0,karaoke,{\k15}This {\k18}is {\k18}out {\k15}of {\k22}our {\k37}range {\k11}and {\k30}it’s {\k41}crude
+Comment: 1,0:01:12.10,0:01:13.52,Default,,0,0,0,karaoke,{\k18}This {\k15}is {\k18}get{\k15}ting {\k22}to {\k41}be
+Comment: 1,0:01:13.53,0:01:14.99,Default,,0,0,0,karaoke,{\k18}This {\k15}is {\k18}get{\k18}ting {\k18}to {\k45}be
+Comment: 1,0:01:15.00,0:01:17.29,Default,,0,0,0,karaoke,{\k15}This {\k18}is {\k18}get{\k18}ting {\k15}to {\k41}be {\k49}a {\k41}drone
+Comment: 1,0:01:17.87,0:01:19.33,Default,,0,0,0,karaoke,{\k15}I’m {\k15}a {\k18}ne{\k18}ga{\k22}tive {\k45}creep
+Comment: 1,0:01:19.34,0:01:20.83,Default,,0,0,0,karaoke,{\k15}I’m {\k18}a {\k18}ne{\k18}ga{\k18}tive {\k49}creep
+Comment: 1,0:01:20.81,0:01:23.13,Default,,0,0,0,karaoke,{\k15}I’m {\k18}a {\k18}ne{\k15}ga{\k18}tive {\k41}creep {\k15}and {\k37}I’m {\k41}stoned
+Comment: 1,0:01:23.75,0:01:25.17,Default,,0,0,0,karaoke,{\k15}I’m {\k18}a {\k18}ne{\k18}ga{\k18}tive {\k41}creep
+Comment: 1,0:01:25.18,0:01:26.64,Default,,0,0,0,karaoke,{\k18}I’m {\k18}a {\k18}ne{\k15}ga{\k18}tive {\k45}creep
+Comment: 1,0:01:26.65,0:01:27.92,Default,,0,0,0,karaoke,{\k15}I’m {\k18}a {\k18}ne{\k18}ga{\k18}tive {\k26}creep
+Comment: 1,0:01:27.90,0:01:29.20,Default,,0,0,0,karaoke,{\k18}And {\k101}I’m
+Comment: 1,0:01:32.08,0:01:33.20,Default,,0,0,0,karaoke,{\k101}I’m
+Comment: 1,0:01:35.06,0:01:37.83,Default,,0,0,0,karaoke,{\k11}Dad{\k18}dy’s {\k18}lit{\k15}tle {\k37}girl {\k18}ain’t {\k11}a {\k37}girl {\k33}no {\k64}more
+Comment: 1,0:01:37.85,0:01:40.74,Default,,0,0,0,karaoke,{\k15}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k37}girl {\k15}ain’t {\k18}a {\k33}girl {\k37}no {\k67}more
+Comment: 1,0:01:40.75,0:01:43.49,Default,,0,0,0,karaoke,{\k11}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k33}girl {\k18}ain’t {\k18}a {\k33}girl {\k37}no {\k56}more
+Comment: 1,0:01:43.50,0:01:46.35,Default,,0,0,0,karaoke,{\k22}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k41}girl {\k18}ain’t {\k18}a {\k30}girl {\k33}no {\k56}more
+Comment: 1,0:01:46.37,0:01:49.22,Default,,0,0,0,karaoke,{\k18}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k33}girl {\k18}ain’t {\k18}a {\k33}girl {\k37}no {\k60}more
+Comment: 1,0:01:49.23,0:01:54.08,Default,,0,0,0,karaoke,{\k18}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k37}girl {\k15}ain’t {\k18}a {\k37}girl {\k15}no {\k278}more
+Comment: 1,0:01:57.07,0:01:59.21,Default,,0,0,0,karaoke,{\k203}Yeah
+Comment: 1,0:02:02.76,0:02:05.65,Default,,0,0,0,karaoke,{\k278}Drone
+Comment: 1,0:02:08.49,0:02:10.63,Default,,0,0,0,karaoke,{\k203}Stoned
+Comment: 1,0:02:14.90,0:02:17.75,Default,,0,0,0,karaoke,{\k15}Dad{\k18}dy’s {\k15}lit{\k22}tle {\k37}girl {\k18}ain’t {\k15}a {\k33}girl {\k37}no {\k60}more
+Comment: 1,0:02:17.76,0:02:20.54,Default,,0,0,0,karaoke,{\k18}Dad{\k15}dy’s {\k18}lit{\k15}tle {\k37}girl {\k15}ain’t {\k18}a {\k33}girl {\k37}no {\k56}more
+Comment: 1,0:02:20.55,0:02:23.33,Default,,0,0,0,karaoke,{\k18}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k33}girl {\k15}ain’t {\k18}a {\k33}girl {\k37}no {\k56}more
+Comment: 1,0:02:23.34,0:02:26.08,Default,,0,0,0,karaoke,{\k15}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k33}girl {\k18}ain’t {\k18}a {\k37}girl {\k33}no {\k52}more
+Comment: 1,0:02:26.09,0:02:28.98,Default,,0,0,0,karaoke,{\k18}Dad{\k18}dy’s {\k18}lit{\k18}tle {\k37}girl {\k15}ain’t {\k15}a {\k37}girl {\k37}no {\k60}more
+Comment: 1,0:02:29.00,0:02:31.81,Default,,0,0,0,karaoke,{\k15}Dad{\k22}dy’s {\k18}lit{\k18}tle {\k37}girl {\k15}ain’t {\k18}a {\k30}girl {\k33}no {\k60}more
+Comment: 1,0:02:31.82,0:02:34.60,Default,,0,0,0,karaoke,{\k15}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k33}girl {\k18}ain’t {\k18}a {\k33}girl {\k33}no {\k60}more
+Comment: 1,0:02:34.61,0:02:37.39,Default,,0,0,0,karaoke,{\k18}Dad{\k15}dy’s {\k18}lit{\k15}tle {\k33}girl {\k18}ain’t {\k18}a {\k33}girl {\k33}no {\k60}more
+Comment: 1,0:02:37.40,0:02:40.22,Default,,0,0,0,karaoke,{\k15}Dad{\k18}dy’s {\k18}lit{\k15}tle {\k37}girl {\k15}ain’t {\k22}a {\k33}girl {\k33}no {\k60}more
+Comment: 1,0:02:40.27,0:02:43.04,Default,,0,0,0,karaoke,{\k11}Dad{\k22}dy’s {\k15}lit{\k18}tle {\k33}girl {\k15}ain’t {\k18}a {\k33}girl {\k37}no {\k60}more
+Comment: 1,0:02:43.06,0:02:45.79,Default,,0,0,0,karaoke,{\k15}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k33}girl {\k18}ain’t {\k15}a {\k33}girl {\k33}no {\k60}more
+Comment: 1,0:02:45.81,0:02:48.55,Default,,0,0,0,karaoke,{\k15}Dad{\k22}dy’s {\k15}lit{\k15}tle {\k37}girl {\k15}ain’t {\k18}a {\k33}girl {\k33}no {\k56}more
+Comment: 1,0:02:48.56,0:02:51.41,Default,,0,0,0,karaoke,{\k18}Dad{\k18}dy’s {\k15}lit{\k22}tle {\k37}girl {\k15}ain’t {\k18}a {\k33}girl {\k33}no {\k60}more
+Comment: 1,0:02:51.42,0:02:54.20,Default,,0,0,0,karaoke,{\k15}Dad{\k18}dy’s {\k15}lit{\k15}tle {\k41}girl {\k15}ain’t {\k18}a {\k33}girl {\k33}no {\k60}more
+Comment: 1,0:02:54.21,0:02:56.95,Default,,0,0,0,karaoke,{\k15}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k33}girl {\k18}ain’t {\k18}a {\k33}girl {\k33}no {\k56}more
+Comment: 1,0:02:56.96,0:02:59.93,Default,,0,0,0,karaoke,{\k18}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k37}girl {\k18}ain’t {\k18}a {\k30}girl {\k37}no {\k71}more
+Dialogue: 1,0:00:18.55,0:00:20.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k15}is {\k18}out {\k18}of {\k18}our {\k49}range
+Dialogue: 1,0:00:20.02,0:00:22.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k18}is {\k15}out {\k18}of {\k22}our {\k41}range
+Dialogue: 1,0:00:21.45,0:00:24.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k18}is {\k18}out {\k15}of {\k18}our {\k94}range, {\k41}oh
+Dialogue: 1,0:00:24.39,0:00:26.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k18}is {\k18}get{\k18}ting {\k18}to {\k45}be
+Dialogue: 1,0:00:25.90,0:00:28.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k18}is {\k18}get{\k18}ting {\k18}to {\k45}be
+Dialogue: 1,0:00:27.37,0:00:30.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k15}is {\k18}get{\k18}ting {\k18}to {\k94}be {\k41}drone
+Dialogue: 1,0:00:30.31,0:00:32.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k18}a {\k18}ne{\k15}ga{\k22}tive {\k49}creep
+Dialogue: 1,0:00:31.81,0:00:34.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k18}a {\k18}ne{\k15}ga{\k22}tive {\k45}creep
+Dialogue: 1,0:00:33.28,0:00:36.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}a {\k18}ne{\k15}ga{\k22}tive {\k37}creep {\k15}and {\k37}I’m {\k41}stoned
+Dialogue: 1,0:00:36.26,0:00:38.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}a {\k18}ne{\k18}ga{\k18}tive {\k45}creep
+Dialogue: 1,0:00:37.73,0:00:40.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k15}a {\k18}ne{\k18}ga{\k18}tive {\k49}creep
+Dialogue: 1,0:00:39.28,0:00:42.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I’m {\k18}a {\k18}ne{\k18}ga{\k22}tive {\k49}creep, {\k101}oh
+Dialogue: 1,0:00:44.67,0:00:46.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k101}Oh
+Dialogue: 1,0:00:47.72,0:00:51.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Dad{\k18}dy’s {\k18}lit{\k18}tle {\k37}girl {\k18}ain’t {\k18}a {\k37}girl {\k37}no {\k60}more
+Dialogue: 1,0:00:50.62,0:00:54.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k18}dy’s {\k15}lit{\k22}tle {\k33}girl {\k18}ain’t {\k18}a {\k37}girl {\k37}no {\k60}more
+Dialogue: 1,0:00:53.52,0:00:57.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k37}girl {\k18}ain’t {\k22}a {\k30}girl {\k37}no {\k67}more
+Dialogue: 1,0:00:56.50,0:01:00.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Dad{\k18}dy’s {\k15}lit{\k22}tle {\k37}girl {\k18}ain’t {\k22}a {\k33}girl {\k33}no {\k60}more
+Dialogue: 1,0:00:59.37,0:01:03.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Dad{\k22}dy’s {\k11}lit{\k18}tle {\k41}girl {\k18}ain’t {\k18}a {\k33}girl {\k33}no {\k64}more
+Dialogue: 1,0:01:02.31,0:01:06.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Dad{\k18}dy’s {\k11}lit{\k26}tle {\k30}girl {\k22}ain’t {\k18}a {\k30}girl {\k33}no {\k75}more
+Dialogue: 1,0:01:05.47,0:01:07.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k15}is {\k18}out {\k18}of {\k18}our {\k45}range
+Dialogue: 1,0:01:06.91,0:01:09.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k18}is {\k18}out {\k15}of {\k18}our {\k49}range
+Dialogue: 1,0:01:08.38,0:01:11.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k18}is {\k18}out {\k15}of {\k22}our {\k37}range {\k11}and {\k30}it’s {\k41}crude
+Dialogue: 1,0:01:11.20,0:01:13.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k15}is {\k18}get{\k15}ting {\k22}to {\k41}be
+Dialogue: 1,0:01:12.63,0:01:14.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}This {\k15}is {\k18}get{\k18}ting {\k18}to {\k45}be
+Dialogue: 1,0:01:14.10,0:01:17.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k18}is {\k18}get{\k18}ting {\k15}to {\k41}be {\k49}a {\k41}drone
+Dialogue: 1,0:01:16.97,0:01:19.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k15}a {\k18}ne{\k18}ga{\k22}tive {\k45}creep
+Dialogue: 1,0:01:18.44,0:01:20.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k18}a {\k18}ne{\k18}ga{\k18}tive {\k49}creep
+Dialogue: 1,0:01:19.91,0:01:23.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k18}a {\k18}ne{\k15}ga{\k18}tive {\k41}creep {\k15}and {\k37}I’m {\k41}stoned
+Dialogue: 1,0:01:22.85,0:01:25.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k18}a {\k18}ne{\k18}ga{\k18}tive {\k41}creep
+Dialogue: 1,0:01:24.28,0:01:26.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}a {\k18}ne{\k15}ga{\k18}tive {\k45}creep
+Dialogue: 1,0:01:25.75,0:01:27.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k18}a {\k18}ne{\k18}ga{\k18}tive {\k26}creep
+Dialogue: 1,0:01:27.00,0:01:29.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k101}I’m
+Dialogue: 1,0:01:31.18,0:01:33.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k101}I’m
+Dialogue: 1,0:01:34.16,0:01:37.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Dad{\k18}dy’s {\k18}lit{\k15}tle {\k37}girl {\k18}ain’t {\k11}a {\k37}girl {\k33}no {\k64}more
+Dialogue: 1,0:01:36.95,0:01:40.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k37}girl {\k15}ain’t {\k18}a {\k33}girl {\k37}no {\k67}more
+Dialogue: 1,0:01:39.85,0:01:43.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k33}girl {\k18}ain’t {\k18}a {\k33}girl {\k37}no {\k56}more
+Dialogue: 1,0:01:42.60,0:01:46.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k41}girl {\k18}ain’t {\k18}a {\k30}girl {\k33}no {\k56}more
+Dialogue: 1,0:01:45.47,0:01:49.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k33}girl {\k18}ain’t {\k18}a {\k33}girl {\k37}no {\k60}more
+Dialogue: 1,0:01:48.33,0:01:54.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k37}girl {\k15}ain’t {\k18}a {\k37}girl {\k15}no {\k278}more
+Dialogue: 1,0:01:56.17,0:01:59.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k203}Yeah
+Dialogue: 1,0:02:01.86,0:02:05.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k278}Drone
+Dialogue: 1,0:02:07.59,0:02:10.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k203}Stoned
+Dialogue: 1,0:02:14.00,0:02:17.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k18}dy’s {\k15}lit{\k22}tle {\k37}girl {\k18}ain’t {\k15}a {\k33}girl {\k37}no {\k60}more
+Dialogue: 1,0:02:16.86,0:02:20.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Dad{\k15}dy’s {\k18}lit{\k15}tle {\k37}girl {\k15}ain’t {\k18}a {\k33}girl {\k37}no {\k56}more
+Dialogue: 1,0:02:19.65,0:02:23.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k33}girl {\k15}ain’t {\k18}a {\k33}girl {\k37}no {\k56}more
+Dialogue: 1,0:02:22.44,0:02:26.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k33}girl {\k18}ain’t {\k18}a {\k37}girl {\k33}no {\k52}more
+Dialogue: 1,0:02:25.19,0:02:28.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Dad{\k18}dy’s {\k18}lit{\k18}tle {\k37}girl {\k15}ain’t {\k15}a {\k37}girl {\k37}no {\k60}more
+Dialogue: 1,0:02:28.10,0:02:31.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k22}dy’s {\k18}lit{\k18}tle {\k37}girl {\k15}ain’t {\k18}a {\k30}girl {\k33}no {\k60}more
+Dialogue: 1,0:02:30.92,0:02:34.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k33}girl {\k18}ain’t {\k18}a {\k33}girl {\k33}no {\k60}more
+Dialogue: 1,0:02:33.71,0:02:37.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Dad{\k15}dy’s {\k18}lit{\k15}tle {\k33}girl {\k18}ain’t {\k18}a {\k33}girl {\k33}no {\k60}more
+Dialogue: 1,0:02:36.50,0:02:40.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k18}dy’s {\k18}lit{\k15}tle {\k37}girl {\k15}ain’t {\k22}a {\k33}girl {\k33}no {\k60}more
+Dialogue: 1,0:02:39.37,0:02:43.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Dad{\k22}dy’s {\k15}lit{\k18}tle {\k33}girl {\k15}ain’t {\k18}a {\k33}girl {\k37}no {\k60}more
+Dialogue: 1,0:02:42.16,0:02:45.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k33}girl {\k18}ain’t {\k15}a {\k33}girl {\k33}no {\k60}more
+Dialogue: 1,0:02:44.91,0:02:48.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k22}dy’s {\k15}lit{\k15}tle {\k37}girl {\k15}ain’t {\k18}a {\k33}girl {\k33}no {\k56}more
+Dialogue: 1,0:02:47.66,0:02:51.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Dad{\k18}dy’s {\k15}lit{\k22}tle {\k37}girl {\k15}ain’t {\k18}a {\k33}girl {\k33}no {\k60}more
+Dialogue: 1,0:02:50.52,0:02:54.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k18}dy’s {\k15}lit{\k15}tle {\k41}girl {\k15}ain’t {\k18}a {\k33}girl {\k33}no {\k60}more
+Dialogue: 1,0:02:53.31,0:02:56.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dad{\k18}dy’s {\k15}lit{\k18}tle {\k33}girl {\k18}ain’t {\k18}a {\k33}girl {\k33}no {\k56}more
+Dialogue: 1,0:02:56.06,0:02:59.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Dad{\k15}dy’s {\k18}lit{\k18}tle {\k37}girl {\k18}ain’t {\k18}a {\k30}girl {\k37}no {\k71}more

@@ -1,0 +1,90 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Where Did You Sleep Last Night (MTV Unplugged)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:15.86,0:01:22.03,Default,,0,0,0,karaoke,{\k48}My {\k117}girl, {\k55}my {\k103}girl, {\k55}don’t {\k20}lie{\k103}~ {\k27}to {\k75}me!
+Comment: 1,0:01:22.13,0:01:27.41,Default,,0,0,0,karaoke,{\k27}Tell {\k27}me, {\k103}where {\k27}did {\k27}you {\k96}sleep {\k62}last {\k144}night?
+Comment: 1,0:01:28.48,0:01:31.62,Default,,0,0,0,karaoke,{\k20}In {\k27}the {\k110}pines, {\k27}in {\k27}the {\k89}pines,
+Comment: 1,0:01:31.66,0:01:34.79,Default,,0,0,0,karaoke,{\k27}Where {\k34}the {\k75}sun {\k27}don’t {\k27}e{\k27}ver {\k82}shine.
+Comment: 1,0:01:34.90,0:01:40.38,Default,,0,0,0,karaoke,{\k27}I {\k27}will {\k34}shi{\k96}ver {\k34}the {\k103}whole {\k62}night {\k151}through.
+Comment: 1,0:01:41.45,0:01:48.04,Default,,0,0,0,karaoke,{\k55}My {\k110}girl, {\k55}my {\k110}girl, {\k62}where {\k27}wi{\k110}~ll {\k27}you {\k89}go?
+Comment: 1,0:01:48.15,0:01:53.70,Default,,0,0,0,karaoke,{\k55}I’m {\k34}go{\k75}ing {\k27}where {\k34}the {\k103}cold {\k62}wind {\k151}blows.
+Comment: 1,0:01:54.84,0:01:58.11,Default,,0,0,0,karaoke,{\k27}In {\k27}the {\k110}pines, {\k27}in {\k34}the {\k89}pines,
+Comment: 1,0:01:58.22,0:02:01.42,Default,,0,0,0,karaoke,{\k27}Where {\k27}the {\k89}sun {\k20}don’t {\k27}e{\k34}ver {\k82}shine.
+Comment: 1,0:02:01.53,0:02:06.94,Default,,0,0,0,karaoke,{\k27}I {\k27}will {\k27}shi{\k103}ver {\k41}the {\k96}whole {\k62}night {\k144}through.
+Comment: 1,0:02:08.22,0:02:14.74,Default,,0,0,0,karaoke,{\k55}Her {\k110}hus{\k55}band {\k82}was {\k27}a {\k55}hard {\k27}wo{\k117}~r{\k27}kin’ {\k82}man,
+Comment: 1,0:02:14.85,0:02:20.12,Default,,0,0,0,karaoke,{\k27}Just {\k27}a{\k137}bout {\k27}a {\k110}mile {\k55}from {\k131}here.
+Comment: 1,0:02:21.47,0:02:28.06,Default,,0,0,0,karaoke,{\k55}His {\k110}head {\k55}was {\k110}found {\k27}in {\k34}a {\k27}dri{\k110}~{\k27}ving {\k89}wheel,
+Comment: 1,0:02:28.16,0:02:33.78,Default,,0,0,0,karaoke,{\k27}But {\k27}his {\k34}bo{\k96}dy, {\k27}it {\k55}ne{\k55}ver {\k55}was {\k172}found.
+Comment: 1,0:02:34.79,0:02:41.44,Default,,0,0,0,karaoke,{\k55}My {\k110}girl, {\k62}my {\k117}girl, {\k62}don’t {\k27}lie{\k103}~ {\k34}to {\k82}me!
+Comment: 1,0:02:41.55,0:02:47.03,Default,,0,0,0,karaoke,{\k27}Tell {\k34}me, {\k103}where {\k27}did {\k34}you {\k103}sleep {\k62}last {\k144}night?
+Comment: 1,0:02:48.31,0:02:51.65,Default,,0,0,0,karaoke,{\k27}In {\k34}the {\k103}pines, {\k27}in {\k27}the {\k103}pines,
+Comment: 1,0:02:51.76,0:02:54.90,Default,,0,0,0,karaoke,{\k20}Where {\k27}the {\k89}sun {\k20}don’t {\k27}e{\k34}ver {\k82}shine.
+Comment: 1,0:02:55.00,0:03:00.28,Default,,0,0,0,karaoke,{\k27}I {\k34}will {\k27}shi{\k103}ver {\k34}the {\k103}whole {\k62}night {\k124}through,
+Comment: 1,0:03:00.39,0:03:03.52,Default,,0,0,0,karaoke,{\k13}Shi{\k13}ver {\k13}this {\k34}whole {\k227}night.
+Comment: 1,0:03:28.40,0:03:35.05,Default,,0,0,0,karaoke,{\k62}My {\k110}girl, {\k62}my {\k110}girl, {\k55}where {\k20}wi{\k117}~ll {\k27}you {\k89}go?
+Comment: 1,0:03:35.16,0:03:40.57,Default,,0,0,0,karaoke,{\k55}I’m {\k34}go{\k82}ing, {\k27}where {\k27}the {\k103}cold {\k62}wind {\k137}blows.
+Comment: 1,0:03:41.92,0:03:45.20,Default,,0,0,0,karaoke,{\k27}In {\k27}the {\k110}pines, {\k27}in {\k27}the {\k96}pines,
+Comment: 1,0:03:45.23,0:03:48.37,Default,,0,0,0,karaoke,{\k20}Where {\k34}the {\k82}sun {\k27}don’t {\k20}e{\k34}ver {\k82}shine.
+Comment: 1,0:03:48.48,0:03:53.89,Default,,0,0,0,karaoke,{\k27}I {\k34}will {\k27}shi{\k96}ver {\k34}the {\k103}whole {\k62}night {\k144}through.
+Comment: 1,0:03:55.03,0:04:01.62,Default,,0,0,0,karaoke,{\k55}My {\k117}girl, {\k55}my {\k110}girl, {\k55}don’t {\k27}lie{\k110}~ {\k27}to {\k89}me!
+Comment: 1,0:04:01.72,0:04:07.14,Default,,0,0,0,karaoke,{\k27}Tell {\k34}me, {\k103}where {\k27}did {\k34}you {\k103}sleep {\k62}last {\k137}night?
+Comment: 1,0:04:08.28,0:04:11.62,Default,,0,0,0,karaoke,{\k34}In {\k34}the {\k110}pines, {\k20}in {\k34}the {\k89}pines,
+Comment: 1,0:04:11.73,0:04:14.93,Default,,0,0,0,karaoke,{\k20}Where {\k34}the {\k27}su{\k55}~n {\k27}don’t {\k27}e{\k34}ver {\k82}shine.
+Comment: 1,0:04:15.04,0:04:21.56,Default,,0,0,0,karaoke,{\k27}I {\k34}will {\k27}shi{\k103}ver {\k27}the {\k110}whole {\k55}night {\k158}throu{\k96}~gh.
+Comment: 1,0:04:21.66,0:04:28.18,Default,,0,0,0,karaoke,{\k34}My {\k131}girl, {\k48}my {\k124}girl, {\k34}where {\k27}wi{\k124}~ll {\k34}you {\k82}go?
+Comment: 1,0:04:28.29,0:04:33.77,Default,,0,0,0,karaoke,{\k55}I’m {\k34}go{\k75}ing {\k27}where {\k34}the {\k103}cold {\k62}wind {\k144}blows.
+Comment: 1,0:04:34.98,0:04:38.39,Default,,0,0,0,karaoke,{\k20}In {\k34}the {\k131}pines, {\k34}the {\k110}pines,
+Comment: 1,0:04:38.50,0:04:41.57,Default,,0,0,0,karaoke,{\k34}The {\k131}sun {\k34}don’t {\k96}shine.
+Comment: 1,0:04:41.60,0:04:45.78,Default,,0,0,0,karaoke,{\k55}I’ll {\k34}shi{\k317}ver
+Comment: 1,0:04:46.71,0:04:49.16,Default,,0,0,0,karaoke,{\k48}The {\k186}whole
+Comment: 1,0:04:51.33,0:04:59.09,Default,,0,0,0,karaoke,{\k144}Night {\k620}through.
+Dialogue: 1,0:01:14.96,0:01:22.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}My {\k117}girl, {\k55}my {\k103}girl, {\k55}don’t {\k20}lie{\k103}~ {\k27}to {\k75}me!
+Dialogue: 1,0:01:21.23,0:01:27.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k27}me, {\k103}where {\k27}did {\k27}you {\k96}sleep {\k62}last {\k144}night?
+Dialogue: 1,0:01:27.58,0:01:31.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k27}the {\k110}pines, {\k27}in {\k27}the {\k89}pines,
+Dialogue: 1,0:01:30.76,0:01:34.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k34}the {\k75}sun {\k27}don’t {\k27}e{\k27}ver {\k82}shine.
+Dialogue: 1,0:01:34.00,0:01:40.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k27}will {\k34}shi{\k96}ver {\k34}the {\k103}whole {\k62}night {\k151}through.
+Dialogue: 1,0:01:40.55,0:01:48.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}My {\k110}girl, {\k55}my {\k110}girl, {\k62}where {\k27}wi{\k110}~ll {\k27}you {\k89}go?
+Dialogue: 1,0:01:47.25,0:01:53.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}I’m {\k34}go{\k75}ing {\k27}where {\k34}the {\k103}cold {\k62}wind {\k151}blows.
+Dialogue: 1,0:01:53.94,0:01:58.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}In {\k27}the {\k110}pines, {\k27}in {\k34}the {\k89}pines,
+Dialogue: 1,0:01:57.32,0:02:01.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Where {\k27}the {\k89}sun {\k20}don’t {\k27}e{\k34}ver {\k82}shine.
+Dialogue: 1,0:02:00.63,0:02:06.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k27}will {\k27}shi{\k103}ver {\k41}the {\k96}whole {\k62}night {\k144}through.
+Dialogue: 1,0:02:07.32,0:02:14.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Her {\k110}hus{\k55}band {\k82}was {\k27}a {\k55}hard {\k27}wo{\k117}~r{\k27}kin’ {\k82}man,
+Dialogue: 1,0:02:13.95,0:02:20.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Just {\k27}a{\k137}bout {\k27}a {\k110}mile {\k55}from {\k131}here.
+Dialogue: 1,0:02:20.57,0:02:28.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}His {\k110}head {\k55}was {\k110}found {\k27}in {\k34}a {\k27}dri{\k110}~{\k27}ving {\k89}wheel,
+Dialogue: 1,0:02:27.26,0:02:33.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k27}his {\k34}bo{\k96}dy, {\k27}it {\k55}ne{\k55}ver {\k55}was {\k172}found.
+Dialogue: 1,0:02:33.89,0:02:41.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}My {\k110}girl, {\k62}my {\k117}girl, {\k62}don’t {\k27}lie{\k103}~ {\k34}to {\k82}me!
+Dialogue: 1,0:02:40.65,0:02:47.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k34}me, {\k103}where {\k27}did {\k34}you {\k103}sleep {\k62}last {\k144}night?
+Dialogue: 1,0:02:47.41,0:02:51.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}In {\k34}the {\k103}pines, {\k27}in {\k27}the {\k103}pines,
+Dialogue: 1,0:02:50.86,0:02:54.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Where {\k27}the {\k89}sun {\k20}don’t {\k27}e{\k34}ver {\k82}shine.
+Dialogue: 1,0:02:54.10,0:03:00.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k34}will {\k27}shi{\k103}ver {\k34}the {\k103}whole {\k62}night {\k124}through,
+Dialogue: 1,0:02:59.49,0:03:03.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Shi{\k13}ver {\k13}this {\k34}whole {\k227}night.
+Dialogue: 1,0:03:27.50,0:03:35.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}My {\k110}girl, {\k62}my {\k110}girl, {\k55}where {\k20}wi{\k117}~ll {\k27}you {\k89}go?
+Dialogue: 1,0:03:34.26,0:03:40.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}I’m {\k34}go{\k82}ing, {\k27}where {\k27}the {\k103}cold {\k62}wind {\k137}blows.
+Dialogue: 1,0:03:41.02,0:03:45.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}In {\k27}the {\k110}pines, {\k27}in {\k27}the {\k96}pines,
+Dialogue: 1,0:03:44.33,0:03:48.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Where {\k34}the {\k82}sun {\k27}don’t {\k20}e{\k34}ver {\k82}shine.
+Dialogue: 1,0:03:47.58,0:03:53.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k34}will {\k27}shi{\k96}ver {\k34}the {\k103}whole {\k62}night {\k144}through.
+Dialogue: 1,0:03:54.13,0:04:01.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}My {\k117}girl, {\k55}my {\k110}girl, {\k55}don’t {\k27}lie{\k110}~ {\k27}to {\k89}me!
+Dialogue: 1,0:04:00.82,0:04:07.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Tell {\k34}me, {\k103}where {\k27}did {\k34}you {\k103}sleep {\k62}last {\k137}night?
+Dialogue: 1,0:04:07.38,0:04:11.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}In {\k34}the {\k110}pines, {\k20}in {\k34}the {\k89}pines,
+Dialogue: 1,0:04:10.83,0:04:14.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Where {\k34}the {\k27}su{\k55}~n {\k27}don’t {\k27}e{\k34}ver {\k82}shine.
+Dialogue: 1,0:04:14.14,0:04:21.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k34}will {\k27}shi{\k103}ver {\k27}the {\k110}whole {\k55}night {\k158}throu{\k96}~gh.
+Dialogue: 1,0:04:20.76,0:04:28.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}My {\k131}girl, {\k48}my {\k124}girl, {\k34}where {\k27}wi{\k124}~ll {\k34}you {\k82}go?
+Dialogue: 1,0:04:27.39,0:04:33.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}I’m {\k34}go{\k75}ing {\k27}where {\k34}the {\k103}cold {\k62}wind {\k144}blows.
+Dialogue: 1,0:04:34.08,0:04:38.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k34}the {\k131}pines, {\k34}the {\k110}pines,
+Dialogue: 1,0:04:37.60,0:04:41.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}The {\k131}sun {\k34}don’t {\k96}shine.
+Dialogue: 1,0:04:40.70,0:04:45.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}I’ll {\k34}shi{\k317}ver
+Dialogue: 1,0:04:45.81,0:04:49.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}The {\k186}whole
+Dialogue: 1,0:04:50.43,0:04:59.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k144}Night {\k620}through.

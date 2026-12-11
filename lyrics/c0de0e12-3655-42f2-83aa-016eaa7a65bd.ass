@@ -1,0 +1,92 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: You Like Me Too Much
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:09.30,0:00:11.90,Default,,0,0,0,karaoke,{\k34}Though {\k34}you’re {\k34}gone {\k21}a{\k34}way {\k34}this {\k34}mor{\k25}ning
+Comment: 1,0:00:11.89,0:00:14.75,Default,,0,0,0,karaoke,{\k34}You’ll {\k34}be {\k38}back {\k34}a{\k46}gain {\k21}to{\k68}night
+Comment: 1,0:00:14.82,0:00:17.43,Default,,0,0,0,karaoke,{\k21}Tel{\k29}ling {\k38}me {\k34}there’ll {\k25}be {\k34}no {\k38}next {\k29}time
+Comment: 1,0:00:17.41,0:00:20.19,Default,,0,0,0,karaoke,{\k29}If {\k38}I {\k34}just {\k51}don’t {\k29}treat {\k21}you {\k63}right
+Comment: 1,0:00:20.56,0:00:24.66,Default,,0,0,0,karaoke,{\k34}You’ll {\k21}ne{\k34}ver {\k34}leave {\k38}me {\k46}and {\k21}you {\k29}know {\k46}it’s {\k93}true
+Comment: 1,0:00:25.66,0:00:28.10,Default,,0,0,0,karaoke,{\k34}’Cause {\k38}you {\k55}like {\k34}me {\k38}too {\k34}much
+Comment: 1,0:00:28.08,0:00:30.01,Default,,0,0,0,karaoke,{\k21}And {\k34}I {\k42}like {\k85}you
+Comment: 1,0:00:31.48,0:00:33.79,Default,,0,0,0,karaoke,{\k34}You’ve {\k34}tried {\k21}be{\k51}fore {\k21}to {\k34}leave {\k25}me
+Comment: 1,0:00:33.78,0:00:36.60,Default,,0,0,0,karaoke,{\k38}But {\k42}you {\k21}ha{\k34}ven’t {\k34}got {\k34}the {\k68}nerve
+Comment: 1,0:00:36.67,0:00:39.24,Default,,0,0,0,karaoke,{\k17}To {\k34}walk {\k42}out {\k25}and {\k34}make {\k34}me {\k34}lo{\k25}nely
+Comment: 1,0:00:39.22,0:00:42.04,Default,,0,0,0,karaoke,{\k34}Which {\k34}is {\k51}all {\k17}that {\k34}I {\k34}de{\k68}serve
+Comment: 1,0:00:42.41,0:00:46.50,Default,,0,0,0,karaoke,{\k34}You’ll {\k21}ne{\k34}ver {\k34}leave {\k38}me {\k46}and {\k17}you {\k34}know {\k46}it’s {\k93}true
+Comment: 1,0:00:47.47,0:00:49.95,Default,,0,0,0,karaoke,{\k38}’Cause {\k38}you {\k55}like {\k34}me {\k38}too {\k34}much
+Comment: 1,0:00:49.93,0:00:52.58,Default,,0,0,0,karaoke,{\k21}And {\k34}I {\k42}like {\k157}you
+Comment: 1,0:00:53.59,0:00:57.30,Default,,0,0,0,karaoke,{\k136}I {\k68}real{\k55}ly {\k102}do
+Comment: 1,0:00:58.31,0:01:01.42,Default,,0,0,0,karaoke,{\k21}And {\k34}it’s {\k46}nice {\k34}when {\k34}you {\k21}be{\k34}lieve {\k76}me
+Comment: 1,0:01:01.71,0:01:04.40,Default,,0,0,0,karaoke,{\k63}If {\k72}you {\k55}leave {\k68}me
+Comment: 1,0:01:04.38,0:01:06.10,Default,,0,0,0,karaoke,{\k38}I {\k34}will {\k25}fol{\k29}low {\k34}you
+Comment: 1,0:01:06.08,0:01:09.12,Default,,0,0,0,karaoke,{\k34}And {\k34}bring {\k25}you {\k42}back {\k34}where {\k29}you {\k29}be{\k63}long
+Comment: 1,0:01:09.19,0:01:11.92,Default,,0,0,0,karaoke,{\k25}’Cause {\k42}I {\k29}could{\k29}n’t {\k29}real{\k34}ly {\k34}stand {\k38}it
+Comment: 1,0:01:11.91,0:01:14.60,Default,,0,0,0,karaoke,{\k25}I {\k34}ad{\k42}mit {\k21}that {\k34}I {\k34}was {\k68}wrong
+Comment: 1,0:01:14.88,0:01:18.98,Default,,0,0,0,karaoke,{\k34}I {\k25}would{\k34}n’t {\k34}let {\k38}you {\k42}leave {\k29}me {\k25}’cause {\k42}it’s {\k93}true
+Comment: 1,0:01:19.98,0:01:22.38,Default,,0,0,0,karaoke,{\k34}’Cause {\k38}you {\k51}like {\k34}me {\k38}too {\k34}much
+Comment: 1,0:01:22.37,0:01:26.04,Default,,0,0,0,karaoke,{\k21}And {\k29}I {\k46}like {\k259}you
+Comment: 1,0:01:41.66,0:01:44.06,Default,,0,0,0,karaoke,{\k34}’Cause {\k38}you {\k51}like {\k34}me {\k38}too {\k34}much
+Comment: 1,0:01:44.04,0:01:46.61,Default,,0,0,0,karaoke,{\k21}And {\k29}I {\k46}like {\k148}you
+Comment: 1,0:01:47.78,0:01:51.80,Default,,0,0,0,karaoke,{\k136}I {\k68}real{\k59}ly {\k127}do
+Comment: 1,0:01:52.50,0:01:55.71,Default,,0,0,0,karaoke,{\k21}And {\k34}it’s {\k46}nice {\k34}when {\k34}you {\k25}be{\k34}lieve {\k80}me
+Comment: 1,0:01:55.90,0:01:58.64,Default,,0,0,0,karaoke,{\k55}If {\k80}you {\k55}leave {\k72}me
+Comment: 1,0:01:58.62,0:02:00.34,Default,,0,0,0,karaoke,{\k38}I {\k34}will {\k25}fol{\k29}low {\k34}you
+Comment: 1,0:02:00.32,0:02:03.36,Default,,0,0,0,karaoke,{\k34}And {\k34}bring {\k25}you {\k42}back {\k34}where {\k25}you {\k29}be{\k68}long
+Comment: 1,0:02:03.43,0:02:06.16,Default,,0,0,0,karaoke,{\k21}’Cause {\k34}I {\k34}could{\k29}n’t {\k34}real{\k34}ly {\k34}stand {\k42}it
+Comment: 1,0:02:06.15,0:02:08.93,Default,,0,0,0,karaoke,{\k21}I {\k34}ad{\k42}mit {\k34}that {\k25}I {\k34}was {\k76}wrong
+Comment: 1,0:02:09.12,0:02:13.22,Default,,0,0,0,karaoke,{\k34}I {\k25}would{\k34}n’t {\k34}let {\k38}you {\k42}leave {\k29}me {\k25}’cause {\k42}it’s {\k93}true
+Comment: 1,0:02:14.22,0:02:16.62,Default,,0,0,0,karaoke,{\k34}’Cause {\k38}you {\k51}like {\k34}me {\k38}too {\k34}much
+Comment: 1,0:02:16.60,0:02:18.87,Default,,0,0,0,karaoke,{\k21}And {\k29}I {\k46}like {\k119}you
+Comment: 1,0:02:19.71,0:02:22.10,Default,,0,0,0,karaoke,{\k34}’Cause {\k34}you {\k55}like {\k34}me {\k34}too {\k38}much
+Comment: 1,0:02:22.09,0:02:24.06,Default,,0,0,0,karaoke,{\k21}And {\k29}I {\k46}like {\k89}you.
+Dialogue: 1,0:00:08.40,0:00:11.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Though {\k34}you’re {\k34}gone {\k21}a{\k34}way {\k34}this {\k34}mor{\k25}ning
+Dialogue: 1,0:00:10.99,0:00:14.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You’ll {\k34}be {\k38}back {\k34}a{\k46}gain {\k21}to{\k68}night
+Dialogue: 1,0:00:13.92,0:00:17.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Tel{\k29}ling {\k38}me {\k34}there’ll {\k25}be {\k34}no {\k38}next {\k29}time
+Dialogue: 1,0:00:16.51,0:00:20.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}If {\k38}I {\k34}just {\k51}don’t {\k29}treat {\k21}you {\k63}right
+Dialogue: 1,0:00:19.66,0:00:24.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You’ll {\k21}ne{\k34}ver {\k34}leave {\k38}me {\k46}and {\k21}you {\k29}know {\k46}it’s {\k93}true
+Dialogue: 1,0:00:24.76,0:00:28.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Cause {\k38}you {\k55}like {\k34}me {\k38}too {\k34}much
+Dialogue: 1,0:00:27.18,0:00:30.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k34}I {\k42}like {\k85}you
+Dialogue: 1,0:00:30.58,0:00:33.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You’ve {\k34}tried {\k21}be{\k51}fore {\k21}to {\k34}leave {\k25}me
+Dialogue: 1,0:00:32.88,0:00:36.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}But {\k42}you {\k21}ha{\k34}ven’t {\k34}got {\k34}the {\k68}nerve
+Dialogue: 1,0:00:35.77,0:00:39.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}To {\k34}walk {\k42}out {\k25}and {\k34}make {\k34}me {\k34}lo{\k25}nely
+Dialogue: 1,0:00:38.32,0:00:42.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Which {\k34}is {\k51}all {\k17}that {\k34}I {\k34}de{\k68}serve
+Dialogue: 1,0:00:41.51,0:00:46.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You’ll {\k21}ne{\k34}ver {\k34}leave {\k38}me {\k46}and {\k17}you {\k34}know {\k46}it’s {\k93}true
+Dialogue: 1,0:00:46.57,0:00:49.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}’Cause {\k38}you {\k55}like {\k34}me {\k38}too {\k34}much
+Dialogue: 1,0:00:49.03,0:00:52.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k34}I {\k42}like {\k157}you
+Dialogue: 1,0:00:52.69,0:00:57.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k136}I {\k68}real{\k55}ly {\k102}do
+Dialogue: 1,0:00:57.41,0:01:01.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k34}it’s {\k46}nice {\k34}when {\k34}you {\k21}be{\k34}lieve {\k76}me
+Dialogue: 1,0:01:00.81,0:01:04.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}If {\k72}you {\k55}leave {\k68}me
+Dialogue: 1,0:01:03.48,0:01:06.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k34}will {\k25}fol{\k29}low {\k34}you
+Dialogue: 1,0:01:05.18,0:01:09.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k34}bring {\k25}you {\k42}back {\k34}where {\k29}you {\k29}be{\k63}long
+Dialogue: 1,0:01:08.29,0:01:11.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}’Cause {\k42}I {\k29}could{\k29}n’t {\k29}real{\k34}ly {\k34}stand {\k38}it
+Dialogue: 1,0:01:11.01,0:01:14.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k34}ad{\k42}mit {\k21}that {\k34}I {\k34}was {\k68}wrong
+Dialogue: 1,0:01:13.98,0:01:18.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k25}would{\k34}n’t {\k34}let {\k38}you {\k42}leave {\k29}me {\k25}’cause {\k42}it’s {\k93}true
+Dialogue: 1,0:01:19.08,0:01:22.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Cause {\k38}you {\k51}like {\k34}me {\k38}too {\k34}much
+Dialogue: 1,0:01:21.47,0:01:26.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k29}I {\k46}like {\k259}you
+Dialogue: 1,0:01:40.76,0:01:44.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Cause {\k38}you {\k51}like {\k34}me {\k38}too {\k34}much
+Dialogue: 1,0:01:43.14,0:01:46.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k29}I {\k46}like {\k148}you
+Dialogue: 1,0:01:46.88,0:01:51.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k136}I {\k68}real{\k59}ly {\k127}do
+Dialogue: 1,0:01:51.60,0:01:55.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k34}it’s {\k46}nice {\k34}when {\k34}you {\k25}be{\k34}lieve {\k80}me
+Dialogue: 1,0:01:55.00,0:01:58.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}If {\k80}you {\k55}leave {\k72}me
+Dialogue: 1,0:01:57.72,0:02:00.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k34}will {\k25}fol{\k29}low {\k34}you
+Dialogue: 1,0:01:59.42,0:02:03.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k34}bring {\k25}you {\k42}back {\k34}where {\k25}you {\k29}be{\k68}long
+Dialogue: 1,0:02:02.53,0:02:06.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}’Cause {\k34}I {\k34}could{\k29}n’t {\k34}real{\k34}ly {\k34}stand {\k42}it
+Dialogue: 1,0:02:05.25,0:02:08.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k34}ad{\k42}mit {\k34}that {\k25}I {\k34}was {\k76}wrong
+Dialogue: 1,0:02:08.22,0:02:13.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k25}would{\k34}n’t {\k34}let {\k38}you {\k42}leave {\k29}me {\k25}’cause {\k42}it’s {\k93}true
+Dialogue: 1,0:02:13.32,0:02:16.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Cause {\k38}you {\k51}like {\k34}me {\k38}too {\k34}much
+Dialogue: 1,0:02:15.70,0:02:18.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k29}I {\k46}like {\k119}you
+Dialogue: 1,0:02:18.81,0:02:22.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Cause {\k34}you {\k55}like {\k34}me {\k34}too {\k38}much
+Dialogue: 1,0:02:21.19,0:02:24.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k29}I {\k46}like {\k89}you.

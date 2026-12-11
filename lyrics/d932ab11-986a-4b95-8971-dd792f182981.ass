@@ -1,0 +1,140 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Fly Like An Eagle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.94,0:00:16.86,Default,,0,0,0,karaoke,{\k45}Tick {\k37}tock
+Comment: 1,0:00:16.88,0:00:19.61,Default,,0,0,0,karaoke,{\k33}Tick {\k33}doo {\k30}doo {\k26}doo {\k139}doo
+Comment: 1,0:00:21.02,0:00:21.99,Default,,0,0,0,karaoke,{\k48}Tick {\k37}tock
+Comment: 1,0:00:21.96,0:00:24.58,Default,,0,0,0,karaoke,{\k30}Tick {\k30}doo {\k33}doo {\k18}doo {\k139}doo
+Comment: 1,0:00:25.99,0:00:26.96,Default,,0,0,0,karaoke,{\k48}Tick {\k37}tock
+Comment: 1,0:00:26.93,0:00:29.52,Default,,0,0,0,karaoke,{\k30}Tick {\k33}doo {\k30}doo {\k18}doo {\k135}doo
+Comment: 1,0:00:30.96,0:00:31.89,Default,,0,0,0,karaoke,{\k48}Tick {\k33}tock
+Comment: 1,0:00:31.86,0:00:34.56,Default,,0,0,0,karaoke,{\k37}Tick {\k30}doo {\k30}doo {\k18}doo {\k143}doo
+Comment: 1,0:00:35.93,0:00:39.57,Default,,0,0,0,karaoke,{\k15}Time{\k41}~ {\k22}keeps {\k37}on {\k22}slip{\k41}pin’, {\k22}slip{\k37}pin’, {\k22}slip{\k90}pin’
+Comment: 1,0:00:39.62,0:00:44.62,Default,,0,0,0,karaoke,{\k33}In{\k30}to {\k33}the {\k56}fu{\k335}ture
+Comment: 1,0:00:45.87,0:00:49.48,Default,,0,0,0,karaoke,{\k22}Time{\k37}~ {\k22}keeps {\k37}on {\k22}slip{\k37}pin’, {\k18}slip{\k37}pin’, {\k22}slip{\k90}pin’
+Comment: 1,0:00:49.53,0:00:53.51,Default,,0,0,0,karaoke,{\k33}In{\k30}to {\k30}the {\k56}fu{\k237}ture
+Comment: 1,0:00:54.91,0:00:58.44,Default,,0,0,0,karaoke,{\k11}I {\k11}want {\k26}to {\k82}fly {\k30}like {\k18}an {\k26}ea{\k135}gle
+Comment: 1,0:00:58.49,0:01:00.32,Default,,0,0,0,karaoke,{\k30}To {\k30}the {\k112}sea
+Comment: 1,0:01:00.64,0:01:04.54,Default,,0,0,0,karaoke,{\k18}Fly{\k45}~ {\k30}like {\k15}an {\k30}ea{\k30}gle, {\k30}let {\k45}my {\k22}spi{\k30}rit {\k33}car{\k22}ry {\k26}me
+Comment: 1,0:01:04.52,0:01:08.16,Default,,0,0,0,karaoke,{\k26}I {\k33}want {\k33}to {\k26}fly{\k45}~ {\k30}like {\k11}an {\k30}ea{\k116}gle
+Comment: 1,0:01:08.36,0:01:10.19,Default,,0,0,0,karaoke,{\k26}’Til {\k33}I’m {\k112}free
+Comment: 1,0:01:10.43,0:01:14.63,Default,,0,0,0,karaoke,{\k60}Oh {\k30}Lord{\k30}~, {\k30}through {\k30}the {\k30}re{\k30}vo{\k33}lu{\k45}tion{\k18}~{\k11}~{\k15}~{\k45}~
+Comment: 1,0:01:14.65,0:01:16.48,Default,,0,0,0,karaoke,{\k11}Feed{\k18}~ {\k15}the {\k33}ba{\k94}bies
+Comment: 1,0:01:17.62,0:01:19.42,Default,,0,0,0,karaoke,{\k15}Who {\k15}don’t {\k18}have {\k15}e{\k30}nough {\k15}to {\k60}eat
+Comment: 1,0:01:19.65,0:01:21.56,Default,,0,0,0,karaoke,{\k11}Shoe{\k15}~ {\k18}the {\k37}chil{\k97}dren
+Comment: 1,0:01:22.29,0:01:24.39,Default,,0,0,0,karaoke,{\k15}With {\k30}no {\k41}shoes {\k33}on {\k15}their {\k64}feet
+Comment: 1,0:01:24.55,0:01:26.38,Default,,0,0,0,karaoke,{\k11}House{\k22}~ {\k15}the {\k30}peo{\k94}ple
+Comment: 1,0:01:27.64,0:01:29.32,Default,,0,0,0,karaoke,{\k30}Liv{\k15}in’ {\k22}in {\k22}the {\k67}street
+Comment: 1,0:01:30.05,0:01:34.14,Default,,0,0,0,karaoke,{\k22}Oh{\k41}~{\k60}~, {\k33}there’s {\k30}a {\k30}so{\k11}lu{\k41}~{\k128}tion
+Comment: 1,0:01:34.19,0:01:37.42,Default,,0,0,0,karaoke,{\k15}I {\k26}want {\k37}to {\k18}fly{\k41}~ {\k30}like {\k15}an {\k30}ea{\k97}gle
+Comment: 1,0:01:38.03,0:01:39.53,Default,,0,0,0,karaoke,{\k18}To {\k22}the {\k97}sea
+Comment: 1,0:01:39.80,0:01:43.74,Default,,0,0,0,karaoke,{\k26}Fly{\k41}~ {\k26}like {\k18}an {\k30}ea{\k30}gle, {\k30}let {\k45}my {\k22}spi{\k30}rit {\k30}car{\k26}ry {\k26}me
+Comment: 1,0:01:43.72,0:01:47.21,Default,,0,0,0,karaoke,{\k26}I {\k33}want {\k30}to {\k26}fly{\k45}~ {\k30}like {\k15}an {\k30}ea{\k101}gle
+Comment: 1,0:01:47.79,0:01:49.43,Default,,0,0,0,karaoke,{\k15}’Til {\k30}I’m {\k109}free
+Comment: 1,0:01:49.59,0:01:54.33,Default,,0,0,0,karaoke,{\k22}Right{\k41}~{\k52}~ {\k33}through {\k22}the {\k26}re{\k18}vo{\k18}~{\k11}lu{\k22}~{\k60}tion{\k15}~{\k18}~{\k97}~
+Comment: 1,0:01:54.38,0:01:57.94,Default,,0,0,0,karaoke,{\k22}Time{\k41}~ {\k22}keeps {\k33}on {\k22}slip{\k37}pin’, {\k22}slip{\k37}pin’, {\k22}slip{\k82}pin’
+Comment: 1,0:01:57.99,0:02:02.38,Default,,0,0,0,karaoke,{\k33}In{\k30}to {\k30}the {\k56}fu{\k278}ture
+Comment: 1,0:02:04.09,0:02:07.58,Default,,0,0,0,karaoke,{\k22}Time{\k37}~ {\k22}keeps {\k41}on {\k18}slip{\k33}pin’, {\k26}slip{\k33}pin’, {\k22}slip{\k79}pin’
+Comment: 1,0:02:07.63,0:02:12.18,Default,,0,0,0,karaoke,{\k33}In{\k30}to {\k30}the {\k60}fu{\k289}ture
+Comment: 1,0:02:13.70,0:02:17.22,Default,,0,0,0,karaoke,{\k18}Time{\k41}~ {\k22}keeps {\k37}on {\k22}slip{\k33}pin’, {\k22}slip{\k33}pin’, {\k26}slip{\k82}pin’
+Comment: 1,0:02:17.27,0:02:21.55,Default,,0,0,0,karaoke,{\k33}In{\k30}to {\k30}the {\k60}fu{\k263}ture
+Comment: 1,0:02:23.34,0:02:26.83,Default,,0,0,0,karaoke,{\k15}Time{\k45}~ {\k26}keeps {\k37}on {\k22}slip{\k33}pin’, {\k22}slip{\k37}pin’, {\k18}slip{\k79}pin’
+Comment: 1,0:02:26.88,0:02:31.16,Default,,0,0,0,karaoke,{\k37}In{\k26}to {\k30}the {\k60}fu{\k263}ture
+Comment: 1,0:02:32.94,0:02:34.66,Default,,0,0,0,karaoke,{\k15}Doo{\k30}~ {\k30}doo, {\k15}n-{\k18}doo {\k52}doo
+Comment: 1,0:02:35.31,0:02:36.99,Default,,0,0,0,karaoke,{\k15}Doo{\k33}~ {\k33}doo, {\k11}n-{\k15}doo {\k48}doo
+Comment: 1,0:02:37.72,0:02:39.44,Default,,0,0,0,karaoke,{\k18}Doo{\k30}~ {\k33}doo, {\k11}n-{\k15}doo {\k52}doo
+Comment: 1,0:02:40.17,0:02:41.81,Default,,0,0,0,karaoke,{\k18}Doo{\k30}~ {\k30}doo, {\k11}n-{\k15}doo {\k48}doo
+Comment: 1,0:02:42.54,0:02:44.22,Default,,0,0,0,karaoke,{\k48}Doo {\k30}doo, {\k11}n-{\k15}doo {\k52}doo
+Comment: 1,0:02:44.95,0:02:46.63,Default,,0,0,0,karaoke,{\k48}Doo {\k33}doo, {\k11}n-{\k15}doo {\k48}doo
+Comment: 1,0:02:47.40,0:02:49.08,Default,,0,0,0,karaoke,{\k15}Doo{\k30}~ {\k33}doo, {\k11}n-{\k15}doo {\k52}doo
+Comment: 1,0:02:49.73,0:02:51.34,Default,,0,0,0,karaoke,{\k48}Doo {\k33}doo, {\k11}n-{\k15}doo {\k41}doo
+Comment: 1,0:02:51.35,0:02:54.73,Default,,0,0,0,karaoke,{\k18}I {\k26}want {\k30}to {\k18}fly{\k48}~ {\k30}like {\k18}an {\k22}ea{\k112}gle
+Comment: 1,0:02:55.23,0:02:56.69,Default,,0,0,0,karaoke,{\k15}To {\k22}the {\k97}sea
+Comment: 1,0:02:56.97,0:03:00.83,Default,,0,0,0,karaoke,{\k22}Fly{\k37}~ {\k33}like {\k18}an {\k26}ea{\k30}gle, {\k30}let {\k41}my {\k26}spi{\k26}rit {\k30}car{\k26}ry {\k26}me
+Comment: 1,0:03:00.81,0:03:04.37,Default,,0,0,0,karaoke,{\k26}I {\k30}want {\k33}to {\k18}fly{\k48}~ {\k30}like {\k18}an {\k26}ea{\k112}gle
+Comment: 1,0:03:04.84,0:03:06.40,Default,,0,0,0,karaoke,{\k15}’Til {\k30}I’m {\k101}free
+Comment: 1,0:03:06.57,0:03:12.92,Default,,0,0,0,karaoke,{\k18}Right{\k56}~{\k52}~ {\k30}through {\k18}the {\k26}re{\k18}vo{\k18}~{\k37}lu{\k56}tion{\k15}~{\k15}~{\k259}~
+Comment: 1,0:03:30.97,0:03:31.94,Default,,0,0,0,karaoke,{\k48}Tick {\k37}tock
+Comment: 1,0:03:31.91,0:03:34.95,Default,,0,0,0,karaoke,{\k30}Tick {\k33}doo {\k30}doo {\k18}doo {\k41}doo {\k45}tick {\k41}tock {\k52}tick
+Comment: 1,0:03:35.87,0:03:39.36,Default,,0,0,0,karaoke,{\k48}Tick {\k41}tock {\k30}tick {\k30}doo {\k30}doo {\k18}doo {\k139}doo
+Comment: 1,0:03:40.69,0:03:44.06,Default,,0,0,0,karaoke,{\k45}Tick {\k37}tock {\k37}tick {\k26}doo {\k30}doo {\k18}doo {\k131}doo
+Comment: 1,0:03:45.47,0:03:48.88,Default,,0,0,0,karaoke,{\k41}Tick {\k41}tock {\k33}tick {\k30}doo {\k30}doo {\k18}doo {\k135}doo
+Comment: 1,0:03:50.25,0:03:53.74,Default,,0,0,0,karaoke,{\k22}Time{\k37}~ {\k22}keeps {\k33}on {\k22}slip{\k41}pin’, {\k18}slip{\k33}pin’, {\k26}slip{\k79}pin’
+Comment: 1,0:03:53.79,0:03:58.41,Default,,0,0,0,karaoke,{\k33}In{\k26}to {\k30}the {\k56}fu{\k305}ture
+Comment: 1,0:03:59.78,0:04:03.27,Default,,0,0,0,karaoke,{\k18}Time{\k41}~ {\k22}keeps {\k37}on {\k22}slip{\k37}pin’, {\k22}slip{\k33}pin’, {\k22}slip{\k79}pin’
+Comment: 1,0:04:03.32,0:04:06.66,Default,,0,0,0,karaoke,{\k33}In{\k30}to {\k33}the {\k56}fu{\k169}ture
+Dialogue: 1,0:00:15.04,0:00:16.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Tick {\k37}tock
+Dialogue: 1,0:00:15.98,0:00:19.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Tick {\k33}doo {\k30}doo {\k26}doo {\k139}doo
+Dialogue: 1,0:00:20.12,0:00:21.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Tick {\k37}tock
+Dialogue: 1,0:00:21.06,0:00:24.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Tick {\k30}doo {\k33}doo {\k18}doo {\k139}doo
+Dialogue: 1,0:00:25.09,0:00:26.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Tick {\k37}tock
+Dialogue: 1,0:00:26.03,0:00:29.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Tick {\k33}doo {\k30}doo {\k18}doo {\k135}doo
+Dialogue: 1,0:00:30.06,0:00:31.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Tick {\k33}tock
+Dialogue: 1,0:00:30.96,0:00:34.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Tick {\k30}doo {\k30}doo {\k18}doo {\k143}doo
+Dialogue: 1,0:00:35.03,0:00:39.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Time{\k41}~ {\k22}keeps {\k37}on {\k22}slip{\k41}pin’, {\k22}slip{\k37}pin’, {\k22}slip{\k90}pin’
+Dialogue: 1,0:00:38.72,0:00:44.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k30}to {\k33}the {\k56}fu{\k335}ture
+Dialogue: 1,0:00:44.97,0:00:49.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Time{\k37}~ {\k22}keeps {\k37}on {\k22}slip{\k37}pin’, {\k18}slip{\k37}pin’, {\k22}slip{\k90}pin’
+Dialogue: 1,0:00:48.63,0:00:53.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k30}to {\k30}the {\k56}fu{\k237}ture
+Dialogue: 1,0:00:54.01,0:00:58.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I {\k11}want {\k26}to {\k82}fly {\k30}like {\k18}an {\k26}ea{\k135}gle
+Dialogue: 1,0:00:57.59,0:01:00.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}To {\k30}the {\k112}sea
+Dialogue: 1,0:00:59.74,0:01:04.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Fly{\k45}~ {\k30}like {\k15}an {\k30}ea{\k30}gle, {\k30}let {\k45}my {\k22}spi{\k30}rit {\k33}car{\k22}ry {\k26}me
+Dialogue: 1,0:01:03.62,0:01:08.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k33}want {\k33}to {\k26}fly{\k45}~ {\k30}like {\k11}an {\k30}ea{\k116}gle
+Dialogue: 1,0:01:07.46,0:01:10.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Til {\k33}I’m {\k112}free
+Dialogue: 1,0:01:09.53,0:01:14.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Oh {\k30}Lord{\k30}~, {\k30}through {\k30}the {\k30}re{\k30}vo{\k33}lu{\k45}tion{\k18}~{\k11}~{\k15}~{\k45}~
+Dialogue: 1,0:01:13.75,0:01:16.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Feed{\k18}~ {\k15}the {\k33}ba{\k94}bies
+Dialogue: 1,0:01:16.72,0:01:19.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Who {\k15}don’t {\k18}have {\k15}e{\k30}nough {\k15}to {\k60}eat
+Dialogue: 1,0:01:18.75,0:01:21.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Shoe{\k15}~ {\k18}the {\k37}chil{\k97}dren
+Dialogue: 1,0:01:21.39,0:01:24.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With {\k30}no {\k41}shoes {\k33}on {\k15}their {\k64}feet
+Dialogue: 1,0:01:23.65,0:01:26.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}House{\k22}~ {\k15}the {\k30}peo{\k94}ple
+Dialogue: 1,0:01:26.74,0:01:29.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Liv{\k15}in’ {\k22}in {\k22}the {\k67}street
+Dialogue: 1,0:01:29.15,0:01:34.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh{\k41}~{\k60}~, {\k33}there’s {\k30}a {\k30}so{\k11}lu{\k41}~{\k128}tion
+Dialogue: 1,0:01:33.29,0:01:37.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k26}want {\k37}to {\k18}fly{\k41}~ {\k30}like {\k15}an {\k30}ea{\k97}gle
+Dialogue: 1,0:01:37.13,0:01:39.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k22}the {\k97}sea
+Dialogue: 1,0:01:38.90,0:01:43.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Fly{\k41}~ {\k26}like {\k18}an {\k30}ea{\k30}gle, {\k30}let {\k45}my {\k22}spi{\k30}rit {\k30}car{\k26}ry {\k26}me
+Dialogue: 1,0:01:42.82,0:01:47.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k33}want {\k30}to {\k26}fly{\k45}~ {\k30}like {\k15}an {\k30}ea{\k101}gle
+Dialogue: 1,0:01:46.89,0:01:49.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Til {\k30}I’m {\k109}free
+Dialogue: 1,0:01:48.69,0:01:54.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Right{\k41}~{\k52}~ {\k33}through {\k22}the {\k26}re{\k18}vo{\k18}~{\k11}lu{\k22}~{\k60}tion{\k15}~{\k18}~{\k97}~
+Dialogue: 1,0:01:53.48,0:01:57.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Time{\k41}~ {\k22}keeps {\k33}on {\k22}slip{\k37}pin’, {\k22}slip{\k37}pin’, {\k22}slip{\k82}pin’
+Dialogue: 1,0:01:57.09,0:02:02.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k30}to {\k30}the {\k56}fu{\k278}ture
+Dialogue: 1,0:02:03.19,0:02:07.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Time{\k37}~ {\k22}keeps {\k41}on {\k18}slip{\k33}pin’, {\k26}slip{\k33}pin’, {\k22}slip{\k79}pin’
+Dialogue: 1,0:02:06.73,0:02:12.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k30}to {\k30}the {\k60}fu{\k289}ture
+Dialogue: 1,0:02:12.80,0:02:17.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Time{\k41}~ {\k22}keeps {\k37}on {\k22}slip{\k33}pin’, {\k22}slip{\k33}pin’, {\k26}slip{\k82}pin’
+Dialogue: 1,0:02:16.37,0:02:21.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k30}to {\k30}the {\k60}fu{\k263}ture
+Dialogue: 1,0:02:22.44,0:02:26.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Time{\k45}~ {\k26}keeps {\k37}on {\k22}slip{\k33}pin’, {\k22}slip{\k37}pin’, {\k18}slip{\k79}pin’
+Dialogue: 1,0:02:25.98,0:02:31.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}In{\k26}to {\k30}the {\k60}fu{\k263}ture
+Dialogue: 1,0:02:32.04,0:02:34.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Doo{\k30}~ {\k30}doo, {\k15}n-{\k18}doo {\k52}doo
+Dialogue: 1,0:02:34.41,0:02:36.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Doo{\k33}~ {\k33}doo, {\k11}n-{\k15}doo {\k48}doo
+Dialogue: 1,0:02:36.82,0:02:39.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Doo{\k30}~ {\k33}doo, {\k11}n-{\k15}doo {\k52}doo
+Dialogue: 1,0:02:39.27,0:02:41.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Doo{\k30}~ {\k30}doo, {\k11}n-{\k15}doo {\k48}doo
+Dialogue: 1,0:02:41.64,0:02:44.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Doo {\k30}doo, {\k11}n-{\k15}doo {\k52}doo
+Dialogue: 1,0:02:44.05,0:02:46.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Doo {\k33}doo, {\k11}n-{\k15}doo {\k48}doo
+Dialogue: 1,0:02:46.50,0:02:49.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Doo{\k30}~ {\k33}doo, {\k11}n-{\k15}doo {\k52}doo
+Dialogue: 1,0:02:48.83,0:02:51.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Doo {\k33}doo, {\k11}n-{\k15}doo {\k41}doo
+Dialogue: 1,0:02:50.45,0:02:54.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k26}want {\k30}to {\k18}fly{\k48}~ {\k30}like {\k18}an {\k22}ea{\k112}gle
+Dialogue: 1,0:02:54.33,0:02:56.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}To {\k22}the {\k97}sea
+Dialogue: 1,0:02:56.07,0:03:00.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fly{\k37}~ {\k33}like {\k18}an {\k26}ea{\k30}gle, {\k30}let {\k41}my {\k26}spi{\k26}rit {\k30}car{\k26}ry {\k26}me
+Dialogue: 1,0:02:59.91,0:03:04.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k30}want {\k33}to {\k18}fly{\k48}~ {\k30}like {\k18}an {\k26}ea{\k112}gle
+Dialogue: 1,0:03:03.94,0:03:06.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Til {\k30}I’m {\k101}free
+Dialogue: 1,0:03:05.67,0:03:12.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Right{\k56}~{\k52}~ {\k30}through {\k18}the {\k26}re{\k18}vo{\k18}~{\k37}lu{\k56}tion{\k15}~{\k15}~{\k259}~
+Dialogue: 1,0:03:30.07,0:03:31.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Tick {\k37}tock
+Dialogue: 1,0:03:31.01,0:03:34.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Tick {\k33}doo {\k30}doo {\k18}doo {\k41}doo {\k45}tick {\k41}tock {\k52}tick
+Dialogue: 1,0:03:34.97,0:03:39.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Tick {\k41}tock {\k30}tick {\k30}doo {\k30}doo {\k18}doo {\k139}doo
+Dialogue: 1,0:03:39.79,0:03:44.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Tick {\k37}tock {\k37}tick {\k26}doo {\k30}doo {\k18}doo {\k131}doo
+Dialogue: 1,0:03:44.57,0:03:48.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Tick {\k41}tock {\k33}tick {\k30}doo {\k30}doo {\k18}doo {\k135}doo
+Dialogue: 1,0:03:49.35,0:03:53.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Time{\k37}~ {\k22}keeps {\k33}on {\k22}slip{\k41}pin’, {\k18}slip{\k33}pin’, {\k26}slip{\k79}pin’
+Dialogue: 1,0:03:52.89,0:03:58.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k26}to {\k30}the {\k56}fu{\k305}ture
+Dialogue: 1,0:03:58.88,0:04:03.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Time{\k41}~ {\k22}keeps {\k37}on {\k22}slip{\k37}pin’, {\k22}slip{\k33}pin’, {\k22}slip{\k79}pin’
+Dialogue: 1,0:04:02.42,0:04:06.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In{\k30}to {\k33}the {\k56}fu{\k169}ture

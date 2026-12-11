@@ -1,0 +1,106 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Old Town Road (Remix)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.06,0:00:15.69,Default,,0,0,0,karaoke,{\k66}Yeah, {\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k33}horse
+Comment: 1,0:00:15.70,0:00:17.24,Default,,0,0,0,karaoke,{\k22}To {\k22}the {\k22}old {\k44}town {\k33}road
+Comment: 1,0:00:17.25,0:00:20.77,Default,,0,0,0,karaoke,{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k11}more
+Comment: 1,0:00:20.78,0:00:24.29,Default,,0,0,0,karaoke,{\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k44}horse {\k22}to {\k22}the {\k22}old {\k44}town {\k33}road
+Comment: 1,0:00:24.31,0:00:27.82,Default,,0,0,0,karaoke,{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k11}more
+Comment: 1,0:00:27.83,0:00:30.14,Default,,0,0,0,karaoke,{\k22}I {\k22}got {\k22}the {\k22}hor{\k22}ses {\k22}in {\k22}the {\k66}back
+Comment: 1,0:00:30.26,0:00:32.02,Default,,0,0,0,karaoke,{\k22}Horse {\k22}tack {\k22}is {\k22}at{\k77}tached
+Comment: 1,0:00:32.03,0:00:33.34,Default,,0,0,0,karaoke,{\k22}Hat {\k22}is {\k22}mat{\k22}te {\k33}black
+Comment: 1,0:00:33.35,0:00:35.54,Default,,0,0,0,karaoke,{\k22}Got {\k22}the {\k22}boots {\k22}that’s {\k22}black {\k22}to {\k22}ma{\k22}~{\k33}~tch
+Comment: 1,0:00:35.56,0:00:37.31,Default,,0,0,0,karaoke,{\k22}Ri{\k22}din’ {\k22}on {\k22}a {\k44}horse, {\k33}ha
+Comment: 1,0:00:37.32,0:00:39.02,Default,,0,0,0,karaoke,{\k22}You {\k22}can {\k22}whip {\k22}your {\k71}Porsche
+Comment: 1,0:00:39.08,0:00:40.40,Default,,0,0,0,karaoke,{\k22}I {\k22}been {\k22}in {\k22}the {\k22}val{\k11}ley
+Comment: 1,0:00:40.41,0:00:42.60,Default,,0,0,0,karaoke,{\k22}You {\k22}ain’t {\k22}been {\k22}up {\k22}off {\k22}that {\k22}po{\k22}~rch, {\k33}now
+Comment: 1,0:00:42.61,0:00:46.35,Default,,0,0,0,karaoke,{\k22}Can’t {\k22}no{\k22}bo{\k22}dy {\k44}tell {\k44}me {\k44}no{\k88}thi{\k55}~n’
+Comment: 1,0:00:46.36,0:00:49.66,Default,,0,0,0,karaoke,{\k22}You {\k44}can’t {\k44}tell {\k44}me {\k44}no{\k121}thin’
+Comment: 1,0:00:49.67,0:00:53.41,Default,,0,0,0,karaoke,{\k22}Can’t {\k22}no{\k22}bo{\k22}dy {\k44}tell {\k44}me {\k44}no{\k88}thi{\k55}~n’
+Comment: 1,0:00:53.42,0:00:56.72,Default,,0,0,0,karaoke,{\k22}You {\k44}can’t {\k44}tell {\k44}me {\k44}no{\k121}thin’
+Comment: 1,0:00:56.73,0:00:58.49,Default,,0,0,0,karaoke,{\k22}Ri{\k22}din’ {\k22}on {\k22}a {\k44}trac{\k33}tor
+Comment: 1,0:00:58.50,0:01:00.25,Default,,0,0,0,karaoke,{\k22}Lean {\k22}all {\k22}in {\k22}my {\k44}blad{\k33}der
+Comment: 1,0:01:00.26,0:01:02.02,Default,,0,0,0,karaoke,{\k22}Chea{\k22}ted {\k22}on {\k22}my {\k44}ba{\k33}by
+Comment: 1,0:01:02.03,0:01:03.78,Default,,0,0,0,karaoke,{\k22}You {\k22}can {\k22}go {\k22}and {\k22}a{\k22}~sk {\k33}her
+Comment: 1,0:01:03.79,0:01:05.54,Default,,0,0,0,karaoke,{\k22}My {\k22}life {\k22}is {\k22}a {\k44}mo{\k33}vie
+Comment: 1,0:01:05.56,0:01:07.31,Default,,0,0,0,karaoke,{\k22}Bull {\k22}ri{\k22}din’ {\k22}and {\k44}boo{\k33}bies
+Comment: 1,0:01:07.32,0:01:09.07,Default,,0,0,0,karaoke,{\k22}Cow{\k22}boy {\k22}hat {\k22}from {\k44}Guc{\k33}ci
+Comment: 1,0:01:09.08,0:01:10.84,Default,,0,0,0,karaoke,{\k22}Wrang{\k22}ler {\k22}on {\k22}my {\k22}boo{\k22}~{\k33}ty
+Comment: 1,0:01:10.85,0:01:14.59,Default,,0,0,0,karaoke,{\k22}Can’t {\k22}no{\k22}bo{\k22}dy {\k44}tell {\k44}me {\k44}no{\k88}thi{\k55}~n’
+Comment: 1,0:01:14.60,0:01:17.90,Default,,0,0,0,karaoke,{\k22}You {\k44}can’t {\k44}tell {\k44}me {\k44}no{\k121}thin’
+Comment: 1,0:01:17.91,0:01:21.65,Default,,0,0,0,karaoke,{\k22}Can’t {\k22}no{\k22}bo{\k22}dy {\k44}tell {\k44}me {\k44}no{\k88}thi{\k55}~n’
+Comment: 1,0:01:21.66,0:01:23.74,Default,,0,0,0,karaoke,{\k22}You {\k44}can’t {\k44}tell {\k44}me {\k38}no{\k5}thin’
+Comment: 1,0:01:23.70,0:01:27.82,Default,,0,0,0,karaoke,{\k60}Yeah, {\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k44}horse {\k22}to {\k22}the {\k22}old {\k44}town {\k33}road
+Comment: 1,0:01:27.83,0:01:31.41,Default,,0,0,0,karaoke,{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k16}more
+Comment: 1,0:01:31.36,0:01:34.88,Default,,0,0,0,karaoke,{\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k44}horse {\k22}to {\k22}the {\k27}old {\k38}town {\k33}road
+Comment: 1,0:01:34.89,0:01:39.02,Default,,0,0,0,karaoke,{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k71}more
+Comment: 1,0:01:39.08,0:01:42.60,Default,,0,0,0,karaoke,{\k44}Hat {\k44}down, {\k44}cross {\k44}town, {\k22}li{\k22}vin’ {\k22}like {\k22}a {\k44}rock{\k33}star
+Comment: 1,0:01:42.61,0:01:46.13,Default,,0,0,0,karaoke,{\k22}Spent {\k22}a {\k22}lot {\k22}of {\k22}mo{\k22}ney {\k22}on {\k22}my {\k44}brand {\k44}new {\k44}gui{\k33}tar
+Comment: 1,0:01:46.14,0:01:49.66,Default,,0,0,0,karaoke,{\k22}Ba{\k22}by’s {\k22}got {\k22}a {\k22}ha{\k22}bit: {\k22}dia{\k22}mond {\k22}rings {\k22}and {\k22}Fen{\k22}di {\k44}sports {\k33}bras
+Comment: 1,0:01:49.67,0:01:53.19,Default,,0,0,0,karaoke,{\k22}Ri{\k22}din’ {\k22}down {\k22}Ro{\k22}de{\k22}o {\k22}in {\k22}my {\k22}Ma{\k22}se{\k22}ra{\k22}ti {\k44}sports {\k33}car
+Comment: 1,0:01:53.20,0:01:56.06,Default,,0,0,0,karaoke,{\k44}Got {\k44}no {\k22}stress, {\k22}I’ve {\k22}been {\k44}through {\k44}all {\k33}that
+Comment: 1,0:01:56.07,0:01:59.59,Default,,0,0,0,karaoke,{\k22}I’m {\k22}like {\k22}a {\k38}Marl{\k22}bo{\k27}ro {\k22}Man {\k22}so {\k22}I {\k44}kick {\k44}on {\k33}back
+Comment: 1,0:01:59.60,0:02:03.12,Default,,0,0,0,karaoke,{\k22}Wish {\k22}I {\k22}could {\k44}roll {\k44}on {\k22}back {\k22}to {\k22}that {\k44}old {\k44}town {\k33}road
+Comment: 1,0:02:03.13,0:02:06.04,Default,,0,0,0,karaoke,{\k22}I {\k22}wan{\k66}na {\k88}ride {\k22}till {\k22}I {\k38}can’t …
+Comment: 1,0:02:06.05,0:02:10.18,Default,,0,0,0,karaoke,{\k60}Yeah, {\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k44}horse {\k22}to {\k22}the {\k22}old {\k44}town {\k33}road
+Comment: 1,0:02:10.19,0:02:13.76,Default,,0,0,0,karaoke,{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k16}more
+Comment: 1,0:02:13.72,0:02:17.24,Default,,0,0,0,karaoke,{\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k44}horse {\k22}to {\k22}the {\k27}old {\k38}town {\k33}road
+Comment: 1,0:02:17.25,0:02:21.10,Default,,0,0,0,karaoke,{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k44}more
+Dialogue: 1,0:00:12.16,0:00:15.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Yeah, {\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k33}horse
+Dialogue: 1,0:00:14.80,0:00:17.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k22}the {\k22}old {\k44}town {\k33}road
+Dialogue: 1,0:00:16.35,0:00:20.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k11}more
+Dialogue: 1,0:00:19.88,0:00:24.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k44}horse {\k22}to {\k22}the {\k22}old {\k44}town {\k33}road
+Dialogue: 1,0:00:23.41,0:00:27.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k11}more
+Dialogue: 1,0:00:26.93,0:00:30.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}got {\k22}the {\k22}hor{\k22}ses {\k22}in {\k22}the {\k66}back
+Dialogue: 1,0:00:29.36,0:00:32.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Horse {\k22}tack {\k22}is {\k22}at{\k77}tached
+Dialogue: 1,0:00:31.13,0:00:33.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hat {\k22}is {\k22}mat{\k22}te {\k33}black
+Dialogue: 1,0:00:32.45,0:00:35.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Got {\k22}the {\k22}boots {\k22}that’s {\k22}black {\k22}to {\k22}ma{\k22}~{\k33}~tch
+Dialogue: 1,0:00:34.66,0:00:37.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ri{\k22}din’ {\k22}on {\k22}a {\k44}horse, {\k33}ha
+Dialogue: 1,0:00:36.42,0:00:39.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}can {\k22}whip {\k22}your {\k71}Porsche
+Dialogue: 1,0:00:38.18,0:00:40.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}been {\k22}in {\k22}the {\k22}val{\k11}ley
+Dialogue: 1,0:00:39.51,0:00:42.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}ain’t {\k22}been {\k22}up {\k22}off {\k22}that {\k22}po{\k22}~rch, {\k33}now
+Dialogue: 1,0:00:41.71,0:00:46.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Can’t {\k22}no{\k22}bo{\k22}dy {\k44}tell {\k44}me {\k44}no{\k88}thi{\k55}~n’
+Dialogue: 1,0:00:45.46,0:00:49.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k44}can’t {\k44}tell {\k44}me {\k44}no{\k121}thin’
+Dialogue: 1,0:00:48.77,0:00:53.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Can’t {\k22}no{\k22}bo{\k22}dy {\k44}tell {\k44}me {\k44}no{\k88}thi{\k55}~n’
+Dialogue: 1,0:00:52.52,0:00:56.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k44}can’t {\k44}tell {\k44}me {\k44}no{\k121}thin’
+Dialogue: 1,0:00:55.83,0:00:58.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ri{\k22}din’ {\k22}on {\k22}a {\k44}trac{\k33}tor
+Dialogue: 1,0:00:57.60,0:01:00.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lean {\k22}all {\k22}in {\k22}my {\k44}blad{\k33}der
+Dialogue: 1,0:00:59.36,0:01:02.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Chea{\k22}ted {\k22}on {\k22}my {\k44}ba{\k33}by
+Dialogue: 1,0:01:01.13,0:01:03.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}can {\k22}go {\k22}and {\k22}a{\k22}~sk {\k33}her
+Dialogue: 1,0:01:02.89,0:01:05.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}My {\k22}life {\k22}is {\k22}a {\k44}mo{\k33}vie
+Dialogue: 1,0:01:04.66,0:01:07.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Bull {\k22}ri{\k22}din’ {\k22}and {\k44}boo{\k33}bies
+Dialogue: 1,0:01:06.42,0:01:09.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Cow{\k22}boy {\k22}hat {\k22}from {\k44}Guc{\k33}ci
+Dialogue: 1,0:01:08.18,0:01:10.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Wrang{\k22}ler {\k22}on {\k22}my {\k22}boo{\k22}~{\k33}ty
+Dialogue: 1,0:01:09.95,0:01:14.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Can’t {\k22}no{\k22}bo{\k22}dy {\k44}tell {\k44}me {\k44}no{\k88}thi{\k55}~n’
+Dialogue: 1,0:01:13.70,0:01:17.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k44}can’t {\k44}tell {\k44}me {\k44}no{\k121}thin’
+Dialogue: 1,0:01:17.01,0:01:21.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Can’t {\k22}no{\k22}bo{\k22}dy {\k44}tell {\k44}me {\k44}no{\k88}thi{\k55}~n’
+Dialogue: 1,0:01:20.76,0:01:23.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k44}can’t {\k44}tell {\k44}me {\k38}no{\k5}thin’
+Dialogue: 1,0:01:22.80,0:01:27.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Yeah, {\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k44}horse {\k22}to {\k22}the {\k22}old {\k44}town {\k33}road
+Dialogue: 1,0:01:26.93,0:01:31.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k16}more
+Dialogue: 1,0:01:30.46,0:01:34.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k44}horse {\k22}to {\k22}the {\k27}old {\k38}town {\k33}road
+Dialogue: 1,0:01:33.99,0:01:39.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k71}more
+Dialogue: 1,0:01:38.18,0:01:42.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Hat {\k44}down, {\k44}cross {\k44}town, {\k22}li{\k22}vin’ {\k22}like {\k22}a {\k44}rock{\k33}star
+Dialogue: 1,0:01:41.71,0:01:46.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Spent {\k22}a {\k22}lot {\k22}of {\k22}mo{\k22}ney {\k22}on {\k22}my {\k44}brand {\k44}new {\k44}gui{\k33}tar
+Dialogue: 1,0:01:45.24,0:01:49.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba{\k22}by’s {\k22}got {\k22}a {\k22}ha{\k22}bit: {\k22}dia{\k22}mond {\k22}rings {\k22}and {\k22}Fen{\k22}di {\k44}sports {\k33}bras
+Dialogue: 1,0:01:48.77,0:01:53.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ri{\k22}din’ {\k22}down {\k22}Ro{\k22}de{\k22}o {\k22}in {\k22}my {\k22}Ma{\k22}se{\k22}ra{\k22}ti {\k44}sports {\k33}car
+Dialogue: 1,0:01:52.30,0:01:56.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Got {\k44}no {\k22}stress, {\k22}I’ve {\k22}been {\k44}through {\k44}all {\k33}that
+Dialogue: 1,0:01:55.17,0:01:59.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}like {\k22}a {\k38}Marl{\k22}bo{\k27}ro {\k22}Man {\k22}so {\k22}I {\k44}kick {\k44}on {\k33}back
+Dialogue: 1,0:01:58.70,0:02:03.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Wish {\k22}I {\k22}could {\k44}roll {\k44}on {\k22}back {\k22}to {\k22}that {\k44}old {\k44}town {\k33}road
+Dialogue: 1,0:02:02.23,0:02:06.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}wan{\k66}na {\k88}ride {\k22}till {\k22}I {\k38}can’t …
+Dialogue: 1,0:02:05.15,0:02:10.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Yeah, {\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k44}horse {\k22}to {\k22}the {\k22}old {\k44}town {\k33}road
+Dialogue: 1,0:02:09.29,0:02:13.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k16}more
+Dialogue: 1,0:02:12.82,0:02:17.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}gon{\k22}na {\k44}take {\k44}my {\k44}horse {\k22}to {\k22}the {\k27}old {\k38}town {\k33}road
+Dialogue: 1,0:02:16.35,0:02:21.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}gon{\k66}na {\k88}ride {\k22}till {\k22}I {\k44}can’t {\k44}no {\k44}more

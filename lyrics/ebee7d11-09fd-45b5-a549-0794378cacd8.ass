@@ -1,0 +1,74 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Space Dementia
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:43.40,0:00:47.62,Default,,0,0,0,karaoke,{\k412}Mmmmm,
+Comment: 1,0:00:47.65,0:00:57.75,Default,,0,0,0,karaoke,{\k100}H{\k175}8{\k87}~{\k125}~ {\k112}is {\k25}the {\k112}one {\k75}for {\k62}me{\k125}~
+Comment: 1,0:00:57.77,0:01:03.68,Default,,0,0,0,karaoke,{\k50}It {\k75}gives {\k75}me {\k87}all {\k62}I {\k231}need
+Comment: 1,0:01:03.77,0:01:09.31,Default,,0,0,0,karaoke,{\k87}Helps {\k62}me {\k100}co{\k37}ex{\k62}i{\k193}~st
+Comment: 1,0:01:09.40,0:01:17.50,Default,,0,0,0,karaoke,{\k50}With {\k62}the {\k687}chill
+Comment: 1,0:01:17.52,0:01:23.25,Default,,0,0,0,karaoke,{\k562}Ooooohaa
+Comment: 1,0:01:25.65,0:01:29.87,Default,,0,0,0,karaoke,{\k75}You {\k87}make {\k50}me {\k200}sick
+Comment: 1,0:01:31.65,0:01:37.37,Default,,0,0,0,karaoke,{\k50}Be{\k62}cause {\k37}I {\k50}a{\k87}dore {\k50}you {\k75}so{\k150}~
+Comment: 1,0:01:37.40,0:01:43.31,Default,,0,0,0,karaoke,{\k25}I {\k75}love {\k37}all {\k37}the {\k112}dir{\k37}ty {\k256}tricks
+Comment: 1,0:01:43.40,0:01:49.00,Default,,0,0,0,karaoke,{\k87}Twis{\k62}ted {\k100}games {\k37}you {\k75}play{\k187}~
+Comment: 1,0:01:49.40,0:01:57.12,Default,,0,0,0,karaoke,{\k75}On {\k687}me
+Comment: 1,0:01:57.15,0:02:03.87,Default,,0,0,0,karaoke,{\k662}Oooooh
+Comment: 1,0:02:18.65,0:02:27.12,Default,,0,0,0,karaoke,{\k137}Space {\k137}de{\k75}men{\k87}tia {\k75}in {\k62}your {\k150}eyes {\k112}and
+Comment: 1,0:02:27.15,0:02:32.81,Default,,0,0,0,karaoke,{\k150}Peace {\k75}will {\k62}a{\k268}rise
+Comment: 1,0:02:32.77,0:02:39.06,Default,,0,0,0,karaoke,{\k225}And {\k75}tear {\k75}us {\k50}a{\k193}part
+Comment: 1,0:02:39.15,0:02:51.75,Default,,0,0,0,karaoke,{\k75}And {\k75}make {\k75}us {\k125}mea{\k137}ning{\k212}less {\k37}a{\k512}gain
+Comment: 1,0:02:56.77,0:02:58.93,Default,,0,0,0,karaoke,{\k206}Mmmmyeah
+Comment: 1,0:02:58.90,0:03:04.93,Default,,0,0,0,karaoke,{\k75}You’ll {\k62}make {\k37}us {\k25}wan{\k37}na {\k175}die{\k181}~
+Comment: 1,0:03:04.90,0:03:10.50,Default,,0,0,0,karaoke,{\k50}I’d {\k62}cut {\k62}your {\k100}name {\k37}in {\k50}my {\k187}heart
+Comment: 1,0:03:10.52,0:03:16.31,Default,,0,0,0,karaoke,{\k50}We’ll {\k50}des{\k50}troy {\k37}this {\k87}world {\k62}for {\k231}you
+Comment: 1,0:03:16.40,0:03:22.06,Default,,0,0,0,karaoke,{\k12}I{\k75}know {\k75}you {\k100}want {\k50}me {\k62}to{\k181}~
+Comment: 1,0:03:22.15,0:03:30.25,Default,,0,0,0,karaoke,{\k50}Feel {\k75}your {\k675}pain
+Comment: 1,0:03:30.27,0:03:37.00,Default,,0,0,0,karaoke,{\k662}Oooohaaahoo
+Comment: 1,0:03:51.77,0:04:00.31,Default,,0,0,0,karaoke,{\k150}Space {\k137}de{\k62}men{\k75}tia {\k75}in {\k75}your {\k150}eyes {\k118}and
+Comment: 1,0:04:00.27,0:04:05.93,Default,,0,0,0,karaoke,{\k150}Peace {\k75}will {\k62}a{\k268}rise
+Comment: 1,0:04:05.90,0:04:12.18,Default,,0,0,0,karaoke,{\k212}And {\k87}tear {\k75}us {\k50}a{\k193}part
+Comment: 1,0:04:12.27,0:04:25.56,Default,,0,0,0,karaoke,{\k75}And {\k87}make {\k62}us {\k125}mea{\k150}ning{\k212}less {\k37}a{\k568}gain
+Comment: 1,0:04:25.65,0:04:36.93,Default,,0,0,0,karaoke,{\k575}Ooooh, {\k543}ooooh,
+Comment: 1,0:04:37.02,0:04:57.00,Default,,0,0,0,karaoke,{\k562}Ooooh {\k175}ooooh{\k62}~{\k50}~ {\k275}ooooh {\k262}oooooooh {\k500}aaaah{\k100}~
+Dialogue: 1,0:00:42.50,0:00:47.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k412}Mmmmm,
+Dialogue: 1,0:00:46.75,0:00:57.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}H{\k175}8{\k87}~{\k125}~ {\k112}is {\k25}the {\k112}one {\k75}for {\k62}me{\k125}~
+Dialogue: 1,0:00:56.87,0:01:03.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}It {\k75}gives {\k75}me {\k87}all {\k62}I {\k231}need
+Dialogue: 1,0:01:02.87,0:01:09.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Helps {\k62}me {\k100}co{\k37}ex{\k62}i{\k193}~st
+Dialogue: 1,0:01:08.50,0:01:17.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}With {\k62}the {\k687}chill
+Dialogue: 1,0:01:16.62,0:01:23.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k562}Ooooohaa
+Dialogue: 1,0:01:24.75,0:01:29.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}You {\k87}make {\k50}me {\k200}sick
+Dialogue: 1,0:01:30.75,0:01:37.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Be{\k62}cause {\k37}I {\k50}a{\k87}dore {\k50}you {\k75}so{\k150}~
+Dialogue: 1,0:01:36.50,0:01:43.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k75}love {\k37}all {\k37}the {\k112}dir{\k37}ty {\k256}tricks
+Dialogue: 1,0:01:42.50,0:01:49.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Twis{\k62}ted {\k100}games {\k37}you {\k75}play{\k187}~
+Dialogue: 1,0:01:48.50,0:01:57.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}On {\k687}me
+Dialogue: 1,0:01:56.25,0:02:03.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k662}Oooooh
+Dialogue: 1,0:02:17.75,0:02:27.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k137}Space {\k137}de{\k75}men{\k87}tia {\k75}in {\k62}your {\k150}eyes {\k112}and
+Dialogue: 1,0:02:26.25,0:02:32.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}Peace {\k75}will {\k62}a{\k268}rise
+Dialogue: 1,0:02:31.87,0:02:39.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k225}And {\k75}tear {\k75}us {\k50}a{\k193}part
+Dialogue: 1,0:02:38.25,0:02:51.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}And {\k75}make {\k75}us {\k125}mea{\k137}ning{\k212}less {\k37}a{\k512}gain
+Dialogue: 1,0:02:55.87,0:02:58.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k206}Mmmmyeah
+Dialogue: 1,0:02:58.00,0:03:04.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}You’ll {\k62}make {\k37}us {\k25}wan{\k37}na {\k175}die{\k181}~
+Dialogue: 1,0:03:04.00,0:03:10.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}I’d {\k62}cut {\k62}your {\k100}name {\k37}in {\k50}my {\k187}heart
+Dialogue: 1,0:03:09.62,0:03:16.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}We’ll {\k50}des{\k50}troy {\k37}this {\k87}world {\k62}for {\k231}you
+Dialogue: 1,0:03:15.50,0:03:22.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I{\k75}know {\k75}you {\k100}want {\k50}me {\k62}to{\k181}~
+Dialogue: 1,0:03:21.25,0:03:30.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Feel {\k75}your {\k675}pain
+Dialogue: 1,0:03:29.37,0:03:37.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k662}Oooohaaahoo
+Dialogue: 1,0:03:50.87,0:04:00.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}Space {\k137}de{\k62}men{\k75}tia {\k75}in {\k75}your {\k150}eyes {\k118}and
+Dialogue: 1,0:03:59.37,0:04:05.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}Peace {\k75}will {\k62}a{\k268}rise
+Dialogue: 1,0:04:05.00,0:04:12.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k212}And {\k87}tear {\k75}us {\k50}a{\k193}part
+Dialogue: 1,0:04:11.37,0:04:25.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}And {\k87}make {\k62}us {\k125}mea{\k150}ning{\k212}less {\k37}a{\k568}gain
+Dialogue: 1,0:04:24.75,0:04:36.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k575}Ooooh, {\k543}ooooh,
+Dialogue: 1,0:04:36.12,0:04:57.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k562}Ooooh {\k175}ooooh{\k62}~{\k50}~ {\k275}ooooh {\k262}oooooooh {\k500}aaaah{\k100}~

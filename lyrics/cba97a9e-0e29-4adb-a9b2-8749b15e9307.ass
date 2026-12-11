@@ -1,0 +1,34 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Evil Enchantress
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:04.00,0:00:05.51,Default,,0,0,0,karaoke,{\k16}She’s {\k16}an {\k16}e{\k16}vil {\k16}en{\k25}chan{\k33}tress
+Comment: 1,0:00:05.50,0:00:06.93,Default,,0,0,0,karaoke,{\k16}She {\k16}does {\k16}e{\k16}vil {\k33}dan{\k33}ces
+Comment: 1,0:00:06.91,0:00:08.30,Default,,0,0,0,karaoke,{\k8}And {\k16}if {\k8}you {\k8}look {\k16}deep {\k8}in {\k25}her {\k37}eyes
+Comment: 1,0:00:08.33,0:00:09.76,Default,,0,0,0,karaoke,{\k16}She’ll {\k16}put {\k16}you {\k16}in {\k33}tran{\k33}ces
+Comment: 1,0:00:09.75,0:00:10.85,Default,,0,0,0,karaoke,{\k8}Then {\k25}what {\k16}will {\k16}she {\k33}do?
+Comment: 1,0:00:10.83,0:00:12.35,Default,,0,0,0,karaoke,{\k16}She’ll {\k16}mix {\k16}up {\k16}an {\k25}e{\k8}vil {\k41}brew
+Comment: 1,0:00:12.33,0:00:13.51,Default,,0,0,0,karaoke,{\k8}Then {\k25}she’ll {\k8}gob{\k16}ble {\k16}you {\k33}up
+Comment: 1,0:00:13.50,0:00:14.85,Default,,0,0,0,karaoke,{\k16}In {\k16}a {\k16}big {\k16}tas{\k16}ty {\k41}stew
+Comment: 1,0:00:14.83,0:00:15.84,Default,,0,0,0,karaoke,{\k66}So... {\k16}Watch {\k8}out!
+Dialogue: 1,0:00:03.10,0:00:05.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}She’s {\k16}an {\k16}e{\k16}vil {\k16}en{\k25}chan{\k33}tress
+Dialogue: 1,0:00:04.60,0:00:06.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}She {\k16}does {\k16}e{\k16}vil {\k33}dan{\k33}ces
+Dialogue: 1,0:00:06.01,0:00:08.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}And {\k16}if {\k8}you {\k8}look {\k16}deep {\k8}in {\k25}her {\k37}eyes
+Dialogue: 1,0:00:07.43,0:00:09.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}She’ll {\k16}put {\k16}you {\k16}in {\k33}tran{\k33}ces
+Dialogue: 1,0:00:08.85,0:00:10.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}Then {\k25}what {\k16}will {\k16}she {\k33}do?
+Dialogue: 1,0:00:09.93,0:00:12.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}She’ll {\k16}mix {\k16}up {\k16}an {\k25}e{\k8}vil {\k41}brew
+Dialogue: 1,0:00:11.43,0:00:13.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}Then {\k25}she’ll {\k8}gob{\k16}ble {\k16}you {\k33}up
+Dialogue: 1,0:00:12.60,0:00:14.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}In {\k16}a {\k16}big {\k16}tas{\k16}ty {\k41}stew
+Dialogue: 1,0:00:13.93,0:00:15.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}So... {\k16}Watch {\k8}out!

@@ -1,0 +1,104 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Breaking The Girl
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:16.12,0:00:20.03,Default,,0,0,0,karaoke,{\k129}I {\k32}am {\k32}a {\k186}man
+Comment: 1,0:00:20.01,0:00:23.35,Default,,0,0,0,karaoke,{\k52}Cut {\k113}from {\k36}the {\k121}know
+Comment: 1,0:00:24.14,0:00:28.22,Default,,0,0,0,karaoke,{\k133}Rare{\k32}ly {\k32}do {\k198}friends
+Comment: 1,0:00:28.20,0:00:31.54,Default,,0,0,0,karaoke,{\k56}Come {\k101}and {\k36}then {\k129}go
+Comment: 1,0:00:32.09,0:00:36.20,Default,,0,0,0,karaoke,{\k145}She {\k32}was {\k28}a {\k194}girl
+Comment: 1,0:00:36.18,0:00:40.26,Default,,0,0,0,karaoke,{\k129}Soft {\k32}but {\k32}es{\k56}tranged{\k145}~
+Comment: 1,0:00:40.28,0:00:43.90,Default,,0,0,0,karaoke,{\k129}We {\k32}were {\k28}the {\k162}two
+Comment: 1,0:00:43.89,0:00:48.97,Default,,0,0,0,karaoke,{\k36}Our {\k137}lives {\k36}re{\k28}ar{\k56}ranged{\k202}~
+Comment: 1,0:00:51.30,0:00:56.76,Default,,0,0,0,karaoke,{\k36}Fee{\k36}ling {\k32}so {\k125}good{\k36}~ {\k32}that {\k28}day{\k206}~
+Comment: 1,0:00:59.13,0:01:05.51,Default,,0,0,0,karaoke,{\k32}A {\k40}fee{\k36}ling {\k24}of {\k170}love {\k36}that {\k287}day
+Comment: 1,0:01:06.59,0:01:08.39,Default,,0,0,0,karaoke,{\k36}Twis{\k32}ting {\k40}and {\k36}tur{\k24}ning
+Comment: 1,0:01:08.37,0:01:10.38,Default,,0,0,0,karaoke,{\k28}Your {\k24}fee{\k16}~{\k28}lings {\k32}are {\k36}bur{\k24}ning
+Comment: 1,0:01:10.36,0:01:14.67,Default,,0,0,0,karaoke,{\k32}You’re {\k28}brea{\k36}king {\k40}the {\k283}girl
+Comment: 1,0:01:14.74,0:01:21.53,Default,,0,0,0,karaoke,{\k109}She {\k93}meant {\k109}you {\k97}no {\k259}harm
+Comment: 1,0:01:22.84,0:01:24.65,Default,,0,0,0,karaoke,{\k36}Think {\k28}you’re {\k36}so {\k40}cle{\k28}ver
+Comment: 1,0:01:24.63,0:01:26.67,Default,,0,0,0,karaoke,{\k32}But {\k36}now {\k36}you {\k32}must {\k32}se{\k24}ver
+Comment: 1,0:01:26.66,0:01:30.81,Default,,0,0,0,karaoke,{\k32}You’re {\k32}brea{\k40}king {\k32}the {\k267}girl
+Comment: 1,0:01:31.12,0:01:37.86,Default,,0,0,0,karaoke,{\k101}He {\k105}loves {\k105}no {\k105}one {\k247}else
+Comment: 1,0:01:39.22,0:01:43.17,Default,,0,0,0,karaoke,{\k137}Raised {\k32}by {\k32}my {\k182}dad
+Comment: 1,0:01:43.24,0:01:46.78,Default,,0,0,0,karaoke,{\k60}Girl {\k117}of {\k28}the {\k137}day
+Comment: 1,0:01:47.33,0:01:51.32,Default,,0,0,0,karaoke,{\k137}He {\k36}was {\k28}my {\k186}man
+Comment: 1,0:01:51.34,0:01:54.97,Default,,0,0,0,karaoke,{\k48}That {\k125}was {\k32}the {\k145}way
+Comment: 1,0:01:55.40,0:01:59.47,Default,,0,0,0,karaoke,{\k137}She {\k36}was {\k32}the {\k190}girl
+Comment: 1,0:01:59.45,0:02:03.53,Default,,0,0,0,karaoke,{\k166}Left {\k36}a{\k32}lone{\k162}~
+Comment: 1,0:02:03.55,0:02:07.26,Default,,0,0,0,karaoke,{\k141}Fee{\k32}ling {\k28}the {\k158}need
+Comment: 1,0:02:07.24,0:02:12.40,Default,,0,0,0,karaoke,{\k32}To {\k137}make {\k36}me {\k36}her {\k48}home{\k214}~
+Comment: 1,0:02:14.62,0:02:20.51,Default,,0,0,0,karaoke,{\k44}I {\k36}don’t {\k32}know {\k101}what{\k40}~ {\k24}when {\k40}or {\k36}why{\k222}~
+Comment: 1,0:02:22.48,0:02:29.03,Default,,0,0,0,karaoke,{\k32}The {\k40}twi{\k32}light {\k28}of {\k141}love {\k32}had {\k32}a{\k304}rrived
+Comment: 1,0:02:29.86,0:02:31.62,Default,,0,0,0,karaoke,{\k40}Twis{\k32}ting {\k36}and {\k40}tur{\k16}ning
+Comment: 1,0:02:31.60,0:02:33.65,Default,,0,0,0,karaoke,{\k36}Your {\k16}fee{\k16}~{\k28}lings {\k36}are {\k36}bur{\k24}ning
+Comment: 1,0:02:33.63,0:02:37.62,Default,,0,0,0,karaoke,{\k32}You’re {\k36}brea{\k36}king {\k36}the {\k247}girl
+Comment: 1,0:02:38.09,0:02:45.04,Default,,0,0,0,karaoke,{\k105}She {\k97}meant {\k105}you {\k105}no {\k271}harm
+Comment: 1,0:02:46.20,0:02:48.00,Default,,0,0,0,karaoke,{\k36}Think {\k32}you’re {\k36}so {\k36}cle{\k28}ver
+Comment: 1,0:02:47.98,0:02:49.99,Default,,0,0,0,karaoke,{\k32}But {\k36}now {\k36}you {\k28}must {\k36}se{\k20}ver
+Comment: 1,0:02:49.97,0:02:54.36,Default,,0,0,0,karaoke,{\k36}You’re {\k36}brea{\k32}king {\k36}the {\k287}girl
+Comment: 1,0:02:54.39,0:03:03.12,Default,,0,0,0,karaoke,{\k105}He {\k105}loves {\k101}no {\k105}one {\k445}else
+Comment: 1,0:03:18.79,0:03:20.51,Default,,0,0,0,karaoke,{\k36}Twis{\k32}ting {\k36}and {\k36}tur{\k20}ning
+Comment: 1,0:03:20.49,0:03:22.54,Default,,0,0,0,karaoke,{\k32}Your {\k20}feel{\k16}~{\k32}lings {\k36}are {\k32}bur{\k24}ning
+Comment: 1,0:03:22.52,0:03:26.59,Default,,0,0,0,karaoke,{\k32}You’re {\k32}brea{\k40}king {\k32}the {\k259}girl
+Comment: 1,0:03:26.90,0:03:33.73,Default,,0,0,0,karaoke,{\k105}She {\k97}meant {\k97}you {\k105}no {\k267}harm
+Comment: 1,0:03:35.01,0:03:36.73,Default,,0,0,0,karaoke,{\k40}Think {\k24}you’re {\k32}so {\k44}cle{\k20}ver
+Comment: 1,0:03:36.71,0:03:38.76,Default,,0,0,0,karaoke,{\k32}But {\k36}now {\k32}you {\k32}must {\k36}se{\k24}ver
+Comment: 1,0:03:38.74,0:03:42.89,Default,,0,0,0,karaoke,{\k28}You’re {\k36}brea{\k32}king {\k36}the {\k271}girl
+Comment: 1,0:03:43.07,0:03:49.38,Default,,0,0,0,karaoke,{\k97}He {\k105}loves {\k101}no {\k105}one {\k210}else
+Dialogue: 1,0:00:15.22,0:00:20.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k129}I {\k32}am {\k32}a {\k186}man
+Dialogue: 1,0:00:19.11,0:00:23.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Cut {\k113}from {\k36}the {\k121}know
+Dialogue: 1,0:00:23.24,0:00:28.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k133}Rare{\k32}ly {\k32}do {\k198}friends
+Dialogue: 1,0:00:27.30,0:00:31.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Come {\k101}and {\k36}then {\k129}go
+Dialogue: 1,0:00:31.19,0:00:36.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k145}She {\k32}was {\k28}a {\k194}girl
+Dialogue: 1,0:00:35.28,0:00:40.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k129}Soft {\k32}but {\k32}es{\k56}tranged{\k145}~
+Dialogue: 1,0:00:39.38,0:00:43.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k129}We {\k32}were {\k28}the {\k162}two
+Dialogue: 1,0:00:42.99,0:00:48.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Our {\k137}lives {\k36}re{\k28}ar{\k56}ranged{\k202}~
+Dialogue: 1,0:00:50.40,0:00:56.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Fee{\k36}ling {\k32}so {\k125}good{\k36}~ {\k32}that {\k28}day{\k206}~
+Dialogue: 1,0:00:58.23,0:01:05.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}A {\k40}fee{\k36}ling {\k24}of {\k170}love {\k36}that {\k287}day
+Dialogue: 1,0:01:05.69,0:01:08.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Twis{\k32}ting {\k40}and {\k36}tur{\k24}ning
+Dialogue: 1,0:01:07.47,0:01:10.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Your {\k24}fee{\k16}~{\k28}lings {\k32}are {\k36}bur{\k24}ning
+Dialogue: 1,0:01:09.46,0:01:14.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k28}brea{\k36}king {\k40}the {\k283}girl
+Dialogue: 1,0:01:13.84,0:01:21.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k109}She {\k93}meant {\k109}you {\k97}no {\k259}harm
+Dialogue: 1,0:01:21.94,0:01:24.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Think {\k28}you’re {\k36}so {\k40}cle{\k28}ver
+Dialogue: 1,0:01:23.73,0:01:26.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}But {\k36}now {\k36}you {\k32}must {\k32}se{\k24}ver
+Dialogue: 1,0:01:25.76,0:01:30.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k32}brea{\k40}king {\k32}the {\k267}girl
+Dialogue: 1,0:01:30.22,0:01:37.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k101}He {\k105}loves {\k105}no {\k105}one {\k247}else
+Dialogue: 1,0:01:38.32,0:01:43.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k137}Raised {\k32}by {\k32}my {\k182}dad
+Dialogue: 1,0:01:42.34,0:01:46.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Girl {\k117}of {\k28}the {\k137}day
+Dialogue: 1,0:01:46.43,0:01:51.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k137}He {\k36}was {\k28}my {\k186}man
+Dialogue: 1,0:01:50.44,0:01:54.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}That {\k125}was {\k32}the {\k145}way
+Dialogue: 1,0:01:54.50,0:01:59.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k137}She {\k36}was {\k32}the {\k190}girl
+Dialogue: 1,0:01:58.55,0:02:03.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k166}Left {\k36}a{\k32}lone{\k162}~
+Dialogue: 1,0:02:02.65,0:02:07.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k141}Fee{\k32}ling {\k28}the {\k158}need
+Dialogue: 1,0:02:06.34,0:02:12.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}To {\k137}make {\k36}me {\k36}her {\k48}home{\k214}~
+Dialogue: 1,0:02:13.72,0:02:20.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}I {\k36}don’t {\k32}know {\k101}what{\k40}~ {\k24}when {\k40}or {\k36}why{\k222}~
+Dialogue: 1,0:02:21.58,0:02:29.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}The {\k40}twi{\k32}light {\k28}of {\k141}love {\k32}had {\k32}a{\k304}rrived
+Dialogue: 1,0:02:28.96,0:02:31.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Twis{\k32}ting {\k36}and {\k40}tur{\k16}ning
+Dialogue: 1,0:02:30.70,0:02:33.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Your {\k16}fee{\k16}~{\k28}lings {\k36}are {\k36}bur{\k24}ning
+Dialogue: 1,0:02:32.73,0:02:37.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k36}brea{\k36}king {\k36}the {\k247}girl
+Dialogue: 1,0:02:37.19,0:02:45.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}She {\k97}meant {\k105}you {\k105}no {\k271}harm
+Dialogue: 1,0:02:45.30,0:02:48.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Think {\k32}you’re {\k36}so {\k36}cle{\k28}ver
+Dialogue: 1,0:02:47.08,0:02:49.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}But {\k36}now {\k36}you {\k28}must {\k36}se{\k20}ver
+Dialogue: 1,0:02:49.07,0:02:54.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You’re {\k36}brea{\k32}king {\k36}the {\k287}girl
+Dialogue: 1,0:02:53.49,0:03:03.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}He {\k105}loves {\k101}no {\k105}one {\k445}else
+Dialogue: 1,0:03:17.89,0:03:20.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Twis{\k32}ting {\k36}and {\k36}tur{\k20}ning
+Dialogue: 1,0:03:19.59,0:03:22.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Your {\k20}feel{\k16}~{\k32}lings {\k36}are {\k32}bur{\k24}ning
+Dialogue: 1,0:03:21.62,0:03:26.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k32}brea{\k40}king {\k32}the {\k259}girl
+Dialogue: 1,0:03:26.00,0:03:33.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}She {\k97}meant {\k97}you {\k105}no {\k267}harm
+Dialogue: 1,0:03:34.11,0:03:36.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Think {\k24}you’re {\k32}so {\k44}cle{\k20}ver
+Dialogue: 1,0:03:35.81,0:03:38.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}But {\k36}now {\k32}you {\k32}must {\k36}se{\k24}ver
+Dialogue: 1,0:03:37.84,0:03:42.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You’re {\k36}brea{\k32}king {\k36}the {\k271}girl
+Dialogue: 1,0:03:42.17,0:03:49.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k97}He {\k105}loves {\k101}no {\k105}one {\k210}else

@@ -1,0 +1,66 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: If I Needed Someone
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.08,0:00:16.76,Default,,0,0,0,karaoke,{\k23}If {\k47}I {\k41}need{\k47}ed {\k23}some{\k23}~{\k47}one {\k47}to {\k23}love{\k35}~
+Comment: 1,0:00:16.78,0:00:21.41,Default,,0,0,0,karaoke,{\k29}You’re {\k41}the {\k47}one {\k23}that{\k17}~ {\k52}I’d {\k47}be {\k23}think{\k23}~{\k23}ing{\k17}~ {\k105}of
+Comment: 1,0:00:22.31,0:00:25.87,Default,,0,0,0,karaoke,{\k23}If {\k41}I {\k47}need{\k17}ed{\k35}~ {\k23}some{\k23}~{\k135}one
+Comment: 1,0:00:27.89,0:00:31.58,Default,,0,0,0,karaoke,{\k23}If {\k41}I {\k47}had {\k47}some {\k23}more{\k23}~ {\k47}time {\k47}to {\k58}spend
+Comment: 1,0:00:31.60,0:00:36.28,Default,,0,0,0,karaoke,{\k23}Then {\k47}I {\k47}guess {\k47}I’d {\k47}be {\k41}with {\k17}you{\k29}~ {\k23}my{\k23}~ {\k111}friend
+Comment: 1,0:00:37.12,0:00:40.69,Default,,0,0,0,karaoke,{\k23}If {\k47}I {\k47}need{\k11}ed{\k35}~ {\k17}some{\k23}~{\k141}one
+Comment: 1,0:00:42.65,0:00:46.34,Default,,0,0,0,karaoke,{\k29}Had {\k47}you {\k52}come {\k41}some {\k29}oth{\k17}~{\k35}er {\k29}day{\k29}~ {\k47}then
+Comment: 1,0:00:46.41,0:00:49.98,Default,,0,0,0,karaoke,{\k29}It {\k41}might {\k47}not {\k23}have{\k23}~ {\k29}been{\k17}~ {\k41}like {\k94}this
+Comment: 1,0:00:50.12,0:00:55.33,Default,,0,0,0,karaoke,{\k29}But {\k41}you {\k47}see {\k23}now{\k23}~ {\k23}I’m{\k29}~ {\k41}too {\k47}much {\k47}in {\k158}love
+Comment: 1,0:00:57.64,0:01:01.21,Default,,0,0,0,karaoke,{\k29}Carve {\k41}your {\k41}num{\k52}ber {\k17}on{\k23}~ {\k29}my{\k17}~ {\k52}wall {\k11}and{\k29}~
+Comment: 1,0:01:01.23,0:01:06.03,Default,,0,0,0,karaoke,{\k41}May{\k52}be {\k41}you {\k47}will {\k47}get {\k47}a {\k17}call{\k29}~ {\k17}from{\k29}~ {\k99}me
+Comment: 1,0:01:07.05,0:01:10.74,Default,,0,0,0,karaoke,{\k29}If {\k41}I {\k47}need{\k17}ed{\k29}~ {\k17}some{\k29}~{\k146}one
+Comment: 1,0:01:12.69,0:01:20.20,Default,,0,0,0,karaoke,{\k17}Ah{\k358}~ {\k364}ah
+Comment: 1,0:01:20.28,0:01:26.43,Default,,0,0,0,karaoke,{\k370}Ah {\k17}ah{\k217}~
+Comment: 1,0:01:27.75,0:01:31.49,Default,,0,0,0,karaoke,{\k23}If {\k41}I {\k52}had {\k41}some {\k17}more{\k29}~ {\k29}time{\k23}~ {\k47}to {\k58}spend
+Comment: 1,0:01:31.51,0:01:36.14,Default,,0,0,0,karaoke,{\k29}Then {\k41}I {\k47}guess {\k23}I’d{\k23}~ {\k47}be {\k47}with {\k17}you{\k29}~ {\k29}my{\k17}~ {\k99}friend
+Comment: 1,0:01:37.21,0:01:40.78,Default,,0,0,0,karaoke,{\k23}If {\k47}I {\k47}need{\k17}ed{\k29}~ {\k23}some{\k23}~{\k135}one
+Comment: 1,0:01:42.86,0:01:46.60,Default,,0,0,0,karaoke,{\k29}Had {\k41}you {\k52}come {\k47}some {\k23}oth{\k17}~{\k47}er {\k29}day{\k23}~ {\k52}then
+Comment: 1,0:01:46.62,0:01:50.25,Default,,0,0,0,karaoke,{\k35}It {\k41}might {\k52}not {\k11}have{\k35}~ {\k29}been{\k17}~ {\k52}like {\k76}this
+Comment: 1,0:01:50.56,0:01:55.77,Default,,0,0,0,karaoke,{\k29}But {\k47}you {\k35}see {\k23}now{\k29}~ {\k23}I’m{\k29}~ {\k41}too {\k52}much {\k41}in {\k158}love
+Comment: 1,0:01:58.08,0:02:01.77,Default,,0,0,0,karaoke,{\k41}Carve {\k41}your {\k41}num{\k52}ber {\k17}on{\k29}~ {\k29}my{\k17}~ {\k52}wall {\k11}and{\k23}~
+Comment: 1,0:02:01.79,0:02:06.71,Default,,0,0,0,karaoke,{\k47}May{\k47}be {\k47}you {\k47}will {\k52}get {\k47}a {\k17}call{\k35}~ {\k17}from{\k23}~ {\k99}me
+Comment: 1,0:02:07.73,0:02:11.41,Default,,0,0,0,karaoke,{\k29}If {\k41}I {\k47}need{\k17}ed{\k29}~ {\k23}some{\k23}~{\k146}one
+Comment: 1,0:02:13.49,0:02:17.23,Default,,0,0,0,karaoke,{\k17}Ah{\k346}~
+Comment: 1,0:02:17.31,0:02:20.29,Default,,0,0,0,karaoke,{\k23}Ah{\k264}~
+Dialogue: 1,0:00:12.18,0:00:16.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k47}I {\k41}need{\k47}ed {\k23}some{\k23}~{\k47}one {\k47}to {\k23}love{\k35}~
+Dialogue: 1,0:00:15.88,0:00:21.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You’re {\k41}the {\k47}one {\k23}that{\k17}~ {\k52}I’d {\k47}be {\k23}think{\k23}~{\k23}ing{\k17}~ {\k105}of
+Dialogue: 1,0:00:21.41,0:00:25.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k41}I {\k47}need{\k17}ed{\k35}~ {\k23}some{\k23}~{\k135}one
+Dialogue: 1,0:00:26.99,0:00:31.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k41}I {\k47}had {\k47}some {\k23}more{\k23}~ {\k47}time {\k47}to {\k58}spend
+Dialogue: 1,0:00:30.70,0:00:36.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Then {\k47}I {\k47}guess {\k47}I’d {\k47}be {\k41}with {\k17}you{\k29}~ {\k23}my{\k23}~ {\k111}friend
+Dialogue: 1,0:00:36.22,0:00:40.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k47}I {\k47}need{\k11}ed{\k35}~ {\k17}some{\k23}~{\k141}one
+Dialogue: 1,0:00:41.75,0:00:46.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Had {\k47}you {\k52}come {\k41}some {\k29}oth{\k17}~{\k35}er {\k29}day{\k29}~ {\k47}then
+Dialogue: 1,0:00:45.51,0:00:49.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}It {\k41}might {\k47}not {\k23}have{\k23}~ {\k29}been{\k17}~ {\k41}like {\k94}this
+Dialogue: 1,0:00:49.22,0:00:55.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}But {\k41}you {\k47}see {\k23}now{\k23}~ {\k23}I’m{\k29}~ {\k41}too {\k47}much {\k47}in {\k158}love
+Dialogue: 1,0:00:56.74,0:01:01.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Carve {\k41}your {\k41}num{\k52}ber {\k17}on{\k23}~ {\k29}my{\k17}~ {\k52}wall {\k11}and{\k29}~
+Dialogue: 1,0:01:00.33,0:01:06.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}May{\k52}be {\k41}you {\k47}will {\k47}get {\k47}a {\k17}call{\k29}~ {\k17}from{\k29}~ {\k99}me
+Dialogue: 1,0:01:06.15,0:01:10.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}If {\k41}I {\k47}need{\k17}ed{\k29}~ {\k17}some{\k29}~{\k146}one
+Dialogue: 1,0:01:11.79,0:01:20.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ah{\k358}~ {\k364}ah
+Dialogue: 1,0:01:19.38,0:01:26.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k370}Ah {\k17}ah{\k217}~
+Dialogue: 1,0:01:26.85,0:01:31.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k41}I {\k52}had {\k41}some {\k17}more{\k29}~ {\k29}time{\k23}~ {\k47}to {\k58}spend
+Dialogue: 1,0:01:30.61,0:01:36.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Then {\k41}I {\k47}guess {\k23}I’d{\k23}~ {\k47}be {\k47}with {\k17}you{\k29}~ {\k29}my{\k17}~ {\k99}friend
+Dialogue: 1,0:01:36.31,0:01:40.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k47}I {\k47}need{\k17}ed{\k29}~ {\k23}some{\k23}~{\k135}one
+Dialogue: 1,0:01:41.96,0:01:46.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Had {\k41}you {\k52}come {\k47}some {\k23}oth{\k17}~{\k47}er {\k29}day{\k23}~ {\k52}then
+Dialogue: 1,0:01:45.72,0:01:50.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}It {\k41}might {\k52}not {\k11}have{\k35}~ {\k29}been{\k17}~ {\k52}like {\k76}this
+Dialogue: 1,0:01:49.66,0:01:55.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}But {\k47}you {\k35}see {\k23}now{\k29}~ {\k23}I’m{\k29}~ {\k41}too {\k52}much {\k41}in {\k158}love
+Dialogue: 1,0:01:57.18,0:02:01.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Carve {\k41}your {\k41}num{\k52}ber {\k17}on{\k29}~ {\k29}my{\k17}~ {\k52}wall {\k11}and{\k23}~
+Dialogue: 1,0:02:00.89,0:02:06.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}May{\k47}be {\k47}you {\k47}will {\k52}get {\k47}a {\k17}call{\k35}~ {\k17}from{\k23}~ {\k99}me
+Dialogue: 1,0:02:06.83,0:02:11.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}If {\k41}I {\k47}need{\k17}ed{\k29}~ {\k23}some{\k23}~{\k146}one
+Dialogue: 1,0:02:12.59,0:02:17.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ah{\k346}~
+Dialogue: 1,0:02:16.41,0:02:20.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ah{\k264}~

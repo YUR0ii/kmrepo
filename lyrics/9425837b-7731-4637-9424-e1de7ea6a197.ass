@@ -1,0 +1,36 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: My Little Pony Theme (Short)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.33,0:00:03.95,Default,,0,0,0,karaoke,{\k26}My {\k19}Lit{\k19}tle {\k45}Po{\k65}ny, {\k26}My {\k19}Lit{\k26}tle {\k39}Po{\k65}ny
+Comment: 1,0:00:03.98,0:00:08.12,Default,,0,0,0,karaoke,{\k52}Ah{\k52}-ah{\k45}-ah{\k52}-ah{\k202}-ah
+Comment: 1,0:00:08.22,0:00:11.45,Default,,0,0,0,karaoke,{\k13}I {\k19}used {\k13}to {\k19}won{\k19}der {\k26}what {\k19}friend{\k39}ship {\k26}could {\k117}be
+Comment: 1,0:00:12.13,0:00:14.77,Default,,0,0,0,karaoke,{\k13}Un{\k13}til {\k26}you {\k19}all {\k26}shared {\k26}its {\k26}ma{\k19}gic {\k26}with {\k58}me
+Comment: 1,0:00:14.80,0:00:16.66,Default,,0,0,0,karaoke,{\k19}Big {\k13}ad{\k26}ven{\k26}tures, {\k26}tons {\k26}of {\k39}fun
+Comment: 1,0:00:16.63,0:00:18.88,Default,,0,0,0,karaoke,{\k13}A {\k13}beau{\k13}ti{\k19}ful {\k32}heart, {\k32}faith{\k13}ful {\k19}and {\k58}strong
+Comment: 1,0:00:18.91,0:00:20.84,Default,,0,0,0,karaoke,{\k19}Sha{\k26}ring {\k26}kind{\k19}ness, {\k13}it’s {\k13}an {\k13}ea{\k19}sy {\k32}feat
+Comment: 1,0:00:20.87,0:00:22.86,Default,,0,0,0,karaoke,{\k19}And {\k26}ma{\k26}gic {\k26}makes {\k26}it {\k19}all {\k19}com{\k26}plete
+Comment: 1,0:00:22.83,0:00:25.08,Default,,0,0,0,karaoke,{\k13}You {\k32}are {\k169}my~
+Comment: 1,0:00:25.11,0:00:31.66,Default,,0,0,0,karaoke,{\k19}Do {\k13}you {\k19}know {\k26}you’re {\k19}all {\k32}my {\k19}ve{\k32}ry {\k65}best {\k397}friends
+Dialogue: 1,0:00:00.00,0:00:03.95,Default,,0,0,0,fx,{\k57\fad(300,200)}{\k26}My {\k19}Lit{\k19}tle {\k45}Po{\k65}ny, {\k26}My {\k19}Lit{\k26}tle {\k39}Po{\k65}ny
+Dialogue: 1,0:00:03.08,0:00:08.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Ah{\k52}-ah{\k45}-ah{\k52}-ah{\k202}-ah
+Dialogue: 1,0:00:07.32,0:00:11.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k19}used {\k13}to {\k19}won{\k19}der {\k26}what {\k19}friend{\k39}ship {\k26}could {\k117}be
+Dialogue: 1,0:00:11.23,0:00:14.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Un{\k13}til {\k26}you {\k19}all {\k26}shared {\k26}its {\k26}ma{\k19}gic {\k26}with {\k58}me
+Dialogue: 1,0:00:13.90,0:00:16.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Big {\k13}ad{\k26}ven{\k26}tures, {\k26}tons {\k26}of {\k39}fun
+Dialogue: 1,0:00:15.73,0:00:18.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}A {\k13}beau{\k13}ti{\k19}ful {\k32}heart, {\k32}faith{\k13}ful {\k19}and {\k58}strong
+Dialogue: 1,0:00:18.01,0:00:20.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Sha{\k26}ring {\k26}kind{\k19}ness, {\k13}it’s {\k13}an {\k13}ea{\k19}sy {\k32}feat
+Dialogue: 1,0:00:19.97,0:00:22.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k26}ma{\k26}gic {\k26}makes {\k26}it {\k19}all {\k19}com{\k26}plete
+Dialogue: 1,0:00:21.93,0:00:25.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}You {\k32}are {\k169}my~
+Dialogue: 1,0:00:24.21,0:00:31.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Do {\k13}you {\k19}know {\k26}you’re {\k19}all {\k32}my {\k19}ve{\k32}ry {\k65}best {\k397}friends

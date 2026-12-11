@@ -1,0 +1,150 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Take A Bow
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.32,0:00:04.88,Default,,0,0,0,karaoke,{\k36}O{\k109}oh!
+Comment: 1,0:00:04.96,0:00:08.17,Default,,0,0,0,karaoke,{\k18}How {\k18}’bout {\k18}a {\k36}round {\k36}of {\k36}ap{\k146}plause?
+Comment: 1,0:00:09.53,0:00:10.82,Default,,0,0,0,karaoke,{\k118}Yeah!
+Comment: 1,0:00:11.36,0:00:14.44,Default,,0,0,0,karaoke,{\k36}Stan{\k36}din’ {\k36}o{\k73}va{\k114}tion
+Comment: 1,0:00:15.39,0:00:17.96,Default,,0,0,0,karaoke,{\k36}O{\k18}~{\k18}~{\k18}~h {\k54}ah {\k100}oh
+Comment: 1,0:00:17.95,0:00:19.01,Default,,0,0,0,karaoke,{\k18}Yea{\k18}~{\k59}~h
+Comment: 1,0:00:19.41,0:00:22.53,Default,,0,0,0,karaoke,{\k73}Yeah, {\k36}yeah, {\k73}yeah, {\k118}yeah
+Comment: 1,0:00:25.27,0:00:29.16,Default,,0,0,0,karaoke,{\k36}You {\k36}look {\k36}so {\k36}dumb {\k36}right {\k196}now,
+Comment: 1,0:00:31.12,0:00:35.11,Default,,0,0,0,karaoke,{\k36}Stan{\k36}din’ {\k36}out{\k36}side {\k36}my {\k205}house.
+Comment: 1,0:00:36.24,0:00:39.18,Default,,0,0,0,karaoke,{\k36}Try{\k36}in’ {\k36}to {\k36}a{\k36}po{\k36}lo{\k64}gize,
+Comment: 1,0:00:39.17,0:00:42.20,Default,,0,0,0,karaoke,{\k41}You’re {\k32}so {\k36}ug{\k36}ly {\k36}when {\k36}you {\k73}cry
+Comment: 1,0:00:42.19,0:00:43.02,Default,,0,0,0,karaoke,{\k73}Please,
+Comment: 1,0:00:43.24,0:00:46.36,Default,,0,0,0,karaoke,{\k41}Just {\k68}cut {\k32}it {\k160}out.
+Comment: 1,0:00:47.95,0:00:50.15,Default,,0,0,0,karaoke,{\k36}Don’t {\k36}tell {\k36}me {\k36}you’re {\k36}sor{\k27}ry
+Comment: 1,0:00:50.14,0:00:52.26,Default,,0,0,0,karaoke,{\k36}’Cause {\k36}you’re {\k128}not.
+Comment: 1,0:00:53.07,0:00:56.01,Default,,0,0,0,karaoke,{\k18}Ba{\k18}by, {\k18}when {\k18}I {\k36}know {\k36}you’re {\k36}on{\k36}ly {\k36}sor{\k27}ry,
+Comment: 1,0:00:56.00,0:00:58.25,Default,,0,0,0,karaoke,{\k36}You {\k36}got {\k141}caught.
+Comment: 1,0:00:58.92,0:01:02.32,Default,,0,0,0,karaoke,{\k36}But {\k36}you {\k36}put {\k36}on {\k36}quite {\k36}a {\k109}show,
+Comment: 1,0:01:02.58,0:01:05.34,Default,,0,0,0,karaoke,{\k36}Real{\k36}ly {\k36}had {\k36}me {\k73}go{\k45}in’.
+Comment: 1,0:01:05.33,0:01:08.08,Default,,0,0,0,karaoke,{\k18}But {\k36}now {\k36}it’s {\k54}time {\k18}to {\k100}go,
+Comment: 1,0:01:08.44,0:01:11.33,Default,,0,0,0,karaoke,{\k36}Cur{\k36}tains {\k18}fi{\k18}nal{\k36}ly {\k73}clo{\k59}sin’.
+Comment: 1,0:01:11.36,0:01:14.07,Default,,0,0,0,karaoke,{\k36}That {\k36}was {\k36}quite {\k36}a {\k114}show,
+Comment: 1,0:01:14.29,0:01:17.64,Default,,0,0,0,karaoke,{\k36}Ve{\k36}ry {\k36}en{\k36}ter{\k73}tai{\k105}nin’.
+Comment: 1,0:01:17.95,0:01:21.75,Default,,0,0,0,karaoke,{\k36}But {\k18}i{\k22}~t’s {\k68}o{\k36}ver {\k187}now,
+Comment: 1,0:01:23.07,0:01:27.61,Default,,0,0,0,karaoke,{\k36}Go {\k36}on {\k36}and {\k109}take {\k36}a {\k187}bow.
+Comment: 1,0:01:29.66,0:01:33.28,Default,,0,0,0,karaoke,{\k36}Grap {\k36}your {\k36}clothes {\k36}and {\k36}get {\k169}gone.
+Comment: 1,0:01:33.50,0:01:35.34,Default,,0,0,0,karaoke,{\k18}You {\k18}bet{\k18}ter {\k36}hur{\k18}ry {\k64}up,
+Comment: 1,0:01:35.33,0:01:39.50,Default,,0,0,0,karaoke,{\k18}Be{\k36}fore {\k36}the {\k36}sprink{\k36}lers {\k36}come {\k18}o{\k18}~{\k18}~{\k18}~{\k132}~n.
+Comment: 1,0:01:39.90,0:01:42.10,Default,,0,0,0,karaoke,{\k18}Tal{\k18}kin {\k36}bout: {\k36}“Girl, {\k36}I {\k36}love {\k27}you,
+Comment: 1,0:01:42.10,0:01:43.57,Default,,0,0,0,karaoke,{\k36}You’re {\k36}the {\k64}one,
+Comment: 1,0:01:43.56,0:01:46.63,Default,,0,0,0,karaoke,{\k36}This {\k36}just {\k36}looks {\k36}like {\k36}a {\k41}re{\k73}fund”
+Comment: 1,0:01:46.62,0:01:47.50,Default,,0,0,0,karaoke,{\k77}Please,
+Comment: 1,0:01:47.58,0:01:50.84,Default,,0,0,0,karaoke,{\k36}What {\k73}else {\k41}is {\k164}on?
+Comment: 1,0:01:51.97,0:01:54.54,Default,,0,0,0,karaoke,{\k36}And {\k36}don’t {\k36}tell {\k36}me {\k36}you’re {\k36}sor{\k27}ry,
+Comment: 1,0:01:54.53,0:01:56.65,Default,,0,0,0,karaoke,{\k36}’Cause {\k36}you’re {\k128}not.
+Comment: 1,0:01:57.46,0:02:00.40,Default,,0,0,0,karaoke,{\k18}Ba{\k18}by, {\k18}when {\k18}I {\k36}know {\k36}you’re {\k36}on{\k36}ly {\k36}sor{\k27}ry,
+Comment: 1,0:02:00.39,0:02:03.32,Default,,0,0,0,karaoke,{\k36}You {\k36}got {\k91}cau{\k18}~{\k18}~{\k18}~{\k64}~ght.
+Comment: 1,0:02:03.32,0:02:06.71,Default,,0,0,0,karaoke,{\k36}But {\k36}you {\k36}put {\k36}on {\k36}quite {\k36}a {\k109}show,
+Comment: 1,0:02:06.79,0:02:09.73,Default,,0,0,0,karaoke,{\k18}You {\k36}real{\k36}ly {\k36}had {\k36}me {\k73}go{\k45}in’.
+Comment: 1,0:02:09.72,0:02:12.74,Default,,0,0,0,karaoke,{\k18}But {\k36}now {\k36}it’s {\k54}time {\k22}to {\k123}go,
+Comment: 1,0:02:12.83,0:02:15.72,Default,,0,0,0,karaoke,{\k36}Cur{\k36}tains {\k18}fi{\k18}nal{\k36}ly {\k73}clo{\k59}sin’.
+Comment: 1,0:02:15.75,0:02:18.46,Default,,0,0,0,karaoke,{\k36}That {\k36}was {\k36}quite {\k18}a {\k18}sho{\k36}~{\k77}~w,
+Comment: 1,0:02:18.68,0:02:21.94,Default,,0,0,0,karaoke,{\k36}Ve{\k36}ry {\k36}en{\k36}ter{\k73}tai{\k96}nin’,
+Comment: 1,0:02:22.34,0:02:26.56,Default,,0,0,0,karaoke,{\k36}But {\k18}i{\k22}~t’s {\k73}o{\k36}ver {\k18}no{\k18}~{\k50}~{\k18}~{\k18}~{\k100}~w.
+Comment: 1,0:02:27.46,0:02:31.36,Default,,0,0,0,karaoke,{\k36}Go {\k36}on {\k36}and {\k109}take {\k41}a {\k118}bow
+Comment: 1,0:02:32.22,0:02:33.32,Default,,0,0,0,karaoke,{\k36}O{\k36}~{\k27}~h,
+Comment: 1,0:02:33.32,0:02:37.35,Default,,0,0,0,karaoke,{\k114}And {\k105}the {\k73}a{\k100}ward
+Comment: 1,0:02:37.34,0:02:41.01,Default,,0,0,0,karaoke,{\k109}For {\k73}the {\k109}best {\k64}liar
+Comment: 1,0:02:41.00,0:02:43.20,Default,,0,0,0,karaoke,{\k54}Goes {\k22}to {\k132}you
+Comment: 1,0:02:43.56,0:02:47.18,Default,,0,0,0,karaoke,{\k36}For {\k36}ma{\k36}kin’ {\k109}me {\k36}be{\k96}lieve
+Comment: 1,0:02:47.22,0:02:50.11,Default,,0,0,0,karaoke,{\k36}That {\k109}you {\k36}could {\k96}be
+Comment: 1,0:02:50.14,0:02:52.71,Default,,0,0,0,karaoke,{\k54}Faith{\k91}ful {\k36}to {\k18}me{\k45}~.
+Comment: 1,0:02:52.71,0:02:55.64,Default,,0,0,0,karaoke,{\k73}Let’s {\k73}hear {\k73}your {\k64}speech,
+Comment: 1,0:02:55.63,0:02:57.20,Default,,0,0,0,karaoke,{\k36}O{\k41}~{\k68}~h.
+Comment: 1,0:02:57.64,0:03:01.17,Default,,0,0,0,karaoke,{\k18}How {\k18}bout {\k18}a {\k36}round {\k36}of {\k36}ap{\k178}plause?
+Comment: 1,0:03:03.86,0:03:06.84,Default,,0,0,0,karaoke,{\k22}A {\k36}stan{\k36}din {\k36}o{\k73}va{\k82}tion?
+Comment: 1,0:03:07.71,0:03:11.10,Default,,0,0,0,karaoke,{\k36}But {\k36}you {\k36}put {\k36}on {\k36}quite {\k36}a {\k109}show,
+Comment: 1,0:03:11.18,0:03:14.39,Default,,0,0,0,karaoke,{\k18}You {\k36}real{\k36}ly {\k36}had {\k36}me {\k73}go{\k73}in’.
+Comment: 1,0:03:14.47,0:03:17.13,Default,,0,0,0,karaoke,{\k36}Now {\k18}it’s {\k36}time {\k18}to {\k18}go{\k36}~{\k91}~,
+Comment: 1,0:03:17.22,0:03:20.11,Default,,0,0,0,karaoke,{\k36}Cur{\k36}tains {\k18}fi{\k18}nal{\k36}ly {\k73}clo {\k59}sin’.
+Comment: 1,0:03:20.14,0:03:22.99,Default,,0,0,0,karaoke,{\k36}That {\k36}was {\k36}quite {\k41}a {\k123}show,
+Comment: 1,0:03:23.07,0:03:25.82,Default,,0,0,0,karaoke,{\k36}Ve{\k36}ry {\k41}en{\k32}ter{\k73}tai{\k45}nin’
+Comment: 1,0:03:25.82,0:03:26.74,Default,,0,0,0,karaoke,{\k18}Hey{\k18}~{\k18}~, {\k27}yeah
+Comment: 1,0:03:26.73,0:03:30.35,Default,,0,0,0,karaoke,{\k36}But {\k18}i{\k22}~t’s {\k68}o{\k36}ver {\k169}now,
+Comment: 1,0:03:31.85,0:03:34.01,Default,,0,0,0,karaoke,{\k36}Go {\k36}on {\k36}and {\k96}take
+Comment: 1,0:03:34.05,0:03:37.67,Default,,0,0,0,karaoke,{\k36}A {\k18}bo{\k18}~{\k73}~{\k18}~{\k36}~{\k18}~{\k18}~{\k18}~{\k96}~w
+Comment: 1,0:03:38.48,0:03:42.24,Default,,0,0,0,karaoke,{\k36}But {\k18}i{\k22}~t’s {\k91}o{\k54}ver {\k18}no{\k123}~w
+Dialogue: 1,0:00:02.42,0:00:04.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}O{\k109}oh!
+Dialogue: 1,0:00:04.06,0:00:08.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}How {\k18}’bout {\k18}a {\k36}round {\k36}of {\k36}ap{\k146}plause?
+Dialogue: 1,0:00:08.63,0:00:10.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}Yeah!
+Dialogue: 1,0:00:10.46,0:00:14.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Stan{\k36}din’ {\k36}o{\k73}va{\k114}tion
+Dialogue: 1,0:00:14.49,0:00:17.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}O{\k18}~{\k18}~{\k18}~h {\k54}ah {\k100}oh
+Dialogue: 1,0:00:17.05,0:00:19.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Yea{\k18}~{\k59}~h
+Dialogue: 1,0:00:18.51,0:00:22.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Yeah, {\k36}yeah, {\k73}yeah, {\k118}yeah
+Dialogue: 1,0:00:24.37,0:00:29.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You {\k36}look {\k36}so {\k36}dumb {\k36}right {\k196}now,
+Dialogue: 1,0:00:30.22,0:00:35.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Stan{\k36}din’ {\k36}out{\k36}side {\k36}my {\k205}house.
+Dialogue: 1,0:00:35.34,0:00:39.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Try{\k36}in’ {\k36}to {\k36}a{\k36}po{\k36}lo{\k64}gize,
+Dialogue: 1,0:00:38.27,0:00:42.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You’re {\k32}so {\k36}ug{\k36}ly {\k36}when {\k36}you {\k73}cry
+Dialogue: 1,0:00:41.29,0:00:43.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Please,
+Dialogue: 1,0:00:42.34,0:00:46.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Just {\k68}cut {\k32}it {\k160}out.
+Dialogue: 1,0:00:47.05,0:00:50.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Don’t {\k36}tell {\k36}me {\k36}you’re {\k36}sor{\k27}ry
+Dialogue: 1,0:00:49.24,0:00:52.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}’Cause {\k36}you’re {\k128}not.
+Dialogue: 1,0:00:52.17,0:00:56.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ba{\k18}by, {\k18}when {\k18}I {\k36}know {\k36}you’re {\k36}on{\k36}ly {\k36}sor{\k27}ry,
+Dialogue: 1,0:00:55.10,0:00:58.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You {\k36}got {\k141}caught.
+Dialogue: 1,0:00:58.02,0:01:02.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}But {\k36}you {\k36}put {\k36}on {\k36}quite {\k36}a {\k109}show,
+Dialogue: 1,0:01:01.68,0:01:05.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Real{\k36}ly {\k36}had {\k36}me {\k73}go{\k45}in’.
+Dialogue: 1,0:01:04.43,0:01:08.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k36}now {\k36}it’s {\k54}time {\k18}to {\k100}go,
+Dialogue: 1,0:01:07.54,0:01:11.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Cur{\k36}tains {\k18}fi{\k18}nal{\k36}ly {\k73}clo{\k59}sin’.
+Dialogue: 1,0:01:10.46,0:01:14.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}That {\k36}was {\k36}quite {\k36}a {\k114}show,
+Dialogue: 1,0:01:13.39,0:01:17.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Ve{\k36}ry {\k36}en{\k36}ter{\k73}tai{\k105}nin’.
+Dialogue: 1,0:01:17.05,0:01:21.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}But {\k18}i{\k22}~t’s {\k68}o{\k36}ver {\k187}now,
+Dialogue: 1,0:01:22.17,0:01:27.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Go {\k36}on {\k36}and {\k109}take {\k36}a {\k187}bow.
+Dialogue: 1,0:01:28.76,0:01:33.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Grap {\k36}your {\k36}clothes {\k36}and {\k36}get {\k169}gone.
+Dialogue: 1,0:01:32.60,0:01:35.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k18}bet{\k18}ter {\k36}hur{\k18}ry {\k64}up,
+Dialogue: 1,0:01:34.43,0:01:39.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Be{\k36}fore {\k36}the {\k36}sprink{\k36}lers {\k36}come {\k18}o{\k18}~{\k18}~{\k18}~{\k132}~n.
+Dialogue: 1,0:01:39.00,0:01:42.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Tal{\k18}kin {\k36}bout: {\k36}“Girl, {\k36}I {\k36}love {\k27}you,
+Dialogue: 1,0:01:41.20,0:01:43.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You’re {\k36}the {\k64}one,
+Dialogue: 1,0:01:42.66,0:01:46.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}This {\k36}just {\k36}looks {\k36}like {\k36}a {\k41}re{\k73}fund”
+Dialogue: 1,0:01:45.72,0:01:47.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k77}Please,
+Dialogue: 1,0:01:46.68,0:01:50.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}What {\k73}else {\k41}is {\k164}on?
+Dialogue: 1,0:01:51.07,0:01:54.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k36}don’t {\k36}tell {\k36}me {\k36}you’re {\k36}sor{\k27}ry,
+Dialogue: 1,0:01:53.63,0:01:56.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}’Cause {\k36}you’re {\k128}not.
+Dialogue: 1,0:01:56.56,0:02:00.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ba{\k18}by, {\k18}when {\k18}I {\k36}know {\k36}you’re {\k36}on{\k36}ly {\k36}sor{\k27}ry,
+Dialogue: 1,0:01:59.49,0:02:03.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You {\k36}got {\k91}cau{\k18}~{\k18}~{\k18}~{\k64}~ght.
+Dialogue: 1,0:02:02.42,0:02:06.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}But {\k36}you {\k36}put {\k36}on {\k36}quite {\k36}a {\k109}show,
+Dialogue: 1,0:02:05.89,0:02:09.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k36}real{\k36}ly {\k36}had {\k36}me {\k73}go{\k45}in’.
+Dialogue: 1,0:02:08.82,0:02:12.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k36}now {\k36}it’s {\k54}time {\k22}to {\k123}go,
+Dialogue: 1,0:02:11.93,0:02:15.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Cur{\k36}tains {\k18}fi{\k18}nal{\k36}ly {\k73}clo{\k59}sin’.
+Dialogue: 1,0:02:14.85,0:02:18.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}That {\k36}was {\k36}quite {\k18}a {\k18}sho{\k36}~{\k77}~w,
+Dialogue: 1,0:02:17.78,0:02:21.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Ve{\k36}ry {\k36}en{\k36}ter{\k73}tai{\k96}nin’,
+Dialogue: 1,0:02:21.44,0:02:26.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}But {\k18}i{\k22}~t’s {\k73}o{\k36}ver {\k18}no{\k18}~{\k50}~{\k18}~{\k18}~{\k100}~w.
+Dialogue: 1,0:02:26.56,0:02:31.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Go {\k36}on {\k36}and {\k109}take {\k41}a {\k118}bow
+Dialogue: 1,0:02:31.32,0:02:33.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}O{\k36}~{\k27}~h,
+Dialogue: 1,0:02:32.42,0:02:37.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k114}And {\k105}the {\k73}a{\k100}ward
+Dialogue: 1,0:02:36.44,0:02:41.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k109}For {\k73}the {\k109}best {\k64}liar
+Dialogue: 1,0:02:40.10,0:02:43.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Goes {\k22}to {\k132}you
+Dialogue: 1,0:02:42.66,0:02:47.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}For {\k36}ma{\k36}kin’ {\k109}me {\k36}be{\k96}lieve
+Dialogue: 1,0:02:46.32,0:02:50.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}That {\k109}you {\k36}could {\k96}be
+Dialogue: 1,0:02:49.24,0:02:52.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Faith{\k91}ful {\k36}to {\k18}me{\k45}~.
+Dialogue: 1,0:02:51.81,0:02:55.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Let’s {\k73}hear {\k73}your {\k64}speech,
+Dialogue: 1,0:02:54.73,0:02:57.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}O{\k41}~{\k68}~h.
+Dialogue: 1,0:02:56.74,0:03:01.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}How {\k18}bout {\k18}a {\k36}round {\k36}of {\k36}ap{\k178}plause?
+Dialogue: 1,0:03:02.96,0:03:06.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k36}stan{\k36}din {\k36}o{\k73}va{\k82}tion?
+Dialogue: 1,0:03:06.81,0:03:11.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}But {\k36}you {\k36}put {\k36}on {\k36}quite {\k36}a {\k109}show,
+Dialogue: 1,0:03:10.28,0:03:14.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k36}real{\k36}ly {\k36}had {\k36}me {\k73}go{\k73}in’.
+Dialogue: 1,0:03:13.57,0:03:17.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Now {\k18}it’s {\k36}time {\k18}to {\k18}go{\k36}~{\k91}~,
+Dialogue: 1,0:03:16.32,0:03:20.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Cur{\k36}tains {\k18}fi{\k18}nal{\k36}ly {\k73}clo {\k59}sin’.
+Dialogue: 1,0:03:19.24,0:03:22.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}That {\k36}was {\k36}quite {\k41}a {\k123}show,
+Dialogue: 1,0:03:22.17,0:03:25.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Ve{\k36}ry {\k41}en{\k32}ter{\k73}tai{\k45}nin’
+Dialogue: 1,0:03:24.92,0:03:26.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hey{\k18}~{\k18}~, {\k27}yeah
+Dialogue: 1,0:03:25.83,0:03:30.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}But {\k18}i{\k22}~t’s {\k68}o{\k36}ver {\k169}now,
+Dialogue: 1,0:03:30.95,0:03:34.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Go {\k36}on {\k36}and {\k96}take
+Dialogue: 1,0:03:33.15,0:03:37.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}A {\k18}bo{\k18}~{\k73}~{\k18}~{\k36}~{\k18}~{\k18}~{\k18}~{\k96}~w
+Dialogue: 1,0:03:37.58,0:03:42.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}But {\k18}i{\k22}~t’s {\k91}o{\k54}ver {\k18}no{\k123}~w

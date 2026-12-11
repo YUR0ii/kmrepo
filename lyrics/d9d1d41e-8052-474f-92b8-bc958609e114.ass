@@ -1,0 +1,168 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Alive
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:36.36,0:00:38.93,Default,,0,0,0,karaoke,{\k35}So{\k136}~n {\k17}she {\k57}said
+Comment: 1,0:00:39.00,0:00:41.84,Default,,0,0,0,karaoke,{\k17}Have {\k17}I {\k22}got {\k17}a {\k17}lit{\k22}tle {\k17}sto{\k22}ry {\k17}for {\k17}you{\k83}~
+Comment: 1,0:00:43.19,0:00:45.81,Default,,0,0,0,karaoke,{\k22}What {\k30}you {\k61}thought {\k17}was {\k17}your {\k22}dad{\k79}dy
+Comment: 1,0:00:46.11,0:00:48.23,Default,,0,0,0,karaoke,{\k22}Was {\k8}no{\k79}thin’ {\k13}but {\k79}a
+Comment: 1,0:00:48.93,0:00:50.84,Default,,0,0,0,karaoke,{\k79}While {\k17}you {\k22}were {\k17}sit{\k44}tin’
+Comment: 1,0:00:50.83,0:00:54.10,Default,,0,0,0,karaoke,{\k39}Home {\k17}a{\k22}lo{\k30}~ne {\k22}at {\k44}age {\k57}thir{\k83}teen
+Comment: 1,0:00:55.50,0:00:58.25,Default,,0,0,0,karaoke,{\k17}Your {\k48}real {\k17}dad{\k22}dy {\k22}was {\k39}dy{\k97}in’
+Comment: 1,0:00:58.63,0:00:59.97,Default,,0,0,0,karaoke,{\k22}Sor{\k17}ry {\k22}you {\k17}di{\k13}d{\k30}~n’t
+Comment: 1,0:00:59.96,0:01:01.12,Default,,0,0,0,karaoke,{\k26}See {\k17}hi{\k61}~m
+Comment: 1,0:01:01.59,0:01:04.60,Default,,0,0,0,karaoke,{\k22}But {\k70}I’m {\k22}gla{\k52}~d {\k26}we {\k17}ta{\k79}~lked
+Comment: 1,0:01:05.30,0:01:07.34,Default,,0,0,0,karaoke,{\k35}Oh{\k22}~ {\k39}I{\k30}~{\k66}~
+Comment: 1,0:01:07.33,0:01:08.79,Default,,0,0,0,karaoke,{\k88}Oh{\k48}~
+Comment: 1,0:01:08.78,0:01:10.60,Default,,0,0,0,karaoke,{\k39}I’m {\k35}still {\k17}a{\k22}~{\k57}live
+Comment: 1,0:01:10.59,0:01:13.25,Default,,0,0,0,karaoke,{\k52}Hey{\k22}~{\k22}~{\k17}~ {\k44}I{\k26}~{\k70}~
+Comment: 1,0:01:13.24,0:01:14.66,Default,,0,0,0,karaoke,{\k88}Oh{\k44}~
+Comment: 1,0:01:14.65,0:01:16.51,Default,,0,0,0,karaoke,{\k39}I’m {\k35}still {\k17}a{\k22}~{\k61}live
+Comment: 1,0:01:16.50,0:01:19.16,Default,,0,0,0,karaoke,{\k52}Hey{\k22}~{\k17}~{\k22}~ {\k44}I{\k30}~{\k66}~
+Comment: 1,0:01:19.15,0:01:20.66,Default,,0,0,0,karaoke,{\k97}Oh{\k44}~
+Comment: 1,0:01:20.65,0:01:22.60,Default,,0,0,0,karaoke,{\k39}I’m {\k35}still {\k13}a{\k26}~{\k70}live
+Comment: 1,0:01:22.55,0:01:26.88,Default,,0,0,0,karaoke,{\k75}Hey{\k26}~ {\k220}oh{\k22}~{\k79}~
+Comment: 1,0:01:27.62,0:01:30.10,Default,,0,0,0,karaoke,{\k57}Oh {\k17}she {\k39}walks {\k39}slow{\k83}ly
+Comment: 1,0:01:30.49,0:01:33.50,Default,,0,0,0,karaoke,{\k17}A{\k22}cross {\k22}a {\k30}young {\k57}man’s {\k26}roo{\k114}~m
+Comment: 1,0:01:34.50,0:01:36.81,Default,,0,0,0,karaoke,{\k22}She {\k17}sai{\k39}~d {\k17}I’m {\k22}rea{\k35}dy{\k66}~
+Comment: 1,0:01:37.37,0:01:38.97,Default,,0,0,0,karaoke,{\k22}For {\k48}you{\k79}~
+Comment: 1,0:01:39.80,0:01:41.71,Default,,0,0,0,karaoke,{\k66}Why {\k17}I {\k17}can’t {\k17}re{\k17}mem{\k44}ber
+Comment: 1,0:01:41.74,0:01:45.15,Default,,0,0,0,karaoke,{\k22}A{\k35}ny{\k57}thing {\k22}to {\k35}this {\k35}ve{\k22}ry {\k17}day{\k83}~
+Comment: 1,0:01:46.41,0:01:47.79,Default,,0,0,0,karaoke,{\k22}’Cept {\k13}the {\k92}look
+Comment: 1,0:01:48.75,0:01:51.01,Default,,0,0,0,karaoke,{\k13}The {\k39}loo{\k30}~{\k70}~k {\k61}oh
+Comment: 1,0:01:51.00,0:01:52.69,Default,,0,0,0,karaoke,{\k17}You {\k22}know {\k30}whe{\k88}~re
+Comment: 1,0:01:53.16,0:01:55.96,Default,,0,0,0,karaoke,{\k39}Now {\k35}I {\k39}can’t {\k26}see{\k127}~
+Comment: 1,0:01:55.90,0:01:58.21,Default,,0,0,0,karaoke,{\k26}I {\k52}just {\k110}sta{\k30}~re
+Comment: 1,0:01:58.15,0:01:59.57,Default,,0,0,0,karaoke,{\k92}I{\k39}~
+Comment: 1,0:01:59.56,0:02:01.47,Default,,0,0,0,karaoke,{\k39}I’m {\k35}still {\k13}a{\k26}~{\k66}live
+Comment: 1,0:02:01.41,0:02:03.98,Default,,0,0,0,karaoke,{\k52}Hey{\k17}~{\k22}~{\k26}~ {\k35}I{\k26}~{\k66}~
+Comment: 1,0:02:03.97,0:02:05.48,Default,,0,0,0,karaoke,{\k92}Oh{\k48}~
+Comment: 1,0:02:05.47,0:02:07.34,Default,,0,0,0,karaoke,{\k35}I’m {\k35}still {\k13}a{\k26}~{\k66}live
+Comment: 1,0:02:07.33,0:02:09.90,Default,,0,0,0,karaoke,{\k52}Hey{\k17}~{\k17}~{\k17}~ {\k44}I{\k26}~{\k70}~
+Comment: 1,0:02:09.88,0:02:11.40,Default,,0,0,0,karaoke,{\k88}Oh{\k52}~
+Comment: 1,0:02:11.38,0:02:13.25,Default,,0,0,0,karaoke,{\k35}I’m {\k30}still {\k17}a{\k22}~{\k70}live
+Comment: 1,0:02:13.24,0:02:15.63,Default,,0,0,0,karaoke,{\k44}Hey{\k22}~{\k22}~{\k22}~ {\k39}I{\k79}~
+Comment: 1,0:02:15.93,0:02:17.35,Default,,0,0,0,karaoke,{\k79}Oh{\k52}~
+Comment: 1,0:02:17.34,0:02:19.16,Default,,0,0,0,karaoke,{\k35}I’m {\k30}still {\k17}a{\k22}~{\k66}live
+Comment: 1,0:02:19.15,0:02:21.54,Default,,0,0,0,karaoke,{\k61}Yeah{\k22}~{\k145}~
+Comment: 1,0:02:22.59,0:02:25.65,Default,,0,0,0,karaoke,{\k61}Ah {\k233}yeah
+Comment: 1,0:02:28.33,0:02:29.97,Default,,0,0,0,karaoke,{\k39}Yeah {\k30}yeah {\k17}yeah{\k66}~
+Comment: 1,0:02:31.02,0:02:32.53,Default,,0,0,0,karaoke,{\k13}Oh{\k17}~{\k110}~
+Comment: 1,0:02:34.81,0:02:39.59,Default,,0,0,0,karaoke,{\k163}Oh{\k17}~{\k17}~{\k17}~{\k22}~{\k229}~
+Comment: 1,0:02:44.69,0:02:45.98,Default,,0,0,0,karaoke,{\k30}Is {\k35}some{\k22}thing {\k30}wrong?
+Comment: 1,0:02:45.97,0:02:47.48,Default,,0,0,0,karaoke,{\k17}She {\k22}sai{\k39}~{\k61}~d
+Comment: 1,0:02:48.00,0:02:50.09,Default,,0,0,0,karaoke,{\k8}O{\k30}~f {\k39}course {\k30}there {\k88}is
+Comment: 1,0:02:50.65,0:02:51.90,Default,,0,0,0,karaoke,{\k35}You’re {\k30}still {\k22}a{\k26}live
+Comment: 1,0:02:51.84,0:02:53.26,Default,,0,0,0,karaoke,{\k22}She {\k17}sai{\k52}~{\k22}~{\k17}~d
+Comment: 1,0:02:53.21,0:02:56.09,Default,,0,0,0,karaoke,{\k35}Oh {\k17}and {\k17}do {\k22}I {\k13}de{\k39}serve {\k22}to {\k110}be?
+Comment: 1,0:02:56.74,0:02:58.87,Default,,0,0,0,karaoke,{\k17}Is {\k35}that {\k22}the {\k39}ques{\k88}tion?
+Comment: 1,0:02:59.65,0:03:01.43,Default,,0,0,0,karaoke,{\k22}And {\k44}if {\k22}so{\k17}~{\k61}~
+Comment: 1,0:03:01.41,0:03:03.01,Default,,0,0,0,karaoke,{\k35}If {\k17}so{\k26}~{\k70}~
+Comment: 1,0:03:03.00,0:03:04.51,Default,,0,0,0,karaoke,{\k22}Who {\k52}an{\k66}swers?
+Comment: 1,0:03:04.50,0:03:06.37,Default,,0,0,0,karaoke,{\k22}Who {\k52}an{\k70}swe{\k30}~rs?
+Comment: 1,0:03:06.36,0:03:09.28,Default,,0,0,0,karaoke,{\k70}I{\k75}~ {\k88}oh{\k48}~
+Comment: 1,0:03:09.22,0:03:11.04,Default,,0,0,0,karaoke,{\k39}I’m {\k35}still {\k17}a{\k22}~{\k57}live
+Comment: 1,0:03:11.03,0:03:13.60,Default,,0,0,0,karaoke,{\k52}Hey{\k22}~{\k22}~{\k17}~ {\k35}I{\k30}~{\k66}~
+Comment: 1,0:03:13.59,0:03:15.10,Default,,0,0,0,karaoke,{\k92}Oh{\k48}~
+Comment: 1,0:03:15.05,0:03:16.87,Default,,0,0,0,karaoke,{\k35}I’m {\k30}still {\k17}a{\k22}~{\k66}live
+Comment: 1,0:03:16.81,0:03:19.34,Default,,0,0,0,karaoke,{\k48}Hey{\k22}~{\k22}~{\k17}~ {\k30}I{\k35}~{\k66}~
+Comment: 1,0:03:19.33,0:03:20.79,Default,,0,0,0,karaoke,{\k83}Oh{\k52}~
+Comment: 1,0:03:20.74,0:03:22.56,Default,,0,0,0,karaoke,{\k35}I’m {\k30}still {\k17}a{\k22}~{\k66}live
+Comment: 1,0:03:22.55,0:03:24.81,Default,,0,0,0,karaoke,{\k44}Yeah{\k17}~{\k17}~{\k22}~ {\k30}I{\k83}~
+Comment: 1,0:03:24.84,0:03:27.94,Default,,0,0,0,karaoke,{\k39}Oh{\k39}~ {\k30}I’m {\k13}still {\k13}a{\k26}li{\k79}~{\k57}~ve
+Comment: 1,0:03:27.93,0:03:31.21,Default,,0,0,0,karaoke,{\k17}Yeah {\k17}yeah {\k17}yeah {\k22}yeah {\k242}yeah
+Comment: 1,0:03:50.65,0:03:52.43,Default,,0,0,0,karaoke,{\k44}Wel{\k39}co{\k83}~me
+Comment: 1,0:03:53.47,0:03:55.43,Default,,0,0,0,karaoke,{\k48}Yeah {\k35}oh{\k101}~
+Comment: 1,0:03:55.63,0:03:58.03,Default,,0,0,0,karaoke,{\k17}Uh{\k35}~ {\k52}wel{\k39}co{\k83}~me
+Comment: 1,0:03:58.90,0:04:00.85,Default,,0,0,0,karaoke,{\k52}Yeah {\k39}oh{\k57}~{\k35}~
+Comment: 1,0:04:00.84,0:04:04.47,Default,,0,0,0,karaoke,{\k48}Yeah {\k35}yeah {\k35}yeah {\k233}yeah
+Comment: 1,0:04:13.19,0:04:15.59,Default,,0,0,0,karaoke,{\k229}Ah
+Comment: 1,0:04:18.80,0:04:19.16,Default,,0,0,0,karaoke,{\k26}Oh
+Dialogue: 1,0:00:35.46,0:00:38.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}So{\k136}~n {\k17}she {\k57}said
+Dialogue: 1,0:00:38.10,0:00:41.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Have {\k17}I {\k22}got {\k17}a {\k17}lit{\k22}tle {\k17}sto{\k22}ry {\k17}for {\k17}you{\k83}~
+Dialogue: 1,0:00:42.29,0:00:45.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What {\k30}you {\k61}thought {\k17}was {\k17}your {\k22}dad{\k79}dy
+Dialogue: 1,0:00:45.21,0:00:48.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Was {\k8}no{\k79}thin’ {\k13}but {\k79}a
+Dialogue: 1,0:00:48.03,0:00:50.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}While {\k17}you {\k22}were {\k17}sit{\k44}tin’
+Dialogue: 1,0:00:49.93,0:00:54.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Home {\k17}a{\k22}lo{\k30}~ne {\k22}at {\k44}age {\k57}thir{\k83}teen
+Dialogue: 1,0:00:54.60,0:00:58.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Your {\k48}real {\k17}dad{\k22}dy {\k22}was {\k39}dy{\k97}in’
+Dialogue: 1,0:00:57.73,0:00:59.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Sor{\k17}ry {\k22}you {\k17}di{\k13}d{\k30}~n’t
+Dialogue: 1,0:00:59.06,0:01:01.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}See {\k17}hi{\k61}~m
+Dialogue: 1,0:01:00.69,0:01:04.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k70}I’m {\k22}gla{\k52}~d {\k26}we {\k17}ta{\k79}~lked
+Dialogue: 1,0:01:04.40,0:01:07.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh{\k22}~ {\k39}I{\k30}~{\k66}~
+Dialogue: 1,0:01:06.43,0:01:08.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k88}Oh{\k48}~
+Dialogue: 1,0:01:07.88,0:01:10.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I’m {\k35}still {\k17}a{\k22}~{\k57}live
+Dialogue: 1,0:01:09.69,0:01:13.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hey{\k22}~{\k22}~{\k17}~ {\k44}I{\k26}~{\k70}~
+Dialogue: 1,0:01:12.34,0:01:14.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k88}Oh{\k44}~
+Dialogue: 1,0:01:13.75,0:01:16.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I’m {\k35}still {\k17}a{\k22}~{\k61}live
+Dialogue: 1,0:01:15.60,0:01:19.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hey{\k22}~{\k17}~{\k22}~ {\k44}I{\k30}~{\k66}~
+Dialogue: 1,0:01:18.25,0:01:20.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k97}Oh{\k44}~
+Dialogue: 1,0:01:19.75,0:01:22.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I’m {\k35}still {\k13}a{\k26}~{\k70}live
+Dialogue: 1,0:01:21.65,0:01:26.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Hey{\k26}~ {\k220}oh{\k22}~{\k79}~
+Dialogue: 1,0:01:26.72,0:01:30.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Oh {\k17}she {\k39}walks {\k39}slow{\k83}ly
+Dialogue: 1,0:01:29.59,0:01:33.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A{\k22}cross {\k22}a {\k30}young {\k57}man’s {\k26}roo{\k114}~m
+Dialogue: 1,0:01:33.60,0:01:36.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She {\k17}sai{\k39}~d {\k17}I’m {\k22}rea{\k35}dy{\k66}~
+Dialogue: 1,0:01:36.47,0:01:38.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}For {\k48}you{\k79}~
+Dialogue: 1,0:01:38.90,0:01:41.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Why {\k17}I {\k17}can’t {\k17}re{\k17}mem{\k44}ber
+Dialogue: 1,0:01:40.84,0:01:45.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k35}ny{\k57}thing {\k22}to {\k35}this {\k35}ve{\k22}ry {\k17}day{\k83}~
+Dialogue: 1,0:01:45.51,0:01:47.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cept {\k13}the {\k92}look
+Dialogue: 1,0:01:47.85,0:01:51.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}The {\k39}loo{\k30}~{\k70}~k {\k61}oh
+Dialogue: 1,0:01:50.10,0:01:52.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k22}know {\k30}whe{\k88}~re
+Dialogue: 1,0:01:52.26,0:01:55.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Now {\k35}I {\k39}can’t {\k26}see{\k127}~
+Dialogue: 1,0:01:55.00,0:01:58.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k52}just {\k110}sta{\k30}~re
+Dialogue: 1,0:01:57.25,0:01:59.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}I{\k39}~
+Dialogue: 1,0:01:58.66,0:02:01.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I’m {\k35}still {\k13}a{\k26}~{\k66}live
+Dialogue: 1,0:02:00.51,0:02:03.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hey{\k17}~{\k22}~{\k26}~ {\k35}I{\k26}~{\k66}~
+Dialogue: 1,0:02:03.07,0:02:05.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}Oh{\k48}~
+Dialogue: 1,0:02:04.57,0:02:07.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’m {\k35}still {\k13}a{\k26}~{\k66}live
+Dialogue: 1,0:02:06.43,0:02:09.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hey{\k17}~{\k17}~{\k17}~ {\k44}I{\k26}~{\k70}~
+Dialogue: 1,0:02:08.98,0:02:11.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k88}Oh{\k52}~
+Dialogue: 1,0:02:10.48,0:02:13.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’m {\k30}still {\k17}a{\k22}~{\k70}live
+Dialogue: 1,0:02:12.34,0:02:15.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Hey{\k22}~{\k22}~{\k22}~ {\k39}I{\k79}~
+Dialogue: 1,0:02:15.03,0:02:17.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Oh{\k52}~
+Dialogue: 1,0:02:16.44,0:02:19.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’m {\k30}still {\k17}a{\k22}~{\k66}live
+Dialogue: 1,0:02:18.25,0:02:21.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Yeah{\k22}~{\k145}~
+Dialogue: 1,0:02:21.69,0:02:25.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Ah {\k233}yeah
+Dialogue: 1,0:02:27.43,0:02:29.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Yeah {\k30}yeah {\k17}yeah{\k66}~
+Dialogue: 1,0:02:30.12,0:02:32.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Oh{\k17}~{\k110}~
+Dialogue: 1,0:02:33.91,0:02:39.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k163}Oh{\k17}~{\k17}~{\k17}~{\k22}~{\k229}~
+Dialogue: 1,0:02:43.79,0:02:45.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Is {\k35}some{\k22}thing {\k30}wrong?
+Dialogue: 1,0:02:45.07,0:02:47.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}She {\k22}sai{\k39}~{\k61}~d
+Dialogue: 1,0:02:47.10,0:02:50.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}O{\k30}~f {\k39}course {\k30}there {\k88}is
+Dialogue: 1,0:02:49.75,0:02:51.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}You’re {\k30}still {\k22}a{\k26}live
+Dialogue: 1,0:02:50.94,0:02:53.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She {\k17}sai{\k52}~{\k22}~{\k17}~d
+Dialogue: 1,0:02:52.31,0:02:56.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Oh {\k17}and {\k17}do {\k22}I {\k13}de{\k39}serve {\k22}to {\k110}be?
+Dialogue: 1,0:02:55.84,0:02:58.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Is {\k35}that {\k22}the {\k39}ques{\k88}tion?
+Dialogue: 1,0:02:58.75,0:03:01.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k44}if {\k22}so{\k17}~{\k61}~
+Dialogue: 1,0:03:00.51,0:03:03.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k17}so{\k26}~{\k70}~
+Dialogue: 1,0:03:02.10,0:03:04.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Who {\k52}an{\k66}swers?
+Dialogue: 1,0:03:03.60,0:03:06.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Who {\k52}an{\k70}swe{\k30}~rs?
+Dialogue: 1,0:03:05.46,0:03:09.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}I{\k75}~ {\k88}oh{\k48}~
+Dialogue: 1,0:03:08.32,0:03:11.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I’m {\k35}still {\k17}a{\k22}~{\k57}live
+Dialogue: 1,0:03:10.13,0:03:13.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hey{\k22}~{\k22}~{\k17}~ {\k35}I{\k30}~{\k66}~
+Dialogue: 1,0:03:12.69,0:03:15.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}Oh{\k48}~
+Dialogue: 1,0:03:14.15,0:03:16.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’m {\k30}still {\k17}a{\k22}~{\k66}live
+Dialogue: 1,0:03:15.91,0:03:19.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hey{\k22}~{\k22}~{\k17}~ {\k30}I{\k35}~{\k66}~
+Dialogue: 1,0:03:18.43,0:03:20.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}Oh{\k52}~
+Dialogue: 1,0:03:19.84,0:03:22.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’m {\k30}still {\k17}a{\k22}~{\k66}live
+Dialogue: 1,0:03:21.65,0:03:24.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Yeah{\k17}~{\k17}~{\k22}~ {\k30}I{\k83}~
+Dialogue: 1,0:03:23.94,0:03:27.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Oh{\k39}~ {\k30}I’m {\k13}still {\k13}a{\k26}li{\k79}~{\k57}~ve
+Dialogue: 1,0:03:27.03,0:03:31.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Yeah {\k17}yeah {\k17}yeah {\k22}yeah {\k242}yeah
+Dialogue: 1,0:03:49.75,0:03:52.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Wel{\k39}co{\k83}~me
+Dialogue: 1,0:03:52.57,0:03:55.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Yeah {\k35}oh{\k101}~
+Dialogue: 1,0:03:54.73,0:03:58.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Uh{\k35}~ {\k52}wel{\k39}co{\k83}~me
+Dialogue: 1,0:03:58.00,0:04:00.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Yeah {\k39}oh{\k57}~{\k35}~
+Dialogue: 1,0:03:59.94,0:04:04.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Yeah {\k35}yeah {\k35}yeah {\k233}yeah
+Dialogue: 1,0:04:12.29,0:04:15.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k229}Ah
+Dialogue: 1,0:04:17.90,0:04:19.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Oh

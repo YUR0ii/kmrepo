@@ -1,0 +1,74 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Crystal Fair Song
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.42,0:00:01.66,Default,,0,0,0,karaoke,{\k33}C’mon {\k80}Spike!
+Comment: 1,0:00:01.69,0:00:05.42,Default,,0,0,0,karaoke,{\k26}We’ve {\k13}got {\k13}a {\k26}Crystal {\k26}Fair {\k13}to {\k13}put {\k228}together!
+Comment: 1,0:00:14.93,0:00:17.38,Default,,0,0,0,karaoke,{\k20}Prin{\k40}cess {\k26}Ca{\k40}dence {\k40}needs {\k26}our {\k40}help
+Comment: 1,0:00:17.35,0:00:20.21,Default,,0,0,0,karaoke,{\k20}Her {\k33}ma{\k26}gic {\k33}will {\k26}not {\k40}last {\k40}for{\k20}e{\k33}ver
+Comment: 1,0:00:20.24,0:00:22.09,Default,,0,0,0,karaoke,{\k26}I {\k33}think {\k26}we {\k26}can {\k33}do {\k26}it;
+Comment: 1,0:00:22.12,0:00:25.05,Default,,0,0,0,karaoke,{\k26}But {\k33}we {\k26}need {\k26}to {\k26}work {\k40}to{\k26}ge{\k73}ther.
+Comment: 1,0:00:25.08,0:00:27.26,Default,,0,0,0,karaoke,{\k33}We {\k33}have {\k13}to {\k26}get {\k47}this {\k53}right
+Comment: 1,0:00:27.30,0:00:29.82,Default,,0,0,0,karaoke,{\k33}Yes, {\k20}we {\k40}have {\k13}to {\k33}make {\k40}them {\k60}see
+Comment: 1,0:00:29.85,0:00:32.51,Default,,0,0,0,karaoke,{\k26}We {\k26}can {\k40}save {\k26}the {\k33}crys{\k33}tal {\k33}po{\k33}nies
+Comment: 1,0:00:32.47,0:00:35.80,Default,,0,0,0,karaoke,{\k20}With {\k33}their {\k33}his{\k26}to{\k47}ry{\k161}-y!
+Comment: 1,0:00:35.90,0:00:39.36,Default,,0,0,0,karaoke,{\k20}It {\k33}says {\k20}that {\k47}they {\k53}liked {\k33}jous{\k127}ting!
+Comment: 1,0:00:40.13,0:00:44.20,Default,,0,0,0,karaoke,{\k20}They {\k33}flew {\k13}a {\k40}flag {\k20}of {\k33}ma{\k47}ny {\k188}hues.
+Comment: 1,0:00:44.30,0:00:47.90,Default,,0,0,0,karaoke,{\k33}Made {\k33}sweets {\k20}with {\k47}crys{\k60}tal {\k26}ber{\k127}ries.
+Comment: 1,0:00:48.67,0:00:52.20,Default,,0,0,0,karaoke,{\k26}They {\k33}had {\k20}a {\k33}pet{\k20}ting {\k33}zoo {\k26}with {\k26}ti{\k47}ny {\k73}ewes.
+Comment: 1,0:00:52.16,0:00:54.21,Default,,0,0,0,karaoke,{\k26}Oh {\k26}we {\k26}have {\k13}to {\k26}get {\k40}this {\k33}right,
+Comment: 1,0:00:54.25,0:00:56.50,Default,,0,0,0,karaoke,{\k33}Yes, {\k26}we {\k26}have {\k13}to {\k26}make {\k33}them {\k53}see
+Comment: 1,0:00:56.53,0:00:58.65,Default,,0,0,0,karaoke,{\k20}We {\k20}can {\k33}save {\k26}the {\k26}crys{\k26}tal {\k26}po{\k20}nies
+Comment: 1,0:00:58.62,0:01:01.34,Default,,0,0,0,karaoke,{\k26}With {\k20}their {\k33}his{\k26}to{\k33}ry-{\k120}y!
+Comment: 1,0:01:01.51,0:01:05.71,Default,,0,0,0,karaoke,{\k26}There {\k33}was {\k20}a {\k33}crys{\k26}tal {\k26}flu{\k53}gel{\k188}horn,
+Comment: 1,0:01:05.81,0:01:09.81,Default,,0,0,0,karaoke,{\k33}That {\k26}eve{\k20}ry{\k33}po{\k20}ny {\k33}liked {\k26}to{\k20}-o {\k174}play
+Comment: 1,0:01:10.45,0:01:13.57,Default,,0,0,0,karaoke,{\k20}And {\k20}the {\k33}crys{\k26}tal {\k33}king{\k26}dom {\k20}an{\k120}them,
+Comment: 1,0:01:13.60,0:01:17.80,Default,,0,0,0,karaoke,{\k26}Can {\k20}you {\k40}learn {\k53}it {\k53}in {\k20}a {\k33}da{\k47}-a{\k114}-ay?
+Comment: 1,0:01:17.84,0:01:19.95,Default,,0,0,0,karaoke,{\k33}Oh {\k20}we {\k33}have {\k13}to {\k26}get {\k40}this {\k33}right,
+Comment: 1,0:01:19.99,0:01:22.17,Default,,0,0,0,karaoke,{\k26}Yes, {\k26}we {\k26}have {\k13}to {\k26}make {\k33}them {\k53}see
+Comment: 1,0:01:22.21,0:01:26.41,Default,,0,0,0,karaoke,{\k20}We {\k26}can {\k87}save {\k20}the {\k80}crys{\k26}tal {\k33}po{\k114}nies.
+Comment: 1,0:01:26.44,0:01:35.14,Default,,0,0,0,karaoke,{\k26}With {\k33}their {\k107}his{\k80}to{\k26}-o-{\k584}ry!
+Comment: 1,0:01:37.60,0:01:39.44,Default,,0,0,0,karaoke,{\k26}It {\k26}looks {\k120}amazing!
+Comment: 1,0:01:39.55,0:01:40.18,Default,,0,0,0,karaoke,{\k13}I {\k13}don’t {\k13}know {\k13}how
+Comment: 1,0:01:40.15,0:01:41.53,Default,,0,0,0,karaoke,{\k13}I {\k13}could {\k13}have {\k13}done {\k13}this {\k26}without {\k33}you.
+Dialogue: 1,0:00:00.00,0:00:01.66,Default,,0,0,0,fx,{\k48\fad(300,200)}{\k33}C’mon {\k80}Spike!
+Dialogue: 1,0:00:00.79,0:00:05.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’ve {\k13}got {\k13}a {\k26}Crystal {\k26}Fair {\k13}to {\k13}put {\k228}together!
+Dialogue: 1,0:00:14.03,0:00:17.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Prin{\k40}cess {\k26}Ca{\k40}dence {\k40}needs {\k26}our {\k40}help
+Dialogue: 1,0:00:16.45,0:00:20.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Her {\k33}ma{\k26}gic {\k33}will {\k26}not {\k40}last {\k40}for{\k20}e{\k33}ver
+Dialogue: 1,0:00:19.34,0:00:22.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k33}think {\k26}we {\k26}can {\k33}do {\k26}it;
+Dialogue: 1,0:00:21.22,0:00:25.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k33}we {\k26}need {\k26}to {\k26}work {\k40}to{\k26}ge{\k73}ther.
+Dialogue: 1,0:00:24.18,0:00:27.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}We {\k33}have {\k13}to {\k26}get {\k47}this {\k53}right
+Dialogue: 1,0:00:26.40,0:00:29.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Yes, {\k20}we {\k40}have {\k13}to {\k33}make {\k40}them {\k60}see
+Dialogue: 1,0:00:28.95,0:00:32.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We {\k26}can {\k40}save {\k26}the {\k33}crys{\k33}tal {\k33}po{\k33}nies
+Dialogue: 1,0:00:31.57,0:00:35.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}With {\k33}their {\k33}his{\k26}to{\k47}ry{\k161}-y!
+Dialogue: 1,0:00:35.00,0:00:39.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It {\k33}says {\k20}that {\k47}they {\k53}liked {\k33}jous{\k127}ting!
+Dialogue: 1,0:00:39.23,0:00:44.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}They {\k33}flew {\k13}a {\k40}flag {\k20}of {\k33}ma{\k47}ny {\k188}hues.
+Dialogue: 1,0:00:43.40,0:00:47.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Made {\k33}sweets {\k20}with {\k47}crys{\k60}tal {\k26}ber{\k127}ries.
+Dialogue: 1,0:00:47.77,0:00:52.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They {\k33}had {\k20}a {\k33}pet{\k20}ting {\k33}zoo {\k26}with {\k26}ti{\k47}ny {\k73}ewes.
+Dialogue: 1,0:00:51.26,0:00:54.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Oh {\k26}we {\k26}have {\k13}to {\k26}get {\k40}this {\k33}right,
+Dialogue: 1,0:00:53.35,0:00:56.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Yes, {\k26}we {\k26}have {\k13}to {\k26}make {\k33}them {\k53}see
+Dialogue: 1,0:00:55.63,0:00:58.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}We {\k20}can {\k33}save {\k26}the {\k26}crys{\k26}tal {\k26}po{\k20}nies
+Dialogue: 1,0:00:57.72,0:01:01.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}With {\k20}their {\k33}his{\k26}to{\k33}ry-{\k120}y!
+Dialogue: 1,0:01:00.61,0:01:05.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}There {\k33}was {\k20}a {\k33}crys{\k26}tal {\k26}flu{\k53}gel{\k188}horn,
+Dialogue: 1,0:01:04.91,0:01:09.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}That {\k26}eve{\k20}ry{\k33}po{\k20}ny {\k33}liked {\k26}to{\k20}-o {\k174}play
+Dialogue: 1,0:01:09.55,0:01:13.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}the {\k33}crys{\k26}tal {\k33}king{\k26}dom {\k20}an{\k120}them,
+Dialogue: 1,0:01:12.70,0:01:17.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Can {\k20}you {\k40}learn {\k53}it {\k53}in {\k20}a {\k33}da{\k47}-a{\k114}-ay?
+Dialogue: 1,0:01:16.94,0:01:19.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Oh {\k20}we {\k33}have {\k13}to {\k26}get {\k40}this {\k33}right,
+Dialogue: 1,0:01:19.09,0:01:22.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Yes, {\k26}we {\k26}have {\k13}to {\k26}make {\k33}them {\k53}see
+Dialogue: 1,0:01:21.31,0:01:26.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}We {\k26}can {\k87}save {\k20}the {\k80}crys{\k26}tal {\k33}po{\k114}nies.
+Dialogue: 1,0:01:25.54,0:01:35.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}With {\k33}their {\k107}his{\k80}to{\k26}-o-{\k584}ry!
+Dialogue: 1,0:01:36.70,0:01:39.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It {\k26}looks {\k120}amazing!
+Dialogue: 1,0:01:38.65,0:01:40.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k13}don’t {\k13}know {\k13}how
+Dialogue: 1,0:01:39.25,0:01:41.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k13}could {\k13}have {\k13}done {\k13}this {\k26}without {\k33}you.

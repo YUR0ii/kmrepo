@@ -1,0 +1,112 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Santé
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.78,0:00:14.20,Default,,0,0,0,karaoke,{\k20}À {\k12}ceux {\k12}qui {\k20}n’en {\k32}ont {\k134}pas
+Comment: 1,0:00:16.91,0:00:18.60,Default,,0,0,0,karaoke,{\k20}À {\k20}ceux {\k12}qui {\k20}n’en {\k28}ont {\k57}pas
+Comment: 1,0:00:18.87,0:00:21.34,Default,,0,0,0,karaoke,{\k40}Ro{\k93}sa, {\k36}Ro{\k65}sa
+Comment: 1,0:00:21.85,0:00:24.11,Default,,0,0,0,karaoke,{\k20}Quand {\k24}on {\k20}fout {\k20}l’bor{\k32}del, {\k12}tu {\k20}net{\k65}toies
+Comment: 1,0:00:24.17,0:00:26.64,Default,,0,0,0,karaoke,{\k28}Et {\k101}toi, {\k32}Al{\k73}bert
+Comment: 1,0:00:27.07,0:00:29.29,Default,,0,0,0,karaoke,{\k20}Quand {\k24}on {\k28}trinque, {\k8}tu {\k24}ra{\k24}masses {\k16}les {\k65}verres
+Comment: 1,0:00:29.47,0:00:31.73,Default,,0,0,0,karaoke,{\k20}Cé{\k101}line, {\k28}’ba{\k65}taire
+Comment: 1,0:00:32.29,0:00:34.55,Default,,0,0,0,karaoke,{\k20}Toi, {\k24}tu {\k20}t’prends {\k16}des {\k32}vestes {\k12}au {\k32}ves{\k57}tiaire
+Comment: 1,0:00:34.61,0:00:37.08,Default,,0,0,0,karaoke,{\k32}Ar{\k101}lette, {\k28}ar{\k20}rête{\k53}~
+Comment: 1,0:00:37.34,0:00:39.20,Default,,0,0,0,karaoke,{\k12}Toi, {\k28}la {\k28}fête, {\k12}tu {\k20}la {\k24}passes {\k20}aux {\k16}toi{\k12}lettes
+Comment: 1,0:00:39.18,0:00:42.05,Default,,0,0,0,karaoke,{\k16}Et {\k12}si {\k20}on {\k16}cé{\k20}lé{\k36}brait {\k16}ceux {\k24}qui {\k16}n’cé{\k16}lè{\k24}brent {\k57}pas
+Comment: 1,0:00:43.38,0:00:47.27,Default,,0,0,0,karaoke,{\k16}Pour {\k36}une {\k12}fois{\k20}~ {\k16}j’ai{\k8}me{\k20}rais {\k20}le{\k12}ver {\k16}mon{\k8}~ {\k36}verre {\k20}à {\k20}ceux {\k12}qui {\k20}n’en {\k12}ont{\k16}~ {\k53}pas
+Comment: 1,0:00:48.23,0:00:51.47,Default,,0,0,0,karaoke,{\k20}À {\k20}ceux {\k16}qui {\k16}n’en {\k28}ont {\k212}pas
+Comment: 1,0:00:59.89,0:01:01.54,Default,,0,0,0,karaoke,{\k20}Quoi {\k20}les {\k20}bonnes {\k24}ma{\k69}nières?
+Comment: 1,0:01:01.85,0:01:02.97,Default,,0,0,0,karaoke,{\k20}Pour{\k24}quoi {\k8}j’fe{\k16}rais {\k20}sem{\k12}blant?
+Comment: 1,0:01:02.95,0:01:05.09,Default,,0,0,0,karaoke,{\k20}Toute {\k24}fa{\k12}çon, {\k8}elle {\k20}est {\k20}pa{\k24}yée {\k16}pour {\k32}le {\k24}faire
+Comment: 1,0:01:05.07,0:01:06.76,Default,,0,0,0,karaoke,{\k28}Tu {\k24}t’prends {\k16}pour {\k20}ma {\k69}mère?
+Comment: 1,0:01:06.83,0:01:08.72,Default,,0,0,0,karaoke,{\k24}Dans {\k16}une {\k24}heure, {\k28}j’re{\k24}viens, {\k16}qu’ce {\k28}soit {\k16}propre
+Comment: 1,0:01:08.70,0:01:10.35,Default,,0,0,0,karaoke,{\k16}Qu’on {\k24}puisse {\k12}y {\k28}man{\k16}ger {\k28}par {\k28}terre
+Comment: 1,0:01:10.33,0:01:11.90,Default,,0,0,0,karaoke,{\k24}Trois {\k24}heures {\k20}que {\k24}j’at{\k53}tends
+Comment: 1,0:01:11.96,0:01:13.90,Default,,0,0,0,karaoke,{\k28}Fran{\k32}ch’ment, {\k12}ils {\k24}les {\k24}fa{\k20}briquent {\k20}ou {\k20}quoi?
+Comment: 1,0:01:13.88,0:01:15.53,Default,,0,0,0,karaoke,{\k12}Heu{\k24}reu{\k28}s’ment {\k20}qu’c’est {\k20}que {\k28}deux {\k20}verres
+Comment: 1,0:01:15.51,0:01:17.94,Default,,0,0,0,karaoke,{\k16}Ap{\k16}pelle-{\k20}moi {\k16}ton {\k32}res{\k32}pon{\k24}sable {\k20}et {\k20}fais {\k32}vite
+Comment: 1,0:01:17.96,0:01:21.12,Default,,0,0,0,karaoke,{\k20}Elle {\k12}pour{\k20}rait {\k16}se {\k16}fi{\k32}nir {\k32}comme {\k44}ça, {\k20}ta {\k28}car{\k61}rière
+Comment: 1,0:01:21.18,0:01:23.97,Default,,0,0,0,karaoke,{\k28}Oui, {\k12}cé{\k20}lé{\k40}brons {\k12}ceux {\k24}qui {\k12}n’cé{\k16}lè{\k28}brent {\k73}pas
+Comment: 1,0:01:24.81,0:01:29.23,Default,,0,0,0,karaoke,{\k28}En{\k20}core {\k32}une {\k20}fois{\k12}~, {\k20}j’ai{\k16}m’rais{\k8}~ {\k20}le{\k16}ver {\k16}mon{\k16}~ {\k32}verre {\k16}à {\k16}ceux {\k12}qui {\k24}n’en {\k28}ont {\k73}pas
+Comment: 1,0:01:29.99,0:01:33.15,Default,,0,0,0,karaoke,{\k20}À {\k20}ceux {\k12}qui {\k16}n’en {\k12}ont{\k20}~ {\k203}pas
+Comment: 1,0:01:40.43,0:01:43.83,Default,,0,0,0,karaoke,{\k24}À {\k16}ceux {\k16}qui {\k20}n’en {\k20}ont {\k232}pas
+Comment: 1,0:01:52.91,0:01:55.09,Default,,0,0,0,karaoke,{\k28}Frot{\k101}ter, {\k28}frot{\k48}ter
+Comment: 1,0:01:56.17,0:01:57.70,Default,,0,0,0,karaoke,{\k24}Mieux {\k20}vaut {\k24}ne {\k24}pas {\k48}s’y
+Comment: 1,0:01:58.08,0:02:00.55,Default,,0,0,0,karaoke,{\k28}Frot{\k106}ter, {\k28}frot{\k20}ter{\k53}~
+Comment: 1,0:02:01.43,0:02:03.24,Default,,0,0,0,karaoke,{\k20}Si {\k20}tu {\k24}n’me {\k16}con{\k24}nais {\k65}pas
+Comment: 1,0:02:03.30,0:02:05.69,Default,,0,0,0,karaoke,{\k32}Bros{\k93}ser, {\k36}bros{\k65}ser
+Comment: 1,0:02:06.44,0:02:08.13,Default,,0,0,0,karaoke,{\k20}Tu {\k20}pour{\k20}ras {\k24}tou{\k24}jours {\k48}te
+Comment: 1,0:02:08.52,0:02:10.87,Default,,0,0,0,karaoke,{\k32}Bros{\k97}ser, {\k32}bros{\k61}ser
+Comment: 1,0:02:11.62,0:02:13.40,Default,,0,0,0,karaoke,{\k20}Si {\k16}tu {\k20}n’me {\k28}res{\k24}pec{\k20}tes {\k36}pas
+Comment: 1,0:02:13.38,0:02:16.13,Default,,0,0,0,karaoke,{\k28}Oui, {\k12}cé{\k24}lé{\k36}brons {\k16}ceux {\k20}qui {\k12}n’cé{\k20}lè{\k28}brent {\k65}pas
+Comment: 1,0:02:17.01,0:02:21.18,Default,,0,0,0,karaoke,{\k28}En{\k20}core {\k32}une {\k16}fois{\k16}~, {\k20}j’ai{\k12}m’rais{\k12}~ {\k20}le{\k16}ver {\k16}mon{\k16}~ {\k28}verre {\k20}à {\k16}ceux {\k12}qui {\k20}n’en {\k12}ont{\k16}~ {\k53}pas
+Comment: 1,0:02:22.18,0:02:25.34,Default,,0,0,0,karaoke,{\k20}À {\k16}ceux {\k16}qui {\k12}n’en {\k12}ont{\k20}~ {\k207}pas
+Comment: 1,0:02:34.62,0:02:37.01,Default,,0,0,0,karaoke,{\k12}Pi{\k32}lote {\k24}d’a{\k20}vion {\k20}ou {\k28}in{\k20}fir{\k69}mière
+Comment: 1,0:02:37.07,0:02:39.58,Default,,0,0,0,karaoke,{\k20}Chauf{\k24}feur {\k16}de {\k20}ca{\k32}mion {\k8}ou {\k12}hô{\k24}tesse {\k16}de {\k65}l’air
+Comment: 1,0:02:39.92,0:02:41.98,Default,,0,0,0,karaoke,{\k20}Bou{\k36}lan{\k12}ger {\k20}ou {\k20}ma{\k24}rin-{\k20}pê{\k40}cheur
+Comment: 1,0:02:41.96,0:02:44.67,Default,,0,0,0,karaoke,{\k32}Un {\k24}verre {\k24}aux {\k28}cham{\k28}pions {\k24}des {\k28}pires {\k16}ho{\k53}raires
+Comment: 1,0:02:44.69,0:02:47.36,Default,,0,0,0,karaoke,{\k20}Aux {\k24}jeunes {\k20}pa{\k32}rents {\k32}ber{\k16}cés {\k24}par {\k20}les {\k65}pleurs
+Comment: 1,0:02:47.59,0:02:49.97,Default,,0,0,0,karaoke,{\k16}Aux {\k24}in{\k28}som{\k28}niaques {\k20}de {\k24}pro{\k24}fes{\k61}sion
+Comment: 1,0:02:50.24,0:02:52.58,Default,,0,0,0,karaoke,{\k16}Et {\k20}tous {\k16}ceux {\k16}qui {\k28}souffrent {\k20}de {\k28}peine {\k16}de {\k24}cœur{\k16}~{\k20}~
+Comment: 1,0:02:52.57,0:02:56.66,Default,,0,0,0,karaoke,{\k16}Qui {\k16}n’ont {\k32}pas {\k32}l’cœur {\k32}aux {\k16}cé{\k12}lé{\k36}bra{\k203}tions
+Comment: 1,0:03:03.00,0:03:05.35,Default,,0,0,0,karaoke,{\k16}Qui {\k20}n’ont {\k28}pas {\k28}l’cœur {\k36}aux {\k12}cé{\k16}lé{\k32}bra{\k32}tions
+Dialogue: 1,0:00:10.88,0:00:14.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}À {\k12}ceux {\k12}qui {\k20}n’en {\k32}ont {\k134}pas
+Dialogue: 1,0:00:16.01,0:00:18.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}À {\k20}ceux {\k12}qui {\k20}n’en {\k28}ont {\k57}pas
+Dialogue: 1,0:00:17.97,0:00:21.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Ro{\k93}sa, {\k36}Ro{\k65}sa
+Dialogue: 1,0:00:20.95,0:00:24.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Quand {\k24}on {\k20}fout {\k20}l’bor{\k32}del, {\k12}tu {\k20}net{\k65}toies
+Dialogue: 1,0:00:23.27,0:00:26.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Et {\k101}toi, {\k32}Al{\k73}bert
+Dialogue: 1,0:00:26.17,0:00:29.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Quand {\k24}on {\k28}trinque, {\k8}tu {\k24}ra{\k24}masses {\k16}les {\k65}verres
+Dialogue: 1,0:00:28.57,0:00:31.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Cé{\k101}line, {\k28}’ba{\k65}taire
+Dialogue: 1,0:00:31.39,0:00:34.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Toi, {\k24}tu {\k20}t’prends {\k16}des {\k32}vestes {\k12}au {\k32}ves{\k57}tiaire
+Dialogue: 1,0:00:33.71,0:00:37.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Ar{\k101}lette, {\k28}ar{\k20}rête{\k53}~
+Dialogue: 1,0:00:36.44,0:00:39.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Toi, {\k28}la {\k28}fête, {\k12}tu {\k20}la {\k24}passes {\k20}aux {\k16}toi{\k12}lettes
+Dialogue: 1,0:00:38.28,0:00:42.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Et {\k12}si {\k20}on {\k16}cé{\k20}lé{\k36}brait {\k16}ceux {\k24}qui {\k16}n’cé{\k16}lè{\k24}brent {\k57}pas
+Dialogue: 1,0:00:42.48,0:00:47.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Pour {\k36}une {\k12}fois{\k20}~ {\k16}j’ai{\k8}me{\k20}rais {\k20}le{\k12}ver {\k16}mon{\k8}~ {\k36}verre {\k20}à {\k20}ceux {\k12}qui {\k20}n’en {\k12}ont{\k16}~ {\k53}pas
+Dialogue: 1,0:00:47.33,0:00:51.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}À {\k20}ceux {\k16}qui {\k16}n’en {\k28}ont {\k212}pas
+Dialogue: 1,0:00:58.99,0:01:01.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Quoi {\k20}les {\k20}bonnes {\k24}ma{\k69}nières?
+Dialogue: 1,0:01:00.95,0:01:02.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Pour{\k24}quoi {\k8}j’fe{\k16}rais {\k20}sem{\k12}blant?
+Dialogue: 1,0:01:02.05,0:01:05.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Toute {\k24}fa{\k12}çon, {\k8}elle {\k20}est {\k20}pa{\k24}yée {\k16}pour {\k32}le {\k24}faire
+Dialogue: 1,0:01:04.17,0:01:06.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Tu {\k24}t’prends {\k16}pour {\k20}ma {\k69}mère?
+Dialogue: 1,0:01:05.93,0:01:08.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Dans {\k16}une {\k24}heure, {\k28}j’re{\k24}viens, {\k16}qu’ce {\k28}soit {\k16}propre
+Dialogue: 1,0:01:07.80,0:01:10.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Qu’on {\k24}puisse {\k12}y {\k28}man{\k16}ger {\k28}par {\k28}terre
+Dialogue: 1,0:01:09.43,0:01:11.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Trois {\k24}heures {\k20}que {\k24}j’at{\k53}tends
+Dialogue: 1,0:01:11.06,0:01:13.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Fran{\k32}ch’ment, {\k12}ils {\k24}les {\k24}fa{\k20}briquent {\k20}ou {\k20}quoi?
+Dialogue: 1,0:01:12.98,0:01:15.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Heu{\k24}reu{\k28}s’ment {\k20}qu’c’est {\k20}que {\k28}deux {\k20}verres
+Dialogue: 1,0:01:14.61,0:01:17.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ap{\k16}pelle-{\k20}moi {\k16}ton {\k32}res{\k32}pon{\k24}sable {\k20}et {\k20}fais {\k32}vite
+Dialogue: 1,0:01:17.06,0:01:21.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Elle {\k12}pour{\k20}rait {\k16}se {\k16}fi{\k32}nir {\k32}comme {\k44}ça, {\k20}ta {\k28}car{\k61}rière
+Dialogue: 1,0:01:20.28,0:01:23.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Oui, {\k12}cé{\k20}lé{\k40}brons {\k12}ceux {\k24}qui {\k12}n’cé{\k16}lè{\k28}brent {\k73}pas
+Dialogue: 1,0:01:23.91,0:01:29.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}En{\k20}core {\k32}une {\k20}fois{\k12}~, {\k20}j’ai{\k16}m’rais{\k8}~ {\k20}le{\k16}ver {\k16}mon{\k16}~ {\k32}verre {\k16}à {\k16}ceux {\k12}qui {\k24}n’en {\k28}ont {\k73}pas
+Dialogue: 1,0:01:29.09,0:01:33.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}À {\k20}ceux {\k12}qui {\k16}n’en {\k12}ont{\k20}~ {\k203}pas
+Dialogue: 1,0:01:39.53,0:01:43.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}À {\k16}ceux {\k16}qui {\k20}n’en {\k20}ont {\k232}pas
+Dialogue: 1,0:01:52.01,0:01:55.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Frot{\k101}ter, {\k28}frot{\k48}ter
+Dialogue: 1,0:01:55.27,0:01:57.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Mieux {\k20}vaut {\k24}ne {\k24}pas {\k48}s’y
+Dialogue: 1,0:01:57.18,0:02:00.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Frot{\k106}ter, {\k28}frot{\k20}ter{\k53}~
+Dialogue: 1,0:02:00.53,0:02:03.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Si {\k20}tu {\k24}n’me {\k16}con{\k24}nais {\k65}pas
+Dialogue: 1,0:02:02.40,0:02:05.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Bros{\k93}ser, {\k36}bros{\k65}ser
+Dialogue: 1,0:02:05.54,0:02:08.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Tu {\k20}pour{\k20}ras {\k24}tou{\k24}jours {\k48}te
+Dialogue: 1,0:02:07.62,0:02:10.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Bros{\k97}ser, {\k32}bros{\k61}ser
+Dialogue: 1,0:02:10.72,0:02:13.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Si {\k16}tu {\k20}n’me {\k28}res{\k24}pec{\k20}tes {\k36}pas
+Dialogue: 1,0:02:12.48,0:02:16.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Oui, {\k12}cé{\k24}lé{\k36}brons {\k16}ceux {\k20}qui {\k12}n’cé{\k20}lè{\k28}brent {\k65}pas
+Dialogue: 1,0:02:16.11,0:02:21.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}En{\k20}core {\k32}une {\k16}fois{\k16}~, {\k20}j’ai{\k12}m’rais{\k12}~ {\k20}le{\k16}ver {\k16}mon{\k16}~ {\k28}verre {\k20}à {\k16}ceux {\k12}qui {\k20}n’en {\k12}ont{\k16}~ {\k53}pas
+Dialogue: 1,0:02:21.28,0:02:25.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}À {\k16}ceux {\k16}qui {\k12}n’en {\k12}ont{\k20}~ {\k207}pas
+Dialogue: 1,0:02:33.72,0:02:37.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Pi{\k32}lote {\k24}d’a{\k20}vion {\k20}ou {\k28}in{\k20}fir{\k69}mière
+Dialogue: 1,0:02:36.17,0:02:39.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Chauf{\k24}feur {\k16}de {\k20}ca{\k32}mion {\k8}ou {\k12}hô{\k24}tesse {\k16}de {\k65}l’air
+Dialogue: 1,0:02:39.02,0:02:41.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Bou{\k36}lan{\k12}ger {\k20}ou {\k20}ma{\k24}rin-{\k20}pê{\k40}cheur
+Dialogue: 1,0:02:41.06,0:02:44.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Un {\k24}verre {\k24}aux {\k28}cham{\k28}pions {\k24}des {\k28}pires {\k16}ho{\k53}raires
+Dialogue: 1,0:02:43.79,0:02:47.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Aux {\k24}jeunes {\k20}pa{\k32}rents {\k32}ber{\k16}cés {\k24}par {\k20}les {\k65}pleurs
+Dialogue: 1,0:02:46.69,0:02:49.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Aux {\k24}in{\k28}som{\k28}niaques {\k20}de {\k24}pro{\k24}fes{\k61}sion
+Dialogue: 1,0:02:49.34,0:02:52.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Et {\k20}tous {\k16}ceux {\k16}qui {\k28}souffrent {\k20}de {\k28}peine {\k16}de {\k24}cœur{\k16}~{\k20}~
+Dialogue: 1,0:02:51.67,0:02:56.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Qui {\k16}n’ont {\k32}pas {\k32}l’cœur {\k32}aux {\k16}cé{\k12}lé{\k36}bra{\k203}tions
+Dialogue: 1,0:03:02.10,0:03:05.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Qui {\k20}n’ont {\k28}pas {\k28}l’cœur {\k36}aux {\k12}cé{\k16}lé{\k32}bra{\k32}tions

@@ -1,0 +1,120 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Ballad Of John And Yoko
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:04.06,0:00:06.70,Default,,0,0,0,karaoke,{\k22}Stand{\k22}ing {\k22}at {\k22}the {\k22}dock {\k22}of {\k22}South{\k33}amp{\k66}ton
+Comment: 1,0:00:07.60,0:00:10.24,Default,,0,0,0,karaoke,{\k22}Tryin’ {\k22}to {\k22}get {\k22}to {\k22}Hol{\k22}land {\k22}or {\k99}France
+Comment: 1,0:00:10.91,0:00:12.67,Default,,0,0,0,karaoke,{\k22}The {\k22}man {\k22}in {\k22}the {\k44}mac {\k33}said
+Comment: 1,0:00:12.68,0:00:14.00,Default,,0,0,0,karaoke,{\k22}You’ve {\k22}got {\k22}to {\k22}go {\k33}back
+Comment: 1,0:00:14.01,0:00:16.66,Default,,0,0,0,karaoke,{\k22}You {\k22}know, {\k22}they {\k22}did{\k22}n’t {\k22}e{\k22}ven {\k22}give {\k22}us {\k22}a {\k33}chance
+Comment: 1,0:00:16.67,0:00:19.26,Default,,0,0,0,karaoke,{\k38}Christ, {\k22}you {\k22}know {\k22}it {\k27}ain’t {\k38}ea{\k77}sy
+Comment: 1,0:00:20.15,0:00:23.13,Default,,0,0,0,karaoke,{\k22}You {\k22}know {\k22}how {\k22}hard {\k22}it {\k22}can {\k27}be{\k127}~
+Comment: 1,0:00:24.13,0:00:26.78,Default,,0,0,0,karaoke,{\k22}The {\k22}way {\k22}things {\k27}are {\k88}go{\k71}ing
+Comment: 1,0:00:27.23,0:00:30.15,Default,,0,0,0,karaoke,{\k22}They’re {\k22}gon{\k22}na {\k22}cru{\k22}ci{\k22}fy{\k22}~ {\k127}me
+Comment: 1,0:00:32.32,0:00:34.91,Default,,0,0,0,karaoke,{\k22}Fin’l{\k22}ly {\k22}made {\k22}the {\k22}plane {\k22}in{\k22}to {\k22}Pa{\k71}ris
+Comment: 1,0:00:35.92,0:00:38.39,Default,,0,0,0,karaoke,{\k22}Ho{\k22}ney{\k22}moo{\k22}ning {\k22}down {\k22}by {\k22}the {\k82}Seine
+Comment: 1,0:00:38.79,0:00:40.77,Default,,0,0,0,karaoke,{\k22}Pe{\k22}ter {\k44}Brown {\k22}called {\k22}to {\k55}say
+Comment: 1,0:00:40.78,0:00:42.32,Default,,0,0,0,karaoke,{\k22}You {\k22}can {\k22}make {\k22}it {\k22}O.{\k33}K.
+Comment: 1,0:00:42.33,0:00:44.98,Default,,0,0,0,karaoke,{\k22}You {\k22}can {\k22}get {\k22}mar{\k22}ried {\k22}in {\k22}Gib{\k22}ral{\k22}tar {\k22}near {\k33}Spain
+Comment: 1,0:00:44.99,0:00:47.58,Default,,0,0,0,karaoke,{\k44}Christ, {\k22}you {\k22}know {\k22}it {\k22}ain’t {\k38}ea{\k77}sy
+Comment: 1,0:00:48.53,0:00:51.56,Default,,0,0,0,karaoke,{\k22}You {\k22}know {\k22}how {\k22}hard {\k22}it {\k22}can {\k27}be{\k132}~
+Comment: 1,0:00:52.51,0:00:55.10,Default,,0,0,0,karaoke,{\k22}The {\k22}way {\k22}things {\k27}are {\k82}go{\k71}ing
+Comment: 1,0:00:55.61,0:00:58.69,Default,,0,0,0,karaoke,{\k22}They’re {\k22}gon {\k22}na {\k22}cru{\k22}ci{\k22}fy{\k22}~ {\k143}me
+Comment: 1,0:01:00.03,0:01:03.29,Default,,0,0,0,karaoke,{\k22}Drove{\k22}~ {\k22}from {\k22}Pa{\k22}ris {\k22}to {\k22}the {\k22}Am{\k22}ster{\k27}dam {\k22}Hil{\k66}ton
+Comment: 1,0:01:04.29,0:01:06.66,Default,,0,0,0,karaoke,{\k22}Talk{\k22}ing {\k22}in {\k22}our {\k22}beds {\k22}for {\k22}a {\k71}week
+Comment: 1,0:01:07.61,0:01:08.87,Default,,0,0,0,karaoke,{\k22}The {\k22}news{\k22}pap{\k22}pers {\k27}said
+Comment: 1,0:01:08.88,0:01:10.64,Default,,0,0,0,karaoke,{\k22}Say, {\k22}what’re {\k22}you {\k22}do{\k22}ing {\k22}in {\k33}bed
+Comment: 1,0:01:10.65,0:01:13.30,Default,,0,0,0,karaoke,{\k22}I {\k22}said {\k22}we’re {\k22}on{\k22}ly {\k22}tryin’ {\k22}to {\k22}get {\k22}us {\k22}some {\k33}peace
+Comment: 1,0:01:13.31,0:01:15.95,Default,,0,0,0,karaoke,{\k44}Christ, {\k22}you {\k22}know {\k22}it {\k22}ain’t {\k44}ea{\k77}sy
+Comment: 1,0:01:16.79,0:01:19.77,Default,,0,0,0,karaoke,{\k22}You {\k22}know {\k22}how {\k22}hard {\k22}it {\k22}can {\k27}be{\k127}~
+Comment: 1,0:01:20.78,0:01:23.36,Default,,0,0,0,karaoke,{\k22}The {\k22}way {\k22}things {\k27}are {\k82}go{\k71}ing
+Comment: 1,0:01:23.87,0:01:26.85,Default,,0,0,0,karaoke,{\k22}They’re {\k22}gon{\k22}na {\k22}cru{\k22}ci{\k22}fy{\k22}~ {\k132}me
+Comment: 1,0:01:28.96,0:01:32.21,Default,,0,0,0,karaoke,{\k22}Sa{\k22}ving {\k22}up {\k22}your {\k22}mo{\k22}ney {\k22}for {\k22}a {\k44}rai{\k22}ny {\k71}day
+Comment: 1,0:01:32.50,0:01:34.81,Default,,0,0,0,karaoke,{\k11}Gi{\k11}ving {\k44}all {\k22}your {\k22}clothes {\k22}to {\k16}cha{\k11}ri{\k60}ty
+Comment: 1,0:01:36.04,0:01:37.86,Default,,0,0,0,karaoke,{\k22}Last {\k44}night {\k22}the {\k44}wife {\k38}said
+Comment: 1,0:01:37.87,0:01:39.35,Default,,0,0,0,karaoke,{\k22}Oh {\k38}boy, {\k22}when {\k44}you’re {\k11}dead
+Comment: 1,0:01:39.36,0:01:43.33,Default,,0,0,0,karaoke,{\k22}You {\k22}don’t {\k22}take {\k22}no{\k22}thing {\k22}with {\k22}you {\k22}but {\k27}your {\k66}soul{\k44}~, {\k71}think
+Comment: 1,0:01:44.01,0:01:46.54,Default,,0,0,0,karaoke,{\k22}Made {\k22}a {\k22}light{\k22}ning {\k22}trip {\k22}to {\k22}Vi{\k22}en{\k66}na
+Comment: 1,0:01:47.55,0:01:50.03,Default,,0,0,0,karaoke,{\k22}Eat{\k22}ing {\k22}choc{\k22}’late {\k22}cake {\k22}in {\k27}a {\k77}bag
+Comment: 1,0:01:50.92,0:01:52.57,Default,,0,0,0,karaoke,{\k22}The {\k22}news{\k22}pap{\k22}per {\k66}said
+Comment: 1,0:01:52.69,0:01:54.40,Default,,0,0,0,karaoke,{\k22}She’s {\k22}gone {\k22}to {\k22}his {\k71}head
+Comment: 1,0:01:54.46,0:01:56.66,Default,,0,0,0,karaoke,{\k22}They {\k22}look {\k22}just {\k16}like {\k22}two {\k22}gu{\k22}rus {\k22}in {\k38}drag
+Comment: 1,0:01:56.67,0:01:59.26,Default,,0,0,0,karaoke,{\k38}Christ, {\k22}you {\k22}know {\k22}it {\k22}ain’t {\k44}ea{\k77}sy
+Comment: 1,0:02:00.10,0:02:03.08,Default,,0,0,0,karaoke,{\k22}You {\k22}know {\k22}how {\k22}hard {\k22}it {\k22}can {\k27}be{\k127}~
+Comment: 1,0:02:04.09,0:02:06.73,Default,,0,0,0,karaoke,{\k22}The {\k22}way {\k22}things {\k27}are {\k88}go{\k71}ing
+Comment: 1,0:02:07.24,0:02:10.16,Default,,0,0,0,karaoke,{\k22}They’re {\k22}gon{\k22}na {\k22}cru{\k22}ci{\k22}fy{\k22}~ {\k127}me
+Comment: 1,0:02:12.33,0:02:14.86,Default,,0,0,0,karaoke,{\k22}Caught {\k22}the {\k22}ear{\k22}ly {\k22}plane {\k22}back {\k22}to {\k22}Lon{\k66}don
+Comment: 1,0:02:15.87,0:02:18.29,Default,,0,0,0,karaoke,{\k22}Fif{\k22}ty {\k22}a{\k27}corns {\k22}tied {\k22}in {\k22}a {\k71}sack
+Comment: 1,0:02:19.24,0:02:21.00,Default,,0,0,0,karaoke,{\k22}The {\k22}man {\k22}from {\k22}the {\k44}press {\k33}said
+Comment: 1,0:02:21.01,0:02:22.66,Default,,0,0,0,karaoke,{\k22}We {\k22}wish {\k22}you {\k22}suc{\k66}cess
+Comment: 1,0:02:22.78,0:02:25.04,Default,,0,0,0,karaoke,{\k22}It’s {\k22}good {\k22}to {\k22}have {\k22}the {\k22}both {\k22}of {\k22}you {\k38}back
+Comment: 1,0:02:25.05,0:02:27.58,Default,,0,0,0,karaoke,{\k38}Christ, {\k22}you {\k22}know {\k22}it {\k27}ain’t {\k38}ea{\k71}sy
+Comment: 1,0:02:28.53,0:02:31.46,Default,,0,0,0,karaoke,{\k22}You {\k22}know {\k22}how {\k22}hard {\k22}it {\k22}can {\k27}be{\k121}~
+Comment: 1,0:02:32.57,0:02:35.22,Default,,0,0,0,karaoke,{\k22}The {\k22}way {\k22}things {\k27}are {\k88}go{\k71}ing
+Comment: 1,0:02:35.73,0:02:38.65,Default,,0,0,0,karaoke,{\k22}They’re {\k22}gon{\k22}na {\k22}cru{\k22}ci{\k22}fy{\k22}~ {\k127}me
+Comment: 1,0:02:39.71,0:02:42.35,Default,,0,0,0,karaoke,{\k22}The {\k22}way {\k22}things {\k27}are {\k88}go{\k71}ing
+Comment: 1,0:02:42.75,0:02:44.62,Default,,0,0,0,karaoke,{\k22}They’re {\k22}gon {\k22}na {\k22}cru{\k22}ci{\k22}fy{\k27}~ {\k16}me.
+Dialogue: 1,0:00:03.16,0:00:06.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Stand{\k22}ing {\k22}at {\k22}the {\k22}dock {\k22}of {\k22}South{\k33}amp{\k66}ton
+Dialogue: 1,0:00:06.70,0:00:10.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Tryin’ {\k22}to {\k22}get {\k22}to {\k22}Hol{\k22}land {\k22}or {\k99}France
+Dialogue: 1,0:00:10.01,0:00:12.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}man {\k22}in {\k22}the {\k44}mac {\k33}said
+Dialogue: 1,0:00:11.78,0:00:14.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You’ve {\k22}got {\k22}to {\k22}go {\k33}back
+Dialogue: 1,0:00:13.11,0:00:16.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}know, {\k22}they {\k22}did{\k22}n’t {\k22}e{\k22}ven {\k22}give {\k22}us {\k22}a {\k33}chance
+Dialogue: 1,0:00:15.77,0:00:19.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Christ, {\k22}you {\k22}know {\k22}it {\k27}ain’t {\k38}ea{\k77}sy
+Dialogue: 1,0:00:19.25,0:00:23.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}know {\k22}how {\k22}hard {\k22}it {\k22}can {\k27}be{\k127}~
+Dialogue: 1,0:00:23.23,0:00:26.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}way {\k22}things {\k27}are {\k88}go{\k71}ing
+Dialogue: 1,0:00:26.33,0:00:30.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}They’re {\k22}gon{\k22}na {\k22}cru{\k22}ci{\k22}fy{\k22}~ {\k127}me
+Dialogue: 1,0:00:31.42,0:00:34.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fin’l{\k22}ly {\k22}made {\k22}the {\k22}plane {\k22}in{\k22}to {\k22}Pa{\k71}ris
+Dialogue: 1,0:00:35.02,0:00:38.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ho{\k22}ney{\k22}moo{\k22}ning {\k22}down {\k22}by {\k22}the {\k82}Seine
+Dialogue: 1,0:00:37.89,0:00:40.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Pe{\k22}ter {\k44}Brown {\k22}called {\k22}to {\k55}say
+Dialogue: 1,0:00:39.88,0:00:42.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}can {\k22}make {\k22}it {\k22}O.{\k33}K.
+Dialogue: 1,0:00:41.43,0:00:44.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}can {\k22}get {\k22}mar{\k22}ried {\k22}in {\k22}Gib{\k22}ral{\k22}tar {\k22}near {\k33}Spain
+Dialogue: 1,0:00:44.09,0:00:47.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Christ, {\k22}you {\k22}know {\k22}it {\k22}ain’t {\k38}ea{\k77}sy
+Dialogue: 1,0:00:47.63,0:00:51.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}know {\k22}how {\k22}hard {\k22}it {\k22}can {\k27}be{\k132}~
+Dialogue: 1,0:00:51.61,0:00:55.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}way {\k22}things {\k27}are {\k82}go{\k71}ing
+Dialogue: 1,0:00:54.71,0:00:58.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}They’re {\k22}gon {\k22}na {\k22}cru{\k22}ci{\k22}fy{\k22}~ {\k143}me
+Dialogue: 1,0:00:59.13,0:01:03.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Drove{\k22}~ {\k22}from {\k22}Pa{\k22}ris {\k22}to {\k22}the {\k22}Am{\k22}ster{\k27}dam {\k22}Hil{\k66}ton
+Dialogue: 1,0:01:03.39,0:01:06.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Talk{\k22}ing {\k22}in {\k22}our {\k22}beds {\k22}for {\k22}a {\k71}week
+Dialogue: 1,0:01:06.71,0:01:08.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}news{\k22}pap{\k22}pers {\k27}said
+Dialogue: 1,0:01:07.98,0:01:10.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Say, {\k22}what’re {\k22}you {\k22}do{\k22}ing {\k22}in {\k33}bed
+Dialogue: 1,0:01:09.75,0:01:13.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}said {\k22}we’re {\k22}on{\k22}ly {\k22}tryin’ {\k22}to {\k22}get {\k22}us {\k22}some {\k33}peace
+Dialogue: 1,0:01:12.41,0:01:15.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Christ, {\k22}you {\k22}know {\k22}it {\k22}ain’t {\k44}ea{\k77}sy
+Dialogue: 1,0:01:15.89,0:01:19.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}know {\k22}how {\k22}hard {\k22}it {\k22}can {\k27}be{\k127}~
+Dialogue: 1,0:01:19.88,0:01:23.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}way {\k22}things {\k27}are {\k82}go{\k71}ing
+Dialogue: 1,0:01:22.97,0:01:26.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}They’re {\k22}gon{\k22}na {\k22}cru{\k22}ci{\k22}fy{\k22}~ {\k132}me
+Dialogue: 1,0:01:28.06,0:01:32.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Sa{\k22}ving {\k22}up {\k22}your {\k22}mo{\k22}ney {\k22}for {\k22}a {\k44}rai{\k22}ny {\k71}day
+Dialogue: 1,0:01:31.60,0:01:34.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Gi{\k11}ving {\k44}all {\k22}your {\k22}clothes {\k22}to {\k16}cha{\k11}ri{\k60}ty
+Dialogue: 1,0:01:35.14,0:01:37.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Last {\k44}night {\k22}the {\k44}wife {\k38}said
+Dialogue: 1,0:01:36.97,0:01:39.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh {\k38}boy, {\k22}when {\k44}you’re {\k11}dead
+Dialogue: 1,0:01:38.46,0:01:43.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}don’t {\k22}take {\k22}no{\k22}thing {\k22}with {\k22}you {\k22}but {\k27}your {\k66}soul{\k44}~, {\k71}think
+Dialogue: 1,0:01:43.11,0:01:46.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Made {\k22}a {\k22}light{\k22}ning {\k22}trip {\k22}to {\k22}Vi{\k22}en{\k66}na
+Dialogue: 1,0:01:46.65,0:01:50.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Eat{\k22}ing {\k22}choc{\k22}’late {\k22}cake {\k22}in {\k27}a {\k77}bag
+Dialogue: 1,0:01:50.02,0:01:52.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}news{\k22}pap{\k22}per {\k66}said
+Dialogue: 1,0:01:51.79,0:01:54.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She’s {\k22}gone {\k22}to {\k22}his {\k71}head
+Dialogue: 1,0:01:53.56,0:01:56.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}They {\k22}look {\k22}just {\k16}like {\k22}two {\k22}gu{\k22}rus {\k22}in {\k38}drag
+Dialogue: 1,0:01:55.77,0:01:59.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Christ, {\k22}you {\k22}know {\k22}it {\k22}ain’t {\k44}ea{\k77}sy
+Dialogue: 1,0:01:59.20,0:02:03.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}know {\k22}how {\k22}hard {\k22}it {\k22}can {\k27}be{\k127}~
+Dialogue: 1,0:02:03.19,0:02:06.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}way {\k22}things {\k27}are {\k88}go{\k71}ing
+Dialogue: 1,0:02:06.34,0:02:10.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}They’re {\k22}gon{\k22}na {\k22}cru{\k22}ci{\k22}fy{\k22}~ {\k127}me
+Dialogue: 1,0:02:11.43,0:02:14.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Caught {\k22}the {\k22}ear{\k22}ly {\k22}plane {\k22}back {\k22}to {\k22}Lon{\k66}don
+Dialogue: 1,0:02:14.97,0:02:18.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fif{\k22}ty {\k22}a{\k27}corns {\k22}tied {\k22}in {\k22}a {\k71}sack
+Dialogue: 1,0:02:18.34,0:02:21.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}man {\k22}from {\k22}the {\k44}press {\k33}said
+Dialogue: 1,0:02:20.11,0:02:22.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We {\k22}wish {\k22}you {\k22}suc{\k66}cess
+Dialogue: 1,0:02:21.88,0:02:25.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It’s {\k22}good {\k22}to {\k22}have {\k22}the {\k22}both {\k22}of {\k22}you {\k38}back
+Dialogue: 1,0:02:24.15,0:02:27.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Christ, {\k22}you {\k22}know {\k22}it {\k27}ain’t {\k38}ea{\k71}sy
+Dialogue: 1,0:02:27.63,0:02:31.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}know {\k22}how {\k22}hard {\k22}it {\k22}can {\k27}be{\k121}~
+Dialogue: 1,0:02:31.67,0:02:35.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}way {\k22}things {\k27}are {\k88}go{\k71}ing
+Dialogue: 1,0:02:34.83,0:02:38.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}They’re {\k22}gon{\k22}na {\k22}cru{\k22}ci{\k22}fy{\k22}~ {\k127}me
+Dialogue: 1,0:02:38.81,0:02:42.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}way {\k22}things {\k27}are {\k88}go{\k71}ing
+Dialogue: 1,0:02:41.85,0:02:44.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}They’re {\k22}gon {\k22}na {\k22}cru{\k22}ci{\k22}fy{\k27}~ {\k16}me.

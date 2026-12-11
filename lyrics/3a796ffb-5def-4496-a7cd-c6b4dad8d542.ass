@@ -1,0 +1,102 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Learning to Fly
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.50,0:00:20.10,Default,,0,0,0,karaoke,{\k12}Well, {\k12}I {\k25}star{\k51}ted {\k147}out
+Comment: 1,0:00:21.61,0:00:24.22,Default,,0,0,0,karaoke,{\k12}Down {\k12}a {\k25}dir{\k51}ty {\k147}road
+Comment: 1,0:00:25.98,0:00:28.14,Default,,0,0,0,karaoke,{\k25}Star{\k51}ted {\k12}ou{\k115}~t
+Comment: 1,0:00:30.10,0:00:32.45,Default,,0,0,0,karaoke,{\k25}All {\k51}a{\k147}lone
+Comment: 1,0:00:33.96,0:00:36.57,Default,,0,0,0,karaoke,{\k12}And {\k12}the {\k25}sun {\k51}went {\k147}down
+Comment: 1,0:00:38.08,0:00:40.62,Default,,0,0,0,karaoke,{\k12}As {\k12}I {\k25}crossed {\k51}the {\k141}hill
+Comment: 1,0:00:42.19,0:00:44.61,Default,,0,0,0,karaoke,{\k12}And {\k12}the {\k25}town {\k51}lit {\k12}u{\k115}~p
+Comment: 1,0:00:46.44,0:00:48.79,Default,,0,0,0,karaoke,{\k12}The {\k25}world {\k51}got {\k135}still
+Comment: 1,0:00:50.43,0:00:53.10,Default,,0,0,0,karaoke,{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k154}fly
+Comment: 1,0:00:54.54,0:00:57.28,Default,,0,0,0,karaoke,{\k12}But {\k12}I {\k25}ain’t {\k51}got {\k160}wings
+Comment: 1,0:00:58.92,0:01:01.65,Default,,0,0,0,karaoke,{\k25}Co{\k51}ming {\k25}do{\k160}~wn
+Comment: 1,0:01:02.77,0:01:05.38,Default,,0,0,0,karaoke,{\k12}Is {\k12}the {\k51}har{\k32}dest {\k141}thing
+Comment: 1,0:01:06.89,0:01:09.63,Default,,0,0,0,karaoke,{\k12}Well, {\k12}the {\k12}good {\k64}ol’ {\k160}days
+Comment: 1,0:01:11.01,0:01:13.49,Default,,0,0,0,karaoke,{\k25}May {\k25}not {\k51}re{\k12}tu{\k122}~rn
+Comment: 1,0:01:15.12,0:01:17.60,Default,,0,0,0,karaoke,{\k12}And {\k12}the {\k25}rocks {\k51}might {\k12}me{\k122}~lt
+Comment: 1,0:01:19.24,0:01:21.78,Default,,0,0,0,karaoke,{\k12}And {\k12}the {\k25}sea {\k51}may {\k25}bu{\k115}~rn
+Comment: 1,0:01:23.36,0:01:26.09,Default,,0,0,0,karaoke,{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k25}fly{\k135}~
+Comment: 1,0:01:27.47,0:01:30.21,Default,,0,0,0,karaoke,{\k12}But {\k12}I {\k25}ain’t {\k51}got {\k160}wings
+Comment: 1,0:01:31.85,0:01:34.58,Default,,0,0,0,karaoke,{\k25}Co{\k51}ming {\k25}do{\k160}~wn
+Comment: 1,0:01:35.70,0:01:39.34,Default,,0,0,0,karaoke,{\k12}Is {\k12}the {\k51}har{\k32}dest {\k244}thing
+Comment: 1,0:02:00.40,0:02:03.01,Default,,0,0,0,karaoke,{\k25}Well {\k25}some {\k51}say {\k25}li{\k122}~fe
+Comment: 1,0:02:04.52,0:02:07.06,Default,,0,0,0,karaoke,{\k25}Will {\k25}beat {\k51}you {\k25}do{\k115}~wn
+Comment: 1,0:02:08.63,0:02:11.11,Default,,0,0,0,karaoke,{\k25}And {\k25}break {\k51}your {\k12}hea{\k122}~rt
+Comment: 1,0:02:13.01,0:02:15.30,Default,,0,0,0,karaoke,{\k25}Steal {\k51}your {\k141}crown
+Comment: 1,0:02:16.87,0:02:19.35,Default,,0,0,0,karaoke,{\k12}So {\k12}I’ve {\k25}star{\k51}ted {\k25}ou{\k109}~t
+Comment: 1,0:02:21.11,0:02:23.46,Default,,0,0,0,karaoke,{\k12}For {\k25}God {\k51}knows {\k25}whe{\k109}~re
+Comment: 1,0:02:25.23,0:02:27.64,Default,,0,0,0,karaoke,{\k12}I {\k25}guess {\k51}I’ll {\k141}know
+Comment: 1,0:02:29.34,0:02:31.76,Default,,0,0,0,karaoke,{\k12}When {\k25}I {\k51}get {\k141}there
+Comment: 1,0:02:33.33,0:02:36.07,Default,,0,0,0,karaoke,{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k25}fly{\k135}~
+Comment: 1,0:02:37.58,0:02:40.19,Default,,0,0,0,karaoke,{\k12}A{\k51}round {\k25}the {\k160}clouds
+Comment: 1,0:02:41.56,0:02:44.11,Default,,0,0,0,karaoke,{\k25}But {\k25}what {\k51}goes {\k141}up
+Comment: 1,0:02:45.94,0:02:49.38,Default,,0,0,0,karaoke,{\k25}Must {\k51}come {\k257}down
+Comment: 1,0:02:55.71,0:02:58.07,Default,,0,0,0,karaoke,{\k225}Hey!
+Comment: 1,0:03:02.15,0:03:04.88,Default,,0,0,0,karaoke,{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k25}fly{\k135}~
+Comment: 1,0:03:06.26,0:03:09.00,Default,,0,0,0,karaoke,{\k12}But {\k12}I {\k25}ain’t {\k51}got {\k160}wings
+Comment: 1,0:03:10.64,0:03:13.31,Default,,0,0,0,karaoke,{\k25}Co{\k51}ming {\k25}do{\k154}~wn
+Comment: 1,0:03:14.50,0:03:17.10,Default,,0,0,0,karaoke,{\k12}Is {\k12}the {\k51}har{\k32}dest {\k141}thing
+Comment: 1,0:03:18.61,0:03:21.35,Default,,0,0,0,karaoke,{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k25}fly{\k135}~
+Comment: 1,0:03:22.73,0:03:25.46,Default,,0,0,0,karaoke,{\k25}A{\k51}round {\k25}the {\k160}clouds
+Comment: 1,0:03:26.84,0:03:29.39,Default,,0,0,0,karaoke,{\k25}But {\k25}what {\k51}goes {\k141}up
+Comment: 1,0:03:31.22,0:03:33.63,Default,,0,0,0,karaoke,{\k25}Must {\k51}come {\k154}down
+Comment: 1,0:03:35.08,0:03:38.84,Default,,0,0,0,karaoke,{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k25}fly{\k237}~
+Comment: 1,0:03:43.31,0:03:45.27,Default,,0,0,0,karaoke,{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k19}fly{\k12}~{\k19}~{\k32}~
+Dialogue: 1,0:00:16.60,0:00:20.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Well, {\k12}I {\k25}star{\k51}ted {\k147}out
+Dialogue: 1,0:00:20.71,0:00:24.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Down {\k12}a {\k25}dir{\k51}ty {\k147}road
+Dialogue: 1,0:00:25.08,0:00:28.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Star{\k51}ted {\k12}ou{\k115}~t
+Dialogue: 1,0:00:29.20,0:00:32.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}All {\k51}a{\k147}lone
+Dialogue: 1,0:00:33.06,0:00:36.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}the {\k25}sun {\k51}went {\k147}down
+Dialogue: 1,0:00:37.18,0:00:40.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}As {\k12}I {\k25}crossed {\k51}the {\k141}hill
+Dialogue: 1,0:00:41.29,0:00:44.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}the {\k25}town {\k51}lit {\k12}u{\k115}~p
+Dialogue: 1,0:00:45.54,0:00:48.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}The {\k25}world {\k51}got {\k135}still
+Dialogue: 1,0:00:49.53,0:00:53.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k154}fly
+Dialogue: 1,0:00:53.64,0:00:57.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k12}I {\k25}ain’t {\k51}got {\k160}wings
+Dialogue: 1,0:00:58.02,0:01:01.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Co{\k51}ming {\k25}do{\k160}~wn
+Dialogue: 1,0:01:01.87,0:01:05.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Is {\k12}the {\k51}har{\k32}dest {\k141}thing
+Dialogue: 1,0:01:05.99,0:01:09.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Well, {\k12}the {\k12}good {\k64}ol’ {\k160}days
+Dialogue: 1,0:01:10.11,0:01:13.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}May {\k25}not {\k51}re{\k12}tu{\k122}~rn
+Dialogue: 1,0:01:14.22,0:01:17.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}the {\k25}rocks {\k51}might {\k12}me{\k122}~lt
+Dialogue: 1,0:01:18.34,0:01:21.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}the {\k25}sea {\k51}may {\k25}bu{\k115}~rn
+Dialogue: 1,0:01:22.46,0:01:26.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k25}fly{\k135}~
+Dialogue: 1,0:01:26.57,0:01:30.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k12}I {\k25}ain’t {\k51}got {\k160}wings
+Dialogue: 1,0:01:30.95,0:01:34.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Co{\k51}ming {\k25}do{\k160}~wn
+Dialogue: 1,0:01:34.80,0:01:39.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Is {\k12}the {\k51}har{\k32}dest {\k244}thing
+Dialogue: 1,0:01:59.50,0:02:03.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Well {\k25}some {\k51}say {\k25}li{\k122}~fe
+Dialogue: 1,0:02:03.62,0:02:07.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Will {\k25}beat {\k51}you {\k25}do{\k115}~wn
+Dialogue: 1,0:02:07.73,0:02:11.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}break {\k51}your {\k12}hea{\k122}~rt
+Dialogue: 1,0:02:12.11,0:02:15.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Steal {\k51}your {\k141}crown
+Dialogue: 1,0:02:15.97,0:02:19.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}So {\k12}I’ve {\k25}star{\k51}ted {\k25}ou{\k109}~t
+Dialogue: 1,0:02:20.21,0:02:23.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}For {\k25}God {\k51}knows {\k25}whe{\k109}~re
+Dialogue: 1,0:02:24.33,0:02:27.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k25}guess {\k51}I’ll {\k141}know
+Dialogue: 1,0:02:28.44,0:02:31.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}When {\k25}I {\k51}get {\k141}there
+Dialogue: 1,0:02:32.43,0:02:36.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k25}fly{\k135}~
+Dialogue: 1,0:02:36.68,0:02:40.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}A{\k51}round {\k25}the {\k160}clouds
+Dialogue: 1,0:02:40.66,0:02:44.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}what {\k51}goes {\k141}up
+Dialogue: 1,0:02:45.04,0:02:49.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Must {\k51}come {\k257}down
+Dialogue: 1,0:02:54.81,0:02:58.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k225}Hey!
+Dialogue: 1,0:03:01.25,0:03:04.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k25}fly{\k135}~
+Dialogue: 1,0:03:05.36,0:03:09.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k12}I {\k25}ain’t {\k51}got {\k160}wings
+Dialogue: 1,0:03:09.74,0:03:13.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Co{\k51}ming {\k25}do{\k154}~wn
+Dialogue: 1,0:03:13.60,0:03:17.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Is {\k12}the {\k51}har{\k32}dest {\k141}thing
+Dialogue: 1,0:03:17.71,0:03:21.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k25}fly{\k135}~
+Dialogue: 1,0:03:21.83,0:03:25.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A{\k51}round {\k25}the {\k160}clouds
+Dialogue: 1,0:03:25.94,0:03:29.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}what {\k51}goes {\k141}up
+Dialogue: 1,0:03:30.32,0:03:33.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Must {\k51}come {\k154}down
+Dialogue: 1,0:03:34.18,0:03:38.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k25}fly{\k237}~
+Dialogue: 1,0:03:42.41,0:03:45.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}lear{\k25}ning {\k25}to {\k19}fly{\k12}~{\k19}~{\k32}~

@@ -1,0 +1,166 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Smile Song
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:05.88,0:00:08.66,Default,,0,0,0,karaoke,{\k33}My {\k43}name {\k23}is {\k33}Pin{\k38}kie {\k95}Pie
+Comment: 1,0:00:08.94,0:00:11.68,Default,,0,0,0,karaoke,{\k38}And {\k38}I {\k19}am {\k38}here {\k38}to {\k91}say
+Comment: 1,0:00:12.01,0:00:14.51,Default,,0,0,0,karaoke,{\k38}I’m {\k38}gon{\k19}na {\k38}make {\k28}you {\k76}smile
+Comment: 1,0:00:14.45,0:00:16.42,Default,,0,0,0,karaoke,{\k23}And {\k38}I {\k43}will {\k33}brigh{\k28}ten {\k19}up
+Comment: 1,0:00:16.42,0:00:18.15,Default,,0,0,0,karaoke,{\k43}Your {\k43}da{\k14}-a{\k19}-a{\k43}-ay.
+Comment: 1,0:00:18.14,0:00:21.12,Default,,0,0,0,karaoke,{\k38}It {\k38}does{\k28}n’t {\k38}mat{\k33}ter {\k110}now
+Comment: 1,0:00:21.21,0:00:23.99,Default,,0,0,0,karaoke,{\k38}If {\k38}you {\k14}are {\k47}sad {\k33}or {\k95}blue,
+Comment: 1,0:00:24.28,0:00:27.40,Default,,0,0,0,karaoke,{\k38}’Cause {\k38}chee{\k28}ring {\k28}up {\k38}my {\k57}friends {\k19}is {\k52}just
+Comment: 1,0:00:27.34,0:00:30.37,Default,,0,0,0,karaoke,{\k38}What {\k28}Pin{\k38}kie’s {\k38}here {\k33}to {\k115}do.
+Comment: 1,0:00:30.41,0:00:32.96,Default,,0,0,0,karaoke,{\k47}’Cause {\k33}I{\k23}-I {\k38}love {\k28}to {\k62}make {\k9}you
+Comment: 1,0:00:32.90,0:00:34.92,Default,,0,0,0,karaoke,{\k52}Smile, {\k76}smile, {\k62}smile,
+Comment: 1,0:00:34.92,0:00:36.36,Default,,0,0,0,karaoke,{\k23}Yes {\k14}I {\k95}do.
+Comment: 1,0:00:36.74,0:00:41.05,Default,,0,0,0,karaoke,{\k28}It {\k38}fills {\k19}my {\k38}heart {\k38}with {\k33}sun{\k52}shine {\k28}all {\k38}the {\k105}while,
+Comment: 1,0:00:41.05,0:00:42.68,Default,,0,0,0,karaoke,{\k19}Yes {\k19}it {\k115}does.
+Comment: 1,0:00:42.78,0:00:45.13,Default,,0,0,0,karaoke,{\k38}Cause {\k43}all {\k14}I {\k38}rea{\k38}lly {\k52}need’s
+Comment: 1,0:00:45.08,0:00:47.38,Default,,0,0,0,karaoke,{\k9}A {\k67}smile, {\k67}smile, {\k76}smile,
+Comment: 1,0:00:47.38,0:00:50.74,Default,,0,0,0,karaoke,{\k23}From {\k19}these {\k19}hap{\k33}py {\k47}friends {\k28}of {\k153}mine.
+Comment: 1,0:00:52.07,0:00:54.76,Default,,0,0,0,karaoke,{\k33}I {\k33}like {\k23}to {\k33}see {\k38}you {\k95}grin.
+Comment: 1,0:00:55.04,0:00:57.92,Default,,0,0,0,karaoke,{\k47}I’d {\k28}love {\k19}to {\k47}see {\k28}you {\k105}beam.
+Comment: 1,0:00:58.16,0:01:01.18,Default,,0,0,0,karaoke,{\k33}The {\k43}cor{\k33}ners {\k28}of {\k38}your {\k47}mouth {\k38}turned {\k28}up
+Comment: 1,0:01:01.18,0:01:04.06,Default,,0,0,0,karaoke,{\k38}Is {\k28}al{\k38}ways {\k28}Pin{\k47}kie’s {\k95}dream.
+Comment: 1,0:01:04.34,0:01:07.32,Default,,0,0,0,karaoke,{\k38}But {\k28}if {\k28}you’re {\k47}kind {\k28}of {\k38}wor{\k76}ried,
+Comment: 1,0:01:07.31,0:01:10.29,Default,,0,0,0,karaoke,{\k19}And {\k19}your {\k38}face {\k19}has {\k47}made {\k38}a {\k105}frown,
+Comment: 1,0:01:10.38,0:01:13.59,Default,,0,0,0,karaoke,{\k47}I’ll {\k33}work {\k23}real {\k47}hard {\k28}and {\k38}do {\k38}my {\k52}best
+Comment: 1,0:01:13.54,0:01:18.10,Default,,0,0,0,karaoke,{\k38}To {\k38}turn {\k19}that {\k38}sad {\k47}frown {\k28}up{\k38}-side {\k196}down!
+Comment: 1,0:01:18.14,0:01:20.74,Default,,0,0,0,karaoke,{\k38}’Cause {\k47}I{\k14}-I {\k43}love {\k28}to {\k57}make {\k19}you
+Comment: 1,0:01:20.73,0:01:22.65,Default,,0,0,0,karaoke,{\k47}Grin, {\k76}grin, {\k57}grin,
+Comment: 1,0:01:22.60,0:01:23.90,Default,,0,0,0,karaoke,{\k19}Yes {\k23}I {\k76}do.
+Comment: 1,0:01:23.94,0:01:26.68,Default,,0,0,0,karaoke,{\k33}Bus{\k43}ted {\k33}out {\k28}from {\k33}ear {\k33}to {\k57}ear,
+Comment: 1,0:01:26.63,0:01:29.74,Default,,0,0,0,karaoke,{\k28}Let {\k33}it {\k86}be{\k153}gin.
+Comment: 1,0:01:30.51,0:01:33.05,Default,,0,0,0,karaoke,{\k28}Just {\k47}gi{\k19}-ive {\k33}me {\k33}a {\k57}joy{\k23}ful
+Comment: 1,0:01:33.00,0:01:35.11,Default,,0,0,0,karaoke,{\k57}Grin, {\k76}grin, {\k67}grin,
+Comment: 1,0:01:35.11,0:01:37.46,Default,,0,0,0,karaoke,{\k19}And {\k14}you {\k33}fill {\k28}me {\k38}with {\k33}good {\k57}cheer!
+Comment: 1,0:01:37.41,0:01:42.06,Default,,0,0,0,karaoke,{\k38}It’s {\k38}true, {\k43}some {\k38}days {\k14}are {\k67}dark {\k62}and {\k23}lo{\k19}ne{\k110}ly,
+Comment: 1,0:01:42.11,0:01:44.31,Default,,0,0,0,karaoke,{\k28}And {\k19}may{\k19}be {\k38}you {\k38}feel {\k67}sad
+Comment: 1,0:01:44.31,0:01:46.76,Default,,0,0,0,karaoke,{\k38}But {\k19}Pin{\k23}kie {\k33}will {\k23}be {\k23}there {\k23}to {\k33}show {\k14}you
+Comment: 1,0:01:46.71,0:01:48.96,Default,,0,0,0,karaoke,{\k23}That {\k14}it {\k19}is{\k19}-n’t {\k33}that {\k105}bad!
+Comment: 1,0:01:49.01,0:01:51.41,Default,,0,0,0,karaoke,{\k14}There {\k23}is {\k28}one {\k23}thing {\k14}that {\k38}makes {\k33}me {\k23}hap{\k28}py
+Comment: 1,0:01:51.40,0:01:55.10,Default,,0,0,0,karaoke,{\k19}And {\k38}makes {\k38}my {\k38}whole {\k38}life {\k38}worth{\k148}wile,
+Comment: 1,0:01:55.14,0:01:57.30,Default,,0,0,0,karaoke,{\k28}And {\k38}that’s {\k23}when {\k14}I {\k19}talk {\k19}to {\k38}my {\k23}friends
+Comment: 1,0:01:57.25,0:02:01.09,Default,,0,0,0,karaoke,{\k9}And {\k38}get {\k38}them {\k28}to {\k258}smile!
+Comment: 1,0:02:01.18,0:02:04.30,Default,,0,0,0,karaoke,{\k38}I {\k38}real{\k28}ly {\k28}am {\k47}so {\k38}hap{\k81}py.
+Comment: 1,0:02:04.34,0:02:07.32,Default,,0,0,0,karaoke,{\k33}Your {\k43}smile {\k23}fills {\k33}me {\k43}with {\k110}glee.
+Comment: 1,0:02:07.41,0:02:10.38,Default,,0,0,0,karaoke,{\k28}I {\k38}give {\k23}a {\k43}smile, {\k43}I {\k52}get {\k9}a {\k47}smile,
+Comment: 1,0:02:10.33,0:02:13.36,Default,,0,0,0,karaoke,{\k14}And {\k33}that’s {\k33}so {\k23}spe{\k38}cial {\k43}to {\k105}me.
+Comment: 1,0:02:13.45,0:02:15.99,Default,,0,0,0,karaoke,{\k38}’Cause {\k67}I {\k38}love {\k19}to {\k67}see {\k14}you
+Comment: 1,0:02:15.94,0:02:17.96,Default,,0,0,0,karaoke,{\k57}Beam, {\k76}beam, {\k57}beam,
+Comment: 1,0:02:17.95,0:02:19.30,Default,,0,0,0,karaoke,{\k23}Yes {\k14}I {\k86}do.
+Comment: 1,0:02:19.29,0:02:24.19,Default,,0,0,0,karaoke,{\k38}Tell {\k38}me {\k38}what {\k28}more {\k38}can {\k23}I {\k62}say {\k23}to {\k33}make {\k86}you {\k67}see
+Comment: 1,0:02:24.18,0:02:25.72,Default,,0,0,0,karaoke,{\k19}That {\k19}I {\k105}do.
+Comment: 1,0:02:25.81,0:02:28.36,Default,,0,0,0,karaoke,{\k38}It {\k38}makes {\k28}me {\k28}hap{\k38}py {\k57}when {\k14}you
+Comment: 1,0:02:28.30,0:02:30.42,Default,,0,0,0,karaoke,{\k57}Beam, {\k76}beam, {\k67}beam,
+Comment: 1,0:02:30.41,0:02:33.96,Default,,0,0,0,karaoke,{\k33}Yes, {\k19}it {\k19}al{\k33}ways {\k38}makes {\k38}my {\k47}da{\k115}-ay.
+Comment: 1,0:02:33.96,0:02:35.30,Default,,0,0,0,karaoke,{\k19}Come {\k19}on {\k9}ev’{\k19}ry{\k38}po{\k19}ny
+Comment: 1,0:02:35.30,0:02:36.93,Default,,0,0,0,karaoke,{\k43}Smile, {\k38}smile {\k43}smi{\k28}-le!
+Comment: 1,0:02:36.93,0:02:38.42,Default,,0,0,0,karaoke,{\k19}Fill {\k19}my {\k38}heart {\k38}up {\k23}with
+Comment: 1,0:02:38.37,0:02:40.00,Default,,0,0,0,karaoke,{\k43}Sun{\k33}-shine, {\k43}sun{\k33}-shine.
+Comment: 1,0:02:40.00,0:02:41.34,Default,,0,0,0,karaoke,{\k19}All {\k19}I {\k19}rea{\k14}-lly {\k38}need’s {\k14}a
+Comment: 1,0:02:41.34,0:02:42.97,Default,,0,0,0,karaoke,{\k47}Smile, {\k33}smile, {\k43}smi{\k28}-le,
+Comment: 1,0:02:42.97,0:02:45.99,Default,,0,0,0,karaoke,{\k19}From {\k19}these {\k19}hap{\k19}py {\k47}friends {\k28}of {\k81}mi{\k57}-ine!
+Comment: 1,0:02:45.94,0:02:47.38,Default,,0,0,0,karaoke,{\k28}Come {\k14}on {\k14}ev’{\k19}ry{\k38}po{\k19}ny,
+Comment: 1,0:02:47.33,0:02:49.01,Default,,0,0,0,karaoke,{\k43}Smile, {\k38}smile {\k47}smi{\k28}-le!
+Comment: 1,0:02:49.01,0:02:50.45,Default,,0,0,0,karaoke,{\k19}Fill {\k19}my {\k38}heart {\k38}up {\k19}with
+Comment: 1,0:02:50.44,0:02:52.03,Default,,0,0,0,karaoke,{\k38}Sun{\k38}-shine, {\k38}sun{\k33}-shine.
+Comment: 1,0:02:52.03,0:02:53.42,Default,,0,0,0,karaoke,{\k19}All {\k14}I {\k19}rea{\k23}-lly {\k38}need’s {\k14}a
+Comment: 1,0:02:53.41,0:02:55.05,Default,,0,0,0,karaoke,{\k38}Smile, {\k38}smile, {\k47}smi{\k28}-le,
+Comment: 1,0:02:55.04,0:02:58.12,Default,,0,0,0,karaoke,{\k19}From {\k19}these {\k19}hap{\k19}-py {\k38}friends {\k28}of {\k81}mi{\k71}-ine!
+Comment: 1,0:02:58.11,0:03:01.47,Default,,0,0,0,karaoke,{\k19}Yes, {\k19}the {\k9}per{\k28}-fect {\k33}gift {\k38}for {\k81}me{\k95}-e
+Comment: 1,0:03:01.47,0:03:04.54,Default,,0,0,0,karaoke,{\k19}Is {\k14}a {\k43}smile {\k28}as {\k47}wide {\k19}as {\k19}a {\k38}mi{\k67}le!
+Comment: 1,0:03:04.53,0:03:08.56,Default,,0,0,0,karaoke,{\k28}To {\k38}make {\k38}me {\k38}hap{\k38}py {\k38}as {\k38}can {\k134}be:
+Comment: 1,0:03:08.56,0:03:14.60,Default,,0,0,0,karaoke,{\k86}Smi{\k67}-le, {\k86}smi{\k57}-le, {\k76}smi{\k76}-le, {\k76}smi{\k67}-le,
+Comment: 1,0:03:14.60,0:03:16.52,Default,,0,0,0,karaoke,{\k182}Smile!
+Comment: 1,0:03:16.51,0:03:19.59,Default,,0,0,0,karaoke,{\k38}Come {\k38}on {\k33}and {\k186}smile!
+Comment: 1,0:03:19.58,0:03:20.59,Default,,0,0,0,karaoke,{\k28}Come {\k38}on {\k23}and
+Comment: 1,0:03:20.59,0:03:21.45,Default,,0,0,0,karaoke,{\k76}Smile!
+Dialogue: 1,0:00:04.98,0:00:08.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}My {\k43}name {\k23}is {\k33}Pin{\k38}kie {\k95}Pie
+Dialogue: 1,0:00:08.04,0:00:11.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}And {\k38}I {\k19}am {\k38}here {\k38}to {\k91}say
+Dialogue: 1,0:00:11.11,0:00:14.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k38}gon{\k19}na {\k38}make {\k28}you {\k76}smile
+Dialogue: 1,0:00:13.55,0:00:16.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k38}I {\k43}will {\k33}brigh{\k28}ten {\k19}up
+Dialogue: 1,0:00:15.52,0:00:18.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Your {\k43}da{\k14}-a{\k19}-a{\k43}-ay.
+Dialogue: 1,0:00:17.24,0:00:21.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It {\k38}does{\k28}n’t {\k38}mat{\k33}ter {\k110}now
+Dialogue: 1,0:00:20.31,0:00:23.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}If {\k38}you {\k14}are {\k47}sad {\k33}or {\k95}blue,
+Dialogue: 1,0:00:23.38,0:00:27.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}’Cause {\k38}chee{\k28}ring {\k28}up {\k38}my {\k57}friends {\k19}is {\k52}just
+Dialogue: 1,0:00:26.44,0:00:30.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}What {\k28}Pin{\k38}kie’s {\k38}here {\k33}to {\k115}do.
+Dialogue: 1,0:00:29.51,0:00:32.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}’Cause {\k33}I{\k23}-I {\k38}love {\k28}to {\k62}make {\k9}you
+Dialogue: 1,0:00:32.00,0:00:34.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Smile, {\k76}smile, {\k62}smile,
+Dialogue: 1,0:00:34.02,0:00:36.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Yes {\k14}I {\k95}do.
+Dialogue: 1,0:00:35.84,0:00:41.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}It {\k38}fills {\k19}my {\k38}heart {\k38}with {\k33}sun{\k52}shine {\k28}all {\k38}the {\k105}while,
+Dialogue: 1,0:00:40.15,0:00:42.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Yes {\k19}it {\k115}does.
+Dialogue: 1,0:00:41.88,0:00:45.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Cause {\k43}all {\k14}I {\k38}rea{\k38}lly {\k52}need’s
+Dialogue: 1,0:00:44.18,0:00:47.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}A {\k67}smile, {\k67}smile, {\k76}smile,
+Dialogue: 1,0:00:46.48,0:00:50.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}From {\k19}these {\k19}hap{\k33}py {\k47}friends {\k28}of {\k153}mine.
+Dialogue: 1,0:00:51.17,0:00:54.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k33}like {\k23}to {\k33}see {\k38}you {\k95}grin.
+Dialogue: 1,0:00:54.14,0:00:57.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I’d {\k28}love {\k19}to {\k47}see {\k28}you {\k105}beam.
+Dialogue: 1,0:00:57.26,0:01:01.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}The {\k43}cor{\k33}ners {\k28}of {\k38}your {\k47}mouth {\k38}turned {\k28}up
+Dialogue: 1,0:01:00.28,0:01:04.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Is {\k28}al{\k38}ways {\k28}Pin{\k47}kie’s {\k95}dream.
+Dialogue: 1,0:01:03.44,0:01:07.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}But {\k28}if {\k28}you’re {\k47}kind {\k28}of {\k38}wor{\k76}ried,
+Dialogue: 1,0:01:06.41,0:01:10.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k19}your {\k38}face {\k19}has {\k47}made {\k38}a {\k105}frown,
+Dialogue: 1,0:01:09.48,0:01:13.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I’ll {\k33}work {\k23}real {\k47}hard {\k28}and {\k38}do {\k38}my {\k52}best
+Dialogue: 1,0:01:12.64,0:01:18.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}To {\k38}turn {\k19}that {\k38}sad {\k47}frown {\k28}up{\k38}-side {\k196}down!
+Dialogue: 1,0:01:17.24,0:01:20.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}’Cause {\k47}I{\k14}-I {\k43}love {\k28}to {\k57}make {\k19}you
+Dialogue: 1,0:01:19.83,0:01:22.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Grin, {\k76}grin, {\k57}grin,
+Dialogue: 1,0:01:21.70,0:01:23.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Yes {\k23}I {\k76}do.
+Dialogue: 1,0:01:23.04,0:01:26.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Bus{\k43}ted {\k33}out {\k28}from {\k33}ear {\k33}to {\k57}ear,
+Dialogue: 1,0:01:25.73,0:01:29.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Let {\k33}it {\k86}be{\k153}gin.
+Dialogue: 1,0:01:29.61,0:01:33.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Just {\k47}gi{\k19}-ive {\k33}me {\k33}a {\k57}joy{\k23}ful
+Dialogue: 1,0:01:32.10,0:01:35.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Grin, {\k76}grin, {\k67}grin,
+Dialogue: 1,0:01:34.21,0:01:37.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k14}you {\k33}fill {\k28}me {\k38}with {\k33}good {\k57}cheer!
+Dialogue: 1,0:01:36.51,0:01:42.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k38}true, {\k43}some {\k38}days {\k14}are {\k67}dark {\k62}and {\k23}lo{\k19}ne{\k110}ly,
+Dialogue: 1,0:01:41.21,0:01:44.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k19}may{\k19}be {\k38}you {\k38}feel {\k67}sad
+Dialogue: 1,0:01:43.41,0:01:46.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}But {\k19}Pin{\k23}kie {\k33}will {\k23}be {\k23}there {\k23}to {\k33}show {\k14}you
+Dialogue: 1,0:01:45.81,0:01:48.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That {\k14}it {\k19}is{\k19}-n’t {\k33}that {\k105}bad!
+Dialogue: 1,0:01:48.11,0:01:51.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}There {\k23}is {\k28}one {\k23}thing {\k14}that {\k38}makes {\k33}me {\k23}hap{\k28}py
+Dialogue: 1,0:01:50.50,0:01:55.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k38}makes {\k38}my {\k38}whole {\k38}life {\k38}worth{\k148}wile,
+Dialogue: 1,0:01:54.24,0:01:57.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k38}that’s {\k23}when {\k14}I {\k19}talk {\k19}to {\k38}my {\k23}friends
+Dialogue: 1,0:01:56.35,0:02:01.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}And {\k38}get {\k38}them {\k28}to {\k258}smile!
+Dialogue: 1,0:02:00.28,0:02:04.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k38}real{\k28}ly {\k28}am {\k47}so {\k38}hap{\k81}py.
+Dialogue: 1,0:02:03.44,0:02:07.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Your {\k43}smile {\k23}fills {\k33}me {\k43}with {\k110}glee.
+Dialogue: 1,0:02:06.51,0:02:10.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k38}give {\k23}a {\k43}smile, {\k43}I {\k52}get {\k9}a {\k47}smile,
+Dialogue: 1,0:02:09.43,0:02:13.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k33}that’s {\k33}so {\k23}spe{\k38}cial {\k43}to {\k105}me.
+Dialogue: 1,0:02:12.55,0:02:15.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}’Cause {\k67}I {\k38}love {\k19}to {\k67}see {\k14}you
+Dialogue: 1,0:02:15.04,0:02:17.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Beam, {\k76}beam, {\k57}beam,
+Dialogue: 1,0:02:17.05,0:02:19.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Yes {\k14}I {\k86}do.
+Dialogue: 1,0:02:18.39,0:02:24.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Tell {\k38}me {\k38}what {\k28}more {\k38}can {\k23}I {\k62}say {\k23}to {\k33}make {\k86}you {\k67}see
+Dialogue: 1,0:02:23.28,0:02:25.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}That {\k19}I {\k105}do.
+Dialogue: 1,0:02:24.91,0:02:28.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It {\k38}makes {\k28}me {\k28}hap{\k38}py {\k57}when {\k14}you
+Dialogue: 1,0:02:27.40,0:02:30.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Beam, {\k76}beam, {\k67}beam,
+Dialogue: 1,0:02:29.51,0:02:33.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Yes, {\k19}it {\k19}al{\k33}ways {\k38}makes {\k38}my {\k47}da{\k115}-ay.
+Dialogue: 1,0:02:33.06,0:02:35.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Come {\k19}on {\k9}ev’{\k19}ry{\k38}po{\k19}ny
+Dialogue: 1,0:02:34.40,0:02:36.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Smile, {\k38}smile {\k43}smi{\k28}-le!
+Dialogue: 1,0:02:36.03,0:02:38.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Fill {\k19}my {\k38}heart {\k38}up {\k23}with
+Dialogue: 1,0:02:37.47,0:02:40.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Sun{\k33}-shine, {\k43}sun{\k33}-shine.
+Dialogue: 1,0:02:39.10,0:02:41.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}All {\k19}I {\k19}rea{\k14}-lly {\k38}need’s {\k14}a
+Dialogue: 1,0:02:40.44,0:02:42.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Smile, {\k33}smile, {\k43}smi{\k28}-le,
+Dialogue: 1,0:02:42.07,0:02:45.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}From {\k19}these {\k19}hap{\k19}py {\k47}friends {\k28}of {\k81}mi{\k57}-ine!
+Dialogue: 1,0:02:45.04,0:02:47.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Come {\k14}on {\k14}ev’{\k19}ry{\k38}po{\k19}ny,
+Dialogue: 1,0:02:46.43,0:02:49.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Smile, {\k38}smile {\k47}smi{\k28}-le!
+Dialogue: 1,0:02:48.11,0:02:50.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Fill {\k19}my {\k38}heart {\k38}up {\k19}with
+Dialogue: 1,0:02:49.54,0:02:52.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Sun{\k38}-shine, {\k38}sun{\k33}-shine.
+Dialogue: 1,0:02:51.13,0:02:53.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}All {\k14}I {\k19}rea{\k23}-lly {\k38}need’s {\k14}a
+Dialogue: 1,0:02:52.51,0:02:55.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Smile, {\k38}smile, {\k47}smi{\k28}-le,
+Dialogue: 1,0:02:54.14,0:02:58.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}From {\k19}these {\k19}hap{\k19}-py {\k38}friends {\k28}of {\k81}mi{\k71}-ine!
+Dialogue: 1,0:02:57.21,0:03:01.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Yes, {\k19}the {\k9}per{\k28}-fect {\k33}gift {\k38}for {\k81}me{\k95}-e
+Dialogue: 1,0:03:00.57,0:03:04.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Is {\k14}a {\k43}smile {\k28}as {\k47}wide {\k19}as {\k19}a {\k38}mi{\k67}le!
+Dialogue: 1,0:03:03.63,0:03:08.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}To {\k38}make {\k38}me {\k38}hap{\k38}py {\k38}as {\k38}can {\k134}be:
+Dialogue: 1,0:03:07.66,0:03:14.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}Smi{\k67}-le, {\k86}smi{\k57}-le, {\k76}smi{\k76}-le, {\k76}smi{\k67}-le,
+Dialogue: 1,0:03:13.70,0:03:16.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k182}Smile!
+Dialogue: 1,0:03:15.61,0:03:19.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Come {\k38}on {\k33}and {\k186}smile!
+Dialogue: 1,0:03:18.68,0:03:20.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Come {\k38}on {\k23}and
+Dialogue: 1,0:03:19.69,0:03:21.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k76}Smile!

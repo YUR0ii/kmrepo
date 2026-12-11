@@ -1,0 +1,62 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Fade To Black
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:29.46,0:01:33.70,Default,,0,0,0,karaoke,{\k26}Life {\k26}it {\k52}seems, {\k26}will {\k52}fade {\k26}a{\k203}way
+Comment: 1,0:01:33.73,0:01:37.84,Default,,0,0,0,karaoke,{\k26}Drif{\k26}ting {\k52}fur{\k26}ther {\k52}ev{\k26}ery {\k190}day
+Comment: 1,0:01:37.94,0:01:42.19,Default,,0,0,0,karaoke,{\k26}Get{\k26}ting {\k52}lost {\k32}with{\k46}in {\k52}my{\k19}se{\k13}~{\k13}~{\k131}lf
+Comment: 1,0:01:42.22,0:01:46.40,Default,,0,0,0,karaoke,{\k26}No{\k26}thing {\k52}mat{\k26}ters {\k52}no {\k32}one {\k190}else
+Comment: 1,0:01:46.49,0:01:50.74,Default,,0,0,0,karaoke,{\k32}I {\k26}have {\k52}lost {\k32}the {\k39}will {\k32}to {\k197}live
+Comment: 1,0:01:50.77,0:01:54.88,Default,,0,0,0,karaoke,{\k26}Sim{\k26}ply {\k46}no{\k26}thing {\k52}more {\k26}to {\k197}give
+Comment: 1,0:01:54.92,0:01:59.09,Default,,0,0,0,karaoke,{\k26}There {\k26}is {\k46}no{\k32}thing {\k52}more {\k46}for {\k32}me{\k26}~{\k118}~
+Comment: 1,0:01:59.13,0:02:04.82,Default,,0,0,0,karaoke,{\k26}Need {\k32}the {\k46}end {\k26}to {\k52}set {\k26}me {\k348}free
+Comment: 1,0:02:52.15,0:02:56.40,Default,,0,0,0,karaoke,{\k26}Things {\k32}are {\k52}what {\k26}they {\k46}used {\k26}to {\k203}be
+Comment: 1,0:02:56.43,0:03:00.41,Default,,0,0,0,karaoke,{\k19}Mis{\k32}sing {\k52}one {\k19}in{\k59}side {\k26}of {\k177}me
+Comment: 1,0:03:00.57,0:03:04.75,Default,,0,0,0,karaoke,{\k26}Death{\k26}ly {\k46}lost, {\k32}this {\k52}can’t {\k39}be {\k26}rea{\k19}~{\k13}~{\k125}l
+Comment: 1,0:03:04.78,0:03:08.63,Default,,0,0,0,karaoke,{\k46}Can’t {\k52}stand {\k32}this {\k52}hell {\k26}I {\k164}feel
+Comment: 1,0:03:09.06,0:03:13.17,Default,,0,0,0,karaoke,{\k32}Emp{\k26}ti{\k52}ness {\k26}is {\k46}kil{\k59}ling {\k157}me
+Comment: 1,0:03:13.27,0:03:17.38,Default,,0,0,0,karaoke,{\k19}To {\k39}the {\k52}point {\k32}of {\k39}a{\k32}go{\k184}ny
+Comment: 1,0:03:17.42,0:03:21.59,Default,,0,0,0,karaoke,{\k26}Grow{\k32}ing {\k46}dark{\k32}ness {\k52}tak{\k59}ing {\k26}dow{\k26}~{\k105}n
+Comment: 1,0:03:21.63,0:03:30.48,Default,,0,0,0,karaoke,{\k26}I {\k26}was {\k52}me, {\k32}but {\k85}now{\k39}~ {\k72}he’s {\k39}gone{\k190}~{\k309}~
+Comment: 1,0:04:09.78,0:04:12.71,Default,,0,0,0,karaoke,{\k26}No {\k39}one {\k26}but {\k85}me {\k26}can {\k32}save {\k19}my{\k26}self,
+Comment: 1,0:04:12.74,0:04:16.07,Default,,0,0,0,karaoke,{\k32}But {\k19}it’s {\k26}too {\k243}late
+Comment: 1,0:04:16.76,0:04:18.57,Default,,0,0,0,karaoke,{\k26}Now {\k39}I {\k26}can’t {\k78}think,
+Comment: 1,0:04:18.60,0:04:25.08,Default,,0,0,0,karaoke,{\k26}Think {\k32}why {\k19}I {\k32}should {\k32}e{\k46}ven {\k46}try{\k19}~{\k381}~
+Comment: 1,0:04:37.74,0:04:43.90,Default,,0,0,0,karaoke,{\k26}Yes{\k39}ter{\k26}day {\k85}seems {\k26}as {\k32}though {\k26}it {\k26}ne{\k39}ver {\k26}e{\k19}xis{\k230}ted
+Comment: 1,0:04:44.65,0:04:46.46,Default,,0,0,0,karaoke,{\k26}Death {\k39}greets {\k26}me {\k78}warm,
+Comment: 1,0:04:46.49,0:04:51.13,Default,,0,0,0,karaoke,{\k26}Now {\k32}I {\k19}will {\k26}just {\k39}say {\k39}good{\k46}bye{\k19}~{\k203}~
+Dialogue: 1,0:01:28.56,0:01:33.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Life {\k26}it {\k52}seems, {\k26}will {\k52}fade {\k26}a{\k203}way
+Dialogue: 1,0:01:32.83,0:01:37.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Drif{\k26}ting {\k52}fur{\k26}ther {\k52}ev{\k26}ery {\k190}day
+Dialogue: 1,0:01:37.04,0:01:42.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Get{\k26}ting {\k52}lost {\k32}with{\k46}in {\k52}my{\k19}se{\k13}~{\k13}~{\k131}lf
+Dialogue: 1,0:01:41.32,0:01:46.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}No{\k26}thing {\k52}mat{\k26}ters {\k52}no {\k32}one {\k190}else
+Dialogue: 1,0:01:45.59,0:01:50.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k26}have {\k52}lost {\k32}the {\k39}will {\k32}to {\k197}live
+Dialogue: 1,0:01:49.87,0:01:54.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Sim{\k26}ply {\k46}no{\k26}thing {\k52}more {\k26}to {\k197}give
+Dialogue: 1,0:01:54.02,0:01:59.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}There {\k26}is {\k46}no{\k32}thing {\k52}more {\k46}for {\k32}me{\k26}~{\k118}~
+Dialogue: 1,0:01:58.23,0:02:04.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Need {\k32}the {\k46}end {\k26}to {\k52}set {\k26}me {\k348}free
+Dialogue: 1,0:02:51.25,0:02:56.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Things {\k32}are {\k52}what {\k26}they {\k46}used {\k26}to {\k203}be
+Dialogue: 1,0:02:55.53,0:03:00.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Mis{\k32}sing {\k52}one {\k19}in{\k59}side {\k26}of {\k177}me
+Dialogue: 1,0:02:59.67,0:03:04.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Death{\k26}ly {\k46}lost, {\k32}this {\k52}can’t {\k39}be {\k26}rea{\k19}~{\k13}~{\k125}l
+Dialogue: 1,0:03:03.88,0:03:08.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Can’t {\k52}stand {\k32}this {\k52}hell {\k26}I {\k164}feel
+Dialogue: 1,0:03:08.16,0:03:13.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Emp{\k26}ti{\k52}ness {\k26}is {\k46}kil{\k59}ling {\k157}me
+Dialogue: 1,0:03:12.37,0:03:17.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}To {\k39}the {\k52}point {\k32}of {\k39}a{\k32}go{\k184}ny
+Dialogue: 1,0:03:16.52,0:03:21.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Grow{\k32}ing {\k46}dark{\k32}ness {\k52}tak{\k59}ing {\k26}dow{\k26}~{\k105}n
+Dialogue: 1,0:03:20.73,0:03:30.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}was {\k52}me, {\k32}but {\k85}now{\k39}~ {\k72}he’s {\k39}gone{\k190}~{\k309}~
+Dialogue: 1,0:04:08.88,0:04:12.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}No {\k39}one {\k26}but {\k85}me {\k26}can {\k32}save {\k19}my{\k26}self,
+Dialogue: 1,0:04:11.84,0:04:16.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}But {\k19}it’s {\k26}too {\k243}late
+Dialogue: 1,0:04:15.86,0:04:18.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Now {\k39}I {\k26}can’t {\k78}think,
+Dialogue: 1,0:04:17.70,0:04:25.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Think {\k32}why {\k19}I {\k32}should {\k32}e{\k46}ven {\k46}try{\k19}~{\k381}~
+Dialogue: 1,0:04:36.84,0:04:43.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Yes{\k39}ter{\k26}day {\k85}seems {\k26}as {\k32}though {\k26}it {\k26}ne{\k39}ver {\k26}e{\k19}xis{\k230}ted
+Dialogue: 1,0:04:43.75,0:04:46.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Death {\k39}greets {\k26}me {\k78}warm,
+Dialogue: 1,0:04:45.59,0:04:51.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Now {\k32}I {\k19}will {\k26}just {\k39}say {\k39}good{\k46}bye{\k19}~{\k203}~

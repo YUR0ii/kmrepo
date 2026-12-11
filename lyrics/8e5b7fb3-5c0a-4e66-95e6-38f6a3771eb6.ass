@@ -1,0 +1,90 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Survival (Album Version)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:02:20.00,0:02:21.65,Default,,0,0,0,karaoke,{\k155}Race
+Comment: 1,0:02:22.56,0:02:24.71,Default,,0,0,0,karaoke,{\k77}Life’s {\k128}race
+Comment: 1,0:02:25.12,0:02:27.27,Default,,0,0,0,karaoke,{\k9}And {\k41}I’m {\k27}gon{\k18}na {\k109}win
+Comment: 1,0:02:27.72,0:02:30.25,Default,,0,0,0,karaoke,{\k59}Yes {\k36}I’m {\k18}gon{\k18}na {\k109}win
+Comment: 1,0:02:31.06,0:02:33.36,Default,,0,0,0,karaoke,{\k32}I’ll {\k27}light {\k27}the {\k132}fuse
+Comment: 1,0:02:33.44,0:02:36.01,Default,,0,0,0,karaoke,{\k27}And {\k54}I’ll {\k18}ne{\k18}ver {\k128}lose
+Comment: 1,0:02:36.28,0:02:38.89,Default,,0,0,0,karaoke,{\k36}And {\k18}I {\k36}choose {\k18}to {\k36}sur{\k105}vive
+Comment: 1,0:02:39.71,0:02:41.82,Default,,0,0,0,karaoke,{\k22}What{\k18}e{\k36}ver {\k13}it {\k109}takes
+Comment: 1,0:02:42.63,0:02:44.88,Default,,0,0,0,karaoke,{\k22}You {\k41}won’t {\k22}pull {\k9}a{\k118}head
+Comment: 1,0:02:45.42,0:02:47.72,Default,,0,0,0,karaoke,{\k27}I’ll {\k36}keep {\k18}up {\k27}the {\k109}pace
+Comment: 1,0:02:48.07,0:02:50.69,Default,,0,0,0,karaoke,{\k22}And {\k27}I’ll {\k22}re{\k36}veal {\k32}my {\k109}strength
+Comment: 1,0:02:51.14,0:02:53.71,Default,,0,0,0,karaoke,{\k18}To {\k13}the {\k32}whole {\k27}hu{\k36}man {\k118}race
+Comment: 1,0:02:54.11,0:02:56.45,Default,,0,0,0,karaoke,{\k41}Yes {\k27}I {\k22}am {\k18}pre{\k114}pared
+Comment: 1,0:02:57.40,0:02:59.52,Default,,0,0,0,karaoke,{\k36}To {\k32}stay {\k9}a{\k123}live
+Comment: 1,0:03:00.33,0:03:02.58,Default,,0,0,0,karaoke,{\k22}I {\k36}won’t {\k36}for{\k118}give
+Comment: 1,0:03:03.26,0:03:05.28,Default,,0,0,0,karaoke,{\k27}Ven{\k36}geance {\k13}is {\k114}mine
+Comment: 1,0:03:06.00,0:03:08.43,Default,,0,0,0,karaoke,{\k18}And {\k22}I {\k32}won’t {\k36}give {\k123}in
+Comment: 1,0:03:08.52,0:03:11.22,Default,,0,0,0,karaoke,{\k22}Be{\k45}cause {\k18}I {\k32}choose {\k22}to {\k118}thrive
+Comment: 1,0:03:11.58,0:03:17.95,Default,,0,0,0,karaoke,{\k41}Yes {\k27}I’m {\k18}gon{\k27}na {\k512}win
+Comment: 1,0:03:18.49,0:04:01.57,Default,,0,0,0,karaoke,{\k4298}(Solo)
+Comment: 1,0:04:05.32,0:04:06.70,Default,,0,0,0,karaoke,{\k128}Race
+Comment: 1,0:04:08.01,0:04:09.71,Default,,0,0,0,karaoke,{\k22}It’s {\k13}a {\k123}race
+Comment: 1,0:04:10.44,0:04:12.37,Default,,0,0,0,karaoke,{\k18}But {\k41}I’m {\k9}gon{\k13}na {\k100}win
+Comment: 1,0:04:13.14,0:04:15.29,Default,,0,0,0,karaoke,{\k41}Yes {\k41}I’m {\k9}gon{\k18}na {\k96}win
+Comment: 1,0:04:16.02,0:04:18.31,Default,,0,0,0,karaoke,{\k13}And {\k22}I {\k18}will {\k27}light {\k18}the {\k118}fuse
+Comment: 1,0:04:18.81,0:04:21.28,Default,,0,0,0,karaoke,{\k27}And {\k54}I’ll {\k18}ne{\k18}ver {\k118}lose
+Comment: 1,0:04:21.78,0:04:24.12,Default,,0,0,0,karaoke,{\k13}And {\k27}I {\k32}choose {\k13}to {\k27}sur{\k109}vive
+Comment: 1,0:04:25.07,0:04:27.09,Default,,0,0,0,karaoke,{\k13}What{\k22}e{\k32}ver {\k13}it {\k109}takes
+Comment: 1,0:04:28.00,0:04:29.97,Default,,0,0,0,karaoke,{\k18}You {\k27}won’t {\k22}pull {\k9}a{\k109}head
+Comment: 1,0:04:30.47,0:04:32.99,Default,,0,0,0,karaoke,{\k27}Cause {\k22}I’ll {\k27}keep {\k27}up {\k18}the {\k118}pace
+Comment: 1,0:04:33.53,0:04:36.19,Default,,0,0,0,karaoke,{\k13}And {\k36}I’ll {\k18}re{\k32}veal {\k27}my {\k128}strength
+Comment: 1,0:04:36.55,0:04:39.03,Default,,0,0,0,karaoke,{\k18}To {\k13}the {\k36}whole {\k18}hu{\k22}man {\k128}race
+Comment: 1,0:04:39.34,0:04:48.08,Default,,0,0,0,karaoke,{\k50}Yes {\k45}I’m {\k13}gon{\k18}na {\k736}win
+Comment: 1,0:04:52.10,0:05:04.91,Default,,0,0,0,karaoke,{\k1271}(Solo)
+Comment: 1,0:05:39.02,0:05:44.20,Default,,0,0,0,karaoke,{\k146}Fight! {\k155}Fight! {\k137}Fight! {\k68}Fight!
+Comment: 1,0:05:44.87,0:05:49.68,Default,,0,0,0,karaoke,{\k146}Win! {\k155}Win! {\k137}Win! {\k32}Win!
+Comment: 1,0:05:49.67,0:05:56.13,Default,,0,0,0,karaoke,{\k41}Yes {\k59}I’m {\k22}gon{\k32}na {\k480}win
+Dialogue: 1,0:02:19.10,0:02:21.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k155}Race
+Dialogue: 1,0:02:21.66,0:02:24.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k77}Life’s {\k128}race
+Dialogue: 1,0:02:24.22,0:02:27.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}And {\k41}I’m {\k27}gon{\k18}na {\k109}win
+Dialogue: 1,0:02:26.82,0:02:30.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Yes {\k36}I’m {\k18}gon{\k18}na {\k109}win
+Dialogue: 1,0:02:30.16,0:02:33.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’ll {\k27}light {\k27}the {\k132}fuse
+Dialogue: 1,0:02:32.54,0:02:36.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k54}I’ll {\k18}ne{\k18}ver {\k128}lose
+Dialogue: 1,0:02:35.38,0:02:38.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k18}I {\k36}choose {\k18}to {\k36}sur{\k105}vive
+Dialogue: 1,0:02:38.81,0:02:41.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What{\k18}e{\k36}ver {\k13}it {\k109}takes
+Dialogue: 1,0:02:41.73,0:02:44.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k41}won’t {\k22}pull {\k9}a{\k118}head
+Dialogue: 1,0:02:44.52,0:02:47.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I’ll {\k36}keep {\k18}up {\k27}the {\k109}pace
+Dialogue: 1,0:02:47.17,0:02:50.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k27}I’ll {\k22}re{\k36}veal {\k32}my {\k109}strength
+Dialogue: 1,0:02:50.24,0:02:53.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k13}the {\k32}whole {\k27}hu{\k36}man {\k118}race
+Dialogue: 1,0:02:53.21,0:02:56.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Yes {\k27}I {\k22}am {\k18}pre{\k114}pared
+Dialogue: 1,0:02:56.50,0:02:59.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}To {\k32}stay {\k9}a{\k123}live
+Dialogue: 1,0:02:59.43,0:03:02.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k36}won’t {\k36}for{\k118}give
+Dialogue: 1,0:03:02.36,0:03:05.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ven{\k36}geance {\k13}is {\k114}mine
+Dialogue: 1,0:03:05.10,0:03:08.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k22}I {\k32}won’t {\k36}give {\k123}in
+Dialogue: 1,0:03:07.62,0:03:11.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be{\k45}cause {\k18}I {\k32}choose {\k22}to {\k118}thrive
+Dialogue: 1,0:03:10.68,0:03:17.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Yes {\k27}I’m {\k18}gon{\k27}na {\k512}win
+Dialogue: 1,0:03:17.59,0:04:01.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k4298}(Solo)
+Dialogue: 1,0:04:04.42,0:04:06.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k128}Race
+Dialogue: 1,0:04:07.11,0:04:09.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It’s {\k13}a {\k123}race
+Dialogue: 1,0:04:09.54,0:04:12.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k41}I’m {\k9}gon{\k13}na {\k100}win
+Dialogue: 1,0:04:12.24,0:04:15.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Yes {\k41}I’m {\k9}gon{\k18}na {\k96}win
+Dialogue: 1,0:04:15.12,0:04:18.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k22}I {\k18}will {\k27}light {\k18}the {\k118}fuse
+Dialogue: 1,0:04:17.91,0:04:21.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k54}I’ll {\k18}ne{\k18}ver {\k118}lose
+Dialogue: 1,0:04:20.88,0:04:24.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k27}I {\k32}choose {\k13}to {\k27}sur{\k109}vive
+Dialogue: 1,0:04:24.17,0:04:27.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}What{\k22}e{\k32}ver {\k13}it {\k109}takes
+Dialogue: 1,0:04:27.10,0:04:29.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k27}won’t {\k22}pull {\k9}a{\k109}head
+Dialogue: 1,0:04:29.57,0:04:32.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Cause {\k22}I’ll {\k27}keep {\k27}up {\k18}the {\k118}pace
+Dialogue: 1,0:04:32.63,0:04:36.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k36}I’ll {\k18}re{\k32}veal {\k27}my {\k128}strength
+Dialogue: 1,0:04:35.65,0:04:39.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k13}the {\k36}whole {\k18}hu{\k22}man {\k128}race
+Dialogue: 1,0:04:38.44,0:04:48.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Yes {\k45}I’m {\k13}gon{\k18}na {\k736}win
+Dialogue: 1,0:04:51.20,0:05:04.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k1271}(Solo)
+Dialogue: 1,0:05:38.12,0:05:44.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k146}Fight! {\k155}Fight! {\k137}Fight! {\k68}Fight!
+Dialogue: 1,0:05:43.97,0:05:49.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k146}Win! {\k155}Win! {\k137}Win! {\k32}Win!
+Dialogue: 1,0:05:48.77,0:05:56.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Yes {\k59}I’m {\k22}gon{\k32}na {\k480}win

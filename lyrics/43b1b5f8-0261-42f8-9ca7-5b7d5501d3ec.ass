@@ -1,0 +1,158 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Raise This Barn
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.07,0:00:05.65,Default,,0,0,0,karaoke,{\k248}Yahoo!
+Comment: 1,0:00:05.78,0:00:06.75,Default,,0,0,0,karaoke,{\k28}Raise {\k23}this {\k34}barn
+Comment: 1,0:00:06.77,0:00:07.74,Default,,0,0,0,karaoke,{\k23}Raise {\k23}this {\k40}barn
+Comment: 1,0:00:07.69,0:00:09.36,Default,,0,0,0,karaoke,{\k46}One, {\k46}two, {\k46}three, {\k17}four
+Comment: 1,0:00:09.31,0:00:11.44,Default,,0,0,0,karaoke,{\k23}To{\k28}ge{\k17}ther {\k23}we {\k23}can {\k23}raise {\k23}this {\k40}barn
+Comment: 1,0:00:11.46,0:00:13.29,Default,,0,0,0,karaoke,{\k46}One, {\k46}two, {\k46}three, {\k34}four
+Comment: 1,0:00:13.31,0:00:15.08,Default,,0,0,0,karaoke,{\k23}Up, {\k23}up, {\k40}up, {\k23}go {\k23}the {\k34}beams
+Comment: 1,0:00:15.10,0:00:16.01,Default,,0,0,0,karaoke,{\k11}Ham{\k11}mer {\k23}those {\k34}joints,
+Comment: 1,0:00:16.03,0:00:16.94,Default,,0,0,0,karaoke,{\k28}Work {\k17}in {\k34}teams
+Comment: 1,0:00:16.95,0:00:18.73,Default,,0,0,0,karaoke,{\k11}Turn {\k17}’em {\k17}round {\k23}quick {\k11}by {\k11}the {\k23}right {\k23}el{\k28}bow
+Comment: 1,0:00:18.75,0:00:19.77,Default,,0,0,0,karaoke,{\k17}Grab {\k11}a {\k17}new {\k28}part{\k17}ner
+Comment: 1,0:00:19.73,0:00:21.04,Default,,0,0,0,karaoke,{\k17}Here {\k23}we {\k81}go
+Comment: 1,0:00:21.75,0:00:23.42,Default,,0,0,0,karaoke,{\k28}Come {\k28}on, {\k28}Apple {\k69}family
+Comment: 1,0:00:23.43,0:00:27.24,Default,,0,0,0,karaoke,{\k23}Let’s {\k34}get {\k23}to {\k28}it! {\k260}Whoo-hoo!
+Comment: 1,0:00:28.06,0:00:28.97,Default,,0,0,0,karaoke,{\k23}Raise {\k23}this {\k34}barn
+Comment: 1,0:00:28.93,0:00:29.90,Default,,0,0,0,karaoke,{\k28}Raise {\k17}this {\k40}barn
+Comment: 1,0:00:29.86,0:00:31.52,Default,,0,0,0,karaoke,{\k46}One, {\k46}two, {\k46}three, {\k17}four
+Comment: 1,0:00:31.48,0:00:33.54,Default,,0,0,0,karaoke,{\k23}To{\k23}ge{\k23}ther {\k23}we {\k23}can {\k23}raise {\k23}this {\k34}barn
+Comment: 1,0:00:33.56,0:00:35.40,Default,,0,0,0,karaoke,{\k46}One, {\k46}two, {\k46}three, {\k34}four
+Comment: 1,0:00:35.41,0:00:36.09,Default,,0,0,0,karaoke,{\k11}Fi{\k17}nish {\k17}the {\k11}frame
+Comment: 1,0:00:36.05,0:00:37.25,Default,,0,0,0,karaoke,{\k23}Re{\k23}cyc{\k23}ling {\k40}wood
+Comment: 1,0:00:37.26,0:00:39.10,Default,,0,0,0,karaoke,{\k17}Wor{\k28}king {\k23}hard, {\k23}you’re {\k23}do{\k23}ing {\k34}good
+Comment: 1,0:00:39.11,0:00:40.89,Default,,0,0,0,karaoke,{\k11}Turn {\k11}’em {\k23}round {\k17}quick {\k17}by {\k11}the {\k23}right {\k23}el{\k28}bow
+Comment: 1,0:00:40.91,0:00:41.88,Default,,0,0,0,karaoke,{\k23}Grab {\k11}a {\k11}new {\k23}part{\k17}ner
+Comment: 1,0:00:41.89,0:00:42.63,Default,,0,0,0,karaoke,{\k17}Here {\k23}we {\k23}go
+Comment: 1,0:00:42.64,0:00:43.44,Default,,0,0,0,karaoke,{\k69}Yeah!
+Comment: 1,0:00:43.45,0:00:45.69,Default,,0,0,0,karaoke,{\k121}Whoo{\k92}-whee!
+Comment: 1,0:00:46.52,0:00:47.43,Default,,0,0,0,karaoke,{\k23}Raise {\k23}this {\k17}ba{\k17}-arn
+Comment: 1,0:00:47.39,0:00:48.30,Default,,0,0,0,karaoke,{\k28}Raise {\k17}this {\k34}barn
+Comment: 1,0:00:48.31,0:00:50.09,Default,,0,0,0,karaoke,{\k46}One, {\k46}two, {\k46}three, {\k28}four
+Comment: 1,0:00:50.05,0:00:52.06,Default,,0,0,0,karaoke,{\k11}To{\k23}ge{\k23}ther {\k23}we {\k23}can {\k23}raise {\k28}this {\k34}barn
+Comment: 1,0:00:52.02,0:00:53.80,Default,,0,0,0,karaoke,{\k46}One, {\k46}two, {\k46}three, {\k28}four
+Comment: 1,0:00:53.81,0:00:55.71,Default,,0,0,0,karaoke,{\k34}Slats {\k17}of {\k17}wood {\k28}come {\k23}off {\k17}the {\k40}ground
+Comment: 1,0:00:55.72,0:00:57.56,Default,,0,0,0,karaoke,{\k23}Hold {\k23}’em {\k23}up {\k23}and {\k23}nail {\k23}’em {\k34}down
+Comment: 1,0:00:57.57,0:00:59.35,Default,,0,0,0,karaoke,{\k11}Turn {\k11}’em {\k23}round {\k23}quick {\k11}by {\k11}the {\k17}left {\k23}el{\k34}bow
+Comment: 1,0:00:59.37,0:01:00.33,Default,,0,0,0,karaoke,{\k17}Grab {\k11}a {\k17}new {\k23}part{\k17}ner
+Comment: 1,0:01:00.35,0:01:01.55,Default,,0,0,0,karaoke,{\k17}Here {\k23}we {\k69}go
+Comment: 1,0:01:01.62,0:01:02.76,Default,,0,0,0,karaoke,{\k17}Come {\k28}on, {\k57}Apples!
+Comment: 1,0:01:02.78,0:01:04.27,Default,,0,0,0,karaoke,{\k17}Get {\k11}her {\k109}done!
+Comment: 1,0:01:04.92,0:01:06.87,Default,,0,0,0,karaoke,{\k28}Look {\k23}at {\k23}us, {\k17}we’re {\k23}fa{\k23}mi{\k46}ly
+Comment: 1,0:01:06.83,0:01:08.49,Default,,0,0,0,karaoke,{\k11}Wor{\k11}king {\k17}to{\k23}ge{\k23}ther {\k23}thank{\k28}ful{\k17}ly
+Comment: 1,0:01:08.45,0:01:10.46,Default,,0,0,0,karaoke,{\k23}We {\k17}Ap{\k28}ples {\k23}we {\k23}are {\k17}proud {\k23}to {\k34}say
+Comment: 1,0:01:10.48,0:01:12.31,Default,,0,0,0,karaoke,{\k17}Stick {\k23}to{\k17}ge{\k11}ther {\k23}the {\k23}po{\k23}ny {\k34}way
+Comment: 1,0:01:12.33,0:01:14.16,Default,,0,0,0,karaoke,{\k17}Bow {\k11}to {\k17}your {\k23}par{\k23}tner, {\k23}cir{\k23}cle {\k34}right
+Comment: 1,0:01:14.18,0:01:16.02,Default,,0,0,0,karaoke,{\k28}Get {\k23}down {\k17}if {\k23}you’re {\k23}scared {\k17}of {\k40}heights
+Comment: 1,0:01:16.03,0:01:17.75,Default,,0,0,0,karaoke,{\k23}For{\k23}ward, {\k23}back {\k23}and {\k23}twirl {\k17}a{\k28}round
+Comment: 1,0:01:17.71,0:01:19.60,Default,,0,0,0,karaoke,{\k11}The {\k28}barn’s {\k11}gon{\k11}na {\k23}be {\k17}the {\k23}best {\k23}in {\k28}town
+Comment: 1,0:01:19.56,0:01:20.47,Default,,0,0,0,karaoke,{\k81}Yeah!
+Comment: 1,0:01:20.49,0:01:23.36,Default,,0,0,0,karaoke,{\k179}Yee-haw! {\k98}Attagirl!
+Comment: 1,0:01:23.32,0:01:25.85,Default,,0,0,0,karaoke,{\k28}All {\k52}right! {\k34}Let’s {\k28}get {\k28}to {\k69}it!
+Comment: 1,0:01:27.08,0:01:28.05,Default,,0,0,0,karaoke,{\k28}Raise {\k17}this {\k40}barn
+Comment: 1,0:01:28.01,0:01:28.98,Default,,0,0,0,karaoke,{\k28}Raise {\k17}this {\k40}barn
+Comment: 1,0:01:28.99,0:01:30.65,Default,,0,0,0,karaoke,{\k46}One, {\k46}two, {\k46}three, {\k17}four
+Comment: 1,0:01:30.61,0:01:32.62,Default,,0,0,0,karaoke,{\k11}To{\k28}ge{\k23}ther {\k23}we {\k23}can {\k23}raise {\k23}this {\k34}barn
+Comment: 1,0:01:32.64,0:01:34.42,Default,,0,0,0,karaoke,{\k46}One, {\k46}two, {\k46}three, {\k28}four
+Comment: 1,0:01:34.43,0:01:35.40,Default,,0,0,0,karaoke,{\k28}Take {\k17}your {\k40}brushes
+Comment: 1,0:01:35.36,0:01:36.33,Default,,0,0,0,karaoke,{\k28}Young {\k23}and {\k34}old
+Comment: 1,0:01:36.28,0:01:38.18,Default,,0,0,0,karaoke,{\k11}To{\k17}ge{\k23}ther {\k23}paint {\k23}it {\k23}bright {\k17}and {\k40}bold
+Comment: 1,0:01:38.19,0:01:39.97,Default,,0,0,0,karaoke,{\k11}Turn {\k11}’em {\k17}round {\k23}quick {\k17}by {\k11}the {\k23}left {\k11}el{\k40}bow
+Comment: 1,0:01:39.99,0:01:40.95,Default,,0,0,0,karaoke,{\k17}Grab {\k11}a {\k17}new {\k28}part{\k11}ner
+Comment: 1,0:01:40.91,0:01:43.73,Default,,0,0,0,karaoke,{\k23}Here {\k23}we {\k225}go
+Comment: 1,0:01:46.06,0:01:47.15,Default,,0,0,0,karaoke,{\k11}We {\k34}raised {\k23}this {\k28}barn
+Comment: 1,0:01:47.10,0:01:48.71,Default,,0,0,0,karaoke,{\k23}We {\k40}raised {\k34}this {\k52}barn
+Comment: 1,0:01:48.72,0:01:50.97,Default,,0,0,0,karaoke,{\k57}Yes, {\k69}we {\k86}did
+Comment: 1,0:01:50.98,0:01:53.80,Default,,0,0,0,karaoke,{\k28}To{\k28}ge{\k34}ther {\k23}we {\k34}sure {\k40}raised {\k28}this {\k52}barn,
+Comment: 1,0:01:53.76,0:01:56.35,Default,,0,0,0,karaoke,{\k69}Yes {\k34}we{\k28}~ {\k115}did
+Comment: 1,0:01:56.42,0:01:58.83,Default,,0,0,0,karaoke,{\k17}Be{\k17}ing {\k23}to{\k34}ge{\k34}ther {\k40}counts {\k23}the {\k40}most
+Comment: 1,0:01:58.85,0:02:01.61,Default,,0,0,0,karaoke,{\k17}We {\k28}all {\k28}came {\k34}here {\k28}from {\k34}coast {\k28}to {\k63}coast
+Comment: 1,0:02:01.63,0:02:05.20,Default,,0,0,0,karaoke,{\k28}All {\k28}we {\k34}need {\k28}to {\k40}strive {\k28}to {\k156}be
+Comment: 1,0:02:05.22,0:02:13.30,Default,,0,0,0,karaoke,{\k28}Is {\k69}part {\k23}of {\k34}the {\k23}Ap{\k92}ple {\k104}fa{\k115}mi{\k306}ly
+Comment: 1,0:02:13.32,0:02:13.99,Default,,0,0,0,karaoke,{\k57}Yeah!
+Dialogue: 1,0:00:02.17,0:00:05.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k248}Yahoo!
+Dialogue: 1,0:00:04.88,0:00:06.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Raise {\k23}this {\k34}barn
+Dialogue: 1,0:00:05.87,0:00:07.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Raise {\k23}this {\k40}barn
+Dialogue: 1,0:00:06.79,0:00:09.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}One, {\k46}two, {\k46}three, {\k17}four
+Dialogue: 1,0:00:08.41,0:00:11.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k28}ge{\k17}ther {\k23}we {\k23}can {\k23}raise {\k23}this {\k40}barn
+Dialogue: 1,0:00:10.56,0:00:13.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}One, {\k46}two, {\k46}three, {\k34}four
+Dialogue: 1,0:00:12.41,0:00:15.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Up, {\k23}up, {\k40}up, {\k23}go {\k23}the {\k34}beams
+Dialogue: 1,0:00:14.20,0:00:16.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ham{\k11}mer {\k23}those {\k34}joints,
+Dialogue: 1,0:00:15.13,0:00:16.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Work {\k17}in {\k34}teams
+Dialogue: 1,0:00:16.05,0:00:18.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Turn {\k17}’em {\k17}round {\k23}quick {\k11}by {\k11}the {\k23}right {\k23}el{\k28}bow
+Dialogue: 1,0:00:17.85,0:00:19.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Grab {\k11}a {\k17}new {\k28}part{\k17}ner
+Dialogue: 1,0:00:18.83,0:00:21.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Here {\k23}we {\k81}go
+Dialogue: 1,0:00:20.85,0:00:23.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Come {\k28}on, {\k28}Apple {\k69}family
+Dialogue: 1,0:00:22.53,0:00:27.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Let’s {\k34}get {\k23}to {\k28}it! {\k260}Whoo-hoo!
+Dialogue: 1,0:00:27.16,0:00:28.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Raise {\k23}this {\k34}barn
+Dialogue: 1,0:00:28.03,0:00:29.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Raise {\k17}this {\k40}barn
+Dialogue: 1,0:00:28.96,0:00:31.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}One, {\k46}two, {\k46}three, {\k17}four
+Dialogue: 1,0:00:30.58,0:00:33.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ge{\k23}ther {\k23}we {\k23}can {\k23}raise {\k23}this {\k34}barn
+Dialogue: 1,0:00:32.66,0:00:35.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}One, {\k46}two, {\k46}three, {\k34}four
+Dialogue: 1,0:00:34.51,0:00:36.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Fi{\k17}nish {\k17}the {\k11}frame
+Dialogue: 1,0:00:35.15,0:00:37.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Re{\k23}cyc{\k23}ling {\k40}wood
+Dialogue: 1,0:00:36.36,0:00:39.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Wor{\k28}king {\k23}hard, {\k23}you’re {\k23}do{\k23}ing {\k34}good
+Dialogue: 1,0:00:38.21,0:00:40.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Turn {\k11}’em {\k23}round {\k17}quick {\k17}by {\k11}the {\k23}right {\k23}el{\k28}bow
+Dialogue: 1,0:00:40.01,0:00:41.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Grab {\k11}a {\k11}new {\k23}part{\k17}ner
+Dialogue: 1,0:00:40.99,0:00:42.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Here {\k23}we {\k23}go
+Dialogue: 1,0:00:41.74,0:00:43.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Yeah!
+Dialogue: 1,0:00:42.55,0:00:45.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k121}Whoo{\k92}-whee!
+Dialogue: 1,0:00:45.62,0:00:47.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Raise {\k23}this {\k17}ba{\k17}-arn
+Dialogue: 1,0:00:46.49,0:00:48.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Raise {\k17}this {\k34}barn
+Dialogue: 1,0:00:47.41,0:00:50.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}One, {\k46}two, {\k46}three, {\k28}four
+Dialogue: 1,0:00:49.15,0:00:52.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}To{\k23}ge{\k23}ther {\k23}we {\k23}can {\k23}raise {\k28}this {\k34}barn
+Dialogue: 1,0:00:51.12,0:00:53.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}One, {\k46}two, {\k46}three, {\k28}four
+Dialogue: 1,0:00:52.91,0:00:55.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Slats {\k17}of {\k17}wood {\k28}come {\k23}off {\k17}the {\k40}ground
+Dialogue: 1,0:00:54.82,0:00:57.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hold {\k23}’em {\k23}up {\k23}and {\k23}nail {\k23}’em {\k34}down
+Dialogue: 1,0:00:56.67,0:00:59.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Turn {\k11}’em {\k23}round {\k23}quick {\k11}by {\k11}the {\k17}left {\k23}el{\k34}bow
+Dialogue: 1,0:00:58.47,0:01:00.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Grab {\k11}a {\k17}new {\k23}part{\k17}ner
+Dialogue: 1,0:00:59.45,0:01:01.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Here {\k23}we {\k69}go
+Dialogue: 1,0:01:00.72,0:01:02.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Come {\k28}on, {\k57}Apples!
+Dialogue: 1,0:01:01.88,0:01:04.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Get {\k11}her {\k109}done!
+Dialogue: 1,0:01:04.02,0:01:06.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Look {\k23}at {\k23}us, {\k17}we’re {\k23}fa{\k23}mi{\k46}ly
+Dialogue: 1,0:01:05.93,0:01:08.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Wor{\k11}king {\k17}to{\k23}ge{\k23}ther {\k23}thank{\k28}ful{\k17}ly
+Dialogue: 1,0:01:07.55,0:01:10.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k17}Ap{\k28}ples {\k23}we {\k23}are {\k17}proud {\k23}to {\k34}say
+Dialogue: 1,0:01:09.58,0:01:12.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Stick {\k23}to{\k17}ge{\k11}ther {\k23}the {\k23}po{\k23}ny {\k34}way
+Dialogue: 1,0:01:11.43,0:01:14.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Bow {\k11}to {\k17}your {\k23}par{\k23}tner, {\k23}cir{\k23}cle {\k34}right
+Dialogue: 1,0:01:13.28,0:01:16.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Get {\k23}down {\k17}if {\k23}you’re {\k23}scared {\k17}of {\k40}heights
+Dialogue: 1,0:01:15.13,0:01:17.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}For{\k23}ward, {\k23}back {\k23}and {\k23}twirl {\k17}a{\k28}round
+Dialogue: 1,0:01:16.81,0:01:19.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}The {\k28}barn’s {\k11}gon{\k11}na {\k23}be {\k17}the {\k23}best {\k23}in {\k28}town
+Dialogue: 1,0:01:18.66,0:01:20.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}Yeah!
+Dialogue: 1,0:01:19.59,0:01:23.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k179}Yee-haw! {\k98}Attagirl!
+Dialogue: 1,0:01:22.42,0:01:25.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}All {\k52}right! {\k34}Let’s {\k28}get {\k28}to {\k69}it!
+Dialogue: 1,0:01:26.18,0:01:28.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Raise {\k17}this {\k40}barn
+Dialogue: 1,0:01:27.11,0:01:28.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Raise {\k17}this {\k40}barn
+Dialogue: 1,0:01:28.09,0:01:30.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}One, {\k46}two, {\k46}three, {\k17}four
+Dialogue: 1,0:01:29.71,0:01:32.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}To{\k28}ge{\k23}ther {\k23}we {\k23}can {\k23}raise {\k23}this {\k34}barn
+Dialogue: 1,0:01:31.74,0:01:34.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}One, {\k46}two, {\k46}three, {\k28}four
+Dialogue: 1,0:01:33.53,0:01:35.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Take {\k17}your {\k40}brushes
+Dialogue: 1,0:01:34.46,0:01:36.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Young {\k23}and {\k34}old
+Dialogue: 1,0:01:35.38,0:01:38.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}To{\k17}ge{\k23}ther {\k23}paint {\k23}it {\k23}bright {\k17}and {\k40}bold
+Dialogue: 1,0:01:37.29,0:01:39.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Turn {\k11}’em {\k17}round {\k23}quick {\k17}by {\k11}the {\k23}left {\k11}el{\k40}bow
+Dialogue: 1,0:01:39.09,0:01:40.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Grab {\k11}a {\k17}new {\k28}part{\k11}ner
+Dialogue: 1,0:01:40.01,0:01:43.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Here {\k23}we {\k225}go
+Dialogue: 1,0:01:45.16,0:01:47.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}We {\k34}raised {\k23}this {\k28}barn
+Dialogue: 1,0:01:46.20,0:01:48.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k40}raised {\k34}this {\k52}barn
+Dialogue: 1,0:01:47.82,0:01:50.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Yes, {\k69}we {\k86}did
+Dialogue: 1,0:01:50.08,0:01:53.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}To{\k28}ge{\k34}ther {\k23}we {\k34}sure {\k40}raised {\k28}this {\k52}barn,
+Dialogue: 1,0:01:52.86,0:01:56.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Yes {\k34}we{\k28}~ {\k115}did
+Dialogue: 1,0:01:55.52,0:01:58.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be{\k17}ing {\k23}to{\k34}ge{\k34}ther {\k40}counts {\k23}the {\k40}most
+Dialogue: 1,0:01:57.95,0:02:01.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}We {\k28}all {\k28}came {\k34}here {\k28}from {\k34}coast {\k28}to {\k63}coast
+Dialogue: 1,0:02:00.73,0:02:05.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}All {\k28}we {\k34}need {\k28}to {\k40}strive {\k28}to {\k156}be
+Dialogue: 1,0:02:04.32,0:02:13.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Is {\k69}part {\k23}of {\k34}the {\k23}Ap{\k92}ple {\k104}fa{\k115}mi{\k306}ly
+Dialogue: 1,0:02:12.42,0:02:13.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Yeah!

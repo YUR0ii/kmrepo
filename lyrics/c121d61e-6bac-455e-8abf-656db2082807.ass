@@ -1,0 +1,138 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Guerrilla Radio
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:49.06,0:00:51.55,Default,,0,0,0,karaoke,{\k34}Trans{\k19}mis{\k41}sion {\k26}Third {\k26}World {\k30}War {\k26}third {\k34}round
+Comment: 1,0:00:51.53,0:00:54.22,Default,,0,0,0,karaoke,{\k15}A {\k15}de{\k11}cade {\k15}of {\k11}the {\k19}wea{\k15}pon {\k22}of {\k22}sound {\k15}a{\k26}bove {\k68}ground
+Comment: 1,0:00:54.27,0:00:56.32,Default,,0,0,0,karaoke,{\k30}No {\k19}shel{\k11}ter {\k15}if {\k7}you’re {\k19}loo{\k11}king {\k19}for {\k22}shade {\k11}I {\k26}lick
+Comment: 1,0:00:56.29,0:00:57.88,Default,,0,0,0,karaoke,{\k22}Shots {\k15}at {\k15}the {\k15}bru{\k19}tal {\k15}cha{\k45}rade
+Comment: 1,0:00:57.85,0:00:59.97,Default,,0,0,0,karaoke,{\k26}As {\k15}the {\k30}polls {\k26}close {\k19}like {\k22}a {\k26}cas{\k34}ket
+Comment: 1,0:00:59.99,0:01:01.23,Default,,0,0,0,karaoke,{\k30}On {\k26}truth {\k15}de{\k41}voured
+Comment: 1,0:01:01.21,0:01:03.10,Default,,0,0,0,karaoke,{\k15}Si{\k19}lent {\k19}play {\k15}in {\k19}the {\k15}shad{\k11}ow {\k15}of {\k22}pow{\k26}er
+Comment: 1,0:01:03.07,0:01:05.46,Default,,0,0,0,karaoke,{\k22}A {\k26}spec{\k15}ta{\k57}cle {\k15}mo{\k26}nop{\k15}o{\k49}lized
+Comment: 1,0:01:05.43,0:01:07.63,Default,,0,0,0,karaoke,{\k19}The {\k19}cam{\k7}e{\k19}ra’s {\k38}eyes {\k26}on {\k26}choice {\k19}dis{\k34}guised
+Comment: 1,0:01:07.61,0:01:09.84,Default,,0,0,0,karaoke,{\k15}Was {\k19}it {\k26}cast {\k15}for {\k19}the {\k22}mass {\k19}who {\k19}burn {\k19}and {\k38}toil
+Comment: 1,0:01:09.81,0:01:12.20,Default,,0,0,0,karaoke,{\k11}Or {\k15}for {\k15}the {\k22}vul{\k15}tures {\k19}who {\k26}thirst {\k19}for {\k19}blood {\k15}and {\k49}oil?
+Comment: 1,0:01:12.18,0:01:14.71,Default,,0,0,0,karaoke,{\k19}Yes {\k22}a {\k26}spec{\k19}ta{\k49}cle {\k19}mon{\k19}o{\k19}po{\k49}lized
+Comment: 1,0:01:14.69,0:01:16.01,Default,,0,0,0,karaoke,{\k15}They {\k26}hold {\k19}the {\k60}reins
+Comment: 1,0:01:16.02,0:01:16.88,Default,,0,0,0,karaoke,{\k26}Stole {\k15}your {\k34}eyes
+Comment: 1,0:01:16.86,0:01:18.22,Default,,0,0,0,karaoke,{\k15}All {\k19}the {\k22}fist{\k15}a{\k53}gons
+Comment: 1,0:01:18.19,0:01:20.24,Default,,0,0,0,karaoke,{\k15}The {\k11}bul{\k15}lets {\k15}and {\k38}bombs {\k22}who {\k19}stuff {\k19}the {\k38}banks
+Comment: 1,0:01:20.25,0:01:21.87,Default,,0,0,0,karaoke,{\k22}Who {\k22}staff {\k15}the {\k19}par{\k15}ty {\k57}ranks
+Comment: 1,0:01:21.93,0:01:24.08,Default,,0,0,0,karaoke,{\k26}More {\k19}for {\k26}Gore {\k11}or {\k22}the {\k11}son {\k11}of {\k22}a {\k26}drug {\k26}lord
+Comment: 1,0:01:24.06,0:01:25.49,Default,,0,0,0,karaoke,{\k15}None {\k15}of {\k11}the {\k19}a{\k72}bove
+Comment: 1,0:01:25.55,0:01:26.60,Default,,0,0,0,karaoke,{\k19}Cut {\k19}the {\k57}cord
+Comment: 1,0:01:26.61,0:01:27.66,Default,,0,0,0,karaoke,{\k34}Lights {\k60}out
+Comment: 1,0:01:27.68,0:01:29.26,Default,,0,0,0,karaoke,{\k15}Guer{\k11}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Comment: 1,0:01:29.89,0:01:31.28,Default,,0,0,0,karaoke,{\k26}Turn {\k53}that {\k49}up
+Comment: 1,0:01:31.34,0:01:32.39,Default,,0,0,0,karaoke,{\k34}Lights {\k60}out
+Comment: 1,0:01:32.40,0:01:34.03,Default,,0,0,0,karaoke,{\k15}Guer{\k15}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Comment: 1,0:01:34.57,0:01:36.01,Default,,0,0,0,karaoke,{\k30}Turn {\k53}that {\k49}up
+Comment: 1,0:01:36.02,0:01:37.07,Default,,0,0,0,karaoke,{\k34}Lights {\k60}out
+Comment: 1,0:01:37.09,0:01:38.71,Default,,0,0,0,karaoke,{\k15}Guer{\k15}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Comment: 1,0:01:39.30,0:01:40.73,Default,,0,0,0,karaoke,{\k30}Turn {\k53}that {\k49}up
+Comment: 1,0:01:40.74,0:01:41.76,Default,,0,0,0,karaoke,{\k34}Lights {\k57}out
+Comment: 1,0:01:41.77,0:01:43.40,Default,,0,0,0,karaoke,{\k15}Guer{\k15}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Comment: 1,0:01:44.82,0:01:47.47,Default,,0,0,0,karaoke,{\k30}Con{\k30}tact {\k19}I {\k30}high{\k26}jacked {\k19}the {\k22}fre{\k30}quen{\k45}cies
+Comment: 1,0:01:47.49,0:01:49.79,Default,,0,0,0,karaoke,{\k19}Bloc{\k11}kin’ {\k19}the {\k26}belt{\k26}way {\k26}move {\k19}on {\k26}D{\k45}C
+Comment: 1,0:01:49.81,0:01:52.80,Default,,0,0,0,karaoke,{\k22}Way {\k26}past {\k15}the {\k30}days {\k22}of {\k19}bomb{\k15}in’ {\k22}M{\k34}C’s {\k26}sound {\k53}off
+Comment: 1,0:01:52.82,0:01:54.98,Default,,0,0,0,karaoke,{\k19}Mu{\k11}mi{\k19}a {\k26}gwan {\k30}be {\k26}free {\k26}who {\k22}got {\k22}’em?
+Comment: 1,0:01:54.95,0:01:56.69,Default,,0,0,0,karaoke,{\k38}Yo {\k19}check {\k19}the {\k15}fed{\k11}er{\k19}al {\k41}file
+Comment: 1,0:01:56.67,0:01:59.13,Default,,0,0,0,karaoke,{\k26}All {\k22}you {\k22}pen {\k15}dev{\k15}ils {\k19}know {\k22}the {\k22}trial {\k22}was {\k45}vile
+Comment: 1,0:01:59.10,0:02:01.18,Default,,0,0,0,karaoke,{\k22}Ar{\k7}my {\k19}of {\k34}pigs {\k15}try {\k19}to {\k15}si{\k19}lence {\k30}my {\k15}style
+Comment: 1,0:02:01.16,0:02:03.89,Default,,0,0,0,karaoke,{\k15}Off {\k19}’em {\k19}all {\k15}out {\k19}that {\k26}box {\k22}it’s {\k19}my {\k15}ra{\k7}di{\k26}o {\k57}dial
+Comment: 1,0:02:03.90,0:02:04.95,Default,,0,0,0,karaoke,{\k34}Lights {\k60}out
+Comment: 1,0:02:04.97,0:02:06.59,Default,,0,0,0,karaoke,{\k15}Guer{\k15}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Comment: 1,0:02:07.14,0:02:08.57,Default,,0,0,0,karaoke,{\k30}Turn {\k57}that {\k45}up
+Comment: 1,0:02:08.59,0:02:09.60,Default,,0,0,0,karaoke,{\k34}Lights {\k57}out
+Comment: 1,0:02:09.62,0:02:11.24,Default,,0,0,0,karaoke,{\k19}Guer{\k11}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Comment: 1,0:02:11.83,0:02:13.22,Default,,0,0,0,karaoke,{\k26}Turn {\k60}that {\k41}up
+Comment: 1,0:02:13.23,0:02:14.25,Default,,0,0,0,karaoke,{\k34}Lights {\k57}out
+Comment: 1,0:02:14.26,0:02:15.89,Default,,0,0,0,karaoke,{\k15}Guer{\k15}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Comment: 1,0:02:16.47,0:02:17.91,Default,,0,0,0,karaoke,{\k30}Turn {\k60}that {\k41}up
+Comment: 1,0:02:17.92,0:02:18.86,Default,,0,0,0,karaoke,{\k30}Lights {\k53}out
+Comment: 1,0:02:18.87,0:02:20.53,Default,,0,0,0,karaoke,{\k19}Guer{\k15}ril{\k15}la {\k19}ra{\k7}di{\k79}o
+Comment: 1,0:02:21.08,0:02:24.23,Default,,0,0,0,karaoke,{\k26}Turn {\k57}that {\k220}up
+Comment: 1,0:02:59.13,0:03:01.44,Default,,0,0,0,karaoke,{\k26}It {\k22}has {\k26}to {\k38}start {\k26}some{\k79}where
+Comment: 1,0:03:01.50,0:03:03.69,Default,,0,0,0,karaoke,{\k15}It {\k34}has {\k19}to {\k41}start {\k22}some{\k76}time
+Comment: 1,0:03:03.70,0:03:05.94,Default,,0,0,0,karaoke,{\k30}What {\k15}bet{\k30}ter {\k26}place {\k22}than {\k87}here?
+Comment: 1,0:03:05.99,0:03:08.53,Default,,0,0,0,karaoke,{\k34}What {\k11}bet{\k26}ter {\k53}time {\k30}than {\k87}now?
+Comment: 1,0:03:09.53,0:03:13.71,Default,,0,0,0,karaoke,{\k114}All {\k114}hell {\k38}can’t {\k22}stop {\k22}us {\k95}now!
+Comment: 1,0:03:14.14,0:03:18.43,Default,,0,0,0,karaoke,{\k114}All {\k118}hell {\k38}can’t {\k26}stop {\k26}us {\k95}now!
+Comment: 1,0:03:18.83,0:03:23.19,Default,,0,0,0,karaoke,{\k118}All {\k118}hell {\k41}can’t {\k22}stop {\k30}us {\k95}now!
+Comment: 1,0:03:23.51,0:03:27.95,Default,,0,0,0,karaoke,{\k118}All {\k114}hell {\k49}can’t {\k19}stop {\k30}us {\k102}now!
+Comment: 1,0:03:28.23,0:03:32.56,Default,,0,0,0,karaoke,{\k118}All {\k118}hell {\k41}can’t {\k22}stop {\k30}us {\k91}now!
+Comment: 1,0:03:32.96,0:03:37.13,Default,,0,0,0,karaoke,{\k118}All {\k118}hell {\k38}can’t {\k22}stop {\k34}us {\k76}now!
+Dialogue: 1,0:00:48.16,0:00:51.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Trans{\k19}mis{\k41}sion {\k26}Third {\k26}World {\k30}War {\k26}third {\k34}round
+Dialogue: 1,0:00:50.63,0:00:54.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A {\k15}de{\k11}cade {\k15}of {\k11}the {\k19}wea{\k15}pon {\k22}of {\k22}sound {\k15}a{\k26}bove {\k68}ground
+Dialogue: 1,0:00:53.37,0:00:56.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}No {\k19}shel{\k11}ter {\k15}if {\k7}you’re {\k19}loo{\k11}king {\k19}for {\k22}shade {\k11}I {\k26}lick
+Dialogue: 1,0:00:55.39,0:00:57.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Shots {\k15}at {\k15}the {\k15}bru{\k19}tal {\k15}cha{\k45}rade
+Dialogue: 1,0:00:56.95,0:00:59.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}As {\k15}the {\k30}polls {\k26}close {\k19}like {\k22}a {\k26}cas{\k34}ket
+Dialogue: 1,0:00:59.09,0:01:01.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}On {\k26}truth {\k15}de{\k41}voured
+Dialogue: 1,0:01:00.31,0:01:03.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Si{\k19}lent {\k19}play {\k15}in {\k19}the {\k15}shad{\k11}ow {\k15}of {\k22}pow{\k26}er
+Dialogue: 1,0:01:02.17,0:01:05.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k26}spec{\k15}ta{\k57}cle {\k15}mo{\k26}nop{\k15}o{\k49}lized
+Dialogue: 1,0:01:04.53,0:01:07.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k19}cam{\k7}e{\k19}ra’s {\k38}eyes {\k26}on {\k26}choice {\k19}dis{\k34}guised
+Dialogue: 1,0:01:06.71,0:01:09.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Was {\k19}it {\k26}cast {\k15}for {\k19}the {\k22}mass {\k19}who {\k19}burn {\k19}and {\k38}toil
+Dialogue: 1,0:01:08.91,0:01:12.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Or {\k15}for {\k15}the {\k22}vul{\k15}tures {\k19}who {\k26}thirst {\k19}for {\k19}blood {\k15}and {\k49}oil?
+Dialogue: 1,0:01:11.28,0:01:14.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Yes {\k22}a {\k26}spec{\k19}ta{\k49}cle {\k19}mon{\k19}o{\k19}po{\k49}lized
+Dialogue: 1,0:01:13.79,0:01:16.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}They {\k26}hold {\k19}the {\k60}reins
+Dialogue: 1,0:01:15.12,0:01:16.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Stole {\k15}your {\k34}eyes
+Dialogue: 1,0:01:15.96,0:01:18.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}All {\k19}the {\k22}fist{\k15}a{\k53}gons
+Dialogue: 1,0:01:17.29,0:01:20.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k11}bul{\k15}lets {\k15}and {\k38}bombs {\k22}who {\k19}stuff {\k19}the {\k38}banks
+Dialogue: 1,0:01:19.35,0:01:21.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Who {\k22}staff {\k15}the {\k19}par{\k15}ty {\k57}ranks
+Dialogue: 1,0:01:21.03,0:01:24.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}More {\k19}for {\k26}Gore {\k11}or {\k22}the {\k11}son {\k11}of {\k22}a {\k26}drug {\k26}lord
+Dialogue: 1,0:01:23.16,0:01:25.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}None {\k15}of {\k11}the {\k19}a{\k72}bove
+Dialogue: 1,0:01:24.65,0:01:26.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Cut {\k19}the {\k57}cord
+Dialogue: 1,0:01:25.71,0:01:27.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Lights {\k60}out
+Dialogue: 1,0:01:26.78,0:01:29.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Guer{\k11}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Dialogue: 1,0:01:28.99,0:01:31.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Turn {\k53}that {\k49}up
+Dialogue: 1,0:01:30.44,0:01:32.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Lights {\k60}out
+Dialogue: 1,0:01:31.50,0:01:34.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Guer{\k15}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Dialogue: 1,0:01:33.67,0:01:36.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Turn {\k53}that {\k49}up
+Dialogue: 1,0:01:35.12,0:01:37.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Lights {\k60}out
+Dialogue: 1,0:01:36.19,0:01:38.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Guer{\k15}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Dialogue: 1,0:01:38.40,0:01:40.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Turn {\k53}that {\k49}up
+Dialogue: 1,0:01:39.84,0:01:41.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Lights {\k57}out
+Dialogue: 1,0:01:40.87,0:01:43.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Guer{\k15}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Dialogue: 1,0:01:43.92,0:01:47.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Con{\k30}tact {\k19}I {\k30}high{\k26}jacked {\k19}the {\k22}fre{\k30}quen{\k45}cies
+Dialogue: 1,0:01:46.59,0:01:49.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Bloc{\k11}kin’ {\k19}the {\k26}belt{\k26}way {\k26}move {\k19}on {\k26}D{\k45}C
+Dialogue: 1,0:01:48.91,0:01:52.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Way {\k26}past {\k15}the {\k30}days {\k22}of {\k19}bomb{\k15}in’ {\k22}M{\k34}C’s {\k26}sound {\k53}off
+Dialogue: 1,0:01:51.92,0:01:54.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Mu{\k11}mi{\k19}a {\k26}gwan {\k30}be {\k26}free {\k26}who {\k22}got {\k22}’em?
+Dialogue: 1,0:01:54.05,0:01:56.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Yo {\k19}check {\k19}the {\k15}fed{\k11}er{\k19}al {\k41}file
+Dialogue: 1,0:01:55.77,0:01:59.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}All {\k22}you {\k22}pen {\k15}dev{\k15}ils {\k19}know {\k22}the {\k22}trial {\k22}was {\k45}vile
+Dialogue: 1,0:01:58.20,0:02:01.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ar{\k7}my {\k19}of {\k34}pigs {\k15}try {\k19}to {\k15}si{\k19}lence {\k30}my {\k15}style
+Dialogue: 1,0:02:00.26,0:02:03.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Off {\k19}’em {\k19}all {\k15}out {\k19}that {\k26}box {\k22}it’s {\k19}my {\k15}ra{\k7}di{\k26}o {\k57}dial
+Dialogue: 1,0:02:03.00,0:02:04.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Lights {\k60}out
+Dialogue: 1,0:02:04.07,0:02:06.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Guer{\k15}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Dialogue: 1,0:02:06.24,0:02:08.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Turn {\k57}that {\k45}up
+Dialogue: 1,0:02:07.69,0:02:09.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Lights {\k57}out
+Dialogue: 1,0:02:08.72,0:02:11.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Guer{\k11}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Dialogue: 1,0:02:10.93,0:02:13.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Turn {\k60}that {\k41}up
+Dialogue: 1,0:02:12.33,0:02:14.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Lights {\k57}out
+Dialogue: 1,0:02:13.36,0:02:15.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Guer{\k15}ril{\k15}la {\k19}ra{\k11}di{\k76}o
+Dialogue: 1,0:02:15.57,0:02:17.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Turn {\k60}that {\k41}up
+Dialogue: 1,0:02:17.02,0:02:18.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Lights {\k53}out
+Dialogue: 1,0:02:17.97,0:02:20.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Guer{\k15}ril{\k15}la {\k19}ra{\k7}di{\k79}o
+Dialogue: 1,0:02:20.18,0:02:24.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Turn {\k57}that {\k220}up
+Dialogue: 1,0:02:58.23,0:03:01.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It {\k22}has {\k26}to {\k38}start {\k26}some{\k79}where
+Dialogue: 1,0:03:00.60,0:03:03.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It {\k34}has {\k19}to {\k41}start {\k22}some{\k76}time
+Dialogue: 1,0:03:02.80,0:03:05.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}What {\k15}bet{\k30}ter {\k26}place {\k22}than {\k87}here?
+Dialogue: 1,0:03:05.09,0:03:08.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}What {\k11}bet{\k26}ter {\k53}time {\k30}than {\k87}now?
+Dialogue: 1,0:03:08.63,0:03:13.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k114}All {\k114}hell {\k38}can’t {\k22}stop {\k22}us {\k95}now!
+Dialogue: 1,0:03:13.24,0:03:18.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k114}All {\k118}hell {\k38}can’t {\k26}stop {\k26}us {\k95}now!
+Dialogue: 1,0:03:17.93,0:03:23.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}All {\k118}hell {\k41}can’t {\k22}stop {\k30}us {\k95}now!
+Dialogue: 1,0:03:22.61,0:03:27.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}All {\k114}hell {\k49}can’t {\k19}stop {\k30}us {\k102}now!
+Dialogue: 1,0:03:27.33,0:03:32.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}All {\k118}hell {\k41}can’t {\k22}stop {\k30}us {\k91}now!
+Dialogue: 1,0:03:32.06,0:03:37.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}All {\k118}hell {\k38}can’t {\k22}stop {\k34}us {\k76}now!

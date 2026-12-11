@@ -1,0 +1,52 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: In Your World
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:33.40,0:00:37.54,Default,,0,0,0,karaoke,{\k47}I’m {\k47}hurt{\k47}ing {\k47}you {\k47}a{\k47}ga{\k119}in
+Comment: 1,0:00:37.92,0:00:41.00,Default,,0,0,0,karaoke,{\k23}To {\k35}lo{\k35}nely {\k35}to {\k11}pre{\k154}tend
+Comment: 1,0:00:41.01,0:00:45.40,Default,,0,0,0,karaoke,{\k59}Like {\k47}ev{\k47}ery{\k59}thing {\k35}is {\k47}new{\k23}~{\k107}~
+Comment: 1,0:00:45.54,0:00:47.66,Default,,0,0,0,karaoke,{\k23}I {\k23}pro{\k47}mise {\k47}you {\k59}to
+Comment: 1,0:00:47.68,0:00:56.17,Default,,0,0,0,karaoke,{\k95}Blow {\k95}it {\k95}all {\k95}a{\k458}way
+Comment: 1,0:01:02.68,0:01:05.40,Default,,0,0,0,karaoke,{\k23}In {\k47}your {\k35}wo{\k23}rld{\k130}~-
+Comment: 1,0:01:05.42,0:01:10.28,Default,,0,0,0,karaoke,{\k23}No {\k23}one {\k23}is {\k47}cry{\k71}ing {\k23}a{\k261}lone
+Comment: 1,0:01:10.30,0:01:13.14,Default,,0,0,0,karaoke,{\k23}In {\k47}your {\k47}wo{\k23}rld{\k130}~-
+Comment: 1,0:01:13.16,0:01:19.75,Default,,0,0,0,karaoke,{\k23}No {\k23}one {\k23}is {\k47}dy{\k71}ing {\k23}a{\k434}lone-
+Comment: 1,0:01:27.68,0:01:31.83,Default,,0,0,0,karaoke,{\k47}To {\k47}bro{\k47}ken {\k47}to {\k47}be {\k47}lo{\k119}ved
+Comment: 1,0:01:31.97,0:01:35.28,Default,,0,0,0,karaoke,{\k23}Too {\k47}weak {\k23}to {\k47}sing {\k23}a{\k154}long
+Comment: 1,0:01:35.30,0:01:39.45,Default,,0,0,0,karaoke,{\k47}I’ll {\k47}com{\k47}fort {\k47}you {\k47}my {\k47}fri{\k119}end
+Comment: 1,0:01:39.82,0:01:41.71,Default,,0,0,0,karaoke,{\k23}Help{\k47}ing {\k47}you {\k59}to
+Comment: 1,0:01:41.73,0:01:49.15,Default,,0,0,0,karaoke,{\k95}Blow {\k95}it {\k95}all {\k119}a{\k327}way
+Comment: 1,0:01:56.73,0:01:59.57,Default,,0,0,0,karaoke,{\k23}In {\k35}your {\k47}wo{\k23}rld{\k142}~-
+Comment: 1,0:01:59.59,0:02:04.33,Default,,0,0,0,karaoke,{\k23}No {\k23}one {\k23}is {\k47}cry{\k71}ing {\k23}a{\k250}lone
+Comment: 1,0:02:04.35,0:02:07.19,Default,,0,0,0,karaoke,{\k23}In {\k35}your {\k47}wo{\k23}rld{\k142}~-
+Comment: 1,0:02:07.20,0:02:11.83,Default,,0,0,0,karaoke,{\k23}No {\k23}one {\k23}is {\k47}dy{\k71}ing {\k23}a{\k238}lone
+Dialogue: 1,0:00:32.50,0:00:37.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I’m {\k47}hurt{\k47}ing {\k47}you {\k47}a{\k47}ga{\k119}in
+Dialogue: 1,0:00:37.02,0:00:41.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k35}lo{\k35}nely {\k35}to {\k11}pre{\k154}tend
+Dialogue: 1,0:00:40.11,0:00:45.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Like {\k47}ev{\k47}ery{\k59}thing {\k35}is {\k47}new{\k23}~{\k107}~
+Dialogue: 1,0:00:44.64,0:00:47.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}pro{\k47}mise {\k47}you {\k59}to
+Dialogue: 1,0:00:46.78,0:00:56.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k95}Blow {\k95}it {\k95}all {\k95}a{\k458}way
+Dialogue: 1,0:01:01.78,0:01:05.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k47}your {\k35}wo{\k23}rld{\k130}~-
+Dialogue: 1,0:01:04.52,0:01:10.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}No {\k23}one {\k23}is {\k47}cry{\k71}ing {\k23}a{\k261}lone
+Dialogue: 1,0:01:09.40,0:01:13.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k47}your {\k47}wo{\k23}rld{\k130}~-
+Dialogue: 1,0:01:12.26,0:01:19.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}No {\k23}one {\k23}is {\k47}dy{\k71}ing {\k23}a{\k434}lone-
+Dialogue: 1,0:01:26.78,0:01:31.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}To {\k47}bro{\k47}ken {\k47}to {\k47}be {\k47}lo{\k119}ved
+Dialogue: 1,0:01:31.07,0:01:35.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Too {\k47}weak {\k23}to {\k47}sing {\k23}a{\k154}long
+Dialogue: 1,0:01:34.40,0:01:39.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I’ll {\k47}com{\k47}fort {\k47}you {\k47}my {\k47}fri{\k119}end
+Dialogue: 1,0:01:38.92,0:01:41.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Help{\k47}ing {\k47}you {\k59}to
+Dialogue: 1,0:01:40.83,0:01:49.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k95}Blow {\k95}it {\k95}all {\k119}a{\k327}way
+Dialogue: 1,0:01:55.83,0:01:59.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k35}your {\k47}wo{\k23}rld{\k142}~-
+Dialogue: 1,0:01:58.69,0:02:04.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}No {\k23}one {\k23}is {\k47}cry{\k71}ing {\k23}a{\k250}lone
+Dialogue: 1,0:02:03.45,0:02:07.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k35}your {\k47}wo{\k23}rld{\k142}~-
+Dialogue: 1,0:02:06.30,0:02:11.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}No {\k23}one {\k23}is {\k47}dy{\k71}ing {\k23}a{\k238}lone

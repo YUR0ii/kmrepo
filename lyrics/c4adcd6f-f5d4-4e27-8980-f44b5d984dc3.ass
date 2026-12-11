@@ -1,0 +1,94 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Casualty
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.31,0:00:04.01,Default,,0,0,0,karaoke,{\k37}Let {\k37}me {\k150}out, {\k37}set {\k37}me {\k60}free
+Comment: 1,0:00:04.06,0:00:07.01,Default,,0,0,0,karaoke,{\k37}I {\k37}know {\k37}all {\k18}the {\k37}se{\k18}crets {\k37}you {\k60}keep
+Comment: 1,0:00:07.06,0:00:10.06,Default,,0,0,0,karaoke,{\k150}I, {\k37}I {\k37}won’t {\k65}be
+Comment: 1,0:00:10.06,0:00:14.66,Default,,0,0,0,karaoke,{\k37}I {\k37}won’t {\k37}be {\k37}your {\k37}ca{\k37}sual{\k225}ty
+Comment: 1,0:00:25.24,0:00:27.73,Default,,0,0,0,karaoke,{\k18}I {\k37}got {\k32}too {\k23}com{\k37}pla{\k89}cent
+Comment: 1,0:00:28.43,0:00:30.50,Default,,0,0,0,karaoke,{\k37}Bleached {\k32}in {\k23}the {\k103}eyes
+Comment: 1,0:00:31.43,0:00:36.55,Default,,0,0,0,karaoke,{\k37}Put {\k37}through {\k18}the {\k37}pa{\k37}ces, {\k37}but {\k93}I {\k37}got {\k37}left {\k18}be{\k107}hind
+Comment: 1,0:00:36.82,0:00:38.37,Default,,0,0,0,karaoke,{\k23}But {\k37}I’m {\k37}not {\k18}run{\k28}nin’
+Comment: 1,0:00:38.37,0:00:39.87,Default,,0,0,0,karaoke,{\k18}’Cause {\k37}some{\k37}thing’s {\k23}co{\k23}min’
+Comment: 1,0:00:39.87,0:00:42.31,Default,,0,0,0,karaoke,{\k18}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k37}of {\k65}time
+Comment: 1,0:00:42.31,0:00:46.06,Default,,0,0,0,karaoke,{\k37}Let {\k37}me {\k150}out, {\k37}set {\k37}me {\k65}free
+Comment: 1,0:00:46.06,0:00:49.16,Default,,0,0,0,karaoke,{\k37}I {\k37}know {\k37}all {\k18}the {\k32}se{\k23}crets {\k28}you {\k84}keep
+Comment: 1,0:00:49.24,0:00:52.01,Default,,0,0,0,karaoke,{\k131}I, {\k37}I {\k37}won’t {\k60}be
+Comment: 1,0:00:52.06,0:00:55.62,Default,,0,0,0,karaoke,{\k37}I {\k37}won’t {\k37}be {\k37}your {\k37}ca{\k37}sual{\k121}ty
+Comment: 1,0:00:56.93,0:00:59.33,Default,,0,0,0,karaoke,{\k37}You {\k32}drew {\k23}the {\k37}first {\k98}blood
+Comment: 1,0:00:59.93,0:01:02.14,Default,,0,0,0,karaoke,{\k32}Like {\k37}play{\k23}ing {\k117}God
+Comment: 1,0:01:02.93,0:01:08.00,Default,,0,0,0,karaoke,{\k37}Clo{\k37}sing {\k18}the {\k37}doors {\k37}up {\k18}while{\k18}~ {\k93}I’m {\k37}fed {\k37}to {\k18}the {\k103}dogs
+Comment: 1,0:01:08.37,0:01:09.87,Default,,0,0,0,karaoke,{\k18}But {\k37}I’m {\k37}not {\k18}run{\k28}nin’
+Comment: 1,0:01:09.87,0:01:11.37,Default,,0,0,0,karaoke,{\k18}’Cause {\k37}some{\k37}thing’s {\k23}co{\k23}min’
+Comment: 1,0:01:11.37,0:01:13.81,Default,,0,0,0,karaoke,{\k18}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k37}of {\k65}time
+Comment: 1,0:01:13.81,0:01:17.51,Default,,0,0,0,karaoke,{\k37}Let {\k37}me {\k150}out, {\k37}set {\k37}me {\k60}free
+Comment: 1,0:01:17.56,0:01:20.47,Default,,0,0,0,karaoke,{\k37}I {\k37}know {\k32}all {\k23}the {\k32}se{\k23}crets {\k32}you {\k60}keep
+Comment: 1,0:01:20.51,0:01:23.51,Default,,0,0,0,karaoke,{\k150}I, {\k42}I {\k37}won’t {\k60}be
+Comment: 1,0:01:23.56,0:01:28.25,Default,,0,0,0,karaoke,{\k37}I {\k37}won’t {\k37}be {\k37}your {\k37}ca{\k37}sual{\k234}ty
+Comment: 1,0:01:32.32,0:01:34.62,Default,,0,0,0,karaoke,{\k23}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k18}of {\k65}time
+Comment: 1,0:01:35.32,0:01:37.62,Default,,0,0,0,karaoke,{\k23}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k18}of {\k65}time
+Comment: 1,0:01:38.51,0:01:40.81,Default,,0,0,0,karaoke,{\k14}It’s {\k28}on{\k18}ly {\k23}a {\k18}mat{\k14}ter {\k32}of {\k70}time
+Comment: 1,0:01:41.37,0:01:44.47,Default,,0,0,0,karaoke,{\k18}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k65}of {\k103}time
+Comment: 1,0:01:44.56,0:01:48.26,Default,,0,0,0,karaoke,{\k75}Stop {\k18}tel{\k18}ling {\k18}me {\k18}you’re {\k37}some{\k37}thing {\k37}that {\k37}you’re {\k60}not
+Comment: 1,0:01:48.31,0:01:51.31,Default,,0,0,0,karaoke,{\k18}I {\k18}can {\k18}see {\k18}the {\k37}greed {\k37}right {\k37}in {\k37}your {\k65}eyes
+Comment: 1,0:01:51.31,0:01:53.37,Default,,0,0,0,karaoke,{\k18}Han{\k18}gin’ {\k18}on {\k18}a {\k37}bare{\k37}faced {\k46}lie
+Comment: 1,0:01:53.37,0:01:55.76,Default,,0,0,0,karaoke,{\k18}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k37}of {\k60}time
+Comment: 1,0:01:55.81,0:01:59.51,Default,,0,0,0,karaoke,{\k37}Let {\k37}me {\k150}out, {\k37}set {\k37}me {\k60}free
+Comment: 1,0:01:59.56,0:02:02.47,Default,,0,0,0,karaoke,{\k37}I {\k37}know {\k32}all {\k23}the {\k32}se{\k23}crets {\k32}you {\k60}keep
+Comment: 1,0:02:02.51,0:02:05.51,Default,,0,0,0,karaoke,{\k150}I, {\k42}I {\k37}won’t {\k60}be
+Comment: 1,0:02:05.56,0:02:08.56,Default,,0,0,0,karaoke,{\k37}I {\k37}won’t {\k37}be {\k37}your {\k37}ca{\k37}sual{\k65}ty
+Comment: 1,0:02:08.56,0:02:11.56,Default,,0,0,0,karaoke,{\k37}I {\k37}won’t {\k37}be {\k37}your {\k37}ca{\k37}sual{\k65}ty
+Comment: 1,0:02:11.56,0:02:14.51,Default,,0,0,0,karaoke,{\k37}I {\k37}know {\k32}all {\k23}the {\k32}se{\k23}crets {\k32}you {\k65}keep
+Comment: 1,0:02:14.56,0:02:17.28,Default,,0,0,0,karaoke,{\k37}I {\k42}won’t {\k32}be {\k37}your {\k37}ca{\k37}sual{\k37}ty
+Dialogue: 1,0:00:00.00,0:00:04.01,Default,,0,0,0,fx,{\k59\fad(300,200)}{\k37}Let {\k37}me {\k150}out, {\k37}set {\k37}me {\k60}free
+Dialogue: 1,0:00:03.16,0:00:07.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}know {\k37}all {\k18}the {\k37}se{\k18}crets {\k37}you {\k60}keep
+Dialogue: 1,0:00:06.16,0:00:10.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}I, {\k37}I {\k37}won’t {\k65}be
+Dialogue: 1,0:00:09.16,0:00:14.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}won’t {\k37}be {\k37}your {\k37}ca{\k37}sual{\k225}ty
+Dialogue: 1,0:00:24.34,0:00:27.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k37}got {\k32}too {\k23}com{\k37}pla{\k89}cent
+Dialogue: 1,0:00:27.53,0:00:30.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Bleached {\k32}in {\k23}the {\k103}eyes
+Dialogue: 1,0:00:30.53,0:00:36.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Put {\k37}through {\k18}the {\k37}pa{\k37}ces, {\k37}but {\k93}I {\k37}got {\k37}left {\k18}be{\k107}hind
+Dialogue: 1,0:00:35.92,0:00:38.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k37}I’m {\k37}not {\k18}run{\k28}nin’
+Dialogue: 1,0:00:37.47,0:00:39.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}’Cause {\k37}some{\k37}thing’s {\k23}co{\k23}min’
+Dialogue: 1,0:00:38.97,0:00:42.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k37}of {\k65}time
+Dialogue: 1,0:00:41.41,0:00:46.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k37}me {\k150}out, {\k37}set {\k37}me {\k65}free
+Dialogue: 1,0:00:45.16,0:00:49.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}know {\k37}all {\k18}the {\k32}se{\k23}crets {\k28}you {\k84}keep
+Dialogue: 1,0:00:48.34,0:00:52.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k131}I, {\k37}I {\k37}won’t {\k60}be
+Dialogue: 1,0:00:51.16,0:00:55.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}won’t {\k37}be {\k37}your {\k37}ca{\k37}sual{\k121}ty
+Dialogue: 1,0:00:56.03,0:00:59.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}You {\k32}drew {\k23}the {\k37}first {\k98}blood
+Dialogue: 1,0:00:59.03,0:01:02.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Like {\k37}play{\k23}ing {\k117}God
+Dialogue: 1,0:01:02.03,0:01:08.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Clo{\k37}sing {\k18}the {\k37}doors {\k37}up {\k18}while{\k18}~ {\k93}I’m {\k37}fed {\k37}to {\k18}the {\k103}dogs
+Dialogue: 1,0:01:07.47,0:01:09.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k37}I’m {\k37}not {\k18}run{\k28}nin’
+Dialogue: 1,0:01:08.97,0:01:11.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}’Cause {\k37}some{\k37}thing’s {\k23}co{\k23}min’
+Dialogue: 1,0:01:10.47,0:01:13.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k37}of {\k65}time
+Dialogue: 1,0:01:12.91,0:01:17.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k37}me {\k150}out, {\k37}set {\k37}me {\k60}free
+Dialogue: 1,0:01:16.66,0:01:20.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}know {\k32}all {\k23}the {\k32}se{\k23}crets {\k32}you {\k60}keep
+Dialogue: 1,0:01:19.61,0:01:23.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}I, {\k42}I {\k37}won’t {\k60}be
+Dialogue: 1,0:01:22.66,0:01:28.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}won’t {\k37}be {\k37}your {\k37}ca{\k37}sual{\k234}ty
+Dialogue: 1,0:01:31.42,0:01:34.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k18}of {\k65}time
+Dialogue: 1,0:01:34.42,0:01:37.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k18}of {\k65}time
+Dialogue: 1,0:01:37.61,0:01:40.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}It’s {\k28}on{\k18}ly {\k23}a {\k18}mat{\k14}ter {\k32}of {\k70}time
+Dialogue: 1,0:01:40.47,0:01:44.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k65}of {\k103}time
+Dialogue: 1,0:01:43.66,0:01:48.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Stop {\k18}tel{\k18}ling {\k18}me {\k18}you’re {\k37}some{\k37}thing {\k37}that {\k37}you’re {\k60}not
+Dialogue: 1,0:01:47.41,0:01:51.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}can {\k18}see {\k18}the {\k37}greed {\k37}right {\k37}in {\k37}your {\k65}eyes
+Dialogue: 1,0:01:50.41,0:01:53.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Han{\k18}gin’ {\k18}on {\k18}a {\k37}bare{\k37}faced {\k46}lie
+Dialogue: 1,0:01:52.47,0:01:55.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It’s {\k37}on{\k18}ly {\k18}a {\k18}mat{\k18}ter {\k37}of {\k60}time
+Dialogue: 1,0:01:54.91,0:01:59.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Let {\k37}me {\k150}out, {\k37}set {\k37}me {\k60}free
+Dialogue: 1,0:01:58.66,0:02:02.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}know {\k32}all {\k23}the {\k32}se{\k23}crets {\k32}you {\k60}keep
+Dialogue: 1,0:02:01.61,0:02:05.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}I, {\k42}I {\k37}won’t {\k60}be
+Dialogue: 1,0:02:04.66,0:02:08.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}won’t {\k37}be {\k37}your {\k37}ca{\k37}sual{\k65}ty
+Dialogue: 1,0:02:07.66,0:02:11.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}won’t {\k37}be {\k37}your {\k37}ca{\k37}sual{\k65}ty
+Dialogue: 1,0:02:10.66,0:02:14.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k37}know {\k32}all {\k23}the {\k32}se{\k23}crets {\k32}you {\k65}keep
+Dialogue: 1,0:02:13.66,0:02:17.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k42}won’t {\k32}be {\k37}your {\k37}ca{\k37}sual{\k37}ty
