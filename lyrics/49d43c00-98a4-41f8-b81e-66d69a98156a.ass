@@ -1,0 +1,164 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Second Hand News
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:59.01,0:01:02.75,Default,,0,0,0,karaoke,{\k25}I {\k127}know {\k25}there’s {\k25}no{\k25}thing {\k25}to {\k25}say{\k12}~{\k70}~
+Comment: 1,0:01:03.09,0:01:06.39,Default,,0,0,0,karaoke,{\k25}Some{\k38}o{\k89}~ne {\k25}has {\k25}ta{\k25}ken {\k25}my {\k12}pla{\k12}~~{\k38}ce
+Comment: 1,0:01:06.42,0:01:08.37,Default,,0,0,0,karaoke,{\k25}When {\k51}times {\k12}go{\k38}~ {\k57}bad
+Comment: 1,0:01:08.46,0:01:10.41,Default,,0,0,0,karaoke,{\k25}When {\k51}times {\k12}go{\k38}~ {\k57}rough
+Comment: 1,0:01:10.50,0:01:11.69,Default,,0,0,0,karaoke,{\k25}Won’t {\k25}you {\k25}lay {\k12}me {\k19}down
+Comment: 1,0:01:11.65,0:01:12.84,Default,,0,0,0,karaoke,{\k25}In {\k12}the {\k38}tall {\k31}grass
+Comment: 1,0:01:12.80,0:01:15.33,Default,,0,0,0,karaoke,{\k25}And {\k25}let {\k12}me {\k38}do {\k25}my {\k38}stu{\k38}~{\k38}~ff
+Comment: 1,0:01:15.36,0:01:16.80,Default,,0,0,0,karaoke,{\k25}I {\k108}know
+Comment: 1,0:01:16.76,0:01:19.10,Default,,0,0,0,karaoke,{\k12}I {\k25}got {\k25}no{\k25}thing {\k25}on {\k25}you{\k12}~{\k70}~
+Comment: 1,0:01:19.45,0:01:20.63,Default,,0,0,0,karaoke,{\k25}I {\k38}kno{\k44}~w
+Comment: 1,0:01:20.73,0:01:22.81,Default,,0,0,0,karaoke,{\k25}That {\k25}there’s {\k25}no{\k12}thi{\k12}~{\k38}~ng {\k12}to {\k12}do{\k12}~{\k19}~
+Comment: 1,0:01:22.77,0:01:24.72,Default,,0,0,0,karaoke,{\k25}When {\k51}times {\k12}go{\k38}~ {\k57}bad
+Comment: 1,0:01:24.81,0:01:26.77,Default,,0,0,0,karaoke,{\k12}And {\k12}you {\k51}can’t {\k12}ge{\k25}~t {\k12}e{\k57}nough
+Comment: 1,0:01:26.86,0:01:28.30,Default,,0,0,0,karaoke,{\k25}Won’t {\k25}you {\k25}lay {\k12}me {\k25}down {\k19}in
+Comment: 1,0:01:28.26,0:01:29.45,Default,,0,0,0,karaoke,{\k12}The {\k38}tall {\k12}gra{\k25}~ss {\k19}and
+Comment: 1,0:01:29.41,0:01:31.69,Default,,0,0,0,karaoke,{\k25}Let {\k12}me {\k38}do {\k25}my {\k38}stu{\k38}~{\k38}~ff
+Comment: 1,0:01:31.71,0:01:33.35,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:01:33.37,0:01:35.39,Default,,0,0,0,karaoke,{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:01:35.42,0:01:36.99,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k31}bow
+Comment: 1,0:01:36.95,0:01:38.71,Default,,0,0,0,karaoke,{\k25}Bow {\k12}bow {\k25}bow {\k38}bow {\k12}bow {\k25}bow {\k25}bow
+Comment: 1,0:01:38.74,0:01:39.86,Default,,0,0,0,karaoke,{\k12}Doo {\k25}doo {\k12}doo{\k12}dle {\k12}a {\k25}do
+Comment: 1,0:01:39.89,0:01:41.52,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:01:41.55,0:01:43.57,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:01:43.60,0:01:45.42,Default,,0,0,0,karaoke,{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k19}bow
+Comment: 1,0:01:45.38,0:01:47.91,Default,,0,0,0,karaoke,{\k12}Bow {\k25}bow {\k38}bow {\k12}bow {\k25}bow {\k51}bow {\k76}yeah
+Comment: 1,0:01:48.07,0:01:49.64,Default,,0,0,0,karaoke,{\k25}One {\k121}thing
+Comment: 1,0:01:49.60,0:01:51.81,Default,,0,0,0,karaoke,{\k25}I {\k25}think {\k25}you {\k25}should {\k25}kno{\k12}~{\k70}~w
+Comment: 1,0:01:52.16,0:01:53.98,Default,,0,0,0,karaoke,{\k25}I {\k63}ai{\k38}~n’t {\k38}gon{\k6}na
+Comment: 1,0:01:53.95,0:01:55.45,Default,,0,0,0,karaoke,{\k25}Miss {\k25}you {\k25}when {\k12}you {\k12}go{\k38}~
+Comment: 1,0:01:55.48,0:01:57.43,Default,,0,0,0,karaoke,{\k25}Been {\k51}down {\k12}so{\k38}~ {\k57}long
+Comment: 1,0:01:57.52,0:01:59.48,Default,,0,0,0,karaoke,{\k12}I’ve {\k38}been {\k25}tossed {\k12}a{\k25}round {\k12}e{\k57}nough
+Comment: 1,0:01:59.57,0:02:02.41,Default,,0,0,0,karaoke,{\k51}Oh {\k12}coul{\k12}dn’t {\k12}you {\k63}just {\k25}let {\k12}me {\k38}go {\k44}down
+Comment: 1,0:02:02.38,0:02:04.39,Default,,0,0,0,karaoke,{\k12}And {\k38}do {\k25}my {\k38}stu{\k38}~{\k38}~ff
+Comment: 1,0:02:04.42,0:02:05.99,Default,,0,0,0,karaoke,{\k25}I {\k121}know
+Comment: 1,0:02:05.96,0:02:08.16,Default,,0,0,0,karaoke,{\k25}You’re {\k25}ho{\k25}ping {\k25}to {\k25}fi{\k83}~nd
+Comment: 1,0:02:08.51,0:02:09.70,Default,,0,0,0,karaoke,{\k25}Some{\k38}o{\k44}~ne
+Comment: 1,0:02:09.79,0:02:11.81,Default,,0,0,0,karaoke,{\k12}Who’s {\k25}gon{\k12}na {\k25}give {\k12}you {\k25}peace {\k12}of {\k12}mi{\k12}~{\k38}~nd
+Comment: 1,0:02:11.83,0:02:13.79,Default,,0,0,0,karaoke,{\k25}When {\k51}times {\k12}go{\k38}~ {\k57}bad
+Comment: 1,0:02:13.88,0:02:15.83,Default,,0,0,0,karaoke,{\k25}When {\k51}times {\k12}go{\k38}~ {\k57}rough
+Comment: 1,0:02:15.92,0:02:17.49,Default,,0,0,0,karaoke,{\k25}Won’t {\k25}you {\k25}lay {\k12}me {\k25}down {\k25}in {\k6}the
+Comment: 1,0:02:17.45,0:02:18.51,Default,,0,0,0,karaoke,{\k38}Tall {\k12}gra{\k25}~ss {\k19}and
+Comment: 1,0:02:18.48,0:02:20.30,Default,,0,0,0,karaoke,{\k25}Let {\k12}me {\k38}do {\k25}my {\k38}stu{\k31}~ff
+Comment: 1,0:02:20.27,0:02:20.75,Default,,0,0,0,karaoke,{\k12}Do {\k25}it!
+Comment: 1,0:02:20.78,0:02:22.41,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:02:22.44,0:02:24.45,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:02:24.48,0:02:26.69,Default,,0,0,0,karaoke,{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k25}bow {\k12}bow {\k19}bow
+Comment: 1,0:02:26.65,0:02:27.78,Default,,0,0,0,karaoke,{\k12}Bow {\k38}bow {\k25}bow {\k25}bow
+Comment: 1,0:02:27.80,0:02:28.93,Default,,0,0,0,karaoke,{\k12}Doo {\k25}doo {\k12}doo{\k12}dle {\k12}a {\k25}doo
+Comment: 1,0:02:28.95,0:02:30.59,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:02:30.61,0:02:32.63,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:02:32.66,0:02:34.87,Default,,0,0,0,karaoke,{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k25}bow {\k12}bow {\k19}bow
+Comment: 1,0:02:34.83,0:02:36.08,Default,,0,0,0,karaoke,{\k12}Bow {\k38}bow {\k25}bow {\k38}bow
+Comment: 1,0:02:36.11,0:02:37.10,Default,,0,0,0,karaoke,{\k12}Do {\k12}it {\k12}do {\k12}it {\k12}do {\k25}it
+Comment: 1,0:02:37.13,0:02:38.76,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:02:38.79,0:02:40.81,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:02:40.84,0:02:43.04,Default,,0,0,0,karaoke,{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k25}bow {\k12}bow {\k19}bow
+Comment: 1,0:02:43.01,0:02:44.13,Default,,0,0,0,karaoke,{\k12}Bow {\k38}bow {\k25}bow {\k25}bow
+Comment: 1,0:02:44.16,0:02:45.28,Default,,0,0,0,karaoke,{\k12}Doo {\k25}doo {\k12}doo{\k12}dle {\k12}a {\k25}doo
+Comment: 1,0:02:45.31,0:02:46.94,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:02:46.97,0:02:48.99,Default,,0,0,0,karaoke,{\k38}Bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Comment: 1,0:02:49.01,0:02:51.22,Default,,0,0,0,karaoke,{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k25}bow {\k12}bow {\k19}bow
+Comment: 1,0:02:51.19,0:02:52.88,Default,,0,0,0,karaoke,{\k12}Bow {\k38}bow {\k25}bow {\k83}bow
+Comment: 1,0:02:53.49,0:02:55.57,Default,,0,0,0,karaoke,{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k44}news
+Comment: 1,0:02:55.53,0:03:00.17,Default,,0,0,0,karaoke,{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k300}news
+Comment: 1,0:03:00.13,0:03:01.57,Default,,0,0,0,karaoke,{\k25}Yeah{\k51}~{\k57}~
+Comment: 1,0:03:01.66,0:03:03.74,Default,,0,0,0,karaoke,{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k44}news
+Comment: 1,0:03:03.71,0:03:08.34,Default,,0,0,0,karaoke,{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k300}news
+Comment: 1,0:03:08.31,0:03:09.75,Default,,0,0,0,karaoke,{\k25}Yeah{\k51}~{\k57}~
+Comment: 1,0:03:09.84,0:03:11.92,Default,,0,0,0,karaoke,{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k44}news
+Comment: 1,0:03:11.88,0:03:16.52,Default,,0,0,0,karaoke,{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k300}news
+Comment: 1,0:03:16.48,0:03:17.93,Default,,0,0,0,karaoke,{\k25}Yeah{\k51}~{\k57}~
+Comment: 1,0:03:18.02,0:03:20.10,Default,,0,0,0,karaoke,{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k44}news
+Comment: 1,0:03:20.06,0:03:25.14,Default,,0,0,0,karaoke,{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k344}news
+Comment: 1,0:03:25.17,0:03:26.23,Default,,0,0,0,karaoke,{\k25}Yeah{\k51}~{\k19}~
+Dialogue: 1,0:00:58.11,0:01:02.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k127}know {\k25}there’s {\k25}no{\k25}thing {\k25}to {\k25}say{\k12}~{\k70}~
+Dialogue: 1,0:01:02.19,0:01:06.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Some{\k38}o{\k89}~ne {\k25}has {\k25}ta{\k25}ken {\k25}my {\k12}pla{\k12}~~{\k38}ce
+Dialogue: 1,0:01:05.52,0:01:08.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}When {\k51}times {\k12}go{\k38}~ {\k57}bad
+Dialogue: 1,0:01:07.56,0:01:10.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}When {\k51}times {\k12}go{\k38}~ {\k57}rough
+Dialogue: 1,0:01:09.60,0:01:11.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Won’t {\k25}you {\k25}lay {\k12}me {\k19}down
+Dialogue: 1,0:01:10.75,0:01:12.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}In {\k12}the {\k38}tall {\k31}grass
+Dialogue: 1,0:01:11.90,0:01:15.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}let {\k12}me {\k38}do {\k25}my {\k38}stu{\k38}~{\k38}~ff
+Dialogue: 1,0:01:14.46,0:01:16.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k108}know
+Dialogue: 1,0:01:15.86,0:01:19.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k25}got {\k25}no{\k25}thing {\k25}on {\k25}you{\k12}~{\k70}~
+Dialogue: 1,0:01:18.55,0:01:20.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k38}kno{\k44}~w
+Dialogue: 1,0:01:19.83,0:01:22.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}That {\k25}there’s {\k25}no{\k12}thi{\k12}~{\k38}~ng {\k12}to {\k12}do{\k12}~{\k19}~
+Dialogue: 1,0:01:21.87,0:01:24.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}When {\k51}times {\k12}go{\k38}~ {\k57}bad
+Dialogue: 1,0:01:23.91,0:01:26.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}you {\k51}can’t {\k12}ge{\k25}~t {\k12}e{\k57}nough
+Dialogue: 1,0:01:25.96,0:01:28.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Won’t {\k25}you {\k25}lay {\k12}me {\k25}down {\k19}in
+Dialogue: 1,0:01:27.36,0:01:29.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}The {\k38}tall {\k12}gra{\k25}~ss {\k19}and
+Dialogue: 1,0:01:28.51,0:01:31.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Let {\k12}me {\k38}do {\k25}my {\k38}stu{\k38}~{\k38}~ff
+Dialogue: 1,0:01:30.81,0:01:33.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:01:32.47,0:01:35.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:01:34.52,0:01:36.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k31}bow
+Dialogue: 1,0:01:36.05,0:01:38.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Bow {\k12}bow {\k25}bow {\k38}bow {\k12}bow {\k25}bow {\k25}bow
+Dialogue: 1,0:01:37.84,0:01:39.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Doo {\k25}doo {\k12}doo{\k12}dle {\k12}a {\k25}do
+Dialogue: 1,0:01:38.99,0:01:41.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:01:40.65,0:01:43.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:01:42.70,0:01:45.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k19}bow
+Dialogue: 1,0:01:44.48,0:01:47.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bow {\k25}bow {\k38}bow {\k12}bow {\k25}bow {\k51}bow {\k76}yeah
+Dialogue: 1,0:01:47.17,0:01:49.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}One {\k121}thing
+Dialogue: 1,0:01:48.70,0:01:51.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}think {\k25}you {\k25}should {\k25}kno{\k12}~{\k70}~w
+Dialogue: 1,0:01:51.26,0:01:53.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k63}ai{\k38}~n’t {\k38}gon{\k6}na
+Dialogue: 1,0:01:53.05,0:01:55.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Miss {\k25}you {\k25}when {\k12}you {\k12}go{\k38}~
+Dialogue: 1,0:01:54.58,0:01:57.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Been {\k51}down {\k12}so{\k38}~ {\k57}long
+Dialogue: 1,0:01:56.62,0:01:59.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’ve {\k38}been {\k25}tossed {\k12}a{\k25}round {\k12}e{\k57}nough
+Dialogue: 1,0:01:58.67,0:02:02.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Oh {\k12}coul{\k12}dn’t {\k12}you {\k63}just {\k25}let {\k12}me {\k38}go {\k44}down
+Dialogue: 1,0:02:01.48,0:02:04.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k38}do {\k25}my {\k38}stu{\k38}~{\k38}~ff
+Dialogue: 1,0:02:03.52,0:02:05.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k121}know
+Dialogue: 1,0:02:05.06,0:02:08.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’re {\k25}ho{\k25}ping {\k25}to {\k25}fi{\k83}~nd
+Dialogue: 1,0:02:07.61,0:02:09.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Some{\k38}o{\k44}~ne
+Dialogue: 1,0:02:08.89,0:02:11.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Who’s {\k25}gon{\k12}na {\k25}give {\k12}you {\k25}peace {\k12}of {\k12}mi{\k12}~{\k38}~nd
+Dialogue: 1,0:02:10.93,0:02:13.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}When {\k51}times {\k12}go{\k38}~ {\k57}bad
+Dialogue: 1,0:02:12.98,0:02:15.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}When {\k51}times {\k12}go{\k38}~ {\k57}rough
+Dialogue: 1,0:02:15.02,0:02:17.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Won’t {\k25}you {\k25}lay {\k12}me {\k25}down {\k25}in {\k6}the
+Dialogue: 1,0:02:16.55,0:02:18.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Tall {\k12}gra{\k25}~ss {\k19}and
+Dialogue: 1,0:02:17.58,0:02:20.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Let {\k12}me {\k38}do {\k25}my {\k38}stu{\k31}~ff
+Dialogue: 1,0:02:19.37,0:02:20.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Do {\k25}it!
+Dialogue: 1,0:02:19.88,0:02:22.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:02:21.54,0:02:24.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:02:23.58,0:02:26.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k25}bow {\k12}bow {\k19}bow
+Dialogue: 1,0:02:25.75,0:02:27.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bow {\k38}bow {\k25}bow {\k25}bow
+Dialogue: 1,0:02:26.90,0:02:28.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Doo {\k25}doo {\k12}doo{\k12}dle {\k12}a {\k25}doo
+Dialogue: 1,0:02:28.05,0:02:30.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:02:29.71,0:02:32.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:02:31.76,0:02:34.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k25}bow {\k12}bow {\k19}bow
+Dialogue: 1,0:02:33.93,0:02:36.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bow {\k38}bow {\k25}bow {\k38}bow
+Dialogue: 1,0:02:35.21,0:02:37.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Do {\k12}it {\k12}do {\k12}it {\k12}do {\k25}it
+Dialogue: 1,0:02:36.23,0:02:38.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:02:37.89,0:02:40.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:02:39.94,0:02:43.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k25}bow {\k12}bow {\k19}bow
+Dialogue: 1,0:02:42.11,0:02:44.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bow {\k38}bow {\k25}bow {\k25}bow
+Dialogue: 1,0:02:43.26,0:02:45.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Doo {\k25}doo {\k12}doo{\k12}dle {\k12}a {\k25}doo
+Dialogue: 1,0:02:44.41,0:02:46.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:02:46.07,0:02:48.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Bow {\k38}bow {\k38}bow {\k38}bow {\k38}bow
+Dialogue: 1,0:02:48.11,0:02:51.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bow {\k25}bow {\k38}bow {\k38}bow {\k38}bow {\k25}bow {\k12}bow {\k19}bow
+Dialogue: 1,0:02:50.29,0:02:52.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bow {\k38}bow {\k25}bow {\k83}bow
+Dialogue: 1,0:02:52.59,0:02:55.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k44}news
+Dialogue: 1,0:02:54.63,0:03:00.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k300}news
+Dialogue: 1,0:02:59.23,0:03:01.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Yeah{\k51}~{\k57}~
+Dialogue: 1,0:03:00.76,0:03:03.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k44}news
+Dialogue: 1,0:03:02.81,0:03:08.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k300}news
+Dialogue: 1,0:03:07.41,0:03:09.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Yeah{\k51}~{\k57}~
+Dialogue: 1,0:03:08.94,0:03:11.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k44}news
+Dialogue: 1,0:03:10.98,0:03:16.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k300}news
+Dialogue: 1,0:03:15.58,0:03:17.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Yeah{\k51}~{\k57}~
+Dialogue: 1,0:03:17.12,0:03:20.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k44}news
+Dialogue: 1,0:03:19.16,0:03:25.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k38}just {\k12}se{\k25}cond {\k38}hand {\k344}news
+Dialogue: 1,0:03:24.27,0:03:26.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Yeah{\k51}~{\k19}~

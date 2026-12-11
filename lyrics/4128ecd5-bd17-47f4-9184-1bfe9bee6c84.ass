@@ -1,0 +1,102 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Slow Burn
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:20.50,0:00:23.12,Default,,0,0,0,karaoke,{\k35}Here {\k45}shall {\k38}we {\k133}live
+Comment: 1,0:00:24.14,0:00:27.57,Default,,0,0,0,karaoke,{\k45}In {\k42}this {\k38}ter{\k24}ri{\k42}ble {\k140}town
+Comment: 1,0:00:29.08,0:00:31.32,Default,,0,0,0,karaoke,{\k14}But {\k24}the {\k56}price {\k17}for {\k28}our {\k17}eyes{\k56}~
+Comment: 1,0:00:32.55,0:00:33.99,Default,,0,0,0,karaoke,{\k49}Shall {\k52}squeeze {\k31}them
+Comment: 1,0:00:33.96,0:00:36.19,Default,,0,0,0,karaoke,{\k52}Tight {\k17}like {\k24}a {\k119}fist
+Comment: 1,0:00:38.06,0:00:41.77,Default,,0,0,0,karaoke,{\k14}And {\k21}the {\k154}walls {\k21}show {\k17}a {\k21}pair {\k21}of {\k91}eyes
+Comment: 1,0:00:42.58,0:00:45.45,Default,,0,0,0,karaoke,{\k10}And {\k24}the {\k87}doors {\k38}shall {\k38}per{\k77}ish
+Comment: 1,0:00:46.96,0:00:50.36,Default,,0,0,0,karaoke,{\k24}But {\k42}we’ll {\k140}dance {\k31}in {\k14}the {\k77}dark
+Comment: 1,0:00:51.69,0:00:54.77,Default,,0,0,0,karaoke,{\k24}And {\k45}they’ll {\k80}play {\k21}with {\k38}their {\k87}lives
+Comment: 1,0:00:56.00,0:00:59.71,Default,,0,0,0,karaoke,{\k31}Like {\k49}the {\k171}Slow {\k108}Burn
+Comment: 1,0:00:59.72,0:01:03.75,Default,,0,0,0,karaoke,{\k38}Lead{\k38}ing {\k28}us {\k49}on {\k24}and {\k24}on {\k17}and {\k171}on
+Comment: 1,0:01:04.98,0:01:08.65,Default,,0,0,0,karaoke,{\k31}And {\k49}the {\k171}Slow {\k105}Burn
+Comment: 1,0:01:08.62,0:01:13.25,Default,,0,0,0,karaoke,{\k38}Turn{\k28}ing {\k31}us {\k31}round{\k35}~ {\k31}and {\k24}round{\k45}~ {\k38}and {\k147}round
+Comment: 1,0:01:14.20,0:01:16.26,Default,,0,0,0,karaoke,{\k52}But {\k21}who {\k35}are {\k87}we
+Comment: 1,0:01:17.46,0:01:20.96,Default,,0,0,0,karaoke,{\k38}So {\k52}small {\k35}in {\k77}times {\k21}such {\k24}as {\k91}these
+Comment: 1,0:01:22.40,0:01:27.23,Default,,0,0,0,karaoke,{\k24}Slow{\k52}~ {\k396}Burn
+Comment: 1,0:01:31.30,0:01:36.06,Default,,0,0,0,karaoke,{\k28}Slow{\k91}~ {\k347}Burn
+Comment: 1,0:01:40.98,0:01:42.90,Default,,0,0,0,karaoke,{\k45}These {\k21}are {\k28}the {\k28}days{\k59}~
+Comment: 1,0:01:44.41,0:01:48.30,Default,,0,0,0,karaoke,{\k31}These {\k45}are {\k31}the {\k56}strang{\k31}est {\k17}of {\k17}all{\k24}~{\k122}~
+Comment: 1,0:01:50.06,0:01:52.22,Default,,0,0,0,karaoke,{\k35}These {\k14}are {\k21}the {\k21}nights{\k115}~
+Comment: 1,0:01:53.35,0:01:57.17,Default,,0,0,0,karaoke,{\k35}These {\k52}are {\k21}the {\k45}dark{\k35}est {\k31}to {\k21}fall{\k14}~{\k115}~
+Comment: 1,0:01:58.61,0:02:01.16,Default,,0,0,0,karaoke,{\k31}But {\k119}who {\k94}knows?
+Comment: 1,0:02:02.29,0:02:05.86,Default,,0,0,0,karaoke,{\k28}Ech{\k59}oes {\k31}in {\k24}ten{\k24}em{\k28}ent {\k150}halls
+Comment: 1,0:02:07.86,0:02:10.42,Default,,0,0,0,karaoke,{\k126}Who{\k31}~ {\k87}knows?
+Comment: 1,0:02:11.16,0:02:15.08,Default,,0,0,0,karaoke,{\k35}Though {\k10}the {\k112}years {\k28}slay{\k31}~ {\k21}them {\k143}all
+Comment: 1,0:02:16.56,0:02:20.27,Default,,0,0,0,karaoke,{\k28}Like {\k56}the {\k154}Slow {\k122}Burn
+Comment: 1,0:02:20.31,0:02:24.30,Default,,0,0,0,karaoke,{\k35}Lead{\k31}ing {\k31}us {\k31}on{\k80}~ {\k17}and {\k42}on {\k24}and {\k94}on
+Comment: 1,0:02:25.53,0:02:29.14,Default,,0,0,0,karaoke,{\k28}Like {\k49}a {\k161}Slow {\k112}Burn
+Comment: 1,0:02:29.11,0:02:32.15,Default,,0,0,0,karaoke,{\k42}Turn{\k49}ing {\k45}us {\k52}round {\k42}and {\k63}round
+Comment: 1,0:02:32.12,0:02:34.22,Default,,0,0,0,karaoke,{\k31}And {\k28}up{\k59}side {\k80}down
+Comment: 1,0:02:34.47,0:02:37.02,Default,,0,0,0,karaoke,{\k24}There’s {\k59}fear {\k17}ov{\k21}er{\k122}head
+Comment: 1,0:02:38.89,0:02:41.89,Default,,0,0,0,karaoke,{\k35}There’s {\k73}fear {\k21}ov{\k21}er{\k140}ground
+Comment: 1,0:02:43.02,0:02:48.63,Default,,0,0,0,karaoke,{\k21}Slow{\k49}~ {\k480}Burn
+Comment: 1,0:02:51.78,0:02:57.95,Default,,0,0,0,karaoke,{\k31}Slow{\k94}~ {\k480}Burn
+Comment: 1,0:03:01.32,0:03:04.99,Default,,0,0,0,karaoke,{\k35}Like {\k42}the {\k164}Slow {\k115}Burn
+Comment: 1,0:03:05.00,0:03:09.27,Default,,0,0,0,karaoke,{\k31}Lead{\k31}ing {\k24}us {\k21}on{\k56}~ {\k21}and {\k49}on {\k28}and {\k154}on
+Comment: 1,0:03:10.29,0:03:13.93,Default,,0,0,0,karaoke,{\k28}Like {\k52}the {\k161}Slow {\k112}Burn
+Comment: 1,0:03:13.90,0:03:18.60,Default,,0,0,0,karaoke,{\k45}Turn{\k28}ing {\k35}us {\k87}round {\k49}and {\k70}round {\k45}and {\k98}round
+Comment: 1,0:03:19.37,0:03:22.03,Default,,0,0,0,karaoke,{\k45}And {\k24}here{\k17}~ {\k38}are {\k129}we
+Comment: 1,0:03:23.44,0:03:26.27,Default,,0,0,0,karaoke,{\k28}At {\k28}the {\k42}cent{\k31}er {\k14}of {\k21}it {\k108}all
+Comment: 1,0:03:27.26,0:03:34.02,Default,,0,0,0,karaoke,{\k119}Slow {\k546}Burn
+Comment: 1,0:03:36.20,0:03:42.29,Default,,0,0,0,karaoke,{\k59}Slow{\k59}~ {\k480}Burn
+Comment: 1,0:03:45.17,0:03:49.41,Default,,0,0,0,karaoke,{\k52}Slow{\k66}~ {\k294}Burn
+Dialogue: 1,0:00:19.60,0:00:23.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Here {\k45}shall {\k38}we {\k133}live
+Dialogue: 1,0:00:23.24,0:00:27.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}In {\k42}this {\k38}ter{\k24}ri{\k42}ble {\k140}town
+Dialogue: 1,0:00:28.18,0:00:31.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}But {\k24}the {\k56}price {\k17}for {\k28}our {\k17}eyes{\k56}~
+Dialogue: 1,0:00:31.65,0:00:33.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Shall {\k52}squeeze {\k31}them
+Dialogue: 1,0:00:33.06,0:00:36.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Tight {\k17}like {\k24}a {\k119}fist
+Dialogue: 1,0:00:37.16,0:00:41.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k21}the {\k154}walls {\k21}show {\k17}a {\k21}pair {\k21}of {\k91}eyes
+Dialogue: 1,0:00:41.68,0:00:45.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}And {\k24}the {\k87}doors {\k38}shall {\k38}per{\k77}ish
+Dialogue: 1,0:00:46.06,0:00:50.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k42}we’ll {\k140}dance {\k31}in {\k14}the {\k77}dark
+Dialogue: 1,0:00:50.79,0:00:54.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k45}they’ll {\k80}play {\k21}with {\k38}their {\k87}lives
+Dialogue: 1,0:00:55.10,0:00:59.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Like {\k49}the {\k171}Slow {\k108}Burn
+Dialogue: 1,0:00:58.82,0:01:03.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Lead{\k38}ing {\k28}us {\k49}on {\k24}and {\k24}on {\k17}and {\k171}on
+Dialogue: 1,0:01:04.08,0:01:08.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k49}the {\k171}Slow {\k105}Burn
+Dialogue: 1,0:01:07.72,0:01:13.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Turn{\k28}ing {\k31}us {\k31}round{\k35}~ {\k31}and {\k24}round{\k45}~ {\k38}and {\k147}round
+Dialogue: 1,0:01:13.30,0:01:16.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}But {\k21}who {\k35}are {\k87}we
+Dialogue: 1,0:01:16.56,0:01:20.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}So {\k52}small {\k35}in {\k77}times {\k21}such {\k24}as {\k91}these
+Dialogue: 1,0:01:21.50,0:01:27.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Slow{\k52}~ {\k396}Burn
+Dialogue: 1,0:01:30.40,0:01:36.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Slow{\k91}~ {\k347}Burn
+Dialogue: 1,0:01:40.08,0:01:42.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}These {\k21}are {\k28}the {\k28}days{\k59}~
+Dialogue: 1,0:01:43.51,0:01:48.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}These {\k45}are {\k31}the {\k56}strang{\k31}est {\k17}of {\k17}all{\k24}~{\k122}~
+Dialogue: 1,0:01:49.16,0:01:52.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}These {\k14}are {\k21}the {\k21}nights{\k115}~
+Dialogue: 1,0:01:52.45,0:01:57.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}These {\k52}are {\k21}the {\k45}dark{\k35}est {\k31}to {\k21}fall{\k14}~{\k115}~
+Dialogue: 1,0:01:57.71,0:02:01.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}But {\k119}who {\k94}knows?
+Dialogue: 1,0:02:01.39,0:02:05.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ech{\k59}oes {\k31}in {\k24}ten{\k24}em{\k28}ent {\k150}halls
+Dialogue: 1,0:02:06.96,0:02:10.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k126}Who{\k31}~ {\k87}knows?
+Dialogue: 1,0:02:10.26,0:02:15.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Though {\k10}the {\k112}years {\k28}slay{\k31}~ {\k21}them {\k143}all
+Dialogue: 1,0:02:15.66,0:02:20.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Like {\k56}the {\k154}Slow {\k122}Burn
+Dialogue: 1,0:02:19.41,0:02:24.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Lead{\k31}ing {\k31}us {\k31}on{\k80}~ {\k17}and {\k42}on {\k24}and {\k94}on
+Dialogue: 1,0:02:24.63,0:02:29.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Like {\k49}a {\k161}Slow {\k112}Burn
+Dialogue: 1,0:02:28.21,0:02:32.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Turn{\k49}ing {\k45}us {\k52}round {\k42}and {\k63}round
+Dialogue: 1,0:02:31.22,0:02:34.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k28}up{\k59}side {\k80}down
+Dialogue: 1,0:02:33.57,0:02:37.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}There’s {\k59}fear {\k17}ov{\k21}er{\k122}head
+Dialogue: 1,0:02:37.99,0:02:41.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}There’s {\k73}fear {\k21}ov{\k21}er{\k140}ground
+Dialogue: 1,0:02:42.12,0:02:48.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Slow{\k49}~ {\k480}Burn
+Dialogue: 1,0:02:50.88,0:02:57.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Slow{\k94}~ {\k480}Burn
+Dialogue: 1,0:03:00.42,0:03:04.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k42}the {\k164}Slow {\k115}Burn
+Dialogue: 1,0:03:04.10,0:03:09.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Lead{\k31}ing {\k24}us {\k21}on{\k56}~ {\k21}and {\k49}on {\k28}and {\k154}on
+Dialogue: 1,0:03:09.39,0:03:13.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Like {\k52}the {\k161}Slow {\k112}Burn
+Dialogue: 1,0:03:13.00,0:03:18.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Turn{\k28}ing {\k35}us {\k87}round {\k49}and {\k70}round {\k45}and {\k98}round
+Dialogue: 1,0:03:18.47,0:03:22.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}And {\k24}here{\k17}~ {\k38}are {\k129}we
+Dialogue: 1,0:03:22.54,0:03:26.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}At {\k28}the {\k42}cent{\k31}er {\k14}of {\k21}it {\k108}all
+Dialogue: 1,0:03:26.36,0:03:34.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k119}Slow {\k546}Burn
+Dialogue: 1,0:03:35.30,0:03:42.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Slow{\k59}~ {\k480}Burn
+Dialogue: 1,0:03:44.27,0:03:49.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Slow{\k66}~ {\k294}Burn

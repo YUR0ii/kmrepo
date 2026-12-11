@@ -1,0 +1,236 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Born This Way (The Country Road Version)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.70,0:00:03.15,Default,,0,0,0,karaoke,{\k12}It {\k12}doe{\k12}sn’t {\k24}mat{\k12}ter {\k12}if {\k24}you {\k24}love {\k102}him
+Comment: 1,0:00:03.23,0:00:07.14,Default,,0,0,0,karaoke,{\k24}Or {\k12}ca{\k12}pi{\k36}tal {\k36}H{\k36}I{\k223}M
+Comment: 1,0:00:10.61,0:00:12.52,Default,,0,0,0,karaoke,{\k24}Just {\k24}put {\k12}your {\k36}paws {\k84}up
+Comment: 1,0:00:13.14,0:00:17.05,Default,,0,0,0,karaoke,{\k24}’Cause {\k12}you {\k24}were {\k24}born {\k24}this {\k36}way {\k24}ba{\k211}by
+Comment: 1,0:00:25.35,0:00:26.54,Default,,0,0,0,karaoke,{\k24}My {\k24}ma{\k24}ma {\k24}told {\k12}me
+Comment: 1,0:00:26.56,0:00:28.90,Default,,0,0,0,karaoke,{\k24}When {\k48}I {\k48}was {\k102}young
+Comment: 1,0:00:28.98,0:00:31.86,Default,,0,0,0,karaoke,{\k24}We {\k24}are {\k24}all {\k24}born {\k24}su{\k24}per{\k132}stars
+Comment: 1,0:00:33.09,0:00:34.03,Default,,0,0,0,karaoke,{\k24}She {\k24}rolled {\k24}my {\k12}hair
+Comment: 1,0:00:34.05,0:00:36.57,Default,,0,0,0,karaoke,{\k24}And {\k24}put {\k24}my {\k36}lip{\k36}stick {\k96}on
+Comment: 1,0:00:36.71,0:00:39.59,Default,,0,0,0,karaoke,{\k24}In {\k24}the {\k24}glass {\k24}of {\k24}her {\k24}bou{\k132}doir
+Comment: 1,0:00:40.82,0:00:41.77,Default,,0,0,0,karaoke,{\k24}There’s {\k24}no{\k24}thing {\k12}wrong
+Comment: 1,0:00:41.79,0:00:43.70,Default,,0,0,0,karaoke,{\k24}With {\k24}lo{\k24}ving {\k24}who {\k48}you {\k36}are
+Comment: 1,0:00:43.72,0:00:44.43,Default,,0,0,0,karaoke,{\k24}She {\k36}said
+Comment: 1,0:00:44.45,0:00:47.21,Default,,0,0,0,karaoke,{\k24}’Cause {\k24}he {\k24}made {\k24}you {\k24}per{\k24}fect {\k120}babe
+Comment: 1,0:00:48.56,0:00:49.99,Default,,0,0,0,karaoke,{\k24}So {\k24}hold {\k24}your {\k24}head {\k36}up
+Comment: 1,0:00:50.01,0:00:52.04,Default,,0,0,0,karaoke,{\k24}And {\k24}you’ll {\k48}go {\k96}far
+Comment: 1,0:00:52.18,0:00:54.94,Default,,0,0,0,karaoke,{\k24}Lis{\k24}ten {\k24}to {\k24}me {\k24}when {\k24}I {\k24}say{\k12}~{\k84}~
+Comment: 1,0:00:55.32,0:00:57.24,Default,,0,0,0,karaoke,{\k24}I’m {\k24}beau{\k24}ti{\k24}ful {\k24}in {\k24}my {\k36}way
+Comment: 1,0:00:57.26,0:00:59.17,Default,,0,0,0,karaoke,{\k24}’Cause {\k24}God {\k24}makes {\k24}no{\k24}~ {\k24}mis{\k36}takes
+Comment: 1,0:00:59.19,0:01:00.86,Default,,0,0,0,karaoke,{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Comment: 1,0:01:00.88,0:01:03.04,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k36}way
+Comment: 1,0:01:03.06,0:01:04.97,Default,,0,0,0,karaoke,{\k24}Don’t {\k24}hide {\k24}your{\k24}self {\k24}in {\k24}re{\k36}gret
+Comment: 1,0:01:04.99,0:01:06.91,Default,,0,0,0,karaoke,{\k24}Just {\k24}love {\k24}your{\k24}self {\k12}a{\k12}~nd {\k24}you’re {\k36}set
+Comment: 1,0:01:06.93,0:01:08.60,Default,,0,0,0,karaoke,{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Comment: 1,0:01:08.62,0:01:11.38,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k96}way
+Comment: 1,0:01:11.52,0:01:13.43,Default,,0,0,0,karaoke,{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Comment: 1,0:01:13.45,0:01:15.37,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Comment: 1,0:01:15.39,0:01:19.17,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k36}born {\k36}this {\k199}way
+Comment: 1,0:01:19.25,0:01:21.17,Default,,0,0,0,karaoke,{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Comment: 1,0:01:21.19,0:01:23.10,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Comment: 1,0:01:23.12,0:01:24.07,Default,,0,0,0,karaoke,{\k48}Right {\k36}track
+Comment: 1,0:01:24.09,0:01:26.67,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k78}way
+Comment: 1,0:01:26.75,0:01:27.69,Default,,0,0,0,karaoke,{\k24}Don’t {\k18}be {\k18}a {\k24}drag
+Comment: 1,0:01:27.71,0:01:28.66,Default,,0,0,0,karaoke,{\k24}Just {\k12}be {\k24}a {\k24}queen
+Comment: 1,0:01:28.68,0:01:29.63,Default,,0,0,0,karaoke,{\k24}Don’t {\k12}be {\k24}a {\k24}drag
+Comment: 1,0:01:29.65,0:01:30.59,Default,,0,0,0,karaoke,{\k24}Just {\k12}be {\k24}a {\k24}queen
+Comment: 1,0:01:30.62,0:01:31.56,Default,,0,0,0,karaoke,{\k30}Don’t {\k12}be {\k18}a {\k24}drag
+Comment: 1,0:01:31.58,0:01:32.53,Default,,0,0,0,karaoke,{\k24}Just {\k12}be {\k24}a {\k24}queen
+Comment: 1,0:01:32.55,0:01:33.01,Default,,0,0,0,karaoke,{\k24}Don’t {\k12}be
+Comment: 1,0:01:33.03,0:01:33.50,Default,,0,0,0,karaoke,{\k24}Don’t {\k12}be
+Comment: 1,0:01:33.52,0:01:34.58,Default,,0,0,0,karaoke,{\k24}Don’t {\k72}be
+Comment: 1,0:01:35.03,0:01:36.46,Default,,0,0,0,karaoke,{\k24}Give {\k24}your{\k24}self {\k24}pru{\k36}dence
+Comment: 1,0:01:36.48,0:01:38.27,Default,,0,0,0,karaoke,{\k24}And {\k24}love {\k24}your {\k96}friends
+Comment: 1,0:01:38.65,0:01:41.53,Default,,0,0,0,karaoke,{\k24}Su{\k24}bway {\k24}kid {\k24}re{\k24}joice {\k24}your {\k132}truth
+Comment: 1,0:01:42.76,0:01:43.95,Default,,0,0,0,karaoke,{\k24}In {\k24}the {\k24}re{\k24}li{\k12}gion
+Comment: 1,0:01:43.97,0:01:45.64,Default,,0,0,0,karaoke,{\k24}Of {\k24}the {\k36}in{\k36}se{\k36}cure
+Comment: 1,0:01:45.66,0:01:46.37,Default,,0,0,0,karaoke,{\k24}I {\k36}must
+Comment: 1,0:01:46.39,0:01:49.27,Default,,0,0,0,karaoke,{\k24}Be {\k24}my{\k24}self {\k24}res{\k24}pect {\k24}my {\k132}youth
+Comment: 1,0:01:50.50,0:01:51.93,Default,,0,0,0,karaoke,{\k24}A {\k24}diffe{\k24}rent {\k24}lo{\k36}ver
+Comment: 1,0:01:51.95,0:01:53.38,Default,,0,0,0,karaoke,{\k24}Is {\k24}not {\k24}a {\k60}sin
+Comment: 1,0:01:53.40,0:01:54.10,Default,,0,0,0,karaoke,{\k24}Be{\k36}lieve
+Comment: 1,0:01:54.12,0:01:57.24,Default,,0,0,0,karaoke,{\k24}Ca{\k24}pi{\k24}tal {\k48}H{\k24}I{\k24}~{\k132}M
+Comment: 1,0:01:58.23,0:01:59.18,Default,,0,0,0,karaoke,{\k24}I {\k24}love {\k24}my {\k12}life
+Comment: 1,0:01:59.20,0:02:01.53,Default,,0,0,0,karaoke,{\k24}I {\k24}love {\k24}this {\k36}re{\k36}cord {\k78}and
+Comment: 1,0:02:01.62,0:02:04.50,Default,,0,0,0,karaoke,{\k24}Mi {\k24}a{\k24}mo{\k24}re {\k24}vo{\k24}le {\k24}fe {\k108}yah
+Comment: 1,0:02:05.00,0:02:06.91,Default,,0,0,0,karaoke,{\k24}I’m {\k24}beau{\k24}ti{\k24}ful {\k24}in {\k24}my {\k36}way
+Comment: 1,0:02:06.93,0:02:08.85,Default,,0,0,0,karaoke,{\k24}’Cause {\k24}God {\k24}makes {\k24}no{\k24}~ {\k24}mis{\k36}takes
+Comment: 1,0:02:08.87,0:02:10.54,Default,,0,0,0,karaoke,{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Comment: 1,0:02:10.56,0:02:12.71,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k36}way
+Comment: 1,0:02:12.74,0:02:14.65,Default,,0,0,0,karaoke,{\k24}Don’t {\k24}hide {\k24}your{\k24}self {\k24}in {\k24}re{\k36}gret
+Comment: 1,0:02:14.67,0:02:16.58,Default,,0,0,0,karaoke,{\k24}Just {\k24}love {\k24}your{\k24}self {\k12}a{\k12}~nd {\k24}you’re {\k36}set
+Comment: 1,0:02:16.60,0:02:18.27,Default,,0,0,0,karaoke,{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Comment: 1,0:02:18.29,0:02:21.05,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k96}way
+Comment: 1,0:02:21.20,0:02:23.11,Default,,0,0,0,karaoke,{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Comment: 1,0:02:23.13,0:02:25.04,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Comment: 1,0:02:25.06,0:02:28.85,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k36}born {\k36}this {\k199}way
+Comment: 1,0:02:28.93,0:02:30.84,Default,,0,0,0,karaoke,{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Comment: 1,0:02:30.86,0:02:32.78,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Comment: 1,0:02:32.80,0:02:33.74,Default,,0,0,0,karaoke,{\k48}Right {\k36}track
+Comment: 1,0:02:33.76,0:02:37.91,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k235}way
+Comment: 1,0:02:43.92,0:02:45.83,Default,,0,0,0,karaoke,{\k24}If {\k24}I {\k24}wan{\k24}na {\k24}make {\k24}it {\k24}coun{\k12}try
+Comment: 1,0:02:45.85,0:02:47.58,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}it’s {\k48}o{\k42}kay
+Comment: 1,0:02:47.60,0:02:48.79,Default,,0,0,0,karaoke,{\k24}’Cause {\k24}I {\k24}was {\k36}born
+Comment: 1,0:02:48.81,0:02:49.76,Default,,0,0,0,karaoke,{\k24}I {\k24}was {\k36}born
+Comment: 1,0:02:49.78,0:02:51.87,Default,,0,0,0,karaoke,{\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k78}way
+Comment: 1,0:02:51.95,0:02:53.63,Default,,0,0,0,karaoke,{\k24}From {\k24}Lon{\k24}don, {\k24}Pa{\k24}ris, {\k24}Ja{\k12}pan
+Comment: 1,0:02:53.65,0:02:55.32,Default,,0,0,0,karaoke,{\k24}Back {\k24}to {\k24}U{\k48}S{\k36}A
+Comment: 1,0:02:55.34,0:02:57.49,Default,,0,0,0,karaoke,{\k24}Yeah {\k24}I {\k24}was {\k48}born {\k24}on {\k24}the {\k36}road
+Comment: 1,0:02:57.51,0:02:59.19,Default,,0,0,0,karaoke,{\k24}I {\k24}was {\k24}born {\k24}to {\k24}be {\k36}brave
+Comment: 1,0:02:59.21,0:03:01.12,Default,,0,0,0,karaoke,{\k24}No {\k24}mat{\k24}ter {\k24}gay, {\k24}straight {\k24}or {\k36}bi
+Comment: 1,0:03:01.14,0:03:03.05,Default,,0,0,0,karaoke,{\k24}Les{\k24}bi{\k24}an {\k24}tran{\k24}sgen{\k12}de{\k12}~red {\k36}life
+Comment: 1,0:03:03.07,0:03:04.74,Default,,0,0,0,karaoke,{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Comment: 1,0:03:04.77,0:03:06.92,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k24}to {\k24}sur{\k36}vive
+Comment: 1,0:03:06.94,0:03:08.85,Default,,0,0,0,karaoke,{\k24}No {\k24}mat{\k24}ter {\k24}black, {\k24}white {\k24}or {\k36}beige
+Comment: 1,0:03:08.87,0:03:10.79,Default,,0,0,0,karaoke,{\k24}Cho{\k24}la {\k24}or {\k24}o{\k24}ri{\k24}ent {\k36}made
+Comment: 1,0:03:10.81,0:03:12.48,Default,,0,0,0,karaoke,{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Comment: 1,0:03:12.50,0:03:14.66,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k24}to {\k24}be {\k36}brave
+Comment: 1,0:03:14.68,0:03:16.59,Default,,0,0,0,karaoke,{\k24}I’m {\k24}beau{\k24}ti{\k24}ful {\k24}in {\k24}my {\k36}way
+Comment: 1,0:03:16.61,0:03:18.52,Default,,0,0,0,karaoke,{\k24}’Cause {\k24}God {\k24}makes {\k48}no {\k24}mis{\k36}takes
+Comment: 1,0:03:18.54,0:03:20.21,Default,,0,0,0,karaoke,{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Comment: 1,0:03:20.24,0:03:22.39,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k36}way
+Comment: 1,0:03:22.41,0:03:24.32,Default,,0,0,0,karaoke,{\k24}Don’t {\k24}hide {\k24}your{\k24}self {\k24}in {\k24}re{\k36}gret
+Comment: 1,0:03:24.34,0:03:26.26,Default,,0,0,0,karaoke,{\k24}Just {\k24}love {\k24}your{\k24}self {\k24}and {\k24}you’re {\k36}set
+Comment: 1,0:03:26.28,0:03:27.95,Default,,0,0,0,karaoke,{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Comment: 1,0:03:27.97,0:03:30.73,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k96}yeah
+Comment: 1,0:03:30.87,0:03:32.78,Default,,0,0,0,karaoke,{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Comment: 1,0:03:32.81,0:03:34.72,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Comment: 1,0:03:34.74,0:03:38.53,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k36}born {\k36}this {\k199}way
+Comment: 1,0:03:38.61,0:03:40.52,Default,,0,0,0,karaoke,{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Comment: 1,0:03:40.54,0:03:42.45,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Comment: 1,0:03:42.47,0:03:43.42,Default,,0,0,0,karaoke,{\k48}Right {\k36}track
+Comment: 1,0:03:43.44,0:03:45.84,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k60}way
+Comment: 1,0:03:45.86,0:03:47.77,Default,,0,0,0,karaoke,{\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k60}hey
+Comment: 1,0:03:47.79,0:03:49.46,Default,,0,0,0,karaoke,{\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k36}hey
+Comment: 1,0:03:49.48,0:03:51.16,Default,,0,0,0,karaoke,{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Comment: 1,0:03:51.18,0:03:53.57,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k60}hey
+Comment: 1,0:03:53.59,0:03:55.51,Default,,0,0,0,karaoke,{\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k60}hey
+Comment: 1,0:03:55.53,0:03:57.20,Default,,0,0,0,karaoke,{\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k36}hey
+Comment: 1,0:03:57.22,0:03:58.89,Default,,0,0,0,karaoke,{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Comment: 1,0:03:58.91,0:04:01.55,Default,,0,0,0,karaoke,{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k84}hey
+Dialogue: 1,0:00:00.00,0:00:03.15,Default,,0,0,0,fx,{\k20\fad(300,200)}{\k12}It {\k12}doe{\k12}sn’t {\k24}mat{\k12}ter {\k12}if {\k24}you {\k24}love {\k102}him
+Dialogue: 1,0:00:02.33,0:00:07.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Or {\k12}ca{\k12}pi{\k36}tal {\k36}H{\k36}I{\k223}M
+Dialogue: 1,0:00:09.71,0:00:12.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Just {\k24}put {\k12}your {\k36}paws {\k84}up
+Dialogue: 1,0:00:12.24,0:00:17.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}’Cause {\k12}you {\k24}were {\k24}born {\k24}this {\k36}way {\k24}ba{\k211}by
+Dialogue: 1,0:00:24.45,0:00:26.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}My {\k24}ma{\k24}ma {\k24}told {\k12}me
+Dialogue: 1,0:00:25.66,0:00:28.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}When {\k48}I {\k48}was {\k102}young
+Dialogue: 1,0:00:28.08,0:00:31.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k24}are {\k24}all {\k24}born {\k24}su{\k24}per{\k132}stars
+Dialogue: 1,0:00:32.19,0:00:34.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k24}rolled {\k24}my {\k12}hair
+Dialogue: 1,0:00:33.15,0:00:36.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}put {\k24}my {\k36}lip{\k36}stick {\k96}on
+Dialogue: 1,0:00:35.81,0:00:39.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}In {\k24}the {\k24}glass {\k24}of {\k24}her {\k24}bou{\k132}doir
+Dialogue: 1,0:00:39.92,0:00:41.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}There’s {\k24}no{\k24}thing {\k12}wrong
+Dialogue: 1,0:00:40.89,0:00:43.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}With {\k24}lo{\k24}ving {\k24}who {\k48}you {\k36}are
+Dialogue: 1,0:00:42.82,0:00:44.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k36}said
+Dialogue: 1,0:00:43.55,0:00:47.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}’Cause {\k24}he {\k24}made {\k24}you {\k24}per{\k24}fect {\k120}babe
+Dialogue: 1,0:00:47.66,0:00:49.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k24}hold {\k24}your {\k24}head {\k36}up
+Dialogue: 1,0:00:49.11,0:00:52.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}you’ll {\k48}go {\k96}far
+Dialogue: 1,0:00:51.28,0:00:54.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Lis{\k24}ten {\k24}to {\k24}me {\k24}when {\k24}I {\k24}say{\k12}~{\k84}~
+Dialogue: 1,0:00:54.42,0:00:57.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}beau{\k24}ti{\k24}ful {\k24}in {\k24}my {\k36}way
+Dialogue: 1,0:00:56.36,0:00:59.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}’Cause {\k24}God {\k24}makes {\k24}no{\k24}~ {\k24}mis{\k36}takes
+Dialogue: 1,0:00:58.29,0:01:00.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Dialogue: 1,0:00:59.98,0:01:03.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k36}way
+Dialogue: 1,0:01:02.16,0:01:04.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k24}hide {\k24}your{\k24}self {\k24}in {\k24}re{\k36}gret
+Dialogue: 1,0:01:04.09,0:01:06.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Just {\k24}love {\k24}your{\k24}self {\k12}a{\k12}~nd {\k24}you’re {\k36}set
+Dialogue: 1,0:01:06.03,0:01:08.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Dialogue: 1,0:01:07.72,0:01:11.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k96}way
+Dialogue: 1,0:01:10.62,0:01:13.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Dialogue: 1,0:01:12.55,0:01:15.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Dialogue: 1,0:01:14.49,0:01:19.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k36}born {\k36}this {\k199}way
+Dialogue: 1,0:01:18.35,0:01:21.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Dialogue: 1,0:01:20.29,0:01:23.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Dialogue: 1,0:01:22.22,0:01:24.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Right {\k36}track
+Dialogue: 1,0:01:23.19,0:01:26.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k78}way
+Dialogue: 1,0:01:25.85,0:01:27.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k18}be {\k18}a {\k24}drag
+Dialogue: 1,0:01:26.81,0:01:28.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Just {\k12}be {\k24}a {\k24}queen
+Dialogue: 1,0:01:27.78,0:01:29.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k12}be {\k24}a {\k24}drag
+Dialogue: 1,0:01:28.75,0:01:30.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Just {\k12}be {\k24}a {\k24}queen
+Dialogue: 1,0:01:29.72,0:01:31.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Don’t {\k12}be {\k18}a {\k24}drag
+Dialogue: 1,0:01:30.68,0:01:32.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Just {\k12}be {\k24}a {\k24}queen
+Dialogue: 1,0:01:31.65,0:01:33.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k12}be
+Dialogue: 1,0:01:32.13,0:01:33.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k12}be
+Dialogue: 1,0:01:32.62,0:01:34.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k72}be
+Dialogue: 1,0:01:34.13,0:01:36.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Give {\k24}your{\k24}self {\k24}pru{\k36}dence
+Dialogue: 1,0:01:35.58,0:01:38.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}love {\k24}your {\k96}friends
+Dialogue: 1,0:01:37.75,0:01:41.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Su{\k24}bway {\k24}kid {\k24}re{\k24}joice {\k24}your {\k132}truth
+Dialogue: 1,0:01:41.86,0:01:43.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}In {\k24}the {\k24}re{\k24}li{\k12}gion
+Dialogue: 1,0:01:43.07,0:01:45.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Of {\k24}the {\k36}in{\k36}se{\k36}cure
+Dialogue: 1,0:01:44.76,0:01:46.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k36}must
+Dialogue: 1,0:01:45.49,0:01:49.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Be {\k24}my{\k24}self {\k24}res{\k24}pect {\k24}my {\k132}youth
+Dialogue: 1,0:01:49.60,0:01:51.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}A {\k24}diffe{\k24}rent {\k24}lo{\k36}ver
+Dialogue: 1,0:01:51.05,0:01:53.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Is {\k24}not {\k24}a {\k60}sin
+Dialogue: 1,0:01:52.50,0:01:54.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Be{\k36}lieve
+Dialogue: 1,0:01:53.22,0:01:57.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ca{\k24}pi{\k24}tal {\k48}H{\k24}I{\k24}~{\k132}M
+Dialogue: 1,0:01:57.33,0:01:59.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}love {\k24}my {\k12}life
+Dialogue: 1,0:01:58.30,0:02:01.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}love {\k24}this {\k36}re{\k36}cord {\k78}and
+Dialogue: 1,0:02:00.72,0:02:04.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Mi {\k24}a{\k24}mo{\k24}re {\k24}vo{\k24}le {\k24}fe {\k108}yah
+Dialogue: 1,0:02:04.10,0:02:06.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}beau{\k24}ti{\k24}ful {\k24}in {\k24}my {\k36}way
+Dialogue: 1,0:02:06.03,0:02:08.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}’Cause {\k24}God {\k24}makes {\k24}no{\k24}~ {\k24}mis{\k36}takes
+Dialogue: 1,0:02:07.97,0:02:10.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Dialogue: 1,0:02:09.66,0:02:12.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k36}way
+Dialogue: 1,0:02:11.84,0:02:14.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k24}hide {\k24}your{\k24}self {\k24}in {\k24}re{\k36}gret
+Dialogue: 1,0:02:13.77,0:02:16.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Just {\k24}love {\k24}your{\k24}self {\k12}a{\k12}~nd {\k24}you’re {\k36}set
+Dialogue: 1,0:02:15.70,0:02:18.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Dialogue: 1,0:02:17.39,0:02:21.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k96}way
+Dialogue: 1,0:02:20.30,0:02:23.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Dialogue: 1,0:02:22.23,0:02:25.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Dialogue: 1,0:02:24.16,0:02:28.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k36}born {\k36}this {\k199}way
+Dialogue: 1,0:02:28.03,0:02:30.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Dialogue: 1,0:02:29.96,0:02:32.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Dialogue: 1,0:02:31.90,0:02:33.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Right {\k36}track
+Dialogue: 1,0:02:32.86,0:02:37.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k235}way
+Dialogue: 1,0:02:43.02,0:02:45.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}If {\k24}I {\k24}wan{\k24}na {\k24}make {\k24}it {\k24}coun{\k12}try
+Dialogue: 1,0:02:44.95,0:02:47.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}it’s {\k48}o{\k42}kay
+Dialogue: 1,0:02:46.70,0:02:48.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}’Cause {\k24}I {\k24}was {\k36}born
+Dialogue: 1,0:02:47.91,0:02:49.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}was {\k36}born
+Dialogue: 1,0:02:48.88,0:02:51.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k78}way
+Dialogue: 1,0:02:51.05,0:02:53.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}From {\k24}Lon{\k24}don, {\k24}Pa{\k24}ris, {\k24}Ja{\k12}pan
+Dialogue: 1,0:02:52.75,0:02:55.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Back {\k24}to {\k24}U{\k48}S{\k36}A
+Dialogue: 1,0:02:54.44,0:02:57.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Yeah {\k24}I {\k24}was {\k48}born {\k24}on {\k24}the {\k36}road
+Dialogue: 1,0:02:56.61,0:02:59.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}was {\k24}born {\k24}to {\k24}be {\k36}brave
+Dialogue: 1,0:02:58.31,0:03:01.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No {\k24}mat{\k24}ter {\k24}gay, {\k24}straight {\k24}or {\k36}bi
+Dialogue: 1,0:03:00.24,0:03:03.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Les{\k24}bi{\k24}an {\k24}tran{\k24}sgen{\k12}de{\k12}~red {\k36}life
+Dialogue: 1,0:03:02.17,0:03:04.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Dialogue: 1,0:03:03.87,0:03:06.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k24}to {\k24}sur{\k36}vive
+Dialogue: 1,0:03:06.04,0:03:08.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No {\k24}mat{\k24}ter {\k24}black, {\k24}white {\k24}or {\k36}beige
+Dialogue: 1,0:03:07.97,0:03:10.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Cho{\k24}la {\k24}or {\k24}o{\k24}ri{\k24}ent {\k36}made
+Dialogue: 1,0:03:09.91,0:03:12.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Dialogue: 1,0:03:11.60,0:03:14.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k24}to {\k24}be {\k36}brave
+Dialogue: 1,0:03:13.78,0:03:16.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}beau{\k24}ti{\k24}ful {\k24}in {\k24}my {\k36}way
+Dialogue: 1,0:03:15.71,0:03:18.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}’Cause {\k24}God {\k24}makes {\k48}no {\k24}mis{\k36}takes
+Dialogue: 1,0:03:17.64,0:03:20.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Dialogue: 1,0:03:19.34,0:03:22.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k36}way
+Dialogue: 1,0:03:21.51,0:03:24.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k24}hide {\k24}your{\k24}self {\k24}in {\k24}re{\k36}gret
+Dialogue: 1,0:03:23.44,0:03:26.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Just {\k24}love {\k24}your{\k24}self {\k24}and {\k24}you’re {\k36}set
+Dialogue: 1,0:03:25.38,0:03:27.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Dialogue: 1,0:03:27.07,0:03:30.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k96}yeah
+Dialogue: 1,0:03:29.97,0:03:32.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Dialogue: 1,0:03:31.91,0:03:34.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Dialogue: 1,0:03:33.84,0:03:38.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k36}born {\k36}this {\k199}way
+Dialogue: 1,0:03:37.71,0:03:40.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ooh {\k24}there {\k24}ain’t {\k24}no {\k24}o{\k12}ther {\k48}way
+Dialogue: 1,0:03:39.64,0:03:42.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k12}this {\k48}way
+Dialogue: 1,0:03:41.57,0:03:43.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Right {\k36}track
+Dialogue: 1,0:03:42.54,0:03:45.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}bo{\k24}~rn {\k24}this {\k60}way
+Dialogue: 1,0:03:44.96,0:03:47.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k60}hey
+Dialogue: 1,0:03:46.89,0:03:49.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k36}hey
+Dialogue: 1,0:03:48.58,0:03:51.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Dialogue: 1,0:03:50.28,0:03:53.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k60}hey
+Dialogue: 1,0:03:52.69,0:03:55.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k60}hey
+Dialogue: 1,0:03:54.63,0:03:57.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k36}hey
+Dialogue: 1,0:03:56.32,0:03:58.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}on {\k24}the {\k48}right {\k36}track
+Dialogue: 1,0:03:58.01,0:04:01.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ba{\k24}by {\k24}I {\k24}was {\k24}born {\k24}this {\k24}way {\k84}hey

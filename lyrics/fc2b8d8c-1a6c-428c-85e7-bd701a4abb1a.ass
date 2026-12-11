@@ -1,0 +1,254 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Poker Face
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.72,0:00:10.04,Default,,0,0,0,karaoke,{\k25}Mum {\k25}mum {\k25}mum {\k147}mah
+Comment: 1,0:00:11.75,0:00:14.08,Default,,0,0,0,karaoke,{\k25}Mum {\k25}mum {\k25}mum {\k147}mah
+Comment: 1,0:00:15.78,0:00:18.11,Default,,0,0,0,karaoke,{\k25}Mum {\k25}mum {\k25}mum {\k147}mah
+Comment: 1,0:00:19.82,0:00:22.14,Default,,0,0,0,karaoke,{\k25}Mum {\k25}mum {\k25}mum {\k147}mah
+Comment: 1,0:00:23.85,0:00:24.92,Default,,0,0,0,karaoke,{\k25}Mum {\k25}mum {\k25}mum {\k21}mah
+Comment: 1,0:00:24.90,0:00:28.57,Default,,0,0,0,karaoke,{\k21}I {\k21}wan{\k25}na {\k29}hold {\k21}’em {\k29}like {\k21}they {\k29}do {\k25}in {\k21}Tex{\k25}as {\k88}plays
+Comment: 1,0:00:28.64,0:00:29.62,Default,,0,0,0,karaoke,{\k25}Fold {\k25}’em, {\k25}let {\k12}’em
+Comment: 1,0:00:29.61,0:00:30.67,Default,,0,0,0,karaoke,{\k25}Hit {\k25}me, {\k29}raise {\k16}it
+Comment: 1,0:00:30.66,0:00:31.93,Default,,0,0,0,karaoke,{\k25}Ba{\k25}by {\k25}stay {\k25}with {\k16}me
+Comment: 1,0:00:31.92,0:00:32.65,Default,,0,0,0,karaoke,{\k21}I {\k29}love {\k12}it
+Comment: 1,0:00:32.63,0:00:34.16,Default,,0,0,0,karaoke,{\k25}Love{\k25}game {\k25}in{\k29}tu{\k21}i{\k16}tion
+Comment: 1,0:00:34.14,0:00:36.43,Default,,0,0,0,karaoke,{\k29}Play {\k21}this {\k25}card {\k25}with {\k25}spades {\k25}to {\k67}start
+Comment: 1,0:00:36.45,0:00:37.98,Default,,0,0,0,karaoke,{\k25}And {\k25}af{\k25}ter {\k25}he’s {\k25}been {\k16}hooked
+Comment: 1,0:00:37.97,0:00:40.67,Default,,0,0,0,karaoke,{\k25}I’ll {\k25}play {\k25}the {\k25}one {\k25}that’s {\k25}on {\k25}his {\k84}heart
+Comment: 1,0:00:40.74,0:00:41.51,Default,,0,0,0,karaoke,{\k67}Oh
+Comment: 1,0:00:41.50,0:00:43.53,Default,,0,0,0,karaoke,{\k25}Whoa{\k50}~ {\k50}oh {\k67}oh
+Comment: 1,0:00:43.51,0:00:45.04,Default,,0,0,0,karaoke,{\k25}Who{\k25}~{\k25}~{\k25}a {\k25}oh {\k16}oh
+Comment: 1,0:00:45.03,0:00:46.51,Default,,0,0,0,karaoke,{\k25}I’ll {\k25}get {\k25}him {\k63}hot
+Comment: 1,0:00:46.54,0:00:48.36,Default,,0,0,0,karaoke,{\k25}Show {\k25}him {\k25}what {\k21}I {\k75}got
+Comment: 1,0:00:48.77,0:00:49.54,Default,,0,0,0,karaoke,{\k67}Oh
+Comment: 1,0:00:49.56,0:00:51.55,Default,,0,0,0,karaoke,{\k25}Whoa{\k50}~ {\k50}oh {\k63}oh
+Comment: 1,0:00:51.54,0:00:53.07,Default,,0,0,0,karaoke,{\k25}Who{\k25}~{\k25}~{\k25}a {\k25}oh {\k16}oh
+Comment: 1,0:00:53.05,0:00:54.54,Default,,0,0,0,karaoke,{\k25}I’ll {\k25}get {\k25}him {\k63}hot
+Comment: 1,0:00:54.56,0:00:56.43,Default,,0,0,0,karaoke,{\k25}Show {\k25}him {\k25}what {\k25}I {\k75}got
+Comment: 1,0:00:57.08,0:00:58.11,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:00:58.09,0:00:59.12,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:00:59.10,0:01:00.84,Default,,0,0,0,karaoke,{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Comment: 1,0:01:00.87,0:01:02.60,Default,,0,0,0,karaoke,{\k50}Po{\k25}ker {\k88}face
+Comment: 1,0:01:02.88,0:01:05.13,Default,,0,0,0,karaoke,{\k29}She {\k21}has {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k37}dy
+Comment: 1,0:01:05.15,0:01:06.18,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:01:06.16,0:01:07.23,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k46}my
+Comment: 1,0:01:07.21,0:01:08.95,Default,,0,0,0,karaoke,{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Comment: 1,0:01:08.98,0:01:10.76,Default,,0,0,0,karaoke,{\k54}Po{\k25}ker {\k88}face
+Comment: 1,0:01:10.95,0:01:13.24,Default,,0,0,0,karaoke,{\k29}She {\k21}has {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k42}dy
+Comment: 1,0:01:13.26,0:01:14.79,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Comment: 1,0:01:14.77,0:01:16.51,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po{\k16}ker {\k71}face
+Comment: 1,0:01:17.29,0:01:18.82,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Comment: 1,0:01:18.81,0:01:20.55,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po{\k16}ker {\k71}face
+Comment: 1,0:01:21.33,0:01:22.35,Default,,0,0,0,karaoke,{\k25}I {\k25}wan{\k21}na {\k21}roll
+Comment: 1,0:01:22.34,0:01:23.36,Default,,0,0,0,karaoke,{\k25}With {\k25}him {\k25}a {\k16}hard
+Comment: 1,0:01:23.35,0:01:24.96,Default,,0,0,0,karaoke,{\k25}Pair {\k25}we {\k25}will {\k75}be
+Comment: 1,0:01:25.36,0:01:27.39,Default,,0,0,0,karaoke,{\k21}A {\k25}lit{\k29}tle {\k25}gam{\k21}b{\k25}lin’ {\k25}is {\k21}fun
+Comment: 1,0:01:27.38,0:01:28.40,Default,,0,0,0,karaoke,{\k25}When {\k25}you’re {\k25}with {\k16}me
+Comment: 1,0:01:28.39,0:01:29.33,Default,,0,0,0,karaoke,{\k25}I {\k25}love {\k33}it
+Comment: 1,0:01:29.35,0:01:30.42,Default,,0,0,0,karaoke,{\k25}Rus{\k29}sian {\k21}rou{\k21}lette
+Comment: 1,0:01:30.40,0:01:31.43,Default,,0,0,0,karaoke,{\k21}Is {\k25}not {\k25}the {\k21}same
+Comment: 1,0:01:31.41,0:01:32.90,Default,,0,0,0,karaoke,{\k25}With{\k25}out {\k25}a {\k63}gun
+Comment: 1,0:01:32.88,0:01:34.45,Default,,0,0,0,karaoke,{\k25}And {\k25}ba{\k29}by {\k25}when {\k21}it’s {\k21}love
+Comment: 1,0:01:34.44,0:01:35.42,Default,,0,0,0,karaoke,{\k25}If {\k25}it’s {\k25}not {\k12}rough
+Comment: 1,0:01:35.40,0:01:36.72,Default,,0,0,0,karaoke,{\k25}It {\k25}i{\k25}sn’t {\k46}fun
+Comment: 1,0:01:36.71,0:01:37.23,Default,,0,0,0,karaoke,{\k42}Fun
+Comment: 1,0:01:37.21,0:01:37.98,Default,,0,0,0,karaoke,{\k67}Oh
+Comment: 1,0:01:37.97,0:01:40.00,Default,,0,0,0,karaoke,{\k25}Whoa{\k50}~ {\k50}oh {\k67}oh
+Comment: 1,0:01:39.98,0:01:41.51,Default,,0,0,0,karaoke,{\k25}Who{\k25}~{\k25}~{\k25}a {\k25}oh {\k16}oh
+Comment: 1,0:01:41.50,0:01:42.94,Default,,0,0,0,karaoke,{\k25}I’ll {\k25}get {\k25}him {\k58}hot
+Comment: 1,0:01:42.97,0:01:44.83,Default,,0,0,0,karaoke,{\k29}Show {\k25}him {\k25}what {\k25}I {\k71}got
+Comment: 1,0:01:45.24,0:01:46.01,Default,,0,0,0,karaoke,{\k67}Oh
+Comment: 1,0:01:46.03,0:01:48.03,Default,,0,0,0,karaoke,{\k25}Who{\k50}a {\k50}oh {\k63}oh
+Comment: 1,0:01:48.05,0:01:49.54,Default,,0,0,0,karaoke,{\k25}Who{\k25}~{\k25}~{\k25}a {\k25}oh {\k12}oh
+Comment: 1,0:01:49.52,0:01:51.01,Default,,0,0,0,karaoke,{\k25}I’ll {\k25}get {\k25}him {\k63}hot
+Comment: 1,0:01:51.03,0:01:52.90,Default,,0,0,0,karaoke,{\k29}Show {\k25}him {\k25}what {\k25}I {\k71}got
+Comment: 1,0:01:53.56,0:01:54.58,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:01:54.56,0:01:55.59,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:01:55.57,0:01:57.31,Default,,0,0,0,karaoke,{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Comment: 1,0:01:57.34,0:01:59.12,Default,,0,0,0,karaoke,{\k54}Po{\k25}ker {\k88}face
+Comment: 1,0:01:59.35,0:02:01.60,Default,,0,0,0,karaoke,{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k37}dy
+Comment: 1,0:02:01.62,0:02:02.65,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:02:02.63,0:02:03.66,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:02:03.64,0:02:05.38,Default,,0,0,0,karaoke,{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Comment: 1,0:02:05.40,0:02:07.18,Default,,0,0,0,karaoke,{\k54}Po{\k25}ker {\k88}face
+Comment: 1,0:02:07.42,0:02:09.66,Default,,0,0,0,karaoke,{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k37}dy
+Comment: 1,0:02:09.69,0:02:11.22,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Comment: 1,0:02:11.20,0:02:12.94,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k63}face
+Comment: 1,0:02:13.72,0:02:15.25,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Comment: 1,0:02:15.24,0:02:16.76,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k42}face
+Comment: 1,0:02:16.75,0:02:18.91,Default,,0,0,0,karaoke,{\k25}Mum {\k25}mum {\k25}mum {\k130}mah
+Comment: 1,0:02:20.78,0:02:22.94,Default,,0,0,0,karaoke,{\k25}Mum {\k25}mum {\k25}mum {\k130}mah
+Comment: 1,0:02:25.07,0:02:27.10,Default,,0,0,0,karaoke,{\k25}I {\k25}won’t {\k25}tell {\k25}you {\k25}that {\k25}I {\k25}love {\k16}you
+Comment: 1,0:02:27.08,0:02:28.11,Default,,0,0,0,karaoke,{\k25}Kiss {\k25}or {\k25}hug {\k16}you
+Comment: 1,0:02:28.09,0:02:29.12,Default,,0,0,0,karaoke,{\k25}’Cause {\k25}I’m {\k16}bluf{\k25}fin’
+Comment: 1,0:02:29.10,0:02:30.13,Default,,0,0,0,karaoke,{\k25}With {\k25}my {\k25}muf{\k16}fin
+Comment: 1,0:02:30.11,0:02:31.13,Default,,0,0,0,karaoke,{\k25}I’m {\k25}not {\k21}ly{\k21}in’
+Comment: 1,0:02:31.12,0:02:32.14,Default,,0,0,0,karaoke,{\k25}I’m {\k25}just {\k25}stun{\k16}nin’
+Comment: 1,0:02:32.13,0:02:33.91,Default,,0,0,0,karaoke,{\k25}With {\k25}my {\k25}love {\k25}glue {\k25}gun{\k42}nin’
+Comment: 1,0:02:33.89,0:02:36.18,Default,,0,0,0,karaoke,{\k25}Just {\k25}like {\k25}a {\k25}chick {\k25}in {\k25}the {\k25}Ca{\k25}si{\k16}no
+Comment: 1,0:02:36.16,0:02:38.45,Default,,0,0,0,karaoke,{\k25}Take {\k25}your {\k25}bank {\k21}be{\k29}fore {\k25}I {\k25}pay {\k25}you {\k16}out
+Comment: 1,0:02:38.43,0:02:39.45,Default,,0,0,0,karaoke,{\k25}I {\k25}pro{\k25}mise {\k16}this
+Comment: 1,0:02:39.44,0:02:40.25,Default,,0,0,0,karaoke,{\k29}Pro{\k16}mise {\k25}this
+Comment: 1,0:02:40.24,0:02:41.01,Default,,0,0,0,karaoke,{\k21}Check {\k21}this {\k25}hand
+Comment: 1,0:02:40.99,0:02:42.02,Default,,0,0,0,karaoke,{\k25}’Cause {\k25}I’m {\k16}mar{\k12}ve{\k12}lous
+Comment: 1,0:02:42.00,0:02:42.98,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k37}my
+Comment: 1,0:02:42.97,0:02:43.99,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:02:43.98,0:02:45.71,Default,,0,0,0,karaoke,{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Comment: 1,0:02:45.74,0:02:47.52,Default,,0,0,0,karaoke,{\k54}Po{\k25}ker {\k88}face
+Comment: 1,0:02:47.76,0:02:50.00,Default,,0,0,0,karaoke,{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k37}dy
+Comment: 1,0:02:50.03,0:02:51.05,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:02:51.03,0:02:52.06,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:02:52.04,0:02:53.78,Default,,0,0,0,karaoke,{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Comment: 1,0:02:53.81,0:02:55.59,Default,,0,0,0,karaoke,{\k54}Po{\k25}ker {\k88}face
+Comment: 1,0:02:55.82,0:02:58.03,Default,,0,0,0,karaoke,{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k33}dy
+Comment: 1,0:02:58.05,0:02:59.12,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k46}my
+Comment: 1,0:02:59.10,0:03:00.08,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k37}my
+Comment: 1,0:03:00.07,0:03:01.81,Default,,0,0,0,karaoke,{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Comment: 1,0:03:01.83,0:03:03.61,Default,,0,0,0,karaoke,{\k54}Po{\k25}ker {\k88}face
+Comment: 1,0:03:03.85,0:03:06.09,Default,,0,0,0,karaoke,{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k37}dy
+Comment: 1,0:03:06.12,0:03:07.14,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:03:07.13,0:03:08.15,Default,,0,0,0,karaoke,{\k29}Can’t {\k21}read {\k42}my
+Comment: 1,0:03:08.14,0:03:09.92,Default,,0,0,0,karaoke,{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k42}my
+Comment: 1,0:03:09.94,0:03:11.72,Default,,0,0,0,karaoke,{\k54}Po{\k25}ker {\k88}face
+Comment: 1,0:03:11.92,0:03:14.20,Default,,0,0,0,karaoke,{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k42}dy
+Comment: 1,0:03:14.23,0:03:15.76,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Comment: 1,0:03:15.74,0:03:17.48,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k63}face
+Comment: 1,0:03:18.26,0:03:19.79,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Comment: 1,0:03:19.77,0:03:21.51,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k63}face
+Comment: 1,0:03:22.29,0:03:23.82,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Comment: 1,0:03:23.81,0:03:25.55,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k63}face
+Comment: 1,0:03:26.33,0:03:27.86,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Comment: 1,0:03:27.84,0:03:29.37,Default,,0,0,0,karaoke,{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k42}face
+Comment: 1,0:03:29.35,0:03:30.71,Default,,0,0,0,karaoke,{\k25}Mum {\k25}mum {\k25}mum {\k50}mah
+Dialogue: 1,0:00:06.82,0:00:10.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Mum {\k25}mum {\k25}mum {\k147}mah
+Dialogue: 1,0:00:10.85,0:00:14.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Mum {\k25}mum {\k25}mum {\k147}mah
+Dialogue: 1,0:00:14.88,0:00:18.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Mum {\k25}mum {\k25}mum {\k147}mah
+Dialogue: 1,0:00:18.92,0:00:22.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Mum {\k25}mum {\k25}mum {\k147}mah
+Dialogue: 1,0:00:22.95,0:00:24.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Mum {\k25}mum {\k25}mum {\k21}mah
+Dialogue: 1,0:00:24.00,0:00:28.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}wan{\k25}na {\k29}hold {\k21}’em {\k29}like {\k21}they {\k29}do {\k25}in {\k21}Tex{\k25}as {\k88}plays
+Dialogue: 1,0:00:27.74,0:00:29.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Fold {\k25}’em, {\k25}let {\k12}’em
+Dialogue: 1,0:00:28.71,0:00:30.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Hit {\k25}me, {\k29}raise {\k16}it
+Dialogue: 1,0:00:29.76,0:00:31.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ba{\k25}by {\k25}stay {\k25}with {\k16}me
+Dialogue: 1,0:00:31.02,0:00:32.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k29}love {\k12}it
+Dialogue: 1,0:00:31.73,0:00:34.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Love{\k25}game {\k25}in{\k29}tu{\k21}i{\k16}tion
+Dialogue: 1,0:00:33.24,0:00:36.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Play {\k21}this {\k25}card {\k25}with {\k25}spades {\k25}to {\k67}start
+Dialogue: 1,0:00:35.55,0:00:37.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}af{\k25}ter {\k25}he’s {\k25}been {\k16}hooked
+Dialogue: 1,0:00:37.07,0:00:40.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’ll {\k25}play {\k25}the {\k25}one {\k25}that’s {\k25}on {\k25}his {\k84}heart
+Dialogue: 1,0:00:39.84,0:00:41.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Oh
+Dialogue: 1,0:00:40.60,0:00:43.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Whoa{\k50}~ {\k50}oh {\k67}oh
+Dialogue: 1,0:00:42.61,0:00:45.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who{\k25}~{\k25}~{\k25}a {\k25}oh {\k16}oh
+Dialogue: 1,0:00:44.13,0:00:46.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’ll {\k25}get {\k25}him {\k63}hot
+Dialogue: 1,0:00:45.64,0:00:48.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Show {\k25}him {\k25}what {\k21}I {\k75}got
+Dialogue: 1,0:00:47.87,0:00:49.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Oh
+Dialogue: 1,0:00:48.66,0:00:51.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Whoa{\k50}~ {\k50}oh {\k63}oh
+Dialogue: 1,0:00:50.64,0:00:53.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who{\k25}~{\k25}~{\k25}a {\k25}oh {\k16}oh
+Dialogue: 1,0:00:52.15,0:00:54.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’ll {\k25}get {\k25}him {\k63}hot
+Dialogue: 1,0:00:53.66,0:00:56.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Show {\k25}him {\k25}what {\k25}I {\k75}got
+Dialogue: 1,0:00:56.18,0:00:58.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:00:57.19,0:00:59.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:00:58.20,0:01:00.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Dialogue: 1,0:00:59.97,0:01:02.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Po{\k25}ker {\k88}face
+Dialogue: 1,0:01:01.98,0:01:05.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}She {\k21}has {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k37}dy
+Dialogue: 1,0:01:04.25,0:01:06.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:01:05.26,0:01:07.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k46}my
+Dialogue: 1,0:01:06.31,0:01:08.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Dialogue: 1,0:01:08.08,0:01:10.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Po{\k25}ker {\k88}face
+Dialogue: 1,0:01:10.05,0:01:13.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}She {\k21}has {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k42}dy
+Dialogue: 1,0:01:12.36,0:01:14.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Dialogue: 1,0:01:13.87,0:01:16.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po{\k16}ker {\k71}face
+Dialogue: 1,0:01:16.39,0:01:18.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Dialogue: 1,0:01:17.91,0:01:20.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po{\k16}ker {\k71}face
+Dialogue: 1,0:01:20.43,0:01:22.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}wan{\k21}na {\k21}roll
+Dialogue: 1,0:01:21.44,0:01:23.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}With {\k25}him {\k25}a {\k16}hard
+Dialogue: 1,0:01:22.45,0:01:24.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Pair {\k25}we {\k25}will {\k75}be
+Dialogue: 1,0:01:24.46,0:01:27.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}A {\k25}lit{\k29}tle {\k25}gam{\k21}b{\k25}lin’ {\k25}is {\k21}fun
+Dialogue: 1,0:01:26.48,0:01:28.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}When {\k25}you’re {\k25}with {\k16}me
+Dialogue: 1,0:01:27.49,0:01:29.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}love {\k33}it
+Dialogue: 1,0:01:28.45,0:01:30.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Rus{\k29}sian {\k21}rou{\k21}lette
+Dialogue: 1,0:01:29.50,0:01:31.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Is {\k25}not {\k25}the {\k21}same
+Dialogue: 1,0:01:30.51,0:01:32.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}With{\k25}out {\k25}a {\k63}gun
+Dialogue: 1,0:01:31.98,0:01:34.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}ba{\k29}by {\k25}when {\k21}it’s {\k21}love
+Dialogue: 1,0:01:33.54,0:01:35.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}If {\k25}it’s {\k25}not {\k12}rough
+Dialogue: 1,0:01:34.50,0:01:36.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k25}i{\k25}sn’t {\k46}fun
+Dialogue: 1,0:01:35.81,0:01:37.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Fun
+Dialogue: 1,0:01:36.31,0:01:37.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Oh
+Dialogue: 1,0:01:37.07,0:01:40.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Whoa{\k50}~ {\k50}oh {\k67}oh
+Dialogue: 1,0:01:39.08,0:01:41.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who{\k25}~{\k25}~{\k25}a {\k25}oh {\k16}oh
+Dialogue: 1,0:01:40.60,0:01:42.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’ll {\k25}get {\k25}him {\k58}hot
+Dialogue: 1,0:01:42.07,0:01:44.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Show {\k25}him {\k25}what {\k25}I {\k71}got
+Dialogue: 1,0:01:44.34,0:01:46.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Oh
+Dialogue: 1,0:01:45.13,0:01:48.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who{\k50}a {\k50}oh {\k63}oh
+Dialogue: 1,0:01:47.15,0:01:49.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Who{\k25}~{\k25}~{\k25}a {\k25}oh {\k12}oh
+Dialogue: 1,0:01:48.62,0:01:51.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’ll {\k25}get {\k25}him {\k63}hot
+Dialogue: 1,0:01:50.13,0:01:52.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Show {\k25}him {\k25}what {\k25}I {\k71}got
+Dialogue: 1,0:01:52.66,0:01:54.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:01:53.66,0:01:55.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:01:54.67,0:01:57.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Dialogue: 1,0:01:56.44,0:01:59.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Po{\k25}ker {\k88}face
+Dialogue: 1,0:01:58.45,0:02:01.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k37}dy
+Dialogue: 1,0:02:00.72,0:02:02.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:02:01.73,0:02:03.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:02:02.74,0:02:05.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Dialogue: 1,0:02:04.50,0:02:07.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Po{\k25}ker {\k88}face
+Dialogue: 1,0:02:06.52,0:02:09.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k37}dy
+Dialogue: 1,0:02:08.79,0:02:11.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Dialogue: 1,0:02:10.30,0:02:12.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k63}face
+Dialogue: 1,0:02:12.82,0:02:15.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Dialogue: 1,0:02:14.34,0:02:16.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k42}face
+Dialogue: 1,0:02:15.85,0:02:18.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Mum {\k25}mum {\k25}mum {\k130}mah
+Dialogue: 1,0:02:19.88,0:02:22.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Mum {\k25}mum {\k25}mum {\k130}mah
+Dialogue: 1,0:02:24.17,0:02:27.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}won’t {\k25}tell {\k25}you {\k25}that {\k25}I {\k25}love {\k16}you
+Dialogue: 1,0:02:26.18,0:02:28.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Kiss {\k25}or {\k25}hug {\k16}you
+Dialogue: 1,0:02:27.19,0:02:29.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}’Cause {\k25}I’m {\k16}bluf{\k25}fin’
+Dialogue: 1,0:02:28.20,0:02:30.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}With {\k25}my {\k25}muf{\k16}fin
+Dialogue: 1,0:02:29.21,0:02:31.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}not {\k21}ly{\k21}in’
+Dialogue: 1,0:02:30.22,0:02:32.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k25}just {\k25}stun{\k16}nin’
+Dialogue: 1,0:02:31.23,0:02:33.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}With {\k25}my {\k25}love {\k25}glue {\k25}gun{\k42}nin’
+Dialogue: 1,0:02:32.99,0:02:36.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Just {\k25}like {\k25}a {\k25}chick {\k25}in {\k25}the {\k25}Ca{\k25}si{\k16}no
+Dialogue: 1,0:02:35.26,0:02:38.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Take {\k25}your {\k25}bank {\k21}be{\k29}fore {\k25}I {\k25}pay {\k25}you {\k16}out
+Dialogue: 1,0:02:37.53,0:02:39.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}pro{\k25}mise {\k16}this
+Dialogue: 1,0:02:38.54,0:02:40.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Pro{\k16}mise {\k25}this
+Dialogue: 1,0:02:39.34,0:02:41.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Check {\k21}this {\k25}hand
+Dialogue: 1,0:02:40.09,0:02:42.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}’Cause {\k25}I’m {\k16}mar{\k12}ve{\k12}lous
+Dialogue: 1,0:02:41.10,0:02:42.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k37}my
+Dialogue: 1,0:02:42.07,0:02:43.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:02:43.08,0:02:45.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Dialogue: 1,0:02:44.84,0:02:47.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Po{\k25}ker {\k88}face
+Dialogue: 1,0:02:46.86,0:02:50.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k37}dy
+Dialogue: 1,0:02:49.13,0:02:51.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:02:50.13,0:02:52.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:02:51.14,0:02:53.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Dialogue: 1,0:02:52.91,0:02:55.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Po{\k25}ker {\k88}face
+Dialogue: 1,0:02:54.92,0:02:58.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k33}dy
+Dialogue: 1,0:02:57.15,0:02:59.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k46}my
+Dialogue: 1,0:02:58.20,0:03:00.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k37}my
+Dialogue: 1,0:02:59.17,0:03:01.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k37}my
+Dialogue: 1,0:03:00.93,0:03:03.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Po{\k25}ker {\k88}face
+Dialogue: 1,0:03:02.95,0:03:06.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k37}dy
+Dialogue: 1,0:03:05.22,0:03:07.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:03:06.23,0:03:08.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Can’t {\k21}read {\k42}my
+Dialogue: 1,0:03:07.24,0:03:09.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No {\k25}he {\k25}can’t {\k25}read {\k25}a {\k42}my
+Dialogue: 1,0:03:09.04,0:03:11.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Po{\k25}ker {\k88}face
+Dialogue: 1,0:03:11.02,0:03:14.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}She {\k21}is {\k25}got {\k25}me {\k25}like {\k25}no{\k25}bo{\k42}dy
+Dialogue: 1,0:03:13.33,0:03:15.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Dialogue: 1,0:03:14.84,0:03:17.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k63}face
+Dialogue: 1,0:03:17.36,0:03:19.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Dialogue: 1,0:03:18.87,0:03:21.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k63}face
+Dialogue: 1,0:03:21.39,0:03:23.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Dialogue: 1,0:03:22.91,0:03:25.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k63}face
+Dialogue: 1,0:03:25.43,0:03:27.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po-{\k25}po{\k25}ker {\k16}face
+Dialogue: 1,0:03:26.94,0:03:29.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Po-{\k25}po-{\k25}po{\k25}ker {\k42}face
+Dialogue: 1,0:03:28.45,0:03:30.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Mum {\k25}mum {\k25}mum {\k50}mah

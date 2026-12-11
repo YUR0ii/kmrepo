@@ -1,0 +1,124 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Highway Star (Live)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:52.89,0:00:54.59,Default,,0,0,0,karaoke,{\k34}No{\k13}bod{\k13}y {\k13}gon{\k20}na {\k13}take {\k34}my {\k13}car
+Comment: 1,0:00:54.63,0:00:57.94,Default,,0,0,0,karaoke,{\k13}I’m {\k20}gon{\k13}na {\k34}race {\k34}it {\k13}to {\k48}the {\k55}ground{\k83}~
+Comment: 1,0:00:58.05,0:00:59.75,Default,,0,0,0,karaoke,{\k34}No{\k13}bod{\k13}y {\k20}gon{\k13}na {\k13}beat {\k34}my {\k13}car
+Comment: 1,0:00:59.79,0:01:03.17,Default,,0,0,0,karaoke,{\k20}It’s {\k13}gon{\k20}na {\k27}break {\k34}the {\k13}speed {\k48}of {\k41}sound{\k104}~
+Comment: 1,0:01:03.28,0:01:05.54,Default,,0,0,0,karaoke,{\k27}Oooh{\k13}~{\k20}~ {\k13}it’s {\k13}a {\k20}kill{\k13}ing {\k13}ma{\k48}chine{\k27}~
+Comment: 1,0:01:05.58,0:01:08.05,Default,,0,0,0,karaoke,{\k20}It’s {\k34}got {\k27}ev{\k20}ery{\k132}thing
+Comment: 1,0:01:08.86,0:01:10.57,Default,,0,0,0,karaoke,{\k13}Like {\k20}a {\k48}driv{\k13}ing {\k20}pow{\k41}er
+Comment: 1,0:01:10.61,0:01:13.43,Default,,0,0,0,karaoke,{\k20}Big {\k34}fat {\k20}tires{\k20}~ {\k20}and {\k41}ev{\k13}ery{\k13}thing{\k13}~{\k69}~
+Comment: 1,0:01:13.47,0:01:14.61,Default,,0,0,0,karaoke,{\k20}I {\k27}love {\k55}it
+Comment: 1,0:01:14.65,0:01:15.94,Default,,0,0,0,karaoke,{\k13}And {\k13}I {\k34}need {\k55}it
+Comment: 1,0:01:15.98,0:01:17.89,Default,,0,0,0,karaoke,{\k34}I {\k27}feed {\k118}it
+Comment: 1,0:01:18.84,0:01:20.75,Default,,0,0,0,karaoke,{\k27}Yeah {\k20}it’s {\k13}a {\k34}wild {\k13}hur{\k13}ri{\k34}cane{\k20}~
+Comment: 1,0:01:20.79,0:01:23.26,Default,,0,0,0,karaoke,{\k55}Al{\k62}right {\k62}hold {\k55}tight
+Comment: 1,0:01:23.30,0:01:29.26,Default,,0,0,0,karaoke,{\k62}I’m {\k62}a {\k69}high{\k62}way {\k327}star
+Comment: 1,0:01:31.68,0:01:33.38,Default,,0,0,0,karaoke,{\k34}No{\k13}bod{\k13}y {\k20}gon{\k13}na {\k20}take {\k27}my {\k13}girl
+Comment: 1,0:01:33.42,0:01:36.73,Default,,0,0,0,karaoke,{\k20}I’m {\k13}gon{\k13}na {\k34}keep {\k34}her {\k13}to {\k48}the {\k55}end{\k83}~
+Comment: 1,0:01:36.84,0:01:38.54,Default,,0,0,0,karaoke,{\k34}No{\k13}bod{\k13}y {\k13}gon{\k20}na {\k13}have {\k34}my {\k13}girl
+Comment: 1,0:01:38.58,0:01:41.89,Default,,0,0,0,karaoke,{\k20}She {\k27}stays {\k27}close {\k34}on {\k20}ev{\k48}ery {\k48}bend{\k90}~
+Comment: 1,0:01:42.00,0:01:44.40,Default,,0,0,0,karaoke,{\k27}Oooh{\k13}~{\k13}~ {\k20}she’s {\k13}a {\k13}kill{\k13}ing {\k20}ma{\k34}chine{\k55}~
+Comment: 1,0:01:44.44,0:01:46.78,Default,,0,0,0,karaoke,{\k20}She’s {\k27}got {\k34}ev{\k13}ery{\k125}thing
+Comment: 1,0:01:47.72,0:01:49.36,Default,,0,0,0,karaoke,{\k13}Like {\k13}a {\k34}mov{\k27}ing {\k20}mouth{\k41}~
+Comment: 1,0:01:49.40,0:01:52.15,Default,,0,0,0,karaoke,{\k20}Bod{\k13}y {\k20}con{\k34}trol {\k20}and {\k41}ev{\k27}ery{\k13}thing{\k13}~{\k55}~
+Comment: 1,0:01:52.19,0:01:53.47,Default,,0,0,0,karaoke,{\k27}I {\k27}love {\k62}her
+Comment: 1,0:01:53.51,0:01:54.73,Default,,0,0,0,karaoke,{\k20}I {\k27}need {\k62}her
+Comment: 1,0:01:54.77,0:01:56.61,Default,,0,0,0,karaoke,{\k27}I {\k27}seed {\k118}her
+Comment: 1,0:01:57.70,0:01:59.54,Default,,0,0,0,karaoke,{\k41}Yeah {\k20}she {\k41}turns {\k20}me {\k34}on{\k13}~
+Comment: 1,0:01:59.58,0:02:02.05,Default,,0,0,0,karaoke,{\k62}Al{\k62}right {\k62}hold {\k48}tight
+Comment: 1,0:02:02.09,0:02:07.85,Default,,0,0,0,karaoke,{\k69}I’m {\k62}a {\k62}high{\k55}way {\k313}star
+Comment: 1,0:03:25.75,0:03:27.45,Default,,0,0,0,karaoke,{\k27}No{\k20}bod{\k13}y {\k13}gon{\k13}na {\k20}take {\k34}my {\k13}head
+Comment: 1,0:03:27.49,0:03:30.73,Default,,0,0,0,karaoke,{\k13}I {\k34}got {\k27}speed {\k34}in{\k27}side {\k34}my {\k48}brain{\k90}~
+Comment: 1,0:03:30.84,0:03:32.54,Default,,0,0,0,karaoke,{\k34}No{\k13}bod{\k13}y {\k13}gon{\k20}na {\k13}steal {\k27}my {\k20}head
+Comment: 1,0:03:32.58,0:03:35.82,Default,,0,0,0,karaoke,{\k13}Now {\k20}that {\k13}I’m {\k27}on {\k34}the {\k27}road {\k34}a{\k55}gain{\k83}~
+Comment: 1,0:03:35.93,0:03:38.26,Default,,0,0,0,karaoke,{\k34}Oooh{\k13}~{\k13}~ {\k20}I’m {\k13}in {\k20}heav{\k13}en {\k13}a{\k41}gain{\k34}~
+Comment: 1,0:03:38.30,0:03:40.50,Default,,0,0,0,karaoke,{\k13}I’ve {\k34}got {\k27}ev{\k20}ery{\k111}thing
+Comment: 1,0:03:41.51,0:03:44.89,Default,,0,0,0,karaoke,{\k13}Like {\k20}a {\k34}mov{\k34}ing {\k13}ground{\k209}~
+Comment: 1,0:03:53.30,0:03:54.52,Default,,0,0,0,karaoke,{\k62}Al{\k48}right
+Comment: 1,0:03:54.56,0:03:55.78,Default,,0,0,0,karaoke,{\k62}Hold {\k27}tight{\k20}~
+Comment: 1,0:03:55.82,0:04:01.92,Default,,0,0,0,karaoke,{\k62}I’m {\k62}a {\k62}high{\k62}way {\k348}star
+Comment: 1,0:05:28.33,0:05:30.03,Default,,0,0,0,karaoke,{\k27}No{\k13}bod{\k20}y {\k13}gon{\k13}na {\k13}take {\k34}my {\k20}car
+Comment: 1,0:05:30.07,0:05:33.24,Default,,0,0,0,karaoke,{\k13}We {\k13}gon{\k13}na {\k34}race {\k27}it {\k13}to {\k48}the {\k55}ground{\k83}~
+Comment: 1,0:05:33.35,0:05:35.12,Default,,0,0,0,karaoke,{\k34}No{\k13}bod{\k20}y {\k13}gon{\k13}na {\k13}beat {\k34}my {\k20}car
+Comment: 1,0:05:35.16,0:05:38.26,Default,,0,0,0,karaoke,{\k13}It’s {\k13}gon{\k13}na {\k34}break {\k34}the {\k13}speed {\k41}of {\k48}sound{\k83}~
+Comment: 1,0:05:38.37,0:05:40.64,Default,,0,0,0,karaoke,{\k34}Oooh{\k13}~{\k13}~ {\k13}it’s {\k13}a {\k13}kill{\k20}ing {\k13}ma{\k27}chine{\k48}~
+Comment: 1,0:05:40.68,0:05:42.87,Default,,0,0,0,karaoke,{\k13}It’s {\k34}got {\k27}ev{\k20}ery{\k111}thing
+Comment: 1,0:05:43.75,0:05:45.38,Default,,0,0,0,karaoke,{\k13}Like {\k20}a {\k27}driv{\k34}ing {\k20}pow{\k34}er
+Comment: 1,0:05:45.42,0:05:48.03,Default,,0,0,0,karaoke,{\k20}Big {\k27}fat {\k20}tires{\k20}~ {\k20}and {\k41}ev{\k13}ery{\k13}thing{\k20}~{\k48}~
+Comment: 1,0:05:48.07,0:05:49.15,Default,,0,0,0,karaoke,{\k27}I {\k20}love {\k48}it
+Comment: 1,0:05:49.19,0:05:50.40,Default,,0,0,0,karaoke,{\k13}And {\k27}I {\k20}need {\k48}it
+Comment: 1,0:05:50.44,0:05:51.94,Default,,0,0,0,karaoke,{\k27}I {\k20}bleed {\k90}it
+Comment: 1,0:05:53.09,0:05:55.01,Default,,0,0,0,karaoke,{\k27}Yeah {\k20}it’s {\k13}a {\k34}mad {\k13}hur{\k20}ri{\k27}cane{\k20}~
+Comment: 1,0:05:55.05,0:05:57.45,Default,,0,0,0,karaoke,{\k55}Al{\k62}right {\k62}hold {\k48}tight
+Comment: 1,0:05:57.49,0:06:00.59,Default,,0,0,0,karaoke,{\k62}I’m {\k62}a {\k62}high{\k62}way {\k48}star
+Comment: 1,0:06:00.63,0:06:03.73,Default,,0,0,0,karaoke,{\k62}I’m {\k62}a {\k62}high{\k62}way {\k48}star
+Comment: 1,0:06:03.77,0:06:07.50,Default,,0,0,0,karaoke,{\k62}I’m {\k62}a {\k62}high{\k62}way {\k111}star
+Dialogue: 1,0:00:51.99,0:00:54.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No{\k13}bod{\k13}y {\k13}gon{\k20}na {\k13}take {\k34}my {\k13}car
+Dialogue: 1,0:00:53.73,0:00:57.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I’m {\k20}gon{\k13}na {\k34}race {\k34}it {\k13}to {\k48}the {\k55}ground{\k83}~
+Dialogue: 1,0:00:57.15,0:00:59.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No{\k13}bod{\k13}y {\k20}gon{\k13}na {\k13}beat {\k34}my {\k13}car
+Dialogue: 1,0:00:58.89,0:01:03.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k13}gon{\k20}na {\k27}break {\k34}the {\k13}speed {\k48}of {\k41}sound{\k104}~
+Dialogue: 1,0:01:02.38,0:01:05.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Oooh{\k13}~{\k20}~ {\k13}it’s {\k13}a {\k20}kill{\k13}ing {\k13}ma{\k48}chine{\k27}~
+Dialogue: 1,0:01:04.68,0:01:08.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k34}got {\k27}ev{\k20}ery{\k132}thing
+Dialogue: 1,0:01:07.96,0:01:10.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Like {\k20}a {\k48}driv{\k13}ing {\k20}pow{\k41}er
+Dialogue: 1,0:01:09.71,0:01:13.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Big {\k34}fat {\k20}tires{\k20}~ {\k20}and {\k41}ev{\k13}ery{\k13}thing{\k13}~{\k69}~
+Dialogue: 1,0:01:12.57,0:01:14.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k27}love {\k55}it
+Dialogue: 1,0:01:13.75,0:01:15.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k13}I {\k34}need {\k55}it
+Dialogue: 1,0:01:15.08,0:01:17.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k27}feed {\k118}it
+Dialogue: 1,0:01:17.94,0:01:20.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Yeah {\k20}it’s {\k13}a {\k34}wild {\k13}hur{\k13}ri{\k34}cane{\k20}~
+Dialogue: 1,0:01:19.89,0:01:23.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Al{\k62}right {\k62}hold {\k55}tight
+Dialogue: 1,0:01:22.40,0:01:29.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}I’m {\k62}a {\k69}high{\k62}way {\k327}star
+Dialogue: 1,0:01:30.78,0:01:33.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No{\k13}bod{\k13}y {\k20}gon{\k13}na {\k20}take {\k27}my {\k13}girl
+Dialogue: 1,0:01:32.52,0:01:36.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k13}gon{\k13}na {\k34}keep {\k34}her {\k13}to {\k48}the {\k55}end{\k83}~
+Dialogue: 1,0:01:35.94,0:01:38.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No{\k13}bod{\k13}y {\k13}gon{\k20}na {\k13}have {\k34}my {\k13}girl
+Dialogue: 1,0:01:37.68,0:01:41.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}She {\k27}stays {\k27}close {\k34}on {\k20}ev{\k48}ery {\k48}bend{\k90}~
+Dialogue: 1,0:01:41.10,0:01:44.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Oooh{\k13}~{\k13}~ {\k20}she’s {\k13}a {\k13}kill{\k13}ing {\k20}ma{\k34}chine{\k55}~
+Dialogue: 1,0:01:43.54,0:01:46.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}She’s {\k27}got {\k34}ev{\k13}ery{\k125}thing
+Dialogue: 1,0:01:46.82,0:01:49.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Like {\k13}a {\k34}mov{\k27}ing {\k20}mouth{\k41}~
+Dialogue: 1,0:01:48.50,0:01:52.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Bod{\k13}y {\k20}con{\k34}trol {\k20}and {\k41}ev{\k27}ery{\k13}thing{\k13}~{\k55}~
+Dialogue: 1,0:01:51.29,0:01:53.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k27}love {\k62}her
+Dialogue: 1,0:01:52.61,0:01:54.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k27}need {\k62}her
+Dialogue: 1,0:01:53.87,0:01:56.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k27}seed {\k118}her
+Dialogue: 1,0:01:56.80,0:01:59.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Yeah {\k20}she {\k41}turns {\k20}me {\k34}on{\k13}~
+Dialogue: 1,0:01:58.68,0:02:02.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}Al{\k62}right {\k62}hold {\k48}tight
+Dialogue: 1,0:02:01.19,0:02:07.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}I’m {\k62}a {\k62}high{\k55}way {\k313}star
+Dialogue: 1,0:03:24.85,0:03:27.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}No{\k20}bod{\k13}y {\k13}gon{\k13}na {\k20}take {\k34}my {\k13}head
+Dialogue: 1,0:03:26.59,0:03:30.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k34}got {\k27}speed {\k34}in{\k27}side {\k34}my {\k48}brain{\k90}~
+Dialogue: 1,0:03:29.94,0:03:32.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No{\k13}bod{\k13}y {\k13}gon{\k20}na {\k13}steal {\k27}my {\k20}head
+Dialogue: 1,0:03:31.68,0:03:35.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Now {\k20}that {\k13}I’m {\k27}on {\k34}the {\k27}road {\k34}a{\k55}gain{\k83}~
+Dialogue: 1,0:03:35.03,0:03:38.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Oooh{\k13}~{\k13}~ {\k20}I’m {\k13}in {\k20}heav{\k13}en {\k13}a{\k41}gain{\k34}~
+Dialogue: 1,0:03:37.40,0:03:40.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I’ve {\k34}got {\k27}ev{\k20}ery{\k111}thing
+Dialogue: 1,0:03:40.61,0:03:44.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Like {\k20}a {\k34}mov{\k34}ing {\k13}ground{\k209}~
+Dialogue: 1,0:03:52.40,0:03:54.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}Al{\k48}right
+Dialogue: 1,0:03:53.66,0:03:55.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}Hold {\k27}tight{\k20}~
+Dialogue: 1,0:03:54.92,0:04:01.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}I’m {\k62}a {\k62}high{\k62}way {\k348}star
+Dialogue: 1,0:05:27.43,0:05:30.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}No{\k13}bod{\k20}y {\k13}gon{\k13}na {\k13}take {\k34}my {\k20}car
+Dialogue: 1,0:05:29.17,0:05:33.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}We {\k13}gon{\k13}na {\k34}race {\k27}it {\k13}to {\k48}the {\k55}ground{\k83}~
+Dialogue: 1,0:05:32.45,0:05:35.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No{\k13}bod{\k20}y {\k13}gon{\k13}na {\k13}beat {\k34}my {\k20}car
+Dialogue: 1,0:05:34.26,0:05:38.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}It’s {\k13}gon{\k13}na {\k34}break {\k34}the {\k13}speed {\k41}of {\k48}sound{\k83}~
+Dialogue: 1,0:05:37.47,0:05:40.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Oooh{\k13}~{\k13}~ {\k13}it’s {\k13}a {\k13}kill{\k20}ing {\k13}ma{\k27}chine{\k48}~
+Dialogue: 1,0:05:39.78,0:05:42.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}It’s {\k34}got {\k27}ev{\k20}ery{\k111}thing
+Dialogue: 1,0:05:42.85,0:05:45.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Like {\k20}a {\k27}driv{\k34}ing {\k20}pow{\k34}er
+Dialogue: 1,0:05:44.52,0:05:48.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Big {\k27}fat {\k20}tires{\k20}~ {\k20}and {\k41}ev{\k13}ery{\k13}thing{\k20}~{\k48}~
+Dialogue: 1,0:05:47.17,0:05:49.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k20}love {\k48}it
+Dialogue: 1,0:05:48.29,0:05:50.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k27}I {\k20}need {\k48}it
+Dialogue: 1,0:05:49.54,0:05:51.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k20}bleed {\k90}it
+Dialogue: 1,0:05:52.19,0:05:55.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Yeah {\k20}it’s {\k13}a {\k34}mad {\k13}hur{\k20}ri{\k27}cane{\k20}~
+Dialogue: 1,0:05:54.15,0:05:57.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Al{\k62}right {\k62}hold {\k48}tight
+Dialogue: 1,0:05:56.59,0:06:00.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}I’m {\k62}a {\k62}high{\k62}way {\k48}star
+Dialogue: 1,0:05:59.73,0:06:03.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}I’m {\k62}a {\k62}high{\k62}way {\k48}star
+Dialogue: 1,0:06:02.87,0:06:07.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}I’m {\k62}a {\k62}high{\k62}way {\k111}star

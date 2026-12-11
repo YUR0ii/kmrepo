@@ -1,0 +1,124 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Your Song
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.38,0:00:11.64,Default,,0,0,0,karaoke,{\k23}It’s {\k23}a {\k23}lit{\k23}tle {\k46}bit {\k23}fun{\k152}ny
+Comment: 1,0:00:12.13,0:00:15.63,Default,,0,0,0,karaoke,{\k23}This {\k46}fee{\k23}lin’ {\k46}in{\k70}si{\k11}~{\k11}~{\k105}~de.
+Comment: 1,0:00:16.12,0:00:17.86,Default,,0,0,0,karaoke,{\k11}I’m {\k23}not {\k23}one {\k23}of {\k82}those
+Comment: 1,0:00:17.87,0:00:22.20,Default,,0,0,0,karaoke,{\k46}Who {\k117}can {\k23}ea{\k41}si{\k46}ly {\k35}hi{\k23}~{\k41}~{\k29}~{\k17}~de.
+Comment: 1,0:00:22.16,0:00:26.95,Default,,0,0,0,karaoke,{\k140}I {\k35}don’t {\k23}have {\k46}much {\k23}mo{\k46}ney{\k46}~, {\k23}bu{\k82}~t
+Comment: 1,0:00:27.02,0:00:29.82,Default,,0,0,0,karaoke,{\k23}Boy, {\k35}if {\k70}I {\k29}di{\k17}~{\k93}~d
+Comment: 1,0:00:30.66,0:00:34.34,Default,,0,0,0,karaoke,{\k23}I’d {\k46}buy {\k23}a {\k35}big {\k82}house {\k46}whe{\k99}~re
+Comment: 1,0:00:34.41,0:00:37.62,Default,,0,0,0,karaoke,{\k23}We {\k46}both {\k52}could {\k17}li{\k170}~ve
+Comment: 1,0:00:40.27,0:00:42.84,Default,,0,0,0,karaoke,{\k23}If {\k23}I {\k23}was {\k23}a {\k46}sculp{\k105}tor
+Comment: 1,0:00:44.03,0:00:46.59,Default,,0,0,0,karaoke,{\k11}But {\k23}then {\k17}a{\k76}gain, {\k117}no
+Comment: 1,0:00:46.73,0:00:51.28,Default,,0,0,0,karaoke,{\k11}Or {\k11}a {\k117}man {\k23}who {\k46}makes {\k23}po{\k46}tions {\k58}in {\k105}a
+Comment: 1,0:00:51.65,0:00:53.86,Default,,0,0,0,karaoke,{\k35}Tra{\k23}vel{\k23}lin’ {\k35}sho{\k23}~{\k46}~{\k23}~w.
+Comment: 1,0:00:53.88,0:00:57.20,Default,,0,0,0,karaoke,{\k140}I {\k23}know {\k35}it’s {\k23}not {\k46}mu{\k52}~ch
+Comment: 1,0:00:57.16,0:01:01.60,Default,,0,0,0,karaoke,{\k46}But {\k23}it’s {\k23}the {\k82}best {\k46}I {\k46}can {\k46}do{\k11}~{\k105}~
+Comment: 1,0:01:02.44,0:01:06.12,Default,,0,0,0,karaoke,{\k23}My {\k46}gift {\k23}is {\k46}my {\k82}song {\k17}a{\k17}~{\k99}~nd
+Comment: 1,0:01:06.19,0:01:09.28,Default,,0,0,0,karaoke,{\k23}This {\k46}one’s {\k23}for {\k205}you
+Comment: 1,0:01:11.82,0:01:15.56,Default,,0,0,0,karaoke,{\k23}And {\k46}you {\k23}can {\k58}tell {\k35}eve{\k35}ry{\k46}bo{\k93}dy
+Comment: 1,0:01:15.93,0:01:18.49,Default,,0,0,0,karaoke,{\k35}This {\k23}is {\k35}your {\k46}so{\k105}~ng
+Comment: 1,0:01:19.33,0:01:23.48,Default,,0,0,0,karaoke,{\k23}It {\k46}may {\k46}be {\k46}qui{\k46}~te {\k23}sim{\k23}ple {\k58}bu{\k87}~t
+Comment: 1,0:01:23.55,0:01:25.76,Default,,0,0,0,karaoke,{\k23}Now {\k23}that {\k23}it’s {\k35}do{\k105}~ne
+Comment: 1,0:01:26.60,0:01:28.46,Default,,0,0,0,karaoke,{\k23}I {\k23}hope {\k23}you {\k23}don’t {\k82}mind
+Comment: 1,0:01:28.48,0:01:30.34,Default,,0,0,0,karaoke,{\k23}I {\k23}hope {\k23}you {\k23}don’t {\k82}mind
+Comment: 1,0:01:30.35,0:01:34.21,Default,,0,0,0,karaoke,{\k23}That {\k23}I {\k46}put {\k29}down {\k41}in {\k211}words
+Comment: 1,0:01:35.16,0:01:39.48,Default,,0,0,0,karaoke,{\k58}How {\k82}won{\k58}der{\k70}ful {\k70}life {\k82}is
+Comment: 1,0:01:39.50,0:01:45.35,Default,,0,0,0,karaoke,{\k23}While {\k70}you’re {\k46}in {\k23}the {\k23}wo{\k387}~rld
+Comment: 1,0:01:53.57,0:01:56.02,Default,,0,0,0,karaoke,{\k23}I {\k35}sat {\k35}on {\k23}the {\k117}roof
+Comment: 1,0:01:57.33,0:01:59.77,Default,,0,0,0,karaoke,{\k23}And {\k23}kicked {\k46}off {\k23}the {\k70}mo{\k23}~{\k23}~ss
+Comment: 1,0:01:59.79,0:02:03.35,Default,,0,0,0,karaoke,{\k17}Well, {\k17}a {\k164}few {\k11}of {\k11}the {\k35}ve{\k46}~r{\k41}ses.
+Comment: 1,0:02:03.31,0:02:07.51,Default,,0,0,0,karaoke,{\k23}Well, {\k23}they’ve {\k35}got {\k117}me {\k46}quite {\k17}cro{\k29}~{\k117}~ss
+Comment: 1,0:02:08.00,0:02:11.50,Default,,0,0,0,karaoke,{\k23}But {\k11}the {\k46}sun’s {\k46}been {\k46}quite {\k58}ki{\k23}~{\k82}~nd
+Comment: 1,0:02:11.64,0:02:14.55,Default,,0,0,0,karaoke,{\k23}While {\k23}I {\k35}wrote {\k46}this {\k46}so{\k105}~ng
+Comment: 1,0:02:15.39,0:02:19.12,Default,,0,0,0,karaoke,{\k23}It’s {\k23}for {\k23}peo{\k23}ple {\k46}like {\k93}you {\k129}that
+Comment: 1,0:02:19.73,0:02:23.17,Default,,0,0,0,karaoke,{\k35}Keep {\k35}it {\k58}turned {\k205}on
+Comment: 1,0:02:24.89,0:02:27.69,Default,,0,0,0,karaoke,{\k23}So {\k23}ex{\k35}cuse {\k35}me {\k23}for{\k35}get{\k93}tin’
+Comment: 1,0:02:28.93,0:02:32.20,Default,,0,0,0,karaoke,{\k23}But {\k23}these {\k58}things {\k46}I {\k35}do{\k23}~{\k105}~
+Comment: 1,0:02:32.69,0:02:34.90,Default,,0,0,0,karaoke,{\k11}You {\k23}see {\k46}I’ve {\k23}for{\k23}got{\k82}ten
+Comment: 1,0:02:34.97,0:02:39.06,Default,,0,0,0,karaoke,{\k23}If {\k23}they’re {\k152}green {\k23}or {\k23}they’re {\k23}blue{\k23}~{\k105}~
+Comment: 1,0:02:39.78,0:02:45.92,Default,,0,0,0,karaoke,{\k11}A{\k23}ny{\k58}way, {\k23}the {\k11}thing {\k140}is, {\k23}what {\k23}I {\k17}real{\k17}ly {\k58}mea{\k23}~{\k11}~{\k23}~{\k134}~n
+Comment: 1,0:02:47.87,0:02:51.38,Default,,0,0,0,karaoke,{\k35}Yours {\k23}are {\k23}the {\k46}swee{\k46}test {\k23}eye{\k23}~{\k29}~{\k87}~s
+Comment: 1,0:02:51.39,0:02:54.37,Default,,0,0,0,karaoke,{\k29}I’ve {\k23}e{\k17}ver {\k216}seen
+Comment: 1,0:02:56.85,0:03:00.70,Default,,0,0,0,karaoke,{\k23}And {\k23}you {\k23}can {\k46}tell {\k58}eve{\k23}ry{\k58}bo{\k11}dy{\k105}~
+Comment: 1,0:03:01.01,0:03:03.10,Default,,0,0,0,karaoke,{\k23}This {\k23}is {\k23}the {\k23}so{\k23}~{\k82}~ng.
+Comment: 1,0:03:04.29,0:03:08.44,Default,,0,0,0,karaoke,{\k23}It {\k46}may {\k46}be {\k46}qui{\k46}~te {\k23}sim{\k23}ple {\k46}bu{\k99}~t
+Comment: 1,0:03:08.52,0:03:10.73,Default,,0,0,0,karaoke,{\k23}Now {\k23}that {\k23}it’s {\k46}do{\k93}~ne
+Comment: 1,0:03:11.51,0:03:13.48,Default,,0,0,0,karaoke,{\k23}I {\k23}hope {\k23}you {\k35}don’t {\k82}mind
+Comment: 1,0:03:13.50,0:03:15.36,Default,,0,0,0,karaoke,{\k23}I {\k23}hope {\k23}you {\k23}don’t {\k82}mind
+Comment: 1,0:03:15.38,0:03:20.11,Default,,0,0,0,karaoke,{\k11}That {\k23}I {\k46}put {\k35}down {\k35}in {\k310}words
+Comment: 1,0:03:20.19,0:03:24.39,Default,,0,0,0,karaoke,{\k70}How {\k70}won{\k46}der{\k58}ful {\k82}life {\k82}is
+Comment: 1,0:03:24.41,0:03:29.20,Default,,0,0,0,karaoke,{\k23}While {\k82}you’re {\k46}in {\k17}the {\k299}world
+Comment: 1,0:03:30.45,0:03:32.31,Default,,0,0,0,karaoke,{\k23}I {\k23}hope {\k23}you {\k23}don’t {\k82}mind
+Comment: 1,0:03:32.32,0:03:34.18,Default,,0,0,0,karaoke,{\k23}I {\k23}hope {\k23}you {\k23}don’t {\k46}mi{\k35}~nd
+Comment: 1,0:03:34.20,0:03:38.64,Default,,0,0,0,karaoke,{\k23}That {\k23}I {\k46}put {\k23}down {\k46}in {\k269}words
+Comment: 1,0:03:39.13,0:03:43.21,Default,,0,0,0,karaoke,{\k58}How {\k70}won{\k46}der{\k70}ful {\k82}life {\k70}is
+Comment: 1,0:03:43.23,0:03:46.26,Default,,0,0,0,karaoke,{\k23}While {\k82}you’re {\k35}in {\k23}the {\k129}world
+Dialogue: 1,0:00:07.48,0:00:11.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}a {\k23}lit{\k23}tle {\k46}bit {\k23}fun{\k152}ny
+Dialogue: 1,0:00:11.23,0:00:15.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}This {\k46}fee{\k23}lin’ {\k46}in{\k70}si{\k11}~{\k11}~{\k105}~de.
+Dialogue: 1,0:00:15.22,0:00:17.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I’m {\k23}not {\k23}one {\k23}of {\k82}those
+Dialogue: 1,0:00:16.97,0:00:22.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Who {\k117}can {\k23}ea{\k41}si{\k46}ly {\k35}hi{\k23}~{\k41}~{\k29}~{\k17}~de.
+Dialogue: 1,0:00:21.26,0:00:26.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k140}I {\k35}don’t {\k23}have {\k46}much {\k23}mo{\k46}ney{\k46}~, {\k23}bu{\k82}~t
+Dialogue: 1,0:00:26.12,0:00:29.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Boy, {\k35}if {\k70}I {\k29}di{\k17}~{\k93}~d
+Dialogue: 1,0:00:29.76,0:00:34.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’d {\k46}buy {\k23}a {\k35}big {\k82}house {\k46}whe{\k99}~re
+Dialogue: 1,0:00:33.51,0:00:37.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k46}both {\k52}could {\k17}li{\k170}~ve
+Dialogue: 1,0:00:39.37,0:00:42.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}I {\k23}was {\k23}a {\k46}sculp{\k105}tor
+Dialogue: 1,0:00:43.13,0:00:46.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k23}then {\k17}a{\k76}gain, {\k117}no
+Dialogue: 1,0:00:45.83,0:00:51.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Or {\k11}a {\k117}man {\k23}who {\k46}makes {\k23}po{\k46}tions {\k58}in {\k105}a
+Dialogue: 1,0:00:50.75,0:00:53.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Tra{\k23}vel{\k23}lin’ {\k35}sho{\k23}~{\k46}~{\k23}~w.
+Dialogue: 1,0:00:52.98,0:00:57.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k140}I {\k23}know {\k35}it’s {\k23}not {\k46}mu{\k52}~ch
+Dialogue: 1,0:00:56.26,0:01:01.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}But {\k23}it’s {\k23}the {\k82}best {\k46}I {\k46}can {\k46}do{\k11}~{\k105}~
+Dialogue: 1,0:01:01.54,0:01:06.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}My {\k46}gift {\k23}is {\k46}my {\k82}song {\k17}a{\k17}~{\k99}~nd
+Dialogue: 1,0:01:05.29,0:01:09.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}This {\k46}one’s {\k23}for {\k205}you
+Dialogue: 1,0:01:10.92,0:01:15.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k46}you {\k23}can {\k58}tell {\k35}eve{\k35}ry{\k46}bo{\k93}dy
+Dialogue: 1,0:01:15.03,0:01:18.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}This {\k23}is {\k35}your {\k46}so{\k105}~ng
+Dialogue: 1,0:01:18.43,0:01:23.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It {\k46}may {\k46}be {\k46}qui{\k46}~te {\k23}sim{\k23}ple {\k58}bu{\k87}~t
+Dialogue: 1,0:01:22.65,0:01:25.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Now {\k23}that {\k23}it’s {\k35}do{\k105}~ne
+Dialogue: 1,0:01:25.70,0:01:28.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}hope {\k23}you {\k23}don’t {\k82}mind
+Dialogue: 1,0:01:27.58,0:01:30.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}hope {\k23}you {\k23}don’t {\k82}mind
+Dialogue: 1,0:01:29.45,0:01:34.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That {\k23}I {\k46}put {\k29}down {\k41}in {\k211}words
+Dialogue: 1,0:01:34.26,0:01:39.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}How {\k82}won{\k58}der{\k70}ful {\k70}life {\k82}is
+Dialogue: 1,0:01:38.60,0:01:45.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}While {\k70}you’re {\k46}in {\k23}the {\k23}wo{\k387}~rld
+Dialogue: 1,0:01:52.67,0:01:56.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k35}sat {\k35}on {\k23}the {\k117}roof
+Dialogue: 1,0:01:56.43,0:01:59.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}kicked {\k46}off {\k23}the {\k70}mo{\k23}~{\k23}~ss
+Dialogue: 1,0:01:58.89,0:02:03.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Well, {\k17}a {\k164}few {\k11}of {\k11}the {\k35}ve{\k46}~r{\k41}ses.
+Dialogue: 1,0:02:02.41,0:02:07.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Well, {\k23}they’ve {\k35}got {\k117}me {\k46}quite {\k17}cro{\k29}~{\k117}~ss
+Dialogue: 1,0:02:07.10,0:02:11.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k11}the {\k46}sun’s {\k46}been {\k46}quite {\k58}ki{\k23}~{\k82}~nd
+Dialogue: 1,0:02:10.74,0:02:14.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}While {\k23}I {\k35}wrote {\k46}this {\k46}so{\k105}~ng
+Dialogue: 1,0:02:14.49,0:02:19.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}for {\k23}peo{\k23}ple {\k46}like {\k93}you {\k129}that
+Dialogue: 1,0:02:18.83,0:02:23.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Keep {\k35}it {\k58}turned {\k205}on
+Dialogue: 1,0:02:23.99,0:02:27.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}So {\k23}ex{\k35}cuse {\k35}me {\k23}for{\k35}get{\k93}tin’
+Dialogue: 1,0:02:28.03,0:02:32.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k23}these {\k58}things {\k46}I {\k35}do{\k23}~{\k105}~
+Dialogue: 1,0:02:31.79,0:02:34.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k23}see {\k46}I’ve {\k23}for{\k23}got{\k82}ten
+Dialogue: 1,0:02:34.07,0:02:39.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}they’re {\k152}green {\k23}or {\k23}they’re {\k23}blue{\k23}~{\k105}~
+Dialogue: 1,0:02:38.88,0:02:45.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A{\k23}ny{\k58}way, {\k23}the {\k11}thing {\k140}is, {\k23}what {\k23}I {\k17}real{\k17}ly {\k58}mea{\k23}~{\k11}~{\k23}~{\k134}~n
+Dialogue: 1,0:02:46.97,0:02:51.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Yours {\k23}are {\k23}the {\k46}swee{\k46}test {\k23}eye{\k23}~{\k29}~{\k87}~s
+Dialogue: 1,0:02:50.49,0:02:54.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’ve {\k23}e{\k17}ver {\k216}seen
+Dialogue: 1,0:02:55.95,0:03:00.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}you {\k23}can {\k46}tell {\k58}eve{\k23}ry{\k58}bo{\k11}dy{\k105}~
+Dialogue: 1,0:03:00.11,0:03:03.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}This {\k23}is {\k23}the {\k23}so{\k23}~{\k82}~ng.
+Dialogue: 1,0:03:03.39,0:03:08.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It {\k46}may {\k46}be {\k46}qui{\k46}~te {\k23}sim{\k23}ple {\k46}bu{\k99}~t
+Dialogue: 1,0:03:07.62,0:03:10.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Now {\k23}that {\k23}it’s {\k46}do{\k93}~ne
+Dialogue: 1,0:03:10.61,0:03:13.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}hope {\k23}you {\k35}don’t {\k82}mind
+Dialogue: 1,0:03:12.60,0:03:15.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}hope {\k23}you {\k23}don’t {\k82}mind
+Dialogue: 1,0:03:14.48,0:03:20.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}That {\k23}I {\k46}put {\k35}down {\k35}in {\k310}words
+Dialogue: 1,0:03:19.29,0:03:24.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}How {\k70}won{\k46}der{\k58}ful {\k82}life {\k82}is
+Dialogue: 1,0:03:23.51,0:03:29.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}While {\k82}you’re {\k46}in {\k17}the {\k299}world
+Dialogue: 1,0:03:29.55,0:03:32.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}hope {\k23}you {\k23}don’t {\k82}mind
+Dialogue: 1,0:03:31.42,0:03:34.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}hope {\k23}you {\k23}don’t {\k46}mi{\k35}~nd
+Dialogue: 1,0:03:33.30,0:03:38.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That {\k23}I {\k46}put {\k23}down {\k46}in {\k269}words
+Dialogue: 1,0:03:38.23,0:03:43.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}How {\k70}won{\k46}der{\k70}ful {\k82}life {\k70}is
+Dialogue: 1,0:03:42.33,0:03:46.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}While {\k82}you’re {\k35}in {\k23}the {\k129}world

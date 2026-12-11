@@ -1,0 +1,68 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Wild Is The Wind
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:34.00,0:00:36.94,Default,,0,0,0,karaoke,{\k59}Love {\k59}me, {\k59}love {\k39}me, {\k34}love {\k29}me
+Comment: 1,0:00:36.94,0:00:41.49,Default,,0,0,0,karaoke,{\k74}Love {\k54}me, {\k64}say {\k19}you {\k229}do
+Comment: 1,0:00:45.94,0:00:52.03,Default,,0,0,0,karaoke,{\k24}Let {\k29}me {\k129}fly {\k24}a{\k94}way {\k24}with {\k269}you
+Comment: 1,0:00:54.38,0:00:59.98,Default,,0,0,0,karaoke,{\k49}For {\k49}my {\k64}love {\k49}is {\k159}like {\k24}the {\k149}wind
+Comment: 1,0:01:02.48,0:01:06.28,Default,,0,0,0,karaoke,{\k34}And {\k34}wi{\k54}~ld {\k19}is {\k24}the {\k199}wind
+Comment: 1,0:01:07.72,0:01:12.92,Default,,0,0,0,karaoke,{\k39}Wi{\k44}~ld {\k19}is {\k19}the {\k384}wind
+Comment: 1,0:01:13.02,0:01:20.27,Default,,0,0,0,karaoke,{\k229}You{\k24}~{\k69}~ {\k49}touch {\k89}me{\k29}~{\k219}~
+Comment: 1,0:01:22.87,0:01:29.86,Default,,0,0,0,karaoke,{\k54}I {\k54}hear {\k44}the {\k89}sound {\k84}of {\k74}man{\k54}do{\k229}lins
+Comment: 1,0:01:32.76,0:01:41.00,Default,,0,0,0,karaoke,{\k209}You{\k29}~{\k29}~{\k29}~{\k29}~{\k29}~{\k29}~{\k29}~{\k169}~ {\k44}kiss {\k179}me
+Comment: 1,0:01:42.25,0:01:44.65,Default,,0,0,0,karaoke,{\k24}Oh, {\k49}with {\k44}your {\k44}kiss {\k64}my
+Comment: 1,0:01:44.75,0:01:49.45,Default,,0,0,0,karaoke,{\k44}Li{\k24}~{\k104}~fe {\k24}be{\k259}gins
+Comment: 1,0:01:51.35,0:01:55.25,Default,,0,0,0,karaoke,{\k54}You{\k54}~’re {\k24}spri{\k109}~ng {\k44}to {\k89}me
+Comment: 1,0:01:55.50,0:01:59.39,Default,,0,0,0,karaoke,{\k44}A{\k59}~ll {\k39}thi{\k54}~ngs {\k49}to {\k129}me
+Comment: 1,0:02:00.44,0:02:03.74,Default,,0,0,0,karaoke,{\k59}Don’t {\k59}you {\k59}know {\k64}your {\k74}life
+Comment: 1,0:02:04.24,0:02:09.24,Default,,0,0,0,karaoke,{\k89}It{\k399}self
+Comment: 1,0:02:13.14,0:02:18.28,Default,,0,0,0,karaoke,{\k34}Like {\k39}the {\k59}leaves {\k69}clings {\k39}to {\k19}the {\k239}tree
+Comment: 1,0:02:21.08,0:02:23.73,Default,,0,0,0,karaoke,{\k69}Oh, {\k49}my {\k49}dar{\k84}ling
+Comment: 1,0:02:23.78,0:02:27.98,Default,,0,0,0,karaoke,{\k144}Cling {\k24}to {\k239}me
+Comment: 1,0:02:29.98,0:02:33.87,Default,,0,0,0,karaoke,{\k49}For {\k49}we’re {\k49}like {\k54}crea{\k94}tu{\k14}~{\k14}~{\k14}~{\k34}~res
+Comment: 1,0:02:33.87,0:02:36.42,Default,,0,0,0,karaoke,{\k29}I{\k49}~n {\k14}the {\k19}wi{\k19}~{\k109}~nd
+Comment: 1,0:02:37.37,0:02:43.52,Default,,0,0,0,karaoke,{\k29}A{\k59}~nd {\k124}wi{\k79}~ld {\k54}is {\k54}the {\k199}wind
+Comment: 1,0:02:44.62,0:02:48.31,Default,,0,0,0,karaoke,{\k114}Wi{\k64}~ld {\k39}is {\k19}the {\k119}wind
+Comment: 1,0:02:49.96,0:02:53.76,Default,,0,0,0,karaoke,{\k14}Wi{\k14}~{\k104}~{\k44}~ld {\k44}is {\k19}the {\k124}wind
+Comment: 1,0:02:54.81,0:03:00.01,Default,,0,0,0,karaoke,{\k24}Wi{\k24}~{\k29}~{\k89}~{\k59}~ld {\k79}is {\k34}the {\k164}wind
+Comment: 1,0:03:00.46,0:03:06.15,Default,,0,0,0,karaoke,{\k49}Wi{\k259}~{\k249}~ld
+Comment: 1,0:03:06.20,0:03:11.95,Default,,0,0,0,karaoke,{\k169}Is {\k54}the {\k319}wi{\k19}~nd.
+Dialogue: 1,0:00:33.10,0:00:36.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Love {\k59}me, {\k59}love {\k39}me, {\k34}love {\k29}me
+Dialogue: 1,0:00:36.04,0:00:41.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Love {\k54}me, {\k64}say {\k19}you {\k229}do
+Dialogue: 1,0:00:45.04,0:00:52.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Let {\k29}me {\k129}fly {\k24}a{\k94}way {\k24}with {\k269}you
+Dialogue: 1,0:00:53.48,0:00:59.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}For {\k49}my {\k64}love {\k49}is {\k159}like {\k24}the {\k149}wind
+Dialogue: 1,0:01:01.58,0:01:06.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k34}wi{\k54}~ld {\k19}is {\k24}the {\k199}wind
+Dialogue: 1,0:01:06.82,0:01:12.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Wi{\k44}~ld {\k19}is {\k19}the {\k384}wind
+Dialogue: 1,0:01:12.12,0:01:20.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k229}You{\k24}~{\k69}~ {\k49}touch {\k89}me{\k29}~{\k219}~
+Dialogue: 1,0:01:21.97,0:01:29.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}I {\k54}hear {\k44}the {\k89}sound {\k84}of {\k74}man{\k54}do{\k229}lins
+Dialogue: 1,0:01:31.86,0:01:41.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k209}You{\k29}~{\k29}~{\k29}~{\k29}~{\k29}~{\k29}~{\k29}~{\k169}~ {\k44}kiss {\k179}me
+Dialogue: 1,0:01:41.35,0:01:44.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Oh, {\k49}with {\k44}your {\k44}kiss {\k64}my
+Dialogue: 1,0:01:43.85,0:01:49.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Li{\k24}~{\k104}~fe {\k24}be{\k259}gins
+Dialogue: 1,0:01:50.45,0:01:55.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}You{\k54}~’re {\k24}spri{\k109}~ng {\k44}to {\k89}me
+Dialogue: 1,0:01:54.60,0:01:59.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}A{\k59}~ll {\k39}thi{\k54}~ngs {\k49}to {\k129}me
+Dialogue: 1,0:01:59.54,0:02:03.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Don’t {\k59}you {\k59}know {\k64}your {\k74}life
+Dialogue: 1,0:02:03.34,0:02:09.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k89}It{\k399}self
+Dialogue: 1,0:02:12.24,0:02:18.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Like {\k39}the {\k59}leaves {\k69}clings {\k39}to {\k19}the {\k239}tree
+Dialogue: 1,0:02:20.18,0:02:23.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Oh, {\k49}my {\k49}dar{\k84}ling
+Dialogue: 1,0:02:22.88,0:02:27.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k144}Cling {\k24}to {\k239}me
+Dialogue: 1,0:02:29.08,0:02:33.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}For {\k49}we’re {\k49}like {\k54}crea{\k94}tu{\k14}~{\k14}~{\k14}~{\k34}~res
+Dialogue: 1,0:02:32.97,0:02:36.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I{\k49}~n {\k14}the {\k19}wi{\k19}~{\k109}~nd
+Dialogue: 1,0:02:36.47,0:02:43.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}A{\k59}~nd {\k124}wi{\k79}~ld {\k54}is {\k54}the {\k199}wind
+Dialogue: 1,0:02:43.72,0:02:48.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k114}Wi{\k64}~ld {\k39}is {\k19}the {\k119}wind
+Dialogue: 1,0:02:49.06,0:02:53.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Wi{\k14}~{\k104}~{\k44}~ld {\k44}is {\k19}the {\k124}wind
+Dialogue: 1,0:02:53.91,0:03:00.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wi{\k24}~{\k29}~{\k89}~{\k59}~ld {\k79}is {\k34}the {\k164}wind
+Dialogue: 1,0:02:59.56,0:03:06.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Wi{\k259}~{\k249}~ld
+Dialogue: 1,0:03:05.30,0:03:11.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k169}Is {\k54}the {\k319}wi{\k19}~nd.

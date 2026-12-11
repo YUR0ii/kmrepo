@@ -1,0 +1,106 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: I Walk The Line
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.28,0:00:22.95,Default,,0,0,0,karaoke,{\k557}Mmm
+Comment: 1,0:00:24.78,0:00:26.66,Default,,0,0,0,karaoke,{\k28}I {\k28}keep {\k28}a {\k57}close {\k35}watch
+Comment: 1,0:00:26.70,0:00:29.09,Default,,0,0,0,karaoke,{\k35}On {\k28}this {\k28}heart {\k28}of {\k107}mine
+Comment: 1,0:00:29.28,0:00:31.73,Default,,0,0,0,karaoke,{\k28}I {\k28}keep {\k35}my {\k57}eyes {\k50}wide {\k28}o{\k7}pen
+Comment: 1,0:00:31.70,0:00:33.73,Default,,0,0,0,karaoke,{\k42}All {\k28}the {\k121}time
+Comment: 1,0:00:33.92,0:00:35.88,Default,,0,0,0,karaoke,{\k28}I {\k28}keep {\k28}the {\k57}ends {\k42}out
+Comment: 1,0:00:35.92,0:00:38.30,Default,,0,0,0,karaoke,{\k28}For {\k14}the {\k42}tie {\k28}that {\k28}binds{\k85}~
+Comment: 1,0:00:38.42,0:00:40.52,Default,,0,0,0,karaoke,{\k21}Be{\k35}cause {\k28}you’re {\k114}mine
+Comment: 1,0:00:40.70,0:00:43.38,Default,,0,0,0,karaoke,{\k28}I {\k28}walk {\k28}the {\k171}line
+Comment: 1,0:00:45.06,0:00:50.30,Default,,0,0,0,karaoke,{\k514}Mmm
+Comment: 1,0:00:52.06,0:00:54.59,Default,,0,0,0,karaoke,{\k28}I {\k28}find {\k28}it {\k28}ve{\k28}ry, {\k28}ve{\k28}ry {\k28}ea{\k14}sy
+Comment: 1,0:00:54.63,0:00:56.45,Default,,0,0,0,karaoke,{\k14}To {\k42}be {\k114}true
+Comment: 1,0:00:56.63,0:00:58.80,Default,,0,0,0,karaoke,{\k28}I {\k28}find {\k28}my{\k85}self {\k14}a{\k21}lone
+Comment: 1,0:00:58.85,0:01:01.02,Default,,0,0,0,karaoke,{\k14}When {\k35}each {\k21}day {\k42}is {\k92}through
+Comment: 1,0:01:01.13,0:01:02.80,Default,,0,0,0,karaoke,{\k28}Yes {\k28}I’ll {\k28}ad{\k71}mit
+Comment: 1,0:01:02.85,0:01:05.45,Default,,0,0,0,karaoke,{\k21}That {\k35}I’m {\k21}a {\k35}fool {\k28}for {\k107}you
+Comment: 1,0:01:05.63,0:01:07.73,Default,,0,0,0,karaoke,{\k21}Be{\k42}cause {\k28}you’re {\k107}mine
+Comment: 1,0:01:07.92,0:01:10.52,Default,,0,0,0,karaoke,{\k28}I {\k28}walk {\k28}the {\k164}line
+Comment: 1,0:01:11.92,0:01:17.59,Default,,0,0,0,karaoke,{\k557}Mmm
+Comment: 1,0:01:19.20,0:01:21.52,Default,,0,0,0,karaoke,{\k28}As {\k28}sure {\k35}as {\k57}night {\k50}is {\k21}dark
+Comment: 1,0:01:21.49,0:01:23.52,Default,,0,0,0,karaoke,{\k28}And {\k28}day {\k28}is {\k107}light
+Comment: 1,0:01:23.70,0:01:25.95,Default,,0,0,0,karaoke,{\k35}I {\k28}keep {\k28}you {\k57}on {\k42}my {\k21}mind
+Comment: 1,0:01:25.99,0:01:28.09,Default,,0,0,0,karaoke,{\k42}Both {\k14}day {\k28}and {\k114}night
+Comment: 1,0:01:28.28,0:01:30.45,Default,,0,0,0,karaoke,{\k28}And {\k28}hap{\k28}pi{\k57}ness {\k35}I’ve {\k28}known
+Comment: 1,0:01:30.49,0:01:32.59,Default,,0,0,0,karaoke,{\k50}Proves {\k21}that {\k21}it’s {\k107}right
+Comment: 1,0:01:32.78,0:01:34.88,Default,,0,0,0,karaoke,{\k28}Be{\k28}cause {\k28}you’re {\k114}mine
+Comment: 1,0:01:35.06,0:01:37.73,Default,,0,0,0,karaoke,{\k28}I {\k28}walk {\k28}the {\k171}line
+Comment: 1,0:01:39.06,0:01:45.66,Default,,0,0,0,karaoke,{\k650}Mmm
+Comment: 1,0:01:47.49,0:01:49.23,Default,,0,0,0,karaoke,{\k28}You’ve {\k28}got {\k28}a {\k78}way
+Comment: 1,0:01:49.28,0:01:51.95,Default,,0,0,0,karaoke,{\k14}To {\k35}keep {\k21}me {\k35}on {\k28}your {\k121}side
+Comment: 1,0:01:52.06,0:01:54.30,Default,,0,0,0,karaoke,{\k28}You {\k28}give {\k28}me {\k85}cause {\k14}for {\k28}love
+Comment: 1,0:01:54.35,0:01:56.38,Default,,0,0,0,karaoke,{\k21}That {\k28}I {\k35}can’t {\k107}hide
+Comment: 1,0:01:56.56,0:01:57.66,Default,,0,0,0,karaoke,{\k28}For {\k14}you {\k42}I {\k14}know
+Comment: 1,0:01:57.63,0:02:00.80,Default,,0,0,0,karaoke,{\k35}I’d {\k14}e{\k35}ven {\k28}try {\k21}to {\k35}turn {\k21}the {\k114}tide
+Comment: 1,0:02:00.99,0:02:03.16,Default,,0,0,0,karaoke,{\k21}Be{\k35}cause {\k35}you’re {\k114}mine
+Comment: 1,0:02:03.28,0:02:05.80,Default,,0,0,0,karaoke,{\k28}I {\k28}walk {\k28}the {\k157}line
+Comment: 1,0:02:06.78,0:02:14.30,Default,,0,0,0,karaoke,{\k742}Mmm
+Comment: 1,0:02:15.63,0:02:17.52,Default,,0,0,0,karaoke,{\k28}I {\k28}keep {\k28}a {\k57}close {\k35}watch
+Comment: 1,0:02:17.56,0:02:20.02,Default,,0,0,0,karaoke,{\k35}On {\k28}this {\k28}heart {\k28}of {\k114}mine
+Comment: 1,0:02:20.20,0:02:22.66,Default,,0,0,0,karaoke,{\k28}I {\k28}keep {\k28}my {\k57}eyes {\k50}wide {\k28}o{\k14}pen
+Comment: 1,0:02:22.63,0:02:24.52,Default,,0,0,0,karaoke,{\k35}All {\k28}the {\k114}time
+Comment: 1,0:02:24.70,0:02:26.66,Default,,0,0,0,karaoke,{\k28}I {\k28}keep {\k28}the {\k57}ends {\k42}out
+Comment: 1,0:02:26.70,0:02:29.09,Default,,0,0,0,karaoke,{\k28}For {\k14}the {\k42}tie {\k28}that {\k28}binds{\k85}~
+Comment: 1,0:02:29.20,0:02:31.38,Default,,0,0,0,karaoke,{\k14}Be{\k50}cause {\k28}you’re {\k114}mine
+Comment: 1,0:02:31.49,0:02:33.02,Default,,0,0,0,karaoke,{\k28}I {\k28}walk {\k28}the {\k57}line
+Dialogue: 1,0:00:16.38,0:00:22.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k557}Mmm
+Dialogue: 1,0:00:23.88,0:00:26.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}keep {\k28}a {\k57}close {\k35}watch
+Dialogue: 1,0:00:25.80,0:00:29.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}On {\k28}this {\k28}heart {\k28}of {\k107}mine
+Dialogue: 1,0:00:28.38,0:00:31.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}keep {\k35}my {\k57}eyes {\k50}wide {\k28}o{\k7}pen
+Dialogue: 1,0:00:30.80,0:00:33.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}All {\k28}the {\k121}time
+Dialogue: 1,0:00:33.02,0:00:35.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}keep {\k28}the {\k57}ends {\k42}out
+Dialogue: 1,0:00:35.02,0:00:38.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}For {\k14}the {\k42}tie {\k28}that {\k28}binds{\k85}~
+Dialogue: 1,0:00:37.52,0:00:40.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Be{\k35}cause {\k28}you’re {\k114}mine
+Dialogue: 1,0:00:39.80,0:00:43.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}walk {\k28}the {\k171}line
+Dialogue: 1,0:00:44.16,0:00:50.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k514}Mmm
+Dialogue: 1,0:00:51.16,0:00:54.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}find {\k28}it {\k28}ve{\k28}ry, {\k28}ve{\k28}ry {\k28}ea{\k14}sy
+Dialogue: 1,0:00:53.73,0:00:56.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}To {\k42}be {\k114}true
+Dialogue: 1,0:00:55.73,0:00:58.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}find {\k28}my{\k85}self {\k14}a{\k21}lone
+Dialogue: 1,0:00:57.95,0:01:01.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}When {\k35}each {\k21}day {\k42}is {\k92}through
+Dialogue: 1,0:01:00.23,0:01:02.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Yes {\k28}I’ll {\k28}ad{\k71}mit
+Dialogue: 1,0:01:01.95,0:01:05.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}That {\k35}I’m {\k21}a {\k35}fool {\k28}for {\k107}you
+Dialogue: 1,0:01:04.73,0:01:07.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Be{\k42}cause {\k28}you’re {\k107}mine
+Dialogue: 1,0:01:07.02,0:01:10.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}walk {\k28}the {\k164}line
+Dialogue: 1,0:01:11.02,0:01:17.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k557}Mmm
+Dialogue: 1,0:01:18.30,0:01:21.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}As {\k28}sure {\k35}as {\k57}night {\k50}is {\k21}dark
+Dialogue: 1,0:01:20.59,0:01:23.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}day {\k28}is {\k107}light
+Dialogue: 1,0:01:22.80,0:01:25.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I {\k28}keep {\k28}you {\k57}on {\k42}my {\k21}mind
+Dialogue: 1,0:01:25.09,0:01:28.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Both {\k14}day {\k28}and {\k114}night
+Dialogue: 1,0:01:27.38,0:01:30.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}hap{\k28}pi{\k57}ness {\k35}I’ve {\k28}known
+Dialogue: 1,0:01:29.59,0:01:32.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Proves {\k21}that {\k21}it’s {\k107}right
+Dialogue: 1,0:01:31.88,0:01:34.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Be{\k28}cause {\k28}you’re {\k114}mine
+Dialogue: 1,0:01:34.16,0:01:37.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}walk {\k28}the {\k171}line
+Dialogue: 1,0:01:38.16,0:01:45.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k650}Mmm
+Dialogue: 1,0:01:46.59,0:01:49.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You’ve {\k28}got {\k28}a {\k78}way
+Dialogue: 1,0:01:48.38,0:01:51.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}To {\k35}keep {\k21}me {\k35}on {\k28}your {\k121}side
+Dialogue: 1,0:01:51.16,0:01:54.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You {\k28}give {\k28}me {\k85}cause {\k14}for {\k28}love
+Dialogue: 1,0:01:53.45,0:01:56.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}That {\k28}I {\k35}can’t {\k107}hide
+Dialogue: 1,0:01:55.66,0:01:57.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}For {\k14}you {\k42}I {\k14}know
+Dialogue: 1,0:01:56.73,0:02:00.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I’d {\k14}e{\k35}ven {\k28}try {\k21}to {\k35}turn {\k21}the {\k114}tide
+Dialogue: 1,0:02:00.09,0:02:03.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Be{\k35}cause {\k35}you’re {\k114}mine
+Dialogue: 1,0:02:02.38,0:02:05.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}walk {\k28}the {\k157}line
+Dialogue: 1,0:02:05.88,0:02:14.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k742}Mmm
+Dialogue: 1,0:02:14.73,0:02:17.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}keep {\k28}a {\k57}close {\k35}watch
+Dialogue: 1,0:02:16.66,0:02:20.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}On {\k28}this {\k28}heart {\k28}of {\k114}mine
+Dialogue: 1,0:02:19.30,0:02:22.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}keep {\k28}my {\k57}eyes {\k50}wide {\k28}o{\k14}pen
+Dialogue: 1,0:02:21.73,0:02:24.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}All {\k28}the {\k114}time
+Dialogue: 1,0:02:23.80,0:02:26.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}keep {\k28}the {\k57}ends {\k42}out
+Dialogue: 1,0:02:25.80,0:02:29.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}For {\k14}the {\k42}tie {\k28}that {\k28}binds{\k85}~
+Dialogue: 1,0:02:28.30,0:02:31.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Be{\k50}cause {\k28}you’re {\k114}mine
+Dialogue: 1,0:02:30.59,0:02:33.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}walk {\k28}the {\k57}line

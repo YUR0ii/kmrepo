@@ -1,0 +1,146 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Knocking At Your Back Door
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:56.99,0:00:59.43,Default,,0,0,0,karaoke,{\k43}Sweet{\k30}~ {\k30}Lu{\k18}cy {\k12}was{\k18}~ {\k18}a {\k12}danc{\k18}~{\k12}er{\k18}~
+Comment: 1,0:00:59.45,0:01:01.46,Default,,0,0,0,karaoke,{\k30}But {\k24}none {\k24}of {\k24}us {\k24}your {\k12}chance{\k18}~ {\k18}her{\k12}~
+Comment: 1,0:01:01.48,0:01:05.34,Default,,0,0,0,karaoke,{\k24}Be{\k24}cause {\k24}she {\k30}was {\k18}a {\k24}Sam{\k24}u{\k24}rai{\k178}~
+Comment: 1,0:01:05.49,0:01:07.43,Default,,0,0,0,karaoke,{\k24}She {\k24}made {\k24}e{\k24}lec{\k24}tric {\k12}shad{\k24}~{\k24}ows
+Comment: 1,0:01:07.46,0:01:09.34,Default,,0,0,0,karaoke,{\k18}Be{\k12}yond{\k18}~ {\k24}our {\k24}fin{\k24}ger{\k55}tips
+Comment: 1,0:01:09.43,0:01:13.35,Default,,0,0,0,karaoke,{\k30}And {\k24}none {\k24}of {\k18}us {\k24}could {\k30}reach {\k12}that{\k43}~{\k12}~ {\k12}high{\k147}~
+Comment: 1,0:01:13.37,0:01:15.38,Default,,0,0,0,karaoke,{\k24}She {\k12}came{\k12}~ {\k24}on {\k12}like{\k12}~ {\k24}a {\k12}teas{\k18}~{\k18}er{\k18}~
+Comment: 1,0:01:15.40,0:01:17.41,Default,,0,0,0,karaoke,{\k24}I {\k24}had {\k18}to {\k36}touch {\k18}and {\k24}please {\k12}her{\k30}~
+Comment: 1,0:01:17.44,0:01:20.99,Default,,0,0,0,karaoke,{\k18}En{\k12}joy{\k24}~ {\k18}a {\k24}lit{\k24}tle {\k36}par{\k12}a{\k24}~{\k12}dise{\k135}~
+Comment: 1,0:01:21.32,0:01:23.33,Default,,0,0,0,karaoke,{\k24}The {\k12}lock{\k18}~ {\k24}was {\k18}in {\k30}my {\k24}pock{\k18}et{\k18}~
+Comment: 1,0:01:23.35,0:01:25.36,Default,,0,0,0,karaoke,{\k12}When{\k12}~ {\k24}Lu{\k24}cy {\k24}met {\k24}the {\k24}rock{\k12}et{\k30}~
+Comment: 1,0:01:25.38,0:01:30.84,Default,,0,0,0,karaoke,{\k18}She {\k12}nev{\k12}~{\k30}er {\k24}knew {\k18}the {\k30}rea{\k12}son{\k43}~{\k18}~ {\k12}why{\k86}~{\k12}~{\k49}~{\k12}~{\k18}~{\k12}~{\k12}~{\k98}~
+Comment: 1,0:01:30.87,0:01:32.82,Default,,0,0,0,karaoke,{\k30}I {\k30}can’t {\k30}de{\k12}ny{\k18}~ {\k61}it
+Comment: 1,0:01:32.90,0:01:38.61,Default,,0,0,0,karaoke,{\k12}With{\k24}~ {\k49}that {\k12}smile{\k55}~ {\k30}on{\k30}~ {\k49}her {\k166}face, {\k43}oh{\k12}~{\k12}~{\k61}~!
+Comment: 1,0:01:38.69,0:01:40.70,Default,,0,0,0,karaoke,{\k24}It’s {\k24}not {\k30}the {\k18}kill{\k92}~
+Comment: 1,0:01:40.72,0:01:47.85,Default,,0,0,0,karaoke,{\k36}It’s {\k36}the {\k12}thrill{\k61}~ {\k67}of {\k55}the {\k431}chase
+Comment: 1,0:01:49.10,0:01:51.91,Default,,0,0,0,karaoke,{\k73}Feel {\k24}it {\k55}com{\k12}ing{\k36}~{\k67}~
+Comment: 1,0:01:53.04,0:01:55.67,Default,,0,0,0,karaoke,{\k24}It’s {\k24}knock{\k24}ing {\k24}at {\k24}the {\k12}door{\k49}~{\k67}~
+Comment: 1,0:01:56.49,0:01:59.86,Default,,0,0,0,karaoke,{\k24}You {\k24}know {\k24}it’s {\k49}no {\k24}good {\k49}run{\k12}ning{\k12}~{\k104}~
+Comment: 1,0:02:00.44,0:02:03.31,Default,,0,0,0,karaoke,{\k49}It’s {\k12}not{\k24}~{\k12}~ {\k24}a{\k30}gainst {\k18}the {\k104}law
+Comment: 1,0:02:04.56,0:02:08.79,Default,,0,0,0,karaoke,{\k30}The {\k73}point {\k24}of {\k73}no {\k24}re{\k184}turn
+Comment: 1,0:02:08.82,0:02:11.93,Default,,0,0,0,karaoke,{\k24}And {\k12}now{\k18}~ {\k18}you {\k24}know {\k24}the {\k12}score{\k98}~{\k67}~
+Comment: 1,0:02:12.45,0:02:15.38,Default,,0,0,0,karaoke,{\k30}And {\k67}now {\k30}you’re {\k49}learn{\k61}ing{\k43}~
+Comment: 1,0:02:15.41,0:02:20.13,Default,,0,0,0,karaoke,{\k30}Ah {\k67}ah {\k24}what’s{\k24}~ {\k24}knock{\k30}ing {\k18}at {\k24}your {\k12}back{\k30}~{\k12}door{\k61}~{\k12}~{\k86}~
+Comment: 1,0:02:20.15,0:02:22.59,Default,,0,0,0,karaoke,{\k24}Sweet{\k18}~{\k30}~ {\k30}Nan{\k24}cy {\k24}was {\k18}so {\k12}fan{\k18}~{\k12}cy{\k18}~
+Comment: 1,0:02:22.61,0:02:25.12,Default,,0,0,0,karaoke,{\k24}To {\k12}get{\k12}~ {\k24}in{\k12}to{\k12}~ {\k24}her {\k12}pan{\k18}~{\k18}try {\k30}had {\k18}to {\k12}be{\k6}~
+Comment: 1,0:02:25.14,0:02:28.38,Default,,0,0,0,karaoke,{\k18}The {\k24}ar{\k24}is{\k36}toc{\k12}ra{\k30}~{\k12}cy{\k154}~
+Comment: 1,0:02:28.53,0:02:30.11,Default,,0,0,0,karaoke,{\k30}The {\k24}mem{\k18}bers {\k30}that {\k18}she {\k24}toyed
+Comment: 1,0:02:30.13,0:02:32.45,Default,,0,0,0,karaoke,{\k24}With{\k24}~ {\k12}at {\k30}her {\k24}cit{\k24}y {\k24}club{\k55}~
+Comment: 1,0:02:32.53,0:02:36.02,Default,,0,0,0,karaoke,{\k24}Were {\k30}some{\k24}thing {\k24}in {\k24}di{\k30}plo{\k12}ma{\k30}~{\k135}cy
+Comment: 1,0:02:36.04,0:02:38.42,Default,,0,0,0,karaoke,{\k12}So{\k12}~{\k24}~ {\k24}we {\k30}put {\k18}her {\k12}on{\k12}~ {\k24}the {\k24}hit {\k30}list
+Comment: 1,0:02:38.45,0:02:40.46,Default,,0,0,0,karaoke,{\k12}Of {\k24}a {\k12}com{\k36}mon {\k24}cun{\k18}ning {\k12}lin{\k49}guist
+Comment: 1,0:02:40.48,0:02:44.28,Default,,0,0,0,karaoke,{\k30}A {\k12}mas{\k43}~{\k12}ter{\k24}~ {\k30}of {\k12}man{\k24}~{\k36}y {\k18}tongues{\k123}~
+Comment: 1,0:02:44.42,0:02:46.49,Default,,0,0,0,karaoke,{\k24}And {\k30}now {\k18}she {\k30}eas{\k18}es {\k30}gen{\k24}tly {\k12}from {\k6}her
+Comment: 1,0:02:46.52,0:02:48.65,Default,,0,0,0,karaoke,{\k36}Aus{\k12}tin{\k18}~ {\k12}to{\k12}~ {\k18}her {\k30}Bent{\k18}ley{\k43}~
+Comment: 1,0:02:48.67,0:02:53.89,Default,,0,0,0,karaoke,{\k24}Sud{\k24}den{\k24}ly {\k24}she {\k30}feels {\k18}so{\k24}~{\k24}~ {\k18}young{\k80}~{\k18}~{\k36}~{\k12}~{\k18}~{\k12}~{\k12}~{\k104}~
+Comment: 1,0:02:53.91,0:02:55.86,Default,,0,0,0,karaoke,{\k24}I {\k30}can’t {\k18}de{\k12}ny{\k24}~ {\k73}it
+Comment: 1,0:02:55.94,0:03:00.17,Default,,0,0,0,karaoke,{\k30}With {\k43}that {\k12}smile{\k55}~ {\k73}on {\k49}her {\k24}face{\k123}~
+Comment: 1,0:03:00.25,0:03:03.74,Default,,0,0,0,karaoke,{\k18}Oh{\k123}~ {\k30}it’s {\k24}not {\k24}the {\k24}kill{\k92}~
+Comment: 1,0:03:03.77,0:03:10.89,Default,,0,0,0,karaoke,{\k36}It’s {\k36}the {\k12}thrill{\k61}~ {\k61}of {\k55}the {\k12}chase{\k264}~{\k12}~{\k12}~{\k49}~{\k86}~
+Comment: 1,0:03:12.14,0:03:14.96,Default,,0,0,0,karaoke,{\k73}Feel {\k24}it {\k55}com{\k12}ing{\k36}~{\k67}~
+Comment: 1,0:03:16.09,0:03:18.71,Default,,0,0,0,karaoke,{\k24}It’s {\k24}knock{\k24}ing {\k24}at {\k24}the {\k12}door{\k49}~{\k67}~
+Comment: 1,0:03:19.54,0:03:22.84,Default,,0,0,0,karaoke,{\k24}You {\k24}know {\k24}it’s {\k43}no {\k24}good {\k49}run{\k12}ning{\k12}~{\k104}~
+Comment: 1,0:03:22.99,0:03:26.54,Default,,0,0,0,karaoke,{\k24}No{\k12}~{\k12}~{\k18}~ {\k30}it’s {\k12}not{\k36}~ {\k18}a{\k24}gainst {\k24}the {\k129}law
+Comment: 1,0:03:27.61,0:03:32.14,Default,,0,0,0,karaoke,{\k24}The {\k73}point {\k24}of {\k67}no {\k30}re{\k221}turn
+Comment: 1,0:03:32.29,0:03:35.22,Default,,0,0,0,karaoke,{\k24}Now{\k24}~ {\k18}you {\k12}know{\k12}~{\k24}~ {\k24}the {\k12}score{\k49}~{\k80}~
+Comment: 1,0:03:35.37,0:03:38.24,Default,,0,0,0,karaoke,{\k30}And {\k67}now {\k30}you’re {\k49}learn{\k12}ing{\k36}~{\k49}~
+Comment: 1,0:03:38.26,0:03:44.46,Default,,0,0,0,karaoke,{\k36}Ah {\k67}ha {\k49}what’s {\k24}knock{\k24}ing {\k24}at {\k24}your {\k12}back{\k30}~{\k55}door{\k258}~
+Comment: 1,0:04:31.37,0:04:33.81,Default,,0,0,0,karaoke,{\k30}Sweet{\k18}~{\k18}~ {\k24}Lu{\k24}cy {\k24}was {\k24}a {\k12}danc{\k18}~{\k18}er{\k18}~
+Comment: 1,0:04:33.83,0:04:35.78,Default,,0,0,0,karaoke,{\k24}But {\k12}none{\k12}~ {\k24}of {\k24}us {\k24}would {\k30}chance {\k12}her{\k18}~
+Comment: 1,0:04:35.80,0:04:39.66,Default,,0,0,0,karaoke,{\k24}Be{\k24}cause {\k24}she {\k24}was {\k30}a {\k24}Sam{\k12}u{\k30}~{\k12}rai{\k166}~
+Comment: 1,0:04:39.75,0:04:41.82,Default,,0,0,0,karaoke,{\k24}She {\k30}made {\k24}e{\k24}lec{\k24}tric {\k24}shad{\k18}ows{\k24}~
+Comment: 1,0:04:41.84,0:04:43.73,Default,,0,0,0,karaoke,{\k12}Be{\k30}yond {\k24}our {\k24}fin{\k30}ger{\k12}tips{\k43}~
+Comment: 1,0:04:43.75,0:04:46.01,Default,,0,0,0,karaoke,{\k24}And {\k30}none {\k24}of {\k24}us {\k24}could {\k30}reach {\k12}that{\k18}~{\k12}~{\k12}~
+Comment: 1,0:04:46.03,0:04:49.21,Default,,0,0,0,karaoke,{\k12}High{\k86}~{\k18}~{\k73}~{\k18}~{\k98}~
+Comment: 1,0:04:49.23,0:04:51.18,Default,,0,0,0,karaoke,{\k24}I {\k30}can’t {\k18}de{\k18}ny{\k18}~ {\k73}it
+Comment: 1,0:04:51.27,0:04:56.91,Default,,0,0,0,karaoke,{\k30}With {\k43}that {\k12}smile{\k61}~ {\k67}on {\k49}my {\k24}face{\k98}~, {\k24}oh{\k24}~{\k117}~!
+Comment: 1,0:04:56.99,0:04:59.07,Default,,0,0,0,karaoke,{\k30}It’s {\k24}not {\k30}the {\k24}kill{\k86}~
+Comment: 1,0:04:59.09,0:05:01.72,Default,,0,0,0,karaoke,{\k36}It’s {\k30}the {\k24}thrill{\k49}~ {\k43}of{\k24}~ {\k43}the
+Comment: 1,0:05:01.74,0:05:10.22,Default,,0,0,0,karaoke,{\k412}Chase{\k12}~{\k24}~{\k12}~{\k18}~{\k12}~{\k18}~{\k12}~{\k24}~{\k12}~{\k18}~{\k12}~{\k24}~{\k12}~{\k18}~{\k12}~{\k18}~{\k12}~{\k12}~{\k12}~{\k12}~{\k12}~{\k12}~{\k12}~{\k73}~
+Comment: 1,0:05:11.29,0:05:14.04,Default,,0,0,0,karaoke,{\k73}Feel {\k30}it {\k49}com{\k12}ing{\k30}~{\k67}~
+Comment: 1,0:05:14.74,0:05:17.73,Default,,0,0,0,karaoke,{\k61}Knock{\k30}~{\k30}ing {\k18}at {\k30}your {\k12}door{\k36}~{\k67}~
+Comment: 1,0:05:18.68,0:05:21.92,Default,,0,0,0,karaoke,{\k24}You {\k24}know {\k24}it’s {\k49}no {\k24}good {\k43}run{\k12}ning{\k12}~{\k12}~{\k86}~
+Comment: 1,0:05:22.87,0:05:27.53,Default,,0,0,0,karaoke,{\k24}No {\k24}it’s {\k24}knock{\k24}ing {\k24}at {\k24}your {\k12}door{\k92}~{\k203}~
+Comment: 1,0:05:36.73,0:05:41.45,Default,,0,0,0,karaoke,{\k123}Ah, {\k24}ha{\k73}~ {\k24}knock{\k24}ing {\k24}at {\k24}your {\k12}back{\k36}~{\k24}door{\k67}~
+Dialogue: 1,0:00:56.09,0:00:59.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Sweet{\k30}~ {\k30}Lu{\k18}cy {\k12}was{\k18}~ {\k18}a {\k12}danc{\k18}~{\k12}er{\k18}~
+Dialogue: 1,0:00:58.55,0:01:01.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}But {\k24}none {\k24}of {\k24}us {\k24}your {\k12}chance{\k18}~ {\k18}her{\k12}~
+Dialogue: 1,0:01:00.58,0:01:05.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Be{\k24}cause {\k24}she {\k30}was {\k18}a {\k24}Sam{\k24}u{\k24}rai{\k178}~
+Dialogue: 1,0:01:04.59,0:01:07.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k24}made {\k24}e{\k24}lec{\k24}tric {\k12}shad{\k24}~{\k24}ows
+Dialogue: 1,0:01:06.56,0:01:09.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Be{\k12}yond{\k18}~ {\k24}our {\k24}fin{\k24}ger{\k55}tips
+Dialogue: 1,0:01:08.53,0:01:13.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k24}none {\k24}of {\k18}us {\k24}could {\k30}reach {\k12}that{\k43}~{\k12}~ {\k12}high{\k147}~
+Dialogue: 1,0:01:12.47,0:01:15.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k12}came{\k12}~ {\k24}on {\k12}like{\k12}~ {\k24}a {\k12}teas{\k18}~{\k18}er{\k18}~
+Dialogue: 1,0:01:14.50,0:01:17.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}had {\k18}to {\k36}touch {\k18}and {\k24}please {\k12}her{\k30}~
+Dialogue: 1,0:01:16.54,0:01:20.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}En{\k12}joy{\k24}~ {\k18}a {\k24}lit{\k24}tle {\k36}par{\k12}a{\k24}~{\k12}dise{\k135}~
+Dialogue: 1,0:01:20.42,0:01:23.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k12}lock{\k18}~ {\k24}was {\k18}in {\k30}my {\k24}pock{\k18}et{\k18}~
+Dialogue: 1,0:01:22.45,0:01:25.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}When{\k12}~ {\k24}Lu{\k24}cy {\k24}met {\k24}the {\k24}rock{\k12}et{\k30}~
+Dialogue: 1,0:01:24.48,0:01:30.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k12}nev{\k12}~{\k30}er {\k24}knew {\k18}the {\k30}rea{\k12}son{\k43}~{\k18}~ {\k12}why{\k86}~{\k12}~{\k49}~{\k12}~{\k18}~{\k12}~{\k12}~{\k98}~
+Dialogue: 1,0:01:29.97,0:01:32.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k30}can’t {\k30}de{\k12}ny{\k18}~ {\k61}it
+Dialogue: 1,0:01:32.00,0:01:38.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}With{\k24}~ {\k49}that {\k12}smile{\k55}~ {\k30}on{\k30}~ {\k49}her {\k166}face, {\k43}oh{\k12}~{\k12}~{\k61}~!
+Dialogue: 1,0:01:37.79,0:01:40.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}It’s {\k24}not {\k30}the {\k18}kill{\k92}~
+Dialogue: 1,0:01:39.82,0:01:47.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}It’s {\k36}the {\k12}thrill{\k61}~ {\k67}of {\k55}the {\k431}chase
+Dialogue: 1,0:01:48.20,0:01:51.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Feel {\k24}it {\k55}com{\k12}ing{\k36}~{\k67}~
+Dialogue: 1,0:01:52.14,0:01:55.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}It’s {\k24}knock{\k24}ing {\k24}at {\k24}the {\k12}door{\k49}~{\k67}~
+Dialogue: 1,0:01:55.59,0:01:59.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}know {\k24}it’s {\k49}no {\k24}good {\k49}run{\k12}ning{\k12}~{\k104}~
+Dialogue: 1,0:01:59.54,0:02:03.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}It’s {\k12}not{\k24}~{\k12}~ {\k24}a{\k30}gainst {\k18}the {\k104}law
+Dialogue: 1,0:02:03.66,0:02:08.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k73}point {\k24}of {\k73}no {\k24}re{\k184}turn
+Dialogue: 1,0:02:07.92,0:02:11.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k12}now{\k18}~ {\k18}you {\k24}know {\k24}the {\k12}score{\k98}~{\k67}~
+Dialogue: 1,0:02:11.55,0:02:15.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k67}now {\k30}you’re {\k49}learn{\k61}ing{\k43}~
+Dialogue: 1,0:02:14.51,0:02:20.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ah {\k67}ah {\k24}what’s{\k24}~ {\k24}knock{\k30}ing {\k18}at {\k24}your {\k12}back{\k30}~{\k12}door{\k61}~{\k12}~{\k86}~
+Dialogue: 1,0:02:19.25,0:02:22.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Sweet{\k18}~{\k30}~ {\k30}Nan{\k24}cy {\k24}was {\k18}so {\k12}fan{\k18}~{\k12}cy{\k18}~
+Dialogue: 1,0:02:21.71,0:02:25.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k12}get{\k12}~ {\k24}in{\k12}to{\k12}~ {\k24}her {\k12}pan{\k18}~{\k18}try {\k30}had {\k18}to {\k12}be{\k6}~
+Dialogue: 1,0:02:24.24,0:02:28.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k24}ar{\k24}is{\k36}toc{\k12}ra{\k30}~{\k12}cy{\k154}~
+Dialogue: 1,0:02:27.63,0:02:30.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k24}mem{\k18}bers {\k30}that {\k18}she {\k24}toyed
+Dialogue: 1,0:02:29.23,0:02:32.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}With{\k24}~ {\k12}at {\k30}her {\k24}cit{\k24}y {\k24}club{\k55}~
+Dialogue: 1,0:02:31.63,0:02:36.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Were {\k30}some{\k24}thing {\k24}in {\k24}di{\k30}plo{\k12}ma{\k30}~{\k135}cy
+Dialogue: 1,0:02:35.14,0:02:38.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}So{\k12}~{\k24}~ {\k24}we {\k30}put {\k18}her {\k12}on{\k12}~ {\k24}the {\k24}hit {\k30}list
+Dialogue: 1,0:02:37.55,0:02:40.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Of {\k24}a {\k12}com{\k36}mon {\k24}cun{\k18}ning {\k12}lin{\k49}guist
+Dialogue: 1,0:02:39.58,0:02:44.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A {\k12}mas{\k43}~{\k12}ter{\k24}~ {\k30}of {\k12}man{\k24}~{\k36}y {\k18}tongues{\k123}~
+Dialogue: 1,0:02:43.52,0:02:46.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k30}now {\k18}she {\k30}eas{\k18}es {\k30}gen{\k24}tly {\k12}from {\k6}her
+Dialogue: 1,0:02:45.62,0:02:48.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Aus{\k12}tin{\k18}~ {\k12}to{\k12}~ {\k18}her {\k30}Bent{\k18}ley{\k43}~
+Dialogue: 1,0:02:47.77,0:02:53.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Sud{\k24}den{\k24}ly {\k24}she {\k30}feels {\k18}so{\k24}~{\k24}~ {\k18}young{\k80}~{\k18}~{\k36}~{\k12}~{\k18}~{\k12}~{\k12}~{\k104}~
+Dialogue: 1,0:02:53.01,0:02:55.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k30}can’t {\k18}de{\k12}ny{\k24}~ {\k73}it
+Dialogue: 1,0:02:55.04,0:03:00.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}With {\k43}that {\k12}smile{\k55}~ {\k73}on {\k49}her {\k24}face{\k123}~
+Dialogue: 1,0:02:59.35,0:03:03.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Oh{\k123}~ {\k30}it’s {\k24}not {\k24}the {\k24}kill{\k92}~
+Dialogue: 1,0:03:02.87,0:03:10.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}It’s {\k36}the {\k12}thrill{\k61}~ {\k61}of {\k55}the {\k12}chase{\k264}~{\k12}~{\k12}~{\k49}~{\k86}~
+Dialogue: 1,0:03:11.24,0:03:14.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Feel {\k24}it {\k55}com{\k12}ing{\k36}~{\k67}~
+Dialogue: 1,0:03:15.19,0:03:18.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}It’s {\k24}knock{\k24}ing {\k24}at {\k24}the {\k12}door{\k49}~{\k67}~
+Dialogue: 1,0:03:18.64,0:03:22.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}know {\k24}it’s {\k43}no {\k24}good {\k49}run{\k12}ning{\k12}~{\k104}~
+Dialogue: 1,0:03:22.09,0:03:26.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No{\k12}~{\k12}~{\k18}~ {\k30}it’s {\k12}not{\k36}~ {\k18}a{\k24}gainst {\k24}the {\k129}law
+Dialogue: 1,0:03:26.71,0:03:32.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k73}point {\k24}of {\k67}no {\k30}re{\k221}turn
+Dialogue: 1,0:03:31.39,0:03:35.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Now{\k24}~ {\k18}you {\k12}know{\k12}~{\k24}~ {\k24}the {\k12}score{\k49}~{\k80}~
+Dialogue: 1,0:03:34.47,0:03:38.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k67}now {\k30}you’re {\k49}learn{\k12}ing{\k36}~{\k49}~
+Dialogue: 1,0:03:37.36,0:03:44.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Ah {\k67}ha {\k49}what’s {\k24}knock{\k24}ing {\k24}at {\k24}your {\k12}back{\k30}~{\k55}door{\k258}~
+Dialogue: 1,0:04:30.47,0:04:33.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Sweet{\k18}~{\k18}~ {\k24}Lu{\k24}cy {\k24}was {\k24}a {\k12}danc{\k18}~{\k18}er{\k18}~
+Dialogue: 1,0:04:32.93,0:04:35.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k12}none{\k12}~ {\k24}of {\k24}us {\k24}would {\k30}chance {\k12}her{\k18}~
+Dialogue: 1,0:04:34.90,0:04:39.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Be{\k24}cause {\k24}she {\k24}was {\k30}a {\k24}Sam{\k12}u{\k30}~{\k12}rai{\k166}~
+Dialogue: 1,0:04:38.85,0:04:41.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k30}made {\k24}e{\k24}lec{\k24}tric {\k24}shad{\k18}ows{\k24}~
+Dialogue: 1,0:04:40.94,0:04:43.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Be{\k30}yond {\k24}our {\k24}fin{\k30}ger{\k12}tips{\k43}~
+Dialogue: 1,0:04:42.85,0:04:46.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k30}none {\k24}of {\k24}us {\k24}could {\k30}reach {\k12}that{\k18}~{\k12}~{\k12}~
+Dialogue: 1,0:04:45.13,0:04:49.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}High{\k86}~{\k18}~{\k73}~{\k18}~{\k98}~
+Dialogue: 1,0:04:48.33,0:04:51.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k30}can’t {\k18}de{\k18}ny{\k18}~ {\k73}it
+Dialogue: 1,0:04:50.37,0:04:56.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}With {\k43}that {\k12}smile{\k61}~ {\k67}on {\k49}my {\k24}face{\k98}~, {\k24}oh{\k24}~{\k117}~!
+Dialogue: 1,0:04:56.09,0:04:59.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It’s {\k24}not {\k30}the {\k24}kill{\k86}~
+Dialogue: 1,0:04:58.19,0:05:01.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}It’s {\k30}the {\k24}thrill{\k49}~ {\k43}of{\k24}~ {\k43}the
+Dialogue: 1,0:05:00.84,0:05:10.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k412}Chase{\k12}~{\k24}~{\k12}~{\k18}~{\k12}~{\k18}~{\k12}~{\k24}~{\k12}~{\k18}~{\k12}~{\k24}~{\k12}~{\k18}~{\k12}~{\k18}~{\k12}~{\k12}~{\k12}~{\k12}~{\k12}~{\k12}~{\k12}~{\k73}~
+Dialogue: 1,0:05:10.39,0:05:14.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Feel {\k30}it {\k49}com{\k12}ing{\k30}~{\k67}~
+Dialogue: 1,0:05:13.84,0:05:17.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Knock{\k30}~{\k30}ing {\k18}at {\k30}your {\k12}door{\k36}~{\k67}~
+Dialogue: 1,0:05:17.78,0:05:21.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}know {\k24}it’s {\k49}no {\k24}good {\k43}run{\k12}ning{\k12}~{\k12}~{\k86}~
+Dialogue: 1,0:05:21.97,0:05:27.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}No {\k24}it’s {\k24}knock{\k24}ing {\k24}at {\k24}your {\k12}door{\k92}~{\k203}~
+Dialogue: 1,0:05:35.83,0:05:41.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k123}Ah, {\k24}ha{\k73}~ {\k24}knock{\k24}ing {\k24}at {\k24}your {\k12}back{\k36}~{\k24}door{\k67}~

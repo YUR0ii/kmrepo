@@ -1,0 +1,120 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: King For A Day
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.23,0:00:10.18,Default,,0,0,0,karaoke,{\k20}Star{\k20}ted {\k61}at {\k20}the {\k20}age {\k40}of {\k20}fo{\k81}ur
+Comment: 1,0:00:10.69,0:00:13.55,Default,,0,0,0,karaoke,{\k20}My {\k20}mot{\k20}her {\k20}went {\k10}to {\k10}the {\k40}groc{\k40}ery {\k20}s{\k20}tor{\k51}e
+Comment: 1,0:00:13.55,0:00:16.71,Default,,0,0,0,karaoke,{\k20}Went {\k20}snea{\k20}king {\k61}through {\k20}her {\k20}bed{\k40}room {\k20}do{\k81}or
+Comment: 1,0:00:17.23,0:00:19.98,Default,,0,0,0,karaoke,{\k20}To {\k20}find {\k20}some {\k20}thing {\k20}in {\k40}a {\k40}size {\k81}4
+Comment: 1,0:00:20.08,0:00:22.73,Default,,0,0,0,karaoke,{\k20}Su{\k20}gar {\k20}and {\k61}spice {\k20}and {\k20}ever{\k20}y{\k20}thin{\k20}g {\k30}nice
+Comment: 1,0:00:22.74,0:00:26.10,Default,,0,0,0,karaoke,{\k20}Wa{\k20}sn’t {\k40}made {\k40}for {\k40}on{\k40}ly {\k122}girls.
+Comment: 1,0:00:26.82,0:00:29.47,Default,,0,0,0,karaoke,{\k20}G{\k20}I {\k61}Joe {\k20}in {\k20}pa{\k20}n{\k20}ty {\k71}hose
+Comment: 1,0:00:29.47,0:00:32.94,Default,,0,0,0,karaoke,{\k20}Is {\k40}ma{\k40}king {\k40}room {\k20}for {\k20}the {\k40}one {\k40}and {\k40}on{\k30}ly
+Comment: 1,0:00:32.94,0:00:34.57,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day,
+Comment: 1,0:00:34.57,0:00:36.20,Default,,0,0,0,karaoke,{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k40}n
+Comment: 1,0:00:36.20,0:00:37.84,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day
+Comment: 1,0:00:37.84,0:00:39.47,Default,,0,0,0,karaoke,{\k20}In {\k20}a {\k20}lea{\k20}ther {\k20}th{\k10}o{\k40}ng
+Comment: 1,0:00:39.47,0:00:41.10,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day,
+Comment: 1,0:00:41.10,0:00:42.89,Default,,0,0,0,karaoke,{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k56}n.
+Comment: 1,0:00:42.94,0:00:48.40,Default,,0,0,0,karaoke,{\k20}Just {\k20}wait {\k20}’til {\k40}all {\k40}the {\k40}guys {\k20}get {\k20}a {\k40}load {\k40}of {\k229}me.
+Comment: 1,0:00:52.74,0:00:55.90,Default,,0,0,0,karaoke,{\k20}My {\k20}da{\k20}ddy {\k40}threw {\k20}me {\k20}in {\k20}the{\k40}ra{\k20}p{\k81}y
+Comment: 1,0:00:56.41,0:00:59.26,Default,,0,0,0,karaoke,{\k20}He {\k20}thinks {\k20}I’m {\k20}not {\k20}a {\k40}re{\k40}al {\k20}m{\k20}a{\k51}n
+Comment: 1,0:00:59.27,0:01:02.43,Default,,0,0,0,karaoke,{\k20}Who {\k20}put {\k20}the {\k40}drag {\k20}in {\k20}the {\k20}dra{\k40}g {\k20}qu{\k81}een?
+Comment: 1,0:01:02.94,0:01:05.69,Default,,0,0,0,karaoke,{\k20}Don’t {\k20}knock {\k20}it {\k20}un{\k20}til {\k40}you {\k40}tried {\k81}it
+Comment: 1,0:01:05.80,0:01:08.45,Default,,0,0,0,karaoke,{\k20}Su{\k20}gar {\k20}and {\k61}spice {\k20}and {\k20}eve{\k20}ry{\k20}thin{\k20}g {\k30}nice
+Comment: 1,0:01:08.45,0:01:11.81,Default,,0,0,0,karaoke,{\k20}Wa{\k20}sn’t {\k40}made {\k40}for {\k40}on{\k40}ly {\k122}girls
+Comment: 1,0:01:12.53,0:01:15.18,Default,,0,0,0,karaoke,{\k20}G{\k20}I {\k61}Joe {\k20}in {\k20}pan{\k20}ty {\k20}ho{\k71}se
+Comment: 1,0:01:15.18,0:01:18.65,Default,,0,0,0,karaoke,{\k20}Is {\k40}ma{\k40}king {\k40}room {\k20}for {\k20}the {\k40}one {\k40}and {\k40}on{\k30}ly
+Comment: 1,0:01:18.65,0:01:20.28,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day,
+Comment: 1,0:01:20.29,0:01:21.92,Default,,0,0,0,karaoke,{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k40}n.
+Comment: 1,0:01:21.92,0:01:23.55,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day
+Comment: 1,0:01:23.55,0:01:25.18,Default,,0,0,0,karaoke,{\k20}In {\k20}a {\k20}lea{\k20}ther {\k20}th{\k10}o{\k40}ng
+Comment: 1,0:01:25.18,0:01:26.81,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day,
+Comment: 1,0:01:26.82,0:01:28.60,Default,,0,0,0,karaoke,{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k56}n
+Comment: 1,0:01:28.65,0:01:34.11,Default,,0,0,0,karaoke,{\k20}Just {\k20}wait {\k20}’til {\k40}all {\k40}the {\k40}guys {\k20}get {\k20}a {\k40}load {\k40}of {\k229}me
+Comment: 1,0:01:58.04,0:01:59.26,Default,,0,0,0,karaoke,{\k20}Su{\k20}gar {\k20}and {\k51}spice
+Comment: 1,0:01:59.27,0:02:00.69,Default,,0,0,0,karaoke,{\k20}And {\k20}eve{\k20}ry{\k20}thi{\k20}ng {\k30}nice
+Comment: 1,0:02:00.69,0:02:04.06,Default,,0,0,0,karaoke,{\k20}Wa{\k20}sn’t {\k40}made {\k40}for {\k40}on{\k40}ly {\k122}girls.
+Comment: 1,0:02:04.78,0:02:07.43,Default,,0,0,0,karaoke,{\k20}G{\k20}I {\k61}Joe {\k20}in {\k20}pan{\k20}ty {\k20}ho{\k71}se
+Comment: 1,0:02:07.43,0:02:10.90,Default,,0,0,0,karaoke,{\k20}Is {\k40}ma{\k40}king {\k40}room {\k20}for {\k20}the {\k40}one {\k40}and {\k40}on{\k30}ly
+Comment: 1,0:02:10.90,0:02:12.53,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day
+Comment: 1,0:02:12.53,0:02:14.16,Default,,0,0,0,karaoke,{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n {\k40}n
+Comment: 1,0:02:14.16,0:02:15.79,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day
+Comment: 1,0:02:15.80,0:02:17.43,Default,,0,0,0,karaoke,{\k20}In {\k20}a {\k20}lea{\k20}ther {\k20}th{\k10}o{\k40}ng
+Comment: 1,0:02:17.43,0:02:19.06,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day,
+Comment: 1,0:02:19.06,0:02:20.69,Default,,0,0,0,karaoke,{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k40}n
+Comment: 1,0:02:20.69,0:02:22.33,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day,
+Comment: 1,0:02:22.33,0:02:23.96,Default,,0,0,0,karaoke,{\k20}In {\k20}a {\k20}lea{\k20}ther {\k71}thong
+Comment: 1,0:02:23.96,0:02:25.59,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day
+Comment: 1,0:02:25.59,0:02:27.22,Default,,0,0,0,karaoke,{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k40}n
+Comment: 1,0:02:27.23,0:02:28.86,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day
+Comment: 1,0:02:28.86,0:02:30.49,Default,,0,0,0,karaoke,{\k20}In {\k20}a {\k20}lea{\k20}ther {\k20}th{\k10}o{\k40}ng
+Comment: 1,0:02:30.49,0:02:32.12,Default,,0,0,0,karaoke,{\k40}King {\k40}for {\k40}a {\k30}day
+Comment: 1,0:02:32.12,0:02:33.91,Default,,0,0,0,karaoke,{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k56}n
+Comment: 1,0:02:33.96,0:02:36.71,Default,,0,0,0,karaoke,{\k20}Just {\k20}wait {\k20}’til {\k40}all {\k40}the {\k20}gu{\k102}ys
+Comment: 1,0:02:37.23,0:02:39.77,Default,,0,0,0,karaoke,{\k20}Just {\k20}wait {\k20}’til {\k40}all {\k40}the {\k10}gu{\k10}y{\k81}s
+Comment: 1,0:02:40.49,0:02:43.96,Default,,0,0,0,karaoke,{\k20}Just {\k20}wait {\k20}’til {\k40}all {\k40}the {\k40}guys {\k20}get {\k20}a {\k40}load {\k40}of {\k30}me
+Dialogue: 1,0:00:06.33,0:00:10.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Star{\k20}ted {\k61}at {\k20}the {\k20}age {\k40}of {\k20}fo{\k81}ur
+Dialogue: 1,0:00:09.79,0:00:13.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}My {\k20}mot{\k20}her {\k20}went {\k10}to {\k10}the {\k40}groc{\k40}ery {\k20}s{\k20}tor{\k51}e
+Dialogue: 1,0:00:12.65,0:00:16.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Went {\k20}snea{\k20}king {\k61}through {\k20}her {\k20}bed{\k40}room {\k20}do{\k81}or
+Dialogue: 1,0:00:16.33,0:00:19.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To {\k20}find {\k20}some {\k20}thing {\k20}in {\k40}a {\k40}size {\k81}4
+Dialogue: 1,0:00:19.18,0:00:22.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Su{\k20}gar {\k20}and {\k61}spice {\k20}and {\k20}ever{\k20}y{\k20}thin{\k20}g {\k30}nice
+Dialogue: 1,0:00:21.84,0:00:26.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Wa{\k20}sn’t {\k40}made {\k40}for {\k40}on{\k40}ly {\k122}girls.
+Dialogue: 1,0:00:25.92,0:00:29.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}G{\k20}I {\k61}Joe {\k20}in {\k20}pa{\k20}n{\k20}ty {\k71}hose
+Dialogue: 1,0:00:28.57,0:00:32.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Is {\k40}ma{\k40}king {\k40}room {\k20}for {\k20}the {\k40}one {\k40}and {\k40}on{\k30}ly
+Dialogue: 1,0:00:32.04,0:00:34.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day,
+Dialogue: 1,0:00:33.67,0:00:36.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k40}n
+Dialogue: 1,0:00:35.30,0:00:37.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day
+Dialogue: 1,0:00:36.94,0:00:39.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k20}a {\k20}lea{\k20}ther {\k20}th{\k10}o{\k40}ng
+Dialogue: 1,0:00:38.57,0:00:41.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day,
+Dialogue: 1,0:00:40.20,0:00:42.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k56}n.
+Dialogue: 1,0:00:42.04,0:00:48.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Just {\k20}wait {\k20}’til {\k40}all {\k40}the {\k40}guys {\k20}get {\k20}a {\k40}load {\k40}of {\k229}me.
+Dialogue: 1,0:00:51.84,0:00:55.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}My {\k20}da{\k20}ddy {\k40}threw {\k20}me {\k20}in {\k20}the{\k40}ra{\k20}p{\k81}y
+Dialogue: 1,0:00:55.51,0:00:59.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}He {\k20}thinks {\k20}I’m {\k20}not {\k20}a {\k40}re{\k40}al {\k20}m{\k20}a{\k51}n
+Dialogue: 1,0:00:58.37,0:01:02.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Who {\k20}put {\k20}the {\k40}drag {\k20}in {\k20}the {\k20}dra{\k40}g {\k20}qu{\k81}een?
+Dialogue: 1,0:01:02.04,0:01:05.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Don’t {\k20}knock {\k20}it {\k20}un{\k20}til {\k40}you {\k40}tried {\k81}it
+Dialogue: 1,0:01:04.90,0:01:08.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Su{\k20}gar {\k20}and {\k61}spice {\k20}and {\k20}eve{\k20}ry{\k20}thin{\k20}g {\k30}nice
+Dialogue: 1,0:01:07.55,0:01:11.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Wa{\k20}sn’t {\k40}made {\k40}for {\k40}on{\k40}ly {\k122}girls
+Dialogue: 1,0:01:11.63,0:01:15.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}G{\k20}I {\k61}Joe {\k20}in {\k20}pan{\k20}ty {\k20}ho{\k71}se
+Dialogue: 1,0:01:14.28,0:01:18.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Is {\k40}ma{\k40}king {\k40}room {\k20}for {\k20}the {\k40}one {\k40}and {\k40}on{\k30}ly
+Dialogue: 1,0:01:17.75,0:01:20.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day,
+Dialogue: 1,0:01:19.39,0:01:21.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k40}n.
+Dialogue: 1,0:01:21.02,0:01:23.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day
+Dialogue: 1,0:01:22.65,0:01:25.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k20}a {\k20}lea{\k20}ther {\k20}th{\k10}o{\k40}ng
+Dialogue: 1,0:01:24.28,0:01:26.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day,
+Dialogue: 1,0:01:25.92,0:01:28.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k56}n
+Dialogue: 1,0:01:27.75,0:01:34.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Just {\k20}wait {\k20}’til {\k40}all {\k40}the {\k40}guys {\k20}get {\k20}a {\k40}load {\k40}of {\k229}me
+Dialogue: 1,0:01:57.14,0:01:59.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Su{\k20}gar {\k20}and {\k51}spice
+Dialogue: 1,0:01:58.37,0:02:00.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}eve{\k20}ry{\k20}thi{\k20}ng {\k30}nice
+Dialogue: 1,0:01:59.79,0:02:04.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Wa{\k20}sn’t {\k40}made {\k40}for {\k40}on{\k40}ly {\k122}girls.
+Dialogue: 1,0:02:03.88,0:02:07.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}G{\k20}I {\k61}Joe {\k20}in {\k20}pan{\k20}ty {\k20}ho{\k71}se
+Dialogue: 1,0:02:06.53,0:02:10.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Is {\k40}ma{\k40}king {\k40}room {\k20}for {\k20}the {\k40}one {\k40}and {\k40}on{\k30}ly
+Dialogue: 1,0:02:10.00,0:02:12.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day
+Dialogue: 1,0:02:11.63,0:02:14.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n {\k40}n
+Dialogue: 1,0:02:13.26,0:02:15.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day
+Dialogue: 1,0:02:14.90,0:02:17.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k20}a {\k20}lea{\k20}ther {\k20}th{\k10}o{\k40}ng
+Dialogue: 1,0:02:16.53,0:02:19.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day,
+Dialogue: 1,0:02:18.16,0:02:20.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k40}n
+Dialogue: 1,0:02:19.79,0:02:22.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day,
+Dialogue: 1,0:02:21.43,0:02:23.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k20}a {\k20}lea{\k20}ther {\k71}thong
+Dialogue: 1,0:02:23.06,0:02:25.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day
+Dialogue: 1,0:02:24.69,0:02:27.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k40}n
+Dialogue: 1,0:02:26.33,0:02:28.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day
+Dialogue: 1,0:02:27.96,0:02:30.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k20}a {\k20}lea{\k20}ther {\k20}th{\k10}o{\k40}ng
+Dialogue: 1,0:02:29.59,0:02:32.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}King {\k40}for {\k40}a {\k30}day
+Dialogue: 1,0:02:31.22,0:02:33.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Prin{\k20}cess {\k20}by {\k20}da{\k10}n{\k56}n
+Dialogue: 1,0:02:33.06,0:02:36.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Just {\k20}wait {\k20}’til {\k40}all {\k40}the {\k20}gu{\k102}ys
+Dialogue: 1,0:02:36.33,0:02:39.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Just {\k20}wait {\k20}’til {\k40}all {\k40}the {\k10}gu{\k10}y{\k81}s
+Dialogue: 1,0:02:39.59,0:02:43.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Just {\k20}wait {\k20}’til {\k40}all {\k40}the {\k40}guys {\k20}get {\k20}a {\k40}load {\k40}of {\k30}me

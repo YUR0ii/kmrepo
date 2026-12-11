@@ -1,0 +1,146 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Something From Nothing
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:16.60,0:00:19.67,Default,,0,0,0,karaoke,{\k30}Give {\k26}me {\k45}the {\k22}flam{\k18}ma{\k41}ble {\k112}life
+Comment: 1,0:00:20.10,0:00:22.72,Default,,0,0,0,karaoke,{\k26}I’m {\k33}cold {\k18}as {\k41}a {\k15}match{\k37}~{\k79}~
+Comment: 1,0:00:22.96,0:00:25.62,Default,,0,0,0,karaoke,{\k33}Read{\k22}y {\k56}to {\k18}strike{\k33}~{\k90}~
+Comment: 1,0:00:26.68,0:00:27.95,Default,,0,0,0,karaoke,{\k15}So{\k15}~ {\k86}here
+Comment: 1,0:00:28.38,0:00:31.00,Default,,0,0,0,karaoke,{\k75}I{\k30}~ {\k146}go
+Comment: 1,0:00:32.71,0:00:36.08,Default,,0,0,0,karaoke,{\k18}Here{\k18}~ {\k37}lies {\k30}a {\k18}cit{\k30}y {\k52}on {\k120}fire
+Comment: 1,0:00:36.40,0:00:38.91,Default,,0,0,0,karaoke,{\k33}Sing{\k15}ing {\k48}a{\k18}long{\k37}~{\k86}~
+Comment: 1,0:00:38.96,0:00:41.84,Default,,0,0,0,karaoke,{\k11}The {\k33}ar{\k18}son{\k48}ist {\k18}choir{\k41}~{\k105}~
+Comment: 1,0:00:42.68,0:00:44.22,Default,,0,0,0,karaoke,{\k15}Now{\k18}~ {\k109}here
+Comment: 1,0:00:44.42,0:00:48.85,Default,,0,0,0,karaoke,{\k18}I{\k79}~ {\k15}go{\k37}~{\k18}~{\k263}~
+Comment: 1,0:00:51.19,0:00:54.49,Default,,0,0,0,karaoke,{\k37}It {\k30}start{\k33}ed {\k26}with {\k26}a {\k165}spark
+Comment: 1,0:00:56.35,0:01:00.07,Default,,0,0,0,karaoke,{\k15}And{\k26}~ {\k30}burned {\k7}in{\k26}~{\k30}to {\k15}the {\k64}dark {\k33}now {\k18}here{\k94}~
+Comment: 1,0:01:00.12,0:01:03.00,Default,,0,0,0,karaoke,{\k75}I{\k33}~ {\k169}go
+Comment: 1,0:01:04.33,0:01:07.86,Default,,0,0,0,karaoke,{\k33}There {\k33}is {\k33}a {\k18}riv{\k26}er {\k48}I’ve {\k146}found
+Comment: 1,0:01:07.91,0:01:10.46,Default,,0,0,0,karaoke,{\k41}In{\k18}to {\k37}the {\k18}wild{\k48}~{\k79}~
+Comment: 1,0:01:10.51,0:01:13.35,Default,,0,0,0,karaoke,{\k33}Un{\k18}der {\k45}the {\k18}ground{\k45}~{\k112}~
+Comment: 1,0:01:14.05,0:01:15.65,Default,,0,0,0,karaoke,{\k11}So{\k26}~ {\k112}here
+Comment: 1,0:01:15.70,0:01:20.21,Default,,0,0,0,karaoke,{\k18}I{\k79}~ {\k15}go{\k30}~{\k18}~{\k278}~
+Comment: 1,0:01:22.29,0:01:25.63,Default,,0,0,0,karaoke,{\k33}A {\k33}but{\k26}ton {\k30}on {\k37}a {\k161}string
+Comment: 1,0:01:27.37,0:01:30.94,Default,,0,0,0,karaoke,{\k30}And {\k37}I {\k26}heard {\k30}eve{\k22}ry{\k56}thing, {\k37}now {\k105}here
+Comment: 1,0:01:30.99,0:01:33.68,Default,,0,0,0,karaoke,{\k18}I{\k79}~ {\k11}go{\k52}~{\k97}~
+Comment: 1,0:01:34.26,0:01:37.00,Default,,0,0,0,karaoke,{\k22}Well{\k240}~
+Comment: 1,0:01:44.73,0:01:47.65,Default,,0,0,0,karaoke,{\k33}Oh, {\k30}sweet {\k33}ig{\k33}ni{\k30}tion {\k30}be {\k33}my {\k18}fuse{\k30}~{\k7}~
+Comment: 1,0:01:47.63,0:01:50.32,Default,,0,0,0,karaoke,{\k18}You {\k30}have {\k33}no {\k11}choice{\k18}~ {\k15}you {\k33}have {\k33}to {\k22}choose{\k41}~
+Comment: 1,0:01:50.34,0:01:52.96,Default,,0,0,0,karaoke,{\k33}Bid {\k30}fare{\k30}well {\k18}to {\k33}yes{\k26}ter{\k22}day{\k56}~
+Comment: 1,0:01:52.97,0:01:56.54,Default,,0,0,0,karaoke,{\k30}Say {\k30}good{\k37}bye {\k15}I’m {\k30}on {\k30}my {\k18}way{\k154}~
+Comment: 1,0:01:58.39,0:02:02.22,Default,,0,0,0,karaoke,{\k22}But {\k41}in {\k22}the {\k41}end {\k18}we {\k37}all{\k11}~{\k18}~{\k158}~
+Comment: 1,0:02:03.40,0:02:06.93,Default,,0,0,0,karaoke,{\k33}Come {\k30}from {\k30}what’s {\k33}come {\k33}be{\k45}fore, {\k33}so {\k15}here{\k86}~
+Comment: 1,0:02:07.09,0:02:09.71,Default,,0,0,0,karaoke,{\k15}I{\k79}~ {\k15}go{\k52}~{\k90}~
+Comment: 1,0:02:10.25,0:02:12.99,Default,,0,0,0,karaoke,{\k22}Well{\k240}~
+Comment: 1,0:02:20.68,0:02:23.64,Default,,0,0,0,karaoke,{\k37}Oh, {\k30}sweet {\k33}ig{\k30}ni{\k30}tion {\k33}be {\k30}my {\k18}fuse{\k30}~{\k11}~
+Comment: 1,0:02:23.62,0:02:26.28,Default,,0,0,0,karaoke,{\k15}You {\k30}have {\k33}no {\k15}choice{\k15}~ {\k18}you {\k30}have {\k33}to {\k22}choose{\k41}~
+Comment: 1,0:02:26.33,0:02:28.88,Default,,0,0,0,karaoke,{\k30}Bid {\k33}fare{\k30}well {\k15}to {\k30}yes{\k30}ter{\k22}day{\k52}~
+Comment: 1,0:02:28.89,0:02:30.98,Default,,0,0,0,karaoke,{\k30}Say {\k30}good{\k30}bye {\k18}I’m {\k30}on {\k30}my {\k22}way{\k7}~
+Comment: 1,0:02:30.96,0:02:33.54,Default,,0,0,0,karaoke,{\k26}I {\k22}threw{\k11}~ {\k26}it {\k22}all{\k15}~ {\k26}a{\k15}way{\k18}~ {\k18}be{\k45}cause
+Comment: 1,0:02:33.52,0:02:36.48,Default,,0,0,0,karaoke,{\k26}I {\k18}had{\k18}~ {\k26}to {\k22}be{\k11}~ {\k30}what {\k18}nev{\k18}er {\k15}was{\k37}~{\k41}~
+Comment: 1,0:02:36.49,0:02:39.08,Default,,0,0,0,karaoke,{\k33}Been {\k37}so {\k26}hun{\k18}gry {\k30}I {\k26}could {\k18}lie{\k30}~{\k26}~
+Comment: 1,0:02:39.09,0:02:41.22,Default,,0,0,0,karaoke,{\k30}Took {\k30}my {\k33}word {\k18}I {\k26}took {\k37}your {\k26}wine
+Comment: 1,0:02:41.20,0:02:43.82,Default,,0,0,0,karaoke,{\k30}And {\k33}held {\k30}you {\k30}in {\k33}my {\k15}blood{\k18}y {\k41}hands{\k18}~
+Comment: 1,0:02:43.80,0:02:46.76,Default,,0,0,0,karaoke,{\k26}These {\k33}rat{\k33}tled {\k26}bones{\k18}~ {\k18}and {\k15}rub{\k15}ber {\k18}bands{\k41}~{\k37}~
+Comment: 1,0:02:46.77,0:02:49.36,Default,,0,0,0,karaoke,{\k33}Washed {\k30}them {\k33}in {\k18}the {\k15}mud{\k18}dy {\k22}wa{\k33}ter{\k41}~
+Comment: 1,0:02:49.37,0:02:51.65,Default,,0,0,0,karaoke,{\k18}Look{\k15}ing {\k15}for {\k18}a {\k30}dime {\k15}and {\k30}found {\k18}a {\k26}quar{\k30}ter
+Comment: 1,0:02:51.63,0:02:54.36,Default,,0,0,0,karaoke,{\k18}But {\k33}you {\k26}can’t {\k33}make {\k30}me {\k37}change {\k26}my {\k18}name{\k30}~{\k7}~
+Comment: 1,0:02:54.34,0:02:57.15,Default,,0,0,0,karaoke,{\k18}You’ll {\k15}nev{\k30}er {\k37}make {\k33}me {\k30}change {\k30}my {\k18}name{\k56}~
+Comment: 1,0:02:57.16,0:02:59.86,Default,,0,0,0,karaoke,{\k30}Pay {\k30}no {\k30}mind {\k22}now {\k26}ain’t {\k33}that {\k33}some{\k52}thing
+Comment: 1,0:02:59.87,0:03:06.83,Default,,0,0,0,karaoke,{\k15}It {\k48}all {\k33}I {\k33}came {\k33}from {\k30}noth{\k11}ing{\k218}~{\k52}~{\k207}~
+Comment: 1,0:03:23.55,0:03:25.80,Default,,0,0,0,karaoke,{\k11}I’m{\k26}~ {\k26}some{\k33}~{\k116}thing
+Comment: 1,0:03:26.08,0:03:28.28,Default,,0,0,0,karaoke,{\k15}From{\k15}~ {\k30}noth{\k33}~{\k15}ing{\k101}~
+Comment: 1,0:03:28.67,0:03:32.58,Default,,0,0,0,karaoke,{\k11}You{\k22}~ {\k30}are{\k30}~ {\k64}my {\k11}fuse{\k33}~{\k15}~{\k60}~{\k101}~
+Comment: 1,0:03:33.76,0:03:35.96,Default,,0,0,0,karaoke,{\k15}I’m{\k22}~ {\k30}some{\k33}~{\k109}thing
+Comment: 1,0:03:36.32,0:03:38.45,Default,,0,0,0,karaoke,{\k15}From{\k15}~ {\k30}noth{\k33}~{\k11}ing{\k97}~
+Comment: 1,0:03:38.88,0:03:42.03,Default,,0,0,0,karaoke,{\k11}You{\k22}~ {\k26}are{\k33}~ {\k64}my {\k11}fuse{\k71}~{\k64}~
+Comment: 1,0:03:42.64,0:03:46.58,Default,,0,0,0,karaoke,{\k18}It {\k45}goes, {\k37}oh{\k26}~, {\k41}oh{\k22}~, {\k86}oh{\k105}~
+Comment: 1,0:03:48.36,0:03:51.70,Default,,0,0,0,karaoke,{\k41}Oh{\k22}~, {\k45}oh{\k18}~, {\k90}oh{\k105}~
+Comment: 1,0:03:53.45,0:03:56.82,Default,,0,0,0,karaoke,{\k41}Oh{\k22}~, {\k45}oh{\k18}~, {\k94}oh{\k105}~
+Comment: 1,0:03:57.93,0:04:01.34,Default,,0,0,0,karaoke,{\k18}It {\k45}goes, {\k45}oh{\k18}~, {\k45}oh{\k18}~, {\k94}oh{\k45}~
+Comment: 1,0:04:01.35,0:04:10.60,Default,,0,0,0,karaoke,{\k101}All {\k813}rise!
+Comment: 1,0:04:23.60,0:04:26.53,Default,,0,0,0,karaoke,{\k33}No {\k30}you {\k33}can’t {\k30}make {\k30}me {\k37}change {\k26}my {\k18}name{\k41}~
+Comment: 1,0:04:26.50,0:04:29.20,Default,,0,0,0,karaoke,{\k18}You’ll {\k15}nev{\k30}er {\k33}make {\k30}me {\k33}change {\k30}my {\k15}name{\k52}~
+Comment: 1,0:04:29.21,0:04:31.87,Default,,0,0,0,karaoke,{\k26}Pay {\k33}no {\k30}mind {\k18}now {\k30}ain’t {\k33}that {\k30}some{\k52}thing
+Comment: 1,0:04:31.88,0:04:34.70,Default,,0,0,0,karaoke,{\k15}It {\k48}all {\k30}I {\k33}came {\k30}from {\k30}noth{\k7}ing{\k75}~
+Comment: 1,0:04:34.90,0:04:37.10,Default,,0,0,0,karaoke,{\k33}I’m {\k30}some{\k33}~{\k112}thing
+Comment: 1,0:04:37.49,0:04:39.78,Default,,0,0,0,karaoke,{\k7}From{\k18}~ {\k30}noth{\k33}~{\k11}ing{\k75}~{\k41}~
+Comment: 1,0:04:39.98,0:04:42.15,Default,,0,0,0,karaoke,{\k7}I’m{\k26}~ {\k30}some{\k30}~{\k112}thing
+Comment: 1,0:04:42.50,0:04:44.60,Default,,0,0,0,karaoke,{\k15}From{\k18}~ {\k26}noth{\k37}~{\k11}ing{\k82}~{\k7}~
+Dialogue: 1,0:00:15.70,0:00:19.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Give {\k26}me {\k45}the {\k22}flam{\k18}ma{\k41}ble {\k112}life
+Dialogue: 1,0:00:19.20,0:00:22.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’m {\k33}cold {\k18}as {\k41}a {\k15}match{\k37}~{\k79}~
+Dialogue: 1,0:00:22.06,0:00:25.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Read{\k22}y {\k56}to {\k18}strike{\k33}~{\k90}~
+Dialogue: 1,0:00:25.78,0:00:27.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So{\k15}~ {\k86}here
+Dialogue: 1,0:00:27.48,0:00:31.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}I{\k30}~ {\k146}go
+Dialogue: 1,0:00:31.81,0:00:36.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Here{\k18}~ {\k37}lies {\k30}a {\k18}cit{\k30}y {\k52}on {\k120}fire
+Dialogue: 1,0:00:35.50,0:00:38.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Sing{\k15}ing {\k48}a{\k18}long{\k37}~{\k86}~
+Dialogue: 1,0:00:38.06,0:00:41.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}The {\k33}ar{\k18}son{\k48}ist {\k18}choir{\k41}~{\k105}~
+Dialogue: 1,0:00:41.78,0:00:44.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Now{\k18}~ {\k109}here
+Dialogue: 1,0:00:43.52,0:00:48.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I{\k79}~ {\k15}go{\k37}~{\k18}~{\k263}~
+Dialogue: 1,0:00:50.29,0:00:54.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}It {\k30}start{\k33}ed {\k26}with {\k26}a {\k165}spark
+Dialogue: 1,0:00:55.45,0:01:00.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And{\k26}~ {\k30}burned {\k7}in{\k26}~{\k30}to {\k15}the {\k64}dark {\k33}now {\k18}here{\k94}~
+Dialogue: 1,0:00:59.22,0:01:03.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}I{\k33}~ {\k169}go
+Dialogue: 1,0:01:03.43,0:01:07.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}There {\k33}is {\k33}a {\k18}riv{\k26}er {\k48}I’ve {\k146}found
+Dialogue: 1,0:01:07.01,0:01:10.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}In{\k18}to {\k37}the {\k18}wild{\k48}~{\k79}~
+Dialogue: 1,0:01:09.61,0:01:13.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Un{\k18}der {\k45}the {\k18}ground{\k45}~{\k112}~
+Dialogue: 1,0:01:13.15,0:01:15.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}So{\k26}~ {\k112}here
+Dialogue: 1,0:01:14.80,0:01:20.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I{\k79}~ {\k15}go{\k30}~{\k18}~{\k278}~
+Dialogue: 1,0:01:21.39,0:01:25.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}A {\k33}but{\k26}ton {\k30}on {\k37}a {\k161}string
+Dialogue: 1,0:01:26.47,0:01:30.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k37}I {\k26}heard {\k30}eve{\k22}ry{\k56}thing, {\k37}now {\k105}here
+Dialogue: 1,0:01:30.09,0:01:33.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I{\k79}~ {\k11}go{\k52}~{\k97}~
+Dialogue: 1,0:01:33.36,0:01:37.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well{\k240}~
+Dialogue: 1,0:01:43.83,0:01:47.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Oh, {\k30}sweet {\k33}ig{\k33}ni{\k30}tion {\k30}be {\k33}my {\k18}fuse{\k30}~{\k7}~
+Dialogue: 1,0:01:46.73,0:01:50.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k30}have {\k33}no {\k11}choice{\k18}~ {\k15}you {\k33}have {\k33}to {\k22}choose{\k41}~
+Dialogue: 1,0:01:49.44,0:01:52.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Bid {\k30}fare{\k30}well {\k18}to {\k33}yes{\k26}ter{\k22}day{\k56}~
+Dialogue: 1,0:01:52.07,0:01:56.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Say {\k30}good{\k37}bye {\k15}I’m {\k30}on {\k30}my {\k18}way{\k154}~
+Dialogue: 1,0:01:57.49,0:02:02.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k41}in {\k22}the {\k41}end {\k18}we {\k37}all{\k11}~{\k18}~{\k158}~
+Dialogue: 1,0:02:02.50,0:02:06.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Come {\k30}from {\k30}what’s {\k33}come {\k33}be{\k45}fore, {\k33}so {\k15}here{\k86}~
+Dialogue: 1,0:02:06.19,0:02:09.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I{\k79}~ {\k15}go{\k52}~{\k90}~
+Dialogue: 1,0:02:09.35,0:02:12.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well{\k240}~
+Dialogue: 1,0:02:19.78,0:02:23.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Oh, {\k30}sweet {\k33}ig{\k30}ni{\k30}tion {\k33}be {\k30}my {\k18}fuse{\k30}~{\k11}~
+Dialogue: 1,0:02:22.72,0:02:26.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k30}have {\k33}no {\k15}choice{\k15}~ {\k18}you {\k30}have {\k33}to {\k22}choose{\k41}~
+Dialogue: 1,0:02:25.43,0:02:28.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Bid {\k33}fare{\k30}well {\k15}to {\k30}yes{\k30}ter{\k22}day{\k52}~
+Dialogue: 1,0:02:27.99,0:02:30.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Say {\k30}good{\k30}bye {\k18}I’m {\k30}on {\k30}my {\k22}way{\k7}~
+Dialogue: 1,0:02:30.06,0:02:33.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k22}threw{\k11}~ {\k26}it {\k22}all{\k15}~ {\k26}a{\k15}way{\k18}~ {\k18}be{\k45}cause
+Dialogue: 1,0:02:32.62,0:02:36.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k18}had{\k18}~ {\k26}to {\k22}be{\k11}~ {\k30}what {\k18}nev{\k18}er {\k15}was{\k37}~{\k41}~
+Dialogue: 1,0:02:35.59,0:02:39.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Been {\k37}so {\k26}hun{\k18}gry {\k30}I {\k26}could {\k18}lie{\k30}~{\k26}~
+Dialogue: 1,0:02:38.19,0:02:41.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Took {\k30}my {\k33}word {\k18}I {\k26}took {\k37}your {\k26}wine
+Dialogue: 1,0:02:40.30,0:02:43.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k33}held {\k30}you {\k30}in {\k33}my {\k15}blood{\k18}y {\k41}hands{\k18}~
+Dialogue: 1,0:02:42.90,0:02:46.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}These {\k33}rat{\k33}tled {\k26}bones{\k18}~ {\k18}and {\k15}rub{\k15}ber {\k18}bands{\k41}~{\k37}~
+Dialogue: 1,0:02:45.87,0:02:49.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Washed {\k30}them {\k33}in {\k18}the {\k15}mud{\k18}dy {\k22}wa{\k33}ter{\k41}~
+Dialogue: 1,0:02:48.47,0:02:51.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Look{\k15}ing {\k15}for {\k18}a {\k30}dime {\k15}and {\k30}found {\k18}a {\k26}quar{\k30}ter
+Dialogue: 1,0:02:50.73,0:02:54.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k33}you {\k26}can’t {\k33}make {\k30}me {\k37}change {\k26}my {\k18}name{\k30}~{\k7}~
+Dialogue: 1,0:02:53.44,0:02:57.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You’ll {\k15}nev{\k30}er {\k37}make {\k33}me {\k30}change {\k30}my {\k18}name{\k56}~
+Dialogue: 1,0:02:56.26,0:02:59.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Pay {\k30}no {\k30}mind {\k22}now {\k26}ain’t {\k33}that {\k33}some{\k52}thing
+Dialogue: 1,0:02:58.97,0:03:06.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It {\k48}all {\k33}I {\k33}came {\k33}from {\k30}noth{\k11}ing{\k218}~{\k52}~{\k207}~
+Dialogue: 1,0:03:22.65,0:03:25.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I’m{\k26}~ {\k26}some{\k33}~{\k116}thing
+Dialogue: 1,0:03:25.18,0:03:28.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}From{\k15}~ {\k30}noth{\k33}~{\k15}ing{\k101}~
+Dialogue: 1,0:03:27.77,0:03:32.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You{\k22}~ {\k30}are{\k30}~ {\k64}my {\k11}fuse{\k33}~{\k15}~{\k60}~{\k101}~
+Dialogue: 1,0:03:32.86,0:03:35.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m{\k22}~ {\k30}some{\k33}~{\k109}thing
+Dialogue: 1,0:03:35.42,0:03:38.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}From{\k15}~ {\k30}noth{\k33}~{\k11}ing{\k97}~
+Dialogue: 1,0:03:37.98,0:03:42.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You{\k22}~ {\k26}are{\k33}~ {\k64}my {\k11}fuse{\k71}~{\k64}~
+Dialogue: 1,0:03:41.74,0:03:46.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It {\k45}goes, {\k37}oh{\k26}~, {\k41}oh{\k22}~, {\k86}oh{\k105}~
+Dialogue: 1,0:03:47.46,0:03:51.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Oh{\k22}~, {\k45}oh{\k18}~, {\k90}oh{\k105}~
+Dialogue: 1,0:03:52.55,0:03:56.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Oh{\k22}~, {\k45}oh{\k18}~, {\k94}oh{\k105}~
+Dialogue: 1,0:03:57.03,0:04:01.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It {\k45}goes, {\k45}oh{\k18}~, {\k45}oh{\k18}~, {\k94}oh{\k45}~
+Dialogue: 1,0:04:00.45,0:04:10.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k101}All {\k813}rise!
+Dialogue: 1,0:04:22.70,0:04:26.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}No {\k30}you {\k33}can’t {\k30}make {\k30}me {\k37}change {\k26}my {\k18}name{\k41}~
+Dialogue: 1,0:04:25.60,0:04:29.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You’ll {\k15}nev{\k30}er {\k33}make {\k30}me {\k33}change {\k30}my {\k15}name{\k52}~
+Dialogue: 1,0:04:28.31,0:04:31.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Pay {\k33}no {\k30}mind {\k18}now {\k30}ain’t {\k33}that {\k30}some{\k52}thing
+Dialogue: 1,0:04:30.98,0:04:34.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It {\k48}all {\k30}I {\k33}came {\k30}from {\k30}noth{\k7}ing{\k75}~
+Dialogue: 1,0:04:34.00,0:04:37.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’m {\k30}some{\k33}~{\k112}thing
+Dialogue: 1,0:04:36.59,0:04:39.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}From{\k18}~ {\k30}noth{\k33}~{\k11}ing{\k75}~{\k41}~
+Dialogue: 1,0:04:39.08,0:04:42.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I’m{\k26}~ {\k30}some{\k30}~{\k112}thing
+Dialogue: 1,0:04:41.60,0:04:44.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}From{\k18}~ {\k26}noth{\k37}~{\k11}ing{\k82}~{\k7}~

@@ -1,0 +1,96 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Run To The Hills (Live After Death)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.32,0:00:20.53,Default,,0,0,0,karaoke,{\k37}White {\k37}man {\k74}came {\k24}a{\k49}cross {\k12}the {\k74}sea
+Comment: 1,0:00:20.55,0:00:24.14,Default,,0,0,0,karaoke,{\k24}He {\k37}brought {\k24}us {\k87}pain {\k24}and {\k37}mi{\k24}se{\k87}ry
+Comment: 1,0:00:24.17,0:00:25.76,Default,,0,0,0,karaoke,{\k12}He {\k24}killed {\k37}our {\k74}tribes,
+Comment: 1,0:00:25.79,0:00:27.51,Default,,0,0,0,karaoke,{\k24}He {\k24}killed {\k37}our {\k74}creed
+Comment: 1,0:00:27.53,0:00:30.99,Default,,0,0,0,karaoke,{\k24}He {\k24}took {\k49}our {\k74}game {\k24}for {\k37}his {\k24}own {\k74}need
+Comment: 1,0:00:31.02,0:00:32.74,Default,,0,0,0,karaoke,{\k24}We {\k37}fought {\k24}him {\k24}hard{\k49}~
+Comment: 1,0:00:32.76,0:00:34.61,Default,,0,0,0,karaoke,{\k24}We {\k37}fought {\k24}him {\k87}well,
+Comment: 1,0:00:34.63,0:00:37.10,Default,,0,0,0,karaoke,{\k12}Out {\k37}on {\k24}the {\k24}plains {\k24}you {\k12}sing {\k99}it
+Comment: 1,0:00:38.00,0:00:41.46,Default,,0,0,0,karaoke,{\k24}But {\k24}ma{\k37}ny {\k87}came {\k24}too {\k37}much {\k24}for {\k74}Cree
+Comment: 1,0:00:41.48,0:00:46.44,Default,,0,0,0,karaoke,{\k24}Oh {\k37}will {\k24}we {\k74}e{\k12}v{\k37}er {\k24}be {\k37}set {\k211}free
+Comment: 1,0:00:48.83,0:00:50.12,Default,,0,0,0,karaoke,{\k24}Ri{\k24}ding {\k24}through {\k24}dust{\k18}clouds
+Comment: 1,0:00:50.08,0:00:51.68,Default,,0,0,0,karaoke,{\k24}And {\k12}bar{\k24}ren {\k87}wastes
+Comment: 1,0:00:51.70,0:00:54.35,Default,,0,0,0,karaoke,{\k12}Gal{\k24}lop{\k12}ing {\k24}hard {\k24}on {\k12}the {\k143}plains
+Comment: 1,0:00:54.44,0:00:57.41,Default,,0,0,0,karaoke,{\k37}Chas{\k12}ing {\k24}the {\k24}red {\k49}skins {\k24}back {\k24}to {\k12}their {\k74}holes
+Comment: 1,0:00:57.43,0:01:00.02,Default,,0,0,0,karaoke,{\k24}Fight{\k24}ing {\k12}them {\k24}at {\k12}their {\k37}own {\k112}game
+Comment: 1,0:01:00.17,0:01:03.01,Default,,0,0,0,karaoke,{\k37}Mur{\k24}der {\k24}for {\k12}free{\k24}dom {\k24}the {\k24}stab {\k12}in {\k24}the {\k62}back
+Comment: 1,0:01:03.04,0:01:06.88,Default,,0,0,0,karaoke,{\k24}Wo{\k12}men {\k24}and {\k37}Chil{\k24}dren {\k24}and {\k24}cow{\k24}ards {\k24}a{\k12}tta{\k137}ck
+Comment: 1,0:01:08.02,0:01:12.36,Default,,0,0,0,karaoke,{\k74}Run {\k74}to {\k62}the {\k211}hills
+Comment: 1,0:01:13.75,0:01:18.21,Default,,0,0,0,karaoke,{\k74}Run {\k62}for {\k74}your {\k37}li{\k24}~{\k12}~{\k149}ves
+Comment: 1,0:01:19.36,0:01:23.69,Default,,0,0,0,karaoke,{\k74}Run {\k62}to {\k62}the {\k224}hills
+Comment: 1,0:01:24.96,0:01:28.80,Default,,0,0,0,karaoke,{\k74}Run {\k62}for {\k74}your {\k24}li{\k37}~{\k99}ves
+Comment: 1,0:01:29.82,0:01:32.54,Default,,0,0,0,karaoke,{\k24}Sol{\k12}di{\k24}er {\k49}blue {\k12}in {\k24}the {\k24}bar{\k24}ren {\k62}wastes
+Comment: 1,0:01:32.56,0:01:35.28,Default,,0,0,0,karaoke,{\k37}Hunt{\k24}ing {\k12}and {\k24}kill{\k24}ing’s {\k12}their {\k124}game
+Comment: 1,0:01:35.31,0:01:38.02,Default,,0,0,0,karaoke,{\k37}Rap{\k12}ing {\k12}the {\k12}wo{\k49}men, {\k49}wast{\k12}ing {\k12}the {\k62}men
+Comment: 1,0:01:38.05,0:01:40.89,Default,,0,0,0,karaoke,{\k24}The {\k24}on{\k12}ly {\k24}good {\k12}In{\k24}dians {\k24}are {\k124}tame
+Comment: 1,0:01:41.04,0:01:43.63,Default,,0,0,0,karaoke,{\k24}Sell{\k12}ing {\k24}them {\k24}whis{\k24}ky {\k37}and {\k24}ta{\k24}king {\k24}their {\k24}gold
+Comment: 1,0:01:43.65,0:01:47.86,Default,,0,0,0,karaoke,{\k12}En{\k37}slav{\k12}ing {\k24}the {\k37}young {\k24}and {\k24}des{\k24}troy{\k12}ing {\k24}the {\k174}old
+Comment: 1,0:01:48.88,0:01:53.22,Default,,0,0,0,karaoke,{\k49}Run {\k74}to {\k74}the {\k224}hills
+Comment: 1,0:01:54.37,0:01:59.33,Default,,0,0,0,karaoke,{\k87}Run {\k49}for {\k74}your {\k37}li{\k24}~{\k24}~{\k186}ves
+Comment: 1,0:01:59.97,0:02:04.43,Default,,0,0,0,karaoke,{\k74}Run {\k74}to {\k74}the {\k211}hills
+Comment: 1,0:02:05.58,0:02:12.53,Default,,0,0,0,karaoke,{\k87}Run {\k49}for {\k74}your {\k24}li{\k12}~{\k436}ves
+Comment: 1,0:02:42.95,0:02:49.53,Default,,0,0,0,karaoke,{\k137}Yeah!{\k137}~{\k124}~{\k249}~
+Comment: 1,0:02:54.17,0:02:58.50,Default,,0,0,0,karaoke,{\k74}Run {\k74}to {\k74}the {\k199}hills
+Comment: 1,0:02:59.90,0:03:04.98,Default,,0,0,0,karaoke,{\k74}Run {\k62}for {\k62}your {\k37}li{\k24}~{\k24}~{\k211}ves
+Comment: 1,0:03:05.38,0:03:09.47,Default,,0,0,0,karaoke,{\k74}Run {\k62}to {\k74}the {\k186}hills
+Comment: 1,0:03:10.99,0:03:15.32,Default,,0,0,0,karaoke,{\k87}Run {\k49}for {\k74}your {\k24}li{\k24}~{\k161}ves
+Comment: 1,0:03:16.47,0:03:20.68,Default,,0,0,0,karaoke,{\k74}Run {\k74}to {\k62}the {\k199}hills
+Comment: 1,0:03:22.07,0:03:26.78,Default,,0,0,0,karaoke,{\k74}Run {\k62}for {\k62}your {\k49}li{\k24}~{\k24}~{\k161}ves
+Comment: 1,0:03:27.68,0:03:32.02,Default,,0,0,0,karaoke,{\k74}Run {\k62}to {\k74}the {\k211}hills
+Comment: 1,0:03:33.54,0:03:42.85,Default,,0,0,0,karaoke,{\k112}Run {\k74}for {\k137}your {\k149}lives{\k124}~{\k274}~ {\k49}oh!
+Dialogue: 1,0:00:16.42,0:00:20.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}White {\k37}man {\k74}came {\k24}a{\k49}cross {\k12}the {\k74}sea
+Dialogue: 1,0:00:19.65,0:00:24.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}He {\k37}brought {\k24}us {\k87}pain {\k24}and {\k37}mi{\k24}se{\k87}ry
+Dialogue: 1,0:00:23.27,0:00:25.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}He {\k24}killed {\k37}our {\k74}tribes,
+Dialogue: 1,0:00:24.89,0:00:27.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}He {\k24}killed {\k37}our {\k74}creed
+Dialogue: 1,0:00:26.63,0:00:30.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}He {\k24}took {\k49}our {\k74}game {\k24}for {\k37}his {\k24}own {\k74}need
+Dialogue: 1,0:00:30.12,0:00:32.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k37}fought {\k24}him {\k24}hard{\k49}~
+Dialogue: 1,0:00:31.86,0:00:34.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k37}fought {\k24}him {\k87}well,
+Dialogue: 1,0:00:33.73,0:00:37.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Out {\k37}on {\k24}the {\k24}plains {\k24}you {\k12}sing {\k99}it
+Dialogue: 1,0:00:37.10,0:00:41.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}ma{\k37}ny {\k87}came {\k24}too {\k37}much {\k24}for {\k74}Cree
+Dialogue: 1,0:00:40.58,0:00:46.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Oh {\k37}will {\k24}we {\k74}e{\k12}v{\k37}er {\k24}be {\k37}set {\k211}free
+Dialogue: 1,0:00:47.93,0:00:50.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ri{\k24}ding {\k24}through {\k24}dust{\k18}clouds
+Dialogue: 1,0:00:49.18,0:00:51.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k12}bar{\k24}ren {\k87}wastes
+Dialogue: 1,0:00:50.80,0:00:54.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gal{\k24}lop{\k12}ing {\k24}hard {\k24}on {\k12}the {\k143}plains
+Dialogue: 1,0:00:53.54,0:00:57.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Chas{\k12}ing {\k24}the {\k24}red {\k49}skins {\k24}back {\k24}to {\k12}their {\k74}holes
+Dialogue: 1,0:00:56.53,0:01:00.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Fight{\k24}ing {\k12}them {\k24}at {\k12}their {\k37}own {\k112}game
+Dialogue: 1,0:00:59.27,0:01:03.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Mur{\k24}der {\k24}for {\k12}free{\k24}dom {\k24}the {\k24}stab {\k12}in {\k24}the {\k62}back
+Dialogue: 1,0:01:02.14,0:01:06.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wo{\k12}men {\k24}and {\k37}Chil{\k24}dren {\k24}and {\k24}cow{\k24}ards {\k24}a{\k12}tta{\k137}ck
+Dialogue: 1,0:01:07.12,0:01:12.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Run {\k74}to {\k62}the {\k211}hills
+Dialogue: 1,0:01:12.85,0:01:18.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Run {\k62}for {\k74}your {\k37}li{\k24}~{\k12}~{\k149}ves
+Dialogue: 1,0:01:18.46,0:01:23.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Run {\k62}to {\k62}the {\k224}hills
+Dialogue: 1,0:01:24.06,0:01:28.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Run {\k62}for {\k74}your {\k24}li{\k37}~{\k99}ves
+Dialogue: 1,0:01:28.92,0:01:32.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Sol{\k12}di{\k24}er {\k49}blue {\k12}in {\k24}the {\k24}bar{\k24}ren {\k62}wastes
+Dialogue: 1,0:01:31.66,0:01:35.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Hunt{\k24}ing {\k12}and {\k24}kill{\k24}ing’s {\k12}their {\k124}game
+Dialogue: 1,0:01:34.41,0:01:38.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Rap{\k12}ing {\k12}the {\k12}wo{\k49}men, {\k49}wast{\k12}ing {\k12}the {\k62}men
+Dialogue: 1,0:01:37.15,0:01:40.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k24}on{\k12}ly {\k24}good {\k12}In{\k24}dians {\k24}are {\k124}tame
+Dialogue: 1,0:01:40.14,0:01:43.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Sell{\k12}ing {\k24}them {\k24}whis{\k24}ky {\k37}and {\k24}ta{\k24}king {\k24}their {\k24}gold
+Dialogue: 1,0:01:42.75,0:01:47.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}En{\k37}slav{\k12}ing {\k24}the {\k37}young {\k24}and {\k24}des{\k24}troy{\k12}ing {\k24}the {\k174}old
+Dialogue: 1,0:01:47.98,0:01:53.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Run {\k74}to {\k74}the {\k224}hills
+Dialogue: 1,0:01:53.47,0:01:59.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Run {\k49}for {\k74}your {\k37}li{\k24}~{\k24}~{\k186}ves
+Dialogue: 1,0:01:59.07,0:02:04.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Run {\k74}to {\k74}the {\k211}hills
+Dialogue: 1,0:02:04.68,0:02:12.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Run {\k49}for {\k74}your {\k24}li{\k12}~{\k436}ves
+Dialogue: 1,0:02:42.05,0:02:49.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k137}Yeah!{\k137}~{\k124}~{\k249}~
+Dialogue: 1,0:02:53.27,0:02:58.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Run {\k74}to {\k74}the {\k199}hills
+Dialogue: 1,0:02:59.00,0:03:04.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Run {\k62}for {\k62}your {\k37}li{\k24}~{\k24}~{\k211}ves
+Dialogue: 1,0:03:04.48,0:03:09.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Run {\k62}to {\k74}the {\k186}hills
+Dialogue: 1,0:03:10.09,0:03:15.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Run {\k49}for {\k74}your {\k24}li{\k24}~{\k161}ves
+Dialogue: 1,0:03:15.57,0:03:20.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Run {\k74}to {\k62}the {\k199}hills
+Dialogue: 1,0:03:21.17,0:03:26.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Run {\k62}for {\k62}your {\k49}li{\k24}~{\k24}~{\k161}ves
+Dialogue: 1,0:03:26.78,0:03:32.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k74}Run {\k62}to {\k74}the {\k211}hills
+Dialogue: 1,0:03:32.64,0:03:42.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k112}Run {\k74}for {\k137}your {\k149}lives{\k124}~{\k274}~ {\k49}oh!

@@ -1,0 +1,92 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Ticket To The Moon
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.78,0:00:07.58,Default,,0,0,0,karaoke,{\k17}Re{\k26}mem{\k13}ber {\k21}the {\k17}good {\k39}old {\k34}nine{\k34}teen {\k34}eight{\k130}ies?
+Comment: 1,0:00:09.40,0:00:13.21,Default,,0,0,0,karaoke,{\k43}The {\k47}things {\k39}were {\k47}so {\k26}un{\k34}com{\k21}pli{\k34}cat{\k74}ed?
+Comment: 1,0:00:14.55,0:00:18.44,Default,,0,0,0,karaoke,{\k34}I {\k17}wish {\k30}I {\k26}could {\k34}go {\k34}back {\k47}there {\k26}a{\k126}gain
+Comment: 1,0:00:20.04,0:00:22.93,Default,,0,0,0,karaoke,{\k17}And {\k21}ev{\k26}ery{\k43}thing {\k21}could {\k8}be {\k26}the {\k30}same{\k82}~
+Comment: 1,0:00:23.62,0:00:27.12,Default,,0,0,0,karaoke,{\k34}I’ve {\k30}got {\k34}a {\k30}ti{\k47}cket {\k30}to {\k21}the {\k109}moon
+Comment: 1,0:00:28.37,0:00:33.26,Default,,0,0,0,karaoke,{\k21}I’ll {\k34}be {\k34}leav{\k91}ing {\k26}he{\k47}re {\k17}a{\k30}ny {\k47}day {\k126}soon
+Comment: 1,0:00:34.12,0:00:35.44,Default,,0,0,0,karaoke,{\k122}Yeah,
+Comment: 1,0:00:35.52,0:00:39.06,Default,,0,0,0,karaoke,{\k39}I’ve {\k17}got {\k21}a {\k30}ti{\k47}cket {\k34}to {\k21}the {\k130}moon
+Comment: 1,0:00:40.18,0:00:43.82,Default,,0,0,0,karaoke,{\k21}But {\k39}I’d {\k39}ra{\k34}ther {\k43}see {\k30}the {\k34}sun{\k109}rise
+Comment: 1,0:00:44.85,0:00:46.65,Default,,0,0,0,karaoke,{\k34}In {\k34}your {\k100}eyes.
+Comment: 1,0:00:47.77,0:00:50.79,Default,,0,0,0,karaoke,{\k17}Got {\k26}a {\k26}ti{\k47}cket {\k26}to {\k30}the {\k117}moon
+Comment: 1,0:00:52.13,0:00:57.12,Default,,0,0,0,karaoke,{\k21}I’ll {\k30}be {\k39}ris{\k78}ing {\k21}high {\k17}a{\k43}bove {\k17}the {\k43}earth {\k56}so {\k117}soon
+Comment: 1,0:00:57.80,0:01:03.22,Default,,0,0,0,karaoke,{\k21}And {\k21}the {\k47}tears {\k56}I {\k47}cry {\k13}might{\k26}~ {\k30}turn {\k34}in{\k26}to {\k30}the {\k69}rain{\k104}~
+Comment: 1,0:01:03.47,0:01:07.41,Default,,0,0,0,karaoke,{\k21}That {\k30}gen{\k21}tly {\k74}falls {\k26}u{\k34}pon {\k47}your {\k34}win{\k91}dow
+Comment: 1,0:01:08.44,0:01:10.50,Default,,0,0,0,karaoke,{\k30}You {\k30}nev{\k26}er {\k109}know.
+Comment: 1,0:01:11.67,0:01:17.57,Default,,0,0,0,karaoke,{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k357}moon
+Comment: 1,0:01:17.60,0:01:23.50,Default,,0,0,0,karaoke,{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k17}moon{\k17}~{\k322}~
+Comment: 1,0:01:23.48,0:01:30.60,Default,,0,0,0,karaoke,{\k39}Ti{\k39}cket {\k34}to {\k34}the {\k553}moon
+Comment: 1,0:01:52.96,0:01:55.55,Default,,0,0,0,karaoke,{\k69}Fly, {\k43}fly {\k21}through {\k13}a {\k21}trou{\k30}bled {\k47}sky
+Comment: 1,0:01:55.53,0:02:01.69,Default,,0,0,0,karaoke,{\k34}Up {\k30}to {\k34}a {\k26}new {\k56}world {\k39}shi{\k34}ning {\k39}bright, {\k21}oh, {\k21}oh{\k265}~
+Comment: 1,0:02:04.78,0:02:07.10,Default,,0,0,0,karaoke,{\k26}Fly{\k47}ing {\k39}high {\k17}a{\k91}bove
+Comment: 1,0:02:08.40,0:02:12.99,Default,,0,0,0,karaoke,{\k34}Soar{\k39}ing {\k39}mad{\k39}ly {\k34}through {\k39}the {\k34}mys{\k30}te{\k39}ries {\k26}that {\k91}come
+Comment: 1,0:02:14.33,0:02:18.96,Default,,0,0,0,karaoke,{\k34}Won{\k34}dering {\k39}sad{\k30}ly {\k61}if {\k17}the {\k8}ways{\k8}~{\k43}~ {\k21}that {\k39}led {\k30}me {\k82}here
+Comment: 1,0:02:19.95,0:02:23.98,Default,,0,0,0,karaoke,{\k26}Could {\k30}turn {\k17}a{\k69}round {\k26}and {\k39}I {\k39}will {\k26}see {\k21}you {\k95}there
+Comment: 1,0:02:25.36,0:02:27.07,Default,,0,0,0,karaoke,{\k34}Stan{\k39}ding {\k87}there
+Comment: 1,0:02:28.28,0:02:30.95,Default,,0,0,0,karaoke,{\k26}Ti{\k78}cket {\k13}to {\k26}the {\k113}moon
+Comment: 1,0:02:31.99,0:02:36.53,Default,,0,0,0,karaoke,{\k34}Flight {\k34}leaves {\k39}here {\k17}to{\k78}day {\k61}from {\k34}Sa{\k17}te{\k34}llite {\k91}Two
+Comment: 1,0:02:37.96,0:02:42.47,Default,,0,0,0,karaoke,{\k39}As {\k17}the {\k21}mi{\k47}nutes {\k34}go {\k30}by{\k30}~ {\k34}what {\k26}should {\k30}I {\k126}do?
+Comment: 1,0:02:43.41,0:02:47.74,Default,,0,0,0,karaoke,{\k34}I {\k34}paid {\k21}the {\k91}fare, {\k30}what {\k39}more {\k21}can {\k34}I {\k113}say
+Comment: 1,0:02:48.56,0:02:51.49,Default,,0,0,0,karaoke,{\k34}It’s {\k39}just {\k39}one {\k170}way
+Comment: 1,0:02:51.87,0:02:57.77,Default,,0,0,0,karaoke,{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k357}moon
+Comment: 1,0:02:57.80,0:03:03.66,Default,,0,0,0,karaoke,{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k17}moon{\k17}~{\k318}~
+Comment: 1,0:03:03.69,0:03:10.90,Default,,0,0,0,karaoke,{\k34}Ti{\k39}cket {\k34}to {\k39}the {\k562}moon
+Comment: 1,0:03:33.16,0:03:38.98,Default,,0,0,0,karaoke,{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k348}moon
+Comment: 1,0:03:39.01,0:03:44.95,Default,,0,0,0,karaoke,{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k17}moon{\k17}~{\k327}~
+Comment: 1,0:03:44.98,0:03:48.13,Default,,0,0,0,karaoke,{\k139}Ti{\k165}cket
+Comment: 1,0:03:50.82,0:03:56.77,Default,,0,0,0,karaoke,{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k17}moon{\k17}~{\k327}~
+Comment: 1,0:03:56.80,0:03:58.95,Default,,0,0,0,karaoke,{\k139}Ti{\k65}cket
+Dialogue: 1,0:00:02.88,0:00:07.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Re{\k26}mem{\k13}ber {\k21}the {\k17}good {\k39}old {\k34}nine{\k34}teen {\k34}eight{\k130}ies?
+Dialogue: 1,0:00:08.50,0:00:13.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}The {\k47}things {\k39}were {\k47}so {\k26}un{\k34}com{\k21}pli{\k34}cat{\k74}ed?
+Dialogue: 1,0:00:13.65,0:00:18.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k17}wish {\k30}I {\k26}could {\k34}go {\k34}back {\k47}there {\k26}a{\k126}gain
+Dialogue: 1,0:00:19.14,0:00:22.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k21}ev{\k26}ery{\k43}thing {\k21}could {\k8}be {\k26}the {\k30}same{\k82}~
+Dialogue: 1,0:00:22.72,0:00:27.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I’ve {\k30}got {\k34}a {\k30}ti{\k47}cket {\k30}to {\k21}the {\k109}moon
+Dialogue: 1,0:00:27.47,0:00:33.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’ll {\k34}be {\k34}leav{\k91}ing {\k26}he{\k47}re {\k17}a{\k30}ny {\k47}day {\k126}soon
+Dialogue: 1,0:00:33.22,0:00:35.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k122}Yeah,
+Dialogue: 1,0:00:34.62,0:00:39.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I’ve {\k17}got {\k21}a {\k30}ti{\k47}cket {\k34}to {\k21}the {\k130}moon
+Dialogue: 1,0:00:39.28,0:00:43.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k39}I’d {\k39}ra{\k34}ther {\k43}see {\k30}the {\k34}sun{\k109}rise
+Dialogue: 1,0:00:43.95,0:00:46.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}In {\k34}your {\k100}eyes.
+Dialogue: 1,0:00:46.87,0:00:50.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Got {\k26}a {\k26}ti{\k47}cket {\k26}to {\k30}the {\k117}moon
+Dialogue: 1,0:00:51.23,0:00:57.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’ll {\k30}be {\k39}ris{\k78}ing {\k21}high {\k17}a{\k43}bove {\k17}the {\k43}earth {\k56}so {\k117}soon
+Dialogue: 1,0:00:56.90,0:01:03.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}the {\k47}tears {\k56}I {\k47}cry {\k13}might{\k26}~ {\k30}turn {\k34}in{\k26}to {\k30}the {\k69}rain{\k104}~
+Dialogue: 1,0:01:02.57,0:01:07.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}That {\k30}gen{\k21}tly {\k74}falls {\k26}u{\k34}pon {\k47}your {\k34}win{\k91}dow
+Dialogue: 1,0:01:07.54,0:01:10.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}You {\k30}nev{\k26}er {\k109}know.
+Dialogue: 1,0:01:10.77,0:01:17.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k357}moon
+Dialogue: 1,0:01:16.70,0:01:23.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k17}moon{\k17}~{\k322}~
+Dialogue: 1,0:01:22.58,0:01:30.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Ti{\k39}cket {\k34}to {\k34}the {\k553}moon
+Dialogue: 1,0:01:52.06,0:01:55.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Fly, {\k43}fly {\k21}through {\k13}a {\k21}trou{\k30}bled {\k47}sky
+Dialogue: 1,0:01:54.63,0:02:01.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Up {\k30}to {\k34}a {\k26}new {\k56}world {\k39}shi{\k34}ning {\k39}bright, {\k21}oh, {\k21}oh{\k265}~
+Dialogue: 1,0:02:03.88,0:02:07.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Fly{\k47}ing {\k39}high {\k17}a{\k91}bove
+Dialogue: 1,0:02:07.50,0:02:12.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Soar{\k39}ing {\k39}mad{\k39}ly {\k34}through {\k39}the {\k34}mys{\k30}te{\k39}ries {\k26}that {\k91}come
+Dialogue: 1,0:02:13.43,0:02:18.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Won{\k34}dering {\k39}sad{\k30}ly {\k61}if {\k17}the {\k8}ways{\k8}~{\k43}~ {\k21}that {\k39}led {\k30}me {\k82}here
+Dialogue: 1,0:02:19.05,0:02:23.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Could {\k30}turn {\k17}a{\k69}round {\k26}and {\k39}I {\k39}will {\k26}see {\k21}you {\k95}there
+Dialogue: 1,0:02:24.46,0:02:27.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Stan{\k39}ding {\k87}there
+Dialogue: 1,0:02:27.38,0:02:30.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ti{\k78}cket {\k13}to {\k26}the {\k113}moon
+Dialogue: 1,0:02:31.09,0:02:36.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Flight {\k34}leaves {\k39}here {\k17}to{\k78}day {\k61}from {\k34}Sa{\k17}te{\k34}llite {\k91}Two
+Dialogue: 1,0:02:37.06,0:02:42.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}As {\k17}the {\k21}mi{\k47}nutes {\k34}go {\k30}by{\k30}~ {\k34}what {\k26}should {\k30}I {\k126}do?
+Dialogue: 1,0:02:42.51,0:02:47.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k34}paid {\k21}the {\k91}fare, {\k30}what {\k39}more {\k21}can {\k34}I {\k113}say
+Dialogue: 1,0:02:47.66,0:02:51.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}It’s {\k39}just {\k39}one {\k170}way
+Dialogue: 1,0:02:50.97,0:02:57.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k357}moon
+Dialogue: 1,0:02:56.90,0:03:03.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k17}moon{\k17}~{\k318}~
+Dialogue: 1,0:03:02.79,0:03:10.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ti{\k39}cket {\k34}to {\k39}the {\k562}moon
+Dialogue: 1,0:03:32.26,0:03:38.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k348}moon
+Dialogue: 1,0:03:38.11,0:03:44.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k17}moon{\k17}~{\k327}~
+Dialogue: 1,0:03:44.08,0:03:48.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k139}Ti{\k165}cket
+Dialogue: 1,0:03:49.92,0:03:56.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Ti{\k34}cket {\k78}to {\k39}the {\k17}moon{\k17}~{\k327}~
+Dialogue: 1,0:03:55.90,0:03:58.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k139}Ti{\k65}cket

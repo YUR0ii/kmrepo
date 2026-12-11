@@ -1,0 +1,66 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Fly Me To The Moon (In Other Words)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.90,0:00:10.77,Default,,0,0,0,karaoke,{\k18}Fly{\k36}~ {\k49}me {\k49}to {\k24}the {\k24}moon{\k73}~
+Comment: 1,0:00:10.85,0:00:15.39,Default,,0,0,0,karaoke,{\k12}Let{\k24}~ {\k12}me{\k36}~ {\k12}play{\k117}~ {\k18}a{\k18}mong{\k18}~ {\k30}the {\k24}stars{\k117}~
+Comment: 1,0:00:15.84,0:00:20.44,Default,,0,0,0,karaoke,{\k49}Let {\k55}me {\k49}see {\k49}what {\k61}spring {\k18}is {\k49}like {\k12}on{\k104}~
+Comment: 1,0:00:20.58,0:00:23.27,Default,,0,0,0,karaoke,{\k18}Ah {\k36}Ju{\k12}pi{\k30}ter {\k24}and {\k18}Mars{\k117}~
+Comment: 1,0:00:23.67,0:00:25.55,Default,,0,0,0,karaoke,{\k12}In {\k18}o{\k12}ther {\k135}words
+Comment: 1,0:00:26.62,0:00:30.48,Default,,0,0,0,karaoke,{\k18}Hold{\k80}~ {\k49}my {\k18}hand{\k209}~
+Comment: 1,0:00:31.67,0:00:33.68,Default,,0,0,0,karaoke,{\k18}In {\k12}o{\k18}ther {\k141}words
+Comment: 1,0:00:34.69,0:00:37.81,Default,,0,0,0,karaoke,{\k12}Ba{\k24}~{\k18}~{\k18}by{\k30}~ {\k49}kiss {\k12}me{\k135}~
+Comment: 1,0:00:39.87,0:00:44.71,Default,,0,0,0,karaoke,{\k18}Fill{\k30}~ {\k55}my {\k49}heart {\k30}with {\k18}song{\k49}~ {\k49}and {\k36}let {\k49}me {\k86}sing
+Comment: 1,0:00:44.73,0:00:46.93,Default,,0,0,0,karaoke,{\k30}For {\k12}ev{\k18}~{\k36}er {\k18}more{\k92}~
+Comment: 1,0:00:47.75,0:00:53.09,Default,,0,0,0,karaoke,{\k24}You{\k73}~ {\k12}are{\k30}~ {\k24}all {\k30}I {\k55}long {\k67}for {\k12}all{\k36}~ {\k12}I{\k36}~ {\k36}wor{\k67}ship
+Comment: 1,0:00:53.17,0:00:54.87,Default,,0,0,0,karaoke,{\k12}And{\k18}~ {\k18}a{\k24}dore{\k86}~
+Comment: 1,0:00:55.70,0:00:57.58,Default,,0,0,0,karaoke,{\k18}In {\k18}o{\k18}ther {\k123}words
+Comment: 1,0:00:58.41,0:01:01.96,Default,,0,0,0,karaoke,{\k18}Please{\k86}~ {\k24}be {\k18}true{\k18}~{\k178}~
+Comment: 1,0:01:03.77,0:01:06.02,Default,,0,0,0,karaoke,{\k24}In {\k12}o{\k18}ther {\k160}words
+Comment: 1,0:01:06.17,0:01:10.58,Default,,0,0,0,karaoke,{\k18}I{\k18}~{\k12}~{\k18}~{\k67}~ {\k30}love {\k264}you
+Comment: 1,0:01:44.24,0:01:47.17,Default,,0,0,0,karaoke,{\k55}Fill {\k49}my {\k43}heart {\k36}with {\k12}song{\k86}~
+Comment: 1,0:01:47.26,0:01:51.30,Default,,0,0,0,karaoke,{\k30}Let {\k49}me {\k49}sing {\k18}for{\k49}~ {\k12}ev{\k24}~{\k12}~{\k36}er {\k18}more{\k92}~
+Comment: 1,0:01:52.25,0:01:57.52,Default,,0,0,0,karaoke,{\k49}You {\k49}are {\k55}all {\k49}I {\k55}long {\k43}for {\k55}all {\k12}I{\k36}~ {\k49}wor{\k61}ship
+Comment: 1,0:01:57.61,0:01:59.74,Default,,0,0,0,karaoke,{\k24}And {\k24}a{\k12}dore{\k12}~{\k129}~
+Comment: 1,0:02:00.13,0:02:01.77,Default,,0,0,0,karaoke,{\k18}In {\k18}o{\k12}ther {\k104}words
+Comment: 1,0:02:02.91,0:02:11.32,Default,,0,0,0,karaoke,{\k43}Please{\k55}~ {\k30}be {\k412}true, {\k24}in {\k18}o{\k24}ther {\k221}words
+Comment: 1,0:02:12.33,0:02:16.00,Default,,0,0,0,karaoke,{\k12}In{\k18}~ {\k18}o{\k18}ther {\k289}words
+Comment: 1,0:02:16.95,0:02:21.49,Default,,0,0,0,karaoke,{\k18}I{\k147}~ {\k18}love{\k258}~
+Comment: 1,0:02:24.22,0:02:24.63,Default,,0,0,0,karaoke,{\k12}You{\k18}~
+Dialogue: 1,0:00:07.00,0:00:10.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Fly{\k36}~ {\k49}me {\k49}to {\k24}the {\k24}moon{\k73}~
+Dialogue: 1,0:00:09.95,0:00:15.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Let{\k24}~ {\k12}me{\k36}~ {\k12}play{\k117}~ {\k18}a{\k18}mong{\k18}~ {\k30}the {\k24}stars{\k117}~
+Dialogue: 1,0:00:14.94,0:00:20.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Let {\k55}me {\k49}see {\k49}what {\k61}spring {\k18}is {\k49}like {\k12}on{\k104}~
+Dialogue: 1,0:00:19.68,0:00:23.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ah {\k36}Ju{\k12}pi{\k30}ter {\k24}and {\k18}Mars{\k117}~
+Dialogue: 1,0:00:22.77,0:00:25.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}In {\k18}o{\k12}ther {\k135}words
+Dialogue: 1,0:00:25.72,0:00:30.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Hold{\k80}~ {\k49}my {\k18}hand{\k209}~
+Dialogue: 1,0:00:30.77,0:00:33.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k12}o{\k18}ther {\k141}words
+Dialogue: 1,0:00:33.79,0:00:37.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Ba{\k24}~{\k18}~{\k18}by{\k30}~ {\k49}kiss {\k12}me{\k135}~
+Dialogue: 1,0:00:38.97,0:00:44.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Fill{\k30}~ {\k55}my {\k49}heart {\k30}with {\k18}song{\k49}~ {\k49}and {\k36}let {\k49}me {\k86}sing
+Dialogue: 1,0:00:43.83,0:00:46.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}For {\k12}ev{\k18}~{\k36}er {\k18}more{\k92}~
+Dialogue: 1,0:00:46.85,0:00:53.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You{\k73}~ {\k12}are{\k30}~ {\k24}all {\k30}I {\k55}long {\k67}for {\k12}all{\k36}~ {\k12}I{\k36}~ {\k36}wor{\k67}ship
+Dialogue: 1,0:00:52.27,0:00:54.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And{\k18}~ {\k18}a{\k24}dore{\k86}~
+Dialogue: 1,0:00:54.80,0:00:57.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k18}o{\k18}ther {\k123}words
+Dialogue: 1,0:00:57.51,0:01:01.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Please{\k86}~ {\k24}be {\k18}true{\k18}~{\k178}~
+Dialogue: 1,0:01:02.87,0:01:06.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}In {\k12}o{\k18}ther {\k160}words
+Dialogue: 1,0:01:05.27,0:01:10.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I{\k18}~{\k12}~{\k18}~{\k67}~ {\k30}love {\k264}you
+Dialogue: 1,0:01:43.34,0:01:47.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Fill {\k49}my {\k43}heart {\k36}with {\k12}song{\k86}~
+Dialogue: 1,0:01:46.36,0:01:51.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Let {\k49}me {\k49}sing {\k18}for{\k49}~ {\k12}ev{\k24}~{\k12}~{\k36}er {\k18}more{\k92}~
+Dialogue: 1,0:01:51.35,0:01:57.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}You {\k49}are {\k55}all {\k49}I {\k55}long {\k43}for {\k55}all {\k12}I{\k36}~ {\k49}wor{\k61}ship
+Dialogue: 1,0:01:56.71,0:01:59.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}a{\k12}dore{\k12}~{\k129}~
+Dialogue: 1,0:01:59.23,0:02:01.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k18}o{\k12}ther {\k104}words
+Dialogue: 1,0:02:02.01,0:02:11.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Please{\k55}~ {\k30}be {\k412}true, {\k24}in {\k18}o{\k24}ther {\k221}words
+Dialogue: 1,0:02:11.43,0:02:16.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}In{\k18}~ {\k18}o{\k18}ther {\k289}words
+Dialogue: 1,0:02:16.05,0:02:21.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I{\k147}~ {\k18}love{\k258}~
+Dialogue: 1,0:02:23.32,0:02:24.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You{\k18}~

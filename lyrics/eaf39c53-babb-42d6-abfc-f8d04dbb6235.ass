@@ -1,0 +1,356 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Homecoming
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.14,0:00:17.51,Default,,0,0,0,karaoke,{\k18}My{\k63}~ {\k48}heart{\k56}~ {\k33}is {\k48}bea{\k30}tin’ {\k56}from {\k71}me
+Comment: 1,0:00:17.56,0:00:21.60,Default,,0,0,0,karaoke,{\k11}I{\k33}~ {\k37}am {\k52}stan{\k56}din’{\k26}~ {\k48}all {\k30}a{\k97}lone
+Comment: 1,0:00:21.80,0:00:23.66,Default,,0,0,0,karaoke,{\k33}Please{\k48}~ {\k93}call
+Comment: 1,0:00:24.01,0:00:26.14,Default,,0,0,0,karaoke,{\k15}Me{\k41}~{\k26}~ {\k52}on{\k67}ly
+Comment: 1,0:00:26.19,0:00:30.19,Default,,0,0,0,karaoke,{\k15}If{\k67}~ {\k48}you {\k52}are{\k30}~ {\k56}co{\k22}min’ {\k97}home
+Comment: 1,0:00:30.99,0:00:34.35,Default,,0,0,0,karaoke,{\k30}Waste {\k22}an{\k30}oth{\k52}er {\k15}year{\k37}~ {\k22}flies{\k30}~ {\k86}by
+Comment: 1,0:00:35.19,0:00:37.99,Default,,0,0,0,karaoke,{\k33}Waste {\k22}a {\k33}night {\k52}or {\k18}two{\k30}~{\k78}~
+Comment: 1,0:00:38.90,0:00:40.95,Default,,0,0,0,karaoke,{\k71}You {\k11}taught{\k45}~{\k67}~
+Comment: 1,0:00:40.96,0:00:42.07,Default,,0,0,0,karaoke,{\k18}Me{\k82}~
+Comment: 1,0:00:42.05,0:00:46.16,Default,,0,0,0,karaoke,{\k15}How{\k37}~ {\k22}to{\k26}~ {\k15}live{\k15}~{\k270}~
+Comment: 1,0:01:02.07,0:01:03.49,Default,,0,0,0,karaoke,{\k26}In {\k30}the {\k75}streets
+Comment: 1,0:01:04.06,0:01:05.47,Default,,0,0,0,karaoke,{\k18}Of{\k30}~ {\k82}shame
+Comment: 1,0:01:06.01,0:01:09.86,Default,,0,0,0,karaoke,{\k26}Where {\k22}you’ve {\k52}lost {\k45}your {\k41}dreams {\k30}in {\k30}the {\k33}rain{\k11}~{\k82}~
+Comment: 1,0:01:09.91,0:01:11.36,Default,,0,0,0,karaoke,{\k26}There’s {\k26}no {\k82}signs
+Comment: 1,0:01:11.90,0:01:13.24,Default,,0,0,0,karaoke,{\k15}Of{\k33}~ {\k75}hope
+Comment: 1,0:01:13.55,0:01:15.71,Default,,0,0,0,karaoke,{\k26}The {\k26}stems {\k26}and {\k48}seeds {\k22}of {\k30}the {\k26}last
+Comment: 1,0:01:15.69,0:01:17.66,Default,,0,0,0,karaoke,{\k30}Of {\k30}the {\k30}dope{\k18}~{\k78}~
+Comment: 1,0:01:17.71,0:01:19.12,Default,,0,0,0,karaoke,{\k26}There’s {\k22}a {\k82}glow
+Comment: 1,0:01:19.66,0:01:21.04,Default,,0,0,0,karaoke,{\k15}Of{\k37}~ {\k75}light
+Comment: 1,0:01:21.39,0:01:25.50,Default,,0,0,0,karaoke,{\k26}The {\k22}Saint{\k26}~ {\k15}Jim{\k33}my {\k22}is {\k26}the {\k33}spark {\k37}in {\k26}the {\k37}night{\k11}~{\k82}~
+Comment: 1,0:01:25.55,0:01:26.85,Default,,0,0,0,karaoke,{\k22}Bea{\k26}ring {\k71}gifts
+Comment: 1,0:01:27.50,0:01:28.80,Default,,0,0,0,karaoke,{\k15}And{\k33}~ {\k71}trust
+Comment: 1,0:01:29.19,0:01:33.11,Default,,0,0,0,karaoke,{\k22}A {\k30}fix{\k11}ture{\k11}~ {\k48}in {\k48}the {\k33}ci{\k33}ty {\k26}of {\k45}lust{\k11}~{\k60}~
+Comment: 1,0:01:33.35,0:01:34.91,Default,,0,0,0,karaoke,{\k26}What {\k26}the {\k18}hell’s{\k75}~
+Comment: 1,0:01:35.26,0:01:36.71,Default,,0,0,0,karaoke,{\k26}Your{\k26}~ {\k82}name?
+Comment: 1,0:01:37.21,0:01:38.74,Default,,0,0,0,karaoke,{\k26}What’s {\k26}your {\k52}plea{\k37}sure?
+Comment: 1,0:01:38.71,0:01:40.65,Default,,0,0,0,karaoke,{\k33}What {\k33}is {\k11}your{\k22}~ {\k82}pain?
+Comment: 1,0:01:41.19,0:01:42.60,Default,,0,0,0,karaoke,{\k22}Do {\k26}you {\k11}dream{\k71}~
+Comment: 1,0:01:43.10,0:01:44.40,Default,,0,0,0,karaoke,{\k30}Too{\k18}~ {\k71}much?
+Comment: 1,0:01:45.09,0:01:50.40,Default,,0,0,0,karaoke,{\k22}Do {\k22}you {\k48}think {\k26}what {\k26}you {\k33}need {\k33}is {\k26}a {\k37}crutch{\k15}~{\k228}~?
+Comment: 1,0:01:56.75,0:01:58.20,Default,,0,0,0,karaoke,{\k22}In {\k26}the {\k86}crowd
+Comment: 1,0:01:58.74,0:02:00.11,Default,,0,0,0,karaoke,{\k11}Of{\k33}~ {\k82}pain
+Comment: 1,0:02:00.42,0:02:04.31,Default,,0,0,0,karaoke,{\k22}Saint {\k15}Jim{\k33}my {\k52}comes {\k45}with{\k37}out {\k37}a{\k26}ny {\k30}shame{\k15}~{\k63}~
+Comment: 1,0:02:04.32,0:02:05.81,Default,,0,0,0,karaoke,{\k26}He {\k22}says {\k22}we’re {\k48}fucked {\k18}up
+Comment: 1,0:02:05.79,0:02:07.91,Default,,0,0,0,karaoke,{\k22}But {\k37}we’re {\k33}not {\k26}the {\k82}same
+Comment: 1,0:02:08.22,0:02:09.94,Default,,0,0,0,karaoke,{\k26}And {\k26}Mom {\k22}and {\k45}Dad {\k26}are {\k15}the
+Comment: 1,0:02:09.91,0:02:12.34,Default,,0,0,0,karaoke,{\k37}Ones {\k33}you {\k30}can {\k37}blame{\k11}~{\k82}~
+Comment: 1,0:02:12.39,0:02:13.80,Default,,0,0,0,karaoke,{\k22}Jim{\k26}my {\k15}died{\k67}~
+Comment: 1,0:02:14.34,0:02:15.71,Default,,0,0,0,karaoke,{\k26}To{\k22}~{\k78}day
+Comment: 1,0:02:16.06,0:02:19.57,Default,,0,0,0,karaoke,{\k22}He {\k22}blew {\k26}his {\k48}brains {\k48}out {\k37}in{\k26}to {\k11}the{\k22}~ {\k75}bay
+Comment: 1,0:02:20.15,0:02:21.64,Default,,0,0,0,karaoke,{\k26}In {\k26}the {\k15}state{\k71}~
+Comment: 1,0:02:22.10,0:02:23.55,Default,,0,0,0,karaoke,{\k33}Of{\k15}~ {\k86}mind
+Comment: 1,0:02:24.05,0:02:29.59,Default,,0,0,0,karaoke,{\k30}It’s {\k11}my{\k11}~ {\k48}own {\k26}pri{\k18}vate {\k37}su{\k30}~{\k30}i{\k41}cide{\k11}~{\k247}~
+Comment: 1,0:02:35.90,0:02:37.80,Default,,0,0,0,karaoke,{\k26}Well {\k26}no{\k22}bo{\k22}dy {\k82}cares
+Comment: 1,0:02:37.81,0:02:39.67,Default,,0,0,0,karaoke,{\k26}Well {\k22}no{\k22}bo{\k22}dy {\k82}cares
+Comment: 1,0:02:39.72,0:02:41.59,Default,,0,0,0,karaoke,{\k26}Does {\k26}a{\k22}ny{\k22}one {\k78}care
+Comment: 1,0:02:41.64,0:02:43.50,Default,,0,0,0,karaoke,{\k26}If {\k26}no{\k22}bo{\k26}dy {\k75}cares?
+Comment: 1,0:02:43.55,0:02:45.45,Default,,0,0,0,karaoke,{\k26}Well {\k26}no{\k22}bo{\k26}dy {\k78}cares
+Comment: 1,0:02:45.46,0:02:47.40,Default,,0,0,0,karaoke,{\k26}Well {\k26}no{\k26}bo{\k22}dy {\k82}cares
+Comment: 1,0:02:47.41,0:02:49.27,Default,,0,0,0,karaoke,{\k26}Does {\k26}a{\k18}ny{\k26}one {\k78}care
+Comment: 1,0:02:49.29,0:02:51.30,Default,,0,0,0,karaoke,{\k30}If {\k26}no{\k22}bo{\k22}dy {\k90}cares?
+Comment: 1,0:02:51.50,0:02:55.20,Default,,0,0,0,karaoke,{\k26}Je{\k22}sus{\k45}~ {\k26}fil{\k22}lin’ {\k41}out {\k26}pa{\k45}per{\k15}work{\k30}~ {\k60}now
+Comment: 1,0:02:55.21,0:02:58.31,Default,,0,0,0,karaoke,{\k26}At {\k22}the {\k41}fa{\k26}ci{\k26}li{\k41}ty {\k30}on {\k41}East {\k15}Twelfth{\k30}~
+Comment: 1,0:02:58.29,0:02:58.91,Default,,0,0,0,karaoke,{\k52}Street
+Comment: 1,0:02:58.92,0:03:02.62,Default,,0,0,0,karaoke,{\k45}He’s {\k45}not {\k30}lis{\k22}ten{\k41}ing {\k26}to {\k48}a {\k11}word{\k30}~ {\k60}now
+Comment: 1,0:03:02.64,0:03:06.37,Default,,0,0,0,karaoke,{\k45}He’s {\k22}in {\k22}his {\k48}own {\k26}world {\k18}and {\k30}he’s {\k48}day{\k15}drea{\k26}~{\k60}ming
+Comment: 1,0:03:06.39,0:03:09.86,Default,,0,0,0,karaoke,{\k48}He’d {\k22}ra{\k22}ther {\k45}be {\k15}do{\k30}in’ {\k22}some{\k45}thin’ {\k18}else{\k26}~ {\k41}now
+Comment: 1,0:03:09.84,0:03:11.96,Default,,0,0,0,karaoke,{\k26}Like {\k18}ci{\k26}ga{\k26}rettes {\k22}and {\k26}cof{\k18}fee {\k22}with {\k15}the
+Comment: 1,0:03:11.94,0:03:13.61,Default,,0,0,0,karaoke,{\k26}Un{\k45}der{\k15}bel{\k30}~{\k41}ly
+Comment: 1,0:03:13.59,0:03:17.32,Default,,0,0,0,karaoke,{\k22}His {\k41}life’s {\k30}on {\k18}the {\k48}line {\k18}with {\k26}an{\k22}xi{\k52}e{\k11}ty{\k33}~ {\k37}now
+Comment: 1,0:03:17.30,0:03:21.97,Default,,0,0,0,karaoke,{\k26}And {\k11}she{\k33}~ {\k26}had {\k18}e{\k48}nough {\k45}and {\k18}he {\k48}had {\k11}plen{\k37}~{\k131}ty
+Comment: 1,0:03:23.15,0:03:25.84,Default,,0,0,0,karaoke,{\k22}Some{\k11}bo{\k15}dy {\k18}get {\k22}me {\k26}out {\k22}of {\k120}here
+Comment: 1,0:03:26.82,0:03:29.59,Default,,0,0,0,karaoke,{\k11}A{\k11}ny{\k11}bo{\k15}dy {\k18}get {\k26}me {\k22}out {\k26}of {\k123}here
+Comment: 1,0:03:30.57,0:03:33.30,Default,,0,0,0,karaoke,{\k18}Some{\k11}bo{\k15}dy {\k22}get {\k26}me {\k22}out {\k22}of {\k123}here
+Comment: 1,0:03:34.29,0:03:36.45,Default,,0,0,0,karaoke,{\k22}Get {\k7}me {\k15}the {\k22}fuck {\k22}right {\k26}out {\k22}of {\k67}here
+Comment: 1,0:03:36.84,0:03:38.40,Default,,0,0,0,karaoke,{\k26}So {\k26}far {\k11}a{\k82}way
+Comment: 1,0:03:38.60,0:03:40.39,Default,,0,0,0,karaoke,{\k26}I {\k15}don’t {\k15}wan{\k22}na {\k90}stay
+Comment: 1,0:03:40.66,0:03:43.99,Default,,0,0,0,karaoke,{\k11}Get {\k11}me {\k18}out{\k11}ta {\k30}here {\k26}right {\k11}now{\k101}~{\k101}~
+Comment: 1,0:03:44.34,0:03:46.16,Default,,0,0,0,karaoke,{\k11}I {\k22}just {\k15}wan{\k11}na {\k22}be {\k90}free
+Comment: 1,0:03:46.17,0:03:48.11,Default,,0,0,0,karaoke,{\k18}Is {\k7}there {\k15}a {\k26}pos{\k11}si{\k22}bi{\k15}li{\k67}ty?
+Comment: 1,0:03:48.27,0:03:51.30,Default,,0,0,0,karaoke,{\k15}Get {\k7}me {\k22}out{\k11}ta {\k26}here {\k30}right {\k15}now{\k97}~{\k67}~
+Comment: 1,0:03:51.27,0:03:53.21,Default,,0,0,0,karaoke,{\k11}Ow{\k86}~{\k86}~
+Comment: 1,0:03:53.22,0:03:55.05,Default,,0,0,0,karaoke,{\k11}Ow{\k82}~{\k78}~
+Comment: 1,0:03:55.06,0:03:57.00,Default,,0,0,0,karaoke,{\k15}Ow{\k82}~{\k86}~
+Comment: 1,0:03:57.01,0:04:00.11,Default,,0,0,0,karaoke,{\k11}Ow{\k86}~{\k60}~ {\k142}right!
+Comment: 1,0:04:02.90,0:04:07.39,Default,,0,0,0,karaoke,{\k26}This {\k48}life{\k48}like {\k48}dream {\k30}ain’t {\k11}for {\k225}me
+Comment: 1,0:04:19.21,0:04:22.57,Default,,0,0,0,karaoke,{\k78}I {\k60}fell {\k30}a{\k82}sleep {\k75}while
+Comment: 1,0:04:22.62,0:04:25.24,Default,,0,0,0,karaoke,{\k52}Wat{\k30}ching {\k56}Spike {\k30}T{\k82}V
+Comment: 1,0:04:25.21,0:04:26.81,Default,,0,0,0,karaoke,{\k41}Af{\k30}ter {\k78}ten
+Comment: 1,0:04:26.79,0:04:31.72,Default,,0,0,0,karaoke,{\k56}Cups {\k30}of {\k52}cof{\k30}fee {\k48}and {\k33}you’re {\k75}still {\k78}not {\k78}here
+Comment: 1,0:04:32.60,0:04:35.85,Default,,0,0,0,karaoke,{\k52}Drea{\k30}min’ {\k48}of {\k30}a {\k82}song {\k71}but
+Comment: 1,0:04:35.90,0:04:38.29,Default,,0,0,0,karaoke,{\k48}Some{\k30}thin’ {\k75}went {\k75}wrong
+Comment: 1,0:04:38.26,0:04:39.94,Default,,0,0,0,karaoke,{\k52}And {\k37}you {\k67}can’t
+Comment: 1,0:04:39.99,0:04:43.95,Default,,0,0,0,karaoke,{\k75}Tell {\k52}a{\k30}ny{\k48}one {\k33}’cause {\k75}no {\k71}one’s
+Comment: 1,0:04:43.96,0:04:44.77,Default,,0,0,0,karaoke,{\k71}Here
+Comment: 1,0:04:45.57,0:04:48.15,Default,,0,0,0,karaoke,{\k52}Left {\k26}me {\k56}here {\k37}a{\k75}lone
+Comment: 1,0:04:48.31,0:04:51.34,Default,,0,0,0,karaoke,{\k22}And {\k33}I {\k52}should{\k30}a {\k82}stayed {\k71}home
+Comment: 1,0:04:51.31,0:04:52.95,Default,,0,0,0,karaoke,{\k48}Af{\k33}ter {\k71}ten
+Comment: 1,0:04:52.96,0:04:55.39,Default,,0,0,0,karaoke,{\k52}Cups {\k30}of {\k48}cof{\k26}fee {\k75}I’m
+Comment: 1,0:04:55.40,0:04:58.46,Default,,0,0,0,karaoke,{\k52}Thin{\k243}kin’
+Comment: 1,0:04:58.74,0:05:01.91,Default,,0,0,0,karaoke,{\k71}No{\k56}bo{\k30}dy {\k82}likes {\k67}you
+Comment: 1,0:05:01.96,0:05:04.80,Default,,0,0,0,karaoke,{\k75}E{\k48}very{\k26}one {\k86}left {\k37}you
+Comment: 1,0:05:04.77,0:05:08.29,Default,,0,0,0,karaoke,{\k33}They’re {\k78}all {\k52}out {\k30}with{\k82}out {\k63}you
+Comment: 1,0:05:08.34,0:05:10.76,Default,,0,0,0,karaoke,{\k71}Ha{\k82}vin’ {\k78}fun
+Comment: 1,0:05:11.49,0:05:14.66,Default,,0,0,0,karaoke,{\k82}E{\k48}very{\k26}one {\k82}left {\k67}you
+Comment: 1,0:05:14.71,0:05:17.62,Default,,0,0,0,karaoke,{\k78}No{\k56}bo{\k22}dy {\k82}likes {\k41}you
+Comment: 1,0:05:17.60,0:05:21.11,Default,,0,0,0,karaoke,{\k33}They’re {\k78}all {\k52}out {\k26}with{\k82}out {\k67}you
+Comment: 1,0:05:21.16,0:05:23.74,Default,,0,0,0,karaoke,{\k75}Ha{\k78}vin’ {\k41}fun{\k52}~
+Comment: 1,0:05:23.79,0:05:25.72,Default,,0,0,0,karaoke,{\k30}Where’d {\k22}you {\k131}go?
+Comment: 1,0:05:28.40,0:05:31.01,Default,,0,0,0,karaoke,{\k251}Jeez
+Comment: 1,0:05:33.76,0:05:34.87,Default,,0,0,0,karaoke,{\k101}Huh
+Comment: 1,0:05:34.92,0:05:37.12,Default,,0,0,0,karaoke,{\k15}I {\k18}got {\k18}a {\k18}rock {\k15}and {\k15}roll {\k108}band
+Comment: 1,0:05:37.55,0:05:39.94,Default,,0,0,0,karaoke,{\k15}I {\k18}got {\k15}a {\k18}rock {\k18}and {\k15}roll {\k15}life{\k22}~{\k90}~
+Comment: 1,0:05:40.21,0:05:42.90,Default,,0,0,0,karaoke,{\k15}I {\k15}got {\k15}a {\k18}rock {\k18}and {\k33}roll {\k45}girl{\k97}friend
+Comment: 1,0:05:42.95,0:05:45.34,Default,,0,0,0,karaoke,{\k15}And {\k15}an{\k18}o{\k15}ther {\k37}ex-{\k11}wife{\k30}~{\k86}~
+Comment: 1,0:05:45.39,0:05:47.47,Default,,0,0,0,karaoke,{\k18}I {\k11}got {\k22}a {\k18}rock {\k15}and {\k18}roll {\k93}house
+Comment: 1,0:05:48.01,0:05:50.36,Default,,0,0,0,karaoke,{\k22}I {\k11}got {\k22}a {\k15}rock {\k15}and {\k18}roll {\k18}car{\k22}~{\k78}~
+Comment: 1,0:05:50.64,0:05:52.65,Default,,0,0,0,karaoke,{\k22}I {\k15}play {\k30}the {\k18}out {\k15}the {\k90}drums
+Comment: 1,0:05:53.26,0:05:55.54,Default,,0,0,0,karaoke,{\k15}And {\k15}I {\k15}can {\k22}play {\k11}the {\k18}gui{\k15}tar{\k26}~{\k78}~
+Comment: 1,0:05:55.89,0:05:57.94,Default,,0,0,0,karaoke,{\k15}I {\k15}got {\k18}a {\k15}kid {\k18}in {\k18}New {\k93}York
+Comment: 1,0:05:58.55,0:06:00.90,Default,,0,0,0,karaoke,{\k15}I {\k15}got {\k18}a {\k15}kid {\k18}in {\k15}the {\k15}Bay{\k22}~{\k90}~
+Comment: 1,0:06:01.17,0:06:03.19,Default,,0,0,0,karaoke,{\k18}I {\k15}ha{\k15}ven’t {\k33}drank {\k22}or {\k26}smoked {\k33}no{\k26}thin’
+Comment: 1,0:06:03.16,0:06:05.29,Default,,0,0,0,karaoke,{\k26}In {\k18}o{\k30}~{\k18}ver {\k33}twen{\k18}ty-{\k33}two {\k22}days
+Comment: 1,0:06:05.26,0:06:06.86,Default,,0,0,0,karaoke,{\k15}So {\k18}get {\k15}off {\k15}of {\k18}my {\k67}case
+Comment: 1,0:06:06.87,0:06:08.21,Default,,0,0,0,karaoke,{\k18}Off {\k15}of {\k18}my {\k71}case
+Comment: 1,0:06:08.90,0:06:12.60,Default,,0,0,0,karaoke,{\k48}Off {\k45}of {\k37}my {\k228}case
+Comment: 1,0:06:15.35,0:06:17.66,Default,,0,0,0,karaoke,{\k221}Hey!
+Comment: 1,0:06:23.22,0:06:26.06,Default,,0,0,0,karaoke,{\k18}Here {\k18}they {\k41}come {\k26}mar{\k15}chin’ {\k11}down{\k26}~ {\k15}the{\k26}~ {\k75}street
+Comment: 1,0:06:26.34,0:06:29.51,Default,,0,0,0,karaoke,{\k26}Like {\k15}a {\k26}des{\k15}pe{\k22}ra{\k15}tion {\k15}mur{\k15}~{\k15}mur {\k18}of {\k15}a {\k41}heart{\k67}beat
+Comment: 1,0:06:29.52,0:06:32.21,Default,,0,0,0,karaoke,{\k22}Co{\k15}min’ {\k41}back {\k22}from {\k15}the {\k11}edge{\k26}~ {\k11}of{\k26}~ {\k67}town
+Comment: 1,0:06:32.22,0:06:34.42,Default,,0,0,0,karaoke,{\k26}Un{\k37}der{\k37}neath {\k15}their{\k26}~ {\k67}feet
+Comment: 1,0:06:35.56,0:06:38.70,Default,,0,0,0,karaoke,{\k22}The {\k22}time {\k15}has {\k37}come {\k26}and {\k15}it’s {\k15}go{\k15}~{\k11}in’ {\k18}no{\k18}~{\k86}where
+Comment: 1,0:06:38.75,0:06:41.89,Default,,0,0,0,karaoke,{\k15}No{\k26}bo{\k18}dy {\k18}e{\k18}ver {\k18}said {\k15}that {\k41}life {\k15}was{\k26}~ {\k37}fair {\k52}now
+Comment: 1,0:06:41.86,0:06:42.86,Default,,0,0,0,karaoke,{\k22}Go-{\k18}karts {\k18}and {\k18}guns {\k11}are
+Comment: 1,0:06:42.84,0:06:44.77,Default,,0,0,0,karaoke,{\k26}Trea{\k11}sures {\k15}they{\k26}~ {\k11}will{\k30}~ {\k63}bear
+Comment: 1,0:06:44.79,0:06:46.95,Default,,0,0,0,karaoke,{\k26}In {\k37}the {\k33}sum{\k15}mer{\k26}~ {\k67}heat
+Comment: 1,0:06:48.27,0:06:50.70,Default,,0,0,0,karaoke,{\k41}The {\k45}world {\k22}is {\k11}spin{\k26}~{\k11}nin’{\k30}~ {\k45}’round
+Comment: 1,0:06:50.67,0:06:53.81,Default,,0,0,0,karaoke,{\k22}And{\k18}~ {\k37}’round {\k41}out {\k33}of {\k26}con{\k7}trol{\k30}~ {\k15}a{\k71}gain
+Comment: 1,0:06:54.57,0:06:57.37,Default,,0,0,0,karaoke,{\k41}The {\k22}Se{\k18}ven-{\k22}E{\k11}le{\k26}~{\k15}ven{\k30}~ {\k48}to {\k33}the
+Comment: 1,0:06:57.35,0:06:59.81,Default,,0,0,0,karaoke,{\k33}Fear {\k26}of {\k33}brea{\k45}kin’{\k18}~ {\k78}down
+Comment: 1,0:07:00.27,0:07:03.41,Default,,0,0,0,karaoke,{\k18}So {\k37}send {\k41}my {\k30}love {\k30}a {\k15}let{\k26}~{\k11}ter{\k30}~{\k63}bomb
+Comment: 1,0:07:03.42,0:07:06.41,Default,,0,0,0,karaoke,{\k18}And {\k41}vi{\k37}sit {\k22}me {\k33}in {\k48}Hell{\k15}~{\k71}~
+Comment: 1,0:07:06.72,0:07:12.00,Default,,0,0,0,karaoke,{\k82}We’re {\k56}the{\k18}~ {\k75}ones {\k52}go{\k232}in’
+Comment: 1,0:07:18.76,0:07:20.74,Default,,0,0,0,karaoke,{\k15}Home{\k172}~
+Comment: 1,0:07:22.10,0:07:27.11,Default,,0,0,0,karaoke,{\k37}We’re {\k37}co{\k33}min’ {\k18}home{\k176}~ {\k26}a{\k161}gain
+Comment: 1,0:07:27.61,0:07:29.66,Default,,0,0,0,karaoke,{\k15}Home{\k180}~
+Comment: 1,0:07:30.91,0:07:36.04,Default,,0,0,0,karaoke,{\k33}We’re {\k45}co{\k26}min’ {\k18}home{\k176}~ {\k30}a{\k172}gain
+Comment: 1,0:07:37.14,0:07:39.41,Default,,0,0,0,karaoke,{\k33}I {\k30}star{\k30}ted {\k18}fu{\k30}ckin’ {\k33}run{\k18}nin’ {\k22}as
+Comment: 1,0:07:39.39,0:07:43.69,Default,,0,0,0,karaoke,{\k60}Soon {\k30}as {\k52}my {\k33}feet {\k45}touched {\k52}ground{\k15}~{\k131}~
+Comment: 1,0:07:46.10,0:07:48.79,Default,,0,0,0,karaoke,{\k22}We’re {\k37}back {\k45}in {\k26}the {\k41}bar{\k18}ri{\k22}~{\k45}o
+Comment: 1,0:07:48.76,0:07:50.44,Default,,0,0,0,karaoke,{\k56}And {\k30}to {\k71}you
+Comment: 1,0:07:50.41,0:07:51.52,Default,,0,0,0,karaoke,{\k33}And {\k67}me
+Comment: 1,0:07:51.50,0:07:53.51,Default,,0,0,0,karaoke,{\k37}That’s {\k18}Jin{\k26}~{\k26}gle{\k37}~{\k45}town
+Comment: 1,0:07:53.49,0:07:55.99,Default,,0,0,0,karaoke,{\k52}That’s {\k18}home{\k168}~
+Comment: 1,0:07:57.35,0:08:00.34,Default,,0,0,0,karaoke,{\k30}We’re {\k45}co{\k33}min’ {\k11}home{\k168}~
+Comment: 1,0:08:00.35,0:08:02.36,Default,,0,0,0,karaoke,{\k26}A{\k165}gain
+Comment: 1,0:08:02.86,0:08:04.95,Default,,0,0,0,karaoke,{\k11}Home{\k187}~
+Comment: 1,0:08:06.16,0:08:09.22,Default,,0,0,0,karaoke,{\k30}We’re {\k15}co{\k33}~{\k30}min’ {\k15}home{\k172}~
+Comment: 1,0:08:09.20,0:08:11.25,Default,,0,0,0,karaoke,{\k26}A{\k168}gain
+Comment: 1,0:08:11.67,0:08:13.80,Default,,0,0,0,karaoke,{\k15}Home{\k187}~
+Comment: 1,0:08:14.94,0:08:18.00,Default,,0,0,0,karaoke,{\k30}We’re {\k18}co{\k30}~{\k26}min’ {\k22}home{\k168}~
+Comment: 1,0:08:18.01,0:08:20.10,Default,,0,0,0,karaoke,{\k22}A{\k176}gain
+Comment: 1,0:08:20.49,0:08:22.65,Default,,0,0,0,karaoke,{\k15}Home{\k191}~
+Comment: 1,0:08:23.79,0:08:26.85,Default,,0,0,0,karaoke,{\k30}We’re {\k15}co{\k30}~{\k30}min’ {\k18}home{\k172}~
+Comment: 1,0:08:26.82,0:08:28.87,Default,,0,0,0,karaoke,{\k22}A{\k172}gain
+Comment: 1,0:08:29.22,0:08:31.27,Default,,0,0,0,karaoke,{\k15}Home{\k180}~
+Comment: 1,0:08:32.34,0:08:35.21,Default,,0,0,0,karaoke,{\k33}We’re {\k15}co{\k33}~{\k22}min’ {\k15}home{\k157}~
+Comment: 1,0:08:35.19,0:08:37.01,Default,,0,0,0,karaoke,{\k22}A{\k150}gain
+Comment: 1,0:08:37.40,0:08:40.20,Default,,0,0,0,karaoke,{\k18}Home{\k33}~{\k33}~{\k22}~ {\k30}oh{\k18}~{\k22}~ {\k90}oh
+Comment: 1,0:08:40.47,0:08:43.27,Default,,0,0,0,karaoke,{\k30}We’re {\k41}co{\k26}min’ {\k15}home{\k157}~
+Comment: 1,0:08:43.25,0:08:45.15,Default,,0,0,0,karaoke,{\k22}A{\k157}gain
+Comment: 1,0:08:45.50,0:08:47.47,Default,,0,0,0,karaoke,{\k11}Home{\k176}~
+Comment: 1,0:08:48.42,0:08:51.15,Default,,0,0,0,karaoke,{\k30}We’re {\k11}co{\k30}~{\k30}min’ {\k18}home{\k142}~
+Comment: 1,0:08:51.16,0:08:53.10,Default,,0,0,0,karaoke,{\k18}A{\k165}gain
+Comment: 1,0:08:53.30,0:08:54.86,Default,,0,0,0,karaoke,{\k22}Home{\k123}~
+Comment: 1,0:08:56.30,0:09:02.66,Default,,0,0,0,karaoke,{\k26}We’re {\k41}co{\k26}min’ {\k26}home{\k150}~ {\k26}a{\k330}gain
+Comment: 1,0:09:02.82,0:09:05.96,Default,,0,0,0,karaoke,{\k67}No{\k56}bo{\k30}dy {\k82}likes {\k67}you
+Comment: 1,0:09:05.97,0:09:08.89,Default,,0,0,0,karaoke,{\k78}E{\k48}very{\k30}one {\k82}left {\k41}you
+Comment: 1,0:09:08.86,0:09:12.34,Default,,0,0,0,karaoke,{\k33}They’re {\k75}all {\k52}out {\k33}with{\k78}out {\k63}you
+Comment: 1,0:09:12.35,0:09:14.40,Default,,0,0,0,karaoke,{\k78}Ha{\k75}vin’ {\k41}fun
+Dialogue: 1,0:00:12.24,0:00:17.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}My{\k63}~ {\k48}heart{\k56}~ {\k33}is {\k48}bea{\k30}tin’ {\k56}from {\k71}me
+Dialogue: 1,0:00:16.66,0:00:21.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k33}~ {\k37}am {\k52}stan{\k56}din’{\k26}~ {\k48}all {\k30}a{\k97}lone
+Dialogue: 1,0:00:20.90,0:00:23.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Please{\k48}~ {\k93}call
+Dialogue: 1,0:00:23.11,0:00:26.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Me{\k41}~{\k26}~ {\k52}on{\k67}ly
+Dialogue: 1,0:00:25.29,0:00:30.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}If{\k67}~ {\k48}you {\k52}are{\k30}~ {\k56}co{\k22}min’ {\k97}home
+Dialogue: 1,0:00:30.09,0:00:34.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Waste {\k22}an{\k30}oth{\k52}er {\k15}year{\k37}~ {\k22}flies{\k30}~ {\k86}by
+Dialogue: 1,0:00:34.29,0:00:37.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Waste {\k22}a {\k33}night {\k52}or {\k18}two{\k30}~{\k78}~
+Dialogue: 1,0:00:38.00,0:00:40.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}You {\k11}taught{\k45}~{\k67}~
+Dialogue: 1,0:00:40.06,0:00:42.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Me{\k82}~
+Dialogue: 1,0:00:41.15,0:00:46.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}How{\k37}~ {\k22}to{\k26}~ {\k15}live{\k15}~{\k270}~
+Dialogue: 1,0:01:01.17,0:01:03.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}In {\k30}the {\k75}streets
+Dialogue: 1,0:01:03.16,0:01:05.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Of{\k30}~ {\k82}shame
+Dialogue: 1,0:01:05.11,0:01:09.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Where {\k22}you’ve {\k52}lost {\k45}your {\k41}dreams {\k30}in {\k30}the {\k33}rain{\k11}~{\k82}~
+Dialogue: 1,0:01:09.01,0:01:11.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}There’s {\k26}no {\k82}signs
+Dialogue: 1,0:01:11.00,0:01:13.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Of{\k33}~ {\k75}hope
+Dialogue: 1,0:01:12.65,0:01:15.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k26}stems {\k26}and {\k48}seeds {\k22}of {\k30}the {\k26}last
+Dialogue: 1,0:01:14.79,0:01:17.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Of {\k30}the {\k30}dope{\k18}~{\k78}~
+Dialogue: 1,0:01:16.81,0:01:19.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}There’s {\k22}a {\k82}glow
+Dialogue: 1,0:01:18.76,0:01:21.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Of{\k37}~ {\k75}light
+Dialogue: 1,0:01:20.49,0:01:25.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k22}Saint{\k26}~ {\k15}Jim{\k33}my {\k22}is {\k26}the {\k33}spark {\k37}in {\k26}the {\k37}night{\k11}~{\k82}~
+Dialogue: 1,0:01:24.65,0:01:26.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Bea{\k26}ring {\k71}gifts
+Dialogue: 1,0:01:26.60,0:01:28.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And{\k33}~ {\k71}trust
+Dialogue: 1,0:01:28.29,0:01:33.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k30}fix{\k11}ture{\k11}~ {\k48}in {\k48}the {\k33}ci{\k33}ty {\k26}of {\k45}lust{\k11}~{\k60}~
+Dialogue: 1,0:01:32.45,0:01:34.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What {\k26}the {\k18}hell’s{\k75}~
+Dialogue: 1,0:01:34.36,0:01:36.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Your{\k26}~ {\k82}name?
+Dialogue: 1,0:01:36.31,0:01:38.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What’s {\k26}your {\k52}plea{\k37}sure?
+Dialogue: 1,0:01:37.81,0:01:40.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}What {\k33}is {\k11}your{\k22}~ {\k82}pain?
+Dialogue: 1,0:01:40.29,0:01:42.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Do {\k26}you {\k11}dream{\k71}~
+Dialogue: 1,0:01:42.20,0:01:44.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Too{\k18}~ {\k71}much?
+Dialogue: 1,0:01:44.19,0:01:50.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Do {\k22}you {\k48}think {\k26}what {\k26}you {\k33}need {\k33}is {\k26}a {\k37}crutch{\k15}~{\k228}~?
+Dialogue: 1,0:01:55.85,0:01:58.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}In {\k26}the {\k86}crowd
+Dialogue: 1,0:01:57.84,0:02:00.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Of{\k33}~ {\k82}pain
+Dialogue: 1,0:01:59.52,0:02:04.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Saint {\k15}Jim{\k33}my {\k52}comes {\k45}with{\k37}out {\k37}a{\k26}ny {\k30}shame{\k15}~{\k63}~
+Dialogue: 1,0:02:03.42,0:02:05.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}He {\k22}says {\k22}we’re {\k48}fucked {\k18}up
+Dialogue: 1,0:02:04.89,0:02:07.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k37}we’re {\k33}not {\k26}the {\k82}same
+Dialogue: 1,0:02:07.32,0:02:09.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}Mom {\k22}and {\k45}Dad {\k26}are {\k15}the
+Dialogue: 1,0:02:09.01,0:02:12.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Ones {\k33}you {\k30}can {\k37}blame{\k11}~{\k82}~
+Dialogue: 1,0:02:11.49,0:02:13.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Jim{\k26}my {\k15}died{\k67}~
+Dialogue: 1,0:02:13.44,0:02:15.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To{\k22}~{\k78}day
+Dialogue: 1,0:02:15.16,0:02:19.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}He {\k22}blew {\k26}his {\k48}brains {\k48}out {\k37}in{\k26}to {\k11}the{\k22}~ {\k75}bay
+Dialogue: 1,0:02:19.25,0:02:21.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}In {\k26}the {\k15}state{\k71}~
+Dialogue: 1,0:02:21.20,0:02:23.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Of{\k15}~ {\k86}mind
+Dialogue: 1,0:02:23.15,0:02:29.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It’s {\k11}my{\k11}~ {\k48}own {\k26}pri{\k18}vate {\k37}su{\k30}~{\k30}i{\k41}cide{\k11}~{\k247}~
+Dialogue: 1,0:02:35.00,0:02:37.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Well {\k26}no{\k22}bo{\k22}dy {\k82}cares
+Dialogue: 1,0:02:36.91,0:02:39.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Well {\k22}no{\k22}bo{\k22}dy {\k82}cares
+Dialogue: 1,0:02:38.82,0:02:41.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Does {\k26}a{\k22}ny{\k22}one {\k78}care
+Dialogue: 1,0:02:40.74,0:02:43.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}If {\k26}no{\k22}bo{\k26}dy {\k75}cares?
+Dialogue: 1,0:02:42.65,0:02:45.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Well {\k26}no{\k22}bo{\k26}dy {\k78}cares
+Dialogue: 1,0:02:44.56,0:02:47.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Well {\k26}no{\k26}bo{\k22}dy {\k82}cares
+Dialogue: 1,0:02:46.51,0:02:49.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Does {\k26}a{\k18}ny{\k26}one {\k78}care
+Dialogue: 1,0:02:48.39,0:02:51.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}If {\k26}no{\k22}bo{\k22}dy {\k90}cares?
+Dialogue: 1,0:02:50.60,0:02:55.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Je{\k22}sus{\k45}~ {\k26}fil{\k22}lin’ {\k41}out {\k26}pa{\k45}per{\k15}work{\k30}~ {\k60}now
+Dialogue: 1,0:02:54.31,0:02:58.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}At {\k22}the {\k41}fa{\k26}ci{\k26}li{\k41}ty {\k30}on {\k41}East {\k15}Twelfth{\k30}~
+Dialogue: 1,0:02:57.39,0:02:58.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Street
+Dialogue: 1,0:02:58.02,0:03:02.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}He’s {\k45}not {\k30}lis{\k22}ten{\k41}ing {\k26}to {\k48}a {\k11}word{\k30}~ {\k60}now
+Dialogue: 1,0:03:01.74,0:03:06.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}He’s {\k22}in {\k22}his {\k48}own {\k26}world {\k18}and {\k30}he’s {\k48}day{\k15}drea{\k26}~{\k60}ming
+Dialogue: 1,0:03:05.49,0:03:09.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}He’d {\k22}ra{\k22}ther {\k45}be {\k15}do{\k30}in’ {\k22}some{\k45}thin’ {\k18}else{\k26}~ {\k41}now
+Dialogue: 1,0:03:08.94,0:03:11.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Like {\k18}ci{\k26}ga{\k26}rettes {\k22}and {\k26}cof{\k18}fee {\k22}with {\k15}the
+Dialogue: 1,0:03:11.04,0:03:13.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k45}der{\k15}bel{\k30}~{\k41}ly
+Dialogue: 1,0:03:12.69,0:03:17.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}His {\k41}life’s {\k30}on {\k18}the {\k48}line {\k18}with {\k26}an{\k22}xi{\k52}e{\k11}ty{\k33}~ {\k37}now
+Dialogue: 1,0:03:16.40,0:03:21.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k11}she{\k33}~ {\k26}had {\k18}e{\k48}nough {\k45}and {\k18}he {\k48}had {\k11}plen{\k37}~{\k131}ty
+Dialogue: 1,0:03:22.25,0:03:25.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Some{\k11}bo{\k15}dy {\k18}get {\k22}me {\k26}out {\k22}of {\k120}here
+Dialogue: 1,0:03:25.92,0:03:29.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A{\k11}ny{\k11}bo{\k15}dy {\k18}get {\k26}me {\k22}out {\k26}of {\k123}here
+Dialogue: 1,0:03:29.67,0:03:33.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Some{\k11}bo{\k15}dy {\k22}get {\k26}me {\k22}out {\k22}of {\k123}here
+Dialogue: 1,0:03:33.39,0:03:36.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Get {\k7}me {\k15}the {\k22}fuck {\k22}right {\k26}out {\k22}of {\k67}here
+Dialogue: 1,0:03:35.94,0:03:38.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}So {\k26}far {\k11}a{\k82}way
+Dialogue: 1,0:03:37.70,0:03:40.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k15}don’t {\k15}wan{\k22}na {\k90}stay
+Dialogue: 1,0:03:39.76,0:03:43.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Get {\k11}me {\k18}out{\k11}ta {\k30}here {\k26}right {\k11}now{\k101}~{\k101}~
+Dialogue: 1,0:03:43.44,0:03:46.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I {\k22}just {\k15}wan{\k11}na {\k22}be {\k90}free
+Dialogue: 1,0:03:45.27,0:03:48.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Is {\k7}there {\k15}a {\k26}pos{\k11}si{\k22}bi{\k15}li{\k67}ty?
+Dialogue: 1,0:03:47.37,0:03:51.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Get {\k7}me {\k22}out{\k11}ta {\k26}here {\k30}right {\k15}now{\k97}~{\k67}~
+Dialogue: 1,0:03:50.37,0:03:53.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ow{\k86}~{\k86}~
+Dialogue: 1,0:03:52.32,0:03:55.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ow{\k82}~{\k78}~
+Dialogue: 1,0:03:54.16,0:03:57.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ow{\k82}~{\k86}~
+Dialogue: 1,0:03:56.11,0:04:00.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ow{\k86}~{\k60}~ {\k142}right!
+Dialogue: 1,0:04:02.00,0:04:07.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}This {\k48}life{\k48}like {\k48}dream {\k30}ain’t {\k11}for {\k225}me
+Dialogue: 1,0:04:18.31,0:04:22.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}I {\k60}fell {\k30}a{\k82}sleep {\k75}while
+Dialogue: 1,0:04:21.72,0:04:25.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Wat{\k30}ching {\k56}Spike {\k30}T{\k82}V
+Dialogue: 1,0:04:24.31,0:04:26.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Af{\k30}ter {\k78}ten
+Dialogue: 1,0:04:25.89,0:04:31.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Cups {\k30}of {\k52}cof{\k30}fee {\k48}and {\k33}you’re {\k75}still {\k78}not {\k78}here
+Dialogue: 1,0:04:31.70,0:04:35.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Drea{\k30}min’ {\k48}of {\k30}a {\k82}song {\k71}but
+Dialogue: 1,0:04:35.00,0:04:38.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Some{\k30}thin’ {\k75}went {\k75}wrong
+Dialogue: 1,0:04:37.36,0:04:39.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}And {\k37}you {\k67}can’t
+Dialogue: 1,0:04:39.09,0:04:43.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Tell {\k52}a{\k30}ny{\k48}one {\k33}’cause {\k75}no {\k71}one’s
+Dialogue: 1,0:04:43.06,0:04:44.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Here
+Dialogue: 1,0:04:44.67,0:04:48.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Left {\k26}me {\k56}here {\k37}a{\k75}lone
+Dialogue: 1,0:04:47.41,0:04:51.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k33}I {\k52}should{\k30}a {\k82}stayed {\k71}home
+Dialogue: 1,0:04:50.41,0:04:52.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Af{\k33}ter {\k71}ten
+Dialogue: 1,0:04:52.06,0:04:55.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Cups {\k30}of {\k48}cof{\k26}fee {\k75}I’m
+Dialogue: 1,0:04:54.50,0:04:58.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Thin{\k243}kin’
+Dialogue: 1,0:04:57.84,0:05:01.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}No{\k56}bo{\k30}dy {\k82}likes {\k67}you
+Dialogue: 1,0:05:01.06,0:05:04.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}E{\k48}very{\k26}one {\k86}left {\k37}you
+Dialogue: 1,0:05:03.87,0:05:08.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}They’re {\k78}all {\k52}out {\k30}with{\k82}out {\k63}you
+Dialogue: 1,0:05:07.44,0:05:10.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Ha{\k82}vin’ {\k78}fun
+Dialogue: 1,0:05:10.59,0:05:14.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}E{\k48}very{\k26}one {\k82}left {\k67}you
+Dialogue: 1,0:05:13.81,0:05:17.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}No{\k56}bo{\k22}dy {\k82}likes {\k41}you
+Dialogue: 1,0:05:16.70,0:05:21.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}They’re {\k78}all {\k52}out {\k26}with{\k82}out {\k67}you
+Dialogue: 1,0:05:20.26,0:05:23.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Ha{\k78}vin’ {\k41}fun{\k52}~
+Dialogue: 1,0:05:22.89,0:05:25.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Where’d {\k22}you {\k131}go?
+Dialogue: 1,0:05:27.50,0:05:31.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k251}Jeez
+Dialogue: 1,0:05:32.86,0:05:34.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k101}Huh
+Dialogue: 1,0:05:34.02,0:05:37.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k18}got {\k18}a {\k18}rock {\k15}and {\k15}roll {\k108}band
+Dialogue: 1,0:05:36.65,0:05:39.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k18}got {\k15}a {\k18}rock {\k18}and {\k15}roll {\k15}life{\k22}~{\k90}~
+Dialogue: 1,0:05:39.31,0:05:42.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}got {\k15}a {\k18}rock {\k18}and {\k33}roll {\k45}girl{\k97}friend
+Dialogue: 1,0:05:42.05,0:05:45.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}an{\k18}o{\k15}ther {\k37}ex-{\k11}wife{\k30}~{\k86}~
+Dialogue: 1,0:05:44.49,0:05:47.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k11}got {\k22}a {\k18}rock {\k15}and {\k18}roll {\k93}house
+Dialogue: 1,0:05:47.11,0:05:50.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k11}got {\k22}a {\k15}rock {\k15}and {\k18}roll {\k18}car{\k22}~{\k78}~
+Dialogue: 1,0:05:49.74,0:05:52.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k15}play {\k30}the {\k18}out {\k15}the {\k90}drums
+Dialogue: 1,0:05:52.36,0:05:55.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}I {\k15}can {\k22}play {\k11}the {\k18}gui{\k15}tar{\k26}~{\k78}~
+Dialogue: 1,0:05:54.99,0:05:57.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}got {\k18}a {\k15}kid {\k18}in {\k18}New {\k93}York
+Dialogue: 1,0:05:57.65,0:06:00.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}got {\k18}a {\k15}kid {\k18}in {\k15}the {\k15}Bay{\k22}~{\k90}~
+Dialogue: 1,0:06:00.27,0:06:03.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k15}ha{\k15}ven’t {\k33}drank {\k22}or {\k26}smoked {\k33}no{\k26}thin’
+Dialogue: 1,0:06:02.26,0:06:05.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}In {\k18}o{\k30}~{\k18}ver {\k33}twen{\k18}ty-{\k33}two {\k22}days
+Dialogue: 1,0:06:04.36,0:06:06.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k18}get {\k15}off {\k15}of {\k18}my {\k67}case
+Dialogue: 1,0:06:05.97,0:06:08.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Off {\k15}of {\k18}my {\k71}case
+Dialogue: 1,0:06:08.00,0:06:12.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Off {\k45}of {\k37}my {\k228}case
+Dialogue: 1,0:06:14.45,0:06:17.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k221}Hey!
+Dialogue: 1,0:06:22.32,0:06:26.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Here {\k18}they {\k41}come {\k26}mar{\k15}chin’ {\k11}down{\k26}~ {\k15}the{\k26}~ {\k75}street
+Dialogue: 1,0:06:25.44,0:06:29.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Like {\k15}a {\k26}des{\k15}pe{\k22}ra{\k15}tion {\k15}mur{\k15}~{\k15}mur {\k18}of {\k15}a {\k41}heart{\k67}beat
+Dialogue: 1,0:06:28.62,0:06:32.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Co{\k15}min’ {\k41}back {\k22}from {\k15}the {\k11}edge{\k26}~ {\k11}of{\k26}~ {\k67}town
+Dialogue: 1,0:06:31.32,0:06:34.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Un{\k37}der{\k37}neath {\k15}their{\k26}~ {\k67}feet
+Dialogue: 1,0:06:34.66,0:06:38.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k22}time {\k15}has {\k37}come {\k26}and {\k15}it’s {\k15}go{\k15}~{\k11}in’ {\k18}no{\k18}~{\k86}where
+Dialogue: 1,0:06:37.85,0:06:41.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}No{\k26}bo{\k18}dy {\k18}e{\k18}ver {\k18}said {\k15}that {\k41}life {\k15}was{\k26}~ {\k37}fair {\k52}now
+Dialogue: 1,0:06:40.96,0:06:42.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Go-{\k18}karts {\k18}and {\k18}guns {\k11}are
+Dialogue: 1,0:06:41.94,0:06:44.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Trea{\k11}sures {\k15}they{\k26}~ {\k11}will{\k30}~ {\k63}bear
+Dialogue: 1,0:06:43.89,0:06:46.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}In {\k37}the {\k33}sum{\k15}mer{\k26}~ {\k67}heat
+Dialogue: 1,0:06:47.37,0:06:50.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}The {\k45}world {\k22}is {\k11}spin{\k26}~{\k11}nin’{\k30}~ {\k45}’round
+Dialogue: 1,0:06:49.77,0:06:53.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And{\k18}~ {\k37}’round {\k41}out {\k33}of {\k26}con{\k7}trol{\k30}~ {\k15}a{\k71}gain
+Dialogue: 1,0:06:53.67,0:06:57.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}The {\k22}Se{\k18}ven-{\k22}E{\k11}le{\k26}~{\k15}ven{\k30}~ {\k48}to {\k33}the
+Dialogue: 1,0:06:56.45,0:06:59.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Fear {\k26}of {\k33}brea{\k45}kin’{\k18}~ {\k78}down
+Dialogue: 1,0:06:59.37,0:07:03.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}So {\k37}send {\k41}my {\k30}love {\k30}a {\k15}let{\k26}~{\k11}ter{\k30}~{\k63}bomb
+Dialogue: 1,0:07:02.52,0:07:06.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k41}vi{\k37}sit {\k22}me {\k33}in {\k48}Hell{\k15}~{\k71}~
+Dialogue: 1,0:07:05.82,0:07:12.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}We’re {\k56}the{\k18}~ {\k75}ones {\k52}go{\k232}in’
+Dialogue: 1,0:07:17.86,0:07:20.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Home{\k172}~
+Dialogue: 1,0:07:21.20,0:07:27.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}We’re {\k37}co{\k33}min’ {\k18}home{\k176}~ {\k26}a{\k161}gain
+Dialogue: 1,0:07:26.71,0:07:29.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Home{\k180}~
+Dialogue: 1,0:07:30.01,0:07:36.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}We’re {\k45}co{\k26}min’ {\k18}home{\k176}~ {\k30}a{\k172}gain
+Dialogue: 1,0:07:36.24,0:07:39.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k30}star{\k30}ted {\k18}fu{\k30}ckin’ {\k33}run{\k18}nin’ {\k22}as
+Dialogue: 1,0:07:38.49,0:07:43.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Soon {\k30}as {\k52}my {\k33}feet {\k45}touched {\k52}ground{\k15}~{\k131}~
+Dialogue: 1,0:07:45.20,0:07:48.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We’re {\k37}back {\k45}in {\k26}the {\k41}bar{\k18}ri{\k22}~{\k45}o
+Dialogue: 1,0:07:47.86,0:07:50.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}And {\k30}to {\k71}you
+Dialogue: 1,0:07:49.51,0:07:51.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k67}me
+Dialogue: 1,0:07:50.60,0:07:53.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}That’s {\k18}Jin{\k26}~{\k26}gle{\k37}~{\k45}town
+Dialogue: 1,0:07:52.59,0:07:55.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}That’s {\k18}home{\k168}~
+Dialogue: 1,0:07:56.45,0:08:00.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We’re {\k45}co{\k33}min’ {\k11}home{\k168}~
+Dialogue: 1,0:07:59.45,0:08:02.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A{\k165}gain
+Dialogue: 1,0:08:01.96,0:08:04.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Home{\k187}~
+Dialogue: 1,0:08:05.26,0:08:09.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We’re {\k15}co{\k33}~{\k30}min’ {\k15}home{\k172}~
+Dialogue: 1,0:08:08.30,0:08:11.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A{\k168}gain
+Dialogue: 1,0:08:10.77,0:08:13.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Home{\k187}~
+Dialogue: 1,0:08:14.04,0:08:18.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We’re {\k18}co{\k30}~{\k26}min’ {\k22}home{\k168}~
+Dialogue: 1,0:08:17.11,0:08:20.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k176}gain
+Dialogue: 1,0:08:19.59,0:08:22.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Home{\k191}~
+Dialogue: 1,0:08:22.89,0:08:26.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We’re {\k15}co{\k30}~{\k30}min’ {\k18}home{\k172}~
+Dialogue: 1,0:08:25.92,0:08:28.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k172}gain
+Dialogue: 1,0:08:28.32,0:08:31.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Home{\k180}~
+Dialogue: 1,0:08:31.44,0:08:35.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}We’re {\k15}co{\k33}~{\k22}min’ {\k15}home{\k157}~
+Dialogue: 1,0:08:34.29,0:08:37.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k150}gain
+Dialogue: 1,0:08:36.50,0:08:40.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Home{\k33}~{\k33}~{\k22}~ {\k30}oh{\k18}~{\k22}~ {\k90}oh
+Dialogue: 1,0:08:39.57,0:08:43.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We’re {\k41}co{\k26}min’ {\k15}home{\k157}~
+Dialogue: 1,0:08:42.35,0:08:45.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k157}gain
+Dialogue: 1,0:08:44.60,0:08:47.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Home{\k176}~
+Dialogue: 1,0:08:47.52,0:08:51.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We’re {\k11}co{\k30}~{\k30}min’ {\k18}home{\k142}~
+Dialogue: 1,0:08:50.26,0:08:53.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k165}gain
+Dialogue: 1,0:08:52.40,0:08:54.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Home{\k123}~
+Dialogue: 1,0:08:55.40,0:09:02.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k41}co{\k26}min’ {\k26}home{\k150}~ {\k26}a{\k330}gain
+Dialogue: 1,0:09:01.92,0:09:05.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}No{\k56}bo{\k30}dy {\k82}likes {\k67}you
+Dialogue: 1,0:09:05.07,0:09:08.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}E{\k48}very{\k30}one {\k82}left {\k41}you
+Dialogue: 1,0:09:07.96,0:09:12.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}They’re {\k75}all {\k52}out {\k33}with{\k78}out {\k63}you
+Dialogue: 1,0:09:11.45,0:09:14.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Ha{\k75}vin’ {\k41}fun

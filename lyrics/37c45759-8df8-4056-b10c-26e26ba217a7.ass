@@ -1,0 +1,148 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Bring Me To Life
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.45,0:00:20.59,Default,,0,0,0,karaoke,{\k92}Ho{\k30}~w {\k30}can {\k66}you {\k66}see{\k17}~
+Comment: 1,0:00:20.58,0:00:23.32,Default,,0,0,0,karaoke,{\k35}In{\k61}to {\k26}my{\k30}~ {\k110}eyes
+Comment: 1,0:00:23.40,0:00:26.63,Default,,0,0,0,karaoke,{\k35}Like {\k30}o{\k66}pen {\k180}doors?
+Comment: 1,0:00:27.55,0:00:30.74,Default,,0,0,0,karaoke,{\k92}Lea{\k30}di{\k30}~ng {\k17}you{\k22}~{\k30}~ {\k66}do{\k17}~wn
+Comment: 1,0:00:30.68,0:00:33.47,Default,,0,0,0,karaoke,{\k30}In{\k61}to {\k30}my{\k35}~ {\k110}core
+Comment: 1,0:00:33.50,0:00:37.66,Default,,0,0,0,karaoke,{\k35}Where {\k30}I’ve {\k66}be{\k61}come {\k30}so{\k30}~ {\k35}nu{\k114}~mb
+Comment: 1,0:00:38.53,0:00:42.30,Default,,0,0,0,karaoke,{\k35}With{\k30}out {\k61}a {\k238}soul
+Comment: 1,0:00:43.61,0:00:46.18,Default,,0,0,0,karaoke,{\k35}My {\k30}spi{\k66}rit {\k57}slee{\k30}pi{\k26}~ng
+Comment: 1,0:00:46.17,0:00:48.69,Default,,0,0,0,karaoke,{\k61}Some{\k61}whe{\k39}~re {\k79}cold
+Comment: 1,0:00:48.68,0:00:52.57,Default,,0,0,0,karaoke,{\k30}Un{\k30}til {\k61}you {\k22}fi{\k52}~{\k26}~nd {\k26}it {\k61}there {\k17}a{\k48}~nd
+Comment: 1,0:00:52.52,0:00:57.07,Default,,0,0,0,karaoke,{\k48}Lea{\k17}~{\k88}~d {\k119}it {\k17}ba{\k154}~ck
+Comment: 1,0:00:57.81,0:01:00.65,Default,,0,0,0,karaoke,{\k273}Home
+Comment: 1,0:01:04.78,0:01:07.27,Default,,0,0,0,karaoke,{\k30}Wake {\k35}me {\k30}up {\k35}in{\k105}side
+Comment: 1,0:01:07.30,0:01:09.82,Default,,0,0,0,karaoke,{\k30}Wake {\k35}me {\k35}up {\k30}in{\k110}side
+Comment: 1,0:01:09.90,0:01:11.32,Default,,0,0,0,karaoke,{\k26}Call {\k30}my {\k30}na{\k17}~me {\k26}and
+Comment: 1,0:01:11.27,0:01:14.85,Default,,0,0,0,karaoke,{\k61}Save {\k61}me {\k66}from {\k13}the{\k35}~ {\k13}da{\k17}~{\k79}~rk
+Comment: 1,0:01:14.89,0:01:17.19,Default,,0,0,0,karaoke,{\k30}Bid {\k30}my {\k35}blood {\k30}to {\k92}run
+Comment: 1,0:01:17.22,0:01:19.88,Default,,0,0,0,karaoke,{\k17}Be{\k30}fore {\k35}I {\k30}come {\k30}un{\k110}done
+Comment: 1,0:01:19.96,0:01:22.66,Default,,0,0,0,karaoke,{\k35}Save {\k30}me {\k39}from {\k35}the {\k61}no{\k57}thing
+Comment: 1,0:01:22.65,0:01:25.57,Default,,0,0,0,karaoke,{\k61}I’ve {\k48}be{\k17}co{\k13}~{\k141}~me
+Comment: 1,0:01:27.90,0:01:31.05,Default,,0,0,0,karaoke,{\k17}No{\k75}~{\k30}~w {\k30}that {\k66}I {\k66}kno{\k17}~w
+Comment: 1,0:01:31.03,0:01:33.78,Default,,0,0,0,karaoke,{\k35}What {\k61}I’m {\k26}wi{\k30}~th{\k110}out
+Comment: 1,0:01:33.86,0:01:37.00,Default,,0,0,0,karaoke,{\k35}You {\k30}can’t {\k57}just {\k17}lea{\k17}~{\k30}~ve {\k44}me{\k70}~
+Comment: 1,0:01:37.03,0:01:41.19,Default,,0,0,0,karaoke,{\k61}Brea{\k13}~{\k22}~{\k92}~{\k30}~the {\k30}in{\k17}to{\k22}~{\k30}~ {\k66}me{\k17}~
+Comment: 1,0:01:41.14,0:01:44.28,Default,,0,0,0,karaoke,{\k30}And {\k61}make {\k13}me{\k52}~ {\k52}rea{\k13}~{\k79}~l
+Comment: 1,0:01:44.31,0:01:50.55,Default,,0,0,0,karaoke,{\k13}Bri{\k110}~ng {\k17}me{\k198}~ {\k35}to {\k238}life
+Comment: 1,0:01:51.72,0:01:54.21,Default,,0,0,0,karaoke,{\k30}Wake {\k35}me {\k30}up {\k35}in{\k105}side
+Comment: 1,0:01:54.24,0:01:56.77,Default,,0,0,0,karaoke,{\k30}Wake {\k35}me {\k35}up {\k30}in{\k110}side
+Comment: 1,0:01:56.84,0:01:58.27,Default,,0,0,0,karaoke,{\k26}Call {\k30}my {\k30}na{\k17}~me {\k26}and
+Comment: 1,0:01:58.21,0:02:01.80,Default,,0,0,0,karaoke,{\k61}Save {\k61}me {\k66}from {\k13}the{\k35}~ {\k13}da{\k17}~{\k79}~rk
+Comment: 1,0:02:01.83,0:02:04.13,Default,,0,0,0,karaoke,{\k30}Bid {\k30}my {\k30}blood {\k35}to {\k92}run
+Comment: 1,0:02:04.17,0:02:06.82,Default,,0,0,0,karaoke,{\k17}Be{\k30}fore {\k35}I {\k30}come {\k30}un{\k110}done
+Comment: 1,0:02:06.90,0:02:09.60,Default,,0,0,0,karaoke,{\k35}Save {\k30}me {\k39}from {\k35}the {\k61}no{\k57}thing
+Comment: 1,0:02:09.59,0:02:12.12,Default,,0,0,0,karaoke,{\k61}I’ve {\k66}be{\k114}come
+Comment: 1,0:02:12.11,0:02:19.62,Default,,0,0,0,karaoke,{\k132}Bring {\k114}me {\k132}to {\k17}li{\k344}~fe
+Comment: 1,0:02:22.21,0:02:28.93,Default,,0,0,0,karaoke,{\k123}Bring {\k22}me{\k105}~ {\k17}to{\k92}~{\k17}~ {\k13}li{\k150}~{\k119}~fe
+Comment: 1,0:02:30.99,0:02:34.18,Default,,0,0,0,karaoke,{\k158}Fro{\k35}zen {\k30}in{\k17}si{\k44}~{\k22}~de
+Comment: 1,0:02:34.17,0:02:36.78,Default,,0,0,0,karaoke,{\k35}With{\k66}out {\k13}you{\k48}~r {\k88}touch
+Comment: 1,0:02:36.72,0:02:40.84,Default,,0,0,0,karaoke,{\k30}With{\k61}out {\k66}your {\k48}lo{\k8}~{\k75}~ve {\k52}dar{\k57}ling
+Comment: 1,0:02:40.83,0:02:45.82,Default,,0,0,0,karaoke,{\k35}O{\k154}~{\k26}~n{\k35}ly {\k17}you{\k35}~{\k70}~ {\k66}are {\k35}the{\k13}~
+Comment: 1,0:02:45.81,0:02:51.25,Default,,0,0,0,karaoke,{\k17}Li{\k83}~fe {\k30}a{\k101}mong {\k30}the {\k216}dea{\k52}~d
+Comment: 1,0:02:51.24,0:02:52.35,Default,,0,0,0,karaoke,{\k26}All {\k17}of {\k35}this {\k22}time
+Comment: 1,0:02:52.34,0:02:53.94,Default,,0,0,0,karaoke,{\k17}I {\k13}can’t {\k17}be{\k13}lieve {\k17}I {\k13}coul{\k22}dn’t {\k35}see
+Comment: 1,0:02:53.93,0:02:54.87,Default,,0,0,0,karaoke,{\k17}Kept {\k13}in {\k13}the {\k39}dark
+Comment: 1,0:02:54.86,0:02:56.50,Default,,0,0,0,karaoke,{\k17}But {\k17}you {\k13}were {\k13}there {\k17}in {\k13}front {\k17}of {\k44}me
+Comment: 1,0:02:56.49,0:02:57.43,Default,,0,0,0,karaoke,{\k22}I’ve {\k22}been {\k26}slee{\k13}ping
+Comment: 1,0:02:57.37,0:02:59.10,Default,,0,0,0,karaoke,{\k17}A {\k30}thou{\k17}sand {\k35}years {\k17}it {\k44}seems
+Comment: 1,0:02:59.14,0:03:00.43,Default,,0,0,0,karaoke,{\k17}Got {\k22}to {\k22}o{\k17}pen {\k17}my {\k22}eyes
+Comment: 1,0:03:00.42,0:03:01.53,Default,,0,0,0,karaoke,{\k13}To {\k30}eve{\k30}ry{\k26}thing
+Comment: 1,0:03:01.52,0:03:03.16,Default,,0,0,0,karaoke,{\k13}With{\k17}out {\k17}a {\k39}thought, {\k13}with{\k13}out {\k8}a {\k13}voi{\k17}~ce
+Comment: 1,0:03:03.15,0:03:04.22,Default,,0,0,0,karaoke,{\k13}With{\k13}out {\k17}a {\k52}soul
+Comment: 1,0:03:04.21,0:03:05.59,Default,,0,0,0,karaoke,{\k13}Don’t {\k17}let {\k26}me {\k30}die {\k39}here
+Comment: 1,0:03:05.58,0:03:07.75,Default,,0,0,0,karaoke,{\k17}There {\k35}must {\k22}be {\k22}some{\k22}thin’ {\k88}more
+Comment: 1,0:03:07.74,0:03:12.60,Default,,0,0,0,karaoke,{\k105}Bri{\k17}~ng {\k119}me {\k114}to{\k22}~ {\k17}li{\k79}~fe
+Comment: 1,0:03:12.55,0:03:15.03,Default,,0,0,0,karaoke,{\k30}Wake {\k35}me {\k30}up {\k35}in{\k105}side
+Comment: 1,0:03:15.06,0:03:17.59,Default,,0,0,0,karaoke,{\k30}Wake {\k35}me {\k35}up {\k30}in{\k110}side
+Comment: 1,0:03:17.67,0:03:19.09,Default,,0,0,0,karaoke,{\k26}Call {\k30}my {\k30}na{\k17}~me {\k26}and
+Comment: 1,0:03:19.03,0:03:22.62,Default,,0,0,0,karaoke,{\k61}Save {\k61}me {\k66}from {\k13}the{\k35}~ {\k13}da{\k17}~{\k79}~rk
+Comment: 1,0:03:22.65,0:03:24.96,Default,,0,0,0,karaoke,{\k30}Bid {\k30}my {\k30}blood {\k35}to {\k92}run
+Comment: 1,0:03:24.99,0:03:27.65,Default,,0,0,0,karaoke,{\k17}Be{\k30}fore {\k35}I {\k30}come {\k30}un{\k110}done
+Comment: 1,0:03:27.72,0:03:30.43,Default,,0,0,0,karaoke,{\k35}Save {\k30}me {\k39}from {\k35}the {\k61}no{\k57}thing
+Comment: 1,0:03:30.42,0:03:32.94,Default,,0,0,0,karaoke,{\k61}I’ve {\k61}be{\k119}come
+Comment: 1,0:03:32.93,0:03:37.66,Default,,0,0,0,karaoke,{\k127}Bring {\k123}me {\k127}to {\k17}li{\k66}~fe
+Comment: 1,0:03:37.65,0:03:39.56,Default,,0,0,0,karaoke,{\k13}I’ve {\k17}been {\k17}li{\k22}vin’ {\k13}a {\k26}lie{\k70}~
+Comment: 1,0:03:39.95,0:03:43.09,Default,,0,0,0,karaoke,{\k35}There’s {\k30}no{\k35}thing {\k22}in{\k180}side
+Comment: 1,0:03:43.08,0:03:56.37,Default,,0,0,0,karaoke,{\k123}Bring {\k123}me {\k127}to {\k944}life
+Dialogue: 1,0:00:16.55,0:00:20.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}Ho{\k30}~w {\k30}can {\k66}you {\k66}see{\k17}~
+Dialogue: 1,0:00:19.68,0:00:23.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}In{\k61}to {\k26}my{\k30}~ {\k110}eyes
+Dialogue: 1,0:00:22.50,0:00:26.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Like {\k30}o{\k66}pen {\k180}doors?
+Dialogue: 1,0:00:26.65,0:00:30.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}Lea{\k30}di{\k30}~ng {\k17}you{\k22}~{\k30}~ {\k66}do{\k17}~wn
+Dialogue: 1,0:00:29.78,0:00:33.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In{\k61}to {\k30}my{\k35}~ {\k110}core
+Dialogue: 1,0:00:32.60,0:00:37.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Where {\k30}I’ve {\k66}be{\k61}come {\k30}so{\k30}~ {\k35}nu{\k114}~mb
+Dialogue: 1,0:00:37.63,0:00:42.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}With{\k30}out {\k61}a {\k238}soul
+Dialogue: 1,0:00:42.71,0:00:46.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}My {\k30}spi{\k66}rit {\k57}slee{\k30}pi{\k26}~ng
+Dialogue: 1,0:00:45.27,0:00:48.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Some{\k61}whe{\k39}~re {\k79}cold
+Dialogue: 1,0:00:47.78,0:00:52.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Un{\k30}til {\k61}you {\k22}fi{\k52}~{\k26}~nd {\k26}it {\k61}there {\k17}a{\k48}~nd
+Dialogue: 1,0:00:51.62,0:00:57.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Lea{\k17}~{\k88}~d {\k119}it {\k17}ba{\k154}~ck
+Dialogue: 1,0:00:56.91,0:01:00.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k273}Home
+Dialogue: 1,0:01:03.88,0:01:07.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wake {\k35}me {\k30}up {\k35}in{\k105}side
+Dialogue: 1,0:01:06.40,0:01:09.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wake {\k35}me {\k35}up {\k30}in{\k110}side
+Dialogue: 1,0:01:09.00,0:01:11.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Call {\k30}my {\k30}na{\k17}~me {\k26}and
+Dialogue: 1,0:01:10.37,0:01:14.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Save {\k61}me {\k66}from {\k13}the{\k35}~ {\k13}da{\k17}~{\k79}~rk
+Dialogue: 1,0:01:13.99,0:01:17.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Bid {\k30}my {\k35}blood {\k30}to {\k92}run
+Dialogue: 1,0:01:16.32,0:01:19.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be{\k30}fore {\k35}I {\k30}come {\k30}un{\k110}done
+Dialogue: 1,0:01:19.06,0:01:22.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Save {\k30}me {\k39}from {\k35}the {\k61}no{\k57}thing
+Dialogue: 1,0:01:21.75,0:01:25.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}I’ve {\k48}be{\k17}co{\k13}~{\k141}~me
+Dialogue: 1,0:01:27.00,0:01:31.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}No{\k75}~{\k30}~w {\k30}that {\k66}I {\k66}kno{\k17}~w
+Dialogue: 1,0:01:30.13,0:01:33.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}What {\k61}I’m {\k26}wi{\k30}~th{\k110}out
+Dialogue: 1,0:01:32.96,0:01:37.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}You {\k30}can’t {\k57}just {\k17}lea{\k17}~{\k30}~ve {\k44}me{\k70}~
+Dialogue: 1,0:01:36.13,0:01:41.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Brea{\k13}~{\k22}~{\k92}~{\k30}~the {\k30}in{\k17}to{\k22}~{\k30}~ {\k66}me{\k17}~
+Dialogue: 1,0:01:40.24,0:01:44.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k61}make {\k13}me{\k52}~ {\k52}rea{\k13}~{\k79}~l
+Dialogue: 1,0:01:43.41,0:01:50.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Bri{\k110}~ng {\k17}me{\k198}~ {\k35}to {\k238}life
+Dialogue: 1,0:01:50.82,0:01:54.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wake {\k35}me {\k30}up {\k35}in{\k105}side
+Dialogue: 1,0:01:53.34,0:01:56.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wake {\k35}me {\k35}up {\k30}in{\k110}side
+Dialogue: 1,0:01:55.94,0:01:58.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Call {\k30}my {\k30}na{\k17}~me {\k26}and
+Dialogue: 1,0:01:57.31,0:02:01.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Save {\k61}me {\k66}from {\k13}the{\k35}~ {\k13}da{\k17}~{\k79}~rk
+Dialogue: 1,0:02:00.93,0:02:04.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Bid {\k30}my {\k30}blood {\k35}to {\k92}run
+Dialogue: 1,0:02:03.27,0:02:06.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be{\k30}fore {\k35}I {\k30}come {\k30}un{\k110}done
+Dialogue: 1,0:02:06.00,0:02:09.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Save {\k30}me {\k39}from {\k35}the {\k61}no{\k57}thing
+Dialogue: 1,0:02:08.69,0:02:12.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}I’ve {\k66}be{\k114}come
+Dialogue: 1,0:02:11.21,0:02:19.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k132}Bring {\k114}me {\k132}to {\k17}li{\k344}~fe
+Dialogue: 1,0:02:21.31,0:02:28.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k123}Bring {\k22}me{\k105}~ {\k17}to{\k92}~{\k17}~ {\k13}li{\k150}~{\k119}~fe
+Dialogue: 1,0:02:30.09,0:02:34.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k158}Fro{\k35}zen {\k30}in{\k17}si{\k44}~{\k22}~de
+Dialogue: 1,0:02:33.27,0:02:36.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}With{\k66}out {\k13}you{\k48}~r {\k88}touch
+Dialogue: 1,0:02:35.82,0:02:40.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}With{\k61}out {\k66}your {\k48}lo{\k8}~{\k75}~ve {\k52}dar{\k57}ling
+Dialogue: 1,0:02:39.93,0:02:45.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}O{\k154}~{\k26}~n{\k35}ly {\k17}you{\k35}~{\k70}~ {\k66}are {\k35}the{\k13}~
+Dialogue: 1,0:02:44.91,0:02:51.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Li{\k83}~fe {\k30}a{\k101}mong {\k30}the {\k216}dea{\k52}~d
+Dialogue: 1,0:02:50.34,0:02:52.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}All {\k17}of {\k35}this {\k22}time
+Dialogue: 1,0:02:51.44,0:02:53.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k13}can’t {\k17}be{\k13}lieve {\k17}I {\k13}coul{\k22}dn’t {\k35}see
+Dialogue: 1,0:02:53.03,0:02:54.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Kept {\k13}in {\k13}the {\k39}dark
+Dialogue: 1,0:02:53.96,0:02:56.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}But {\k17}you {\k13}were {\k13}there {\k17}in {\k13}front {\k17}of {\k44}me
+Dialogue: 1,0:02:55.59,0:02:57.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ve {\k22}been {\k26}slee{\k13}ping
+Dialogue: 1,0:02:56.47,0:02:59.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A {\k30}thou{\k17}sand {\k35}years {\k17}it {\k44}seems
+Dialogue: 1,0:02:58.24,0:03:00.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Got {\k22}to {\k22}o{\k17}pen {\k17}my {\k22}eyes
+Dialogue: 1,0:02:59.52,0:03:01.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}To {\k30}eve{\k30}ry{\k26}thing
+Dialogue: 1,0:03:00.62,0:03:03.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}With{\k17}out {\k17}a {\k39}thought, {\k13}with{\k13}out {\k8}a {\k13}voi{\k17}~ce
+Dialogue: 1,0:03:02.25,0:03:04.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}With{\k13}out {\k17}a {\k52}soul
+Dialogue: 1,0:03:03.31,0:03:05.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Don’t {\k17}let {\k26}me {\k30}die {\k39}here
+Dialogue: 1,0:03:04.68,0:03:07.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}There {\k35}must {\k22}be {\k22}some{\k22}thin’ {\k88}more
+Dialogue: 1,0:03:06.84,0:03:12.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}Bri{\k17}~ng {\k119}me {\k114}to{\k22}~ {\k17}li{\k79}~fe
+Dialogue: 1,0:03:11.65,0:03:15.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wake {\k35}me {\k30}up {\k35}in{\k105}side
+Dialogue: 1,0:03:14.16,0:03:17.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wake {\k35}me {\k35}up {\k30}in{\k110}side
+Dialogue: 1,0:03:16.77,0:03:19.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Call {\k30}my {\k30}na{\k17}~me {\k26}and
+Dialogue: 1,0:03:18.13,0:03:22.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Save {\k61}me {\k66}from {\k13}the{\k35}~ {\k13}da{\k17}~{\k79}~rk
+Dialogue: 1,0:03:21.75,0:03:24.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Bid {\k30}my {\k30}blood {\k35}to {\k92}run
+Dialogue: 1,0:03:24.09,0:03:27.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be{\k30}fore {\k35}I {\k30}come {\k30}un{\k110}done
+Dialogue: 1,0:03:26.82,0:03:30.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Save {\k30}me {\k39}from {\k35}the {\k61}no{\k57}thing
+Dialogue: 1,0:03:29.52,0:03:32.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}I’ve {\k61}be{\k119}come
+Dialogue: 1,0:03:32.03,0:03:37.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k127}Bring {\k123}me {\k127}to {\k17}li{\k66}~fe
+Dialogue: 1,0:03:36.75,0:03:39.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I’ve {\k17}been {\k17}li{\k22}vin’ {\k13}a {\k26}lie{\k70}~
+Dialogue: 1,0:03:39.05,0:03:43.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}There’s {\k30}no{\k35}thing {\k22}in{\k180}side
+Dialogue: 1,0:03:42.18,0:03:56.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k123}Bring {\k123}me {\k127}to {\k944}life

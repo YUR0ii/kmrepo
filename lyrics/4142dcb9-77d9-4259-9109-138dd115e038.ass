@@ -1,0 +1,94 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Layla
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:25.56,0:00:28.51,Default,,0,0,0,karaoke,{\k12}What {\k12}will {\k12}you {\k38}do {\k25}when {\k25}you {\k25}get {\k38}lone{\k90}ly
+Comment: 1,0:00:29.71,0:00:33.05,Default,,0,0,0,karaoke,{\k12}No{\k12}bo{\k25}dy’s {\k25}wai{\k25}ting {\k25}by {\k51}your {\k142}side?
+Comment: 1,0:00:33.86,0:00:35.51,Default,,0,0,0,karaoke,{\k12}You’ve {\k38}been {\k25}run{\k77}ning
+Comment: 1,0:00:35.61,0:00:37.65,Default,,0,0,0,karaoke,{\k19}Hi{\k12}ding {\k25}much {\k25}too {\k25}long{\k84}~
+Comment: 1,0:00:38.01,0:00:40.77,Default,,0,0,0,karaoke,{\k12}You {\k12}know {\k25}it’s {\k25}just {\k25}your {\k38}foo{\k51}lish {\k71}pride
+Comment: 1,0:00:40.79,0:00:43.62,Default,,0,0,0,karaoke,{\k110}Lay{\k25}la{\k136}~,
+Comment: 1,0:00:43.78,0:00:45.50,Default,,0,0,0,karaoke,{\k12}You {\k32}got {\k12}me {\k19}on {\k32}my {\k51}knees
+Comment: 1,0:00:45.53,0:00:47.32,Default,,0,0,0,karaoke,{\k51}Lay{\k25}la{\k90}~,
+Comment: 1,0:00:47.93,0:00:49.65,Default,,0,0,0,karaoke,{\k12}I’m {\k12}beg{\k25}ging, {\k25}dar{\k25}ling, {\k25}please{\k32}~
+Comment: 1,0:00:49.68,0:00:51.53,Default,,0,0,0,karaoke,{\k51}Lay{\k25}la{\k97}~,
+Comment: 1,0:00:52.27,0:00:56.52,Default,,0,0,0,karaoke,{\k25}Dar{\k25}ling {\k25}won’t {\k25}you {\k25}ease {\k25}my {\k25}wor{\k25}ried {\k51}mind, {\k25}oh{\k129}~
+Comment: 1,0:00:57.98,0:01:01.00,Default,,0,0,0,karaoke,{\k25}Tried {\k12}to {\k25}give {\k25}you {\k25}con{\k12}~{\k25}so{\k38}la{\k97}tion
+Comment: 1,0:01:02.13,0:01:05.34,Default,,0,0,0,karaoke,{\k12}When {\k12}your {\k25}old {\k32}man {\k19}had {\k25}let {\k38}you {\k32}down{\k110}~
+Comment: 1,0:01:06.35,0:01:07.68,Default,,0,0,0,karaoke,{\k12}Like {\k25}a {\k84}fool,
+Comment: 1,0:01:07.77,0:01:10.01,Default,,0,0,0,karaoke,{\k12}I {\k12}fell {\k25}in {\k12}love{\k25}~ {\k12}with {\k32}you{\k77}~
+Comment: 1,0:01:10.37,0:01:13.19,Default,,0,0,0,karaoke,{\k12}You {\k25}turned {\k12}my {\k38}whole {\k25}world {\k12}up{\k45}side {\k19}down{\k77}~
+Comment: 1,0:01:13.35,0:01:15.33,Default,,0,0,0,karaoke,{\k77}Lay{\k25}la{\k84}~,
+Comment: 1,0:01:16.20,0:01:17.73,Default,,0,0,0,karaoke,{\k25}Got {\k12}me {\k25}on {\k25}my {\k51}knees
+Comment: 1,0:01:17.76,0:01:19.81,Default,,0,0,0,karaoke,{\k51}Lay{\k25}la{\k116}~,
+Comment: 1,0:01:20.22,0:01:21.95,Default,,0,0,0,karaoke,{\k12}I’m {\k19}beg{\k19}ging, {\k25}dar{\k25}ling {\k25}please{\k32}~
+Comment: 1,0:01:21.98,0:01:24.02,Default,,0,0,0,karaoke,{\k51}Lay{\k25}la{\k116}~,
+Comment: 1,0:01:24.57,0:01:28.82,Default,,0,0,0,karaoke,{\k25}Dar{\k25}ling {\k25}won’t {\k25}you {\k25}ease {\k25}my {\k25}wor{\k25}ried {\k51}mind{\k25}~{\k129}~
+Comment: 1,0:01:30.28,0:01:33.23,Default,,0,0,0,karaoke,{\k25}Make {\k12}the {\k25}best {\k25}of {\k12}this {\k25}si{\k25}tu{\k38}a{\k90}tion
+Comment: 1,0:01:34.43,0:01:37.64,Default,,0,0,0,karaoke,{\k12}Be{\k12}fore {\k25}I {\k12}fi{\k25}~{\k12}nally {\k25}go {\k51}in{\k129}sane
+Comment: 1,0:01:38.71,0:01:39.91,Default,,0,0,0,karaoke,{\k25}Please {\k38}don’t {\k45}say
+Comment: 1,0:01:39.94,0:01:42.44,Default,,0,0,0,karaoke,{\k25}We’ll {\k12}ne{\k25}ver {\k19}find{\k19}~ {\k25}a {\k25}way{\k84}~
+Comment: 1,0:01:42.86,0:01:45.55,Default,,0,0,0,karaoke,{\k25}Tell {\k12}me {\k25}all {\k25}my {\k12}love’s{\k25}~ {\k38}in {\k90}vain
+Comment: 1,0:01:45.58,0:01:47.82,Default,,0,0,0,karaoke,{\k84}Lay{\k25}la{\k103}~,
+Comment: 1,0:01:48.50,0:01:50.16,Default,,0,0,0,karaoke,{\k12}You {\k25}got {\k12}me {\k25}on {\k19}my {\k58}knees
+Comment: 1,0:01:50.19,0:01:52.10,Default,,0,0,0,karaoke,{\k51}Lay{\k25}la{\k103}~,
+Comment: 1,0:01:52.71,0:01:54.24,Default,,0,0,0,karaoke,{\k12}Beg{\k25}ging, {\k25}dar{\k25}ling {\k25}please{\k25}~
+Comment: 1,0:01:54.27,0:01:56.12,Default,,0,0,0,karaoke,{\k51}Lay{\k25}la{\k97}~,
+Comment: 1,0:01:56.93,0:02:00.73,Default,,0,0,0,karaoke,{\k25}Dar{\k25}ling {\k25}won’t {\k25}you {\k25}ease {\k25}my {\k25}wor{\k25}ried {\k162}mind
+Comment: 1,0:02:02.64,0:02:04.42,Default,,0,0,0,karaoke,{\k51}Lay{\k25}la{\k90}~,
+Comment: 1,0:02:05.23,0:02:06.76,Default,,0,0,0,karaoke,{\k25}Got {\k12}me {\k25}on {\k25}my {\k51}knees
+Comment: 1,0:02:06.79,0:02:08.96,Default,,0,0,0,karaoke,{\k51}Lay{\k25}la{\k129}~,
+Comment: 1,0:02:09.12,0:02:10.91,Default,,0,0,0,karaoke,{\k25}I’m {\k12}beg{\k25}ging {\k25}dar{\k25}ling {\k25}please{\k25}~
+Comment: 1,0:02:10.94,0:02:12.98,Default,,0,0,0,karaoke,{\k51}Lay{\k25}la{\k116}~,
+Comment: 1,0:02:13.47,0:02:16.29,Default,,0,0,0,karaoke,{\k25}Dar{\k25}ling {\k25}won’t {\k25}you {\k25}ease {\k25}my {\k25}wor{\k51}ried {\k38}mind
+Dialogue: 1,0:00:24.66,0:00:28.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}What {\k12}will {\k12}you {\k38}do {\k25}when {\k25}you {\k25}get {\k38}lone{\k90}ly
+Dialogue: 1,0:00:28.81,0:00:33.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}No{\k12}bo{\k25}dy’s {\k25}wai{\k25}ting {\k25}by {\k51}your {\k142}side?
+Dialogue: 1,0:00:32.96,0:00:35.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You’ve {\k38}been {\k25}run{\k77}ning
+Dialogue: 1,0:00:34.71,0:00:37.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Hi{\k12}ding {\k25}much {\k25}too {\k25}long{\k84}~
+Dialogue: 1,0:00:37.11,0:00:40.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k12}know {\k25}it’s {\k25}just {\k25}your {\k38}foo{\k51}lish {\k71}pride
+Dialogue: 1,0:00:39.89,0:00:43.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k110}Lay{\k25}la{\k136}~,
+Dialogue: 1,0:00:42.88,0:00:45.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k32}got {\k12}me {\k19}on {\k32}my {\k51}knees
+Dialogue: 1,0:00:44.63,0:00:47.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Lay{\k25}la{\k90}~,
+Dialogue: 1,0:00:47.03,0:00:49.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m {\k12}beg{\k25}ging, {\k25}dar{\k25}ling, {\k25}please{\k32}~
+Dialogue: 1,0:00:48.78,0:00:51.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Lay{\k25}la{\k97}~,
+Dialogue: 1,0:00:51.37,0:00:56.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Dar{\k25}ling {\k25}won’t {\k25}you {\k25}ease {\k25}my {\k25}wor{\k25}ried {\k51}mind, {\k25}oh{\k129}~
+Dialogue: 1,0:00:57.08,0:01:01.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Tried {\k12}to {\k25}give {\k25}you {\k25}con{\k12}~{\k25}so{\k38}la{\k97}tion
+Dialogue: 1,0:01:01.23,0:01:05.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}When {\k12}your {\k25}old {\k32}man {\k19}had {\k25}let {\k38}you {\k32}down{\k110}~
+Dialogue: 1,0:01:05.45,0:01:07.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Like {\k25}a {\k84}fool,
+Dialogue: 1,0:01:06.87,0:01:10.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k12}fell {\k25}in {\k12}love{\k25}~ {\k12}with {\k32}you{\k77}~
+Dialogue: 1,0:01:09.47,0:01:13.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k25}turned {\k12}my {\k38}whole {\k25}world {\k12}up{\k45}side {\k19}down{\k77}~
+Dialogue: 1,0:01:12.45,0:01:15.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k77}Lay{\k25}la{\k84}~,
+Dialogue: 1,0:01:15.30,0:01:17.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Got {\k12}me {\k25}on {\k25}my {\k51}knees
+Dialogue: 1,0:01:16.86,0:01:19.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Lay{\k25}la{\k116}~,
+Dialogue: 1,0:01:19.32,0:01:21.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m {\k19}beg{\k19}ging, {\k25}dar{\k25}ling {\k25}please{\k32}~
+Dialogue: 1,0:01:21.08,0:01:24.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Lay{\k25}la{\k116}~,
+Dialogue: 1,0:01:23.67,0:01:28.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Dar{\k25}ling {\k25}won’t {\k25}you {\k25}ease {\k25}my {\k25}wor{\k25}ried {\k51}mind{\k25}~{\k129}~
+Dialogue: 1,0:01:29.38,0:01:33.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Make {\k12}the {\k25}best {\k25}of {\k12}this {\k25}si{\k25}tu{\k38}a{\k90}tion
+Dialogue: 1,0:01:33.53,0:01:37.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Be{\k12}fore {\k25}I {\k12}fi{\k25}~{\k12}nally {\k25}go {\k51}in{\k129}sane
+Dialogue: 1,0:01:37.81,0:01:39.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Please {\k38}don’t {\k45}say
+Dialogue: 1,0:01:39.04,0:01:42.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We’ll {\k12}ne{\k25}ver {\k19}find{\k19}~ {\k25}a {\k25}way{\k84}~
+Dialogue: 1,0:01:41.96,0:01:45.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Tell {\k12}me {\k25}all {\k25}my {\k12}love’s{\k25}~ {\k38}in {\k90}vain
+Dialogue: 1,0:01:44.68,0:01:47.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k84}Lay{\k25}la{\k103}~,
+Dialogue: 1,0:01:47.60,0:01:50.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k25}got {\k12}me {\k25}on {\k19}my {\k58}knees
+Dialogue: 1,0:01:49.29,0:01:52.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Lay{\k25}la{\k103}~,
+Dialogue: 1,0:01:51.81,0:01:54.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Beg{\k25}ging, {\k25}dar{\k25}ling {\k25}please{\k25}~
+Dialogue: 1,0:01:53.37,0:01:56.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Lay{\k25}la{\k97}~,
+Dialogue: 1,0:01:56.03,0:02:00.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Dar{\k25}ling {\k25}won’t {\k25}you {\k25}ease {\k25}my {\k25}wor{\k25}ried {\k162}mind
+Dialogue: 1,0:02:01.74,0:02:04.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Lay{\k25}la{\k90}~,
+Dialogue: 1,0:02:04.33,0:02:06.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Got {\k12}me {\k25}on {\k25}my {\k51}knees
+Dialogue: 1,0:02:05.89,0:02:08.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Lay{\k25}la{\k129}~,
+Dialogue: 1,0:02:08.22,0:02:10.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k12}beg{\k25}ging {\k25}dar{\k25}ling {\k25}please{\k25}~
+Dialogue: 1,0:02:10.04,0:02:12.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Lay{\k25}la{\k116}~,
+Dialogue: 1,0:02:12.57,0:02:16.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Dar{\k25}ling {\k25}won’t {\k25}you {\k25}ease {\k25}my {\k25}wor{\k51}ried {\k38}mind

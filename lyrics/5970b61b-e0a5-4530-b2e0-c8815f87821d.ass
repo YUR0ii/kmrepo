@@ -1,0 +1,128 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Hoot
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:51.25,0:00:54.68,Default,,0,0,0,karaoke,{\k23}Nun {\k23}kkam{\k23}ppak {\k23}hal {\k46}sai {\k23}neon {\k23}tto {\k23}Check {\k46}it {\k76}Out!
+Comment: 1,0:00:54.76,0:00:58.02,Default,,0,0,0,karaoke,{\k46}Ji{\k23}na {\k23}ga{\k23}neun {\k23}yeo{\k23}ja{\k23}deul {\k23}geu{\k23}man {\k46}jom {\k35}bwa
+Comment: 1,0:00:58.04,0:01:01.77,Default,,0,0,0,karaoke,{\k23}A{\k23}nin {\k23}cheok {\k23}mot{\k23}deu{\k23}reun {\k46}cheok, {\k23}ga{\k23}shi {\k23}bak{\k23}hin {\k23}ko{\k23}u{\k35}seum
+Comment: 1,0:01:01.79,0:01:05.06,Default,,0,0,0,karaoke,{\k23}I{\k23}san{\k23}ghae {\k70}down, {\k70}down, {\k105}down
+Comment: 1,0:01:06.25,0:01:09.51,Default,,0,0,0,karaoke,{\k23}Jo{\k23}geum{\k23}man {\k23}nae{\k23}ge {\k23}chin{\k23}jeol{\k23}ham{\k23}yeon {\k23}e{\k23}ot{\k58}tae
+Comment: 1,0:01:09.53,0:01:13.02,Default,,0,0,0,karaoke,{\k23}Mut{\k23}tuk{\k46}ttu{\k46}khan {\k23}mal{\k23}tu {\k23}neo{\k23}mu {\k23}a{\k23}pa {\k23}n{\k35}an
+Comment: 1,0:01:13.04,0:01:16.77,Default,,0,0,0,karaoke,{\k23}I{\k23}reon {\k23}ge {\k23}ik{\k23}so{\k23}khae{\k46}jyeo, {\k23}ga{\k23}neun {\k23}geon {\k23}jeong{\k23}mal {\k23}shi{\k35}reo
+Comment: 1,0:01:16.79,0:01:20.47,Default,,0,0,0,karaoke,{\k23}Sok{\k23}sang{\k23}hae {\k70}da, {\k70}da, {\k146}da
+Comment: 1,0:01:22.65,0:01:28.61,Default,,0,0,0,karaoke,{\k23}Eo{\k23}dil {\k23}chyeo{\k23}da{\k257}bwa, {\k23}nan {\k23}yeo{\k23}gi {\k23}in{\k23}neun{\k117}de
+Comment: 1,0:01:28.75,0:01:31.31,Default,,0,0,0,karaoke,{\k23}Neo {\k23}ttae{\k23}mu{\k23}ne {\k23}nae {\k23}ma{\k46}eu{\k58}meun,
+Comment: 1,0:01:31.32,0:01:35.06,Default,,0,0,0,karaoke,{\k23}Ga{\k23}bot {\k23}ib{\k23}go {\k46}i{\k23}jen {\k23}nae{\k23}ga {\k23}ma{\k23}tseo{\k46}jul{\k58}ge
+Comment: 1,0:01:35.07,0:01:38.57,Default,,0,0,0,karaoke,{\k23}Ni {\k23}hwa{\k23}sa{\k23}reun {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Comment: 1,0:01:38.59,0:01:40.45,Default,,0,0,0,karaoke,{\k23}Na{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Comment: 1,0:01:40.46,0:01:42.32,Default,,0,0,0,karaoke,{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Comment: 1,0:01:42.34,0:01:43.73,Default,,0,0,0,karaoke,{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k11}Hoot!
+Comment: 1,0:01:43.75,0:01:46.31,Default,,0,0,0,karaoke,{\k23}Do{\k23}gi {\k23}bae {\k23}in{\k23}ni {\k23}ma{\k46}re {\k58}na,
+Comment: 1,0:01:46.32,0:01:50.23,Default,,0,0,0,karaoke,{\k23}Sang{\k23}cheo {\k23}ib{\k23}go{\k46}do {\k23}da{\k23}shi {\k23}jun{\k23}du {\k23}beon{\k46}jjae {\k76}Chance
+Comment: 1,0:01:50.31,0:01:53.57,Default,,0,0,0,karaoke,{\k23}Neon {\k23}yeok{\k23}shi {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Comment: 1,0:01:53.59,0:01:55.45,Default,,0,0,0,karaoke,{\k23}Ttae{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Comment: 1,0:01:55.46,0:01:57.32,Default,,0,0,0,karaoke,{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Comment: 1,0:01:57.34,0:02:00.31,Default,,0,0,0,karaoke,{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k169}Hoot!
+Comment: 1,0:02:01.79,0:02:04.06,Default,,0,0,0,karaoke,{\k46}Uh {\k35}uh{\k134}~
+Comment: 1,0:02:06.01,0:02:09.27,Default,,0,0,0,karaoke,{\k23}Da{\k23}reun {\k23}yeo{\k23}ja{\k23}ye {\k23}ham{\k23}jeon{\k23}ge {\k23}pok {\k23}ppa{\k23}jyeo{\k23}tda{\k35}ni?
+Comment: 1,0:02:09.29,0:02:13.02,Default,,0,0,0,karaoke,{\k23}Byeon{\k23}myeong {\k23}kkeut {\k23}neon {\k23}a{\k23}jik{\k23}do {\k23}jeong{\k23}shin {\k23}mot {\k23}cha{\k23}ri{\k23}go {\k23}i{\k35}tji?
+Comment: 1,0:02:13.04,0:02:16.77,Default,,0,0,0,karaoke,{\k23}Huh {\k23}geu {\k23}tae{\k23}do{\k23}ro {\k23}jo{\k46}eun, {\k23}yeo{\k23}ja {\k23}mot {\k23}man{\k23}nal{\k23}geo{\k35}da
+Comment: 1,0:02:16.79,0:02:20.47,Default,,0,0,0,karaoke,{\k23}Yeon{\k23}gwon{\k23}hi {\k70}neon, {\k70}neon, {\k146}neon
+Comment: 1,0:02:22.65,0:02:27.79,Default,,0,0,0,karaoke,{\k23}Chak{\k23}gak{\k23}ma{\k23}ra {\k257}neon, {\k23}kyu{\k23}pi{\k23}deu{\k23}ga {\k23}an{\k35}ya
+Comment: 1,0:02:27.81,0:02:30.49,Default,,0,0,0,karaoke,{\k23}Ne{\k23}o {\k23}mar{\k187}ya!
+Comment: 1,0:02:30.62,0:02:33.18,Default,,0,0,0,karaoke,{\k23}Neo {\k23}ttae{\k23}mu{\k23}ne {\k23}nae {\k23}ma{\k46}eu{\k58}meun,
+Comment: 1,0:02:33.20,0:02:36.93,Default,,0,0,0,karaoke,{\k23}Ga{\k23}bot {\k23}ib{\k23}go {\k46}i{\k23}jen {\k23}nae{\k23}ga {\k23}ma{\k23}tseo{\k46}jul{\k58}ge
+Comment: 1,0:02:36.95,0:02:40.45,Default,,0,0,0,karaoke,{\k23}Ni {\k23}hwa{\k23}sa{\k23}reun {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Comment: 1,0:02:40.46,0:02:42.32,Default,,0,0,0,karaoke,{\k23}Na{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Comment: 1,0:02:42.34,0:02:44.20,Default,,0,0,0,karaoke,{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Comment: 1,0:02:44.21,0:02:45.60,Default,,0,0,0,karaoke,{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k11}Hoot!
+Comment: 1,0:02:45.62,0:02:48.18,Default,,0,0,0,karaoke,{\k23}Do{\k23}gi {\k23}bae {\k23}in{\k23}ni {\k23}ma{\k46}re {\k58}na,
+Comment: 1,0:02:48.20,0:02:52.11,Default,,0,0,0,karaoke,{\k23}Sang{\k23}cheo {\k23}ib{\k23}go{\k46}do {\k23}da{\k23}shi {\k23}jun{\k23}du {\k23}beon{\k46}jjae {\k76}Chance
+Comment: 1,0:02:52.18,0:02:55.45,Default,,0,0,0,karaoke,{\k23}Neon {\k23}yeok{\k23}shi {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Comment: 1,0:02:55.46,0:02:57.32,Default,,0,0,0,karaoke,{\k23}Ttae{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Comment: 1,0:02:57.34,0:02:59.20,Default,,0,0,0,karaoke,{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Comment: 1,0:02:59.21,0:03:01.77,Default,,0,0,0,karaoke,{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k128}Hoot!
+Comment: 1,0:03:02.26,0:03:05.99,Default,,0,0,0,karaoke,{\k23}Mul{\k23}so{\k23}ge{\k23}seo {\k46}tteul{\k46}yeom{\k23}yeon {\k23}ga{\k23}ra {\k23}an{\k82}ge
+Comment: 1,0:03:06.01,0:03:09.74,Default,,0,0,0,karaoke,{\k23}Nae{\k23}ga {\k23}man{\k23}deun {\k46}Cir{\k46}cle {\k23}neo{\k23}neun {\k23}gak{\k23}ji{\k82}ge
+Comment: 1,0:03:09.76,0:03:13.67,Default,,0,0,0,karaoke,{\k23}Mut{\k23}ji {\k23}a{\k23}neun {\k46}ma{\k46}re {\k23}dae{\k23}dam{\k23}man {\k23}tto {\k99}hae
+Comment: 1,0:03:13.75,0:03:18.36,Default,,0,0,0,karaoke,{\k23}Geu{\k23}rae{\k23}do {\k23}nan {\k23}neo{\k23}cheo{\k23}reom {\k23}hwa{\k23}sa{\k23}reun {\k23}an {\k23}sseul{\k169}ge
+Comment: 1,0:03:19.37,0:03:21.93,Default,,0,0,0,karaoke,{\k23}Neo {\k23}ttae{\k23}mu{\k23}ne {\k23}nae {\k23}ma{\k46}eu{\k58}meun,
+Comment: 1,0:03:21.95,0:03:25.68,Default,,0,0,0,karaoke,{\k23}Ga{\k23}bot {\k23}ib{\k23}go {\k46}i{\k23}jen {\k23}nae{\k23}ga {\k23}ma{\k23}tseo{\k46}jul{\k58}ge
+Comment: 1,0:03:25.70,0:03:29.20,Default,,0,0,0,karaoke,{\k23}Ni {\k23}hwa{\k23}sa{\k23}reun {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Comment: 1,0:03:29.21,0:03:31.07,Default,,0,0,0,karaoke,{\k23}Na{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Comment: 1,0:03:31.09,0:03:32.95,Default,,0,0,0,karaoke,{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Comment: 1,0:03:32.96,0:03:34.35,Default,,0,0,0,karaoke,{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k11}Hoot!
+Comment: 1,0:03:34.37,0:03:36.93,Default,,0,0,0,karaoke,{\k23}Do{\k23}gi {\k23}bae {\k23}in{\k23}ni {\k23}ma{\k46}re {\k58}na,
+Comment: 1,0:03:36.95,0:03:40.86,Default,,0,0,0,karaoke,{\k23}Sang{\k23}cheo {\k23}ib{\k23}go{\k46}do {\k23}da{\k23}shi {\k23}jun{\k23}du {\k23}beon{\k46}jjae {\k76}Chance
+Comment: 1,0:03:40.93,0:03:44.20,Default,,0,0,0,karaoke,{\k23}Neon {\k23}yeok{\k23}shi {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Comment: 1,0:03:44.21,0:03:46.07,Default,,0,0,0,karaoke,{\k23}Ttae{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Comment: 1,0:03:46.09,0:03:47.95,Default,,0,0,0,karaoke,{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Comment: 1,0:03:47.96,0:03:50.17,Default,,0,0,0,karaoke,{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k93}Hoot!
+Dialogue: 1,0:00:50.35,0:00:54.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Nun {\k23}kkam{\k23}ppak {\k23}hal {\k46}sai {\k23}neon {\k23}tto {\k23}Check {\k46}it {\k76}Out!
+Dialogue: 1,0:00:53.86,0:00:58.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Ji{\k23}na {\k23}ga{\k23}neun {\k23}yeo{\k23}ja{\k23}deul {\k23}geu{\k23}man {\k46}jom {\k35}bwa
+Dialogue: 1,0:00:57.14,0:01:01.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A{\k23}nin {\k23}cheok {\k23}mot{\k23}deu{\k23}reun {\k46}cheok, {\k23}ga{\k23}shi {\k23}bak{\k23}hin {\k23}ko{\k23}u{\k35}seum
+Dialogue: 1,0:01:00.89,0:01:05.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I{\k23}san{\k23}ghae {\k70}down, {\k70}down, {\k105}down
+Dialogue: 1,0:01:05.35,0:01:09.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Jo{\k23}geum{\k23}man {\k23}nae{\k23}ge {\k23}chin{\k23}jeol{\k23}ham{\k23}yeon {\k23}e{\k23}ot{\k58}tae
+Dialogue: 1,0:01:08.63,0:01:13.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Mut{\k23}tuk{\k46}ttu{\k46}khan {\k23}mal{\k23}tu {\k23}neo{\k23}mu {\k23}a{\k23}pa {\k23}n{\k35}an
+Dialogue: 1,0:01:12.14,0:01:16.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I{\k23}reon {\k23}ge {\k23}ik{\k23}so{\k23}khae{\k46}jyeo, {\k23}ga{\k23}neun {\k23}geon {\k23}jeong{\k23}mal {\k23}shi{\k35}reo
+Dialogue: 1,0:01:15.89,0:01:20.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Sok{\k23}sang{\k23}hae {\k70}da, {\k70}da, {\k146}da
+Dialogue: 1,0:01:21.75,0:01:28.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eo{\k23}dil {\k23}chyeo{\k23}da{\k257}bwa, {\k23}nan {\k23}yeo{\k23}gi {\k23}in{\k23}neun{\k117}de
+Dialogue: 1,0:01:27.85,0:01:31.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neo {\k23}ttae{\k23}mu{\k23}ne {\k23}nae {\k23}ma{\k46}eu{\k58}meun,
+Dialogue: 1,0:01:30.42,0:01:35.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ga{\k23}bot {\k23}ib{\k23}go {\k46}i{\k23}jen {\k23}nae{\k23}ga {\k23}ma{\k23}tseo{\k46}jul{\k58}ge
+Dialogue: 1,0:01:34.17,0:01:38.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ni {\k23}hwa{\k23}sa{\k23}reun {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Dialogue: 1,0:01:37.69,0:01:40.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Na{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Dialogue: 1,0:01:39.56,0:01:42.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Dialogue: 1,0:01:41.44,0:01:43.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k11}Hoot!
+Dialogue: 1,0:01:42.85,0:01:46.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Do{\k23}gi {\k23}bae {\k23}in{\k23}ni {\k23}ma{\k46}re {\k58}na,
+Dialogue: 1,0:01:45.42,0:01:50.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Sang{\k23}cheo {\k23}ib{\k23}go{\k46}do {\k23}da{\k23}shi {\k23}jun{\k23}du {\k23}beon{\k46}jjae {\k76}Chance
+Dialogue: 1,0:01:49.41,0:01:53.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neon {\k23}yeok{\k23}shi {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Dialogue: 1,0:01:52.69,0:01:55.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ttae{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Dialogue: 1,0:01:54.56,0:01:57.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Dialogue: 1,0:01:56.44,0:02:00.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k169}Hoot!
+Dialogue: 1,0:02:00.89,0:02:04.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Uh {\k35}uh{\k134}~
+Dialogue: 1,0:02:05.11,0:02:09.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Da{\k23}reun {\k23}yeo{\k23}ja{\k23}ye {\k23}ham{\k23}jeon{\k23}ge {\k23}pok {\k23}ppa{\k23}jyeo{\k23}tda{\k35}ni?
+Dialogue: 1,0:02:08.39,0:02:13.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Byeon{\k23}myeong {\k23}kkeut {\k23}neon {\k23}a{\k23}jik{\k23}do {\k23}jeong{\k23}shin {\k23}mot {\k23}cha{\k23}ri{\k23}go {\k23}i{\k35}tji?
+Dialogue: 1,0:02:12.14,0:02:16.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Huh {\k23}geu {\k23}tae{\k23}do{\k23}ro {\k23}jo{\k46}eun, {\k23}yeo{\k23}ja {\k23}mot {\k23}man{\k23}nal{\k23}geo{\k35}da
+Dialogue: 1,0:02:15.89,0:02:20.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Yeon{\k23}gwon{\k23}hi {\k70}neon, {\k70}neon, {\k146}neon
+Dialogue: 1,0:02:21.75,0:02:27.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Chak{\k23}gak{\k23}ma{\k23}ra {\k257}neon, {\k23}kyu{\k23}pi{\k23}deu{\k23}ga {\k23}an{\k35}ya
+Dialogue: 1,0:02:26.91,0:02:30.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ne{\k23}o {\k23}mar{\k187}ya!
+Dialogue: 1,0:02:29.72,0:02:33.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neo {\k23}ttae{\k23}mu{\k23}ne {\k23}nae {\k23}ma{\k46}eu{\k58}meun,
+Dialogue: 1,0:02:32.30,0:02:36.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ga{\k23}bot {\k23}ib{\k23}go {\k46}i{\k23}jen {\k23}nae{\k23}ga {\k23}ma{\k23}tseo{\k46}jul{\k58}ge
+Dialogue: 1,0:02:36.05,0:02:40.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ni {\k23}hwa{\k23}sa{\k23}reun {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Dialogue: 1,0:02:39.56,0:02:42.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Na{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Dialogue: 1,0:02:41.44,0:02:44.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Dialogue: 1,0:02:43.31,0:02:45.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k11}Hoot!
+Dialogue: 1,0:02:44.72,0:02:48.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Do{\k23}gi {\k23}bae {\k23}in{\k23}ni {\k23}ma{\k46}re {\k58}na,
+Dialogue: 1,0:02:47.30,0:02:52.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Sang{\k23}cheo {\k23}ib{\k23}go{\k46}do {\k23}da{\k23}shi {\k23}jun{\k23}du {\k23}beon{\k46}jjae {\k76}Chance
+Dialogue: 1,0:02:51.28,0:02:55.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neon {\k23}yeok{\k23}shi {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Dialogue: 1,0:02:54.56,0:02:57.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ttae{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Dialogue: 1,0:02:56.44,0:02:59.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Dialogue: 1,0:02:58.31,0:03:01.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k128}Hoot!
+Dialogue: 1,0:03:01.36,0:03:05.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Mul{\k23}so{\k23}ge{\k23}seo {\k46}tteul{\k46}yeom{\k23}yeon {\k23}ga{\k23}ra {\k23}an{\k82}ge
+Dialogue: 1,0:03:05.11,0:03:09.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Nae{\k23}ga {\k23}man{\k23}deun {\k46}Cir{\k46}cle {\k23}neo{\k23}neun {\k23}gak{\k23}ji{\k82}ge
+Dialogue: 1,0:03:08.86,0:03:13.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Mut{\k23}ji {\k23}a{\k23}neun {\k46}ma{\k46}re {\k23}dae{\k23}dam{\k23}man {\k23}tto {\k99}hae
+Dialogue: 1,0:03:12.85,0:03:18.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Geu{\k23}rae{\k23}do {\k23}nan {\k23}neo{\k23}cheo{\k23}reom {\k23}hwa{\k23}sa{\k23}reun {\k23}an {\k23}sseul{\k169}ge
+Dialogue: 1,0:03:18.47,0:03:21.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neo {\k23}ttae{\k23}mu{\k23}ne {\k23}nae {\k23}ma{\k46}eu{\k58}meun,
+Dialogue: 1,0:03:21.05,0:03:25.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ga{\k23}bot {\k23}ib{\k23}go {\k46}i{\k23}jen {\k23}nae{\k23}ga {\k23}ma{\k23}tseo{\k46}jul{\k58}ge
+Dialogue: 1,0:03:24.80,0:03:29.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ni {\k23}hwa{\k23}sa{\k23}reun {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Dialogue: 1,0:03:28.31,0:03:31.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Na{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Dialogue: 1,0:03:30.19,0:03:32.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Dialogue: 1,0:03:32.06,0:03:34.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k11}Hoot!
+Dialogue: 1,0:03:33.47,0:03:36.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Do{\k23}gi {\k23}bae {\k23}in{\k23}ni {\k23}ma{\k46}re {\k58}na,
+Dialogue: 1,0:03:36.05,0:03:40.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Sang{\k23}cheo {\k23}ib{\k23}go{\k46}do {\k23}da{\k23}shi {\k23}jun{\k23}du {\k23}beon{\k46}jjae {\k76}Chance
+Dialogue: 1,0:03:40.03,0:03:44.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neon {\k23}yeok{\k23}shi {\k46}Trou{\k46}ble! {\k46}Trou{\k46}ble! {\k46}Trou{\k11}ble!
+Dialogue: 1,0:03:43.31,0:03:46.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ttae{\k23}reul {\k23}nor{\k46}yeo{\k58}sseo
+Dialogue: 1,0:03:45.19,0:03:47.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Neo{\k23}neun {\k23}Shoot! {\k46}Shoot! {\k58}Shoot!
+Dialogue: 1,0:03:47.06,0:03:50.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Na{\k23}neun {\k23}Hoot! {\k46}Hoot! {\k93}Hoot!

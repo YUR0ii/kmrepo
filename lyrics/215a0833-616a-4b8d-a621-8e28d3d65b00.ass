@@ -1,0 +1,150 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Hungry Like The Wolf
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.92,0:00:13.55,Default,,0,0,0,karaoke,{\k23}Dark{\k23}en {\k23}the {\k23}ci{\k59}ty
+Comment: 1,0:00:13.57,0:00:15.56,Default,,0,0,0,karaoke,{\k23}Night {\k23}is {\k23}a {\k118}wire
+Comment: 1,0:00:15.70,0:00:17.34,Default,,0,0,0,karaoke,{\k23}Steam{\k23}in {\k23}the {\k23}sub{\k59}way
+Comment: 1,0:00:17.36,0:00:18.52,Default,,0,0,0,karaoke,{\k23}Earth {\k23}is {\k23}a {\k35}fire
+Comment: 1,0:00:18.54,0:00:21.18,Default,,0,0,0,karaoke,{\k35}Do {\k35}do {\k35}do {\k35}do {\k29}do {\k29}do {\k35}do {\k17}do
+Comment: 1,0:00:21.20,0:00:25.27,Default,,0,0,0,karaoke,{\k29}Do {\k35}do {\k29}do {\k35}do {\k35}do {\k47}do {\k183}do
+Comment: 1,0:00:27.06,0:00:28.70,Default,,0,0,0,karaoke,{\k23}Wo{\k23}man, {\k23}you {\k23}want {\k59}me
+Comment: 1,0:00:28.72,0:00:30.71,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k23}a {\k118}sign
+Comment: 1,0:00:30.85,0:00:32.01,Default,,0,0,0,karaoke,{\k23}And {\k23}catch {\k23}my {\k23}breath{\k11}ing
+Comment: 1,0:00:32.03,0:00:33.67,Default,,0,0,0,karaoke,{\k23}E{\k23}ven {\k23}clo{\k23}ser {\k23}be{\k35}hind
+Comment: 1,0:00:33.69,0:00:36.27,Default,,0,0,0,karaoke,{\k35}Do {\k35}do {\k35}do {\k29}do {\k35}do {\k29}do {\k29}do {\k17}do
+Comment: 1,0:00:36.29,0:00:40.18,Default,,0,0,0,karaoke,{\k35}Do {\k35}do {\k29}do {\k29}do {\k35}do {\k47}do {\k165}do
+Comment: 1,0:00:42.62,0:00:44.67,Default,,0,0,0,karaoke,{\k23}In {\k23}touch {\k23}with {\k23}the {\k100}ground
+Comment: 1,0:00:44.75,0:00:48.46,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k47}hunt {\k47}I’m {\k47}af{\k47}ter {\k100}you
+Comment: 1,0:00:48.53,0:00:50.17,Default,,0,0,0,karaoke,{\k23}Smell {\k23}like {\k23}I {\k82}sound
+Comment: 1,0:00:50.19,0:00:52.07,Default,,0,0,0,karaoke,{\k23}I’m {\k23}lost {\k23}in {\k23}a {\k82}crowd
+Comment: 1,0:00:52.08,0:00:56.09,Default,,0,0,0,karaoke,{\k47}And {\k47}I’m {\k70}hun{\k23}gry {\k47}like {\k47}the {\k106}wolf
+Comment: 1,0:00:56.11,0:00:57.75,Default,,0,0,0,karaoke,{\k23}Strad{\k23}dle {\k23}the {\k82}line
+Comment: 1,0:00:57.76,0:00:59.82,Default,,0,0,0,karaoke,{\k23}In {\k23}dis{\k23}cord {\k23}and {\k100}rhyme
+Comment: 1,0:00:59.89,0:01:03.60,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k47}hunt {\k47}I’m {\k47}af{\k47}ter {\k100}you
+Comment: 1,0:01:03.68,0:01:05.50,Default,,0,0,0,karaoke,{\k23}Mouth {\k23}is {\k23}a{\k100}live
+Comment: 1,0:01:05.57,0:01:07.21,Default,,0,0,0,karaoke,{\k23}Jui{\k23}ces {\k23}like {\k82}wine
+Comment: 1,0:01:07.23,0:01:13.66,Default,,0,0,0,karaoke,{\k47}And {\k59}I’m {\k59}hun{\k23}gry {\k47}like {\k47}the {\k349}wolf
+Comment: 1,0:01:16.16,0:01:17.80,Default,,0,0,0,karaoke,{\k23}Stalked {\k23}in {\k23}the {\k23}fo{\k59}rest
+Comment: 1,0:01:17.82,0:01:19.81,Default,,0,0,0,karaoke,{\k23}Too {\k23}close {\k23}to {\k118}hide
+Comment: 1,0:01:19.95,0:01:21.17,Default,,0,0,0,karaoke,{\k23}I’ll {\k23}be {\k23}u{\k23}pon {\k17}you
+Comment: 1,0:01:21.13,0:01:22.77,Default,,0,0,0,karaoke,{\k23}By {\k23}the {\k23}moon{\k47}light {\k35}side
+Comment: 1,0:01:22.79,0:01:25.37,Default,,0,0,0,karaoke,{\k35}Do {\k35}do {\k35}do {\k29}do {\k29}do {\k35}do {\k29}do {\k17}do
+Comment: 1,0:01:25.39,0:01:29.16,Default,,0,0,0,karaoke,{\k35}Do {\k35}do {\k23}do {\k35}do {\k35}do {\k47}do {\k153}do
+Comment: 1,0:01:31.31,0:01:32.53,Default,,0,0,0,karaoke,{\k47}High {\k23}blood {\k23}drum{\k17}ming
+Comment: 1,0:01:32.49,0:01:34.96,Default,,0,0,0,karaoke,{\k23}On {\k23}your {\k23}skin, {\k23}it’s {\k23}so {\k118}tight
+Comment: 1,0:01:35.09,0:01:36.08,Default,,0,0,0,karaoke,{\k23}You {\k23}feel {\k23}my {\k17}heat
+Comment: 1,0:01:36.04,0:01:37.92,Default,,0,0,0,karaoke,{\k23}I’m {\k23}just {\k23}a {\k23}mo{\k23}ment {\k23}be{\k35}hind
+Comment: 1,0:01:37.93,0:01:40.52,Default,,0,0,0,karaoke,{\k35}Do {\k35}do {\k35}do {\k29}do {\k29}do {\k35}do {\k29}do {\k17}do
+Comment: 1,0:01:40.54,0:01:44.42,Default,,0,0,0,karaoke,{\k35}Do {\k35}do {\k23}do {\k35}do {\k35}do {\k47}do {\k165}do
+Comment: 1,0:01:46.93,0:01:48.98,Default,,0,0,0,karaoke,{\k23}In {\k23}touch {\k23}with {\k23}the {\k100}ground
+Comment: 1,0:01:49.06,0:01:52.71,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k47}hunt {\k47}I’m {\k47}af{\k47}ter {\k94}you
+Comment: 1,0:01:52.78,0:01:54.42,Default,,0,0,0,karaoke,{\k23}Scent {\k23}and {\k23}a {\k82}sound
+Comment: 1,0:01:54.44,0:01:56.37,Default,,0,0,0,karaoke,{\k23}I’m {\k23}lost {\k23}and {\k23}I’m {\k88}found
+Comment: 1,0:01:56.39,0:02:00.34,Default,,0,0,0,karaoke,{\k47}And {\k59}I’m {\k59}hun{\k23}gry {\k47}like {\k47}the {\k100}wolf
+Comment: 1,0:02:00.41,0:02:02.05,Default,,0,0,0,karaoke,{\k23}Strut {\k23}on {\k23}a {\k82}line
+Comment: 1,0:02:02.07,0:02:03.95,Default,,0,0,0,karaoke,{\k23}It’s {\k23}dis{\k23}cord {\k23}and {\k82}rhyme
+Comment: 1,0:02:03.96,0:02:07.91,Default,,0,0,0,karaoke,{\k23}I {\k23}howl {\k23}and {\k23}I {\k47}whine, {\k47}I’m {\k47}af{\k47}ter {\k100}you
+Comment: 1,0:02:07.99,0:02:09.62,Default,,0,0,0,karaoke,{\k23}Mouth {\k23}is {\k23}a{\k82}live
+Comment: 1,0:02:09.64,0:02:11.52,Default,,0,0,0,karaoke,{\k23}All {\k23}run{\k23}ning {\k23}in{\k82}side
+Comment: 1,0:02:11.54,0:02:17.85,Default,,0,0,0,karaoke,{\k47}And {\k59}I’m {\k59}hun{\k23}gry {\k47}like {\k47}the {\k337}wolf
+Comment: 1,0:02:31.71,0:02:33.23,Default,,0,0,0,karaoke,{\k41}Hungry {\k17}like {\k11}the {\k70}wolf
+Comment: 1,0:02:33.60,0:02:35.12,Default,,0,0,0,karaoke,{\k41}Hungry {\k17}like {\k11}the {\k70}wolf
+Comment: 1,0:02:35.50,0:02:38.38,Default,,0,0,0,karaoke,{\k41}Hungry {\k17}like {\k11}the {\k207}wolf
+Comment: 1,0:02:45.91,0:02:47.55,Default,,0,0,0,karaoke,{\k23}Burn{\k23}ing {\k23}the {\k82}ground
+Comment: 1,0:02:47.56,0:02:49.62,Default,,0,0,0,karaoke,{\k23}I {\k23}break {\k23}from {\k23}the {\k100}crowd
+Comment: 1,0:02:49.69,0:02:53.23,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k47}hunt, {\k47}I’m {\k47}af{\k47}ter {\k82}you
+Comment: 1,0:02:53.24,0:02:55.12,Default,,0,0,0,karaoke,{\k23}I {\k23}smell {\k23}like {\k23}I {\k82}sound
+Comment: 1,0:02:55.14,0:02:57.01,Default,,0,0,0,karaoke,{\k23}I’m {\k23}lost {\k23}and {\k23}I’m {\k82}found
+Comment: 1,0:02:57.03,0:03:00.98,Default,,0,0,0,karaoke,{\k47}And {\k65}I’m {\k53}hun{\k23}gry {\k53}like {\k47}the {\k94}wolf
+Comment: 1,0:03:01.05,0:03:02.69,Default,,0,0,0,karaoke,{\k23}Strut {\k23}on {\k23}a {\k82}line
+Comment: 1,0:03:02.71,0:03:04.76,Default,,0,0,0,karaoke,{\k23}It’s {\k23}dis{\k23}cord {\k23}and {\k100}rhyme
+Comment: 1,0:03:04.84,0:03:08.55,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k47}hunt, {\k47}I’m {\k47}af{\k47}ter {\k100}you
+Comment: 1,0:03:08.63,0:03:10.44,Default,,0,0,0,karaoke,{\k23}Mouth {\k23}is {\k23}a{\k100}live
+Comment: 1,0:03:10.52,0:03:12.16,Default,,0,0,0,karaoke,{\k23}Jui{\k23}ces {\k23}like {\k82}wine
+Comment: 1,0:03:12.18,0:03:16.12,Default,,0,0,0,karaoke,{\k47}And {\k65}I’m {\k53}hun{\k23}gry {\k47}like {\k47}the {\k100}wolf
+Comment: 1,0:03:16.20,0:03:17.84,Default,,0,0,0,karaoke,{\k23}Burn{\k23}ing {\k23}the {\k82}ground
+Comment: 1,0:03:17.85,0:03:19.91,Default,,0,0,0,karaoke,{\k23}I {\k23}break {\k23}from {\k23}the {\k100}crowd
+Comment: 1,0:03:19.98,0:03:23.69,Default,,0,0,0,karaoke,{\k23}I’m {\k23}on {\k23}the {\k47}hunt, {\k47}I’m {\k47}af{\k47}ter {\k100}you
+Comment: 1,0:03:23.77,0:03:25.41,Default,,0,0,0,karaoke,{\k23}Scent {\k23}and {\k23}a {\k82}sound
+Comment: 1,0:03:25.43,0:03:27.30,Default,,0,0,0,karaoke,{\k23}I’m {\k23}lost {\k23}and {\k23}I’m {\k82}found
+Comment: 1,0:03:27.32,0:03:30.97,Default,,0,0,0,karaoke,{\k47}And {\k65}I’m {\k53}hun{\k23}gry {\k47}like {\k47}the {\k70}wolf
+Dialogue: 1,0:00:11.02,0:00:13.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Dark{\k23}en {\k23}the {\k23}ci{\k59}ty
+Dialogue: 1,0:00:12.67,0:00:15.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Night {\k23}is {\k23}a {\k118}wire
+Dialogue: 1,0:00:14.80,0:00:17.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Steam{\k23}in {\k23}the {\k23}sub{\k59}way
+Dialogue: 1,0:00:16.46,0:00:18.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Earth {\k23}is {\k23}a {\k35}fire
+Dialogue: 1,0:00:17.64,0:00:21.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Do {\k35}do {\k35}do {\k35}do {\k29}do {\k29}do {\k35}do {\k17}do
+Dialogue: 1,0:00:20.30,0:00:25.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Do {\k35}do {\k29}do {\k35}do {\k35}do {\k47}do {\k183}do
+Dialogue: 1,0:00:26.16,0:00:28.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Wo{\k23}man, {\k23}you {\k23}want {\k59}me
+Dialogue: 1,0:00:27.82,0:00:30.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k23}a {\k118}sign
+Dialogue: 1,0:00:29.95,0:00:32.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}catch {\k23}my {\k23}breath{\k11}ing
+Dialogue: 1,0:00:31.13,0:00:33.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}E{\k23}ven {\k23}clo{\k23}ser {\k23}be{\k35}hind
+Dialogue: 1,0:00:32.79,0:00:36.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Do {\k35}do {\k35}do {\k29}do {\k35}do {\k29}do {\k29}do {\k17}do
+Dialogue: 1,0:00:35.39,0:00:40.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Do {\k35}do {\k29}do {\k29}do {\k35}do {\k47}do {\k165}do
+Dialogue: 1,0:00:41.72,0:00:44.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}touch {\k23}with {\k23}the {\k100}ground
+Dialogue: 1,0:00:43.85,0:00:48.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k47}hunt {\k47}I’m {\k47}af{\k47}ter {\k100}you
+Dialogue: 1,0:00:47.63,0:00:50.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Smell {\k23}like {\k23}I {\k82}sound
+Dialogue: 1,0:00:49.29,0:00:52.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}lost {\k23}in {\k23}a {\k82}crowd
+Dialogue: 1,0:00:51.18,0:00:56.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}And {\k47}I’m {\k70}hun{\k23}gry {\k47}like {\k47}the {\k106}wolf
+Dialogue: 1,0:00:55.21,0:00:57.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Strad{\k23}dle {\k23}the {\k82}line
+Dialogue: 1,0:00:56.86,0:00:59.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}dis{\k23}cord {\k23}and {\k100}rhyme
+Dialogue: 1,0:00:58.99,0:01:03.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k47}hunt {\k47}I’m {\k47}af{\k47}ter {\k100}you
+Dialogue: 1,0:01:02.78,0:01:05.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Mouth {\k23}is {\k23}a{\k100}live
+Dialogue: 1,0:01:04.67,0:01:07.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Jui{\k23}ces {\k23}like {\k82}wine
+Dialogue: 1,0:01:06.33,0:01:13.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}And {\k59}I’m {\k59}hun{\k23}gry {\k47}like {\k47}the {\k349}wolf
+Dialogue: 1,0:01:15.26,0:01:17.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Stalked {\k23}in {\k23}the {\k23}fo{\k59}rest
+Dialogue: 1,0:01:16.92,0:01:19.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Too {\k23}close {\k23}to {\k118}hide
+Dialogue: 1,0:01:19.05,0:01:21.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’ll {\k23}be {\k23}u{\k23}pon {\k17}you
+Dialogue: 1,0:01:20.23,0:01:22.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}By {\k23}the {\k23}moon{\k47}light {\k35}side
+Dialogue: 1,0:01:21.89,0:01:25.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Do {\k35}do {\k35}do {\k29}do {\k29}do {\k35}do {\k29}do {\k17}do
+Dialogue: 1,0:01:24.49,0:01:29.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Do {\k35}do {\k23}do {\k35}do {\k35}do {\k47}do {\k153}do
+Dialogue: 1,0:01:30.41,0:01:32.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}High {\k23}blood {\k23}drum{\k17}ming
+Dialogue: 1,0:01:31.59,0:01:34.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}On {\k23}your {\k23}skin, {\k23}it’s {\k23}so {\k118}tight
+Dialogue: 1,0:01:34.19,0:01:36.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k23}feel {\k23}my {\k17}heat
+Dialogue: 1,0:01:35.14,0:01:37.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}just {\k23}a {\k23}mo{\k23}ment {\k23}be{\k35}hind
+Dialogue: 1,0:01:37.03,0:01:40.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Do {\k35}do {\k35}do {\k29}do {\k29}do {\k35}do {\k29}do {\k17}do
+Dialogue: 1,0:01:39.64,0:01:44.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Do {\k35}do {\k23}do {\k35}do {\k35}do {\k47}do {\k165}do
+Dialogue: 1,0:01:46.03,0:01:48.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}touch {\k23}with {\k23}the {\k100}ground
+Dialogue: 1,0:01:48.16,0:01:52.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k47}hunt {\k47}I’m {\k47}af{\k47}ter {\k94}you
+Dialogue: 1,0:01:51.88,0:01:54.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Scent {\k23}and {\k23}a {\k82}sound
+Dialogue: 1,0:01:53.54,0:01:56.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}lost {\k23}and {\k23}I’m {\k88}found
+Dialogue: 1,0:01:55.49,0:02:00.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}And {\k59}I’m {\k59}hun{\k23}gry {\k47}like {\k47}the {\k100}wolf
+Dialogue: 1,0:01:59.51,0:02:02.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Strut {\k23}on {\k23}a {\k82}line
+Dialogue: 1,0:02:01.17,0:02:03.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}dis{\k23}cord {\k23}and {\k82}rhyme
+Dialogue: 1,0:02:03.06,0:02:07.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}howl {\k23}and {\k23}I {\k47}whine, {\k47}I’m {\k47}af{\k47}ter {\k100}you
+Dialogue: 1,0:02:07.09,0:02:09.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Mouth {\k23}is {\k23}a{\k82}live
+Dialogue: 1,0:02:08.74,0:02:11.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}All {\k23}run{\k23}ning {\k23}in{\k82}side
+Dialogue: 1,0:02:10.64,0:02:17.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}And {\k59}I’m {\k59}hun{\k23}gry {\k47}like {\k47}the {\k337}wolf
+Dialogue: 1,0:02:30.81,0:02:33.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Hungry {\k17}like {\k11}the {\k70}wolf
+Dialogue: 1,0:02:32.70,0:02:35.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Hungry {\k17}like {\k11}the {\k70}wolf
+Dialogue: 1,0:02:34.60,0:02:38.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Hungry {\k17}like {\k11}the {\k207}wolf
+Dialogue: 1,0:02:45.01,0:02:47.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Burn{\k23}ing {\k23}the {\k82}ground
+Dialogue: 1,0:02:46.66,0:02:49.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}break {\k23}from {\k23}the {\k100}crowd
+Dialogue: 1,0:02:48.79,0:02:53.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k47}hunt, {\k47}I’m {\k47}af{\k47}ter {\k82}you
+Dialogue: 1,0:02:52.34,0:02:55.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}smell {\k23}like {\k23}I {\k82}sound
+Dialogue: 1,0:02:54.24,0:02:57.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}lost {\k23}and {\k23}I’m {\k82}found
+Dialogue: 1,0:02:56.13,0:03:00.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}And {\k65}I’m {\k53}hun{\k23}gry {\k53}like {\k47}the {\k94}wolf
+Dialogue: 1,0:03:00.15,0:03:02.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Strut {\k23}on {\k23}a {\k82}line
+Dialogue: 1,0:03:01.81,0:03:04.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}dis{\k23}cord {\k23}and {\k100}rhyme
+Dialogue: 1,0:03:03.94,0:03:08.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k47}hunt, {\k47}I’m {\k47}af{\k47}ter {\k100}you
+Dialogue: 1,0:03:07.73,0:03:10.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Mouth {\k23}is {\k23}a{\k100}live
+Dialogue: 1,0:03:09.62,0:03:12.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Jui{\k23}ces {\k23}like {\k82}wine
+Dialogue: 1,0:03:11.28,0:03:16.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}And {\k65}I’m {\k53}hun{\k23}gry {\k47}like {\k47}the {\k100}wolf
+Dialogue: 1,0:03:15.30,0:03:17.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Burn{\k23}ing {\k23}the {\k82}ground
+Dialogue: 1,0:03:16.95,0:03:19.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}break {\k23}from {\k23}the {\k100}crowd
+Dialogue: 1,0:03:19.08,0:03:23.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}on {\k23}the {\k47}hunt, {\k47}I’m {\k47}af{\k47}ter {\k100}you
+Dialogue: 1,0:03:22.87,0:03:25.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Scent {\k23}and {\k23}a {\k82}sound
+Dialogue: 1,0:03:24.53,0:03:27.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I’m {\k23}lost {\k23}and {\k23}I’m {\k82}found
+Dialogue: 1,0:03:26.42,0:03:30.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}And {\k65}I’m {\k53}hun{\k23}gry {\k47}like {\k47}the {\k70}wolf

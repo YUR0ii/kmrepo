@@ -1,0 +1,154 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Tonight, Tonight, Tonight
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:30.76,0:00:32.24,Default,,0,0,0,karaoke,{\k19}I’m {\k15}co{\k19}min’ {\k26}down, {\k19}co{\k15}min’ {\k23}down
+Comment: 1,0:00:32.21,0:00:35.42,Default,,0,0,0,karaoke,{\k15}Like {\k19}a {\k53}mon{\k92}key{\k130}~
+Comment: 1,0:00:37.09,0:00:39.57,Default,,0,0,0,karaoke,{\k15}But {\k15}it’s {\k61}al{\k145}right
+Comment: 1,0:00:40.77,0:00:42.06,Default,,0,0,0,karaoke,{\k15}Like {\k15}a {\k30}load {\k15}on {\k15}your {\k26}back
+Comment: 1,0:00:42.04,0:00:44.75,Default,,0,0,0,karaoke,{\k11}That {\k15}you {\k57}can’t {\k49}see{\k126}~
+Comment: 1,0:00:46.30,0:00:49.43,Default,,0,0,0,karaoke,{\k61}Ooh, {\k15}but {\k19}its {\k111}al{\k34}ri{\k61}~ght
+Comment: 1,0:00:50.56,0:00:53.73,Default,,0,0,0,karaoke,{\k19}Try {\k11}to {\k30}shake {\k19}it {\k76}loose, {\k26}cut {\k30}it {\k92}free
+Comment: 1,0:00:53.78,0:00:55.53,Default,,0,0,0,karaoke,{\k23}Just {\k19}let {\k30}it {\k92}go
+Comment: 1,0:00:56.89,0:00:59.44,Default,,0,0,0,karaoke,{\k19}Just {\k15}get {\k15}it {\k15}a{\k26}way {\k30}from {\k122}me
+Comment: 1,0:00:59.50,0:01:04.28,Default,,0,0,0,karaoke,{\k257}Oh {\k211}ho
+Comment: 1,0:01:05.02,0:01:08.65,Default,,0,0,0,karaoke,{\k30}’Cause {\k34}to{\k57}night, {\k30}to{\k61}night, {\k30}to{\k107}night
+Comment: 1,0:01:08.71,0:01:12.26,Default,,0,0,0,karaoke,{\k72}Oh {\k272}ho
+Comment: 1,0:01:13.16,0:01:15.10,Default,,0,0,0,karaoke,{\k15}I’m {\k15}gon{\k15}na {\k30}make {\k30}it {\k76}right
+Comment: 1,0:01:15.15,0:01:18.48,Default,,0,0,0,karaoke,{\k34}To{\k57}night, {\k34}to{\k57}night, {\k30}to{\k107}night
+Comment: 1,0:01:18.53,0:01:23.69,Default,,0,0,0,karaoke,{\k72}Oh {\k433}ho
+Comment: 1,0:01:34.65,0:01:36.13,Default,,0,0,0,karaoke,{\k15}I’m {\k19}go{\k15}ing {\k30}down, {\k15}go{\k15}ing {\k26}down
+Comment: 1,0:01:36.10,0:01:39.16,Default,,0,0,0,karaoke,{\k11}Like {\k19}a {\k53}mon{\k80}key{\k130}~
+Comment: 1,0:01:40.94,0:01:43.42,Default,,0,0,0,karaoke,{\k15}But {\k15}it’s {\k61}al{\k145}right
+Comment: 1,0:01:44.62,0:01:46.03,Default,,0,0,0,karaoke,{\k15}Try {\k15}to {\k15}pick {\k15}your{\k30}self {\k38}up
+Comment: 1,0:01:46.00,0:01:49.02,Default,,0,0,0,karaoke,{\k15}To {\k15}car{\k15}ry {\k30}that {\k30}weight {\k15}you{\k19}~ {\k49}can’t {\k30}see{\k69}~
+Comment: 1,0:01:50.30,0:01:53.28,Default,,0,0,0,karaoke,{\k15}Don’t {\k15}you{\k15}~ {\k19}know {\k23}it’s {\k92}al{\k38}ri{\k69}~ght
+Comment: 1,0:01:54.25,0:01:56.23,Default,,0,0,0,karaoke,{\k19}It’s {\k15}li{\k15}ke {\k30}hel{\k23}ter {\k30}skel{\k53}ter
+Comment: 1,0:01:56.21,0:01:59.77,Default,,0,0,0,karaoke,{\k19}Go{\k15}ing {\k30}down {\k30}and {\k61}down, {\k30}round {\k34}and {\k122}round
+Comment: 1,0:02:00.36,0:02:03.33,Default,,0,0,0,karaoke,{\k26}But {\k30}just {\k15}get {\k15}it {\k15}a{\k30}way {\k30}from {\k122}me
+Comment: 1,0:02:03.39,0:02:08.17,Default,,0,0,0,karaoke,{\k245}Oh {\k222}ho
+Comment: 1,0:02:08.91,0:02:12.54,Default,,0,0,0,karaoke,{\k30}’Cause {\k30}to{\k61}night, {\k30}to{\k61}night, {\k30}to{\k107}night
+Comment: 1,0:02:12.60,0:02:16.15,Default,,0,0,0,karaoke,{\k76}Oh {\k268}ho
+Comment: 1,0:02:17.05,0:02:18.99,Default,,0,0,0,karaoke,{\k15}We’re {\k15}gon{\k15}na {\k30}make {\k30}it {\k76}right
+Comment: 1,0:02:19.04,0:02:22.37,Default,,0,0,0,karaoke,{\k30}To{\k61}night, {\k30}to{\k61}night, {\k30}to{\k107}night
+Comment: 1,0:02:22.42,0:02:26.59,Default,,0,0,0,karaoke,{\k69}Oh {\k337}ho
+Comment: 1,0:02:28.25,0:02:31.46,Default,,0,0,0,karaoke,{\k26}I {\k30}got {\k30}some {\k30}mo{\k30}ney {\k30}in {\k30}my {\k30}poc{\k69}ket
+Comment: 1,0:02:31.75,0:02:33.57,Default,,0,0,0,karaoke,{\k15}A{\k30}bout {\k15}rea{\k15}dy {\k15}to {\k80}burn
+Comment: 1,0:02:33.59,0:02:36.22,Default,,0,0,0,karaoke,{\k19}I {\k15}don’t {\k15}re{\k30}mem{\k30}ber {\k30}where {\k26}I {\k30}got {\k53}it
+Comment: 1,0:02:36.66,0:02:40.06,Default,,0,0,0,karaoke,{\k19}I {\k19}gotta {\k11}get {\k15}it {\k15}to {\k15}you{\k46}~{\k30}~{\k30}~{\k126}~
+Comment: 1,0:02:42.87,0:02:46.20,Default,,0,0,0,karaoke,{\k38}So {\k65}please {\k30}an{\k34}swer {\k34}the {\k118}phone
+Comment: 1,0:02:46.79,0:02:51.19,Default,,0,0,0,karaoke,{\k19}’Cause {\k30}I {\k30}keep {\k46}cal{\k46}ling, {\k26}but {\k34}you’re {\k30}ne{\k38}ver {\k126}home
+Comment: 1,0:02:51.24,0:02:56.37,Default,,0,0,0,karaoke,{\k19}What {\k15}am {\k30}I {\k30}gon{\k23}na {\k383}do?
+Comment: 1,0:02:58.30,0:03:01.62,Default,,0,0,0,karaoke,{\k34}To{\k57}night, {\k30}to{\k61}night, {\k30}to{\k107}night
+Comment: 1,0:03:01.68,0:03:05.23,Default,,0,0,0,karaoke,{\k69}Oh {\k276}ho
+Comment: 1,0:03:06.13,0:03:08.07,Default,,0,0,0,karaoke,{\k19}I’m {\k15}gon{\k15}na {\k30}make {\k30}it {\k72}right
+Comment: 1,0:03:08.12,0:03:11.45,Default,,0,0,0,karaoke,{\k34}To{\k57}night, {\k34}to{\k57}night, {\k38}to{\k99}night
+Comment: 1,0:03:11.50,0:03:16.66,Default,,0,0,0,karaoke,{\k69}Oh {\k437}ho
+Comment: 1,0:04:30.97,0:04:34.18,Default,,0,0,0,karaoke,{\k15}You{\k15}~ {\k38}keep {\k19}tel{\k34}ling {\k23}me {\k19}I’ve {\k15}got {\k19}eve{\k23}ry{\k88}thing
+Comment: 1,0:04:34.50,0:04:39.28,Default,,0,0,0,karaoke,{\k19}You {\k30}say {\k15}I’ve {\k15}got {\k61}eve{\k61}ry{\k61}thing {\k46}I {\k34}wa{\k122}~nt
+Comment: 1,0:04:40.64,0:04:44.42,Default,,0,0,0,karaoke,{\k19}You{\k26}~ {\k30}keep {\k19}tel{\k30}ling {\k30}me {\k15}you’re {\k15}gon{\k15}na {\k65}help {\k99}me
+Comment: 1,0:04:44.48,0:04:46.92,Default,,0,0,0,karaoke,{\k26}You’re {\k30}gon{\k19}na {\k57}help {\k99}me
+Comment: 1,0:04:47.20,0:04:48.76,Default,,0,0,0,karaoke,{\k15}But {\k15}you {\k115}don’t
+Comment: 1,0:04:50.00,0:04:53.67,Default,,0,0,0,karaoke,{\k15}But {\k61}now {\k61}I’m {\k61}in {\k46}too {\k111}deep
+Comment: 1,0:04:54.26,0:04:55.36,Default,,0,0,0,karaoke,{\k19}You {\k15}see {\k15}it’s {\k15}got {\k34}me
+Comment: 1,0:04:55.34,0:04:58.54,Default,,0,0,0,karaoke,{\k34}So {\k23}that {\k38}I {\k61}just {\k57}can’t {\k95}sleep
+Comment: 1,0:04:59.17,0:05:02.31,Default,,0,0,0,karaoke,{\k26}Oh {\k23}get {\k26}me {\k53}out {\k34}of {\k138}here
+Comment: 1,0:05:03.63,0:05:07.60,Default,,0,0,0,karaoke,{\k61}Please {\k30}get {\k30}me {\k88}out {\k34}of {\k46}he{\k95}~re
+Comment: 1,0:05:08.27,0:05:11.55,Default,,0,0,0,karaoke,{\k30}Just {\k26}help {\k30}me, {\k30}I’ll {\k30}do {\k19}a{\k30}ny{\k118}thing
+Comment: 1,0:05:11.61,0:05:13.32,Default,,0,0,0,karaoke,{\k19}A{\k30}ny{\k111}thing
+Comment: 1,0:05:13.91,0:05:15.74,Default,,0,0,0,karaoke,{\k15}If {\k30}you’ll {\k30}just {\k95}help
+Comment: 1,0:05:16.06,0:05:20.07,Default,,0,0,0,karaoke,{\k26}Get {\k19}me {\k30}out {\k30}of {\k283}here
+Comment: 1,0:05:20.39,0:05:21.42,Default,,0,0,0,karaoke,{\k46}To{\k46}night
+Comment: 1,0:05:21.39,0:05:24.95,Default,,0,0,0,karaoke,{\k69}Oh {\k276}ho
+Comment: 1,0:05:25.84,0:05:27.79,Default,,0,0,0,karaoke,{\k15}I’m {\k15}gon{\k15}na {\k34}make {\k26}it {\k76}right
+Comment: 1,0:05:27.84,0:05:31.16,Default,,0,0,0,karaoke,{\k34}To{\k57}night, {\k34}to{\k57}night, {\k38}to{\k99}night
+Comment: 1,0:05:31.22,0:05:35.27,Default,,0,0,0,karaoke,{\k72}Oh {\k322}ho
+Comment: 1,0:05:37.74,0:05:41.06,Default,,0,0,0,karaoke,{\k30}To{\k61}night, {\k38}to{\k49}night, {\k34}to{\k107}night
+Comment: 1,0:05:41.12,0:05:45.28,Default,,0,0,0,karaoke,{\k61}Oh {\k345}ho
+Comment: 1,0:05:47.41,0:05:50.66,Default,,0,0,0,karaoke,{\k38}To{\k53}night, {\k30}to{\k61}night, {\k30}to{\k99}night
+Comment: 1,0:05:50.86,0:05:55.03,Default,,0,0,0,karaoke,{\k61}Oh {\k345}ho
+Comment: 1,0:05:57.31,0:06:00.56,Default,,0,0,0,karaoke,{\k38}To{\k53}night, {\k30}to{\k61}night, {\k30}to{\k99}night
+Comment: 1,0:06:00.76,0:06:04.93,Default,,0,0,0,karaoke,{\k61}Oh {\k345}ho
+Comment: 1,0:06:07.13,0:06:10.38,Default,,0,0,0,karaoke,{\k38}To{\k53}night, {\k30}to{\k61}night, {\k30}to{\k99}night
+Comment: 1,0:06:10.59,0:06:13.76,Default,,0,0,0,karaoke,{\k61}Oh {\k245}ho
+Dialogue: 1,0:00:29.86,0:00:32.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k15}co{\k19}min’ {\k26}down, {\k19}co{\k15}min’ {\k23}down
+Dialogue: 1,0:00:31.31,0:00:35.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Like {\k19}a {\k53}mon{\k92}key{\k130}~
+Dialogue: 1,0:00:36.19,0:00:39.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}it’s {\k61}al{\k145}right
+Dialogue: 1,0:00:39.87,0:00:42.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Like {\k15}a {\k30}load {\k15}on {\k15}your {\k26}back
+Dialogue: 1,0:00:41.14,0:00:44.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}That {\k15}you {\k57}can’t {\k49}see{\k126}~
+Dialogue: 1,0:00:45.40,0:00:49.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Ooh, {\k15}but {\k19}its {\k111}al{\k34}ri{\k61}~ght
+Dialogue: 1,0:00:49.66,0:00:53.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Try {\k11}to {\k30}shake {\k19}it {\k76}loose, {\k26}cut {\k30}it {\k92}free
+Dialogue: 1,0:00:52.88,0:00:55.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Just {\k19}let {\k30}it {\k92}go
+Dialogue: 1,0:00:55.99,0:00:59.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Just {\k15}get {\k15}it {\k15}a{\k26}way {\k30}from {\k122}me
+Dialogue: 1,0:00:58.60,0:01:04.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k257}Oh {\k211}ho
+Dialogue: 1,0:01:04.12,0:01:08.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}’Cause {\k34}to{\k57}night, {\k30}to{\k61}night, {\k30}to{\k107}night
+Dialogue: 1,0:01:07.81,0:01:12.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Oh {\k272}ho
+Dialogue: 1,0:01:12.26,0:01:15.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k15}gon{\k15}na {\k30}make {\k30}it {\k76}right
+Dialogue: 1,0:01:14.25,0:01:18.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}To{\k57}night, {\k34}to{\k57}night, {\k30}to{\k107}night
+Dialogue: 1,0:01:17.63,0:01:23.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Oh {\k433}ho
+Dialogue: 1,0:01:33.75,0:01:36.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k19}go{\k15}ing {\k30}down, {\k15}go{\k15}ing {\k26}down
+Dialogue: 1,0:01:35.20,0:01:39.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Like {\k19}a {\k53}mon{\k80}key{\k130}~
+Dialogue: 1,0:01:40.04,0:01:43.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}it’s {\k61}al{\k145}right
+Dialogue: 1,0:01:43.72,0:01:46.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Try {\k15}to {\k15}pick {\k15}your{\k30}self {\k38}up
+Dialogue: 1,0:01:45.10,0:01:49.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}To {\k15}car{\k15}ry {\k30}that {\k30}weight {\k15}you{\k19}~ {\k49}can’t {\k30}see{\k69}~
+Dialogue: 1,0:01:49.40,0:01:53.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Don’t {\k15}you{\k15}~ {\k19}know {\k23}it’s {\k92}al{\k38}ri{\k69}~ght
+Dialogue: 1,0:01:53.35,0:01:56.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}It’s {\k15}li{\k15}ke {\k30}hel{\k23}ter {\k30}skel{\k53}ter
+Dialogue: 1,0:01:55.31,0:01:59.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Go{\k15}ing {\k30}down {\k30}and {\k61}down, {\k30}round {\k34}and {\k122}round
+Dialogue: 1,0:01:59.46,0:02:03.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k30}just {\k15}get {\k15}it {\k15}a{\k30}way {\k30}from {\k122}me
+Dialogue: 1,0:02:02.49,0:02:08.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k245}Oh {\k222}ho
+Dialogue: 1,0:02:08.01,0:02:12.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}’Cause {\k30}to{\k61}night, {\k30}to{\k61}night, {\k30}to{\k107}night
+Dialogue: 1,0:02:11.70,0:02:16.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k76}Oh {\k268}ho
+Dialogue: 1,0:02:16.15,0:02:18.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}We’re {\k15}gon{\k15}na {\k30}make {\k30}it {\k76}right
+Dialogue: 1,0:02:18.14,0:02:22.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}To{\k61}night, {\k30}to{\k61}night, {\k30}to{\k107}night
+Dialogue: 1,0:02:21.52,0:02:26.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Oh {\k337}ho
+Dialogue: 1,0:02:27.35,0:02:31.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k30}got {\k30}some {\k30}mo{\k30}ney {\k30}in {\k30}my {\k30}poc{\k69}ket
+Dialogue: 1,0:02:30.85,0:02:33.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A{\k30}bout {\k15}rea{\k15}dy {\k15}to {\k80}burn
+Dialogue: 1,0:02:32.69,0:02:36.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k15}don’t {\k15}re{\k30}mem{\k30}ber {\k30}where {\k26}I {\k30}got {\k53}it
+Dialogue: 1,0:02:35.76,0:02:40.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}gotta {\k11}get {\k15}it {\k15}to {\k15}you{\k46}~{\k30}~{\k30}~{\k126}~
+Dialogue: 1,0:02:41.97,0:02:46.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}So {\k65}please {\k30}an{\k34}swer {\k34}the {\k118}phone
+Dialogue: 1,0:02:45.89,0:02:51.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}’Cause {\k30}I {\k30}keep {\k46}cal{\k46}ling, {\k26}but {\k34}you’re {\k30}ne{\k38}ver {\k126}home
+Dialogue: 1,0:02:50.34,0:02:56.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}What {\k15}am {\k30}I {\k30}gon{\k23}na {\k383}do?
+Dialogue: 1,0:02:57.40,0:03:01.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}To{\k57}night, {\k30}to{\k61}night, {\k30}to{\k107}night
+Dialogue: 1,0:03:00.78,0:03:05.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Oh {\k276}ho
+Dialogue: 1,0:03:05.23,0:03:08.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k15}gon{\k15}na {\k30}make {\k30}it {\k72}right
+Dialogue: 1,0:03:07.22,0:03:11.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}To{\k57}night, {\k34}to{\k57}night, {\k38}to{\k99}night
+Dialogue: 1,0:03:10.60,0:03:16.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Oh {\k437}ho
+Dialogue: 1,0:04:30.07,0:04:34.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You{\k15}~ {\k38}keep {\k19}tel{\k34}ling {\k23}me {\k19}I’ve {\k15}got {\k19}eve{\k23}ry{\k88}thing
+Dialogue: 1,0:04:33.60,0:04:39.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k30}say {\k15}I’ve {\k15}got {\k61}eve{\k61}ry{\k61}thing {\k46}I {\k34}wa{\k122}~nt
+Dialogue: 1,0:04:39.74,0:04:44.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You{\k26}~ {\k30}keep {\k19}tel{\k30}ling {\k30}me {\k15}you’re {\k15}gon{\k15}na {\k65}help {\k99}me
+Dialogue: 1,0:04:43.58,0:04:46.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You’re {\k30}gon{\k19}na {\k57}help {\k99}me
+Dialogue: 1,0:04:46.30,0:04:48.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}you {\k115}don’t
+Dialogue: 1,0:04:49.10,0:04:53.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k61}now {\k61}I’m {\k61}in {\k46}too {\k111}deep
+Dialogue: 1,0:04:53.36,0:04:55.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k15}see {\k15}it’s {\k15}got {\k34}me
+Dialogue: 1,0:04:54.44,0:04:58.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}So {\k23}that {\k38}I {\k61}just {\k57}can’t {\k95}sleep
+Dialogue: 1,0:04:58.27,0:05:02.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Oh {\k23}get {\k26}me {\k53}out {\k34}of {\k138}here
+Dialogue: 1,0:05:02.73,0:05:07.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Please {\k30}get {\k30}me {\k88}out {\k34}of {\k46}he{\k95}~re
+Dialogue: 1,0:05:07.37,0:05:11.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Just {\k26}help {\k30}me, {\k30}I’ll {\k30}do {\k19}a{\k30}ny{\k118}thing
+Dialogue: 1,0:05:10.71,0:05:13.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}A{\k30}ny{\k111}thing
+Dialogue: 1,0:05:13.01,0:05:15.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}If {\k30}you’ll {\k30}just {\k95}help
+Dialogue: 1,0:05:15.16,0:05:20.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Get {\k19}me {\k30}out {\k30}of {\k283}here
+Dialogue: 1,0:05:19.49,0:05:21.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}To{\k46}night
+Dialogue: 1,0:05:20.49,0:05:24.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Oh {\k276}ho
+Dialogue: 1,0:05:24.94,0:05:27.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k15}gon{\k15}na {\k34}make {\k26}it {\k76}right
+Dialogue: 1,0:05:26.94,0:05:31.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}To{\k57}night, {\k34}to{\k57}night, {\k38}to{\k99}night
+Dialogue: 1,0:05:30.32,0:05:35.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Oh {\k322}ho
+Dialogue: 1,0:05:36.84,0:05:41.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}To{\k61}night, {\k38}to{\k49}night, {\k34}to{\k107}night
+Dialogue: 1,0:05:40.22,0:05:45.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Oh {\k345}ho
+Dialogue: 1,0:05:46.51,0:05:50.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}To{\k53}night, {\k30}to{\k61}night, {\k30}to{\k99}night
+Dialogue: 1,0:05:49.96,0:05:55.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Oh {\k345}ho
+Dialogue: 1,0:05:56.41,0:06:00.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}To{\k53}night, {\k30}to{\k61}night, {\k30}to{\k99}night
+Dialogue: 1,0:05:59.86,0:06:04.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Oh {\k345}ho
+Dialogue: 1,0:06:06.23,0:06:10.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}To{\k53}night, {\k30}to{\k61}night, {\k30}to{\k99}night
+Dialogue: 1,0:06:09.69,0:06:13.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Oh {\k245}ho

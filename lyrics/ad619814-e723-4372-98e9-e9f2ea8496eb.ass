@@ -1,0 +1,82 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Cuckoo Cocoon
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.78,0:00:14.29,Default,,0,0,0,karaoke,{\k30}Wrappped {\k15}up {\k37}in {\k52}some {\k15}pow{\k30}dered {\k60}wool
+Comment: 1,0:00:14.26,0:00:16.70,Default,,0,0,0,karaoke,{\k30}I {\k30}guess {\k30}I’m {\k15}lo{\k45}sing {\k82}touch
+Comment: 1,0:00:17.06,0:00:20.10,Default,,0,0,0,karaoke,{\k30}Don’t {\k37}tell {\k22}me {\k30}this {\k60}is {\k30}dy{\k82}ing
+Comment: 1,0:00:20.07,0:00:22.59,Default,,0,0,0,karaoke,{\k15}’Cos {\k30}I {\k30}ain’t {\k45}changed {\k37}that {\k82}much
+Comment: 1,0:00:23.02,0:00:25.91,Default,,0,0,0,karaoke,{\k15}The {\k30}on{\k15}ly {\k60}sound {\k22}is {\k30}wa{\k15}ter {\k90}drops
+Comment: 1,0:00:25.96,0:00:28.21,Default,,0,0,0,karaoke,{\k15}I {\k15}won{\k15}der {\k15}where {\k15}the {\k22}hell {\k37}I {\k79}am
+Comment: 1,0:00:28.22,0:00:29.91,Default,,0,0,0,karaoke,{\k15}Some {\k15}kind {\k15}of {\k113}jam?
+Comment: 1,0:00:30.11,0:00:31.23,Default,,0,0,0,karaoke,{\k15}Cu{\k30}ckoo {\k15}co{\k41}coon
+Comment: 1,0:00:31.17,0:00:32.81,Default,,0,0,0,karaoke,{\k15}Have {\k15}I {\k30}come {\k22}too, {\k22}too {\k49}soon
+Comment: 1,0:00:32.75,0:00:34.59,Default,,0,0,0,karaoke,{\k15}For {\k158}you?
+Comment: 1,0:00:36.07,0:00:38.89,Default,,0,0,0,karaoke,{\k15}There’s {\k30}no{\k22}thing {\k37}I {\k45}can {\k22}re{\k30}cog{\k67}nise;
+Comment: 1,0:00:38.86,0:00:39.94,Default,,0,0,0,karaoke,{\k15}This {\k15}is {\k15}no{\k52}where
+Comment: 1,0:00:39.92,0:00:41.60,Default,,0,0,0,karaoke,{\k15}That {\k37}I’ve {\k105}known
+Comment: 1,0:00:41.96,0:00:44.77,Default,,0,0,0,karaoke,{\k15}With {\k45}no {\k52}sign {\k22}of {\k37}life {\k22}at {\k75}all
+Comment: 1,0:00:44.75,0:00:47.34,Default,,0,0,0,karaoke,{\k15}I {\k37}guess {\k22}that {\k37}I’m {\k30}a{\k105}lone,
+Comment: 1,0:00:47.54,0:00:50.20,Default,,0,0,0,karaoke,{\k22}I {\k67}feel {\k37}so {\k22}se{\k105}cure
+Comment: 1,0:00:50.26,0:00:53.11,Default,,0,0,0,karaoke,{\k15}That {\k15}I {\k52}know {\k22}this {\k45}can’t {\k22}be {\k101}real
+Comment: 1,0:00:53.12,0:00:54.92,Default,,0,0,0,karaoke,{\k15}But {\k15}I {\k60}feel {\k15}goo{\k15}oo{\k49}d
+Comment: 1,0:00:54.93,0:00:56.13,Default,,0,0,0,karaoke,{\k15}Cu{\k30}ckoo {\k15}co{\k49}coon
+Comment: 1,0:00:56.07,0:00:57.67,Default,,0,0,0,karaoke,{\k15}Have {\k15}I {\k30}come {\k15}too, {\k22}too {\k52}soon
+Comment: 1,0:00:57.65,0:01:01.26,Default,,0,0,0,karaoke,{\k15}For {\k335}you?
+Comment: 1,0:01:24.59,0:01:26.23,Default,,0,0,0,karaoke,{\k15}I {\k37}won{\k22}der {\k37}if {\k41}I’m
+Comment: 1,0:01:26.17,0:01:27.52,Default,,0,0,0,karaoke,{\k7}A {\k30}pri{\k22}so{\k64}ner
+Comment: 1,0:01:27.53,0:01:30.04,Default,,0,0,0,karaoke,{\k22}Locked {\k22}in {\k37}some {\k22}Brook{\k37}lin {\k98}jail
+Comment: 1,0:01:30.40,0:01:33.06,Default,,0,0,0,karaoke,{\k22}Or {\k37}some {\k60}sort {\k30}of {\k60}Jo{\k45}nah
+Comment: 1,0:01:33.04,0:01:35.78,Default,,0,0,0,karaoke,{\k30}Shut {\k30}up {\k30}in{\k52}side {\k30}the {\k90}whale
+Comment: 1,0:01:36.13,0:01:38.83,Default,,0,0,0,karaoke,{\k113}No! {\k37}I’m {\k22}still {\k86}Rael
+Comment: 1,0:01:38.85,0:01:41.51,Default,,0,0,0,karaoke,{\k15}And {\k15}I’m {\k30}stuck {\k30}in {\k37}some {\k30}kind {\k15}of {\k82}cave
+Comment: 1,0:01:41.49,0:01:43.55,Default,,0,0,0,karaoke,{\k22}What {\k15}could {\k15}have {\k67}saved {\k75}me?
+Comment: 1,0:01:43.53,0:01:44.68,Default,,0,0,0,karaoke,{\k15}Cu{\k30}ckoo {\k15}co{\k45}coon
+Comment: 1,0:01:44.66,0:01:46.38,Default,,0,0,0,karaoke,{\k15}Have {\k15}I {\k37}come {\k22}too, {\k22}too {\k49}soon
+Comment: 1,0:01:46.32,0:01:48.08,Default,,0,0,0,karaoke,{\k22}For {\k143}you?
+Comment: 1,0:01:48.35,0:01:48.76,Default,,0,0,0,karaoke,{\k30}~
+Dialogue: 1,0:00:10.88,0:00:14.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wrappped {\k15}up {\k37}in {\k52}some {\k15}pow{\k30}dered {\k60}wool
+Dialogue: 1,0:00:13.36,0:00:16.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k30}guess {\k30}I’m {\k15}lo{\k45}sing {\k82}touch
+Dialogue: 1,0:00:16.16,0:00:20.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Don’t {\k37}tell {\k22}me {\k30}this {\k60}is {\k30}dy{\k82}ing
+Dialogue: 1,0:00:19.17,0:00:22.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cos {\k30}I {\k30}ain’t {\k45}changed {\k37}that {\k82}much
+Dialogue: 1,0:00:22.12,0:00:25.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k30}on{\k15}ly {\k60}sound {\k22}is {\k30}wa{\k15}ter {\k90}drops
+Dialogue: 1,0:00:25.06,0:00:28.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}won{\k15}der {\k15}where {\k15}the {\k22}hell {\k37}I {\k79}am
+Dialogue: 1,0:00:27.32,0:00:29.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Some {\k15}kind {\k15}of {\k113}jam?
+Dialogue: 1,0:00:29.21,0:00:31.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Cu{\k30}ckoo {\k15}co{\k41}coon
+Dialogue: 1,0:00:30.27,0:00:32.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Have {\k15}I {\k30}come {\k22}too, {\k22}too {\k49}soon
+Dialogue: 1,0:00:31.85,0:00:34.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}For {\k158}you?
+Dialogue: 1,0:00:35.17,0:00:38.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}There’s {\k30}no{\k22}thing {\k37}I {\k45}can {\k22}re{\k30}cog{\k67}nise;
+Dialogue: 1,0:00:37.96,0:00:39.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k15}is {\k15}no{\k52}where
+Dialogue: 1,0:00:39.02,0:00:41.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}That {\k37}I’ve {\k105}known
+Dialogue: 1,0:00:41.06,0:00:44.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With {\k45}no {\k52}sign {\k22}of {\k37}life {\k22}at {\k75}all
+Dialogue: 1,0:00:43.85,0:00:47.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k37}guess {\k22}that {\k37}I’m {\k30}a{\k105}lone,
+Dialogue: 1,0:00:46.64,0:00:50.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k67}feel {\k37}so {\k22}se{\k105}cure
+Dialogue: 1,0:00:49.36,0:00:53.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}That {\k15}I {\k52}know {\k22}this {\k45}can’t {\k22}be {\k101}real
+Dialogue: 1,0:00:52.22,0:00:54.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}I {\k60}feel {\k15}goo{\k15}oo{\k49}d
+Dialogue: 1,0:00:54.03,0:00:56.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Cu{\k30}ckoo {\k15}co{\k49}coon
+Dialogue: 1,0:00:55.17,0:00:57.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Have {\k15}I {\k30}come {\k15}too, {\k22}too {\k52}soon
+Dialogue: 1,0:00:56.75,0:01:01.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}For {\k335}you?
+Dialogue: 1,0:01:23.69,0:01:26.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k37}won{\k22}der {\k37}if {\k41}I’m
+Dialogue: 1,0:01:25.27,0:01:27.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}A {\k30}pri{\k22}so{\k64}ner
+Dialogue: 1,0:01:26.63,0:01:30.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Locked {\k22}in {\k37}some {\k22}Brook{\k37}lin {\k98}jail
+Dialogue: 1,0:01:29.50,0:01:33.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Or {\k37}some {\k60}sort {\k30}of {\k60}Jo{\k45}nah
+Dialogue: 1,0:01:32.14,0:01:35.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Shut {\k30}up {\k30}in{\k52}side {\k30}the {\k90}whale
+Dialogue: 1,0:01:35.23,0:01:38.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k113}No! {\k37}I’m {\k22}still {\k86}Rael
+Dialogue: 1,0:01:37.95,0:01:41.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}I’m {\k30}stuck {\k30}in {\k37}some {\k30}kind {\k15}of {\k82}cave
+Dialogue: 1,0:01:40.59,0:01:43.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What {\k15}could {\k15}have {\k67}saved {\k75}me?
+Dialogue: 1,0:01:42.63,0:01:44.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Cu{\k30}ckoo {\k15}co{\k45}coon
+Dialogue: 1,0:01:43.76,0:01:46.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Have {\k15}I {\k37}come {\k22}too, {\k22}too {\k49}soon
+Dialogue: 1,0:01:45.42,0:01:48.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}For {\k143}you?
+Dialogue: 1,0:01:47.45,0:01:48.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}~

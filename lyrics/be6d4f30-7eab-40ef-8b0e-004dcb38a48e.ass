@@ -1,0 +1,124 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 21st Century Breakdown
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:18.02,0:00:22.00,Default,,0,0,0,karaoke,{\k19}Born {\k26}in{\k26}to {\k26}Ni{\k32}xon {\k19}I {\k26}was {\k19}ra{\k32}ised {\k19}in {\k138}hell
+Comment: 1,0:00:22.16,0:00:26.27,Default,,0,0,0,karaoke,{\k26}A {\k19}wel{\k32}fare {\k52}child {\k26}where {\k19}the {\k32}te{\k19}am{\k26}sters {\k144}dwelled
+Comment: 1,0:00:26.44,0:00:30.35,Default,,0,0,0,karaoke,{\k19}The {\k26}last {\k32}one {\k19}born{\k26}~ {\k19}and {\k32}the {\k19}first {\k26}one {\k19}to {\k138}run
+Comment: 1,0:00:30.45,0:00:34.56,Default,,0,0,0,karaoke,{\k32}My {\k26}town {\k19}was {\k59}blind {\k26}from {\k19}re{\k32}fin{\k19}e{\k26}ry {\k138}sun
+Comment: 1,0:00:34.66,0:00:38.25,Default,,0,0,0,karaoke,{\k32}My {\k19}gen{\k26}er{\k19}a{\k39}tion {\k19}is {\k46}ze{\k144}ro
+Comment: 1,0:00:38.94,0:00:42.85,Default,,0,0,0,karaoke,{\k19}I {\k32}nev{\k19}er {\k26}made {\k19}it {\k32}as {\k19}a {\k32}work{\k19}ing {\k52}class {\k46}he{\k59}ro
+Comment: 1,0:00:42.88,0:00:46.54,Default,,0,0,0,karaoke,{\k19}Twen{\k26}ty {\k52}First {\k19}cen{\k26}tu{\k19}ry {\k52}break{\k138}down
+Comment: 1,0:00:46.70,0:00:50.68,Default,,0,0,0,karaoke,{\k19}I {\k32}once {\k19}was {\k26}lost {\k19}but {\k32}ne{\k19}~{\k26}ver {\k52}was {\k138}found
+Comment: 1,0:00:50.84,0:00:54.63,Default,,0,0,0,karaoke,{\k26}I {\k19}think {\k32}I’m {\k19}los{\k26}ing {\k19}what’s {\k32}left {\k19}of {\k52}my {\k118}mind
+Comment: 1,0:00:54.66,0:01:02.72,Default,,0,0,0,karaoke,{\k32}To {\k19}the {\k26}twen{\k19}ti{\k52}eth {\k26}cen{\k19}tu{\k32}ry {\k46}dead{\k177}line{\k342}~
+Comment: 1,0:01:08.21,0:01:12.19,Default,,0,0,0,karaoke,{\k19}I {\k32}was {\k78}made {\k19}of {\k26}poi{\k19}son {\k32}and {\k157}blood
+Comment: 1,0:01:12.36,0:01:16.14,Default,,0,0,0,karaoke,{\k26}Con{\k19}dem{\k26}na{\k32}tion {\k59}is {\k19}what {\k26}I {\k19}un{\k52}der{\k85}stood
+Comment: 1,0:01:16.24,0:01:20.35,Default,,0,0,0,karaoke,{\k32}Vi{\k19}de{\k26}o{\k59}games {\k26}of {\k19}the {\k32}tow{\k19}~{\k26}er’s {\k138}fall
+Comment: 1,0:01:20.45,0:01:24.50,Default,,0,0,0,karaoke,{\k19}Home{\k26}land {\k19}se{\k32}cu{\k26}ri{\k19}ty {\k32}could {\k19}kill{\k39}~ {\k19}us {\k138}all
+Comment: 1,0:01:24.59,0:01:28.31,Default,,0,0,0,karaoke,{\k26}My {\k19}gen{\k32}er{\k26}a{\k32}tion {\k32}is {\k46}ze{\k144}ro
+Comment: 1,0:01:28.87,0:01:32.79,Default,,0,0,0,karaoke,{\k19}I {\k26}nev{\k32}er {\k19}made {\k26}it {\k19}as {\k32}a {\k26}work{\k32}ing {\k46}class {\k52}he{\k46}ro
+Comment: 1,0:01:32.82,0:01:36.54,Default,,0,0,0,karaoke,{\k19}Twen{\k26}ty {\k52}First {\k26}cen{\k19}tu{\k32}ry {\k46}break{\k138}down
+Comment: 1,0:01:36.63,0:01:40.61,Default,,0,0,0,karaoke,{\k26}I {\k26}once {\k26}was {\k19}lost {\k26}but {\k19}ne{\k32}~{\k19}ver {\k52}was {\k138}found
+Comment: 1,0:01:40.71,0:01:44.50,Default,,0,0,0,karaoke,{\k26}I {\k32}think {\k19}I’m {\k26}los{\k19}ing {\k32}what’s {\k19}left {\k26}of {\k52}my {\k111}mind
+Comment: 1,0:01:44.53,0:01:52.72,Default,,0,0,0,karaoke,{\k26}To {\k26}the {\k26}twen{\k32}ti{\k46}eth {\k19}cen{\k32}tu{\k19}ry {\k46}dead{\k177}line{\k355}~
+Comment: 1,0:02:01.17,0:02:04.17,Default,,0,0,0,karaoke,{\k32}We {\k19}are {\k19}the {\k32}class {\k19}of {\k26}the {\k32}class {\k19}of {\k26}’thir{\k59}teen
+Comment: 1,0:02:04.20,0:02:07.19,Default,,0,0,0,karaoke,{\k32}Born {\k19}in {\k26}the {\k26}e{\k19}ra {\k26}of {\k19}hu{\k19}mil{\k32}i{\k65}ty
+Comment: 1,0:02:07.23,0:02:10.09,Default,,0,0,0,karaoke,{\k26}We {\k19}are {\k32}the {\k26}des{\k19}per{\k32}ate {\k19}in {\k19}the {\k26}de{\k52}cline
+Comment: 1,0:02:10.12,0:02:17.72,Default,,0,0,0,karaoke,{\k32}Raised {\k19}by {\k26}the {\k32}bas{\k19}tards {\k26}of {\k39}Nine{\k39}teen {\k39}Six{\k39}ty {\k434}Nine
+Comment: 1,0:02:24.99,0:02:27.98,Default,,0,0,0,karaoke,{\k19}My {\k39}name {\k19}is {\k19}no {\k39}one {\k19}the {\k26}long {\k39}lost {\k65}son
+Comment: 1,0:02:28.02,0:02:30.81,Default,,0,0,0,karaoke,{\k19}Born {\k32}on {\k19}the {\k19}4th {\k32}of {\k19}Ju{\k19}ly{\k19}~{\k85}~
+Comment: 1,0:02:30.91,0:02:33.64,Default,,0,0,0,karaoke,{\k19}Raised {\k32}in {\k19}an {\k19}e{\k39}ra {\k26}of {\k19}he{\k26}roes {\k19}and {\k39}cons
+Comment: 1,0:02:33.67,0:02:36.80,Default,,0,0,0,karaoke,{\k19}That {\k19}left {\k32}me {\k19}for {\k19}dead {\k39}or {\k19}a{\k19}li{\k19}~{\k92}ve
+Comment: 1,0:02:36.90,0:02:39.63,Default,,0,0,0,karaoke,{\k19}I {\k32}am {\k19}a {\k19}na{\k26}tion {\k19}A {\k19}work{\k32}er {\k19}of {\k52}pride
+Comment: 1,0:02:39.59,0:02:42.52,Default,,0,0,0,karaoke,{\k19}My {\k19}debt {\k26}to {\k19}the {\k19}sta{\k39}~{\k19}tus {\k19}quo{\k19}~{\k78}~
+Comment: 1,0:02:42.55,0:02:43.77,Default,,0,0,0,karaoke,{\k19}The {\k19}scars {\k32}on {\k19}my {\k19}hands
+Comment: 1,0:02:43.74,0:02:45.55,Default,,0,0,0,karaoke,{\k26}And {\k19}the {\k19}means {\k39}to {\k19}an {\k46}end
+Comment: 1,0:02:45.58,0:02:50.15,Default,,0,0,0,karaoke,{\k19}Is {\k19}all {\k32}that {\k19}I {\k19}have{\k39}~ {\k19}to {\k19}show{\k19}~{\k236}~
+Comment: 1,0:03:00.32,0:03:01.54,Default,,0,0,0,karaoke,{\k19}I {\k19}swal{\k39}lowed {\k19}my {\k13}pride
+Comment: 1,0:03:01.50,0:03:03.31,Default,,0,0,0,karaoke,{\k26}And {\k19}I {\k19}choked {\k39}on {\k19}my {\k46}faith
+Comment: 1,0:03:03.34,0:03:06.27,Default,,0,0,0,karaoke,{\k19}I’ve {\k19}giv{\k32}en {\k19}my {\k19}heart {\k39}and {\k19}my {\k19}soul{\k19}~{\k72}~
+Comment: 1,0:03:06.30,0:03:07.85,Default,,0,0,0,karaoke,{\k19}I’ve {\k19}bro{\k32}ken {\k19}my {\k19}fin{\k32}gers
+Comment: 1,0:03:07.82,0:03:09.23,Default,,0,0,0,karaoke,{\k19}And {\k19}lied {\k26}through {\k19}my {\k46}teeth
+Comment: 1,0:03:09.26,0:03:12.19,Default,,0,0,0,karaoke,{\k19}The {\k19}pil{\k32}lar {\k19}of {\k19}dam{\k39}age {\k19}con{\k19}trol{\k19}~{\k72}~
+Comment: 1,0:03:12.23,0:03:13.38,Default,,0,0,0,karaoke,{\k19}I’ve {\k19}been {\k32}to {\k19}the {\k13}edge
+Comment: 1,0:03:13.34,0:03:15.15,Default,,0,0,0,karaoke,{\k26}And {\k19}I’ve {\k19}thrown {\k32}the {\k19}bou{\k52}quet
+Comment: 1,0:03:15.12,0:03:18.05,Default,,0,0,0,karaoke,{\k19}Of {\k19}flow{\k39}ers {\k19}left {\k19}o{\k39}ver {\k19}the {\k19}grave{\k19}~{\k65}~
+Comment: 1,0:03:18.08,0:03:21.08,Default,,0,0,0,karaoke,{\k19}I {\k26}sat {\k32}in {\k19}the {\k19}wait{\k26}ing {\k19}room {\k19}Wast{\k39}ing {\k19}my {\k46}time
+Comment: 1,0:03:21.11,0:03:24.17,Default,,0,0,0,karaoke,{\k19}And {\k19}wait{\k32}ing {\k19}for {\k19}judge{\k39}~{\k19}ment {\k125}day
+Comment: 1,0:03:24.20,0:03:27.00,Default,,0,0,0,karaoke,{\k78}Praise {\k39}lib{\k39}er{\k111}ty
+Comment: 1,0:03:27.03,0:03:29.76,Default,,0,0,0,karaoke,{\k19}The {\k39}“free{\k39}dom {\k39}to {\k39}o{\k85}bey”
+Comment: 1,0:03:29.79,0:03:32.72,Default,,0,0,0,karaoke,{\k19}Is {\k19}the {\k39}song {\k39}that {\k39}stran{\k39}gles {\k85}me
+Comment: 1,0:03:32.75,0:03:36.67,Default,,0,0,0,karaoke,{\k39}Well {\k32}don’t {\k19}cross {\k26}the {\k263}line
+Comment: 1,0:04:02.29,0:04:08.18,Default,,0,0,0,karaoke,{\k26}Woah {\k39}oh {\k157}Dream, {\k39}A{\k59}mer{\k59}i{\k32}ca{\k32}~ {\k131}dream
+Comment: 1,0:04:08.28,0:04:12.06,Default,,0,0,0,karaoke,{\k52}I {\k65}can’t {\k19}e{\k39}~{\k59}ven {\k131}sleep
+Comment: 1,0:04:12.16,0:04:16.67,Default,,0,0,0,karaoke,{\k26}From {\k19}the {\k72}light’s {\k59}ear{\k19}ly{\k39}~ {\k203}dawn
+Comment: 1,0:04:17.69,0:04:23.51,Default,,0,0,0,karaoke,{\k26}Woah {\k39}oh {\k151}Scream, {\k39}A{\k65}mer{\k72}i{\k19}ca{\k26}~ {\k131}scream
+Comment: 1,0:04:23.61,0:04:27.33,Default,,0,0,0,karaoke,{\k46}Be{\k72}lieve {\k19}what{\k46}~ {\k52}you {\k125}see
+Comment: 1,0:04:27.42,0:04:30.81,Default,,0,0,0,karaoke,{\k52}From {\k78}he{\k59}roes {\k19}and{\k39}~ {\k78}cons?
+Dialogue: 1,0:00:17.12,0:00:22.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Born {\k26}in{\k26}to {\k26}Ni{\k32}xon {\k19}I {\k26}was {\k19}ra{\k32}ised {\k19}in {\k138}hell
+Dialogue: 1,0:00:21.26,0:00:26.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A {\k19}wel{\k32}fare {\k52}child {\k26}where {\k19}the {\k32}te{\k19}am{\k26}sters {\k144}dwelled
+Dialogue: 1,0:00:25.54,0:00:30.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k26}last {\k32}one {\k19}born{\k26}~ {\k19}and {\k32}the {\k19}first {\k26}one {\k19}to {\k138}run
+Dialogue: 1,0:00:29.55,0:00:34.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}My {\k26}town {\k19}was {\k59}blind {\k26}from {\k19}re{\k32}fin{\k19}e{\k26}ry {\k138}sun
+Dialogue: 1,0:00:33.76,0:00:38.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}My {\k19}gen{\k26}er{\k19}a{\k39}tion {\k19}is {\k46}ze{\k144}ro
+Dialogue: 1,0:00:38.04,0:00:42.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k32}nev{\k19}er {\k26}made {\k19}it {\k32}as {\k19}a {\k32}work{\k19}ing {\k52}class {\k46}he{\k59}ro
+Dialogue: 1,0:00:41.98,0:00:46.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Twen{\k26}ty {\k52}First {\k19}cen{\k26}tu{\k19}ry {\k52}break{\k138}down
+Dialogue: 1,0:00:45.80,0:00:50.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k32}once {\k19}was {\k26}lost {\k19}but {\k32}ne{\k19}~{\k26}ver {\k52}was {\k138}found
+Dialogue: 1,0:00:49.94,0:00:54.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k19}think {\k32}I’m {\k19}los{\k26}ing {\k19}what’s {\k32}left {\k19}of {\k52}my {\k118}mind
+Dialogue: 1,0:00:53.76,0:01:02.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}To {\k19}the {\k26}twen{\k19}ti{\k52}eth {\k26}cen{\k19}tu{\k32}ry {\k46}dead{\k177}line{\k342}~
+Dialogue: 1,0:01:07.31,0:01:12.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k32}was {\k78}made {\k19}of {\k26}poi{\k19}son {\k32}and {\k157}blood
+Dialogue: 1,0:01:11.46,0:01:16.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Con{\k19}dem{\k26}na{\k32}tion {\k59}is {\k19}what {\k26}I {\k19}un{\k52}der{\k85}stood
+Dialogue: 1,0:01:15.34,0:01:20.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Vi{\k19}de{\k26}o{\k59}games {\k26}of {\k19}the {\k32}tow{\k19}~{\k26}er’s {\k138}fall
+Dialogue: 1,0:01:19.55,0:01:24.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Home{\k26}land {\k19}se{\k32}cu{\k26}ri{\k19}ty {\k32}could {\k19}kill{\k39}~ {\k19}us {\k138}all
+Dialogue: 1,0:01:23.69,0:01:28.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}My {\k19}gen{\k32}er{\k26}a{\k32}tion {\k32}is {\k46}ze{\k144}ro
+Dialogue: 1,0:01:27.97,0:01:32.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k26}nev{\k32}er {\k19}made {\k26}it {\k19}as {\k32}a {\k26}work{\k32}ing {\k46}class {\k52}he{\k46}ro
+Dialogue: 1,0:01:31.92,0:01:36.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Twen{\k26}ty {\k52}First {\k26}cen{\k19}tu{\k32}ry {\k46}break{\k138}down
+Dialogue: 1,0:01:35.73,0:01:40.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}once {\k26}was {\k19}lost {\k26}but {\k19}ne{\k32}~{\k19}ver {\k52}was {\k138}found
+Dialogue: 1,0:01:39.81,0:01:44.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k32}think {\k19}I’m {\k26}los{\k19}ing {\k32}what’s {\k19}left {\k26}of {\k52}my {\k111}mind
+Dialogue: 1,0:01:43.63,0:01:52.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To {\k26}the {\k26}twen{\k32}ti{\k46}eth {\k19}cen{\k32}tu{\k19}ry {\k46}dead{\k177}line{\k355}~
+Dialogue: 1,0:02:00.27,0:02:04.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}We {\k19}are {\k19}the {\k32}class {\k19}of {\k26}the {\k32}class {\k19}of {\k26}’thir{\k59}teen
+Dialogue: 1,0:02:03.30,0:02:07.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Born {\k19}in {\k26}the {\k26}e{\k19}ra {\k26}of {\k19}hu{\k19}mil{\k32}i{\k65}ty
+Dialogue: 1,0:02:06.33,0:02:10.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We {\k19}are {\k32}the {\k26}des{\k19}per{\k32}ate {\k19}in {\k19}the {\k26}de{\k52}cline
+Dialogue: 1,0:02:09.22,0:02:17.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Raised {\k19}by {\k26}the {\k32}bas{\k19}tards {\k26}of {\k39}Nine{\k39}teen {\k39}Six{\k39}ty {\k434}Nine
+Dialogue: 1,0:02:24.09,0:02:27.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k39}name {\k19}is {\k19}no {\k39}one {\k19}the {\k26}long {\k39}lost {\k65}son
+Dialogue: 1,0:02:27.12,0:02:30.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Born {\k32}on {\k19}the {\k19}4th {\k32}of {\k19}Ju{\k19}ly{\k19}~{\k85}~
+Dialogue: 1,0:02:30.01,0:02:33.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Raised {\k32}in {\k19}an {\k19}e{\k39}ra {\k26}of {\k19}he{\k26}roes {\k19}and {\k39}cons
+Dialogue: 1,0:02:32.77,0:02:36.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}That {\k19}left {\k32}me {\k19}for {\k19}dead {\k39}or {\k19}a{\k19}li{\k19}~{\k92}ve
+Dialogue: 1,0:02:36.00,0:02:39.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k32}am {\k19}a {\k19}na{\k26}tion {\k19}A {\k19}work{\k32}er {\k19}of {\k52}pride
+Dialogue: 1,0:02:38.69,0:02:42.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k19}debt {\k26}to {\k19}the {\k19}sta{\k39}~{\k19}tus {\k19}quo{\k19}~{\k78}~
+Dialogue: 1,0:02:41.65,0:02:43.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k19}scars {\k32}on {\k19}my {\k19}hands
+Dialogue: 1,0:02:42.84,0:02:45.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k19}the {\k19}means {\k39}to {\k19}an {\k46}end
+Dialogue: 1,0:02:44.68,0:02:50.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Is {\k19}all {\k32}that {\k19}I {\k19}have{\k39}~ {\k19}to {\k19}show{\k19}~{\k236}~
+Dialogue: 1,0:02:59.42,0:03:01.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}swal{\k39}lowed {\k19}my {\k13}pride
+Dialogue: 1,0:03:00.60,0:03:03.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k19}I {\k19}choked {\k39}on {\k19}my {\k46}faith
+Dialogue: 1,0:03:02.44,0:03:06.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’ve {\k19}giv{\k32}en {\k19}my {\k19}heart {\k39}and {\k19}my {\k19}soul{\k19}~{\k72}~
+Dialogue: 1,0:03:05.40,0:03:07.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’ve {\k19}bro{\k32}ken {\k19}my {\k19}fin{\k32}gers
+Dialogue: 1,0:03:06.92,0:03:09.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k19}lied {\k26}through {\k19}my {\k46}teeth
+Dialogue: 1,0:03:08.36,0:03:12.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k19}pil{\k32}lar {\k19}of {\k19}dam{\k39}age {\k19}con{\k19}trol{\k19}~{\k72}~
+Dialogue: 1,0:03:11.33,0:03:13.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’ve {\k19}been {\k32}to {\k19}the {\k13}edge
+Dialogue: 1,0:03:12.44,0:03:15.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k19}I’ve {\k19}thrown {\k32}the {\k19}bou{\k52}quet
+Dialogue: 1,0:03:14.22,0:03:18.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Of {\k19}flow{\k39}ers {\k19}left {\k19}o{\k39}ver {\k19}the {\k19}grave{\k19}~{\k65}~
+Dialogue: 1,0:03:17.18,0:03:21.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k26}sat {\k32}in {\k19}the {\k19}wait{\k26}ing {\k19}room {\k19}Wast{\k39}ing {\k19}my {\k46}time
+Dialogue: 1,0:03:20.21,0:03:24.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k19}wait{\k32}ing {\k19}for {\k19}judge{\k39}~{\k19}ment {\k125}day
+Dialogue: 1,0:03:23.30,0:03:27.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Praise {\k39}lib{\k39}er{\k111}ty
+Dialogue: 1,0:03:26.13,0:03:29.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k39}“free{\k39}dom {\k39}to {\k39}o{\k85}bey”
+Dialogue: 1,0:03:28.89,0:03:32.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Is {\k19}the {\k39}song {\k39}that {\k39}stran{\k39}gles {\k85}me
+Dialogue: 1,0:03:31.85,0:03:36.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Well {\k32}don’t {\k19}cross {\k26}the {\k263}line
+Dialogue: 1,0:04:01.39,0:04:08.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Woah {\k39}oh {\k157}Dream, {\k39}A{\k59}mer{\k59}i{\k32}ca{\k32}~ {\k131}dream
+Dialogue: 1,0:04:07.38,0:04:12.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I {\k65}can’t {\k19}e{\k39}~{\k59}ven {\k131}sleep
+Dialogue: 1,0:04:11.26,0:04:16.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}From {\k19}the {\k72}light’s {\k59}ear{\k19}ly{\k39}~ {\k203}dawn
+Dialogue: 1,0:04:16.79,0:04:23.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Woah {\k39}oh {\k151}Scream, {\k39}A{\k65}mer{\k72}i{\k19}ca{\k26}~ {\k131}scream
+Dialogue: 1,0:04:22.71,0:04:27.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Be{\k72}lieve {\k19}what{\k46}~ {\k52}you {\k125}see
+Dialogue: 1,0:04:26.52,0:04:30.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}From {\k78}he{\k59}roes {\k19}and{\k39}~ {\k78}cons?

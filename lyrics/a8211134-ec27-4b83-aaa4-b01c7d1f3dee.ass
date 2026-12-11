@@ -1,0 +1,160 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Enemy
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:38.79,0:00:40.35,Default,,0,0,0,karaoke,{\k24}I {\k24}wake {\k29}up {\k9}to {\k14}the {\k43}sounds
+Comment: 1,0:00:40.34,0:00:41.95,Default,,0,0,0,karaoke,{\k9}Of {\k14}the {\k29}si{\k29}lence {\k9}that {\k9}al{\k48}lows
+Comment: 1,0:00:41.95,0:00:43.41,Default,,0,0,0,karaoke,{\k9}For {\k9}my {\k24}mind {\k29}to {\k9}run {\k9}a{\k43}round
+Comment: 1,0:00:43.41,0:00:45.02,Default,,0,0,0,karaoke,{\k9}With {\k14}my {\k24}ear {\k29}up {\k9}to {\k9}the {\k53}ground
+Comment: 1,0:00:45.02,0:00:46.58,Default,,0,0,0,karaoke,{\k24}I’m {\k24}sear{\k29}ching {\k9}to {\k9}be{\k48}hold
+Comment: 1,0:00:46.58,0:00:48.14,Default,,0,0,0,karaoke,{\k24}The {\k29}sto{\k24}ries {\k9}that {\k9}are {\k48}told
+Comment: 1,0:00:48.13,0:00:49.60,Default,,0,0,0,karaoke,{\k9}When {\k9}my {\k29}back {\k24}is {\k9}to {\k9}the {\k43}world
+Comment: 1,0:00:49.59,0:00:51.45,Default,,0,0,0,karaoke,{\k9}That {\k14}was {\k29}smi{\k29}ling {\k9}when {\k9}I {\k73}turned
+Comment: 1,0:00:51.49,0:00:57.24,Default,,0,0,0,karaoke,{\k73}Tell {\k73}you, {\k82}“You’re {\k38}the {\k160}great{\k136}est”
+Comment: 1,0:00:57.29,0:01:03.62,Default,,0,0,0,karaoke,{\k38}But {\k73}once {\k82}you {\k73}turn, {\k43}they {\k155}hate {\k155}us
+Comment: 1,0:01:04.69,0:01:06.78,Default,,0,0,0,karaoke,{\k58}Oh, {\k19}the {\k19}mi{\k19}se{\k82}ry
+Comment: 1,0:01:07.02,0:01:10.44,Default,,0,0,0,karaoke,{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k19}be {\k19}my {\k19}e{\k19}ne{\k77}my{\k58}~
+Comment: 1,0:01:10.87,0:01:13.02,Default,,0,0,0,karaoke,{\k63}Spare {\k19}the {\k19}sym{\k19}pa{\k82}thy
+Comment: 1,0:01:13.26,0:01:15.35,Default,,0,0,0,karaoke,{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k82}be
+Comment: 1,0:01:15.45,0:01:17.01,Default,,0,0,0,karaoke,{\k19}My {\k19}e{\k19}ne{\k87}my
+Comment: 1,0:01:17.10,0:01:20.37,Default,,0,0,0,karaoke,{\k9}Y{\k73}~ {\k77}y {\k19}y{\k58}~ {\k77}y
+Comment: 1,0:01:21.63,0:01:23.24,Default,,0,0,0,karaoke,{\k19}My {\k19}e{\k19}ne{\k92}my
+Comment: 1,0:01:23.34,0:01:26.60,Default,,0,0,0,karaoke,{\k9}Y{\k73}~ {\k77}y {\k19}y{\k58}~ {\k77}y
+Comment: 1,0:01:27.67,0:01:28.74,Default,,0,0,0,karaoke,{\k19}But {\k24}I’m {\k19}rea{\k34}dy
+Comment: 1,0:01:28.74,0:01:30.11,Default,,0,0,0,karaoke,{\k9}Your {\k29}words {\k29}up {\k9}on {\k9}the {\k38}wall
+Comment: 1,0:01:30.10,0:01:31.71,Default,,0,0,0,karaoke,{\k9}As {\k24}you’re {\k24}pray{\k29}ing {\k9}for {\k9}my {\k43}fall
+Comment: 1,0:01:31.71,0:01:33.32,Default,,0,0,0,karaoke,{\k9}And {\k14}the {\k34}laugh{\k24}ter {\k9}in {\k9}the {\k48}halls
+Comment: 1,0:01:33.32,0:01:34.97,Default,,0,0,0,karaoke,{\k9}And {\k9}the {\k29}names {\k29}that {\k9}I’ve {\k9}been {\k58}called
+Comment: 1,0:01:34.97,0:01:36.43,Default,,0,0,0,karaoke,{\k9}I {\k34}stack {\k24}it {\k9}in {\k9}my {\k48}mind
+Comment: 1,0:01:36.43,0:01:37.99,Default,,0,0,0,karaoke,{\k9}And {\k19}I’m {\k24}wai{\k24}ting {\k9}for {\k9}the {\k48}time
+Comment: 1,0:01:37.99,0:01:39.55,Default,,0,0,0,karaoke,{\k9}When {\k14}I {\k24}show {\k24}you {\k9}what {\k14}it’s {\k48}like
+Comment: 1,0:01:39.55,0:01:41.40,Default,,0,0,0,karaoke,{\k9}To {\k9}be {\k29}words {\k29}spit {\k9}in {\k9}a {\k38}mi{\k9}~{\k29}~c
+Comment: 1,0:01:41.40,0:01:47.10,Default,,0,0,0,karaoke,{\k34}Te{\k34}~ll {\k73}you, {\k38}“You{\k19}~{\k24}~’re {\k38}the {\k160}great{\k136}est”
+Comment: 1,0:01:47.14,0:01:53.38,Default,,0,0,0,karaoke,{\k34}But {\k82}once {\k73}you {\k82}turn, {\k38}they {\k155}hate {\k146}us
+Comment: 1,0:01:54.54,0:01:56.64,Default,,0,0,0,karaoke,{\k58}Oh, {\k19}the {\k19}mi{\k19}se{\k82}ry
+Comment: 1,0:01:56.93,0:02:00.34,Default,,0,0,0,karaoke,{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k19}be {\k19}my {\k19}e{\k19}ne{\k77}my{\k58}~
+Comment: 1,0:02:00.73,0:02:02.87,Default,,0,0,0,karaoke,{\k63}Spare {\k19}the {\k19}sym{\k19}pa{\k82}thy
+Comment: 1,0:02:03.11,0:02:05.21,Default,,0,0,0,karaoke,{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k82}be
+Comment: 1,0:02:05.30,0:02:06.77,Default,,0,0,0,karaoke,{\k19}My {\k19}e{\k19}ne{\k77}my
+Comment: 1,0:02:07.01,0:02:10.27,Default,,0,0,0,karaoke,{\k9}Y{\k73}~ {\k77}y {\k19}y{\k58}~ {\k77}y
+Comment: 1,0:02:11.54,0:02:13.00,Default,,0,0,0,karaoke,{\k19}My {\k19}e{\k19}ne{\k77}my
+Comment: 1,0:02:13.24,0:02:16.51,Default,,0,0,0,karaoke,{\k9}Y{\k68}~ {\k77}y {\k19}y{\k63}~ {\k77}y
+Comment: 1,0:02:16.80,0:02:18.21,Default,,0,0,0,karaoke,{\k77}Uh, {\k53}look,
+Comment: 1,0:02:18.21,0:02:18.94,Default,,0,0,0,karaoke,{\k14}Ok{\k19}ay {\k29}I’m
+Comment: 1,0:02:18.94,0:02:20.21,Default,,0,0,0,karaoke,{\k14}Hop{\k9}ing {\k14}that {\k9}some{\k9}bo{\k19}dy {\k19}pray {\k9}for {\k9}me
+Comment: 1,0:02:20.20,0:02:21.72,Default,,0,0,0,karaoke,{\k24}I’m {\k9}pray{\k14}ing {\k14}that {\k9}some{\k9}bo{\k9}dy {\k24}hope {\k9}for {\k14}me
+Comment: 1,0:02:21.71,0:02:23.22,Default,,0,0,0,karaoke,{\k24}I’m {\k9}stay{\k14}ing {\k9}where {\k9}no{\k9}bo{\k14}dy {\k29}’posed {\k9}to {\k9}be
+Comment: 1,0:02:23.22,0:02:25.12,Default,,0,0,0,karaoke,{\k9}P-{\k14}p-{\k24}pos{\k29}ted, {\k9}be{\k9}ing {\k9}wreck {\k9}of {\k9}a {\k9}e{\k19}mo{\k24}tions
+Comment: 1,0:02:25.12,0:02:26.34,Default,,0,0,0,karaoke,{\k9}Rea{\k9}dy {\k9}to {\k14}go {\k9}when{\k9}e{\k9}ver, {\k9}just {\k9}let {\k9}me {\k9}know
+Comment: 1,0:02:26.34,0:02:27.90,Default,,0,0,0,karaoke,{\k9}The {\k19}road {\k9}is {\k19}long, {\k9}so {\k9}put {\k9}the {\k9}pe{\k9}dal {\k9}in{\k9}to {\k9}the {\k9}floor
+Comment: 1,0:02:27.85,0:02:29.99,Default,,0,0,0,karaoke,{\k9}The {\k9}e{\k9}ne{\k9}my’s {\k9}on {\k9}my {\k19}trail {\k9}my {\k9}e{\k9}ner{\k9}gy {\k9}un{\k9}a{\k24}vai{\k14}la{\k29}ble
+Comment: 1,0:02:29.99,0:02:31.21,Default,,0,0,0,karaoke,{\k9}I’m{\k9}a {\k9}tell {\k9}’em, {\k19}“Has{\k9}ta {\k9}lu{\k19}e{\k14}go”
+Comment: 1,0:02:31.21,0:02:32.57,Default,,0,0,0,karaoke,{\k19}They {\k9}wan{\k9}na {\k19}plot {\k9}on {\k9}my {\k19}trot {\k9}to {\k9}the {\k9}top
+Comment: 1,0:02:32.52,0:02:33.74,Default,,0,0,0,karaoke,{\k9}I’ve {\k9}been {\k9}out{\k9}ta {\k19}shape, {\k9}thin{\k9}kin’ {\k9}out {\k9}the {\k14}box
+Comment: 1,0:02:33.74,0:02:35.59,Default,,0,0,0,karaoke,{\k9}I’m {\k9}an {\k19}as{\k9}tro{\k19}naut, {\k9}I {\k19}blas{\k9}ted {\k9}off {\k9}of {\k9}the {\k19}pla{\k9}net {\k9}rock
+Comment: 1,0:02:35.59,0:02:36.52,Default,,0,0,0,karaoke,{\k9}To {\k14}cause {\k9}a {\k9}ca{\k14}tas{\k19}tro{\k4}phe
+Comment: 1,0:02:36.47,0:02:37.83,Default,,0,0,0,karaoke,{\k9}And {\k9}it {\k19}mat{\k9}ters {\k19}more {\k9}be{\k9}cause {\k9}I {\k19}had {\k9}it
+Comment: 1,0:02:37.78,0:02:40.46,Default,,0,0,0,karaoke,{\k9}Not {\k14}had {\k14}I {\k14}thought {\k9}a{\k14}bout {\k14}wreak{\k14}ing {\k9}ha{\k14}voc {\k9}on {\k14}an {\k14}op{\k14}po{\k9}si{\k14}tion, {\k9}kin{\k14}da {\k14}shock{\k9}in’
+Comment: 1,0:02:40.41,0:02:42.65,Default,,0,0,0,karaoke,{\k9}They {\k14}want {\k19}a {\k9}sta{\k14}tic {\k14}with {\k9}pre{\k14}ci{\k14}sion, {\k9}I’m {\k14}au{\k14}to{\k9}ma{\k14}tic {\k9}quar{\k14}ter{\k4}back
+Comment: 1,0:02:42.60,0:02:43.72,Default,,0,0,0,karaoke,{\k9}I {\k19}ain’t {\k9}talk{\k19}ing {\k9}sack{\k9}ing {\k14}pack {\k9}it
+Comment: 1,0:02:43.67,0:02:45.23,Default,,0,0,0,karaoke,{\k14}Pack {\k9}it {\k14}up, {\k29}I don’t {\k9}pa{\k14}nic, {\k9}bet{\k14}ter {\k9}bat{\k9}ter {\k9}up
+Comment: 1,0:02:45.23,0:02:46.79,Default,,0,0,0,karaoke,{\k9}Who {\k14}the {\k9}bad{\k14}dest? {\k9}It {\k14}don’t {\k9}mat{\k14}ter {\k19}’cause {\k9}we {\k9}at {\k9}ya...
+Comment: 1,0:02:46.79,0:02:50.20,Default,,0,0,0,karaoke,{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k19}be {\k19}my {\k19}e{\k19}ne{\k77}my{\k58}~
+Comment: 1,0:02:50.63,0:02:52.78,Default,,0,0,0,karaoke,{\k63}Spare {\k19}the {\k19}sym{\k19}pa{\k82}thy
+Comment: 1,0:02:53.02,0:02:55.07,Default,,0,0,0,karaoke,{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k77}be
+Comment: 1,0:02:55.16,0:02:56.67,Default,,0,0,0,karaoke,{\k19}My {\k19}e{\k19}ne{\k82}my
+Comment: 1,0:02:56.91,0:02:59.01,Default,,0,0,0,karaoke,{\k58}Oh, {\k19}the {\k19}mi{\k19}se{\k82}ry
+Comment: 1,0:02:59.25,0:03:02.66,Default,,0,0,0,karaoke,{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k19}be {\k19}my {\k19}e{\k19}ne{\k77}my{\k58}~
+Comment: 1,0:03:03.10,0:03:05.34,Default,,0,0,0,karaoke,{\k63}Spare {\k19}the {\k19}sym{\k19}pa{\k92}thy
+Comment: 1,0:03:05.44,0:03:07.53,Default,,0,0,0,karaoke,{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k82}be
+Comment: 1,0:03:07.63,0:03:08.60,Default,,0,0,0,karaoke,{\k19}My {\k19}e{\k19}ne{\k29}my
+Comment: 1,0:03:08.55,0:03:10.74,Default,,0,0,0,karaoke,{\k38}Pray {\k38}a{\k63}way, {\k14}I {\k53}swear
+Comment: 1,0:03:10.74,0:03:12.11,Default,,0,0,0,karaoke,{\k19}I {\k19}ne{\k19}ver {\k19}be {\k19}a {\k29}saint
+Comment: 1,0:03:12.11,0:03:13.37,Default,,0,0,0,karaoke,{\k38}No {\k77}way
+Comment: 1,0:03:13.86,0:03:14.83,Default,,0,0,0,karaoke,{\k19}My {\k19}e{\k19}ne{\k29}my
+Comment: 1,0:03:14.83,0:03:16.98,Default,,0,0,0,karaoke,{\k38}Pray {\k38}a{\k58}way, {\k14}I {\k53}swear
+Comment: 1,0:03:16.97,0:03:18.29,Default,,0,0,0,karaoke,{\k19}I {\k19}ne{\k19}ver {\k19}be {\k19}a {\k24}saint
+Dialogue: 1,0:00:37.89,0:00:40.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}wake {\k29}up {\k9}to {\k14}the {\k43}sounds
+Dialogue: 1,0:00:39.44,0:00:41.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Of {\k14}the {\k29}si{\k29}lence {\k9}that {\k9}al{\k48}lows
+Dialogue: 1,0:00:41.05,0:00:43.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}For {\k9}my {\k24}mind {\k29}to {\k9}run {\k9}a{\k43}round
+Dialogue: 1,0:00:42.51,0:00:45.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}With {\k14}my {\k24}ear {\k29}up {\k9}to {\k9}the {\k53}ground
+Dialogue: 1,0:00:44.12,0:00:46.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}sear{\k29}ching {\k9}to {\k9}be{\k48}hold
+Dialogue: 1,0:00:45.68,0:00:48.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}The {\k29}sto{\k24}ries {\k9}that {\k9}are {\k48}told
+Dialogue: 1,0:00:47.23,0:00:49.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}When {\k9}my {\k29}back {\k24}is {\k9}to {\k9}the {\k43}world
+Dialogue: 1,0:00:48.69,0:00:51.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}That {\k14}was {\k29}smi{\k29}ling {\k9}when {\k9}I {\k73}turned
+Dialogue: 1,0:00:50.59,0:00:57.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k73}Tell {\k73}you, {\k82}“You’re {\k38}the {\k160}great{\k136}est”
+Dialogue: 1,0:00:56.39,0:01:03.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}But {\k73}once {\k82}you {\k73}turn, {\k43}they {\k155}hate {\k155}us
+Dialogue: 1,0:01:03.79,0:01:06.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Oh, {\k19}the {\k19}mi{\k19}se{\k82}ry
+Dialogue: 1,0:01:06.12,0:01:10.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k19}be {\k19}my {\k19}e{\k19}ne{\k77}my{\k58}~
+Dialogue: 1,0:01:09.97,0:01:13.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Spare {\k19}the {\k19}sym{\k19}pa{\k82}thy
+Dialogue: 1,0:01:12.36,0:01:15.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k82}be
+Dialogue: 1,0:01:14.55,0:01:17.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k19}e{\k19}ne{\k87}my
+Dialogue: 1,0:01:16.20,0:01:20.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Y{\k73}~ {\k77}y {\k19}y{\k58}~ {\k77}y
+Dialogue: 1,0:01:20.73,0:01:23.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k19}e{\k19}ne{\k92}my
+Dialogue: 1,0:01:22.44,0:01:26.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Y{\k73}~ {\k77}y {\k19}y{\k58}~ {\k77}y
+Dialogue: 1,0:01:26.77,0:01:28.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}But {\k24}I’m {\k19}rea{\k34}dy
+Dialogue: 1,0:01:27.84,0:01:30.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Your {\k29}words {\k29}up {\k9}on {\k9}the {\k38}wall
+Dialogue: 1,0:01:29.20,0:01:31.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}As {\k24}you’re {\k24}pray{\k29}ing {\k9}for {\k9}my {\k43}fall
+Dialogue: 1,0:01:30.81,0:01:33.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}And {\k14}the {\k34}laugh{\k24}ter {\k9}in {\k9}the {\k48}halls
+Dialogue: 1,0:01:32.42,0:01:34.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}And {\k9}the {\k29}names {\k29}that {\k9}I’ve {\k9}been {\k58}called
+Dialogue: 1,0:01:34.07,0:01:36.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}I {\k34}stack {\k24}it {\k9}in {\k9}my {\k48}mind
+Dialogue: 1,0:01:35.53,0:01:37.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}And {\k19}I’m {\k24}wai{\k24}ting {\k9}for {\k9}the {\k48}time
+Dialogue: 1,0:01:37.09,0:01:39.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}When {\k14}I {\k24}show {\k24}you {\k9}what {\k14}it’s {\k48}like
+Dialogue: 1,0:01:38.65,0:01:41.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}To {\k9}be {\k29}words {\k29}spit {\k9}in {\k9}a {\k38}mi{\k9}~{\k29}~c
+Dialogue: 1,0:01:40.50,0:01:47.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Te{\k34}~ll {\k73}you, {\k38}“You{\k19}~{\k24}~’re {\k38}the {\k160}great{\k136}est”
+Dialogue: 1,0:01:46.24,0:01:53.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}But {\k82}once {\k73}you {\k82}turn, {\k38}they {\k155}hate {\k146}us
+Dialogue: 1,0:01:53.64,0:01:56.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Oh, {\k19}the {\k19}mi{\k19}se{\k82}ry
+Dialogue: 1,0:01:56.03,0:02:00.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k19}be {\k19}my {\k19}e{\k19}ne{\k77}my{\k58}~
+Dialogue: 1,0:01:59.83,0:02:02.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Spare {\k19}the {\k19}sym{\k19}pa{\k82}thy
+Dialogue: 1,0:02:02.21,0:02:05.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k82}be
+Dialogue: 1,0:02:04.40,0:02:06.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k19}e{\k19}ne{\k77}my
+Dialogue: 1,0:02:06.11,0:02:10.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Y{\k73}~ {\k77}y {\k19}y{\k58}~ {\k77}y
+Dialogue: 1,0:02:10.64,0:02:13.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k19}e{\k19}ne{\k77}my
+Dialogue: 1,0:02:12.34,0:02:16.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Y{\k68}~ {\k77}y {\k19}y{\k63}~ {\k77}y
+Dialogue: 1,0:02:15.90,0:02:18.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k77}Uh, {\k53}look,
+Dialogue: 1,0:02:17.31,0:02:18.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Ok{\k19}ay {\k29}I’m
+Dialogue: 1,0:02:18.04,0:02:20.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Hop{\k9}ing {\k14}that {\k9}some{\k9}bo{\k19}dy {\k19}pray {\k9}for {\k9}me
+Dialogue: 1,0:02:19.30,0:02:21.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k9}pray{\k14}ing {\k14}that {\k9}some{\k9}bo{\k9}dy {\k24}hope {\k9}for {\k14}me
+Dialogue: 1,0:02:20.81,0:02:23.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k9}stay{\k14}ing {\k9}where {\k9}no{\k9}bo{\k14}dy {\k29}’posed {\k9}to {\k9}be
+Dialogue: 1,0:02:22.32,0:02:25.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}P-{\k14}p-{\k24}pos{\k29}ted, {\k9}be{\k9}ing {\k9}wreck {\k9}of {\k9}a {\k9}e{\k19}mo{\k24}tions
+Dialogue: 1,0:02:24.22,0:02:26.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Rea{\k9}dy {\k9}to {\k14}go {\k9}when{\k9}e{\k9}ver, {\k9}just {\k9}let {\k9}me {\k9}know
+Dialogue: 1,0:02:25.44,0:02:27.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}The {\k19}road {\k9}is {\k19}long, {\k9}so {\k9}put {\k9}the {\k9}pe{\k9}dal {\k9}in{\k9}to {\k9}the {\k9}floor
+Dialogue: 1,0:02:26.95,0:02:29.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}The {\k9}e{\k9}ne{\k9}my’s {\k9}on {\k9}my {\k19}trail {\k9}my {\k9}e{\k9}ner{\k9}gy {\k9}un{\k9}a{\k24}vai{\k14}la{\k29}ble
+Dialogue: 1,0:02:29.09,0:02:31.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}I’m{\k9}a {\k9}tell {\k9}’em, {\k19}“Has{\k9}ta {\k9}lu{\k19}e{\k14}go”
+Dialogue: 1,0:02:30.31,0:02:32.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}They {\k9}wan{\k9}na {\k19}plot {\k9}on {\k9}my {\k19}trot {\k9}to {\k9}the {\k9}top
+Dialogue: 1,0:02:31.62,0:02:33.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}I’ve {\k9}been {\k9}out{\k9}ta {\k19}shape, {\k9}thin{\k9}kin’ {\k9}out {\k9}the {\k14}box
+Dialogue: 1,0:02:32.84,0:02:35.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}I’m {\k9}an {\k19}as{\k9}tro{\k19}naut, {\k9}I {\k19}blas{\k9}ted {\k9}off {\k9}of {\k9}the {\k19}pla{\k9}net {\k9}rock
+Dialogue: 1,0:02:34.69,0:02:36.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}To {\k14}cause {\k9}a {\k9}ca{\k14}tas{\k19}tro{\k4}phe
+Dialogue: 1,0:02:35.57,0:02:37.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}And {\k9}it {\k19}mat{\k9}ters {\k19}more {\k9}be{\k9}cause {\k9}I {\k19}had {\k9}it
+Dialogue: 1,0:02:36.88,0:02:40.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Not {\k14}had {\k14}I {\k14}thought {\k9}a{\k14}bout {\k14}wreak{\k14}ing {\k9}ha{\k14}voc {\k9}on {\k14}an {\k14}op{\k14}po{\k9}si{\k14}tion, {\k9}kin{\k14}da {\k14}shock{\k9}in’
+Dialogue: 1,0:02:39.51,0:02:42.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}They {\k14}want {\k19}a {\k9}sta{\k14}tic {\k14}with {\k9}pre{\k14}ci{\k14}sion, {\k9}I’m {\k14}au{\k14}to{\k9}ma{\k14}tic {\k9}quar{\k14}ter{\k4}back
+Dialogue: 1,0:02:41.70,0:02:43.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}I {\k19}ain’t {\k9}talk{\k19}ing {\k9}sack{\k9}ing {\k14}pack {\k9}it
+Dialogue: 1,0:02:42.77,0:02:45.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Pack {\k9}it {\k14}up, {\k29}I don’t {\k9}pa{\k14}nic, {\k9}bet{\k14}ter {\k9}bat{\k9}ter {\k9}up
+Dialogue: 1,0:02:44.33,0:02:46.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}Who {\k14}the {\k9}bad{\k14}dest? {\k9}It {\k14}don’t {\k9}mat{\k14}ter {\k19}’cause {\k9}we {\k9}at {\k9}ya...
+Dialogue: 1,0:02:45.89,0:02:50.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k19}be {\k19}my {\k19}e{\k19}ne{\k77}my{\k58}~
+Dialogue: 1,0:02:49.73,0:02:52.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Spare {\k19}the {\k19}sym{\k19}pa{\k82}thy
+Dialogue: 1,0:02:52.12,0:02:55.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k77}be
+Dialogue: 1,0:02:54.26,0:02:56.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k19}e{\k19}ne{\k82}my
+Dialogue: 1,0:02:56.01,0:02:59.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Oh, {\k19}the {\k19}mi{\k19}se{\k82}ry
+Dialogue: 1,0:02:58.35,0:03:02.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k19}be {\k19}my {\k19}e{\k19}ne{\k77}my{\k58}~
+Dialogue: 1,0:03:02.20,0:03:05.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Spare {\k19}the {\k19}sym{\k19}pa{\k92}thy
+Dialogue: 1,0:03:04.54,0:03:07.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Eve{\k19}ry{\k19}bo{\k19}dy {\k19}wants {\k19}to {\k82}be
+Dialogue: 1,0:03:06.73,0:03:08.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k19}e{\k19}ne{\k29}my
+Dialogue: 1,0:03:07.65,0:03:10.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Pray {\k38}a{\k63}way, {\k14}I {\k53}swear
+Dialogue: 1,0:03:09.84,0:03:12.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}ne{\k19}ver {\k19}be {\k19}a {\k29}saint
+Dialogue: 1,0:03:11.21,0:03:13.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}No {\k77}way
+Dialogue: 1,0:03:12.96,0:03:14.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}My {\k19}e{\k19}ne{\k29}my
+Dialogue: 1,0:03:13.93,0:03:16.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Pray {\k38}a{\k58}way, {\k14}I {\k53}swear
+Dialogue: 1,0:03:16.07,0:03:18.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}ne{\k19}ver {\k19}be {\k19}a {\k24}saint

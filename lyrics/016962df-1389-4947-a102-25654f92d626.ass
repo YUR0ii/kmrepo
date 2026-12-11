@@ -1,0 +1,202 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Heaven Can Wait (Donington ’92)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:52.58,0:00:54.78,Default,,0,0,0,karaoke,{\k15}Can’t {\k15}un{\k15}der{\k22}stand {\k15}what {\k15}is {\k15}hap{\k15}pen{\k15}ing {\k15}to {\k52}me
+Comment: 1,0:00:54.83,0:00:56.65,Default,,0,0,0,karaoke,{\k15}This {\k15}is{\k15}n’t {\k15}re{\k15}al {\k15}this {\k15}is {\k15}on{\k15}ly {\k15}a {\k22}dream
+Comment: 1,0:00:56.70,0:00:57.78,Default,,0,0,0,karaoke,{\k15}But {\k15}I {\k15}ne{\k15}ver {\k15}have {\k22}felt
+Comment: 1,0:00:57.75,0:01:00.93,Default,,0,0,0,karaoke,{\k15}No {\k22}I {\k15}ne{\k15}ver {\k15}have {\k22}felt {\k30}this {\k30}way {\k15}be{\k127}fore
+Comment: 1,0:01:01.73,0:01:04.00,Default,,0,0,0,karaoke,{\k15}I’m {\k15}look{\k15}ing {\k30}down {\k15}on {\k15}my {\k15}bo{\k15}dy {\k15}be{\k67}low
+Comment: 1,0:01:04.05,0:01:05.88,Default,,0,0,0,karaoke,{\k15}I {\k15}lie {\k15}a{\k30}sleep {\k15}in {\k15}the {\k15}mists {\k15}of {\k15}a {\k22}dream
+Comment: 1,0:01:05.85,0:01:08.05,Default,,0,0,0,karaoke,{\k15}Is {\k15}it {\k15}now {\k15}could {\k15}it {\k30}be {\k37}the {\k15}An{\k15}gel {\k15}of {\k22}Death
+Comment: 1,0:01:08.03,0:01:09.78,Default,,0,0,0,karaoke,{\k22}Has {\k30}come {\k15}for {\k97}me
+Comment: 1,0:01:10.88,0:01:13.15,Default,,0,0,0,karaoke,{\k15}I {\k15}can’t {\k15}be{\k45}lieve {\k15}that {\k15}real{\k15}ly {\k15}my {\k30}time {\k30}has {\k7}come
+Comment: 1,0:01:13.13,0:01:13.98,Default,,0,0,0,karaoke,{\k15}I {\k15}don’t {\k15}feel {\k15}rea{\k15}dy
+Comment: 1,0:01:14.03,0:01:15.40,Default,,0,0,0,karaoke,{\k15}There’s {\k15}so {\k30}much {\k30}left {\k30}un{\k7}done
+Comment: 1,0:01:15.38,0:01:17.35,Default,,0,0,0,karaoke,{\k15}And {\k15}it’s {\k15}my {\k30}soul {\k15}and {\k15}I’m {\k15}not {\k15}gon{\k15}na {\k22}let {\k15}it
+Comment: 1,0:01:17.33,0:01:19.00,Default,,0,0,0,karaoke,{\k37}Slip {\k15}a{\k15}way{\k90}~
+Comment: 1,0:01:19.13,0:01:21.25,Default,,0,0,0,karaoke,{\k15}Hea{\k15}ven {\k30}can {\k45}wa{\k45}~{\k52}it
+Comment: 1,0:01:21.30,0:01:22.68,Default,,0,0,0,karaoke,{\k15}Hea{\k15}ven {\k97}can
+Comment: 1,0:01:23.25,0:01:25.15,Default,,0,0,0,karaoke,{\k22}Hea{\k15}ven {\k142}can
+Comment: 1,0:01:26.40,0:01:28.00,Default,,0,0,0,karaoke,{\k30}Wait {\k22}til {\k15}a{\k15}not{\k15}her {\k52}day
+Comment: 1,0:01:28.05,0:01:29.80,Default,,0,0,0,karaoke,{\k15}Hea{\k15}ven {\k30}can {\k37}wa{\k45}~{\k22}it
+Comment: 1,0:01:29.78,0:01:31.38,Default,,0,0,0,karaoke,{\k15}Hea{\k15}ven {\k22}can{\k97}~
+Comment: 1,0:01:31.80,0:01:33.85,Default,,0,0,0,karaoke,{\k22}Hea{\k30}ven {\k142}can
+Comment: 1,0:01:35.18,0:01:37.45,Default,,0,0,0,karaoke,{\k30}Wait {\k22}til {\k15}a{\k15}not{\k15}her {\k120}day
+Comment: 1,0:01:37.65,0:01:39.93,Default,,0,0,0,karaoke,{\k15}I {\k15}have {\k15}a {\k30}lust {\k15}for {\k15}the {\k30}Earth {\k15}be{\k67}low
+Comment: 1,0:01:39.98,0:01:41.73,Default,,0,0,0,karaoke,{\k15}And {\k15}Hell {\k15}it{\k30}self {\k15}is {\k15}my {\k30}on{\k15}ly {\k15}foe
+Comment: 1,0:01:41.70,0:01:43.23,Default,,0,0,0,karaoke,{\k15}’Cause {\k30}I’ve {\k15}no {\k15}fear {\k15}of {\k30}dy{\k22}ing
+Comment: 1,0:01:43.20,0:01:45.93,Default,,0,0,0,karaoke,{\k15}I’ll {\k15}go {\k15}when {\k15}I’m {\k22}good {\k22}and {\k30}rea{\k15}~{\k112}dy
+Comment: 1,0:01:46.80,0:01:49.08,Default,,0,0,0,karaoke,{\k22}I {\k15}snatch {\k15}a {\k30}glimpse {\k15}of {\k15}the {\k22}lights {\k15}e{\k30}ter{\k22}nal {\k15}rays
+Comment: 1,0:01:49.05,0:01:51.25,Default,,0,0,0,karaoke,{\k15}I {\k30}see {\k15}a {\k15}tun{\k22}nel {\k22}I {\k22}stand {\k22}a{\k15}maz{\k30}ed
+Comment: 1,0:01:51.30,0:01:52.45,Default,,0,0,0,karaoke,{\k15}At {\k15}all {\k15}of {\k15}the {\k15}peo{\k30}ple
+Comment: 1,0:01:52.43,0:01:55.23,Default,,0,0,0,karaoke,{\k30}Stand{\k22}ing {\k30}there {\k22}in {\k30}front {\k15}of {\k120}me
+Comment: 1,0:01:55.95,0:01:58.53,Default,,0,0,0,karaoke,{\k22}In{\k15}to {\k15}the {\k30}paths {\k15}of {\k30}right{\k45}ness {\k22}I’ll {\k15}be {\k15}led{\k22}~
+Comment: 1,0:01:58.58,0:01:59.50,Default,,0,0,0,karaoke,{\k15}Is {\k30}this {\k15}the {\k15}place {\k7}where
+Comment: 1,0:01:59.48,0:02:00.55,Default,,0,0,0,karaoke,{\k15}The {\k15}liv{\k15}ing {\k22}join {\k15}the {\k15}dead
+Comment: 1,0:02:00.53,0:02:01.53,Default,,0,0,0,karaoke,{\k15}I {\k15}wish {\k22}I {\k15}knew {\k15}this {\k7}was
+Comment: 1,0:02:01.50,0:02:04.23,Default,,0,0,0,karaoke,{\k22}On{\k22}ly {\k22}just {\k45}a {\k37}night{\k22}mare{\k15}~{\k15}~{\k60}~
+Comment: 1,0:02:04.28,0:02:06.10,Default,,0,0,0,karaoke,{\k15}Hea{\k15}ven {\k30}can {\k45}wa{\k45}~{\k22}it
+Comment: 1,0:02:06.08,0:02:07.68,Default,,0,0,0,karaoke,{\k15}Hea{\k22}ven {\k112}can
+Comment: 1,0:02:08.25,0:02:10.30,Default,,0,0,0,karaoke,{\k15}Hea{\k22}ven {\k157}can
+Comment: 1,0:02:11.33,0:02:13.00,Default,,0,0,0,karaoke,{\k37}Wait {\k15}til {\k15}a{\k15}not{\k15}her {\k60}day
+Comment: 1,0:02:13.05,0:02:14.80,Default,,0,0,0,karaoke,{\k15}Hea{\k15}ven {\k30}can {\k30}wa{\k45}~{\k30}it
+Comment: 1,0:02:14.78,0:02:16.38,Default,,0,0,0,karaoke,{\k15}Hea{\k22}ven {\k112}can
+Comment: 1,0:02:17.03,0:02:19.00,Default,,0,0,0,karaoke,{\k15}Hea{\k22}ven {\k150}can
+Comment: 1,0:02:20.03,0:02:24.25,Default,,0,0,0,karaoke,{\k37}Wait {\k22}til {\k22}a{\k22}not{\k15}her {\k292}day
+Comment: 1,0:02:57.90,0:03:01.45,Default,,0,0,0,karaoke,{\k157}Take {\k60}my {\k127}hand
+Comment: 1,0:03:01.50,0:03:06.03,Default,,0,0,0,karaoke,{\k60}I’ll {\k67}lead {\k37}you {\k67}to {\k22}the {\k60}prom{\k22}ised {\k105}land
+Comment: 1,0:03:06.08,0:03:13.68,Default,,0,0,0,karaoke,{\k142}Take {\k67}my {\k165}hand {\k30}I’ll {\k37}give {\k75}you {\k30}Im{\k37}mor{\k45}ta{\k52}~{\k22}li{\k45}ty
+Comment: 1,0:03:13.73,0:03:21.48,Default,,0,0,0,karaoke,{\k30}E{\k142}ter{\k52}nal {\k142}youth {\k45}I’ll {\k52}take {\k30}you {\k90}to {\k37}the {\k22}oth{\k22}er {\k97}side
+Comment: 1,0:03:21.53,0:03:25.30,Default,,0,0,0,karaoke,{\k30}To {\k165}see {\k30}the {\k142}truth
+Comment: 1,0:03:25.50,0:03:31.08,Default,,0,0,0,karaoke,{\k30}The {\k112}path {\k37}for {\k30}you {\k22}is {\k37}de{\k30}ci{\k30}~{\k37}d{\k180}ed
+Comment: 1,0:03:33.45,0:03:35.35,Default,,0,0,0,karaoke,{\k30}Whoa{\k30}~{\k120}~
+Comment: 1,0:03:35.48,0:03:39.10,Default,,0,0,0,karaoke,{\k30}Whoa{\k22}~{\k22}~{\k30}~{\k45}~ {\k22}Whoa{\k22}~{\k22}~{\k22}~{\k112}~
+Comment: 1,0:03:39.23,0:03:41.13,Default,,0,0,0,karaoke,{\k37}Whoa{\k22}~{\k22}~{\k22}~{\k75}~
+Comment: 1,0:03:41.18,0:03:42.93,Default,,0,0,0,karaoke,{\k30}Whoa{\k22}~{\k112}~
+Comment: 1,0:03:43.05,0:03:46.68,Default,,0,0,0,karaoke,{\k37}Whoa{\k22}~{\k22}~{\k22}~{\k52}~ {\k22}Whoa{\k22}~{\k22}~{\k22}~{\k105}~
+Comment: 1,0:03:46.88,0:03:48.70,Default,,0,0,0,karaoke,{\k22}Whoa{\k22}~{\k22}~{\k22}~{\k82}~
+Comment: 1,0:03:48.75,0:03:50.43,Default,,0,0,0,karaoke,{\k30}Whoa{\k22}~{\k105}~
+Comment: 1,0:03:50.63,0:03:54.10,Default,,0,0,0,karaoke,{\k30}Whoa{\k22}~{\k22}~{\k22}~{\k52}~ {\k22}Whoa{\k22}~{\k22}~{\k22}~{\k97}~
+Comment: 1,0:03:54.30,0:03:56.20,Default,,0,0,0,karaoke,{\k37}Whoa{\k22}~{\k22}~{\k22}~{\k75}~
+Comment: 1,0:03:56.25,0:03:58.00,Default,,0,0,0,karaoke,{\k30}Whoa{\k22}~{\k112}~
+Comment: 1,0:03:58.13,0:04:01.75,Default,,0,0,0,karaoke,{\k30}Whoa{\k22}~{\k22}~{\k22}~{\k45}~ {\k30}Whoa{\k22}~{\k22}~{\k22}~{\k112}~
+Comment: 1,0:04:01.88,0:04:03.63,Default,,0,0,0,karaoke,{\k30}Whoa{\k22}~{\k22}~{\k22}~{\k67}~
+Comment: 1,0:04:03.68,0:04:05.35,Default,,0,0,0,karaoke,{\k30}Whoa{\k22}~{\k105}~
+Comment: 1,0:04:05.55,0:04:08.95,Default,,0,0,0,karaoke,{\k22}Whoa{\k22}~{\k22}~{\k22}~{\k45}~ {\k22}Whoa{\k22}~{\k22}~{\k22}~{\k105}~
+Comment: 1,0:04:09.15,0:04:10.98,Default,,0,0,0,karaoke,{\k37}Whoa{\k22}~{\k22}~{\k22}~{\k67}~
+Comment: 1,0:04:11.03,0:04:12.78,Default,,0,0,0,karaoke,{\k30}Whoa{\k22}~{\k112}~
+Comment: 1,0:04:12.98,0:04:16.45,Default,,0,0,0,karaoke,{\k30}Whoa{\k22}~{\k22}~{\k22}~{\k45}~ {\k22}Whoa{\k22}~{\k22}~{\k22}~{\k105}~
+Comment: 1,0:04:16.58,0:04:20.05,Default,,0,0,0,karaoke,{\k30}Whoa{\k22}~{\k22}~{\k22}~{\k240}~
+Comment: 1,0:05:10.65,0:05:12.93,Default,,0,0,0,karaoke,{\k22}My {\k15}bo{\k15}dy {\k15}tin{\k15}gles {\k15}and {\k15}I {\k15}fe{\k15}el {\k15}so {\k60}strange
+Comment: 1,0:05:12.98,0:05:14.88,Default,,0,0,0,karaoke,{\k15}I {\k15}fe{\k15}el {\k15}so {\k15}tir{\k15}ed {\k15}I {\k15}fe{\k15}el {\k15}so {\k30}drained
+Comment: 1,0:05:14.93,0:05:15.93,Default,,0,0,0,karaoke,{\k15}And {\k15}I’m {\k15}won{\k22}der{\k15}ing {\k7}if
+Comment: 1,0:05:15.90,0:05:19.08,Default,,0,0,0,karaoke,{\k30}I’ll {\k22}ev{\k22}er {\k30}be {\k30}the {\k30}same {\k15}a{\k127}gain
+Comment: 1,0:05:19.73,0:05:21.93,Default,,0,0,0,karaoke,{\k15}Is {\k15}this {\k15}in {\k15}lim{\k15}bo {\k15}or {\k30}Hea{\k15}ven {\k15}or {\k60}Hell
+Comment: 1,0:05:21.98,0:05:24.10,Default,,0,0,0,karaoke,{\k15}May{\k15}be {\k15}I’m {\k22}go{\k15}ing {\k22}down {\k15}there{\k15}~ {\k15}as {\k52}well
+Comment: 1,0:05:24.15,0:05:28.00,Default,,0,0,0,karaoke,{\k15}I {\k22}can’t {\k15}ac{\k30}cept {\k45}my {\k15}so{\k15}ul {\k15}will {\k30}drift {\k30}for{\k30}ev{\k15}~{\k97}er
+Comment: 1,0:05:28.80,0:05:31.30,Default,,0,0,0,karaoke,{\k15}I {\k15}feel {\k15}my{\k45}self {\k22}float{\k15}ing {\k15}back {\k22}down {\k22}to {\k22}Earth{\k30}~
+Comment: 1,0:05:31.35,0:05:33.40,Default,,0,0,0,karaoke,{\k15}So {\k15}could {\k15}this {\k15}be {\k15}the {\k22}ho{\k15}ur {\k15}of {\k15}my {\k30}re{\k22}birth
+Comment: 1,0:05:33.38,0:05:34.30,Default,,0,0,0,karaoke,{\k15}Or {\k15}have {\k15}I {\k37}died
+Comment: 1,0:05:34.35,0:05:37.00,Default,,0,0,0,karaoke,{\k15}Or {\k15}will {\k15}I {\k22}wake {\k37}from {\k30}drea{\k15}~{\k15}~{\k15}~{\k15}~{\k60}ming
+Comment: 1,0:05:37.05,0:05:38.88,Default,,0,0,0,karaoke,{\k22}Hea{\k15}ven {\k22}can {\k45}wa{\k37}~{\k30}it
+Comment: 1,0:05:38.85,0:05:40.53,Default,,0,0,0,karaoke,{\k15}Hea{\k22}ven {\k120}can
+Comment: 1,0:05:41.03,0:05:42.93,Default,,0,0,0,karaoke,{\k15}Hea{\k22}ven {\k142}can
+Comment: 1,0:05:44.03,0:05:45.63,Default,,0,0,0,karaoke,{\k37}Wait {\k15}til {\k15}a{\k15}not{\k15}her {\k52}day
+Comment: 1,0:05:45.68,0:05:47.50,Default,,0,0,0,karaoke,{\k15}Hea{\k15}ven {\k30}can {\k37}wa{\k37}~{\k37}it
+Comment: 1,0:05:47.48,0:05:49.30,Default,,0,0,0,karaoke,{\k15}Hea{\k22}ven {\k135}can
+Comment: 1,0:05:49.50,0:05:51.55,Default,,0,0,0,karaoke,{\k22}Hea{\k30}ven {\k142}can
+Comment: 1,0:05:52.58,0:05:54.18,Default,,0,0,0,karaoke,{\k37}Wait {\k15}til {\k15}a{\k15}not{\k15}her {\k52}day
+Comment: 1,0:05:54.23,0:05:56.13,Default,,0,0,0,karaoke,{\k15}Hea{\k22}ven {\k22}can {\k45}wa{\k37}~{\k37}it
+Comment: 1,0:05:56.10,0:05:58.00,Default,,0,0,0,karaoke,{\k15}Hea{\k22}ven {\k142}can
+Comment: 1,0:05:58.20,0:06:00.25,Default,,0,0,0,karaoke,{\k30}Hea{\k30}ven {\k135}can
+Comment: 1,0:06:00.45,0:06:02.95,Default,,0,0,0,karaoke,{\k90}Yes {\k37}wait {\k15}til {\k15}a{\k15}not{\k15}her {\k52}day
+Comment: 1,0:06:03.00,0:06:04.75,Default,,0,0,0,karaoke,{\k15}Hea{\k15}ven {\k30}can {\k37}wa{\k45}~{\k22}it
+Comment: 1,0:06:04.80,0:06:06.48,Default,,0,0,0,karaoke,{\k15}Hea{\k15}ven {\k127}can
+Comment: 1,0:06:06.98,0:06:09.10,Default,,0,0,0,karaoke,{\k22}Hea{\k22}ven {\k157}can
+Comment: 1,0:06:10.05,0:06:16.00,Default,,0,0,0,karaoke,{\k45}Wait {\k15}til {\k15}a{\k30}not{\k30}her {\k450}day
+Dialogue: 1,0:00:51.68,0:00:54.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Can’t {\k15}un{\k15}der{\k22}stand {\k15}what {\k15}is {\k15}hap{\k15}pen{\k15}ing {\k15}to {\k52}me
+Dialogue: 1,0:00:53.93,0:00:56.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This {\k15}is{\k15}n’t {\k15}re{\k15}al {\k15}this {\k15}is {\k15}on{\k15}ly {\k15}a {\k22}dream
+Dialogue: 1,0:00:55.80,0:00:57.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}I {\k15}ne{\k15}ver {\k15}have {\k22}felt
+Dialogue: 1,0:00:56.85,0:01:00.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}No {\k22}I {\k15}ne{\k15}ver {\k15}have {\k22}felt {\k30}this {\k30}way {\k15}be{\k127}fore
+Dialogue: 1,0:01:00.83,0:01:04.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k15}look{\k15}ing {\k30}down {\k15}on {\k15}my {\k15}bo{\k15}dy {\k15}be{\k67}low
+Dialogue: 1,0:01:03.15,0:01:05.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}lie {\k15}a{\k30}sleep {\k15}in {\k15}the {\k15}mists {\k15}of {\k15}a {\k22}dream
+Dialogue: 1,0:01:04.95,0:01:08.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Is {\k15}it {\k15}now {\k15}could {\k15}it {\k30}be {\k37}the {\k15}An{\k15}gel {\k15}of {\k22}Death
+Dialogue: 1,0:01:07.13,0:01:09.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Has {\k30}come {\k15}for {\k97}me
+Dialogue: 1,0:01:09.98,0:01:13.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}can’t {\k15}be{\k45}lieve {\k15}that {\k15}real{\k15}ly {\k15}my {\k30}time {\k30}has {\k7}come
+Dialogue: 1,0:01:12.23,0:01:13.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}don’t {\k15}feel {\k15}rea{\k15}dy
+Dialogue: 1,0:01:13.13,0:01:15.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}There’s {\k15}so {\k30}much {\k30}left {\k30}un{\k7}done
+Dialogue: 1,0:01:14.48,0:01:17.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}it’s {\k15}my {\k30}soul {\k15}and {\k15}I’m {\k15}not {\k15}gon{\k15}na {\k22}let {\k15}it
+Dialogue: 1,0:01:16.43,0:01:19.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Slip {\k15}a{\k15}way{\k90}~
+Dialogue: 1,0:01:18.23,0:01:21.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k15}ven {\k30}can {\k45}wa{\k45}~{\k52}it
+Dialogue: 1,0:01:20.40,0:01:22.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k15}ven {\k97}can
+Dialogue: 1,0:01:22.35,0:01:25.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hea{\k15}ven {\k142}can
+Dialogue: 1,0:01:25.50,0:01:28.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wait {\k22}til {\k15}a{\k15}not{\k15}her {\k52}day
+Dialogue: 1,0:01:27.15,0:01:29.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k15}ven {\k30}can {\k37}wa{\k45}~{\k22}it
+Dialogue: 1,0:01:28.88,0:01:31.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k15}ven {\k22}can{\k97}~
+Dialogue: 1,0:01:30.90,0:01:33.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hea{\k30}ven {\k142}can
+Dialogue: 1,0:01:34.28,0:01:37.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Wait {\k22}til {\k15}a{\k15}not{\k15}her {\k120}day
+Dialogue: 1,0:01:36.75,0:01:39.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}have {\k15}a {\k30}lust {\k15}for {\k15}the {\k30}Earth {\k15}be{\k67}low
+Dialogue: 1,0:01:39.08,0:01:41.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}Hell {\k15}it{\k30}self {\k15}is {\k15}my {\k30}on{\k15}ly {\k15}foe
+Dialogue: 1,0:01:40.80,0:01:43.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cause {\k30}I’ve {\k15}no {\k15}fear {\k15}of {\k30}dy{\k22}ing
+Dialogue: 1,0:01:42.30,0:01:45.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’ll {\k15}go {\k15}when {\k15}I’m {\k22}good {\k22}and {\k30}rea{\k15}~{\k112}dy
+Dialogue: 1,0:01:45.90,0:01:49.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k15}snatch {\k15}a {\k30}glimpse {\k15}of {\k15}the {\k22}lights {\k15}e{\k30}ter{\k22}nal {\k15}rays
+Dialogue: 1,0:01:48.15,0:01:51.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k30}see {\k15}a {\k15}tun{\k22}nel {\k22}I {\k22}stand {\k22}a{\k15}maz{\k30}ed
+Dialogue: 1,0:01:50.40,0:01:52.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}At {\k15}all {\k15}of {\k15}the {\k15}peo{\k30}ple
+Dialogue: 1,0:01:51.53,0:01:55.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Stand{\k22}ing {\k30}there {\k22}in {\k30}front {\k15}of {\k120}me
+Dialogue: 1,0:01:55.05,0:01:58.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}In{\k15}to {\k15}the {\k30}paths {\k15}of {\k30}right{\k45}ness {\k22}I’ll {\k15}be {\k15}led{\k22}~
+Dialogue: 1,0:01:57.68,0:01:59.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Is {\k30}this {\k15}the {\k15}place {\k7}where
+Dialogue: 1,0:01:58.58,0:02:00.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k15}liv{\k15}ing {\k22}join {\k15}the {\k15}dead
+Dialogue: 1,0:01:59.63,0:02:01.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}wish {\k22}I {\k15}knew {\k15}this {\k7}was
+Dialogue: 1,0:02:00.60,0:02:04.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}On{\k22}ly {\k22}just {\k45}a {\k37}night{\k22}mare{\k15}~{\k15}~{\k60}~
+Dialogue: 1,0:02:03.38,0:02:06.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k15}ven {\k30}can {\k45}wa{\k45}~{\k22}it
+Dialogue: 1,0:02:05.18,0:02:07.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k22}ven {\k112}can
+Dialogue: 1,0:02:07.35,0:02:10.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k22}ven {\k157}can
+Dialogue: 1,0:02:10.43,0:02:13.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Wait {\k15}til {\k15}a{\k15}not{\k15}her {\k60}day
+Dialogue: 1,0:02:12.15,0:02:14.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k15}ven {\k30}can {\k30}wa{\k45}~{\k30}it
+Dialogue: 1,0:02:13.88,0:02:16.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k22}ven {\k112}can
+Dialogue: 1,0:02:16.13,0:02:19.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k22}ven {\k150}can
+Dialogue: 1,0:02:19.13,0:02:24.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Wait {\k22}til {\k22}a{\k22}not{\k15}her {\k292}day
+Dialogue: 1,0:02:57.00,0:03:01.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k157}Take {\k60}my {\k127}hand
+Dialogue: 1,0:03:00.60,0:03:06.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}I’ll {\k67}lead {\k37}you {\k67}to {\k22}the {\k60}prom{\k22}ised {\k105}land
+Dialogue: 1,0:03:05.18,0:03:13.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k142}Take {\k67}my {\k165}hand {\k30}I’ll {\k37}give {\k75}you {\k30}Im{\k37}mor{\k45}ta{\k52}~{\k22}li{\k45}ty
+Dialogue: 1,0:03:12.83,0:03:21.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}E{\k142}ter{\k52}nal {\k142}youth {\k45}I’ll {\k52}take {\k30}you {\k90}to {\k37}the {\k22}oth{\k22}er {\k97}side
+Dialogue: 1,0:03:20.63,0:03:25.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}To {\k165}see {\k30}the {\k142}truth
+Dialogue: 1,0:03:24.60,0:03:31.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k112}path {\k37}for {\k30}you {\k22}is {\k37}de{\k30}ci{\k30}~{\k37}d{\k180}ed
+Dialogue: 1,0:03:32.55,0:03:35.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k30}~{\k120}~
+Dialogue: 1,0:03:34.58,0:03:39.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k22}~{\k22}~{\k30}~{\k45}~ {\k22}Whoa{\k22}~{\k22}~{\k22}~{\k112}~
+Dialogue: 1,0:03:38.33,0:03:41.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Whoa{\k22}~{\k22}~{\k22}~{\k75}~
+Dialogue: 1,0:03:40.28,0:03:42.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k22}~{\k112}~
+Dialogue: 1,0:03:42.15,0:03:46.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Whoa{\k22}~{\k22}~{\k22}~{\k52}~ {\k22}Whoa{\k22}~{\k22}~{\k22}~{\k105}~
+Dialogue: 1,0:03:45.98,0:03:48.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Whoa{\k22}~{\k22}~{\k22}~{\k82}~
+Dialogue: 1,0:03:47.85,0:03:50.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k22}~{\k105}~
+Dialogue: 1,0:03:49.73,0:03:54.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k22}~{\k22}~{\k22}~{\k52}~ {\k22}Whoa{\k22}~{\k22}~{\k22}~{\k97}~
+Dialogue: 1,0:03:53.40,0:03:56.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Whoa{\k22}~{\k22}~{\k22}~{\k75}~
+Dialogue: 1,0:03:55.35,0:03:58.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k22}~{\k112}~
+Dialogue: 1,0:03:57.23,0:04:01.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k22}~{\k22}~{\k22}~{\k45}~ {\k30}Whoa{\k22}~{\k22}~{\k22}~{\k112}~
+Dialogue: 1,0:04:00.98,0:04:03.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k22}~{\k22}~{\k22}~{\k67}~
+Dialogue: 1,0:04:02.78,0:04:05.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k22}~{\k105}~
+Dialogue: 1,0:04:04.65,0:04:08.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Whoa{\k22}~{\k22}~{\k22}~{\k45}~ {\k22}Whoa{\k22}~{\k22}~{\k22}~{\k105}~
+Dialogue: 1,0:04:08.25,0:04:10.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Whoa{\k22}~{\k22}~{\k22}~{\k67}~
+Dialogue: 1,0:04:10.13,0:04:12.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k22}~{\k112}~
+Dialogue: 1,0:04:12.08,0:04:16.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k22}~{\k22}~{\k22}~{\k45}~ {\k22}Whoa{\k22}~{\k22}~{\k22}~{\k105}~
+Dialogue: 1,0:04:15.68,0:04:20.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Whoa{\k22}~{\k22}~{\k22}~{\k240}~
+Dialogue: 1,0:05:09.75,0:05:12.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}My {\k15}bo{\k15}dy {\k15}tin{\k15}gles {\k15}and {\k15}I {\k15}fe{\k15}el {\k15}so {\k60}strange
+Dialogue: 1,0:05:12.08,0:05:14.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}fe{\k15}el {\k15}so {\k15}tir{\k15}ed {\k15}I {\k15}fe{\k15}el {\k15}so {\k30}drained
+Dialogue: 1,0:05:14.03,0:05:15.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}I’m {\k15}won{\k22}der{\k15}ing {\k7}if
+Dialogue: 1,0:05:15.00,0:05:19.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ll {\k22}ev{\k22}er {\k30}be {\k30}the {\k30}same {\k15}a{\k127}gain
+Dialogue: 1,0:05:18.83,0:05:21.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Is {\k15}this {\k15}in {\k15}lim{\k15}bo {\k15}or {\k30}Hea{\k15}ven {\k15}or {\k60}Hell
+Dialogue: 1,0:05:21.08,0:05:24.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}May{\k15}be {\k15}I’m {\k22}go{\k15}ing {\k22}down {\k15}there{\k15}~ {\k15}as {\k52}well
+Dialogue: 1,0:05:23.25,0:05:28.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k22}can’t {\k15}ac{\k30}cept {\k45}my {\k15}so{\k15}ul {\k15}will {\k30}drift {\k30}for{\k30}ev{\k15}~{\k97}er
+Dialogue: 1,0:05:27.90,0:05:31.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}feel {\k15}my{\k45}self {\k22}float{\k15}ing {\k15}back {\k22}down {\k22}to {\k22}Earth{\k30}~
+Dialogue: 1,0:05:30.45,0:05:33.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}could {\k15}this {\k15}be {\k15}the {\k22}ho{\k15}ur {\k15}of {\k15}my {\k30}re{\k22}birth
+Dialogue: 1,0:05:32.48,0:05:34.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Or {\k15}have {\k15}I {\k37}died
+Dialogue: 1,0:05:33.45,0:05:37.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Or {\k15}will {\k15}I {\k22}wake {\k37}from {\k30}drea{\k15}~{\k15}~{\k15}~{\k15}~{\k60}ming
+Dialogue: 1,0:05:36.15,0:05:38.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hea{\k15}ven {\k22}can {\k45}wa{\k37}~{\k30}it
+Dialogue: 1,0:05:37.95,0:05:40.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k22}ven {\k120}can
+Dialogue: 1,0:05:40.13,0:05:42.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k22}ven {\k142}can
+Dialogue: 1,0:05:43.13,0:05:45.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Wait {\k15}til {\k15}a{\k15}not{\k15}her {\k52}day
+Dialogue: 1,0:05:44.78,0:05:47.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k15}ven {\k30}can {\k37}wa{\k37}~{\k37}it
+Dialogue: 1,0:05:46.58,0:05:49.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k22}ven {\k135}can
+Dialogue: 1,0:05:48.60,0:05:51.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hea{\k30}ven {\k142}can
+Dialogue: 1,0:05:51.68,0:05:54.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Wait {\k15}til {\k15}a{\k15}not{\k15}her {\k52}day
+Dialogue: 1,0:05:53.33,0:05:56.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k22}ven {\k22}can {\k45}wa{\k37}~{\k37}it
+Dialogue: 1,0:05:55.20,0:05:58.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k22}ven {\k142}can
+Dialogue: 1,0:05:57.30,0:06:00.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Hea{\k30}ven {\k135}can
+Dialogue: 1,0:05:59.55,0:06:02.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Yes {\k37}wait {\k15}til {\k15}a{\k15}not{\k15}her {\k52}day
+Dialogue: 1,0:06:02.10,0:06:04.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k15}ven {\k30}can {\k37}wa{\k45}~{\k22}it
+Dialogue: 1,0:06:03.90,0:06:06.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Hea{\k15}ven {\k127}can
+Dialogue: 1,0:06:06.08,0:06:09.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hea{\k22}ven {\k157}can
+Dialogue: 1,0:06:09.15,0:06:16.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Wait {\k15}til {\k15}a{\k30}not{\k30}her {\k450}day

@@ -1,0 +1,142 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Greased Lightnin’
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.20,0:00:01.57,Default,,0,0,0,karaoke,{\k11}What {\k30}you {\k33}drive, {\k52}huh?
+Comment: 1,0:00:01.85,0:00:02.96,Default,,0,0,0,karaoke,{\k18}I {\k82}drive
+Comment: 1,0:00:02.93,0:00:04.23,Default,,0,0,0,karaoke,{\k45}Yeah? {\k11}How {\k7}a{\k18}bout {\k37}you?
+Comment: 1,0:00:04.21,0:00:05.55,Default,,0,0,0,karaoke,{\k15}Who {\k41}me? {\k67}Yeah
+Comment: 1,0:00:05.93,0:00:07.08,Default,,0,0,0,karaoke,{\k11}Well {\k7}what {\k7}a{\k18}bout {\k15}Doo{\k45}dy?
+Comment: 1,0:00:07.70,0:00:09.11,Default,,0,0,0,karaoke,{\k15}Well, {\k26}hey {\k45}I... {\k45}woah
+Comment: 1,0:00:09.08,0:00:10.31,Default,,0,0,0,karaoke,{\k22}That’s {\k11}what {\k22}I {\k56}thought
+Comment: 1,0:00:10.62,0:00:12.07,Default,,0,0,0,karaoke,{\k11}Now {\k18}come {\k22}on, {\k37}guys {\k45}now
+Comment: 1,0:00:12.08,0:00:13.27,Default,,0,0,0,karaoke,{\k15}Now {\k41}this {\k52}car
+Comment: 1,0:00:13.32,0:00:14.10,Default,,0,0,0,karaoke,{\k15}Could {\k11}be {\k11}a {\k18}ma{\k11}jor
+Comment: 1,0:00:14.07,0:00:15.60,Default,,0,0,0,karaoke,{\k18}Piece {\k7}of {\k15}ma{\k18}chin{\k7}er{\k11}y, {\k11}you {\k18}know {\k33}that?
+Comment: 1,0:00:15.57,0:00:16.57,Default,,0,0,0,karaoke,{\k7}Now {\k11}look {\k11}at {\k60}this
+Comment: 1,0:00:18.08,0:00:20.85,Default,,0,0,0,karaoke,{\k11}Why {\k26}this {\k30}car {\k18}could {\k22}be {\k22}sys{\k11}tem{\k18}at{\k105}ic
+Comment: 1,0:00:21.83,0:00:23.25,Default,,0,0,0,karaoke,{\k41}Hy{\k26}drom{\k18}at{\k45}ic
+Comment: 1,0:00:24.20,0:00:25.31,Default,,0,0,0,karaoke,{\k41}Ul{\k18}tram{\k22}at{\k18}ic
+Comment: 1,0:00:25.28,0:00:26.58,Default,,0,0,0,karaoke,{\k120}Uh!
+Comment: 1,0:00:27.31,0:00:29.40,Default,,0,0,0,karaoke,{\k18}Why {\k15}it {\k18}could {\k15}be {\k33}grease {\k30}light{\k67}ning!
+Comment: 1,0:00:30.65,0:00:32.51,Default,,0,0,0,karaoke,{\k15}We’ll {\k15}get {\k18}some {\k22}o{\k18}ver{\k33}head {\k22}lift{\k18}ers{\k11}~
+Comment: 1,0:00:32.48,0:00:34.61,Default,,0,0,0,karaoke,{\k18}And {\k15}four{\k22}~ {\k15}bar{\k26}rel {\k15}quads{\k18}~, {\k15}oh {\k18}yeah{\k37}~!
+Comment: 1,0:00:34.58,0:00:37.01,Default,,0,0,0,karaoke,{\k7}Keep{\k22}~ {\k7}talk{\k18}~{\k11}in’{\k22}~, {\k18}woah{\k18}~! {\k11}keep{\k26}~ {\k11}talk{\k26}~{\k30}ing
+Comment: 1,0:00:36.98,0:00:38.32,Default,,0,0,0,karaoke,{\k15}With {\k18}fuel {\k18}in{\k18}jec{\k18}tion {\k18}cut{\k15}offs
+Comment: 1,0:00:38.30,0:00:40.50,Default,,0,0,0,karaoke,{\k18}And {\k26}chrome{\k30}~ {\k18}plat{\k15}ed {\k7}rods{\k11}~{\k22}~, {\k18}oh {\k15}yeah{\k26}~!
+Comment: 1,0:00:40.47,0:00:41.55,Default,,0,0,0,karaoke,{\k22}We’ll {\k11}get {\k18}it {\k18}read{\k26}y!
+Comment: 1,0:00:41.52,0:00:42.82,Default,,0,0,0,karaoke,{\k18}I’ll {\k22}kill {\k15}to {\k15}get {\k22}it {\k18}read{\k7}y!
+Comment: 1,0:00:42.80,0:00:44.32,Default,,0,0,0,karaoke,{\k11}With {\k15}a {\k7}four{\k18}~ {\k18}speed {\k22}on {\k18}the {\k30}floor
+Comment: 1,0:00:44.30,0:00:46.01,Default,,0,0,0,karaoke,{\k18}They’ll {\k18}be {\k26}wait{\k11}ing {\k18}at {\k18}the {\k18}door{\k30}~
+Comment: 1,0:00:45.98,0:00:47.32,Default,,0,0,0,karaoke,{\k18}You {\k18}know {\k15}that {\k22}ain’t {\k22}no {\k26}shit
+Comment: 1,0:00:47.30,0:00:48.67,Default,,0,0,0,karaoke,{\k18}We’ll {\k18}be {\k22}get{\k18}ting {\k22}lots {\k11}of {\k15}tit
+Comment: 1,0:00:48.65,0:00:49.91,Default,,0,0,0,karaoke,{\k18}In {\k7}Grease{\k22}~ {\k7}Light{\k30}~{\k30}ning
+Comment: 1,0:00:49.88,0:00:52.20,Default,,0,0,0,karaoke,{\k41}Go, {\k22}go, {\k15}go, {\k18}go, {\k18}go, {\k18}go, {\k18}go, {\k15}go, {\k18}go, {\k33}go
+Comment: 1,0:00:52.21,0:00:54.30,Default,,0,0,0,karaoke,{\k37}Go {\k37}grease {\k15}light{\k18}~{\k18}ning {\k22}you’re {\k15}burn{\k22}ing {\k11}up
+Comment: 1,0:00:54.27,0:00:56.40,Default,,0,0,0,karaoke,{\k18}The {\k15}quar{\k22}ter{\k15}~ {\k22}mile{\k108}~
+Comment: 1,0:00:58.21,0:01:00.15,Default,,0,0,0,karaoke,{\k33}Go {\k41}grease {\k37}light{\k18}ning {\k15}you’re {\k7}coast{\k18}~{\k11}ing
+Comment: 1,0:01:00.12,0:01:02.62,Default,,0,0,0,karaoke,{\k15}Through {\k18}the {\k18}heat {\k11}lap{\k26}~ {\k18}trial{\k131}~
+Comment: 1,0:01:03.61,0:01:04.98,Default,,0,0,0,karaoke,{\k11}You {\k26}are {\k18}su{\k11}preme{\k60}~
+Comment: 1,0:01:05.03,0:01:06.37,Default,,0,0,0,karaoke,{\k22}The {\k30}chicks’ll {\k71}scream
+Comment: 1,0:01:06.65,0:01:07.95,Default,,0,0,0,karaoke,{\k15}For {\k33}grease {\k11}light{\k26}~{\k33}ning
+Comment: 1,0:01:07.92,0:01:10.27,Default,,0,0,0,karaoke,{\k37}Go, {\k37}go, {\k22}go, {\k18}go, {\k18}go, {\k18}go, {\k18}go, {\k18}go, {\k18}go, {\k15}go
+Comment: 1,0:01:10.25,0:01:11.77,Default,,0,0,0,karaoke,{\k15}Pur{\k18}ple {\k41}French {\k33}tail{\k18}lights {\k15}and
+Comment: 1,0:01:11.75,0:01:14.47,Default,,0,0,0,karaoke,{\k7}Thir{\k7}~{\k22}ty {\k37}inch {\k11}fins{\k26}~, {\k15}Oh {\k22}yeah{\k112}~!
+Comment: 1,0:01:15.91,0:01:17.55,Default,,0,0,0,karaoke,{\k26}A {\k22}pal{\k15}o{\k18}mi{\k18}no {\k37}dash{\k15}board
+Comment: 1,0:01:17.52,0:01:20.43,Default,,0,0,0,karaoke,{\k15}And {\k18}dual{\k26}~ {\k15}muf{\k18}fler {\k15}twins{\k22}~ {\k18}Oh {\k18}yeah{\k112}~!
+Comment: 1,0:01:21.80,0:01:23.36,Default,,0,0,0,karaoke,{\k18}With {\k18}new {\k22}pis{\k18}tons, {\k22}plugs {\k15}and {\k11}shocks{\k18}~
+Comment: 1,0:01:23.33,0:01:25.01,Default,,0,0,0,karaoke,{\k15}I {\k30}could {\k11}get {\k15}off{\k22}~ {\k15}my {\k18}rocks{\k30}~
+Comment: 1,0:01:25.02,0:01:26.43,Default,,0,0,0,karaoke,{\k15}You {\k22}know {\k15}that {\k15}I {\k30}ain’t {\k22}brag{\k11}ging
+Comment: 1,0:01:26.41,0:01:27.97,Default,,0,0,0,karaoke,{\k15}She’s {\k15}a {\k18}real{\k18}~ {\k22}pus{\k11}sy{\k11}~ {\k11}wag{\k11}~{\k11}on
+Comment: 1,0:01:27.95,0:01:29.88,Default,,0,0,0,karaoke,{\k33}Grease {\k7}light{\k7}~{\k18}~{\k116}ning
+Comment: 1,0:01:31.21,0:01:33.30,Default,,0,0,0,karaoke,{\k37}Go {\k37}grease {\k15}light{\k18}~{\k18}ning {\k22}you’re {\k15}burn{\k22}ing {\k11}up
+Comment: 1,0:01:33.27,0:01:35.40,Default,,0,0,0,karaoke,{\k18}The {\k15}quar{\k22}ter{\k15}~ {\k22}mile{\k108}~
+Comment: 1,0:01:37.21,0:01:39.15,Default,,0,0,0,karaoke,{\k33}Go {\k45}grease {\k33}ligh{\k18}ting {\k22}you’re {\k7}coast{\k11}~{\k11}ing
+Comment: 1,0:01:39.12,0:01:41.62,Default,,0,0,0,karaoke,{\k15}Through {\k18}the {\k22}heat {\k11}lap{\k26}~ {\k18}trial{\k127}~
+Comment: 1,0:01:42.72,0:01:44.13,Default,,0,0,0,karaoke,{\k11}You {\k22}are {\k22}su{\k22}preme{\k52}~
+Comment: 1,0:01:44.18,0:01:45.56,Default,,0,0,0,karaoke,{\k18}The {\k33}chicks’ll {\k7}scream{\k11}~{\k11}~{\k45}~
+Comment: 1,0:01:45.72,0:01:48.86,Default,,0,0,0,karaoke,{\k15}For {\k30}grease {\k7}light{\k11}~{\k22}~{\k217}ning
+Comment: 1,0:03:01.28,0:03:03.22,Default,,0,0,0,karaoke,{\k37}Go {\k37}grease {\k18}light{\k15}ning{\k7}~ {\k15}you’re {\k7}burn{\k7}~{\k11}~{\k26}ing
+Comment: 1,0:03:03.20,0:03:05.51,Default,,0,0,0,karaoke,{\k18}Up {\k18}the {\k18}quar{\k15}ter{\k22}~ {\k18}mile{\k108}~
+Comment: 1,0:03:07.36,0:03:09.26,Default,,0,0,0,karaoke,{\k33}Go {\k37}grease {\k22}ligh{\k11}ting {\k26}you’re {\k18}coast{\k18}~{\k11}ing
+Comment: 1,0:03:09.23,0:03:11.62,Default,,0,0,0,karaoke,{\k15}Through {\k15}the {\k18}heat {\k15}lap{\k26}~ {\k18}trial{\k120}~
+Comment: 1,0:03:12.80,0:03:14.25,Default,,0,0,0,karaoke,{\k15}You {\k22}are {\k18}su{\k30}preme{\k48}~
+Comment: 1,0:03:14.26,0:03:15.63,Default,,0,0,0,karaoke,{\k18}The {\k33}chicks’ll {\k18}scream{\k56}~
+Comment: 1,0:03:15.83,0:03:20.28,Default,,0,0,0,karaoke,{\k22}For {\k26}grease{\k22}~ {\k7}light{\k7}~{\k22}~{\k326}ning
+Comment: 1,0:03:24.68,0:03:29.32,Default,,0,0,0,karaoke,{\k60}Light{\k393}ning
+Comment: 1,0:03:30.46,0:03:31.91,Default,,0,0,0,karaoke,{\k7}Come {\k18}on {\k22}guys, {\k18}let’s {\k11}go {\k7}to {\k26}work, {\k22}Yeah!
+Dialogue: 1,0:00:00.00,0:00:01.57,Default,,0,0,0,fx,{\k70\fad(300,200)}{\k11}What {\k30}you {\k33}drive, {\k52}huh?
+Dialogue: 1,0:00:00.95,0:00:02.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k82}drive
+Dialogue: 1,0:00:02.03,0:00:04.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yeah? {\k11}How {\k7}a{\k18}bout {\k37}you?
+Dialogue: 1,0:00:03.31,0:00:05.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Who {\k41}me? {\k67}Yeah
+Dialogue: 1,0:00:05.03,0:00:07.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Well {\k7}what {\k7}a{\k18}bout {\k15}Doo{\k45}dy?
+Dialogue: 1,0:00:06.80,0:00:09.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Well, {\k26}hey {\k45}I... {\k45}woah
+Dialogue: 1,0:00:08.18,0:00:10.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That’s {\k11}what {\k22}I {\k56}thought
+Dialogue: 1,0:00:09.72,0:00:12.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Now {\k18}come {\k22}on, {\k37}guys {\k45}now
+Dialogue: 1,0:00:11.18,0:00:13.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Now {\k41}this {\k52}car
+Dialogue: 1,0:00:12.42,0:00:14.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Could {\k11}be {\k11}a {\k18}ma{\k11}jor
+Dialogue: 1,0:00:13.17,0:00:15.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Piece {\k7}of {\k15}ma{\k18}chin{\k7}er{\k11}y, {\k11}you {\k18}know {\k33}that?
+Dialogue: 1,0:00:14.67,0:00:16.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Now {\k11}look {\k11}at {\k60}this
+Dialogue: 1,0:00:17.18,0:00:20.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Why {\k26}this {\k30}car {\k18}could {\k22}be {\k22}sys{\k11}tem{\k18}at{\k105}ic
+Dialogue: 1,0:00:20.93,0:00:23.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Hy{\k26}drom{\k18}at{\k45}ic
+Dialogue: 1,0:00:23.30,0:00:25.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Ul{\k18}tram{\k22}at{\k18}ic
+Dialogue: 1,0:00:24.38,0:00:26.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}Uh!
+Dialogue: 1,0:00:26.41,0:00:29.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Why {\k15}it {\k18}could {\k15}be {\k33}grease {\k30}light{\k67}ning!
+Dialogue: 1,0:00:29.75,0:00:32.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}We’ll {\k15}get {\k18}some {\k22}o{\k18}ver{\k33}head {\k22}lift{\k18}ers{\k11}~
+Dialogue: 1,0:00:31.58,0:00:34.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k15}four{\k22}~ {\k15}bar{\k26}rel {\k15}quads{\k18}~, {\k15}oh {\k18}yeah{\k37}~!
+Dialogue: 1,0:00:33.68,0:00:37.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Keep{\k22}~ {\k7}talk{\k18}~{\k11}in’{\k22}~, {\k18}woah{\k18}~! {\k11}keep{\k26}~ {\k11}talk{\k26}~{\k30}ing
+Dialogue: 1,0:00:36.08,0:00:38.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With {\k18}fuel {\k18}in{\k18}jec{\k18}tion {\k18}cut{\k15}offs
+Dialogue: 1,0:00:37.40,0:00:40.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k26}chrome{\k30}~ {\k18}plat{\k15}ed {\k7}rods{\k11}~{\k22}~, {\k18}oh {\k15}yeah{\k26}~!
+Dialogue: 1,0:00:39.57,0:00:41.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We’ll {\k11}get {\k18}it {\k18}read{\k26}y!
+Dialogue: 1,0:00:40.62,0:00:42.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’ll {\k22}kill {\k15}to {\k15}get {\k22}it {\k18}read{\k7}y!
+Dialogue: 1,0:00:41.90,0:00:44.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}With {\k15}a {\k7}four{\k18}~ {\k18}speed {\k22}on {\k18}the {\k30}floor
+Dialogue: 1,0:00:43.40,0:00:46.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}They’ll {\k18}be {\k26}wait{\k11}ing {\k18}at {\k18}the {\k18}door{\k30}~
+Dialogue: 1,0:00:45.08,0:00:47.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k18}know {\k15}that {\k22}ain’t {\k22}no {\k26}shit
+Dialogue: 1,0:00:46.40,0:00:48.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We’ll {\k18}be {\k22}get{\k18}ting {\k22}lots {\k11}of {\k15}tit
+Dialogue: 1,0:00:47.75,0:00:49.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k7}Grease{\k22}~ {\k7}Light{\k30}~{\k30}ning
+Dialogue: 1,0:00:48.98,0:00:52.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Go, {\k22}go, {\k15}go, {\k18}go, {\k18}go, {\k18}go, {\k18}go, {\k15}go, {\k18}go, {\k33}go
+Dialogue: 1,0:00:51.31,0:00:54.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Go {\k37}grease {\k15}light{\k18}~{\k18}ning {\k22}you’re {\k15}burn{\k22}ing {\k11}up
+Dialogue: 1,0:00:53.37,0:00:56.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k15}quar{\k22}ter{\k15}~ {\k22}mile{\k108}~
+Dialogue: 1,0:00:57.31,0:01:00.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Go {\k41}grease {\k37}light{\k18}ning {\k15}you’re {\k7}coast{\k18}~{\k11}ing
+Dialogue: 1,0:00:59.22,0:01:02.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Through {\k18}the {\k18}heat {\k11}lap{\k26}~ {\k18}trial{\k131}~
+Dialogue: 1,0:01:02.71,0:01:04.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k26}are {\k18}su{\k11}preme{\k60}~
+Dialogue: 1,0:01:04.13,0:01:06.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k30}chicks’ll {\k71}scream
+Dialogue: 1,0:01:05.75,0:01:07.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}For {\k33}grease {\k11}light{\k26}~{\k33}ning
+Dialogue: 1,0:01:07.02,0:01:10.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Go, {\k37}go, {\k22}go, {\k18}go, {\k18}go, {\k18}go, {\k18}go, {\k18}go, {\k18}go, {\k15}go
+Dialogue: 1,0:01:09.35,0:01:11.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Pur{\k18}ple {\k41}French {\k33}tail{\k18}lights {\k15}and
+Dialogue: 1,0:01:10.85,0:01:14.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Thir{\k7}~{\k22}ty {\k37}inch {\k11}fins{\k26}~, {\k15}Oh {\k22}yeah{\k112}~!
+Dialogue: 1,0:01:15.01,0:01:17.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A {\k22}pal{\k15}o{\k18}mi{\k18}no {\k37}dash{\k15}board
+Dialogue: 1,0:01:16.62,0:01:20.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k18}dual{\k26}~ {\k15}muf{\k18}fler {\k15}twins{\k22}~ {\k18}Oh {\k18}yeah{\k112}~!
+Dialogue: 1,0:01:20.90,0:01:23.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}With {\k18}new {\k22}pis{\k18}tons, {\k22}plugs {\k15}and {\k11}shocks{\k18}~
+Dialogue: 1,0:01:22.43,0:01:25.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k30}could {\k11}get {\k15}off{\k22}~ {\k15}my {\k18}rocks{\k30}~
+Dialogue: 1,0:01:24.12,0:01:26.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k22}know {\k15}that {\k15}I {\k30}ain’t {\k22}brag{\k11}ging
+Dialogue: 1,0:01:25.51,0:01:27.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}She’s {\k15}a {\k18}real{\k18}~ {\k22}pus{\k11}sy{\k11}~ {\k11}wag{\k11}~{\k11}on
+Dialogue: 1,0:01:27.05,0:01:29.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Grease {\k7}light{\k7}~{\k18}~{\k116}ning
+Dialogue: 1,0:01:30.31,0:01:33.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Go {\k37}grease {\k15}light{\k18}~{\k18}ning {\k22}you’re {\k15}burn{\k22}ing {\k11}up
+Dialogue: 1,0:01:32.37,0:01:35.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k15}quar{\k22}ter{\k15}~ {\k22}mile{\k108}~
+Dialogue: 1,0:01:36.31,0:01:39.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Go {\k45}grease {\k33}ligh{\k18}ting {\k22}you’re {\k7}coast{\k11}~{\k11}ing
+Dialogue: 1,0:01:38.22,0:01:41.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Through {\k18}the {\k22}heat {\k11}lap{\k26}~ {\k18}trial{\k127}~
+Dialogue: 1,0:01:41.82,0:01:44.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k22}are {\k22}su{\k22}preme{\k52}~
+Dialogue: 1,0:01:43.28,0:01:45.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k33}chicks’ll {\k7}scream{\k11}~{\k11}~{\k45}~
+Dialogue: 1,0:01:44.82,0:01:48.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}For {\k30}grease {\k7}light{\k11}~{\k22}~{\k217}ning
+Dialogue: 1,0:03:00.38,0:03:03.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Go {\k37}grease {\k18}light{\k15}ning{\k7}~ {\k15}you’re {\k7}burn{\k7}~{\k11}~{\k26}ing
+Dialogue: 1,0:03:02.30,0:03:05.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Up {\k18}the {\k18}quar{\k15}ter{\k22}~ {\k18}mile{\k108}~
+Dialogue: 1,0:03:06.46,0:03:09.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Go {\k37}grease {\k22}ligh{\k11}ting {\k26}you’re {\k18}coast{\k18}~{\k11}ing
+Dialogue: 1,0:03:08.33,0:03:11.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Through {\k15}the {\k18}heat {\k15}lap{\k26}~ {\k18}trial{\k120}~
+Dialogue: 1,0:03:11.90,0:03:14.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k22}are {\k18}su{\k30}preme{\k48}~
+Dialogue: 1,0:03:13.36,0:03:15.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k33}chicks’ll {\k18}scream{\k56}~
+Dialogue: 1,0:03:14.93,0:03:20.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}For {\k26}grease{\k22}~ {\k7}light{\k7}~{\k22}~{\k326}ning
+Dialogue: 1,0:03:23.78,0:03:29.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Light{\k393}ning
+Dialogue: 1,0:03:29.56,0:03:31.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Come {\k18}on {\k22}guys, {\k18}let’s {\k11}go {\k7}to {\k26}work, {\k22}Yeah!

@@ -1,0 +1,172 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: November Rain
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:29.88,0:01:33.31,Default,,0,0,0,karaoke,{\k23}When {\k42}I {\k32}look {\k32}in{\k32}to {\k61}your {\k18}eye{\k18}~{\k70}~s
+Comment: 1,0:01:33.35,0:01:37.92,Default,,0,0,0,karaoke,{\k18}I {\k18}can {\k37}see {\k18}a {\k61}love {\k42}re{\k249}strained
+Comment: 1,0:01:42.80,0:01:45.90,Default,,0,0,0,karaoke,{\k28}But {\k32}dar{\k32}ling {\k37}when {\k51}I {\k46}hold {\k70}you
+Comment: 1,0:01:45.90,0:01:50.18,Default,,0,0,0,karaoke,{\k18}Don’t {\k23}you {\k32}know {\k37}I {\k32}feel {\k28}the {\k244}same
+Comment: 1,0:01:55.58,0:01:58.17,Default,,0,0,0,karaoke,{\k18}No{\k28}thin’ {\k61}lasts {\k32}for{\k42}e{\k65}ver
+Comment: 1,0:01:58.16,0:02:02.58,Default,,0,0,0,karaoke,{\k18}And {\k18}we {\k51}both {\k37}know {\k32}hearts {\k28}can {\k244}change
+Comment: 1,0:02:07.51,0:02:10.52,Default,,0,0,0,karaoke,{\k18}And {\k18}it’s {\k32}hard {\k23}to {\k51}hold {\k23}a {\k51}can{\k70}dle
+Comment: 1,0:02:10.56,0:02:14.94,Default,,0,0,0,karaoke,{\k18}In {\k18}the {\k42}cold {\k32}No{\k32}vem{\k23}ber {\k258}rain
+Comment: 1,0:02:19.91,0:02:21.19,Default,,0,0,0,karaoke,{\k28}We’ve {\k28}been {\k32}through {\k28}this
+Comment: 1,0:02:21.18,0:02:23.07,Default,,0,0,0,karaoke,{\k18}Such {\k18}a {\k56}long, {\k46}long {\k37}time
+Comment: 1,0:02:23.06,0:02:27.72,Default,,0,0,0,karaoke,{\k32}Just {\k23}try{\k23}in’ {\k18}to {\k51}kill {\k23}the {\k281}pain
+Comment: 1,0:02:31.19,0:02:32.47,Default,,0,0,0,karaoke,{\k18}Lo{\k18}vers {\k18}al{\k23}ways {\k37}come
+Comment: 1,0:02:32.46,0:02:34.02,Default,,0,0,0,karaoke,{\k23}And {\k28}lo{\k23}vers {\k18}al{\k18}ways {\k32}go
+Comment: 1,0:02:34.01,0:02:35.52,Default,,0,0,0,karaoke,{\k32}And {\k18}no {\k18}one’s {\k18}real{\k18}ly {\k32}sure
+Comment: 1,0:02:35.51,0:02:38.86,Default,,0,0,0,karaoke,{\k42}Who’s {\k28}let{\k28}tin’ {\k18}go{\k32}~ {\k23}to{\k18}da{\k28}~{\k103}~y
+Comment: 1,0:02:39.74,0:02:42.00,Default,,0,0,0,karaoke,{\k28}Wal{\k18}king {\k18}a{\k37}wa{\k112}~y
+Comment: 1,0:02:43.41,0:02:44.92,Default,,0,0,0,karaoke,{\k18}If {\k18}we {\k18}could {\k23}take {\k18}the {\k42}time
+Comment: 1,0:02:44.91,0:02:46.37,Default,,0,0,0,karaoke,{\k23}To {\k18}lay {\k18}it {\k18}on {\k18}the {\k37}line
+Comment: 1,0:02:46.37,0:02:48.11,Default,,0,0,0,karaoke,{\k18}I {\k18}could {\k37}rest {\k37}my {\k51}head
+Comment: 1,0:02:48.11,0:02:51.26,Default,,0,0,0,karaoke,{\k18}Just {\k18}know{\k23}in’ {\k32}that {\k18}you {\k37}were {\k42}mi{\k112}~ne
+Comment: 1,0:02:52.15,0:02:54.78,Default,,0,0,0,karaoke,{\k32}A{\k28}~ll {\k32}mi{\k159}~ne
+Comment: 1,0:02:57.36,0:03:00.28,Default,,0,0,0,karaoke,{\k18}So {\k14}i{\k14}~f {\k18}you {\k56}want {\k28}to {\k51}love {\k79}me
+Comment: 1,0:03:00.27,0:03:04.88,Default,,0,0,0,karaoke,{\k32}Then {\k32}dar{\k32}lin’ {\k42}don’t {\k32}re{\k277}frain
+Comment: 1,0:03:09.58,0:03:12.40,Default,,0,0,0,karaoke,{\k18}Or {\k18}I’ll {\k32}just {\k37}end {\k42}up {\k61}wal{\k61}kin’
+Comment: 1,0:03:12.40,0:03:16.91,Default,,0,0,0,karaoke,{\k18}In {\k23}the {\k42}cold {\k42}No{\k37}vem{\k18}ber {\k258}rain
+Comment: 1,0:03:19.68,0:03:22.69,Default,,0,0,0,karaoke,{\k18}Do {\k32}you {\k70}need {\k37}some {\k131}time
+Comment: 1,0:03:22.92,0:03:24.71,Default,,0,0,0,karaoke,{\k28}On {\k37}your {\k103}own
+Comment: 1,0:03:25.93,0:03:29.08,Default,,0,0,0,karaoke,{\k23}Do {\k42}you {\k61}need {\k42}some {\k136}time
+Comment: 1,0:03:29.17,0:03:31.53,Default,,0,0,0,karaoke,{\k28}All {\k18}a{\k75}lo{\k103}~ne
+Comment: 1,0:03:31.57,0:03:32.18,Default,,0,0,0,karaoke,{\k28}U{\k23}~h
+Comment: 1,0:03:32.18,0:03:35.00,Default,,0,0,0,karaoke,{\k18}Eve{\k18}ry{\k23}bo{\k23}dy {\k37}needs {\k42}some {\k108}time
+Comment: 1,0:03:35.42,0:03:37.54,Default,,0,0,0,karaoke,{\k28}On {\k32}their {\k51}o{\k89}~wn
+Comment: 1,0:03:37.58,0:03:38.39,Default,,0,0,0,karaoke,{\k70}Uh
+Comment: 1,0:03:38.38,0:03:41.20,Default,,0,0,0,karaoke,{\k18}Don’t {\k18}you {\k18}know {\k14}that {\k14}you {\k28}need {\k42}some {\k117}time
+Comment: 1,0:03:41.48,0:03:44.21,Default,,0,0,0,karaoke,{\k32}All {\k18}a{\k211}lone
+Comment: 1,0:03:45.85,0:03:50.60,Default,,0,0,0,karaoke,{\k23}I {\k28}know {\k23}it’s {\k46}hard {\k23}to {\k51}keep {\k23}an {\k37}o{\k37}pen {\k169}heart
+Comment: 1,0:03:51.77,0:03:56.47,Default,,0,0,0,karaoke,{\k18}When {\k23}e{\k37}ven {\k51}friends {\k23}seem {\k46}out {\k23}to {\k61}harm {\k173}you
+Comment: 1,0:03:57.97,0:04:02.58,Default,,0,0,0,karaoke,{\k28}But {\k28}if {\k37}you {\k23}could {\k51}heal {\k28}a {\k61}bro{\k28}ken {\k164}heart
+Comment: 1,0:04:03.80,0:04:07.38,Default,,0,0,0,karaoke,{\k37}Woul{\k37}dn’t {\k56}time {\k23}be {\k51}out {\k23}to {\k56}charm {\k61}you
+Comment: 1,0:04:07.37,0:04:13.72,Default,,0,0,0,karaoke,{\k42}O{\k51}~{\k42}~{\k61}~{\k89}~{\k42}~{\k296}~h
+Comment: 1,0:04:59.80,0:05:03.19,Default,,0,0,0,karaoke,{\k42}Some{\k42}times {\k28}I {\k46}need {\k37}some {\k131}time
+Comment: 1,0:05:03.28,0:05:05.40,Default,,0,0,0,karaoke,{\k37}On {\k37}my {\k126}own
+Comment: 1,0:05:06.01,0:05:09.25,Default,,0,0,0,karaoke,{\k42}Some{\k37}times {\k23}I {\k51}need {\k42}some {\k117}time
+Comment: 1,0:05:09.48,0:05:11.42,Default,,0,0,0,karaoke,{\k37}All {\k18}a{\k46}lo{\k79}~ne
+Comment: 1,0:05:11.46,0:05:12.64,Default,,0,0,0,karaoke,{\k42}U{\k65}~h
+Comment: 1,0:05:12.63,0:05:15.46,Default,,0,0,0,karaoke,{\k18}Eve{\k23}ry{\k28}body {\k46}needs {\k37}some {\k117}time
+Comment: 1,0:05:15.69,0:05:17.66,Default,,0,0,0,karaoke,{\k42}On {\k32}their {\k51}o{\k61}~wn
+Comment: 1,0:05:17.66,0:05:18.70,Default,,0,0,0,karaoke,{\k51}U{\k42}~h
+Comment: 1,0:05:18.69,0:05:21.71,Default,,0,0,0,karaoke,{\k18}Don’t {\k18}you {\k18}know {\k18}you {\k51}need {\k42}some {\k122}time
+Comment: 1,0:05:21.79,0:05:25.65,Default,,0,0,0,karaoke,{\k46}All {\k18}a{\k56}lo{\k253}~ne
+Comment: 1,0:05:54.07,0:05:56.90,Default,,0,0,0,karaoke,{\k18}And {\k23}when {\k37}your {\k42}fears {\k37}sub{\k112}side
+Comment: 1,0:05:56.99,0:06:01.55,Default,,0,0,0,karaoke,{\k28}And {\k23}sha{\k37}dows {\k56}still {\k23}re{\k277}main
+Comment: 1,0:06:06.24,0:06:09.11,Default,,0,0,0,karaoke,{\k18}I {\k37}know {\k18}that {\k37}you {\k56}can {\k42}love {\k65}me
+Comment: 1,0:06:09.11,0:06:13.91,Default,,0,0,0,karaoke,{\k18}When {\k28}there’s {\k32}no {\k32}one {\k46}left {\k18}to {\k32}bla{\k258}~me
+Comment: 1,0:06:18.32,0:06:21.33,Default,,0,0,0,karaoke,{\k23}So {\k37}ne{\k23}ver {\k51}mind {\k23}the {\k56}dark{\k75}ness
+Comment: 1,0:06:21.37,0:06:25.70,Default,,0,0,0,karaoke,{\k18}We {\k42}still {\k37}can {\k37}find {\k23}a {\k263}way
+Comment: 1,0:06:30.58,0:06:33.17,Default,,0,0,0,karaoke,{\k18}No{\k32}thing {\k61}lasts {\k32}for{\k37}e{\k65}ver
+Comment: 1,0:06:33.16,0:06:37.77,Default,,0,0,0,karaoke,{\k18}E{\k18}ven {\k37}cold {\k32}No{\k42}vem{\k23}ber {\k277}rain
+Comment: 1,0:07:47.73,0:07:50.27,Default,,0,0,0,karaoke,{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k93}one
+Comment: 1,0:07:50.36,0:07:52.86,Default,,0,0,0,karaoke,{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k89}one
+Comment: 1,0:07:52.94,0:07:55.58,Default,,0,0,0,karaoke,{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k37}bo{\k42}dy
+Comment: 1,0:07:55.58,0:07:58.26,Default,,0,0,0,karaoke,{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k84}one
+Comment: 1,0:07:58.30,0:08:01.03,Default,,0,0,0,karaoke,{\k18}Eve{\k28}ry{\k23}bo{\k32}dy {\k37}needs {\k37}some{\k23}bo{\k18}dy{\k42}~
+Comment: 1,0:08:01.07,0:08:03.62,Default,,0,0,0,karaoke,{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k93}one
+Comment: 1,0:08:03.70,0:08:06.20,Default,,0,0,0,karaoke,{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k89}one
+Comment: 1,0:08:06.29,0:08:08.88,Default,,0,0,0,karaoke,{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k37}bo{\k37}dy
+Comment: 1,0:08:08.87,0:08:11.46,Default,,0,0,0,karaoke,{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k75}one
+Comment: 1,0:08:11.50,0:08:14.23,Default,,0,0,0,karaoke,{\k18}Eve{\k28}ry{\k23}bo{\k32}dy {\k37}needs {\k37}some{\k23}bo{\k18}dy{\k42}~
+Comment: 1,0:08:14.23,0:08:16.77,Default,,0,0,0,karaoke,{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k93}one
+Comment: 1,0:08:16.86,0:08:19.36,Default,,0,0,0,karaoke,{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k89}one
+Comment: 1,0:08:19.40,0:08:22.03,Default,,0,0,0,karaoke,{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k37}bo{\k42}dy
+Comment: 1,0:08:22.03,0:08:24.62,Default,,0,0,0,karaoke,{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k75}one
+Comment: 1,0:08:24.66,0:08:27.39,Default,,0,0,0,karaoke,{\k18}Eve{\k28}ry{\k23}bo{\k32}dy {\k37}needs {\k37}some{\k23}bo{\k18}dy{\k42}~
+Comment: 1,0:08:27.38,0:08:29.93,Default,,0,0,0,karaoke,{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k93}one
+Comment: 1,0:08:30.02,0:08:32.51,Default,,0,0,0,karaoke,{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k89}one
+Comment: 1,0:08:32.55,0:08:35.19,Default,,0,0,0,karaoke,{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k37}bo{\k42}dy
+Comment: 1,0:08:35.18,0:08:37.92,Default,,0,0,0,karaoke,{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k89}one
+Comment: 1,0:08:38.00,0:08:41.20,Default,,0,0,0,karaoke,{\k18}Eve{\k28}ry{\k23}bo{\k37}dy {\k65}needs {\k42}some{\k42}bo{\k51}dy
+Dialogue: 1,0:01:28.98,0:01:33.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}When {\k42}I {\k32}look {\k32}in{\k32}to {\k61}your {\k18}eye{\k18}~{\k70}~s
+Dialogue: 1,0:01:32.45,0:01:37.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}can {\k37}see {\k18}a {\k61}love {\k42}re{\k249}strained
+Dialogue: 1,0:01:41.90,0:01:45.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}But {\k32}dar{\k32}ling {\k37}when {\k51}I {\k46}hold {\k70}you
+Dialogue: 1,0:01:45.00,0:01:50.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Don’t {\k23}you {\k32}know {\k37}I {\k32}feel {\k28}the {\k244}same
+Dialogue: 1,0:01:54.68,0:01:58.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}No{\k28}thin’ {\k61}lasts {\k32}for{\k42}e{\k65}ver
+Dialogue: 1,0:01:57.26,0:02:02.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}we {\k51}both {\k37}know {\k32}hearts {\k28}can {\k244}change
+Dialogue: 1,0:02:06.61,0:02:10.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}it’s {\k32}hard {\k23}to {\k51}hold {\k23}a {\k51}can{\k70}dle
+Dialogue: 1,0:02:09.66,0:02:14.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k18}the {\k42}cold {\k32}No{\k32}vem{\k23}ber {\k258}rain
+Dialogue: 1,0:02:19.01,0:02:21.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}We’ve {\k28}been {\k32}through {\k28}this
+Dialogue: 1,0:02:20.28,0:02:23.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Such {\k18}a {\k56}long, {\k46}long {\k37}time
+Dialogue: 1,0:02:22.16,0:02:27.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Just {\k23}try{\k23}in’ {\k18}to {\k51}kill {\k23}the {\k281}pain
+Dialogue: 1,0:02:30.29,0:02:32.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Lo{\k18}vers {\k18}al{\k23}ways {\k37}come
+Dialogue: 1,0:02:31.56,0:02:34.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k28}lo{\k23}vers {\k18}al{\k18}ways {\k32}go
+Dialogue: 1,0:02:33.11,0:02:35.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}And {\k18}no {\k18}one’s {\k18}real{\k18}ly {\k32}sure
+Dialogue: 1,0:02:34.61,0:02:38.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Who’s {\k28}let{\k28}tin’ {\k18}go{\k32}~ {\k23}to{\k18}da{\k28}~{\k103}~y
+Dialogue: 1,0:02:38.84,0:02:42.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Wal{\k18}king {\k18}a{\k37}wa{\k112}~y
+Dialogue: 1,0:02:42.51,0:02:44.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k18}we {\k18}could {\k23}take {\k18}the {\k42}time
+Dialogue: 1,0:02:44.01,0:02:46.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k18}lay {\k18}it {\k18}on {\k18}the {\k37}line
+Dialogue: 1,0:02:45.47,0:02:48.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}could {\k37}rest {\k37}my {\k51}head
+Dialogue: 1,0:02:47.21,0:02:51.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Just {\k18}know{\k23}in’ {\k32}that {\k18}you {\k37}were {\k42}mi{\k112}~ne
+Dialogue: 1,0:02:51.25,0:02:54.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}A{\k28}~ll {\k32}mi{\k159}~ne
+Dialogue: 1,0:02:56.46,0:03:00.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}So {\k14}i{\k14}~f {\k18}you {\k56}want {\k28}to {\k51}love {\k79}me
+Dialogue: 1,0:02:59.37,0:03:04.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Then {\k32}dar{\k32}lin’ {\k42}don’t {\k32}re{\k277}frain
+Dialogue: 1,0:03:08.68,0:03:12.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Or {\k18}I’ll {\k32}just {\k37}end {\k42}up {\k61}wal{\k61}kin’
+Dialogue: 1,0:03:11.50,0:03:16.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In {\k23}the {\k42}cold {\k42}No{\k37}vem{\k18}ber {\k258}rain
+Dialogue: 1,0:03:18.78,0:03:22.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Do {\k32}you {\k70}need {\k37}some {\k131}time
+Dialogue: 1,0:03:22.02,0:03:24.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}On {\k37}your {\k103}own
+Dialogue: 1,0:03:25.03,0:03:29.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Do {\k42}you {\k61}need {\k42}some {\k136}time
+Dialogue: 1,0:03:28.27,0:03:31.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}All {\k18}a{\k75}lo{\k103}~ne
+Dialogue: 1,0:03:30.67,0:03:32.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}U{\k23}~h
+Dialogue: 1,0:03:31.28,0:03:35.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Eve{\k18}ry{\k23}bo{\k23}dy {\k37}needs {\k42}some {\k108}time
+Dialogue: 1,0:03:34.52,0:03:37.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}On {\k32}their {\k51}o{\k89}~wn
+Dialogue: 1,0:03:36.68,0:03:38.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Uh
+Dialogue: 1,0:03:37.48,0:03:41.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Don’t {\k18}you {\k18}know {\k14}that {\k14}you {\k28}need {\k42}some {\k117}time
+Dialogue: 1,0:03:40.58,0:03:44.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}All {\k18}a{\k211}lone
+Dialogue: 1,0:03:44.95,0:03:50.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k28}know {\k23}it’s {\k46}hard {\k23}to {\k51}keep {\k23}an {\k37}o{\k37}pen {\k169}heart
+Dialogue: 1,0:03:50.87,0:03:56.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}When {\k23}e{\k37}ven {\k51}friends {\k23}seem {\k46}out {\k23}to {\k61}harm {\k173}you
+Dialogue: 1,0:03:57.07,0:04:02.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}But {\k28}if {\k37}you {\k23}could {\k51}heal {\k28}a {\k61}bro{\k28}ken {\k164}heart
+Dialogue: 1,0:04:02.90,0:04:07.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Woul{\k37}dn’t {\k56}time {\k23}be {\k51}out {\k23}to {\k56}charm {\k61}you
+Dialogue: 1,0:04:06.47,0:04:13.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}O{\k51}~{\k42}~{\k61}~{\k89}~{\k42}~{\k296}~h
+Dialogue: 1,0:04:58.90,0:05:03.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Some{\k42}times {\k28}I {\k46}need {\k37}some {\k131}time
+Dialogue: 1,0:05:02.38,0:05:05.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}On {\k37}my {\k126}own
+Dialogue: 1,0:05:05.11,0:05:09.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Some{\k37}times {\k23}I {\k51}need {\k42}some {\k117}time
+Dialogue: 1,0:05:08.58,0:05:11.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}All {\k18}a{\k46}lo{\k79}~ne
+Dialogue: 1,0:05:10.56,0:05:12.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}U{\k65}~h
+Dialogue: 1,0:05:11.73,0:05:15.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Eve{\k23}ry{\k28}body {\k46}needs {\k37}some {\k117}time
+Dialogue: 1,0:05:14.79,0:05:17.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}On {\k32}their {\k51}o{\k61}~wn
+Dialogue: 1,0:05:16.76,0:05:18.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}U{\k42}~h
+Dialogue: 1,0:05:17.79,0:05:21.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Don’t {\k18}you {\k18}know {\k18}you {\k51}need {\k42}some {\k122}time
+Dialogue: 1,0:05:20.89,0:05:25.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}All {\k18}a{\k56}lo{\k253}~ne
+Dialogue: 1,0:05:53.17,0:05:56.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k23}when {\k37}your {\k42}fears {\k37}sub{\k112}side
+Dialogue: 1,0:05:56.09,0:06:01.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k23}sha{\k37}dows {\k56}still {\k23}re{\k277}main
+Dialogue: 1,0:06:05.34,0:06:09.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k37}know {\k18}that {\k37}you {\k56}can {\k42}love {\k65}me
+Dialogue: 1,0:06:08.21,0:06:13.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}When {\k28}there’s {\k32}no {\k32}one {\k46}left {\k18}to {\k32}bla{\k258}~me
+Dialogue: 1,0:06:17.42,0:06:21.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}So {\k37}ne{\k23}ver {\k51}mind {\k23}the {\k56}dark{\k75}ness
+Dialogue: 1,0:06:20.47,0:06:25.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k42}still {\k37}can {\k37}find {\k23}a {\k263}way
+Dialogue: 1,0:06:29.68,0:06:33.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}No{\k32}thing {\k61}lasts {\k32}for{\k37}e{\k65}ver
+Dialogue: 1,0:06:32.26,0:06:37.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}E{\k18}ven {\k37}cold {\k32}No{\k42}vem{\k23}ber {\k277}rain
+Dialogue: 1,0:07:46.83,0:07:50.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k93}one
+Dialogue: 1,0:07:49.46,0:07:52.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k89}one
+Dialogue: 1,0:07:52.04,0:07:55.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k37}bo{\k42}dy
+Dialogue: 1,0:07:54.68,0:07:58.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k84}one
+Dialogue: 1,0:07:57.40,0:08:01.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Eve{\k28}ry{\k23}bo{\k32}dy {\k37}needs {\k37}some{\k23}bo{\k18}dy{\k42}~
+Dialogue: 1,0:08:00.17,0:08:03.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k93}one
+Dialogue: 1,0:08:02.80,0:08:06.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k89}one
+Dialogue: 1,0:08:05.39,0:08:08.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k37}bo{\k37}dy
+Dialogue: 1,0:08:07.97,0:08:11.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k75}one
+Dialogue: 1,0:08:10.60,0:08:14.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Eve{\k28}ry{\k23}bo{\k32}dy {\k37}needs {\k37}some{\k23}bo{\k18}dy{\k42}~
+Dialogue: 1,0:08:13.33,0:08:16.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k93}one
+Dialogue: 1,0:08:15.96,0:08:19.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k89}one
+Dialogue: 1,0:08:18.50,0:08:22.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k37}bo{\k42}dy
+Dialogue: 1,0:08:21.13,0:08:24.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k75}one
+Dialogue: 1,0:08:23.76,0:08:27.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Eve{\k28}ry{\k23}bo{\k32}dy {\k37}needs {\k37}some{\k23}bo{\k18}dy{\k42}~
+Dialogue: 1,0:08:26.48,0:08:29.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k93}one
+Dialogue: 1,0:08:29.12,0:08:32.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k37}not {\k18}the {\k28}on{\k32}ly {\k89}one
+Dialogue: 1,0:08:31.65,0:08:35.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k37}bo{\k42}dy
+Dialogue: 1,0:08:34.28,0:08:37.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Don’t {\k18}ya {\k28}think {\k18}that {\k18}you {\k28}need {\k37}some{\k89}one
+Dialogue: 1,0:08:37.10,0:08:41.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Eve{\k28}ry{\k23}bo{\k37}dy {\k65}needs {\k42}some{\k42}bo{\k51}dy

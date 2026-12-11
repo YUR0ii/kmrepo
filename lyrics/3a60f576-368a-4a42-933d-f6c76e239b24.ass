@@ -1,0 +1,108 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: I Shot The Sheriff
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.44,0:00:02.92,Default,,0,0,0,karaoke,{\k55}I {\k31}shot {\k15}the {\k47}she{\k87}riff
+Comment: 1,0:00:03.53,0:00:08.31,Default,,0,0,0,karaoke,{\k31}But {\k31}I {\k31}did {\k39}not {\k23}shoot {\k31}the {\k39}de{\k23}pu{\k214}ty
+Comment: 1,0:00:10.52,0:00:13.08,Default,,0,0,0,karaoke,{\k63}I {\k31}shot {\k23}the {\k39}she{\k87}riff
+Comment: 1,0:00:13.69,0:00:18.48,Default,,0,0,0,karaoke,{\k31}But {\k31}I {\k31}did{\k31}n’t {\k31}shoot {\k31}the {\k31}de{\k31}pu{\k214}ty
+Comment: 1,0:00:21.55,0:00:24.43,Default,,0,0,0,karaoke,{\k23}All {\k31}a{\k39}round {\k23}in {\k39}my {\k47}home {\k71}town
+Comment: 1,0:00:25.68,0:00:29.39,Default,,0,0,0,karaoke,{\k39}They’re {\k23}try{\k31}ing {\k39}to {\k39}track {\k39}me {\k146}down
+Comment: 1,0:00:30.60,0:00:34.19,Default,,0,0,0,karaoke,{\k39}They {\k23}say, {\k31}they {\k23}want {\k31}to {\k31}bring {\k23}me {\k31}in {\k47}guil{\k63}ty
+Comment: 1,0:00:35.52,0:00:39.47,Default,,0,0,0,karaoke,{\k15}For {\k31}the {\k23}kil{\k31}ling {\k31}of {\k31}a {\k47}de{\k47}pu{\k123}ty
+Comment: 1,0:00:40.52,0:00:44.12,Default,,0,0,0,karaoke,{\k31}For {\k23}the {\k63}life {\k31}of {\k39}a {\k47}de{\k39}pu{\k15}ty{\k55}~
+Comment: 1,0:00:44.73,0:00:47.85,Default,,0,0,0,karaoke,{\k23}But {\k31}I {\k31}say{\k214}~
+Comment: 1,0:00:52.27,0:00:54.84,Default,,0,0,0,karaoke,{\k63}I {\k31}shot {\k23}the {\k39}she{\k87}riff
+Comment: 1,0:00:55.45,0:01:00.47,Default,,0,0,0,karaoke,{\k31}But {\k31}I {\k31}swear {\k31}it {\k31}was {\k31}in {\k31}self-{\k31}de{\k238}fence
+Comment: 1,0:01:02.44,0:01:05.08,Default,,0,0,0,karaoke,{\k71}I {\k31}shot {\k15}the {\k47}she{\k87}riff
+Comment: 1,0:01:05.61,0:01:11.66,Default,,0,0,0,karaoke,{\k31}And {\k31}they {\k31}say {\k39}it {\k23}is {\k31}a {\k31}ca{\k31}pi{\k31}tal {\k47}of{\k261}fence
+Comment: 1,0:01:13.71,0:01:17.54,Default,,0,0,0,karaoke,{\k31}She{\k31}riff {\k47}John {\k31}Brown {\k23}al{\k47}ways {\k47}ha{\k31}ted {\k79}me
+Comment: 1,0:01:18.00,0:01:19.29,Default,,0,0,0,karaoke,{\k47}For {\k71}what?
+Comment: 1,0:01:19.50,0:01:21.79,Default,,0,0,0,karaoke,{\k39}I {\k39}don’t {\k138}know
+Comment: 1,0:01:23.08,0:01:27.54,Default,,0,0,0,karaoke,{\k31}Eve{\k39}ry{\k127}time {\k15}that {\k39}I {\k55}plant {\k47}a {\k15}see{\k63}~d
+Comment: 1,0:01:27.60,0:01:31.27,Default,,0,0,0,karaoke,{\k31}He {\k39}said: {\k39}“Kill {\k31}it {\k31}be{\k31}fo{\k39}~re {\k31}it {\k79}grows!”
+Comment: 1,0:01:32.68,0:01:36.67,Default,,0,0,0,karaoke,{\k39}He {\k39}said: {\k39}“Kill {\k39}it {\k31}be{\k23}fo{\k31}~re {\k47}it {\k15}gro{\k79}~ws!”
+Comment: 1,0:01:37.13,0:01:40.24,Default,,0,0,0,karaoke,{\k63}I {\k238}say
+Comment: 1,0:01:44.43,0:01:47.07,Default,,0,0,0,karaoke,{\k55}I {\k39}shot {\k15}the {\k47}she{\k95}riff
+Comment: 1,0:01:47.69,0:01:52.63,Default,,0,0,0,karaoke,{\k23}But {\k31}I {\k31}swear {\k31}it {\k31}was {\k31}in {\k31}self-{\k31}de{\k238}fence
+Comment: 1,0:01:54.59,0:01:57.23,Default,,0,0,0,karaoke,{\k63}I {\k31}shot {\k23}the {\k39}she{\k95}riff
+Comment: 1,0:01:57.77,0:02:03.19,Default,,0,0,0,karaoke,{\k31}But {\k31}I {\k31}swear {\k31}it {\k31}was {\k31}in {\k31}self-{\k31}de{\k277}fence
+Comment: 1,0:02:05.79,0:02:09.26,Default,,0,0,0,karaoke,{\k15}Free{\k39}dom {\k31}came {\k31}my {\k47}way {\k39}one {\k130}day
+Comment: 1,0:02:10.39,0:02:14.26,Default,,0,0,0,karaoke,{\k15}And {\k31}I {\k31}star{\k23}ted {\k79}out {\k63}of {\k130}town
+Comment: 1,0:02:15.63,0:02:20.06,Default,,0,0,0,karaoke,{\k15}All {\k23}of {\k31}a {\k31}sud{\k15}den, {\k47}I {\k31}see {\k23}she{\k39}riff {\k39}John {\k130}Brown
+Comment: 1,0:02:21.19,0:02:23.67,Default,,0,0,0,karaoke,{\k23}Ai{\k23}ming {\k31}to {\k39}shoot {\k39}me {\k15}do{\k63}~wn
+Comment: 1,0:02:24.84,0:02:26.29,Default,,0,0,0,karaoke,{\k23}So {\k39}I {\k71}shot
+Comment: 1,0:02:26.98,0:02:28.83,Default,,0,0,0,karaoke,{\k47}I {\k15}shot {\k31}him {\k23}do{\k55}~wn
+Comment: 1,0:02:29.68,0:02:33.04,Default,,0,0,0,karaoke,{\k23}But {\k39}I {\k47}say{\k214}~
+Comment: 1,0:02:40.56,0:02:42.80,Default,,0,0,0,karaoke,{\k31}I {\k31}shot {\k15}the {\k39}she{\k95}riff
+Comment: 1,0:02:43.49,0:02:48.28,Default,,0,0,0,karaoke,{\k23}But {\k31}I {\k31}did {\k31}not {\k31}shoot {\k31}the {\k31}de{\k23}pu{\k230}ty
+Comment: 1,0:02:50.32,0:02:53.04,Default,,0,0,0,karaoke,{\k63}I {\k39}shot {\k15}the {\k47}she{\k95}riff
+Comment: 1,0:02:53.58,0:02:58.36,Default,,0,0,0,karaoke,{\k31}But {\k31}I {\k31}did{\k31}n’t {\k31}shoot {\k31}the {\k31}de{\k23}pu{\k222}ty
+Comment: 1,0:03:01.44,0:03:05.23,Default,,0,0,0,karaoke,{\k31}Re{\k31}fle{\k23}xes {\k31}got {\k15}the {\k31}bet{\k23}ter {\k39}of {\k138}me
+Comment: 1,0:03:06.44,0:03:10.15,Default,,0,0,0,karaoke,{\k23}And {\k31}what {\k39}is {\k39}to {\k31}be, {\k47}must {\k23}be{\k123}~
+Comment: 1,0:03:11.28,0:03:14.63,Default,,0,0,0,karaoke,{\k23}Eve{\k31}ry {\k23}day {\k23}the {\k31}buc{\k23}ket {\k47}goes {\k23}to {\k15}the {\k79}well
+Comment: 1,0:03:15.88,0:03:19.87,Default,,0,0,0,karaoke,{\k23}But {\k39}one {\k39}day {\k15}the {\k39}bot{\k63}tom {\k31}will {\k39}drop {\k23}ou{\k71}~t
+Comment: 1,0:03:21.20,0:03:24.80,Default,,0,0,0,karaoke,{\k39}Yes, {\k31}one {\k39}day {\k31}the {\k31}bot{\k31}tom {\k39}will {\k23}drop {\k79}out
+Comment: 1,0:03:25.17,0:03:28.76,Default,,0,0,0,karaoke,{\k15}But {\k63}I {\k39}say{\k230}~
+Comment: 1,0:03:32.24,0:03:34.80,Default,,0,0,0,karaoke,{\k71}I {\k31}shot {\k15}the {\k47}she{\k79}riff
+Comment: 1,0:03:35.49,0:03:40.36,Default,,0,0,0,karaoke,{\k31}But {\k31}I {\k31}did{\k31}n’t {\k31}shoot {\k31}the {\k31}de{\k31}pu{\k222}ty
+Comment: 1,0:03:42.48,0:03:45.20,Default,,0,0,0,karaoke,{\k63}I {\k31}shot {\k15}the {\k47}she{\k103}riff
+Comment: 1,0:03:45.73,0:03:48.53,Default,,0,0,0,karaoke,{\k23}But {\k31}I {\k31}did {\k31}not {\k31}shoot {\k31}no {\k31}de{\k23}pu{\k31}ty
+Dialogue: 1,0:00:00.00,0:00:02.92,Default,,0,0,0,fx,{\k46\fad(300,200)}{\k55}I {\k31}shot {\k15}the {\k47}she{\k87}riff
+Dialogue: 1,0:00:02.63,0:00:08.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}But {\k31}I {\k31}did {\k39}not {\k23}shoot {\k31}the {\k39}de{\k23}pu{\k214}ty
+Dialogue: 1,0:00:09.62,0:00:13.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k31}shot {\k23}the {\k39}she{\k87}riff
+Dialogue: 1,0:00:12.79,0:00:18.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}But {\k31}I {\k31}did{\k31}n’t {\k31}shoot {\k31}the {\k31}de{\k31}pu{\k214}ty
+Dialogue: 1,0:00:20.65,0:00:24.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}All {\k31}a{\k39}round {\k23}in {\k39}my {\k47}home {\k71}town
+Dialogue: 1,0:00:24.78,0:00:29.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}They’re {\k23}try{\k31}ing {\k39}to {\k39}track {\k39}me {\k146}down
+Dialogue: 1,0:00:29.70,0:00:34.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}They {\k23}say, {\k31}they {\k23}want {\k31}to {\k31}bring {\k23}me {\k31}in {\k47}guil{\k63}ty
+Dialogue: 1,0:00:34.62,0:00:39.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}For {\k31}the {\k23}kil{\k31}ling {\k31}of {\k31}a {\k47}de{\k47}pu{\k123}ty
+Dialogue: 1,0:00:39.62,0:00:44.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}For {\k23}the {\k63}life {\k31}of {\k39}a {\k47}de{\k39}pu{\k15}ty{\k55}~
+Dialogue: 1,0:00:43.83,0:00:47.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k31}I {\k31}say{\k214}~
+Dialogue: 1,0:00:51.37,0:00:54.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k31}shot {\k23}the {\k39}she{\k87}riff
+Dialogue: 1,0:00:54.55,0:01:00.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}But {\k31}I {\k31}swear {\k31}it {\k31}was {\k31}in {\k31}self-{\k31}de{\k238}fence
+Dialogue: 1,0:01:01.54,0:01:05.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}I {\k31}shot {\k15}the {\k47}she{\k87}riff
+Dialogue: 1,0:01:04.71,0:01:11.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k31}they {\k31}say {\k39}it {\k23}is {\k31}a {\k31}ca{\k31}pi{\k31}tal {\k47}of{\k261}fence
+Dialogue: 1,0:01:12.81,0:01:17.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}She{\k31}riff {\k47}John {\k31}Brown {\k23}al{\k47}ways {\k47}ha{\k31}ted {\k79}me
+Dialogue: 1,0:01:17.10,0:01:19.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}For {\k71}what?
+Dialogue: 1,0:01:18.60,0:01:21.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I {\k39}don’t {\k138}know
+Dialogue: 1,0:01:22.18,0:01:27.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Eve{\k39}ry{\k127}time {\k15}that {\k39}I {\k55}plant {\k47}a {\k15}see{\k63}~d
+Dialogue: 1,0:01:26.70,0:01:31.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}He {\k39}said: {\k39}“Kill {\k31}it {\k31}be{\k31}fo{\k39}~re {\k31}it {\k79}grows!”
+Dialogue: 1,0:01:31.78,0:01:36.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}He {\k39}said: {\k39}“Kill {\k39}it {\k31}be{\k23}fo{\k31}~re {\k47}it {\k15}gro{\k79}~ws!”
+Dialogue: 1,0:01:36.23,0:01:40.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k238}say
+Dialogue: 1,0:01:43.53,0:01:47.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}I {\k39}shot {\k15}the {\k47}she{\k95}riff
+Dialogue: 1,0:01:46.79,0:01:52.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k31}I {\k31}swear {\k31}it {\k31}was {\k31}in {\k31}self-{\k31}de{\k238}fence
+Dialogue: 1,0:01:53.69,0:01:57.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k31}shot {\k23}the {\k39}she{\k95}riff
+Dialogue: 1,0:01:56.87,0:02:03.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}But {\k31}I {\k31}swear {\k31}it {\k31}was {\k31}in {\k31}self-{\k31}de{\k277}fence
+Dialogue: 1,0:02:04.89,0:02:09.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Free{\k39}dom {\k31}came {\k31}my {\k47}way {\k39}one {\k130}day
+Dialogue: 1,0:02:09.49,0:02:14.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k31}I {\k31}star{\k23}ted {\k79}out {\k63}of {\k130}town
+Dialogue: 1,0:02:14.73,0:02:20.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}All {\k23}of {\k31}a {\k31}sud{\k15}den, {\k47}I {\k31}see {\k23}she{\k39}riff {\k39}John {\k130}Brown
+Dialogue: 1,0:02:20.29,0:02:23.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ai{\k23}ming {\k31}to {\k39}shoot {\k39}me {\k15}do{\k63}~wn
+Dialogue: 1,0:02:23.94,0:02:26.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}So {\k39}I {\k71}shot
+Dialogue: 1,0:02:26.08,0:02:28.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}I {\k15}shot {\k31}him {\k23}do{\k55}~wn
+Dialogue: 1,0:02:28.78,0:02:33.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k39}I {\k47}say{\k214}~
+Dialogue: 1,0:02:39.66,0:02:42.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}shot {\k15}the {\k39}she{\k95}riff
+Dialogue: 1,0:02:42.59,0:02:48.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k31}I {\k31}did {\k31}not {\k31}shoot {\k31}the {\k31}de{\k23}pu{\k230}ty
+Dialogue: 1,0:02:49.42,0:02:53.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k39}shot {\k15}the {\k47}she{\k95}riff
+Dialogue: 1,0:02:52.68,0:02:58.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}But {\k31}I {\k31}did{\k31}n’t {\k31}shoot {\k31}the {\k31}de{\k23}pu{\k222}ty
+Dialogue: 1,0:03:00.54,0:03:05.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Re{\k31}fle{\k23}xes {\k31}got {\k15}the {\k31}bet{\k23}ter {\k39}of {\k138}me
+Dialogue: 1,0:03:05.54,0:03:10.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k31}what {\k39}is {\k39}to {\k31}be, {\k47}must {\k23}be{\k123}~
+Dialogue: 1,0:03:10.38,0:03:14.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Eve{\k31}ry {\k23}day {\k23}the {\k31}buc{\k23}ket {\k47}goes {\k23}to {\k15}the {\k79}well
+Dialogue: 1,0:03:14.98,0:03:19.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k39}one {\k39}day {\k15}the {\k39}bot{\k63}tom {\k31}will {\k39}drop {\k23}ou{\k71}~t
+Dialogue: 1,0:03:20.30,0:03:24.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Yes, {\k31}one {\k39}day {\k31}the {\k31}bot{\k31}tom {\k39}will {\k23}drop {\k79}out
+Dialogue: 1,0:03:24.27,0:03:28.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k63}I {\k39}say{\k230}~
+Dialogue: 1,0:03:31.34,0:03:34.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}I {\k31}shot {\k15}the {\k47}she{\k79}riff
+Dialogue: 1,0:03:34.59,0:03:40.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}But {\k31}I {\k31}did{\k31}n’t {\k31}shoot {\k31}the {\k31}de{\k31}pu{\k222}ty
+Dialogue: 1,0:03:41.58,0:03:45.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k31}shot {\k15}the {\k47}she{\k103}riff
+Dialogue: 1,0:03:44.83,0:03:48.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k31}I {\k31}did {\k31}not {\k31}shoot {\k31}no {\k31}de{\k23}pu{\k31}ty

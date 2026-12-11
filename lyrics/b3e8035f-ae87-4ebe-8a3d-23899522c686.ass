@@ -1,0 +1,106 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Monkey Wrench
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:51.24,0:00:54.70,Default,,0,0,0,karaoke,{\k15}What {\k15}have {\k19}we {\k19}do{\k19}~ne {\k30}with {\k49}in{\k15}no{\k22}ce{\k130}~nce?
+Comment: 1,0:00:56.71,0:00:58.34,Default,,0,0,0,karaoke,{\k15}It {\k22}dis{\k15}ap{\k38}peared {\k30}with {\k30}time
+Comment: 1,0:00:58.31,0:01:01.17,Default,,0,0,0,karaoke,{\k45}It {\k26}ne{\k26}ver {\k30}made {\k38}much {\k19}se{\k88}~nse
+Comment: 1,0:01:02.22,0:01:05.76,Default,,0,0,0,karaoke,{\k38}A{\k15}do{\k34}les{\k34}cent {\k49}re{\k19}si{\k22}de{\k130}~nt
+Comment: 1,0:01:07.73,0:01:12.19,Default,,0,0,0,karaoke,{\k22}Was{\k11}ting {\k19}a{\k38}no{\k30}ther {\k38}night {\k49}on {\k26}plan{\k26}ning {\k34}my {\k34}re{\k19}ve{\k84}~nge
+Comment: 1,0:01:13.20,0:01:14.98,Default,,0,0,0,karaoke,{\k22}One {\k30}in {\k19}te{\k95}~n
+Comment: 1,0:01:15.95,0:01:17.97,Default,,0,0,0,karaoke,{\k22}One {\k30}in {\k19}te{\k26}~{\k42}~{\k49}~n
+Comment: 1,0:01:18.75,0:01:21.11,Default,,0,0,0,karaoke,{\k22}One {\k30}in {\k172}ten
+Comment: 1,0:01:21.16,0:01:25.43,Default,,0,0,0,karaoke,{\k34}Don’t {\k19}wan{\k34}na {\k34}be{\k22}~ {\k30}your {\k19}mon{\k30}key {\k191}wrench
+Comment: 1,0:01:26.71,0:01:30.86,Default,,0,0,0,karaoke,{\k34}One {\k15}more {\k34}in{\k53}de{\k30}cent {\k30}ac{\k22}ci{\k30}de{\k153}~nt
+Comment: 1,0:01:32.22,0:01:36.53,Default,,0,0,0,karaoke,{\k34}I’d {\k22}ra{\k30}ther {\k30}lea{\k19}~ve {\k34}than {\k19}suf{\k30}fer {\k198}this
+Comment: 1,0:01:37.73,0:01:43.07,Default,,0,0,0,karaoke,{\k30}I’ll {\k22}ne{\k30}ver {\k49}be {\k34}your {\k19}mon{\k34}key {\k34}wre{\k267}~nch
+Comment: 1,0:01:54.60,0:01:58.11,Default,,0,0,0,karaoke,{\k34}All {\k19}this {\k34}time {\k30}to {\k34}make {\k34}a{\k22}me{\k130}~nds
+Comment: 1,0:02:00.07,0:02:04.54,Default,,0,0,0,karaoke,{\k19}What {\k15}do {\k19}you {\k34}do {\k34}when {\k34}all {\k49}your {\k26}e{\k26}ne{\k34}mies {\k38}are {\k19}frie{\k84}~nds?
+Comment: 1,0:02:05.62,0:02:09.20,Default,,0,0,0,karaoke,{\k22}Now {\k26}and {\k15}the{\k19}~n {\k38}I’ll {\k45}try {\k19}to {\k22}be{\k137}~nd
+Comment: 1,0:02:11.09,0:02:15.67,Default,,0,0,0,karaoke,{\k22}Un{\k30}der {\k34}pres{\k34}sure {\k34}wind {\k49}up {\k30}snap{\k22}ping {\k38}in {\k30}the {\k118}end
+Comment: 1,0:02:16.60,0:02:18.43,Default,,0,0,0,karaoke,{\k19}One {\k30}in {\k26}te{\k95}~n
+Comment: 1,0:02:19.32,0:02:21.22,Default,,0,0,0,karaoke,{\k22}One {\k30}in {\k19}te{\k19}~{\k42}~{\k45}~n
+Comment: 1,0:02:22.12,0:02:24.36,Default,,0,0,0,karaoke,{\k22}One {\k30}in {\k107}te{\k53}~n
+Comment: 1,0:02:24.53,0:02:28.99,Default,,0,0,0,karaoke,{\k42}Don’t {\k19}wan{\k30}na {\k34}be{\k19}~ {\k30}your {\k22}mon{\k26}key {\k210}wrench
+Comment: 1,0:02:30.04,0:02:34.27,Default,,0,0,0,karaoke,{\k34}One {\k19}more {\k38}in{\k53}de{\k26}cent {\k30}ac{\k26}ci{\k26}de{\k156}~nt
+Comment: 1,0:02:35.55,0:02:39.86,Default,,0,0,0,karaoke,{\k34}I’d {\k22}ra{\k30}ther {\k34}lea{\k15}~ve {\k38}than {\k22}suf{\k30}fer {\k191}this
+Comment: 1,0:02:41.06,0:02:46.40,Default,,0,0,0,karaoke,{\k34}I’ll {\k22}ne{\k30}ver {\k53}be {\k30}your {\k19}mon{\k34}key {\k30}wre{\k267}~nch
+Comment: 1,0:02:48.82,0:02:52.56,Default,,0,0,0,karaoke,{\k19}Te{\k118}~{\k26}~m{\k198}per
+Comment: 1,0:02:54.30,0:02:57.88,Default,,0,0,0,karaoke,{\k19}Te{\k118}~{\k22}~m{\k187}per
+Comment: 1,0:02:59.81,0:03:04.35,Default,,0,0,0,karaoke,{\k22}Te{\k114}~{\k22}~m{\k283}per
+Comment: 1,0:03:11.02,0:03:13.80,Default,,0,0,0,karaoke,{\k34}One {\k38}last {\k30}thing {\k38}be{\k30}fore {\k38}I {\k30}quit {\k26}I
+Comment: 1,0:03:13.77,0:03:16.59,Default,,0,0,0,karaoke,{\k34}Ne{\k34}ver {\k34}wan{\k38}ted {\k30}a{\k34}ny {\k38}more {\k26}than
+Comment: 1,0:03:16.57,0:03:18.96,Default,,0,0,0,karaoke,{\k30}I {\k42}could {\k22}fit {\k42}in{\k34}to {\k34}my {\k22}head
+Comment: 1,0:03:18.94,0:03:23.13,Default,,0,0,0,karaoke,{\k38}I {\k30}still {\k38}re{\k30}mem{\k34}ber {\k34}eve{\k38}ry {\k34}sin{\k34}gle {\k34}word {\k34}you {\k26}said
+Comment: 1,0:03:23.11,0:03:24.86,Default,,0,0,0,karaoke,{\k34}And {\k34}all {\k26}the {\k42}shit {\k26}that
+Comment: 1,0:03:24.83,0:03:27.27,Default,,0,0,0,karaoke,{\k26}Some{\k34}how {\k38}came {\k38}a{\k34}long {\k30}with {\k30}it
+Comment: 1,0:03:27.24,0:03:30.02,Default,,0,0,0,karaoke,{\k34}Still {\k34}there’s {\k34}one {\k34}thing {\k30}that {\k38}com{\k34}forts {\k26}me
+Comment: 1,0:03:30.00,0:03:40.58,Default,,0,0,0,karaoke,{\k30}Since {\k38}I {\k30}was {\k34}al{\k34}ways {\k38}caged {\k34}and {\k34}now {\k34}I’m {\k738}free!
+Comment: 1,0:03:41.71,0:03:46.13,Default,,0,0,0,karaoke,{\k34}Don’t {\k22}wan{\k26}na {\k34}be{\k19}~ {\k30}your {\k19}mon{\k34}key {\k210}wrench
+Comment: 1,0:03:47.22,0:03:51.45,Default,,0,0,0,karaoke,{\k34}One {\k19}more {\k30}in{\k49}de{\k38}cent {\k26}ac{\k26}ci{\k30}de{\k156}~nt
+Comment: 1,0:03:52.69,0:03:57.04,Default,,0,0,0,karaoke,{\k38}I’d {\k19}ra{\k30}ther {\k30}lea{\k26}~ve {\k26}than {\k26}suf{\k30}fer {\k195}this
+Comment: 1,0:03:58.24,0:04:02.47,Default,,0,0,0,karaoke,{\k34}I’ll {\k19}ne{\k30}ver {\k53}be {\k34}your {\k19}mon{\k30}key {\k30}wre{\k160}~nch
+Comment: 1,0:04:03.71,0:04:06.83,Default,,0,0,0,karaoke,{\k38}Don’t {\k19}wan{\k30}na {\k34}be{\k19}~ {\k34}your {\k19}mon{\k30}key {\k76}wrench
+Comment: 1,0:04:06.81,0:04:09.28,Default,,0,0,0,karaoke,{\k53}Fa{\k22}~ll {\k65}in, {\k49}fa{\k26}~ll {\k19}out
+Comment: 1,0:04:09.26,0:04:12.42,Default,,0,0,0,karaoke,{\k38}Don’t {\k19}wan{\k26}na {\k34}be{\k19}~ {\k34}your {\k22}mon{\k30}key {\k80}wrench
+Comment: 1,0:04:12.36,0:04:14.79,Default,,0,0,0,karaoke,{\k53}Fa{\k19}~ll {\k68}in, {\k45}fa{\k26}~ll {\k19}out
+Comment: 1,0:04:14.77,0:04:17.89,Default,,0,0,0,karaoke,{\k34}Don’t {\k19}wan{\k34}na {\k30}be{\k22}~ {\k30}your {\k19}mon{\k34}key {\k76}wrench
+Comment: 1,0:04:17.87,0:04:20.30,Default,,0,0,0,karaoke,{\k53}Fa{\k19}~ll {\k68}in, {\k45}fa{\k26}~ll {\k19}out
+Comment: 1,0:04:20.24,0:04:23.48,Default,,0,0,0,karaoke,{\k38}Don’t {\k15}wan{\k34}na {\k53}be {\k30}your {\k19}mon{\k34}key {\k34}wre{\k53}~nch
+Dialogue: 1,0:00:50.34,0:00:54.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}What {\k15}have {\k19}we {\k19}do{\k19}~ne {\k30}with {\k49}in{\k15}no{\k22}ce{\k130}~nce?
+Dialogue: 1,0:00:55.81,0:00:58.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It {\k22}dis{\k15}ap{\k38}peared {\k30}with {\k30}time
+Dialogue: 1,0:00:57.41,0:01:01.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}It {\k26}ne{\k26}ver {\k30}made {\k38}much {\k19}se{\k88}~nse
+Dialogue: 1,0:01:01.32,0:01:05.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}A{\k15}do{\k34}les{\k34}cent {\k49}re{\k19}si{\k22}de{\k130}~nt
+Dialogue: 1,0:01:06.83,0:01:12.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Was{\k11}ting {\k19}a{\k38}no{\k30}ther {\k38}night {\k49}on {\k26}plan{\k26}ning {\k34}my {\k34}re{\k19}ve{\k84}~nge
+Dialogue: 1,0:01:12.30,0:01:14.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}One {\k30}in {\k19}te{\k95}~n
+Dialogue: 1,0:01:15.05,0:01:17.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}One {\k30}in {\k19}te{\k26}~{\k42}~{\k49}~n
+Dialogue: 1,0:01:17.85,0:01:21.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}One {\k30}in {\k172}ten
+Dialogue: 1,0:01:20.26,0:01:25.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Don’t {\k19}wan{\k34}na {\k34}be{\k22}~ {\k30}your {\k19}mon{\k30}key {\k191}wrench
+Dialogue: 1,0:01:25.81,0:01:30.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}One {\k15}more {\k34}in{\k53}de{\k30}cent {\k30}ac{\k22}ci{\k30}de{\k153}~nt
+Dialogue: 1,0:01:31.32,0:01:36.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I’d {\k22}ra{\k30}ther {\k30}lea{\k19}~ve {\k34}than {\k19}suf{\k30}fer {\k198}this
+Dialogue: 1,0:01:36.83,0:01:43.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ll {\k22}ne{\k30}ver {\k49}be {\k34}your {\k19}mon{\k34}key {\k34}wre{\k267}~nch
+Dialogue: 1,0:01:53.70,0:01:58.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}All {\k19}this {\k34}time {\k30}to {\k34}make {\k34}a{\k22}me{\k130}~nds
+Dialogue: 1,0:01:59.17,0:02:04.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}What {\k15}do {\k19}you {\k34}do {\k34}when {\k34}all {\k49}your {\k26}e{\k26}ne{\k34}mies {\k38}are {\k19}frie{\k84}~nds?
+Dialogue: 1,0:02:04.72,0:02:09.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Now {\k26}and {\k15}the{\k19}~n {\k38}I’ll {\k45}try {\k19}to {\k22}be{\k137}~nd
+Dialogue: 1,0:02:10.19,0:02:15.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Un{\k30}der {\k34}pres{\k34}sure {\k34}wind {\k49}up {\k30}snap{\k22}ping {\k38}in {\k30}the {\k118}end
+Dialogue: 1,0:02:15.70,0:02:18.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}One {\k30}in {\k26}te{\k95}~n
+Dialogue: 1,0:02:18.42,0:02:21.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}One {\k30}in {\k19}te{\k19}~{\k42}~{\k45}~n
+Dialogue: 1,0:02:21.22,0:02:24.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}One {\k30}in {\k107}te{\k53}~n
+Dialogue: 1,0:02:23.63,0:02:28.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Don’t {\k19}wan{\k30}na {\k34}be{\k19}~ {\k30}your {\k22}mon{\k26}key {\k210}wrench
+Dialogue: 1,0:02:29.14,0:02:34.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}One {\k19}more {\k38}in{\k53}de{\k26}cent {\k30}ac{\k26}ci{\k26}de{\k156}~nt
+Dialogue: 1,0:02:34.65,0:02:39.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I’d {\k22}ra{\k30}ther {\k34}lea{\k15}~ve {\k38}than {\k22}suf{\k30}fer {\k191}this
+Dialogue: 1,0:02:40.16,0:02:46.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I’ll {\k22}ne{\k30}ver {\k53}be {\k30}your {\k19}mon{\k34}key {\k30}wre{\k267}~nch
+Dialogue: 1,0:02:47.92,0:02:52.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Te{\k118}~{\k26}~m{\k198}per
+Dialogue: 1,0:02:53.40,0:02:57.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Te{\k118}~{\k22}~m{\k187}per
+Dialogue: 1,0:02:58.91,0:03:04.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Te{\k114}~{\k22}~m{\k283}per
+Dialogue: 1,0:03:10.12,0:03:13.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}One {\k38}last {\k30}thing {\k38}be{\k30}fore {\k38}I {\k30}quit {\k26}I
+Dialogue: 1,0:03:12.87,0:03:16.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ne{\k34}ver {\k34}wan{\k38}ted {\k30}a{\k34}ny {\k38}more {\k26}than
+Dialogue: 1,0:03:15.67,0:03:18.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k42}could {\k22}fit {\k42}in{\k34}to {\k34}my {\k22}head
+Dialogue: 1,0:03:18.04,0:03:23.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k30}still {\k38}re{\k30}mem{\k34}ber {\k34}eve{\k38}ry {\k34}sin{\k34}gle {\k34}word {\k34}you {\k26}said
+Dialogue: 1,0:03:22.21,0:03:24.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k34}all {\k26}the {\k42}shit {\k26}that
+Dialogue: 1,0:03:23.93,0:03:27.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Some{\k34}how {\k38}came {\k38}a{\k34}long {\k30}with {\k30}it
+Dialogue: 1,0:03:26.34,0:03:30.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Still {\k34}there’s {\k34}one {\k34}thing {\k30}that {\k38}com{\k34}forts {\k26}me
+Dialogue: 1,0:03:29.10,0:03:40.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Since {\k38}I {\k30}was {\k34}al{\k34}ways {\k38}caged {\k34}and {\k34}now {\k34}I’m {\k738}free!
+Dialogue: 1,0:03:40.81,0:03:46.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Don’t {\k22}wan{\k26}na {\k34}be{\k19}~ {\k30}your {\k19}mon{\k34}key {\k210}wrench
+Dialogue: 1,0:03:46.32,0:03:51.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}One {\k19}more {\k30}in{\k49}de{\k38}cent {\k26}ac{\k26}ci{\k30}de{\k156}~nt
+Dialogue: 1,0:03:51.79,0:03:57.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’d {\k19}ra{\k30}ther {\k30}lea{\k26}~ve {\k26}than {\k26}suf{\k30}fer {\k195}this
+Dialogue: 1,0:03:57.34,0:04:02.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I’ll {\k19}ne{\k30}ver {\k53}be {\k34}your {\k19}mon{\k30}key {\k30}wre{\k160}~nch
+Dialogue: 1,0:04:02.81,0:04:06.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Don’t {\k19}wan{\k30}na {\k34}be{\k19}~ {\k34}your {\k19}mon{\k30}key {\k76}wrench
+Dialogue: 1,0:04:05.91,0:04:09.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Fa{\k22}~ll {\k65}in, {\k49}fa{\k26}~ll {\k19}out
+Dialogue: 1,0:04:08.36,0:04:12.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Don’t {\k19}wan{\k26}na {\k34}be{\k19}~ {\k34}your {\k22}mon{\k30}key {\k80}wrench
+Dialogue: 1,0:04:11.46,0:04:14.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Fa{\k19}~ll {\k68}in, {\k45}fa{\k26}~ll {\k19}out
+Dialogue: 1,0:04:13.87,0:04:17.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Don’t {\k19}wan{\k34}na {\k30}be{\k22}~ {\k30}your {\k19}mon{\k34}key {\k76}wrench
+Dialogue: 1,0:04:16.97,0:04:20.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Fa{\k19}~ll {\k68}in, {\k45}fa{\k26}~ll {\k19}out
+Dialogue: 1,0:04:19.34,0:04:23.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Don’t {\k15}wan{\k34}na {\k53}be {\k30}your {\k19}mon{\k34}key {\k34}wre{\k53}~nch

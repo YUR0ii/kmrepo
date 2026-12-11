@@ -1,0 +1,94 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Man On The Corner
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:51.78,0:00:55.91,Default,,0,0,0,karaoke,{\k26}See {\k26}the {\k26}lone{\k26}ly {\k53}man {\k26}there {\k26}on {\k26}the {\k80}cor{\k80}ner
+Comment: 1,0:00:56.07,0:00:59.94,Default,,0,0,0,karaoke,{\k26}What {\k26}he’s {\k26}wai{\k26}ting {\k53}for, {\k26}I {\k26}don{\k26}~’t {\k134}know
+Comment: 1,0:01:00.37,0:01:04.57,Default,,0,0,0,karaoke,{\k26}But {\k26}he {\k20}wai{\k87}~ts {\k26}e{\k26}ve{\k26}ry{\k80}day {\k26}now{\k13}~{\k47}~
+Comment: 1,0:01:04.67,0:01:08.33,Default,,0,0,0,karaoke,{\k26}He’s {\k26}just {\k26}wai{\k26}ting {\k53}for {\k26}some{\k26}thing {\k26}to {\k114}show
+Comment: 1,0:01:09.24,0:01:12.23,Default,,0,0,0,karaoke,{\k26}And {\k26}no{\k26}bo{\k26}dy {\k53}knows {\k127}him
+Comment: 1,0:01:13.54,0:01:16.12,Default,,0,0,0,karaoke,{\k26}And {\k26}no{\k26}bo{\k26}dy {\k67}care{\k73}~s
+Comment: 1,0:01:16.23,0:01:19.21,Default,,0,0,0,karaoke,{\k26}’Cause {\k26}there’s {\k26}no {\k26}hi{\k13}~{\k13}~{\k26}ding {\k127}place
+Comment: 1,0:01:20.53,0:01:23.92,Default,,0,0,0,karaoke,{\k47}There’s {\k33}no {\k40}hi{\k40}ding {\k26}place{\k13}~{\k127}~
+Comment: 1,0:01:25.09,0:01:26.60,Default,,0,0,0,karaoke,{\k53}For {\k26}you{\k60}~
+Comment: 1,0:01:26.71,0:01:30.43,Default,,0,0,0,karaoke,{\k26}Loo{\k26}king {\k26}eve{\k26}ry{\k53}where {\k26}at {\k80}no {\k26}one{\k13}~{\k53}~
+Comment: 1,0:01:30.47,0:01:34.73,Default,,0,0,0,karaoke,{\k26}He {\k26}sees {\k26}eve{\k26}ry{\k26}thing {\k26}and {\k26}no{\k26}thing {\k26}at {\k80}all, {\k26}oh{\k67}~
+Comment: 1,0:01:34.77,0:01:38.96,Default,,0,0,0,karaoke,{\k26}When {\k26}he {\k13}shout{\k94}~s {\k26}no{\k26}bo{\k26}dy {\k80}lis{\k20}tens{\k13}~{\k53}~
+Comment: 1,0:01:39.07,0:01:43.33,Default,,0,0,0,karaoke,{\k26}Where {\k26}he {\k13}lead{\k94}~s {\k26}no {\k26}one {\k26}will {\k80}go, {\k26}oh{\k67}~
+Comment: 1,0:01:43.36,0:01:47.56,Default,,0,0,0,karaoke,{\k26}He’s {\k26}a {\k26}lone{\k26}ly {\k13}man{\k40}~, {\k26}there {\k26}on {\k26}the {\k80}cor{\k26}ner{\k60}~
+Comment: 1,0:01:47.66,0:01:51.39,Default,,0,0,0,karaoke,{\k26}What {\k26}he’s {\k26}wai{\k26}ting {\k26}for, {\k26}I{\k26}~ {\k26}don{\k26}~’t {\k33}know{\k13}~{\k73}~
+Comment: 1,0:01:51.96,0:01:56.16,Default,,0,0,0,karaoke,{\k26}But {\k26}he {\k13}wai{\k13}~{\k13}~{\k67}~ts {\k26}e{\k26}ve{\k26}ry{\k26}day{\k26}~{\k26}~ {\k20}now{\k67}~
+Comment: 1,0:01:56.26,0:02:01.00,Default,,0,0,0,karaoke,{\k26}He’s {\k26}just {\k26}wai{\k26}ting {\k53}for {\k26}some{\k26}thing {\k26}to {\k80}show, {\k26}oh{\k114}~
+Comment: 1,0:02:01.10,0:02:03.75,Default,,0,0,0,karaoke,{\k26}No{\k26}bo{\k26}dy {\k53}knows {\k120}him
+Comment: 1,0:02:05.13,0:02:07.71,Default,,0,0,0,karaoke,{\k26}And {\k26}no{\k26}bo{\k26}dy {\k13}care{\k47}~{\k80}~s
+Comment: 1,0:02:07.82,0:02:10.80,Default,,0,0,0,karaoke,{\k26}’Cause {\k26}there’s {\k26}no {\k26}hi{\k13}~{\k13}~{\k26}ding {\k127}place
+Comment: 1,0:02:12.12,0:02:15.51,Default,,0,0,0,karaoke,{\k47}There’s {\k33}no {\k40}hi{\k40}ding {\k26}place{\k13}~{\k127}~
+Comment: 1,0:02:16.68,0:02:20.54,Default,,0,0,0,karaoke,{\k53}For {\k26}you{\k107}~ {\k53}and {\k26}me{\k13}~{\k94}~
+Comment: 1,0:02:20.71,0:02:24.71,Default,,0,0,0,karaoke,{\k26}Are {\k26}we {\k26}jus{\k26}~t {\k53}like {\k53}all {\k13}the{\k40}~ {\k26}res{\k13}~{\k80}~t
+Comment: 1,0:02:25.55,0:02:29.75,Default,,0,0,0,karaoke,{\k26}We’re {\k13}loo{\k13}~{\k26}king {\k26}too {\k80}hard {\k26}for {\k13}some{\k40}~{\k26}thing {\k26}he’s {\k87}got
+Comment: 1,0:02:29.85,0:02:33.44,Default,,0,0,0,karaoke,{\k26}Or {\k26}mo{\k26}ving {\k26}too {\k80}fast {\k26}to {\k26}res{\k107}~t
+Comment: 1,0:02:33.61,0:02:37.81,Default,,0,0,0,karaoke,{\k26}But {\k26}like {\k26}a {\k26}mon{\k26}key {\k26}on {\k26}your {\k26}back{\k26}~ {\k26}you {\k53}need {\k87}it
+Comment: 1,0:02:37.91,0:02:42.98,Default,,0,0,0,karaoke,{\k26}But {\k26}do {\k26}you {\k26}love {\k26}it {\k26}e{\k53}nough{\k26}~ {\k26}to {\k26}leave{\k26}~{\k26}~ {\k26}it{\k53}~, {\k26}ah{\k40}~
+Comment: 1,0:02:43.02,0:02:47.82,Default,,0,0,0,karaoke,{\k26}Jus{\k26}~t {\k26}like {\k26}the {\k26}lone{\k26}ly {\k26}man{\k26}~ {\k26}there {\k26}on {\k26}the {\k80}cor{\k26}ner{\k13}~{\k53}~
+Comment: 1,0:02:47.85,0:02:52.12,Default,,0,0,0,karaoke,{\k26}What {\k26}he’s {\k26}wai{\k26}ting {\k53}for, {\k26}I {\k26}don{\k26}~’t {\k80}know, {\k26}oh{\k67}~
+Comment: 1,0:02:52.15,0:02:56.35,Default,,0,0,0,karaoke,{\k26}But {\k26}he {\k20}wai{\k87}~ts {\k26}e{\k26}ve{\k26}ry{\k80}day {\k26}now{\k13}~{\k47}~
+Comment: 1,0:02:56.45,0:03:00.72,Default,,0,0,0,karaoke,{\k26}He’s {\k26}just {\k26}wai{\k26}ting {\k53}for {\k26}some{\k26}thing {\k26}to {\k80}show, {\k26}oh{\k67}~
+Comment: 1,0:03:00.75,0:03:04.95,Default,,0,0,0,karaoke,{\k26}Who {\k26}the {\k26}lone{\k26}ly {\k13}man{\k40}~ {\k26}there {\k26}on {\k26}the {\k80}cor{\k26}ner{\k60}~
+Comment: 1,0:03:05.05,0:03:08.91,Default,,0,0,0,karaoke,{\k26}What {\k26}he’s {\k26}wai{\k26}ting {\k20}for{\k33}~, {\k26}I {\k26}don{\k26}~’t {\k26}know{\k13}~{\k94}~
+Comment: 1,0:03:09.08,0:03:13.34,Default,,0,0,0,karaoke,{\k13}But{\k13}~{\k26}~ {\k26}he {\k26}there{\k13}~{\k67}~ {\k26}e{\k26}ve{\k26}ry{\k26}day{\k26}~{\k26}~ {\k20}now{\k47}~
+Comment: 1,0:03:13.38,0:03:17.91,Default,,0,0,0,karaoke,{\k26}And {\k26}he’s {\k26}just {\k26}wai{\k26}ting {\k53}for {\k26}some{\k26}thing {\k26}to {\k80}show, {\k26}oh{\k67}~
+Comment: 1,0:03:17.95,0:03:22.14,Default,,0,0,0,karaoke,{\k26}Who {\k26}the {\k26}lone{\k26}ly {\k13}man{\k40}~ {\k26}there {\k26}on {\k26}the {\k80}cor{\k26}ner{\k60}~
+Comment: 1,0:03:22.25,0:03:25.97,Default,,0,0,0,karaoke,{\k26}What {\k26}he’s {\k26}wai{\k26}ting {\k26}for, {\k20}I{\k33}~ {\k26}don{\k26}~’t {\k26}know{\k13}~{\k80}~
+Comment: 1,0:03:26.54,0:03:30.74,Default,,0,0,0,karaoke,{\k26}But {\k20}he {\k13}wai{\k13}~{\k13}~{\k73}~ts {\k13}e{\k13}~{\k26}ve{\k26}ry{\k26}day{\k26}~{\k26}~ {\k13}now{\k13}~{\k60}~
+Comment: 1,0:03:30.84,0:03:34.03,Default,,0,0,0,karaoke,{\k26}He’s {\k26}just {\k26}wai{\k26}ting {\k26}for {\k26}that {\k26}some{\k26}thing {\k26}to {\k33}show{\k13}~{\k20}~
+Dialogue: 1,0:00:50.88,0:00:55.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}See {\k26}the {\k26}lone{\k26}ly {\k53}man {\k26}there {\k26}on {\k26}the {\k80}cor{\k80}ner
+Dialogue: 1,0:00:55.17,0:00:59.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What {\k26}he’s {\k26}wai{\k26}ting {\k53}for, {\k26}I {\k26}don{\k26}~’t {\k134}know
+Dialogue: 1,0:00:59.47,0:01:04.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k26}he {\k20}wai{\k87}~ts {\k26}e{\k26}ve{\k26}ry{\k80}day {\k26}now{\k13}~{\k47}~
+Dialogue: 1,0:01:03.77,0:01:08.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}He’s {\k26}just {\k26}wai{\k26}ting {\k53}for {\k26}some{\k26}thing {\k26}to {\k114}show
+Dialogue: 1,0:01:08.34,0:01:12.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}no{\k26}bo{\k26}dy {\k53}knows {\k127}him
+Dialogue: 1,0:01:12.64,0:01:16.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}no{\k26}bo{\k26}dy {\k67}care{\k73}~s
+Dialogue: 1,0:01:15.33,0:01:19.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Cause {\k26}there’s {\k26}no {\k26}hi{\k13}~{\k13}~{\k26}ding {\k127}place
+Dialogue: 1,0:01:19.63,0:01:23.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}There’s {\k33}no {\k40}hi{\k40}ding {\k26}place{\k13}~{\k127}~
+Dialogue: 1,0:01:24.19,0:01:26.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}For {\k26}you{\k60}~
+Dialogue: 1,0:01:25.81,0:01:30.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Loo{\k26}king {\k26}eve{\k26}ry{\k53}where {\k26}at {\k80}no {\k26}one{\k13}~{\k53}~
+Dialogue: 1,0:01:29.57,0:01:34.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}He {\k26}sees {\k26}eve{\k26}ry{\k26}thing {\k26}and {\k26}no{\k26}thing {\k26}at {\k80}all, {\k26}oh{\k67}~
+Dialogue: 1,0:01:33.87,0:01:38.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}When {\k26}he {\k13}shout{\k94}~s {\k26}no{\k26}bo{\k26}dy {\k80}lis{\k20}tens{\k13}~{\k53}~
+Dialogue: 1,0:01:38.17,0:01:43.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Where {\k26}he {\k13}lead{\k94}~s {\k26}no {\k26}one {\k26}will {\k80}go, {\k26}oh{\k67}~
+Dialogue: 1,0:01:42.46,0:01:47.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}He’s {\k26}a {\k26}lone{\k26}ly {\k13}man{\k40}~, {\k26}there {\k26}on {\k26}the {\k80}cor{\k26}ner{\k60}~
+Dialogue: 1,0:01:46.76,0:01:51.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What {\k26}he’s {\k26}wai{\k26}ting {\k26}for, {\k26}I{\k26}~ {\k26}don{\k26}~’t {\k33}know{\k13}~{\k73}~
+Dialogue: 1,0:01:51.06,0:01:56.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k26}he {\k13}wai{\k13}~{\k13}~{\k67}~ts {\k26}e{\k26}ve{\k26}ry{\k26}day{\k26}~{\k26}~ {\k20}now{\k67}~
+Dialogue: 1,0:01:55.36,0:02:01.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}He’s {\k26}just {\k26}wai{\k26}ting {\k53}for {\k26}some{\k26}thing {\k26}to {\k80}show, {\k26}oh{\k114}~
+Dialogue: 1,0:02:00.20,0:02:03.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}No{\k26}bo{\k26}dy {\k53}knows {\k120}him
+Dialogue: 1,0:02:04.23,0:02:07.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}no{\k26}bo{\k26}dy {\k13}care{\k47}~{\k80}~s
+Dialogue: 1,0:02:06.92,0:02:10.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}’Cause {\k26}there’s {\k26}no {\k26}hi{\k13}~{\k13}~{\k26}ding {\k127}place
+Dialogue: 1,0:02:11.22,0:02:15.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}There’s {\k33}no {\k40}hi{\k40}ding {\k26}place{\k13}~{\k127}~
+Dialogue: 1,0:02:15.78,0:02:20.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}For {\k26}you{\k107}~ {\k53}and {\k26}me{\k13}~{\k94}~
+Dialogue: 1,0:02:19.81,0:02:24.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we {\k26}jus{\k26}~t {\k53}like {\k53}all {\k13}the{\k40}~ {\k26}res{\k13}~{\k80}~t
+Dialogue: 1,0:02:24.65,0:02:29.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’re {\k13}loo{\k13}~{\k26}king {\k26}too {\k80}hard {\k26}for {\k13}some{\k40}~{\k26}thing {\k26}he’s {\k87}got
+Dialogue: 1,0:02:28.95,0:02:33.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Or {\k26}mo{\k26}ving {\k26}too {\k80}fast {\k26}to {\k26}res{\k107}~t
+Dialogue: 1,0:02:32.71,0:02:37.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k26}like {\k26}a {\k26}mon{\k26}key {\k26}on {\k26}your {\k26}back{\k26}~ {\k26}you {\k53}need {\k87}it
+Dialogue: 1,0:02:37.01,0:02:42.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k26}do {\k26}you {\k26}love {\k26}it {\k26}e{\k53}nough{\k26}~ {\k26}to {\k26}leave{\k26}~{\k26}~ {\k26}it{\k53}~, {\k26}ah{\k40}~
+Dialogue: 1,0:02:42.12,0:02:47.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Jus{\k26}~t {\k26}like {\k26}the {\k26}lone{\k26}ly {\k26}man{\k26}~ {\k26}there {\k26}on {\k26}the {\k80}cor{\k26}ner{\k13}~{\k53}~
+Dialogue: 1,0:02:46.95,0:02:52.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What {\k26}he’s {\k26}wai{\k26}ting {\k53}for, {\k26}I {\k26}don{\k26}~’t {\k80}know, {\k26}oh{\k67}~
+Dialogue: 1,0:02:51.25,0:02:56.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k26}he {\k20}wai{\k87}~ts {\k26}e{\k26}ve{\k26}ry{\k80}day {\k26}now{\k13}~{\k47}~
+Dialogue: 1,0:02:55.55,0:03:00.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}He’s {\k26}just {\k26}wai{\k26}ting {\k53}for {\k26}some{\k26}thing {\k26}to {\k80}show, {\k26}oh{\k67}~
+Dialogue: 1,0:02:59.85,0:03:04.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Who {\k26}the {\k26}lone{\k26}ly {\k13}man{\k40}~ {\k26}there {\k26}on {\k26}the {\k80}cor{\k26}ner{\k60}~
+Dialogue: 1,0:03:04.15,0:03:08.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What {\k26}he’s {\k26}wai{\k26}ting {\k20}for{\k33}~, {\k26}I {\k26}don{\k26}~’t {\k26}know{\k13}~{\k94}~
+Dialogue: 1,0:03:08.18,0:03:13.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}But{\k13}~{\k26}~ {\k26}he {\k26}there{\k13}~{\k67}~ {\k26}e{\k26}ve{\k26}ry{\k26}day{\k26}~{\k26}~ {\k20}now{\k47}~
+Dialogue: 1,0:03:12.48,0:03:17.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k26}he’s {\k26}just {\k26}wai{\k26}ting {\k53}for {\k26}some{\k26}thing {\k26}to {\k80}show, {\k26}oh{\k67}~
+Dialogue: 1,0:03:17.05,0:03:22.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Who {\k26}the {\k26}lone{\k26}ly {\k13}man{\k40}~ {\k26}there {\k26}on {\k26}the {\k80}cor{\k26}ner{\k60}~
+Dialogue: 1,0:03:21.35,0:03:25.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What {\k26}he’s {\k26}wai{\k26}ting {\k26}for, {\k20}I{\k33}~ {\k26}don{\k26}~’t {\k26}know{\k13}~{\k80}~
+Dialogue: 1,0:03:25.64,0:03:30.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}But {\k20}he {\k13}wai{\k13}~{\k13}~{\k73}~ts {\k13}e{\k13}~{\k26}ve{\k26}ry{\k26}day{\k26}~{\k26}~ {\k13}now{\k13}~{\k60}~
+Dialogue: 1,0:03:29.94,0:03:34.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}He’s {\k26}just {\k26}wai{\k26}ting {\k26}for {\k26}that {\k26}some{\k26}thing {\k26}to {\k33}show{\k13}~{\k20}~

@@ -1,0 +1,164 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Aces High
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:09.48,0:01:11.11,Default,,0,0,0,karaoke,{\k37}There {\k30}goes {\k26}the {\k33}si{\k26}ren
+Comment: 1,0:01:11.09,0:01:13.21,Default,,0,0,0,karaoke,{\k26}That {\k37}warns {\k33}of {\k22}the {\k41}air {\k41}raid
+Comment: 1,0:01:13.23,0:01:14.56,Default,,0,0,0,karaoke,{\k30}There {\k33}comes {\k26}the {\k33}sound
+Comment: 1,0:01:14.54,0:01:16.70,Default,,0,0,0,karaoke,{\k26}Of {\k30}the {\k33}guns {\k26}send{\k30}ing {\k60}flak
+Comment: 1,0:01:16.94,0:01:18.65,Default,,0,0,0,karaoke,{\k30}Out {\k37}for {\k26}the {\k37}scram{\k30}ble
+Comment: 1,0:01:18.63,0:01:20.64,Default,,0,0,0,karaoke,{\k26}We’ve {\k30}got {\k26}to {\k33}get {\k26}air{\k48}borne
+Comment: 1,0:01:20.65,0:01:21.91,Default,,0,0,0,karaoke,{\k33}Got {\k33}to {\k30}get {\k18}up
+Comment: 1,0:01:21.89,0:01:24.05,Default,,0,0,0,karaoke,{\k37}For {\k26}the {\k30}co{\k33}ming {\k26}at{\k52}tack
+Comment: 1,0:01:24.29,0:01:25.93,Default,,0,0,0,karaoke,{\k33}Jump {\k37}in {\k26}the {\k30}cock{\k26}pit
+Comment: 1,0:01:25.90,0:01:27.91,Default,,0,0,0,karaoke,{\k33}And {\k30}start {\k33}up {\k26}the {\k26}en{\k41}gine
+Comment: 1,0:01:27.93,0:01:29.68,Default,,0,0,0,karaoke,{\k15}Re{\k33}move {\k33}all {\k22}the {\k33}wheel{\k26}blocks
+Comment: 1,0:01:29.65,0:01:31.55,Default,,0,0,0,karaoke,{\k30}There’s {\k26}no {\k41}time {\k18}to {\k63}waste
+Comment: 1,0:01:31.75,0:01:33.09,Default,,0,0,0,karaoke,{\k37}Ga{\k30}ther{\k30}ing {\k26}speed
+Comment: 1,0:01:33.06,0:01:35.38,Default,,0,0,0,karaoke,{\k26}As {\k30}we {\k30}head {\k30}down {\k30}the {\k30}run{\k45}way
+Comment: 1,0:01:35.39,0:01:36.99,Default,,0,0,0,karaoke,{\k33}Got{\k26}ta {\k30}get {\k30}air{\k30}borne
+Comment: 1,0:01:36.96,0:01:39.01,Default,,0,0,0,karaoke,{\k26}Be{\k33}fore {\k26}it’s {\k37}too {\k71}late
+Comment: 1,0:01:39.06,0:01:39.88,Default,,0,0,0,karaoke,{\k22}Run{\k48}ning
+Comment: 1,0:01:39.93,0:01:40.78,Default,,0,0,0,karaoke,{\k22}Scram{\k52}bling
+Comment: 1,0:01:40.83,0:01:41.75,Default,,0,0,0,karaoke,{\k26}Fly{\k56}ing
+Comment: 1,0:01:42.70,0:01:43.55,Default,,0,0,0,karaoke,{\k26}Rol{\k48}ling
+Comment: 1,0:01:43.56,0:01:44.45,Default,,0,0,0,karaoke,{\k26}Turn{\k52}ing
+Comment: 1,0:01:44.46,0:01:45.31,Default,,0,0,0,karaoke,{\k26}Div{\k48}ing
+Comment: 1,0:01:45.36,0:01:46.33,Default,,0,0,0,karaoke,{\k11}Do{\k15}ing {\k7}it {\k15}a{\k37}gain
+Comment: 1,0:01:46.30,0:01:47.19,Default,,0,0,0,karaoke,{\k22}Run{\k56}ning
+Comment: 1,0:01:47.24,0:01:48.13,Default,,0,0,0,karaoke,{\k18}Scram{\k60}bling
+Comment: 1,0:01:48.18,0:01:49.06,Default,,0,0,0,karaoke,{\k22}Fly{\k56}ing
+Comment: 1,0:01:50.05,0:01:50.90,Default,,0,0,0,karaoke,{\k30}Rol{\k45}ling
+Comment: 1,0:01:50.91,0:01:51.84,Default,,0,0,0,karaoke,{\k26}Turn{\k56}ing
+Comment: 1,0:01:51.89,0:01:52.78,Default,,0,0,0,karaoke,{\k26}Di{\k52}ving
+Comment: 1,0:01:53.73,0:01:55.29,Default,,0,0,0,karaoke,{\k146}Run
+Comment: 1,0:01:55.60,0:01:58.89,Default,,0,0,0,karaoke,{\k93}Live {\k78}to {\k146}fly
+Comment: 1,0:01:59.28,0:02:02.64,Default,,0,0,0,karaoke,{\k93}Fly {\k90}to {\k142}live
+Comment: 1,0:02:02.91,0:02:06.58,Default,,0,0,0,karaoke,{\k93}Do {\k90}or {\k22}die{\k22}~{\k127}~
+Comment: 1,0:02:06.63,0:02:09.91,Default,,0,0,0,karaoke,{\k90}Won’t {\k82}you {\k146}run?
+Comment: 1,0:02:10.23,0:02:13.36,Default,,0,0,0,karaoke,{\k86}Live {\k90}to {\k127}fly
+Comment: 1,0:02:13.86,0:02:17.19,Default,,0,0,0,karaoke,{\k97}Fly {\k90}to {\k135}live
+Comment: 1,0:02:17.50,0:02:24.76,Default,,0,0,0,karaoke,{\k97}A{\k90}ces {\k528}high
+Comment: 1,0:03:20.16,0:03:21.73,Default,,0,0,0,karaoke,{\k33}Move {\k30}in {\k26}to {\k33}fire {\k22}at
+Comment: 1,0:03:21.70,0:03:23.71,Default,,0,0,0,karaoke,{\k22}The {\k33}main {\k30}stream {\k22}of {\k33}bomb{\k48}ers
+Comment: 1,0:03:23.73,0:03:25.29,Default,,0,0,0,karaoke,{\k33}Let {\k33}off {\k22}a {\k26}sharp {\k30}burst
+Comment: 1,0:03:25.26,0:03:27.01,Default,,0,0,0,karaoke,{\k22}And {\k33}they {\k26}turn {\k22}a{\k60}way
+Comment: 1,0:03:27.18,0:03:28.81,Default,,0,0,0,karaoke,{\k41}Roll {\k30}o{\k22}ver, {\k37}spin {\k22}’round
+Comment: 1,0:03:28.79,0:03:30.73,Default,,0,0,0,karaoke,{\k26}To {\k26}come {\k30}in {\k26}be{\k26}hind {\k48}them
+Comment: 1,0:03:30.74,0:03:32.38,Default,,0,0,0,karaoke,{\k33}Move {\k33}to {\k26}their {\k33}blind{\k26}side
+Comment: 1,0:03:32.35,0:03:34.03,Default,,0,0,0,karaoke,{\k26}And {\k22}fir{\k26}ing {\k22}a{\k60}gain
+Comment: 1,0:03:34.26,0:03:36.09,Default,,0,0,0,karaoke,{\k33}Ban{\k26}dits {\k30}at {\k33}eight {\k26}o’{\k22}clock
+Comment: 1,0:03:36.06,0:03:37.81,Default,,0,0,0,karaoke,{\k37}Move {\k30}in {\k22}be{\k30}hind {\k45}us
+Comment: 1,0:03:37.83,0:03:39.65,Default,,0,0,0,karaoke,{\k33}Ten {\k30}M{\k22}E {\k30}One {\k30}O {\k26}Nines
+Comment: 1,0:03:39.63,0:03:41.11,Default,,0,0,0,karaoke,{\k30}Out {\k26}of {\k30}the {\k52}sun
+Comment: 1,0:03:41.13,0:03:42.80,Default,,0,0,0,karaoke,{\k26}As{\k30}cend{\k26}ing {\k26}and {\k26}turn{\k22}ing
+Comment: 1,0:03:42.78,0:03:44.86,Default,,0,0,0,karaoke,{\k33}Our {\k22}Spit{\k22}fi{\k22}~res {\k15}to {\k26}face {\k56}them
+Comment: 1,0:03:44.88,0:03:46.48,Default,,0,0,0,karaoke,{\k26}Head{\k30}ing {\k30}straight {\k33}for {\k30}them
+Comment: 1,0:03:46.45,0:03:48.28,Default,,0,0,0,karaoke,{\k18}Now {\k33}press {\k22}down {\k22}my {\k75}guns
+Comment: 1,0:03:48.44,0:03:49.21,Default,,0,0,0,karaoke,{\k22}Rol{\k45}ling
+Comment: 1,0:03:49.23,0:03:50.15,Default,,0,0,0,karaoke,{\k22}Turn{\k60}ing
+Comment: 1,0:03:50.20,0:03:51.13,Default,,0,0,0,karaoke,{\k26}Div{\k56}ing
+Comment: 1,0:03:51.89,0:03:52.74,Default,,0,0,0,karaoke,{\k26}Rol{\k48}ling
+Comment: 1,0:03:52.75,0:03:53.64,Default,,0,0,0,karaoke,{\k26}Turn{\k52}ing
+Comment: 1,0:03:53.65,0:03:54.50,Default,,0,0,0,karaoke,{\k26}Div{\k48}ing
+Comment: 1,0:03:54.55,0:03:55.48,Default,,0,0,0,karaoke,{\k11}Do{\k15}ing {\k7}it {\k11}a{\k37}gain
+Comment: 1,0:03:55.49,0:03:56.30,Default,,0,0,0,karaoke,{\k22}Rol{\k48}ling
+Comment: 1,0:03:56.35,0:03:57.24,Default,,0,0,0,karaoke,{\k26}Turn{\k52}ing
+Comment: 1,0:03:57.29,0:03:58.18,Default,,0,0,0,karaoke,{\k22}Div{\k56}ing
+Comment: 1,0:03:59.01,0:03:59.86,Default,,0,0,0,karaoke,{\k30}Rol{\k45}ling
+Comment: 1,0:03:59.88,0:04:00.76,Default,,0,0,0,karaoke,{\k30}Turn{\k48}ing
+Comment: 1,0:04:00.78,0:04:01.70,Default,,0,0,0,karaoke,{\k30}Div{\k52}ing
+Comment: 1,0:04:02.46,0:04:04.03,Default,,0,0,0,karaoke,{\k146}Run
+Comment: 1,0:04:04.34,0:04:07.63,Default,,0,0,0,karaoke,{\k90}Live {\k82}to {\k146}fly
+Comment: 1,0:04:07.86,0:04:11.23,Default,,0,0,0,karaoke,{\k93}Fly {\k90}to {\k142}live
+Comment: 1,0:04:11.39,0:04:14.94,Default,,0,0,0,karaoke,{\k90}Do {\k93}or {\k22}die{\k18}~{\k120}~
+Comment: 1,0:04:14.99,0:04:18.31,Default,,0,0,0,karaoke,{\k93}Won’t {\k82}you {\k146}run?
+Comment: 1,0:04:18.59,0:04:21.73,Default,,0,0,0,karaoke,{\k90}Live {\k86}to {\k127}fly
+Comment: 1,0:04:22.15,0:04:25.70,Default,,0,0,0,karaoke,{\k97}Fly {\k86}to {\k161}live
+Comment: 1,0:04:25.71,0:04:30.54,Default,,0,0,0,karaoke,{\k90}A{\k90}ces {\k90}high{\k202}~
+Dialogue: 1,0:01:08.58,0:01:11.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}There {\k30}goes {\k26}the {\k33}si{\k26}ren
+Dialogue: 1,0:01:10.19,0:01:13.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}That {\k37}warns {\k33}of {\k22}the {\k41}air {\k41}raid
+Dialogue: 1,0:01:12.33,0:01:14.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}There {\k33}comes {\k26}the {\k33}sound
+Dialogue: 1,0:01:13.64,0:01:16.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Of {\k30}the {\k33}guns {\k26}send{\k30}ing {\k60}flak
+Dialogue: 1,0:01:16.04,0:01:18.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Out {\k37}for {\k26}the {\k37}scram{\k30}ble
+Dialogue: 1,0:01:17.73,0:01:20.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}We’ve {\k30}got {\k26}to {\k33}get {\k26}air{\k48}borne
+Dialogue: 1,0:01:19.75,0:01:21.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Got {\k33}to {\k30}get {\k18}up
+Dialogue: 1,0:01:20.99,0:01:24.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}For {\k26}the {\k30}co{\k33}ming {\k26}at{\k52}tack
+Dialogue: 1,0:01:23.39,0:01:25.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Jump {\k37}in {\k26}the {\k30}cock{\k26}pit
+Dialogue: 1,0:01:25.00,0:01:27.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k30}start {\k33}up {\k26}the {\k26}en{\k41}gine
+Dialogue: 1,0:01:27.03,0:01:29.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Re{\k33}move {\k33}all {\k22}the {\k33}wheel{\k26}blocks
+Dialogue: 1,0:01:28.75,0:01:31.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}There’s {\k26}no {\k41}time {\k18}to {\k63}waste
+Dialogue: 1,0:01:30.85,0:01:33.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Ga{\k30}ther{\k30}ing {\k26}speed
+Dialogue: 1,0:01:32.16,0:01:35.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}As {\k30}we {\k30}head {\k30}down {\k30}the {\k30}run{\k45}way
+Dialogue: 1,0:01:34.49,0:01:36.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Got{\k26}ta {\k30}get {\k30}air{\k30}borne
+Dialogue: 1,0:01:36.06,0:01:39.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Be{\k33}fore {\k26}it’s {\k37}too {\k71}late
+Dialogue: 1,0:01:38.16,0:01:39.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Run{\k48}ning
+Dialogue: 1,0:01:39.03,0:01:40.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Scram{\k52}bling
+Dialogue: 1,0:01:39.93,0:01:41.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Fly{\k56}ing
+Dialogue: 1,0:01:41.80,0:01:43.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Rol{\k48}ling
+Dialogue: 1,0:01:42.66,0:01:44.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Turn{\k52}ing
+Dialogue: 1,0:01:43.56,0:01:45.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Div{\k48}ing
+Dialogue: 1,0:01:44.46,0:01:46.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Do{\k15}ing {\k7}it {\k15}a{\k37}gain
+Dialogue: 1,0:01:45.40,0:01:47.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Run{\k56}ning
+Dialogue: 1,0:01:46.34,0:01:48.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Scram{\k60}bling
+Dialogue: 1,0:01:47.28,0:01:49.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fly{\k56}ing
+Dialogue: 1,0:01:49.15,0:01:50.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Rol{\k45}ling
+Dialogue: 1,0:01:50.01,0:01:51.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Turn{\k56}ing
+Dialogue: 1,0:01:50.99,0:01:52.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Di{\k52}ving
+Dialogue: 1,0:01:52.83,0:01:55.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k146}Run
+Dialogue: 1,0:01:54.70,0:01:58.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Live {\k78}to {\k146}fly
+Dialogue: 1,0:01:58.38,0:02:02.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Fly {\k90}to {\k142}live
+Dialogue: 1,0:02:02.01,0:02:06.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Do {\k90}or {\k22}die{\k22}~{\k127}~
+Dialogue: 1,0:02:05.73,0:02:09.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Won’t {\k82}you {\k146}run?
+Dialogue: 1,0:02:09.33,0:02:13.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}Live {\k90}to {\k127}fly
+Dialogue: 1,0:02:12.96,0:02:17.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k97}Fly {\k90}to {\k135}live
+Dialogue: 1,0:02:16.60,0:02:24.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k97}A{\k90}ces {\k528}high
+Dialogue: 1,0:03:19.26,0:03:21.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Move {\k30}in {\k26}to {\k33}fire {\k22}at
+Dialogue: 1,0:03:20.80,0:03:23.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k33}main {\k30}stream {\k22}of {\k33}bomb{\k48}ers
+Dialogue: 1,0:03:22.83,0:03:25.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Let {\k33}off {\k22}a {\k26}sharp {\k30}burst
+Dialogue: 1,0:03:24.36,0:03:27.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k33}they {\k26}turn {\k22}a{\k60}way
+Dialogue: 1,0:03:26.28,0:03:28.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Roll {\k30}o{\k22}ver, {\k37}spin {\k22}’round
+Dialogue: 1,0:03:27.89,0:03:30.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To {\k26}come {\k30}in {\k26}be{\k26}hind {\k48}them
+Dialogue: 1,0:03:29.84,0:03:32.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Move {\k33}to {\k26}their {\k33}blind{\k26}side
+Dialogue: 1,0:03:31.45,0:03:34.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}And {\k22}fir{\k26}ing {\k22}a{\k60}gain
+Dialogue: 1,0:03:33.36,0:03:36.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Ban{\k26}dits {\k30}at {\k33}eight {\k26}o’{\k22}clock
+Dialogue: 1,0:03:35.16,0:03:37.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Move {\k30}in {\k22}be{\k30}hind {\k45}us
+Dialogue: 1,0:03:36.93,0:03:39.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Ten {\k30}M{\k22}E {\k30}One {\k30}O {\k26}Nines
+Dialogue: 1,0:03:38.73,0:03:41.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Out {\k26}of {\k30}the {\k52}sun
+Dialogue: 1,0:03:40.23,0:03:42.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}As{\k30}cend{\k26}ing {\k26}and {\k26}turn{\k22}ing
+Dialogue: 1,0:03:41.88,0:03:44.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Our {\k22}Spit{\k22}fi{\k22}~res {\k15}to {\k26}face {\k56}them
+Dialogue: 1,0:03:43.98,0:03:46.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Head{\k30}ing {\k30}straight {\k33}for {\k30}them
+Dialogue: 1,0:03:45.55,0:03:48.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Now {\k33}press {\k22}down {\k22}my {\k75}guns
+Dialogue: 1,0:03:47.54,0:03:49.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Rol{\k45}ling
+Dialogue: 1,0:03:48.33,0:03:50.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Turn{\k60}ing
+Dialogue: 1,0:03:49.30,0:03:51.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Div{\k56}ing
+Dialogue: 1,0:03:50.99,0:03:52.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Rol{\k48}ling
+Dialogue: 1,0:03:51.85,0:03:53.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Turn{\k52}ing
+Dialogue: 1,0:03:52.75,0:03:54.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Div{\k48}ing
+Dialogue: 1,0:03:53.65,0:03:55.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Do{\k15}ing {\k7}it {\k11}a{\k37}gain
+Dialogue: 1,0:03:54.59,0:03:56.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Rol{\k48}ling
+Dialogue: 1,0:03:55.45,0:03:57.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Turn{\k52}ing
+Dialogue: 1,0:03:56.39,0:03:58.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Div{\k56}ing
+Dialogue: 1,0:03:58.11,0:03:59.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Rol{\k45}ling
+Dialogue: 1,0:03:58.98,0:04:00.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Turn{\k48}ing
+Dialogue: 1,0:03:59.88,0:04:01.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Div{\k52}ing
+Dialogue: 1,0:04:01.56,0:04:04.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k146}Run
+Dialogue: 1,0:04:03.44,0:04:07.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Live {\k82}to {\k146}fly
+Dialogue: 1,0:04:06.96,0:04:11.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Fly {\k90}to {\k142}live
+Dialogue: 1,0:04:10.49,0:04:14.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Do {\k93}or {\k22}die{\k18}~{\k120}~
+Dialogue: 1,0:04:14.09,0:04:18.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Won’t {\k82}you {\k146}run?
+Dialogue: 1,0:04:17.69,0:04:21.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Live {\k86}to {\k127}fly
+Dialogue: 1,0:04:21.25,0:04:25.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k97}Fly {\k86}to {\k161}live
+Dialogue: 1,0:04:24.81,0:04:30.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}A{\k90}ces {\k90}high{\k202}~

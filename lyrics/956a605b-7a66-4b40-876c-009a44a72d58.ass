@@ -1,0 +1,146 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Turn To Stone
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:10.73,0:00:14.29,Default,,0,0,0,karaoke,{\k20}The {\k41}cit{\k31}y {\k62}streets {\k20}are {\k52}emp{\k41}ty {\k73}now
+Comment: 1,0:00:14.29,0:00:17.43,Default,,0,0,0,karaoke,{\k20}The {\k20}lights {\k41}don’t {\k41}shine {\k41}no {\k41}mo{\k41}~{\k52}re
+Comment: 1,0:00:17.44,0:00:21.31,Default,,0,0,0,karaoke,{\k20}And {\k62}so {\k20}the {\k52}songs {\k31}are {\k52}way {\k41}down {\k94}low
+Comment: 1,0:00:21.32,0:00:24.15,Default,,0,0,0,karaoke,{\k31}Turn{\k52}ing, {\k94}turning, {\k20}turn{\k73}ing
+Comment: 1,0:00:24.26,0:00:27.92,Default,,0,0,0,karaoke,{\k20}A {\k62}sound {\k20}that {\k52}flows {\k41}in{\k41}to {\k41}my {\k73}mind
+Comment: 1,0:00:27.93,0:00:31.07,Default,,0,0,0,karaoke,{\k20}The {\k20}ec{\k41}hoes {\k31}of {\k41}the {\k41}day{\k41}light{\k62}~
+Comment: 1,0:00:31.07,0:00:35.21,Default,,0,0,0,karaoke,{\k31}Of {\k41}ev{\k31}ery{\k52}thing {\k31}that {\k52}is {\k41}a{\k120}live
+Comment: 1,0:00:35.27,0:00:39.20,Default,,0,0,0,karaoke,{\k41}In {\k83}my {\k94}blue {\k10}wor{\k10}~{\k141}ld
+Comment: 1,0:00:40.62,0:00:42.29,Default,,0,0,0,karaoke,{\k20}I {\k20}turn {\k10}to {\k104}stone
+Comment: 1,0:00:42.40,0:00:43.81,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k10}are {\k78}gone
+Comment: 1,0:00:43.87,0:00:46.23,Default,,0,0,0,karaoke,{\k20}I {\k41}turn {\k20}to {\k141}stone
+Comment: 1,0:00:47.65,0:00:48.69,Default,,0,0,0,karaoke,{\k20}Turn {\k20}to {\k52}stone
+Comment: 1,0:00:48.70,0:00:50.53,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k31}com{\k20}in’ {\k78}home
+Comment: 1,0:00:50.59,0:00:53.94,Default,,0,0,0,karaoke,{\k20}I {\k41}can’t {\k20}go {\k241}on
+Comment: 1,0:00:58.24,0:01:01.91,Default,,0,0,0,karaoke,{\k31}The {\k52}dy{\k20}ing {\k52}em{\k31}bers {\k52}of {\k41}the {\k73}night
+Comment: 1,0:01:01.91,0:01:05.06,Default,,0,0,0,karaoke,{\k20}A {\k20}fire {\k41}that {\k41}slow{\k41}ly {\k41}fades {\k41}till {\k52}dawn
+Comment: 1,0:01:05.06,0:01:08.94,Default,,0,0,0,karaoke,{\k31}Still {\k62}glow {\k20}up{\k41}on {\k31}the {\k52}wall {\k41}so {\k94}bright
+Comment: 1,0:01:08.94,0:01:11.77,Default,,0,0,0,karaoke,{\k31}Turn{\k62}ing, {\k83}turning, {\k20}turn{\k73}ing
+Comment: 1,0:01:11.88,0:01:15.55,Default,,0,0,0,karaoke,{\k20}The {\k62}tir{\k20}ed {\k52}streets {\k52}that {\k41}hide {\k41}a{\k62}way
+Comment: 1,0:01:15.55,0:01:18.69,Default,,0,0,0,karaoke,{\k20}From {\k20}here {\k41}to {\k41}ev{\k41}ery{\k41}where {\k41}they {\k52}go
+Comment: 1,0:01:18.70,0:01:22.78,Default,,0,0,0,karaoke,{\k20}Roll {\k62}past {\k20}my {\k73}door {\k41}in{\k31}to {\k31}the {\k115}day
+Comment: 1,0:01:22.89,0:01:27.03,Default,,0,0,0,karaoke,{\k52}In {\k83}my {\k83}blue {\k20}wor{\k10}~{\k152}ld
+Comment: 1,0:01:28.35,0:01:29.97,Default,,0,0,0,karaoke,{\k20}I {\k20}turn {\k20}to {\k89}stone
+Comment: 1,0:01:30.03,0:01:31.49,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k20}are {\k73}gone
+Comment: 1,0:01:31.49,0:01:33.85,Default,,0,0,0,karaoke,{\k20}I {\k41}turn {\k20}to {\k141}stone
+Comment: 1,0:01:35.27,0:01:36.42,Default,,0,0,0,karaoke,{\k20}Turn {\k20}to {\k62}stone
+Comment: 1,0:01:36.42,0:01:38.26,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k20}com{\k20}in’ {\k89}home
+Comment: 1,0:01:38.31,0:01:40.67,Default,,0,0,0,karaoke,{\k20}I {\k41}can’t {\k20}go {\k141}on
+Comment: 1,0:01:42.09,0:01:43.55,Default,,0,0,0,karaoke,{\k20}Turn {\k20}to {\k94}stone
+Comment: 1,0:01:43.66,0:01:45.13,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k20}are {\k73}gone
+Comment: 1,0:01:45.13,0:01:47.85,Default,,0,0,0,karaoke,{\k20}I {\k41}turn {\k41}to {\k157}stone
+Comment: 1,0:01:48.59,0:01:49.58,Default,,0,0,0,karaoke,{\k31}Yes {\k10}I’m {\k10}turn{\k20}in’ {\k10}to {\k5}stone
+Comment: 1,0:01:49.54,0:01:50.42,Default,,0,0,0,karaoke,{\k20}Cos {\k10}you {\k10}ain’t {\k20}com{\k10}in’ {\k5}home
+Comment: 1,0:01:50.38,0:01:51.26,Default,,0,0,0,karaoke,{\k20}Why {\k10}you {\k10}ain’t {\k20}com{\k10}in’ {\k5}home
+Comment: 1,0:01:51.21,0:01:52.10,Default,,0,0,0,karaoke,{\k20}If {\k10}I’m {\k10}turn{\k20}in’ {\k10}to {\k5}stone
+Comment: 1,0:01:52.05,0:01:52.94,Default,,0,0,0,karaoke,{\k20}You’ve {\k10}been {\k10}gone {\k20}for {\k10}so {\k5}long
+Comment: 1,0:01:52.89,0:01:53.78,Default,,0,0,0,karaoke,{\k20}And {\k10}I {\k10}can’t {\k20}car{\k10}ry {\k5}on
+Comment: 1,0:01:53.73,0:01:54.78,Default,,0,0,0,karaoke,{\k20}Yes {\k10}I’m {\k10}turn{\k20}in’ {\k10}I’m {\k10}turn{\k10}in’
+Comment: 1,0:01:54.78,0:01:56.82,Default,,0,0,0,karaoke,{\k10}I’m {\k10}turn{\k20}in’ {\k10}to {\k141}stone
+Comment: 1,0:01:59.50,0:02:03.17,Default,,0,0,0,karaoke,{\k20}The {\k41}dan{\k31}cing {\k52}shad{\k52}ows {\k41}on {\k41}the {\k73}wall
+Comment: 1,0:02:03.17,0:02:06.31,Default,,0,0,0,karaoke,{\k20}The {\k20}two-{\k41}step {\k41}in {\k41}the {\k41}ha{\k41}~{\k52}ll
+Comment: 1,0:02:06.32,0:02:10.20,Default,,0,0,0,karaoke,{\k31}Are {\k41}all {\k20}I {\k52}see {\k52}since {\k41}you’ve {\k41}been {\k94}gone
+Comment: 1,0:02:10.20,0:02:13.03,Default,,0,0,0,karaoke,{\k31}Turn{\k52}ing, {\k73}turn{\k20}ing, {\k20}turn{\k73}ing
+Comment: 1,0:02:13.14,0:02:16.80,Default,,0,0,0,karaoke,{\k31}Through {\k41}all {\k31}I {\k52}sit {\k41}here {\k41}and {\k41}I {\k73}wait
+Comment: 1,0:02:16.81,0:02:19.95,Default,,0,0,0,karaoke,{\k20}I {\k20}turn {\k41}to {\k41}stone {\k41}I {\k41}turn {\k41}to {\k52}stone
+Comment: 1,0:02:19.96,0:02:24.09,Default,,0,0,0,karaoke,{\k20}You {\k52}will {\k31}re{\k52}turn {\k31}a{\k52}gain {\k41}some {\k120}day
+Comment: 1,0:02:24.15,0:02:28.19,Default,,0,0,0,karaoke,{\k41}To {\k83}my {\k94}blue {\k20}wor{\k10}~{\k141}ld
+Comment: 1,0:02:29.50,0:02:31.12,Default,,0,0,0,karaoke,{\k20}I {\k20}turn {\k20}to {\k89}stone
+Comment: 1,0:02:31.18,0:02:32.64,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k20}are {\k73}gone
+Comment: 1,0:02:32.65,0:02:35.00,Default,,0,0,0,karaoke,{\k20}I {\k41}turn {\k20}to {\k141}stone
+Comment: 1,0:02:36.42,0:02:37.47,Default,,0,0,0,karaoke,{\k20}Turn {\k20}to {\k52}stone
+Comment: 1,0:02:37.47,0:02:39.41,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k31}com{\k20}in’ {\k89}home
+Comment: 1,0:02:39.47,0:02:41.82,Default,,0,0,0,karaoke,{\k20}I {\k41}can’t {\k20}go {\k141}on
+Comment: 1,0:02:43.24,0:02:44.65,Default,,0,0,0,karaoke,{\k20}Turn {\k20}to {\k89}stone
+Comment: 1,0:02:44.71,0:02:46.17,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k20}are {\k73}gone
+Comment: 1,0:02:46.18,0:02:50.37,Default,,0,0,0,karaoke,{\k20}I {\k41}turn {\k41}to {\k304}stone
+Comment: 1,0:02:53.21,0:02:54.83,Default,,0,0,0,karaoke,{\k20}I {\k20}turn {\k20}to {\k89}stone
+Comment: 1,0:02:54.89,0:02:56.35,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k20}are {\k73}gone
+Comment: 1,0:02:56.35,0:02:58.71,Default,,0,0,0,karaoke,{\k20}I {\k41}turn {\k20}to {\k141}stone
+Comment: 1,0:03:00.13,0:03:01.28,Default,,0,0,0,karaoke,{\k31}Turn {\k20}to {\k52}stone
+Comment: 1,0:03:01.28,0:03:03.22,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k31}com{\k20}in’ {\k89}home
+Comment: 1,0:03:03.28,0:03:05.63,Default,,0,0,0,karaoke,{\k20}I {\k41}can’t {\k20}go {\k141}on
+Comment: 1,0:03:07.05,0:03:08.46,Default,,0,0,0,karaoke,{\k20}Turn {\k20}to {\k89}stone
+Comment: 1,0:03:08.52,0:03:09.83,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k41}are {\k36}gone
+Comment: 1,0:03:09.78,0:03:12.19,Default,,0,0,0,karaoke,{\k41}I {\k41}turn {\k41}to {\k104}stone
+Dialogue: 1,0:00:09.83,0:00:14.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k41}cit{\k31}y {\k62}streets {\k20}are {\k52}emp{\k41}ty {\k73}now
+Dialogue: 1,0:00:13.39,0:00:17.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}lights {\k41}don’t {\k41}shine {\k41}no {\k41}mo{\k41}~{\k52}re
+Dialogue: 1,0:00:16.54,0:00:21.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k62}so {\k20}the {\k52}songs {\k31}are {\k52}way {\k41}down {\k94}low
+Dialogue: 1,0:00:20.42,0:00:24.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Turn{\k52}ing, {\k94}turning, {\k20}turn{\k73}ing
+Dialogue: 1,0:00:23.36,0:00:27.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A {\k62}sound {\k20}that {\k52}flows {\k41}in{\k41}to {\k41}my {\k73}mind
+Dialogue: 1,0:00:27.03,0:00:31.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}ec{\k41}hoes {\k31}of {\k41}the {\k41}day{\k41}light{\k62}~
+Dialogue: 1,0:00:30.17,0:00:35.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Of {\k41}ev{\k31}ery{\k52}thing {\k31}that {\k52}is {\k41}a{\k120}live
+Dialogue: 1,0:00:34.37,0:00:39.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}In {\k83}my {\k94}blue {\k10}wor{\k10}~{\k141}ld
+Dialogue: 1,0:00:39.72,0:00:42.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}turn {\k10}to {\k104}stone
+Dialogue: 1,0:00:41.50,0:00:43.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k10}are {\k78}gone
+Dialogue: 1,0:00:42.97,0:00:46.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}turn {\k20}to {\k141}stone
+Dialogue: 1,0:00:46.75,0:00:48.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Turn {\k20}to {\k52}stone
+Dialogue: 1,0:00:47.80,0:00:50.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k31}com{\k20}in’ {\k78}home
+Dialogue: 1,0:00:49.69,0:00:53.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}can’t {\k20}go {\k241}on
+Dialogue: 1,0:00:57.34,0:01:01.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}The {\k52}dy{\k20}ing {\k52}em{\k31}bers {\k52}of {\k41}the {\k73}night
+Dialogue: 1,0:01:01.01,0:01:05.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A {\k20}fire {\k41}that {\k41}slow{\k41}ly {\k41}fades {\k41}till {\k52}dawn
+Dialogue: 1,0:01:04.16,0:01:08.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Still {\k62}glow {\k20}up{\k41}on {\k31}the {\k52}wall {\k41}so {\k94}bright
+Dialogue: 1,0:01:08.04,0:01:11.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Turn{\k62}ing, {\k83}turning, {\k20}turn{\k73}ing
+Dialogue: 1,0:01:10.98,0:01:15.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k62}tir{\k20}ed {\k52}streets {\k52}that {\k41}hide {\k41}a{\k62}way
+Dialogue: 1,0:01:14.65,0:01:18.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}From {\k20}here {\k41}to {\k41}ev{\k41}ery{\k41}where {\k41}they {\k52}go
+Dialogue: 1,0:01:17.80,0:01:22.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Roll {\k62}past {\k20}my {\k73}door {\k41}in{\k31}to {\k31}the {\k115}day
+Dialogue: 1,0:01:21.99,0:01:27.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}In {\k83}my {\k83}blue {\k20}wor{\k10}~{\k152}ld
+Dialogue: 1,0:01:27.45,0:01:29.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}turn {\k20}to {\k89}stone
+Dialogue: 1,0:01:29.13,0:01:31.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k20}are {\k73}gone
+Dialogue: 1,0:01:30.59,0:01:33.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}turn {\k20}to {\k141}stone
+Dialogue: 1,0:01:34.37,0:01:36.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Turn {\k20}to {\k62}stone
+Dialogue: 1,0:01:35.52,0:01:38.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k20}com{\k20}in’ {\k89}home
+Dialogue: 1,0:01:37.41,0:01:40.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}can’t {\k20}go {\k141}on
+Dialogue: 1,0:01:41.19,0:01:43.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Turn {\k20}to {\k94}stone
+Dialogue: 1,0:01:42.76,0:01:45.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k20}are {\k73}gone
+Dialogue: 1,0:01:44.23,0:01:47.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}turn {\k41}to {\k157}stone
+Dialogue: 1,0:01:47.69,0:01:49.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Yes {\k10}I’m {\k10}turn{\k20}in’ {\k10}to {\k5}stone
+Dialogue: 1,0:01:48.64,0:01:50.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Cos {\k10}you {\k10}ain’t {\k20}com{\k10}in’ {\k5}home
+Dialogue: 1,0:01:49.48,0:01:51.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k10}you {\k10}ain’t {\k20}com{\k10}in’ {\k5}home
+Dialogue: 1,0:01:50.31,0:01:52.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}If {\k10}I’m {\k10}turn{\k20}in’ {\k10}to {\k5}stone
+Dialogue: 1,0:01:51.15,0:01:52.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You’ve {\k10}been {\k10}gone {\k20}for {\k10}so {\k5}long
+Dialogue: 1,0:01:51.99,0:01:53.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k10}I {\k10}can’t {\k20}car{\k10}ry {\k5}on
+Dialogue: 1,0:01:52.83,0:01:54.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Yes {\k10}I’m {\k10}turn{\k20}in’ {\k10}I’m {\k10}turn{\k10}in’
+Dialogue: 1,0:01:53.88,0:01:56.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I’m {\k10}turn{\k20}in’ {\k10}to {\k141}stone
+Dialogue: 1,0:01:58.60,0:02:03.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k41}dan{\k31}cing {\k52}shad{\k52}ows {\k41}on {\k41}the {\k73}wall
+Dialogue: 1,0:02:02.27,0:02:06.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}two-{\k41}step {\k41}in {\k41}the {\k41}ha{\k41}~{\k52}ll
+Dialogue: 1,0:02:05.42,0:02:10.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Are {\k41}all {\k20}I {\k52}see {\k52}since {\k41}you’ve {\k41}been {\k94}gone
+Dialogue: 1,0:02:09.30,0:02:13.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Turn{\k52}ing, {\k73}turn{\k20}ing, {\k20}turn{\k73}ing
+Dialogue: 1,0:02:12.24,0:02:16.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Through {\k41}all {\k31}I {\k52}sit {\k41}here {\k41}and {\k41}I {\k73}wait
+Dialogue: 1,0:02:15.91,0:02:19.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}turn {\k41}to {\k41}stone {\k41}I {\k41}turn {\k41}to {\k52}stone
+Dialogue: 1,0:02:19.06,0:02:24.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k52}will {\k31}re{\k52}turn {\k31}a{\k52}gain {\k41}some {\k120}day
+Dialogue: 1,0:02:23.25,0:02:28.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}To {\k83}my {\k94}blue {\k20}wor{\k10}~{\k141}ld
+Dialogue: 1,0:02:28.60,0:02:31.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}turn {\k20}to {\k89}stone
+Dialogue: 1,0:02:30.28,0:02:32.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k20}are {\k73}gone
+Dialogue: 1,0:02:31.75,0:02:35.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}turn {\k20}to {\k141}stone
+Dialogue: 1,0:02:35.52,0:02:37.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Turn {\k20}to {\k52}stone
+Dialogue: 1,0:02:36.57,0:02:39.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k31}com{\k20}in’ {\k89}home
+Dialogue: 1,0:02:38.57,0:02:41.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}can’t {\k20}go {\k141}on
+Dialogue: 1,0:02:42.34,0:02:44.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Turn {\k20}to {\k89}stone
+Dialogue: 1,0:02:43.81,0:02:46.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k20}are {\k73}gone
+Dialogue: 1,0:02:45.28,0:02:50.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}turn {\k41}to {\k304}stone
+Dialogue: 1,0:02:52.31,0:02:54.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}turn {\k20}to {\k89}stone
+Dialogue: 1,0:02:53.99,0:02:56.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k20}are {\k73}gone
+Dialogue: 1,0:02:55.45,0:02:58.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}turn {\k20}to {\k141}stone
+Dialogue: 1,0:02:59.23,0:03:01.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Turn {\k20}to {\k52}stone
+Dialogue: 1,0:03:00.38,0:03:03.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k31}com{\k20}in’ {\k89}home
+Dialogue: 1,0:03:02.38,0:03:05.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}can’t {\k20}go {\k141}on
+Dialogue: 1,0:03:06.15,0:03:08.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Turn {\k20}to {\k89}stone
+Dialogue: 1,0:03:07.62,0:03:09.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k41}are {\k36}gone
+Dialogue: 1,0:03:08.88,0:03:12.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k41}turn {\k41}to {\k104}stone

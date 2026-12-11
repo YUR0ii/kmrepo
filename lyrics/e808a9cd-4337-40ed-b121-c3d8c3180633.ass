@@ -1,0 +1,171 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Trick and Treat
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:22.72,0:00:24.48,Default,,0,0,0,karaoke,{\k22}Fu{\k22}ka{\k22}i{\k22}~ {\k22}fu{\k22}ka{\k33}i
+Comment: 1,0:00:24.49,0:00:28.70,Default,,0,0,0,karaoke,{\k22}Ki{\k22}ri {\k22}no{\k22}~ {\k22}na{\k22}ka {\k22}yo{\k22}u{\k22}e{\k22}n {\k27}ni {\k16}hi{\k22}bi{\k22}ku {\k22}ko{\k77}e
+Comment: 1,0:00:29.83,0:00:31.59,Default,,0,0,0,karaoke,{\k22}O{\k22}i{\k22}de {\k22}o{\k22}~{\k22}i{\k33}de
+Comment: 1,0:00:31.60,0:00:37.26,Default,,0,0,0,karaoke,{\k22}Ko{\k22}no {\k22}mo{\k22}~{\k22}ri {\k22}no {\k22}mo{\k22}~{\k22}tto {\k22}o{\k22}ku{\k22}fu{\k22}ka{\k22}ku {\k22}ma{\k222}de
+Comment: 1,0:00:36.94,0:00:37.20,Default2,,0,0,0,karaoke,{\k16}Na
+Comment: 1,0:00:37.16,0:00:38.98,Default2,,0,0,0,karaoke,{\k22}Ha{\k44}ya{\k22}ku {\k22}ha{\k44}ya{\k16}ku
+Comment: 1,0:00:38.94,0:00:44.31,Default2,,0,0,0,karaoke,{\k22}I{\k22}so{\k22}gi{\k22}~{\k22}a{\k22}shi {\k22}de {\k22}de{\k22}ki{\k22}ru {\k27}da{\k16}ke {\k22}chi{\k22}ka{\k199}ku {\k16}ni
+Comment: 1,0:00:44.27,0:00:46.09,Default2,,0,0,0,karaoke,{\k22}O{\k22}i{\k22}de{\k22}~ {\k22}o{\k44}i{\k16}de
+Comment: 1,0:00:46.05,0:00:54.76,Default2,,0,0,0,karaoke,{\k22}Sa{\k22}a {\k22}ta{\k27}no{\k16}~{\k22}shi{\k22}i {\k22}a{\k22}so{\k22}bi {\k27}wo {\k16}ha{\k22}ji{\k22}me{\k533}yo{\k16}u
+Comment: 1,0:00:47.38,0:00:50.65,Default,,0,0,0,karaoke,{\k22}A{\k22}so{\k22}bi {\k22}wo {\k27}ha{\k16}ji{\k22}me{\k22}yo{\k138}u
+Comment: 1,0:00:50.71,0:00:56.42,Default,,0,0,0,karaoke,{\k22}Shi{\k22}na{\k22}mo{\k22}n {\k22}sti{\k22}~{\k22}~{\k22}kku {\k22}wa {\k22}ma{\k22}ho{\k22}u {\k22}no {\k22}su{\k22}te{\k227}kki
+Comment: 1,0:00:54.71,0:00:56.31,Default2,,0,0,0,karaoke,{\k22}Hi{\k22}to{\k22}fu{\k16}ri {\k11}su{\k11}ru {\k11}da{\k22}ke{\k11}de
+Comment: 1,0:00:56.27,0:00:58.31,Default2,,0,0,0,karaoke,{\k22}Shi{\k22}ro{\k22}~{\k22}ppu {\k22}ga {\k22}fu{\k44}e{\k16}ru
+Comment: 1,0:00:58.27,0:00:59.87,Default2,,0,0,0,karaoke,{\k22}Ni{\k22}ga{\k22}sa {\k16}sa{\k11}e {\k11}wa{\k11}su{\k22}re{\k11}te
+Comment: 1,0:00:59.82,0:01:03.42,Default2,,0,0,0,karaoke,{\k22}A{\k22}ma{\k22}i {\k44}yu{\k11}me {\k11}no {\k199}na{\k16}ka
+Comment: 1,0:01:01.38,0:01:03.15,Default,,0,0,0,karaoke,{\k22}Te{\k22}n{\k22}ga{\k22}i {\k22}ni {\k11}ma{\k11}mo{\k11}ra{\k11}re{\k11}te
+Comment: 1,0:01:03.16,0:01:07.09,Default,,0,0,0,karaoke,{\k22}Ne{\k22}mu{\k22}ri {\k22}ni {\k27}o{\k16}chi{\k22}~{\k227}ru
+Comment: 1,0:01:03.38,0:01:05.42,Default2,,0,0,0,karaoke,{\k22}Ne{\k22}mu{\k22}ri {\k27}ni {\k16}o{\k22}chi{\k44}~{\k16}ru
+Comment: 1,0:01:05.38,0:01:08.98,Default2,,0,0,0,karaoke,{\k11}Ge{\k11}n{\k22}so{\k27}u {\k16}no {\k22}sa{\k22}i{\k11}mi{\k11}n {\k22}ni {\k22}o{\k22}bo{\k22}re{\k11}ta {\k11}ma{\k11}ma {\k11}de {\k44}i{\k16}i
+Comment: 1,0:01:08.93,0:01:10.64,Default2,,0,0,0,karaoke,{\k11}Me{\k11}ka{\k22}ku{\k22}shi {\k22}wo {\k22}ha{\k22}zu{\k22}shi{\k5}cha
+Comment: 1,0:01:10.60,0:01:17.76,Default2,,0,0,0,karaoke,{\k11}O{\k11}mo{\k11}shi{\k22}ro{\k22}ku {\k22}na{\k22}i {\k577}de{\k5}sho
+Comment: 1,0:01:12.27,0:01:13.81,Default,,0,0,0,karaoke,{\k22}A{\k11}shi{\k11}mo{\k22}to {\k22}go{\k22}chu{\k22}u{\k11}i
+Comment: 1,0:01:13.82,0:01:15.81,Default,,0,0,0,karaoke,{\k11}So{\k11}no {\k22}te {\k22}wa {\k22}bo{\k22}ku {\k11}ga {\k11}hi{\k11}ku {\k11}ka{\k33}ra
+Comment: 1,0:01:15.82,0:01:18.70,Default,,0,0,0,karaoke,{\k22}So{\k11}no {\k11}mi {\k22}wo {\k22}i{\k22}ma {\k22}su{\k22}gu {\k22}ni {\k11}yu{\k11}da{\k11}ne{\k11}na{\k55}sai
+Comment: 1,0:01:17.71,0:01:18.98,Default2,,0,0,0,karaoke,{\k11}Yu{\k11}da{\k11}ne{\k66}na{\k16}sai
+Comment: 1,0:01:18.71,0:01:21.31,Default,,0,0,0,karaoke,{\k22}Sa{\k227}a
+Comment: 1,0:01:18.93,0:02:14.97,Default2,,0,0,0,karaoke,{\k5577}Sa{\k16}a
+Comment: 1,0:02:00.49,0:02:02.25,Default,,0,0,0,karaoke,{\k22}I{\k22}tsu{\k22}ka{\k22}~{\k22}ra{\k22}ka{\k33}~
+Comment: 1,0:02:02.26,0:02:06.47,Default,,0,0,0,karaoke,{\k22}Gi{\k22}ne{\k22}n{\k22}~ {\k22}no{\k22}~ {\k22}ha{\k22}~ {\k22}ga {\k22}mi{\k22}e{\k22}ga{\k22}ku{\k22}re {\k22}su{\k77}ru
+Comment: 1,0:02:07.60,0:02:09.36,Default,,0,0,0,karaoke,{\k22}A{\k22}i {\k22}to{\k22}~ {\k22}i{\k22}u{\k33}~
+Comment: 1,0:02:09.37,0:02:15.03,Default,,0,0,0,karaoke,{\k22}Me{\k22}n{\k22}za{\k22}i{\k22}fu {\k22}na{\k22}do {\k22}wa {\k22}so{\k22}n{\k22}za{\k27}i {\k16}shi{\k22}na{\k22}i {\k222}to
+Comment: 1,0:02:14.93,0:02:16.75,Default2,,0,0,0,karaoke,{\k22}Me{\k22}ka{\k22}ku{\k22}shi {\k66}no{\k16}~
+Comment: 1,0:02:16.71,0:02:22.08,Default2,,0,0,0,karaoke,{\k22}Su{\k22}ki{\k22}ma{\k22}~ {\k22}ka{\k22}ra {\k22}no{\k22}zo{\k22}ki{\k22}mi{\k22}ta {\k22}ra{\k22}n{\k22}ta{\k199}n {\k16}ga
+Comment: 1,0:02:22.04,0:02:23.86,Default2,,0,0,0,karaoke,{\k22}U{\k22}tsu{\k22}shi{\k22}~ {\k22}da{\k44}shi{\k16}ta
+Comment: 1,0:02:23.82,0:02:32.42,Default2,,0,0,0,karaoke,{\k22}Ka{\k22}ge {\k22}ni{\k22}~ {\k22}o{\k22}mo{\k22}wa{\k22}zu {\k22}mi {\k22}no {\k22}ke {\k22}ga {\k22}yo{\k22}da{\k533}~{\k5}tta
+Comment: 1,0:02:25.37,0:02:28.42,Default,,0,0,0,karaoke,{\k22}Mi {\k22}no {\k22}ke {\k22}ga {\k22}yo{\k22}da{\k22}~{\k138}tta
+Comment: 1,0:02:28.48,0:02:34.19,Default,,0,0,0,karaoke,{\k22}O{\k22}ya {\k22}o{\k22}ya {\k22}wa{\k22}ru{\k22}i {\k22}ko {\k22}mo{\k22}u {\k22}o{\k22}me{\k22}za{\k22}me {\k11}de{\k11}su {\k227}ka?
+Comment: 1,0:02:32.37,0:02:34.08,Default2,,0,0,0,karaoke,{\k11}Me{\k22}ka{\k22}ku{\k22}shi {\k11}ga {\k11}to{\k11}ke{\k11}ta {\k22}na{\k16}ra
+Comment: 1,0:02:34.04,0:02:36.08,Default2,,0,0,0,karaoke,{\k22}Mo{\k22}u{\k22}mo{\k22}ku {\k22}ni {\k11}shi{\k11}yo{\k44}u {\k16}ka?
+Comment: 1,0:02:36.04,0:02:37.86,Default2,,0,0,0,karaoke,{\k22}Ho{\k22}ra {\k22}ho{\k11}ra {\k11}wa{\k11}ra{\k11}i{\k22}na{\k22}sa{\k16}i
+Comment: 1,0:02:37.82,0:02:41.19,Default2,,0,0,0,karaoke,{\k22}Ka{\k22}wa{\k22}i{\k22}i {\k11}o{\k11}ka{\k205}o {\k11}de
+Comment: 1,0:02:39.15,0:02:40.97,Default,,0,0,0,karaoke,{\k22}Ke{\k22}ga{\k22}wa {\k22}wo {\k22}ma{\k11}ta {\k11}ka{\k11}bu{\k11}~{\k16}tte
+Comment: 1,0:02:40.98,0:02:45.03,Default,,0,0,0,karaoke,{\k16}Shi{\k22}ba{\k22}i {\k22}ni {\k22}mo{\k44}do{\k244}ru
+Comment: 1,0:02:41.15,0:02:45.08,Default2,,0,0,0,karaoke,{\k22}Shi{\k22}ba{\k22}i {\k22}ni {\k44}mo{\k222}do{\k27}ru
+Comment: 1,0:02:45.04,0:02:46.92,Default2,,0,0,0,karaoke,{\k138}「Ne{\k38}e
+Comment: 1,0:02:46.87,0:02:57.41,Default2,,0,0,0,karaoke,{\k27}Chou{\k999}da{\k16}i?」
+Comment: 1,0:02:50.04,0:02:51.58,Default,,0,0,0,karaoke,{\k22}Do{\k11}u{\k11}shi{\k22}ta {\k22}no {\k22}so{\k22}n{\k11}na
+Comment: 1,0:02:51.59,0:02:53.58,Default,,0,0,0,karaoke,{\k11}Me {\k11}de {\k22}ka{\k22}ra{\k22}da {\k22}wo {\k11}fu{\k11}ru{\k11}wa{\k11}se{\k33}te
+Comment: 1,0:02:53.59,0:02:59.08,Default,,0,0,0,karaoke,{\k22}A{\k11}ta{\k11}ta{\k22}ka{\k22}i {\k22}mi{\k22}ru{\k22}ku {\k22}de {\k11}mo{\k11}te{\k11}na{\k11}shi{\k22}te {\k27}ho{\k16}shi{\k22}i {\k227}no?
+Comment: 1,0:02:57.37,0:03:00.97,Default2,,0,0,0,karaoke,{\k11}Saa {\k11}na{\k22}ka {\k22}ni {\k22}o{\k22}ha{\k22}i{\k11}ri {\k11}ko{\k22}ko {\k22}wa {\k22}to{\k22}te{\k11}mo {\k11}a{\k11}ta{\k16}ta{\k38}ka{\k16}i
+Comment: 1,0:03:00.93,0:03:04.53,Default2,,0,0,0,karaoke,{\k11}Mi{\k11}ka{\k22}e{\k22}ri {\k22}wa {\k22}po{\k22}ke{\k22}~{\k11}tto {\k11}no {\k11}na{\k11}ka{\k22}mi {\k22}de {\k22}i{\k22}i {\k44}ka{\k16}ra
+Comment: 1,0:03:04.26,0:03:07.80,Default,,0,0,0,karaoke,{\k22}Cho{\k11}u{\k11}da{\k22}i {\k22}ha{\k22}ya{\k22}ku {\k22}ha{\k11}ya{\k11}ku {\k22}ne{\k22}e {\k22}ho{\k22}ra {\k11}i{\k11}ma {\k11}su{\k11}gu {\k33}ni
+Comment: 1,0:03:04.48,0:03:08.08,Default2,,0,0,0,karaoke,{\k11}Cho{\k11}u{\k22}da{\k22}i {\k22}ha{\k22}ya{\k22}ku {\k11}ha{\k11}ya{\k22}ku {\k22}ne{\k22}e {\k22}ho{\k11}ra {\k11}i{\k11}ma {\k11}su{\k44}gu {\k16}ni
+Comment: 1,0:03:07.81,0:03:11.36,Default,,0,0,0,karaoke,{\k22}Ni{\k11}sha {\k11}ta{\k22}ku{\k22}i{\k22}tsu {\k22}no {\k22}ge{\k22}n{\k11}so{\k11}ku {\k11}wo {\k11}ka{\k22}na{\k22}gu{\k22}ri{\k22}su{\k33}te
+Comment: 1,0:03:08.04,0:03:11.64,Default2,,0,0,0,karaoke,{\k11}Ni{\k11}sha {\k22}ta{\k22}ku{\k22}i{\k22}tsu {\k22}no {\k22}ge{\k11}n{\k11}so{\k11}ku {\k11}wo {\k22}ka{\k22}na{\k22}gu{\k22}ri{\k44}su{\k16}te
+Comment: 1,0:03:11.37,0:03:13.80,Default,,0,0,0,karaoke,{\k22}Ma{\k11}ya{\k16}ka{\k16}shi {\k22}de {\k22}mo{\k22}te{\k22}na{\k11}shi{\k11}te {\k22}a{\k22}ma{\k11}i
+Comment: 1,0:03:11.59,0:03:14.08,Default2,,0,0,0,karaoke,{\k11}Ma{\k16}ya{\k16}ka{\k22}shi {\k22}de {\k22}mo{\k22}te{\k11}na{\k11}shi{\k22}te {\k22}a{\k22}ma{\k16}i
+Comment: 1,0:03:13.81,0:03:14.91,Default,,0,0,0,karaoke,{\k22}Mi{\k11}tsu {\k11}wo {\k11}su{\k11}~{\k33}tte
+Comment: 1,0:03:14.04,0:03:15.19,Default2,,0,0,0,karaoke,{\k11}Mi{\k11}tsu {\k11}wo {\k11}su{\k44}~{\k16}tte
+Comment: 1,0:03:14.92,0:03:17.80,Default,,0,0,0,karaoke,{\k22}Cho{\k11}u{\k11}da{\k22}i {\k22}yo{\k27}ko{\k16}se {\k22}ho{\k22}ra {\k11}i{\k11}ma {\k11}su{\k11}gu {\k55}ni
+Comment: 1,0:03:15.15,0:03:18.08,Default2,,0,0,0,karaoke,{\k11}Cho{\k11}u{\k22}da{\k22}i {\k27}yo{\k16}ko{\k22}se {\k22}ho{\k11}ra {\k11}i{\k11}ma {\k11}su{\k66}gu {\k16}ni
+Comment: 1,0:03:17.81,0:03:20.25,Default,,0,0,0,karaoke,{\k22}Cho{\k22}u{\k22}da{\k166}i
+Comment: 1,0:03:18.04,0:03:20.52,Default2,,0,0,0,karaoke,{\k22}Cho{\k22}u{\k177}da{\k16}i
+Comment: 1,0:03:20.26,0:03:22.02,Default,,0,0,0,karaoke,{\k22}Na {\k22}na {\k22}na {\k22}na {\k11}na {\k11}na {\k11}na {\k11}na {\k33}na
+Comment: 1,0:03:20.48,0:03:22.30,Default2,,0,0,0,karaoke,{\k22}Na {\k22}na {\k22}na {\k11}na {\k11}na {\k11}na {\k11}na {\k44}na {\k16}na
+Comment: 1,0:03:22.04,0:03:23.80,Default,,0,0,0,karaoke,{\k22}Na {\k11}na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k11}na
+Comment: 1,0:03:22.26,0:03:23.97,Default2,,0,0,0,karaoke,{\k11}Na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k5}na
+Comment: 1,0:03:23.81,0:03:25.58,Default,,0,0,0,karaoke,{\k11}Na {\k11}na {\k11}na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k33}na
+Comment: 1,0:03:23.92,0:03:25.86,Default2,,0,0,0,karaoke,{\k11}Na {\k11}na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k44}na {\k16}na
+Comment: 1,0:03:25.59,0:03:27.13,Default,,0,0,0,karaoke,{\k22}Na {\k11}na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k11}na
+Comment: 1,0:03:25.81,0:03:27.30,Default2,,0,0,0,karaoke,{\k11}Na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k5}na
+Comment: 1,0:03:27.15,0:03:29.13,Default,,0,0,0,karaoke,{\k11}Na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k11}na {\k11}na {\k11}na {\k11}na {\k33}na
+Comment: 1,0:03:27.26,0:03:29.41,Default2,,0,0,0,karaoke,{\k11}Na {\k22}na {\k22}na {\k22}na {\k22}na {\k11}na {\k11}na {\k11}na {\k11}na {\k44}na {\k16}na
+Comment: 1,0:03:29.15,0:03:31.52,Default,,0,0,0,karaoke,{\k22}Na {\k11}na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k72}na
+Comment: 1,0:03:29.37,0:03:32.30,Default2,,0,0,0,karaoke,{\k11}Na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k133}na {\k16}na
+Comment: 1,0:03:32.03,0:03:32.30,Default,,0,0,0,karaoke,{\k16}Na
+Comment: 1,0:03:32.26,0:03:32.74,Default2,,0,0,0,karaoke,{\k11}Na {\k27}na
+Dialogue: 1,0:00:21.82,0:00:24.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fu{\k22}ka{\k22}i{\k22}~ {\k22}fu{\k22}ka{\k33}i
+Dialogue: 1,0:00:23.59,0:00:28.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ki{\k22}ri {\k22}no{\k22}~ {\k22}na{\k22}ka {\k22}yo{\k22}u{\k22}e{\k22}n {\k27}ni {\k16}hi{\k22}bi{\k22}ku {\k22}ko{\k77}e
+Dialogue: 1,0:00:28.93,0:00:31.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}O{\k22}i{\k22}de {\k22}o{\k22}~{\k22}i{\k33}de
+Dialogue: 1,0:00:30.70,0:00:37.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ko{\k22}no {\k22}mo{\k22}~{\k22}ri {\k22}no {\k22}mo{\k22}~{\k22}tto {\k22}o{\k22}ku{\k22}fu{\k22}ka{\k22}ku {\k22}ma{\k222}de
+Dialogue: 1,0:00:36.04,0:00:37.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Na
+Dialogue: 1,0:00:36.26,0:00:38.98,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ha{\k44}ya{\k22}ku {\k22}ha{\k44}ya{\k16}ku
+Dialogue: 1,0:00:38.04,0:00:44.31,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I{\k22}so{\k22}gi{\k22}~{\k22}a{\k22}shi {\k22}de {\k22}de{\k22}ki{\k22}ru {\k27}da{\k16}ke {\k22}chi{\k22}ka{\k199}ku {\k16}ni
+Dialogue: 1,0:00:43.37,0:00:46.09,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}O{\k22}i{\k22}de{\k22}~ {\k22}o{\k44}i{\k16}de
+Dialogue: 1,0:00:45.15,0:00:54.76,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Sa{\k22}a {\k22}ta{\k27}no{\k16}~{\k22}shi{\k22}i {\k22}a{\k22}so{\k22}bi {\k27}wo {\k16}ha{\k22}ji{\k22}me{\k533}yo{\k16}u
+Dialogue: 1,0:00:46.48,0:00:50.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k22}so{\k22}bi {\k22}wo {\k27}ha{\k16}ji{\k22}me{\k22}yo{\k138}u
+Dialogue: 1,0:00:49.81,0:00:56.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Shi{\k22}na{\k22}mo{\k22}n {\k22}sti{\k22}~{\k22}~{\k22}kku {\k22}wa {\k22}ma{\k22}ho{\k22}u {\k22}no {\k22}su{\k22}te{\k227}kki
+Dialogue: 1,0:00:53.81,0:00:56.31,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hi{\k22}to{\k22}fu{\k16}ri {\k11}su{\k11}ru {\k11}da{\k22}ke{\k11}de
+Dialogue: 1,0:00:55.37,0:00:58.31,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Shi{\k22}ro{\k22}~{\k22}ppu {\k22}ga {\k22}fu{\k44}e{\k16}ru
+Dialogue: 1,0:00:57.37,0:00:59.87,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ni{\k22}ga{\k22}sa {\k16}sa{\k11}e {\k11}wa{\k11}su{\k22}re{\k11}te
+Dialogue: 1,0:00:58.92,0:01:03.42,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k22}ma{\k22}i {\k44}yu{\k11}me {\k11}no {\k199}na{\k16}ka
+Dialogue: 1,0:01:00.48,0:01:03.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Te{\k22}n{\k22}ga{\k22}i {\k22}ni {\k11}ma{\k11}mo{\k11}ra{\k11}re{\k11}te
+Dialogue: 1,0:01:02.26,0:01:07.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ne{\k22}mu{\k22}ri {\k22}ni {\k27}o{\k16}chi{\k22}~{\k227}ru
+Dialogue: 1,0:01:02.48,0:01:05.42,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ne{\k22}mu{\k22}ri {\k27}ni {\k16}o{\k22}chi{\k44}~{\k16}ru
+Dialogue: 1,0:01:04.48,0:01:08.98,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ge{\k11}n{\k22}so{\k27}u {\k16}no {\k22}sa{\k22}i{\k11}mi{\k11}n {\k22}ni {\k22}o{\k22}bo{\k22}re{\k11}ta {\k11}ma{\k11}ma {\k11}de {\k44}i{\k16}i
+Dialogue: 1,0:01:08.03,0:01:10.64,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Me{\k11}ka{\k22}ku{\k22}shi {\k22}wo {\k22}ha{\k22}zu{\k22}shi{\k5}cha
+Dialogue: 1,0:01:09.70,0:01:17.76,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}O{\k11}mo{\k11}shi{\k22}ro{\k22}ku {\k22}na{\k22}i {\k577}de{\k5}sho
+Dialogue: 1,0:01:11.37,0:01:13.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k11}shi{\k11}mo{\k22}to {\k22}go{\k22}chu{\k22}u{\k11}i
+Dialogue: 1,0:01:12.92,0:01:15.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}So{\k11}no {\k22}te {\k22}wa {\k22}bo{\k22}ku {\k11}ga {\k11}hi{\k11}ku {\k11}ka{\k33}ra
+Dialogue: 1,0:01:14.92,0:01:18.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}So{\k11}no {\k11}mi {\k22}wo {\k22}i{\k22}ma {\k22}su{\k22}gu {\k22}ni {\k11}yu{\k11}da{\k11}ne{\k11}na{\k55}sai
+Dialogue: 1,0:01:16.81,0:01:18.98,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Yu{\k11}da{\k11}ne{\k66}na{\k16}sai
+Dialogue: 1,0:01:17.81,0:01:21.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Sa{\k227}a
+Dialogue: 1,0:01:18.03,0:02:14.97,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k5577}Sa{\k16}a
+Dialogue: 1,0:01:59.59,0:02:02.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I{\k22}tsu{\k22}ka{\k22}~{\k22}ra{\k22}ka{\k33}~
+Dialogue: 1,0:02:01.36,0:02:06.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Gi{\k22}ne{\k22}n{\k22}~ {\k22}no{\k22}~ {\k22}ha{\k22}~ {\k22}ga {\k22}mi{\k22}e{\k22}ga{\k22}ku{\k22}re {\k22}su{\k77}ru
+Dialogue: 1,0:02:06.70,0:02:09.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k22}i {\k22}to{\k22}~ {\k22}i{\k22}u{\k33}~
+Dialogue: 1,0:02:08.47,0:02:15.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Me{\k22}n{\k22}za{\k22}i{\k22}fu {\k22}na{\k22}do {\k22}wa {\k22}so{\k22}n{\k22}za{\k27}i {\k16}shi{\k22}na{\k22}i {\k222}to
+Dialogue: 1,0:02:14.03,0:02:16.75,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Me{\k22}ka{\k22}ku{\k22}shi {\k66}no{\k16}~
+Dialogue: 1,0:02:15.81,0:02:22.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Su{\k22}ki{\k22}ma{\k22}~ {\k22}ka{\k22}ra {\k22}no{\k22}zo{\k22}ki{\k22}mi{\k22}ta {\k22}ra{\k22}n{\k22}ta{\k199}n {\k16}ga
+Dialogue: 1,0:02:21.14,0:02:23.86,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}U{\k22}tsu{\k22}shi{\k22}~ {\k22}da{\k44}shi{\k16}ta
+Dialogue: 1,0:02:22.92,0:02:32.42,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ka{\k22}ge {\k22}ni{\k22}~ {\k22}o{\k22}mo{\k22}wa{\k22}zu {\k22}mi {\k22}no {\k22}ke {\k22}ga {\k22}yo{\k22}da{\k533}~{\k5}tta
+Dialogue: 1,0:02:24.47,0:02:28.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Mi {\k22}no {\k22}ke {\k22}ga {\k22}yo{\k22}da{\k22}~{\k138}tta
+Dialogue: 1,0:02:27.58,0:02:34.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}O{\k22}ya {\k22}o{\k22}ya {\k22}wa{\k22}ru{\k22}i {\k22}ko {\k22}mo{\k22}u {\k22}o{\k22}me{\k22}za{\k22}me {\k11}de{\k11}su {\k227}ka?
+Dialogue: 1,0:02:31.47,0:02:34.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Me{\k22}ka{\k22}ku{\k22}shi {\k11}ga {\k11}to{\k11}ke{\k11}ta {\k22}na{\k16}ra
+Dialogue: 1,0:02:33.14,0:02:36.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Mo{\k22}u{\k22}mo{\k22}ku {\k22}ni {\k11}shi{\k11}yo{\k44}u {\k16}ka?
+Dialogue: 1,0:02:35.14,0:02:37.86,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ho{\k22}ra {\k22}ho{\k11}ra {\k11}wa{\k11}ra{\k11}i{\k22}na{\k22}sa{\k16}i
+Dialogue: 1,0:02:36.92,0:02:41.19,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ka{\k22}wa{\k22}i{\k22}i {\k11}o{\k11}ka{\k205}o {\k11}de
+Dialogue: 1,0:02:38.25,0:02:40.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ke{\k22}ga{\k22}wa {\k22}wo {\k22}ma{\k11}ta {\k11}ka{\k11}bu{\k11}~{\k16}tte
+Dialogue: 1,0:02:40.08,0:02:45.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Shi{\k22}ba{\k22}i {\k22}ni {\k22}mo{\k44}do{\k244}ru
+Dialogue: 1,0:02:40.25,0:02:45.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Shi{\k22}ba{\k22}i {\k22}ni {\k44}mo{\k222}do{\k27}ru
+Dialogue: 1,0:02:44.14,0:02:46.92,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k138}「Ne{\k38}e
+Dialogue: 1,0:02:45.97,0:02:57.41,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Chou{\k999}da{\k16}i?」
+Dialogue: 1,0:02:49.14,0:02:51.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Do{\k11}u{\k11}shi{\k22}ta {\k22}no {\k22}so{\k22}n{\k11}na
+Dialogue: 1,0:02:50.69,0:02:53.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Me {\k11}de {\k22}ka{\k22}ra{\k22}da {\k22}wo {\k11}fu{\k11}ru{\k11}wa{\k11}se{\k33}te
+Dialogue: 1,0:02:52.69,0:02:59.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k11}ta{\k11}ta{\k22}ka{\k22}i {\k22}mi{\k22}ru{\k22}ku {\k22}de {\k11}mo{\k11}te{\k11}na{\k11}shi{\k22}te {\k27}ho{\k16}shi{\k22}i {\k227}no?
+Dialogue: 1,0:02:56.47,0:03:00.97,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Saa {\k11}na{\k22}ka {\k22}ni {\k22}o{\k22}ha{\k22}i{\k11}ri {\k11}ko{\k22}ko {\k22}wa {\k22}to{\k22}te{\k11}mo {\k11}a{\k11}ta{\k16}ta{\k38}ka{\k16}i
+Dialogue: 1,0:03:00.03,0:03:04.53,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Mi{\k11}ka{\k22}e{\k22}ri {\k22}wa {\k22}po{\k22}ke{\k22}~{\k11}tto {\k11}no {\k11}na{\k11}ka{\k22}mi {\k22}de {\k22}i{\k22}i {\k44}ka{\k16}ra
+Dialogue: 1,0:03:03.36,0:03:07.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Cho{\k11}u{\k11}da{\k22}i {\k22}ha{\k22}ya{\k22}ku {\k22}ha{\k11}ya{\k11}ku {\k22}ne{\k22}e {\k22}ho{\k22}ra {\k11}i{\k11}ma {\k11}su{\k11}gu {\k33}ni
+Dialogue: 1,0:03:03.58,0:03:08.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Cho{\k11}u{\k22}da{\k22}i {\k22}ha{\k22}ya{\k22}ku {\k11}ha{\k11}ya{\k22}ku {\k22}ne{\k22}e {\k22}ho{\k11}ra {\k11}i{\k11}ma {\k11}su{\k44}gu {\k16}ni
+Dialogue: 1,0:03:06.91,0:03:11.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ni{\k11}sha {\k11}ta{\k22}ku{\k22}i{\k22}tsu {\k22}no {\k22}ge{\k22}n{\k11}so{\k11}ku {\k11}wo {\k11}ka{\k22}na{\k22}gu{\k22}ri{\k22}su{\k33}te
+Dialogue: 1,0:03:07.14,0:03:11.64,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ni{\k11}sha {\k22}ta{\k22}ku{\k22}i{\k22}tsu {\k22}no {\k22}ge{\k11}n{\k11}so{\k11}ku {\k11}wo {\k22}ka{\k22}na{\k22}gu{\k22}ri{\k44}su{\k16}te
+Dialogue: 1,0:03:10.47,0:03:13.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ma{\k11}ya{\k16}ka{\k16}shi {\k22}de {\k22}mo{\k22}te{\k22}na{\k11}shi{\k11}te {\k22}a{\k22}ma{\k11}i
+Dialogue: 1,0:03:10.69,0:03:14.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ma{\k16}ya{\k16}ka{\k22}shi {\k22}de {\k22}mo{\k22}te{\k11}na{\k11}shi{\k22}te {\k22}a{\k22}ma{\k16}i
+Dialogue: 1,0:03:12.91,0:03:14.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Mi{\k11}tsu {\k11}wo {\k11}su{\k11}~{\k33}tte
+Dialogue: 1,0:03:13.14,0:03:15.19,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Mi{\k11}tsu {\k11}wo {\k11}su{\k44}~{\k16}tte
+Dialogue: 1,0:03:14.02,0:03:17.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Cho{\k11}u{\k11}da{\k22}i {\k22}yo{\k27}ko{\k16}se {\k22}ho{\k22}ra {\k11}i{\k11}ma {\k11}su{\k11}gu {\k55}ni
+Dialogue: 1,0:03:14.25,0:03:18.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Cho{\k11}u{\k22}da{\k22}i {\k27}yo{\k16}ko{\k22}se {\k22}ho{\k11}ra {\k11}i{\k11}ma {\k11}su{\k66}gu {\k16}ni
+Dialogue: 1,0:03:16.91,0:03:20.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Cho{\k22}u{\k22}da{\k166}i
+Dialogue: 1,0:03:17.14,0:03:20.52,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Cho{\k22}u{\k177}da{\k16}i
+Dialogue: 1,0:03:19.36,0:03:22.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Na {\k22}na {\k22}na {\k22}na {\k11}na {\k11}na {\k11}na {\k11}na {\k33}na
+Dialogue: 1,0:03:19.58,0:03:22.30,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Na {\k22}na {\k22}na {\k11}na {\k11}na {\k11}na {\k11}na {\k44}na {\k16}na
+Dialogue: 1,0:03:21.14,0:03:23.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Na {\k11}na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k11}na
+Dialogue: 1,0:03:21.36,0:03:23.97,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k5}na
+Dialogue: 1,0:03:22.91,0:03:25.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Na {\k11}na {\k11}na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k33}na
+Dialogue: 1,0:03:23.02,0:03:25.86,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Na {\k11}na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k44}na {\k16}na
+Dialogue: 1,0:03:24.69,0:03:27.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Na {\k11}na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k11}na
+Dialogue: 1,0:03:24.91,0:03:27.30,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k5}na
+Dialogue: 1,0:03:26.25,0:03:29.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k11}na {\k11}na {\k11}na {\k11}na {\k33}na
+Dialogue: 1,0:03:26.36,0:03:29.41,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Na {\k22}na {\k22}na {\k22}na {\k22}na {\k11}na {\k11}na {\k11}na {\k11}na {\k44}na {\k16}na
+Dialogue: 1,0:03:28.25,0:03:31.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Na {\k11}na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k72}na
+Dialogue: 1,0:03:28.47,0:03:32.30,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Na {\k11}na {\k22}na {\k22}na {\k22}na {\k22}na {\k22}na {\k133}na {\k16}na
+Dialogue: 1,0:03:31.13,0:03:32.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Na
+Dialogue: 1,0:03:31.36,0:03:32.74,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Na {\k27}na

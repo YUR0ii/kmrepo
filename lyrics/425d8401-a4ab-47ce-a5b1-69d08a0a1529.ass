@@ -1,0 +1,108 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: See You
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:03.68,0:00:08.17,Default,,0,0,0,karaoke,{\k33}These {\k41}notes {\k37}are {\k41}marked {\k22}re{\k37}turn {\k15}to{\k37}~ {\k30}send{\k30}~{\k112}er
+Comment: 1,0:00:08.22,0:00:12.57,Default,,0,0,0,karaoke,{\k41}I’ll {\k37}save {\k33}this {\k26}let{\k33}ter {\k37}for {\k15}my{\k56}~{\k15}~{\k33}~{\k37}self{\k56}~
+Comment: 1,0:00:12.81,0:00:15.35,Default,,0,0,0,karaoke,{\k37}I {\k41}wish {\k33}you {\k26}on{\k30}ly {\k15}knew{\k60}~
+Comment: 1,0:00:15.37,0:00:18.77,Default,,0,0,0,karaoke,{\k41}Good {\k22}it {\k37}is {\k33}to {\k15}see{\k37}~ {\k142}you
+Comment: 1,0:00:19.73,0:00:21.67,Default,,0,0,0,karaoke,{\k11}See{\k37}~ {\k135}you
+Comment: 1,0:00:22.58,0:00:26.33,Default,,0,0,0,karaoke,{\k15}See{\k33}~ {\k101}you{\k150}~{\k63}~
+Comment: 1,0:00:26.57,0:00:27.95,Default,,0,0,0,karaoke,{\k11}Oh{\k26}~{\k90}~
+Comment: 1,0:00:27.96,0:00:30.58,Default,,0,0,0,karaoke,{\k15}Oh{\k26}~{\k45}~{\k22}~ {\k33}oh {\k37}oh {\k71}oh
+Comment: 1,0:00:30.82,0:00:32.19,Default,,0,0,0,karaoke,{\k15}Oh{\k26}~{\k86}~
+Comment: 1,0:00:32.21,0:00:34.75,Default,,0,0,0,karaoke,{\k15}Oh{\k26}~{\k45}~ {\k22}oh {\k33}oh {\k33}oh {\k67}oh
+Comment: 1,0:00:35.89,0:00:39.94,Default,,0,0,0,karaoke,{\k37}These {\k33}steps {\k37}I {\k33}take {\k26}don’t {\k33}get {\k11}me{\k37}~ {\k26}a{\k30}ny{\k86}where
+Comment: 1,0:00:40.21,0:00:44.26,Default,,0,0,0,karaoke,{\k33}I’m {\k26}get{\k30}ting {\k48}fur{\k22}ther {\k37}from {\k7}my{\k56}~{\k11}~{\k30}~{\k33}self{\k56}~
+Comment: 1,0:00:44.46,0:00:46.93,Default,,0,0,0,karaoke,{\k37}One {\k30}thing {\k37}is {\k26}al{\k33}ways {\k11}true{\k60}~
+Comment: 1,0:00:46.94,0:00:50.05,Default,,0,0,0,karaoke,{\k33}Good {\k22}it {\k33}is {\k33}to {\k15}see{\k37}~ {\k124}you
+Comment: 1,0:00:51.00,0:00:52.87,Default,,0,0,0,karaoke,{\k15}See{\k37}~ {\k124}you
+Comment: 1,0:00:53.86,0:00:57.53,Default,,0,0,0,karaoke,{\k11}See{\k33}~ {\k101}you{\k142}~{\k67}~
+Comment: 1,0:00:57.73,0:00:59.07,Default,,0,0,0,karaoke,{\k7}Oh{\k26}~{\k90}~
+Comment: 1,0:00:59.12,0:01:01.67,Default,,0,0,0,karaoke,{\k15}Oh{\k30}~{\k37}~{\k22}~ {\k37}oh {\k33}oh {\k67}oh
+Comment: 1,0:01:01.91,0:01:03.32,Default,,0,0,0,karaoke,{\k15}Oh{\k26}~{\k90}~
+Comment: 1,0:01:03.33,0:01:05.80,Default,,0,0,0,karaoke,{\k15}Oh{\k22}~{\k45}~{\k22}~ {\k33}oh {\k33}oh {\k63}oh
+Comment: 1,0:01:06.94,0:01:09.45,Default,,0,0,0,karaoke,{\k37}I’m {\k33}done {\k33}re{\k22}sent{\k33}ing {\k78}you
+Comment: 1,0:01:09.76,0:01:14.56,Default,,0,0,0,karaoke,{\k37}You {\k33}re{\k37}pre{\k33}sent{\k33}ed {\k37}me {\k11}so{\k56}~{\k26}~ {\k37}well{\k124}~
+Comment: 1,0:01:15.51,0:01:18.09,Default,,0,0,0,karaoke,{\k37}And {\k30}this {\k37}I {\k22}pro{\k33}mise {\k11}you{\k75}~
+Comment: 1,0:01:18.37,0:01:20.95,Default,,0,0,0,karaoke,{\k37}How {\k33}could {\k37}I {\k37}end {\k33}up {\k37}in {\k30}the
+Comment: 1,0:01:20.93,0:01:24.11,Default,,0,0,0,karaoke,{\k11}Hands{\k63}~ {\k78}of {\k11}some{\k63}~{\k78}one
+Comment: 1,0:01:24.16,0:01:26.25,Default,,0,0,0,karaoke,{\k45}Else{\k41}~{\k112}~?
+Comment: 1,0:01:27.51,0:01:31.74,Default,,0,0,0,karaoke,{\k33}These {\k37}notes {\k33}are {\k37}marked {\k22}re{\k37}turn {\k11}to{\k37}~ {\k26}send{\k30}~{\k105}er
+Comment: 1,0:01:31.79,0:01:35.84,Default,,0,0,0,karaoke,{\k37}I’ll {\k33}save {\k37}this {\k22}let{\k30}ter {\k37}for {\k15}my{\k52}~{\k15}~{\k26}~{\k30}self{\k56}~
+Comment: 1,0:01:36.04,0:01:38.47,Default,,0,0,0,karaoke,{\k33}I {\k37}wish {\k30}you {\k22}on{\k37}ly {\k11}knew{\k60}~
+Comment: 1,0:01:38.48,0:01:41.70,Default,,0,0,0,karaoke,{\k37}Good {\k22}it {\k37}is {\k33}to {\k11}see{\k37}~ {\k131}you
+Comment: 1,0:01:42.58,0:01:44.52,Default,,0,0,0,karaoke,{\k15}See{\k37}~ {\k131}you
+Comment: 1,0:01:45.36,0:01:47.23,Default,,0,0,0,karaoke,{\k18}See{\k33}~ {\k124}you
+Comment: 1,0:01:48.22,0:01:50.09,Default,,0,0,0,karaoke,{\k11}See{\k41}~ {\k124}you
+Comment: 1,0:01:51.04,0:01:52.87,Default,,0,0,0,karaoke,{\k11}See{\k37}~ {\k124}you
+Comment: 1,0:01:53.86,0:01:55.61,Default,,0,0,0,karaoke,{\k11}See{\k37}~ {\k116}you
+Comment: 1,0:01:56.68,0:01:58.32,Default,,0,0,0,karaoke,{\k7}See{\k37}~ {\k109}you
+Comment: 1,0:01:59.46,0:02:03.05,Default,,0,0,0,karaoke,{\k15}See{\k33}~ {\k105}you{\k139}~{\k56}~
+Comment: 1,0:02:03.29,0:02:04.67,Default,,0,0,0,karaoke,{\k15}Oh{\k22}~{\k90}~
+Comment: 1,0:02:04.72,0:02:07.34,Default,,0,0,0,karaoke,{\k15}Oh{\k26}~{\k45}~{\k22}~ {\k37}oh {\k33}oh {\k71}oh
+Comment: 1,0:02:07.54,0:02:08.92,Default,,0,0,0,karaoke,{\k15}Oh{\k26}~{\k86}~
+Comment: 1,0:02:08.97,0:02:11.55,Default,,0,0,0,karaoke,{\k15}Oh{\k30}~{\k37}~{\k18}~ {\k37}oh {\k33}oh {\k75}oh
+Comment: 1,0:02:11.75,0:02:13.13,Default,,0,0,0,karaoke,{\k15}Oh{\k26}~{\k86}~
+Comment: 1,0:02:13.14,0:02:15.69,Default,,0,0,0,karaoke,{\k18}Oh{\k22}~{\k45}~ {\k22}oh {\k33}oh {\k33}oh {\k67}oh
+Comment: 1,0:02:15.92,0:02:17.11,Default,,0,0,0,karaoke,{\k15}Oh{\k33}~{\k60}~
+Comment: 1,0:02:17.35,0:02:19.26,Default,,0,0,0,karaoke,{\k15}Oh{\k18}~{\k48}~{\k22}~ {\k33}oh {\k41}oh
+Comment: 1,0:02:19.27,0:02:21.14,Default,,0,0,0,karaoke,{\k63}Oh{\k30}~{\k82}~
+Dialogue: 1,0:00:02.78,0:00:08.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}These {\k41}notes {\k37}are {\k41}marked {\k22}re{\k37}turn {\k15}to{\k37}~ {\k30}send{\k30}~{\k112}er
+Dialogue: 1,0:00:07.32,0:00:12.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’ll {\k37}save {\k33}this {\k26}let{\k33}ter {\k37}for {\k15}my{\k56}~{\k15}~{\k33}~{\k37}self{\k56}~
+Dialogue: 1,0:00:11.91,0:00:15.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k41}wish {\k33}you {\k26}on{\k30}ly {\k15}knew{\k60}~
+Dialogue: 1,0:00:14.47,0:00:18.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Good {\k22}it {\k37}is {\k33}to {\k15}see{\k37}~ {\k142}you
+Dialogue: 1,0:00:18.83,0:00:21.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}See{\k37}~ {\k135}you
+Dialogue: 1,0:00:21.68,0:00:26.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}See{\k33}~ {\k101}you{\k150}~{\k63}~
+Dialogue: 1,0:00:25.67,0:00:27.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Oh{\k26}~{\k90}~
+Dialogue: 1,0:00:27.06,0:00:30.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k26}~{\k45}~{\k22}~ {\k33}oh {\k37}oh {\k71}oh
+Dialogue: 1,0:00:29.92,0:00:32.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k26}~{\k86}~
+Dialogue: 1,0:00:31.31,0:00:34.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k26}~{\k45}~ {\k22}oh {\k33}oh {\k33}oh {\k67}oh
+Dialogue: 1,0:00:34.99,0:00:39.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}These {\k33}steps {\k37}I {\k33}take {\k26}don’t {\k33}get {\k11}me{\k37}~ {\k26}a{\k30}ny{\k86}where
+Dialogue: 1,0:00:39.31,0:00:44.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’m {\k26}get{\k30}ting {\k48}fur{\k22}ther {\k37}from {\k7}my{\k56}~{\k11}~{\k30}~{\k33}self{\k56}~
+Dialogue: 1,0:00:43.56,0:00:46.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}One {\k30}thing {\k37}is {\k26}al{\k33}ways {\k11}true{\k60}~
+Dialogue: 1,0:00:46.04,0:00:50.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Good {\k22}it {\k33}is {\k33}to {\k15}see{\k37}~ {\k124}you
+Dialogue: 1,0:00:50.10,0:00:52.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}See{\k37}~ {\k124}you
+Dialogue: 1,0:00:52.96,0:00:57.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}See{\k33}~ {\k101}you{\k142}~{\k67}~
+Dialogue: 1,0:00:56.83,0:00:59.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Oh{\k26}~{\k90}~
+Dialogue: 1,0:00:58.22,0:01:01.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k30}~{\k37}~{\k22}~ {\k37}oh {\k33}oh {\k67}oh
+Dialogue: 1,0:01:01.01,0:01:03.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k26}~{\k90}~
+Dialogue: 1,0:01:02.43,0:01:05.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k22}~{\k45}~{\k22}~ {\k33}oh {\k33}oh {\k63}oh
+Dialogue: 1,0:01:06.04,0:01:09.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I’m {\k33}done {\k33}re{\k22}sent{\k33}ing {\k78}you
+Dialogue: 1,0:01:08.86,0:01:14.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}You {\k33}re{\k37}pre{\k33}sent{\k33}ed {\k37}me {\k11}so{\k56}~{\k26}~ {\k37}well{\k124}~
+Dialogue: 1,0:01:14.61,0:01:18.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k30}this {\k37}I {\k22}pro{\k33}mise {\k11}you{\k75}~
+Dialogue: 1,0:01:17.47,0:01:20.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}How {\k33}could {\k37}I {\k37}end {\k33}up {\k37}in {\k30}the
+Dialogue: 1,0:01:20.03,0:01:24.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Hands{\k63}~ {\k78}of {\k11}some{\k63}~{\k78}one
+Dialogue: 1,0:01:23.26,0:01:26.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Else{\k41}~{\k112}~?
+Dialogue: 1,0:01:26.61,0:01:31.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}These {\k37}notes {\k33}are {\k37}marked {\k22}re{\k37}turn {\k11}to{\k37}~ {\k26}send{\k30}~{\k105}er
+Dialogue: 1,0:01:30.89,0:01:35.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I’ll {\k33}save {\k37}this {\k22}let{\k30}ter {\k37}for {\k15}my{\k52}~{\k15}~{\k26}~{\k30}self{\k56}~
+Dialogue: 1,0:01:35.14,0:01:38.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k37}wish {\k30}you {\k22}on{\k37}ly {\k11}knew{\k60}~
+Dialogue: 1,0:01:37.58,0:01:41.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Good {\k22}it {\k37}is {\k33}to {\k11}see{\k37}~ {\k131}you
+Dialogue: 1,0:01:41.68,0:01:44.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}See{\k37}~ {\k131}you
+Dialogue: 1,0:01:44.46,0:01:47.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}See{\k33}~ {\k124}you
+Dialogue: 1,0:01:47.32,0:01:50.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}See{\k41}~ {\k124}you
+Dialogue: 1,0:01:50.14,0:01:52.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}See{\k37}~ {\k124}you
+Dialogue: 1,0:01:52.96,0:01:55.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}See{\k37}~ {\k116}you
+Dialogue: 1,0:01:55.78,0:01:58.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}See{\k37}~ {\k109}you
+Dialogue: 1,0:01:58.56,0:02:03.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}See{\k33}~ {\k105}you{\k139}~{\k56}~
+Dialogue: 1,0:02:02.39,0:02:04.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k22}~{\k90}~
+Dialogue: 1,0:02:03.82,0:02:07.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k26}~{\k45}~{\k22}~ {\k37}oh {\k33}oh {\k71}oh
+Dialogue: 1,0:02:06.64,0:02:08.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k26}~{\k86}~
+Dialogue: 1,0:02:08.07,0:02:11.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k30}~{\k37}~{\k18}~ {\k37}oh {\k33}oh {\k75}oh
+Dialogue: 1,0:02:10.85,0:02:13.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k26}~{\k86}~
+Dialogue: 1,0:02:12.24,0:02:15.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Oh{\k22}~{\k45}~ {\k22}oh {\k33}oh {\k33}oh {\k67}oh
+Dialogue: 1,0:02:15.02,0:02:17.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k33}~{\k60}~
+Dialogue: 1,0:02:16.45,0:02:19.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k18}~{\k48}~{\k22}~ {\k33}oh {\k41}oh
+Dialogue: 1,0:02:18.37,0:02:21.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Oh{\k30}~{\k82}~

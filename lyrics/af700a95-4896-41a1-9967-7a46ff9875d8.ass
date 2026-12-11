@@ -1,0 +1,122 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Mama
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:35.50,0:00:40.09,Default,,0,0,0,karaoke,{\k115}I {\k28}can’t {\k115}see {\k28}you, {\k43}ma{\k115}ma
+Comment: 1,0:00:40.71,0:00:45.60,Default,,0,0,0,karaoke,{\k57}But {\k28}I{\k28}~{\k57}~ {\k28}can {\k86}hard{\k28}ly {\k159}wait
+Comment: 1,0:00:46.80,0:00:48.06,Default,,0,0,0,karaoke,{\k14}And {\k21}to {\k79}touch
+Comment: 1,0:00:48.18,0:00:49.58,Default,,0,0,0,karaoke,{\k21}And {\k21}to {\k86}feel
+Comment: 1,0:00:49.70,0:00:51.90,Default,,0,0,0,karaoke,{\k36}You, {\k43}ma{\k130}ma
+Comment: 1,0:00:52.31,0:00:57.26,Default,,0,0,0,karaoke,{\k14}Oh {\k57}I {\k21}ju{\k21}~{\k57}~st {\k36}can’t {\k79}keep {\k36}a{\k159}way
+Comment: 1,0:00:58.47,0:00:59.80,Default,,0,0,0,karaoke,{\k21}In {\k14}the {\k86}heat
+Comment: 1,0:00:59.92,0:01:01.25,Default,,0,0,0,karaoke,{\k21}And {\k14}the {\k86}steam
+Comment: 1,0:01:01.29,0:01:03.28,Default,,0,0,0,karaoke,{\k14}Of {\k14}the {\k36}ci{\k123}ty
+Comment: 1,0:01:03.47,0:01:08.57,Default,,0,0,0,karaoke,{\k28}Oh{\k14}~{\k14}~ {\k14}it’s {\k14}got {\k21}me {\k21}run{\k72}ning {\k21}and {\k28}I {\k72}just {\k43}can’t {\k130}brake
+Comment: 1,0:01:09.99,0:01:15.23,Default,,0,0,0,karaoke,{\k36}So {\k108}say {\k36}you’ll {\k72}help {\k28}me, {\k50}ma{\k50}~{\k36}ma{\k94}~
+Comment: 1,0:01:15.64,0:01:18.93,Default,,0,0,0,karaoke,{\k28}’Cause {\k57}it’s {\k28}get{\k28}ting {\k28}so {\k36}ha{\k108}~rd
+Comment: 1,0:01:19.12,0:01:24.44,Default,,0,0,0,karaoke,{\k28}Oh{\k492}~
+Comment: 1,0:01:24.63,0:01:29.58,Default,,0,0,0,karaoke,{\k28}Now {\k115}I {\k28}can’t {\k115}keep {\k28}you, {\k43}ma{\k123}ma
+Comment: 1,0:01:30.06,0:01:34.94,Default,,0,0,0,karaoke,{\k28}But {\k36}I {\k36}kno{\k79}~w {\k43}you’re {\k65}al{\k36}ways {\k152}there
+Comment: 1,0:01:36.22,0:01:41.39,Default,,0,0,0,karaoke,{\k36}You {\k28}lis{\k86}ten, {\k36}you {\k101}teach {\k36}me, {\k43}ma{\k137}ma
+Comment: 1,0:01:41.58,0:01:46.54,Default,,0,0,0,karaoke,{\k28}And {\k43}I {\k28}kno{\k36}~{\k36}~w {\k43}in{\k72}side {\k36}you {\k159}care
+Comment: 1,0:01:47.67,0:01:52.62,Default,,0,0,0,karaoke,{\k36}So {\k28}get {\k79}down, {\k36}down {\k108}here {\k28}be{\k43}side {\k123}me
+Comment: 1,0:01:52.81,0:01:57.91,Default,,0,0,0,karaoke,{\k21}Oh{\k21}~{\k28}~{\k43}~{\k43}you{\k65}~ {\k36}ain’t {\k21}go{\k43}ing {\k36}no{\k137}where
+Comment: 1,0:01:59.41,0:02:04.58,Default,,0,0,0,karaoke,{\k36}No {\k108}I {\k43}won’t {\k65}hurt {\k36}you, {\k36}ma{\k57}~{\k28}ma{\k94}~
+Comment: 1,0:02:05.06,0:02:08.35,Default,,0,0,0,karaoke,{\k21}But {\k43}it’s {\k21}get{\k28}ting {\k36}so {\k21}ha{\k144}~rd
+Comment: 1,0:02:08.54,0:02:14.36,Default,,0,0,0,karaoke,{\k36}Oh{\k536}~
+Comment: 1,0:02:14.55,0:02:16.46,Default,,0,0,0,karaoke,{\k28}Ha {\k50}ha {\k101}ha,
+Comment: 1,0:02:17.52,0:02:19.07,Default,,0,0,0,karaoke,{\k28}Ha {\k43}ha {\k72}ha
+Comment: 1,0:02:19.12,0:02:20.31,Default,,0,0,0,karaoke,{\k108}Awh
+Comment: 1,0:02:20.35,0:02:22.12,Default,,0,0,0,karaoke,{\k21}Ha {\k43}ha {\k101}ha,
+Comment: 1,0:02:23.25,0:02:24.87,Default,,0,0,0,karaoke,{\k28}Ha {\k36}ha {\k86}ha
+Comment: 1,0:02:24.99,0:02:27.84,Default,,0,0,0,karaoke,{\k275}Awh
+Comment: 1,0:02:42.45,0:02:48.64,Default,,0,0,0,karaoke,{\k36}Can’t {\k43}you {\k72}see{\k72}~{\k72}~{\k36}~ {\k43}me{\k65}~{\k108}~ {\k57}here
+Comment: 1,0:02:48.68,0:02:58.28,Default,,0,0,0,karaoke,{\k72}Ma{\k108}ma, {\k43}ma{\k28}ma{\k72}~,{\k43}ma{\k101}ma, {\k57}ma{\k28}ma{\k21}~{\k43}~, {\k173}plea{\k152}~se
+Comment: 1,0:02:59.26,0:03:02.19,Default,,0,0,0,karaoke,{\k36}Can’t {\k36}you {\k28}feel {\k28}my {\k152}heart
+Comment: 1,0:03:05.06,0:03:07.99,Default,,0,0,0,karaoke,{\k36}Can’t {\k28}you {\k36}feel {\k28}my {\k152}heart
+Comment: 1,0:03:10.78,0:03:14.36,Default,,0,0,0,karaoke,{\k36}Can’t {\k28}you {\k36}feel {\k36}my {\k210}heart
+Comment: 1,0:03:14.48,0:03:16.17,Default,,0,0,0,karaoke,{\k21}Oh{\k14}~{\k123}~
+Comment: 1,0:03:16.36,0:03:17.91,Default,,0,0,0,karaoke,{\k21}Now {\k21}lis{\k14}ten {\k21}to {\k65}me
+Comment: 1,0:03:17.96,0:03:22.19,Default,,0,0,0,karaoke,{\k43}Ma{\k108}ma, {\k36}ma{\k108}ma, {\k36}ma{\k43}ma{\k36}~
+Comment: 1,0:03:22.23,0:03:26.17,Default,,0,0,0,karaoke,{\k21}You’re {\k21}ta{\k14}king {\k14}a{\k36}way {\k21}my {\k36}last {\k36}cha{\k28}~{\k36}~{\k115}~nce
+Comment: 1,0:03:26.36,0:03:28.42,Default,,0,0,0,karaoke,{\k43}Don’t {\k21}take {\k14}it {\k14}a{\k101}way
+Comment: 1,0:03:28.54,0:03:31.25,Default,,0,0,0,karaoke,{\k21}Can’t {\k21}you {\k28}feel {\k43}my {\k144}heart?
+Comment: 1,0:03:31.44,0:03:33.28,Default,,0,0,0,karaoke,{\k21}Ha {\k43}ha {\k108}ha,
+Comment: 1,0:03:34.34,0:03:35.88,Default,,0,0,0,karaoke,{\k36}Ha {\k36}ha {\k72}ha
+Comment: 1,0:03:35.93,0:03:38.78,Default,,0,0,0,karaoke,{\k275}Awh
+Comment: 1,0:03:46.65,0:03:52.04,Default,,0,0,0,karaoke,{\k43}Now {\k101}I {\k43}can’t {\k101}see {\k36}you, {\k36}ma{\k166}ma
+Comment: 1,0:03:52.16,0:03:56.97,Default,,0,0,0,karaoke,{\k28}But {\k36}I {\k36}kno{\k28}~{\k50}~w {\k36}you’re {\k72}al{\k28}ways {\k36}the{\k115}~re
+Comment: 1,0:03:58.32,0:04:03.64,Default,,0,0,0,karaoke,{\k36}You {\k101}taunt, {\k43}you {\k108}tease {\k36}me, {\k36}ma{\k159}ma
+Comment: 1,0:04:03.83,0:04:09.00,Default,,0,0,0,karaoke,{\k21}But {\k43}I {\k21}ne{\k14}ver, {\k21}ne{\k14}ver, {\k21}ne{\k94}ver {\k28}can {\k43}keep {\k28}a{\k152}way
+Comment: 1,0:04:09.92,0:04:14.87,Default,,0,0,0,karaoke,{\k14}It’s {\k21}the {\k94}heat {\k28}and {\k28}the {\k86}steam {\k21}of {\k28}the {\k28}ci{\k130}ty
+Comment: 1,0:04:14.99,0:04:20.38,Default,,0,0,0,karaoke,{\k36}Oh{\k28}~ {\k21}got {\k21}me {\k21}run{\k36}ni{\k43}~ng {\k21}and {\k21}I {\k72}just {\k43}can’t {\k36}bra{\k123}~ke
+Comment: 1,0:04:21.51,0:04:26.75,Default,,0,0,0,karaoke,{\k28}So {\k115}stay, {\k36}don’t {\k65}leave {\k28}me, {\k144}ma{\k94}ma
+Comment: 1,0:04:27.16,0:04:30.16,Default,,0,0,0,karaoke,{\k28}’Cause {\k43}it’s {\k21}get{\k28}ting {\k36}so {\k28}ha{\k101}~rd
+Comment: 1,0:04:30.57,0:04:35.74,Default,,0,0,0,karaoke,{\k36}Oh{\k471}~
+Comment: 1,0:04:35.93,0:04:38.71,Default,,0,0,0,karaoke,{\k28}Don’t {\k239}go
+Comment: 1,0:04:41.07,0:04:42.55,Default,,0,0,0,karaoke,{\k21}No {\k50}no, {\k21}don’t {\k43}go
+Dialogue: 1,0:00:34.60,0:00:40.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k115}I {\k28}can’t {\k115}see {\k28}you, {\k43}ma{\k115}ma
+Dialogue: 1,0:00:39.81,0:00:45.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}But {\k28}I{\k28}~{\k57}~ {\k28}can {\k86}hard{\k28}ly {\k159}wait
+Dialogue: 1,0:00:45.90,0:00:48.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k21}to {\k79}touch
+Dialogue: 1,0:00:47.28,0:00:49.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}to {\k86}feel
+Dialogue: 1,0:00:48.80,0:00:51.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You, {\k43}ma{\k130}ma
+Dialogue: 1,0:00:51.41,0:00:57.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Oh {\k57}I {\k21}ju{\k21}~{\k57}~st {\k36}can’t {\k79}keep {\k36}a{\k159}way
+Dialogue: 1,0:00:57.57,0:00:59.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}In {\k14}the {\k86}heat
+Dialogue: 1,0:00:59.02,0:01:01.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k14}the {\k86}steam
+Dialogue: 1,0:01:00.39,0:01:03.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Of {\k14}the {\k36}ci{\k123}ty
+Dialogue: 1,0:01:02.57,0:01:08.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Oh{\k14}~{\k14}~ {\k14}it’s {\k14}got {\k21}me {\k21}run{\k72}ning {\k21}and {\k28}I {\k72}just {\k43}can’t {\k130}brake
+Dialogue: 1,0:01:09.09,0:01:15.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}So {\k108}say {\k36}you’ll {\k72}help {\k28}me, {\k50}ma{\k50}~{\k36}ma{\k94}~
+Dialogue: 1,0:01:14.74,0:01:18.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}’Cause {\k57}it’s {\k28}get{\k28}ting {\k28}so {\k36}ha{\k108}~rd
+Dialogue: 1,0:01:18.22,0:01:24.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Oh{\k492}~
+Dialogue: 1,0:01:23.73,0:01:29.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Now {\k115}I {\k28}can’t {\k115}keep {\k28}you, {\k43}ma{\k123}ma
+Dialogue: 1,0:01:29.16,0:01:34.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}But {\k36}I {\k36}kno{\k79}~w {\k43}you’re {\k65}al{\k36}ways {\k152}there
+Dialogue: 1,0:01:35.32,0:01:41.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You {\k28}lis{\k86}ten, {\k36}you {\k101}teach {\k36}me, {\k43}ma{\k137}ma
+Dialogue: 1,0:01:40.68,0:01:46.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k43}I {\k28}kno{\k36}~{\k36}~w {\k43}in{\k72}side {\k36}you {\k159}care
+Dialogue: 1,0:01:46.77,0:01:52.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}So {\k28}get {\k79}down, {\k36}down {\k108}here {\k28}be{\k43}side {\k123}me
+Dialogue: 1,0:01:51.91,0:01:57.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh{\k21}~{\k28}~{\k43}~{\k43}you{\k65}~ {\k36}ain’t {\k21}go{\k43}ing {\k36}no{\k137}where
+Dialogue: 1,0:01:58.51,0:02:04.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}No {\k108}I {\k43}won’t {\k65}hurt {\k36}you, {\k36}ma{\k57}~{\k28}ma{\k94}~
+Dialogue: 1,0:02:04.16,0:02:08.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k43}it’s {\k21}get{\k28}ting {\k36}so {\k21}ha{\k144}~rd
+Dialogue: 1,0:02:07.64,0:02:14.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Oh{\k536}~
+Dialogue: 1,0:02:13.65,0:02:16.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ha {\k50}ha {\k101}ha,
+Dialogue: 1,0:02:16.62,0:02:19.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ha {\k43}ha {\k72}ha
+Dialogue: 1,0:02:18.22,0:02:20.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k108}Awh
+Dialogue: 1,0:02:19.45,0:02:22.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ha {\k43}ha {\k101}ha,
+Dialogue: 1,0:02:22.35,0:02:24.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ha {\k36}ha {\k86}ha
+Dialogue: 1,0:02:24.09,0:02:27.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k275}Awh
+Dialogue: 1,0:02:41.55,0:02:48.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Can’t {\k43}you {\k72}see{\k72}~{\k72}~{\k36}~ {\k43}me{\k65}~{\k108}~ {\k57}here
+Dialogue: 1,0:02:47.78,0:02:58.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Ma{\k108}ma, {\k43}ma{\k28}ma{\k72}~,{\k43}ma{\k101}ma, {\k57}ma{\k28}ma{\k21}~{\k43}~, {\k173}plea{\k152}~se
+Dialogue: 1,0:02:58.36,0:03:02.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Can’t {\k36}you {\k28}feel {\k28}my {\k152}heart
+Dialogue: 1,0:03:04.16,0:03:07.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Can’t {\k28}you {\k36}feel {\k28}my {\k152}heart
+Dialogue: 1,0:03:09.88,0:03:14.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Can’t {\k28}you {\k36}feel {\k36}my {\k210}heart
+Dialogue: 1,0:03:13.58,0:03:16.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh{\k14}~{\k123}~
+Dialogue: 1,0:03:15.46,0:03:17.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Now {\k21}lis{\k14}ten {\k21}to {\k65}me
+Dialogue: 1,0:03:17.06,0:03:22.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Ma{\k108}ma, {\k36}ma{\k108}ma, {\k36}ma{\k43}ma{\k36}~
+Dialogue: 1,0:03:21.33,0:03:26.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You’re {\k21}ta{\k14}king {\k14}a{\k36}way {\k21}my {\k36}last {\k36}cha{\k28}~{\k36}~{\k115}~nce
+Dialogue: 1,0:03:25.46,0:03:28.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Don’t {\k21}take {\k14}it {\k14}a{\k101}way
+Dialogue: 1,0:03:27.64,0:03:31.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Can’t {\k21}you {\k28}feel {\k43}my {\k144}heart?
+Dialogue: 1,0:03:30.54,0:03:33.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ha {\k43}ha {\k108}ha,
+Dialogue: 1,0:03:33.44,0:03:35.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Ha {\k36}ha {\k72}ha
+Dialogue: 1,0:03:35.03,0:03:38.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k275}Awh
+Dialogue: 1,0:03:45.75,0:03:52.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Now {\k101}I {\k43}can’t {\k101}see {\k36}you, {\k36}ma{\k166}ma
+Dialogue: 1,0:03:51.26,0:03:56.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}But {\k36}I {\k36}kno{\k28}~{\k50}~w {\k36}you’re {\k72}al{\k28}ways {\k36}the{\k115}~re
+Dialogue: 1,0:03:57.42,0:04:03.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You {\k101}taunt, {\k43}you {\k108}tease {\k36}me, {\k36}ma{\k159}ma
+Dialogue: 1,0:04:02.93,0:04:09.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k43}I {\k21}ne{\k14}ver, {\k21}ne{\k14}ver, {\k21}ne{\k94}ver {\k28}can {\k43}keep {\k28}a{\k152}way
+Dialogue: 1,0:04:09.02,0:04:14.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}It’s {\k21}the {\k94}heat {\k28}and {\k28}the {\k86}steam {\k21}of {\k28}the {\k28}ci{\k130}ty
+Dialogue: 1,0:04:14.09,0:04:20.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Oh{\k28}~ {\k21}got {\k21}me {\k21}run{\k36}ni{\k43}~ng {\k21}and {\k21}I {\k72}just {\k43}can’t {\k36}bra{\k123}~ke
+Dialogue: 1,0:04:20.61,0:04:26.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}So {\k115}stay, {\k36}don’t {\k65}leave {\k28}me, {\k144}ma{\k94}ma
+Dialogue: 1,0:04:26.26,0:04:30.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}’Cause {\k43}it’s {\k21}get{\k28}ting {\k36}so {\k28}ha{\k101}~rd
+Dialogue: 1,0:04:29.67,0:04:35.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Oh{\k471}~
+Dialogue: 1,0:04:35.03,0:04:38.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Don’t {\k239}go
+Dialogue: 1,0:04:40.17,0:04:42.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}No {\k50}no, {\k21}don’t {\k43}go

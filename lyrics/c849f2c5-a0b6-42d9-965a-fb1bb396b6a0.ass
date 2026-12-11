@@ -1,0 +1,124 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Casey Jones
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:06.60,0:00:11.20,Default,,0,0,0,karaoke,{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k150}train, {\k30}high {\k35}on {\k30}cocaine{\k25}~{\k85}~
+Comment: 1,0:00:11.55,0:00:16.45,Default,,0,0,0,karaoke,{\k15}Casey{\k20}~{\k30}~ {\k20}Jones{\k20}~ {\k25}you {\k10}better{\k20}~{\k85}~, {\k35}watch {\k20}your{\k55}~ {\k15}speed{\k15}~{\k95}~
+Comment: 1,0:00:16.55,0:00:21.00,Default,,0,0,0,karaoke,{\k25}Trouble{\k30}~ {\k30}ahead{\k150}~, {\k30}trouble{\k35}~ {\k20}behind{\k15}~{\k100}~
+Comment: 1,0:00:21.35,0:00:27.65,Default,,0,0,0,karaoke,{\k30}And {\k30}you {\k10}know{\k20}~ {\k30}that {\k15}notion{\k15}~{\k85}~ {\k10}just{\k30}~ {\k50}crossed {\k15}my{\k25}~ {\k20}mind{\k10}~{\k10}~{\k215}~
+Comment: 1,0:00:31.10,0:00:33.55,Default,,0,0,0,karaoke,{\k15}This{\k25}~ {\k30}old{\k20}~{\k35}~ {\k15}engine{\k30}~{\k65}~
+Comment: 1,0:00:33.55,0:00:35.85,Default,,0,0,0,karaoke,{\k20}Makes{\k25}~ {\k25}it {\k35}on {\k30}time{\k85}~
+Comment: 1,0:00:35.85,0:00:37.80,Default,,0,0,0,karaoke,{\k55}Leaves {\k30}Central{\k30}~ {\k15}Station{\k25}~{\k30}~
+Comment: 1,0:00:37.80,0:00:40.75,Default,,0,0,0,karaoke,{\k10}About{\k25}~ {\k30}a {\k30}quarter{\k30}~ {\k10}to{\k30}~ {\k15}nine{\k15}~{\k90}~
+Comment: 1,0:00:40.85,0:00:43.00,Default,,0,0,0,karaoke,{\k10}Hits{\k30}~ {\k25}river{\k35}~ {\k35}junction{\k70}~
+Comment: 1,0:00:43.05,0:00:44.95,Default,,0,0,0,karaoke,{\k30}At {\k30}seventeen{\k15}~{\k50}~ {\k20}to{\k35}~
+Comment: 1,0:00:44.95,0:00:47.50,Default,,0,0,0,karaoke,{\k20}At {\k30}a {\k25}quarter{\k30}~{\k30}~ {\k35}to {\k30}ten{\k45}~
+Comment: 1,0:00:47.50,0:00:50.40,Default,,0,0,0,karaoke,{\k10}You {\k15}know{\k25}~ {\k30}it’s {\k30}traveling{\k30}~ {\k15}again{\k20}~{\k20}~{\k85}~
+Comment: 1,0:00:50.65,0:00:55.05,Default,,0,0,0,karaoke,{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k145}train, {\k35}high {\k30}on {\k15}cocaine{\k15}~{\k95}~
+Comment: 1,0:00:55.45,0:01:00.20,Default,,0,0,0,karaoke,{\k10}Casey{\k25}~{\k30}~ {\k10}Jones{\k25}~ {\k25}you {\k20}better{\k15}~{\k85}~ {\k35}watch {\k15}your{\k55}~ {\k15}speed{\k20}~{\k80}~
+Comment: 1,0:01:00.30,0:01:05.10,Default,,0,0,0,karaoke,{\k35}Trouble{\k30}~ {\k30}ahead{\k150}~, {\k30}trouble{\k35}~ {\k10}behind{\k20}~{\k130}~
+Comment: 1,0:01:05.20,0:01:11.75,Default,,0,0,0,karaoke,{\k30}And {\k30}you {\k10}know{\k25}~ {\k30}that {\k10}notion{\k20}~{\k80}~ {\k10}just{\k30}~ {\k50}crossed {\k15}my{\k25}~ {\k15}mind{\k20}~{\k15}~{\k230}~
+Comment: 1,0:01:14.95,0:01:16.45,Default,,0,0,0,karaoke,{\k15}Trouble{\k15}~{\k30}~ {\k10}ahead{\k20}~{\k50}~
+Comment: 1,0:01:16.45,0:01:19.60,Default,,0,0,0,karaoke,{\k60}A{\k25}~ {\k30}lady{\k30}~ {\k35}in {\k20}red{\k105}~
+Comment: 1,0:01:19.70,0:01:21.35,Default,,0,0,0,karaoke,{\k35}Take {\k30}my {\k30}advice{\k15}~{\k45}~
+Comment: 1,0:01:21.35,0:01:24.15,Default,,0,0,0,karaoke,{\k15}You’d{\k10}~{\k30}~ {\k30}be {\k20}better{\k20}~ {\k55}off {\k15}dead{\k75}~
+Comment: 1,0:01:24.50,0:01:26.20,Default,,0,0,0,karaoke,{\k35}Switch-man{\k60}~ {\k30}sleeping{\k35}~
+Comment: 1,0:01:26.20,0:01:28.30,Default,,0,0,0,karaoke,{\k65}Train {\k20}hundred{\k35}~ {\k35}and {\k20}two{\k25}~
+Comment: 1,0:01:28.30,0:01:31.05,Default,,0,0,0,karaoke,{\k95}Is {\k30}on {\k30}the {\k10}wrong{\k45}~ {\k30}track{\k25}~
+Comment: 1,0:01:31.05,0:01:33.85,Default,,0,0,0,karaoke,{\k65}And {\k25}headed{\k35}~ {\k10}for{\k30}~ {\k15}you{\k10}~{\k10}~{\k10}~{\k60}~
+Comment: 1,0:01:34.10,0:01:38.60,Default,,0,0,0,karaoke,{\k30}Driving{\k30}~ {\k10}that{\k20}~ {\k145}train, {\k35}high {\k30}on {\k15}cocaine{\k20}~{\k105}~
+Comment: 1,0:01:38.95,0:01:43.60,Default,,0,0,0,karaoke,{\k10}Casey{\k20}~{\k30}~ {\k15}Jones{\k25}~ {\k25}you {\k15}better{\k15}~{\k85}~, {\k35}watch {\k20}your{\k60}~ {\k15}speed{\k15}~{\k70}~
+Comment: 1,0:01:43.70,0:01:48.20,Default,,0,0,0,karaoke,{\k30}Trouble{\k35}~ {\k30}ahead{\k145}~, {\k35}trouble{\k30}~ {\k30}behind{\k15}~{\k90}~
+Comment: 1,0:01:48.60,0:01:55.05,Default,,0,0,0,karaoke,{\k25}And {\k35}you {\k10}know{\k25}~ {\k25}that {\k15}notion{\k15}~{\k75}~ {\k10}just{\k35}~ {\k50}crossed {\k10}my{\k25}~ {\k20}mind{\k15}~{\k10}~{\k235}~
+Comment: 1,0:02:41.25,0:02:43.05,Default,,0,0,0,karaoke,{\k25}Trouble{\k25}~ {\k20}with{\k15}~ {\k60}you {\k25}is
+Comment: 1,0:02:43.05,0:02:45.40,Default,,0,0,0,karaoke,{\k25}The {\k50}trouble{\k35}~ {\k40}with {\k20}me{\k55}~
+Comment: 1,0:02:45.40,0:02:47.80,Default,,0,0,0,karaoke,{\k55}Got {\k35}two {\k55}good {\k25}eyes{\k60}~
+Comment: 1,0:02:47.80,0:02:50.60,Default,,0,0,0,karaoke,{\k15}But {\k25}we {\k20}still{\k45}~ {\k20}don’t{\k45}~ {\k20}see{\k10}~{\k70}~
+Comment: 1,0:02:51.00,0:02:52.45,Default,,0,0,0,karaoke,{\k35}Come {\k30}’round {\k25}the {\k45}bend
+Comment: 1,0:02:52.45,0:02:54.95,Default,,0,0,0,karaoke,{\k95}You {\k30}know {\k30}it’s {\k10}the {\k45}end{\k30}~
+Comment: 1,0:02:54.95,0:02:58.05,Default,,0,0,0,karaoke,{\k55}The {\k55}fireman{\k65}~ {\k30}screams{\k60}~ {\k35}and
+Comment: 1,0:02:58.05,0:03:00.55,Default,,0,0,0,karaoke,{\k25}The {\k25}engine{\k25}~ {\k65}just {\k100}gleams
+Comment: 1,0:03:00.60,0:03:05.00,Default,,0,0,0,karaoke,{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k145}train, {\k30}high {\k25}on {\k15}cocaine{\k25}~{\k95}~
+Comment: 1,0:03:05.35,0:03:09.90,Default,,0,0,0,karaoke,{\k15}Casey{\k20}~{\k30}~ {\k20}Jones{\k20}~ {\k25}you {\k10}better{\k20}~{\k80}~, {\k15}watch{\k25}~ {\k10}your{\k50}~ {\k15}speed{\k15}~{\k75}~
+Comment: 1,0:03:10.15,0:03:14.55,Default,,0,0,0,karaoke,{\k30}Trouble{\k30}~ {\k15}ahead{\k20}~{\k15}~{\k125}~, {\k30}trouble{\k30}~ {\k25}behind{\k15}~{\k95}~
+Comment: 1,0:03:14.90,0:03:19.60,Default,,0,0,0,karaoke,{\k30}And {\k30}you {\k25}know {\k30}that {\k15}notion{\k20}~{\k60}~ {\k10}just{\k45}~ {\k50}crossed {\k10}my{\k20}~ {\k115}mind
+Comment: 1,0:03:19.65,0:03:24.10,Default,,0,0,0,karaoke,{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k140}train, {\k30}high {\k30}on {\k10}cocaine{\k25}~{\k105}~
+Comment: 1,0:03:24.40,0:03:28.90,Default,,0,0,0,karaoke,{\k15}Casey{\k20}~{\k30}~ {\k20}Jones{\k20}~ {\k25}you {\k10}better{\k20}~{\k75}~, {\k10}watch{\k30}~ {\k15}your{\k50}~ {\k15}speed{\k15}~{\k70}~
+Comment: 1,0:03:29.15,0:03:33.50,Default,,0,0,0,karaoke,{\k30}Trouble{\k30}~ {\k10}ahead{\k20}~{\k10}~{\k130}~, {\k25}trouble{\k40}~ {\k25}behind{\k10}~{\k95}~
+Comment: 1,0:03:33.85,0:03:38.55,Default,,0,0,0,karaoke,{\k30}And {\k25}you {\k35}know {\k30}that {\k15}notion{\k15}~{\k75}~ {\k10}just{\k30}~ {\k45}crossed {\k15}my{\k25}~ {\k20}mind{\k20}~{\k70}~
+Comment: 1,0:03:38.60,0:03:43.05,Default,,0,0,0,karaoke,{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k110}train, {\k60}high {\k25}on {\k10}cocaine{\k20}~{\k115}~
+Comment: 1,0:03:43.15,0:03:47.75,Default,,0,0,0,karaoke,{\k15}Casey{\k20}~{\k30}~ {\k20}Jones{\k20}~ {\k25}you {\k10}better{\k20}~{\k80}~, {\k10}watch{\k35}~ {\k10}your{\k45}~ {\k15}speed{\k15}~{\k80}~
+Comment: 1,0:03:47.80,0:03:52.20,Default,,0,0,0,karaoke,{\k30}Trouble{\k35}~ {\k15}ahead{\k15}~{\k15}~{\k115}~, {\k45}trouble{\k25}~ {\k15}behind{\k15}~{\k105}~
+Comment: 1,0:03:52.45,0:03:57.00,Default,,0,0,0,karaoke,{\k35}And {\k25}you {\k35}know {\k30}that {\k10}notion{\k20}~{\k75}~ {\k10}just{\k30}~ {\k45}crossed {\k10}my{\k25}~ {\k15}mind{\k15}~{\k65}~
+Comment: 1,0:03:57.10,0:04:01.60,Default,,0,0,0,karaoke,{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k110}train, {\k65}high {\k25}on {\k10}cocaine{\k20}~{\k115}~
+Comment: 1,0:04:01.70,0:04:06.25,Default,,0,0,0,karaoke,{\k15}Casey{\k20}~{\k30}~ {\k20}Jones{\k20}~ {\k25}you {\k10}better{\k20}~{\k75}~, {\k15}watch{\k25}~ {\k10}your{\k50}~ {\k15}speed{\k15}~{\k80}~
+Comment: 1,0:04:06.35,0:04:10.70,Default,,0,0,0,karaoke,{\k30}Trouble{\k30}~ {\k10}ahead{\k20}~{\k15}~{\k125}~, {\k25}trouble{\k35}~ {\k15}behind{\k20}~{\k100}~
+Comment: 1,0:04:10.95,0:04:15.75,Default,,0,0,0,karaoke,{\k30}And {\k35}you {\k25}know {\k35}that {\k10}notion{\k20}~{\k60}~ {\k25}just{\k30}~ {\k45}crossed {\k15}my{\k25}~ {\k15}mind{\k15}~{\k85}~
+Comment: 1,0:04:15.75,0:04:18.35,Default,,0,0,0,karaoke,{\k25}And {\k35}you {\k30}know {\k35}that {\k10}notion{\k25}~{\k90}~
+Comment: 1,0:04:18.35,0:04:22.80,Default,,0,0,0,karaoke,{\k55}Just {\k55}crossed {\k70}my {\k30}mind{\k225}~
+Dialogue: 1,0:00:05.70,0:00:11.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k150}train, {\k30}high {\k35}on {\k30}cocaine{\k25}~{\k85}~
+Dialogue: 1,0:00:10.65,0:00:16.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Casey{\k20}~{\k30}~ {\k20}Jones{\k20}~ {\k25}you {\k10}better{\k20}~{\k85}~, {\k35}watch {\k20}your{\k55}~ {\k15}speed{\k15}~{\k95}~
+Dialogue: 1,0:00:15.65,0:00:21.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Trouble{\k30}~ {\k30}ahead{\k150}~, {\k30}trouble{\k35}~ {\k20}behind{\k15}~{\k100}~
+Dialogue: 1,0:00:20.45,0:00:27.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k30}you {\k10}know{\k20}~ {\k30}that {\k15}notion{\k15}~{\k85}~ {\k10}just{\k30}~ {\k50}crossed {\k15}my{\k25}~ {\k20}mind{\k10}~{\k10}~{\k215}~
+Dialogue: 1,0:00:30.20,0:00:33.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}This{\k25}~ {\k30}old{\k20}~{\k35}~ {\k15}engine{\k30}~{\k65}~
+Dialogue: 1,0:00:32.65,0:00:35.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Makes{\k25}~ {\k25}it {\k35}on {\k30}time{\k85}~
+Dialogue: 1,0:00:34.95,0:00:37.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Leaves {\k30}Central{\k30}~ {\k15}Station{\k25}~{\k30}~
+Dialogue: 1,0:00:36.90,0:00:40.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}About{\k25}~ {\k30}a {\k30}quarter{\k30}~ {\k10}to{\k30}~ {\k15}nine{\k15}~{\k90}~
+Dialogue: 1,0:00:39.95,0:00:43.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Hits{\k30}~ {\k25}river{\k35}~ {\k35}junction{\k70}~
+Dialogue: 1,0:00:42.15,0:00:44.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}At {\k30}seventeen{\k15}~{\k50}~ {\k20}to{\k35}~
+Dialogue: 1,0:00:44.05,0:00:47.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}At {\k30}a {\k25}quarter{\k30}~{\k30}~ {\k35}to {\k30}ten{\k45}~
+Dialogue: 1,0:00:46.60,0:00:50.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}You {\k15}know{\k25}~ {\k30}it’s {\k30}traveling{\k30}~ {\k15}again{\k20}~{\k20}~{\k85}~
+Dialogue: 1,0:00:49.75,0:00:55.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k145}train, {\k35}high {\k30}on {\k15}cocaine{\k15}~{\k95}~
+Dialogue: 1,0:00:54.55,0:01:00.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Casey{\k25}~{\k30}~ {\k10}Jones{\k25}~ {\k25}you {\k20}better{\k15}~{\k85}~ {\k35}watch {\k15}your{\k55}~ {\k15}speed{\k20}~{\k80}~
+Dialogue: 1,0:00:59.40,0:01:05.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Trouble{\k30}~ {\k30}ahead{\k150}~, {\k30}trouble{\k35}~ {\k10}behind{\k20}~{\k130}~
+Dialogue: 1,0:01:04.30,0:01:11.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k30}you {\k10}know{\k25}~ {\k30}that {\k10}notion{\k20}~{\k80}~ {\k10}just{\k30}~ {\k50}crossed {\k15}my{\k25}~ {\k15}mind{\k20}~{\k15}~{\k230}~
+Dialogue: 1,0:01:14.05,0:01:16.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Trouble{\k15}~{\k30}~ {\k10}ahead{\k20}~{\k50}~
+Dialogue: 1,0:01:15.55,0:01:19.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}A{\k25}~ {\k30}lady{\k30}~ {\k35}in {\k20}red{\k105}~
+Dialogue: 1,0:01:18.80,0:01:21.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Take {\k30}my {\k30}advice{\k15}~{\k45}~
+Dialogue: 1,0:01:20.45,0:01:24.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You’d{\k10}~{\k30}~ {\k30}be {\k20}better{\k20}~ {\k55}off {\k15}dead{\k75}~
+Dialogue: 1,0:01:23.60,0:01:26.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Switch-man{\k60}~ {\k30}sleeping{\k35}~
+Dialogue: 1,0:01:25.30,0:01:28.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}Train {\k20}hundred{\k35}~ {\k35}and {\k20}two{\k25}~
+Dialogue: 1,0:01:27.40,0:01:31.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k95}Is {\k30}on {\k30}the {\k10}wrong{\k45}~ {\k30}track{\k25}~
+Dialogue: 1,0:01:30.15,0:01:33.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}And {\k25}headed{\k35}~ {\k10}for{\k30}~ {\k15}you{\k10}~{\k10}~{\k10}~{\k60}~
+Dialogue: 1,0:01:33.20,0:01:38.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Driving{\k30}~ {\k10}that{\k20}~ {\k145}train, {\k35}high {\k30}on {\k15}cocaine{\k20}~{\k105}~
+Dialogue: 1,0:01:38.05,0:01:43.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Casey{\k20}~{\k30}~ {\k15}Jones{\k25}~ {\k25}you {\k15}better{\k15}~{\k85}~, {\k35}watch {\k20}your{\k60}~ {\k15}speed{\k15}~{\k70}~
+Dialogue: 1,0:01:42.80,0:01:48.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Trouble{\k35}~ {\k30}ahead{\k145}~, {\k35}trouble{\k30}~ {\k30}behind{\k15}~{\k90}~
+Dialogue: 1,0:01:47.70,0:01:55.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k35}you {\k10}know{\k25}~ {\k25}that {\k15}notion{\k15}~{\k75}~ {\k10}just{\k35}~ {\k50}crossed {\k10}my{\k25}~ {\k20}mind{\k15}~{\k10}~{\k235}~
+Dialogue: 1,0:02:40.35,0:02:43.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Trouble{\k25}~ {\k20}with{\k15}~ {\k60}you {\k25}is
+Dialogue: 1,0:02:42.15,0:02:45.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The {\k50}trouble{\k35}~ {\k40}with {\k20}me{\k55}~
+Dialogue: 1,0:02:44.50,0:02:47.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Got {\k35}two {\k55}good {\k25}eyes{\k60}~
+Dialogue: 1,0:02:46.90,0:02:50.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k25}we {\k20}still{\k45}~ {\k20}don’t{\k45}~ {\k20}see{\k10}~{\k70}~
+Dialogue: 1,0:02:50.10,0:02:52.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Come {\k30}’round {\k25}the {\k45}bend
+Dialogue: 1,0:02:51.55,0:02:54.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k95}You {\k30}know {\k30}it’s {\k10}the {\k45}end{\k30}~
+Dialogue: 1,0:02:54.05,0:02:58.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}The {\k55}fireman{\k65}~ {\k30}screams{\k60}~ {\k35}and
+Dialogue: 1,0:02:57.15,0:03:00.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The {\k25}engine{\k25}~ {\k65}just {\k100}gleams
+Dialogue: 1,0:02:59.70,0:03:05.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k145}train, {\k30}high {\k25}on {\k15}cocaine{\k25}~{\k95}~
+Dialogue: 1,0:03:04.45,0:03:09.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Casey{\k20}~{\k30}~ {\k20}Jones{\k20}~ {\k25}you {\k10}better{\k20}~{\k80}~, {\k15}watch{\k25}~ {\k10}your{\k50}~ {\k15}speed{\k15}~{\k75}~
+Dialogue: 1,0:03:09.25,0:03:14.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Trouble{\k30}~ {\k15}ahead{\k20}~{\k15}~{\k125}~, {\k30}trouble{\k30}~ {\k25}behind{\k15}~{\k95}~
+Dialogue: 1,0:03:14.00,0:03:19.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k30}you {\k25}know {\k30}that {\k15}notion{\k20}~{\k60}~ {\k10}just{\k45}~ {\k50}crossed {\k10}my{\k20}~ {\k115}mind
+Dialogue: 1,0:03:18.75,0:03:24.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k140}train, {\k30}high {\k30}on {\k10}cocaine{\k25}~{\k105}~
+Dialogue: 1,0:03:23.50,0:03:28.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Casey{\k20}~{\k30}~ {\k20}Jones{\k20}~ {\k25}you {\k10}better{\k20}~{\k75}~, {\k10}watch{\k30}~ {\k15}your{\k50}~ {\k15}speed{\k15}~{\k70}~
+Dialogue: 1,0:03:28.25,0:03:33.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Trouble{\k30}~ {\k10}ahead{\k20}~{\k10}~{\k130}~, {\k25}trouble{\k40}~ {\k25}behind{\k10}~{\k95}~
+Dialogue: 1,0:03:32.95,0:03:38.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k25}you {\k35}know {\k30}that {\k15}notion{\k15}~{\k75}~ {\k10}just{\k30}~ {\k45}crossed {\k15}my{\k25}~ {\k20}mind{\k20}~{\k70}~
+Dialogue: 1,0:03:37.70,0:03:43.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k110}train, {\k60}high {\k25}on {\k10}cocaine{\k20}~{\k115}~
+Dialogue: 1,0:03:42.25,0:03:47.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Casey{\k20}~{\k30}~ {\k20}Jones{\k20}~ {\k25}you {\k10}better{\k20}~{\k80}~, {\k10}watch{\k35}~ {\k10}your{\k45}~ {\k15}speed{\k15}~{\k80}~
+Dialogue: 1,0:03:46.90,0:03:52.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Trouble{\k35}~ {\k15}ahead{\k15}~{\k15}~{\k115}~, {\k45}trouble{\k25}~ {\k15}behind{\k15}~{\k105}~
+Dialogue: 1,0:03:51.55,0:03:57.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}And {\k25}you {\k35}know {\k30}that {\k10}notion{\k20}~{\k75}~ {\k10}just{\k30}~ {\k45}crossed {\k10}my{\k25}~ {\k15}mind{\k15}~{\k65}~
+Dialogue: 1,0:03:56.20,0:04:01.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Driving{\k30}~ {\k15}that{\k20}~ {\k110}train, {\k65}high {\k25}on {\k10}cocaine{\k20}~{\k115}~
+Dialogue: 1,0:04:00.80,0:04:06.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Casey{\k20}~{\k30}~ {\k20}Jones{\k20}~ {\k25}you {\k10}better{\k20}~{\k75}~, {\k15}watch{\k25}~ {\k10}your{\k50}~ {\k15}speed{\k15}~{\k80}~
+Dialogue: 1,0:04:05.45,0:04:10.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Trouble{\k30}~ {\k10}ahead{\k20}~{\k15}~{\k125}~, {\k25}trouble{\k35}~ {\k15}behind{\k20}~{\k100}~
+Dialogue: 1,0:04:10.05,0:04:15.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k35}you {\k25}know {\k35}that {\k10}notion{\k20}~{\k60}~ {\k25}just{\k30}~ {\k45}crossed {\k15}my{\k25}~ {\k15}mind{\k15}~{\k85}~
+Dialogue: 1,0:04:14.85,0:04:18.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k35}you {\k30}know {\k35}that {\k10}notion{\k25}~{\k90}~
+Dialogue: 1,0:04:17.45,0:04:22.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Just {\k55}crossed {\k70}my {\k30}mind{\k225}~

@@ -1,0 +1,180 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Bloody Mary
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:19.45,0:00:22.70,Default,,0,0,0,karaoke,{\k90}Love {\k30}is {\k90}just {\k30}a {\k30}his{\k15}to{\k30}ry
+Comment: 1,0:00:22.75,0:00:23.90,Default,,0,0,0,karaoke,{\k30}That {\k30}they {\k30}may {\k15}prove
+Comment: 1,0:00:23.95,0:00:26.30,Default,,0,0,0,karaoke,{\k30}And {\k90}when {\k30}you’re {\k75}gone
+Comment: 1,0:00:26.35,0:00:28.70,Default,,0,0,0,karaoke,{\k30}I’ll {\k30}tell {\k30}them {\k30}my {\k15}re{\k30}li{\k45}gion’s {\k15}you
+Comment: 1,0:00:28.75,0:00:31.10,Default,,0,0,0,karaoke,{\k30}When {\k90}Pon{\k30}tius {\k75}comes
+Comment: 1,0:00:31.15,0:00:33.50,Default,,0,0,0,karaoke,{\k30}To {\k30}kill {\k30}the {\k30}king {\k15}u{\k45}pon {\k30}his {\k15}throne
+Comment: 1,0:00:33.55,0:00:37.85,Default,,0,0,0,karaoke,{\k30}I’m {\k90}rea{\k30}dy {\k90}for {\k30}their {\k150}stones.
+Comment: 1,0:00:38.05,0:00:40.40,Default,,0,0,0,karaoke,{\k60}I’ll {\k60}dance {\k60}dance {\k45}dance
+Comment: 1,0:00:40.45,0:00:42.50,Default,,0,0,0,karaoke,{\k30}With {\k30}my {\k60}hands {\k60}hands {\k15}hands
+Comment: 1,0:00:42.55,0:00:45.20,Default,,0,0,0,karaoke,{\k30}A{\k30}bove {\k30}my {\k60}head {\k60}head {\k45}head
+Comment: 1,0:00:45.25,0:00:47.30,Default,,0,0,0,karaoke,{\k60}Like {\k30}Je{\k60}sus {\k45}said.
+Comment: 1,0:00:47.35,0:00:50.00,Default,,0,0,0,karaoke,{\k30}I’m {\k30}gon{\k30}na {\k60}dance {\k60}dance {\k45}dance
+Comment: 1,0:00:50.05,0:00:52.10,Default,,0,0,0,karaoke,{\k30}With {\k30}my {\k60}hands {\k60}hands {\k15}hands
+Comment: 1,0:00:52.15,0:00:53.60,Default,,0,0,0,karaoke,{\k30}A{\k30}bove {\k30}my {\k30}head{\k15}~
+Comment: 1,0:00:53.65,0:00:54.80,Default,,0,0,0,karaoke,{\k30}Dance {\k30}To{\k30}ge{\k15}ther
+Comment: 1,0:00:54.85,0:00:56.30,Default,,0,0,0,karaoke,{\k30}For{\k30}give {\k30}him {\k30}be{\k15}fore
+Comment: 1,0:00:56.35,0:00:57.80,Default,,0,0,0,karaoke,{\k30}He’s {\k30}dead {\k30}be{\k45}cause:
+Comment: 1,0:00:57.85,0:01:01.25,Default,,0,0,0,karaoke,{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k120}you
+Comment: 1,0:01:01.45,0:01:03.20,Default,,0,0,0,karaoke,{\k30}I {\k30}won’t {\k30}cru{\k30}ci{\k45}fy
+Comment: 1,0:01:03.25,0:01:05.00,Default,,0,0,0,karaoke,{\k30}The {\k60}things {\k75}you
+Comment: 1,0:01:05.05,0:01:07.40,Default,,0,0,0,karaoke,{\k90}Do{\k15}~{\k15}~{\k105}~
+Comment: 1,0:01:07.45,0:01:11.00,Default,,0,0,0,karaoke,{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k60}you {\k75}see
+Comment: 1,0:01:11.05,0:01:13.10,Default,,0,0,0,karaoke,{\k30}When {\k30}you’re {\k30}gone {\k30}I’ll {\k60}still {\k15}be
+Comment: 1,0:01:13.15,0:01:18.50,Default,,0,0,0,karaoke,{\k60}Bloo{\k90}dy {\k90}Ma{\k15}~{\k15}~{\k255}ry
+Comment: 1,0:01:26.65,0:01:28.70,Default,,0,0,0,karaoke,{\k90}We {\k30}are {\k75}not
+Comment: 1,0:01:28.75,0:01:30.12,Default,,0,0,0,karaoke,{\k30}Just {\k30}art {\k30}for {\k30}Mi{\k7}chael
+Comment: 1,0:01:30.17,0:01:31.10,Default,,0,0,0,karaoke,{\k37}An{\k15}ge{\k30}lo
+Comment: 1,0:01:31.15,0:01:33.50,Default,,0,0,0,karaoke,{\k30}To {\k90}carve {\k30}He {\k75}can’t
+Comment: 1,0:01:33.55,0:01:34.40,Default,,0,0,0,karaoke,{\k30}Re{\k30}write {\k15}the
+Comment: 1,0:01:34.45,0:01:35.60,Default,,0,0,0,karaoke,{\k30}Ag{\k30}ro {\k30}of {\k15}my
+Comment: 1,0:01:35.65,0:01:37.10,Default,,0,0,0,karaoke,{\k15}Fur{\k45}ied {\k75}heart.
+Comment: 1,0:01:37.15,0:01:39.50,Default,,0,0,0,karaoke,{\k30}I’ll {\k90}wait {\k30}on {\k30}moun{\k30}tain {\k15}tops
+Comment: 1,0:01:39.55,0:01:40.70,Default,,0,0,0,karaoke,{\k30}In {\k15}Pa{\k30}ris {\k30}cold
+Comment: 1,0:01:40.75,0:01:45.05,Default,,0,0,0,karaoke,{\k30}Je ne {\k90}veux {\k30}pas mour{\k90}ire {\k30}tout {\k150}seule:
+Comment: 1,0:01:45.25,0:01:47.60,Default,,0,0,0,karaoke,{\k60}I’ll {\k60}dance {\k60}dance {\k45}dance
+Comment: 1,0:01:47.65,0:01:49.70,Default,,0,0,0,karaoke,{\k30}With {\k30}my {\k60}hands {\k60}hands {\k15}hands
+Comment: 1,0:01:49.75,0:01:52.40,Default,,0,0,0,karaoke,{\k30}A{\k30}bove {\k30}my {\k60}head {\k60}head {\k45}head
+Comment: 1,0:01:52.45,0:01:54.50,Default,,0,0,0,karaoke,{\k60}Like {\k30}Je{\k60}sus {\k45}said.
+Comment: 1,0:01:54.55,0:01:57.20,Default,,0,0,0,karaoke,{\k30}I’m {\k30}gon{\k30}na {\k60}dance {\k60}dance {\k45}dance
+Comment: 1,0:01:57.25,0:01:59.30,Default,,0,0,0,karaoke,{\k30}With {\k30}my {\k60}hands {\k60}hands {\k15}hands
+Comment: 1,0:01:59.35,0:02:00.80,Default,,0,0,0,karaoke,{\k30}A{\k30}bove {\k30}my {\k30}head{\k15}~
+Comment: 1,0:02:00.85,0:02:02.00,Default,,0,0,0,karaoke,{\k30}Dance {\k30}To{\k30}ge{\k15}ther
+Comment: 1,0:02:02.05,0:02:03.50,Default,,0,0,0,karaoke,{\k30}For{\k30}give {\k30}him {\k30}be{\k15}fore
+Comment: 1,0:02:03.55,0:02:05.00,Default,,0,0,0,karaoke,{\k30}He’s {\k30}dead {\k30}be{\k45}cause:
+Comment: 1,0:02:05.05,0:02:08.45,Default,,0,0,0,karaoke,{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k120}you
+Comment: 1,0:02:08.65,0:02:10.40,Default,,0,0,0,karaoke,{\k30}I {\k30}won’t {\k30}cru{\k30}ci{\k45}fy
+Comment: 1,0:02:10.45,0:02:12.20,Default,,0,0,0,karaoke,{\k30}The {\k60}things {\k75}you
+Comment: 1,0:02:12.25,0:02:14.60,Default,,0,0,0,karaoke,{\k90}Do{\k15}~{\k15}~{\k105}~
+Comment: 1,0:02:14.65,0:02:18.20,Default,,0,0,0,karaoke,{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k60}you {\k75}see
+Comment: 1,0:02:18.25,0:02:20.30,Default,,0,0,0,karaoke,{\k30}When {\k30}you’re {\k30}gone {\k30}I’ll {\k60}still {\k15}be
+Comment: 1,0:02:20.35,0:02:25.70,Default,,0,0,0,karaoke,{\k60}Bloo{\k90}dy {\k90}Ma{\k15}~{\k15}~{\k255}ry
+Comment: 1,0:02:35.05,0:02:37.25,Default,,0,0,0,karaoke,{\k60}Ga{\k150}Ga
+Comment: 1,0:02:37.45,0:02:39.65,Default,,0,0,0,karaoke,{\k60}Ga{\k150}Ga
+Comment: 1,0:02:39.85,0:02:41.75,Default,,0,0,0,karaoke,{\k60}Ga{\k120}Ga
+Comment: 1,0:02:42.25,0:02:44.45,Default,,0,0,0,karaoke,{\k60}Ga{\k150}Ga
+Comment: 1,0:02:44.65,0:02:46.85,Default,,0,0,0,karaoke,{\k60}Ga{\k150}Ga
+Comment: 1,0:02:47.05,0:02:48.95,Default,,0,0,0,karaoke,{\k60}Ga{\k120}Ga
+Comment: 1,0:02:49.45,0:02:51.35,Default,,0,0,0,karaoke,{\k60}Ga{\k120}Ga
+Comment: 1,0:02:51.85,0:02:53.30,Default,,0,0,0,karaoke,{\k60}Ga{\k75}Ga
+Comment: 1,0:02:53.35,0:02:55.40,Default,,0,0,0,karaoke,{\k30}Dum {\k60}dum {\k30}da {\k15}da {\k60}da
+Comment: 1,0:02:55.45,0:02:56.90,Default,,0,0,0,karaoke,{\k30}Dum {\k30}dum {\k30}da {\k15}da {\k30}da
+Comment: 1,0:02:56.95,0:02:59.07,Default,,0,0,0,karaoke,{\k15}Da {\k15}da {\k30}da {\k15}da {\k127}da
+Comment: 1,0:03:00.25,0:03:02.82,Default,,0,0,0,karaoke,{\k30}Dum {\k30}dum {\k30}da {\k15}da {\k15}da{\k127}~
+Comment: 1,0:03:02.95,0:03:05.00,Default,,0,0,0,karaoke,{\k30}Dum {\k60}dum {\k30}da {\k15}da {\k60}da
+Comment: 1,0:03:05.05,0:03:06.50,Default,,0,0,0,karaoke,{\k30}Dum {\k30}dum {\k30}da {\k15}da {\k30}da
+Comment: 1,0:03:06.55,0:03:08.67,Default,,0,0,0,karaoke,{\k15}Da {\k15}da {\k30}da {\k15}da {\k127}da
+Comment: 1,0:03:09.85,0:03:12.20,Default,,0,0,0,karaoke,{\k30}Dum {\k30}dum {\k30}da {\k15}da {\k15}da{\k105}~
+Comment: 1,0:03:12.25,0:03:15.65,Default,,0,0,0,karaoke,{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k120}you
+Comment: 1,0:03:15.85,0:03:17.60,Default,,0,0,0,karaoke,{\k30}I {\k30}won’t {\k30}cru{\k30}ci{\k15}fy{\k30}~
+Comment: 1,0:03:17.65,0:03:21.72,Default,,0,0,0,karaoke,{\k30}The {\k60}things {\k90}you {\k45}do {\k45}do {\k127}do
+Comment: 1,0:03:21.85,0:03:25.40,Default,,0,0,0,karaoke,{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k60}you {\k75}see
+Comment: 1,0:03:25.45,0:03:27.57,Default,,0,0,0,karaoke,{\k30}When {\k30}you’re {\k30}gone {\k30}I’ll {\k60}still {\k22}be
+Comment: 1,0:03:27.55,0:03:31.85,Default,,0,0,0,karaoke,{\k60}Bloo{\k90}dy {\k90}Ma{\k15}~{\k15}~{\k150}ry
+Comment: 1,0:03:32.05,0:03:34.40,Default,,0,0,0,karaoke,{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Comment: 1,0:03:34.45,0:03:36.80,Default,,0,0,0,karaoke,{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Comment: 1,0:03:36.85,0:03:39.20,Default,,0,0,0,karaoke,{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Comment: 1,0:03:39.25,0:03:41.60,Default,,0,0,0,karaoke,{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Comment: 1,0:03:41.65,0:03:44.00,Default,,0,0,0,karaoke,{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Comment: 1,0:03:44.05,0:03:46.40,Default,,0,0,0,karaoke,{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Comment: 1,0:03:46.45,0:03:48.80,Default,,0,0,0,karaoke,{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Comment: 1,0:03:48.85,0:03:52.02,Default,,0,0,0,karaoke,{\k60}Who{\k30}ah{\k30}~{\k30}~{\k157}~
+Comment: 1,0:03:53.50,0:03:59.90,Default,,0,0,0,karaoke,{\k210}Oh {\k30}Li{\k30}ber{\k105}da{\k60}de {\k45}mi {\k30}a{\k120}mor.
+Dialogue: 1,0:00:18.55,0:00:22.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Love {\k30}is {\k90}just {\k30}a {\k30}his{\k15}to{\k30}ry
+Dialogue: 1,0:00:21.85,0:00:23.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}That {\k30}they {\k30}may {\k15}prove
+Dialogue: 1,0:00:23.05,0:00:26.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k90}when {\k30}you’re {\k75}gone
+Dialogue: 1,0:00:25.45,0:00:28.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ll {\k30}tell {\k30}them {\k30}my {\k15}re{\k30}li{\k45}gion’s {\k15}you
+Dialogue: 1,0:00:27.85,0:00:31.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k90}Pon{\k30}tius {\k75}comes
+Dialogue: 1,0:00:30.25,0:00:33.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}To {\k30}kill {\k30}the {\k30}king {\k15}u{\k45}pon {\k30}his {\k15}throne
+Dialogue: 1,0:00:32.65,0:00:37.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k90}rea{\k30}dy {\k90}for {\k30}their {\k150}stones.
+Dialogue: 1,0:00:37.15,0:00:40.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}I’ll {\k60}dance {\k60}dance {\k45}dance
+Dialogue: 1,0:00:39.55,0:00:42.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}With {\k30}my {\k60}hands {\k60}hands {\k15}hands
+Dialogue: 1,0:00:41.65,0:00:45.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A{\k30}bove {\k30}my {\k60}head {\k60}head {\k45}head
+Dialogue: 1,0:00:44.35,0:00:47.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Like {\k30}Je{\k60}sus {\k45}said.
+Dialogue: 1,0:00:46.45,0:00:50.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}gon{\k30}na {\k60}dance {\k60}dance {\k45}dance
+Dialogue: 1,0:00:49.15,0:00:52.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}With {\k30}my {\k60}hands {\k60}hands {\k15}hands
+Dialogue: 1,0:00:51.25,0:00:53.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A{\k30}bove {\k30}my {\k30}head{\k15}~
+Dialogue: 1,0:00:52.75,0:00:54.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dance {\k30}To{\k30}ge{\k15}ther
+Dialogue: 1,0:00:53.95,0:00:56.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}For{\k30}give {\k30}him {\k30}be{\k15}fore
+Dialogue: 1,0:00:55.45,0:00:57.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}He’s {\k30}dead {\k30}be{\k45}cause:
+Dialogue: 1,0:00:56.95,0:01:01.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k120}you
+Dialogue: 1,0:01:00.55,0:01:03.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k30}won’t {\k30}cru{\k30}ci{\k45}fy
+Dialogue: 1,0:01:02.35,0:01:05.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k60}things {\k75}you
+Dialogue: 1,0:01:04.15,0:01:07.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Do{\k15}~{\k15}~{\k105}~
+Dialogue: 1,0:01:06.55,0:01:11.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k60}you {\k75}see
+Dialogue: 1,0:01:10.15,0:01:13.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k30}you’re {\k30}gone {\k30}I’ll {\k60}still {\k15}be
+Dialogue: 1,0:01:12.25,0:01:18.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Bloo{\k90}dy {\k90}Ma{\k15}~{\k15}~{\k255}ry
+Dialogue: 1,0:01:25.75,0:01:28.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}We {\k30}are {\k75}not
+Dialogue: 1,0:01:27.85,0:01:30.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Just {\k30}art {\k30}for {\k30}Mi{\k7}chael
+Dialogue: 1,0:01:29.27,0:01:31.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}An{\k15}ge{\k30}lo
+Dialogue: 1,0:01:30.25,0:01:33.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}To {\k90}carve {\k30}He {\k75}can’t
+Dialogue: 1,0:01:32.65,0:01:34.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Re{\k30}write {\k15}the
+Dialogue: 1,0:01:33.55,0:01:35.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ag{\k30}ro {\k30}of {\k15}my
+Dialogue: 1,0:01:34.75,0:01:37.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Fur{\k45}ied {\k75}heart.
+Dialogue: 1,0:01:36.25,0:01:39.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ll {\k90}wait {\k30}on {\k30}moun{\k30}tain {\k15}tops
+Dialogue: 1,0:01:38.65,0:01:40.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k15}Pa{\k30}ris {\k30}cold
+Dialogue: 1,0:01:39.85,0:01:45.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Je ne {\k90}veux {\k30}pas mour{\k90}ire {\k30}tout {\k150}seule:
+Dialogue: 1,0:01:44.35,0:01:47.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}I’ll {\k60}dance {\k60}dance {\k45}dance
+Dialogue: 1,0:01:46.75,0:01:49.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}With {\k30}my {\k60}hands {\k60}hands {\k15}hands
+Dialogue: 1,0:01:48.85,0:01:52.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A{\k30}bove {\k30}my {\k60}head {\k60}head {\k45}head
+Dialogue: 1,0:01:51.55,0:01:54.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Like {\k30}Je{\k60}sus {\k45}said.
+Dialogue: 1,0:01:53.65,0:01:57.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}gon{\k30}na {\k60}dance {\k60}dance {\k45}dance
+Dialogue: 1,0:01:56.35,0:01:59.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}With {\k30}my {\k60}hands {\k60}hands {\k15}hands
+Dialogue: 1,0:01:58.45,0:02:00.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A{\k30}bove {\k30}my {\k30}head{\k15}~
+Dialogue: 1,0:01:59.95,0:02:02.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dance {\k30}To{\k30}ge{\k15}ther
+Dialogue: 1,0:02:01.15,0:02:03.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}For{\k30}give {\k30}him {\k30}be{\k15}fore
+Dialogue: 1,0:02:02.65,0:02:05.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}He’s {\k30}dead {\k30}be{\k45}cause:
+Dialogue: 1,0:02:04.15,0:02:08.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k120}you
+Dialogue: 1,0:02:07.75,0:02:10.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k30}won’t {\k30}cru{\k30}ci{\k45}fy
+Dialogue: 1,0:02:09.55,0:02:12.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k60}things {\k75}you
+Dialogue: 1,0:02:11.35,0:02:14.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Do{\k15}~{\k15}~{\k105}~
+Dialogue: 1,0:02:13.75,0:02:18.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k60}you {\k75}see
+Dialogue: 1,0:02:17.35,0:02:20.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k30}you’re {\k30}gone {\k30}I’ll {\k60}still {\k15}be
+Dialogue: 1,0:02:19.45,0:02:25.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Bloo{\k90}dy {\k90}Ma{\k15}~{\k15}~{\k255}ry
+Dialogue: 1,0:02:34.15,0:02:37.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ga{\k150}Ga
+Dialogue: 1,0:02:36.55,0:02:39.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ga{\k150}Ga
+Dialogue: 1,0:02:38.95,0:02:41.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ga{\k120}Ga
+Dialogue: 1,0:02:41.35,0:02:44.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ga{\k150}Ga
+Dialogue: 1,0:02:43.75,0:02:46.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ga{\k150}Ga
+Dialogue: 1,0:02:46.15,0:02:48.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ga{\k120}Ga
+Dialogue: 1,0:02:48.55,0:02:51.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ga{\k120}Ga
+Dialogue: 1,0:02:50.95,0:02:53.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Ga{\k75}Ga
+Dialogue: 1,0:02:52.45,0:02:55.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dum {\k60}dum {\k30}da {\k15}da {\k60}da
+Dialogue: 1,0:02:54.55,0:02:56.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dum {\k30}dum {\k30}da {\k15}da {\k30}da
+Dialogue: 1,0:02:56.05,0:02:59.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Da {\k15}da {\k30}da {\k15}da {\k127}da
+Dialogue: 1,0:02:59.35,0:03:02.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dum {\k30}dum {\k30}da {\k15}da {\k15}da{\k127}~
+Dialogue: 1,0:03:02.05,0:03:05.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dum {\k60}dum {\k30}da {\k15}da {\k60}da
+Dialogue: 1,0:03:04.15,0:03:06.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dum {\k30}dum {\k30}da {\k15}da {\k30}da
+Dialogue: 1,0:03:05.65,0:03:08.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Da {\k15}da {\k30}da {\k15}da {\k127}da
+Dialogue: 1,0:03:08.95,0:03:12.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dum {\k30}dum {\k30}da {\k15}da {\k15}da{\k105}~
+Dialogue: 1,0:03:11.35,0:03:15.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k120}you
+Dialogue: 1,0:03:14.95,0:03:17.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k30}won’t {\k30}cru{\k30}ci{\k15}fy{\k30}~
+Dialogue: 1,0:03:16.75,0:03:21.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k60}things {\k90}you {\k45}do {\k45}do {\k127}do
+Dialogue: 1,0:03:20.95,0:03:25.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}I {\k60}won’t {\k60}cry {\k30}for {\k60}you {\k75}see
+Dialogue: 1,0:03:24.55,0:03:27.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k30}you’re {\k30}gone {\k30}I’ll {\k60}still {\k22}be
+Dialogue: 1,0:03:26.65,0:03:31.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Bloo{\k90}dy {\k90}Ma{\k15}~{\k15}~{\k150}ry
+Dialogue: 1,0:03:31.15,0:03:34.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Dialogue: 1,0:03:33.55,0:03:36.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Dialogue: 1,0:03:35.95,0:03:39.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Dialogue: 1,0:03:38.35,0:03:41.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Dialogue: 1,0:03:40.75,0:03:44.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Dialogue: 1,0:03:43.15,0:03:46.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Dialogue: 1,0:03:45.55,0:03:48.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Who{\k30}ah{\k30}~{\k30}~{\k75}~
+Dialogue: 1,0:03:47.95,0:03:52.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Who{\k30}ah{\k30}~{\k30}~{\k157}~
+Dialogue: 1,0:03:52.60,0:03:59.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k210}Oh {\k30}Li{\k30}ber{\k105}da{\k60}de {\k45}mi {\k30}a{\k120}mor.

@@ -1,0 +1,160 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Gypsy
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.99,0:00:04.16,Default,,0,0,0,karaoke,{\k22}Some{\k33}times {\k22}a {\k22}sto{\k22}ry {\k33}has {\k33}no {\k117}end
+Comment: 1,0:00:04.46,0:00:06.80,Default,,0,0,0,karaoke,{\k22}Some{\k55}times {\k22}I {\k22}think {\k22}that {\k22}we {\k22}could {\k33}just
+Comment: 1,0:00:06.81,0:00:08.47,Default,,0,0,0,karaoke,{\k11}Be{\k22}~ {\k123}friends
+Comment: 1,0:00:08.60,0:00:12.95,Default,,0,0,0,karaoke,{\k22}’Cause {\k22}I’m {\k22}a {\k55}wan{\k22}dering {\k55}man, {\k33}he {\k22}said {\k22}to {\k145}me
+Comment: 1,0:00:15.32,0:00:18.55,Default,,0,0,0,karaoke,{\k22}And {\k22}what {\k22}a{\k22}bout {\k22}our {\k33}fu{\k11}ture{\k22}~ {\k134}plans?
+Comment: 1,0:00:18.68,0:00:21.97,Default,,0,0,0,karaoke,{\k22}Does {\k22}this {\k22}thing {\k22}we {\k22}have {\k22}e{\k22}ven {\k44}make {\k22}sense{\k95}~?
+Comment: 1,0:00:22.82,0:00:26.67,Default,,0,0,0,karaoke,{\k22}When {\k22}I {\k22}got {\k44}the{\k11}~ {\k22}whole {\k55}world{\k11}~ {\k22}in {\k22}front {\k22}of {\k95}me
+Comment: 1,0:00:27.86,0:00:29.41,Default,,0,0,0,karaoke,{\k22}So {\k44}I {\k78}said
+Comment: 1,0:00:29.42,0:00:32.32,Default,,0,0,0,karaoke,{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k22}for{\k44}e{\k33}ver
+Comment: 1,0:00:32.34,0:00:35.63,Default,,0,0,0,karaoke,{\k22}But {\k44}I {\k44}can {\k44}be {\k22}to{\k139}night
+Comment: 1,0:00:36.59,0:00:39.49,Default,,0,0,0,karaoke,{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k22}for{\k44}e{\k33}ver
+Comment: 1,0:00:39.50,0:00:43.69,Default,,0,0,0,karaoke,{\k22}But {\k44}I {\k44}love {\k44}gyp{\k22}sy {\k229}life
+Comment: 1,0:00:43.76,0:00:47.27,Default,,0,0,0,karaoke,{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k44}for{\k44}e{\k72}ver
+Comment: 1,0:00:47.34,0:00:50.85,Default,,0,0,0,karaoke,{\k22}May{\k22}be {\k22}we {\k22}could {\k22}see {\k22}the {\k44}world {\k22}to{\k44}ge{\k22}~{\k72}ther
+Comment: 1,0:00:50.92,0:00:53.82,Default,,0,0,0,karaoke,{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k44}for{\k44}e{\k11}ver
+Comment: 1,0:00:53.83,0:00:57.12,Default,,0,0,0,karaoke,{\k22}But {\k44}I {\k22}can{\k22}~ {\k207}be
+Comment: 1,0:00:57.19,0:01:03.17,Default,,0,0,0,karaoke,{\k22}To{\k156}night{\k22}~{\k156}~{\k22}~{\k207}~
+Comment: 1,0:01:04.36,0:01:10.73,Default,,0,0,0,karaoke,{\k22}To{\k156}night{\k22}~{\k156}~{\k22}~{\k246}~
+Comment: 1,0:01:12.64,0:01:15.88,Default,,0,0,0,karaoke,{\k22}So {\k22}I {\k22}just {\k22}packed {\k22}my {\k33}bag{\k11}gage{\k22}~ {\k134}and
+Comment: 1,0:01:16.00,0:01:19.52,Default,,0,0,0,karaoke,{\k22}Said {\k11}good{\k33}bye {\k44}to {\k44}fa{\k22}mily {\k22}and {\k22}friends{\k117}~
+Comment: 1,0:01:20.26,0:01:24.78,Default,,0,0,0,karaoke,{\k22}And {\k22}took {\k22}a {\k44}road {\k22}to {\k67}no{\k22}where {\k22}on {\k33}my {\k11}own{\k151}~
+Comment: 1,0:01:26.97,0:01:30.21,Default,,0,0,0,karaoke,{\k22}Like {\k11}Do{\k11}ro{\k22}thy {\k22}on {\k22}the {\k22}yel{\k11}low{\k33}~ {\k44}brick{\k89}~
+Comment: 1,0:01:30.33,0:01:33.62,Default,,0,0,0,karaoke,{\k22}Hope {\k22}my {\k22}ru{\k22}by {\k22}shoes {\k22}get {\k22}us {\k44}there {\k22}quick{\k95}~
+Comment: 1,0:01:34.59,0:01:39.84,Default,,0,0,0,karaoke,{\k22}’Cause {\k22}I {\k22}left {\k44}e{\k22}very{\k11}one{\k55}~ {\k22}I {\k22}love {\k22}at {\k22}home{\k223}~
+Comment: 1,0:01:40.86,0:01:43.98,Default,,0,0,0,karaoke,{\k22}And {\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k22}for{\k11}e{\k33}~{\k22}ver{\k11}~
+Comment: 1,0:01:43.99,0:01:47.45,Default,,0,0,0,karaoke,{\k22}But {\k44}I {\k44}can {\k22}be{\k22}~ {\k22}to{\k156}night
+Comment: 1,0:01:48.25,0:01:51.15,Default,,0,0,0,karaoke,{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k22}lone{\k22}~ {\k22}for{\k11}e{\k33}~{\k22}ver{\k11}~
+Comment: 1,0:01:51.16,0:01:54.73,Default,,0,0,0,karaoke,{\k22}But {\k44}I {\k22}love{\k22}~ {\k44}gyp{\k22}sy {\k167}life
+Comment: 1,0:01:55.41,0:01:58.93,Default,,0,0,0,karaoke,{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k44}for{\k44}e{\k72}ver
+Comment: 1,0:01:59.00,0:02:02.51,Default,,0,0,0,karaoke,{\k22}May{\k22}be {\k22}we {\k22}could {\k22}see {\k22}the {\k44}world {\k22}to{\k44}ge{\k22}~{\k72}ther
+Comment: 1,0:02:02.58,0:02:05.48,Default,,0,0,0,karaoke,{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k44}for{\k44}e{\k11}ver
+Comment: 1,0:02:05.49,0:02:08.78,Default,,0,0,0,karaoke,{\k22}But {\k44}I {\k22}can{\k22}~ {\k207}be
+Comment: 1,0:02:08.85,0:02:14.83,Default,,0,0,0,karaoke,{\k22}To{\k156}night{\k22}~{\k156}~{\k22}~{\k207}~
+Comment: 1,0:02:16.02,0:02:22.39,Default,,0,0,0,karaoke,{\k22}To{\k156}night{\k22}~{\k156}~{\k22}~{\k246}~
+Comment: 1,0:02:23.40,0:02:25.30,Default,,0,0,0,karaoke,{\k11}’Cause{\k11}~ {\k22}I’m, {\k22}I’m, {\k33}I’m, {\k33}I’m, {\k22}I’m, {\k11}I’m{\k11}~
+Comment: 1,0:02:25.31,0:02:27.09,Default,,0,0,0,karaoke,{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}I’m
+Comment: 1,0:02:27.10,0:02:28.88,Default,,0,0,0,karaoke,{\k11}I’m{\k22}~, {\k22}I’m, {\k33}I’m, {\k11}I’m{\k22}~, {\k22}I’m, {\k22}I’m
+Comment: 1,0:02:28.89,0:02:30.78,Default,,0,0,0,karaoke,{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k33}I’m
+Comment: 1,0:02:30.79,0:02:32.46,Default,,0,0,0,karaoke,{\k22}I’m, {\k22}I’m, {\k33}I’m, {\k33}I’m, {\k22}I’m, {\k22}I’m
+Comment: 1,0:02:32.47,0:02:34.37,Default,,0,0,0,karaoke,{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k33}I’m
+Comment: 1,0:02:34.38,0:02:36.05,Default,,0,0,0,karaoke,{\k22}I’m, {\k22}I’m, {\k33}I’m, {\k11}I’m{\k22}~, {\k22}I’m, {\k22}I’m
+Comment: 1,0:02:36.06,0:02:38.96,Default,,0,0,0,karaoke,{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k134}I’m
+Comment: 1,0:02:39.98,0:02:43.04,Default,,0,0,0,karaoke,{\k22}And {\k22}then {\k22}he {\k44}asked {\k22}me, {\k22}he {\k22}said: {\k44}’Ba{\k72}by,
+Comment: 1,0:02:43.11,0:02:46.12,Default,,0,0,0,karaoke,{\k22}Why {\k11}do {\k22}we {\k11}love {\k33}each {\k22}o{\k22}ther{\k33}~{\k111}~?’
+Comment: 1,0:02:47.14,0:02:49.59,Default,,0,0,0,karaoke,{\k33}I {\k33}said {\k11}’Ho{\k22}ney, {\k22}it’s {\k22}sim{\k11}ple, {\k22}it’s {\k22}the {\k33}way
+Comment: 1,0:02:49.60,0:02:52.67,Default,,0,0,0,karaoke,{\k22}That {\k33}you {\k11}love{\k22}~ {\k33}and {\k33}treat {\k33}your {\k22}mo{\k83}ther’
+Comment: 1,0:02:52.74,0:02:55.64,Default,,0,0,0,karaoke,{\k22}Thought {\k22}that {\k22}I {\k22}would {\k22}be {\k22}a{\k44}lone {\k22}for{\k44}e{\k33}ver
+Comment: 1,0:02:55.65,0:02:58.94,Default,,0,0,0,karaoke,{\k22}But {\k44}I {\k44}won’t {\k44}be {\k22}to{\k139}night
+Comment: 1,0:02:59.91,0:03:02.80,Default,,0,0,0,karaoke,{\k22}I’m {\k22}a {\k22}man {\k22}with{\k22}out {\k22}a {\k44}home, {\k22}but {\k44}I {\k33}think
+Comment: 1,0:03:02.82,0:03:06.95,Default,,0,0,0,karaoke,{\k22}With {\k33}you {\k33}I {\k33}can {\k33}spend {\k33}my {\k33}life{\k22}~{\k156}~
+Comment: 1,0:03:07.07,0:03:10.59,Default,,0,0,0,karaoke,{\k22}And {\k22}you’ll {\k22}be {\k22}my {\k22}lit{\k22}tle {\k22}gyp{\k22}~{\k44}sy {\k44}prin{\k72}cess
+Comment: 1,0:03:10.65,0:03:14.23,Default,,0,0,0,karaoke,{\k22}Pack {\k22}your {\k33}bags {\k22}and {\k33}we {\k22}can {\k44}change {\k22}the {\k39}sun{\k83}set
+Comment: 1,0:03:14.24,0:03:15.90,Default,,0,0,0,karaoke,{\k22}Bust {\k22}the {\k33}rear {\k22}view {\k33}and {\k22}fire
+Comment: 1,0:03:15.92,0:03:21.17,Default,,0,0,0,karaoke,{\k33}Up {\k22}the {\k44}jets {\k33}’cause {\k33}it’s {\k22}you{\k22}~ {\k22}and{\k22}~ {\k257}me
+Comment: 1,0:03:21.29,0:03:28.50,Default,,0,0,0,karaoke,{\k44}Ba{\k44}by {\k22}for {\k156}life{\k22}~{\k156}~{\k22}~{\k240}~
+Comment: 1,0:03:29.35,0:03:35.67,Default,,0,0,0,karaoke,{\k22}For {\k156}life{\k22}~{\k67}~{\k44}~{\k44}~{\k22}~{\k22}~{\k22}~{\k195}~
+Comment: 1,0:03:36.80,0:03:38.69,Default,,0,0,0,karaoke,{\k11}’Cause{\k11}~ {\k22}I’m, {\k22}I’m, {\k33}I’m, {\k33}I’m, {\k22}I’m, {\k11}I’m{\k11}~
+Comment: 1,0:03:38.70,0:03:40.48,Default,,0,0,0,karaoke,{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}I’m
+Comment: 1,0:03:40.49,0:03:42.27,Default,,0,0,0,karaoke,{\k11}I’m{\k22}~, {\k22}I’m, {\k33}I’m, {\k11}I’m{\k22}~, {\k22}I’m, {\k22}I’m
+Comment: 1,0:03:42.28,0:03:44.18,Default,,0,0,0,karaoke,{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k33}I’m
+Comment: 1,0:03:44.19,0:03:45.86,Default,,0,0,0,karaoke,{\k22}Rus{\k22}sia, {\k22}U{\k22}K, {\k22}Pa{\k22}ris, {\k22}I’m
+Comment: 1,0:03:45.87,0:03:47.76,Default,,0,0,0,karaoke,{\k11}I{\k22}tal{\k11}i{\k33}an, {\k22}A{\k22}sian, {\k22}Kom{\k33}pai
+Comment: 1,0:03:47.77,0:03:49.44,Default,,0,0,0,karaoke,{\k22}A{\k22}fri{\k33}can, {\k11}In{\k22}di{\k22}a, {\k22}I’m
+Comment: 1,0:03:49.45,0:03:51.34,Default,,0,0,0,karaoke,{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k33}I’m
+Comment: 1,0:03:51.35,0:03:53.13,Default,,0,0,0,karaoke,{\k22}La{\k22}tin {\k22}A{\k22}me{\k22}ri{\k22}can, {\k33}I
+Comment: 1,0:03:53.15,0:03:54.92,Default,,0,0,0,karaoke,{\k22}Don’t {\k22}speak {\k22}Ger{\k22}man {\k22}but {\k22}I {\k33}try
+Comment: 1,0:03:54.94,0:03:56.60,Default,,0,0,0,karaoke,{\k22}Some{\k22}day {\k22}in {\k22}Ja{\k22}kar{\k22}ta, {\k22}I’m
+Comment: 1,0:03:56.62,0:03:58.51,Default,,0,0,0,karaoke,{\k11}A{\k22}me{\k11}ri{\k33}can, {\k22}I’m {\k22}gyp{\k22}sy, {\k33}I
+Comment: 1,0:03:58.52,0:04:00.52,Default,,0,0,0,karaoke,{\k22}Bang{\k22}kok, {\k22}Aus{\k22}tra{\k22}lia, {\k22}Ma{\k44}lay{\k11}sia
+Comment: 1,0:04:00.53,0:04:02.09,Default,,0,0,0,karaoke,{\k22}Swe{\k22}den, {\k22}Fin{\k22}land, {\k22}Nor{\k33}way
+Comment: 1,0:04:02.10,0:04:03.66,Default,,0,0,0,karaoke,{\k22}Be {\k22}my {\k22}home {\k22}just {\k22}for {\k11}the {\k22}day
+Comment: 1,0:04:03.67,0:04:05.62,Default,,0,0,0,karaoke,{\k11}I’m {\k11}a {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k27}hey.
+Dialogue: 1,0:00:00.09,0:00:04.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Some{\k33}times {\k22}a {\k22}sto{\k22}ry {\k33}has {\k33}no {\k117}end
+Dialogue: 1,0:00:03.56,0:00:06.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Some{\k55}times {\k22}I {\k22}think {\k22}that {\k22}we {\k22}could {\k33}just
+Dialogue: 1,0:00:05.91,0:00:08.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Be{\k22}~ {\k123}friends
+Dialogue: 1,0:00:07.70,0:00:12.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k22}I’m {\k22}a {\k55}wan{\k22}dering {\k55}man, {\k33}he {\k22}said {\k22}to {\k145}me
+Dialogue: 1,0:00:14.42,0:00:18.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}what {\k22}a{\k22}bout {\k22}our {\k33}fu{\k11}ture{\k22}~ {\k134}plans?
+Dialogue: 1,0:00:17.78,0:00:21.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Does {\k22}this {\k22}thing {\k22}we {\k22}have {\k22}e{\k22}ven {\k44}make {\k22}sense{\k95}~?
+Dialogue: 1,0:00:21.92,0:00:26.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k22}I {\k22}got {\k44}the{\k11}~ {\k22}whole {\k55}world{\k11}~ {\k22}in {\k22}front {\k22}of {\k95}me
+Dialogue: 1,0:00:26.96,0:00:29.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}So {\k44}I {\k78}said
+Dialogue: 1,0:00:28.52,0:00:32.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k22}for{\k44}e{\k33}ver
+Dialogue: 1,0:00:31.44,0:00:35.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k44}I {\k44}can {\k44}be {\k22}to{\k139}night
+Dialogue: 1,0:00:35.69,0:00:39.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k22}for{\k44}e{\k33}ver
+Dialogue: 1,0:00:38.60,0:00:43.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k44}I {\k44}love {\k44}gyp{\k22}sy {\k229}life
+Dialogue: 1,0:00:42.86,0:00:47.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k44}for{\k44}e{\k72}ver
+Dialogue: 1,0:00:46.44,0:00:50.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}May{\k22}be {\k22}we {\k22}could {\k22}see {\k22}the {\k44}world {\k22}to{\k44}ge{\k22}~{\k72}ther
+Dialogue: 1,0:00:50.02,0:00:53.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k44}for{\k44}e{\k11}ver
+Dialogue: 1,0:00:52.93,0:00:57.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k44}I {\k22}can{\k22}~ {\k207}be
+Dialogue: 1,0:00:56.29,0:01:03.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To{\k156}night{\k22}~{\k156}~{\k22}~{\k207}~
+Dialogue: 1,0:01:03.46,0:01:10.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To{\k156}night{\k22}~{\k156}~{\k22}~{\k246}~
+Dialogue: 1,0:01:11.74,0:01:15.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}So {\k22}I {\k22}just {\k22}packed {\k22}my {\k33}bag{\k11}gage{\k22}~ {\k134}and
+Dialogue: 1,0:01:15.10,0:01:19.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Said {\k11}good{\k33}bye {\k44}to {\k44}fa{\k22}mily {\k22}and {\k22}friends{\k117}~
+Dialogue: 1,0:01:19.36,0:01:24.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}took {\k22}a {\k44}road {\k22}to {\k67}no{\k22}where {\k22}on {\k33}my {\k11}own{\k151}~
+Dialogue: 1,0:01:26.07,0:01:30.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Like {\k11}Do{\k11}ro{\k22}thy {\k22}on {\k22}the {\k22}yel{\k11}low{\k33}~ {\k44}brick{\k89}~
+Dialogue: 1,0:01:29.43,0:01:33.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hope {\k22}my {\k22}ru{\k22}by {\k22}shoes {\k22}get {\k22}us {\k44}there {\k22}quick{\k95}~
+Dialogue: 1,0:01:33.69,0:01:39.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k22}I {\k22}left {\k44}e{\k22}very{\k11}one{\k55}~ {\k22}I {\k22}love {\k22}at {\k22}home{\k223}~
+Dialogue: 1,0:01:39.96,0:01:43.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k22}for{\k11}e{\k33}~{\k22}ver{\k11}~
+Dialogue: 1,0:01:43.09,0:01:47.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k44}I {\k44}can {\k22}be{\k22}~ {\k22}to{\k156}night
+Dialogue: 1,0:01:47.35,0:01:51.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k22}lone{\k22}~ {\k22}for{\k11}e{\k33}~{\k22}ver{\k11}~
+Dialogue: 1,0:01:50.26,0:01:54.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k44}I {\k22}love{\k22}~ {\k44}gyp{\k22}sy {\k167}life
+Dialogue: 1,0:01:54.51,0:01:58.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k44}for{\k44}e{\k72}ver
+Dialogue: 1,0:01:58.10,0:02:02.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}May{\k22}be {\k22}we {\k22}could {\k22}see {\k22}the {\k44}world {\k22}to{\k44}ge{\k22}~{\k72}ther
+Dialogue: 1,0:02:01.68,0:02:05.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k22}be {\k22}a{\k44}lone {\k44}for{\k44}e{\k11}ver
+Dialogue: 1,0:02:04.59,0:02:08.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k44}I {\k22}can{\k22}~ {\k207}be
+Dialogue: 1,0:02:07.95,0:02:14.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To{\k156}night{\k22}~{\k156}~{\k22}~{\k207}~
+Dialogue: 1,0:02:15.12,0:02:22.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To{\k156}night{\k22}~{\k156}~{\k22}~{\k246}~
+Dialogue: 1,0:02:22.50,0:02:25.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Cause{\k11}~ {\k22}I’m, {\k22}I’m, {\k33}I’m, {\k33}I’m, {\k22}I’m, {\k11}I’m{\k11}~
+Dialogue: 1,0:02:24.41,0:02:27.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}I’m
+Dialogue: 1,0:02:26.20,0:02:28.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I’m{\k22}~, {\k22}I’m, {\k33}I’m, {\k11}I’m{\k22}~, {\k22}I’m, {\k22}I’m
+Dialogue: 1,0:02:27.99,0:02:30.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k33}I’m
+Dialogue: 1,0:02:29.89,0:02:32.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m, {\k22}I’m, {\k33}I’m, {\k33}I’m, {\k22}I’m, {\k22}I’m
+Dialogue: 1,0:02:31.57,0:02:34.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k33}I’m
+Dialogue: 1,0:02:33.48,0:02:36.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m, {\k22}I’m, {\k33}I’m, {\k11}I’m{\k22}~, {\k22}I’m, {\k22}I’m
+Dialogue: 1,0:02:35.16,0:02:38.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k134}I’m
+Dialogue: 1,0:02:39.08,0:02:43.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}then {\k22}he {\k44}asked {\k22}me, {\k22}he {\k22}said: {\k44}’Ba{\k72}by,
+Dialogue: 1,0:02:42.21,0:02:46.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Why {\k11}do {\k22}we {\k11}love {\k33}each {\k22}o{\k22}ther{\k33}~{\k111}~?’
+Dialogue: 1,0:02:46.24,0:02:49.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k33}said {\k11}’Ho{\k22}ney, {\k22}it’s {\k22}sim{\k11}ple, {\k22}it’s {\k22}the {\k33}way
+Dialogue: 1,0:02:48.70,0:02:52.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That {\k33}you {\k11}love{\k22}~ {\k33}and {\k33}treat {\k33}your {\k22}mo{\k83}ther’
+Dialogue: 1,0:02:51.84,0:02:55.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Thought {\k22}that {\k22}I {\k22}would {\k22}be {\k22}a{\k44}lone {\k22}for{\k44}e{\k33}ver
+Dialogue: 1,0:02:54.75,0:02:58.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k44}I {\k44}won’t {\k44}be {\k22}to{\k139}night
+Dialogue: 1,0:02:59.01,0:03:02.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}a {\k22}man {\k22}with{\k22}out {\k22}a {\k44}home, {\k22}but {\k44}I {\k33}think
+Dialogue: 1,0:03:01.92,0:03:06.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}With {\k33}you {\k33}I {\k33}can {\k33}spend {\k33}my {\k33}life{\k22}~{\k156}~
+Dialogue: 1,0:03:06.17,0:03:10.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}you’ll {\k22}be {\k22}my {\k22}lit{\k22}tle {\k22}gyp{\k22}~{\k44}sy {\k44}prin{\k72}cess
+Dialogue: 1,0:03:09.75,0:03:14.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Pack {\k22}your {\k33}bags {\k22}and {\k33}we {\k22}can {\k44}change {\k22}the {\k39}sun{\k83}set
+Dialogue: 1,0:03:13.34,0:03:15.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Bust {\k22}the {\k33}rear {\k22}view {\k33}and {\k22}fire
+Dialogue: 1,0:03:15.02,0:03:21.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Up {\k22}the {\k44}jets {\k33}’cause {\k33}it’s {\k22}you{\k22}~ {\k22}and{\k22}~ {\k257}me
+Dialogue: 1,0:03:20.39,0:03:28.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Ba{\k44}by {\k22}for {\k156}life{\k22}~{\k156}~{\k22}~{\k240}~
+Dialogue: 1,0:03:28.45,0:03:35.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}For {\k156}life{\k22}~{\k67}~{\k44}~{\k44}~{\k22}~{\k22}~{\k22}~{\k195}~
+Dialogue: 1,0:03:35.90,0:03:38.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Cause{\k11}~ {\k22}I’m, {\k22}I’m, {\k33}I’m, {\k33}I’m, {\k22}I’m, {\k11}I’m{\k11}~
+Dialogue: 1,0:03:37.80,0:03:40.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}I’m
+Dialogue: 1,0:03:39.59,0:03:42.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I’m{\k22}~, {\k22}I’m, {\k33}I’m, {\k11}I’m{\k22}~, {\k22}I’m, {\k22}I’m
+Dialogue: 1,0:03:41.38,0:03:44.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k33}I’m
+Dialogue: 1,0:03:43.29,0:03:45.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Rus{\k22}sia, {\k22}U{\k22}K, {\k22}Pa{\k22}ris, {\k22}I’m
+Dialogue: 1,0:03:44.97,0:03:47.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k22}tal{\k11}i{\k33}an, {\k22}A{\k22}sian, {\k22}Kom{\k33}pai
+Dialogue: 1,0:03:46.87,0:03:49.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k22}fri{\k33}can, {\k11}In{\k22}di{\k22}a, {\k22}I’m
+Dialogue: 1,0:03:48.55,0:03:51.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k33}I’m
+Dialogue: 1,0:03:50.45,0:03:53.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}La{\k22}tin {\k22}A{\k22}me{\k22}ri{\k22}can, {\k33}I
+Dialogue: 1,0:03:52.25,0:03:54.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Don’t {\k22}speak {\k22}Ger{\k22}man {\k22}but {\k22}I {\k33}try
+Dialogue: 1,0:03:54.04,0:03:56.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Some{\k22}day {\k22}in {\k22}Ja{\k22}kar{\k22}ta, {\k22}I’m
+Dialogue: 1,0:03:55.72,0:03:58.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A{\k22}me{\k11}ri{\k33}can, {\k22}I’m {\k22}gyp{\k22}sy, {\k33}I
+Dialogue: 1,0:03:57.62,0:04:00.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Bang{\k22}kok, {\k22}Aus{\k22}tra{\k22}lia, {\k22}Ma{\k44}lay{\k11}sia
+Dialogue: 1,0:03:59.63,0:04:02.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Swe{\k22}den, {\k22}Fin{\k22}land, {\k22}Nor{\k33}way
+Dialogue: 1,0:04:01.20,0:04:03.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be {\k22}my {\k22}home {\k22}just {\k22}for {\k11}the {\k22}day
+Dialogue: 1,0:04:02.77,0:04:05.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I’m {\k11}a {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k22}gyp{\k22}sy, {\k27}hey.

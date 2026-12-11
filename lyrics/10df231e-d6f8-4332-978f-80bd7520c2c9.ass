@@ -1,0 +1,96 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Here Is The News
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:39.93,0:00:42.01,Default,,0,0,0,karaoke,{\k21}Here {\k21}is {\k16}the {\k21}news{\k118}~
+Comment: 1,0:00:43.31,0:00:44.43,Default,,0,0,0,karaoke,{\k21}Com{\k21}ing {\k26}to {\k32}you
+Comment: 1,0:00:44.44,0:00:46.90,Default,,0,0,0,karaoke,{\k21}Eve{\k32}ry {\k37}hour{\k32}~ {\k48}on {\k21}the {\k26}hour{\k16}~
+Comment: 1,0:00:46.91,0:00:48.94,Default,,0,0,0,karaoke,{\k16}Here {\k10}is {\k21}the {\k21}news{\k123}~
+Comment: 1,0:00:50.03,0:00:51.47,Default,,0,0,0,karaoke,{\k21}The {\k21}wea{\k32}ther’s {\k59}fine
+Comment: 1,0:00:51.48,0:00:55.98,Default,,0,0,0,karaoke,{\k21}But {\k21}there {\k48}may {\k21}be {\k16}a {\k26}me{\k16}te{\k26}or {\k21}show{\k16}~{\k204}er
+Comment: 1,0:01:00.56,0:01:02.70,Default,,0,0,0,karaoke,{\k21}Here {\k21}is {\k21}the {\k16}news{\k16}~{\k107}~
+Comment: 1,0:01:03.78,0:01:05.49,Default,,0,0,0,karaoke,{\k21}A {\k42}cure’s {\k42}been {\k53}found
+Comment: 1,0:01:05.50,0:01:07.48,Default,,0,0,0,karaoke,{\k16}For {\k26}good {\k59}old {\k26}ro{\k21}cket {\k21}lag{\k16}~
+Comment: 1,0:01:07.49,0:01:09.52,Default,,0,0,0,karaoke,{\k16}Here {\k16}is {\k21}the {\k26}news{\k112}~
+Comment: 1,0:01:10.87,0:01:12.16,Default,,0,0,0,karaoke,{\k21}Some{\k21}one {\k21}left {\k21}their {\k32}life
+Comment: 1,0:01:12.16,0:01:16.56,Default,,0,0,0,karaoke,{\k16}Be{\k21}hind{\k26}~ {\k16}in {\k26}a {\k37}plas{\k42}tic {\k32}bag{\k209}~
+Comment: 1,0:01:22.11,0:01:27.26,Default,,0,0,0,karaoke,{\k80}Here {\k85}is {\k48}the{\k10}~{\k26}~ {\k252}news
+Comment: 1,0:01:28.93,0:01:34.29,Default,,0,0,0,karaoke,{\k85}Here {\k80}is {\k53}the{\k10}~{\k21}~ {\k274}news
+Comment: 1,0:01:35.86,0:01:40.21,Default,,0,0,0,karaoke,{\k80}Here {\k85}is {\k37}the{\k10}~{\k37}~ {\k171}news
+Comment: 1,0:01:41.82,0:01:43.91,Default,,0,0,0,karaoke,{\k21}Here {\k16}is {\k21}the {\k16}news{\k10}~{\k112}~
+Comment: 1,0:01:45.00,0:01:48.64,Default,,0,0,0,karaoke,{\k21}An{\k26}oth{\k59}er {\k32}ac{\k53}tion {\k42}filled {\k26}ad{\k37}ven{\k53}ture
+Comment: 1,0:01:48.70,0:01:50.84,Default,,0,0,0,karaoke,{\k16}Here {\k21}is {\k21}the {\k21}news{\k123}~
+Comment: 1,0:01:52.09,0:01:53.42,Default,,0,0,0,karaoke,{\k21}All{\k26}~ {\k16}the {\k59}worst
+Comment: 1,0:01:53.48,0:01:57.13,Default,,0,0,0,karaoke,{\k21}From {\k16}the {\k16}world{\k26}~ {\k21}con{\k37}ven{\k214}tion
+Comment: 1,0:02:02.73,0:02:06.91,Default,,0,0,0,karaoke,{\k10}Here{\k48}~ {\k85}is {\k85}the {\k177}news
+Comment: 1,0:02:09.66,0:02:13.73,Default,,0,0,0,karaoke,{\k53}Here {\k80}is {\k85}the {\k177}news
+Comment: 1,0:02:16.21,0:02:23.03,Default,,0,0,0,karaoke,{\k85}Here {\k85}is {\k80}the {\k91}news{\k80}~{\k91}~{\k85}~{\k69}~
+Comment: 1,0:02:23.09,0:02:28.03,Default,,0,0,0,karaoke,{\k16}Here{\k69}~ {\k85}is {\k91}the {\k220}news
+Comment: 1,0:02:29.97,0:02:31.47,Default,,0,0,0,karaoke,{\k32}Here {\k26}is {\k16}the {\k64}news
+Comment: 1,0:02:31.47,0:02:33.24,Default,,0,0,0,karaoke,{\k16}Aah{\k85}~{\k64}~!
+Comment: 1,0:02:33.25,0:02:35.07,Default,,0,0,0,karaoke,{\k21}I {\k26}wan{\k37}na {\k32}go {\k53}home
+Comment: 1,0:02:35.07,0:02:36.95,Default,,0,0,0,karaoke,{\k16}I {\k37}want {\k21}my {\k10}ba{\k32}~{\k21}by {\k37}back
+Comment: 1,0:02:36.95,0:02:40.06,Default,,0,0,0,karaoke,{\k21}Here {\k21}is {\k21}the {\k188}news{\k48}~
+Comment: 1,0:02:40.07,0:02:43.61,Default,,0,0,0,karaoke,{\k16}I {\k32}wan{\k16}na {\k26}go {\k16}back{\k236}~!
+Comment: 1,0:02:50.60,0:02:52.74,Default,,0,0,0,karaoke,{\k21}Here {\k16}is {\k21}the {\k145}news
+Comment: 1,0:02:54.10,0:02:55.75,Default,,0,0,0,karaoke,{\k10}Some{\k21}bod{\k16}y {\k32}has {\k21}bro{\k16}ken {\k21}out {\k16}of
+Comment: 1,0:02:55.76,0:02:57.42,Default,,0,0,0,karaoke,{\k21}Sat{\k21}el{\k37}lite {\k26}Two{\k48}~
+Comment: 1,0:02:57.43,0:02:59.19,Default,,0,0,0,karaoke,{\k21}Here {\k21}is {\k21}the {\k26}news{\k75}~
+Comment: 1,0:03:00.44,0:03:03.44,Default,,0,0,0,karaoke,{\k48}Look {\k21}ve{\k42}ry {\k10}care{\k26}~{\k21}ful{\k21}ly {\k21}it {\k42}may {\k16}be{\k16}~
+Comment: 1,0:03:03.44,0:03:05.21,Default,,0,0,0,karaoke,{\k10}You{\k10}~{\k26}~, {\k16}you{\k26}~, {\k16}you{\k26}~, {\k16}you{\k16}~
+Comment: 1,0:03:05.22,0:03:08.70,Default,,0,0,0,karaoke,{\k16}You{\k26}~, {\k16}you{\k26}~, {\k16}you{\k21}~, {\k214}you
+Comment: 1,0:03:25.10,0:03:31.86,Default,,0,0,0,karaoke,{\k80}Here {\k80}is {\k69}the{\k16}~ {\k75}news{\k53}~{\k69}~{\k64}~{\k42}~{\k42}~{\k69}~
+Comment: 1,0:03:31.92,0:03:38.74,Default,,0,0,0,karaoke,{\k85}Here {\k85}is {\k64}the{\k21}~ {\k64}news{\k53}~{\k69}~{\k64}~{\k48}~{\k42}~{\k69}~
+Comment: 1,0:03:38.80,0:03:43.09,Default,,0,0,0,karaoke,{\k85}Here {\k85}is {\k85}the {\k59}news{\k48}~{\k16}~{\k37}~
+Dialogue: 1,0:00:39.03,0:00:42.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Here {\k21}is {\k16}the {\k21}news{\k118}~
+Dialogue: 1,0:00:42.41,0:00:44.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Com{\k21}ing {\k26}to {\k32}you
+Dialogue: 1,0:00:43.54,0:00:46.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Eve{\k32}ry {\k37}hour{\k32}~ {\k48}on {\k21}the {\k26}hour{\k16}~
+Dialogue: 1,0:00:46.01,0:00:48.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Here {\k10}is {\k21}the {\k21}news{\k123}~
+Dialogue: 1,0:00:49.13,0:00:51.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k21}wea{\k32}ther’s {\k59}fine
+Dialogue: 1,0:00:50.58,0:00:55.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}But {\k21}there {\k48}may {\k21}be {\k16}a {\k26}me{\k16}te{\k26}or {\k21}show{\k16}~{\k204}er
+Dialogue: 1,0:00:59.66,0:01:02.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Here {\k21}is {\k21}the {\k16}news{\k16}~{\k107}~
+Dialogue: 1,0:01:02.88,0:01:05.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}A {\k42}cure’s {\k42}been {\k53}found
+Dialogue: 1,0:01:04.60,0:01:07.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}For {\k26}good {\k59}old {\k26}ro{\k21}cket {\k21}lag{\k16}~
+Dialogue: 1,0:01:06.59,0:01:09.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Here {\k16}is {\k21}the {\k26}news{\k112}~
+Dialogue: 1,0:01:09.97,0:01:12.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Some{\k21}one {\k21}left {\k21}their {\k32}life
+Dialogue: 1,0:01:11.26,0:01:16.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Be{\k21}hind{\k26}~ {\k16}in {\k26}a {\k37}plas{\k42}tic {\k32}bag{\k209}~
+Dialogue: 1,0:01:21.21,0:01:27.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}Here {\k85}is {\k48}the{\k10}~{\k26}~ {\k252}news
+Dialogue: 1,0:01:28.03,0:01:34.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Here {\k80}is {\k53}the{\k10}~{\k21}~ {\k274}news
+Dialogue: 1,0:01:34.96,0:01:40.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}Here {\k85}is {\k37}the{\k10}~{\k37}~ {\k171}news
+Dialogue: 1,0:01:40.92,0:01:43.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Here {\k16}is {\k21}the {\k16}news{\k10}~{\k112}~
+Dialogue: 1,0:01:44.10,0:01:48.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}An{\k26}oth{\k59}er {\k32}ac{\k53}tion {\k42}filled {\k26}ad{\k37}ven{\k53}ture
+Dialogue: 1,0:01:47.80,0:01:50.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Here {\k21}is {\k21}the {\k21}news{\k123}~
+Dialogue: 1,0:01:51.19,0:01:53.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}All{\k26}~ {\k16}the {\k59}worst
+Dialogue: 1,0:01:52.58,0:01:57.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}From {\k16}the {\k16}world{\k26}~ {\k21}con{\k37}ven{\k214}tion
+Dialogue: 1,0:02:01.83,0:02:06.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Here{\k48}~ {\k85}is {\k85}the {\k177}news
+Dialogue: 1,0:02:08.76,0:02:13.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Here {\k80}is {\k85}the {\k177}news
+Dialogue: 1,0:02:15.31,0:02:23.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Here {\k85}is {\k80}the {\k91}news{\k80}~{\k91}~{\k85}~{\k69}~
+Dialogue: 1,0:02:22.19,0:02:28.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Here{\k69}~ {\k85}is {\k91}the {\k220}news
+Dialogue: 1,0:02:29.07,0:02:31.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Here {\k26}is {\k16}the {\k64}news
+Dialogue: 1,0:02:30.57,0:02:33.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Aah{\k85}~{\k64}~!
+Dialogue: 1,0:02:32.35,0:02:35.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k26}wan{\k37}na {\k32}go {\k53}home
+Dialogue: 1,0:02:34.17,0:02:36.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k37}want {\k21}my {\k10}ba{\k32}~{\k21}by {\k37}back
+Dialogue: 1,0:02:36.05,0:02:40.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Here {\k21}is {\k21}the {\k188}news{\k48}~
+Dialogue: 1,0:02:39.17,0:02:43.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k32}wan{\k16}na {\k26}go {\k16}back{\k236}~!
+Dialogue: 1,0:02:49.70,0:02:52.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Here {\k16}is {\k21}the {\k145}news
+Dialogue: 1,0:02:53.20,0:02:55.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Some{\k21}bod{\k16}y {\k32}has {\k21}bro{\k16}ken {\k21}out {\k16}of
+Dialogue: 1,0:02:54.86,0:02:57.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Sat{\k21}el{\k37}lite {\k26}Two{\k48}~
+Dialogue: 1,0:02:56.53,0:02:59.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Here {\k21}is {\k21}the {\k26}news{\k75}~
+Dialogue: 1,0:02:59.54,0:03:03.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Look {\k21}ve{\k42}ry {\k10}care{\k26}~{\k21}ful{\k21}ly {\k21}it {\k42}may {\k16}be{\k16}~
+Dialogue: 1,0:03:02.54,0:03:05.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}You{\k10}~{\k26}~, {\k16}you{\k26}~, {\k16}you{\k26}~, {\k16}you{\k16}~
+Dialogue: 1,0:03:04.32,0:03:08.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You{\k26}~, {\k16}you{\k26}~, {\k16}you{\k21}~, {\k214}you
+Dialogue: 1,0:03:24.20,0:03:31.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}Here {\k80}is {\k69}the{\k16}~ {\k75}news{\k53}~{\k69}~{\k64}~{\k42}~{\k42}~{\k69}~
+Dialogue: 1,0:03:31.02,0:03:38.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Here {\k85}is {\k64}the{\k21}~ {\k64}news{\k53}~{\k69}~{\k64}~{\k48}~{\k42}~{\k69}~
+Dialogue: 1,0:03:37.90,0:03:43.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Here {\k85}is {\k85}the {\k59}news{\k48}~{\k16}~{\k37}~

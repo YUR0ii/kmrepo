@@ -1,0 +1,106 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Welcome To Paradise
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.26,0:00:19.18,Default,,0,0,0,karaoke,{\k34}Dear {\k15}Mo{\k30}ther {\k38}can {\k26}you {\k15}hear{\k22}~ {\k45}me {\k11}whi{\k34}~{\k26}~{\k7}ning{\k72}~?
+Comment: 1,0:00:20.58,0:00:22.94,Default,,0,0,0,karaoke,{\k34}It’s {\k19}been {\k38}three {\k26}whole {\k34}weeks {\k34}since {\k38}that
+Comment: 1,0:00:22.91,0:00:25.08,Default,,0,0,0,karaoke,{\k38}I {\k30}have {\k19}left {\k34}your {\k15}home{\k68}~
+Comment: 1,0:00:25.86,0:00:28.26,Default,,0,0,0,karaoke,{\k34}This {\k15}sud{\k38}den {\k34}fear {\k30}has {\k11}left{\k22}~ {\k42}me
+Comment: 1,0:00:28.24,0:00:29.91,Default,,0,0,0,karaoke,{\k11}Trem{\k30}~{\k26}~{\k88}bling
+Comment: 1,0:00:31.26,0:00:33.66,Default,,0,0,0,karaoke,{\k34}’Cause {\k26}now {\k26}it {\k30}seems {\k34}that {\k11}I{\k19}~ {\k45}am
+Comment: 1,0:00:33.64,0:00:35.73,Default,,0,0,0,karaoke,{\k34}Out {\k34}here {\k15}on {\k34}my {\k15}own{\k65}~
+Comment: 1,0:00:35.78,0:00:40.05,Default,,0,0,0,karaoke,{\k19}And {\k34}I’m {\k30}fee{\k34}ling {\k19}so {\k34}a{\k15}lone{\k229}~
+Comment: 1,0:00:40.22,0:00:43.16,Default,,0,0,0,karaoke,{\k30}Pay {\k30}at{\k19}ten{\k30}tion {\k34}to {\k30}the {\k34}cracked {\k34}streets {\k15}and{\k22}~
+Comment: 1,0:00:43.13,0:00:44.92,Default,,0,0,0,karaoke,{\k34}The {\k19}bro{\k30}ken {\k84}homes
+Comment: 1,0:00:45.77,0:00:46.95,Default,,0,0,0,karaoke,{\k30}Some {\k19}call {\k30}it {\k26}slums
+Comment: 1,0:00:46.92,0:00:50.05,Default,,0,0,0,karaoke,{\k30}Some {\k34}call {\k34}it {\k19}nice{\k183}~
+Comment: 1,0:00:50.37,0:00:53.23,Default,,0,0,0,karaoke,{\k38}I {\k34}wan{\k26}na {\k19}take {\k30}you {\k38}through {\k30}a {\k34}waste{\k22}land
+Comment: 1,0:00:53.20,0:00:56.14,Default,,0,0,0,karaoke,{\k19}I {\k30}like {\k26}to {\k22}call {\k34}my {\k149}home
+Comment: 1,0:00:57.57,0:01:02.07,Default,,0,0,0,karaoke,{\k26}Wel{\k34}come {\k22}to{\k26}~ {\k42}Pa{\k22}ra{\k264}dise
+Comment: 1,0:01:04.23,0:01:08.16,Default,,0,0,0,karaoke,{\k30}A {\k22}gun{\k34}shot {\k30}rings {\k30}out {\k34}at {\k49}the {\k15}sta{\k26}~{\k30}~{\k76}tion
+Comment: 1,0:01:09.59,0:01:11.49,Default,,0,0,0,karaoke,{\k30}An{\k19}o{\k34}ther {\k34}ur{\k34}chin {\k26}snaps
+Comment: 1,0:01:11.47,0:01:14.06,Default,,0,0,0,karaoke,{\k22}And{\k26}~ {\k34}left {\k30}dead {\k15}on {\k38}his {\k11}own{\k68}~
+Comment: 1,0:01:14.91,0:01:18.88,Default,,0,0,0,karaoke,{\k30}It {\k22}makes {\k30}me {\k30}won{\k34}der {\k11}why{\k26}~ {\k49}I’m {\k38}still{\k34}~ {\k76}here
+Comment: 1,0:01:20.31,0:01:22.67,Default,,0,0,0,karaoke,{\k30}For {\k19}some {\k38}strange {\k30}rea{\k30}son {\k34}it’s {\k22}now{\k19}~
+Comment: 1,0:01:22.65,0:01:24.78,Default,,0,0,0,karaoke,{\k38}Feel{\k30}ing {\k19}like {\k30}my {\k11}home{\k72}~
+Comment: 1,0:01:24.83,0:01:29.11,Default,,0,0,0,karaoke,{\k19}And {\k30}I’m {\k38}nev{\k26}er {\k22}gon{\k30}na {\k15}go{\k233}~
+Comment: 1,0:01:29.27,0:01:31.79,Default,,0,0,0,karaoke,{\k34}Pay {\k26}at{\k19}ten{\k30}tion {\k34}to {\k30}the {\k34}cracked {\k30}streets
+Comment: 1,0:01:31.76,0:01:34.01,Default,,0,0,0,karaoke,{\k11}And{\k34}~ {\k30}the {\k19}bro{\k34}ken {\k84}homes
+Comment: 1,0:01:34.87,0:01:36.04,Default,,0,0,0,karaoke,{\k26}Some {\k22}call {\k30}it {\k26}slums
+Comment: 1,0:01:36.01,0:01:39.41,Default,,0,0,0,karaoke,{\k30}Some {\k34}call {\k30}it {\k22}nice{\k210}~
+Comment: 1,0:01:39.46,0:01:42.28,Default,,0,0,0,karaoke,{\k38}I {\k30}wan{\k30}na {\k19}take {\k30}you {\k34}through {\k30}a {\k34}waste{\k22}land
+Comment: 1,0:01:42.26,0:01:45.19,Default,,0,0,0,karaoke,{\k19}I {\k34}like {\k30}to {\k19}call {\k34}my {\k145}home
+Comment: 1,0:01:46.66,0:01:50.97,Default,,0,0,0,karaoke,{\k26}Wel{\k34}come {\k15}to{\k30}~ {\k42}Pa{\k19}ra{\k252}dise
+Comment: 1,0:02:52.03,0:02:55.92,Default,,0,0,0,karaoke,{\k30}Dear {\k19}Mo{\k30}ther {\k34}can {\k34}you {\k15}hear{\k19}~ {\k49}me {\k38}lau{\k26}~{\k80}ghing?
+Comment: 1,0:02:57.39,0:02:59.75,Default,,0,0,0,karaoke,{\k34}It’s {\k19}been {\k30}six {\k30}whole {\k38}months {\k34}since {\k38}that
+Comment: 1,0:02:59.72,0:03:01.89,Default,,0,0,0,karaoke,{\k38}I {\k30}have {\k19}left {\k30}your {\k15}home{\k72}~
+Comment: 1,0:03:02.67,0:03:04.61,Default,,0,0,0,karaoke,{\k30}It {\k22}makes {\k30}me {\k34}won{\k34}der {\k11}why{\k19}~
+Comment: 1,0:03:04.59,0:03:06.71,Default,,0,0,0,karaoke,{\k45}I’m {\k11}still{\k30}~{\k30}~ {\k84}here
+Comment: 1,0:03:08.07,0:03:10.43,Default,,0,0,0,karaoke,{\k30}For {\k19}some {\k34}strange {\k34}rea{\k26}son {\k34}it’s {\k26}now{\k19}~
+Comment: 1,0:03:10.41,0:03:12.54,Default,,0,0,0,karaoke,{\k34}Feel{\k34}ing {\k19}like {\k26}my {\k19}home{\k68}~
+Comment: 1,0:03:12.59,0:03:17.09,Default,,0,0,0,karaoke,{\k19}And {\k30}I’m {\k34}ne{\k30}ver {\k22}gon{\k30}na {\k19}go{\k252}~
+Comment: 1,0:03:17.07,0:03:19.58,Default,,0,0,0,karaoke,{\k34}Pay {\k30}at{\k22}ten{\k26}tion {\k34}to {\k30}the {\k26}cracked {\k34}streets
+Comment: 1,0:03:19.56,0:03:21.76,Default,,0,0,0,karaoke,{\k15}And{\k30}~ {\k30}the {\k22}bro{\k30}ken {\k80}homes
+Comment: 1,0:03:22.66,0:03:23.83,Default,,0,0,0,karaoke,{\k30}Some {\k19}call {\k34}it {\k22}slums
+Comment: 1,0:03:23.81,0:03:27.24,Default,,0,0,0,karaoke,{\k30}Some {\k34}call {\k34}it {\k19}nice{\k214}~
+Comment: 1,0:03:27.25,0:03:30.11,Default,,0,0,0,karaoke,{\k38}I {\k30}wan{\k30}na {\k19}take {\k34}you {\k34}through {\k30}a {\k34}waste{\k22}land
+Comment: 1,0:03:30.09,0:03:33.06,Default,,0,0,0,karaoke,{\k19}I {\k34}like {\k30}to {\k15}call {\k38}my {\k149}home
+Comment: 1,0:03:34.53,0:03:37.96,Default,,0,0,0,karaoke,{\k22}Wel{\k34}come {\k22}to{\k26}~ {\k45}Par{\k19}a{\k160}dise
+Comment: 1,0:03:40.04,0:03:42.25,Default,,0,0,0,karaoke,{\k26}Oh{\k22}~{\k26}~ {\k53}Par{\k19}a{\k61}dise
+Dialogue: 1,0:00:14.36,0:00:19.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Dear {\k15}Mo{\k30}ther {\k38}can {\k26}you {\k15}hear{\k22}~ {\k45}me {\k11}whi{\k34}~{\k26}~{\k7}ning{\k72}~?
+Dialogue: 1,0:00:19.68,0:00:22.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}It’s {\k19}been {\k38}three {\k26}whole {\k34}weeks {\k34}since {\k38}that
+Dialogue: 1,0:00:22.01,0:00:25.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k30}have {\k19}left {\k34}your {\k15}home{\k68}~
+Dialogue: 1,0:00:24.96,0:00:28.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}This {\k15}sud{\k38}den {\k34}fear {\k30}has {\k11}left{\k22}~ {\k42}me
+Dialogue: 1,0:00:27.34,0:00:29.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Trem{\k30}~{\k26}~{\k88}bling
+Dialogue: 1,0:00:30.36,0:00:33.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Cause {\k26}now {\k26}it {\k30}seems {\k34}that {\k11}I{\k19}~ {\k45}am
+Dialogue: 1,0:00:32.74,0:00:35.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Out {\k34}here {\k15}on {\k34}my {\k15}own{\k65}~
+Dialogue: 1,0:00:34.88,0:00:40.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k34}I’m {\k30}fee{\k34}ling {\k19}so {\k34}a{\k15}lone{\k229}~
+Dialogue: 1,0:00:39.32,0:00:43.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Pay {\k30}at{\k19}ten{\k30}tion {\k34}to {\k30}the {\k34}cracked {\k34}streets {\k15}and{\k22}~
+Dialogue: 1,0:00:42.23,0:00:44.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}The {\k19}bro{\k30}ken {\k84}homes
+Dialogue: 1,0:00:44.87,0:00:46.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Some {\k19}call {\k30}it {\k26}slums
+Dialogue: 1,0:00:46.02,0:00:50.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Some {\k34}call {\k34}it {\k19}nice{\k183}~
+Dialogue: 1,0:00:49.47,0:00:53.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k34}wan{\k26}na {\k19}take {\k30}you {\k38}through {\k30}a {\k34}waste{\k22}land
+Dialogue: 1,0:00:52.30,0:00:56.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k30}like {\k26}to {\k22}call {\k34}my {\k149}home
+Dialogue: 1,0:00:56.67,0:01:02.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Wel{\k34}come {\k22}to{\k26}~ {\k42}Pa{\k22}ra{\k264}dise
+Dialogue: 1,0:01:03.33,0:01:08.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A {\k22}gun{\k34}shot {\k30}rings {\k30}out {\k34}at {\k49}the {\k15}sta{\k26}~{\k30}~{\k76}tion
+Dialogue: 1,0:01:08.69,0:01:11.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}An{\k19}o{\k34}ther {\k34}ur{\k34}chin {\k26}snaps
+Dialogue: 1,0:01:10.57,0:01:14.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And{\k26}~ {\k34}left {\k30}dead {\k15}on {\k38}his {\k11}own{\k68}~
+Dialogue: 1,0:01:14.01,0:01:18.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It {\k22}makes {\k30}me {\k30}won{\k34}der {\k11}why{\k26}~ {\k49}I’m {\k38}still{\k34}~ {\k76}here
+Dialogue: 1,0:01:19.41,0:01:22.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}For {\k19}some {\k38}strange {\k30}rea{\k30}son {\k34}it’s {\k22}now{\k19}~
+Dialogue: 1,0:01:21.75,0:01:24.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Feel{\k30}ing {\k19}like {\k30}my {\k11}home{\k72}~
+Dialogue: 1,0:01:23.93,0:01:29.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k30}I’m {\k38}nev{\k26}er {\k22}gon{\k30}na {\k15}go{\k233}~
+Dialogue: 1,0:01:28.37,0:01:31.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Pay {\k26}at{\k19}ten{\k30}tion {\k34}to {\k30}the {\k34}cracked {\k30}streets
+Dialogue: 1,0:01:30.86,0:01:34.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And{\k34}~ {\k30}the {\k19}bro{\k34}ken {\k84}homes
+Dialogue: 1,0:01:33.97,0:01:36.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Some {\k22}call {\k30}it {\k26}slums
+Dialogue: 1,0:01:35.11,0:01:39.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Some {\k34}call {\k30}it {\k22}nice{\k210}~
+Dialogue: 1,0:01:38.56,0:01:42.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k30}wan{\k30}na {\k19}take {\k30}you {\k34}through {\k30}a {\k34}waste{\k22}land
+Dialogue: 1,0:01:41.36,0:01:45.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k34}like {\k30}to {\k19}call {\k34}my {\k145}home
+Dialogue: 1,0:01:45.76,0:01:50.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Wel{\k34}come {\k15}to{\k30}~ {\k42}Pa{\k19}ra{\k252}dise
+Dialogue: 1,0:02:51.13,0:02:55.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Dear {\k19}Mo{\k30}ther {\k34}can {\k34}you {\k15}hear{\k19}~ {\k49}me {\k38}lau{\k26}~{\k80}ghing?
+Dialogue: 1,0:02:56.49,0:02:59.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}It’s {\k19}been {\k30}six {\k30}whole {\k38}months {\k34}since {\k38}that
+Dialogue: 1,0:02:58.82,0:03:01.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k30}have {\k19}left {\k30}your {\k15}home{\k72}~
+Dialogue: 1,0:03:01.77,0:03:04.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It {\k22}makes {\k30}me {\k34}won{\k34}der {\k11}why{\k19}~
+Dialogue: 1,0:03:03.69,0:03:06.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I’m {\k11}still{\k30}~{\k30}~ {\k84}here
+Dialogue: 1,0:03:07.17,0:03:10.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}For {\k19}some {\k34}strange {\k34}rea{\k26}son {\k34}it’s {\k26}now{\k19}~
+Dialogue: 1,0:03:09.51,0:03:12.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Feel{\k34}ing {\k19}like {\k26}my {\k19}home{\k68}~
+Dialogue: 1,0:03:11.69,0:03:17.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k30}I’m {\k34}ne{\k30}ver {\k22}gon{\k30}na {\k19}go{\k252}~
+Dialogue: 1,0:03:16.17,0:03:19.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Pay {\k30}at{\k22}ten{\k26}tion {\k34}to {\k30}the {\k26}cracked {\k34}streets
+Dialogue: 1,0:03:18.66,0:03:21.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And{\k30}~ {\k30}the {\k22}bro{\k30}ken {\k80}homes
+Dialogue: 1,0:03:21.76,0:03:23.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Some {\k19}call {\k34}it {\k22}slums
+Dialogue: 1,0:03:22.91,0:03:27.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Some {\k34}call {\k34}it {\k19}nice{\k214}~
+Dialogue: 1,0:03:26.35,0:03:30.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k30}wan{\k30}na {\k19}take {\k34}you {\k34}through {\k30}a {\k34}waste{\k22}land
+Dialogue: 1,0:03:29.19,0:03:33.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k34}like {\k30}to {\k15}call {\k38}my {\k149}home
+Dialogue: 1,0:03:33.63,0:03:37.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Wel{\k34}come {\k22}to{\k26}~ {\k45}Par{\k19}a{\k160}dise
+Dialogue: 1,0:03:39.14,0:03:42.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Oh{\k22}~{\k26}~ {\k53}Par{\k19}a{\k61}dise

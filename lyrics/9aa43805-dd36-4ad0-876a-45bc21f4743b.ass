@@ -1,0 +1,128 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Learn To Fly
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:44.76,0:00:47.72,Default,,0,0,0,karaoke,{\k22}Run {\k22}and {\k44}tell {\k22}all {\k22}of {\k22}the {\k22}a{\k22}~n{\k88}gels
+Comment: 1,0:00:48.28,0:00:51.69,Default,,0,0,0,karaoke,{\k22}This {\k44}could {\k44}take {\k44}all {\k44}ni{\k132}~ght
+Comment: 1,0:00:51.81,0:00:54.22,Default,,0,0,0,karaoke,{\k22}Think {\k22}I {\k22}need {\k22}a {\k22}de{\k22}vil {\k22}to {\k22}he{\k22}~lp {\k33}me
+Comment: 1,0:00:54.23,0:00:56.87,Default,,0,0,0,karaoke,{\k44}Get {\k44}things {\k22}ri{\k22}~{\k121}~ght
+Comment: 1,0:00:58.86,0:01:01.72,Default,,0,0,0,karaoke,{\k22}Hook {\k22}me {\k22}up {\k22}a {\k22}new {\k22}re{\k22}vo{\k22}lu{\k22}~{\k77}tion
+Comment: 1,0:01:02.17,0:01:05.58,Default,,0,0,0,karaoke,{\k22}’Cause {\k22}this {\k44}one {\k44}is {\k44}a {\k44}lie{\k110}~
+Comment: 1,0:01:05.70,0:01:07.23,Default,,0,0,0,karaoke,{\k22}We {\k22}sat {\k22}a{\k44}round {\k22}lau{\k11}ghin’
+Comment: 1,0:01:07.24,0:01:10.98,Default,,0,0,0,karaoke,{\k22}And {\k22}wa{\k22}~tched {\k44}the {\k44}last {\k44}one {\k22}die{\k22}~{\k121}~
+Comment: 1,0:01:12.31,0:01:16.05,Default,,0,0,0,karaoke,{\k22}And {\k44}I’m {\k22}loo{\k22}kin’ {\k22}to {\k22}the {\k44}sky {\k22}to {\k22}sa{\k22}~ve {\k99}me
+Comment: 1,0:01:16.50,0:01:19.14,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k22}for {\k22}a {\k44}sign {\k22}of {\k22}li{\k77}~fe
+Comment: 1,0:01:20.03,0:01:22.44,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k44}for {\k22}some{\k22}thin’ {\k22}to {\k22}he{\k22}~lp {\k33}me
+Comment: 1,0:01:22.45,0:01:25.09,Default,,0,0,0,karaoke,{\k44}Burn {\k44}out {\k22}bri{\k22}~{\k121}~ght
+Comment: 1,0:01:26.42,0:01:29.94,Default,,0,0,0,karaoke,{\k66}I’m {\k22}loo{\k22}kin’ {\k22}for {\k22}a {\k44}com{\k22}pli{\k22}ca{\k22}~{\k77}tion
+Comment: 1,0:01:30.61,0:01:33.25,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k22}’cause {\k22}I’m {\k44}tired {\k22}of {\k22}ly{\k77}in’
+Comment: 1,0:01:34.14,0:01:36.11,Default,,0,0,0,karaoke,{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Comment: 1,0:01:36.12,0:01:40.19,Default,,0,0,0,karaoke,{\k22}When {\k22}I {\k22}learn {\k22}to {\k44}fly{\k22}~{\k242}~
+Comment: 1,0:01:51.61,0:01:54.80,Default,,0,0,0,karaoke,{\k22}I {\k22}think {\k22}I’m {\k44}done {\k22}nur{\k22}sing {\k22}the {\k22}pa{\k22}~{\k88}tience
+Comment: 1,0:01:55.36,0:01:58.21,Default,,0,0,0,karaoke,{\k22}It {\k44}can {\k44}wait {\k44}one {\k44}ni{\k77}~ght
+Comment: 1,0:01:58.66,0:02:01.30,Default,,0,0,0,karaoke,{\k22}I’d {\k22}give {\k22}it {\k22}all {\k22}a{\k22}way {\k22}if {\k22}you {\k44}give {\k33}me
+Comment: 1,0:02:01.31,0:02:03.94,Default,,0,0,0,karaoke,{\k44}One {\k44}last {\k22}try{\k22}~{\k121}~
+Comment: 1,0:02:05.94,0:02:08.79,Default,,0,0,0,karaoke,{\k22}We’ll {\k44}live {\k44}hap{\k22}pi{\k22}ly {\k44}e{\k44}ver {\k33}trapped
+Comment: 1,0:02:08.80,0:02:12.10,Default,,0,0,0,karaoke,{\k44}If {\k44}you {\k44}just {\k44}save {\k44}my {\k22}li{\k77}~fe
+Comment: 1,0:02:12.99,0:02:14.31,Default,,0,0,0,karaoke,{\k22}Run {\k22}and {\k22}tell {\k22}the {\k22}an{\k11}gels
+Comment: 1,0:02:14.32,0:02:19.38,Default,,0,0,0,karaoke,{\k22}That {\k22}e{\k22}~ve{\k44}ry{\k44}thing’s {\k110}a{\k11}~{\k33}~l{\k187}right
+Comment: 1,0:02:19.39,0:02:22.90,Default,,0,0,0,karaoke,{\k66}I’m {\k22}loo{\k22}kin’ {\k22}to {\k22}the {\k44}sky {\k22}to {\k22}sa{\k22}~ve {\k77}me
+Comment: 1,0:02:23.58,0:02:26.21,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k22}for {\k22}a {\k44}sign {\k22}of {\k22}li{\k77}~fe
+Comment: 1,0:02:27.10,0:02:32.16,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k44}for {\k22}some{\k22}thing {\k22}to {\k22}he{\k22}~lp {\k44}me {\k44}burn {\k44}out {\k22}bri{\k22}~{\k121}~ght
+Comment: 1,0:02:33.50,0:02:37.01,Default,,0,0,0,karaoke,{\k66}I’m {\k22}loo{\k22}kin’ {\k22}for {\k22}a {\k44}com{\k22}pli{\k22}ca{\k22}~{\k77}tion
+Comment: 1,0:02:37.68,0:02:40.32,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k22}’cause {\k22}I’m {\k44}tired {\k22}of {\k22}try{\k77}in’
+Comment: 1,0:02:41.21,0:02:43.19,Default,,0,0,0,karaoke,{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Comment: 1,0:02:43.20,0:02:45.83,Default,,0,0,0,karaoke,{\k22}When {\k22}I {\k22}learn {\k22}to {\k44}fly{\k22}~{\k99}~
+Comment: 1,0:02:46.50,0:02:48.48,Default,,0,0,0,karaoke,{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Comment: 1,0:02:48.49,0:02:51.34,Default,,0,0,0,karaoke,{\k22}When {\k22}I {\k44}learn {\k66}to {\k121}fly
+Comment: 1,0:02:51.35,0:02:56.47,Default,,0,0,0,karaoke,{\k22}A{\k44}long {\k44}with {\k44}me, {\k44}I {\k44}can’t {\k44}quite {\k44}make {\k22}it {\k22}a{\k38}lo{\k22}~{\k66}~ne
+Comment: 1,0:02:57.09,0:03:00.55,Default,,0,0,0,karaoke,{\k44}Try {\k22}and {\k44}make {\k44}this {\k44}life {\k44}my {\k44}o{\k49}~wn
+Comment: 1,0:03:00.61,0:03:03.47,Default,,0,0,0,karaoke,{\k132}Fly {\k22}a{\k44}long {\k44}with {\k33}me,
+Comment: 1,0:03:03.48,0:03:07.05,Default,,0,0,0,karaoke,{\k44}I {\k44}can’t {\k44}quite {\k44}make {\k22}it {\k22}a{\k38}lo{\k22}~{\k66}~ne
+Comment: 1,0:03:07.67,0:03:10.69,Default,,0,0,0,karaoke,{\k44}Try {\k22}to {\k44}make {\k44}this {\k44}life {\k44}my {\k44}o{\k5}~wn
+Comment: 1,0:03:10.64,0:03:14.05,Default,,0,0,0,karaoke,{\k55}I’m {\k22}loo{\k22}kin’ {\k22}to {\k22}the {\k44}sky {\k22}to {\k22}sa{\k22}~ve {\k77}me
+Comment: 1,0:03:14.72,0:03:17.36,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k22}for {\k22}a {\k44}sign {\k22}of {\k22}li{\k77}~fe
+Comment: 1,0:03:18.25,0:03:23.31,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k44}for {\k22}some{\k22}thing {\k22}to {\k22}he{\k22}~lp {\k44}me {\k44}burn {\k44}out {\k22}bri{\k22}~{\k121}~ght
+Comment: 1,0:03:24.64,0:03:28.16,Default,,0,0,0,karaoke,{\k66}I’m {\k22}loo{\k22}kin’ {\k22}for {\k22}a {\k44}com{\k22}pli{\k22}ca{\k22}~{\k77}tion
+Comment: 1,0:03:28.83,0:03:31.47,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k22}’cause {\k22}I’m {\k44}tired {\k22}of {\k22}try{\k77}in’
+Comment: 1,0:03:32.36,0:03:34.33,Default,,0,0,0,karaoke,{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Comment: 1,0:03:34.34,0:03:35.88,Default,,0,0,0,karaoke,{\k22}When {\k22}I {\k44}learn {\k55}to
+Comment: 1,0:03:35.89,0:03:38.74,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k22}to {\k22}the {\k44}sky {\k22}to {\k22}sa{\k22}~ve {\k77}me
+Comment: 1,0:03:39.41,0:03:42.05,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k22}for {\k22}a {\k44}sign {\k22}of {\k22}li{\k77}~fe
+Comment: 1,0:03:42.94,0:03:48.00,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k44}for {\k22}some{\k22}thing {\k22}to {\k22}he{\k22}~lp {\k44}me {\k44}burn {\k44}out {\k22}bri{\k22}~{\k121}~ght
+Comment: 1,0:03:49.33,0:03:52.85,Default,,0,0,0,karaoke,{\k66}I’m {\k22}loo{\k22}kin’ {\k22}for {\k22}a {\k44}com{\k22}pli{\k22}ca{\k22}~{\k77}tion
+Comment: 1,0:03:53.52,0:03:56.16,Default,,0,0,0,karaoke,{\k22}Loo{\k22}kin’ {\k22}’cause {\k22}I’m {\k44}tired {\k22}of {\k22}try{\k77}in’
+Comment: 1,0:03:57.05,0:03:59.02,Default,,0,0,0,karaoke,{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Comment: 1,0:03:59.03,0:04:01.67,Default,,0,0,0,karaoke,{\k22}When {\k22}I {\k22}learn {\k22}to {\k44}fly{\k22}~{\k99}~
+Comment: 1,0:04:02.34,0:04:04.31,Default,,0,0,0,karaoke,{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Comment: 1,0:04:04.33,0:04:06.41,Default,,0,0,0,karaoke,{\k22}When {\k22}I {\k22}learn {\k22}to {\k110}fly
+Comment: 1,0:04:07.63,0:04:09.61,Default,,0,0,0,karaoke,{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Comment: 1,0:04:09.62,0:04:10.82,Default,,0,0,0,karaoke,{\k22}When {\k22}I {\k44}learn {\k22}to
+Dialogue: 1,0:00:43.86,0:00:47.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Run {\k22}and {\k44}tell {\k22}all {\k22}of {\k22}the {\k22}a{\k22}~n{\k88}gels
+Dialogue: 1,0:00:47.38,0:00:51.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}This {\k44}could {\k44}take {\k44}all {\k44}ni{\k132}~ght
+Dialogue: 1,0:00:50.91,0:00:54.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Think {\k22}I {\k22}need {\k22}a {\k22}de{\k22}vil {\k22}to {\k22}he{\k22}~lp {\k33}me
+Dialogue: 1,0:00:53.33,0:00:56.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Get {\k44}things {\k22}ri{\k22}~{\k121}~ght
+Dialogue: 1,0:00:57.96,0:01:01.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Hook {\k22}me {\k22}up {\k22}a {\k22}new {\k22}re{\k22}vo{\k22}lu{\k22}~{\k77}tion
+Dialogue: 1,0:01:01.27,0:01:05.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k22}this {\k44}one {\k44}is {\k44}a {\k44}lie{\k110}~
+Dialogue: 1,0:01:04.80,0:01:07.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We {\k22}sat {\k22}a{\k44}round {\k22}lau{\k11}ghin’
+Dialogue: 1,0:01:06.34,0:01:10.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}wa{\k22}~tched {\k44}the {\k44}last {\k44}one {\k22}die{\k22}~{\k121}~
+Dialogue: 1,0:01:11.41,0:01:16.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k44}I’m {\k22}loo{\k22}kin’ {\k22}to {\k22}the {\k44}sky {\k22}to {\k22}sa{\k22}~ve {\k99}me
+Dialogue: 1,0:01:15.60,0:01:19.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k22}for {\k22}a {\k44}sign {\k22}of {\k22}li{\k77}~fe
+Dialogue: 1,0:01:19.13,0:01:22.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k44}for {\k22}some{\k22}thin’ {\k22}to {\k22}he{\k22}~lp {\k33}me
+Dialogue: 1,0:01:21.55,0:01:25.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Burn {\k44}out {\k22}bri{\k22}~{\k121}~ght
+Dialogue: 1,0:01:25.52,0:01:29.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}I’m {\k22}loo{\k22}kin’ {\k22}for {\k22}a {\k44}com{\k22}pli{\k22}ca{\k22}~{\k77}tion
+Dialogue: 1,0:01:29.71,0:01:33.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k22}’cause {\k22}I’m {\k44}tired {\k22}of {\k22}ly{\k77}in’
+Dialogue: 1,0:01:33.24,0:01:36.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Dialogue: 1,0:01:35.22,0:01:40.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k22}I {\k22}learn {\k22}to {\k44}fly{\k22}~{\k242}~
+Dialogue: 1,0:01:50.71,0:01:54.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}think {\k22}I’m {\k44}done {\k22}nur{\k22}sing {\k22}the {\k22}pa{\k22}~{\k88}tience
+Dialogue: 1,0:01:54.46,0:01:58.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It {\k44}can {\k44}wait {\k44}one {\k44}ni{\k77}~ght
+Dialogue: 1,0:01:57.76,0:02:01.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’d {\k22}give {\k22}it {\k22}all {\k22}a{\k22}way {\k22}if {\k22}you {\k44}give {\k33}me
+Dialogue: 1,0:02:00.41,0:02:03.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}One {\k44}last {\k22}try{\k22}~{\k121}~
+Dialogue: 1,0:02:05.04,0:02:08.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We’ll {\k44}live {\k44}hap{\k22}pi{\k22}ly {\k44}e{\k44}ver {\k33}trapped
+Dialogue: 1,0:02:07.90,0:02:12.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}If {\k44}you {\k44}just {\k44}save {\k44}my {\k22}li{\k77}~fe
+Dialogue: 1,0:02:12.09,0:02:14.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Run {\k22}and {\k22}tell {\k22}the {\k22}an{\k11}gels
+Dialogue: 1,0:02:13.42,0:02:19.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}That {\k22}e{\k22}~ve{\k44}ry{\k44}thing’s {\k110}a{\k11}~{\k33}~l{\k187}right
+Dialogue: 1,0:02:18.49,0:02:22.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}I’m {\k22}loo{\k22}kin’ {\k22}to {\k22}the {\k44}sky {\k22}to {\k22}sa{\k22}~ve {\k77}me
+Dialogue: 1,0:02:22.68,0:02:26.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k22}for {\k22}a {\k44}sign {\k22}of {\k22}li{\k77}~fe
+Dialogue: 1,0:02:26.20,0:02:32.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k44}for {\k22}some{\k22}thing {\k22}to {\k22}he{\k22}~lp {\k44}me {\k44}burn {\k44}out {\k22}bri{\k22}~{\k121}~ght
+Dialogue: 1,0:02:32.60,0:02:37.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}I’m {\k22}loo{\k22}kin’ {\k22}for {\k22}a {\k44}com{\k22}pli{\k22}ca{\k22}~{\k77}tion
+Dialogue: 1,0:02:36.78,0:02:40.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k22}’cause {\k22}I’m {\k44}tired {\k22}of {\k22}try{\k77}in’
+Dialogue: 1,0:02:40.31,0:02:43.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Dialogue: 1,0:02:42.30,0:02:45.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k22}I {\k22}learn {\k22}to {\k44}fly{\k22}~{\k99}~
+Dialogue: 1,0:02:45.60,0:02:48.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Dialogue: 1,0:02:47.59,0:02:51.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k22}I {\k44}learn {\k66}to {\k121}fly
+Dialogue: 1,0:02:50.45,0:02:56.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A{\k44}long {\k44}with {\k44}me, {\k44}I {\k44}can’t {\k44}quite {\k44}make {\k22}it {\k22}a{\k38}lo{\k22}~{\k66}~ne
+Dialogue: 1,0:02:56.19,0:03:00.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Try {\k22}and {\k44}make {\k44}this {\k44}life {\k44}my {\k44}o{\k49}~wn
+Dialogue: 1,0:02:59.71,0:03:03.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k132}Fly {\k22}a{\k44}long {\k44}with {\k33}me,
+Dialogue: 1,0:03:02.58,0:03:07.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}I {\k44}can’t {\k44}quite {\k44}make {\k22}it {\k22}a{\k38}lo{\k22}~{\k66}~ne
+Dialogue: 1,0:03:06.77,0:03:10.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Try {\k22}to {\k44}make {\k44}this {\k44}life {\k44}my {\k44}o{\k5}~wn
+Dialogue: 1,0:03:09.74,0:03:14.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}I’m {\k22}loo{\k22}kin’ {\k22}to {\k22}the {\k44}sky {\k22}to {\k22}sa{\k22}~ve {\k77}me
+Dialogue: 1,0:03:13.82,0:03:17.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k22}for {\k22}a {\k44}sign {\k22}of {\k22}li{\k77}~fe
+Dialogue: 1,0:03:17.35,0:03:23.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k44}for {\k22}some{\k22}thing {\k22}to {\k22}he{\k22}~lp {\k44}me {\k44}burn {\k44}out {\k22}bri{\k22}~{\k121}~ght
+Dialogue: 1,0:03:23.74,0:03:28.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}I’m {\k22}loo{\k22}kin’ {\k22}for {\k22}a {\k44}com{\k22}pli{\k22}ca{\k22}~{\k77}tion
+Dialogue: 1,0:03:27.93,0:03:31.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k22}’cause {\k22}I’m {\k44}tired {\k22}of {\k22}try{\k77}in’
+Dialogue: 1,0:03:31.46,0:03:34.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Dialogue: 1,0:03:33.44,0:03:35.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k22}I {\k44}learn {\k55}to
+Dialogue: 1,0:03:34.99,0:03:38.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k22}to {\k22}the {\k44}sky {\k22}to {\k22}sa{\k22}~ve {\k77}me
+Dialogue: 1,0:03:38.51,0:03:42.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k22}for {\k22}a {\k44}sign {\k22}of {\k22}li{\k77}~fe
+Dialogue: 1,0:03:42.04,0:03:48.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k44}for {\k22}some{\k22}thing {\k22}to {\k22}he{\k22}~lp {\k44}me {\k44}burn {\k44}out {\k22}bri{\k22}~{\k121}~ght
+Dialogue: 1,0:03:48.43,0:03:52.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}I’m {\k22}loo{\k22}kin’ {\k22}for {\k22}a {\k44}com{\k22}pli{\k22}ca{\k22}~{\k77}tion
+Dialogue: 1,0:03:52.62,0:03:56.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Loo{\k22}kin’ {\k22}’cause {\k22}I’m {\k44}tired {\k22}of {\k22}try{\k77}in’
+Dialogue: 1,0:03:56.15,0:03:59.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Dialogue: 1,0:03:58.13,0:04:01.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k22}I {\k22}learn {\k22}to {\k44}fly{\k22}~{\k99}~
+Dialogue: 1,0:04:01.44,0:04:04.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Dialogue: 1,0:04:03.43,0:04:06.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k22}I {\k22}learn {\k22}to {\k110}fly
+Dialogue: 1,0:04:06.73,0:04:09.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Make {\k38}my {\k44}way {\k44}back {\k33}home
+Dialogue: 1,0:04:08.72,0:04:10.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k22}I {\k44}learn {\k22}to

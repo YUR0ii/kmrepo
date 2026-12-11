@@ -1,0 +1,52 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Big Love
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.11,0:00:19.60,Default,,0,0,0,karaoke,{\k10}Loo{\k10}kin’ {\k21}out {\k32}for {\k32}lo{\k130}~ve
+Comment: 1,0:00:20.80,0:00:23.73,Default,,0,0,0,karaoke,{\k10}In {\k10}the {\k32}night {\k32}so {\k195}still
+Comment: 1,0:00:25.15,0:00:28.94,Default,,0,0,0,karaoke,{\k21}Oh {\k32}I’ll {\k119}build {\k43}you {\k32}a {\k43}king{\k76}dom
+Comment: 1,0:00:28.95,0:00:32.42,Default,,0,0,0,karaoke,{\k21}In {\k32}that {\k152}house {\k32}on {\k10}the {\k86}hill
+Comment: 1,0:00:32.43,0:00:38.07,Default,,0,0,0,karaoke,{\k10}Loo{\k10}kin’ {\k32}out {\k21}for {\k173}lo{\k32}~{\k271}~ve
+Comment: 1,0:00:40.15,0:00:45.25,Default,,0,0,0,karaoke,{\k32}Big, {\k32}big {\k152}lo{\k54}~{\k228}~ve
+Comment: 1,0:00:47.76,0:00:50.68,Default,,0,0,0,karaoke,{\k32}You {\k32}said {\k21}that {\k32}you {\k32}love {\k130}me
+Comment: 1,0:00:51.45,0:00:54.71,Default,,0,0,0,karaoke,{\k21}And {\k21}that {\k21}you {\k10}al{\k32}ways {\k206}will
+Comment: 1,0:00:55.69,0:00:59.49,Default,,0,0,0,karaoke,{\k21}Oh {\k21}you {\k130}begged {\k54}me {\k21}to {\k32}keep {\k86}you
+Comment: 1,0:00:59.50,0:01:03.07,Default,,0,0,0,karaoke,{\k32}In {\k32}that {\k130}house {\k32}on {\k21}the {\k97}hill
+Comment: 1,0:01:03.19,0:01:08.84,Default,,0,0,0,karaoke,{\k10}Loo{\k10}kin’ {\k32}out {\k21}for {\k152}lo{\k43}~{\k282}~ve
+Comment: 1,0:01:10.80,0:01:16.66,Default,,0,0,0,karaoke,{\k43}Big, {\k32}big {\k141}lo{\k54}~{\k304}~ve
+Comment: 1,0:01:50.15,0:01:56.01,Default,,0,0,0,karaoke,{\k54}I {\k54}wake {\k86}up {\k43}a{\k76}lone {\k32}with {\k32}it {\k195}all
+Comment: 1,0:01:57.11,0:02:03.40,Default,,0,0,0,karaoke,{\k43}I {\k43}wake {\k141}up {\k43}but {\k86}on{\k21}ly {\k21}to {\k217}fall
+Comment: 1,0:02:04.50,0:02:09.60,Default,,0,0,0,karaoke,{\k21}Loo{\k10}kin’ {\k32}out {\k21}for {\k173}lo{\k43}~{\k195}~ve
+Comment: 1,0:02:12.11,0:02:17.21,Default,,0,0,0,karaoke,{\k54}Big, {\k43}big {\k130}lo{\k76}~{\k195}~ve
+Comment: 1,0:02:19.61,0:02:24.92,Default,,0,0,0,karaoke,{\k21}Just {\k21}loo{\k21}kin’ {\k21}out {\k21}for {\k184}lo{\k43}~{\k184}~ve
+Comment: 1,0:02:27.54,0:02:31.66,Default,,0,0,0,karaoke,{\k43}Big, {\k32}big {\k152}lo{\k43}~{\k130}~ve
+Dialogue: 1,0:00:16.21,0:00:19.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Loo{\k10}kin’ {\k21}out {\k32}for {\k32}lo{\k130}~ve
+Dialogue: 1,0:00:19.90,0:00:23.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}In {\k10}the {\k32}night {\k32}so {\k195}still
+Dialogue: 1,0:00:24.25,0:00:28.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k32}I’ll {\k119}build {\k43}you {\k32}a {\k43}king{\k76}dom
+Dialogue: 1,0:00:28.05,0:00:32.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}In {\k32}that {\k152}house {\k32}on {\k10}the {\k86}hill
+Dialogue: 1,0:00:31.53,0:00:38.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Loo{\k10}kin’ {\k32}out {\k21}for {\k173}lo{\k32}~{\k271}~ve
+Dialogue: 1,0:00:39.25,0:00:45.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Big, {\k32}big {\k152}lo{\k54}~{\k228}~ve
+Dialogue: 1,0:00:46.86,0:00:50.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You {\k32}said {\k21}that {\k32}you {\k32}love {\k130}me
+Dialogue: 1,0:00:50.55,0:00:54.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}that {\k21}you {\k10}al{\k32}ways {\k206}will
+Dialogue: 1,0:00:54.79,0:00:59.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k21}you {\k130}begged {\k54}me {\k21}to {\k32}keep {\k86}you
+Dialogue: 1,0:00:58.60,0:01:03.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}In {\k32}that {\k130}house {\k32}on {\k21}the {\k97}hill
+Dialogue: 1,0:01:02.29,0:01:08.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Loo{\k10}kin’ {\k32}out {\k21}for {\k152}lo{\k43}~{\k282}~ve
+Dialogue: 1,0:01:09.90,0:01:16.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Big, {\k32}big {\k141}lo{\k54}~{\k304}~ve
+Dialogue: 1,0:01:49.25,0:01:56.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}I {\k54}wake {\k86}up {\k43}a{\k76}lone {\k32}with {\k32}it {\k195}all
+Dialogue: 1,0:01:56.21,0:02:03.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}I {\k43}wake {\k141}up {\k43}but {\k86}on{\k21}ly {\k21}to {\k217}fall
+Dialogue: 1,0:02:03.60,0:02:09.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Loo{\k10}kin’ {\k32}out {\k21}for {\k173}lo{\k43}~{\k195}~ve
+Dialogue: 1,0:02:11.21,0:02:17.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Big, {\k43}big {\k130}lo{\k76}~{\k195}~ve
+Dialogue: 1,0:02:18.71,0:02:24.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Just {\k21}loo{\k21}kin’ {\k21}out {\k21}for {\k184}lo{\k43}~{\k184}~ve
+Dialogue: 1,0:02:26.64,0:02:31.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Big, {\k32}big {\k152}lo{\k43}~{\k130}~ve

@@ -1,0 +1,112 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Restless Heart Syndrome
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.74,0:00:18.49,Default,,0,0,0,karaoke,{\k38}I’ve {\k25}got {\k38}a {\k25}real{\k38}ly {\k32}bad {\k38}dis{\k226}ease
+Comment: 1,0:00:19.49,0:00:24.70,Default,,0,0,0,karaoke,{\k38}It’s {\k38}got {\k38}me {\k38}beg{\k19}ging {\k51}On {\k38}my {\k38}hands {\k71}and {\k135}knees
+Comment: 1,0:00:24.66,0:00:31.16,Default,,0,0,0,karaoke,{\k32}So {\k77}take {\k77}me {\k109}to {\k38}e{\k38}mer{\k71}gen{\k193}cy
+Comment: 1,0:00:31.26,0:00:36.01,Default,,0,0,0,karaoke,{\k38}’Cause {\k38}some{\k19}thing {\k51}seems {\k12}to {\k45}be {\k32}miss{\k226}ing
+Comment: 1,0:00:37.14,0:00:41.90,Default,,0,0,0,karaoke,{\k38}Some{\k38}bo{\k32}dy {\k38}take {\k12}the {\k38}pain {\k38}a{\k226}way
+Comment: 1,0:00:43.02,0:00:48.10,Default,,0,0,0,karaoke,{\k38}It’s {\k32}like {\k12}an {\k38}ul{\k38}cer {\k51}bleed{\k38}ing {\k32}in {\k77}my {\k135}brain
+Comment: 1,0:00:48.13,0:00:54.57,Default,,0,0,0,karaoke,{\k38}So {\k64}send {\k71}me {\k116}to {\k32}the {\k38}phar{\k77}ma{\k193}cy
+Comment: 1,0:00:54.66,0:00:59.80,Default,,0,0,0,karaoke,{\k32}So {\k38}I {\k38}can {\k38}lose {\k25}my {\k38}mem{\k32}o{\k258}ry
+Comment: 1,0:01:00.87,0:01:03.88,Default,,0,0,0,karaoke,{\k38}I’m {\k38}e{\k77}la{\k32}t{\k103}ed
+Comment: 1,0:01:03.91,0:01:06.40,Default,,0,0,0,karaoke,{\k25}Med{\k32}i{\k77}ca{\k38}t{\k64}ed
+Comment: 1,0:01:06.36,0:01:10.73,Default,,0,0,0,karaoke,{\k38}Lord {\k38}knows {\k38}I {\k38}tried {\k12}to {\k32}find {\k64}a {\k161}way
+Comment: 1,0:01:10.76,0:01:17.52,Default,,0,0,0,karaoke,{\k38}To {\k38}run {\k25}a{\k562}way
+Comment: 1,0:01:18.13,0:01:22.89,Default,,0,0,0,karaoke,{\k38}I {\k38}think {\k25}they {\k32}found {\k25}an{\k38}oth{\k38}er {\k226}cure
+Comment: 1,0:01:24.02,0:01:25.41,Default,,0,0,0,karaoke,{\k25}For {\k38}bro{\k32}ken {\k32}hearts
+Comment: 1,0:01:25.37,0:01:29.16,Default,,0,0,0,karaoke,{\k25}And {\k51}feel{\k38}ing {\k32}in{\k77}se{\k142}cure
+Comment: 1,0:01:29.12,0:01:32.07,Default,,0,0,0,karaoke,{\k25}You’d {\k77}be {\k71}sur{\k109}prised
+Comment: 1,0:01:32.03,0:01:35.56,Default,,0,0,0,karaoke,{\k38}What {\k32}I {\k77}en{\k193}dure
+Comment: 1,0:01:35.65,0:01:37.18,Default,,0,0,0,karaoke,{\k38}What {\k32}makes {\k38}you {\k32}feel
+Comment: 1,0:01:37.14,0:01:40.41,Default,,0,0,0,karaoke,{\k12}So {\k38}self {\k38}as{\k226}sured?
+Comment: 1,0:01:41.54,0:01:46.49,Default,,0,0,0,karaoke,{\k32}I {\k38}need {\k38}to {\k38}find {\k12}a {\k38}place {\k58}to {\k226}hide
+Comment: 1,0:01:47.42,0:01:49.91,Default,,0,0,0,karaoke,{\k32}You {\k38}nev{\k38}er {\k38}know {\k25}what {\k32}could {\k32}be
+Comment: 1,0:01:49.88,0:01:52.56,Default,,0,0,0,karaoke,{\k38}Wait{\k25}ing {\k51}out{\k142}side
+Comment: 1,0:01:52.53,0:01:55.28,Default,,0,0,0,karaoke,{\k38}The {\k71}ac{\k64}ci{\k90}dents
+Comment: 1,0:01:55.37,0:01:59.03,Default,,0,0,0,karaoke,{\k38}That {\k38}you {\k71}could {\k206}find
+Comment: 1,0:01:59.12,0:02:04.20,Default,,0,0,0,karaoke,{\k25}It’s {\k38}like {\k19}some {\k58}kind {\k19}of {\k38}su{\k38}i{\k258}cide
+Comment: 1,0:02:05.27,0:02:08.02,Default,,0,0,0,karaoke,{\k38}So {\k38}what {\k71}ails {\k116}you
+Comment: 1,0:02:08.05,0:02:10.80,Default,,0,0,0,karaoke,{\k19}Is {\k38}what {\k38}im{\k64}pales {\k32}you{\k71}~
+Comment: 1,0:02:10.76,0:02:15.00,Default,,0,0,0,karaoke,{\k38}I {\k38}feel {\k32}like {\k38}i’ve {\k12}been {\k38}cru{\k64}ci{\k148}fied
+Comment: 1,0:02:15.03,0:02:21.98,Default,,0,0,0,karaoke,{\k12}To {\k38}be {\k19}sat{\k38}is{\k575}fied
+Comment: 1,0:02:22.92,0:02:25.73,Default,,0,0,0,karaoke,{\k32}I’m {\k38}a {\k64}vic{\k38}tim{\k96}~
+Comment: 1,0:02:25.76,0:02:28.45,Default,,0,0,0,karaoke,{\k38}Of {\k38}my {\k71}symp{\k38}tom{\k71}~
+Comment: 1,0:02:28.41,0:02:34.40,Default,,0,0,0,karaoke,{\k32}I {\k38}am {\k25}my {\k38}own {\k38}worst {\k38}en{\k19}e{\k168}my{\k187}~
+Comment: 1,0:02:34.49,0:02:37.50,Default,,0,0,0,karaoke,{\k38}You’re {\k38}a {\k77}vic{\k32}tim{\k103}~
+Comment: 1,0:02:37.53,0:02:40.02,Default,,0,0,0,karaoke,{\k38}Of {\k32}your {\k77}symp{\k25}tom{\k64}~
+Comment: 1,0:02:39.99,0:02:44.09,Default,,0,0,0,karaoke,{\k38}You {\k38}are {\k38}your {\k38}own {\k32}worst {\k38}en{\k12}e{\k161}my
+Comment: 1,0:02:44.12,0:02:48.68,Default,,0,0,0,karaoke,{\k25}Know {\k38}your {\k38}en{\k25}e{\k316}my
+Comment: 1,0:03:08.76,0:03:11.51,Default,,0,0,0,karaoke,{\k38}I’m {\k38}e{\k71}la{\k25}~{\k90}ted
+Comment: 1,0:03:11.54,0:03:13.90,Default,,0,0,0,karaoke,{\k32}Med{\k25}i{\k77}ca{\k38}~{\k51}ted
+Comment: 1,0:03:13.86,0:03:19.59,Default,,0,0,0,karaoke,{\k38}I {\k38}am {\k38}my {\k25}own {\k32}worst {\k38}en{\k12}e{\k161}my{\k174}~
+Comment: 1,0:03:19.75,0:03:22.30,Default,,0,0,0,karaoke,{\k25}So {\k38}what {\k77}ails {\k32}you{\k71}~
+Comment: 1,0:03:22.27,0:03:24.96,Default,,0,0,0,karaoke,{\k12}Is {\k38}what {\k32}im{\k64}pales {\k38}you{\k71}~
+Comment: 1,0:03:24.92,0:03:30.45,Default,,0,0,0,karaoke,{\k19}You {\k38}are {\k38}your {\k38}own {\k38}worst {\k19}en{\k25}e{\k148}my{\k174}~
+Comment: 1,0:03:30.61,0:03:33.30,Default,,0,0,0,karaoke,{\k38}You’re {\k38}a {\k64}vic{\k38}tim{\k77}~
+Comment: 1,0:03:33.33,0:03:35.88,Default,,0,0,0,karaoke,{\k38}Of {\k38}the {\k58}sys{\k38}tem{\k71}~
+Comment: 1,0:03:35.85,0:03:41.12,Default,,0,0,0,karaoke,{\k32}You {\k25}are {\k38}your {\k38}own {\k38}worst {\k32}en{\k12}e{\k135}my{\k161}~
+Comment: 1,0:03:41.47,0:03:44.29,Default,,0,0,0,karaoke,{\k32}You’re {\k38}a {\k64}vic{\k38}tim{\k96}~
+Comment: 1,0:03:44.32,0:03:46.62,Default,,0,0,0,karaoke,{\k25}Of {\k38}the {\k71}sys{\k38}tem{\k45}~
+Comment: 1,0:03:46.58,0:03:52.30,Default,,0,0,0,karaoke,{\k38}You {\k38}are {\k19}your {\k38}own {\k38}worst {\k25}en{\k25}e{\k336}my
+Dialogue: 1,0:00:12.84,0:00:18.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’ve {\k25}got {\k38}a {\k25}real{\k38}ly {\k32}bad {\k38}dis{\k226}ease
+Dialogue: 1,0:00:18.59,0:00:24.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k38}got {\k38}me {\k38}beg{\k19}ging {\k51}On {\k38}my {\k38}hands {\k71}and {\k135}knees
+Dialogue: 1,0:00:23.76,0:00:31.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}So {\k77}take {\k77}me {\k109}to {\k38}e{\k38}mer{\k71}gen{\k193}cy
+Dialogue: 1,0:00:30.36,0:00:36.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}’Cause {\k38}some{\k19}thing {\k51}seems {\k12}to {\k45}be {\k32}miss{\k226}ing
+Dialogue: 1,0:00:36.24,0:00:41.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Some{\k38}bo{\k32}dy {\k38}take {\k12}the {\k38}pain {\k38}a{\k226}way
+Dialogue: 1,0:00:42.12,0:00:48.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k32}like {\k12}an {\k38}ul{\k38}cer {\k51}bleed{\k38}ing {\k32}in {\k77}my {\k135}brain
+Dialogue: 1,0:00:47.23,0:00:54.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}So {\k64}send {\k71}me {\k116}to {\k32}the {\k38}phar{\k77}ma{\k193}cy
+Dialogue: 1,0:00:53.76,0:00:59.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}So {\k38}I {\k38}can {\k38}lose {\k25}my {\k38}mem{\k32}o{\k258}ry
+Dialogue: 1,0:00:59.97,0:01:03.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k38}e{\k77}la{\k32}t{\k103}ed
+Dialogue: 1,0:01:03.01,0:01:06.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Med{\k32}i{\k77}ca{\k38}t{\k64}ed
+Dialogue: 1,0:01:05.46,0:01:10.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Lord {\k38}knows {\k38}I {\k38}tried {\k12}to {\k32}find {\k64}a {\k161}way
+Dialogue: 1,0:01:09.86,0:01:17.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}To {\k38}run {\k25}a{\k562}way
+Dialogue: 1,0:01:17.23,0:01:22.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k38}think {\k25}they {\k32}found {\k25}an{\k38}oth{\k38}er {\k226}cure
+Dialogue: 1,0:01:23.12,0:01:25.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}For {\k38}bro{\k32}ken {\k32}hearts
+Dialogue: 1,0:01:24.47,0:01:29.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k51}feel{\k38}ing {\k32}in{\k77}se{\k142}cure
+Dialogue: 1,0:01:28.22,0:01:32.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’d {\k77}be {\k71}sur{\k109}prised
+Dialogue: 1,0:01:31.13,0:01:35.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}What {\k32}I {\k77}en{\k193}dure
+Dialogue: 1,0:01:34.75,0:01:37.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}What {\k32}makes {\k38}you {\k32}feel
+Dialogue: 1,0:01:36.24,0:01:40.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}So {\k38}self {\k38}as{\k226}sured?
+Dialogue: 1,0:01:40.64,0:01:46.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k38}need {\k38}to {\k38}find {\k12}a {\k38}place {\k58}to {\k226}hide
+Dialogue: 1,0:01:46.52,0:01:49.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You {\k38}nev{\k38}er {\k38}know {\k25}what {\k32}could {\k32}be
+Dialogue: 1,0:01:48.98,0:01:52.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Wait{\k25}ing {\k51}out{\k142}side
+Dialogue: 1,0:01:51.63,0:01:55.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}The {\k71}ac{\k64}ci{\k90}dents
+Dialogue: 1,0:01:54.47,0:01:59.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}That {\k38}you {\k71}could {\k206}find
+Dialogue: 1,0:01:58.22,0:02:04.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It’s {\k38}like {\k19}some {\k58}kind {\k19}of {\k38}su{\k38}i{\k258}cide
+Dialogue: 1,0:02:04.37,0:02:08.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}So {\k38}what {\k71}ails {\k116}you
+Dialogue: 1,0:02:07.15,0:02:10.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Is {\k38}what {\k38}im{\k64}pales {\k32}you{\k71}~
+Dialogue: 1,0:02:09.86,0:02:15.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k38}feel {\k32}like {\k38}i’ve {\k12}been {\k38}cru{\k64}ci{\k148}fied
+Dialogue: 1,0:02:14.13,0:02:21.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}To {\k38}be {\k19}sat{\k38}is{\k575}fied
+Dialogue: 1,0:02:22.02,0:02:25.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’m {\k38}a {\k64}vic{\k38}tim{\k96}~
+Dialogue: 1,0:02:24.86,0:02:28.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Of {\k38}my {\k71}symp{\k38}tom{\k71}~
+Dialogue: 1,0:02:27.51,0:02:34.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k38}am {\k25}my {\k38}own {\k38}worst {\k38}en{\k19}e{\k168}my{\k187}~
+Dialogue: 1,0:02:33.59,0:02:37.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}You’re {\k38}a {\k77}vic{\k32}tim{\k103}~
+Dialogue: 1,0:02:36.63,0:02:40.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Of {\k32}your {\k77}symp{\k25}tom{\k64}~
+Dialogue: 1,0:02:39.09,0:02:44.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}You {\k38}are {\k38}your {\k38}own {\k32}worst {\k38}en{\k12}e{\k161}my
+Dialogue: 1,0:02:43.22,0:02:48.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Know {\k38}your {\k38}en{\k25}e{\k316}my
+Dialogue: 1,0:03:07.86,0:03:11.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k38}e{\k71}la{\k25}~{\k90}ted
+Dialogue: 1,0:03:10.64,0:03:13.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Med{\k25}i{\k77}ca{\k38}~{\k51}ted
+Dialogue: 1,0:03:12.96,0:03:19.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k38}am {\k38}my {\k25}own {\k32}worst {\k38}en{\k12}e{\k161}my{\k174}~
+Dialogue: 1,0:03:18.85,0:03:22.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So {\k38}what {\k77}ails {\k32}you{\k71}~
+Dialogue: 1,0:03:21.37,0:03:24.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Is {\k38}what {\k32}im{\k64}pales {\k38}you{\k71}~
+Dialogue: 1,0:03:24.02,0:03:30.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k38}are {\k38}your {\k38}own {\k38}worst {\k19}en{\k25}e{\k148}my{\k174}~
+Dialogue: 1,0:03:29.71,0:03:33.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}You’re {\k38}a {\k64}vic{\k38}tim{\k77}~
+Dialogue: 1,0:03:32.43,0:03:35.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Of {\k38}the {\k58}sys{\k38}tem{\k71}~
+Dialogue: 1,0:03:34.95,0:03:41.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You {\k25}are {\k38}your {\k38}own {\k38}worst {\k32}en{\k12}e{\k135}my{\k161}~
+Dialogue: 1,0:03:40.57,0:03:44.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’re {\k38}a {\k64}vic{\k38}tim{\k96}~
+Dialogue: 1,0:03:43.42,0:03:46.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Of {\k38}the {\k71}sys{\k38}tem{\k45}~
+Dialogue: 1,0:03:45.68,0:03:52.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}You {\k38}are {\k19}your {\k38}own {\k38}worst {\k25}en{\k25}e{\k336}my

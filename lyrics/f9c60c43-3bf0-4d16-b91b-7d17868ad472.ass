@@ -1,0 +1,152 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: My Way
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:06.06,0:00:08.11,Default,,0,0,0,karaoke,{\k78}And {\k117}now
+Comment: 1,0:00:08.69,0:00:10.65,Default,,0,0,0,karaoke,{\k19}The {\k48}end {\k29}is {\k87}near
+Comment: 1,0:00:11.73,0:00:13.78,Default,,0,0,0,karaoke,{\k39}And {\k19}so {\k39}I {\k97}face
+Comment: 1,0:00:14.95,0:00:17.69,Default,,0,0,0,karaoke,{\k19}The {\k39}fi{\k48}nal {\k29}cur{\k127}tain.
+Comment: 1,0:00:18.67,0:00:20.53,Default,,0,0,0,karaoke,{\k68}My {\k107}friend,
+Comment: 1,0:00:21.11,0:00:23.17,Default,,0,0,0,karaoke,{\k48}I’ll {\k19}say {\k39}it {\k87}clear,
+Comment: 1,0:00:23.95,0:00:26.39,Default,,0,0,0,karaoke,{\k58}I’ll {\k39}state {\k39}my {\k97}case,
+Comment: 1,0:00:27.47,0:00:29.72,Default,,0,0,0,karaoke,{\k19}Of {\k29}which {\k58}I’m {\k29}cer{\k78}tain.
+Comment: 1,0:00:30.99,0:00:32.85,Default,,0,0,0,karaoke,{\k29}I{\k39}~’ve {\k107}lived
+Comment: 1,0:00:33.72,0:00:35.97,Default,,0,0,0,karaoke,{\k29}A {\k39}life {\k48}that’s {\k97}full,
+Comment: 1,0:00:36.95,0:00:38.91,Default,,0,0,0,karaoke,{\k48}I’ve {\k29}tra{\k39}velled {\k68}each
+Comment: 1,0:00:39.20,0:00:42.62,Default,,0,0,0,karaoke,{\k107}And {\k29}eve{\k48}ry {\k48}high{\k97}way.
+Comment: 1,0:00:43.40,0:00:45.16,Default,,0,0,0,karaoke,{\k58}And {\k107}more,
+Comment: 1,0:00:46.14,0:00:48.20,Default,,0,0,0,karaoke,{\k39}Much {\k48}more {\k29}than {\k78}this,
+Comment: 1,0:00:48.97,0:00:55.23,Default,,0,0,0,karaoke,{\k48}I {\k29}did {\k117}it {\k263}my {\k156}way.
+Comment: 1,0:00:56.31,0:00:57.78,Default,,0,0,0,karaoke,{\k48}Re{\k87}grets?
+Comment: 1,0:00:58.75,0:01:00.81,Default,,0,0,0,karaoke,{\k58}I’ve {\k19}had {\k29}a {\k87}few,
+Comment: 1,0:01:01.98,0:01:04.23,Default,,0,0,0,karaoke,{\k29}But {\k19}then {\k29}a{\k136}gain,
+Comment: 1,0:01:05.20,0:01:07.46,Default,,0,0,0,karaoke,{\k39}Too {\k39}few {\k29}to {\k29}men{\k78}tion.
+Comment: 1,0:01:08.82,0:01:10.39,Default,,0,0,0,karaoke,{\k48}I {\k97}did,
+Comment: 1,0:01:10.97,0:01:13.42,Default,,0,0,0,karaoke,{\k29}What {\k58}I {\k48}had {\k19}to {\k78}do
+Comment: 1,0:01:14.69,0:01:16.74,Default,,0,0,0,karaoke,{\k39}And {\k19}saw {\k39}it {\k97}through
+Comment: 1,0:01:17.52,0:01:20.17,Default,,0,0,0,karaoke,{\k19}With{\k78}out {\k29}e{\k39}xemp{\k87}tion.
+Comment: 1,0:01:21.43,0:01:23.00,Default,,0,0,0,karaoke,{\k48}I {\k97}planned
+Comment: 1,0:01:23.98,0:01:26.13,Default,,0,0,0,karaoke,{\k48}Each {\k39}char{\k29}tered {\k87}course,
+Comment: 1,0:01:26.91,0:01:29.06,Default,,0,0,0,karaoke,{\k58}Each {\k39}care{\k39}ful {\k68}step
+Comment: 1,0:01:30.43,0:01:33.17,Default,,0,0,0,karaoke,{\k19}A{\k48}long {\k19}the {\k39}by{\k136}way.
+Comment: 1,0:01:34.14,0:01:35.71,Default,,0,0,0,karaoke,{\k39}And {\k107}more,
+Comment: 1,0:01:36.69,0:01:38.64,Default,,0,0,0,karaoke,{\k39}Much {\k39}more {\k29}than {\k78}this,
+Comment: 1,0:01:39.23,0:01:45.10,Default,,0,0,0,karaoke,{\k68}I {\k29}did {\k127}it {\k244}my {\k107}way.
+Comment: 1,0:01:45.68,0:01:48.32,Default,,0,0,0,karaoke,{\k48}Yes, {\k48}there {\k39}were {\k117}times,
+Comment: 1,0:01:48.91,0:01:51.45,Default,,0,0,0,karaoke,{\k58}I’m {\k58}sure {\k39}you {\k87}knew,
+Comment: 1,0:01:52.62,0:01:54.48,Default,,0,0,0,karaoke,{\k19}When {\k39}I {\k29}bit {\k87}off
+Comment: 1,0:01:54.97,0:01:57.51,Default,,0,0,0,karaoke,{\k48}More {\k19}than {\k48}I {\k39}could {\k87}chew.
+Comment: 1,0:01:58.59,0:02:00.93,Default,,0,0,0,karaoke,{\k39}But {\k19}through {\k19}it {\k146}all,
+Comment: 1,0:02:01.71,0:02:04.16,Default,,0,0,0,karaoke,{\k29}When {\k29}there {\k39}was {\k136}doubt,
+Comment: 1,0:02:05.04,0:02:06.80,Default,,0,0,0,karaoke,{\k39}I {\k29}ate {\k29}it {\k68}up
+Comment: 1,0:02:07.68,0:02:10.22,Default,,0,0,0,karaoke,{\k78}And {\k19}spit {\k19}it {\k127}out.
+Comment: 1,0:02:11.10,0:02:13.64,Default,,0,0,0,karaoke,{\k48}I {\k39}faced {\k19}it {\k136}all
+Comment: 1,0:02:14.23,0:02:16.67,Default,,0,0,0,karaoke,{\k19}And {\k68}I {\k29}stood {\k117}tall
+Comment: 1,0:02:17.65,0:02:23.32,Default,,0,0,0,karaoke,{\k29}And {\k19}did {\k29}it {\k312}my {\k166}way.
+Comment: 1,0:02:23.61,0:02:25.86,Default,,0,0,0,karaoke,{\k117}I’ve {\k97}loved,
+Comment: 1,0:02:26.74,0:02:29.38,Default,,0,0,0,karaoke,{\k29}I’ve {\k58}laughed {\k29}and {\k136}cried,
+Comment: 1,0:02:29.97,0:02:32.12,Default,,0,0,0,karaoke,{\k29}I’ve {\k39}had {\k48}my {\k87}fill,
+Comment: 1,0:02:33.29,0:02:36.33,Default,,0,0,0,karaoke,{\k48}My {\k48}share {\k68}of {\k39}lo{\k87}sing.
+Comment: 1,0:02:36.91,0:02:39.06,Default,,0,0,0,karaoke,{\k87}And {\k117}now
+Comment: 1,0:02:39.45,0:02:42.39,Default,,0,0,0,karaoke,{\k39}As {\k87}tears {\k39}sub{\k117}side,
+Comment: 1,0:02:42.68,0:02:45.13,Default,,0,0,0,karaoke,{\k39}I {\k68}find {\k29}it {\k97}all
+Comment: 1,0:02:45.71,0:02:48.64,Default,,0,0,0,karaoke,{\k107}So {\k29}a{\k68}mu{\k78}sing,
+Comment: 1,0:02:49.52,0:02:50.80,Default,,0,0,0,karaoke,{\k29}To {\k87}think,
+Comment: 1,0:02:51.97,0:02:54.22,Default,,0,0,0,karaoke,{\k39}I {\k29}did {\k58}all {\k87}that
+Comment: 1,0:02:55.58,0:02:57.83,Default,,0,0,0,karaoke,{\k39}And {\k19}may {\k58}I {\k97}say,
+Comment: 1,0:02:58.71,0:03:01.16,Default,,0,0,0,karaoke,{\k29}Not {\k19}in {\k29}a {\k58}shy {\k97}way.
+Comment: 1,0:03:02.43,0:03:04.09,Default,,0,0,0,karaoke,{\k48}Oh {\k107}no,
+Comment: 1,0:03:04.68,0:03:07.42,Default,,0,0,0,karaoke,{\k39}Oh {\k39}no, {\k39}not {\k146}me,
+Comment: 1,0:03:08.39,0:03:13.38,Default,,0,0,0,karaoke,{\k39}I {\k29}did {\k97}it {\k224}my {\k97}way.
+Comment: 1,0:03:13.48,0:03:16.61,Default,,0,0,0,karaoke,{\k39}For {\k58}what {\k48}is {\k48}a {\k107}man,
+Comment: 1,0:03:17.78,0:03:19.93,Default,,0,0,0,karaoke,{\k29}What {\k29}has {\k29}he {\k117}got?
+Comment: 1,0:03:20.91,0:03:22.96,Default,,0,0,0,karaoke,{\k39}If {\k19}not {\k48}him{\k87}self,
+Comment: 1,0:03:24.13,0:03:26.19,Default,,0,0,0,karaoke,{\k39}Then {\k29}he {\k39}has {\k87}naught
+Comment: 1,0:03:26.58,0:03:29.32,Default,,0,0,0,karaoke,{\k48}To {\k68}say {\k39}the {\k107}things,
+Comment: 1,0:03:30.49,0:03:32.84,Default,,0,0,0,karaoke,{\k39}He {\k29}tru{\k29}ly {\k127}feels
+Comment: 1,0:03:33.71,0:03:36.26,Default,,0,0,0,karaoke,{\k39}And {\k29}not {\k19}the {\k156}words
+Comment: 1,0:03:36.74,0:03:39.39,Default,,0,0,0,karaoke,{\k39}Of {\k29}one {\k29}who {\k156}kneels.
+Comment: 1,0:03:40.46,0:03:42.81,Default,,0,0,0,karaoke,{\k19}The {\k29}re{\k29}cord {\k146}shows,
+Comment: 1,0:03:43.59,0:03:45.94,Default,,0,0,0,karaoke,{\k39}I {\k29}took {\k29}the {\k127}blows
+Comment: 1,0:03:47.01,0:03:57.38,Default,,0,0,0,karaoke,{\k58}And {\k29}did {\k117}it {\k332}my {\k488}way.
+Comment: 1,0:04:13.60,0:04:25.43,Default,,0,0,0,karaoke,{\k205}Yes, {\k39}it {\k156}was {\k410}my {\k361}way.
+Dialogue: 1,0:00:05.16,0:00:08.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}And {\k117}now
+Dialogue: 1,0:00:07.79,0:00:10.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k48}end {\k29}is {\k87}near
+Dialogue: 1,0:00:10.83,0:00:13.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k19}so {\k39}I {\k97}face
+Dialogue: 1,0:00:14.05,0:00:17.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k39}fi{\k48}nal {\k29}cur{\k127}tain.
+Dialogue: 1,0:00:17.77,0:00:20.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}My {\k107}friend,
+Dialogue: 1,0:00:20.21,0:00:23.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I’ll {\k19}say {\k39}it {\k87}clear,
+Dialogue: 1,0:00:23.05,0:00:26.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}I’ll {\k39}state {\k39}my {\k97}case,
+Dialogue: 1,0:00:26.57,0:00:29.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Of {\k29}which {\k58}I’m {\k29}cer{\k78}tain.
+Dialogue: 1,0:00:30.09,0:00:32.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I{\k39}~’ve {\k107}lived
+Dialogue: 1,0:00:32.82,0:00:35.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}A {\k39}life {\k48}that’s {\k97}full,
+Dialogue: 1,0:00:36.05,0:00:38.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I’ve {\k29}tra{\k39}velled {\k68}each
+Dialogue: 1,0:00:38.30,0:00:42.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}And {\k29}eve{\k48}ry {\k48}high{\k97}way.
+Dialogue: 1,0:00:42.50,0:00:45.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}And {\k107}more,
+Dialogue: 1,0:00:45.24,0:00:48.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Much {\k48}more {\k29}than {\k78}this,
+Dialogue: 1,0:00:48.07,0:00:55.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k29}did {\k117}it {\k263}my {\k156}way.
+Dialogue: 1,0:00:55.41,0:00:57.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Re{\k87}grets?
+Dialogue: 1,0:00:57.85,0:01:00.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}I’ve {\k19}had {\k29}a {\k87}few,
+Dialogue: 1,0:01:01.08,0:01:04.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}But {\k19}then {\k29}a{\k136}gain,
+Dialogue: 1,0:01:04.30,0:01:07.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Too {\k39}few {\k29}to {\k29}men{\k78}tion.
+Dialogue: 1,0:01:07.92,0:01:10.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k97}did,
+Dialogue: 1,0:01:10.07,0:01:13.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}What {\k58}I {\k48}had {\k19}to {\k78}do
+Dialogue: 1,0:01:13.79,0:01:16.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k19}saw {\k39}it {\k97}through
+Dialogue: 1,0:01:16.62,0:01:20.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}With{\k78}out {\k29}e{\k39}xemp{\k87}tion.
+Dialogue: 1,0:01:20.53,0:01:23.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k97}planned
+Dialogue: 1,0:01:23.08,0:01:26.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Each {\k39}char{\k29}tered {\k87}course,
+Dialogue: 1,0:01:26.01,0:01:29.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Each {\k39}care{\k39}ful {\k68}step
+Dialogue: 1,0:01:29.53,0:01:33.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}A{\k48}long {\k19}the {\k39}by{\k136}way.
+Dialogue: 1,0:01:33.24,0:01:35.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k107}more,
+Dialogue: 1,0:01:35.79,0:01:38.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Much {\k39}more {\k29}than {\k78}this,
+Dialogue: 1,0:01:38.33,0:01:45.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}I {\k29}did {\k127}it {\k244}my {\k107}way.
+Dialogue: 1,0:01:44.78,0:01:48.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Yes, {\k48}there {\k39}were {\k117}times,
+Dialogue: 1,0:01:48.01,0:01:51.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}I’m {\k58}sure {\k39}you {\k87}knew,
+Dialogue: 1,0:01:51.72,0:01:54.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}When {\k39}I {\k29}bit {\k87}off
+Dialogue: 1,0:01:54.07,0:01:57.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}More {\k19}than {\k48}I {\k39}could {\k87}chew.
+Dialogue: 1,0:01:57.69,0:02:00.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}But {\k19}through {\k19}it {\k146}all,
+Dialogue: 1,0:02:00.81,0:02:04.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}When {\k29}there {\k39}was {\k136}doubt,
+Dialogue: 1,0:02:04.14,0:02:06.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I {\k29}ate {\k29}it {\k68}up
+Dialogue: 1,0:02:06.78,0:02:10.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}And {\k19}spit {\k19}it {\k127}out.
+Dialogue: 1,0:02:10.20,0:02:13.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k39}faced {\k19}it {\k136}all
+Dialogue: 1,0:02:13.33,0:02:16.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k68}I {\k29}stood {\k117}tall
+Dialogue: 1,0:02:16.75,0:02:23.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k19}did {\k29}it {\k312}my {\k166}way.
+Dialogue: 1,0:02:22.71,0:02:25.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k117}I’ve {\k97}loved,
+Dialogue: 1,0:02:25.84,0:02:29.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’ve {\k58}laughed {\k29}and {\k136}cried,
+Dialogue: 1,0:02:29.07,0:02:32.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’ve {\k39}had {\k48}my {\k87}fill,
+Dialogue: 1,0:02:32.39,0:02:36.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}My {\k48}share {\k68}of {\k39}lo{\k87}sing.
+Dialogue: 1,0:02:36.01,0:02:39.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}And {\k117}now
+Dialogue: 1,0:02:38.55,0:02:42.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}As {\k87}tears {\k39}sub{\k117}side,
+Dialogue: 1,0:02:41.78,0:02:45.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I {\k68}find {\k29}it {\k97}all
+Dialogue: 1,0:02:44.81,0:02:48.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k107}So {\k29}a{\k68}mu{\k78}sing,
+Dialogue: 1,0:02:48.62,0:02:50.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}To {\k87}think,
+Dialogue: 1,0:02:51.07,0:02:54.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I {\k29}did {\k58}all {\k87}that
+Dialogue: 1,0:02:54.68,0:02:57.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k19}may {\k58}I {\k97}say,
+Dialogue: 1,0:02:57.81,0:03:01.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Not {\k19}in {\k29}a {\k58}shy {\k97}way.
+Dialogue: 1,0:03:01.53,0:03:04.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Oh {\k107}no,
+Dialogue: 1,0:03:03.78,0:03:07.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Oh {\k39}no, {\k39}not {\k146}me,
+Dialogue: 1,0:03:07.49,0:03:13.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I {\k29}did {\k97}it {\k224}my {\k97}way.
+Dialogue: 1,0:03:12.58,0:03:16.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}For {\k58}what {\k48}is {\k48}a {\k107}man,
+Dialogue: 1,0:03:16.88,0:03:19.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}What {\k29}has {\k29}he {\k117}got?
+Dialogue: 1,0:03:20.01,0:03:22.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}If {\k19}not {\k48}him{\k87}self,
+Dialogue: 1,0:03:23.23,0:03:26.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Then {\k29}he {\k39}has {\k87}naught
+Dialogue: 1,0:03:25.68,0:03:29.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}To {\k68}say {\k39}the {\k107}things,
+Dialogue: 1,0:03:29.59,0:03:32.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}He {\k29}tru{\k29}ly {\k127}feels
+Dialogue: 1,0:03:32.81,0:03:36.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}And {\k29}not {\k19}the {\k156}words
+Dialogue: 1,0:03:35.84,0:03:39.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Of {\k29}one {\k29}who {\k156}kneels.
+Dialogue: 1,0:03:39.56,0:03:42.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k29}re{\k29}cord {\k146}shows,
+Dialogue: 1,0:03:42.69,0:03:45.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I {\k29}took {\k29}the {\k127}blows
+Dialogue: 1,0:03:46.11,0:03:57.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}And {\k29}did {\k117}it {\k332}my {\k488}way.
+Dialogue: 1,0:04:12.70,0:04:25.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k205}Yes, {\k39}it {\k156}was {\k410}my {\k361}way.

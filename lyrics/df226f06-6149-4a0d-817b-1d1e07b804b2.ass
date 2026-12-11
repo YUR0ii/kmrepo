@@ -1,0 +1,190 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Step Into Christmas
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.15,0:00:18.59,Default,,0,0,0,karaoke,{\k25}Welc{\k41}ome {\k41}to {\k41}my {\k41}christ{\k41}mas {\k35}song {\k66}~
+Comment: 1,0:00:18.69,0:00:22.54,Default,,0,0,0,karaoke,{\k20}I’d {\k20}like {\k20}to {\k41}thank {\k20}you {\k41}for {\k41}the {\k25}year {\k143}~
+Comment: 1,0:00:23.62,0:00:25.27,Default,,0,0,0,karaoke,{\k20}So {\k20}I’m-{\k20}a {\k41}send{\k20}ing {\k30}you
+Comment: 1,0:00:25.27,0:00:27.73,Default,,0,0,0,karaoke,{\k41}This {\k41}christ{\k20}mas {\k35}card {\k97}~
+Comment: 1,0:00:27.79,0:00:31.69,Default,,0,0,0,karaoke,{\k20}To {\k20}say {\k20}it’s {\k41}nice {\k20}to {\k41}have {\k20}you {\k20}~ {\k25}here {\k149}~
+Comment: 1,0:00:33.59,0:00:35.03,Default,,0,0,0,karaoke,{\k20}I’d {\k20}like {\k20}to {\k20}sing {\k20}ab{\k30}out
+Comment: 1,0:00:35.03,0:00:36.52,Default,,0,0,0,karaoke,{\k20}All {\k20}~ {\k20}the {\k20}things {\k56}~
+Comment: 1,0:00:36.52,0:00:39.60,Default,,0,0,0,karaoke,{\k20}Your {\k41}eyes {\k20}and {\k20}mind {\k20}~ {\k41}can {\k20}see {\k20}~ {\k92}~
+Comment: 1,0:00:40.22,0:00:43.20,Default,,0,0,0,karaoke,{\k20}So {\k20}hop {\k20}ab{\k41}oard {\k20}the {\k20}turn{\k20}~{\k41}tab{\k10}le{\k71}~
+Comment: 1,0:00:43.31,0:00:45.10,Default,,0,0,0,karaoke,{\k61}Oh {\k30}~ {\k77}~
+Comment: 1,0:00:45.16,0:00:47.21,Default,,0,0,0,karaoke,{\k20}Step {\k20}in{\k20}to {\k20}christ{\k20}mas {\k20}with-{\k20}a {\k51}me
+Comment: 1,0:00:47.21,0:00:48.85,Default,,0,0,0,karaoke,{\k35}Yeah {\k118}~
+Comment: 1,0:00:49.88,0:00:51.32,Default,,0,0,0,karaoke,{\k41}Step {\k20}in{\k20}to {\k20}christ{\k30}mas
+Comment: 1,0:00:51.32,0:00:52.96,Default,,0,0,0,karaoke,{\k61}Let’s {\k20}join {\k20}tog{\k20}eth{\k30}er
+Comment: 1,0:00:52.97,0:00:54.40,Default,,0,0,0,karaoke,{\k41}We {\k20}can {\k20}watch {\k20}the {\k30}snow
+Comment: 1,0:00:54.41,0:00:56.41,Default,,0,0,0,karaoke,{\k20}Fall {\k20}for{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k46}er
+Comment: 1,0:00:56.46,0:00:58.10,Default,,0,0,0,karaoke,{\k41}Eat, {\k20}drink {\k20}and {\k41}be {\k20}mer{\k10}ry
+Comment: 1,0:00:58.10,0:00:59.90,Default,,0,0,0,karaoke,{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k20}me {\k46}~
+Comment: 1,0:00:59.95,0:01:01.60,Default,,0,0,0,karaoke,{\k20}Step {\k20}in{\k20}to {\k41}christ{\k51}mas
+Comment: 1,0:01:01.60,0:01:04.68,Default,,0,0,0,karaoke,{\k20}The {\k20}ad{\k41}mis{\k41}sion’s {\k61}free {\k20}~ {\k92}~
+Comment: 1,0:01:05.92,0:01:07.76,Default,,0,0,0,karaoke,{\k41}Take {\k41}care {\k20}in {\k41}all {\k30}you
+Comment: 1,0:01:07.77,0:01:09.72,Default,,0,0,0,karaoke,{\k41}Do {\k41}next {\k25}year {\k77}~
+Comment: 1,0:01:09.82,0:01:13.57,Default,,0,0,0,karaoke,{\k20}And {\k20}keep {\k41}smil{\k41}ing {\k41}through {\k20}~ {\k20}the {\k20}day {\k138}~
+Comment: 1,0:01:15.17,0:01:16.81,Default,,0,0,0,karaoke,{\k20}If {\k20}we {\k41}can {\k41}help {\k30}to
+Comment: 1,0:01:16.81,0:01:19.02,Default,,0,0,0,karaoke,{\k61}Ent{\k20}er{\k41}tain {\k20}you {\k66}~
+Comment: 1,0:01:19.07,0:01:22.67,Default,,0,0,0,karaoke,{\k20}Oh {\k41}~ {\k20}we {\k20}will {\k41}find {\k20}~ {\k20}a {\k25}way {\k138}~
+Comment: 1,0:01:24.26,0:01:25.90,Default,,0,0,0,karaoke,{\k20}So {\k41}mer{\k20}ry {\k41}christ{\k30}mas
+Comment: 1,0:01:25.91,0:01:27.44,Default,,0,0,0,karaoke,{\k20}One {\k20}~ {\k20}and {\k20}all {\k61}~
+Comment: 1,0:01:27.55,0:01:30.58,Default,,0,0,0,karaoke,{\k20}There’s {\k46}no {\k20}place {\k41}I’d {\k20}rath{\k20}er {\k20}be {\k10}~ {\k92}~
+Comment: 1,0:01:30.94,0:01:32.58,Default,,0,0,0,karaoke,{\k20}Than {\k41}ask{\k20}ing {\k41}you {\k30}if
+Comment: 1,0:01:32.59,0:01:34.12,Default,,0,0,0,karaoke,{\k20}You {\k20}~ {\k20}ob{\k10}lige {\k71}~
+Comment: 1,0:01:34.44,0:01:37.21,Default,,0,0,0,karaoke,{\k25}Step{\k35}ping {\k41}in{\k41}to {\k20}christ{\k20}~{\k82}mas
+Comment: 1,0:01:37.31,0:01:39.73,Default,,0,0,0,karaoke,{\k20}With-{\k20}a {\k61}me {\k128}~
+Comment: 1,0:01:41.01,0:01:42.45,Default,,0,0,0,karaoke,{\k41}Step {\k20}in{\k20}to {\k20}christ{\k30}mas
+Comment: 1,0:01:42.45,0:01:44.15,Default,,0,0,0,karaoke,{\k61}Let’s {\k20}join {\k20}tog{\k20}eth{\k35}er
+Comment: 1,0:01:44.15,0:01:45.58,Default,,0,0,0,karaoke,{\k41}We {\k20}can {\k20}watch {\k20}the {\k30}snow
+Comment: 1,0:01:45.59,0:01:47.59,Default,,0,0,0,karaoke,{\k20}Fall {\k20}for{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k46}er
+Comment: 1,0:01:47.64,0:01:49.28,Default,,0,0,0,karaoke,{\k41}Eat, {\k20}drink {\k20}and {\k41}be {\k20}mer{\k10}ry
+Comment: 1,0:01:49.29,0:01:51.08,Default,,0,0,0,karaoke,{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k20}me {\k46}~
+Comment: 1,0:01:51.14,0:01:52.93,Default,,0,0,0,karaoke,{\k20}Step {\k20}in{\k20}to {\k41}christ{\k66}mas
+Comment: 1,0:01:52.99,0:01:55.81,Default,,0,0,0,karaoke,{\k20}The {\k20}ad{\k20}mis{\k41}sion’s {\k61}free {\k20}~ {\k87}~
+Comment: 1,0:01:55.92,0:01:59.61,Default,,0,0,0,karaoke,{\k20}Whoa {\k41}~ {\k41}~ {\k20}~ {\k20}oh {\k215}~
+Comment: 1,0:02:24.28,0:02:27.72,Default,,0,0,0,karaoke,{\k41}Wel{\k20}come {\k41}to {\k41}my {\k20}christ{\k20}~{\k20}mas {\k41}song {\k87}~
+Comment: 1,0:02:27.83,0:02:31.63,Default,,0,0,0,karaoke,{\k20}I’d {\k20}like {\k20}to {\k41}thank {\k20}you {\k41}for {\k20}~ {\k20}the {\k20}year {\k143}~
+Comment: 1,0:02:32.81,0:02:34.45,Default,,0,0,0,karaoke,{\k20}So {\k20}I’m-{\k20}a {\k41}send{\k20}ing {\k30}you
+Comment: 1,0:02:34.46,0:02:36.82,Default,,0,0,0,karaoke,{\k41}This {\k41}christ{\k20}mas {\k35}card {\k87}~
+Comment: 1,0:02:36.92,0:02:40.83,Default,,0,0,0,karaoke,{\k20}To {\k20}say {\k20}it’s {\k41}nice {\k20}to {\k41}have {\k20}you {\k20}~ {\k25}here {\k149}~
+Comment: 1,0:02:42.68,0:02:44.11,Default,,0,0,0,karaoke,{\k20}I’d {\k20}like {\k20}to {\k20}sing {\k20}ab{\k20}out {\k10}~
+Comment: 1,0:02:44.12,0:02:45.60,Default,,0,0,0,karaoke,{\k46}All {\k20}the {\k20}things {\k51}~
+Comment: 1,0:02:45.61,0:02:48.69,Default,,0,0,0,karaoke,{\k20}Your {\k41}eyes {\k20}and {\k41}mind {\k41}can {\k20}see {\k20}~ {\k92}~
+Comment: 1,0:02:49.31,0:02:52.29,Default,,0,0,0,karaoke,{\k20}So {\k20}hop {\k20}ab{\k41}oard {\k20}the {\k41}turn{\k41}tab{\k10}le{\k71}~
+Comment: 1,0:02:52.39,0:02:54.19,Default,,0,0,0,karaoke,{\k61}Oh {\k30}~ {\k77}~
+Comment: 1,0:02:54.24,0:02:56.29,Default,,0,0,0,karaoke,{\k20}Step {\k20}in{\k20}to {\k20}christ{\k20}mas {\k20}with-{\k20}a {\k51}me
+Comment: 1,0:02:56.30,0:02:58.04,Default,,0,0,0,karaoke,{\k35}Yeah {\k128}~
+Comment: 1,0:02:58.97,0:03:00.40,Default,,0,0,0,karaoke,{\k41}Step {\k20}in{\k20}to {\k20}christ{\k30}mas
+Comment: 1,0:03:00.41,0:03:02.05,Default,,0,0,0,karaoke,{\k61}Let’s {\k20}join {\k20}tog{\k20}eth{\k30}er
+Comment: 1,0:03:02.05,0:03:03.49,Default,,0,0,0,karaoke,{\k41}We {\k20}can {\k20}watch {\k20}the {\k30}snow
+Comment: 1,0:03:03.49,0:03:05.49,Default,,0,0,0,karaoke,{\k20}Fall {\k20}for{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k46}er
+Comment: 1,0:03:05.55,0:03:07.19,Default,,0,0,0,karaoke,{\k41}Eat, {\k20}drink {\k20}and {\k41}be {\k20}mer{\k10}ry
+Comment: 1,0:03:07.19,0:03:08.99,Default,,0,0,0,karaoke,{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k20}me {\k46}~
+Comment: 1,0:03:09.04,0:03:10.84,Default,,0,0,0,karaoke,{\k20}Step {\k20}in{\k20}to {\k41}christ{\k66}mas
+Comment: 1,0:03:10.89,0:03:14.23,Default,,0,0,0,karaoke,{\k20}The {\k20}ad{\k20}mis{\k41}sion’s {\k61}free {\k20}~ {\k138}~
+Comment: 1,0:03:15.36,0:03:16.80,Default,,0,0,0,karaoke,{\k41}Step {\k20}in{\k20}to {\k20}christ{\k30}mas
+Comment: 1,0:03:16.80,0:03:18.44,Default,,0,0,0,karaoke,{\k61}Let’s {\k20}join {\k20}tog{\k20}eth{\k30}er
+Comment: 1,0:03:18.44,0:03:19.88,Default,,0,0,0,karaoke,{\k41}We {\k20}can {\k20}watch {\k20}the {\k30}snow
+Comment: 1,0:03:19.88,0:03:21.88,Default,,0,0,0,karaoke,{\k20}Fall {\k20}for{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k46}er
+Comment: 1,0:03:21.94,0:03:23.58,Default,,0,0,0,karaoke,{\k41}Eat, {\k20}drink {\k20}and {\k41}be {\k20}mer{\k10}ry
+Comment: 1,0:03:23.58,0:03:25.38,Default,,0,0,0,karaoke,{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k20}me {\k46}~
+Comment: 1,0:03:25.43,0:03:27.23,Default,,0,0,0,karaoke,{\k20}Step {\k20}in{\k20}to {\k41}christ{\k66}mas
+Comment: 1,0:03:27.28,0:03:30.62,Default,,0,0,0,karaoke,{\k20}The {\k20}ad{\k20}mis{\k41}sion’s {\k61}free {\k20}~ {\k138}~
+Comment: 1,0:03:31.80,0:03:33.24,Default,,0,0,0,karaoke,{\k41}Step {\k20}in{\k20}to {\k20}christ{\k30}mas
+Comment: 1,0:03:33.24,0:03:34.89,Default,,0,0,0,karaoke,{\k61}Let’s {\k20}join {\k20}tog{\k20}eth{\k30}er
+Comment: 1,0:03:34.89,0:03:36.32,Default,,0,0,0,karaoke,{\k41}We {\k20}can {\k20}watch {\k20}the {\k30}snow
+Comment: 1,0:03:36.33,0:03:38.33,Default,,0,0,0,karaoke,{\k20}Fall {\k20}for{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k46}er
+Comment: 1,0:03:38.38,0:03:40.02,Default,,0,0,0,karaoke,{\k41}Eat, {\k20}drink {\k20}and {\k41}be {\k20}mer{\k10}ry
+Comment: 1,0:03:40.03,0:03:41.82,Default,,0,0,0,karaoke,{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k20}me {\k46}~
+Comment: 1,0:03:41.88,0:03:43.67,Default,,0,0,0,karaoke,{\k20}Step {\k20}in{\k20}to {\k41}christ{\k66}mas
+Comment: 1,0:03:43.73,0:03:46.50,Default,,0,0,0,karaoke,{\k20}The {\k20}ad{\k20}mis{\k41}sion’s {\k61}free {\k20}~ {\k82}~
+Comment: 1,0:03:46.55,0:03:48.55,Default,,0,0,0,karaoke,{\k20}Whoa {\k41}~ {\k35}~ {\k20}~ {\k15}oh {\k56}~
+Comment: 1,0:03:48.61,0:03:49.84,Default,,0,0,0,karaoke,{\k113}Step
+Comment: 1,0:03:49.84,0:03:51.79,Default,,0,0,0,karaoke,{\k20}Step {\k20}in{\k20}to {\k41}christ{\k82}mas
+Comment: 1,0:03:51.90,0:03:52.92,Default,,0,0,0,karaoke,{\k92}Oh
+Comment: 1,0:03:52.93,0:03:55.08,Default,,0,0,0,karaoke,{\k20}For{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k82}er
+Comment: 1,0:03:55.19,0:03:56.42,Default,,0,0,0,karaoke,{\k113}Yeah
+Comment: 1,0:03:56.42,0:03:58.37,Default,,0,0,0,karaoke,{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k82}me
+Comment: 1,0:03:58.47,0:04:02.89,Default,,0,0,0,karaoke,{\k123}Now {\k164}~ {\k10}~ {\k133}~
+Comment: 1,0:04:02.95,0:04:04.69,Default,,0,0,0,karaoke,{\k20}Whoa {\k41}~ {\k41}~ {\k20}~ {\k20}oh {\k20}~
+Dialogue: 1,0:00:14.25,0:00:18.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Welc{\k41}ome {\k41}to {\k41}my {\k41}christ{\k41}mas {\k35}song {\k66}~
+Dialogue: 1,0:00:17.79,0:00:22.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’d {\k20}like {\k20}to {\k41}thank {\k20}you {\k41}for {\k41}the {\k25}year {\k143}~
+Dialogue: 1,0:00:22.72,0:00:25.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}So {\k20}I’m-{\k20}a {\k41}send{\k20}ing {\k30}you
+Dialogue: 1,0:00:24.37,0:00:27.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}This {\k41}christ{\k20}mas {\k35}card {\k97}~
+Dialogue: 1,0:00:26.89,0:00:31.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To {\k20}say {\k20}it’s {\k41}nice {\k20}to {\k41}have {\k20}you {\k20}~ {\k25}here {\k149}~
+Dialogue: 1,0:00:32.69,0:00:35.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’d {\k20}like {\k20}to {\k20}sing {\k20}ab{\k30}out
+Dialogue: 1,0:00:34.13,0:00:36.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}All {\k20}~ {\k20}the {\k20}things {\k56}~
+Dialogue: 1,0:00:35.62,0:00:39.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Your {\k41}eyes {\k20}and {\k20}mind {\k20}~ {\k41}can {\k20}see {\k20}~ {\k92}~
+Dialogue: 1,0:00:39.32,0:00:43.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}So {\k20}hop {\k20}ab{\k41}oard {\k20}the {\k20}turn{\k20}~{\k41}tab{\k10}le{\k71}~
+Dialogue: 1,0:00:42.41,0:00:45.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Oh {\k30}~ {\k77}~
+Dialogue: 1,0:00:44.26,0:00:47.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Step {\k20}in{\k20}to {\k20}christ{\k20}mas {\k20}with-{\k20}a {\k51}me
+Dialogue: 1,0:00:46.31,0:00:48.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Yeah {\k118}~
+Dialogue: 1,0:00:48.98,0:00:51.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Step {\k20}in{\k20}to {\k20}christ{\k30}mas
+Dialogue: 1,0:00:50.42,0:00:52.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Let’s {\k20}join {\k20}tog{\k20}eth{\k30}er
+Dialogue: 1,0:00:52.07,0:00:54.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}We {\k20}can {\k20}watch {\k20}the {\k30}snow
+Dialogue: 1,0:00:53.51,0:00:56.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Fall {\k20}for{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k46}er
+Dialogue: 1,0:00:55.56,0:00:58.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Eat, {\k20}drink {\k20}and {\k41}be {\k20}mer{\k10}ry
+Dialogue: 1,0:00:57.20,0:00:59.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k20}me {\k46}~
+Dialogue: 1,0:00:59.05,0:01:01.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Step {\k20}in{\k20}to {\k41}christ{\k51}mas
+Dialogue: 1,0:01:00.70,0:01:04.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}ad{\k41}mis{\k41}sion’s {\k61}free {\k20}~ {\k92}~
+Dialogue: 1,0:01:05.02,0:01:07.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Take {\k41}care {\k20}in {\k41}all {\k30}you
+Dialogue: 1,0:01:06.87,0:01:09.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Do {\k41}next {\k25}year {\k77}~
+Dialogue: 1,0:01:08.92,0:01:13.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}keep {\k41}smil{\k41}ing {\k41}through {\k20}~ {\k20}the {\k20}day {\k138}~
+Dialogue: 1,0:01:14.27,0:01:16.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}If {\k20}we {\k41}can {\k41}help {\k30}to
+Dialogue: 1,0:01:15.91,0:01:19.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Ent{\k20}er{\k41}tain {\k20}you {\k66}~
+Dialogue: 1,0:01:18.17,0:01:22.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Oh {\k41}~ {\k20}we {\k20}will {\k41}find {\k20}~ {\k20}a {\k25}way {\k138}~
+Dialogue: 1,0:01:23.36,0:01:25.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}So {\k41}mer{\k20}ry {\k41}christ{\k30}mas
+Dialogue: 1,0:01:25.01,0:01:27.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}One {\k20}~ {\k20}and {\k20}all {\k61}~
+Dialogue: 1,0:01:26.65,0:01:30.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}There’s {\k46}no {\k20}place {\k41}I’d {\k20}rath{\k20}er {\k20}be {\k10}~ {\k92}~
+Dialogue: 1,0:01:30.04,0:01:32.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Than {\k41}ask{\k20}ing {\k41}you {\k30}if
+Dialogue: 1,0:01:31.69,0:01:34.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k20}~ {\k20}ob{\k10}lige {\k71}~
+Dialogue: 1,0:01:33.54,0:01:37.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Step{\k35}ping {\k41}in{\k41}to {\k20}christ{\k20}~{\k82}mas
+Dialogue: 1,0:01:36.41,0:01:39.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}With-{\k20}a {\k61}me {\k128}~
+Dialogue: 1,0:01:40.11,0:01:42.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Step {\k20}in{\k20}to {\k20}christ{\k30}mas
+Dialogue: 1,0:01:41.55,0:01:44.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Let’s {\k20}join {\k20}tog{\k20}eth{\k35}er
+Dialogue: 1,0:01:43.25,0:01:45.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}We {\k20}can {\k20}watch {\k20}the {\k30}snow
+Dialogue: 1,0:01:44.69,0:01:47.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Fall {\k20}for{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k46}er
+Dialogue: 1,0:01:46.74,0:01:49.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Eat, {\k20}drink {\k20}and {\k41}be {\k20}mer{\k10}ry
+Dialogue: 1,0:01:48.39,0:01:51.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k20}me {\k46}~
+Dialogue: 1,0:01:50.24,0:01:52.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Step {\k20}in{\k20}to {\k41}christ{\k66}mas
+Dialogue: 1,0:01:52.09,0:01:55.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}ad{\k20}mis{\k41}sion’s {\k61}free {\k20}~ {\k87}~
+Dialogue: 1,0:01:55.02,0:01:59.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Whoa {\k41}~ {\k41}~ {\k20}~ {\k20}oh {\k215}~
+Dialogue: 1,0:02:23.38,0:02:27.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Wel{\k20}come {\k41}to {\k41}my {\k20}christ{\k20}~{\k20}mas {\k41}song {\k87}~
+Dialogue: 1,0:02:26.93,0:02:31.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’d {\k20}like {\k20}to {\k41}thank {\k20}you {\k41}for {\k20}~ {\k20}the {\k20}year {\k143}~
+Dialogue: 1,0:02:31.91,0:02:34.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}So {\k20}I’m-{\k20}a {\k41}send{\k20}ing {\k30}you
+Dialogue: 1,0:02:33.56,0:02:36.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}This {\k41}christ{\k20}mas {\k35}card {\k87}~
+Dialogue: 1,0:02:36.02,0:02:40.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To {\k20}say {\k20}it’s {\k41}nice {\k20}to {\k41}have {\k20}you {\k20}~ {\k25}here {\k149}~
+Dialogue: 1,0:02:41.78,0:02:44.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’d {\k20}like {\k20}to {\k20}sing {\k20}ab{\k20}out {\k10}~
+Dialogue: 1,0:02:43.22,0:02:45.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}All {\k20}the {\k20}things {\k51}~
+Dialogue: 1,0:02:44.71,0:02:48.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Your {\k41}eyes {\k20}and {\k41}mind {\k41}can {\k20}see {\k20}~ {\k92}~
+Dialogue: 1,0:02:48.41,0:02:52.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}So {\k20}hop {\k20}ab{\k41}oard {\k20}the {\k41}turn{\k41}tab{\k10}le{\k71}~
+Dialogue: 1,0:02:51.49,0:02:54.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Oh {\k30}~ {\k77}~
+Dialogue: 1,0:02:53.34,0:02:56.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Step {\k20}in{\k20}to {\k20}christ{\k20}mas {\k20}with-{\k20}a {\k51}me
+Dialogue: 1,0:02:55.40,0:02:58.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Yeah {\k128}~
+Dialogue: 1,0:02:58.07,0:03:00.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Step {\k20}in{\k20}to {\k20}christ{\k30}mas
+Dialogue: 1,0:02:59.51,0:03:02.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Let’s {\k20}join {\k20}tog{\k20}eth{\k30}er
+Dialogue: 1,0:03:01.15,0:03:03.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}We {\k20}can {\k20}watch {\k20}the {\k30}snow
+Dialogue: 1,0:03:02.59,0:03:05.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Fall {\k20}for{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k46}er
+Dialogue: 1,0:03:04.65,0:03:07.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Eat, {\k20}drink {\k20}and {\k41}be {\k20}mer{\k10}ry
+Dialogue: 1,0:03:06.29,0:03:08.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k20}me {\k46}~
+Dialogue: 1,0:03:08.14,0:03:10.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Step {\k20}in{\k20}to {\k41}christ{\k66}mas
+Dialogue: 1,0:03:09.99,0:03:14.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}ad{\k20}mis{\k41}sion’s {\k61}free {\k20}~ {\k138}~
+Dialogue: 1,0:03:14.46,0:03:16.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Step {\k20}in{\k20}to {\k20}christ{\k30}mas
+Dialogue: 1,0:03:15.90,0:03:18.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Let’s {\k20}join {\k20}tog{\k20}eth{\k30}er
+Dialogue: 1,0:03:17.54,0:03:19.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}We {\k20}can {\k20}watch {\k20}the {\k30}snow
+Dialogue: 1,0:03:18.98,0:03:21.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Fall {\k20}for{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k46}er
+Dialogue: 1,0:03:21.04,0:03:23.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Eat, {\k20}drink {\k20}and {\k41}be {\k20}mer{\k10}ry
+Dialogue: 1,0:03:22.68,0:03:25.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k20}me {\k46}~
+Dialogue: 1,0:03:24.53,0:03:27.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Step {\k20}in{\k20}to {\k41}christ{\k66}mas
+Dialogue: 1,0:03:26.38,0:03:30.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}ad{\k20}mis{\k41}sion’s {\k61}free {\k20}~ {\k138}~
+Dialogue: 1,0:03:30.90,0:03:33.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Step {\k20}in{\k20}to {\k20}christ{\k30}mas
+Dialogue: 1,0:03:32.34,0:03:34.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Let’s {\k20}join {\k20}tog{\k20}eth{\k30}er
+Dialogue: 1,0:03:33.99,0:03:36.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}We {\k20}can {\k20}watch {\k20}the {\k30}snow
+Dialogue: 1,0:03:35.43,0:03:38.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Fall {\k20}for{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k46}er
+Dialogue: 1,0:03:37.48,0:03:40.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Eat, {\k20}drink {\k20}and {\k41}be {\k20}mer{\k10}ry
+Dialogue: 1,0:03:39.13,0:03:41.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k20}me {\k46}~
+Dialogue: 1,0:03:40.98,0:03:43.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Step {\k20}in{\k20}to {\k41}christ{\k66}mas
+Dialogue: 1,0:03:42.83,0:03:46.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}ad{\k20}mis{\k41}sion’s {\k61}free {\k20}~ {\k82}~
+Dialogue: 1,0:03:45.65,0:03:48.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Whoa {\k41}~ {\k35}~ {\k20}~ {\k15}oh {\k56}~
+Dialogue: 1,0:03:47.71,0:03:49.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k113}Step
+Dialogue: 1,0:03:48.94,0:03:51.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Step {\k20}in{\k20}to {\k41}christ{\k82}mas
+Dialogue: 1,0:03:51.00,0:03:52.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k92}Oh
+Dialogue: 1,0:03:52.03,0:03:55.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}For{\k20}ev{\k20}er {\k20}and {\k20}ev{\k20}~{\k82}er
+Dialogue: 1,0:03:54.29,0:03:56.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k113}Yeah
+Dialogue: 1,0:03:55.52,0:03:58.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Come {\k20}al{\k20}ong {\k20}with {\k20}~ {\k82}me
+Dialogue: 1,0:03:57.57,0:04:02.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k123}Now {\k164}~ {\k10}~ {\k133}~
+Dialogue: 1,0:04:02.05,0:04:04.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Whoa {\k41}~ {\k41}~ {\k20}~ {\k20}oh {\k20}~

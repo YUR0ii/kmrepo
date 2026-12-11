@@ -1,0 +1,110 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Rock ’n’ Roll Suicide
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.03,0:00:16.82,Default,,0,0,0,karaoke,{\k15}Time{\k36}~ {\k47}takes {\k13}a {\k21}ci{\k13}ga{\k121}rette,
+Comment: 1,0:00:17.95,0:00:19.93,Default,,0,0,0,karaoke,{\k23}Puts {\k13}it {\k18}in {\k15}your {\k116}mouth
+Comment: 1,0:00:21.41,0:00:23.41,Default,,0,0,0,karaoke,{\k31}You {\k23}pull {\k29}on {\k26}your {\k29}fin{\k13}ger,{\k36}~
+Comment: 1,0:00:23.94,0:00:25.49,Default,,0,0,0,karaoke,{\k15}Then {\k7}an{\k18}oth{\k18}er {\k31}fin{\k15}ger,{\k36}~
+Comment: 1,0:00:25.79,0:00:27.21,Default,,0,0,0,karaoke,{\k31}Then {\k21}your {\k10}ci{\k18}ga{\k50}rette
+Comment: 1,0:00:28.77,0:00:31.00,Default,,0,0,0,karaoke,{\k13}The {\k29}wall{\k21}-to{\k39}-wall {\k23}is {\k34}call{\k52}ing,
+Comment: 1,0:00:31.64,0:00:34.56,Default,,0,0,0,karaoke,{\k21}It {\k29}ling{\k15}ers,{\k58}~ {\k42}then {\k39}you {\k21}for{\k55}get
+Comment: 1,0:00:35.70,0:00:38.18,Default,,0,0,0,karaoke,{\k58}Ohh {\k58}how {\k29}how{\k36}~ {\k55}how,
+Comment: 1,0:00:38.42,0:00:41.66,Default,,0,0,0,karaoke,{\k31}You’re {\k15}a {\k34}rock {\k18}’n’ {\k39}roll {\k15}su{\k21}i{\k15}cide{\k121}~
+Comment: 1,0:00:43.80,0:00:46.38,Default,,0,0,0,karaoke,{\k29}You’re {\k23}too {\k39}old {\k21}to {\k23}lose {\k110}it,
+Comment: 1,0:00:47.73,0:00:50.23,Default,,0,0,0,karaoke,{\k21}Too {\k50}young {\k21}to {\k34}choose {\k113}it
+Comment: 1,0:00:51.98,0:00:53.61,Default,,0,0,0,karaoke,{\k18}And {\k18}the {\k34}clocks {\k15}waits{\k65}~
+Comment: 1,0:00:53.59,0:00:56.88,Default,,0,0,0,karaoke,{\k60}So {\k26}pa{\k36}tient{\k55}ly {\k44}on {\k26}your {\k68}song
+Comment: 1,0:00:58.47,0:01:00.68,Default,,0,0,0,karaoke,{\k29}You {\k36}walk {\k34}past {\k18}the {\k23}ca{\k68}fé
+Comment: 1,0:01:00.92,0:01:02.39,Default,,0,0,0,karaoke,{\k15}But {\k31}you {\k42}don’t {\k47}eat
+Comment: 1,0:01:02.47,0:01:04.31,Default,,0,0,0,karaoke,{\k15}When {\k21}you’ve {\k36}lived {\k36}too {\k63}long
+Comment: 1,0:01:05.30,0:01:07.90,Default,,0,0,0,karaoke,{\k58}Oh, {\k65}no, {\k29}no,{\k34}~ {\k63}no,
+Comment: 1,0:01:08.01,0:01:11.36,Default,,0,0,0,karaoke,{\k29}You’re {\k18}a {\k34}rock {\k21}’n’ {\k42}roll {\k21}su{\k18}i{\k18}cide{\k121}~
+Comment: 1,0:01:13.66,0:01:15.79,Default,,0,0,0,karaoke,{\k36}Chev {\k44}brakes {\k36}are {\k36}snarl{\k47}ing
+Comment: 1,0:01:16.80,0:01:19.77,Default,,0,0,0,karaoke,{\k21}As {\k21}you {\k26}stumb{\k15}le {\k21}a{\k36}cross {\k18}the {\k126}road
+Comment: 1,0:01:20.99,0:01:23.57,Default,,0,0,0,karaoke,{\k15}But {\k15}the {\k39}day {\k21}breaks{\k52}~ {\k55}in{\k47}stead
+Comment: 1,0:01:23.76,0:01:26.50,Default,,0,0,0,karaoke,{\k31}So {\k44}you {\k21}hur{\k29}ry {\k15}home{\k121}~
+Comment: 1,0:01:27.48,0:01:30.90,Default,,0,0,0,karaoke,{\k31}Don’t {\k23}let {\k23}the {\k47}sun {\k92}blast {\k21}your {\k26}shad{\k65}ow
+Comment: 1,0:01:31.09,0:01:34.25,Default,,0,0,0,karaoke,{\k21}Don’t {\k23}let {\k15}the {\k36}milk {\k76}float {\k21}grab{\k21}~ {\k21}your {\k68}mind
+Comment: 1,0:01:34.55,0:01:36.23,Default,,0,0,0,karaoke,{\k23}It’s {\k36}so {\k26}na{\k18}tu{\k52}ral
+Comment: 1,0:01:36.52,0:01:39.18,Default,,0,0,0,karaoke,{\k23}Re{\k15}lig{\k23}ious{\k18}ly{\k15}~ {\k39}un{\k26}kind{\k21}~{\k71}~
+Comment: 1,0:01:39.95,0:01:42.90,Default,,0,0,0,karaoke,{\k42}Oh {\k47}no {\k58}love, {\k26}you’re {\k21}not {\k18}a{\k71}lone
+Comment: 1,0:01:44.33,0:01:45.56,Default,,0,0,0,karaoke,{\k15}You’re {\k23}watch{\k18}ing {\k18}your{\k36}self
+Comment: 1,0:01:45.52,0:01:47.36,Default,,0,0,0,karaoke,{\k15}But {\k39}you’re {\k26}too {\k23}un{\k21}fair{\k47}~
+Comment: 1,0:01:48.13,0:01:51.02,Default,,0,0,0,karaoke,{\k23}You {\k31}got {\k34}your {\k31}head {\k36}all {\k34}tang{\k31}led {\k55}up
+Comment: 1,0:01:51.03,0:01:53.85,Default,,0,0,0,karaoke,{\k13}But {\k23}if {\k23}I {\k18}could {\k34}on{\k31}ly {\k34}make {\k23}you {\k68}care
+Comment: 1,0:01:54.93,0:01:57.88,Default,,0,0,0,karaoke,{\k21}Oh{\k34}~ {\k52}no {\k39}love, {\k23}you’re {\k21}not {\k23}a{\k68}lone
+Comment: 1,0:01:58.31,0:02:01.28,Default,,0,0,0,karaoke,{\k21}No {\k21}matt{\k47}er {\k29}what {\k23}a {\k34}fool {\k26}you’ve {\k23}been{\k60}~
+Comment: 1,0:02:01.39,0:02:04.71,Default,,0,0,0,karaoke,{\k29}No {\k23}matt{\k21}er {\k50}when {\k42}or {\k34}where {\k29}you’ve {\k92}seen
+Comment: 1,0:02:04.98,0:02:08.11,Default,,0,0,0,karaoke,{\k15}All {\k23}the {\k58}knives {\k15}seem {\k23}to {\k21}lac{\k23}er{\k36}ate {\k18}your {\k65}brain
+Comment: 1,0:02:08.09,0:02:09.56,Default,,0,0,0,karaoke,{\k34}I’ve {\k21}had {\k29}my {\k52}share,
+Comment: 1,0:02:09.54,0:02:11.70,Default,,0,0,0,karaoke,{\k31}I’ll {\k31}help {\k13}you {\k15}with {\k26}the {\k87}pain
+Comment: 1,0:02:12.71,0:02:15.00,Default,,0,0,0,karaoke,{\k26}You’re {\k23}not {\k18}a{\k34}lone{\k116}~
+Comment: 1,0:02:17.85,0:02:19.88,Default,,0,0,0,karaoke,{\k23}Just {\k29}turn {\k55}on {\k21}with {\k63}me
+Comment: 1,0:02:20.25,0:02:23.12,Default,,0,0,0,karaoke,{\k13}And {\k60}you’re {\k18}not {\k21}a{\k163}lone
+Comment: 1,0:02:24.52,0:02:26.65,Default,,0,0,0,karaoke,{\k47}Let’s {\k31}turn {\k34}on {\k31}and {\k58}be
+Comment: 1,0:02:27.29,0:02:29.37,Default,,0,0,0,karaoke,{\k18}Not {\k18}a{\k160}lone
+Comment: 1,0:02:31.20,0:02:32.46,Default,,0,0,0,karaoke,{\k13}Give {\k10}me {\k18}your {\k73}hands,
+Comment: 1,0:02:33.46,0:02:35.75,Default,,0,0,0,karaoke,{\k10}Cause {\k21}you’re {\k34}won{\k26}der{\k126}ful
+Comment: 1,0:02:37.82,0:02:39.29,Default,,0,0,0,karaoke,{\k13}Give {\k13}me {\k23}your {\k87}hands,
+Comment: 1,0:02:39.98,0:02:42.40,Default,,0,0,0,karaoke,{\k10}Cause {\k18}you’re {\k39}won{\k26}der{\k137}ful
+Comment: 1,0:02:44.36,0:02:45.67,Default,,0,0,0,karaoke,{\k21}Oh, {\k13}give {\k13}me {\k18}your {\k55}hands.
+Dialogue: 1,0:00:13.13,0:00:16.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Time{\k36}~ {\k47}takes {\k13}a {\k21}ci{\k13}ga{\k121}rette,
+Dialogue: 1,0:00:17.05,0:00:19.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Puts {\k13}it {\k18}in {\k15}your {\k116}mouth
+Dialogue: 1,0:00:20.51,0:00:23.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You {\k23}pull {\k29}on {\k26}your {\k29}fin{\k13}ger,{\k36}~
+Dialogue: 1,0:00:23.04,0:00:25.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Then {\k7}an{\k18}oth{\k18}er {\k31}fin{\k15}ger,{\k36}~
+Dialogue: 1,0:00:24.89,0:00:27.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Then {\k21}your {\k10}ci{\k18}ga{\k50}rette
+Dialogue: 1,0:00:27.87,0:00:31.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}The {\k29}wall{\k21}-to{\k39}-wall {\k23}is {\k34}call{\k52}ing,
+Dialogue: 1,0:00:30.74,0:00:34.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}It {\k29}ling{\k15}ers,{\k58}~ {\k42}then {\k39}you {\k21}for{\k55}get
+Dialogue: 1,0:00:34.80,0:00:38.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Ohh {\k58}how {\k29}how{\k36}~ {\k55}how,
+Dialogue: 1,0:00:37.52,0:00:41.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You’re {\k15}a {\k34}rock {\k18}’n’ {\k39}roll {\k15}su{\k21}i{\k15}cide{\k121}~
+Dialogue: 1,0:00:42.90,0:00:46.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You’re {\k23}too {\k39}old {\k21}to {\k23}lose {\k110}it,
+Dialogue: 1,0:00:46.83,0:00:50.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Too {\k50}young {\k21}to {\k34}choose {\k113}it
+Dialogue: 1,0:00:51.08,0:00:53.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}the {\k34}clocks {\k15}waits{\k65}~
+Dialogue: 1,0:00:52.69,0:00:56.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}So {\k26}pa{\k36}tient{\k55}ly {\k44}on {\k26}your {\k68}song
+Dialogue: 1,0:00:57.57,0:01:00.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You {\k36}walk {\k34}past {\k18}the {\k23}ca{\k68}fé
+Dialogue: 1,0:01:00.02,0:01:02.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k31}you {\k42}don’t {\k47}eat
+Dialogue: 1,0:01:01.57,0:01:04.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}When {\k21}you’ve {\k36}lived {\k36}too {\k63}long
+Dialogue: 1,0:01:04.40,0:01:07.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}Oh, {\k65}no, {\k29}no,{\k34}~ {\k63}no,
+Dialogue: 1,0:01:07.11,0:01:11.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}You’re {\k18}a {\k34}rock {\k21}’n’ {\k42}roll {\k21}su{\k18}i{\k18}cide{\k121}~
+Dialogue: 1,0:01:12.76,0:01:15.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Chev {\k44}brakes {\k36}are {\k36}snarl{\k47}ing
+Dialogue: 1,0:01:15.90,0:01:19.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}As {\k21}you {\k26}stumb{\k15}le {\k21}a{\k36}cross {\k18}the {\k126}road
+Dialogue: 1,0:01:20.09,0:01:23.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}the {\k39}day {\k21}breaks{\k52}~ {\k55}in{\k47}stead
+Dialogue: 1,0:01:22.86,0:01:26.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}So {\k44}you {\k21}hur{\k29}ry {\k15}home{\k121}~
+Dialogue: 1,0:01:26.58,0:01:30.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Don’t {\k23}let {\k23}the {\k47}sun {\k92}blast {\k21}your {\k26}shad{\k65}ow
+Dialogue: 1,0:01:30.19,0:01:34.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Don’t {\k23}let {\k15}the {\k36}milk {\k76}float {\k21}grab{\k21}~ {\k21}your {\k68}mind
+Dialogue: 1,0:01:33.65,0:01:36.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k36}so {\k26}na{\k18}tu{\k52}ral
+Dialogue: 1,0:01:35.62,0:01:39.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Re{\k15}lig{\k23}ious{\k18}ly{\k15}~ {\k39}un{\k26}kind{\k21}~{\k71}~
+Dialogue: 1,0:01:39.05,0:01:42.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Oh {\k47}no {\k58}love, {\k26}you’re {\k21}not {\k18}a{\k71}lone
+Dialogue: 1,0:01:43.43,0:01:45.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You’re {\k23}watch{\k18}ing {\k18}your{\k36}self
+Dialogue: 1,0:01:44.62,0:01:47.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k39}you’re {\k26}too {\k23}un{\k21}fair{\k47}~
+Dialogue: 1,0:01:47.23,0:01:51.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k31}got {\k34}your {\k31}head {\k36}all {\k34}tang{\k31}led {\k55}up
+Dialogue: 1,0:01:50.13,0:01:53.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}But {\k23}if {\k23}I {\k18}could {\k34}on{\k31}ly {\k34}make {\k23}you {\k68}care
+Dialogue: 1,0:01:54.03,0:01:57.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh{\k34}~ {\k52}no {\k39}love, {\k23}you’re {\k21}not {\k23}a{\k68}lone
+Dialogue: 1,0:01:57.41,0:02:01.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}No {\k21}matt{\k47}er {\k29}what {\k23}a {\k34}fool {\k26}you’ve {\k23}been{\k60}~
+Dialogue: 1,0:02:00.49,0:02:04.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}No {\k23}matt{\k21}er {\k50}when {\k42}or {\k34}where {\k29}you’ve {\k92}seen
+Dialogue: 1,0:02:04.08,0:02:08.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}All {\k23}the {\k58}knives {\k15}seem {\k23}to {\k21}lac{\k23}er{\k36}ate {\k18}your {\k65}brain
+Dialogue: 1,0:02:07.19,0:02:09.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I’ve {\k21}had {\k29}my {\k52}share,
+Dialogue: 1,0:02:08.64,0:02:11.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I’ll {\k31}help {\k13}you {\k15}with {\k26}the {\k87}pain
+Dialogue: 1,0:02:11.81,0:02:15.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}You’re {\k23}not {\k18}a{\k34}lone{\k116}~
+Dialogue: 1,0:02:16.95,0:02:19.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Just {\k29}turn {\k55}on {\k21}with {\k63}me
+Dialogue: 1,0:02:19.35,0:02:23.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k60}you’re {\k18}not {\k21}a{\k163}lone
+Dialogue: 1,0:02:23.62,0:02:26.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Let’s {\k31}turn {\k34}on {\k31}and {\k58}be
+Dialogue: 1,0:02:26.39,0:02:29.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Not {\k18}a{\k160}lone
+Dialogue: 1,0:02:30.30,0:02:32.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Give {\k10}me {\k18}your {\k73}hands,
+Dialogue: 1,0:02:32.56,0:02:35.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Cause {\k21}you’re {\k34}won{\k26}der{\k126}ful
+Dialogue: 1,0:02:36.92,0:02:39.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Give {\k13}me {\k23}your {\k87}hands,
+Dialogue: 1,0:02:39.08,0:02:42.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Cause {\k18}you’re {\k39}won{\k26}der{\k137}ful
+Dialogue: 1,0:02:43.46,0:02:45.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh, {\k13}give {\k13}me {\k18}your {\k55}hands.

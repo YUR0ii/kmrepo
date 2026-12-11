@@ -1,0 +1,166 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Fear Of The Dark
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:52.60,0:00:55.90,Default,,0,0,0,karaoke,{\k41}I {\k34}am {\k27}a {\k62}man {\k27}who {\k48}walks {\k20}a{\k55}lone
+Comment: 1,0:00:55.94,0:00:59.18,Default,,0,0,0,karaoke,{\k20}And {\k20}when {\k13}I{\k41}~’m {\k48}wal{\k34}king {\k20}a {\k55}dark {\k55}road
+Comment: 1,0:00:59.22,0:01:03.08,Default,,0,0,0,karaoke,{\k20}At {\k34}night {\k48}or {\k27}strol{\k41}ling {\k41}through {\k20}the {\k20}pa{\k118}~rk
+Comment: 1,0:01:05.77,0:01:08.59,Default,,0,0,0,karaoke,{\k34}When {\k27}the {\k55}light {\k20}be{\k55}gins {\k27}to {\k27}cha{\k20}~nge
+Comment: 1,0:01:08.63,0:01:12.00,Default,,0,0,0,karaoke,{\k27}I {\k41}some{\k48}times {\k34}feel {\k41}a {\k20}lit{\k48}tle {\k62}strange
+Comment: 1,0:01:12.04,0:01:15.77,Default,,0,0,0,karaoke,{\k27}A {\k20}lit{\k20}tle {\k62}an{\k41}xious {\k20}when {\k41}it’s {\k34}da{\k90}~rk
+Comment: 1,0:01:16.57,0:01:18.90,Default,,0,0,0,karaoke,{\k34}Fear {\k27}o{\k20}~f {\k20}the {\k34}da{\k83}~rk
+Comment: 1,0:01:19.85,0:01:22.11,Default,,0,0,0,karaoke,{\k41}Fear {\k13}o{\k20}~f {\k20}the {\k118}dark
+Comment: 1,0:01:23.06,0:01:25.46,Default,,0,0,0,karaoke,{\k34}I {\k41}have {\k20}a {\k62}con{\k41}stant {\k27}fear
+Comment: 1,0:01:25.49,0:01:28.80,Default,,0,0,0,karaoke,{\k34}That {\k41}some{\k48}thing’s {\k13}a{\k20}~l{\k41}ways {\k27}nea{\k90}~r
+Comment: 1,0:01:29.61,0:01:31.87,Default,,0,0,0,karaoke,{\k34}Fear {\k20}o{\k20}~f {\k20}the {\k118}dark
+Comment: 1,0:01:32.88,0:01:35.21,Default,,0,0,0,karaoke,{\k34}Fear {\k41}of {\k20}the {\k41}da{\k83}~rk
+Comment: 1,0:01:36.02,0:01:38.21,Default,,0,0,0,karaoke,{\k48}I {\k34}have {\k41}a {\k41}pho{\k20}bi{\k20}a
+Comment: 1,0:01:38.25,0:01:43.09,Default,,0,0,0,karaoke,{\k62}That {\k34}some{\k48}one’s {\k20}a{\k20}~l{\k34}ways {\k41}the{\k209}~re
+Comment: 1,0:02:02.44,0:02:05.39,Default,,0,0,0,karaoke,{\k41}Have {\k27}you {\k27}run {\k20}your {\k34}fin{\k27}gers {\k34}down {\k20}the {\k48}wall
+Comment: 1,0:02:05.43,0:02:07.90,Default,,0,0,0,karaoke,{\k27}And {\k20}you {\k34}felt {\k34}your {\k34}neck {\k34}skin {\k48}crawl
+Comment: 1,0:02:07.94,0:02:11.18,Default,,0,0,0,karaoke,{\k27}When {\k27}you’re {\k27}sear{\k27}ching {\k34}for {\k13}the {\k153}light?
+Comment: 1,0:02:11.85,0:02:14.87,Default,,0,0,0,karaoke,{\k41}Some{\k27}times {\k27}when {\k27}you’re {\k34}scared {\k27}to {\k34}take {\k13}a {\k55}look
+Comment: 1,0:02:14.91,0:02:16.97,Default,,0,0,0,karaoke,{\k27}At {\k20}the {\k34}cor{\k27}ner {\k34}of {\k20}the {\k27}room
+Comment: 1,0:02:17.00,0:02:18.50,Default,,0,0,0,karaoke,{\k27}You’ve {\k34}sensed {\k27}that {\k27}some{\k20}thing’s
+Comment: 1,0:02:18.54,0:02:20.52,Default,,0,0,0,karaoke,{\k27}Wat{\k27}ching {\k20}you{\k111}~
+Comment: 1,0:02:20.56,0:02:22.75,Default,,0,0,0,karaoke,{\k13}Fea{\k13}~r {\k27}of {\k20}the {\k132}dark
+Comment: 1,0:02:22.93,0:02:25.05,Default,,0,0,0,karaoke,{\k13}Fea{\k13}~r {\k13}o{\k13}~f {\k13}the {\k132}dark
+Comment: 1,0:02:25.16,0:02:26.93,Default,,0,0,0,karaoke,{\k27}I {\k34}have {\k13}a {\k48}cons{\k20}tant {\k20}fear
+Comment: 1,0:02:26.97,0:02:29.65,Default,,0,0,0,karaoke,{\k27}That {\k27}some{\k27}thing’s {\k27}al{\k27}ways {\k20}nea{\k97}~r
+Comment: 1,0:02:29.83,0:02:32.09,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k20}the {\k139}dark
+Comment: 1,0:02:32.20,0:02:34.60,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k13}the {\k104}da{\k55}~rk
+Comment: 1,0:02:34.64,0:02:36.13,Default,,0,0,0,karaoke,{\k20}I {\k20}have {\k27}a {\k41}pho{\k13}bi{\k13}a
+Comment: 1,0:02:36.17,0:02:38.85,Default,,0,0,0,karaoke,{\k34}That {\k27}some{\k27}one’s {\k27}al{\k27}ways {\k27}the{\k83}~re
+Comment: 1,0:02:39.80,0:02:42.83,Default,,0,0,0,karaoke,{\k48}Have {\k27}you {\k27}e{\k27}ver {\k34}been {\k27}a{\k20}lone {\k20}at {\k55}night?
+Comment: 1,0:02:42.86,0:02:44.99,Default,,0,0,0,karaoke,{\k34}Thought {\k20}you {\k34}heard {\k27}foot{\k27}steps {\k13}be{\k41}hind
+Comment: 1,0:02:45.03,0:02:48.40,Default,,0,0,0,karaoke,{\k20}And {\k20}turn {\k20}a{\k41}round, {\k27}and {\k27}no {\k27}one’s {\k27}the{\k111}~re?
+Comment: 1,0:02:49.49,0:02:51.82,Default,,0,0,0,karaoke,{\k34}And {\k27}as {\k27}you {\k27}quic{\k27}ken {\k27}up {\k20}your {\k27}pace
+Comment: 1,0:02:51.86,0:02:54.19,Default,,0,0,0,karaoke,{\k27}You {\k27}found {\k27}it {\k34}hard {\k20}to {\k27}look {\k20}a{\k34}gain
+Comment: 1,0:02:54.23,0:02:57.60,Default,,0,0,0,karaoke,{\k20}Be{\k27}cause {\k27}you’re {\k34}sure {\k27}that {\k27}some{\k27}one’s {\k20}the{\k111}~re
+Comment: 1,0:02:57.64,0:02:59.90,Default,,0,0,0,karaoke,{\k34}Fear {\k27}of {\k13}the {\k139}dark
+Comment: 1,0:02:59.94,0:03:02.20,Default,,0,0,0,karaoke,{\k34}Fear {\k27}of {\k13}the {\k13}da{\k125}~rk
+Comment: 1,0:03:02.31,0:03:03.95,Default,,0,0,0,karaoke,{\k27}I {\k27}have {\k20}a {\k34}cons{\k27}tant {\k13}fear
+Comment: 1,0:03:03.98,0:03:06.66,Default,,0,0,0,karaoke,{\k27}That {\k34}some{\k27}thing’s {\k27}al{\k27}ways {\k20}nea{\k90}~r
+Comment: 1,0:03:06.84,0:03:09.03,Default,,0,0,0,karaoke,{\k34}Fear {\k20}of {\k20}the {\k132}dark
+Comment: 1,0:03:09.14,0:03:11.40,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k13}the {\k104}da{\k41}~rk
+Comment: 1,0:03:11.44,0:03:12.87,Default,,0,0,0,karaoke,{\k27}I {\k20}have {\k13}a {\k41}pho{\k20}bi{\k6}a
+Comment: 1,0:03:12.91,0:03:16.98,Default,,0,0,0,karaoke,{\k41}That {\k27}some{\k27}one’s {\k27}al{\k27}ways {\k27}the{\k216}~re
+Comment: 1,0:04:59.34,0:05:02.02,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k20}the {\k13}da{\k167}~rk
+Comment: 1,0:05:03.45,0:05:05.99,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k20}the {\k167}dark
+Comment: 1,0:05:07.57,0:05:09.76,Default,,0,0,0,karaoke,{\k27}Fear {\k20}of {\k20}the {\k139}dark
+Comment: 1,0:05:10.56,0:05:13.87,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k20}the {\k243}dark
+Comment: 1,0:05:15.58,0:05:18.19,Default,,0,0,0,karaoke,{\k13}Fea{\k13}~r {\k27}of {\k20}the {\k174}dark
+Comment: 1,0:05:19.63,0:05:22.30,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k20}the {\k181}dark
+Comment: 1,0:05:23.67,0:05:26.00,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k20}the {\k146}dark
+Comment: 1,0:05:26.74,0:05:33.32,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k20}the {\k362}da{\k209}~rk
+Comment: 1,0:05:49.53,0:05:52.28,Default,,0,0,0,karaoke,{\k41}Wat{\k27}ching {\k13}hor{\k34}ror {\k34}films {\k20}the {\k27}night {\k27}be{\k34}fore
+Comment: 1,0:05:52.32,0:05:54.65,Default,,0,0,0,karaoke,{\k20}De{\k27}ba{\k27}ting {\k20}wit{\k20}ches {\k34}and {\k27}folk{\k41}lore
+Comment: 1,0:05:54.69,0:05:58.06,Default,,0,0,0,karaoke,{\k13}The {\k27}un{\k27}known {\k20}trou{\k27}bles {\k27}on {\k27}your {\k153}mind
+Comment: 1,0:05:59.08,0:06:01.34,Default,,0,0,0,karaoke,{\k27}May{\k27}be {\k20}your {\k27}mind {\k41}is {\k13}play{\k27}ing {\k27}tricks
+Comment: 1,0:06:01.38,0:06:03.71,Default,,0,0,0,karaoke,{\k27}You {\k27}sense, {\k27}and {\k20}sud{\k20}den{\k20}ly {\k34}eyes {\k41}fix
+Comment: 1,0:06:03.75,0:06:06.98,Default,,0,0,0,karaoke,{\k13}On {\k27}dan{\k27}cing {\k20}sha{\k34}dows {\k20}from {\k27}be{\k20}hi{\k118}~nd
+Comment: 1,0:06:07.09,0:06:09.21,Default,,0,0,0,karaoke,{\k20}Fear {\k27}of {\k13}the {\k139}dark
+Comment: 1,0:06:09.32,0:06:11.45,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k13}the {\k132}dark
+Comment: 1,0:06:11.55,0:06:13.19,Default,,0,0,0,karaoke,{\k27}I {\k27}have {\k13}a {\k41}cons{\k27}tant {\k13}fear
+Comment: 1,0:06:13.23,0:06:15.77,Default,,0,0,0,karaoke,{\k27}That {\k27}some{\k27}thing’s {\k20}al{\k27}ways {\k27}nea{\k83}~r
+Comment: 1,0:06:15.95,0:06:17.93,Default,,0,0,0,karaoke,{\k27}Fear {\k20}of {\k13}the {\k125}dark
+Comment: 1,0:06:18.04,0:06:20.37,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k13}the {\k104}da{\k48}~rk
+Comment: 1,0:06:20.41,0:06:21.69,Default,,0,0,0,karaoke,{\k13}I {\k20}have {\k20}a {\k41}pho{\k13}bi{\k6}a
+Comment: 1,0:06:21.73,0:06:24.34,Default,,0,0,0,karaoke,{\k34}That {\k27}some{\k27}one’s {\k27}al{\k27}ways {\k27}the{\k76}~re
+Comment: 1,0:06:24.45,0:06:26.50,Default,,0,0,0,karaoke,{\k34}Fear {\k20}of {\k13}the {\k125}dark
+Comment: 1,0:06:26.68,0:06:28.66,Default,,0,0,0,karaoke,{\k20}Fear {\k27}of {\k13}the {\k125}dark
+Comment: 1,0:06:28.77,0:06:30.33,Default,,0,0,0,karaoke,{\k27}I {\k27}have {\k13}a {\k34}cons{\k27}tant {\k13}fear
+Comment: 1,0:06:30.37,0:06:32.84,Default,,0,0,0,karaoke,{\k27}That {\k27}some{\k27}thing’s {\k27}al{\k20}ways {\k20}nea{\k83}~r
+Comment: 1,0:06:33.02,0:06:35.00,Default,,0,0,0,karaoke,{\k27}Fear {\k27}of {\k13}the {\k118}dark
+Comment: 1,0:06:35.18,0:06:37.44,Default,,0,0,0,karaoke,{\k27}Fear {\k20}of {\k13}the {\k97}da{\k55}~rk
+Comment: 1,0:06:37.48,0:06:39.05,Default,,0,0,0,karaoke,{\k13}I {\k20}have {\k20}a {\k48}pho{\k20}bi{\k20}a
+Comment: 1,0:06:39.09,0:06:46.64,Default,,0,0,0,karaoke,{\k55}That {\k41}some{\k48}one’s {\k48}al{\k48}ways {\k34}the{\k181}~{\k20}~{\k27}~{\k20}~{\k216}~re
+Comment: 1,0:07:00.21,0:07:03.44,Default,,0,0,0,karaoke,{\k27}When {\k48}I’m {\k55}wal{\k34}king {\k20}a {\k20}da{\k34}~rk {\k69}road
+Comment: 1,0:07:03.48,0:07:09.72,Default,,0,0,0,karaoke,{\k27}I {\k48}am {\k27}a {\k20}ma{\k55}~n {\k48}who {\k69}walks {\k27}a{\k55}~{\k230}lone
+Dialogue: 1,0:00:51.70,0:00:55.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I {\k34}am {\k27}a {\k62}man {\k27}who {\k48}walks {\k20}a{\k55}lone
+Dialogue: 1,0:00:55.04,0:00:59.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}when {\k13}I{\k41}~’m {\k48}wal{\k34}king {\k20}a {\k55}dark {\k55}road
+Dialogue: 1,0:00:58.32,0:01:03.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}At {\k34}night {\k48}or {\k27}strol{\k41}ling {\k41}through {\k20}the {\k20}pa{\k118}~rk
+Dialogue: 1,0:01:04.87,0:01:08.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}When {\k27}the {\k55}light {\k20}be{\k55}gins {\k27}to {\k27}cha{\k20}~nge
+Dialogue: 1,0:01:07.73,0:01:12.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k41}some{\k48}times {\k34}feel {\k41}a {\k20}lit{\k48}tle {\k62}strange
+Dialogue: 1,0:01:11.14,0:01:15.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}A {\k20}lit{\k20}tle {\k62}an{\k41}xious {\k20}when {\k41}it’s {\k34}da{\k90}~rk
+Dialogue: 1,0:01:15.67,0:01:18.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fear {\k27}o{\k20}~f {\k20}the {\k34}da{\k83}~rk
+Dialogue: 1,0:01:18.95,0:01:22.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Fear {\k13}o{\k20}~f {\k20}the {\k118}dark
+Dialogue: 1,0:01:22.16,0:01:25.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k41}have {\k20}a {\k62}con{\k41}stant {\k27}fear
+Dialogue: 1,0:01:24.59,0:01:28.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}That {\k41}some{\k48}thing’s {\k13}a{\k20}~l{\k41}ways {\k27}nea{\k90}~r
+Dialogue: 1,0:01:28.71,0:01:31.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fear {\k20}o{\k20}~f {\k20}the {\k118}dark
+Dialogue: 1,0:01:31.98,0:01:35.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fear {\k41}of {\k20}the {\k41}da{\k83}~rk
+Dialogue: 1,0:01:35.12,0:01:38.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k34}have {\k41}a {\k41}pho{\k20}bi{\k20}a
+Dialogue: 1,0:01:37.35,0:01:43.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}That {\k34}some{\k48}one’s {\k20}a{\k20}~l{\k34}ways {\k41}the{\k209}~re
+Dialogue: 1,0:02:01.54,0:02:05.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Have {\k27}you {\k27}run {\k20}your {\k34}fin{\k27}gers {\k34}down {\k20}the {\k48}wall
+Dialogue: 1,0:02:04.53,0:02:07.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k20}you {\k34}felt {\k34}your {\k34}neck {\k34}skin {\k48}crawl
+Dialogue: 1,0:02:07.04,0:02:11.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}When {\k27}you’re {\k27}sear{\k27}ching {\k34}for {\k13}the {\k153}light?
+Dialogue: 1,0:02:10.95,0:02:14.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Some{\k27}times {\k27}when {\k27}you’re {\k34}scared {\k27}to {\k34}take {\k13}a {\k55}look
+Dialogue: 1,0:02:14.01,0:02:16.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}At {\k20}the {\k34}cor{\k27}ner {\k34}of {\k20}the {\k27}room
+Dialogue: 1,0:02:16.10,0:02:18.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You’ve {\k34}sensed {\k27}that {\k27}some{\k20}thing’s
+Dialogue: 1,0:02:17.64,0:02:20.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Wat{\k27}ching {\k20}you{\k111}~
+Dialogue: 1,0:02:19.66,0:02:22.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Fea{\k13}~r {\k27}of {\k20}the {\k132}dark
+Dialogue: 1,0:02:22.03,0:02:25.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Fea{\k13}~r {\k13}o{\k13}~f {\k13}the {\k132}dark
+Dialogue: 1,0:02:24.26,0:02:26.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k34}have {\k13}a {\k48}cons{\k20}tant {\k20}fear
+Dialogue: 1,0:02:26.07,0:02:29.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}That {\k27}some{\k27}thing’s {\k27}al{\k27}ways {\k20}nea{\k97}~r
+Dialogue: 1,0:02:28.93,0:02:32.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k20}the {\k139}dark
+Dialogue: 1,0:02:31.30,0:02:34.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k13}the {\k104}da{\k55}~rk
+Dialogue: 1,0:02:33.74,0:02:36.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}have {\k27}a {\k41}pho{\k13}bi{\k13}a
+Dialogue: 1,0:02:35.27,0:02:38.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}That {\k27}some{\k27}one’s {\k27}al{\k27}ways {\k27}the{\k83}~re
+Dialogue: 1,0:02:38.90,0:02:42.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Have {\k27}you {\k27}e{\k27}ver {\k34}been {\k27}a{\k20}lone {\k20}at {\k55}night?
+Dialogue: 1,0:02:41.96,0:02:44.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Thought {\k20}you {\k34}heard {\k27}foot{\k27}steps {\k13}be{\k41}hind
+Dialogue: 1,0:02:44.13,0:02:48.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}turn {\k20}a{\k41}round, {\k27}and {\k27}no {\k27}one’s {\k27}the{\k111}~re?
+Dialogue: 1,0:02:48.59,0:02:51.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}And {\k27}as {\k27}you {\k27}quic{\k27}ken {\k27}up {\k20}your {\k27}pace
+Dialogue: 1,0:02:50.96,0:02:54.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You {\k27}found {\k27}it {\k34}hard {\k20}to {\k27}look {\k20}a{\k34}gain
+Dialogue: 1,0:02:53.33,0:02:57.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Be{\k27}cause {\k27}you’re {\k34}sure {\k27}that {\k27}some{\k27}one’s {\k20}the{\k111}~re
+Dialogue: 1,0:02:56.74,0:02:59.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fear {\k27}of {\k13}the {\k139}dark
+Dialogue: 1,0:02:59.04,0:03:02.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fear {\k27}of {\k13}the {\k13}da{\k125}~rk
+Dialogue: 1,0:03:01.41,0:03:03.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k27}have {\k20}a {\k34}cons{\k27}tant {\k13}fear
+Dialogue: 1,0:03:03.08,0:03:06.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}That {\k34}some{\k27}thing’s {\k27}al{\k27}ways {\k20}nea{\k90}~r
+Dialogue: 1,0:03:05.94,0:03:09.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fear {\k20}of {\k20}the {\k132}dark
+Dialogue: 1,0:03:08.24,0:03:11.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k13}the {\k104}da{\k41}~rk
+Dialogue: 1,0:03:10.54,0:03:12.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k20}have {\k13}a {\k41}pho{\k20}bi{\k6}a
+Dialogue: 1,0:03:12.01,0:03:16.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}That {\k27}some{\k27}one’s {\k27}al{\k27}ways {\k27}the{\k216}~re
+Dialogue: 1,0:04:58.44,0:05:02.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k20}the {\k13}da{\k167}~rk
+Dialogue: 1,0:05:02.55,0:05:05.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k20}the {\k167}dark
+Dialogue: 1,0:05:06.67,0:05:09.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k20}of {\k20}the {\k139}dark
+Dialogue: 1,0:05:09.66,0:05:13.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k20}the {\k243}dark
+Dialogue: 1,0:05:14.68,0:05:18.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Fea{\k13}~r {\k27}of {\k20}the {\k174}dark
+Dialogue: 1,0:05:18.73,0:05:22.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k20}the {\k181}dark
+Dialogue: 1,0:05:22.77,0:05:26.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k20}the {\k146}dark
+Dialogue: 1,0:05:25.84,0:05:33.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k20}the {\k362}da{\k209}~rk
+Dialogue: 1,0:05:48.63,0:05:52.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Wat{\k27}ching {\k13}hor{\k34}ror {\k34}films {\k20}the {\k27}night {\k27}be{\k34}fore
+Dialogue: 1,0:05:51.42,0:05:54.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}De{\k27}ba{\k27}ting {\k20}wit{\k20}ches {\k34}and {\k27}folk{\k41}lore
+Dialogue: 1,0:05:53.79,0:05:58.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}The {\k27}un{\k27}known {\k20}trou{\k27}bles {\k27}on {\k27}your {\k153}mind
+Dialogue: 1,0:05:58.18,0:06:01.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}May{\k27}be {\k20}your {\k27}mind {\k41}is {\k13}play{\k27}ing {\k27}tricks
+Dialogue: 1,0:06:00.48,0:06:03.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You {\k27}sense, {\k27}and {\k20}sud{\k20}den{\k20}ly {\k34}eyes {\k41}fix
+Dialogue: 1,0:06:02.85,0:06:06.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}On {\k27}dan{\k27}cing {\k20}sha{\k34}dows {\k20}from {\k27}be{\k20}hi{\k118}~nd
+Dialogue: 1,0:06:06.19,0:06:09.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Fear {\k27}of {\k13}the {\k139}dark
+Dialogue: 1,0:06:08.42,0:06:11.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k13}the {\k132}dark
+Dialogue: 1,0:06:10.65,0:06:13.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k27}have {\k13}a {\k41}cons{\k27}tant {\k13}fear
+Dialogue: 1,0:06:12.33,0:06:15.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}That {\k27}some{\k27}thing’s {\k20}al{\k27}ways {\k27}nea{\k83}~r
+Dialogue: 1,0:06:15.05,0:06:17.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k20}of {\k13}the {\k125}dark
+Dialogue: 1,0:06:17.14,0:06:20.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k13}the {\k104}da{\k48}~rk
+Dialogue: 1,0:06:19.51,0:06:21.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k20}have {\k20}a {\k41}pho{\k13}bi{\k6}a
+Dialogue: 1,0:06:20.83,0:06:24.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}That {\k27}some{\k27}one’s {\k27}al{\k27}ways {\k27}the{\k76}~re
+Dialogue: 1,0:06:23.55,0:06:26.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fear {\k20}of {\k13}the {\k125}dark
+Dialogue: 1,0:06:25.78,0:06:28.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Fear {\k27}of {\k13}the {\k125}dark
+Dialogue: 1,0:06:27.87,0:06:30.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k27}have {\k13}a {\k34}cons{\k27}tant {\k13}fear
+Dialogue: 1,0:06:29.47,0:06:32.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}That {\k27}some{\k27}thing’s {\k27}al{\k20}ways {\k20}nea{\k83}~r
+Dialogue: 1,0:06:32.12,0:06:35.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k27}of {\k13}the {\k118}dark
+Dialogue: 1,0:06:34.28,0:06:37.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Fear {\k20}of {\k13}the {\k97}da{\k55}~rk
+Dialogue: 1,0:06:36.58,0:06:39.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k20}have {\k20}a {\k48}pho{\k20}bi{\k20}a
+Dialogue: 1,0:06:38.19,0:06:46.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}That {\k41}some{\k48}one’s {\k48}al{\k48}ways {\k34}the{\k181}~{\k20}~{\k27}~{\k20}~{\k216}~re
+Dialogue: 1,0:06:59.31,0:07:03.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}When {\k48}I’m {\k55}wal{\k34}king {\k20}a {\k20}da{\k34}~rk {\k69}road
+Dialogue: 1,0:07:02.58,0:07:09.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k48}am {\k27}a {\k20}ma{\k55}~n {\k48}who {\k69}walks {\k27}a{\k55}~{\k230}lone

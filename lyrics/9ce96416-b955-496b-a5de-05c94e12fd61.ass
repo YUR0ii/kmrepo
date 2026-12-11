@@ -1,0 +1,136 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Paparazzi (Acoustic Live)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:33.22,0:01:34.56,Default,,0,0,0,karaoke,{\k22}We {\k22}are {\k22}the {\k56}crowd
+Comment: 1,0:01:34.57,0:01:36.40,Default,,0,0,0,karaoke,{\k45}We’re {\k22}co-{\k22}co{\k22}ming {\k60}out
+Comment: 1,0:01:36.38,0:01:38.17,Default,,0,0,0,karaoke,{\k22}Got {\k22}my {\k22}flash {\k22}on {\k22}it’s {\k56}true
+Comment: 1,0:01:38.18,0:01:39.79,Default,,0,0,0,karaoke,{\k22}Need {\k22}that {\k22}pic{\k22}ture {\k22}of {\k37}you
+Comment: 1,0:01:39.76,0:01:42.04,Default,,0,0,0,karaoke,{\k37}It’s {\k22}so {\k45}ma{\k22}gi{\k90}cal
+Comment: 1,0:01:42.09,0:01:46.11,Default,,0,0,0,karaoke,{\k45}We’d {\k45}be {\k52}so {\k45}fan{\k45}tas{\k30}ti{\k127}cal
+Comment: 1,0:01:47.51,0:01:48.89,Default,,0,0,0,karaoke,{\k22}Lea{\k22}ther {\k22}and {\k60}jeans
+Comment: 1,0:01:48.87,0:01:50.51,Default,,0,0,0,karaoke,{\k37}Ga{\k22}rage {\k22}gla{\k22}mo{\k48}rous
+Comment: 1,0:01:50.52,0:01:52.28,Default,,0,0,0,karaoke,{\k45}Not {\k22}sure {\k22}what {\k22}it {\k52}means
+Comment: 1,0:01:52.25,0:01:53.93,Default,,0,0,0,karaoke,{\k22}But {\k22}this {\k22}pho{\k22}to {\k22}of {\k45}us
+Comment: 1,0:01:53.91,0:01:56.04,Default,,0,0,0,karaoke,{\k37}It {\k22}don’t {\k45}have {\k22}a {\k75}price
+Comment: 1,0:01:56.24,0:01:59.57,Default,,0,0,0,karaoke,{\k45}Rea{\k45}dy {\k45}for {\k45}those {\k45}fla{\k22}shing {\k75}lights
+Comment: 1,0:01:59.62,0:02:01.79,Default,,0,0,0,karaoke,{\k7}’Cause {\k15}you {\k22}know {\k22}that {\k22}ba{\k22}by {\k94}I
+Comment: 1,0:02:01.81,0:02:03.19,Default,,0,0,0,karaoke,{\k22}I’m {\k22}your {\k22}big{\k22}gest {\k37}fan
+Comment: 1,0:02:03.16,0:02:06.50,Default,,0,0,0,karaoke,{\k30}I’ll {\k45}fol{\k22}low {\k22}you {\k22}un{\k45}til {\k22}you {\k22}lo{\k37}~ve {\k52}me
+Comment: 1,0:02:06.47,0:02:09.32,Default,,0,0,0,karaoke,{\k30}Pa{\k60}pa, {\k37}pa{\k37}pa{\k52}raz{\k56}zi
+Comment: 1,0:02:09.33,0:02:10.86,Default,,0,0,0,karaoke,{\k22}Ba{\k22}by {\k22}there’s {\k22}no {\k22}o{\k30}ther
+Comment: 1,0:02:10.84,0:02:13.72,Default,,0,0,0,karaoke,{\k45}Su{\k22}per{\k22}star {\k22}you {\k45}know {\k22}that {\k52}I’ll {\k45}be
+Comment: 1,0:02:13.69,0:02:16.88,Default,,0,0,0,karaoke,{\k22}Your {\k30}pa{\k67}pa, {\k37}pa{\k30}pa{\k52}ra{\k67}zzi
+Comment: 1,0:02:17.23,0:02:19.29,Default,,0,0,0,karaoke,{\k22}Pro{\k37}mise {\k22}I’ll {\k45}be {\k67}kind
+Comment: 1,0:02:19.26,0:02:22.90,Default,,0,0,0,karaoke,{\k22}But {\k22}I {\k22}won’t {\k22}stop {\k30}un{\k37}til {\k52}that {\k37}boy {\k37}is {\k67}mine
+Comment: 1,0:02:24.30,0:02:25.98,Default,,0,0,0,karaoke,{\k22}Ba{\k22}by {\k22}you’ll {\k22}be {\k37}fa{\k30}mous
+Comment: 1,0:02:25.96,0:02:28.88,Default,,0,0,0,karaoke,{\k45}Chase {\k22}you {\k22}down {\k22}un{\k30}til {\k37}you {\k45}love {\k56}me
+Comment: 1,0:02:28.89,0:02:33.55,Default,,0,0,0,karaoke,{\k30}Pa{\k67}pa, {\k30}pa{\k45}pa{\k45}raz{\k237}zi
+Comment: 1,0:02:38.82,0:02:40.17,Default,,0,0,0,karaoke,{\k22}I’ll {\k22}be {\k22}your {\k56}girl
+Comment: 1,0:02:40.18,0:02:41.93,Default,,0,0,0,karaoke,{\k45}Back{\k22}stage {\k22}at {\k22}your {\k52}show
+Comment: 1,0:02:41.91,0:02:43.78,Default,,0,0,0,karaoke,{\k22}Vel{\k22}vet {\k22}ropes {\k22}and {\k30}gui{\k56}tars
+Comment: 1,0:02:43.79,0:02:45.40,Default,,0,0,0,karaoke,{\k22}Yeah {\k22}’cause {\k22}you’re {\k22}my {\k22}rock {\k37}star
+Comment: 1,0:02:45.37,0:02:47.58,Default,,0,0,0,karaoke,{\k45}In {\k22}be{\k45}tween {\k22}the {\k75}sets
+Comment: 1,0:02:47.85,0:02:51.87,Default,,0,0,0,karaoke,{\k45}Eye{\k45}li{\k45}ner {\k45}and {\k45}ci{\k22}ga{\k142}rettes
+Comment: 1,0:02:53.27,0:02:54.61,Default,,0,0,0,karaoke,{\k22}Sha{\k22}dow {\k22}is {\k56}burnt
+Comment: 1,0:02:54.63,0:02:56.38,Default,,0,0,0,karaoke,{\k22}Yel{\k22}low {\k22}dance {\k22}and {\k22}we {\k52}turn
+Comment: 1,0:02:56.36,0:02:58.11,Default,,0,0,0,karaoke,{\k37}My {\k30}la{\k22}shes {\k22}are {\k52}dry
+Comment: 1,0:02:58.09,0:02:59.69,Default,,0,0,0,karaoke,{\k22}Pur{\k22}ple {\k22}tear{\k22}drops {\k22}I {\k37}cry
+Comment: 1,0:02:59.67,0:03:01.87,Default,,0,0,0,karaoke,{\k45}It {\k22}don’t {\k45}have {\k22}a {\k75}price
+Comment: 1,0:03:02.07,0:03:05.45,Default,,0,0,0,karaoke,{\k45}Lo{\k45}ving {\k22}you{\k22}~ {\k45}is {\k30}cher{\k45}ry {\k71}pie
+Comment: 1,0:03:05.46,0:03:07.55,Default,,0,0,0,karaoke,{\k7}’Cause {\k15}you {\k22}know {\k22}that {\k22}ba{\k22}by {\k22}I{\k15}~{\k48}~
+Comment: 1,0:03:07.57,0:03:08.95,Default,,0,0,0,karaoke,{\k22}I’m {\k22}your {\k22}big{\k22}gest {\k37}fan
+Comment: 1,0:03:08.92,0:03:12.11,Default,,0,0,0,karaoke,{\k22}I’ll {\k45}fol{\k22}low {\k22}you {\k22}un{\k45}til {\k22}you {\k22}lo{\k30}~ve {\k52}me
+Comment: 1,0:03:12.08,0:03:14.89,Default,,0,0,0,karaoke,{\k30}Pa{\k67}pa, {\k30}pa{\k37}pa{\k45}raz{\k60}zi
+Comment: 1,0:03:14.94,0:03:16.55,Default,,0,0,0,karaoke,{\k22}Ba{\k22}by {\k22}there’s {\k22}no {\k22}o{\k37}ther
+Comment: 1,0:03:16.52,0:03:19.25,Default,,0,0,0,karaoke,{\k37}Su{\k22}per{\k22}star {\k30}you {\k37}know {\k30}that {\k22}I{\k30}~’ll {\k30}be
+Comment: 1,0:03:19.23,0:03:22.26,Default,,0,0,0,karaoke,{\k22}Your {\k30}pa{\k60}pa, {\k37}pa{\k30}pa{\k45}raz{\k67}zi
+Comment: 1,0:03:22.46,0:03:24.63,Default,,0,0,0,karaoke,{\k37}Pro{\k30}mise {\k30}I’ll {\k37}be {\k71}kind
+Comment: 1,0:03:24.65,0:03:28.28,Default,,0,0,0,karaoke,{\k22}But {\k22}I {\k22}won’t {\k22}stop {\k30}un{\k45}til {\k45}that {\k37}boy {\k30}is {\k75}mine
+Comment: 1,0:03:29.61,0:03:31.29,Default,,0,0,0,karaoke,{\k22}Ba{\k22}by {\k22}you’ll {\k30}be {\k37}fa{\k22}mous
+Comment: 1,0:03:31.27,0:03:34.60,Default,,0,0,0,karaoke,{\k52}Chase {\k22}you {\k22}down {\k30}un{\k45}til {\k30}you {\k45}love {\k75}me
+Comment: 1,0:03:34.65,0:03:35.81,Default,,0,0,0,karaoke,{\k37}Pa{\k67}pa
+Comment: 1,0:03:36.76,0:03:41.34,Default,,0,0,0,karaoke,{\k67}Pa{\k60}pa{\k82}raz{\k237}zi
+Comment: 1,0:03:56.17,0:03:58.15,Default,,0,0,0,karaoke,{\k30}I’m {\k30}your {\k30}big{\k37}gest {\k60}fan
+Comment: 1,0:03:58.13,0:04:02.78,Default,,0,0,0,karaoke,{\k45}I’ll {\k67}foll{\k30}ow {\k30}you {\k37}un{\k67}til {\k37}you {\k30}lo{\k37}~ve {\k71}me
+Comment: 1,0:04:02.79,0:04:06.51,Default,,0,0,0,karaoke,{\k37}Pa{\k90}pa, {\k45}pa{\k52}pa{\k60}raz{\k75}zi
+Comment: 1,0:04:06.56,0:04:08.65,Default,,0,0,0,karaoke,{\k30}Ba{\k30}by {\k30}there’s {\k30}no {\k30}o{\k48}ther
+Comment: 1,0:04:08.66,0:04:12.30,Default,,0,0,0,karaoke,{\k22}S{\k30}u{\k30}per{\k30}star {\k30}you {\k45}know {\k52}that {\k60}I’ll {\k52}be
+Comment: 1,0:04:12.27,0:04:16.21,Default,,0,0,0,karaoke,{\k22}Your {\k37}pa{\k82}pa, {\k52}pa{\k45}pa{\k75}raz{\k67}zi
+Comment: 1,0:04:16.86,0:04:19.45,Default,,0,0,0,karaoke,{\k37}Pro{\k37}mise {\k37}I’ll {\k60}be {\k75}kind
+Comment: 1,0:04:19.65,0:04:24.79,Default,,0,0,0,karaoke,{\k22}But {\k22}I {\k37}won’t {\k30}stop {\k30}un{\k52}til {\k67}that {\k45}boy {\k52}is {\k142}mine
+Comment: 1,0:04:25.82,0:04:27.72,Default,,0,0,0,karaoke,{\k22}Ba{\k22}by {\k22}you’ll {\k37}be {\k37}fa{\k37}mous
+Comment: 1,0:04:27.70,0:04:31.15,Default,,0,0,0,karaoke,{\k45}Chase {\k30}you {\k22}down {\k30}un{\k30}til {\k52}you {\k60}love {\k63}me
+Comment: 1,0:04:31.16,0:04:35.32,Default,,0,0,0,karaoke,{\k37}Pa{\k105}pa, {\k45}pa{\k52}pa{\k90}raz{\k75}zi
+Dialogue: 1,0:01:32.32,0:01:34.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We {\k22}are {\k22}the {\k56}crowd
+Dialogue: 1,0:01:33.67,0:01:36.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}We’re {\k22}co-{\k22}co{\k22}ming {\k60}out
+Dialogue: 1,0:01:35.48,0:01:38.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Got {\k22}my {\k22}flash {\k22}on {\k22}it’s {\k56}true
+Dialogue: 1,0:01:37.28,0:01:39.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Need {\k22}that {\k22}pic{\k22}ture {\k22}of {\k37}you
+Dialogue: 1,0:01:38.86,0:01:42.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}It’s {\k22}so {\k45}ma{\k22}gi{\k90}cal
+Dialogue: 1,0:01:41.19,0:01:46.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}We’d {\k45}be {\k52}so {\k45}fan{\k45}tas{\k30}ti{\k127}cal
+Dialogue: 1,0:01:46.61,0:01:48.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lea{\k22}ther {\k22}and {\k60}jeans
+Dialogue: 1,0:01:47.97,0:01:50.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Ga{\k22}rage {\k22}gla{\k22}mo{\k48}rous
+Dialogue: 1,0:01:49.62,0:01:52.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Not {\k22}sure {\k22}what {\k22}it {\k52}means
+Dialogue: 1,0:01:51.35,0:01:53.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}this {\k22}pho{\k22}to {\k22}of {\k45}us
+Dialogue: 1,0:01:53.01,0:01:56.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}It {\k22}don’t {\k45}have {\k22}a {\k75}price
+Dialogue: 1,0:01:55.34,0:01:59.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Rea{\k45}dy {\k45}for {\k45}those {\k45}fla{\k22}shing {\k75}lights
+Dialogue: 1,0:01:58.72,0:02:01.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}’Cause {\k15}you {\k22}know {\k22}that {\k22}ba{\k22}by {\k94}I
+Dialogue: 1,0:02:00.91,0:02:03.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}your {\k22}big{\k22}gest {\k37}fan
+Dialogue: 1,0:02:02.26,0:02:06.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’ll {\k45}fol{\k22}low {\k22}you {\k22}un{\k45}til {\k22}you {\k22}lo{\k37}~ve {\k52}me
+Dialogue: 1,0:02:05.57,0:02:09.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Pa{\k60}pa, {\k37}pa{\k37}pa{\k52}raz{\k56}zi
+Dialogue: 1,0:02:08.43,0:02:10.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba{\k22}by {\k22}there’s {\k22}no {\k22}o{\k30}ther
+Dialogue: 1,0:02:09.94,0:02:13.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Su{\k22}per{\k22}star {\k22}you {\k45}know {\k22}that {\k52}I’ll {\k45}be
+Dialogue: 1,0:02:12.79,0:02:16.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Your {\k30}pa{\k67}pa, {\k37}pa{\k30}pa{\k52}ra{\k67}zzi
+Dialogue: 1,0:02:16.33,0:02:19.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Pro{\k37}mise {\k22}I’ll {\k45}be {\k67}kind
+Dialogue: 1,0:02:18.36,0:02:22.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}I {\k22}won’t {\k22}stop {\k30}un{\k37}til {\k52}that {\k37}boy {\k37}is {\k67}mine
+Dialogue: 1,0:02:23.40,0:02:25.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba{\k22}by {\k22}you’ll {\k22}be {\k37}fa{\k30}mous
+Dialogue: 1,0:02:25.06,0:02:28.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Chase {\k22}you {\k22}down {\k22}un{\k30}til {\k37}you {\k45}love {\k56}me
+Dialogue: 1,0:02:27.99,0:02:33.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Pa{\k67}pa, {\k30}pa{\k45}pa{\k45}raz{\k237}zi
+Dialogue: 1,0:02:37.92,0:02:40.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ll {\k22}be {\k22}your {\k56}girl
+Dialogue: 1,0:02:39.28,0:02:41.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Back{\k22}stage {\k22}at {\k22}your {\k52}show
+Dialogue: 1,0:02:41.01,0:02:43.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Vel{\k22}vet {\k22}ropes {\k22}and {\k30}gui{\k56}tars
+Dialogue: 1,0:02:42.89,0:02:45.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Yeah {\k22}’cause {\k22}you’re {\k22}my {\k22}rock {\k37}star
+Dialogue: 1,0:02:44.47,0:02:47.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}In {\k22}be{\k45}tween {\k22}the {\k75}sets
+Dialogue: 1,0:02:46.95,0:02:51.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Eye{\k45}li{\k45}ner {\k45}and {\k45}ci{\k22}ga{\k142}rettes
+Dialogue: 1,0:02:52.37,0:02:54.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Sha{\k22}dow {\k22}is {\k56}burnt
+Dialogue: 1,0:02:53.73,0:02:56.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Yel{\k22}low {\k22}dance {\k22}and {\k22}we {\k52}turn
+Dialogue: 1,0:02:55.46,0:02:58.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}My {\k30}la{\k22}shes {\k22}are {\k52}dry
+Dialogue: 1,0:02:57.19,0:02:59.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Pur{\k22}ple {\k22}tear{\k22}drops {\k22}I {\k37}cry
+Dialogue: 1,0:02:58.77,0:03:01.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}It {\k22}don’t {\k45}have {\k22}a {\k75}price
+Dialogue: 1,0:03:01.17,0:03:05.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Lo{\k45}ving {\k22}you{\k22}~ {\k45}is {\k30}cher{\k45}ry {\k71}pie
+Dialogue: 1,0:03:04.56,0:03:07.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}’Cause {\k15}you {\k22}know {\k22}that {\k22}ba{\k22}by {\k22}I{\k15}~{\k48}~
+Dialogue: 1,0:03:06.67,0:03:08.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}your {\k22}big{\k22}gest {\k37}fan
+Dialogue: 1,0:03:08.02,0:03:12.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ll {\k45}fol{\k22}low {\k22}you {\k22}un{\k45}til {\k22}you {\k22}lo{\k30}~ve {\k52}me
+Dialogue: 1,0:03:11.18,0:03:14.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Pa{\k67}pa, {\k30}pa{\k37}pa{\k45}raz{\k60}zi
+Dialogue: 1,0:03:14.04,0:03:16.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba{\k22}by {\k22}there’s {\k22}no {\k22}o{\k37}ther
+Dialogue: 1,0:03:15.62,0:03:19.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Su{\k22}per{\k22}star {\k30}you {\k37}know {\k30}that {\k22}I{\k30}~’ll {\k30}be
+Dialogue: 1,0:03:18.33,0:03:22.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Your {\k30}pa{\k60}pa, {\k37}pa{\k30}pa{\k45}raz{\k67}zi
+Dialogue: 1,0:03:21.56,0:03:24.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Pro{\k30}mise {\k30}I’ll {\k37}be {\k71}kind
+Dialogue: 1,0:03:23.75,0:03:28.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}I {\k22}won’t {\k22}stop {\k30}un{\k45}til {\k45}that {\k37}boy {\k30}is {\k75}mine
+Dialogue: 1,0:03:28.71,0:03:31.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba{\k22}by {\k22}you’ll {\k30}be {\k37}fa{\k22}mous
+Dialogue: 1,0:03:30.37,0:03:34.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Chase {\k22}you {\k22}down {\k30}un{\k45}til {\k30}you {\k45}love {\k75}me
+Dialogue: 1,0:03:33.75,0:03:35.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Pa{\k67}pa
+Dialogue: 1,0:03:35.86,0:03:41.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Pa{\k60}pa{\k82}raz{\k237}zi
+Dialogue: 1,0:03:55.27,0:03:58.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k30}your {\k30}big{\k37}gest {\k60}fan
+Dialogue: 1,0:03:57.23,0:04:02.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I’ll {\k67}foll{\k30}ow {\k30}you {\k37}un{\k67}til {\k37}you {\k30}lo{\k37}~ve {\k71}me
+Dialogue: 1,0:04:01.89,0:04:06.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Pa{\k90}pa, {\k45}pa{\k52}pa{\k60}raz{\k75}zi
+Dialogue: 1,0:04:05.66,0:04:08.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ba{\k30}by {\k30}there’s {\k30}no {\k30}o{\k48}ther
+Dialogue: 1,0:04:07.76,0:04:12.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}S{\k30}u{\k30}per{\k30}star {\k30}you {\k45}know {\k52}that {\k60}I’ll {\k52}be
+Dialogue: 1,0:04:11.37,0:04:16.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Your {\k37}pa{\k82}pa, {\k52}pa{\k45}pa{\k75}raz{\k67}zi
+Dialogue: 1,0:04:15.96,0:04:19.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Pro{\k37}mise {\k37}I’ll {\k60}be {\k75}kind
+Dialogue: 1,0:04:18.75,0:04:24.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}I {\k37}won’t {\k30}stop {\k30}un{\k52}til {\k67}that {\k45}boy {\k52}is {\k142}mine
+Dialogue: 1,0:04:24.92,0:04:27.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ba{\k22}by {\k22}you’ll {\k37}be {\k37}fa{\k37}mous
+Dialogue: 1,0:04:26.80,0:04:31.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Chase {\k30}you {\k22}down {\k30}un{\k30}til {\k52}you {\k60}love {\k63}me
+Dialogue: 1,0:04:30.26,0:04:35.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Pa{\k105}pa, {\k45}pa{\k52}pa{\k90}raz{\k75}zi

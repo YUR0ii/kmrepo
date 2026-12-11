@@ -1,0 +1,86 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Big Me
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.82,0:00:17.34,Default,,0,0,0,karaoke,{\k28}When {\k40}I {\k34}talk {\k34}a{\k46}bout {\k57}it
+Comment: 1,0:00:17.35,0:00:19.18,Default,,0,0,0,karaoke,{\k23}Car{\k57}ries {\k92}on
+Comment: 1,0:00:19.20,0:00:22.13,Default,,0,0,0,karaoke,{\k23}Rea{\k51}sons {\k40}on{\k46}ly {\k121}knew
+Comment: 1,0:00:22.20,0:00:24.72,Default,,0,0,0,karaoke,{\k23}When {\k46}I {\k28}talk {\k40}a{\k46}bout {\k57}it
+Comment: 1,0:00:24.74,0:00:29.51,Default,,0,0,0,karaoke,{\k23}A{\k51}ries {\k109}or {\k23}trea{\k51}sons {\k40}all {\k46}re{\k121}new
+Comment: 1,0:00:30.74,0:00:33.95,Default,,0,0,0,karaoke,{\k46}Big {\k69}me {\k17}to {\k34}talk {\k34}a{\k46}bout {\k63}it
+Comment: 1,0:00:33.97,0:00:36.84,Default,,0,0,0,karaoke,{\k23}I {\k40}could {\k57}stand {\k28}to {\k126}prove
+Comment: 1,0:00:38.12,0:00:41.22,Default,,0,0,0,karaoke,{\k46}If {\k57}we {\k28}can {\k28}get {\k28}a{\k51}round {\k57}it
+Comment: 1,0:00:41.24,0:00:44.11,Default,,0,0,0,karaoke,{\k23}I {\k40}know {\k69}that {\k23}it’s {\k121}true
+Comment: 1,0:00:44.18,0:00:46.65,Default,,0,0,0,karaoke,{\k23}Well {\k40}I {\k40}talked {\k34}a{\k46}bout {\k51}it
+Comment: 1,0:00:46.66,0:00:48.43,Default,,0,0,0,karaoke,{\k34}Car{\k46}ried {\k86}on
+Comment: 1,0:00:48.45,0:00:51.38,Default,,0,0,0,karaoke,{\k34}Rea{\k51}sons {\k40}on{\k46}ly {\k109}knew
+Comment: 1,0:00:51.51,0:00:53.40,Default,,0,0,0,karaoke,{\k28}But {\k23}it’s {\k126}you
+Comment: 1,0:00:54.33,0:00:57.32,Default,,0,0,0,karaoke,{\k34}I {\k57}fell {\k34}in{\k161}to
+Comment: 1,0:00:58.83,0:01:01.36,Default,,0,0,0,karaoke,{\k28}Well {\k34}I {\k40}talked {\k34}a{\k46}bout {\k57}it
+Comment: 1,0:01:01.37,0:01:03.09,Default,,0,0,0,karaoke,{\k23}Car{\k51}ries {\k86}on
+Comment: 1,0:01:03.16,0:01:06.09,Default,,0,0,0,karaoke,{\k23}Rea{\k57}sons {\k40}on{\k51}ly {\k109}knew
+Comment: 1,0:01:06.22,0:01:08.80,Default,,0,0,0,karaoke,{\k28}When {\k34}I {\k46}talk {\k28}a{\k57}bout {\k51}it
+Comment: 1,0:01:08.82,0:01:13.76,Default,,0,0,0,karaoke,{\k23}A{\k46}ries {\k103}or {\k34}trea{\k40}sons {\k51}all {\k40}re{\k144}new
+Comment: 1,0:01:14.76,0:01:18.03,Default,,0,0,0,karaoke,{\k40}Big {\k75}me {\k17}to {\k40}talk {\k34}a{\k46}bout {\k63}it
+Comment: 1,0:01:18.10,0:01:21.09,Default,,0,0,0,karaoke,{\k23}I {\k28}could {\k75}stand {\k23}to {\k138}prove
+Comment: 1,0:01:22.26,0:01:25.30,Default,,0,0,0,karaoke,{\k40}If {\k63}we {\k28}can {\k28}get {\k28}a{\k46}round {\k57}it
+Comment: 1,0:01:25.37,0:01:28.24,Default,,0,0,0,karaoke,{\k17}I {\k46}know {\k69}that {\k23}it’s {\k121}true
+Comment: 1,0:01:28.32,0:01:30.78,Default,,0,0,0,karaoke,{\k23}Well {\k40}I {\k46}talked {\k23}a{\k57}bout {\k46}it
+Comment: 1,0:01:30.80,0:01:32.63,Default,,0,0,0,karaoke,{\k34}Put {\k46}it {\k92}on
+Comment: 1,0:01:32.64,0:01:35.51,Default,,0,0,0,karaoke,{\k23}Ne{\k46}ver {\k46}was {\k40}it {\k121}true
+Comment: 1,0:01:35.58,0:01:37.42,Default,,0,0,0,karaoke,{\k23}But {\k23}it’s {\k126}you
+Comment: 1,0:01:38.35,0:01:41.51,Default,,0,0,0,karaoke,{\k40}I {\k51}fell {\k40}in{\k173}to
+Comment: 1,0:01:42.91,0:01:45.43,Default,,0,0,0,karaoke,{\k23}Well {\k40}I {\k40}talked {\k28}a{\k51}bout {\k57}it
+Comment: 1,0:01:45.45,0:01:47.11,Default,,0,0,0,karaoke,{\k23}Put {\k46}it {\k86}on
+Comment: 1,0:01:47.12,0:01:50.11,Default,,0,0,0,karaoke,{\k34}Ne{\k46}ver {\k51}was {\k40}it {\k115}true
+Comment: 1,0:01:50.18,0:01:52.01,Default,,0,0,0,karaoke,{\k23}But {\k23}it’s {\k126}you
+Comment: 1,0:01:52.95,0:01:55.70,Default,,0,0,0,karaoke,{\k40}I {\k46}fell {\k51}in{\k126}to
+Comment: 1,0:01:56.64,0:01:59.40,Default,,0,0,0,karaoke,{\k40}I {\k51}fell {\k46}in{\k126}to
+Comment: 1,0:02:00.33,0:02:03.90,Default,,0,0,0,karaoke,{\k57}I {\k51}fell {\k173}in{\k63}to
+Dialogue: 1,0:00:13.92,0:00:17.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}When {\k40}I {\k34}talk {\k34}a{\k46}bout {\k57}it
+Dialogue: 1,0:00:16.45,0:00:19.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Car{\k57}ries {\k92}on
+Dialogue: 1,0:00:18.30,0:00:22.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Rea{\k51}sons {\k40}on{\k46}ly {\k121}knew
+Dialogue: 1,0:00:21.30,0:00:24.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}When {\k46}I {\k28}talk {\k40}a{\k46}bout {\k57}it
+Dialogue: 1,0:00:23.84,0:00:29.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A{\k51}ries {\k109}or {\k23}trea{\k51}sons {\k40}all {\k46}re{\k121}new
+Dialogue: 1,0:00:29.84,0:00:33.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Big {\k69}me {\k17}to {\k34}talk {\k34}a{\k46}bout {\k63}it
+Dialogue: 1,0:00:33.07,0:00:36.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k40}could {\k57}stand {\k28}to {\k126}prove
+Dialogue: 1,0:00:37.22,0:00:41.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}If {\k57}we {\k28}can {\k28}get {\k28}a{\k51}round {\k57}it
+Dialogue: 1,0:00:40.34,0:00:44.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k40}know {\k69}that {\k23}it’s {\k121}true
+Dialogue: 1,0:00:43.28,0:00:46.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Well {\k40}I {\k40}talked {\k34}a{\k46}bout {\k51}it
+Dialogue: 1,0:00:45.76,0:00:48.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Car{\k46}ried {\k86}on
+Dialogue: 1,0:00:47.55,0:00:51.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Rea{\k51}sons {\k40}on{\k46}ly {\k109}knew
+Dialogue: 1,0:00:50.61,0:00:53.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}But {\k23}it’s {\k126}you
+Dialogue: 1,0:00:53.43,0:00:57.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k57}fell {\k34}in{\k161}to
+Dialogue: 1,0:00:57.93,0:01:01.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Well {\k34}I {\k40}talked {\k34}a{\k46}bout {\k57}it
+Dialogue: 1,0:01:00.47,0:01:03.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Car{\k51}ries {\k86}on
+Dialogue: 1,0:01:02.26,0:01:06.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Rea{\k57}sons {\k40}on{\k51}ly {\k109}knew
+Dialogue: 1,0:01:05.32,0:01:08.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}When {\k34}I {\k46}talk {\k28}a{\k57}bout {\k51}it
+Dialogue: 1,0:01:07.92,0:01:13.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}A{\k46}ries {\k103}or {\k34}trea{\k40}sons {\k51}all {\k40}re{\k144}new
+Dialogue: 1,0:01:13.86,0:01:18.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Big {\k75}me {\k17}to {\k40}talk {\k34}a{\k46}bout {\k63}it
+Dialogue: 1,0:01:17.20,0:01:21.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k28}could {\k75}stand {\k23}to {\k138}prove
+Dialogue: 1,0:01:21.36,0:01:25.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}If {\k63}we {\k28}can {\k28}get {\k28}a{\k46}round {\k57}it
+Dialogue: 1,0:01:24.47,0:01:28.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k46}know {\k69}that {\k23}it’s {\k121}true
+Dialogue: 1,0:01:27.42,0:01:30.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Well {\k40}I {\k46}talked {\k23}a{\k57}bout {\k46}it
+Dialogue: 1,0:01:29.90,0:01:32.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Put {\k46}it {\k92}on
+Dialogue: 1,0:01:31.74,0:01:35.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ne{\k46}ver {\k46}was {\k40}it {\k121}true
+Dialogue: 1,0:01:34.68,0:01:37.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k23}it’s {\k126}you
+Dialogue: 1,0:01:37.45,0:01:41.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}I {\k51}fell {\k40}in{\k173}to
+Dialogue: 1,0:01:42.01,0:01:45.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Well {\k40}I {\k40}talked {\k28}a{\k51}bout {\k57}it
+Dialogue: 1,0:01:44.55,0:01:47.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Put {\k46}it {\k86}on
+Dialogue: 1,0:01:46.22,0:01:50.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ne{\k46}ver {\k51}was {\k40}it {\k115}true
+Dialogue: 1,0:01:49.28,0:01:52.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k23}it’s {\k126}you
+Dialogue: 1,0:01:52.05,0:01:55.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}I {\k46}fell {\k51}in{\k126}to
+Dialogue: 1,0:01:55.74,0:01:59.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}I {\k51}fell {\k46}in{\k126}to
+Dialogue: 1,0:01:59.43,0:02:03.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k51}fell {\k173}in{\k63}to

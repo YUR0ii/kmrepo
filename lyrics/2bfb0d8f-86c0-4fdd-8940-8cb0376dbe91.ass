@@ -1,0 +1,210 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Electric Chapel
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:30.30,0:00:31.68,Default,,0,0,0,karaoke,{\k23}My {\k23}bo{\k23}dy {\k58}is
+Comment: 1,0:00:31.70,0:00:33.09,Default,,0,0,0,karaoke,{\k23}San{\k23}ctu{\k23}a{\k58}ry
+Comment: 1,0:00:33.11,0:00:34.50,Default,,0,0,0,karaoke,{\k23}My {\k23}blood {\k23}is {\k23}pure{\k35}~.
+Comment: 1,0:00:34.51,0:00:35.90,Default,,0,0,0,karaoke,{\k46}Doot {\k23}doo {\k58}doo
+Comment: 1,0:00:35.92,0:00:37.78,Default,,0,0,0,karaoke,{\k46}Doot {\k46}doot {\k23}doo {\k58}doo.
+Comment: 1,0:00:37.80,0:00:39.18,Default,,0,0,0,karaoke,{\k23}You {\k23}want {\k23}me {\k58}bad
+Comment: 1,0:00:39.20,0:00:40.59,Default,,0,0,0,karaoke,{\k23}I {\k23}think {\k23}your {\k58}cool
+Comment: 1,0:00:40.61,0:00:42.00,Default,,0,0,0,karaoke,{\k23}But {\k23}I’m {\k23}not {\k23}sure{\k35}~
+Comment: 1,0:00:42.01,0:00:43.40,Default,,0,0,0,karaoke,{\k46}Doot {\k23}doo {\k58}doo
+Comment: 1,0:00:43.42,0:00:45.45,Default,,0,0,0,karaoke,{\k46}Doot {\k46}doot {\k23}doo {\k76}doo.
+Comment: 1,0:00:45.53,0:00:46.92,Default,,0,0,0,karaoke,{\k46}Fol{\k46}low {\k35}me
+Comment: 1,0:00:46.94,0:00:49.26,Default,,0,0,0,karaoke,{\k46}Don’t {\k23}be {\k23}such {\k23}a {\k23}ho{\k23}ly {\k58}fool.
+Comment: 1,0:00:49.28,0:00:50.67,Default,,0,0,0,karaoke,{\k46}Fol{\k46}low {\k35}me
+Comment: 1,0:00:50.69,0:00:52.78,Default,,0,0,0,karaoke,{\k46}I {\k23}need {\k23}some{\k23}thing {\k23}more {\k23}from {\k35}you.
+Comment: 1,0:00:52.80,0:00:54.18,Default,,0,0,0,karaoke,{\k23}It’s {\k23}not {\k23}a{\k58}bout
+Comment: 1,0:00:54.20,0:00:55.59,Default,,0,0,0,karaoke,{\k23}Sex {\k23}or {\k23}cham{\k58}pagne
+Comment: 1,0:00:55.61,0:00:57.00,Default,,0,0,0,karaoke,{\k23}You {\k23}ho{\k23}ly {\k23}fool.{\k35}~
+Comment: 1,0:00:57.01,0:00:58.40,Default,,0,0,0,karaoke,{\k46}Doot {\k23}doo {\k58}doo
+Comment: 1,0:00:58.42,0:01:00.63,Default,,0,0,0,karaoke,{\k46}Doot {\k46}doot {\k23}doo {\k93}doo.
+Comment: 1,0:01:00.76,0:01:02.62,Default,,0,0,0,karaoke,{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Comment: 1,0:01:02.64,0:01:05.96,Default,,0,0,0,karaoke,{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k158}pel
+Comment: 1,0:01:08.26,0:01:10.12,Default,,0,0,0,karaoke,{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Comment: 1,0:01:10.14,0:01:13.46,Default,,0,0,0,karaoke,{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k158}pel
+Comment: 1,0:01:15.30,0:01:16.68,Default,,0,0,0,karaoke,{\k23}If {\k23}you {\k23}want {\k23}to {\k35}steal
+Comment: 1,0:01:16.70,0:01:18.91,Default,,0,0,0,karaoke,{\k46}My {\k46}heart {\k23}a{\k93}way
+Comment: 1,0:01:19.05,0:01:20.43,Default,,0,0,0,karaoke,{\k23}Meet {\k23}me {\k23}meet {\k23}me {\k23}ba{\k11}by
+Comment: 1,0:01:20.45,0:01:21.84,Default,,0,0,0,karaoke,{\k23}In {\k23}a {\k46}safe {\k23}p{\k11}lace
+Comment: 1,0:01:21.86,0:01:24.30,Default,,0,0,0,karaoke,{\k23}Come {\k46}on {\k46}meet {\k117}me
+Comment: 1,0:01:25.14,0:01:29.46,Default,,0,0,0,karaoke,{\k23}In {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k257}pel.
+Comment: 1,0:01:41.55,0:01:42.93,Default,,0,0,0,karaoke,{\k23}Con{\k23}fess {\k23}to {\k58}me
+Comment: 1,0:01:42.95,0:01:44.34,Default,,0,0,0,karaoke,{\k23}Where {\k23}you {\k23}have {\k58}been
+Comment: 1,0:01:44.36,0:01:45.75,Default,,0,0,0,karaoke,{\k23}Next {\k23}to {\k23}the {\k23}bar.{\k35}~
+Comment: 1,0:01:45.76,0:01:47.15,Default,,0,0,0,karaoke,{\k46}Doot {\k23}doo {\k58}doo
+Comment: 1,0:01:47.17,0:01:49.03,Default,,0,0,0,karaoke,{\k46}Doot {\k46}doo {\k23}doot {\k58}doo
+Comment: 1,0:01:49.05,0:01:50.43,Default,,0,0,0,karaoke,{\k23}Pray {\k23}for {\k23}your {\k58}sins
+Comment: 1,0:01:50.45,0:01:51.84,Default,,0,0,0,karaoke,{\k23}Right {\k23}un{\k23}der {\k58}the
+Comment: 1,0:01:51.86,0:01:53.25,Default,,0,0,0,karaoke,{\k23}Glass {\k23}dis{\k23}co {\k23}ball.{\k35}~
+Comment: 1,0:01:53.26,0:01:54.65,Default,,0,0,0,karaoke,{\k46}Doot {\k23}doo {\k58}doo
+Comment: 1,0:01:54.67,0:01:56.70,Default,,0,0,0,karaoke,{\k46}Doot {\k46}doo {\k23}doot {\k76}doo
+Comment: 1,0:01:56.78,0:01:58.17,Default,,0,0,0,karaoke,{\k46}Fol{\k46}low {\k35}me
+Comment: 1,0:01:58.19,0:02:00.51,Default,,0,0,0,karaoke,{\k46}Don’t {\k23}be {\k23}such {\k23}a {\k23}ho{\k23}ly {\k58}fool.
+Comment: 1,0:02:00.53,0:02:01.92,Default,,0,0,0,karaoke,{\k46}Fol{\k46}low {\k35}me
+Comment: 1,0:02:01.94,0:02:04.03,Default,,0,0,0,karaoke,{\k46}I {\k23}need {\k23}some{\k23}thing {\k23}sa{\k23}cred {\k23}from {\k11}you.
+Comment: 1,0:02:04.05,0:02:05.43,Default,,0,0,0,karaoke,{\k23}To{\k23}ge{\k23}ther {\k58}we’ll
+Comment: 1,0:02:05.45,0:02:06.84,Default,,0,0,0,karaoke,{\k23}Both {\k23}find {\k23}a {\k58}way
+Comment: 1,0:02:06.86,0:02:08.25,Default,,0,0,0,karaoke,{\k23}To {\k23}make {\k23}a {\k23}pure{\k35}~
+Comment: 1,0:02:08.26,0:02:11.53,Default,,0,0,0,karaoke,{\k46}Love {\k46}work {\k23}in {\k23}a {\k23}dir{\k46}ty {\k105}way
+Comment: 1,0:02:12.01,0:02:13.87,Default,,0,0,0,karaoke,{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Comment: 1,0:02:13.89,0:02:17.15,Default,,0,0,0,karaoke,{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k152}pel
+Comment: 1,0:02:19.51,0:02:21.37,Default,,0,0,0,karaoke,{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Comment: 1,0:02:21.39,0:02:24.65,Default,,0,0,0,karaoke,{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k152}pel
+Comment: 1,0:02:26.55,0:02:27.93,Default,,0,0,0,karaoke,{\k23}If {\k23}you {\k23}want {\k23}to {\k35}steal
+Comment: 1,0:02:27.95,0:02:30.16,Default,,0,0,0,karaoke,{\k46}My {\k46}heart {\k23}a{\k93}way
+Comment: 1,0:02:30.30,0:02:31.68,Default,,0,0,0,karaoke,{\k23}Meet {\k23}me {\k23}meet {\k23}me {\k23}ba{\k11}by
+Comment: 1,0:02:31.70,0:02:33.09,Default,,0,0,0,karaoke,{\k23}In {\k23}a {\k46}safe {\k23}p{\k11}lace
+Comment: 1,0:02:33.11,0:02:35.55,Default,,0,0,0,karaoke,{\k23}Come {\k46}on {\k46}meet {\k117}me
+Comment: 1,0:02:36.39,0:02:39.30,Default,,0,0,0,karaoke,{\k23}In {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k117}pel.
+Comment: 1,0:02:40.61,0:02:42.93,Default,,0,0,0,karaoke,{\k23}Oh{\k23}~{\k23}~{\k152}~
+Comment: 1,0:02:44.36,0:02:45.75,Default,,0,0,0,karaoke,{\k23}Oh{\k23}~{\k23}~{\k58}~
+Comment: 1,0:02:45.76,0:02:47.15,Default,,0,0,0,karaoke,{\k46}Uh {\k23}uh {\k58}uh
+Comment: 1,0:02:47.17,0:02:48.09,Default,,0,0,0,karaoke,{\k46}Uh {\k35}uh
+Comment: 1,0:02:48.11,0:02:49.56,Default,,0,0,0,karaoke,{\k23}Oh{\k23}~{\k23}~{\k64}~
+Comment: 1,0:02:49.51,0:02:50.90,Default,,0,0,0,karaoke,{\k46}Uh {\k23}uh {\k58}uh
+Comment: 1,0:02:50.92,0:02:52.31,Default,,0,0,0,karaoke,{\k46}Uh {\k82}uh
+Comment: 1,0:02:53.26,0:02:55.12,Default,,0,0,0,karaoke,{\k23}Uh {\k23}uh {\k23}uh {\k46}uh {\k58}uh
+Comment: 1,0:02:55.14,0:02:56.88,Default,,0,0,0,karaoke,{\k23}Uh {\k23}uh {\k23}uh {\k93}uh
+Comment: 1,0:02:57.01,0:02:59.69,Default,,0,0,0,karaoke,{\k23}Uh {\k23}uh {\k23}uh {\k46}uh {\k140}uh
+Comment: 1,0:03:00.76,0:03:02.86,Default,,0,0,0,karaoke,{\k23}Uh {\k23}uh {\k23}uh {\k46}uh {\k46}uh {\k35}uh
+Comment: 1,0:03:02.87,0:03:05.49,Default,,0,0,0,karaoke,{\k23}Uh {\k23}uh {\k46}uh {\k158}uh
+Comment: 1,0:03:07.33,0:03:08.25,Default,,0,0,0,karaoke,{\k46}Meet {\k35}me
+Comment: 1,0:03:08.26,0:03:09.59,Default,,0,0,0,karaoke,{\k46}Meet {\k76}me
+Comment: 1,0:03:09.67,0:03:11.06,Default,,0,0,0,karaoke,{\k70}Meet {\k58}me.
+Comment: 1,0:03:11.08,0:03:12.00,Default,,0,0,0,karaoke,{\k46}Meet {\k35}me
+Comment: 1,0:03:12.01,0:03:13.34,Default,,0,0,0,karaoke,{\k46}Meet {\k76}me
+Comment: 1,0:03:13.42,0:03:14.81,Default,,0,0,0,karaoke,{\k70}Meet {\k58}me.
+Comment: 1,0:03:14.83,0:03:15.75,Default,,0,0,0,karaoke,{\k46}Meet {\k35}me
+Comment: 1,0:03:15.76,0:03:17.09,Default,,0,0,0,karaoke,{\k46}Meet {\k76}me
+Comment: 1,0:03:17.17,0:03:18.56,Default,,0,0,0,karaoke,{\k70}Meet {\k58}me.
+Comment: 1,0:03:18.58,0:03:19.50,Default,,0,0,0,karaoke,{\k46}Meet {\k35}me
+Comment: 1,0:03:19.51,0:03:21.61,Default,,0,0,0,karaoke,{\k46}Meet {\k152}me.
+Comment: 1,0:03:23.26,0:03:25.12,Default,,0,0,0,karaoke,{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Comment: 1,0:03:25.14,0:03:27.82,Default,,0,0,0,karaoke,{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k93}pel
+Comment: 1,0:03:28.65,0:03:30.75,Default,,0,0,0,karaoke,{\k23}Uh{\k117}~ {\k58}Oh
+Comment: 1,0:03:30.76,0:03:32.62,Default,,0,0,0,karaoke,{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Comment: 1,0:03:32.64,0:03:36.72,Default,,0,0,0,karaoke,{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k23}pel{\k23}~{\k187}~
+Comment: 1,0:03:37.80,0:03:41.41,Default,,0,0,0,karaoke,{\k23}If {\k23}you {\k23}want {\k23}to {\k46}steal {\k46}my {\k46}heart {\k23}a{\k93}way
+Comment: 1,0:03:41.55,0:03:42.93,Default,,0,0,0,karaoke,{\k23}Meet {\k23}me {\k23}meet {\k23}me {\k23}ba{\k11}by
+Comment: 1,0:03:42.95,0:03:44.34,Default,,0,0,0,karaoke,{\k23}In {\k23}a {\k46}safe {\k23}p{\k11}lace
+Comment: 1,0:03:44.36,0:03:46.68,Default,,0,0,0,karaoke,{\k23}Come {\k46}on {\k46}meet {\k105}me
+Comment: 1,0:03:47.64,0:03:50.67,Default,,0,0,0,karaoke,{\k23}In {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k128}pel.
+Comment: 1,0:03:51.86,0:03:53.25,Default,,0,0,0,karaoke,{\k29}Oh.{\k11}~{\k29}~{\k58}~
+Comment: 1,0:03:53.26,0:03:54.59,Default,,0,0,0,karaoke,{\k46}Meet {\k76}me
+Comment: 1,0:03:54.67,0:03:56.65,Default,,0,0,0,karaoke,{\k70}Meet {\k117}me
+Comment: 1,0:03:57.01,0:03:58.17,Default,,0,0,0,karaoke,{\k46}Meet {\k58}me
+Comment: 1,0:03:58.19,0:03:59.69,Default,,0,0,0,karaoke,{\k46}Meet {\k93}me
+Comment: 1,0:04:00.76,0:04:02.09,Default,,0,0,0,karaoke,{\k46}Leave {\k76}me
+Comment: 1,0:04:02.17,0:04:04.03,Default,,0,0,0,karaoke,{\k70}Leave {\k70}me{\k35}~
+Dialogue: 1,0:00:29.40,0:00:31.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}My {\k23}bo{\k23}dy {\k58}is
+Dialogue: 1,0:00:30.80,0:00:33.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}San{\k23}ctu{\k23}a{\k58}ry
+Dialogue: 1,0:00:32.21,0:00:34.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}My {\k23}blood {\k23}is {\k23}pure{\k35}~.
+Dialogue: 1,0:00:33.61,0:00:35.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doot {\k23}doo {\k58}doo
+Dialogue: 1,0:00:35.02,0:00:37.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doot {\k46}doot {\k23}doo {\k58}doo.
+Dialogue: 1,0:00:36.90,0:00:39.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k23}want {\k23}me {\k58}bad
+Dialogue: 1,0:00:38.30,0:00:40.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}think {\k23}your {\k58}cool
+Dialogue: 1,0:00:39.71,0:00:42.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k23}I’m {\k23}not {\k23}sure{\k35}~
+Dialogue: 1,0:00:41.11,0:00:43.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doot {\k23}doo {\k58}doo
+Dialogue: 1,0:00:42.52,0:00:45.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doot {\k46}doot {\k23}doo {\k76}doo.
+Dialogue: 1,0:00:44.63,0:00:46.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Fol{\k46}low {\k35}me
+Dialogue: 1,0:00:46.04,0:00:49.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Don’t {\k23}be {\k23}such {\k23}a {\k23}ho{\k23}ly {\k58}fool.
+Dialogue: 1,0:00:48.38,0:00:50.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Fol{\k46}low {\k35}me
+Dialogue: 1,0:00:49.79,0:00:52.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I {\k23}need {\k23}some{\k23}thing {\k23}more {\k23}from {\k35}you.
+Dialogue: 1,0:00:51.90,0:00:54.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It’s {\k23}not {\k23}a{\k58}bout
+Dialogue: 1,0:00:53.30,0:00:55.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Sex {\k23}or {\k23}cham{\k58}pagne
+Dialogue: 1,0:00:54.71,0:00:57.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}You {\k23}ho{\k23}ly {\k23}fool.{\k35}~
+Dialogue: 1,0:00:56.11,0:00:58.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doot {\k23}doo {\k58}doo
+Dialogue: 1,0:00:57.52,0:01:00.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doot {\k46}doot {\k23}doo {\k93}doo.
+Dialogue: 1,0:00:59.86,0:01:02.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Dialogue: 1,0:01:01.74,0:01:05.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k158}pel
+Dialogue: 1,0:01:07.36,0:01:10.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Dialogue: 1,0:01:09.24,0:01:13.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k158}pel
+Dialogue: 1,0:01:14.40,0:01:16.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}you {\k23}want {\k23}to {\k35}steal
+Dialogue: 1,0:01:15.80,0:01:18.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}My {\k46}heart {\k23}a{\k93}way
+Dialogue: 1,0:01:18.15,0:01:20.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Meet {\k23}me {\k23}meet {\k23}me {\k23}ba{\k11}by
+Dialogue: 1,0:01:19.55,0:01:21.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}a {\k46}safe {\k23}p{\k11}lace
+Dialogue: 1,0:01:20.96,0:01:24.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Come {\k46}on {\k46}meet {\k117}me
+Dialogue: 1,0:01:24.24,0:01:29.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k257}pel.
+Dialogue: 1,0:01:40.65,0:01:42.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Con{\k23}fess {\k23}to {\k58}me
+Dialogue: 1,0:01:42.05,0:01:44.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Where {\k23}you {\k23}have {\k58}been
+Dialogue: 1,0:01:43.46,0:01:45.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Next {\k23}to {\k23}the {\k23}bar.{\k35}~
+Dialogue: 1,0:01:44.86,0:01:47.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doot {\k23}doo {\k58}doo
+Dialogue: 1,0:01:46.27,0:01:49.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doot {\k46}doo {\k23}doot {\k58}doo
+Dialogue: 1,0:01:48.15,0:01:50.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Pray {\k23}for {\k23}your {\k58}sins
+Dialogue: 1,0:01:49.55,0:01:51.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Right {\k23}un{\k23}der {\k58}the
+Dialogue: 1,0:01:50.96,0:01:53.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Glass {\k23}dis{\k23}co {\k23}ball.{\k35}~
+Dialogue: 1,0:01:52.36,0:01:54.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doot {\k23}doo {\k58}doo
+Dialogue: 1,0:01:53.77,0:01:56.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doot {\k46}doo {\k23}doot {\k76}doo
+Dialogue: 1,0:01:55.88,0:01:58.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Fol{\k46}low {\k35}me
+Dialogue: 1,0:01:57.29,0:02:00.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Don’t {\k23}be {\k23}such {\k23}a {\k23}ho{\k23}ly {\k58}fool.
+Dialogue: 1,0:01:59.63,0:02:01.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Fol{\k46}low {\k35}me
+Dialogue: 1,0:02:01.04,0:02:04.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I {\k23}need {\k23}some{\k23}thing {\k23}sa{\k23}cred {\k23}from {\k11}you.
+Dialogue: 1,0:02:03.15,0:02:05.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k23}ge{\k23}ther {\k58}we’ll
+Dialogue: 1,0:02:04.55,0:02:06.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Both {\k23}find {\k23}a {\k58}way
+Dialogue: 1,0:02:05.96,0:02:08.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k23}make {\k23}a {\k23}pure{\k35}~
+Dialogue: 1,0:02:07.36,0:02:11.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Love {\k46}work {\k23}in {\k23}a {\k23}dir{\k46}ty {\k105}way
+Dialogue: 1,0:02:11.11,0:02:13.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Dialogue: 1,0:02:12.99,0:02:17.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k152}pel
+Dialogue: 1,0:02:18.61,0:02:21.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Dialogue: 1,0:02:20.49,0:02:24.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k152}pel
+Dialogue: 1,0:02:25.65,0:02:27.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}you {\k23}want {\k23}to {\k35}steal
+Dialogue: 1,0:02:27.05,0:02:30.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}My {\k46}heart {\k23}a{\k93}way
+Dialogue: 1,0:02:29.40,0:02:31.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Meet {\k23}me {\k23}meet {\k23}me {\k23}ba{\k11}by
+Dialogue: 1,0:02:30.80,0:02:33.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}a {\k46}safe {\k23}p{\k11}lace
+Dialogue: 1,0:02:32.21,0:02:35.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Come {\k46}on {\k46}meet {\k117}me
+Dialogue: 1,0:02:35.49,0:02:39.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k117}pel.
+Dialogue: 1,0:02:39.71,0:02:42.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Oh{\k23}~{\k23}~{\k152}~
+Dialogue: 1,0:02:43.46,0:02:45.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Oh{\k23}~{\k23}~{\k58}~
+Dialogue: 1,0:02:44.86,0:02:47.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Uh {\k23}uh {\k58}uh
+Dialogue: 1,0:02:46.27,0:02:48.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Uh {\k35}uh
+Dialogue: 1,0:02:47.21,0:02:49.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Oh{\k23}~{\k23}~{\k64}~
+Dialogue: 1,0:02:48.61,0:02:50.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Uh {\k23}uh {\k58}uh
+Dialogue: 1,0:02:50.02,0:02:52.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Uh {\k82}uh
+Dialogue: 1,0:02:52.36,0:02:55.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Uh {\k23}uh {\k23}uh {\k46}uh {\k58}uh
+Dialogue: 1,0:02:54.24,0:02:56.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Uh {\k23}uh {\k23}uh {\k93}uh
+Dialogue: 1,0:02:56.11,0:02:59.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Uh {\k23}uh {\k23}uh {\k46}uh {\k140}uh
+Dialogue: 1,0:02:59.86,0:03:02.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Uh {\k23}uh {\k23}uh {\k46}uh {\k46}uh {\k35}uh
+Dialogue: 1,0:03:01.97,0:03:05.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Uh {\k23}uh {\k46}uh {\k158}uh
+Dialogue: 1,0:03:06.43,0:03:08.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Meet {\k35}me
+Dialogue: 1,0:03:07.36,0:03:09.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Meet {\k76}me
+Dialogue: 1,0:03:08.77,0:03:11.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Meet {\k58}me.
+Dialogue: 1,0:03:10.18,0:03:12.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Meet {\k35}me
+Dialogue: 1,0:03:11.11,0:03:13.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Meet {\k76}me
+Dialogue: 1,0:03:12.52,0:03:14.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Meet {\k58}me.
+Dialogue: 1,0:03:13.93,0:03:15.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Meet {\k35}me
+Dialogue: 1,0:03:14.86,0:03:17.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Meet {\k76}me
+Dialogue: 1,0:03:16.27,0:03:18.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Meet {\k58}me.
+Dialogue: 1,0:03:17.68,0:03:19.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Meet {\k35}me
+Dialogue: 1,0:03:18.61,0:03:21.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Meet {\k152}me.
+Dialogue: 1,0:03:22.36,0:03:25.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Dialogue: 1,0:03:24.24,0:03:27.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k93}pel
+Dialogue: 1,0:03:27.75,0:03:30.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Uh{\k117}~ {\k58}Oh
+Dialogue: 1,0:03:29.86,0:03:32.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}you {\k23}want {\k46}me {\k46}meet {\k11}me
+Dialogue: 1,0:03:31.74,0:03:36.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}At {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k23}pel{\k23}~{\k187}~
+Dialogue: 1,0:03:36.90,0:03:41.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k23}you {\k23}want {\k23}to {\k46}steal {\k46}my {\k46}heart {\k23}a{\k93}way
+Dialogue: 1,0:03:40.65,0:03:42.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Meet {\k23}me {\k23}meet {\k23}me {\k23}ba{\k11}by
+Dialogue: 1,0:03:42.05,0:03:44.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}a {\k46}safe {\k23}p{\k11}lace
+Dialogue: 1,0:03:43.46,0:03:46.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Come {\k46}on {\k46}meet {\k105}me
+Dialogue: 1,0:03:46.74,0:03:50.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}e{\k23}lec{\k46}tric {\k46}cha{\k128}pel.
+Dialogue: 1,0:03:50.96,0:03:53.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Oh.{\k11}~{\k29}~{\k58}~
+Dialogue: 1,0:03:52.36,0:03:54.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Meet {\k76}me
+Dialogue: 1,0:03:53.77,0:03:56.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Meet {\k117}me
+Dialogue: 1,0:03:56.11,0:03:58.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Meet {\k58}me
+Dialogue: 1,0:03:57.29,0:03:59.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Meet {\k93}me
+Dialogue: 1,0:03:59.86,0:04:02.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Leave {\k76}me
+Dialogue: 1,0:04:01.27,0:04:04.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Leave {\k70}me{\k35}~

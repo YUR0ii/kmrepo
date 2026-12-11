@@ -1,0 +1,150 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Run Devil Run
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:12.10,0:00:13.64,Default,,0,0,0,karaoke,{\k17}Ttok{\k28}ba{\k17}ro {\k80}hae
+Comment: 1,0:00:13.94,0:00:15.71,Default,,0,0,0,karaoke,{\k17}Neon {\k28}jeong{\k17}mal {\k46}bad {\k57}boy
+Comment: 1,0:00:15.79,0:00:17.33,Default,,0,0,0,karaoke,{\k17}Sa{\k28}rang{\k17}bo{\k80}dan
+Comment: 1,0:00:17.63,0:00:19.18,Default,,0,0,0,karaoke,{\k17}Ho{\k28}gi{\k17}simp{\k80}pun
+Comment: 1,0:00:19.48,0:00:21.19,Default,,0,0,0,karaoke,{\k17}Geu {\k28}don{\k17}gan {\k98}nan
+Comment: 1,0:00:21.33,0:00:23.10,Default,,0,0,0,karaoke,{\k17}Neo {\k28}ttae{\k17}me {\k46}kkamp{\k57}pak
+Comment: 1,0:00:23.17,0:00:26.67,Default,,0,0,0,karaoke,{\k17}So{\k28}ga{\k17}seo {\k121}neo{\k17}meo{\k28}gan{\k17}geo{\k92}ya
+Comment: 1,0:00:27.50,0:00:31.06,Default,,0,0,0,karaoke,{\k46}Neon {\k28}jae{\k17}mi{\k46}eo{\k46}beo {\k28}mae{\k17}no {\k46}eo{\k69}beo
+Comment: 1,0:00:31.19,0:00:33.89,Default,,0,0,0,karaoke,{\k46}Neon {\k28}De{\k17}vil {\k28}De{\k17}vil {\k46}neon {\k74}neon
+Comment: 1,0:00:34.25,0:00:35.79,Default,,0,0,0,karaoke,{\k17}Ne {\k28}haen{\k17}deu{\k80}pon
+Comment: 1,0:00:36.09,0:00:37.87,Default,,0,0,0,karaoke,{\k17}Su{\k28}ma{\k17}neun {\k46}nam{\k57}jan
+Comment: 1,0:00:37.94,0:00:39.48,Default,,0,0,0,karaoke,{\k17}Han {\k28}geul{\k17}ja{\k80}man
+Comment: 1,0:00:39.79,0:00:41.50,Default,,0,0,0,karaoke,{\k17}Bak{\k28}kun {\k17}yeo{\k98}ja
+Comment: 1,0:00:41.63,0:00:43.17,Default,,0,0,0,karaoke,{\k17}Nae {\k28}kok{\k17}ka{\k80}ji
+Comment: 1,0:00:43.48,0:00:45.25,Default,,0,0,0,karaoke,{\k17}Yeok{\k28}gy{\k17}eoun {\k46}Per{\k57}fume
+Comment: 1,0:00:45.32,0:00:46.87,Default,,0,0,0,karaoke,{\k17}Nu{\k28}gu {\k17}geon{\k80}ji
+Comment: 1,0:00:47.17,0:00:48.71,Default,,0,0,0,karaoke,{\k17}Seolm{\k28}yeon{\k17}ghae{\k80}bwa
+Comment: 1,0:00:49.48,0:00:51.25,Default,,0,0,0,karaoke,{\k17}Neon {\k11}na {\k17}mo{\k17}llae {\k28}nu{\k17}gul {\k23}man{\k23}na{\k11}neun
+Comment: 1,0:00:51.27,0:00:53.10,Default,,0,0,0,karaoke,{\k23}Kkeum{\k23}jji{\k23}khan {\k17}geu {\k11}beo{\k11}reut {\k11}mot {\k11}go{\k11}chy{\k11}yeot{\k17}ni
+Comment: 1,0:00:53.11,0:00:56.04,Default,,0,0,0,karaoke,{\k23}Ttwi{\k23}e{\k17}o {\k28}bwa{\k17}do {\k17}son{\k11}ba{\k23}dak {\k23}a{\k17}nin{\k80}geol
+Comment: 1,0:00:56.40,0:01:01.17,Default,,0,0,0,karaoke,{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k51}run
+Comment: 1,0:01:01.19,0:01:03.77,Default,,0,0,0,karaoke,{\k28}Deo{\k17}neun {\k28}mot {\k17}bwa {\k28}geo{\k17}teo{\k46}cha {\k23}ju{\k40}llae
+Comment: 1,0:01:03.78,0:01:08.38,Default,,0,0,0,karaoke,{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k34}run
+Comment: 1,0:01:08.40,0:01:11.61,Default,,0,0,0,karaoke,{\k17}Nal {\k28}but{\k17}ba{\k28}ba{\k17}do {\k28}gwan{\k17}sim {\k46}kkeo{\k28}du{\k46}llae, {\k34}hey
+Comment: 1,0:01:11.63,0:01:15.07,Default,,0,0,0,karaoke,{\k17}Deo {\k46}meot{\k46}jin {\k34}nae{\k57}ga{\k46}doe {\k23}neun {\k23}nal{\k40}~
+Comment: 1,0:01:15.09,0:01:18.54,Default,,0,0,0,karaoke,{\k23}Ga{\k46}pa{\k46}ju{\k69}ges{\k23}seo {\k63}it{\k23}ji {\k40}ma
+Comment: 1,0:01:18.55,0:01:23.32,Default,,0,0,0,karaoke,{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k51}run
+Comment: 1,0:01:23.34,0:01:26.44,Default,,0,0,0,karaoke,{\k28}Ttak {\k17}geo{\k46}llyeos{\k46}seo {\k28}yak {\k17}o{\k46}llyeos{\k69}seo
+Comment: 1,0:01:26.57,0:01:29.27,Default,,0,0,0,karaoke,{\k46}Run {\k28}De{\k17}vil {\k28}De{\k17}vil {\k46}Run {\k74}Run
+Comment: 1,0:01:29.63,0:01:31.17,Default,,0,0,0,karaoke,{\k17}Nae {\k28}gyeo{\k17}te{\k80}seo
+Comment: 1,0:01:31.47,0:01:33.25,Default,,0,0,0,karaoke,{\k23}Sal{\k23}myeso{\k17}si {\k46}heul{\k57}git
+Comment: 1,0:01:33.32,0:01:34.86,Default,,0,0,0,karaoke,{\k17}Da{\k28}reun {\k17}yeo{\k80}jal
+Comment: 1,0:01:35.17,0:01:36.71,Default,,0,0,0,karaoke,{\k17}Kkok {\k28}hul{\k17}teo{\k80}bwa
+Comment: 1,0:01:37.01,0:01:38.55,Default,,0,0,0,karaoke,{\k17}Na {\k28}eop{\k17}seul {\k80}ttaen
+Comment: 1,0:01:38.86,0:01:40.63,Default,,0,0,0,karaoke,{\k17}Neon {\k28}Su{\k17}per {\k46}Play{\k57}boy
+Comment: 1,0:01:40.70,0:01:42.25,Default,,0,0,0,karaoke,{\k17}Go{\k28}gae {\k17}deu{\k80}reo
+Comment: 1,0:01:42.55,0:01:44.09,Default,,0,0,0,karaoke,{\k17}Dae{\k28}da{\k17}pae{\k80}bwa
+Comment: 1,0:01:45.03,0:01:48.59,Default,,0,0,0,karaoke,{\k46}Neon {\k28}jae{\k17}mi{\k46}eo{\k46}beo {\k28}mae{\k17}neo {\k46}eo{\k69}beo
+Comment: 1,0:01:48.72,0:01:51.42,Default,,0,0,0,karaoke,{\k46}Neon {\k28}De{\k17}vil {\k28}De{\k17}vil {\k46}Run {\k74}Run
+Comment: 1,0:01:51.78,0:01:56.55,Default,,0,0,0,karaoke,{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k51}run,
+Comment: 1,0:01:56.57,0:01:59.15,Default,,0,0,0,karaoke,{\k28}Deo{\k17}neun {\k28}mot {\k17}bwa {\k28}geo{\k17}teo{\k46}cha {\k23}ju{\k40}llae
+Comment: 1,0:01:59.16,0:02:03.76,Default,,0,0,0,karaoke,{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k34}run,
+Comment: 1,0:02:03.78,0:02:06.99,Default,,0,0,0,karaoke,{\k17}Nal {\k28}but{\k17}ba{\k28}ba{\k17}do {\k28}gwan{\k17}sim {\k46}kkeo{\k28}du{\k46}llae, {\k34}hey
+Comment: 1,0:02:07.01,0:02:10.40,Default,,0,0,0,karaoke,{\k17}Deo {\k46}meot{\k46}jin {\k40}nae{\k51}ga {\k46}doe{\k23}neun {\k23}nal{\k34}~
+Comment: 1,0:02:10.41,0:02:13.92,Default,,0,0,0,karaoke,{\k23}Ga{\k57}pa{\k34}ju{\k69}ges{\k23}seo {\k69}it{\k23}ji {\k40}ma
+Comment: 1,0:02:13.93,0:02:18.70,Default,,0,0,0,karaoke,{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k51}run,
+Comment: 1,0:02:18.72,0:02:21.82,Default,,0,0,0,karaoke,{\k28}Ttak {\k17}geo{\k46}llyeos{\k46}seo {\k28}yak {\k17}o{\k46}llyeos{\k69}seo
+Comment: 1,0:02:21.95,0:02:24.65,Default,,0,0,0,karaoke,{\k46}Run {\k28}De{\k17}vil {\k28}De{\k17}vil {\k46}Run {\k74}Run
+Comment: 1,0:02:25.64,0:02:29.20,Default,,0,0,0,karaoke,{\k46}Neon {\k28}jae{\k17}mi{\k46}eo{\k46}beo {\k28}mae{\k17}neo {\k46}eo{\k69}beo
+Comment: 1,0:02:29.33,0:02:32.03,Default,,0,0,0,karaoke,{\k46}Run {\k28}De{\k17}vil {\k28}De{\k17}vil {\k46}Run {\k74}Run
+Comment: 1,0:02:32.85,0:02:34.74,Default,,0,0,0,karaoke,{\k17}Yae {\k17}na {\k11}ga{\k17}teun {\k28}ae {\k17}eo{\k17}di{\k11}do {\k17}eo{\k23}beo
+Comment: 1,0:02:34.76,0:02:36.47,Default,,0,0,0,karaoke,{\k11}Jan{\k17}meo{\k11}ri {\k17}gu{\k17}llyeos{\k17}seo {\k23}sil{\k11}man{\k17}ghaes{\k17}seo
+Comment: 1,0:02:36.49,0:02:38.38,Default,,0,0,0,karaoke,{\k17}Nan {\k11}gyae{\k17}ne{\k17}deul {\k17}bo{\k17}da {\k11}deo {\k23}dae{\k17}dan{\k28}hae
+Comment: 1,0:02:38.39,0:02:40.40,Default,,0,0,0,karaoke,{\k17}Neo {\k11}geu{\k11}reo{\k23}ke {\k23}keo{\k17}seo {\k23}mwo {\k28}doe{\k34}llae
+Comment: 1,0:02:40.41,0:02:42.07,Default,,0,0,0,karaoke,{\k23}(Kka{\k23}bul{\k46}ji {\k23}ma{\k23}llaet {\k17}ji)
+Comment: 1,0:02:42.08,0:02:44.55,Default,,0,0,0,karaoke,{\k17}Neol {\k11}sa{\k17}ran{\k23}ghae {\k17}jul {\k17}ttae {\k23}jal {\k11}ha{\k17}raet{\k80}ji
+Comment: 1,0:02:45.31,0:02:50.09,Default,,0,0,0,karaoke,{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k51}run,
+Comment: 1,0:02:50.10,0:02:52.68,Default,,0,0,0,karaoke,{\k28}Deo{\k17}neun {\k28}mot {\k17}bwa {\k28}geo{\k17}teo{\k46}cha {\k23}ju{\k40}llae
+Comment: 1,0:02:52.70,0:02:57.30,Default,,0,0,0,karaoke,{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k34}run,
+Comment: 1,0:02:57.31,0:03:00.53,Default,,0,0,0,karaoke,{\k17}Nal {\k28}but{\k17}ba{\k28}ba{\k17}do {\k28}gwan{\k17}sim {\k46}kkeo{\k28}du{\k46}llae, {\k34}hey
+Comment: 1,0:03:00.54,0:03:03.93,Default,,0,0,0,karaoke,{\k17}Deo {\k46}meot{\k46}jin {\k34}nae{\k57}ga {\k46}doe{\k23}neun {\k23}nal{\k34}~
+Comment: 1,0:03:03.95,0:03:07.45,Default,,0,0,0,karaoke,{\k34}Ga{\k40}pa{\k40}ju{\k69}ges{\k23}seo {\k69}it{\k23}ji {\k40}ma
+Comment: 1,0:03:07.47,0:03:12.18,Default,,0,0,0,karaoke,{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k46}run,
+Comment: 1,0:03:12.20,0:03:15.35,Default,,0,0,0,karaoke,{\k11}I {\k23}neol{\k17}beun {\k46}se{\k46}sang {\k28}ba{\k17}neun {\k46}nam{\k69}ja
+Comment: 1,0:03:15.48,0:03:18.18,Default,,0,0,0,karaoke,{\k46}Neo {\k28}ha{\k17}na {\k28}ppa{\k17}jyeo{\k46}bwat{\k74}ja
+Comment: 1,0:03:19.18,0:03:22.74,Default,,0,0,0,karaoke,{\k46}Kkok {\k28}na{\k17}man {\k46}bwa{\k46}jul {\k28}meot{\k17}jin {\k46}nam{\k69}ja
+Comment: 1,0:03:22.87,0:03:25.33,Default,,0,0,0,karaoke,{\k46}Nan {\k28}gi{\k17}da{\k28}ri{\k17}llae {\k46}hon{\k51}ja
+Dialogue: 1,0:00:11.20,0:00:13.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ttok{\k28}ba{\k17}ro {\k80}hae
+Dialogue: 1,0:00:13.04,0:00:15.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Neon {\k28}jeong{\k17}mal {\k46}bad {\k57}boy
+Dialogue: 1,0:00:14.89,0:00:17.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Sa{\k28}rang{\k17}bo{\k80}dan
+Dialogue: 1,0:00:16.73,0:00:19.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ho{\k28}gi{\k17}simp{\k80}pun
+Dialogue: 1,0:00:18.58,0:00:21.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Geu {\k28}don{\k17}gan {\k98}nan
+Dialogue: 1,0:00:20.43,0:00:23.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Neo {\k28}ttae{\k17}me {\k46}kkamp{\k57}pak
+Dialogue: 1,0:00:22.27,0:00:26.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}So{\k28}ga{\k17}seo {\k121}neo{\k17}meo{\k28}gan{\k17}geo{\k92}ya
+Dialogue: 1,0:00:26.60,0:00:31.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Neon {\k28}jae{\k17}mi{\k46}eo{\k46}beo {\k28}mae{\k17}no {\k46}eo{\k69}beo
+Dialogue: 1,0:00:30.29,0:00:33.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Neon {\k28}De{\k17}vil {\k28}De{\k17}vil {\k46}neon {\k74}neon
+Dialogue: 1,0:00:33.35,0:00:35.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ne {\k28}haen{\k17}deu{\k80}pon
+Dialogue: 1,0:00:35.19,0:00:37.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Su{\k28}ma{\k17}neun {\k46}nam{\k57}jan
+Dialogue: 1,0:00:37.04,0:00:39.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Han {\k28}geul{\k17}ja{\k80}man
+Dialogue: 1,0:00:38.89,0:00:41.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Bak{\k28}kun {\k17}yeo{\k98}ja
+Dialogue: 1,0:00:40.73,0:00:43.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Nae {\k28}kok{\k17}ka{\k80}ji
+Dialogue: 1,0:00:42.58,0:00:45.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Yeok{\k28}gy{\k17}eoun {\k46}Per{\k57}fume
+Dialogue: 1,0:00:44.42,0:00:46.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Nu{\k28}gu {\k17}geon{\k80}ji
+Dialogue: 1,0:00:46.27,0:00:48.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Seolm{\k28}yeon{\k17}ghae{\k80}bwa
+Dialogue: 1,0:00:48.58,0:00:51.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Neon {\k11}na {\k17}mo{\k17}llae {\k28}nu{\k17}gul {\k23}man{\k23}na{\k11}neun
+Dialogue: 1,0:00:50.37,0:00:53.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Kkeum{\k23}jji{\k23}khan {\k17}geu {\k11}beo{\k11}reut {\k11}mot {\k11}go{\k11}chy{\k11}yeot{\k17}ni
+Dialogue: 1,0:00:52.21,0:00:56.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ttwi{\k23}e{\k17}o {\k28}bwa{\k17}do {\k17}son{\k11}ba{\k23}dak {\k23}a{\k17}nin{\k80}geol
+Dialogue: 1,0:00:55.50,0:01:01.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k51}run
+Dialogue: 1,0:01:00.29,0:01:03.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Deo{\k17}neun {\k28}mot {\k17}bwa {\k28}geo{\k17}teo{\k46}cha {\k23}ju{\k40}llae
+Dialogue: 1,0:01:02.88,0:01:08.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k34}run
+Dialogue: 1,0:01:07.50,0:01:11.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Nal {\k28}but{\k17}ba{\k28}ba{\k17}do {\k28}gwan{\k17}sim {\k46}kkeo{\k28}du{\k46}llae, {\k34}hey
+Dialogue: 1,0:01:10.73,0:01:15.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Deo {\k46}meot{\k46}jin {\k34}nae{\k57}ga{\k46}doe {\k23}neun {\k23}nal{\k40}~
+Dialogue: 1,0:01:14.19,0:01:18.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ga{\k46}pa{\k46}ju{\k69}ges{\k23}seo {\k63}it{\k23}ji {\k40}ma
+Dialogue: 1,0:01:17.65,0:01:23.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k51}run
+Dialogue: 1,0:01:22.44,0:01:26.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ttak {\k17}geo{\k46}llyeos{\k46}seo {\k28}yak {\k17}o{\k46}llyeos{\k69}seo
+Dialogue: 1,0:01:25.67,0:01:29.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Run {\k28}De{\k17}vil {\k28}De{\k17}vil {\k46}Run {\k74}Run
+Dialogue: 1,0:01:28.73,0:01:31.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Nae {\k28}gyeo{\k17}te{\k80}seo
+Dialogue: 1,0:01:30.57,0:01:33.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Sal{\k23}myeso{\k17}si {\k46}heul{\k57}git
+Dialogue: 1,0:01:32.42,0:01:34.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Da{\k28}reun {\k17}yeo{\k80}jal
+Dialogue: 1,0:01:34.27,0:01:36.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Kkok {\k28}hul{\k17}teo{\k80}bwa
+Dialogue: 1,0:01:36.11,0:01:38.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Na {\k28}eop{\k17}seul {\k80}ttaen
+Dialogue: 1,0:01:37.96,0:01:40.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Neon {\k28}Su{\k17}per {\k46}Play{\k57}boy
+Dialogue: 1,0:01:39.80,0:01:42.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Go{\k28}gae {\k17}deu{\k80}reo
+Dialogue: 1,0:01:41.65,0:01:44.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Dae{\k28}da{\k17}pae{\k80}bwa
+Dialogue: 1,0:01:44.13,0:01:48.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Neon {\k28}jae{\k17}mi{\k46}eo{\k46}beo {\k28}mae{\k17}neo {\k46}eo{\k69}beo
+Dialogue: 1,0:01:47.82,0:01:51.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Neon {\k28}De{\k17}vil {\k28}De{\k17}vil {\k46}Run {\k74}Run
+Dialogue: 1,0:01:50.88,0:01:56.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k51}run,
+Dialogue: 1,0:01:55.67,0:01:59.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Deo{\k17}neun {\k28}mot {\k17}bwa {\k28}geo{\k17}teo{\k46}cha {\k23}ju{\k40}llae
+Dialogue: 1,0:01:58.26,0:02:03.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k34}run,
+Dialogue: 1,0:02:02.88,0:02:06.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Nal {\k28}but{\k17}ba{\k28}ba{\k17}do {\k28}gwan{\k17}sim {\k46}kkeo{\k28}du{\k46}llae, {\k34}hey
+Dialogue: 1,0:02:06.11,0:02:10.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Deo {\k46}meot{\k46}jin {\k40}nae{\k51}ga {\k46}doe{\k23}neun {\k23}nal{\k34}~
+Dialogue: 1,0:02:09.51,0:02:13.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ga{\k57}pa{\k34}ju{\k69}ges{\k23}seo {\k69}it{\k23}ji {\k40}ma
+Dialogue: 1,0:02:13.03,0:02:18.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k51}run,
+Dialogue: 1,0:02:17.82,0:02:21.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Ttak {\k17}geo{\k46}llyeos{\k46}seo {\k28}yak {\k17}o{\k46}llyeos{\k69}seo
+Dialogue: 1,0:02:21.05,0:02:24.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Run {\k28}De{\k17}vil {\k28}De{\k17}vil {\k46}Run {\k74}Run
+Dialogue: 1,0:02:24.74,0:02:29.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Neon {\k28}jae{\k17}mi{\k46}eo{\k46}beo {\k28}mae{\k17}neo {\k46}eo{\k69}beo
+Dialogue: 1,0:02:28.43,0:02:32.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Run {\k28}De{\k17}vil {\k28}De{\k17}vil {\k46}Run {\k74}Run
+Dialogue: 1,0:02:31.95,0:02:34.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Yae {\k17}na {\k11}ga{\k17}teun {\k28}ae {\k17}eo{\k17}di{\k11}do {\k17}eo{\k23}beo
+Dialogue: 1,0:02:33.86,0:02:36.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Jan{\k17}meo{\k11}ri {\k17}gu{\k17}llyeos{\k17}seo {\k23}sil{\k11}man{\k17}ghaes{\k17}seo
+Dialogue: 1,0:02:35.59,0:02:38.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Nan {\k11}gyae{\k17}ne{\k17}deul {\k17}bo{\k17}da {\k11}deo {\k23}dae{\k17}dan{\k28}hae
+Dialogue: 1,0:02:37.49,0:02:40.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Neo {\k11}geu{\k11}reo{\k23}ke {\k23}keo{\k17}seo {\k23}mwo {\k28}doe{\k34}llae
+Dialogue: 1,0:02:39.51,0:02:42.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}(Kka{\k23}bul{\k46}ji {\k23}ma{\k23}llaet {\k17}ji)
+Dialogue: 1,0:02:41.18,0:02:44.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Neol {\k11}sa{\k17}ran{\k23}ghae {\k17}jul {\k17}ttae {\k23}jal {\k11}ha{\k17}raet{\k80}ji
+Dialogue: 1,0:02:44.41,0:02:50.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k51}run,
+Dialogue: 1,0:02:49.20,0:02:52.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Deo{\k17}neun {\k28}mot {\k17}bwa {\k28}geo{\k17}teo{\k46}cha {\k23}ju{\k40}llae
+Dialogue: 1,0:02:51.80,0:02:57.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k34}run,
+Dialogue: 1,0:02:56.41,0:03:00.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Nal {\k28}but{\k17}ba{\k28}ba{\k17}do {\k28}gwan{\k17}sim {\k46}kkeo{\k28}du{\k46}llae, {\k34}hey
+Dialogue: 1,0:02:59.64,0:03:03.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Deo {\k46}meot{\k46}jin {\k34}nae{\k57}ga {\k46}doe{\k23}neun {\k23}nal{\k34}~
+Dialogue: 1,0:03:03.05,0:03:07.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Ga{\k40}pa{\k40}ju{\k69}ges{\k23}seo {\k69}it{\k23}ji {\k40}ma
+Dialogue: 1,0:03:06.57,0:03:12.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k28}bet{\k17}ter {\k74}run, {\k92}run, {\k92}run, {\k92}run, {\k46}run,
+Dialogue: 1,0:03:11.30,0:03:15.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I {\k23}neol{\k17}beun {\k46}se{\k46}sang {\k28}ba{\k17}neun {\k46}nam{\k69}ja
+Dialogue: 1,0:03:14.58,0:03:18.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Neo {\k28}ha{\k17}na {\k28}ppa{\k17}jyeo{\k46}bwat{\k74}ja
+Dialogue: 1,0:03:18.28,0:03:22.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Kkok {\k28}na{\k17}man {\k46}bwa{\k46}jul {\k28}meot{\k17}jin {\k46}nam{\k69}ja
+Dialogue: 1,0:03:21.97,0:03:25.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Nan {\k28}gi{\k17}da{\k28}ri{\k17}llae {\k46}hon{\k51}ja

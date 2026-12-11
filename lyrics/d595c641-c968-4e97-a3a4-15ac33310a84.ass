@@ -1,0 +1,112 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Something About The Way You Look Tonight
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.89,0:00:11.27,Default,,0,0,0,karaoke,{\k20}There {\k20}was {\k20}a {\k41}time{\k20}~{\k103}~
+Comment: 1,0:00:12.46,0:00:15.42,Default,,0,0,0,karaoke,{\k20}I {\k20}was {\k36}e{\k20}very{\k83}thing {\k20}and {\k41}no{\k41}thing
+Comment: 1,0:00:15.42,0:00:19.15,Default,,0,0,0,karaoke,{\k41}All {\k41}in {\k20}one{\k259}~
+Comment: 1,0:00:22.53,0:00:24.81,Default,,0,0,0,karaoke,{\k20}When {\k20}you {\k41}found {\k20}me{\k20}~{\k93}~
+Comment: 1,0:00:25.85,0:00:28.39,Default,,0,0,0,karaoke,{\k20}I {\k20}was {\k41}feel{\k20}ing {\k41}like {\k20}a {\k41}cloud{\k36}~
+Comment: 1,0:00:28.34,0:00:32.49,Default,,0,0,0,karaoke,{\k41}A{\k41}cross {\k20}the {\k41}sun{\k259}~
+Comment: 1,0:00:34.67,0:00:38.25,Default,,0,0,0,karaoke,{\k83}I {\k62}need {\k20}to {\k20}tell{\k20}~ {\k140}you
+Comment: 1,0:00:39.29,0:00:42.24,Default,,0,0,0,karaoke,{\k20}How {\k20}you {\k41}light {\k41}up {\k41}every{\k20}~ {\k62}se{\k36}cond
+Comment: 1,0:00:42.24,0:00:46.39,Default,,0,0,0,karaoke,{\k41}Of {\k20}the {\k41}day{\k10}~{\k10}~{\k280}~
+Comment: 1,0:00:49.15,0:00:51.63,Default,,0,0,0,karaoke,{\k20}But {\k20}in {\k20}the {\k41}moon{\k20}light{\k20}~{\k93}~
+Comment: 1,0:00:52.72,0:00:55.52,Default,,0,0,0,karaoke,{\k20}You {\k20}just {\k83}shine {\k41}like {\k20}a {\k67}bea{\k15}con
+Comment: 1,0:00:55.47,0:00:59.88,Default,,0,0,0,karaoke,{\k62}On {\k20}the {\k36}bay{\k67}~{\k20}~{\k223}~
+Comment: 1,0:01:01.96,0:01:05.07,Default,,0,0,0,karaoke,{\k20}And {\k20}I {\k41}can’t {\k41}ex{\k20}plain{\k20}~{\k134}~
+Comment: 1,0:01:06.16,0:01:09.38,Default,,0,0,0,karaoke,{\k20}But {\k20}it’s {\k20}some{\k20}thing {\k20}a{\k62}bout {\k20}the {\k20}way{\k103}~
+Comment: 1,0:01:09.48,0:01:12.64,Default,,0,0,0,karaoke,{\k41}You {\k41}look {\k20}to{\k202}night
+Comment: 1,0:01:14.98,0:01:19.44,Default,,0,0,0,karaoke,{\k83}Takes {\k25}my {\k31}breath {\k25}a{\k103}way{\k20}~{\k20}~{\k124}~
+Comment: 1,0:01:19.55,0:01:23.38,Default,,0,0,0,karaoke,{\k20}It’s {\k20}that {\k20}fee{\k20}ling {\k20}I {\k41}get{\k20}~ {\k20}a{\k108}bout {\k77}you
+Comment: 1,0:01:23.34,0:01:26.65,Default,,0,0,0,karaoke,{\k41}Deep {\k25}in{\k25}side{\k25}~{\k202}~
+Comment: 1,0:01:28.78,0:01:31.74,Default,,0,0,0,karaoke,{\k20}And {\k20}I {\k41}can’t {\k46}des{\k20}cribe{\k20}~{\k114}~
+Comment: 1,0:01:33.04,0:01:36.30,Default,,0,0,0,karaoke,{\k20}But {\k20}it’s {\k20}some{\k20}thing {\k20}a{\k62}bout {\k20}the {\k20}way{\k108}~
+Comment: 1,0:01:36.36,0:01:39.57,Default,,0,0,0,karaoke,{\k41}You {\k46}look {\k20}to{\k202}night
+Comment: 1,0:01:41.80,0:01:46.00,Default,,0,0,0,karaoke,{\k41}Takes {\k41}my {\k20}breath {\k20}a{\k20}way{\k103}~{\k20}~{\k140}~
+Comment: 1,0:01:48.34,0:01:53.84,Default,,0,0,0,karaoke,{\k20}The {\k62}way {\k20}you {\k31}look{\k51}~ {\k31}to{\k321}night
+Comment: 1,0:01:56.07,0:01:59.03,Default,,0,0,0,karaoke,{\k25}With {\k57}a {\k41}smile{\k20}~{\k140}~
+Comment: 1,0:02:00.07,0:02:01.93,Default,,0,0,0,karaoke,{\k20}You {\k41}pull {\k20}the {\k41}deep{\k51}est
+Comment: 1,0:02:01.93,0:02:07.12,Default,,0,0,0,karaoke,{\k41}Sec{\k41}rets {\k41}from {\k41}my {\k62}heart{\k10}~{\k10}~{\k259}~
+Comment: 1,0:02:09.51,0:02:12.62,Default,,0,0,0,karaoke,{\k20}In {\k62}all {\k41}ho{\k20}nes{\k41}ty{\k20}~{\k93}~
+Comment: 1,0:02:13.30,0:02:17.08,Default,,0,0,0,karaoke,{\k41}I’m {\k41}speech{\k83}less {\k20}and {\k20}I {\k83}don’t {\k77}know
+Comment: 1,0:02:17.03,0:02:20.35,Default,,0,0,0,karaoke,{\k41}Where {\k20}to {\k259}start
+Comment: 1,0:02:22.53,0:02:25.64,Default,,0,0,0,karaoke,{\k20}And {\k20}I {\k36}can’t {\k41}ex{\k20}plain{\k20}~{\k140}~
+Comment: 1,0:02:26.63,0:02:29.84,Default,,0,0,0,karaoke,{\k20}But {\k20}it’s {\k20}some{\k20}thing {\k20}a{\k62}bout {\k20}the {\k20}way{\k103}~
+Comment: 1,0:02:29.95,0:02:32.90,Default,,0,0,0,karaoke,{\k41}You {\k41}look {\k20}to{\k181}night
+Comment: 1,0:02:34.52,0:02:39.80,Default,,0,0,0,karaoke,{\k57}Oh,{\k25}~ {\k83}takes {\k25}my {\k25}breath {\k25}a{\k108}way{\k31}~{\k31}~{\k103}~
+Comment: 1,0:02:39.86,0:02:43.64,Default,,0,0,0,karaoke,{\k20}It’s {\k20}that {\k20}feel{\k20}ing {\k20}I {\k41}get{\k20}~ {\k20}a{\k103}bout {\k77}you
+Comment: 1,0:02:43.60,0:02:46.91,Default,,0,0,0,karaoke,{\k41}Deep {\k25}in{\k25}side{\k25}~{\k202}~
+Comment: 1,0:02:48.94,0:02:52.10,Default,,0,0,0,karaoke,{\k20}And {\k20}I {\k41}can’t {\k41}de{\k20}scribe{\k20}~{\k140}~
+Comment: 1,0:02:53.09,0:02:56.35,Default,,0,0,0,karaoke,{\k20}But {\k20}it’s {\k20}some{\k20}thing {\k20}a{\k62}bout {\k20}the {\k20}way{\k108}~
+Comment: 1,0:02:56.41,0:02:59.36,Default,,0,0,0,karaoke,{\k41}You {\k41}look {\k20}to{\k181}night
+Comment: 1,0:03:01.75,0:03:06.58,Default,,0,0,0,karaoke,{\k41}Takes {\k41}my {\k20}breath {\k20}a{\k20}way{\k103}~{\k20}~{\k202}~
+Comment: 1,0:03:08.19,0:03:13.79,Default,,0,0,0,karaoke,{\k20}The {\k62}way {\k20}you {\k41}look{\k62}~ {\k41}to{\k300}night
+Comment: 1,0:03:16.02,0:03:19.29,Default,,0,0,0,karaoke,{\k20}The {\k20}way {\k20}you {\k83}look {\k20}to{\k20}~{\k20}night{\k108}~
+Comment: 1,0:03:19.34,0:03:22.56,Default,,0,0,0,karaoke,{\k20}The {\k20}way {\k20}you {\k41}look{\k41}~ {\k20}to{\k20}~{\k20}night{\k20}~{\k83}~
+Comment: 1,0:03:22.61,0:03:25.98,Default,,0,0,0,karaoke,{\k20}The {\k20}way {\k20}you {\k88}look {\k20}to{\k20}~{\k20}night{\k20}~{\k20}~{\k15}~{\k20}~{\k20}~{\k15}~
+Comment: 1,0:03:25.98,0:03:29.20,Default,,0,0,0,karaoke,{\k20}The {\k20}way {\k20}you {\k83}look {\k20}to{\k20}~{\k20}night{\k20}~{\k83}~
+Comment: 1,0:03:29.25,0:03:33.40,Default,,0,0,0,karaoke,{\k20}The {\k20}way {\k20}you {\k207}look {\k20}to{\k20}~{\k20}night{\k20}~{\k51}~
+Comment: 1,0:03:33.40,0:03:36.10,Default,,0,0,0,karaoke,{\k20}The {\k20}way {\k20}you {\k41}look {\k20}to{\k134}night
+Comment: 1,0:03:36.72,0:03:39.16,Default,,0,0,0,karaoke,{\k20}The {\k20}way {\k20}you {\k41}look {\k20}to{\k36}night{\k20}~{\k51}~
+Comment: 1,0:03:39.16,0:03:44.97,Default,,0,0,0,karaoke,{\k20}The {\k20}way {\k20}you {\k295}look {\k20}to{\k20}~{\k31}night{\k25}~{\k10}~{\k103}~
+Dialogue: 1,0:00:07.99,0:00:11.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}There {\k20}was {\k20}a {\k41}time{\k20}~{\k103}~
+Dialogue: 1,0:00:11.56,0:00:15.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}was {\k36}e{\k20}very{\k83}thing {\k20}and {\k41}no{\k41}thing
+Dialogue: 1,0:00:14.52,0:00:19.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}All {\k41}in {\k20}one{\k259}~
+Dialogue: 1,0:00:21.63,0:00:24.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}When {\k20}you {\k41}found {\k20}me{\k20}~{\k93}~
+Dialogue: 1,0:00:24.95,0:00:28.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}was {\k41}feel{\k20}ing {\k41}like {\k20}a {\k41}cloud{\k36}~
+Dialogue: 1,0:00:27.44,0:00:32.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}A{\k41}cross {\k20}the {\k41}sun{\k259}~
+Dialogue: 1,0:00:33.77,0:00:38.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}I {\k62}need {\k20}to {\k20}tell{\k20}~ {\k140}you
+Dialogue: 1,0:00:38.39,0:00:42.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}How {\k20}you {\k41}light {\k41}up {\k41}every{\k20}~ {\k62}se{\k36}cond
+Dialogue: 1,0:00:41.34,0:00:46.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Of {\k20}the {\k41}day{\k10}~{\k10}~{\k280}~
+Dialogue: 1,0:00:48.25,0:00:51.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}in {\k20}the {\k41}moon{\k20}light{\k20}~{\k93}~
+Dialogue: 1,0:00:51.82,0:00:55.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k20}just {\k83}shine {\k41}like {\k20}a {\k67}bea{\k15}con
+Dialogue: 1,0:00:54.57,0:00:59.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}On {\k20}the {\k36}bay{\k67}~{\k20}~{\k223}~
+Dialogue: 1,0:01:01.06,0:01:05.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}I {\k41}can’t {\k41}ex{\k20}plain{\k20}~{\k134}~
+Dialogue: 1,0:01:05.26,0:01:09.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}it’s {\k20}some{\k20}thing {\k20}a{\k62}bout {\k20}the {\k20}way{\k103}~
+Dialogue: 1,0:01:08.58,0:01:12.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You {\k41}look {\k20}to{\k202}night
+Dialogue: 1,0:01:14.08,0:01:19.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k83}Takes {\k25}my {\k31}breath {\k25}a{\k103}way{\k20}~{\k20}~{\k124}~
+Dialogue: 1,0:01:18.65,0:01:23.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}that {\k20}fee{\k20}ling {\k20}I {\k41}get{\k20}~ {\k20}a{\k108}bout {\k77}you
+Dialogue: 1,0:01:22.44,0:01:26.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Deep {\k25}in{\k25}side{\k25}~{\k202}~
+Dialogue: 1,0:01:27.88,0:01:31.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}I {\k41}can’t {\k46}des{\k20}cribe{\k20}~{\k114}~
+Dialogue: 1,0:01:32.14,0:01:36.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}it’s {\k20}some{\k20}thing {\k20}a{\k62}bout {\k20}the {\k20}way{\k108}~
+Dialogue: 1,0:01:35.46,0:01:39.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You {\k46}look {\k20}to{\k202}night
+Dialogue: 1,0:01:40.90,0:01:46.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Takes {\k41}my {\k20}breath {\k20}a{\k20}way{\k103}~{\k20}~{\k140}~
+Dialogue: 1,0:01:47.44,0:01:53.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k62}way {\k20}you {\k31}look{\k51}~ {\k31}to{\k321}night
+Dialogue: 1,0:01:55.17,0:01:59.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}With {\k57}a {\k41}smile{\k20}~{\k140}~
+Dialogue: 1,0:01:59.17,0:02:01.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You {\k41}pull {\k20}the {\k41}deep{\k51}est
+Dialogue: 1,0:02:01.03,0:02:07.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Sec{\k41}rets {\k41}from {\k41}my {\k62}heart{\k10}~{\k10}~{\k259}~
+Dialogue: 1,0:02:08.61,0:02:12.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k62}all {\k41}ho{\k20}nes{\k41}ty{\k20}~{\k93}~
+Dialogue: 1,0:02:12.40,0:02:17.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’m {\k41}speech{\k83}less {\k20}and {\k20}I {\k83}don’t {\k77}know
+Dialogue: 1,0:02:16.13,0:02:20.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Where {\k20}to {\k259}start
+Dialogue: 1,0:02:21.63,0:02:25.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}I {\k36}can’t {\k41}ex{\k20}plain{\k20}~{\k140}~
+Dialogue: 1,0:02:25.73,0:02:29.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}it’s {\k20}some{\k20}thing {\k20}a{\k62}bout {\k20}the {\k20}way{\k103}~
+Dialogue: 1,0:02:29.05,0:02:32.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You {\k41}look {\k20}to{\k181}night
+Dialogue: 1,0:02:33.62,0:02:39.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Oh,{\k25}~ {\k83}takes {\k25}my {\k25}breath {\k25}a{\k108}way{\k31}~{\k31}~{\k103}~
+Dialogue: 1,0:02:38.96,0:02:43.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}that {\k20}feel{\k20}ing {\k20}I {\k41}get{\k20}~ {\k20}a{\k103}bout {\k77}you
+Dialogue: 1,0:02:42.70,0:02:46.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Deep {\k25}in{\k25}side{\k25}~{\k202}~
+Dialogue: 1,0:02:48.04,0:02:52.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}I {\k41}can’t {\k41}de{\k20}scribe{\k20}~{\k140}~
+Dialogue: 1,0:02:52.19,0:02:56.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}it’s {\k20}some{\k20}thing {\k20}a{\k62}bout {\k20}the {\k20}way{\k108}~
+Dialogue: 1,0:02:55.51,0:02:59.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You {\k41}look {\k20}to{\k181}night
+Dialogue: 1,0:03:00.85,0:03:06.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Takes {\k41}my {\k20}breath {\k20}a{\k20}way{\k103}~{\k20}~{\k202}~
+Dialogue: 1,0:03:07.29,0:03:13.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k62}way {\k20}you {\k41}look{\k62}~ {\k41}to{\k300}night
+Dialogue: 1,0:03:15.12,0:03:19.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}way {\k20}you {\k83}look {\k20}to{\k20}~{\k20}night{\k108}~
+Dialogue: 1,0:03:18.44,0:03:22.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}way {\k20}you {\k41}look{\k41}~ {\k20}to{\k20}~{\k20}night{\k20}~{\k83}~
+Dialogue: 1,0:03:21.71,0:03:25.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}way {\k20}you {\k88}look {\k20}to{\k20}~{\k20}night{\k20}~{\k20}~{\k15}~{\k20}~{\k20}~{\k15}~
+Dialogue: 1,0:03:25.08,0:03:29.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}way {\k20}you {\k83}look {\k20}to{\k20}~{\k20}night{\k20}~{\k83}~
+Dialogue: 1,0:03:28.35,0:03:33.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}way {\k20}you {\k207}look {\k20}to{\k20}~{\k20}night{\k20}~{\k51}~
+Dialogue: 1,0:03:32.50,0:03:36.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}way {\k20}you {\k41}look {\k20}to{\k134}night
+Dialogue: 1,0:03:35.82,0:03:39.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}way {\k20}you {\k41}look {\k20}to{\k36}night{\k20}~{\k51}~
+Dialogue: 1,0:03:38.26,0:03:44.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}The {\k20}way {\k20}you {\k295}look {\k20}to{\k20}~{\k31}night{\k25}~{\k10}~{\k103}~

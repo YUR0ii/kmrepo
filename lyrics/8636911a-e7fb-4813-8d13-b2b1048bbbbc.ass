@@ -1,0 +1,46 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Doll
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.55,0:00:04.16,Default,,0,0,0,karaoke,{\k86}You {\k97}know {\k67}in
+Comment: 1,0:00:04.40,0:00:10.06,Default,,0,0,0,karaoke,{\k22}All{\k37}~ {\k52}of {\k52}the {\k18}time{\k82}~ {\k30}that {\k78}we’ve {\k180}shared
+Comment: 1,0:00:12.67,0:00:15.21,Default,,0,0,0,karaoke,{\k52}I’ve {\k45}ne{\k52}ver {\k93}been
+Comment: 1,0:00:15.22,0:00:18.48,Default,,0,0,0,karaoke,{\k120}So {\k195}scared
+Comment: 1,0:00:20.71,0:00:27.12,Default,,0,0,0,karaoke,{\k30}Doll{\k75}~ {\k52}me {\k97}up {\k97}in {\k101}my {\k71}bad {\k105}luck
+Comment: 1,0:00:28.03,0:00:32.49,Default,,0,0,0,karaoke,{\k86}I’ll {\k71}meet {\k26}you{\k63}~ {\k18}there{\k169}~
+Comment: 1,0:00:35.40,0:00:40.49,Default,,0,0,0,karaoke,{\k56}I {\k48}wish {\k48}I {\k56}ne{\k45}ver {\k56}had {\k101}tak{\k30}en {\k56}this
+Comment: 1,0:00:40.51,0:00:42.22,Default,,0,0,0,karaoke,{\k161}Dare
+Comment: 1,0:00:45.13,0:00:50.75,Default,,0,0,0,karaoke,{\k48}I {\k48}was{\k52}n’t {\k105}quite {\k93}pre{\k202}pared
+Comment: 1,0:00:53.09,0:00:59.73,Default,,0,0,0,karaoke,{\k101}Doll {\k48}me {\k101}up {\k97}in {\k97}my {\k97}bad {\k108}luck
+Comment: 1,0:01:01.02,0:01:03.34,Default,,0,0,0,karaoke,{\k78}Uh {\k22}huh{\k120}~
+Comment: 1,0:01:03.99,0:01:07.06,Default,,0,0,0,karaoke,{\k48}Uh{\k26}~{\k22}~{\k199}~
+Comment: 1,0:01:08.99,0:01:15.59,Default,,0,0,0,karaoke,{\k101}Doll {\k52}me {\k97}up {\k101}in {\k108}my {\k71}bad {\k116}luck
+Comment: 1,0:01:16.91,0:01:19.38,Default,,0,0,0,karaoke,{\k56}I’ll {\k71}meet {\k26}you{\k82}~
+Comment: 1,0:01:20.03,0:01:21.15,Default,,0,0,0,karaoke,{\k30}There{\k71}~
+Dialogue: 1,0:00:00.65,0:00:04.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}You {\k97}know {\k67}in
+Dialogue: 1,0:00:03.50,0:00:10.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}All{\k37}~ {\k52}of {\k52}the {\k18}time{\k82}~ {\k30}that {\k78}we’ve {\k180}shared
+Dialogue: 1,0:00:11.77,0:00:15.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}I’ve {\k45}ne{\k52}ver {\k93}been
+Dialogue: 1,0:00:14.32,0:00:18.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}So {\k195}scared
+Dialogue: 1,0:00:19.81,0:00:27.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Doll{\k75}~ {\k52}me {\k97}up {\k97}in {\k101}my {\k71}bad {\k105}luck
+Dialogue: 1,0:00:27.13,0:00:32.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}I’ll {\k71}meet {\k26}you{\k63}~ {\k18}there{\k169}~
+Dialogue: 1,0:00:34.50,0:00:40.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}I {\k48}wish {\k48}I {\k56}ne{\k45}ver {\k56}had {\k101}tak{\k30}en {\k56}this
+Dialogue: 1,0:00:39.61,0:00:42.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k161}Dare
+Dialogue: 1,0:00:44.23,0:00:50.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}I {\k48}was{\k52}n’t {\k105}quite {\k93}pre{\k202}pared
+Dialogue: 1,0:00:52.19,0:00:59.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k101}Doll {\k48}me {\k101}up {\k97}in {\k97}my {\k97}bad {\k108}luck
+Dialogue: 1,0:01:00.12,0:01:03.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Uh {\k22}huh{\k120}~
+Dialogue: 1,0:01:03.09,0:01:07.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Uh{\k26}~{\k22}~{\k199}~
+Dialogue: 1,0:01:08.09,0:01:15.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k101}Doll {\k52}me {\k97}up {\k101}in {\k108}my {\k71}bad {\k116}luck
+Dialogue: 1,0:01:16.01,0:01:19.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}I’ll {\k71}meet {\k26}you{\k82}~
+Dialogue: 1,0:01:19.13,0:01:21.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}There{\k71}~

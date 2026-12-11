@@ -1,0 +1,120 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Wake Me Up When September Ends (Short Version)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:31.54,0:01:35.78,Default,,0,0,0,karaoke,{\k85}Sum{\k57}mer {\k85}has {\k57}come {\k28}and {\k100}passed,
+Comment: 1,0:01:35.87,0:01:37.54,Default,,0,0,0,karaoke,{\k23}The {\k57}in{\k28}no{\k47}cent
+Comment: 1,0:01:37.54,0:01:40.40,Default,,0,0,0,karaoke,{\k57}Can {\k28}ne{\k28}~{\k57}ver {\k14}la{\k14}~{\k76}~st,
+Comment: 1,0:01:40.68,0:01:42.68,Default,,0,0,0,karaoke,{\k57}Wake {\k28}me {\k104}up
+Comment: 1,0:01:42.96,0:01:47.59,Default,,0,0,0,karaoke,{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k252}ends,
+Comment: 1,0:01:49.82,0:01:54.11,Default,,0,0,0,karaoke,{\k57}Like {\k33}my {\k52}fa{\k90}thers {\k57}come {\k28}to {\k100}pass,
+Comment: 1,0:01:54.39,0:01:55.87,Default,,0,0,0,karaoke,{\k57}Se{\k28}ven {\k52}years
+Comment: 1,0:01:55.87,0:01:58.68,Default,,0,0,0,karaoke,{\k57}Has {\k28}go{\k28}~ne {\k57}so {\k14}fa{\k14}~{\k71}~st,
+Comment: 1,0:01:58.96,0:02:00.97,Default,,0,0,0,karaoke,{\k57}Wake {\k28}me {\k104}up
+Comment: 1,0:02:01.30,0:02:06.02,Default,,0,0,0,karaoke,{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k261}ends
+Comment: 1,0:02:08.15,0:02:12.30,Default,,0,0,0,karaoke,{\k85}Here {\k57}comes {\k85}the {\k57}rain {\k28}a{\k90}gain,
+Comment: 1,0:02:12.68,0:02:16.35,Default,,0,0,0,karaoke,{\k28}Fa{\k28}~l{\k57}ling {\k33}from {\k57}the {\k152}stars,
+Comment: 1,0:02:17.25,0:02:21.44,Default,,0,0,0,karaoke,{\k85}Drenched {\k61}in {\k80}my {\k28}pai{\k33}~n {\k28}a{\k90}gain,
+Comment: 1,0:02:21.54,0:02:25.54,Default,,0,0,0,karaoke,{\k28}Be{\k57}co{\k28}mi{\k33}~ng {\k28}who {\k28}we{\k28}~ {\k157}are,
+Comment: 1,0:02:26.44,0:02:30.64,Default,,0,0,0,karaoke,{\k80}As {\k61}my {\k57}me{\k28}mo{\k28}ry{\k57}~ {\k95}rests,
+Comment: 1,0:02:30.73,0:02:33.02,Default,,0,0,0,karaoke,{\k23}But {\k57}ne{\k28}ver {\k61}for{\k47}gets
+Comment: 1,0:02:33.01,0:02:35.25,Default,,0,0,0,karaoke,{\k28}Wha{\k28}~t {\k57}I {\k14}lo{\k14}~{\k71}~st
+Comment: 1,0:02:35.54,0:02:37.54,Default,,0,0,0,karaoke,{\k57}Wake {\k28}me {\k104}up
+Comment: 1,0:02:37.82,0:02:43.02,Default,,0,0,0,karaoke,{\k57}When {\k28}Sep{\k57}tem{\k28}be{\k28}~r {\k57}e{\k252}~nds
+Comment: 1,0:03:42.96,0:03:47.21,Default,,0,0,0,karaoke,{\k85}Sum{\k57}mer {\k85}has {\k57}come {\k28}and {\k100}passed,
+Comment: 1,0:03:47.25,0:03:48.97,Default,,0,0,0,karaoke,{\k28}The {\k57}in{\k28}no{\k47}cent
+Comment: 1,0:03:48.96,0:03:51.83,Default,,0,0,0,karaoke,{\k57}Can {\k28}ne{\k28}~{\k57}ver {\k14}la{\k14}~{\k76}~st,
+Comment: 1,0:03:52.11,0:03:54.16,Default,,0,0,0,karaoke,{\k57}Wake {\k28}me {\k109}up
+Comment: 1,0:03:54.39,0:03:59.25,Default,,0,0,0,karaoke,{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k276}ends
+Comment: 1,0:04:01.25,0:04:05.40,Default,,0,0,0,karaoke,{\k85}Ring {\k57}out {\k85}the {\k57}bells {\k28}a{\k90}gain,
+Comment: 1,0:04:05.82,0:04:07.25,Default,,0,0,0,karaoke,{\k57}Like {\k28}we {\k47}did
+Comment: 1,0:04:07.25,0:04:10.11,Default,,0,0,0,karaoke,{\k57}When {\k28}spri{\k28}~ng {\k57}be{\k14}ga{\k14}~{\k76}~n,
+Comment: 1,0:04:10.39,0:04:12.44,Default,,0,0,0,karaoke,{\k57}Wake {\k28}me {\k109}up
+Comment: 1,0:04:12.68,0:04:17.35,Default,,0,0,0,karaoke,{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k257}ends
+Comment: 1,0:04:19.54,0:04:23.78,Default,,0,0,0,karaoke,{\k85}Here {\k57}comes {\k85}the {\k57}rain {\k28}a{\k100}gain,
+Comment: 1,0:04:24.11,0:04:27.30,Default,,0,0,0,karaoke,{\k57}Fal{\k57}ling {\k28}from {\k57}the {\k109}stars,
+Comment: 1,0:04:28.68,0:04:32.87,Default,,0,0,0,karaoke,{\k85}Drenched {\k57}in {\k85}my {\k28}pai{\k28}~n {\k28}a{\k95}gain,
+Comment: 1,0:04:32.96,0:04:36.49,Default,,0,0,0,karaoke,{\k28}Be{\k57}co{\k28}mi{\k28}~ng {\k28}who {\k28}we{\k28}~ {\k114}are,
+Comment: 1,0:04:37.82,0:04:41.87,Default,,0,0,0,karaoke,{\k85}As {\k57}my {\k57}me{\k28}mo{\k28}ry{\k57}~ {\k80}rests,
+Comment: 1,0:04:42.11,0:04:44.40,Default,,0,0,0,karaoke,{\k28}But {\k57}ne{\k28}ver {\k57}for{\k47}gets
+Comment: 1,0:04:44.39,0:04:46.68,Default,,0,0,0,karaoke,{\k28}Wha{\k28}~t {\k57}I {\k14}lo{\k14}~{\k76}~st
+Comment: 1,0:04:46.96,0:04:48.97,Default,,0,0,0,karaoke,{\k57}Wake {\k28}me {\k104}up
+Comment: 1,0:04:49.25,0:04:54.44,Default,,0,0,0,karaoke,{\k57}When {\k28}Sep{\k57}tem{\k28}be{\k28}~r {\k57}e{\k252}~nds
+Comment: 1,0:05:30.39,0:05:34.64,Default,,0,0,0,karaoke,{\k85}Sum{\k57}mer {\k85}has {\k57}come {\k28}and {\k100}passed,
+Comment: 1,0:05:34.68,0:05:36.40,Default,,0,0,0,karaoke,{\k28}The {\k57}in{\k28}no{\k47}cent
+Comment: 1,0:05:36.39,0:05:39.25,Default,,0,0,0,karaoke,{\k57}Can {\k28}ne{\k28}~{\k57}ver {\k14}la{\k14}~{\k76}~st,
+Comment: 1,0:05:39.54,0:05:41.54,Default,,0,0,0,karaoke,{\k57}Wake {\k28}me {\k104}up
+Comment: 1,0:05:41.82,0:05:46.54,Default,,0,0,0,karaoke,{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k261}ends
+Comment: 1,0:05:48.68,0:05:52.92,Default,,0,0,0,karaoke,{\k57}Like {\k28}my {\k57}fa{\k80}ther’s {\k61}come {\k28}to {\k100}pass,
+Comment: 1,0:05:53.20,0:05:54.68,Default,,0,0,0,karaoke,{\k57}Twen{\k28}ty {\k52}years
+Comment: 1,0:05:54.68,0:05:57.54,Default,,0,0,0,karaoke,{\k57}Has {\k28}go{\k28}~ne {\k57}so {\k14}fa{\k14}~{\k76}~st
+Comment: 1,0:05:57.82,0:05:59.87,Default,,0,0,0,karaoke,{\k57}Wake {\k28}me {\k109}up
+Comment: 1,0:06:00.11,0:06:04.87,Default,,0,0,0,karaoke,{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k266}ends
+Comment: 1,0:06:06.96,0:06:08.97,Default,,0,0,0,karaoke,{\k57}Wake {\k28}me {\k104}up
+Comment: 1,0:06:09.25,0:06:13.92,Default,,0,0,0,karaoke,{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k257}ends
+Comment: 1,0:06:16.11,0:06:18.11,Default,,0,0,0,karaoke,{\k57}Wake {\k28}me {\k104}up
+Comment: 1,0:06:18.39,0:06:21.63,Default,,0,0,0,karaoke,{\k57}When {\k28}Sep{\k57}tem{\k28}be{\k28}~r {\k57}e{\k57}~nds
+Dialogue: 1,0:01:30.64,0:01:35.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Sum{\k57}mer {\k85}has {\k57}come {\k28}and {\k100}passed,
+Dialogue: 1,0:01:34.97,0:01:37.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}The {\k57}in{\k28}no{\k47}cent
+Dialogue: 1,0:01:36.64,0:01:40.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Can {\k28}ne{\k28}~{\k57}ver {\k14}la{\k14}~{\k76}~st,
+Dialogue: 1,0:01:39.78,0:01:42.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Wake {\k28}me {\k104}up
+Dialogue: 1,0:01:42.06,0:01:47.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k252}ends,
+Dialogue: 1,0:01:48.92,0:01:54.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Like {\k33}my {\k52}fa{\k90}thers {\k57}come {\k28}to {\k100}pass,
+Dialogue: 1,0:01:53.49,0:01:55.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Se{\k28}ven {\k52}years
+Dialogue: 1,0:01:54.97,0:01:58.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Has {\k28}go{\k28}~ne {\k57}so {\k14}fa{\k14}~{\k71}~st,
+Dialogue: 1,0:01:58.06,0:02:00.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Wake {\k28}me {\k104}up
+Dialogue: 1,0:02:00.40,0:02:06.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k261}ends
+Dialogue: 1,0:02:07.25,0:02:12.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Here {\k57}comes {\k85}the {\k57}rain {\k28}a{\k90}gain,
+Dialogue: 1,0:02:11.78,0:02:16.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Fa{\k28}~l{\k57}ling {\k33}from {\k57}the {\k152}stars,
+Dialogue: 1,0:02:16.35,0:02:21.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Drenched {\k61}in {\k80}my {\k28}pai{\k33}~n {\k28}a{\k90}gain,
+Dialogue: 1,0:02:20.64,0:02:25.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Be{\k57}co{\k28}mi{\k33}~ng {\k28}who {\k28}we{\k28}~ {\k157}are,
+Dialogue: 1,0:02:25.54,0:02:30.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}As {\k61}my {\k57}me{\k28}mo{\k28}ry{\k57}~ {\k95}rests,
+Dialogue: 1,0:02:29.83,0:02:33.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k57}ne{\k28}ver {\k61}for{\k47}gets
+Dialogue: 1,0:02:32.11,0:02:35.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Wha{\k28}~t {\k57}I {\k14}lo{\k14}~{\k71}~st
+Dialogue: 1,0:02:34.64,0:02:37.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Wake {\k28}me {\k104}up
+Dialogue: 1,0:02:36.92,0:02:43.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}When {\k28}Sep{\k57}tem{\k28}be{\k28}~r {\k57}e{\k252}~nds
+Dialogue: 1,0:03:42.06,0:03:47.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Sum{\k57}mer {\k85}has {\k57}come {\k28}and {\k100}passed,
+Dialogue: 1,0:03:46.35,0:03:48.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}The {\k57}in{\k28}no{\k47}cent
+Dialogue: 1,0:03:48.06,0:03:51.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Can {\k28}ne{\k28}~{\k57}ver {\k14}la{\k14}~{\k76}~st,
+Dialogue: 1,0:03:51.21,0:03:54.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Wake {\k28}me {\k109}up
+Dialogue: 1,0:03:53.49,0:03:59.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k276}ends
+Dialogue: 1,0:04:00.35,0:04:05.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Ring {\k57}out {\k85}the {\k57}bells {\k28}a{\k90}gain,
+Dialogue: 1,0:04:04.92,0:04:07.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Like {\k28}we {\k47}did
+Dialogue: 1,0:04:06.35,0:04:10.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}When {\k28}spri{\k28}~ng {\k57}be{\k14}ga{\k14}~{\k76}~n,
+Dialogue: 1,0:04:09.49,0:04:12.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Wake {\k28}me {\k109}up
+Dialogue: 1,0:04:11.78,0:04:17.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k257}ends
+Dialogue: 1,0:04:18.64,0:04:23.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Here {\k57}comes {\k85}the {\k57}rain {\k28}a{\k100}gain,
+Dialogue: 1,0:04:23.21,0:04:27.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Fal{\k57}ling {\k28}from {\k57}the {\k109}stars,
+Dialogue: 1,0:04:27.78,0:04:32.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Drenched {\k57}in {\k85}my {\k28}pai{\k28}~n {\k28}a{\k95}gain,
+Dialogue: 1,0:04:32.06,0:04:36.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Be{\k57}co{\k28}mi{\k28}~ng {\k28}who {\k28}we{\k28}~ {\k114}are,
+Dialogue: 1,0:04:36.92,0:04:41.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}As {\k57}my {\k57}me{\k28}mo{\k28}ry{\k57}~ {\k80}rests,
+Dialogue: 1,0:04:41.21,0:04:44.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}But {\k57}ne{\k28}ver {\k57}for{\k47}gets
+Dialogue: 1,0:04:43.49,0:04:46.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Wha{\k28}~t {\k57}I {\k14}lo{\k14}~{\k76}~st
+Dialogue: 1,0:04:46.06,0:04:48.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Wake {\k28}me {\k104}up
+Dialogue: 1,0:04:48.35,0:04:54.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}When {\k28}Sep{\k57}tem{\k28}be{\k28}~r {\k57}e{\k252}~nds
+Dialogue: 1,0:05:29.49,0:05:34.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Sum{\k57}mer {\k85}has {\k57}come {\k28}and {\k100}passed,
+Dialogue: 1,0:05:33.78,0:05:36.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}The {\k57}in{\k28}no{\k47}cent
+Dialogue: 1,0:05:35.49,0:05:39.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Can {\k28}ne{\k28}~{\k57}ver {\k14}la{\k14}~{\k76}~st,
+Dialogue: 1,0:05:38.64,0:05:41.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Wake {\k28}me {\k104}up
+Dialogue: 1,0:05:40.92,0:05:46.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k261}ends
+Dialogue: 1,0:05:47.78,0:05:52.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Like {\k28}my {\k57}fa{\k80}ther’s {\k61}come {\k28}to {\k100}pass,
+Dialogue: 1,0:05:52.30,0:05:54.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Twen{\k28}ty {\k52}years
+Dialogue: 1,0:05:53.78,0:05:57.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Has {\k28}go{\k28}~ne {\k57}so {\k14}fa{\k14}~{\k76}~st
+Dialogue: 1,0:05:56.92,0:05:59.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Wake {\k28}me {\k109}up
+Dialogue: 1,0:05:59.21,0:06:04.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k266}ends
+Dialogue: 1,0:06:06.06,0:06:08.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Wake {\k28}me {\k104}up
+Dialogue: 1,0:06:08.35,0:06:13.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}When {\k28}Sep{\k57}tem{\k57}ber {\k257}ends
+Dialogue: 1,0:06:15.21,0:06:18.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Wake {\k28}me {\k104}up
+Dialogue: 1,0:06:17.49,0:06:21.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}When {\k28}Sep{\k57}tem{\k28}be{\k28}~r {\k57}e{\k57}~nds

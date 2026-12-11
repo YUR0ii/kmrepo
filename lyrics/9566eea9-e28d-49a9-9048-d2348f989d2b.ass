@@ -1,0 +1,152 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Luchtballon
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.45,0:00:12.78,Default,,0,0,0,karaoke,{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Comment: 1,0:00:12.81,0:00:14.14,Default,,0,0,0,karaoke,{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Comment: 1,0:00:14.17,0:00:16.83,Default,,0,0,0,karaoke,{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Comment: 1,0:00:16.90,0:00:18.24,Default,,0,0,0,karaoke,{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Comment: 1,0:00:18.26,0:00:19.64,Default,,0,0,0,karaoke,{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Comment: 1,0:00:19.67,0:00:22.33,Default,,0,0,0,karaoke,{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k55}lon
+Comment: 1,0:00:22.35,0:00:23.69,Default,,0,0,0,karaoke,{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Comment: 1,0:00:23.72,0:00:25.05,Default,,0,0,0,karaoke,{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Comment: 1,0:00:25.08,0:00:27.74,Default,,0,0,0,karaoke,{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Comment: 1,0:00:27.81,0:00:29.14,Default,,0,0,0,karaoke,{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Comment: 1,0:00:29.17,0:00:30.55,Default,,0,0,0,karaoke,{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Comment: 1,0:00:30.58,0:00:33.15,Default,,0,0,0,karaoke,{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k46}lon
+Comment: 1,0:00:33.14,0:00:33.83,Default,,0,0,0,karaoke,{\k12}Bal{\k46}lon
+Comment: 1,0:00:33.82,0:00:34.51,Default,,0,0,0,karaoke,{\k12}Bal{\k46}lon
+Comment: 1,0:00:34.50,0:00:35.20,Default,,0,0,0,karaoke,{\k12}Bal{\k46}lon
+Comment: 1,0:00:35.18,0:00:35.83,Default,,0,0,0,karaoke,{\k12}Bal{\k42}lon
+Comment: 1,0:00:35.82,0:00:38.14,Default,,0,0,0,karaoke,{\k29}Ik {\k38}word {\k25}zo {\k21}moe {\k21}van {\k29}men{\k55}sen
+Comment: 1,0:00:38.42,0:00:40.14,Default,,0,0,0,karaoke,{\k29}Veel {\k12}te {\k34}veel {\k29}prik{\k55}kels
+Comment: 1,0:00:40.81,0:00:42.14,Default,,0,0,0,karaoke,{\k12}De {\k25}e{\k8}ne {\k21}heeft {\k55}dit
+Comment: 1,0:00:42.17,0:00:43.68,Default,,0,0,0,karaoke,{\k8}De {\k25}an{\k12}der {\k29}heeft {\k63}dat
+Comment: 1,0:00:43.75,0:00:44.53,Default,,0,0,0,karaoke,{\k38}Weet {\k17}je {\k12}wat?
+Comment: 1,0:00:44.51,0:00:48.28,Default,,0,0,0,karaoke,{\k12}Ik {\k25}wil {\k21}ver{\k34}dwij{\k272}nen
+Comment: 1,0:00:51.89,0:00:52.75,Default,,0,0,0,karaoke,{\k34}Here {\k17}for {\k25}you
+Comment: 1,0:00:52.74,0:00:54.58,Default,,0,0,0,karaoke,{\k21}You {\k12}know {\k21}I’m {\k34}here {\k17}for {\k68}you
+Comment: 1,0:00:54.66,0:00:55.52,Default,,0,0,0,karaoke,{\k34}Come {\k17}to {\k25}me
+Comment: 1,0:00:55.51,0:00:57.27,Default,,0,0,0,karaoke,{\k17}I’m {\k12}al{\k21}ways {\k34}here {\k17}for {\k63}you
+Comment: 1,0:00:57.81,0:00:59.14,Default,,0,0,0,karaoke,{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Comment: 1,0:00:59.17,0:01:00.51,Default,,0,0,0,karaoke,{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Comment: 1,0:01:00.54,0:01:03.19,Default,,0,0,0,karaoke,{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Comment: 1,0:01:03.26,0:01:04.60,Default,,0,0,0,karaoke,{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Comment: 1,0:01:04.63,0:01:06.01,Default,,0,0,0,karaoke,{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Comment: 1,0:01:06.03,0:01:08.69,Default,,0,0,0,karaoke,{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k55}lon
+Comment: 1,0:01:08.72,0:01:10.05,Default,,0,0,0,karaoke,{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Comment: 1,0:01:10.08,0:01:11.42,Default,,0,0,0,karaoke,{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Comment: 1,0:01:11.45,0:01:14.10,Default,,0,0,0,karaoke,{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Comment: 1,0:01:14.17,0:01:15.51,Default,,0,0,0,karaoke,{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Comment: 1,0:01:15.54,0:01:16.91,Default,,0,0,0,karaoke,{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Comment: 1,0:01:16.94,0:01:19.51,Default,,0,0,0,karaoke,{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k46}lon
+Comment: 1,0:01:19.50,0:01:21.69,Default,,0,0,0,karaoke,{\k12}Ben {\k12}zo {\k38}hoog {\k17}in {\k12}de {\k34}at{\k38}mo{\k42}sfeer
+Comment: 1,0:01:21.67,0:01:24.24,Default,,0,0,0,karaoke,{\k17}Het {\k34}liefst {\k17}kom {\k17}ik {\k34}nooit {\k34}nooit {\k34}nooit {\k34}meer {\k25}neer
+Comment: 1,0:01:24.23,0:01:25.61,Default,,0,0,0,karaoke,{\k17}Het {\k17}ver{\k17}le{\k17}den {\k34}doet {\k25}zeer
+Comment: 1,0:01:25.59,0:01:27.10,Default,,0,0,0,karaoke,{\k17}Maar {\k17}heb {\k17}er{\k17}van {\k17}ge{\k55}leerd
+Comment: 1,0:01:27.13,0:01:29.70,Default,,0,0,0,karaoke,{\k17}En {\k34}dat {\k17}zeg {\k17}ik {\k17}ter{\k17}wijl {\k12}ik {\k21}de {\k12}toe{\k17}komst {\k17}ne{\k46}geer
+Comment: 1,0:01:29.68,0:01:30.38,Default,,0,0,0,karaoke,{\k17}Door {\k17}de {\k17}wol{\k8}ken
+Comment: 1,0:01:30.37,0:01:31.06,Default,,0,0,0,karaoke,{\k17}Langs {\k17}de {\k17}ste{\k8}den
+Comment: 1,0:01:31.05,0:01:32.60,Default,,0,0,0,karaoke,{\k17}Ik {\k17}kom {\k17}nooit {\k17}meer {\k17}naar {\k17}be{\k17}ne{\k25}den
+Comment: 1,0:01:32.58,0:01:33.83,Default,,0,0,0,karaoke,{\k17}De {\k17}toe{\k17}komst {\k17}is {\k17}on{\k17}ze{\k12}ker
+Comment: 1,0:01:33.77,0:01:35.15,Default,,0,0,0,karaoke,{\k17}Wil {\k17}ge{\k17}woon {\k17}mijn {\k17}le{\k17}ven {\k17}le{\k8}ven
+Comment: 1,0:01:35.14,0:01:36.43,Default,,0,0,0,karaoke,{\k17}Geef {\k17}me {\k17}e{\k68}ven
+Comment: 1,0:01:36.50,0:01:37.62,Default,,0,0,0,karaoke,{\k17}Geef {\k17}me {\k17}ef{\k51}fe
+Comment: 1,0:01:37.70,0:01:41.08,Default,,0,0,0,karaoke,{\k17}Ik {\k17}ben {\k17}op {\k34}een{\k17}za{\k17}me {\k17}hoog{\k17}te {\k17}en {\k17}dat {\k17}moet {\k17}je {\k17}wel {\k17}be{\k21}sef{\k51}fen
+Comment: 1,0:01:41.45,0:01:42.78,Default,,0,0,0,karaoke,{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Comment: 1,0:01:42.81,0:01:44.14,Default,,0,0,0,karaoke,{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Comment: 1,0:01:44.17,0:01:46.83,Default,,0,0,0,karaoke,{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Comment: 1,0:01:46.90,0:01:48.24,Default,,0,0,0,karaoke,{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Comment: 1,0:01:48.26,0:01:49.64,Default,,0,0,0,karaoke,{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Comment: 1,0:01:49.67,0:01:52.33,Default,,0,0,0,karaoke,{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k55}lon
+Comment: 1,0:01:52.35,0:01:53.69,Default,,0,0,0,karaoke,{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Comment: 1,0:01:53.72,0:01:55.05,Default,,0,0,0,karaoke,{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Comment: 1,0:01:55.08,0:01:57.74,Default,,0,0,0,karaoke,{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Comment: 1,0:01:57.81,0:01:59.14,Default,,0,0,0,karaoke,{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Comment: 1,0:01:59.17,0:02:00.55,Default,,0,0,0,karaoke,{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Comment: 1,0:02:00.58,0:02:03.36,Default,,0,0,0,karaoke,{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k68}lon
+Comment: 1,0:02:03.43,0:02:04.30,Default,,0,0,0,karaoke,{\k12}And {\k21}may{\k42}be
+Comment: 1,0:02:04.29,0:02:06.30,Default,,0,0,0,karaoke,{\k8}He {\k25}can {\k12}final{\k17}ly {\k21}let {\k17}go {\k17}of {\k21}the {\k17}trau{\k34}ma
+Comment: 1,0:02:06.29,0:02:09.33,Default,,0,0,0,karaoke,{\k8}That {\k29}has {\k34}fueled {\k25}his {\k46}art {\k25}since {\k12}the {\k17}ve{\k17}ry {\k12}be{\k12}gin{\k51}ning
+Comment: 1,0:02:09.95,0:02:11.29,Default,,0,0,0,karaoke,{\k8}Who {\k8}will {\k12}he {\k12}be {\k8}with{\k21}out {\k51}it?
+Comment: 1,0:02:11.62,0:02:13.08,Default,,0,0,0,karaoke,{\k17}That {\k21}chap{\k12}ter {\k12}has{\k12}n’t {\k17}been {\k17}writ{\k12}ten {\k12}yet
+Dialogue: 1,0:00:10.55,0:00:12.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Dialogue: 1,0:00:11.91,0:00:14.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Dialogue: 1,0:00:13.27,0:00:16.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Dialogue: 1,0:00:16.00,0:00:18.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Dialogue: 1,0:00:17.36,0:00:19.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Dialogue: 1,0:00:18.77,0:00:22.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k55}lon
+Dialogue: 1,0:00:21.45,0:00:23.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Dialogue: 1,0:00:22.82,0:00:25.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Dialogue: 1,0:00:24.18,0:00:27.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Dialogue: 1,0:00:26.91,0:00:29.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Dialogue: 1,0:00:28.27,0:00:30.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Dialogue: 1,0:00:29.68,0:00:33.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k46}lon
+Dialogue: 1,0:00:32.24,0:00:33.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bal{\k46}lon
+Dialogue: 1,0:00:32.92,0:00:34.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bal{\k46}lon
+Dialogue: 1,0:00:33.60,0:00:35.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bal{\k46}lon
+Dialogue: 1,0:00:34.28,0:00:35.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Bal{\k42}lon
+Dialogue: 1,0:00:34.92,0:00:38.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Ik {\k38}word {\k25}zo {\k21}moe {\k21}van {\k29}men{\k55}sen
+Dialogue: 1,0:00:37.52,0:00:40.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Veel {\k12}te {\k34}veel {\k29}prik{\k55}kels
+Dialogue: 1,0:00:39.91,0:00:42.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}De {\k25}e{\k8}ne {\k21}heeft {\k55}dit
+Dialogue: 1,0:00:41.27,0:00:43.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}De {\k25}an{\k12}der {\k29}heeft {\k63}dat
+Dialogue: 1,0:00:42.85,0:00:44.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Weet {\k17}je {\k12}wat?
+Dialogue: 1,0:00:43.61,0:00:48.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Ik {\k25}wil {\k21}ver{\k34}dwij{\k272}nen
+Dialogue: 1,0:00:50.99,0:00:52.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Here {\k17}for {\k25}you
+Dialogue: 1,0:00:51.84,0:00:54.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k12}know {\k21}I’m {\k34}here {\k17}for {\k68}you
+Dialogue: 1,0:00:53.76,0:00:55.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Come {\k17}to {\k25}me
+Dialogue: 1,0:00:54.61,0:00:57.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m {\k12}al{\k21}ways {\k34}here {\k17}for {\k63}you
+Dialogue: 1,0:00:56.91,0:00:59.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Dialogue: 1,0:00:58.27,0:01:00.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Dialogue: 1,0:00:59.64,0:01:03.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Dialogue: 1,0:01:02.36,0:01:04.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Dialogue: 1,0:01:03.73,0:01:06.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Dialogue: 1,0:01:05.13,0:01:08.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k55}lon
+Dialogue: 1,0:01:07.82,0:01:10.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Dialogue: 1,0:01:09.18,0:01:11.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Dialogue: 1,0:01:10.55,0:01:14.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Dialogue: 1,0:01:13.27,0:01:15.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Dialogue: 1,0:01:14.64,0:01:16.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Dialogue: 1,0:01:16.04,0:01:19.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k46}lon
+Dialogue: 1,0:01:18.60,0:01:21.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Ben {\k12}zo {\k38}hoog {\k17}in {\k12}de {\k34}at{\k38}mo{\k42}sfeer
+Dialogue: 1,0:01:20.77,0:01:24.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Het {\k34}liefst {\k17}kom {\k17}ik {\k34}nooit {\k34}nooit {\k34}nooit {\k34}meer {\k25}neer
+Dialogue: 1,0:01:23.33,0:01:25.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Het {\k17}ver{\k17}le{\k17}den {\k34}doet {\k25}zeer
+Dialogue: 1,0:01:24.69,0:01:27.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Maar {\k17}heb {\k17}er{\k17}van {\k17}ge{\k55}leerd
+Dialogue: 1,0:01:26.23,0:01:29.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}En {\k34}dat {\k17}zeg {\k17}ik {\k17}ter{\k17}wijl {\k12}ik {\k21}de {\k12}toe{\k17}komst {\k17}ne{\k46}geer
+Dialogue: 1,0:01:28.78,0:01:30.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Door {\k17}de {\k17}wol{\k8}ken
+Dialogue: 1,0:01:29.47,0:01:31.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Langs {\k17}de {\k17}ste{\k8}den
+Dialogue: 1,0:01:30.15,0:01:32.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ik {\k17}kom {\k17}nooit {\k17}meer {\k17}naar {\k17}be{\k17}ne{\k25}den
+Dialogue: 1,0:01:31.68,0:01:33.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}De {\k17}toe{\k17}komst {\k17}is {\k17}on{\k17}ze{\k12}ker
+Dialogue: 1,0:01:32.87,0:01:35.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Wil {\k17}ge{\k17}woon {\k17}mijn {\k17}le{\k17}ven {\k17}le{\k8}ven
+Dialogue: 1,0:01:34.24,0:01:36.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Geef {\k17}me {\k17}e{\k68}ven
+Dialogue: 1,0:01:35.60,0:01:37.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Geef {\k17}me {\k17}ef{\k51}fe
+Dialogue: 1,0:01:36.80,0:01:41.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Ik {\k17}ben {\k17}op {\k34}een{\k17}za{\k17}me {\k17}hoog{\k17}te {\k17}en {\k17}dat {\k17}moet {\k17}je {\k17}wel {\k17}be{\k21}sef{\k51}fen
+Dialogue: 1,0:01:40.55,0:01:42.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Dialogue: 1,0:01:41.91,0:01:44.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Dialogue: 1,0:01:43.27,0:01:46.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Dialogue: 1,0:01:46.00,0:01:48.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Dialogue: 1,0:01:47.36,0:01:49.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Dialogue: 1,0:01:48.77,0:01:52.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k55}lon
+Dialogue: 1,0:01:51.45,0:01:53.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Je {\k17}vraagt {\k17}me {\k17}waar{\k55}om
+Dialogue: 1,0:01:52.82,0:01:55.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Maar {\k17}ik {\k17}ben {\k17}niet {\k55}dom
+Dialogue: 1,0:01:54.18,0:01:57.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k17}me {\k17}maar {\k12}vlie{\k21}~{\k21}gen {\k12}in {\k17}mijn {\k8}lucht{\k25}~{\k21}bal{\k46}lon
+Dialogue: 1,0:01:56.91,0:01:59.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}En {\k17}dan {\k17}denk {\k17}ik {\k55}soms
+Dialogue: 1,0:01:58.27,0:02:00.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Is {\k17}ie{\k17}der{\k21}een {\k55}stom
+Dialogue: 1,0:01:59.68,0:02:03.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Laat {\k12}me {\k21}maar {\k17}vlie{\k17}~{\k17}gen {\k12}in {\k17}mijn {\k8}lucht{\k29}~{\k12}bal{\k68}lon
+Dialogue: 1,0:02:02.53,0:02:04.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k21}may{\k42}be
+Dialogue: 1,0:02:03.39,0:02:06.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}He {\k25}can {\k12}final{\k17}ly {\k21}let {\k17}go {\k17}of {\k21}the {\k17}trau{\k34}ma
+Dialogue: 1,0:02:05.39,0:02:09.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}That {\k29}has {\k34}fueled {\k25}his {\k46}art {\k25}since {\k12}the {\k17}ve{\k17}ry {\k12}be{\k12}gin{\k51}ning
+Dialogue: 1,0:02:09.05,0:02:11.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}Who {\k8}will {\k12}he {\k12}be {\k8}with{\k21}out {\k51}it?
+Dialogue: 1,0:02:10.72,0:02:13.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}That {\k21}chap{\k12}ter {\k12}has{\k12}n’t {\k17}been {\k17}writ{\k12}ten {\k12}yet

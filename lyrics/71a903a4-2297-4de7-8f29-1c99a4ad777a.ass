@@ -1,0 +1,102 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Clairvoyant
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:01.99,0:01:05.56,Default,,0,0,0,karaoke,{\k26}Feel {\k18}the {\k33}sweat {\k37}break {\k30}on {\k30}my {\k169}brow
+Comment: 1,0:01:06.63,0:01:08.43,Default,,0,0,0,karaoke,{\k18}Is {\k22}it {\k41}me {\k33}or {\k18}is {\k33}it
+Comment: 1,0:01:08.41,0:01:11.11,Default,,0,0,0,karaoke,{\k22}Sha{\k33}dows {\k18}that {\k37}are {\k37}danc{\k11}ing {\k37}on {\k15}the {\k45}walls?
+Comment: 1,0:01:11.09,0:01:14.59,Default,,0,0,0,karaoke,{\k22}Is {\k26}this {\k15}a {\k49}dream {\k26}or {\k18}is {\k26}it {\k154}now?
+Comment: 1,0:01:15.66,0:01:18.44,Default,,0,0,0,karaoke,{\k33}Is {\k30}this {\k26}a {\k18}vi{\k22}sion {\k33}or {\k11}nor{\k30}~{\k18}ma{\k26}li{\k15}ty
+Comment: 1,0:01:18.41,0:01:23.69,Default,,0,0,0,karaoke,{\k45}I {\k26}see {\k18}be{\k26}fore {\k37}my {\k98}eyes{\k264}~?
+Comment: 1,0:01:29.67,0:01:33.40,Default,,0,0,0,karaoke,{\k26}I {\k30}won{\k15}der {\k45}why {\k30}I {\k26}won{\k22}der {\k166}how
+Comment: 1,0:01:34.62,0:01:37.63,Default,,0,0,0,karaoke,{\k18}That {\k37}it {\k26}seems{\k26}~ {\k30}that {\k37}the {\k22}pow{\k37}er’s {\k15}get{\k37}ting
+Comment: 1,0:01:37.60,0:01:39.10,Default,,0,0,0,karaoke,{\k30}Strong{\k18}er {\k26}e{\k22}very {\k41}day
+Comment: 1,0:01:39.08,0:01:42.76,Default,,0,0,0,karaoke,{\k26}I {\k26}feel {\k33}a {\k33}strength {\k18}an {\k18}in{\k33}ner {\k166}fire
+Comment: 1,0:01:43.99,0:01:45.78,Default,,0,0,0,karaoke,{\k15}But {\k41}I’m {\k30}scared {\k33}I {\k26}won’t {\k11}be{\k11}~
+Comment: 1,0:01:45.76,0:01:50.62,Default,,0,0,0,karaoke,{\k26}A{\k33}ble {\k18}to {\k37}con{\k30}trol {\k26}it {\k15}a{\k11}ny{\k30}more{\k245}~
+Comment: 1,0:02:06.35,0:02:08.18,Default,,0,0,0,karaoke,{\k11}There’s {\k15}a {\k49}time {\k22}to {\k75}live
+Comment: 1,0:02:08.23,0:02:10.07,Default,,0,0,0,karaoke,{\k11}And {\k15}a {\k49}time {\k22}to {\k15}die{\k60}~
+Comment: 1,0:02:10.12,0:02:13.47,Default,,0,0,0,karaoke,{\k7}When {\k22}it’s {\k45}time {\k26}to {\k41}meet {\k41}the {\k45}mak{\k22}er{\k71}~
+Comment: 1,0:02:13.75,0:02:15.51,Default,,0,0,0,karaoke,{\k11}There’s {\k15}a {\k45}time {\k22}to {\k71}live
+Comment: 1,0:02:15.56,0:02:17.25,Default,,0,0,0,karaoke,{\k15}But {\k18}is{\k11}n’t {\k37}it {\k75}strange?
+Comment: 1,0:02:17.26,0:02:20.68,Default,,0,0,0,karaoke,{\k7}That {\k26}as {\k18}soon {\k22}as {\k22}you’re {\k60}born {\k26}you’re {\k45}dy{\k22}~{\k79}ing
+Comment: 1,0:02:20.92,0:02:22.65,Default,,0,0,0,karaoke,{\k7}There’s {\k15}a {\k49}time {\k22}to {\k67}live
+Comment: 1,0:02:22.66,0:02:24.42,Default,,0,0,0,karaoke,{\k7}And {\k22}a {\k41}time {\k22}to {\k71}die
+Comment: 1,0:02:24.44,0:02:27.82,Default,,0,0,0,karaoke,{\k15}When {\k22}it’s {\k45}time {\k26}to {\k37}meet {\k41}the {\k45}mak{\k26}er{\k67}~
+Comment: 1,0:02:28.10,0:02:29.82,Default,,0,0,0,karaoke,{\k11}There’s {\k15}a {\k45}time {\k22}to {\k67}live
+Comment: 1,0:02:29.88,0:02:31.60,Default,,0,0,0,karaoke,{\k15}But {\k15}is{\k11}n’t {\k41}it {\k18}strange{\k60}~?
+Comment: 1,0:02:31.61,0:02:38.40,Default,,0,0,0,karaoke,{\k11}That {\k22}as {\k18}soon {\k22}as {\k22}you’re {\k64}born {\k22}you’re {\k71}dy{\k26}~{\k385}ing
+Comment: 1,0:03:04.40,0:03:08.01,Default,,0,0,0,karaoke,{\k30}Just {\k22}by {\k22}look{\k41}ing {\k18}through {\k30}your {\k15}eyes{\k169}~
+Comment: 1,0:03:08.97,0:03:10.73,Default,,0,0,0,karaoke,{\k30}He {\k30}could {\k30}see {\k26}the {\k30}fu{\k18}ture
+Comment: 1,0:03:10.71,0:03:13.71,Default,,0,0,0,karaoke,{\k18}Pe{\k30}ne{\k37}trat{\k30}ing {\k33}right {\k30}in {\k18}through {\k22}your {\k67}mind
+Comment: 1,0:03:13.73,0:03:16.77,Default,,0,0,0,karaoke,{\k18}See {\k26}the {\k30}truth {\k37}and {\k18}see {\k22}your {\k139}lies
+Comment: 1,0:03:18.26,0:03:20.78,Default,,0,0,0,karaoke,{\k30}But {\k11}for {\k37}all {\k33}his {\k18}po{\k37}wer {\k15}could{\k56}n’t
+Comment: 1,0:03:20.83,0:03:26.14,Default,,0,0,0,karaoke,{\k37}Fore{\k22}see {\k18}his {\k41}own {\k26}de{\k56}mise{\k317}~
+Comment: 1,0:03:40.43,0:03:42.34,Default,,0,0,0,karaoke,{\k11}There’s {\k22}a {\k49}time {\k22}to {\k75}live
+Comment: 1,0:03:42.36,0:03:44.12,Default,,0,0,0,karaoke,{\k7}And {\k22}a {\k45}time {\k22}to {\k67}die
+Comment: 1,0:03:44.13,0:03:47.71,Default,,0,0,0,karaoke,{\k11}When {\k22}it’s {\k45}time {\k26}to {\k41}meet {\k41}the {\k45}mak{\k30}er{\k83}~
+Comment: 1,0:03:47.76,0:03:49.52,Default,,0,0,0,karaoke,{\k11}There’s {\k15}a {\k45}time {\k22}to {\k71}live
+Comment: 1,0:03:49.57,0:03:51.33,Default,,0,0,0,karaoke,{\k22}But {\k15}is{\k11}n’t {\k37}it {\k79}strange?
+Comment: 1,0:03:51.35,0:03:54.85,Default,,0,0,0,karaoke,{\k7}That {\k22}as {\k18}soon {\k22}as {\k26}you’re {\k60}born {\k22}you’re {\k18}dy{\k26}~{\k26}~{\k86}ing
+Comment: 1,0:03:54.86,0:03:56.62,Default,,0,0,0,karaoke,{\k7}There’s {\k18}a {\k41}time {\k22}to {\k75}live
+Comment: 1,0:03:56.63,0:03:58.40,Default,,0,0,0,karaoke,{\k11}And {\k18}a {\k41}time {\k22}to {\k71}die
+Comment: 1,0:03:58.41,0:04:01.91,Default,,0,0,0,karaoke,{\k11}When {\k18}it’s {\k41}time {\k26}to {\k41}meet {\k45}the {\k41}mak{\k22}er{\k90}~
+Comment: 1,0:04:01.96,0:04:03.72,Default,,0,0,0,karaoke,{\k7}There’s {\k15}a {\k49}time {\k26}to {\k67}live
+Comment: 1,0:04:03.77,0:04:05.50,Default,,0,0,0,karaoke,{\k15}But {\k18}is{\k11}n’t {\k37}it {\k41}strange{\k37}~?
+Comment: 1,0:04:05.51,0:04:11.73,Default,,0,0,0,karaoke,{\k7}That {\k18}as {\k22}soon {\k22}as {\k22}you’re {\k60}born {\k26}you’re {\k79}dy{\k22}~{\k328}ing
+Comment: 1,0:04:14.42,0:04:28.61,Default,,0,0,0,karaoke,{\k49}And {\k41}be {\k26}re{\k41}born{\k18}~{\k30}~ {\k18}a{\k400}gain{\k33}~{\k18}~{\k18}~{\k710}~
+Dialogue: 1,0:01:01.09,0:01:05.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Feel {\k18}the {\k33}sweat {\k37}break {\k30}on {\k30}my {\k169}brow
+Dialogue: 1,0:01:05.73,0:01:08.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Is {\k22}it {\k41}me {\k33}or {\k18}is {\k33}it
+Dialogue: 1,0:01:07.51,0:01:11.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Sha{\k33}dows {\k18}that {\k37}are {\k37}danc{\k11}ing {\k37}on {\k15}the {\k45}walls?
+Dialogue: 1,0:01:10.19,0:01:14.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Is {\k26}this {\k15}a {\k49}dream {\k26}or {\k18}is {\k26}it {\k154}now?
+Dialogue: 1,0:01:14.76,0:01:18.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Is {\k30}this {\k26}a {\k18}vi{\k22}sion {\k33}or {\k11}nor{\k30}~{\k18}ma{\k26}li{\k15}ty
+Dialogue: 1,0:01:17.51,0:01:23.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I {\k26}see {\k18}be{\k26}fore {\k37}my {\k98}eyes{\k264}~?
+Dialogue: 1,0:01:28.77,0:01:33.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k30}won{\k15}der {\k45}why {\k30}I {\k26}won{\k22}der {\k166}how
+Dialogue: 1,0:01:33.72,0:01:37.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}That {\k37}it {\k26}seems{\k26}~ {\k30}that {\k37}the {\k22}pow{\k37}er’s {\k15}get{\k37}ting
+Dialogue: 1,0:01:36.70,0:01:39.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Strong{\k18}er {\k26}e{\k22}very {\k41}day
+Dialogue: 1,0:01:38.18,0:01:42.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k26}feel {\k33}a {\k33}strength {\k18}an {\k18}in{\k33}ner {\k166}fire
+Dialogue: 1,0:01:43.09,0:01:45.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k41}I’m {\k30}scared {\k33}I {\k26}won’t {\k11}be{\k11}~
+Dialogue: 1,0:01:44.86,0:01:50.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A{\k33}ble {\k18}to {\k37}con{\k30}trol {\k26}it {\k15}a{\k11}ny{\k30}more{\k245}~
+Dialogue: 1,0:02:05.45,0:02:08.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}There’s {\k15}a {\k49}time {\k22}to {\k75}live
+Dialogue: 1,0:02:07.33,0:02:10.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k15}a {\k49}time {\k22}to {\k15}die{\k60}~
+Dialogue: 1,0:02:09.22,0:02:13.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}When {\k22}it’s {\k45}time {\k26}to {\k41}meet {\k41}the {\k45}mak{\k22}er{\k71}~
+Dialogue: 1,0:02:12.85,0:02:15.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}There’s {\k15}a {\k45}time {\k22}to {\k71}live
+Dialogue: 1,0:02:14.66,0:02:17.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k18}is{\k11}n’t {\k37}it {\k75}strange?
+Dialogue: 1,0:02:16.36,0:02:20.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}That {\k26}as {\k18}soon {\k22}as {\k22}you’re {\k60}born {\k26}you’re {\k45}dy{\k22}~{\k79}ing
+Dialogue: 1,0:02:20.02,0:02:22.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}There’s {\k15}a {\k49}time {\k22}to {\k67}live
+Dialogue: 1,0:02:21.76,0:02:24.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And {\k22}a {\k41}time {\k22}to {\k71}die
+Dialogue: 1,0:02:23.54,0:02:27.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}When {\k22}it’s {\k45}time {\k26}to {\k37}meet {\k41}the {\k45}mak{\k26}er{\k67}~
+Dialogue: 1,0:02:27.20,0:02:29.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}There’s {\k15}a {\k45}time {\k22}to {\k67}live
+Dialogue: 1,0:02:28.98,0:02:31.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}is{\k11}n’t {\k41}it {\k18}strange{\k60}~?
+Dialogue: 1,0:02:30.71,0:02:38.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}That {\k22}as {\k18}soon {\k22}as {\k22}you’re {\k64}born {\k22}you’re {\k71}dy{\k26}~{\k385}ing
+Dialogue: 1,0:03:03.50,0:03:08.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Just {\k22}by {\k22}look{\k41}ing {\k18}through {\k30}your {\k15}eyes{\k169}~
+Dialogue: 1,0:03:08.07,0:03:10.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}He {\k30}could {\k30}see {\k26}the {\k30}fu{\k18}ture
+Dialogue: 1,0:03:09.81,0:03:13.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Pe{\k30}ne{\k37}trat{\k30}ing {\k33}right {\k30}in {\k18}through {\k22}your {\k67}mind
+Dialogue: 1,0:03:12.83,0:03:16.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}See {\k26}the {\k30}truth {\k37}and {\k18}see {\k22}your {\k139}lies
+Dialogue: 1,0:03:17.36,0:03:20.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}But {\k11}for {\k37}all {\k33}his {\k18}po{\k37}wer {\k15}could{\k56}n’t
+Dialogue: 1,0:03:19.93,0:03:26.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Fore{\k22}see {\k18}his {\k41}own {\k26}de{\k56}mise{\k317}~
+Dialogue: 1,0:03:39.53,0:03:42.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}There’s {\k22}a {\k49}time {\k22}to {\k75}live
+Dialogue: 1,0:03:41.46,0:03:44.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And {\k22}a {\k45}time {\k22}to {\k67}die
+Dialogue: 1,0:03:43.23,0:03:47.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}When {\k22}it’s {\k45}time {\k26}to {\k41}meet {\k41}the {\k45}mak{\k30}er{\k83}~
+Dialogue: 1,0:03:46.86,0:03:49.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}There’s {\k15}a {\k45}time {\k22}to {\k71}live
+Dialogue: 1,0:03:48.67,0:03:51.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k15}is{\k11}n’t {\k37}it {\k79}strange?
+Dialogue: 1,0:03:50.45,0:03:54.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}That {\k22}as {\k18}soon {\k22}as {\k26}you’re {\k60}born {\k22}you’re {\k18}dy{\k26}~{\k26}~{\k86}ing
+Dialogue: 1,0:03:53.96,0:03:56.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}There’s {\k18}a {\k41}time {\k22}to {\k75}live
+Dialogue: 1,0:03:55.73,0:03:58.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k18}a {\k41}time {\k22}to {\k71}die
+Dialogue: 1,0:03:57.51,0:04:01.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}When {\k18}it’s {\k41}time {\k26}to {\k41}meet {\k45}the {\k41}mak{\k22}er{\k90}~
+Dialogue: 1,0:04:01.06,0:04:03.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}There’s {\k15}a {\k49}time {\k26}to {\k67}live
+Dialogue: 1,0:04:02.87,0:04:05.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k18}is{\k11}n’t {\k37}it {\k41}strange{\k37}~?
+Dialogue: 1,0:04:04.61,0:04:11.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}That {\k18}as {\k22}soon {\k22}as {\k22}you’re {\k60}born {\k26}you’re {\k79}dy{\k22}~{\k328}ing
+Dialogue: 1,0:04:13.52,0:04:28.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}And {\k41}be {\k26}re{\k41}born{\k18}~{\k30}~ {\k18}a{\k400}gain{\k33}~{\k18}~{\k18}~{\k710}~

@@ -1,0 +1,138 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: A Little Less Sixteen Candles, A Little More “Touch Me”
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.60,0:00:16.95,Default,,0,0,0,karaoke,{\k22}I {\k22}con{\k90}fess, {\k22}I {\k45}messed {\k22}up
+Comment: 1,0:00:16.96,0:00:18.47,Default,,0,0,0,karaoke,{\k33}Drop{\k22}ping {\k22}“I’m {\k45}sor{\k16}rys”
+Comment: 1,0:00:18.43,0:00:21.68,Default,,0,0,0,karaoke,{\k22}Like {\k11}you’re {\k56}still {\k11}a{\k214}round
+Comment: 1,0:00:21.81,0:00:24.50,Default,,0,0,0,karaoke,{\k22}And {\k22}I {\k90}know {\k22}you {\k45}dressed {\k56}up
+Comment: 1,0:00:24.52,0:00:29.58,Default,,0,0,0,karaoke,{\k33}“Hey {\k56}kid {\k22}you’ll {\k22}ne{\k22}ver {\k33}live {\k56}this {\k248}down”
+Comment: 1,0:00:29.70,0:00:30.93,Default,,0,0,0,karaoke,{\k11}And {\k11}you’re {\k22}just {\k22}the {\k45}girl
+Comment: 1,0:00:30.94,0:00:33.18,Default,,0,0,0,karaoke,{\k11}All {\k22}the {\k45}boys {\k22}wan{\k22}na {\k45}dance {\k45}with
+Comment: 1,0:00:33.20,0:00:34.54,Default,,0,0,0,karaoke,{\k11}And {\k22}I’m {\k22}just {\k22}the {\k45}boy
+Comment: 1,0:00:34.55,0:00:36.62,Default,,0,0,0,karaoke,{\k11}Who’s {\k22}had {\k33}too {\k22}ma{\k22}ny {\k45}chan{\k39}ces
+Comment: 1,0:00:36.58,0:00:38.48,Default,,0,0,0,karaoke,{\k22}I’m {\k33}slee{\k22}ping {\k22}on {\k22}your {\k56}folk’s
+Comment: 1,0:00:38.50,0:00:40.23,Default,,0,0,0,karaoke,{\k56}Porch {\k56}again, {\k22}dream{\k28}ing
+Comment: 1,0:00:40.19,0:00:42.43,Default,,0,0,0,karaoke,{\k22}She {\k45}said, {\k22}she {\k45}said, {\k22}she {\k56}said,
+Comment: 1,0:00:42.44,0:00:44.29,Default,,0,0,0,karaoke,{\k11}“Why {\k22}don’t {\k22}you {\k45}just {\k45}drop {\k28}dead?”
+Comment: 1,0:00:44.25,0:00:45.59,Default,,0,0,0,karaoke,{\k22}I {\k11}don’t {\k22}blame {\k67}you
+Comment: 1,0:00:45.60,0:00:47.67,Default,,0,0,0,karaoke,{\k56}For {\k22}be{\k22}ing {\k95}you
+Comment: 1,0:00:47.74,0:00:49.31,Default,,0,0,0,karaoke,{\k11}But {\k22}you {\k33}can’t {\k45}blame {\k33}me
+Comment: 1,0:00:49.32,0:00:51.11,Default,,0,0,0,karaoke,{\k22}For {\k45}ha{\k45}ting {\k22}i{\k33}t
+Comment: 1,0:00:51.12,0:00:53.14,Default,,0,0,0,karaoke,{\k22}So {\k22}say, {\k22}what {\k22}are {\k22}you {\k22}wait{\k22}ing {\k33}for?
+Comment: 1,0:00:53.15,0:00:54.72,Default,,0,0,0,karaoke,{\k22}Kiss {\k45}her, {\k22}kiss {\k22}he{\k33}r
+Comment: 1,0:00:54.73,0:00:56.35,Default,,0,0,0,karaoke,{\k22}I {\k22}set {\k22}my {\k45}clocks {\k22}ear{\k16}ly
+Comment: 1,0:00:56.31,0:01:00.86,Default,,0,0,0,karaoke,{\k22}’Cause {\k22}I {\k45}know {\k22}I’m {\k33}al{\k56}ways {\k242}late
+Comment: 1,0:01:05.10,0:01:06.44,Default,,0,0,0,karaoke,{\k22}Write {\k22}me {\k78}off,
+Comment: 1,0:01:06.46,0:01:08.08,Default,,0,0,0,karaoke,{\k22}Give {\k45}up {\k45}on {\k39}me
+Comment: 1,0:01:08.03,0:01:08.98,Default,,0,0,0,karaoke,{\k22}’Cause {\k45}dar{\k16}ling
+Comment: 1,0:01:08.94,0:01:12.25,Default,,0,0,0,karaoke,{\k22}What {\k22}do {\k45}you {\k45}ex{\k186}pect
+Comment: 1,0:01:12.32,0:01:13.66,Default,,0,0,0,karaoke,{\k22}I’m {\k22}just {\k78}off
+Comment: 1,0:01:13.67,0:01:15.91,Default,,0,0,0,karaoke,{\k22}A {\k45}lost {\k45}cause {\k22}a {\k33}long {\k45}shot,
+Comment: 1,0:01:15.93,0:01:19.63,Default,,0,0,0,karaoke,{\k22}Don’t {\k22}e{\k22}ven {\k45}take {\k45}this {\k202}bet
+Comment: 1,0:01:19.76,0:01:21.38,Default,,0,0,0,karaoke,{\k22}You {\k22}can {\k22}make {\k22}all {\k22}the {\k39}moves,
+Comment: 1,0:01:21.34,0:01:23.80,Default,,0,0,0,karaoke,{\k22}You {\k22}can {\k45}aim {\k22}all {\k22}the {\k45}spot{\k56}lights
+Comment: 1,0:01:23.82,0:01:24.99,Default,,0,0,0,karaoke,{\k22}Get {\k22}all {\k22}the {\k39}sighs
+Comment: 1,0:01:24.94,0:01:27.07,Default,,0,0,0,karaoke,{\k22}And {\k22}the {\k45}mo{\k22}a{\k22}ns {\k45}just {\k22}right
+Comment: 1,0:01:27.09,0:01:28.99,Default,,0,0,0,karaoke,{\k22}I’m {\k33}slee{\k22}ping {\k22}on {\k22}your {\k56}folk’s
+Comment: 1,0:01:29.00,0:01:30.85,Default,,0,0,0,karaoke,{\k45}Porch {\k22}a{\k45}gain, {\k22}dream{\k39}ing
+Comment: 1,0:01:30.81,0:01:32.88,Default,,0,0,0,karaoke,{\k22}She {\k45}said, {\k22}she {\k45}said, {\k22}she {\k39}said,
+Comment: 1,0:01:32.84,0:01:34.68,Default,,0,0,0,karaoke,{\k22}“Why {\k22}don’t {\k22}you {\k45}just {\k45}drop {\k16}dead?”
+Comment: 1,0:01:34.64,0:01:36.21,Default,,0,0,0,karaoke,{\k22}I {\k22}don’t {\k22}blame {\k78}you
+Comment: 1,0:01:36.22,0:01:38.24,Default,,0,0,0,karaoke,{\k45}For {\k22}be{\k22}ing {\k101}you
+Comment: 1,0:01:38.25,0:01:39.81,Default,,0,0,0,karaoke,{\k22}But {\k22}you {\k22}can’t {\k45}blame {\k33}me
+Comment: 1,0:01:39.83,0:01:41.62,Default,,0,0,0,karaoke,{\k22}For {\k45}han{\k45}ging {\k22}i{\k33}n
+Comment: 1,0:01:41.63,0:01:43.65,Default,,0,0,0,karaoke,{\k22}So {\k22}say, {\k22}what {\k22}are {\k22}you {\k22}wait{\k22}ing {\k33}for?
+Comment: 1,0:01:43.66,0:01:45.22,Default,,0,0,0,karaoke,{\k22}Kiss {\k45}her, {\k22}kiss {\k22}he{\k33}r
+Comment: 1,0:01:45.24,0:01:46.86,Default,,0,0,0,karaoke,{\k22}I {\k22}set {\k22}my {\k45}clocks {\k22}ear{\k16}ly
+Comment: 1,0:01:46.82,0:01:49.51,Default,,0,0,0,karaoke,{\k22}’Cause {\k22}I {\k45}know {\k22}I’m {\k45}al{\k45}ways {\k56}late
+Comment: 1,0:01:49.52,0:01:50.58,Default,,0,0,0,karaoke,{\k95}(Always on, always on)
+Comment: 1,0:01:53.13,0:01:56.61,Default,,0,0,0,karaoke,{\k45}You {\k45}said {\k45}you’d {\k45}keep {\k45}me {\k45}ho{\k67}nest
+Comment: 1,0:01:56.62,0:01:57.68,Default,,0,0,0,karaoke,{\k95}(Always on, always on)
+Comment: 1,0:02:00.34,0:02:03.71,Default,,0,0,0,karaoke,{\k22}But {\k45}I{\k22}~ {\k45}won’t {\k45}call {\k45}you {\k45}on {\k56}it
+Comment: 1,0:02:03.73,0:02:05.80,Default,,0,0,0,karaoke,{\k197}(Always on, always on)
+Comment: 1,0:02:10.72,0:02:12.28,Default,,0,0,0,karaoke,{\k22}I {\k22}don’t {\k22}blame {\k78}you
+Comment: 1,0:02:12.30,0:02:14.31,Default,,0,0,0,karaoke,{\k45}For {\k22}be{\k22}ing {\k101}you
+Comment: 1,0:02:14.32,0:02:15.89,Default,,0,0,0,karaoke,{\k22}But {\k22}you {\k22}can’t {\k45}blame {\k33}me
+Comment: 1,0:02:15.90,0:02:17.69,Default,,0,0,0,karaoke,{\k22}For {\k45}ha{\k45}ting {\k22}i{\k33}t
+Comment: 1,0:02:17.71,0:02:19.72,Default,,0,0,0,karaoke,{\k22}So {\k22}say, {\k22}what {\k22}are {\k22}you {\k22}wait{\k22}ing {\k33}for?
+Comment: 1,0:02:19.74,0:02:21.30,Default,,0,0,0,karaoke,{\k22}Kiss {\k45}her, {\k22}kiss {\k22}he{\k33}r
+Comment: 1,0:02:21.31,0:02:22.94,Default,,0,0,0,karaoke,{\k22}I {\k22}set {\k22}my {\k45}clocks {\k22}ear{\k16}ly
+Comment: 1,0:02:22.89,0:02:24.97,Default,,0,0,0,karaoke,{\k22}’Cause {\k22}I {\k45}know {\k22}I’m {\k45}al{\k39}ways
+Comment: 1,0:02:24.92,0:02:26.88,Default,,0,0,0,karaoke,{\k11}La{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k5}~
+Comment: 1,0:02:26.84,0:02:30.94,Default,,0,0,0,karaoke,{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k208}te
+Comment: 1,0:02:35.74,0:02:37.37,Default,,0,0,0,karaoke,{\k22}I {\k22}set {\k22}my {\k45}clocks {\k22}ear{\k16}ly
+Comment: 1,0:02:37.32,0:02:40.02,Default,,0,0,0,karaoke,{\k22}’Cause {\k22}I {\k56}know {\k22}I’m {\k33}al{\k45}ways {\k56}late
+Dialogue: 1,0:00:13.70,0:00:16.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}con{\k90}fess, {\k22}I {\k45}messed {\k22}up
+Dialogue: 1,0:00:16.06,0:00:18.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Drop{\k22}ping {\k22}“I’m {\k45}sor{\k16}rys”
+Dialogue: 1,0:00:17.53,0:00:21.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Like {\k11}you’re {\k56}still {\k11}a{\k214}round
+Dialogue: 1,0:00:20.91,0:00:24.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}I {\k90}know {\k22}you {\k45}dressed {\k56}up
+Dialogue: 1,0:00:23.62,0:00:29.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}“Hey {\k56}kid {\k22}you’ll {\k22}ne{\k22}ver {\k33}live {\k56}this {\k248}down”
+Dialogue: 1,0:00:28.80,0:00:30.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}you’re {\k22}just {\k22}the {\k45}girl
+Dialogue: 1,0:00:30.04,0:00:33.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}All {\k22}the {\k45}boys {\k22}wan{\k22}na {\k45}dance {\k45}with
+Dialogue: 1,0:00:32.30,0:00:34.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k22}I’m {\k22}just {\k22}the {\k45}boy
+Dialogue: 1,0:00:33.65,0:00:36.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Who’s {\k22}had {\k33}too {\k22}ma{\k22}ny {\k45}chan{\k39}ces
+Dialogue: 1,0:00:35.68,0:00:38.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k33}slee{\k22}ping {\k22}on {\k22}your {\k56}folk’s
+Dialogue: 1,0:00:37.60,0:00:40.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Porch {\k56}again, {\k22}dream{\k28}ing
+Dialogue: 1,0:00:39.29,0:00:42.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She {\k45}said, {\k22}she {\k45}said, {\k22}she {\k56}said,
+Dialogue: 1,0:00:41.54,0:00:44.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}“Why {\k22}don’t {\k22}you {\k45}just {\k45}drop {\k28}dead?”
+Dialogue: 1,0:00:43.35,0:00:45.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k11}don’t {\k22}blame {\k67}you
+Dialogue: 1,0:00:44.70,0:00:47.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}For {\k22}be{\k22}ing {\k95}you
+Dialogue: 1,0:00:46.84,0:00:49.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k22}you {\k33}can’t {\k45}blame {\k33}me
+Dialogue: 1,0:00:48.42,0:00:51.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}For {\k45}ha{\k45}ting {\k22}i{\k33}t
+Dialogue: 1,0:00:50.22,0:00:53.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}So {\k22}say, {\k22}what {\k22}are {\k22}you {\k22}wait{\k22}ing {\k33}for?
+Dialogue: 1,0:00:52.25,0:00:54.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Kiss {\k45}her, {\k22}kiss {\k22}he{\k33}r
+Dialogue: 1,0:00:53.83,0:00:56.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}set {\k22}my {\k45}clocks {\k22}ear{\k16}ly
+Dialogue: 1,0:00:55.41,0:01:00.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k22}I {\k45}know {\k22}I’m {\k33}al{\k56}ways {\k242}late
+Dialogue: 1,0:01:04.20,0:01:06.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Write {\k22}me {\k78}off,
+Dialogue: 1,0:01:05.56,0:01:08.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Give {\k45}up {\k45}on {\k39}me
+Dialogue: 1,0:01:07.13,0:01:08.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k45}dar{\k16}ling
+Dialogue: 1,0:01:08.04,0:01:12.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}What {\k22}do {\k45}you {\k45}ex{\k186}pect
+Dialogue: 1,0:01:11.42,0:01:13.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}just {\k78}off
+Dialogue: 1,0:01:12.77,0:01:15.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k45}lost {\k45}cause {\k22}a {\k33}long {\k45}shot,
+Dialogue: 1,0:01:15.03,0:01:19.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Don’t {\k22}e{\k22}ven {\k45}take {\k45}this {\k202}bet
+Dialogue: 1,0:01:18.86,0:01:21.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}can {\k22}make {\k22}all {\k22}the {\k39}moves,
+Dialogue: 1,0:01:20.44,0:01:23.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k22}can {\k45}aim {\k22}all {\k22}the {\k45}spot{\k56}lights
+Dialogue: 1,0:01:22.92,0:01:24.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Get {\k22}all {\k22}the {\k39}sighs
+Dialogue: 1,0:01:24.04,0:01:27.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}the {\k45}mo{\k22}a{\k22}ns {\k45}just {\k22}right
+Dialogue: 1,0:01:26.19,0:01:28.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k33}slee{\k22}ping {\k22}on {\k22}your {\k56}folk’s
+Dialogue: 1,0:01:28.10,0:01:30.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Porch {\k22}a{\k45}gain, {\k22}dream{\k39}ing
+Dialogue: 1,0:01:29.91,0:01:32.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}She {\k45}said, {\k22}she {\k45}said, {\k22}she {\k39}said,
+Dialogue: 1,0:01:31.94,0:01:34.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}“Why {\k22}don’t {\k22}you {\k45}just {\k45}drop {\k16}dead?”
+Dialogue: 1,0:01:33.74,0:01:36.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}don’t {\k22}blame {\k78}you
+Dialogue: 1,0:01:35.32,0:01:38.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}For {\k22}be{\k22}ing {\k101}you
+Dialogue: 1,0:01:37.35,0:01:39.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}you {\k22}can’t {\k45}blame {\k33}me
+Dialogue: 1,0:01:38.93,0:01:41.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}For {\k45}han{\k45}ging {\k22}i{\k33}n
+Dialogue: 1,0:01:40.73,0:01:43.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}So {\k22}say, {\k22}what {\k22}are {\k22}you {\k22}wait{\k22}ing {\k33}for?
+Dialogue: 1,0:01:42.76,0:01:45.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Kiss {\k45}her, {\k22}kiss {\k22}he{\k33}r
+Dialogue: 1,0:01:44.34,0:01:46.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}set {\k22}my {\k45}clocks {\k22}ear{\k16}ly
+Dialogue: 1,0:01:45.92,0:01:49.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k22}I {\k45}know {\k22}I’m {\k45}al{\k45}ways {\k56}late
+Dialogue: 1,0:01:48.62,0:01:50.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k95}(Always on, always on)
+Dialogue: 1,0:01:52.23,0:01:56.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}You {\k45}said {\k45}you’d {\k45}keep {\k45}me {\k45}ho{\k67}nest
+Dialogue: 1,0:01:55.72,0:01:57.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k95}(Always on, always on)
+Dialogue: 1,0:01:59.44,0:02:03.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k45}I{\k22}~ {\k45}won’t {\k45}call {\k45}you {\k45}on {\k56}it
+Dialogue: 1,0:02:02.83,0:02:05.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k197}(Always on, always on)
+Dialogue: 1,0:02:09.82,0:02:12.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}don’t {\k22}blame {\k78}you
+Dialogue: 1,0:02:11.40,0:02:14.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}For {\k22}be{\k22}ing {\k101}you
+Dialogue: 1,0:02:13.42,0:02:15.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k22}you {\k22}can’t {\k45}blame {\k33}me
+Dialogue: 1,0:02:15.00,0:02:17.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}For {\k45}ha{\k45}ting {\k22}i{\k33}t
+Dialogue: 1,0:02:16.81,0:02:19.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}So {\k22}say, {\k22}what {\k22}are {\k22}you {\k22}wait{\k22}ing {\k33}for?
+Dialogue: 1,0:02:18.84,0:02:21.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Kiss {\k45}her, {\k22}kiss {\k22}he{\k33}r
+Dialogue: 1,0:02:20.41,0:02:22.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}set {\k22}my {\k45}clocks {\k22}ear{\k16}ly
+Dialogue: 1,0:02:21.99,0:02:24.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k22}I {\k45}know {\k22}I’m {\k45}al{\k39}ways
+Dialogue: 1,0:02:24.02,0:02:26.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}La{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k5}~
+Dialogue: 1,0:02:25.94,0:02:30.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k11}~{\k208}te
+Dialogue: 1,0:02:34.84,0:02:37.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}set {\k22}my {\k45}clocks {\k22}ear{\k16}ly
+Dialogue: 1,0:02:36.42,0:02:40.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k22}I {\k56}know {\k22}I’m {\k33}al{\k45}ways {\k56}late

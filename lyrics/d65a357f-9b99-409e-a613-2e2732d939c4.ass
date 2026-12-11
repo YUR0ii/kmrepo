@@ -1,0 +1,104 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Sound Of Silence
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:22.54,0:00:27.34,Default,,0,0,0,karaoke,{\k29}Hel{\k45}lo {\k33}dark{\k37}ness, {\k33}my {\k104}old {\k187}friend
+Comment: 1,0:00:28.08,0:00:32.80,Default,,0,0,0,karaoke,{\k29}I’ve {\k41}come {\k37}to {\k37}talk {\k33}with {\k16}you{\k83}~ {\k50}a{\k133}gain
+Comment: 1,0:00:33.87,0:00:38.84,Default,,0,0,0,karaoke,{\k37}Be{\k37}cause {\k33}a {\k37}vi{\k41}sion {\k33}soft{\k37}ly{\k75}~ {\k16}cree{\k20}~{\k116}ping
+Comment: 1,0:00:40.04,0:00:44.84,Default,,0,0,0,karaoke,{\k41}Left {\k37}its {\k41}seeds {\k37}while {\k37}I {\k37}wa{\k66}~s {\k16}slee{\k25}~{\k129}ping
+Comment: 1,0:00:45.91,0:00:48.80,Default,,0,0,0,karaoke,{\k37}And {\k37}the {\k41}vi{\k162}sion
+Comment: 1,0:00:48.87,0:00:53.93,Default,,0,0,0,karaoke,{\k41}That {\k33}was {\k45}plan{\k116}ted {\k45}in {\k66}my {\k145}brain
+Comment: 1,0:00:54.79,0:00:58.30,Default,,0,0,0,karaoke,{\k95}Still {\k41}re{\k204}mains
+Comment: 1,0:00:58.70,0:01:02.26,Default,,0,0,0,karaoke,{\k33}With{\k41}in {\k33}the {\k237}sound
+Comment: 1,0:01:02.33,0:01:05.93,Default,,0,0,0,karaoke,{\k37}Of {\k37}si{\k275}lence
+Comment: 1,0:01:05.99,0:01:10.97,Default,,0,0,0,karaoke,{\k33}In {\k33}rest{\k37}less {\k33}dreams {\k33}I {\k16}wa{\k29}~lked {\k83}a{\k187}lone
+Comment: 1,0:01:12.08,0:01:16.84,Default,,0,0,0,karaoke,{\k25}Nar{\k58}row {\k33}streets {\k33}of {\k25}cob{\k66}ble{\k62}~{\k162}stone
+Comment: 1,0:01:17.95,0:01:22.93,Default,,0,0,0,karaoke,{\k37}’Neath {\k33}the {\k37}ha{\k33}lo {\k33}of {\k41}a{\k75}~ {\k33}street {\k162}lamp
+Comment: 1,0:01:23.37,0:01:28.43,Default,,0,0,0,karaoke,{\k33}I {\k33}turned {\k41}my {\k33}col{\k37}lar {\k37}to {\k33}the {\k41}co{\k37}~ld {\k33}and {\k133}damp
+Comment: 1,0:01:29.49,0:01:32.39,Default,,0,0,0,karaoke,{\k33}When {\k41}my {\k70}eyes {\k37}were {\k95}stabbed
+Comment: 1,0:01:32.37,0:01:36.97,Default,,0,0,0,karaoke,{\k33}By {\k33}the {\k79}flash {\k29}of {\k33}a {\k41}ne{\k70}on {\k129}light
+Comment: 1,0:01:37.74,0:01:41.55,Default,,0,0,0,karaoke,{\k33}That {\k112}split {\k29}the {\k195}night
+Comment: 1,0:01:42.08,0:01:45.05,Default,,0,0,0,karaoke,{\k33}And {\k33}touched {\k37}the {\k183}sound
+Comment: 1,0:01:45.62,0:01:48.84,Default,,0,0,0,karaoke,{\k37}Of {\k33}si{\k241}lence
+Comment: 1,0:01:49.12,0:01:54.47,Default,,0,0,0,karaoke,{\k41}And {\k33}in {\k37}the {\k37}na{\k33}ked {\k37}light {\k70}I {\k233}saw
+Comment: 1,0:01:54.91,0:01:59.84,Default,,0,0,0,karaoke,{\k33}Ten {\k41}thou{\k33}sand {\k33}peo{\k33}ple, {\k37}may{\k62}be {\k208}more
+Comment: 1,0:02:00.95,0:02:05.47,Default,,0,0,0,karaoke,{\k33}Peo{\k37}ple {\k37}tal{\k33}king {\k33}with{\k37}ou{\k66}~t {\k37}spea{\k125}king
+Comment: 1,0:02:06.62,0:02:10.84,Default,,0,0,0,karaoke,{\k33}Peo{\k37}ple {\k33}hea{\k41}ring {\k33}with{\k37}ou{\k62}~t {\k37}list’{\k95}ning
+Comment: 1,0:02:10.87,0:02:14.64,Default,,0,0,0,karaoke,{\k33}Peo{\k33}ple {\k37}wri{\k108}ting {\k154}songs
+Comment: 1,0:02:15.04,0:02:19.55,Default,,0,0,0,karaoke,{\k75}That {\k37}voi{\k100}ces {\k41}ne{\k70}ver {\k116}share
+Comment: 1,0:02:20.37,0:02:23.55,Default,,0,0,0,karaoke,{\k33}And {\k33}no {\k75}one {\k166}dared
+Comment: 1,0:02:24.62,0:02:27.55,Default,,0,0,0,karaoke,{\k33}Dis{\k37}turb {\k37}the {\k175}sound
+Comment: 1,0:02:28.12,0:02:31.34,Default,,0,0,0,karaoke,{\k37}Of {\k37}si{\k237}lence
+Comment: 1,0:02:31.95,0:02:37.01,Default,,0,0,0,karaoke,{\k37}“Fools”, {\k37}said {\k33}I, {\k33}“You {\k37}do {\k62}not {\k254}know
+Comment: 1,0:02:37.54,0:02:42.51,Default,,0,0,0,karaoke,{\k29}Si{\k41}lence {\k37}like {\k29}a {\k45}can{\k62}cer {\k241}grows
+Comment: 1,0:02:43.16,0:02:48.01,Default,,0,0,0,karaoke,{\k29}Hear {\k37}my {\k41}words {\k33}that {\k33}I {\k37}mi{\k66}~ght {\k37}teach {\k158}you
+Comment: 1,0:02:48.74,0:02:53.55,Default,,0,0,0,karaoke,{\k33}Take {\k37}my {\k33}arms {\k37}that {\k33}I {\k37}mi{\k66}~ght {\k41}reach {\k150}you”
+Comment: 1,0:02:54.33,0:02:57.09,Default,,0,0,0,karaoke,{\k29}But {\k75}my {\k162}words
+Comment: 1,0:02:57.16,0:03:02.34,Default,,0,0,0,karaoke,{\k66}Like {\k37}si{\k79}lent {\k58}rain{\k70}drops {\k195}fell
+Comment: 1,0:03:04.45,0:03:08.26,Default,,0,0,0,karaoke,{\k33}And {\k37}e{\k62}choed {\k20}in {\k20}the {\k195}wells
+Comment: 1,0:03:08.62,0:03:11.51,Default,,0,0,0,karaoke,{\k37}Of {\k37}si{\k204}lence
+Comment: 1,0:03:12.45,0:03:17.51,Default,,0,0,0,karaoke,{\k33}And {\k37}the {\k33}peo{\k37}ple {\k33}bowed {\k70}and {\k250}prayed
+Comment: 1,0:03:18.04,0:03:23.43,Default,,0,0,0,karaoke,{\k33}To {\k33}the {\k20}ne{\k54}on {\k100}god {\k70}they’ve {\k216}made
+Comment: 1,0:03:23.62,0:03:28.72,Default,,0,0,0,karaoke,{\k29}And {\k25}the {\k45}sign {\k37}flashed {\k37}out {\k33}i{\k70}~ts {\k37}war{\k183}ning
+Comment: 1,0:03:29.20,0:03:34.14,Default,,0,0,0,karaoke,{\k33}In {\k33}the {\k41}words {\k29}that {\k33}it {\k37}wa{\k70}~s {\k33}for{\k170}ming
+Comment: 1,0:03:34.79,0:03:39.01,Default,,0,0,0,karaoke,{\k33}And {\k37}the {\k70}sign {\k29}said, {\k41}“The {\k66}words {\k33}of {\k33}the {\k37}pro{\k29}phets
+Comment: 1,0:03:38.99,0:03:43.47,Default,,0,0,0,karaoke,{\k66}Are {\k16}writ{\k20}ten {\k62}on {\k37}the {\k37}sub{\k37}wa{\k37}~y {\k120}walls
+Comment: 1,0:03:44.24,0:03:47.05,Default,,0,0,0,karaoke,{\k29}And {\k16}te{\k20}ne{\k70}ment {\k133}halls”
+Comment: 1,0:03:47.70,0:03:55.55,Default,,0,0,0,karaoke,{\k33}And {\k37}whis{\k216}pered {\k16}in {\k25}the {\k445}sound
+Comment: 1,0:03:56.91,0:04:02.80,Default,,0,0,0,karaoke,{\k120}Of {\k66}si{\k391}lence
+Dialogue: 1,0:00:21.64,0:00:27.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Hel{\k45}lo {\k33}dark{\k37}ness, {\k33}my {\k104}old {\k187}friend
+Dialogue: 1,0:00:27.18,0:00:32.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’ve {\k41}come {\k37}to {\k37}talk {\k33}with {\k16}you{\k83}~ {\k50}a{\k133}gain
+Dialogue: 1,0:00:32.97,0:00:38.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Be{\k37}cause {\k33}a {\k37}vi{\k41}sion {\k33}soft{\k37}ly{\k75}~ {\k16}cree{\k20}~{\k116}ping
+Dialogue: 1,0:00:39.14,0:00:44.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Left {\k37}its {\k41}seeds {\k37}while {\k37}I {\k37}wa{\k66}~s {\k16}slee{\k25}~{\k129}ping
+Dialogue: 1,0:00:45.01,0:00:48.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k37}the {\k41}vi{\k162}sion
+Dialogue: 1,0:00:47.97,0:00:53.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}That {\k33}was {\k45}plan{\k116}ted {\k45}in {\k66}my {\k145}brain
+Dialogue: 1,0:00:53.89,0:00:58.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k95}Still {\k41}re{\k204}mains
+Dialogue: 1,0:00:57.80,0:01:02.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}With{\k41}in {\k33}the {\k237}sound
+Dialogue: 1,0:01:01.43,0:01:05.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Of {\k37}si{\k275}lence
+Dialogue: 1,0:01:05.09,0:01:10.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In {\k33}rest{\k37}less {\k33}dreams {\k33}I {\k16}wa{\k29}~lked {\k83}a{\k187}lone
+Dialogue: 1,0:01:11.18,0:01:16.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Nar{\k58}row {\k33}streets {\k33}of {\k25}cob{\k66}ble{\k62}~{\k162}stone
+Dialogue: 1,0:01:17.05,0:01:22.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}’Neath {\k33}the {\k37}ha{\k33}lo {\k33}of {\k41}a{\k75}~ {\k33}street {\k162}lamp
+Dialogue: 1,0:01:22.47,0:01:28.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k33}turned {\k41}my {\k33}col{\k37}lar {\k37}to {\k33}the {\k41}co{\k37}~ld {\k33}and {\k133}damp
+Dialogue: 1,0:01:28.59,0:01:32.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}When {\k41}my {\k70}eyes {\k37}were {\k95}stabbed
+Dialogue: 1,0:01:31.47,0:01:36.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}By {\k33}the {\k79}flash {\k29}of {\k33}a {\k41}ne{\k70}on {\k129}light
+Dialogue: 1,0:01:36.84,0:01:41.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}That {\k112}split {\k29}the {\k195}night
+Dialogue: 1,0:01:41.18,0:01:45.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k33}touched {\k37}the {\k183}sound
+Dialogue: 1,0:01:44.72,0:01:48.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Of {\k33}si{\k241}lence
+Dialogue: 1,0:01:48.22,0:01:54.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k33}in {\k37}the {\k37}na{\k33}ked {\k37}light {\k70}I {\k233}saw
+Dialogue: 1,0:01:54.01,0:01:59.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Ten {\k41}thou{\k33}sand {\k33}peo{\k33}ple, {\k37}may{\k62}be {\k208}more
+Dialogue: 1,0:02:00.05,0:02:05.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Peo{\k37}ple {\k37}tal{\k33}king {\k33}with{\k37}ou{\k66}~t {\k37}spea{\k125}king
+Dialogue: 1,0:02:05.72,0:02:10.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Peo{\k37}ple {\k33}hea{\k41}ring {\k33}with{\k37}ou{\k62}~t {\k37}list’{\k95}ning
+Dialogue: 1,0:02:09.97,0:02:14.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Peo{\k33}ple {\k37}wri{\k108}ting {\k154}songs
+Dialogue: 1,0:02:14.14,0:02:19.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}That {\k37}voi{\k100}ces {\k41}ne{\k70}ver {\k116}share
+Dialogue: 1,0:02:19.47,0:02:23.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k33}no {\k75}one {\k166}dared
+Dialogue: 1,0:02:23.72,0:02:27.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Dis{\k37}turb {\k37}the {\k175}sound
+Dialogue: 1,0:02:27.22,0:02:31.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Of {\k37}si{\k237}lence
+Dialogue: 1,0:02:31.05,0:02:37.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}“Fools”, {\k37}said {\k33}I, {\k33}“You {\k37}do {\k62}not {\k254}know
+Dialogue: 1,0:02:36.64,0:02:42.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Si{\k41}lence {\k37}like {\k29}a {\k45}can{\k62}cer {\k241}grows
+Dialogue: 1,0:02:42.26,0:02:48.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Hear {\k37}my {\k41}words {\k33}that {\k33}I {\k37}mi{\k66}~ght {\k37}teach {\k158}you
+Dialogue: 1,0:02:47.84,0:02:53.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Take {\k37}my {\k33}arms {\k37}that {\k33}I {\k37}mi{\k66}~ght {\k41}reach {\k150}you”
+Dialogue: 1,0:02:53.43,0:02:57.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}But {\k75}my {\k162}words
+Dialogue: 1,0:02:56.26,0:03:02.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Like {\k37}si{\k79}lent {\k58}rain{\k70}drops {\k195}fell
+Dialogue: 1,0:03:03.55,0:03:08.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k37}e{\k62}choed {\k20}in {\k20}the {\k195}wells
+Dialogue: 1,0:03:07.72,0:03:11.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Of {\k37}si{\k204}lence
+Dialogue: 1,0:03:11.55,0:03:17.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k37}the {\k33}peo{\k37}ple {\k33}bowed {\k70}and {\k250}prayed
+Dialogue: 1,0:03:17.14,0:03:23.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}To {\k33}the {\k20}ne{\k54}on {\k100}god {\k70}they’ve {\k216}made
+Dialogue: 1,0:03:22.72,0:03:28.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k25}the {\k45}sign {\k37}flashed {\k37}out {\k33}i{\k70}~ts {\k37}war{\k183}ning
+Dialogue: 1,0:03:28.30,0:03:34.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}In {\k33}the {\k41}words {\k29}that {\k33}it {\k37}wa{\k70}~s {\k33}for{\k170}ming
+Dialogue: 1,0:03:33.89,0:03:39.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k37}the {\k70}sign {\k29}said, {\k41}“The {\k66}words {\k33}of {\k33}the {\k37}pro{\k29}phets
+Dialogue: 1,0:03:38.09,0:03:43.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k66}Are {\k16}writ{\k20}ten {\k62}on {\k37}the {\k37}sub{\k37}wa{\k37}~y {\k120}walls
+Dialogue: 1,0:03:43.34,0:03:47.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}And {\k16}te{\k20}ne{\k70}ment {\k133}halls”
+Dialogue: 1,0:03:46.80,0:03:55.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}And {\k37}whis{\k216}pered {\k16}in {\k25}the {\k445}sound
+Dialogue: 1,0:03:56.01,0:04:02.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}Of {\k66}si{\k391}lence

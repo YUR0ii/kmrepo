@@ -1,0 +1,154 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Tell Me Your Wish
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:37.90,0:00:40.36,Default,,0,0,0,karaoke,{\k30}So{\k25}wo{\k25}neul {\k25}mal{\k20}hae{\k110}bwa
+Comment: 1,0:00:40.37,0:00:44.25,Default,,0,0,0,karaoke,{\k25}Ni {\k20}mam{\k20}so{\k10}kae {\k20}it{\k25}neun {\k25}ja{\k25}geun {\k25}ggoo{\k20}meul {\k35}mal{\k20}hae{\k105}bwa
+Comment: 1,0:00:44.25,0:00:48.38,Default,,0,0,0,karaoke,{\k20}Ni {\k25}meo{\k20}lieh {\k30}it{\k25}neun {\k20}i{\k25}sang{\k30}hyun{\k25}geul {\k25}geul{\k20}yuh{\k45}bwa{\k35}~{\k55}~
+Comment: 1,0:00:48.38,0:00:49.69,Default,,0,0,0,karaoke,{\k15}Geu{\k20}li{\k25}go {\k20}na{\k10}leul {\k30}bwa
+Comment: 1,0:00:49.64,0:00:54.53,Default,,0,0,0,karaoke,{\k25}Nan {\k20}nuh {\k20}eh {\k30}ge{\k25}nie {\k55}ya {\k20}ggoo{\k30}mi{\k40}ya {\k25}ge{\k25}nie {\k161}ya
+Comment: 1,0:00:54.58,0:00:56.50,Default,,0,0,0,karaoke,{\k10}Deu{\k15}lim{\k20}ka{\k25}leul {\k20}ta{\k25}go {\k25}dal{\k15}lyuh{\k25}bwa
+Comment: 1,0:00:56.45,0:00:58.42,Default,,0,0,0,karaoke,{\k25}Nun {\k25}nae {\k25}yup{\k25}ja{\k20}li{\k25}ae {\k10}an{\k30}ja
+Comment: 1,0:00:58.42,0:01:02.30,Default,,0,0,0,karaoke,{\k15}Geu{\k15}juh{\k20}~ {\k25}i{\k20}ggeul{\k20}lim {\k30}so{\k20}keh {\k50}mo{\k50}doo {\k45}dun{\k65}jyuh
+Comment: 1,0:01:02.30,0:01:04.31,Default,,0,0,0,karaoke,{\k15}Ga{\k15}seum {\k20}buk{\k30}cha {\k20}teo{\k25}jyeo {\k25}buh{\k15}lyuh{\k25}do
+Comment: 1,0:01:04.26,0:01:06.28,Default,,0,0,0,karaoke,{\k10}Ba{\k10}lam {\k30}gyu{\k20}lae {\k25}na{\k25}llyeo {\k25}buh{\k15}lyuh{\k30}do
+Comment: 1,0:01:06.23,0:01:09.15,Default,,0,0,0,karaoke,{\k15}Ji{\k15}geum {\k15}i{\k25}soon {\k20}gan {\k20}se{\k35}sang{\k20}eun {\k35}nuh {\k20}eh {\k60}gut
+Comment: 1,0:01:09.16,0:01:13.74,Default,,0,0,0,karaoke,{\k25}Geu{\k25}lae{\k25}yo {\k45}nan {\k45}nul {\k55}sa{\k25}rang{\k45}hae {\k25}un{\k25}jae{\k20}na {\k50}mi{\k35}duh
+Comment: 1,0:01:13.74,0:01:17.47,Default,,0,0,0,karaoke,{\k50}Ggoom{\k50}do {\k50}yul{\k25}jung{\k45}do {\k25}da {\k25}joo{\k20}go {\k50}shi{\k20}ppuh
+Comment: 1,0:01:17.42,0:01:22.16,Default,,0,0,0,karaoke,{\k25}Nan {\k45}geu{\k45}dae {\k55}so{\k25}wo{\k45}neul {\k15}il{\k15}yuh{\k25}joo{\k15}go {\k50}shi{\k100}peun
+Comment: 1,0:01:22.26,0:01:23.78,Default,,0,0,0,karaoke,{\k25}Hen{\k30}goo{\k20}nae {\k20}yeo{\k25}shin{\k20}~
+Comment: 1,0:01:23.73,0:01:26.15,Default,,0,0,0,karaoke,{\k25}So{\k30}wo{\k40}neul {\k35}mal{\k20}hae{\k80}bwa
+Comment: 1,0:01:26.20,0:01:27.66,Default,,0,0,0,karaoke,{\k20}(I’m {\k25}ge{\k15}nie {\k25}for {\k15}you {\k35}boy)
+Comment: 1,0:01:27.61,0:01:30.08,Default,,0,0,0,karaoke,{\k30}So{\k25}wo{\k45}neul {\k25}mal{\k25}hae{\k85}bwa
+Comment: 1,0:01:30.13,0:01:31.59,Default,,0,0,0,karaoke,{\k20}(I’m {\k20}ge{\k15}nie {\k25}for {\k10}your {\k45}wish)
+Comment: 1,0:01:31.54,0:01:33.96,Default,,0,0,0,karaoke,{\k25}So{\k30}wo{\k45}neul {\k25}mal{\k20}hae{\k85}bwa
+Comment: 1,0:01:34.01,0:01:35.47,Default,,0,0,0,karaoke,{\k20}(I’m {\k25}ge{\k15}nie {\k25}for {\k15}your {\k35}dream)
+Comment: 1,0:01:35.42,0:01:37.89,Default,,0,0,0,karaoke,{\k30}Nae{\k25}gae{\k45}man {\k30}mal{\k15}hae{\k90}bwa
+Comment: 1,0:01:37.90,0:01:40.16,Default,,0,0,0,karaoke,{\k25}(I’m {\k25}ge{\k15}nie {\k20}for {\k15}your {\k115}world)
+Comment: 1,0:01:40.26,0:01:42.99,Default,,0,0,0,karaoke,{\k30}So{\k30}wo{\k20}neul {\k30}mal{\k15}hae{\k136}bwa
+Comment: 1,0:01:42.99,0:01:46.92,Default,,0,0,0,karaoke,{\k20}Ji{\k15}loo{\k25}han {\k20}nal{\k15}deu{\k30}li {\k25}nun {\k30}ji{\k20}gyub{\k25}ji {\k20}an{\k136}nim
+Comment: 1,0:01:46.92,0:01:50.90,Default,,0,0,0,karaoke,{\k20}Pyung{\k15}bum{\k10}han {\k30}seng{\k15}hwa{\k35}lae {\k25}nun {\k20}moo{\k25}dhyuh {\k25}bu{\k25}lyut{\k30}ni{\k60}~{\k50}~
+Comment: 1,0:01:50.90,0:01:52.06,Default,,0,0,0,karaoke,{\k10}I{\k10}jae {\k15}geu{\k15}man {\k20}ggae{\k15}uh{\k20}na
+Comment: 1,0:01:52.01,0:01:54.73,Default,,0,0,0,karaoke,{\k35}Nun {\k25}na {\k15}eh {\k30}su{\k15}per{\k50}star {\k25}shi{\k25}ning {\k40}star
+Comment: 1,0:01:54.68,0:01:56.85,Default,,0,0,0,karaoke,{\k25}Su{\k20}per{\k161}star
+Comment: 1,0:01:56.90,0:01:58.97,Default,,0,0,0,karaoke,{\k15}Shim{\k15}jang{\k30}so{\k20}ri {\k15}ga{\k30}teun {\k25}ddul{\k10}li{\k35}mae
+Comment: 1,0:01:58.97,0:02:00.89,Default,,0,0,0,karaoke,{\k10}Har{\k10}ley {\k20}ae {\k25}ni {\k25}mo{\k30}meul {\k20}mat{\k10}gyeo{\k30}bwa
+Comment: 1,0:02:00.84,0:02:04.72,Default,,0,0,0,karaoke,{\k15}Ji{\k15}hae {\k10}i{\k25}se{\k35}san{\k25}geun {\k25}o{\k20}jik {\k50}nuh {\k50}ae {\k45}moo{\k60}dae
+Comment: 1,0:02:04.72,0:02:06.78,Default,,0,0,0,karaoke,{\k20}Hwan{\k10}ho{\k30}so{\k20}ri {\k25}ga{\k25}teun {\k25}pa{\k10}do{\k30}ga
+Comment: 1,0:02:06.79,0:02:08.70,Default,,0,0,0,karaoke,{\k10}Nae {\k10}ga{\k25}seu{\k25}men {\k25}nuh {\k20}ae {\k25}cheh {\k10}o{\k30}ni
+Comment: 1,0:02:08.70,0:02:10.42,Default,,0,0,0,karaoke,{\k10}Na{\k10}neun {\k25}nuh {\k20}ae {\k25}gil {\k30}young{\k20}won{\k20}han
+Comment: 1,0:02:10.37,0:02:11.63,Default,,0,0,0,karaoke,{\k25}Big{\k25}gest {\k65}fan
+Comment: 1,0:02:11.63,0:02:16.26,Default,,0,0,0,karaoke,{\k20}Geu{\k25}lae{\k20}yo {\k45}nan {\k45}nul {\k50}sa{\k35}rang{\k45}hae {\k20}un{\k30}jae{\k20}na {\k50}mi{\k45}duh
+Comment: 1,0:02:16.21,0:02:19.94,Default,,0,0,0,karaoke,{\k45}Ggoom{\k45}do {\k50}yul{\k30}jung{\k45}do {\k30}da {\k20}joo{\k15}go {\k50}shi{\k30}ppuh
+Comment: 1,0:02:19.90,0:02:24.63,Default,,0,0,0,karaoke,{\k20}Nan {\k45}geu{\k45}dae {\k55}so{\k30}wo{\k45}neul {\k15}il{\k15}yuh{\k20}joo{\k15}go {\k50}shi{\k105}peun
+Comment: 1,0:02:24.68,0:02:26.25,Default,,0,0,0,karaoke,{\k30}Hen{\k25}goo{\k25}nae {\k20}yeo{\k25}shin{\k20}~
+Comment: 1,0:02:26.20,0:02:28.57,Default,,0,0,0,karaoke,{\k25}So{\k25}wo{\k45}neul {\k30}mal{\k15}hae{\k85}bwa
+Comment: 1,0:02:28.62,0:02:30.13,Default,,0,0,0,karaoke,{\k20}(I’m {\k20}ge{\k20}nie {\k30}for {\k15}you {\k35}boy)
+Comment: 1,0:02:30.08,0:02:32.50,Default,,0,0,0,karaoke,{\k25}So{\k25}wo{\k45}neul {\k30}mal{\k20}hae{\k85}bwa
+Comment: 1,0:02:32.55,0:02:34.06,Default,,0,0,0,karaoke,{\k20}(I’m {\k20}ge{\k15}nie {\k25}for {\k20}your {\k40}wish)
+Comment: 1,0:02:34.01,0:02:36.43,Default,,0,0,0,karaoke,{\k20}So{\k30}wo{\k45}neul {\k30}mal{\k20}hae{\k85}bwa
+Comment: 1,0:02:36.53,0:02:38.00,Default,,0,0,0,karaoke,{\k15}(I’m {\k30}ge{\k15}nie {\k15}for {\k15}your {\k45}dream)
+Comment: 1,0:02:38.00,0:02:40.31,Default,,0,0,0,karaoke,{\k15}Nae{\k25}gae{\k50}man {\k25}mal{\k20}hae{\k85}bwa
+Comment: 1,0:02:40.37,0:02:41.83,Default,,0,0,0,karaoke,{\k25}(I’m {\k15}ge{\k15}nie {\k25}for {\k15}your {\k40}world)
+Comment: 1,0:02:41.78,0:02:45.81,Default,,0,0,0,karaoke,{\k25}So{\k30}wo{\k45}neul {\k25}mal{\k20}hae{\k247}bwa
+Comment: 1,0:02:55.84,0:02:58.31,Default,,0,0,0,karaoke,{\k30}D{\k80}J! {\k15}put {\k10}it {\k35}back {\k65}on
+Comment: 1,0:02:58.32,0:03:03.00,Default,,0,0,0,karaoke,{\k25}Geu{\k30}lae{\k20}yo {\k45}nan {\k40}nul {\k50}sa{\k35}rang{\k45}hae {\k25}un{\k30}jae{\k20}na {\k45}mi{\k45}duh
+Comment: 1,0:03:03.00,0:03:06.73,Default,,0,0,0,karaoke,{\k40}Ggoom{\k50}do {\k45}yul{\k30}jung{\k50}do {\k20}da {\k25}joo{\k15}go {\k50}shi{\k35}ppuh
+Comment: 1,0:03:06.74,0:03:11.42,Default,,0,0,0,karaoke,{\k15}Nan {\k45}geu{\k40}dae {\k60}so{\k30}wo{\k40}neul {\k15}il{\k15}yuh{\k25}joo{\k15}go {\k50}shi{\k105}peun
+Comment: 1,0:03:11.53,0:03:13.79,Default,,0,0,0,karaoke,{\k20}Hen{\k30}goo{\k20}nae {\k25}yeo{\k40}shin{\k10}~{\k70}~
+Comment: 1,0:03:14.15,0:03:18.03,Default,,0,0,0,karaoke,{\k30}Nuh {\k20}eh {\k30}fan{\k20}ta{\k25}sy {\k15}leul {\k30}soom{\k30}gim {\k20}ub{\k25}shi {\k25}mal{\k20}hae{\k35}bwa{\k50}~
+Comment: 1,0:03:18.03,0:03:21.96,Default,,0,0,0,karaoke,{\k30}Na{\k20}neun {\k30}ge{\k20}nie {\k30}gi{\k20}leul {\k25}bo{\k25}yeo{\k25}jool{\k70}gae{\k20}~{\k65}~
+Comment: 1,0:03:21.96,0:03:25.89,Default,,0,0,0,karaoke,{\k25}Ni{\k25}ga {\k25}ga{\k20}jin {\k25}so{\k25}won {\k25}soom{\k25}gi{\k20}mub{\k25}shi {\k25}mal{\k25}hae{\k25}bwa{\k65}~
+Comment: 1,0:03:25.90,0:03:30.03,Default,,0,0,0,karaoke,{\k25}Nuh {\k25}eh {\k25}ge{\k20}nie {\k25}nae{\k25}ga {\k25}deu{\k20}luh {\k25}jool{\k75}gae{\k20}~{\k90}~
+Comment: 1,0:03:30.99,0:03:32.50,Default,,0,0,0,karaoke,{\k25}(I’m {\k25}ge{\k10}nie {\k25}for {\k20}you {\k35}boy)
+Comment: 1,0:03:32.45,0:03:34.87,Default,,0,0,0,karaoke,{\k25}So{\k25}wo{\k45}neul {\k30}mal{\k20}hae{\k85}bwa
+Comment: 1,0:03:34.92,0:03:36.38,Default,,0,0,0,karaoke,{\k20}(I’m {\k20}ge{\k15}nie {\k25}for {\k20}your {\k35}wish)
+Comment: 1,0:03:36.33,0:03:38.80,Default,,0,0,0,karaoke,{\k35}So{\k25}wo{\k40}neul {\k30}mal{\k25}hae{\k80}bwa
+Comment: 1,0:03:38.80,0:03:40.36,Default,,0,0,0,karaoke,{\k25}(I’m {\k20}ge{\k15}nie {\k25}for {\k20}your {\k40}dream)
+Comment: 1,0:03:40.32,0:03:42.68,Default,,0,0,0,karaoke,{\k25}Nae{\k25}gae{\k45}man {\k25}mal{\k25}hae{\k80}bwa
+Comment: 1,0:03:42.74,0:03:44.20,Default,,0,0,0,karaoke,{\k20}(I’m {\k20}ge{\k15}nie {\k25}for {\k15}your {\k40}world)
+Comment: 1,0:03:44.15,0:03:46.57,Default,,0,0,0,karaoke,{\k30}So{\k25}wo{\k45}neul {\k25}mal{\k20}hae{\k85}bwa
+Comment: 1,0:03:46.62,0:03:48.08,Default,,0,0,0,karaoke,{\k20}(I’m {\k30}ge{\k10}nie {\k20}for {\k20}you {\k35}boy)
+Comment: 1,0:03:48.03,0:03:50.50,Default,,0,0,0,karaoke,{\k25}So{\k30}wo{\k45}neul {\k30}mal{\k25}hae{\k80}bwa
+Comment: 1,0:03:50.50,0:03:52.52,Default,,0,0,0,karaoke,{\k25}(I’m {\k20}ge{\k15}nie {\k20}for {\k30}your {\k80}wish)
+Dialogue: 1,0:00:37.00,0:00:40.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}So{\k25}wo{\k25}neul {\k25}mal{\k20}hae{\k110}bwa
+Dialogue: 1,0:00:39.47,0:00:44.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ni {\k20}mam{\k20}so{\k10}kae {\k20}it{\k25}neun {\k25}ja{\k25}geun {\k25}ggoo{\k20}meul {\k35}mal{\k20}hae{\k105}bwa
+Dialogue: 1,0:00:43.35,0:00:48.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ni {\k25}meo{\k20}lieh {\k30}it{\k25}neun {\k20}i{\k25}sang{\k30}hyun{\k25}geul {\k25}geul{\k20}yuh{\k45}bwa{\k35}~{\k55}~
+Dialogue: 1,0:00:47.48,0:00:49.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Geu{\k20}li{\k25}go {\k20}na{\k10}leul {\k30}bwa
+Dialogue: 1,0:00:48.74,0:00:54.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Nan {\k20}nuh {\k20}eh {\k30}ge{\k25}nie {\k55}ya {\k20}ggoo{\k30}mi{\k40}ya {\k25}ge{\k25}nie {\k161}ya
+Dialogue: 1,0:00:53.68,0:00:56.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Deu{\k15}lim{\k20}ka{\k25}leul {\k20}ta{\k25}go {\k25}dal{\k15}lyuh{\k25}bwa
+Dialogue: 1,0:00:55.55,0:00:58.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Nun {\k25}nae {\k25}yup{\k25}ja{\k20}li{\k25}ae {\k10}an{\k30}ja
+Dialogue: 1,0:00:57.52,0:01:02.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Geu{\k15}juh{\k20}~ {\k25}i{\k20}ggeul{\k20}lim {\k30}so{\k20}keh {\k50}mo{\k50}doo {\k45}dun{\k65}jyuh
+Dialogue: 1,0:01:01.40,0:01:04.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ga{\k15}seum {\k20}buk{\k30}cha {\k20}teo{\k25}jyeo {\k25}buh{\k15}lyuh{\k25}do
+Dialogue: 1,0:01:03.36,0:01:06.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Ba{\k10}lam {\k30}gyu{\k20}lae {\k25}na{\k25}llyeo {\k25}buh{\k15}lyuh{\k30}do
+Dialogue: 1,0:01:05.33,0:01:09.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ji{\k15}geum {\k15}i{\k25}soon {\k20}gan {\k20}se{\k35}sang{\k20}eun {\k35}nuh {\k20}eh {\k60}gut
+Dialogue: 1,0:01:08.26,0:01:13.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Geu{\k25}lae{\k25}yo {\k45}nan {\k45}nul {\k55}sa{\k25}rang{\k45}hae {\k25}un{\k25}jae{\k20}na {\k50}mi{\k35}duh
+Dialogue: 1,0:01:12.84,0:01:17.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Ggoom{\k50}do {\k50}yul{\k25}jung{\k45}do {\k25}da {\k25}joo{\k20}go {\k50}shi{\k20}ppuh
+Dialogue: 1,0:01:16.52,0:01:22.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Nan {\k45}geu{\k45}dae {\k55}so{\k25}wo{\k45}neul {\k15}il{\k15}yuh{\k25}joo{\k15}go {\k50}shi{\k100}peun
+Dialogue: 1,0:01:21.36,0:01:23.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Hen{\k30}goo{\k20}nae {\k20}yeo{\k25}shin{\k20}~
+Dialogue: 1,0:01:22.83,0:01:26.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So{\k30}wo{\k40}neul {\k35}mal{\k20}hae{\k80}bwa
+Dialogue: 1,0:01:25.30,0:01:27.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}(I’m {\k25}ge{\k15}nie {\k25}for {\k15}you {\k35}boy)
+Dialogue: 1,0:01:26.71,0:01:30.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}So{\k25}wo{\k45}neul {\k25}mal{\k25}hae{\k85}bwa
+Dialogue: 1,0:01:29.23,0:01:31.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}(I’m {\k20}ge{\k15}nie {\k25}for {\k10}your {\k45}wish)
+Dialogue: 1,0:01:30.64,0:01:33.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So{\k30}wo{\k45}neul {\k25}mal{\k20}hae{\k85}bwa
+Dialogue: 1,0:01:33.11,0:01:35.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}(I’m {\k25}ge{\k15}nie {\k25}for {\k15}your {\k35}dream)
+Dialogue: 1,0:01:34.52,0:01:37.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Nae{\k25}gae{\k45}man {\k30}mal{\k15}hae{\k90}bwa
+Dialogue: 1,0:01:37.00,0:01:40.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}(I’m {\k25}ge{\k15}nie {\k20}for {\k15}your {\k115}world)
+Dialogue: 1,0:01:39.36,0:01:42.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}So{\k30}wo{\k20}neul {\k30}mal{\k15}hae{\k136}bwa
+Dialogue: 1,0:01:42.09,0:01:46.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ji{\k15}loo{\k25}han {\k20}nal{\k15}deu{\k30}li {\k25}nun {\k30}ji{\k20}gyub{\k25}ji {\k20}an{\k136}nim
+Dialogue: 1,0:01:46.02,0:01:50.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Pyung{\k15}bum{\k10}han {\k30}seng{\k15}hwa{\k35}lae {\k25}nun {\k20}moo{\k25}dhyuh {\k25}bu{\k25}lyut{\k30}ni{\k60}~{\k50}~
+Dialogue: 1,0:01:50.00,0:01:52.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I{\k10}jae {\k15}geu{\k15}man {\k20}ggae{\k15}uh{\k20}na
+Dialogue: 1,0:01:51.11,0:01:54.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Nun {\k25}na {\k15}eh {\k30}su{\k15}per{\k50}star {\k25}shi{\k25}ning {\k40}star
+Dialogue: 1,0:01:53.78,0:01:56.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Su{\k20}per{\k161}star
+Dialogue: 1,0:01:56.00,0:01:58.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Shim{\k15}jang{\k30}so{\k20}ri {\k15}ga{\k30}teun {\k25}ddul{\k10}li{\k35}mae
+Dialogue: 1,0:01:58.07,0:02:00.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Har{\k10}ley {\k20}ae {\k25}ni {\k25}mo{\k30}meul {\k20}mat{\k10}gyeo{\k30}bwa
+Dialogue: 1,0:01:59.94,0:02:04.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ji{\k15}hae {\k10}i{\k25}se{\k35}san{\k25}geun {\k25}o{\k20}jik {\k50}nuh {\k50}ae {\k45}moo{\k60}dae
+Dialogue: 1,0:02:03.82,0:02:06.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Hwan{\k10}ho{\k30}so{\k20}ri {\k25}ga{\k25}teun {\k25}pa{\k10}do{\k30}ga
+Dialogue: 1,0:02:05.89,0:02:08.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Nae {\k10}ga{\k25}seu{\k25}men {\k25}nuh {\k20}ae {\k25}cheh {\k10}o{\k30}ni
+Dialogue: 1,0:02:07.80,0:02:10.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Na{\k10}neun {\k25}nuh {\k20}ae {\k25}gil {\k30}young{\k20}won{\k20}han
+Dialogue: 1,0:02:09.47,0:02:11.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Big{\k25}gest {\k65}fan
+Dialogue: 1,0:02:10.73,0:02:16.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Geu{\k25}lae{\k20}yo {\k45}nan {\k45}nul {\k50}sa{\k35}rang{\k45}hae {\k20}un{\k30}jae{\k20}na {\k50}mi{\k45}duh
+Dialogue: 1,0:02:15.31,0:02:19.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ggoom{\k45}do {\k50}yul{\k30}jung{\k45}do {\k30}da {\k20}joo{\k15}go {\k50}shi{\k30}ppuh
+Dialogue: 1,0:02:19.00,0:02:24.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Nan {\k45}geu{\k45}dae {\k55}so{\k30}wo{\k45}neul {\k15}il{\k15}yuh{\k20}joo{\k15}go {\k50}shi{\k105}peun
+Dialogue: 1,0:02:23.78,0:02:26.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Hen{\k25}goo{\k25}nae {\k20}yeo{\k25}shin{\k20}~
+Dialogue: 1,0:02:25.30,0:02:28.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So{\k25}wo{\k45}neul {\k30}mal{\k15}hae{\k85}bwa
+Dialogue: 1,0:02:27.72,0:02:30.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}(I’m {\k20}ge{\k20}nie {\k30}for {\k15}you {\k35}boy)
+Dialogue: 1,0:02:29.18,0:02:32.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So{\k25}wo{\k45}neul {\k30}mal{\k20}hae{\k85}bwa
+Dialogue: 1,0:02:31.65,0:02:34.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}(I’m {\k20}ge{\k15}nie {\k25}for {\k20}your {\k40}wish)
+Dialogue: 1,0:02:33.11,0:02:36.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}So{\k30}wo{\k45}neul {\k30}mal{\k20}hae{\k85}bwa
+Dialogue: 1,0:02:35.63,0:02:38.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}(I’m {\k30}ge{\k15}nie {\k15}for {\k15}your {\k45}dream)
+Dialogue: 1,0:02:37.10,0:02:40.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Nae{\k25}gae{\k50}man {\k25}mal{\k20}hae{\k85}bwa
+Dialogue: 1,0:02:39.47,0:02:41.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}(I’m {\k15}ge{\k15}nie {\k25}for {\k15}your {\k40}world)
+Dialogue: 1,0:02:40.88,0:02:45.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So{\k30}wo{\k45}neul {\k25}mal{\k20}hae{\k247}bwa
+Dialogue: 1,0:02:54.94,0:02:58.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}D{\k80}J! {\k15}put {\k10}it {\k35}back {\k65}on
+Dialogue: 1,0:02:57.42,0:03:03.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Geu{\k30}lae{\k20}yo {\k45}nan {\k40}nul {\k50}sa{\k35}rang{\k45}hae {\k25}un{\k30}jae{\k20}na {\k45}mi{\k45}duh
+Dialogue: 1,0:03:02.10,0:03:06.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Ggoom{\k50}do {\k45}yul{\k30}jung{\k50}do {\k20}da {\k25}joo{\k15}go {\k50}shi{\k35}ppuh
+Dialogue: 1,0:03:05.84,0:03:11.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Nan {\k45}geu{\k40}dae {\k60}so{\k30}wo{\k40}neul {\k15}il{\k15}yuh{\k25}joo{\k15}go {\k50}shi{\k105}peun
+Dialogue: 1,0:03:10.63,0:03:13.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Hen{\k30}goo{\k20}nae {\k25}yeo{\k40}shin{\k10}~{\k70}~
+Dialogue: 1,0:03:13.25,0:03:18.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Nuh {\k20}eh {\k30}fan{\k20}ta{\k25}sy {\k15}leul {\k30}soom{\k30}gim {\k20}ub{\k25}shi {\k25}mal{\k20}hae{\k35}bwa{\k50}~
+Dialogue: 1,0:03:17.13,0:03:21.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Na{\k20}neun {\k30}ge{\k20}nie {\k30}gi{\k20}leul {\k25}bo{\k25}yeo{\k25}jool{\k70}gae{\k20}~{\k65}~
+Dialogue: 1,0:03:21.06,0:03:25.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ni{\k25}ga {\k25}ga{\k20}jin {\k25}so{\k25}won {\k25}soom{\k25}gi{\k20}mub{\k25}shi {\k25}mal{\k25}hae{\k25}bwa{\k65}~
+Dialogue: 1,0:03:25.00,0:03:30.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Nuh {\k25}eh {\k25}ge{\k20}nie {\k25}nae{\k25}ga {\k25}deu{\k20}luh {\k25}jool{\k75}gae{\k20}~{\k90}~
+Dialogue: 1,0:03:30.09,0:03:32.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}(I’m {\k25}ge{\k10}nie {\k25}for {\k20}you {\k35}boy)
+Dialogue: 1,0:03:31.55,0:03:34.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So{\k25}wo{\k45}neul {\k30}mal{\k20}hae{\k85}bwa
+Dialogue: 1,0:03:34.02,0:03:36.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}(I’m {\k20}ge{\k15}nie {\k25}for {\k20}your {\k35}wish)
+Dialogue: 1,0:03:35.43,0:03:38.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}So{\k25}wo{\k40}neul {\k30}mal{\k25}hae{\k80}bwa
+Dialogue: 1,0:03:37.90,0:03:40.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}(I’m {\k20}ge{\k15}nie {\k25}for {\k20}your {\k40}dream)
+Dialogue: 1,0:03:39.42,0:03:42.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Nae{\k25}gae{\k45}man {\k25}mal{\k25}hae{\k80}bwa
+Dialogue: 1,0:03:41.84,0:03:44.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}(I’m {\k20}ge{\k15}nie {\k25}for {\k15}your {\k40}world)
+Dialogue: 1,0:03:43.25,0:03:46.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}So{\k25}wo{\k45}neul {\k25}mal{\k20}hae{\k85}bwa
+Dialogue: 1,0:03:45.72,0:03:48.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}(I’m {\k30}ge{\k10}nie {\k20}for {\k20}you {\k35}boy)
+Dialogue: 1,0:03:47.13,0:03:50.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So{\k30}wo{\k45}neul {\k30}mal{\k25}hae{\k80}bwa
+Dialogue: 1,0:03:49.60,0:03:52.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}(I’m {\k20}ge{\k15}nie {\k20}for {\k30}your {\k80}wish)

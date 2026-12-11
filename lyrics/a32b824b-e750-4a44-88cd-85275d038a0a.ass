@@ -1,0 +1,88 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Last Night On Earth
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:24.49,0:00:27.05,Default,,0,0,0,karaoke,{\k56}I {\k45}text {\k22}a {\k53}post{\k26}card{\k41}~
+Comment: 1,0:00:27.03,0:00:28.76,Default,,0,0,0,karaoke,{\k49}Sent {\k26}to {\k18}you{\k68}~
+Comment: 1,0:00:28.78,0:00:32.18,Default,,0,0,0,karaoke,{\k22}Did {\k26}it {\k45}go {\k53}through?{\k11}~{\k15}~{\k155}~
+Comment: 1,0:00:32.91,0:00:37.69,Default,,0,0,0,karaoke,{\k56}Sen{\k53}ding {\k30}all {\k26}my{\k18}~ {\k45}love {\k49}to {\k186}you
+Comment: 1,0:00:40.51,0:00:44.79,Default,,0,0,0,karaoke,{\k18}You{\k34}~ {\k49}are {\k18}the {\k53}moon{\k26}light{\k22}~ {\k49}of {\k49}my {\k26}life{\k68}~
+Comment: 1,0:00:45.03,0:00:48.09,Default,,0,0,0,karaoke,{\k18}E{\k30}~{\k22}very {\k18}night{\k30}~{\k11}~{\k11}~{\k151}~
+Comment: 1,0:00:48.98,0:00:53.86,Default,,0,0,0,karaoke,{\k53}Gi{\k53}ving {\k26}all {\k22}my{\k22}~ {\k53}love {\k15}to{\k30}~ {\k201}you
+Comment: 1,0:00:56.50,0:00:59.33,Default,,0,0,0,karaoke,{\k49}My {\k30}bea{\k49}ting {\k22}heart{\k49}~ {\k26}be{\k45}longs
+Comment: 1,0:00:59.31,0:01:01.80,Default,,0,0,0,karaoke,{\k22}To{\k26}~ {\k22}you{\k167}~
+Comment: 1,0:01:04.51,0:01:09.96,Default,,0,0,0,karaoke,{\k49}I {\k49}walked {\k26}for {\k22}miles{\k53}~ {\k18}’til {\k49}I {\k53}found {\k212}you
+Comment: 1,0:01:12.48,0:01:15.92,Default,,0,0,0,karaoke,{\k53}I’m {\k49}here {\k49}to {\k30}hon{\k22}or{\k26}~ {\k102}you
+Comment: 1,0:01:15.98,0:01:16.53,Default,,0,0,0,karaoke,{\k45}If
+Comment: 1,0:01:16.51,0:01:21.24,Default,,0,0,0,karaoke,{\k49}I {\k30}lose{\k45}~ {\k30}e{\k45}~{\k26}very{\k45}thing {\k26}in {\k22}the {\k45}fire{\k15}~{\k15}~{\k64}~
+Comment: 1,0:01:21.22,0:01:23.59,Default,,0,0,0,karaoke,{\k22}I’m {\k26}sen{\k26}ding {\k34}all {\k45}my {\k26}love{\k45}~
+Comment: 1,0:01:23.61,0:01:26.82,Default,,0,0,0,karaoke,{\k22}To {\k288}you
+Comment: 1,0:01:40.51,0:01:44.82,Default,,0,0,0,karaoke,{\k49}With {\k53}e{\k22}very {\k49}breath {\k22}that{\k26}~ {\k30}I{\k22}~ {\k41}am {\k30}worth{\k72}~
+Comment: 1,0:01:44.99,0:01:48.16,Default,,0,0,0,karaoke,{\k34}Here {\k41}on {\k49}Earth{\k11}~{\k15}~{\k155}~
+Comment: 1,0:01:48.52,0:01:53.90,Default,,0,0,0,karaoke,{\k49}I’m {\k49}sen{\k49}ding {\k34}all {\k18}my{\k22}~ {\k53}love {\k49}to {\k201}you
+Comment: 1,0:01:56.49,0:02:00.81,Default,,0,0,0,karaoke,{\k18}So{\k37}~ {\k41}if {\k30}you {\k53}dare {\k18}to{\k49}~ {\k49}se{\k30}cond {\k18}guess{\k72}~
+Comment: 1,0:02:00.97,0:02:04.04,Default,,0,0,0,karaoke,{\k22}You {\k49}can {\k15}rest{\k41}~{\k15}~{\k11}~{\k140}~
+Comment: 1,0:02:04.54,0:02:07.30,Default,,0,0,0,karaoke,{\k37}As{\k56}sured {\k45}that {\k34}all {\k18}my{\k26}~ {\k45}love’s
+Comment: 1,0:02:07.32,0:02:09.92,Default,,0,0,0,karaoke,{\k18}For{\k34}~ {\k197}you
+Comment: 1,0:02:12.48,0:02:17.86,Default,,0,0,0,karaoke,{\k49}My {\k30}bea{\k45}ting {\k30}heart{\k45}~ {\k26}be{\k49}longs {\k26}to{\k26}~ {\k22}you{\k174}~
+Comment: 1,0:02:20.45,0:02:25.87,Default,,0,0,0,karaoke,{\k49}I {\k56}walked {\k26}for {\k22}miles{\k56}~ {\k18}’til {\k49}I {\k53}found {\k197}you
+Comment: 1,0:02:28.47,0:02:31.98,Default,,0,0,0,karaoke,{\k53}I’m {\k53}here {\k45}to {\k30}ho{\k18}nor{\k30}~ {\k110}you
+Comment: 1,0:02:32.04,0:02:37.22,Default,,0,0,0,karaoke,{\k49}If {\k49}I {\k26}lose{\k49}~ {\k22}e{\k49}~{\k26}very{\k49}thing {\k18}in {\k30}the {\k41}fire{\k15}~{\k11}~{\k68}~
+Comment: 1,0:02:37.20,0:02:39.62,Default,,0,0,0,karaoke,{\k26}I’m {\k22}sen{\k30}ding {\k34}all {\k45}my {\k30}love{\k41}~
+Comment: 1,0:02:39.59,0:02:41.14,Default,,0,0,0,karaoke,{\k22}To {\k121}you
+Comment: 1,0:02:41.11,0:02:56.10,Default,,0,0,0,karaoke,{\k672}Oh{\k436}~{\k379}~
+Comment: 1,0:02:56.07,0:03:10.45,Default,,0,0,0,karaoke,{\k793}Oh{\k197}~{\k201}~{\k235}~
+Comment: 1,0:03:12.48,0:03:15.35,Default,,0,0,0,karaoke,{\k49}My {\k30}bea{\k41}ting {\k34}heart{\k45}~ {\k26}be{\k49}longs
+Comment: 1,0:03:15.32,0:03:17.97,Default,,0,0,0,karaoke,{\k22}To{\k26}~ {\k18}you{\k186}~
+Comment: 1,0:03:20.49,0:03:25.90,Default,,0,0,0,karaoke,{\k49}I {\k49}walked {\k26}for {\k26}miles{\k53}~ {\k22}’til {\k49}I {\k45}found {\k208}you
+Comment: 1,0:03:28.50,0:03:31.94,Default,,0,0,0,karaoke,{\k49}I’m {\k49}here {\k49}to {\k30}ho{\k22}nor{\k26}~ {\k106}you
+Comment: 1,0:03:31.99,0:03:37.41,Default,,0,0,0,karaoke,{\k53}If {\k45}I {\k26}lose{\k49}~ {\k26}e{\k49}~{\k26}very{\k45}thing {\k22}in {\k30}the {\k41}fire{\k11}~{\k15}~{\k87}~
+Comment: 1,0:03:37.46,0:03:41.02,Default,,0,0,0,karaoke,{\k18}Did {\k30}I {\k34}e{\k45}ver {\k30}make{\k41}~ {\k30}it {\k113}through?
+Dialogue: 1,0:00:23.59,0:00:27.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}I {\k45}text {\k22}a {\k53}post{\k26}card{\k41}~
+Dialogue: 1,0:00:26.13,0:00:28.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Sent {\k26}to {\k18}you{\k68}~
+Dialogue: 1,0:00:27.88,0:00:32.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Did {\k26}it {\k45}go {\k53}through?{\k11}~{\k15}~{\k155}~
+Dialogue: 1,0:00:32.01,0:00:37.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Sen{\k53}ding {\k30}all {\k26}my{\k18}~ {\k45}love {\k49}to {\k186}you
+Dialogue: 1,0:00:39.61,0:00:44.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You{\k34}~ {\k49}are {\k18}the {\k53}moon{\k26}light{\k22}~ {\k49}of {\k49}my {\k26}life{\k68}~
+Dialogue: 1,0:00:44.13,0:00:48.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}E{\k30}~{\k22}very {\k18}night{\k30}~{\k11}~{\k11}~{\k151}~
+Dialogue: 1,0:00:48.08,0:00:53.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Gi{\k53}ving {\k26}all {\k22}my{\k22}~ {\k53}love {\k15}to{\k30}~ {\k201}you
+Dialogue: 1,0:00:55.60,0:00:59.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}My {\k30}bea{\k49}ting {\k22}heart{\k49}~ {\k26}be{\k45}longs
+Dialogue: 1,0:00:58.41,0:01:01.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To{\k26}~ {\k22}you{\k167}~
+Dialogue: 1,0:01:03.61,0:01:09.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}I {\k49}walked {\k26}for {\k22}miles{\k53}~ {\k18}’til {\k49}I {\k53}found {\k212}you
+Dialogue: 1,0:01:11.58,0:01:15.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I’m {\k49}here {\k49}to {\k30}hon{\k22}or{\k26}~ {\k102}you
+Dialogue: 1,0:01:15.08,0:01:16.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}If
+Dialogue: 1,0:01:15.61,0:01:21.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}I {\k30}lose{\k45}~ {\k30}e{\k45}~{\k26}very{\k45}thing {\k26}in {\k22}the {\k45}fire{\k15}~{\k15}~{\k64}~
+Dialogue: 1,0:01:20.32,0:01:23.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k26}sen{\k26}ding {\k34}all {\k45}my {\k26}love{\k45}~
+Dialogue: 1,0:01:22.71,0:01:26.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k288}you
+Dialogue: 1,0:01:39.61,0:01:44.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}With {\k53}e{\k22}very {\k49}breath {\k22}that{\k26}~ {\k30}I{\k22}~ {\k41}am {\k30}worth{\k72}~
+Dialogue: 1,0:01:44.09,0:01:48.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Here {\k41}on {\k49}Earth{\k11}~{\k15}~{\k155}~
+Dialogue: 1,0:01:47.62,0:01:53.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}I’m {\k49}sen{\k49}ding {\k34}all {\k18}my{\k22}~ {\k53}love {\k49}to {\k201}you
+Dialogue: 1,0:01:55.59,0:02:00.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}So{\k37}~ {\k41}if {\k30}you {\k53}dare {\k18}to{\k49}~ {\k49}se{\k30}cond {\k18}guess{\k72}~
+Dialogue: 1,0:02:00.07,0:02:04.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k49}can {\k15}rest{\k41}~{\k15}~{\k11}~{\k140}~
+Dialogue: 1,0:02:03.64,0:02:07.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}As{\k56}sured {\k45}that {\k34}all {\k18}my{\k26}~ {\k45}love’s
+Dialogue: 1,0:02:06.42,0:02:09.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}For{\k34}~ {\k197}you
+Dialogue: 1,0:02:11.58,0:02:17.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}My {\k30}bea{\k45}ting {\k30}heart{\k45}~ {\k26}be{\k49}longs {\k26}to{\k26}~ {\k22}you{\k174}~
+Dialogue: 1,0:02:19.55,0:02:25.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}I {\k56}walked {\k26}for {\k22}miles{\k56}~ {\k18}’til {\k49}I {\k53}found {\k197}you
+Dialogue: 1,0:02:27.57,0:02:31.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}I’m {\k53}here {\k45}to {\k30}ho{\k18}nor{\k30}~ {\k110}you
+Dialogue: 1,0:02:31.14,0:02:37.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}If {\k49}I {\k26}lose{\k49}~ {\k22}e{\k49}~{\k26}very{\k49}thing {\k18}in {\k30}the {\k41}fire{\k15}~{\k11}~{\k68}~
+Dialogue: 1,0:02:36.30,0:02:39.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’m {\k22}sen{\k30}ding {\k34}all {\k45}my {\k30}love{\k41}~
+Dialogue: 1,0:02:38.69,0:02:41.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k121}you
+Dialogue: 1,0:02:40.21,0:02:56.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k672}Oh{\k436}~{\k379}~
+Dialogue: 1,0:02:55.17,0:03:10.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k793}Oh{\k197}~{\k201}~{\k235}~
+Dialogue: 1,0:03:11.58,0:03:15.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}My {\k30}bea{\k41}ting {\k34}heart{\k45}~ {\k26}be{\k49}longs
+Dialogue: 1,0:03:14.42,0:03:17.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To{\k26}~ {\k18}you{\k186}~
+Dialogue: 1,0:03:19.59,0:03:25.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}I {\k49}walked {\k26}for {\k26}miles{\k53}~ {\k22}’til {\k49}I {\k45}found {\k208}you
+Dialogue: 1,0:03:27.60,0:03:31.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}I’m {\k49}here {\k49}to {\k30}ho{\k22}nor{\k26}~ {\k106}you
+Dialogue: 1,0:03:31.09,0:03:37.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}If {\k45}I {\k26}lose{\k49}~ {\k26}e{\k49}~{\k26}very{\k45}thing {\k22}in {\k30}the {\k41}fire{\k11}~{\k15}~{\k87}~
+Dialogue: 1,0:03:36.56,0:03:41.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Did {\k30}I {\k34}e{\k45}ver {\k30}make{\k41}~ {\k30}it {\k113}through?

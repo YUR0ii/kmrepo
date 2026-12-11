@@ -1,0 +1,118 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Shining Star
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.15,0:00:15.30,Default,,0,0,0,karaoke,{\k15}Yeah{\k90}~
+Comment: 1,0:00:15.92,0:00:17.64,Default,,0,0,0,karaoke,{\k162}Hey
+Comment: 1,0:00:18.86,0:00:19.45,Default,,0,0,0,karaoke,{\k49}Huh
+Comment: 1,0:00:19.73,0:00:22.96,Default,,0,0,0,karaoke,{\k30}When {\k15}you {\k30}wish {\k30}up{\k22}on {\k30}a {\k33}star{\k120}~
+Comment: 1,0:00:24.40,0:00:27.75,Default,,0,0,0,karaoke,{\k11}Your {\k26}dreams {\k18}will {\k30}take {\k30}you {\k26}ver{\k30}y {\k15}far{\k22}~{\k26}~, {\k26}yeah{\k11}~{\k49}~
+Comment: 1,0:00:29.19,0:00:32.39,Default,,0,0,0,karaoke,{\k11}But {\k15}when {\k30}you {\k30}wish {\k30}up{\k18}on {\k26}a {\k30}dream{\k116}~
+Comment: 1,0:00:33.95,0:00:37.18,Default,,0,0,0,karaoke,{\k30}Life {\k30}ain’t {\k30}al{\k30}ways {\k26}what {\k30}it {\k30}seems, {\k26}oh, {\k22}yeah{\k7}~{\k49}~
+Comment: 1,0:00:38.66,0:00:41.44,Default,,0,0,0,karaoke,{\k30}What {\k30}you {\k30}see {\k11}on{\k18}~ {\k30}nights {\k22}so {\k33}clear{\k11}~{\k49}~
+Comment: 1,0:00:42.17,0:00:43.06,Default,,0,0,0,karaoke,{\k79}Hey
+Comment: 1,0:00:43.41,0:00:46.53,Default,,0,0,0,karaoke,{\k26}In {\k30}the {\k30}sky {\k26}so {\k30}ver{\k30}y {\k11}dear{\k15}~{\k15}~{\k15}~, {\k71}yeah
+Comment: 1,0:00:47.90,0:00:49.55,Default,,0,0,0,karaoke,{\k11}You’re {\k18}a {\k26}shin{\k22}ing {\k75}star
+Comment: 1,0:00:50.16,0:00:52.19,Default,,0,0,0,karaoke,{\k15}No {\k15}mat{\k11}ter {\k30}who {\k15}you {\k26}are{\k79}~
+Comment: 1,0:00:52.65,0:00:54.49,Default,,0,0,0,karaoke,{\k15}Shin{\k15}ing {\k30}bright {\k18}to {\k37}see{\k56}~
+Comment: 1,0:00:54.92,0:00:56.07,Default,,0,0,0,karaoke,{\k15}What {\k11}you {\k18}can {\k26}tru{\k15}ly {\k18}be
+Comment: 1,0:00:56.05,0:00:59.81,Default,,0,0,0,karaoke,{\k15}What {\k15}you {\k15}can {\k30}tru{\k15}ly {\k18}be{\k7}~{\k22}~{\k15}~{\k211}~
+Comment: 1,0:01:14.15,0:01:17.42,Default,,0,0,0,karaoke,{\k22}Shin{\k22}ing {\k30}star {\k26}come {\k26}in{\k30}to {\k15}view{\k18}~{\k124}~
+Comment: 1,0:01:18.71,0:01:21.12,Default,,0,0,0,karaoke,{\k26}Shine {\k30}its {\k30}watch{\k30}ful {\k30}light {\k26}on {\k56}you
+Comment: 1,0:01:22.49,0:01:23.30,Default,,0,0,0,karaoke,{\k18}Yeah{\k11}~{\k41}~
+Comment: 1,0:01:23.32,0:01:26.74,Default,,0,0,0,karaoke,{\k30}Give {\k30}you {\k33}strength {\k26}to {\k26}car{\k18}ry {\k15}on{\k11}~{\k11}~{\k30}~{\k30}~, {\k18}yeah{\k49}~
+Comment: 1,0:01:27.35,0:01:29.94,Default,,0,0,0,karaoke,{\k30}Yeah{\k37}~, {\k33}make {\k26}your {\k30}bod{\k30}y {\k30}big {\k30}and
+Comment: 1,0:01:29.92,0:01:31.64,Default,,0,0,0,karaoke,{\k30}Strong{\k26}~{\k15}~{\k22}~, {\k67}yeah
+Comment: 1,0:01:32.86,0:01:35.64,Default,,0,0,0,karaoke,{\k30}Born {\k26}a {\k33}man-{\k26}child {\k26}of {\k26}the {\k15}sun{\k26}~{\k56}~
+Comment: 1,0:01:35.69,0:01:36.54,Default,,0,0,0,karaoke,{\k22}Yeah{\k52}~
+Comment: 1,0:01:36.86,0:01:40.12,Default,,0,0,0,karaoke,{\k75}Yeah, {\k30}saw {\k26}my {\k30}work {\k26}had {\k30}just {\k18}be{\k15}gun{\k64}~
+Comment: 1,0:01:41.53,0:01:42.31,Default,,0,0,0,karaoke,{\k67}Yeah
+Comment: 1,0:01:42.32,0:01:45.48,Default,,0,0,0,karaoke,{\k26}Found {\k30}I {\k22}had {\k26}to {\k18}stand {\k22}a{\k37}lone{\k15}~{\k11}~{\k15}~, {\k22}yeah{\k11}~{\k45}~
+Comment: 1,0:01:46.25,0:01:50.16,Default,,0,0,0,karaoke,{\k22}Ha{\k49}~, {\k30}bless {\k30}it {\k30}now {\k26}I {\k30}got {\k30}my {\k33}own, {\k26}oh, {\k11}yeah{\k60}~
+Comment: 1,0:01:50.21,0:01:51.10,Default,,0,0,0,karaoke,{\k22}Oh, {\k56}yeah
+Comment: 1,0:01:51.34,0:01:54.76,Default,,0,0,0,karaoke,{\k26}So {\k26}if {\k30}you {\k26}find {\k26}your{\k33}self{\k11}~{\k15}~{\k11}~{\k18}~ {\k26}in {\k7}need{\k18}~{\k52}~
+Comment: 1,0:01:55.68,0:01:57.89,Default,,0,0,0,karaoke,{\k26}Why {\k26}don’t {\k18}you {\k18}lis{\k22}ten {\k18}to{\k18}~ {\k22}these {\k18}words{\k18}~
+Comment: 1,0:01:57.86,0:01:59.51,Default,,0,0,0,karaoke,{\k15}Of {\k139}heed?
+Comment: 1,0:02:01.03,0:02:04.53,Default,,0,0,0,karaoke,{\k26}Be {\k22}a {\k33}giant {\k26}or {\k26}grain {\k30}of {\k52}sand{\k120}~
+Comment: 1,0:02:05.63,0:02:08.71,Default,,0,0,0,karaoke,{\k33}Words {\k26}of {\k30}wis{\k30}dom {\k30}yes {\k26}I {\k33}can{\k11}~{\k18}~{\k56}~
+Comment: 1,0:02:10.23,0:02:11.81,Default,,0,0,0,karaoke,{\k11}You’re {\k15}a {\k26}shin{\k22}ing {\k71}star
+Comment: 1,0:02:12.42,0:02:14.37,Default,,0,0,0,karaoke,{\k11}No {\k15}mat{\k15}ter {\k26}who {\k15}you {\k30}are{\k71}~
+Comment: 1,0:02:14.87,0:02:16.78,Default,,0,0,0,karaoke,{\k18}Shin{\k11}ing {\k30}bright {\k18}to {\k33}see{\k67}~
+Comment: 1,0:02:17.10,0:02:18.75,Default,,0,0,0,karaoke,{\k15}What {\k11}you {\k15}can {\k26}tru{\k15}ly {\k71}be
+Comment: 1,0:02:19.51,0:02:21.08,Default,,0,0,0,karaoke,{\k11}You’re {\k15}a {\k30}shin{\k18}ing {\k71}star
+Comment: 1,0:02:21.66,0:02:23.54,Default,,0,0,0,karaoke,{\k11}No {\k18}mat{\k11}ter {\k26}who {\k15}you {\k26}are{\k67}~
+Comment: 1,0:02:24.08,0:02:25.91,Default,,0,0,0,karaoke,{\k15}Shin{\k15}ing {\k30}bright {\k15}to {\k37}see{\k60}~
+Comment: 1,0:02:26.30,0:02:27.91,Default,,0,0,0,karaoke,{\k11}What {\k11}you {\k15}can {\k26}tru{\k18}ly {\k67}be
+Comment: 1,0:02:28.68,0:02:30.32,Default,,0,0,0,karaoke,{\k18}You’re {\k11}a {\k30}shin{\k18}ing {\k75}star
+Comment: 1,0:02:30.87,0:02:32.78,Default,,0,0,0,karaoke,{\k11}No {\k18}mat{\k11}ter {\k26}who {\k15}you {\k26}are{\k71}~
+Comment: 1,0:02:33.28,0:02:35.08,Default,,0,0,0,karaoke,{\k15}Shin{\k15}ing {\k30}bright {\k15}to {\k33}see{\k60}~
+Comment: 1,0:02:35.50,0:02:37.15,Default,,0,0,0,karaoke,{\k11}What {\k11}you {\k15}can {\k26}tru{\k18}ly {\k71}be
+Comment: 1,0:02:38.07,0:02:40.39,Default,,0,0,0,karaoke,{\k26}Shin{\k26}ing {\k30}star {\k26}for {\k30}you {\k26}to {\k22}see{\k33}~
+Comment: 1,0:02:40.37,0:02:42.77,Default,,0,0,0,karaoke,{\k26}What {\k26}your {\k30}life {\k30}can {\k26}tru{\k26}ly {\k64}be
+Comment: 1,0:02:42.78,0:02:45.11,Default,,0,0,0,karaoke,{\k18}Shin{\k22}ing {\k30}star {\k30}for {\k26}you {\k30}to {\k22}see{\k41}~
+Comment: 1,0:02:45.08,0:02:47.37,Default,,0,0,0,karaoke,{\k15}What {\k26}your {\k30}life {\k30}can {\k26}tru{\k30}ly {\k60}be
+Comment: 1,0:02:47.38,0:02:49.67,Default,,0,0,0,karaoke,{\k18}Shin{\k26}ing {\k30}star {\k26}for {\k30}you {\k26}to {\k22}see{\k37}~
+Comment: 1,0:02:49.65,0:02:51.60,Default,,0,0,0,karaoke,{\k18}What {\k30}your {\k22}life {\k30}can {\k26}tru{\k22}ly {\k33}be
+Dialogue: 1,0:00:13.25,0:00:15.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Yeah{\k90}~
+Dialogue: 1,0:00:15.02,0:00:17.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k162}Hey
+Dialogue: 1,0:00:17.96,0:00:19.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Huh
+Dialogue: 1,0:00:18.83,0:00:22.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}When {\k15}you {\k30}wish {\k30}up{\k22}on {\k30}a {\k33}star{\k120}~
+Dialogue: 1,0:00:23.50,0:00:27.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Your {\k26}dreams {\k18}will {\k30}take {\k30}you {\k26}ver{\k30}y {\k15}far{\k22}~{\k26}~, {\k26}yeah{\k11}~{\k49}~
+Dialogue: 1,0:00:28.29,0:00:32.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k15}when {\k30}you {\k30}wish {\k30}up{\k18}on {\k26}a {\k30}dream{\k116}~
+Dialogue: 1,0:00:33.05,0:00:37.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Life {\k30}ain’t {\k30}al{\k30}ways {\k26}what {\k30}it {\k30}seems, {\k26}oh, {\k22}yeah{\k7}~{\k49}~
+Dialogue: 1,0:00:37.76,0:00:41.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}What {\k30}you {\k30}see {\k11}on{\k18}~ {\k30}nights {\k22}so {\k33}clear{\k11}~{\k49}~
+Dialogue: 1,0:00:41.27,0:00:43.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Hey
+Dialogue: 1,0:00:42.51,0:00:46.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}In {\k30}the {\k30}sky {\k26}so {\k30}ver{\k30}y {\k11}dear{\k15}~{\k15}~{\k15}~, {\k71}yeah
+Dialogue: 1,0:00:47.00,0:00:49.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You’re {\k18}a {\k26}shin{\k22}ing {\k75}star
+Dialogue: 1,0:00:49.26,0:00:52.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}No {\k15}mat{\k11}ter {\k30}who {\k15}you {\k26}are{\k79}~
+Dialogue: 1,0:00:51.75,0:00:54.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Shin{\k15}ing {\k30}bright {\k18}to {\k37}see{\k56}~
+Dialogue: 1,0:00:54.02,0:00:56.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}What {\k11}you {\k18}can {\k26}tru{\k15}ly {\k18}be
+Dialogue: 1,0:00:55.15,0:00:59.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}What {\k15}you {\k15}can {\k30}tru{\k15}ly {\k18}be{\k7}~{\k22}~{\k15}~{\k211}~
+Dialogue: 1,0:01:13.25,0:01:17.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Shin{\k22}ing {\k30}star {\k26}come {\k26}in{\k30}to {\k15}view{\k18}~{\k124}~
+Dialogue: 1,0:01:17.81,0:01:21.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Shine {\k30}its {\k30}watch{\k30}ful {\k30}light {\k26}on {\k56}you
+Dialogue: 1,0:01:21.59,0:01:23.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Yeah{\k11}~{\k41}~
+Dialogue: 1,0:01:22.42,0:01:26.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Give {\k30}you {\k33}strength {\k26}to {\k26}car{\k18}ry {\k15}on{\k11}~{\k11}~{\k30}~{\k30}~, {\k18}yeah{\k49}~
+Dialogue: 1,0:01:26.45,0:01:29.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Yeah{\k37}~, {\k33}make {\k26}your {\k30}bod{\k30}y {\k30}big {\k30}and
+Dialogue: 1,0:01:29.02,0:01:31.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Strong{\k26}~{\k15}~{\k22}~, {\k67}yeah
+Dialogue: 1,0:01:31.96,0:01:35.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Born {\k26}a {\k33}man-{\k26}child {\k26}of {\k26}the {\k15}sun{\k26}~{\k56}~
+Dialogue: 1,0:01:34.79,0:01:36.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Yeah{\k52}~
+Dialogue: 1,0:01:35.96,0:01:40.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Yeah, {\k30}saw {\k26}my {\k30}work {\k26}had {\k30}just {\k18}be{\k15}gun{\k64}~
+Dialogue: 1,0:01:40.63,0:01:42.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Yeah
+Dialogue: 1,0:01:41.42,0:01:45.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Found {\k30}I {\k22}had {\k26}to {\k18}stand {\k22}a{\k37}lone{\k15}~{\k11}~{\k15}~, {\k22}yeah{\k11}~{\k45}~
+Dialogue: 1,0:01:45.35,0:01:50.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ha{\k49}~, {\k30}bless {\k30}it {\k30}now {\k26}I {\k30}got {\k30}my {\k33}own, {\k26}oh, {\k11}yeah{\k60}~
+Dialogue: 1,0:01:49.31,0:01:51.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh, {\k56}yeah
+Dialogue: 1,0:01:50.44,0:01:54.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}So {\k26}if {\k30}you {\k26}find {\k26}your{\k33}self{\k11}~{\k15}~{\k11}~{\k18}~ {\k26}in {\k7}need{\k18}~{\k52}~
+Dialogue: 1,0:01:54.78,0:01:57.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Why {\k26}don’t {\k18}you {\k18}lis{\k22}ten {\k18}to{\k18}~ {\k22}these {\k18}words{\k18}~
+Dialogue: 1,0:01:56.96,0:01:59.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Of {\k139}heed?
+Dialogue: 1,0:02:00.13,0:02:04.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Be {\k22}a {\k33}giant {\k26}or {\k26}grain {\k30}of {\k52}sand{\k120}~
+Dialogue: 1,0:02:04.73,0:02:08.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Words {\k26}of {\k30}wis{\k30}dom {\k30}yes {\k26}I {\k33}can{\k11}~{\k18}~{\k56}~
+Dialogue: 1,0:02:09.33,0:02:11.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You’re {\k15}a {\k26}shin{\k22}ing {\k71}star
+Dialogue: 1,0:02:11.52,0:02:14.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}No {\k15}mat{\k15}ter {\k26}who {\k15}you {\k30}are{\k71}~
+Dialogue: 1,0:02:13.97,0:02:16.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shin{\k11}ing {\k30}bright {\k18}to {\k33}see{\k67}~
+Dialogue: 1,0:02:16.20,0:02:18.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}What {\k11}you {\k15}can {\k26}tru{\k15}ly {\k71}be
+Dialogue: 1,0:02:18.61,0:02:21.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You’re {\k15}a {\k30}shin{\k18}ing {\k71}star
+Dialogue: 1,0:02:20.76,0:02:23.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}No {\k18}mat{\k11}ter {\k26}who {\k15}you {\k26}are{\k67}~
+Dialogue: 1,0:02:23.18,0:02:25.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Shin{\k15}ing {\k30}bright {\k15}to {\k37}see{\k60}~
+Dialogue: 1,0:02:25.40,0:02:27.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}What {\k11}you {\k15}can {\k26}tru{\k18}ly {\k67}be
+Dialogue: 1,0:02:27.78,0:02:30.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You’re {\k11}a {\k30}shin{\k18}ing {\k75}star
+Dialogue: 1,0:02:29.97,0:02:32.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}No {\k18}mat{\k11}ter {\k26}who {\k15}you {\k26}are{\k71}~
+Dialogue: 1,0:02:32.38,0:02:35.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Shin{\k15}ing {\k30}bright {\k15}to {\k33}see{\k60}~
+Dialogue: 1,0:02:34.60,0:02:37.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}What {\k11}you {\k15}can {\k26}tru{\k18}ly {\k71}be
+Dialogue: 1,0:02:37.17,0:02:40.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Shin{\k26}ing {\k30}star {\k26}for {\k30}you {\k26}to {\k22}see{\k33}~
+Dialogue: 1,0:02:39.47,0:02:42.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}What {\k26}your {\k30}life {\k30}can {\k26}tru{\k26}ly {\k64}be
+Dialogue: 1,0:02:41.88,0:02:45.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shin{\k22}ing {\k30}star {\k30}for {\k26}you {\k30}to {\k22}see{\k41}~
+Dialogue: 1,0:02:44.18,0:02:47.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}What {\k26}your {\k30}life {\k30}can {\k26}tru{\k30}ly {\k60}be
+Dialogue: 1,0:02:46.48,0:02:49.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shin{\k26}ing {\k30}star {\k26}for {\k30}you {\k26}to {\k22}see{\k37}~
+Dialogue: 1,0:02:48.75,0:02:51.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}What {\k30}your {\k22}life {\k30}can {\k26}tru{\k22}ly {\k33}be

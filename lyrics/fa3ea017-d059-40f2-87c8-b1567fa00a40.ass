@@ -1,0 +1,116 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Breakout
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:52.78,0:00:54.50,Default,,0,0,0,karaoke,{\k19}You {\k38}make {\k38}me {\k38}diz{\k28}zy
+Comment: 1,0:00:54.50,0:00:57.76,Default,,0,0,0,karaoke,{\k38}Run{\k38}ning {\k38}cir{\k38}cles {\k38}in {\k38}my {\k86}head
+Comment: 1,0:00:57.75,0:01:03.11,Default,,0,0,0,karaoke,{\k19}One {\k19}of {\k38}these {\k76}days {\k76}I’ll {\k76}chase {\k76}you {\k38}do{\k105}~wn
+Comment: 1,0:01:04.45,0:01:07.13,Default,,0,0,0,karaoke,{\k38}Well, {\k38}look {\k38}who’s {\k38}go{\k38}ing {\k38}crazy {\k28}now
+Comment: 1,0:01:07.13,0:01:09.91,Default,,0,0,0,karaoke,{\k38}We’re {\k38}face {\k38}to {\k38}face, {\k38}my {\k76}friend
+Comment: 1,0:01:10.00,0:01:13.07,Default,,0,0,0,karaoke,{\k19}Bet{\k19}ter {\k38}get {\k76}ou{\k76}~{\k66}~t
+Comment: 1,0:01:13.06,0:01:15.55,Default,,0,0,0,karaoke,{\k19}Bet{\k19}ter {\k38}get {\k162}out
+Comment: 1,0:01:15.55,0:01:19.05,Default,,0,0,0,karaoke,{\k19}You {\k19}know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k52}~t
+Comment: 1,0:01:19.09,0:01:22.92,Default,,0,0,0,karaoke,{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Comment: 1,0:01:23.01,0:01:25.99,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Comment: 1,0:01:26.08,0:01:27.99,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k47}that
+Comment: 1,0:01:27.99,0:01:31.34,Default,,0,0,0,karaoke,{\k19}Know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k28}~{\k28}~t
+Comment: 1,0:01:31.34,0:01:35.17,Default,,0,0,0,karaoke,{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Comment: 1,0:01:35.26,0:01:38.23,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Comment: 1,0:01:38.33,0:01:40.15,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}that
+Comment: 1,0:01:40.14,0:01:43.74,Default,,0,0,0,karaoke,{\k19}Know {\k19}you {\k19}make {\k19}me {\k38}break{\k234}out
+Comment: 1,0:01:53.06,0:01:55.41,Default,,0,0,0,karaoke,{\k19}You {\k19}can {\k38}see {\k38}this {\k38}on {\k38}my {\k33}face
+Comment: 1,0:01:55.36,0:01:58.33,Default,,0,0,0,karaoke,{\k38}It’s {\k38}all {\k38}for {\k38}you{\k19}~{\k114}~
+Comment: 1,0:01:59.38,0:02:01.49,Default,,0,0,0,karaoke,{\k19}The {\k38}more {\k38}and {\k38}more {\k38}I {\k28}take
+Comment: 1,0:02:01.48,0:02:04.45,Default,,0,0,0,karaoke,{\k38}I {\k38}break {\k38}right {\k38}throu{\k19}~{\k114}~gh
+Comment: 1,0:02:05.50,0:02:07.99,Default,,0,0,0,karaoke,{\k38}And {\k19}the{\k38}ra{\k38}py {\k38}still {\k38}scares {\k28}me
+Comment: 1,0:02:07.99,0:02:11.82,Default,,0,0,0,karaoke,{\k38}Put {\k38}me {\k38}on {\k38}my {\k38}back {\k38}a{\k143}gain
+Comment: 1,0:02:12.39,0:02:14.12,Default,,0,0,0,karaoke,{\k19}I {\k38}may {\k38}be {\k38}cra{\k28}zy
+Comment: 1,0:02:14.11,0:02:17.37,Default,,0,0,0,karaoke,{\k38}Lit{\k38}tle {\k38}frayed {\k38}a{\k38}round {\k38}the {\k86}ends
+Comment: 1,0:02:17.37,0:02:18.95,Default,,0,0,0,karaoke,{\k19}One {\k19}of {\k38}these {\k71}days
+Comment: 1,0:02:18.90,0:02:23.21,Default,,0,0,0,karaoke,{\k76}I’ll {\k76}phase {\k76}you {\k38}ou{\k153}~t
+Comment: 1,0:02:24.26,0:02:25.79,Default,,0,0,0,karaoke,{\k19}Burn {\k19}it {\k19}in {\k19}the {\k28}blast {\k38}off
+Comment: 1,0:02:25.79,0:02:27.32,Default,,0,0,0,karaoke,{\k19}Burn {\k19}it {\k19}in {\k19}the {\k28}blast {\k38}off
+Comment: 1,0:02:27.32,0:02:29.53,Default,,0,0,0,karaoke,{\k19}Wat{\k19}ching {\k19}me {\k38}crawl {\k19}a{\k95}way
+Comment: 1,0:02:29.62,0:02:32.68,Default,,0,0,0,karaoke,{\k19}Try {\k19}to {\k38}get {\k76}ou{\k76}~{\k66}~t
+Comment: 1,0:02:32.68,0:02:35.17,Default,,0,0,0,karaoke,{\k19}Try {\k19}to {\k38}get {\k162}out
+Comment: 1,0:02:35.17,0:02:38.71,Default,,0,0,0,karaoke,{\k19}You {\k19}know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k57}~t
+Comment: 1,0:02:38.71,0:02:42.54,Default,,0,0,0,karaoke,{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Comment: 1,0:02:42.63,0:02:45.60,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Comment: 1,0:02:45.69,0:02:47.42,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k28}that
+Comment: 1,0:02:47.42,0:02:50.96,Default,,0,0,0,karaoke,{\k19}You {\k19}know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k57}~t
+Comment: 1,0:02:50.96,0:02:54.79,Default,,0,0,0,karaoke,{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Comment: 1,0:02:54.88,0:02:57.85,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Comment: 1,0:02:57.94,0:03:00.91,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Comment: 1,0:03:01.00,0:03:05.94,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k38}wan{\k38}na {\k38}look {\k19}like {\k311}that
+Comment: 1,0:03:28.76,0:03:32.30,Default,,0,0,0,karaoke,{\k19}You {\k19}know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k57}~t
+Comment: 1,0:03:32.30,0:03:36.13,Default,,0,0,0,karaoke,{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Comment: 1,0:03:36.22,0:03:39.19,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Comment: 1,0:03:39.28,0:03:41.01,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k28}that
+Comment: 1,0:03:41.00,0:03:44.55,Default,,0,0,0,karaoke,{\k19}You {\k19}know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k57}~t
+Comment: 1,0:03:44.55,0:03:48.38,Default,,0,0,0,karaoke,{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Comment: 1,0:03:48.47,0:03:51.44,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Comment: 1,0:03:51.53,0:03:54.50,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Comment: 1,0:03:54.59,0:03:57.66,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k38}wan{\k38}na {\k38}look {\k19}like {\k124}that
+Comment: 1,0:03:57.66,0:04:00.63,Default,,0,0,0,karaoke,{\k19}I {\k19}don’t {\k38}wan{\k38}na {\k38}look {\k19}like {\k114}that
+Dialogue: 1,0:00:51.88,0:00:54.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k38}make {\k38}me {\k38}diz{\k28}zy
+Dialogue: 1,0:00:53.60,0:00:57.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Run{\k38}ning {\k38}cir{\k38}cles {\k38}in {\k38}my {\k86}head
+Dialogue: 1,0:00:56.85,0:01:03.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}One {\k19}of {\k38}these {\k76}days {\k76}I’ll {\k76}chase {\k76}you {\k38}do{\k105}~wn
+Dialogue: 1,0:01:03.55,0:01:07.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Well, {\k38}look {\k38}who’s {\k38}go{\k38}ing {\k38}crazy {\k28}now
+Dialogue: 1,0:01:06.23,0:01:09.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}We’re {\k38}face {\k38}to {\k38}face, {\k38}my {\k76}friend
+Dialogue: 1,0:01:09.10,0:01:13.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Bet{\k19}ter {\k38}get {\k76}ou{\k76}~{\k66}~t
+Dialogue: 1,0:01:12.16,0:01:15.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Bet{\k19}ter {\k38}get {\k162}out
+Dialogue: 1,0:01:14.65,0:01:19.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k19}know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k52}~t
+Dialogue: 1,0:01:18.19,0:01:22.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Dialogue: 1,0:01:22.11,0:01:25.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Dialogue: 1,0:01:25.18,0:01:27.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k47}that
+Dialogue: 1,0:01:27.09,0:01:31.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k28}~{\k28}~t
+Dialogue: 1,0:01:30.44,0:01:35.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Dialogue: 1,0:01:34.36,0:01:38.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Dialogue: 1,0:01:37.43,0:01:40.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}that
+Dialogue: 1,0:01:39.24,0:01:43.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Know {\k19}you {\k19}make {\k19}me {\k38}break{\k234}out
+Dialogue: 1,0:01:52.16,0:01:55.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k19}can {\k38}see {\k38}this {\k38}on {\k38}my {\k33}face
+Dialogue: 1,0:01:54.46,0:01:58.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k38}all {\k38}for {\k38}you{\k19}~{\k114}~
+Dialogue: 1,0:01:58.48,0:02:01.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}The {\k38}more {\k38}and {\k38}more {\k38}I {\k28}take
+Dialogue: 1,0:02:00.58,0:02:04.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k38}break {\k38}right {\k38}throu{\k19}~{\k114}~gh
+Dialogue: 1,0:02:04.60,0:02:07.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}And {\k19}the{\k38}ra{\k38}py {\k38}still {\k38}scares {\k28}me
+Dialogue: 1,0:02:07.09,0:02:11.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Put {\k38}me {\k38}on {\k38}my {\k38}back {\k38}a{\k143}gain
+Dialogue: 1,0:02:11.49,0:02:14.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k38}may {\k38}be {\k38}cra{\k28}zy
+Dialogue: 1,0:02:13.21,0:02:17.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Lit{\k38}tle {\k38}frayed {\k38}a{\k38}round {\k38}the {\k86}ends
+Dialogue: 1,0:02:16.47,0:02:18.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}One {\k19}of {\k38}these {\k71}days
+Dialogue: 1,0:02:18.00,0:02:23.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k76}I’ll {\k76}phase {\k76}you {\k38}ou{\k153}~t
+Dialogue: 1,0:02:23.36,0:02:25.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Burn {\k19}it {\k19}in {\k19}the {\k28}blast {\k38}off
+Dialogue: 1,0:02:24.89,0:02:27.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Burn {\k19}it {\k19}in {\k19}the {\k28}blast {\k38}off
+Dialogue: 1,0:02:26.42,0:02:29.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Wat{\k19}ching {\k19}me {\k38}crawl {\k19}a{\k95}way
+Dialogue: 1,0:02:28.72,0:02:32.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Try {\k19}to {\k38}get {\k76}ou{\k76}~{\k66}~t
+Dialogue: 1,0:02:31.78,0:02:35.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Try {\k19}to {\k38}get {\k162}out
+Dialogue: 1,0:02:34.27,0:02:38.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k19}know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k57}~t
+Dialogue: 1,0:02:37.81,0:02:42.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Dialogue: 1,0:02:41.73,0:02:45.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Dialogue: 1,0:02:44.79,0:02:47.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k28}that
+Dialogue: 1,0:02:46.52,0:02:50.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k19}know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k57}~t
+Dialogue: 1,0:02:50.06,0:02:54.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Dialogue: 1,0:02:53.98,0:02:57.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Dialogue: 1,0:02:57.04,0:03:00.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Dialogue: 1,0:03:00.10,0:03:05.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k38}wan{\k38}na {\k38}look {\k19}like {\k311}that
+Dialogue: 1,0:03:27.86,0:03:32.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k19}know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k57}~t
+Dialogue: 1,0:03:31.40,0:03:36.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Dialogue: 1,0:03:35.32,0:03:39.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Dialogue: 1,0:03:38.38,0:03:41.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k28}that
+Dialogue: 1,0:03:40.10,0:03:44.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k19}know {\k19}you {\k19}make {\k19}me {\k38}break{\k153}ou{\k57}~t
+Dialogue: 1,0:03:43.65,0:03:48.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Make {\k19}me {\k38}break{\k86}ou{\k66}~{\k19}~{\k19}~{\k95}~t
+Dialogue: 1,0:03:47.57,0:03:51.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Dialogue: 1,0:03:50.63,0:03:54.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k19}wan{\k19}na {\k19}look {\k38}like {\k38}tha{\k19}~{\k95}~t
+Dialogue: 1,0:03:53.69,0:03:57.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k38}wan{\k38}na {\k38}look {\k19}like {\k124}that
+Dialogue: 1,0:03:56.76,0:04:00.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k19}don’t {\k38}wan{\k38}na {\k38}look {\k19}like {\k114}that

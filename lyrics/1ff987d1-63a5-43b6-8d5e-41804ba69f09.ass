@@ -1,0 +1,136 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Walk
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:01:20.24,0:01:23.71,Default,,0,0,0,karaoke,{\k26}A {\k34}mil{\k34}lion {\k41}miles{\k30}~ {\k22}a{\k148}way
+Comment: 1,0:01:25.25,0:01:28.73,Default,,0,0,0,karaoke,{\k49}Your {\k45}sig{\k15}nal{\k26}~ {\k22}in{\k22}~ {\k45}the {\k18}dis{\k26}~{\k64}tance
+Comment: 1,0:01:29.12,0:01:33.17,Default,,0,0,0,karaoke,{\k30}To {\k41}whom{\k18}~ {\k34}it {\k34}may{\k30}~ {\k37}con{\k167}cern
+Comment: 1,0:01:34.78,0:01:38.82,Default,,0,0,0,karaoke,{\k26}I {\k37}think {\k26}I {\k18}lost{\k34}~ {\k49}my {\k34}way{\k18}~{\k148}~
+Comment: 1,0:01:39.79,0:01:43.30,Default,,0,0,0,karaoke,{\k22}Get{\k26}ting {\k30}good{\k22}~ {\k37}at {\k22}start{\k30}~{\k37}ing {\k22}o{\k22}~{\k64}ver
+Comment: 1,0:01:43.47,0:01:47.75,Default,,0,0,0,karaoke,{\k26}E{\k30}very {\k75}time {\k26}that {\k53}I {\k30}re{\k72}turn{\k102}~
+Comment: 1,0:01:49.54,0:01:53.02,Default,,0,0,0,karaoke,{\k22}Learn{\k18}ing {\k22}to {\k49}walk {\k22}a{\k22}~{\k75}gain{\k102}~
+Comment: 1,0:01:54.25,0:01:57.84,Default,,0,0,0,karaoke,{\k26}I {\k18}be{\k22}lieve{\k22}~ {\k45}I’ve {\k22}wait{\k22}~{\k45}ed {\k22}long {\k22}e{\k75}nough
+Comment: 1,0:01:57.90,0:02:01.45,Default,,0,0,0,karaoke,{\k22}Where {\k26}do {\k79}I {\k30}be{\k64}gin{\k121}~?
+Comment: 1,0:02:03.97,0:02:05.21,Default,,0,0,0,karaoke,{\k26}Learn{\k15}ing {\k26}to {\k45}talk
+Comment: 1,0:02:05.19,0:02:07.41,Default,,0,0,0,karaoke,{\k18}A{\k22}~{\k60}gain{\k110}~
+Comment: 1,0:02:08.72,0:02:12.27,Default,,0,0,0,karaoke,{\k22}Can’t {\k30}you {\k22}see{\k18}~ {\k37}I’ve {\k22}wait{\k22}~{\k45}ed {\k22}long {\k22}e{\k75}nough?
+Comment: 1,0:02:12.32,0:02:19.29,Default,,0,0,0,karaoke,{\k22}Where {\k26}do {\k83}I {\k22}be{\k91}gin{\k87}~{\k68}~{\k284}~?
+Comment: 1,0:02:24.97,0:02:28.41,Default,,0,0,0,karaoke,{\k18}Do {\k34}you {\k30}re{\k45}mem{\k22}ber {\k18}the {\k163}days
+Comment: 1,0:02:29.67,0:02:33.08,Default,,0,0,0,karaoke,{\k41}We {\k45}built {\k15}these{\k26}~ {\k18}pa{\k26}~{\k37}per {\k18}moun{\k26}~{\k72}tains
+Comment: 1,0:02:33.09,0:02:36.95,Default,,0,0,0,karaoke,{\k41}Then {\k26}sat{\k18}~ {\k41}and {\k45}watched {\k41}them {\k56}burn{\k102}~?
+Comment: 1,0:02:38.67,0:02:42.42,Default,,0,0,0,karaoke,{\k18}I {\k34}think {\k37}I {\k37}found {\k18}my{\k30}~ {\k34}place{\k15}~{\k136}~
+Comment: 1,0:02:43.38,0:02:46.86,Default,,0,0,0,karaoke,{\k26}Can’t {\k22}you {\k18}feel{\k22}~ {\k37}it {\k22}grow{\k18}~{\k45}ing {\k22}strong{\k26}~{\k72}er?
+Comment: 1,0:02:46.87,0:02:50.69,Default,,0,0,0,karaoke,{\k18}Lit{\k26}tle {\k79}con{\k34}que{\k91}rors{\k121}~
+Comment: 1,0:02:52.41,0:02:56.01,Default,,0,0,0,karaoke,{\k18}I’m {\k22}learn{\k18}ing {\k22}to {\k45}walk {\k18}a{\k18}~{\k72}gain{\k110}~
+Comment: 1,0:02:57.08,0:03:00.52,Default,,0,0,0,karaoke,{\k26}I {\k18}be{\k22}lieve{\k18}~ {\k41}I’ve {\k22}wait{\k22}~{\k41}ed {\k22}long {\k22}e{\k72}nough
+Comment: 1,0:03:00.54,0:03:05.80,Default,,0,0,0,karaoke,{\k22}Where {\k26}do {\k79}I {\k22}be{\k83}gin{\k87}~{\k64}~{\k79}~{\k49}~?
+Comment: 1,0:03:06.12,0:03:09.71,Default,,0,0,0,karaoke,{\k22}I’m {\k18}learn{\k18}ing {\k22}to {\k45}talk {\k18}a{\k26}~{\k64}gain{\k110}~
+Comment: 1,0:03:10.83,0:03:14.27,Default,,0,0,0,karaoke,{\k22}I {\k22}be{\k18}lieve{\k22}~ {\k41}I’ve {\k18}wait{\k26}~{\k37}ed {\k22}long {\k22}e{\k75}nough
+Comment: 1,0:03:14.28,0:03:21.06,Default,,0,0,0,karaoke,{\k22}Where {\k18}do {\k83}I {\k26}be{\k83}gin{\k68}~{\k68}~{\k34}~ {\k53}now{\k208}~?
+Comment: 1,0:03:23.70,0:03:27.71,Default,,0,0,0,karaoke,{\k22}For {\k18}the {\k22}ve{\k22}ry {\k41}first {\k53}time{\k208}~
+Comment: 1,0:03:30.57,0:03:33.67,Default,,0,0,0,karaoke,{\k18}Don’t {\k22}you {\k41}pay {\k41}no {\k22}mind{\k41}~{\k110}~
+Comment: 1,0:03:34.82,0:03:36.06,Default,,0,0,0,karaoke,{\k18}Set {\k26}me {\k68}free
+Comment: 1,0:03:36.72,0:03:38.22,Default,,0,0,0,karaoke,{\k26}A{\k64}gain{\k49}~
+Comment: 1,0:03:38.69,0:03:39.55,Default,,0,0,0,karaoke,{\k22}You {\k53}keep
+Comment: 1,0:03:39.57,0:03:42.13,Default,,0,0,0,karaoke,{\k18}A{\k26}live{\k37}~ {\k22}a {\k18}mo{\k22}ment {\k22}at {\k18}a {\k34}time{\k22}~
+Comment: 1,0:03:42.11,0:03:45.59,Default,,0,0,0,karaoke,{\k26}They’re {\k26}still{\k34}~ {\k22}in{\k60}side {\k22}a {\k22}whis{\k18}per {\k22}to {\k22}a {\k18}ri{\k37}ot
+Comment: 1,0:03:45.57,0:03:47.30,Default,,0,0,0,karaoke,{\k22}The {\k60}sa{\k26}cri{\k53}fice
+Comment: 1,0:03:47.27,0:03:48.97,Default,,0,0,0,karaoke,{\k18}The {\k22}know{\k22}ing {\k18}to {\k22}sur{\k53}vive
+Comment: 1,0:03:48.98,0:03:49.84,Default,,0,0,0,karaoke,{\k22}The {\k53}first
+Comment: 1,0:03:49.86,0:03:52.42,Default,,0,0,0,karaoke,{\k18}De{\k34}cline{\k30}~ {\k22}a{\k18}no{\k22}ther {\k18}state {\k22}of {\k34}mind{\k22}~
+Comment: 1,0:03:52.40,0:03:53.26,Default,,0,0,0,karaoke,{\k22}I’m {\k7}on{\k45}~
+Comment: 1,0:03:53.27,0:03:55.88,Default,,0,0,0,karaoke,{\k22}My {\k60}knees {\k22}I’m {\k22}pray{\k18}ing {\k22}for {\k22}a {\k56}sign
+Comment: 1,0:03:55.85,0:03:59.33,Default,,0,0,0,karaoke,{\k18}For{\k26}e{\k37}ver {\k22}what{\k22}e{\k37}ver {\k26}I {\k18}ne{\k22}ver {\k22}wan{\k18}na {\k60}die
+Comment: 1,0:03:59.31,0:04:01.00,Default,,0,0,0,karaoke,{\k22}I {\k22}ne{\k18}ver {\k18}wan{\k22}na {\k53}die
+Comment: 1,0:04:01.02,0:04:02.75,Default,,0,0,0,karaoke,{\k26}I {\k18}ne{\k18}ver {\k22}wan{\k18}na {\k56}die
+Comment: 1,0:04:02.73,0:04:03.58,Default,,0,0,0,karaoke,{\k22}I’m {\k53}on
+Comment: 1,0:04:03.60,0:04:04.42,Default,,0,0,0,karaoke,{\k18}My {\k53}knees
+Comment: 1,0:04:04.43,0:04:06.17,Default,,0,0,0,karaoke,{\k22}I {\k22}ne{\k18}ver {\k22}wan{\k18}na {\k56}die
+Comment: 1,0:04:06.14,0:04:07.91,Default,,0,0,0,karaoke,{\k22}I’m {\k11}danc{\k11}~{\k18}ing {\k22}on {\k22}my {\k56}grave
+Comment: 1,0:04:07.89,0:04:09.58,Default,,0,0,0,karaoke,{\k18}I’m {\k22}run{\k18}ning {\k22}through {\k22}the {\k53}fire
+Comment: 1,0:04:09.60,0:04:13.04,Default,,0,0,0,karaoke,{\k18}For{\k22}e{\k41}ver {\k22}what{\k22}e{\k37}ver {\k22}I {\k22}ne{\k22}ver {\k18}wan{\k22}na {\k56}die
+Comment: 1,0:04:13.01,0:04:14.71,Default,,0,0,0,karaoke,{\k22}I {\k7}ne{\k11}~{\k22}ver {\k18}wan{\k22}na {\k53}leave
+Comment: 1,0:04:14.72,0:04:16.42,Default,,0,0,0,karaoke,{\k22}I’ll {\k18}ne{\k22}ver {\k22}say {\k18}good{\k53}bye
+Comment: 1,0:04:16.43,0:04:20.44,Default,,0,0,0,karaoke,{\k22}For{\k22}e{\k41}ver {\k22}what{\k18}e{\k45}ver {\k18}for{\k22}e{\k41}ver {\k22}what{\k22}e{\k87}ver
+Comment: 1,0:04:21.78,0:04:25.26,Default,,0,0,0,karaoke,{\k22}Learn{\k18}ing {\k22}to {\k45}walk {\k22}a{\k18}~{\k75}gain{\k110}~
+Comment: 1,0:04:26.30,0:04:29.74,Default,,0,0,0,karaoke,{\k18}I {\k22}be{\k22}lieve{\k26}~ {\k34}I’ve {\k26}wait{\k22}~{\k37}ed {\k22}long {\k22}e{\k75}nough
+Comment: 1,0:04:29.76,0:04:34.83,Default,,0,0,0,karaoke,{\k18}Where {\k22}do {\k83}I {\k26}be{\k79}gin{\k87}~{\k64}~{\k113}~?
+Comment: 1,0:04:35.30,0:04:38.85,Default,,0,0,0,karaoke,{\k22}I’m {\k18}learn{\k22}ing {\k22}to {\k41}talk {\k18}a{\k22}~{\k64}gain{\k110}~
+Comment: 1,0:04:40.01,0:04:43.41,Default,,0,0,0,karaoke,{\k22}Can’t {\k26}you {\k18}see{\k22}~ {\k37}I’ve {\k22}wait{\k18}~{\k45}ed {\k18}long {\k26}e{\k68}nough?
+Comment: 1,0:04:43.42,0:04:47.89,Default,,0,0,0,karaoke,{\k26}Where {\k22}do {\k79}I {\k26}be{\k79}gin{\k72}~{\k79}~{\k49}~?
+Comment: 1,0:04:49.00,0:04:52.64,Default,,0,0,0,karaoke,{\k18}I’m {\k22}learn{\k18}ing {\k22}to {\k41}walk {\k22}a{\k18}~{\k75}gain{\k110}~
+Comment: 1,0:04:53.71,0:04:58.86,Default,,0,0,0,karaoke,{\k22}I {\k18}be{\k22}lieve{\k26}~ {\k34}I’ve {\k22}wait{\k22}~{\k41}ed {\k22}long {\k22}e{\k246}nough
+Comment: 1,0:05:02.75,0:05:06.27,Default,,0,0,0,karaoke,{\k18}I’m {\k18}learn{\k22}ing {\k18}to {\k45}talk {\k18}a{\k22}~{\k64}gain{\k110}~
+Comment: 1,0:05:07.42,0:05:10.67,Default,,0,0,0,karaoke,{\k18}Can’t {\k30}you {\k22}see{\k22}~ {\k34}I’ve {\k22}wai{\k22}~{\k41}ted {\k22}long {\k22}e{\k53}nough?
+Dialogue: 1,0:01:19.34,0:01:23.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A {\k34}mil{\k34}lion {\k41}miles{\k30}~ {\k22}a{\k148}way
+Dialogue: 1,0:01:24.35,0:01:28.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Your {\k45}sig{\k15}nal{\k26}~ {\k22}in{\k22}~ {\k45}the {\k18}dis{\k26}~{\k64}tance
+Dialogue: 1,0:01:28.22,0:01:33.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}To {\k41}whom{\k18}~ {\k34}it {\k34}may{\k30}~ {\k37}con{\k167}cern
+Dialogue: 1,0:01:33.88,0:01:38.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k37}think {\k26}I {\k18}lost{\k34}~ {\k49}my {\k34}way{\k18}~{\k148}~
+Dialogue: 1,0:01:38.89,0:01:43.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Get{\k26}ting {\k30}good{\k22}~ {\k37}at {\k22}start{\k30}~{\k37}ing {\k22}o{\k22}~{\k64}ver
+Dialogue: 1,0:01:42.57,0:01:47.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}E{\k30}very {\k75}time {\k26}that {\k53}I {\k30}re{\k72}turn{\k102}~
+Dialogue: 1,0:01:48.64,0:01:53.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Learn{\k18}ing {\k22}to {\k49}walk {\k22}a{\k22}~{\k75}gain{\k102}~
+Dialogue: 1,0:01:53.35,0:01:57.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k18}be{\k22}lieve{\k22}~ {\k45}I’ve {\k22}wait{\k22}~{\k45}ed {\k22}long {\k22}e{\k75}nough
+Dialogue: 1,0:01:57.00,0:02:01.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Where {\k26}do {\k79}I {\k30}be{\k64}gin{\k121}~?
+Dialogue: 1,0:02:03.07,0:02:05.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Learn{\k15}ing {\k26}to {\k45}talk
+Dialogue: 1,0:02:04.29,0:02:07.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k22}~{\k60}gain{\k110}~
+Dialogue: 1,0:02:07.82,0:02:12.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Can’t {\k30}you {\k22}see{\k18}~ {\k37}I’ve {\k22}wait{\k22}~{\k45}ed {\k22}long {\k22}e{\k75}nough?
+Dialogue: 1,0:02:11.42,0:02:19.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Where {\k26}do {\k83}I {\k22}be{\k91}gin{\k87}~{\k68}~{\k284}~?
+Dialogue: 1,0:02:24.07,0:02:28.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Do {\k34}you {\k30}re{\k45}mem{\k22}ber {\k18}the {\k163}days
+Dialogue: 1,0:02:28.77,0:02:33.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}We {\k45}built {\k15}these{\k26}~ {\k18}pa{\k26}~{\k37}per {\k18}moun{\k26}~{\k72}tains
+Dialogue: 1,0:02:32.19,0:02:36.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Then {\k26}sat{\k18}~ {\k41}and {\k45}watched {\k41}them {\k56}burn{\k102}~?
+Dialogue: 1,0:02:37.77,0:02:42.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k34}think {\k37}I {\k37}found {\k18}my{\k30}~ {\k34}place{\k15}~{\k136}~
+Dialogue: 1,0:02:42.48,0:02:46.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Can’t {\k22}you {\k18}feel{\k22}~ {\k37}it {\k22}grow{\k18}~{\k45}ing {\k22}strong{\k26}~{\k72}er?
+Dialogue: 1,0:02:45.97,0:02:50.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Lit{\k26}tle {\k79}con{\k34}que{\k91}rors{\k121}~
+Dialogue: 1,0:02:51.51,0:02:56.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k22}learn{\k18}ing {\k22}to {\k45}walk {\k18}a{\k18}~{\k72}gain{\k110}~
+Dialogue: 1,0:02:56.18,0:03:00.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k18}be{\k22}lieve{\k18}~ {\k41}I’ve {\k22}wait{\k22}~{\k41}ed {\k22}long {\k22}e{\k72}nough
+Dialogue: 1,0:02:59.64,0:03:05.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Where {\k26}do {\k79}I {\k22}be{\k83}gin{\k87}~{\k64}~{\k79}~{\k49}~?
+Dialogue: 1,0:03:05.22,0:03:09.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k18}learn{\k18}ing {\k22}to {\k45}talk {\k18}a{\k26}~{\k64}gain{\k110}~
+Dialogue: 1,0:03:09.93,0:03:14.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}be{\k18}lieve{\k22}~ {\k41}I’ve {\k18}wait{\k26}~{\k37}ed {\k22}long {\k22}e{\k75}nough
+Dialogue: 1,0:03:13.38,0:03:21.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Where {\k18}do {\k83}I {\k26}be{\k83}gin{\k68}~{\k68}~{\k34}~ {\k53}now{\k208}~?
+Dialogue: 1,0:03:22.80,0:03:27.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}For {\k18}the {\k22}ve{\k22}ry {\k41}first {\k53}time{\k208}~
+Dialogue: 1,0:03:29.67,0:03:33.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Don’t {\k22}you {\k41}pay {\k41}no {\k22}mind{\k41}~{\k110}~
+Dialogue: 1,0:03:33.92,0:03:36.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Set {\k26}me {\k68}free
+Dialogue: 1,0:03:35.82,0:03:38.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A{\k64}gain{\k49}~
+Dialogue: 1,0:03:37.79,0:03:39.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k53}keep
+Dialogue: 1,0:03:38.67,0:03:42.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k26}live{\k37}~ {\k22}a {\k18}mo{\k22}ment {\k22}at {\k18}a {\k34}time{\k22}~
+Dialogue: 1,0:03:41.21,0:03:45.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}They’re {\k26}still{\k34}~ {\k22}in{\k60}side {\k22}a {\k22}whis{\k18}per {\k22}to {\k22}a {\k18}ri{\k37}ot
+Dialogue: 1,0:03:44.67,0:03:47.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k60}sa{\k26}cri{\k53}fice
+Dialogue: 1,0:03:46.37,0:03:48.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k22}know{\k22}ing {\k18}to {\k22}sur{\k53}vive
+Dialogue: 1,0:03:48.08,0:03:49.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}The {\k53}first
+Dialogue: 1,0:03:48.96,0:03:52.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}De{\k34}cline{\k30}~ {\k22}a{\k18}no{\k22}ther {\k18}state {\k22}of {\k34}mind{\k22}~
+Dialogue: 1,0:03:51.50,0:03:53.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k7}on{\k45}~
+Dialogue: 1,0:03:52.37,0:03:55.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}My {\k60}knees {\k22}I’m {\k22}pray{\k18}ing {\k22}for {\k22}a {\k56}sign
+Dialogue: 1,0:03:54.95,0:03:59.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}For{\k26}e{\k37}ver {\k22}what{\k22}e{\k37}ver {\k26}I {\k18}ne{\k22}ver {\k22}wan{\k18}na {\k60}die
+Dialogue: 1,0:03:58.41,0:04:01.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}ne{\k18}ver {\k18}wan{\k22}na {\k53}die
+Dialogue: 1,0:04:00.12,0:04:02.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k18}ne{\k18}ver {\k22}wan{\k18}na {\k56}die
+Dialogue: 1,0:04:01.83,0:04:03.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k53}on
+Dialogue: 1,0:04:02.70,0:04:04.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}My {\k53}knees
+Dialogue: 1,0:04:03.53,0:04:06.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}ne{\k18}ver {\k22}wan{\k18}na {\k56}die
+Dialogue: 1,0:04:05.24,0:04:07.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k11}danc{\k11}~{\k18}ing {\k22}on {\k22}my {\k56}grave
+Dialogue: 1,0:04:06.99,0:04:09.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k22}run{\k18}ning {\k22}through {\k22}the {\k53}fire
+Dialogue: 1,0:04:08.70,0:04:13.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}For{\k22}e{\k41}ver {\k22}what{\k22}e{\k37}ver {\k22}I {\k22}ne{\k22}ver {\k18}wan{\k22}na {\k56}die
+Dialogue: 1,0:04:12.11,0:04:14.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k7}ne{\k11}~{\k22}ver {\k18}wan{\k22}na {\k53}leave
+Dialogue: 1,0:04:13.82,0:04:16.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’ll {\k18}ne{\k22}ver {\k22}say {\k18}good{\k53}bye
+Dialogue: 1,0:04:15.53,0:04:20.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}For{\k22}e{\k41}ver {\k22}what{\k18}e{\k45}ver {\k18}for{\k22}e{\k41}ver {\k22}what{\k22}e{\k87}ver
+Dialogue: 1,0:04:20.88,0:04:25.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Learn{\k18}ing {\k22}to {\k45}walk {\k22}a{\k18}~{\k75}gain{\k110}~
+Dialogue: 1,0:04:25.40,0:04:29.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k22}be{\k22}lieve{\k26}~ {\k34}I’ve {\k26}wait{\k22}~{\k37}ed {\k22}long {\k22}e{\k75}nough
+Dialogue: 1,0:04:28.86,0:04:34.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Where {\k22}do {\k83}I {\k26}be{\k79}gin{\k87}~{\k64}~{\k113}~?
+Dialogue: 1,0:04:34.40,0:04:38.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k18}learn{\k22}ing {\k22}to {\k41}talk {\k18}a{\k22}~{\k64}gain{\k110}~
+Dialogue: 1,0:04:39.11,0:04:43.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Can’t {\k26}you {\k18}see{\k22}~ {\k37}I’ve {\k22}wait{\k18}~{\k45}ed {\k18}long {\k26}e{\k68}nough?
+Dialogue: 1,0:04:42.52,0:04:47.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Where {\k22}do {\k79}I {\k26}be{\k79}gin{\k72}~{\k79}~{\k49}~?
+Dialogue: 1,0:04:48.10,0:04:52.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k22}learn{\k18}ing {\k22}to {\k41}walk {\k22}a{\k18}~{\k75}gain{\k110}~
+Dialogue: 1,0:04:52.81,0:04:58.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k18}be{\k22}lieve{\k26}~ {\k34}I’ve {\k22}wait{\k22}~{\k41}ed {\k22}long {\k22}e{\k246}nough
+Dialogue: 1,0:05:01.85,0:05:06.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}learn{\k22}ing {\k18}to {\k45}talk {\k18}a{\k22}~{\k64}gain{\k110}~
+Dialogue: 1,0:05:06.52,0:05:10.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Can’t {\k30}you {\k22}see{\k22}~ {\k34}I’ve {\k22}wai{\k22}~{\k41}ted {\k22}long {\k22}e{\k53}nough?

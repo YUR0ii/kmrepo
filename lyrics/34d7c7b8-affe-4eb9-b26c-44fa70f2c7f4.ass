@@ -1,0 +1,110 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Don’t Cry
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:29.76,0:00:32.19,Default,,0,0,0,karaoke,{\k36}Talk {\k18}to {\k30}me {\k12}so{\k43}~ft{\k92}ly
+Comment: 1,0:00:32.21,0:00:36.19,Default,,0,0,0,karaoke,{\k98}There’s {\k24}some{\k24}thing {\k30}in {\k43}your {\k43}eye{\k122}~s
+Comment: 1,0:00:37.50,0:00:41.04,Default,,0,0,0,karaoke,{\k30}Don’t {\k24}hang {\k24}your {\k67}head {\k30}in {\k18}so{\k24}~r{\k122}row
+Comment: 1,0:00:41.19,0:00:43.81,Default,,0,0,0,karaoke,{\k24}And {\k36}please {\k12}do{\k36}~n’t {\k141}cry
+Comment: 1,0:00:45.00,0:00:48.67,Default,,0,0,0,karaoke,{\k24}I {\k24}know {\k24}how {\k36}you {\k61}feel {\k24}in{\k18}si{\k30}~de {\k110}I’ve
+Comment: 1,0:00:48.75,0:00:51.92,Default,,0,0,0,karaoke,{\k18}I{\k24}~’ve {\k18}been {\k24}there {\k30}be{\k55}fo{\k135}~re
+Comment: 1,0:00:52.87,0:00:56.29,Default,,0,0,0,karaoke,{\k36}Some{\k18}thin’ {\k30}is {\k43}chan{\k24}gin’ {\k24}in{\k18}si{\k36}~de {\k98}you
+Comment: 1,0:00:56.44,0:00:59.36,Default,,0,0,0,karaoke,{\k30}And {\k30}don’t {\k18}you{\k36}~ {\k165}know
+Comment: 1,0:01:00.49,0:01:04.28,Default,,0,0,0,karaoke,{\k36}Don’t {\k18}you{\k49}~ {\k110}cry{\k30}~ {\k24}to{\k98}night
+Comment: 1,0:01:04.37,0:01:07.85,Default,,0,0,0,karaoke,{\k30}I {\k18}sti{\k24}~ll {\k24}lo{\k49}~ve {\k43}you {\k49}ba{\k98}by
+Comment: 1,0:01:08.18,0:01:13.44,Default,,0,0,0,karaoke,{\k30}Don’t {\k18}you{\k43}~ {\k116}cry{\k30}~ {\k18}to{\k258}night
+Comment: 1,0:01:15.80,0:01:19.10,Default,,0,0,0,karaoke,{\k30}Don’t {\k49}you {\k18}cry{\k43}~{\k49}~{\k49}~ {\k24}to{\k55}night
+Comment: 1,0:01:19.12,0:01:23.09,Default,,0,0,0,karaoke,{\k24}There’s {\k24}a {\k24}hea{\k24}ven {\k24}a{\k18}bo{\k18}~{\k30}~ve {\k49}you {\k24}ba{\k24}~{\k24}by{\k73}~
+Comment: 1,0:01:23.18,0:01:28.87,Default,,0,0,0,karaoke,{\k24}And {\k30}don’t {\k67}you {\k49}cry{\k24}~{\k43}~{\k30}~ {\k18}to{\k270}night
+Comment: 1,0:01:31.17,0:01:33.79,Default,,0,0,0,karaoke,{\k24}Give {\k24}me {\k18}a {\k18}whi{\k36}~s{\k129}per
+Comment: 1,0:01:34.73,0:01:37.79,Default,,0,0,0,karaoke,{\k30}And {\k30}give {\k18}me {\k24}a {\k55}si{\k135}~gh
+Comment: 1,0:01:38.85,0:01:42.40,Default,,0,0,0,karaoke,{\k30}Give {\k18}me {\k30}a {\k67}kiss {\k24}be{\k30}fo{\k18}~re {\k122}you
+Comment: 1,0:01:42.73,0:01:45.47,Default,,0,0,0,karaoke,{\k30}Tell {\k24}me {\k24}good{\k36}bye{\k147}~
+Comment: 1,0:01:46.54,0:01:49.71,Default,,0,0,0,karaoke,{\k36}Don’t {\k18}you{\k30}~ {\k43}take {\k30}it {\k18}so {\k24}ha{\k30}~rd {\k73}now
+Comment: 1,0:01:49.80,0:01:53.22,Default,,0,0,0,karaoke,{\k24}And {\k24}please {\k24}don’t {\k24}take {\k18}it {\k24}so {\k55}ba{\k135}~d
+Comment: 1,0:01:54.22,0:01:57.58,Default,,0,0,0,karaoke,{\k36}I’ll {\k24}still {\k49}be {\k49}thin{\k18}kin’ {\k18}o{\k36}~f {\k92}you
+Comment: 1,0:01:57.66,0:02:03.67,Default,,0,0,0,karaoke,{\k24}And {\k30}the {\k43}times {\k43}we {\k61}ha{\k43}~{\k12}~{\k30}~{\k12}~{\k43}~{\k12}~{\k36}~{\k12}~{\k36}~d, {\k18}ba{\k24}~{\k30}by{\k73}~
+Comment: 1,0:02:03.75,0:02:10.43,Default,,0,0,0,karaoke,{\k24}And {\k24}don’t {\k18}you{\k30}~ {\k135}cry{\k30}~ {\k24}to{\k49}ni{\k24}~{\k30}~{\k18}~{\k24}~{\k24}~{\k24}~{\k24}~{\k24}~{\k122}~ght
+Comment: 1,0:02:11.68,0:02:16.70,Default,,0,0,0,karaoke,{\k30}Don’t {\k24}you{\k30}~ {\k165}cry {\k18}to{\k49}ni{\k24}~{\k147}~ght
+Comment: 1,0:02:19.43,0:02:22.79,Default,,0,0,0,karaoke,{\k36}Don’t {\k43}you {\k67}cry{\k43}~{\k55}~ {\k18}to{\k61}night
+Comment: 1,0:02:22.81,0:02:26.78,Default,,0,0,0,karaoke,{\k24}There’s {\k24}a {\k30}hea{\k18}ven {\k24}a{\k18}bo{\k30}~{\k24}~ve {\k49}you {\k24}ba{\k24}~{\k18}by{\k73}~
+Comment: 1,0:02:26.87,0:02:35.08,Default,,0,0,0,karaoke,{\k24}And {\k30}don’t {\k67}you {\k49}cry{\k18}~{\k49}~{\k30}~ {\k18}to{\k18}ni{\k504}~ght
+Comment: 1,0:03:05.53,0:03:08.40,Default,,0,0,0,karaoke,{\k30}And {\k49}please {\k24}re{\k24}me{\k24}~m{\k122}ber
+Comment: 1,0:03:09.22,0:03:11.90,Default,,0,0,0,karaoke,{\k24}That {\k24}I {\k24}ne{\k18}ve{\k30}~r {\k135}lied
+Comment: 1,0:03:12.73,0:03:16.21,Default,,0,0,0,karaoke,{\k36}Uh{\k24}~ {\k30}and {\k49}please {\k24}re{\k18}me{\k30}~m{\k122}ber
+Comment: 1,0:03:16.91,0:03:20.94,Default,,0,0,0,karaoke,{\k36}How {\k18}I {\k30}felt {\k49}in{\k30}si{\k43}~de {\k43}now {\k30}ho{\k110}ney
+Comment: 1,0:03:21.09,0:03:24.75,Default,,0,0,0,karaoke,{\k36}You {\k30}got{\k12}ta{\k30}~ {\k24}ma{\k24}~ke {\k24}it {\k24}your {\k18}o{\k30}~wn {\k98}way
+Comment: 1,0:03:24.84,0:03:28.81,Default,,0,0,0,karaoke,{\k30}But {\k18}you’ll {\k30}be {\k18}a{\k30}~l{\k24}ri{\k43}~ght {\k49}now, {\k30}su{\k110}gar
+Comment: 1,0:03:29.20,0:03:32.50,Default,,0,0,0,karaoke,{\k30}You’ll {\k18}fee{\k24}~l {\k24}be{\k30}~t{\k18}ter {\k30}to{\k18}mo{\k24}~r{\k98}row
+Comment: 1,0:03:32.58,0:03:36.56,Default,,0,0,0,karaoke,{\k30}Come {\k12}the {\k36}mor{\k43}ning {\k24}li{\k55}~ght {\k43}now {\k30}ba{\k30}~{\k79}by
+Comment: 1,0:03:36.64,0:03:41.72,Default,,0,0,0,karaoke,{\k36}And {\k24}don’t {\k55}you {\k61}cry{\k24}~{\k36}~{\k36}~ {\k24}to{\k24}ni{\k172}~ght
+Comment: 1,0:03:44.39,0:03:50.20,Default,,0,0,0,karaoke,{\k30}And {\k24}don’t {\k43}you {\k24}cry{\k49}~{\k55}~{\k43}~ {\k30}to{\k43}ni{\k30}~{\k196}~ght
+Comment: 1,0:03:52.13,0:03:55.74,Default,,0,0,0,karaoke,{\k30}And {\k24}don’t {\k43}you {\k18}cry{\k49}~{\k55}~{\k49}~ {\k24}to{\k55}night
+Comment: 1,0:03:55.76,0:03:59.79,Default,,0,0,0,karaoke,{\k30}There’s {\k18}a {\k30}hea{\k18}ven {\k24}a{\k12}bo{\k30}~{\k30}~ve {\k49}you {\k24}ba{\k18}~{\k30}by{\k73}~
+Comment: 1,0:03:59.88,0:04:03.17,Default,,0,0,0,karaoke,{\k24}And {\k30}don’t {\k55}you {\k61}cry{\k18}~{\k36}~{\k92}~
+Comment: 1,0:04:03.51,0:04:07.85,Default,,0,0,0,karaoke,{\k30}Don’t {\k18}you {\k24}e{\k67}ver {\k55}cry{\k43}~{\k30}~{\k49}~{\k43}~{\k24}~{\k36}~
+Comment: 1,0:04:07.87,0:04:11.66,Default,,0,0,0,karaoke,{\k30}Don’t {\k24}you{\k43}~ {\k49}cry{\k18}~{\k43}~{\k36}~ {\k18}to{\k104}night
+Comment: 1,0:04:11.74,0:04:15.41,Default,,0,0,0,karaoke,{\k49}Ba{\k49}by {\k43}may{\k55}be {\k43}some{\k24}da{\k92}~y
+Comment: 1,0:04:15.55,0:04:18.85,Default,,0,0,0,karaoke,{\k30}Don’t {\k49}you {\k55}cry{\k36}~{\k36}~{\k110}~
+Comment: 1,0:04:19.00,0:04:23.28,Default,,0,0,0,karaoke,{\k24}Don’t {\k18}you {\k30}e{\k43}ve{\k30}~r {\k43}cry{\k18}~{\k24}~{\k30}~{\k36}~{\k49}~{\k30}~{\k36}~
+Comment: 1,0:04:23.30,0:04:31.88,Default,,0,0,0,karaoke,{\k24}Don’t {\k18}you{\k30}~ {\k178}cry {\k24}to{\k172}ni{\k24}~{\k24}~{\k12}~{\k30}~{\k12}~{\k30}~{\k12}~{\k55}~{\k18}~{\k178}~ght
+Comment: 1,0:04:31.91,0:04:51.86,Default,,0,0,0,karaoke,{\k12}Ah{\k30}~{\k30}ja{\k18}~{\k1893}jaj
+Dialogue: 1,0:00:28.86,0:00:32.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Talk {\k18}to {\k30}me {\k12}so{\k43}~ft{\k92}ly
+Dialogue: 1,0:00:31.31,0:00:36.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k98}There’s {\k24}some{\k24}thing {\k30}in {\k43}your {\k43}eye{\k122}~s
+Dialogue: 1,0:00:36.60,0:00:41.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Don’t {\k24}hang {\k24}your {\k67}head {\k30}in {\k18}so{\k24}~r{\k122}row
+Dialogue: 1,0:00:40.29,0:00:43.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k36}please {\k12}do{\k36}~n’t {\k141}cry
+Dialogue: 1,0:00:44.10,0:00:48.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}know {\k24}how {\k36}you {\k61}feel {\k24}in{\k18}si{\k30}~de {\k110}I’ve
+Dialogue: 1,0:00:47.85,0:00:51.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I{\k24}~’ve {\k18}been {\k24}there {\k30}be{\k55}fo{\k135}~re
+Dialogue: 1,0:00:51.97,0:00:56.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Some{\k18}thin’ {\k30}is {\k43}chan{\k24}gin’ {\k24}in{\k18}si{\k36}~de {\k98}you
+Dialogue: 1,0:00:55.54,0:00:59.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k30}don’t {\k18}you{\k36}~ {\k165}know
+Dialogue: 1,0:00:59.59,0:01:04.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Don’t {\k18}you{\k49}~ {\k110}cry{\k30}~ {\k24}to{\k98}night
+Dialogue: 1,0:01:03.47,0:01:07.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k18}sti{\k24}~ll {\k24}lo{\k49}~ve {\k43}you {\k49}ba{\k98}by
+Dialogue: 1,0:01:07.28,0:01:13.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Don’t {\k18}you{\k43}~ {\k116}cry{\k30}~ {\k18}to{\k258}night
+Dialogue: 1,0:01:14.90,0:01:19.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Don’t {\k49}you {\k18}cry{\k43}~{\k49}~{\k49}~ {\k24}to{\k55}night
+Dialogue: 1,0:01:18.22,0:01:23.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}There’s {\k24}a {\k24}hea{\k24}ven {\k24}a{\k18}bo{\k18}~{\k30}~ve {\k49}you {\k24}ba{\k24}~{\k24}by{\k73}~
+Dialogue: 1,0:01:22.28,0:01:28.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k30}don’t {\k67}you {\k49}cry{\k24}~{\k43}~{\k30}~ {\k18}to{\k270}night
+Dialogue: 1,0:01:30.27,0:01:33.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Give {\k24}me {\k18}a {\k18}whi{\k36}~s{\k129}per
+Dialogue: 1,0:01:33.83,0:01:37.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k30}give {\k18}me {\k24}a {\k55}si{\k135}~gh
+Dialogue: 1,0:01:37.95,0:01:42.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Give {\k18}me {\k30}a {\k67}kiss {\k24}be{\k30}fo{\k18}~re {\k122}you
+Dialogue: 1,0:01:41.83,0:01:45.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Tell {\k24}me {\k24}good{\k36}bye{\k147}~
+Dialogue: 1,0:01:45.64,0:01:49.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Don’t {\k18}you{\k30}~ {\k43}take {\k30}it {\k18}so {\k24}ha{\k30}~rd {\k73}now
+Dialogue: 1,0:01:48.90,0:01:53.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}please {\k24}don’t {\k24}take {\k18}it {\k24}so {\k55}ba{\k135}~d
+Dialogue: 1,0:01:53.32,0:01:57.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’ll {\k24}still {\k49}be {\k49}thin{\k18}kin’ {\k18}o{\k36}~f {\k92}you
+Dialogue: 1,0:01:56.76,0:02:03.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k30}the {\k43}times {\k43}we {\k61}ha{\k43}~{\k12}~{\k30}~{\k12}~{\k43}~{\k12}~{\k36}~{\k12}~{\k36}~d, {\k18}ba{\k24}~{\k30}by{\k73}~
+Dialogue: 1,0:02:02.85,0:02:10.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}don’t {\k18}you{\k30}~ {\k135}cry{\k30}~ {\k24}to{\k49}ni{\k24}~{\k30}~{\k18}~{\k24}~{\k24}~{\k24}~{\k24}~{\k24}~{\k122}~ght
+Dialogue: 1,0:02:10.78,0:02:16.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Don’t {\k24}you{\k30}~ {\k165}cry {\k18}to{\k49}ni{\k24}~{\k147}~ght
+Dialogue: 1,0:02:18.53,0:02:22.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Don’t {\k43}you {\k67}cry{\k43}~{\k55}~ {\k18}to{\k61}night
+Dialogue: 1,0:02:21.91,0:02:26.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}There’s {\k24}a {\k30}hea{\k18}ven {\k24}a{\k18}bo{\k30}~{\k24}~ve {\k49}you {\k24}ba{\k24}~{\k18}by{\k73}~
+Dialogue: 1,0:02:25.97,0:02:35.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k30}don’t {\k67}you {\k49}cry{\k18}~{\k49}~{\k30}~ {\k18}to{\k18}ni{\k504}~ght
+Dialogue: 1,0:03:04.63,0:03:08.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k49}please {\k24}re{\k24}me{\k24}~m{\k122}ber
+Dialogue: 1,0:03:08.32,0:03:11.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}That {\k24}I {\k24}ne{\k18}ve{\k30}~r {\k135}lied
+Dialogue: 1,0:03:11.83,0:03:16.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Uh{\k24}~ {\k30}and {\k49}please {\k24}re{\k18}me{\k30}~m{\k122}ber
+Dialogue: 1,0:03:16.01,0:03:20.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}How {\k18}I {\k30}felt {\k49}in{\k30}si{\k43}~de {\k43}now {\k30}ho{\k110}ney
+Dialogue: 1,0:03:20.19,0:03:24.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You {\k30}got{\k12}ta{\k30}~ {\k24}ma{\k24}~ke {\k24}it {\k24}your {\k18}o{\k30}~wn {\k98}way
+Dialogue: 1,0:03:23.94,0:03:28.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}But {\k18}you’ll {\k30}be {\k18}a{\k30}~l{\k24}ri{\k43}~ght {\k49}now, {\k30}su{\k110}gar
+Dialogue: 1,0:03:28.30,0:03:32.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}You’ll {\k18}fee{\k24}~l {\k24}be{\k30}~t{\k18}ter {\k30}to{\k18}mo{\k24}~r{\k98}row
+Dialogue: 1,0:03:31.68,0:03:36.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k12}the {\k36}mor{\k43}ning {\k24}li{\k55}~ght {\k43}now {\k30}ba{\k30}~{\k79}by
+Dialogue: 1,0:03:35.74,0:03:41.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k24}don’t {\k55}you {\k61}cry{\k24}~{\k36}~{\k36}~ {\k24}to{\k24}ni{\k172}~ght
+Dialogue: 1,0:03:43.49,0:03:50.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k24}don’t {\k43}you {\k24}cry{\k49}~{\k55}~{\k43}~ {\k30}to{\k43}ni{\k30}~{\k196}~ght
+Dialogue: 1,0:03:51.23,0:03:55.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k24}don’t {\k43}you {\k18}cry{\k49}~{\k55}~{\k49}~ {\k24}to{\k55}night
+Dialogue: 1,0:03:54.86,0:03:59.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}There’s {\k18}a {\k30}hea{\k18}ven {\k24}a{\k12}bo{\k30}~{\k30}~ve {\k49}you {\k24}ba{\k18}~{\k30}by{\k73}~
+Dialogue: 1,0:03:58.98,0:04:03.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k30}don’t {\k55}you {\k61}cry{\k18}~{\k36}~{\k92}~
+Dialogue: 1,0:04:02.61,0:04:07.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Don’t {\k18}you {\k24}e{\k67}ver {\k55}cry{\k43}~{\k30}~{\k49}~{\k43}~{\k24}~{\k36}~
+Dialogue: 1,0:04:06.97,0:04:11.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Don’t {\k24}you{\k43}~ {\k49}cry{\k18}~{\k43}~{\k36}~ {\k18}to{\k104}night
+Dialogue: 1,0:04:10.84,0:04:15.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Ba{\k49}by {\k43}may{\k55}be {\k43}some{\k24}da{\k92}~y
+Dialogue: 1,0:04:14.65,0:04:18.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Don’t {\k49}you {\k55}cry{\k36}~{\k36}~{\k110}~
+Dialogue: 1,0:04:18.10,0:04:23.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k18}you {\k30}e{\k43}ve{\k30}~r {\k43}cry{\k18}~{\k24}~{\k30}~{\k36}~{\k49}~{\k30}~{\k36}~
+Dialogue: 1,0:04:22.40,0:04:31.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Don’t {\k18}you{\k30}~ {\k178}cry {\k24}to{\k172}ni{\k24}~{\k24}~{\k12}~{\k30}~{\k12}~{\k30}~{\k12}~{\k55}~{\k18}~{\k178}~ght
+Dialogue: 1,0:04:31.01,0:04:51.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Ah{\k30}~{\k30}ja{\k18}~{\k1893}jaj

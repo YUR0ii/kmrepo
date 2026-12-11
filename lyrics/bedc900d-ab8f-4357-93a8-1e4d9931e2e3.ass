@@ -1,0 +1,122 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Seven Wonders
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.84,0:00:19.95,Default,,0,0,0,karaoke,{\k12}So{\k12}~ {\k25}long {\k25}a{\k25}~{\k100}go
+Comment: 1,0:00:20.42,0:00:22.22,Default,,0,0,0,karaoke,{\k12}Ce{\k18}~r{\k18}tai{\k25}~n {\k94}place
+Comment: 1,0:00:22.37,0:00:24.74,Default,,0,0,0,karaoke,{\k12}Ce{\k25}~r{\k12}tai{\k31}~n {\k144}time
+Comment: 1,0:00:25.90,0:00:28.39,Default,,0,0,0,karaoke,{\k12}You{\k12}~ {\k25}touched {\k31}my{\k25}~ {\k69}ha{\k62}~nd
+Comment: 1,0:00:28.48,0:00:30.47,Default,,0,0,0,karaoke,{\k25}All {\k25}the {\k12}way{\k12}~{\k113}~
+Comment: 1,0:00:30.49,0:00:33.93,Default,,0,0,0,karaoke,{\k25}All {\k25}the {\k12}way{\k37}~ {\k44}down {\k31}to {\k12}e{\k12}~m{\k12}mi{\k12}~{\k12}li{\k12}~{\k81}~ne
+Comment: 1,0:00:34.02,0:00:36.13,Default,,0,0,0,karaoke,{\k18}But {\k31}if {\k12}ou{\k18}~{\k18}~r {\k100}paths
+Comment: 1,0:00:36.22,0:00:38.84,Default,,0,0,0,karaoke,{\k37}Ne{\k18}ve{\k25}~r {\k81}cro{\k12}~{\k75}~ss
+Comment: 1,0:00:38.99,0:00:41.49,Default,,0,0,0,karaoke,{\k12}We{\k18}~{\k18}~ll {\k25}you {\k18}know {\k31}I’m {\k31}sor{\k25}ry {\k18}bu{\k12}~{\k25}~t
+Comment: 1,0:00:41.51,0:00:43.50,Default,,0,0,0,karaoke,{\k25}If {\k25}I {\k25}live {\k25}to {\k50}see {\k37}the
+Comment: 1,0:00:43.53,0:00:45.45,Default,,0,0,0,karaoke,{\k12}Se{\k18}~{\k18}ven {\k31}won{\k100}ders
+Comment: 1,0:00:45.54,0:00:49.42,Default,,0,0,0,karaoke,{\k12}I{\k12}~’ll {\k25}make {\k25}a {\k18}pa{\k12}~{\k18}~th {\k25}to {\k25}the {\k31}rain{\k44}bow’s {\k125}end
+Comment: 1,0:00:49.57,0:00:51.06,Default,,0,0,0,karaoke,{\k18}I’ll {\k25}ne{\k25}ver {\k25}li{\k44}~ve
+Comment: 1,0:00:51.08,0:00:55.09,Default,,0,0,0,karaoke,{\k18}To {\k56}match {\k18}the {\k50}beau{\k44}ty {\k50}a{\k151}gain
+Comment: 1,0:00:55.87,0:00:59.12,Default,,0,0,0,karaoke,{\k31}The {\k12}rai{\k12}~{\k31}~n{\k12}bo{\k31}~w’s {\k18}e{\k163}~nd
+Comment: 1,0:01:01.47,0:01:03.53,Default,,0,0,0,karaoke,{\k12}Eh{\k18}~, {\k37}eh, {\k125}oh
+Comment: 1,0:01:05.44,0:01:08.94,Default,,0,0,0,karaoke,{\k18}Eh{\k25}~, {\k31}eh, {\k264}oh
+Comment: 1,0:01:14.26,0:01:16.37,Default,,0,0,0,karaoke,{\k12}So {\k18}it’s {\k25}hard {\k18}to{\k25}~ {\k100}find
+Comment: 1,0:01:16.52,0:01:22.29,Default,,0,0,0,karaoke,{\k12}So{\k12}~me{\k25}one {\k31}with {\k44}that {\k12}ki{\k18}~{\k75}~nd {\k44}o{\k18}~{\k25}~{\k62}~f {\k25}in{\k25}ten{\k25}si{\k18}ty{\k31}~{\k56}~
+Comment: 1,0:01:22.38,0:01:24.31,Default,,0,0,0,karaoke,{\k12}You{\k12}~ {\k25}touched {\k25}my{\k25}~ {\k12}ha{\k69}~nd
+Comment: 1,0:01:24.39,0:01:26.89,Default,,0,0,0,karaoke,{\k25}I {\k25}played {\k50}it {\k12}coo{\k75}~{\k12}~{\k37}~l
+Comment: 1,0:01:26.91,0:01:30.48,Default,,0,0,0,karaoke,{\k18}A{\k12}~nd {\k25}you {\k12}rea{\k12}~{\k25}~ched {\k12}ou{\k31}~t {\k25}your {\k37}ha{\k18}~nd {\k25}for {\k50}me{\k37}~
+Comment: 1,0:01:30.50,0:01:32.62,Default,,0,0,0,karaoke,{\k25}But {\k25}if {\k18}ou{\k31}~r {\k37}pa{\k62}~ths
+Comment: 1,0:01:32.71,0:01:35.01,Default,,0,0,0,karaoke,{\k25}Ne{\k25}ve{\k25}~r {\k62}cro{\k12}~{\k69}~ss
+Comment: 1,0:01:35.48,0:01:38.03,Default,,0,0,0,karaoke,{\k25}We{\k31}~ll {\k18}you {\k31}know {\k18}I’m {\k31}sor{\k25}ry {\k31}bu{\k31}~t
+Comment: 1,0:01:38.06,0:01:40.05,Default,,0,0,0,karaoke,{\k25}If {\k25}I {\k25}live {\k25}to {\k31}see{\k18}~ {\k37}the
+Comment: 1,0:01:40.07,0:01:41.94,Default,,0,0,0,karaoke,{\k12}Se{\k12}~{\k25}ven {\k25}won{\k44}de{\k56}~rs
+Comment: 1,0:01:42.03,0:01:45.90,Default,,0,0,0,karaoke,{\k12}I{\k18}~’ll {\k25}make {\k25}a {\k12}pa{\k12}~{\k25}~th {\k25}to {\k25}the {\k44}rain{\k25}bo{\k25}~w’s {\k100}end
+Comment: 1,0:01:46.06,0:01:47.60,Default,,0,0,0,karaoke,{\k12}I{\k18}~’ll {\k25}ne{\k18}ver {\k31}li{\k37}~ve
+Comment: 1,0:01:47.63,0:01:51.57,Default,,0,0,0,karaoke,{\k18}To {\k56}match {\k18}the {\k50}beau{\k50}ty {\k50}a{\k138}gain
+Comment: 1,0:01:52.67,0:01:57.36,Default,,0,0,0,karaoke,{\k18}The {\k12}rai{\k12}~{\k12}~{\k25}~n{\k12}bo{\k31}~w’s {\k333}end
+Comment: 1,0:02:06.14,0:02:10.02,Default,,0,0,0,karaoke,{\k25}Eh{\k18}~, {\k25}eh, {\k308}oh
+Comment: 1,0:02:14.33,0:02:17.20,Default,,0,0,0,karaoke,{\k12}Eh{\k31}~, {\k25}eh, {\k207}oh
+Comment: 1,0:02:19.11,0:02:21.36,Default,,0,0,0,karaoke,{\k12}So{\k18}~ {\k18}long {\k25}a{\k25}~{\k113}go
+Comment: 1,0:02:21.76,0:02:23.69,Default,,0,0,0,karaoke,{\k12}It’s {\k12}a {\k18}cer{\k31}tain {\k12}ti{\k94}~me
+Comment: 1,0:02:23.77,0:02:25.95,Default,,0,0,0,karaoke,{\k12}It’s {\k12}a {\k25}cer{\k25}tain {\k18}pla{\k113}~ce
+Comment: 1,0:02:27.30,0:02:29.73,Default,,0,0,0,karaoke,{\k25}You {\k25}touched {\k25}my{\k25}~ {\k56}ha{\k75}~nd
+Comment: 1,0:02:29.88,0:02:31.81,Default,,0,0,0,karaoke,{\k31}And {\k18}you {\k56}smi{\k12}~{\k12}~{\k50}~led
+Comment: 1,0:02:31.90,0:02:35.71,Default,,0,0,0,karaoke,{\k25}All {\k25}the {\k12}way{\k37}~ {\k50}back {\k25}you {\k25}he{\k18}~ld {\k12}ou{\k18}~t {\k31}your {\k44}ha{\k44}~nd
+Comment: 1,0:02:35.80,0:02:37.48,Default,,0,0,0,karaoke,{\k18}If {\k25}I{\k25}~ {\k12}ho{\k18}~{\k12}~{\k44}~pe
+Comment: 1,0:02:37.50,0:02:40.37,Default,,0,0,0,karaoke,{\k25}And {\k12}if {\k25}I{\k37}~ {\k18}pray{\k18}~{\k12}~{\k125}~
+Comment: 1,0:02:40.52,0:02:42.95,Default,,0,0,0,karaoke,{\k12}Ooh{\k37}~, {\k18}it {\k31}might {\k25}work {\k25}out {\k25}some{\k25}day{\k31}~
+Comment: 1,0:02:42.98,0:02:44.97,Default,,0,0,0,karaoke,{\k12}I{\k12}~f {\k25}I {\k25}live {\k25}to {\k44}see {\k12}the{\k31}~
+Comment: 1,0:02:45.00,0:02:46.92,Default,,0,0,0,karaoke,{\k12}Se{\k18}~{\k18}ven {\k31}won{\k100}ders
+Comment: 1,0:02:47.01,0:02:51.01,Default,,0,0,0,karaoke,{\k12}I{\k18}~’ll {\k25}make {\k25}a {\k12}pa{\k12}~{\k25}~th {\k25}to {\k18}the {\k12}rai{\k12}~{\k31}~n{\k44}bow’s {\k18}e{\k31}~{\k62}~nd
+Comment: 1,0:02:51.04,0:02:52.59,Default,,0,0,0,karaoke,{\k12}I{\k18}~’ll {\k25}ne{\k18}ver {\k31}li{\k37}~ve
+Comment: 1,0:02:52.61,0:02:57.88,Default,,0,0,0,karaoke,{\k18}To {\k56}match {\k18}the {\k50}beau{\k50}ty {\k50}a{\k270}gain
+Comment: 1,0:03:01.05,0:03:04.11,Default,,0,0,0,karaoke,{\k12}Oh, {\k12}if {\k25}I {\k18}live {\k12}to {\k18}see {\k18}the {\k25}se{\k12}ve{\k12}~n {\k18}wo{\k18}~n{\k88}ders
+Comment: 1,0:03:05.15,0:03:07.89,Default,,0,0,0,karaoke,{\k12}Well {\k18}I {\k31}make {\k18}a {\k56}path, {\k125}path
+Comment: 1,0:03:09.30,0:03:11.86,Default,,0,0,0,karaoke,{\k18}I’ll {\k25}ne{\k31}ver {\k18}live {\k25}to {\k25}see {\k31}the {\k25}beau{\k25}~{\k18}ty
+Comment: 1,0:03:11.88,0:03:13.56,Default,,0,0,0,karaoke,{\k18}That {\k25}beau{\k18}~{\k18}ty {\k31}that {\k12}sa{\k31}~me
+Comment: 1,0:03:13.58,0:03:16.33,Default,,0,0,0,karaoke,{\k25}Sa{\k18}~me {\k37}beau{\k31}ty {\k31}a{\k119}gain
+Comment: 1,0:03:17.30,0:03:19.16,Default,,0,0,0,karaoke,{\k25}If {\k25}I {\k25}live {\k25}to {\k12}see{\k18}~ {\k44}there
+Dialogue: 1,0:00:16.94,0:00:19.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}So{\k12}~ {\k25}long {\k25}a{\k25}~{\k100}go
+Dialogue: 1,0:00:19.52,0:00:22.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Ce{\k18}~r{\k18}tai{\k25}~n {\k94}place
+Dialogue: 1,0:00:21.47,0:00:24.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Ce{\k25}~r{\k12}tai{\k31}~n {\k144}time
+Dialogue: 1,0:00:25.00,0:00:28.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You{\k12}~ {\k25}touched {\k31}my{\k25}~ {\k69}ha{\k62}~nd
+Dialogue: 1,0:00:27.58,0:00:30.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}All {\k25}the {\k12}way{\k12}~{\k113}~
+Dialogue: 1,0:00:29.59,0:00:33.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}All {\k25}the {\k12}way{\k37}~ {\k44}down {\k31}to {\k12}e{\k12}~m{\k12}mi{\k12}~{\k12}li{\k12}~{\k81}~ne
+Dialogue: 1,0:00:33.12,0:00:36.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k31}if {\k12}ou{\k18}~{\k18}~r {\k100}paths
+Dialogue: 1,0:00:35.32,0:00:38.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Ne{\k18}ve{\k25}~r {\k81}cro{\k12}~{\k75}~ss
+Dialogue: 1,0:00:38.09,0:00:41.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We{\k18}~{\k18}~ll {\k25}you {\k18}know {\k31}I’m {\k31}sor{\k25}ry {\k18}bu{\k12}~{\k25}~t
+Dialogue: 1,0:00:40.61,0:00:43.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}If {\k25}I {\k25}live {\k25}to {\k50}see {\k37}the
+Dialogue: 1,0:00:42.63,0:00:45.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Se{\k18}~{\k18}ven {\k31}won{\k100}ders
+Dialogue: 1,0:00:44.64,0:00:49.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I{\k12}~’ll {\k25}make {\k25}a {\k18}pa{\k12}~{\k18}~th {\k25}to {\k25}the {\k31}rain{\k44}bow’s {\k125}end
+Dialogue: 1,0:00:48.67,0:00:51.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’ll {\k25}ne{\k25}ver {\k25}li{\k44}~ve
+Dialogue: 1,0:00:50.18,0:00:55.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k56}match {\k18}the {\k50}beau{\k44}ty {\k50}a{\k151}gain
+Dialogue: 1,0:00:54.97,0:00:59.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}The {\k12}rai{\k12}~{\k31}~n{\k12}bo{\k31}~w’s {\k18}e{\k163}~nd
+Dialogue: 1,0:01:00.57,0:01:03.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Eh{\k18}~, {\k37}eh, {\k125}oh
+Dialogue: 1,0:01:04.54,0:01:08.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Eh{\k25}~, {\k31}eh, {\k264}oh
+Dialogue: 1,0:01:13.36,0:01:16.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}So {\k18}it’s {\k25}hard {\k18}to{\k25}~ {\k100}find
+Dialogue: 1,0:01:15.62,0:01:22.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}So{\k12}~me{\k25}one {\k31}with {\k44}that {\k12}ki{\k18}~{\k75}~nd {\k44}o{\k18}~{\k25}~{\k62}~f {\k25}in{\k25}ten{\k25}si{\k18}ty{\k31}~{\k56}~
+Dialogue: 1,0:01:21.48,0:01:24.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You{\k12}~ {\k25}touched {\k25}my{\k25}~ {\k12}ha{\k69}~nd
+Dialogue: 1,0:01:23.49,0:01:26.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}played {\k50}it {\k12}coo{\k75}~{\k12}~{\k37}~l
+Dialogue: 1,0:01:26.01,0:01:30.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}A{\k12}~nd {\k25}you {\k12}rea{\k12}~{\k25}~ched {\k12}ou{\k31}~t {\k25}your {\k37}ha{\k18}~nd {\k25}for {\k50}me{\k37}~
+Dialogue: 1,0:01:29.60,0:01:32.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k25}if {\k18}ou{\k31}~r {\k37}pa{\k62}~ths
+Dialogue: 1,0:01:31.81,0:01:35.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ne{\k25}ve{\k25}~r {\k62}cro{\k12}~{\k69}~ss
+Dialogue: 1,0:01:34.58,0:01:38.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We{\k31}~ll {\k18}you {\k31}know {\k18}I’m {\k31}sor{\k25}ry {\k31}bu{\k31}~t
+Dialogue: 1,0:01:37.16,0:01:40.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}If {\k25}I {\k25}live {\k25}to {\k31}see{\k18}~ {\k37}the
+Dialogue: 1,0:01:39.17,0:01:41.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Se{\k12}~{\k25}ven {\k25}won{\k44}de{\k56}~rs
+Dialogue: 1,0:01:41.13,0:01:45.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I{\k18}~’ll {\k25}make {\k25}a {\k12}pa{\k12}~{\k25}~th {\k25}to {\k25}the {\k44}rain{\k25}bo{\k25}~w’s {\k100}end
+Dialogue: 1,0:01:45.16,0:01:47.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I{\k18}~’ll {\k25}ne{\k18}ver {\k31}li{\k37}~ve
+Dialogue: 1,0:01:46.73,0:01:51.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k56}match {\k18}the {\k50}beau{\k50}ty {\k50}a{\k138}gain
+Dialogue: 1,0:01:51.77,0:01:57.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k12}rai{\k12}~{\k12}~{\k25}~n{\k12}bo{\k31}~w’s {\k333}end
+Dialogue: 1,0:02:05.24,0:02:10.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Eh{\k18}~, {\k25}eh, {\k308}oh
+Dialogue: 1,0:02:13.43,0:02:17.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Eh{\k31}~, {\k25}eh, {\k207}oh
+Dialogue: 1,0:02:18.21,0:02:21.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}So{\k18}~ {\k18}long {\k25}a{\k25}~{\k113}go
+Dialogue: 1,0:02:20.86,0:02:23.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}It’s {\k12}a {\k18}cer{\k31}tain {\k12}ti{\k94}~me
+Dialogue: 1,0:02:22.87,0:02:25.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}It’s {\k12}a {\k25}cer{\k25}tain {\k18}pla{\k113}~ce
+Dialogue: 1,0:02:26.40,0:02:29.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k25}touched {\k25}my{\k25}~ {\k56}ha{\k75}~nd
+Dialogue: 1,0:02:28.98,0:02:31.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k18}you {\k56}smi{\k12}~{\k12}~{\k50}~led
+Dialogue: 1,0:02:31.00,0:02:35.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}All {\k25}the {\k12}way{\k37}~ {\k50}back {\k25}you {\k25}he{\k18}~ld {\k12}ou{\k18}~t {\k31}your {\k44}ha{\k44}~nd
+Dialogue: 1,0:02:34.90,0:02:37.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k25}I{\k25}~ {\k12}ho{\k18}~{\k12}~{\k44}~pe
+Dialogue: 1,0:02:36.60,0:02:40.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k12}if {\k25}I{\k37}~ {\k18}pray{\k18}~{\k12}~{\k125}~
+Dialogue: 1,0:02:39.62,0:02:42.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Ooh{\k37}~, {\k18}it {\k31}might {\k25}work {\k25}out {\k25}some{\k25}day{\k31}~
+Dialogue: 1,0:02:42.08,0:02:44.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I{\k12}~f {\k25}I {\k25}live {\k25}to {\k44}see {\k12}the{\k31}~
+Dialogue: 1,0:02:44.10,0:02:46.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Se{\k18}~{\k18}ven {\k31}won{\k100}ders
+Dialogue: 1,0:02:46.11,0:02:51.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I{\k18}~’ll {\k25}make {\k25}a {\k12}pa{\k12}~{\k25}~th {\k25}to {\k18}the {\k12}rai{\k12}~{\k31}~n{\k44}bow’s {\k18}e{\k31}~{\k62}~nd
+Dialogue: 1,0:02:50.14,0:02:52.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I{\k18}~’ll {\k25}ne{\k18}ver {\k31}li{\k37}~ve
+Dialogue: 1,0:02:51.71,0:02:57.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k56}match {\k18}the {\k50}beau{\k50}ty {\k50}a{\k270}gain
+Dialogue: 1,0:03:00.15,0:03:04.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Oh, {\k12}if {\k25}I {\k18}live {\k12}to {\k18}see {\k18}the {\k25}se{\k12}ve{\k12}~n {\k18}wo{\k18}~n{\k88}ders
+Dialogue: 1,0:03:04.25,0:03:07.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Well {\k18}I {\k31}make {\k18}a {\k56}path, {\k125}path
+Dialogue: 1,0:03:08.40,0:03:11.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’ll {\k25}ne{\k31}ver {\k18}live {\k25}to {\k25}see {\k31}the {\k25}beau{\k25}~{\k18}ty
+Dialogue: 1,0:03:10.98,0:03:13.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}That {\k25}beau{\k18}~{\k18}ty {\k31}that {\k12}sa{\k31}~me
+Dialogue: 1,0:03:12.68,0:03:16.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Sa{\k18}~me {\k37}beau{\k31}ty {\k31}a{\k119}gain
+Dialogue: 1,0:03:16.40,0:03:19.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}If {\k25}I {\k25}live {\k25}to {\k12}see{\k18}~ {\k44}there

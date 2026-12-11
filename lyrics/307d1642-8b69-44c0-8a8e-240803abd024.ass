@@ -1,0 +1,132 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Whip It
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:19.70,0:00:21.34,Default,,0,0,0,karaoke,{\k15}Crack{\k41}~ {\k33}that {\k63}whip
+Comment: 1,0:00:22.74,0:00:24.99,Default,,0,0,0,karaoke,{\k37}Give {\k15}the {\k26}past {\k15}the {\k120}slip
+Comment: 1,0:00:25.94,0:00:27.36,Default,,0,0,0,karaoke,{\k18}Step {\k18}on {\k18}a {\k18}crack{\k56}~
+Comment: 1,0:00:28.84,0:00:31.08,Default,,0,0,0,karaoke,{\k37}Break {\k15}your {\k22}mom{\k18}ma’s {\k120}back
+Comment: 1,0:00:33.16,0:00:34.92,Default,,0,0,0,karaoke,{\k15}When {\k22}a {\k18}pro{\k18}blem {\k18}comes {\k22}a{\k48}long
+Comment: 1,0:00:34.89,0:00:36.05,Default,,0,0,0,karaoke,{\k18}You{\k18}~ {\k18}must {\k18}whip {\k30}it
+Comment: 1,0:00:36.02,0:00:37.93,Default,,0,0,0,karaoke,{\k22}Be{\k15}fore {\k18}the {\k22}cream {\k15}sits {\k22}out {\k15}too {\k48}long
+Comment: 1,0:00:37.94,0:00:39.25,Default,,0,0,0,karaoke,{\k33}You {\k22}must {\k15}whip {\k48}it
+Comment: 1,0:00:39.41,0:00:40.98,Default,,0,0,0,karaoke,{\k18}When {\k22}some{\k18}thing’s {\k15}go{\k18}in’ {\k52}wrong
+Comment: 1,0:00:40.95,0:00:42.29,Default,,0,0,0,karaoke,{\k18}You{\k15}~ {\k22}must {\k18}whip {\k48}it
+Comment: 1,0:00:43.25,0:00:44.21,Default,,0,0,0,karaoke,{\k15}Now {\k22}whip {\k48}it
+Comment: 1,0:00:44.90,0:00:46.02,Default,,0,0,0,karaoke,{\k18}In{\k22}to {\k60}shape
+Comment: 1,0:00:46.45,0:00:47.56,Default,,0,0,0,karaoke,{\k18}Shape {\k18}it {\k63}up
+Comment: 1,0:00:48.03,0:00:49.14,Default,,0,0,0,karaoke,{\k37}Get {\k63}straight
+Comment: 1,0:00:49.53,0:00:50.72,Default,,0,0,0,karaoke,{\k37}Go {\k22}for{\k48}ward
+Comment: 1,0:00:51.04,0:00:52.15,Default,,0,0,0,karaoke,{\k18}Move {\k22}a{\k60}head
+Comment: 1,0:00:52.39,0:00:53.84,Default,,0,0,0,karaoke,{\k18}Try {\k15}to {\k18}de{\k26}tect {\k56}it
+Comment: 1,0:00:53.89,0:00:55.16,Default,,0,0,0,karaoke,{\k18}It’s {\k22}not {\k15}too {\k60}late
+Comment: 1,0:00:55.44,0:00:56.40,Default,,0,0,0,karaoke,{\k15}To {\k22}whip {\k48}it
+Comment: 1,0:00:57.05,0:00:58.85,Default,,0,0,0,karaoke,{\k22}Whip {\k18}it {\k127}good
+Comment: 1,0:01:00.55,0:01:02.23,Default,,0,0,0,karaoke,{\k15}When {\k22}a {\k18}good {\k18}time {\k18}turns {\k22}a{\k41}round
+Comment: 1,0:01:02.21,0:01:03.51,Default,,0,0,0,karaoke,{\k18}You{\k22}~ {\k22}must {\k15}whip {\k41}it
+Comment: 1,0:01:03.56,0:01:05.28,Default,,0,0,0,karaoke,{\k15}You {\k22}will {\k18}ne{\k22}ver {\k15}live {\k22}it {\k45}down
+Comment: 1,0:01:05.26,0:01:06.71,Default,,0,0,0,karaoke,{\k18}Un{\k22}less {\k18}you {\k18}whip {\k56}it
+Comment: 1,0:01:06.76,0:01:08.33,Default,,0,0,0,karaoke,{\k22}Well {\k15}no {\k18}one {\k18}gets {\k22}a{\k48}way
+Comment: 1,0:01:08.30,0:01:10.25,Default,,0,0,0,karaoke,{\k18}Un{\k18}til {\k18}they {\k18}whip {\k109}it
+Comment: 1,0:01:11.95,0:01:13.67,Default,,0,0,0,karaoke,{\k18}I {\k15}say {\k22}whip {\k105}it
+Comment: 1,0:01:15.00,0:01:16.76,Default,,0,0,0,karaoke,{\k15}Whip {\k18}it {\k131}good
+Comment: 1,0:01:18.01,0:01:19.77,Default,,0,0,0,karaoke,{\k18}I {\k18}say {\k18}whip {\k109}it
+Comment: 1,0:01:21.06,0:01:23.83,Default,,0,0,0,karaoke,{\k15}Whip {\k18}it {\k233}good
+Comment: 1,0:01:41.75,0:01:43.47,Default,,0,0,0,karaoke,{\k15}Crack{\k37}~ {\k41}that {\k67}whip
+Comment: 1,0:01:44.80,0:01:46.48,Default,,0,0,0,karaoke,{\k41}Give {\k15}the {\k26}past {\k15}the {\k60}slip
+Comment: 1,0:01:48.00,0:01:49.41,Default,,0,0,0,karaoke,{\k18}Step {\k18}on {\k18}a {\k22}crack{\k52}~
+Comment: 1,0:01:50.86,0:01:53.14,Default,,0,0,0,karaoke,{\k37}Break {\k18}your {\k22}mom{\k18}ma’s {\k120}back
+Comment: 1,0:01:55.22,0:01:56.94,Default,,0,0,0,karaoke,{\k18}When {\k18}a {\k18}pro{\k18}blem {\k22}comes {\k18}a{\k45}long
+Comment: 1,0:01:56.91,0:01:58.10,Default,,0,0,0,karaoke,{\k37}You {\k22}must {\k15}whip {\k33}it
+Comment: 1,0:01:58.08,0:02:00.02,Default,,0,0,0,karaoke,{\k18}Be{\k18}fore {\k18}the {\k22}cream {\k15}sits {\k22}out {\k18}too {\k48}long
+Comment: 1,0:02:00.00,0:02:01.30,Default,,0,0,0,karaoke,{\k33}You {\k18}must {\k18}whip {\k48}it
+Comment: 1,0:02:01.47,0:02:03.03,Default,,0,0,0,karaoke,{\k22}When {\k18}some{\k15}thing’s {\k22}go{\k18}in’ {\k48}wrong
+Comment: 1,0:02:03.01,0:02:04.35,Default,,0,0,0,karaoke,{\k33}You {\k22}must {\k18}whip {\k48}it
+Comment: 1,0:02:05.27,0:02:06.31,Default,,0,0,0,karaoke,{\k18}Now {\k22}whip {\k52}it
+Comment: 1,0:02:07.00,0:02:08.07,Default,,0,0,0,karaoke,{\k18}In{\k18}to {\k60}shape
+Comment: 1,0:02:08.50,0:02:09.54,Default,,0,0,0,karaoke,{\k18}Shape {\k18}it {\k56}up
+Comment: 1,0:02:10.01,0:02:11.12,Default,,0,0,0,karaoke,{\k41}Get {\k60}straight
+Comment: 1,0:02:11.55,0:02:12.70,Default,,0,0,0,karaoke,{\k37}Go {\k18}for{\k48}ward
+Comment: 1,0:02:13.09,0:02:14.17,Default,,0,0,0,karaoke,{\k18}Move {\k18}a{\k60}head
+Comment: 1,0:02:14.41,0:02:15.86,Default,,0,0,0,karaoke,{\k18}Try {\k18}to {\k18}de{\k26}tect {\k52}it
+Comment: 1,0:02:15.91,0:02:17.18,Default,,0,0,0,karaoke,{\k18}It’s {\k22}not {\k15}too {\k60}late
+Comment: 1,0:02:17.46,0:02:18.46,Default,,0,0,0,karaoke,{\k15}To {\k22}whip {\k52}it
+Comment: 1,0:02:19.11,0:02:20.30,Default,,0,0,0,karaoke,{\k22}In{\k22}to {\k63}shape
+Comment: 1,0:02:20.65,0:02:21.73,Default,,0,0,0,karaoke,{\k22}Shape {\k15}it {\k60}up
+Comment: 1,0:02:22.16,0:02:23.31,Default,,0,0,0,karaoke,{\k41}Get {\k63}straight
+Comment: 1,0:02:23.70,0:02:24.85,Default,,0,0,0,karaoke,{\k37}Go {\k18}for{\k48}ward
+Comment: 1,0:02:25.21,0:02:26.32,Default,,0,0,0,karaoke,{\k18}Move {\k18}a{\k63}head
+Comment: 1,0:02:26.56,0:02:28.01,Default,,0,0,0,karaoke,{\k18}Try {\k15}to {\k18}de{\k26}tect {\k56}it
+Comment: 1,0:02:28.07,0:02:29.29,Default,,0,0,0,karaoke,{\k15}It’s {\k22}not {\k15}too {\k60}late
+Comment: 1,0:02:29.61,0:02:30.57,Default,,0,0,0,karaoke,{\k15}To {\k18}whip {\k52}it
+Comment: 1,0:02:31.26,0:02:32.08,Default,,0,0,0,karaoke,{\k18}Whip {\k18}it {\k33}good
+Dialogue: 1,0:00:18.80,0:00:21.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Crack{\k41}~ {\k33}that {\k63}whip
+Dialogue: 1,0:00:21.84,0:00:24.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Give {\k15}the {\k26}past {\k15}the {\k120}slip
+Dialogue: 1,0:00:25.04,0:00:27.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Step {\k18}on {\k18}a {\k18}crack{\k56}~
+Dialogue: 1,0:00:27.94,0:00:31.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Break {\k15}your {\k22}mom{\k18}ma’s {\k120}back
+Dialogue: 1,0:00:32.26,0:00:34.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}When {\k22}a {\k18}pro{\k18}blem {\k18}comes {\k22}a{\k48}long
+Dialogue: 1,0:00:33.99,0:00:36.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You{\k18}~ {\k18}must {\k18}whip {\k30}it
+Dialogue: 1,0:00:35.12,0:00:37.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be{\k15}fore {\k18}the {\k22}cream {\k15}sits {\k22}out {\k15}too {\k48}long
+Dialogue: 1,0:00:37.04,0:00:39.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}You {\k22}must {\k15}whip {\k48}it
+Dialogue: 1,0:00:38.51,0:00:40.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}When {\k22}some{\k18}thing’s {\k15}go{\k18}in’ {\k52}wrong
+Dialogue: 1,0:00:40.05,0:00:42.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You{\k15}~ {\k22}must {\k18}whip {\k48}it
+Dialogue: 1,0:00:42.35,0:00:44.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Now {\k22}whip {\k48}it
+Dialogue: 1,0:00:44.00,0:00:46.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In{\k22}to {\k60}shape
+Dialogue: 1,0:00:45.55,0:00:47.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shape {\k18}it {\k63}up
+Dialogue: 1,0:00:47.13,0:00:49.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Get {\k63}straight
+Dialogue: 1,0:00:48.63,0:00:50.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Go {\k22}for{\k48}ward
+Dialogue: 1,0:00:50.14,0:00:52.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Move {\k22}a{\k60}head
+Dialogue: 1,0:00:51.49,0:00:53.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Try {\k15}to {\k18}de{\k26}tect {\k56}it
+Dialogue: 1,0:00:52.99,0:00:55.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It’s {\k22}not {\k15}too {\k60}late
+Dialogue: 1,0:00:54.54,0:00:56.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}To {\k22}whip {\k48}it
+Dialogue: 1,0:00:56.15,0:00:58.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Whip {\k18}it {\k127}good
+Dialogue: 1,0:00:59.65,0:01:02.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}When {\k22}a {\k18}good {\k18}time {\k18}turns {\k22}a{\k41}round
+Dialogue: 1,0:01:01.31,0:01:03.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You{\k22}~ {\k22}must {\k15}whip {\k41}it
+Dialogue: 1,0:01:02.66,0:01:05.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k22}will {\k18}ne{\k22}ver {\k15}live {\k22}it {\k45}down
+Dialogue: 1,0:01:04.36,0:01:06.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Un{\k22}less {\k18}you {\k18}whip {\k56}it
+Dialogue: 1,0:01:05.86,0:01:08.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Well {\k15}no {\k18}one {\k18}gets {\k22}a{\k48}way
+Dialogue: 1,0:01:07.40,0:01:10.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Un{\k18}til {\k18}they {\k18}whip {\k109}it
+Dialogue: 1,0:01:11.05,0:01:13.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k15}say {\k22}whip {\k105}it
+Dialogue: 1,0:01:14.10,0:01:16.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Whip {\k18}it {\k131}good
+Dialogue: 1,0:01:17.11,0:01:19.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}say {\k18}whip {\k109}it
+Dialogue: 1,0:01:20.16,0:01:23.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Whip {\k18}it {\k233}good
+Dialogue: 1,0:01:40.85,0:01:43.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Crack{\k37}~ {\k41}that {\k67}whip
+Dialogue: 1,0:01:43.90,0:01:46.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Give {\k15}the {\k26}past {\k15}the {\k60}slip
+Dialogue: 1,0:01:47.10,0:01:49.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Step {\k18}on {\k18}a {\k22}crack{\k52}~
+Dialogue: 1,0:01:49.96,0:01:53.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Break {\k18}your {\k22}mom{\k18}ma’s {\k120}back
+Dialogue: 1,0:01:54.32,0:01:56.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}When {\k18}a {\k18}pro{\k18}blem {\k22}comes {\k18}a{\k45}long
+Dialogue: 1,0:01:56.01,0:01:58.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}You {\k22}must {\k15}whip {\k33}it
+Dialogue: 1,0:01:57.18,0:02:00.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Be{\k18}fore {\k18}the {\k22}cream {\k15}sits {\k22}out {\k18}too {\k48}long
+Dialogue: 1,0:01:59.10,0:02:01.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}You {\k18}must {\k18}whip {\k48}it
+Dialogue: 1,0:02:00.57,0:02:03.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}When {\k18}some{\k15}thing’s {\k22}go{\k18}in’ {\k48}wrong
+Dialogue: 1,0:02:02.11,0:02:04.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}You {\k22}must {\k18}whip {\k48}it
+Dialogue: 1,0:02:04.37,0:02:06.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Now {\k22}whip {\k52}it
+Dialogue: 1,0:02:06.10,0:02:08.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In{\k18}to {\k60}shape
+Dialogue: 1,0:02:07.60,0:02:09.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Shape {\k18}it {\k56}up
+Dialogue: 1,0:02:09.11,0:02:11.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Get {\k60}straight
+Dialogue: 1,0:02:10.65,0:02:12.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Go {\k18}for{\k48}ward
+Dialogue: 1,0:02:12.19,0:02:14.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Move {\k18}a{\k60}head
+Dialogue: 1,0:02:13.51,0:02:15.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Try {\k18}to {\k18}de{\k26}tect {\k52}it
+Dialogue: 1,0:02:15.01,0:02:17.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}It’s {\k22}not {\k15}too {\k60}late
+Dialogue: 1,0:02:16.56,0:02:18.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}To {\k22}whip {\k52}it
+Dialogue: 1,0:02:18.21,0:02:20.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}In{\k22}to {\k63}shape
+Dialogue: 1,0:02:19.75,0:02:21.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Shape {\k15}it {\k60}up
+Dialogue: 1,0:02:21.26,0:02:23.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Get {\k63}straight
+Dialogue: 1,0:02:22.80,0:02:24.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Go {\k18}for{\k48}ward
+Dialogue: 1,0:02:24.31,0:02:26.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Move {\k18}a{\k63}head
+Dialogue: 1,0:02:25.66,0:02:28.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Try {\k15}to {\k18}de{\k26}tect {\k56}it
+Dialogue: 1,0:02:27.17,0:02:29.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It’s {\k22}not {\k15}too {\k60}late
+Dialogue: 1,0:02:28.71,0:02:30.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}To {\k18}whip {\k52}it
+Dialogue: 1,0:02:30.36,0:02:32.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Whip {\k18}it {\k33}good

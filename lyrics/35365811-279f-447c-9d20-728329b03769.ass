@@ -1,0 +1,114 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Times Like These
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:23.23,0:00:24.55,Default,,0,0,0,karaoke,{\k11}I{\k53}~{\k57}~
+Comment: 1,0:00:25.09,0:00:28.05,Default,,0,0,0,karaoke,{\k22}I’m {\k19}a {\k19}o{\k22}~ne {\k38}way {\k45}mo{\k22}tor{\k95}way
+Comment: 1,0:00:28.41,0:00:31.33,Default,,0,0,0,karaoke,{\k22}I’m {\k19}a {\k41}road {\k38}that {\k30}dri{\k34}~ves {\k19}a{\k76}way
+Comment: 1,0:00:31.31,0:00:35.00,Default,,0,0,0,karaoke,{\k11}Fo{\k30}~l{\k41}lows {\k22}you{\k19}~ {\k38}back {\k194}home
+Comment: 1,0:00:36.46,0:00:38.28,Default,,0,0,0,karaoke,{\k15}I{\k49}~{\k22}~{\k83}~
+Comment: 1,0:00:38.33,0:00:41.44,Default,,0,0,0,karaoke,{\k26}I’m {\k19}a {\k19}stree{\k22}~t {\k38}light {\k45}shi{\k19}~{\k110}ning
+Comment: 1,0:00:41.68,0:00:44.61,Default,,0,0,0,karaoke,{\k22}I’m {\k22}a {\k15}whi{\k22}~te {\k41}light {\k26}bli{\k34}~n{\k22}ding {\k72}bright
+Comment: 1,0:00:44.58,0:00:47.66,Default,,0,0,0,karaoke,{\k11}Bu{\k49}~r{\k22}ning {\k38}o{\k26}~ff {\k19}and {\k129}on
+Comment: 1,0:00:49.12,0:00:51.47,Default,,0,0,0,karaoke,{\k22}Huh{\k30}~{\k171}~
+Comment: 1,0:00:52.52,0:00:57.46,Default,,0,0,0,karaoke,{\k38}It’s {\k41}times {\k38}like {\k38}the{\k26}~se {\k19}you {\k61}learn {\k22}to {\k38}li{\k26}~ve {\k19}a{\k114}gain
+Comment: 1,0:00:57.51,0:00:59.33,Default,,0,0,0,karaoke,{\k38}It’s {\k38}times {\k41}like {\k53}these
+Comment: 1,0:00:59.30,0:01:02.42,Default,,0,0,0,karaoke,{\k19}You {\k15}gi{\k30}~{\k19}~ve {\k19}and {\k41}gi{\k22}~ve {\k19}a{\k22}gai{\k22}~{\k68}~n
+Comment: 1,0:01:02.43,0:01:07.30,Default,,0,0,0,karaoke,{\k41}It’s {\k41}times {\k38}like {\k38}the{\k26}~se {\k19}you {\k61}learn {\k19}to {\k41}lo{\k26}~ve {\k15}a{\k106}gain
+Comment: 1,0:01:07.35,0:01:15.35,Default,,0,0,0,karaoke,{\k45}It’s {\k41}times {\k38}like {\k83}these, {\k64}time {\k19}and {\k64}time {\k19}a{\k411}gain
+Comment: 1,0:01:17.95,0:01:19.31,Default,,0,0,0,karaoke,{\k15}I{\k45}~{\k64}~
+Comment: 1,0:01:19.82,0:01:22.97,Default,,0,0,0,karaoke,{\k22}I’m {\k22}a {\k19}ne{\k26}~w {\k38}day {\k38}ri{\k26}~{\k110}sing
+Comment: 1,0:01:23.18,0:01:25.03,Default,,0,0,0,karaoke,{\k19}I’m {\k22}a {\k41}brand {\k38}new {\k26}sky{\k26}~
+Comment: 1,0:01:25.01,0:01:29.69,Default,,0,0,0,karaoke,{\k26}To {\k57}hang {\k19}the {\k19}sta{\k49}~rs {\k19}u{\k34}po{\k30}~n {\k15}to{\k186}night
+Comment: 1,0:01:31.00,0:01:33.04,Default,,0,0,0,karaoke,{\k22}But {\k19}I{\k45}~{\k19}~{\k87}~
+Comment: 1,0:01:33.10,0:01:36.25,Default,,0,0,0,karaoke,{\k22}I’m {\k22}a {\k26}lit{\k15}tle {\k41}di{\k41}vi{\k19}~{\k114}ded
+Comment: 1,0:01:36.45,0:01:39.98,Default,,0,0,0,karaoke,{\k22}Do {\k19}I {\k45}stay {\k34}or {\k34}ru{\k30}~n {\k22}a{\k61}way {\k19}and {\k53}leave
+Comment: 1,0:01:39.96,0:01:42.42,Default,,0,0,0,karaoke,{\k22}It {\k38}a{\k26}~ll {\k15}be{\k133}hind?
+Comment: 1,0:01:43.89,0:01:46.12,Default,,0,0,0,karaoke,{\k22}Huh{\k22}~{\k167}~
+Comment: 1,0:01:47.21,0:01:52.19,Default,,0,0,0,karaoke,{\k41}It’s {\k41}times {\k38}like {\k41}the{\k22}~se {\k19}you {\k64}learn {\k19}to {\k41}li{\k22}~ve {\k19}a{\k114}gain
+Comment: 1,0:01:52.24,0:01:54.06,Default,,0,0,0,karaoke,{\k38}It’s {\k41}times {\k38}like {\k53}these
+Comment: 1,0:01:54.03,0:01:57.15,Default,,0,0,0,karaoke,{\k19}You {\k11}gi{\k34}~{\k19}~ve {\k22}and {\k41}gi{\k19}~ve {\k19}a{\k22}gai{\k22}~{\k68}~n
+Comment: 1,0:01:57.16,0:02:02.07,Default,,0,0,0,karaoke,{\k41}It’s {\k41}times {\k34}like {\k38}the{\k30}~se {\k19}you {\k61}learn {\k22}to {\k34}lo{\k30}~ve {\k19}a{\k106}gain
+Comment: 1,0:02:02.08,0:02:08.47,Default,,0,0,0,karaoke,{\k45}It’s {\k41}times {\k38}like {\k87}these, {\k61}time {\k19}and {\k64}time {\k19}a{\k251}gain
+Comment: 1,0:02:08.95,0:02:19.50,Default,,0,0,0,karaoke,{\k305}Whoa{\k152}~{\k125}~ {\k133}oh{\k160}~{\k167}~
+Comment: 1,0:02:20.20,0:02:28.42,Default,,0,0,0,karaoke,{\k19}Huh{\k26}~{\k175}~ {\k118}oh {\k15}whoa{\k122}~{\k152}~{\k183}~
+Comment: 1,0:02:28.93,0:02:33.23,Default,,0,0,0,karaoke,{\k19}Huh{\k19}~{\k171}~ {\k209}oh
+Comment: 1,0:02:35.34,0:02:37.69,Default,,0,0,0,karaoke,{\k22}Huh{\k26}~{\k175}~
+Comment: 1,0:02:38.69,0:02:40.97,Default,,0,0,0,karaoke,{\k7}Huh{\k38}~{\k171}~
+Comment: 1,0:02:42.01,0:02:44.32,Default,,0,0,0,karaoke,{\k19}Huh{\k26}~{\k175}~
+Comment: 1,0:02:45.25,0:02:50.24,Default,,0,0,0,karaoke,{\k41}It’s {\k45}times {\k38}like {\k34}the{\k26}~se {\k22}you {\k61}learn {\k19}to {\k38}li{\k26}~ve {\k22}a{\k110}gain
+Comment: 1,0:02:50.29,0:02:52.10,Default,,0,0,0,karaoke,{\k38}It’s {\k41}times {\k38}like {\k53}these
+Comment: 1,0:02:52.08,0:02:55.23,Default,,0,0,0,karaoke,{\k19}You {\k15}gi{\k30}~{\k19}~ve {\k22}and {\k41}gi{\k22}~ve {\k19}a{\k22}gai{\k19}~{\k72}~n
+Comment: 1,0:02:55.25,0:03:00.15,Default,,0,0,0,karaoke,{\k38}It’s {\k41}times {\k38}like {\k34}the{\k34}~se {\k19}you {\k61}learn {\k19}to {\k34}lo{\k30}~ve {\k19}a{\k110}gain
+Comment: 1,0:03:00.20,0:03:02.33,Default,,0,0,0,karaoke,{\k41}It’s {\k41}times {\k41}like {\k76}these
+Comment: 1,0:03:02.30,0:03:05.19,Default,,0,0,0,karaoke,{\k19}Ti{\k22}~{\k19}~me {\k19}and {\k11}ti{\k26}~{\k26}~me {\k19}a{\k22}gai{\k19}~{\k72}~n
+Comment: 1,0:03:05.16,0:03:10.11,Default,,0,0,0,karaoke,{\k45}It’s {\k41}times {\k38}like {\k61}these {\k22}you {\k61}learn {\k19}to {\k34}li{\k34}~ve {\k19}a{\k106}gain
+Comment: 1,0:03:10.16,0:03:15.10,Default,,0,0,0,karaoke,{\k41}It’s {\k38}times {\k41}like {\k64}these {\k19}you {\k64}give {\k19}and {\k64}give {\k15}a{\k30}gai{\k15}~{\k68}~n
+Comment: 1,0:03:15.12,0:03:20.10,Default,,0,0,0,karaoke,{\k15}I{\k30}~t’s {\k41}times {\k38}like {\k64}these {\k19}you {\k61}learn {\k19}to {\k26}lo{\k41}~ve {\k15}a{\k114}gain
+Comment: 1,0:03:20.11,0:03:25.09,Default,,0,0,0,karaoke,{\k11}I{\k30}~t’s {\k38}times {\k41}like {\k83}these, {\k61}time {\k22}and {\k38}ti{\k26}~me {\k19}a{\k26}gai{\k19}~{\k68}~n
+Comment: 1,0:03:25.11,0:03:30.17,Default,,0,0,0,karaoke,{\k41}It’s {\k45}times {\k38}like {\k34}the{\k30}~se {\k19}you {\k68}learn {\k22}to {\k38}li{\k30}~ve {\k19}a{\k106}gain
+Comment: 1,0:03:30.41,0:03:32.34,Default,,0,0,0,karaoke,{\k41}It’s {\k45}times {\k41}like {\k53}these
+Comment: 1,0:03:32.32,0:03:35.62,Default,,0,0,0,karaoke,{\k22}You {\k19}gi{\k30}~{\k19}~ve {\k26}and {\k41}gi{\k26}~ve {\k22}a{\k26}gai{\k11}~{\k72}~n
+Comment: 1,0:03:35.67,0:03:40.62,Default,,0,0,0,karaoke,{\k45}It’s {\k45}times {\k41}like {\k38}the{\k26}~se {\k19}you {\k64}learn {\k22}to {\k34}lo{\k34}~ve {\k22}a{\k87}gain
+Comment: 1,0:03:41.09,0:03:45.57,Default,,0,0,0,karaoke,{\k38}It’s {\k45}times {\k38}like {\k83}these, {\k61}time {\k22}and {\k68}time {\k19}a{\k61}gain
+Dialogue: 1,0:00:22.33,0:00:24.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k53}~{\k57}~
+Dialogue: 1,0:00:24.19,0:00:28.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k19}a {\k19}o{\k22}~ne {\k38}way {\k45}mo{\k22}tor{\k95}way
+Dialogue: 1,0:00:27.51,0:00:31.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k19}a {\k41}road {\k38}that {\k30}dri{\k34}~ves {\k19}a{\k76}way
+Dialogue: 1,0:00:30.41,0:00:35.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Fo{\k30}~l{\k41}lows {\k22}you{\k19}~ {\k38}back {\k194}home
+Dialogue: 1,0:00:35.56,0:00:38.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I{\k49}~{\k22}~{\k83}~
+Dialogue: 1,0:00:37.43,0:00:41.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’m {\k19}a {\k19}stree{\k22}~t {\k38}light {\k45}shi{\k19}~{\k110}ning
+Dialogue: 1,0:00:40.78,0:00:44.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}a {\k15}whi{\k22}~te {\k41}light {\k26}bli{\k34}~n{\k22}ding {\k72}bright
+Dialogue: 1,0:00:43.68,0:00:47.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Bu{\k49}~r{\k22}ning {\k38}o{\k26}~ff {\k19}and {\k129}on
+Dialogue: 1,0:00:48.22,0:00:51.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Huh{\k30}~{\k171}~
+Dialogue: 1,0:00:51.62,0:00:57.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k41}times {\k38}like {\k38}the{\k26}~se {\k19}you {\k61}learn {\k22}to {\k38}li{\k26}~ve {\k19}a{\k114}gain
+Dialogue: 1,0:00:56.61,0:00:59.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k38}times {\k41}like {\k53}these
+Dialogue: 1,0:00:58.40,0:01:02.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k15}gi{\k30}~{\k19}~ve {\k19}and {\k41}gi{\k22}~ve {\k19}a{\k22}gai{\k22}~{\k68}~n
+Dialogue: 1,0:01:01.53,0:01:07.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It’s {\k41}times {\k38}like {\k38}the{\k26}~se {\k19}you {\k61}learn {\k19}to {\k41}lo{\k26}~ve {\k15}a{\k106}gain
+Dialogue: 1,0:01:06.45,0:01:15.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}It’s {\k41}times {\k38}like {\k83}these, {\k64}time {\k19}and {\k64}time {\k19}a{\k411}gain
+Dialogue: 1,0:01:17.05,0:01:19.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I{\k45}~{\k64}~
+Dialogue: 1,0:01:18.92,0:01:22.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}a {\k19}ne{\k26}~w {\k38}day {\k38}ri{\k26}~{\k110}sing
+Dialogue: 1,0:01:22.28,0:01:25.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k22}a {\k41}brand {\k38}new {\k26}sky{\k26}~
+Dialogue: 1,0:01:24.11,0:01:29.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To {\k57}hang {\k19}the {\k19}sta{\k49}~rs {\k19}u{\k34}po{\k30}~n {\k15}to{\k186}night
+Dialogue: 1,0:01:30.10,0:01:33.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k19}I{\k45}~{\k19}~{\k87}~
+Dialogue: 1,0:01:32.20,0:01:36.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k22}a {\k26}lit{\k15}tle {\k41}di{\k41}vi{\k19}~{\k114}ded
+Dialogue: 1,0:01:35.55,0:01:39.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Do {\k19}I {\k45}stay {\k34}or {\k34}ru{\k30}~n {\k22}a{\k61}way {\k19}and {\k53}leave
+Dialogue: 1,0:01:39.06,0:01:42.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It {\k38}a{\k26}~ll {\k15}be{\k133}hind?
+Dialogue: 1,0:01:42.99,0:01:46.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Huh{\k22}~{\k167}~
+Dialogue: 1,0:01:46.31,0:01:52.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It’s {\k41}times {\k38}like {\k41}the{\k22}~se {\k19}you {\k64}learn {\k19}to {\k41}li{\k22}~ve {\k19}a{\k114}gain
+Dialogue: 1,0:01:51.34,0:01:54.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k41}times {\k38}like {\k53}these
+Dialogue: 1,0:01:53.13,0:01:57.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k11}gi{\k34}~{\k19}~ve {\k22}and {\k41}gi{\k19}~ve {\k19}a{\k22}gai{\k22}~{\k68}~n
+Dialogue: 1,0:01:56.26,0:02:02.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It’s {\k41}times {\k34}like {\k38}the{\k30}~se {\k19}you {\k61}learn {\k22}to {\k34}lo{\k30}~ve {\k19}a{\k106}gain
+Dialogue: 1,0:02:01.18,0:02:08.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}It’s {\k41}times {\k38}like {\k87}these, {\k61}time {\k19}and {\k64}time {\k19}a{\k251}gain
+Dialogue: 1,0:02:08.05,0:02:19.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k305}Whoa{\k152}~{\k125}~ {\k133}oh{\k160}~{\k167}~
+Dialogue: 1,0:02:19.30,0:02:28.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Huh{\k26}~{\k175}~ {\k118}oh {\k15}whoa{\k122}~{\k152}~{\k183}~
+Dialogue: 1,0:02:28.03,0:02:33.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Huh{\k19}~{\k171}~ {\k209}oh
+Dialogue: 1,0:02:34.44,0:02:37.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Huh{\k26}~{\k175}~
+Dialogue: 1,0:02:37.79,0:02:40.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Huh{\k38}~{\k171}~
+Dialogue: 1,0:02:41.11,0:02:44.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Huh{\k26}~{\k175}~
+Dialogue: 1,0:02:44.35,0:02:50.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It’s {\k45}times {\k38}like {\k34}the{\k26}~se {\k22}you {\k61}learn {\k19}to {\k38}li{\k26}~ve {\k22}a{\k110}gain
+Dialogue: 1,0:02:49.39,0:02:52.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k41}times {\k38}like {\k53}these
+Dialogue: 1,0:02:51.18,0:02:55.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}You {\k15}gi{\k30}~{\k19}~ve {\k22}and {\k41}gi{\k22}~ve {\k19}a{\k22}gai{\k19}~{\k72}~n
+Dialogue: 1,0:02:54.35,0:03:00.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k41}times {\k38}like {\k34}the{\k34}~se {\k19}you {\k61}learn {\k19}to {\k34}lo{\k30}~ve {\k19}a{\k110}gain
+Dialogue: 1,0:02:59.30,0:03:02.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It’s {\k41}times {\k41}like {\k76}these
+Dialogue: 1,0:03:01.40,0:03:05.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Ti{\k22}~{\k19}~me {\k19}and {\k11}ti{\k26}~{\k26}~me {\k19}a{\k22}gai{\k19}~{\k72}~n
+Dialogue: 1,0:03:04.26,0:03:10.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}It’s {\k41}times {\k38}like {\k61}these {\k22}you {\k61}learn {\k19}to {\k34}li{\k34}~ve {\k19}a{\k106}gain
+Dialogue: 1,0:03:09.26,0:03:15.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It’s {\k38}times {\k41}like {\k64}these {\k19}you {\k64}give {\k19}and {\k64}give {\k15}a{\k30}gai{\k15}~{\k68}~n
+Dialogue: 1,0:03:14.22,0:03:20.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I{\k30}~t’s {\k41}times {\k38}like {\k64}these {\k19}you {\k61}learn {\k19}to {\k26}lo{\k41}~ve {\k15}a{\k114}gain
+Dialogue: 1,0:03:19.21,0:03:25.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k30}~t’s {\k38}times {\k41}like {\k83}these, {\k61}time {\k22}and {\k38}ti{\k26}~me {\k19}a{\k26}gai{\k19}~{\k68}~n
+Dialogue: 1,0:03:24.21,0:03:30.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It’s {\k45}times {\k38}like {\k34}the{\k30}~se {\k19}you {\k68}learn {\k22}to {\k38}li{\k30}~ve {\k19}a{\k106}gain
+Dialogue: 1,0:03:29.51,0:03:32.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}It’s {\k45}times {\k41}like {\k53}these
+Dialogue: 1,0:03:31.42,0:03:35.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}You {\k19}gi{\k30}~{\k19}~ve {\k26}and {\k41}gi{\k26}~ve {\k22}a{\k26}gai{\k11}~{\k72}~n
+Dialogue: 1,0:03:34.77,0:03:40.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}It’s {\k45}times {\k41}like {\k38}the{\k26}~se {\k19}you {\k64}learn {\k22}to {\k34}lo{\k34}~ve {\k22}a{\k87}gain
+Dialogue: 1,0:03:40.19,0:03:45.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}It’s {\k45}times {\k38}like {\k83}these, {\k61}time {\k22}and {\k68}time {\k19}a{\k61}gain

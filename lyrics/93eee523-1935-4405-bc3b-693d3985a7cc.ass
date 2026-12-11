@@ -1,0 +1,154 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Mr. Blue Sky
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:33.47,0:00:36.28,Default,,0,0,0,karaoke,{\k33}Sun {\k33}is {\k33}shin{\k33}ing {\k33}in {\k33}the {\k67}sky
+Comment: 1,0:00:36.52,0:00:39.63,Default,,0,0,0,karaoke,{\k33}There {\k33}ain’t {\k33}a {\k84}cloud {\k50}in {\k16}si{\k46}~ght
+Comment: 1,0:00:39.66,0:00:41.29,Default,,0,0,0,karaoke,{\k33}It’s {\k33}stopped {\k42}rain{\k42}ing
+Comment: 1,0:00:41.27,0:00:43.50,Default,,0,0,0,karaoke,{\k25}Ev{\k16}ery{\k42}bod{\k33}y’s {\k33}in {\k25}a {\k33}play
+Comment: 1,0:00:43.48,0:00:45.15,Default,,0,0,0,karaoke,{\k42}And {\k25}don’t {\k25}you {\k63}know
+Comment: 1,0:00:45.18,0:00:48.08,Default,,0,0,0,karaoke,{\k33}It’s {\k25}a {\k50}beaut{\k25}i{\k25}ful {\k33}new {\k84}day
+Comment: 1,0:00:48.15,0:00:49.35,Default,,0,0,0,karaoke,{\k25}Hey {\k25}hey {\k59}hey
+Comment: 1,0:00:50.02,0:00:52.67,Default,,0,0,0,karaoke,{\k33}Run{\k33}ing {\k33}down {\k33}the {\k33}Av{\k25}en{\k59}ue
+Comment: 1,0:00:53.16,0:00:56.40,Default,,0,0,0,karaoke,{\k33}See {\k33}how {\k33}the {\k67}sun {\k67}shines {\k33}bright{\k42}ly
+Comment: 1,0:00:56.39,0:00:57.59,Default,,0,0,0,karaoke,{\k25}In {\k25}the {\k16}ci{\k42}ty
+Comment: 1,0:00:57.57,0:01:00.31,Default,,0,0,0,karaoke,{\k33}On {\k33}the {\k33}streets {\k33}where {\k33}once {\k33}was {\k33}pi{\k25}ty
+Comment: 1,0:01:00.29,0:01:01.71,Default,,0,0,0,karaoke,{\k33}Mis{\k33}ter {\k63}Blue
+Comment: 1,0:01:01.73,0:01:04.55,Default,,0,0,0,karaoke,{\k33}Sky {\k33}Is {\k25}liv{\k42}ing {\k33}here {\k25}to{\k76}day
+Comment: 1,0:01:04.62,0:01:05.82,Default,,0,0,0,karaoke,{\k25}Hey {\k25}hey {\k59}hey
+Comment: 1,0:01:06.91,0:01:08.28,Default,,0,0,0,karaoke,{\k33}Mis{\k25}ter {\k33}Blue {\k33}Sky
+Comment: 1,0:01:08.27,0:01:09.73,Default,,0,0,0,karaoke,{\k33}Please {\k25}tell {\k33}us {\k42}why
+Comment: 1,0:01:09.71,0:01:13.63,Default,,0,0,0,karaoke,{\k33}You {\k25}had {\k25}to {\k42}hide {\k33}a{\k33}way {\k33}for {\k50}so{\k33}~ {\k67}long
+Comment: 1,0:01:14.13,0:01:16.43,Default,,0,0,0,karaoke,{\k33}Where {\k33}did {\k33}we {\k25}go {\k93}wrong
+Comment: 1,0:01:17.86,0:01:19.24,Default,,0,0,0,karaoke,{\k33}Mis{\k25}ter {\k33}Blue {\k33}Sky
+Comment: 1,0:01:19.22,0:01:20.59,Default,,0,0,0,karaoke,{\k33}Please {\k25}tell {\k33}us {\k33}why
+Comment: 1,0:01:20.58,0:01:24.50,Default,,0,0,0,karaoke,{\k33}You {\k25}had {\k25}to {\k42}hide {\k33}a{\k33}way {\k33}for {\k50}so{\k33}~ {\k67}long
+Comment: 1,0:01:24.99,0:01:28.87,Default,,0,0,0,karaoke,{\k33}Where {\k33}did {\k33}we {\k25}go {\k250}wrong
+Comment: 1,0:01:47.66,0:01:49.80,Default,,0,0,0,karaoke,{\k33}Hey {\k33}you {\k16}with {\k16}the {\k16}pretty {\k16}~{\k67}face
+Comment: 1,0:01:50.04,0:01:53.36,Default,,0,0,0,karaoke,{\k33}Wel{\k33}come {\k33}to {\k42}the {\k59}hu{\k59}man {\k59}race
+Comment: 1,0:01:53.35,0:01:54.80,Default,,0,0,0,karaoke,{\k25}A {\k25}ce{\k16}le{\k25}bra{\k42}tion
+Comment: 1,0:01:54.79,0:01:57.56,Default,,0,0,0,karaoke,{\k33}Mis{\k25}ter {\k42}blue {\k33}sky’s {\k33}up {\k25}there {\k25}wait{\k46}ing
+Comment: 1,0:01:57.59,0:02:01.68,Default,,0,0,0,karaoke,{\k25}And {\k25}to{\k76}day {\k25}is {\k25}the {\k50}day {\k33}we’ve {\k25}wait{\k33}ed {\k76}for
+Comment: 1,0:02:01.75,0:02:02.87,Default,,0,0,0,karaoke,{\k25}Ah {\k16}ha {\k59}ha
+Comment: 1,0:02:03.96,0:02:05.33,Default,,0,0,0,karaoke,{\k33}Mis{\k25}ter {\k33}Blue {\k33}Sky
+Comment: 1,0:02:05.32,0:02:06.69,Default,,0,0,0,karaoke,{\k33}Please {\k25}tell {\k33}us {\k33}why
+Comment: 1,0:02:06.67,0:02:10.59,Default,,0,0,0,karaoke,{\k33}You {\k25}had {\k25}to {\k42}hide {\k33}a{\k33}way {\k33}for {\k50}so{\k33}~ {\k67}long
+Comment: 1,0:02:11.09,0:02:13.40,Default,,0,0,0,karaoke,{\k33}Where {\k33}did {\k33}we {\k25}go {\k93}wrong
+Comment: 1,0:02:14.48,0:02:17.09,Default,,0,0,0,karaoke,{\k67}Hey {\k67}there {\k25}Mis{\k25}ter {\k63}blue
+Comment: 1,0:02:17.12,0:02:19.76,Default,,0,0,0,karaoke,{\k33}We’re {\k25}so {\k42}pleased {\k33}to {\k33}be {\k25}with {\k59}you
+Comment: 1,0:02:19.83,0:02:22.48,Default,,0,0,0,karaoke,{\k33}Look {\k25}a{\k42}round {\k33}see {\k33}what {\k25}you {\k59}do
+Comment: 1,0:02:22.55,0:02:25.19,Default,,0,0,0,karaoke,{\k33}Ev{\k25}ery{\k42}bod{\k33}y {\k25}smiles {\k25}at {\k67}you
+Comment: 1,0:02:25.26,0:02:27.91,Default,,0,0,0,karaoke,{\k67}Hey {\k67}there {\k25}Mis{\k25}ter {\k67}blue
+Comment: 1,0:02:27.98,0:02:30.59,Default,,0,0,0,karaoke,{\k33}We’re {\k25}so {\k42}pleased {\k33}to {\k33}be {\k25}with {\k55}you
+Comment: 1,0:02:30.61,0:02:33.26,Default,,0,0,0,karaoke,{\k33}Look {\k25}a{\k42}round {\k33}see {\k33}what {\k25}you {\k59}do
+Comment: 1,0:02:33.33,0:02:36.53,Default,,0,0,0,karaoke,{\k33}Ev{\k25}ery{\k42}bod{\k33}y {\k25}smiles {\k25}at {\k123}you
+Comment: 1,0:02:38.68,0:02:41.32,Default,,0,0,0,karaoke,{\k33}Mis{\k33}ter {\k67}Blue {\k118}Sky
+Comment: 1,0:02:42.75,0:02:46.67,Default,,0,0,0,karaoke,{\k59}Mis{\k67}ter {\k135}Blue {\k118}Sky
+Comment: 1,0:02:48.02,0:02:53.55,Default,,0,0,0,karaoke,{\k67}Mis{\k67}ter {\k135}Blue {\k135}Sky {\k135}why
+Comment: 1,0:02:54.81,0:02:57.54,Default,,0,0,0,karaoke,{\k25}Mis{\k25}ter {\k42}Blue, {\k42}you {\k25}did {\k25}it {\k16}ri{\k59}~ght
+Comment: 1,0:02:57.86,0:03:00.81,Default,,0,0,0,karaoke,{\k25}But {\k42}soon {\k33}comes {\k59}Mis{\k50}ter {\k25}Nig~{\k46}ht
+Comment: 1,0:03:00.83,0:03:04.92,Default,,0,0,0,karaoke,{\k33}Creep{\k33}ing {\k25}o{\k42}ver {\k42}now {\k25}his {\k33}hand {\k25}is {\k33}on {\k33}your {\k33}should{\k33}er
+Comment: 1,0:03:04.91,0:03:06.24,Default,,0,0,0,karaoke,{\k33}Nev{\k25}er {\k63}mind
+Comment: 1,0:03:06.27,0:03:08.66,Default,,0,0,0,karaoke,{\k33}I’ll {\k25}re{\k42}mem{\k33}ber {\k33}you {\k59}this
+Comment: 1,0:03:08.98,0:03:11.21,Default,,0,0,0,karaoke,{\k25}I’ll {\k25}re{\k42}mem{\k42}ber {\k33}you {\k25}this {\k16}way
+Comment: 1,0:03:11.19,0:03:12.73,Default,,0,0,0,karaoke,{\k33}Mis{\k25}ter {\k33}Blue {\k50}Sky
+Comment: 1,0:03:12.72,0:03:14.09,Default,,0,0,0,karaoke,{\k25}Please {\k25}tell {\k33}us {\k42}why
+Comment: 1,0:03:14.08,0:03:17.91,Default,,0,0,0,karaoke,{\k25}You {\k25}had {\k25}to {\k42}hide {\k33}a{\k33}way {\k33}for {\k50}so{\k33}~ {\k67}long
+Comment: 1,0:03:18.32,0:03:20.63,Default,,0,0,0,karaoke,{\k33}Where {\k33}did {\k33}we {\k25}go {\k93}wrong
+Comment: 1,0:03:21.80,0:03:24.45,Default,,0,0,0,karaoke,{\k67}Hey {\k67}there {\k25}Mis{\k25}ter {\k67}blue
+Comment: 1,0:03:24.52,0:03:27.12,Default,,0,0,0,karaoke,{\k33}We’re {\k25}so {\k42}pleased {\k33}to {\k33}be {\k25}with {\k55}you
+Comment: 1,0:03:27.15,0:03:29.80,Default,,0,0,0,karaoke,{\k33}Look {\k25}a{\k42}round {\k33}see {\k33}what {\k25}you {\k59}do
+Comment: 1,0:03:29.87,0:03:32.51,Default,,0,0,0,karaoke,{\k33}Ev{\k25}ery{\k42}bod{\k33}y {\k25}smiles {\k25}at {\k67}you
+Comment: 1,0:03:32.84,0:03:35.53,Default,,0,0,0,karaoke,{\k33}Do {\k101}do {\k16}da {\k16}da {\k25}ba {\k63}ba
+Comment: 1,0:03:35.55,0:03:38.12,Default,,0,0,0,karaoke,{\k25}Do {\k101}do {\k16}da {\k16}da {\k25}ba {\k59}ba
+Comment: 1,0:03:38.18,0:03:40.83,Default,,0,0,0,karaoke,{\k33}Do {\k93}do {\k16}da {\k16}da {\k25}ba {\k67}ba
+Comment: 1,0:03:40.90,0:03:43.04,Default,,0,0,0,karaoke,{\k84}Ba {\k118}ba
+Comment: 1,0:03:43.28,0:03:45.97,Default,,0,0,0,karaoke,{\k33}Do {\k101}do {\k16}da {\k16}da {\k25}ba {\k63}ba
+Comment: 1,0:03:45.99,0:03:48.56,Default,,0,0,0,karaoke,{\k25}Do {\k101}do {\k16}da {\k16}da {\k25}ba {\k59}ba
+Comment: 1,0:03:48.63,0:03:50.93,Default,,0,0,0,karaoke,{\k33}Do {\k93}do {\k16}da {\k16}da {\k25}ba {\k33}ba
+Comment: 1,0:03:50.92,0:04:03.37,Default,,0,0,0,karaoke,{\k263}Ba {\k331}ba {\k640}ah
+Comment: 1,0:04:12.14,0:04:19.54,Default,,0,0,0,karaoke,{\k84}Ah{\k297}~ {\k84}ah{\k42}~{\k76}~{\k144}~
+Comment: 1,0:04:19.61,0:04:31.21,Default,,0,0,0,karaoke,{\k93}Ah{\k280}~ {\k84}ah{\k59}~{\k42}~{\k186}~{\k403}~
+Comment: 1,0:04:36.25,0:04:44.67,Default,,0,0,0,karaoke,{\k118}Uh {\k59}uh {\k76}uh {\k93}uh {\k33}uh {\k42}uh {\k101}uh {\k67}uh {\k237}uh
+Comment: 1,0:04:45.54,0:04:50.10,Default,,0,0,0,karaoke,{\k80}Please {\k84}turn {\k93}me {\k101}o{\k84}ver
+Dialogue: 1,0:00:32.57,0:00:36.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Sun {\k33}is {\k33}shin{\k33}ing {\k33}in {\k33}the {\k67}sky
+Dialogue: 1,0:00:35.62,0:00:39.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}There {\k33}ain’t {\k33}a {\k84}cloud {\k50}in {\k16}si{\k46}~ght
+Dialogue: 1,0:00:38.76,0:00:41.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}It’s {\k33}stopped {\k42}rain{\k42}ing
+Dialogue: 1,0:00:40.37,0:00:43.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ev{\k16}ery{\k42}bod{\k33}y’s {\k33}in {\k25}a {\k33}play
+Dialogue: 1,0:00:42.58,0:00:45.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}And {\k25}don’t {\k25}you {\k63}know
+Dialogue: 1,0:00:44.28,0:00:48.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}It’s {\k25}a {\k50}beaut{\k25}i{\k25}ful {\k33}new {\k84}day
+Dialogue: 1,0:00:47.25,0:00:49.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Hey {\k25}hey {\k59}hey
+Dialogue: 1,0:00:49.12,0:00:52.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Run{\k33}ing {\k33}down {\k33}the {\k33}Av{\k25}en{\k59}ue
+Dialogue: 1,0:00:52.26,0:00:56.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}See {\k33}how {\k33}the {\k67}sun {\k67}shines {\k33}bright{\k42}ly
+Dialogue: 1,0:00:55.49,0:00:57.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}In {\k25}the {\k16}ci{\k42}ty
+Dialogue: 1,0:00:56.67,0:01:00.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}On {\k33}the {\k33}streets {\k33}where {\k33}once {\k33}was {\k33}pi{\k25}ty
+Dialogue: 1,0:00:59.39,0:01:01.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Mis{\k33}ter {\k63}Blue
+Dialogue: 1,0:01:00.83,0:01:04.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Sky {\k33}Is {\k25}liv{\k42}ing {\k33}here {\k25}to{\k76}day
+Dialogue: 1,0:01:03.72,0:01:05.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Hey {\k25}hey {\k59}hey
+Dialogue: 1,0:01:06.01,0:01:08.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Mis{\k25}ter {\k33}Blue {\k33}Sky
+Dialogue: 1,0:01:07.37,0:01:09.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Please {\k25}tell {\k33}us {\k42}why
+Dialogue: 1,0:01:08.81,0:01:13.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}You {\k25}had {\k25}to {\k42}hide {\k33}a{\k33}way {\k33}for {\k50}so{\k33}~ {\k67}long
+Dialogue: 1,0:01:13.23,0:01:16.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Where {\k33}did {\k33}we {\k25}go {\k93}wrong
+Dialogue: 1,0:01:16.96,0:01:19.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Mis{\k25}ter {\k33}Blue {\k33}Sky
+Dialogue: 1,0:01:18.32,0:01:20.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Please {\k25}tell {\k33}us {\k33}why
+Dialogue: 1,0:01:19.68,0:01:24.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}You {\k25}had {\k25}to {\k42}hide {\k33}a{\k33}way {\k33}for {\k50}so{\k33}~ {\k67}long
+Dialogue: 1,0:01:24.09,0:01:28.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Where {\k33}did {\k33}we {\k25}go {\k250}wrong
+Dialogue: 1,0:01:46.76,0:01:49.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Hey {\k33}you {\k16}with {\k16}the {\k16}pretty {\k16}~{\k67}face
+Dialogue: 1,0:01:49.14,0:01:53.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Wel{\k33}come {\k33}to {\k42}the {\k59}hu{\k59}man {\k59}race
+Dialogue: 1,0:01:52.45,0:01:54.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A {\k25}ce{\k16}le{\k25}bra{\k42}tion
+Dialogue: 1,0:01:53.89,0:01:57.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Mis{\k25}ter {\k42}blue {\k33}sky’s {\k33}up {\k25}there {\k25}wait{\k46}ing
+Dialogue: 1,0:01:56.69,0:02:01.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}to{\k76}day {\k25}is {\k25}the {\k50}day {\k33}we’ve {\k25}wait{\k33}ed {\k76}for
+Dialogue: 1,0:02:00.85,0:02:02.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ah {\k16}ha {\k59}ha
+Dialogue: 1,0:02:03.06,0:02:05.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Mis{\k25}ter {\k33}Blue {\k33}Sky
+Dialogue: 1,0:02:04.42,0:02:06.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Please {\k25}tell {\k33}us {\k33}why
+Dialogue: 1,0:02:05.77,0:02:10.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}You {\k25}had {\k25}to {\k42}hide {\k33}a{\k33}way {\k33}for {\k50}so{\k33}~ {\k67}long
+Dialogue: 1,0:02:10.19,0:02:13.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Where {\k33}did {\k33}we {\k25}go {\k93}wrong
+Dialogue: 1,0:02:13.58,0:02:17.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Hey {\k67}there {\k25}Mis{\k25}ter {\k63}blue
+Dialogue: 1,0:02:16.22,0:02:19.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}We’re {\k25}so {\k42}pleased {\k33}to {\k33}be {\k25}with {\k59}you
+Dialogue: 1,0:02:18.93,0:02:22.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Look {\k25}a{\k42}round {\k33}see {\k33}what {\k25}you {\k59}do
+Dialogue: 1,0:02:21.65,0:02:25.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Ev{\k25}ery{\k42}bod{\k33}y {\k25}smiles {\k25}at {\k67}you
+Dialogue: 1,0:02:24.36,0:02:27.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Hey {\k67}there {\k25}Mis{\k25}ter {\k67}blue
+Dialogue: 1,0:02:27.08,0:02:30.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}We’re {\k25}so {\k42}pleased {\k33}to {\k33}be {\k25}with {\k55}you
+Dialogue: 1,0:02:29.71,0:02:33.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Look {\k25}a{\k42}round {\k33}see {\k33}what {\k25}you {\k59}do
+Dialogue: 1,0:02:32.43,0:02:36.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Ev{\k25}ery{\k42}bod{\k33}y {\k25}smiles {\k25}at {\k123}you
+Dialogue: 1,0:02:37.78,0:02:41.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Mis{\k33}ter {\k67}Blue {\k118}Sky
+Dialogue: 1,0:02:41.85,0:02:46.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k59}Mis{\k67}ter {\k135}Blue {\k118}Sky
+Dialogue: 1,0:02:47.12,0:02:53.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Mis{\k67}ter {\k135}Blue {\k135}Sky {\k135}why
+Dialogue: 1,0:02:53.91,0:02:57.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Mis{\k25}ter {\k42}Blue, {\k42}you {\k25}did {\k25}it {\k16}ri{\k59}~ght
+Dialogue: 1,0:02:56.96,0:03:00.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}But {\k42}soon {\k33}comes {\k59}Mis{\k50}ter {\k25}Nig~{\k46}ht
+Dialogue: 1,0:02:59.93,0:03:04.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Creep{\k33}ing {\k25}o{\k42}ver {\k42}now {\k25}his {\k33}hand {\k25}is {\k33}on {\k33}your {\k33}should{\k33}er
+Dialogue: 1,0:03:04.01,0:03:06.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Nev{\k25}er {\k63}mind
+Dialogue: 1,0:03:05.37,0:03:08.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’ll {\k25}re{\k42}mem{\k33}ber {\k33}you {\k59}this
+Dialogue: 1,0:03:08.08,0:03:11.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’ll {\k25}re{\k42}mem{\k42}ber {\k33}you {\k25}this {\k16}way
+Dialogue: 1,0:03:10.29,0:03:12.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Mis{\k25}ter {\k33}Blue {\k50}Sky
+Dialogue: 1,0:03:11.82,0:03:14.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Please {\k25}tell {\k33}us {\k42}why
+Dialogue: 1,0:03:13.18,0:03:17.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k25}had {\k25}to {\k42}hide {\k33}a{\k33}way {\k33}for {\k50}so{\k33}~ {\k67}long
+Dialogue: 1,0:03:17.42,0:03:20.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Where {\k33}did {\k33}we {\k25}go {\k93}wrong
+Dialogue: 1,0:03:20.90,0:03:24.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Hey {\k67}there {\k25}Mis{\k25}ter {\k67}blue
+Dialogue: 1,0:03:23.62,0:03:27.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}We’re {\k25}so {\k42}pleased {\k33}to {\k33}be {\k25}with {\k55}you
+Dialogue: 1,0:03:26.25,0:03:29.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Look {\k25}a{\k42}round {\k33}see {\k33}what {\k25}you {\k59}do
+Dialogue: 1,0:03:28.97,0:03:32.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Ev{\k25}ery{\k42}bod{\k33}y {\k25}smiles {\k25}at {\k67}you
+Dialogue: 1,0:03:31.94,0:03:35.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Do {\k101}do {\k16}da {\k16}da {\k25}ba {\k63}ba
+Dialogue: 1,0:03:34.65,0:03:38.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Do {\k101}do {\k16}da {\k16}da {\k25}ba {\k59}ba
+Dialogue: 1,0:03:37.28,0:03:40.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Do {\k93}do {\k16}da {\k16}da {\k25}ba {\k67}ba
+Dialogue: 1,0:03:40.00,0:03:43.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k84}Ba {\k118}ba
+Dialogue: 1,0:03:42.38,0:03:45.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Do {\k101}do {\k16}da {\k16}da {\k25}ba {\k63}ba
+Dialogue: 1,0:03:45.09,0:03:48.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Do {\k101}do {\k16}da {\k16}da {\k25}ba {\k59}ba
+Dialogue: 1,0:03:47.73,0:03:50.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Do {\k93}do {\k16}da {\k16}da {\k25}ba {\k33}ba
+Dialogue: 1,0:03:50.02,0:04:03.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k263}Ba {\k331}ba {\k640}ah
+Dialogue: 1,0:04:11.24,0:04:19.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k84}Ah{\k297}~ {\k84}ah{\k42}~{\k76}~{\k144}~
+Dialogue: 1,0:04:18.71,0:04:31.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}Ah{\k280}~ {\k84}ah{\k59}~{\k42}~{\k186}~{\k403}~
+Dialogue: 1,0:04:35.35,0:04:44.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k118}Uh {\k59}uh {\k76}uh {\k93}uh {\k33}uh {\k42}uh {\k101}uh {\k67}uh {\k237}uh
+Dialogue: 1,0:04:44.64,0:04:50.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}Please {\k84}turn {\k93}me {\k101}o{\k84}ver

@@ -1,0 +1,124 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Walk Of Life
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:47.80,0:00:49.33,Default,,0,0,0,karaoke,{\k21}Woo{\k122}hoo
+Comment: 1,0:00:50.59,0:00:53.13,Default,,0,0,0,karaoke,{\k21}Woo{\k222}hoo
+Comment: 1,0:00:57.91,0:01:00.89,Default,,0,0,0,karaoke,{\k17}Here {\k34}comes {\k34}John{\k17}ny {\k17}sing{\k17}ing {\k34}ol{\k34}dies {\k34}gol{\k43}dies
+Comment: 1,0:01:00.88,0:01:03.42,Default,,0,0,0,karaoke,{\k17}Be-{\k17}bop-{\k17}a-{\k17}lu{\k17}la, {\k17}ba{\k17}by {\k17}what {\k34}I {\k69}say
+Comment: 1,0:01:03.49,0:01:06.25,Default,,0,0,0,karaoke,{\k17}Here {\k34}comes {\k34}John{\k17}ny {\k17}sing{\k17}ing {\k34}I {\k17}got{\k17}ta {\k17}wo{\k39}man
+Comment: 1,0:01:06.28,0:01:09.17,Default,,0,0,0,karaoke,{\k34}Down {\k17}in {\k17}the {\k17}tun{\k17}nels {\k17}trying {\k17}to {\k34}make {\k34}it {\k69}pay
+Comment: 1,0:01:09.25,0:01:12.18,Default,,0,0,0,karaoke,{\k17}He {\k17}got {\k17}the {\k34}ac{\k34}tion, {\k17}he {\k34}got {\k17}the {\k34}mo{\k56}tion
+Comment: 1,0:01:12.21,0:01:14.76,Default,,0,0,0,karaoke,{\k21}Oh {\k65}yeah, {\k17}the {\k34}boy {\k34}can {\k69}play
+Comment: 1,0:01:15.00,0:01:16.50,Default,,0,0,0,karaoke,{\k17}De{\k17}di{\k34}ca{\k69}tion
+Comment: 1,0:01:16.57,0:01:17.50,Default,,0,0,0,karaoke,{\k17}De{\k34}vo{\k30}tion
+Comment: 1,0:01:17.49,0:01:19.77,Default,,0,0,0,karaoke,{\k17}Tur{\k17}ning {\k17}all {\k17}the {\k34}night {\k34}time {\k17}in{\k17}to {\k17}the {\k26}day
+Comment: 1,0:01:19.76,0:01:20.82,Default,,0,0,0,karaoke,{\k17}He {\k17}do {\k17}the {\k17}song {\k17}a{\k8}bout
+Comment: 1,0:01:20.80,0:01:22.47,Default,,0,0,0,karaoke,{\k17}The {\k34}sweet {\k17}lo{\k17}vin’ {\k17}wo{\k52}man
+Comment: 1,0:01:22.55,0:01:24.57,Default,,0,0,0,karaoke,{\k17}He {\k17}do {\k17}the {\k17}song {\k17}a{\k17}bout {\k17}the {\k69}knife
+Comment: 1,0:01:25.30,0:01:26.62,Default,,0,0,0,karaoke,{\k17}He {\k17}do {\k17}the {\k69}walk
+Comment: 1,0:01:27.61,0:01:29.36,Default,,0,0,0,karaoke,{\k17}Do {\k17}the {\k17}walk {\k34}of {\k78}life
+Comment: 1,0:01:29.83,0:01:33.64,Default,,0,0,0,karaoke,{\k34}Yeah, {\k17}he {\k17}do {\k17}the {\k17}walk {\k34}of {\k231}life
+Comment: 1,0:01:37.98,0:01:40.53,Default,,0,0,0,karaoke,{\k21}Woo{\k222}hoo
+Comment: 1,0:01:42.48,0:01:43.53,Default,,0,0,0,karaoke,{\k34}Here {\k34}comes {\k17}John{\k8}ny
+Comment: 1,0:01:43.52,0:01:45.28,Default,,0,0,0,karaoke,{\k17}And {\k17}he’ll {\k34}tell {\k17}you {\k17}the {\k34}sto{\k26}ry
+Comment: 1,0:01:45.27,0:01:48.03,Default,,0,0,0,karaoke,{\k34}Hand {\k17}me {\k34}now {\k52}my {\k34}wal{\k34}kin’ {\k56}shoes
+Comment: 1,0:01:48.06,0:01:49.12,Default,,0,0,0,karaoke,{\k17}Here {\k34}comes {\k34}John{\k8}ny
+Comment: 1,0:01:49.10,0:01:51.17,Default,,0,0,0,karaoke,{\k17}With {\k17}the {\k34}power {\k17}and {\k17}the {\k34}glo{\k56}ry
+Comment: 1,0:01:51.20,0:01:51.99,Default,,0,0,0,karaoke,{\k34}Back{\k34}beat
+Comment: 1,0:01:51.98,0:01:53.65,Default,,0,0,0,karaoke,{\k17}The {\k34}tal{\k34}king {\k69}blues
+Comment: 1,0:01:53.73,0:01:56.70,Default,,0,0,0,karaoke,{\k17}He {\k17}got {\k17}the {\k34}ac{\k34}tion, {\k17}he {\k34}got {\k17}the {\k34}mo{\k61}tion
+Comment: 1,0:01:57.21,0:01:59.23,Default,,0,0,0,karaoke,{\k17}Oh {\k17}yeah, {\k17}the {\k34}boy {\k34}can {\k69}play
+Comment: 1,0:01:59.52,0:02:01.02,Default,,0,0,0,karaoke,{\k17}De{\k17}di{\k34}ca{\k69}tion
+Comment: 1,0:02:01.09,0:02:01.98,Default,,0,0,0,karaoke,{\k17}De{\k34}vo{\k26}tion
+Comment: 1,0:02:01.97,0:02:04.29,Default,,0,0,0,karaoke,{\k17}Tur{\k17}ning {\k17}all {\k17}the {\k34}night {\k34}time {\k17}in{\k17}to {\k17}the {\k30}day
+Comment: 1,0:02:04.28,0:02:05.34,Default,,0,0,0,karaoke,{\k17}He {\k17}do {\k17}the {\k17}song {\k17}a{\k8}bout
+Comment: 1,0:02:05.32,0:02:06.99,Default,,0,0,0,karaoke,{\k17}The {\k34}sweet {\k17}lo{\k17}vin’ {\k17}wo{\k52}man
+Comment: 1,0:02:07.07,0:02:09.09,Default,,0,0,0,karaoke,{\k17}He {\k17}do {\k17}the {\k17}song {\k17}a{\k17}bout {\k17}the {\k69}knife
+Comment: 1,0:02:09.60,0:02:11.09,Default,,0,0,0,karaoke,{\k17}And {\k17}he {\k17}do {\k17}the {\k69}walk
+Comment: 1,0:02:12.13,0:02:13.88,Default,,0,0,0,karaoke,{\k17}Do {\k17}the {\k17}walk {\k34}of {\k78}life
+Comment: 1,0:02:14.39,0:02:18.20,Default,,0,0,0,karaoke,{\k34}Yeah, {\k17}he {\k17}do {\k17}the {\k17}walk {\k34}of {\k231}life
+Comment: 1,0:02:30.44,0:02:33.29,Default,,0,0,0,karaoke,{\k21}Woo{\k30}hoo, {\k222}hoo
+Comment: 1,0:02:38.07,0:02:41.05,Default,,0,0,0,karaoke,{\k17}Here {\k34}comes {\k34}John{\k17}ny {\k17}sing{\k17}ing {\k34}ol{\k34}dies {\k34}gol{\k43}dies
+Comment: 1,0:02:41.04,0:02:43.58,Default,,0,0,0,karaoke,{\k17}Be-{\k17}bop-{\k17}a-{\k17}lu{\k17}la, {\k17}ba{\k17}by {\k17}what {\k34}I {\k69}say
+Comment: 1,0:02:43.65,0:02:46.28,Default,,0,0,0,karaoke,{\k17}Here {\k34}comes {\k34}John{\k17}ny {\k17}sing{\k17}ing {\k34}I {\k17}got{\k17}ta {\k17}wo{\k26}man
+Comment: 1,0:02:46.27,0:02:49.33,Default,,0,0,0,karaoke,{\k52}Down {\k17}in {\k17}the {\k17}tun{\k17}nels {\k17}trying {\k17}to {\k34}make {\k34}it {\k69}pay
+Comment: 1,0:02:49.41,0:02:52.34,Default,,0,0,0,karaoke,{\k17}He {\k17}got {\k17}the {\k34}ac{\k52}tion, {\k17}he {\k17}got {\k17}the {\k34}mo{\k56}tion
+Comment: 1,0:02:52.37,0:02:54.92,Default,,0,0,0,karaoke,{\k34}Oh {\k52}yeah, {\k17}the {\k34}boy {\k34}can {\k69}play
+Comment: 1,0:02:55.12,0:02:56.62,Default,,0,0,0,karaoke,{\k17}De{\k17}di{\k34}ca{\k69}tion
+Comment: 1,0:02:56.69,0:02:57.62,Default,,0,0,0,karaoke,{\k17}De{\k34}vo{\k30}tion
+Comment: 1,0:02:57.61,0:03:00.19,Default,,0,0,0,karaoke,{\k17}Tur{\k17}ning {\k17}all {\k17}the {\k34}night {\k34}time {\k17}in{\k17}to {\k17}the {\k56}day
+Comment: 1,0:03:00.22,0:03:01.63,Default,,0,0,0,karaoke,{\k17}And {\k17}af{\k17}ter {\k17}all {\k17}the {\k34}vio{\k8}lence
+Comment: 1,0:03:01.57,0:03:02.63,Default,,0,0,0,karaoke,{\k17}And {\k17}dou{\k17}ble {\k43}talk
+Comment: 1,0:03:02.62,0:03:03.37,Default,,0,0,0,karaoke,{\k17}It’s {\k17}just {\k17}a {\k13}song
+Comment: 1,0:03:03.32,0:03:05.34,Default,,0,0,0,karaoke,{\k17}In {\k17}all {\k17}the {\k17}trou{\k17}ble {\k17}and {\k17}the {\k69}strife
+Comment: 1,0:03:05.41,0:03:06.73,Default,,0,0,0,karaoke,{\k17}You {\k17}do {\k17}the {\k69}walk
+Comment: 1,0:03:07.20,0:03:09.48,Default,,0,0,0,karaoke,{\k34}Yeah, {\k17}you {\k17}do {\k17}the {\k17}walk {\k34}of {\k78}life
+Comment: 1,0:03:09.99,0:03:13.75,Default,,0,0,0,karaoke,{\k34}Mmm, {\k17}you {\k17}do {\k17}the {\k17}walk {\k39}of {\k222}life
+Comment: 1,0:03:33.01,0:03:33.90,Default,,0,0,0,karaoke,{\k21}Woo{\k30}hoo, {\k26}hoo
+Dialogue: 1,0:00:46.90,0:00:49.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Woo{\k122}hoo
+Dialogue: 1,0:00:49.69,0:00:53.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Woo{\k222}hoo
+Dialogue: 1,0:00:57.01,0:01:00.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Here {\k34}comes {\k34}John{\k17}ny {\k17}sing{\k17}ing {\k34}ol{\k34}dies {\k34}gol{\k43}dies
+Dialogue: 1,0:00:59.98,0:01:03.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be-{\k17}bop-{\k17}a-{\k17}lu{\k17}la, {\k17}ba{\k17}by {\k17}what {\k34}I {\k69}say
+Dialogue: 1,0:01:02.59,0:01:06.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Here {\k34}comes {\k34}John{\k17}ny {\k17}sing{\k17}ing {\k34}I {\k17}got{\k17}ta {\k17}wo{\k39}man
+Dialogue: 1,0:01:05.38,0:01:09.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Down {\k17}in {\k17}the {\k17}tun{\k17}nels {\k17}trying {\k17}to {\k34}make {\k34}it {\k69}pay
+Dialogue: 1,0:01:08.35,0:01:12.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}He {\k17}got {\k17}the {\k34}ac{\k34}tion, {\k17}he {\k34}got {\k17}the {\k34}mo{\k56}tion
+Dialogue: 1,0:01:11.31,0:01:14.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k65}yeah, {\k17}the {\k34}boy {\k34}can {\k69}play
+Dialogue: 1,0:01:14.10,0:01:16.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}De{\k17}di{\k34}ca{\k69}tion
+Dialogue: 1,0:01:15.67,0:01:17.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}De{\k34}vo{\k30}tion
+Dialogue: 1,0:01:16.59,0:01:19.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Tur{\k17}ning {\k17}all {\k17}the {\k34}night {\k34}time {\k17}in{\k17}to {\k17}the {\k26}day
+Dialogue: 1,0:01:18.86,0:01:20.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}He {\k17}do {\k17}the {\k17}song {\k17}a{\k8}bout
+Dialogue: 1,0:01:19.90,0:01:22.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The {\k34}sweet {\k17}lo{\k17}vin’ {\k17}wo{\k52}man
+Dialogue: 1,0:01:21.65,0:01:24.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}He {\k17}do {\k17}the {\k17}song {\k17}a{\k17}bout {\k17}the {\k69}knife
+Dialogue: 1,0:01:24.40,0:01:26.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}He {\k17}do {\k17}the {\k69}walk
+Dialogue: 1,0:01:26.71,0:01:29.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Do {\k17}the {\k17}walk {\k34}of {\k78}life
+Dialogue: 1,0:01:28.93,0:01:33.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yeah, {\k17}he {\k17}do {\k17}the {\k17}walk {\k34}of {\k231}life
+Dialogue: 1,0:01:37.08,0:01:40.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Woo{\k222}hoo
+Dialogue: 1,0:01:41.58,0:01:43.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Here {\k34}comes {\k17}John{\k8}ny
+Dialogue: 1,0:01:42.62,0:01:45.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}he’ll {\k34}tell {\k17}you {\k17}the {\k34}sto{\k26}ry
+Dialogue: 1,0:01:44.37,0:01:48.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Hand {\k17}me {\k34}now {\k52}my {\k34}wal{\k34}kin’ {\k56}shoes
+Dialogue: 1,0:01:47.16,0:01:49.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Here {\k34}comes {\k34}John{\k8}ny
+Dialogue: 1,0:01:48.20,0:01:51.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}With {\k17}the {\k34}power {\k17}and {\k17}the {\k34}glo{\k56}ry
+Dialogue: 1,0:01:50.30,0:01:51.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Back{\k34}beat
+Dialogue: 1,0:01:51.08,0:01:53.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The {\k34}tal{\k34}king {\k69}blues
+Dialogue: 1,0:01:52.83,0:01:56.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}He {\k17}got {\k17}the {\k34}ac{\k34}tion, {\k17}he {\k34}got {\k17}the {\k34}mo{\k61}tion
+Dialogue: 1,0:01:56.31,0:01:59.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Oh {\k17}yeah, {\k17}the {\k34}boy {\k34}can {\k69}play
+Dialogue: 1,0:01:58.62,0:02:01.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}De{\k17}di{\k34}ca{\k69}tion
+Dialogue: 1,0:02:00.19,0:02:01.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}De{\k34}vo{\k26}tion
+Dialogue: 1,0:02:01.07,0:02:04.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Tur{\k17}ning {\k17}all {\k17}the {\k34}night {\k34}time {\k17}in{\k17}to {\k17}the {\k30}day
+Dialogue: 1,0:02:03.38,0:02:05.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}He {\k17}do {\k17}the {\k17}song {\k17}a{\k8}bout
+Dialogue: 1,0:02:04.42,0:02:06.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}The {\k34}sweet {\k17}lo{\k17}vin’ {\k17}wo{\k52}man
+Dialogue: 1,0:02:06.17,0:02:09.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}He {\k17}do {\k17}the {\k17}song {\k17}a{\k17}bout {\k17}the {\k69}knife
+Dialogue: 1,0:02:08.70,0:02:11.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}he {\k17}do {\k17}the {\k69}walk
+Dialogue: 1,0:02:11.23,0:02:13.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Do {\k17}the {\k17}walk {\k34}of {\k78}life
+Dialogue: 1,0:02:13.49,0:02:18.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yeah, {\k17}he {\k17}do {\k17}the {\k17}walk {\k34}of {\k231}life
+Dialogue: 1,0:02:29.54,0:02:33.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Woo{\k30}hoo, {\k222}hoo
+Dialogue: 1,0:02:37.17,0:02:41.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Here {\k34}comes {\k34}John{\k17}ny {\k17}sing{\k17}ing {\k34}ol{\k34}dies {\k34}gol{\k43}dies
+Dialogue: 1,0:02:40.14,0:02:43.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be-{\k17}bop-{\k17}a-{\k17}lu{\k17}la, {\k17}ba{\k17}by {\k17}what {\k34}I {\k69}say
+Dialogue: 1,0:02:42.75,0:02:46.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Here {\k34}comes {\k34}John{\k17}ny {\k17}sing{\k17}ing {\k34}I {\k17}got{\k17}ta {\k17}wo{\k26}man
+Dialogue: 1,0:02:45.37,0:02:49.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Down {\k17}in {\k17}the {\k17}tun{\k17}nels {\k17}trying {\k17}to {\k34}make {\k34}it {\k69}pay
+Dialogue: 1,0:02:48.51,0:02:52.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}He {\k17}got {\k17}the {\k34}ac{\k52}tion, {\k17}he {\k17}got {\k17}the {\k34}mo{\k56}tion
+Dialogue: 1,0:02:51.47,0:02:54.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Oh {\k52}yeah, {\k17}the {\k34}boy {\k34}can {\k69}play
+Dialogue: 1,0:02:54.22,0:02:56.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}De{\k17}di{\k34}ca{\k69}tion
+Dialogue: 1,0:02:55.79,0:02:57.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}De{\k34}vo{\k30}tion
+Dialogue: 1,0:02:56.71,0:03:00.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Tur{\k17}ning {\k17}all {\k17}the {\k34}night {\k34}time {\k17}in{\k17}to {\k17}the {\k56}day
+Dialogue: 1,0:02:59.32,0:03:01.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}af{\k17}ter {\k17}all {\k17}the {\k34}vio{\k8}lence
+Dialogue: 1,0:03:00.67,0:03:02.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}dou{\k17}ble {\k43}talk
+Dialogue: 1,0:03:01.72,0:03:03.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k17}just {\k17}a {\k13}song
+Dialogue: 1,0:03:02.42,0:03:05.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}In {\k17}all {\k17}the {\k17}trou{\k17}ble {\k17}and {\k17}the {\k69}strife
+Dialogue: 1,0:03:04.51,0:03:06.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You {\k17}do {\k17}the {\k69}walk
+Dialogue: 1,0:03:06.30,0:03:09.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yeah, {\k17}you {\k17}do {\k17}the {\k17}walk {\k34}of {\k78}life
+Dialogue: 1,0:03:09.09,0:03:13.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Mmm, {\k17}you {\k17}do {\k17}the {\k17}walk {\k39}of {\k222}life
+Dialogue: 1,0:03:32.11,0:03:33.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Woo{\k30}hoo, {\k26}hoo

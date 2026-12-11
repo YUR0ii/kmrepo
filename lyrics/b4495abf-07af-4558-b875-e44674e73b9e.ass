@@ -1,0 +1,76 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Free Ride
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.10,0:00:20.95,Default,,0,0,0,karaoke,{\k25}The {\k25}mountain{\k25}~ {\k25}is {\k40}high{\k55}~, {\k25}the {\k25}valley{\k25}~ {\k25}is {\k40}low{\k40}~
+Comment: 1,0:00:20.95,0:00:24.80,Default,,0,0,0,karaoke,{\k30}And {\k40}you’re {\k30}confused{\k45}~{\k50}~ {\k30}on {\k25}which {\k20}way {\k25}to {\k80}go
+Comment: 1,0:00:24.85,0:00:28.70,Default,,0,0,0,karaoke,{\k25}So {\k45}I’ve {\k30}come {\k40}here{\k45}~ {\k30}to {\k25}give {\k25}you {\k25}a {\k45}hand{\k40}~
+Comment: 1,0:00:28.70,0:00:33.25,Default,,0,0,0,karaoke,{\k25}And {\k45}lead {\k30}you {\k45}into{\k25}~{\k30}~ {\k20}the {\k25}promised{\k45}~ {\k20}land{\k55}~, {\k80}so
+Comment: 1,0:00:33.30,0:00:37.05,Default,,0,0,0,karaoke,{\k25}Come {\k45}on {\k25}and {\k25}take {\k25}a {\k45}free {\k25}ride{\k30}~ {\k40}(free {\k80}ride)
+Comment: 1,0:00:37.10,0:00:40.80,Default,,0,0,0,karaoke,{\k30}Come {\k45}on {\k20}and {\k25}stand {\k25}here {\k45}by {\k30}my {\k140}side
+Comment: 1,0:00:40.90,0:00:46.50,Default,,0,0,0,karaoke,{\k30}Come {\k45}on {\k20}and {\k25}take {\k20}a {\k50}free {\k360}ride
+Comment: 1,0:01:01.10,0:01:05.05,Default,,0,0,0,karaoke,{\k30}All {\k20}over{\k25}~ {\k25}the {\k45}country{\k55}~, {\k25}I’ve {\k20}seen {\k25}it {\k20}the {\k45}same{\k50}~
+Comment: 1,0:01:05.05,0:01:08.85,Default,,0,0,0,karaoke,{\k40}Nobody’s{\k20}~{\k30}~ {\k50}winning{\k55}~ {\k20}at {\k25}this {\k25}kind {\k25}of {\k80}game
+Comment: 1,0:01:08.90,0:01:12.80,Default,,0,0,0,karaoke,{\k25}We {\k20}gotta{\k30}~ {\k25}do {\k40}better{\k55}~, {\k25}it’s {\k20}time {\k25}to {\k30}begin{\k85}~
+Comment: 1,0:01:12.80,0:01:17.25,Default,,0,0,0,karaoke,{\k25}You {\k25}know {\k20}all {\k30}the {\k45}answers{\k50}~ {\k25}must {\k20}come {\k25}from {\k25}within{\k65}~, {\k80}so
+Comment: 1,0:01:17.30,0:01:21.15,Default,,0,0,0,karaoke,{\k30}Come {\k45}on {\k20}and {\k30}take {\k25}a {\k45}free {\k25}ride{\k25}~ {\k50}(free {\k80}ride)
+Comment: 1,0:01:21.15,0:01:24.90,Default,,0,0,0,karaoke,{\k30}Come {\k45}on {\k25}and {\k25}stand {\k25}here {\k40}by {\k30}my {\k145}side
+Comment: 1,0:01:25.00,0:01:30.45,Default,,0,0,0,karaoke,{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k345}ride
+Comment: 1,0:01:35.85,0:01:39.85,Default,,0,0,0,karaoke,{\k50}Yeah, {\k50}yeah, {\k50}yeah, {\k240}yeah
+Comment: 1,0:01:53.55,0:01:57.25,Default,,0,0,0,karaoke,{\k70}Ooh{\k20}~, {\k80}ooh, {\k190}ooh
+Comment: 1,0:01:57.30,0:02:00.75,Default,,0,0,0,karaoke,{\k55}Ooh{\k25}~, {\k95}ooh, {\k160}ooh
+Comment: 1,0:02:01.20,0:02:06.90,Default,,0,0,0,karaoke,{\k30}Ooh{\k50}~, {\k45}ooh{\k45}~, {\k40}free {\k350}ride
+Comment: 1,0:02:20.90,0:02:24.50,Default,,0,0,0,karaoke,{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k160}ride
+Comment: 1,0:02:24.50,0:02:27.55,Default,,0,0,0,karaoke,{\k45}Yeah, {\k45}yeah, {\k50}yeah, {\k155}yeah
+Comment: 1,0:02:28.70,0:02:32.45,Default,,0,0,0,karaoke,{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k175}ride
+Comment: 1,0:02:32.50,0:02:35.25,Default,,0,0,0,karaoke,{\k30}Yeah, {\k45}yeah, {\k45}yeah, {\k145}yeah
+Comment: 1,0:02:36.65,0:02:40.15,Default,,0,0,0,karaoke,{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k150}ride
+Comment: 1,0:02:40.15,0:02:43.10,Default,,0,0,0,karaoke,{\k40}Yeah, {\k50}yeah, {\k45}yeah, {\k150}yeah
+Comment: 1,0:02:44.35,0:02:47.75,Default,,0,0,0,karaoke,{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k140}ride
+Comment: 1,0:02:47.75,0:02:50.70,Default,,0,0,0,karaoke,{\k50}Yeah, {\k45}yeah, {\k45}yeah, {\k145}yeah
+Comment: 1,0:02:52.05,0:02:55.45,Default,,0,0,0,karaoke,{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k140}ride
+Comment: 1,0:02:55.45,0:02:58.35,Default,,0,0,0,karaoke,{\k45}Yeah, {\k50}yeah, {\k45}yeah, {\k140}yeah
+Comment: 1,0:02:59.75,0:03:03.15,Default,,0,0,0,karaoke,{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k140}ride
+Comment: 1,0:03:03.15,0:03:05.00,Default,,0,0,0,karaoke,{\k45}Yeah, {\k50}yeah, {\k50}yeah, {\k30}yeah
+Dialogue: 1,0:00:16.20,0:00:20.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}The {\k25}mountain{\k25}~ {\k25}is {\k40}high{\k55}~, {\k25}the {\k25}valley{\k25}~ {\k25}is {\k40}low{\k40}~
+Dialogue: 1,0:00:20.05,0:00:24.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k40}you’re {\k30}confused{\k45}~{\k50}~ {\k30}on {\k25}which {\k20}way {\k25}to {\k80}go
+Dialogue: 1,0:00:23.95,0:00:28.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So {\k45}I’ve {\k30}come {\k40}here{\k45}~ {\k30}to {\k25}give {\k25}you {\k25}a {\k45}hand{\k40}~
+Dialogue: 1,0:00:27.80,0:00:33.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k45}lead {\k30}you {\k45}into{\k25}~{\k30}~ {\k20}the {\k25}promised{\k45}~ {\k20}land{\k55}~, {\k80}so
+Dialogue: 1,0:00:32.40,0:00:37.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Come {\k45}on {\k25}and {\k25}take {\k25}a {\k45}free {\k25}ride{\k30}~ {\k40}(free {\k80}ride)
+Dialogue: 1,0:00:36.20,0:00:40.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k45}on {\k20}and {\k25}stand {\k25}here {\k45}by {\k30}my {\k140}side
+Dialogue: 1,0:00:40.00,0:00:46.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k45}on {\k20}and {\k25}take {\k20}a {\k50}free {\k360}ride
+Dialogue: 1,0:01:00.20,0:01:05.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}All {\k20}over{\k25}~ {\k25}the {\k45}country{\k55}~, {\k25}I’ve {\k20}seen {\k25}it {\k20}the {\k45}same{\k50}~
+Dialogue: 1,0:01:04.15,0:01:08.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Nobody’s{\k20}~{\k30}~ {\k50}winning{\k55}~ {\k20}at {\k25}this {\k25}kind {\k25}of {\k80}game
+Dialogue: 1,0:01:08.00,0:01:12.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}We {\k20}gotta{\k30}~ {\k25}do {\k40}better{\k55}~, {\k25}it’s {\k20}time {\k25}to {\k30}begin{\k85}~
+Dialogue: 1,0:01:11.90,0:01:17.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k25}know {\k20}all {\k30}the {\k45}answers{\k50}~ {\k25}must {\k20}come {\k25}from {\k25}within{\k65}~, {\k80}so
+Dialogue: 1,0:01:16.40,0:01:21.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k45}on {\k20}and {\k30}take {\k25}a {\k45}free {\k25}ride{\k25}~ {\k50}(free {\k80}ride)
+Dialogue: 1,0:01:20.25,0:01:24.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k45}on {\k25}and {\k25}stand {\k25}here {\k40}by {\k30}my {\k145}side
+Dialogue: 1,0:01:24.10,0:01:30.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k345}ride
+Dialogue: 1,0:01:34.95,0:01:39.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Yeah, {\k50}yeah, {\k50}yeah, {\k240}yeah
+Dialogue: 1,0:01:52.65,0:01:57.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}Ooh{\k20}~, {\k80}ooh, {\k190}ooh
+Dialogue: 1,0:01:56.40,0:02:00.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Ooh{\k25}~, {\k95}ooh, {\k160}ooh
+Dialogue: 1,0:02:00.30,0:02:06.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ooh{\k50}~, {\k45}ooh{\k45}~, {\k40}free {\k350}ride
+Dialogue: 1,0:02:20.00,0:02:24.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k160}ride
+Dialogue: 1,0:02:23.60,0:02:27.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yeah, {\k45}yeah, {\k50}yeah, {\k155}yeah
+Dialogue: 1,0:02:27.80,0:02:32.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k175}ride
+Dialogue: 1,0:02:31.60,0:02:35.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Yeah, {\k45}yeah, {\k45}yeah, {\k145}yeah
+Dialogue: 1,0:02:35.75,0:02:40.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k150}ride
+Dialogue: 1,0:02:39.25,0:02:43.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Yeah, {\k50}yeah, {\k45}yeah, {\k150}yeah
+Dialogue: 1,0:02:43.45,0:02:47.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k140}ride
+Dialogue: 1,0:02:46.85,0:02:50.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Yeah, {\k45}yeah, {\k45}yeah, {\k145}yeah
+Dialogue: 1,0:02:51.15,0:02:55.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k140}ride
+Dialogue: 1,0:02:54.55,0:02:58.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yeah, {\k50}yeah, {\k45}yeah, {\k140}yeah
+Dialogue: 1,0:02:58.85,0:03:03.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Come {\k45}on {\k25}and {\k20}take {\k25}a {\k45}free {\k140}ride
+Dialogue: 1,0:03:02.25,0:03:05.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Yeah, {\k50}yeah, {\k50}yeah, {\k30}yeah

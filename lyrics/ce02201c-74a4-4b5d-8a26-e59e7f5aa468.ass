@@ -1,0 +1,134 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Take Over, The Breaks Over
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:23.18,0:00:26.82,Default,,0,0,0,karaoke,{\k18}Mmm, {\k22}ba{\k37}by {\k60}sea{\k22}sons {\k60}change {\k18}but {\k41}peo{\k37}ple {\k33}don’t
+Comment: 1,0:00:26.79,0:00:28.59,Default,,0,0,0,karaoke,{\k41}And {\k37}I’ll {\k7}al{\k15}~{\k18}ways {\k22}be {\k15}wait{\k11}ing
+Comment: 1,0:00:28.57,0:00:29.99,Default,,0,0,0,karaoke,{\k22}In {\k18}the {\k22}back{\k18}~ {\k15}room{\k33}~
+Comment: 1,0:00:29.96,0:00:33.23,Default,,0,0,0,karaoke,{\k45}I’m {\k11}bor{\k30}~{\k37}ing {\k18}but {\k22}o{\k33}ver{\k45}com{\k37}pen{\k33}sate
+Comment: 1,0:00:33.21,0:00:35.98,Default,,0,0,0,karaoke,{\k37}With {\k11}head{\k30}~{\k7}lines{\k11}~{\k22}~ {\k18}and {\k41}flash, {\k37}flash, {\k49}flash
+Comment: 1,0:00:36.00,0:00:36.81,Default,,0,0,0,karaoke,{\k18}Pho{\k22}tog{\k18}ra{\k11}phy
+Comment: 1,0:00:36.79,0:00:38.62,Default,,0,0,0,karaoke,{\k18}But {\k41}don’t {\k11}pre{\k26}~{\k41}tend {\k7}you{\k7}~{\k18}~
+Comment: 1,0:00:38.60,0:00:41.41,Default,,0,0,0,karaoke,{\k18}Ev{\k18}er {\k22}for{\k37}get {\k11}’bout{\k30}~ {\k18}me{\k113}~
+Comment: 1,0:00:43.39,0:00:46.01,Default,,0,0,0,karaoke,{\k41}Don’t {\k7}pre{\k30}~{\k41}tend {\k7}you{\k7}~{\k26}~ {\k18}ev{\k22}er {\k15}for{\k33}get
+Comment: 1,0:00:45.99,0:00:48.43,Default,,0,0,0,karaoke,{\k11}’Bout{\k26}~ {\k45}me{\k15}~{\k11}~{\k7}~{\k11}~{\k15}~{\k18}~{\k15}~{\k22}~{\k33}~
+Comment: 1,0:00:48.40,0:00:50.99,Default,,0,0,0,karaoke,{\k18}Would{\k18}n’t {\k22}you {\k18}rath{\k22}er {\k18}be {\k18}a {\k11}wid{\k30}~{\k67}ow?
+Comment: 1,0:00:51.00,0:00:52.84,Default,,0,0,0,karaoke,{\k18}Than {\k18}a {\k41}di{\k7}vor{\k33}~{\k52}cee
+Comment: 1,0:00:52.81,0:00:56.16,Default,,0,0,0,karaoke,{\k37}Style {\k22}you {\k18}wake {\k18}for {\k22}fash{\k18}ion {\k18}in {\k37}mag{\k15}a{\k22}~{\k22}zines{\k67}~
+Comment: 1,0:00:56.21,0:00:59.17,Default,,0,0,0,karaoke,{\k11}Wid{\k30}~{\k79}ow {\k18}or {\k18}a {\k41}di{\k15}vor{\k22}~{\k49}cee
+Comment: 1,0:00:59.19,0:01:01.21,Default,,0,0,0,karaoke,{\k22}And {\k37}don’t {\k18}pre{\k41}tend{\k22}~, {\k18}d= {\k18}d= {\k11}d=
+Comment: 1,0:01:01.18,0:01:05.02,Default,,0,0,0,karaoke,{\k41}Don’t {\k18}pre{\k22}tend{\k22}~{\k15}~{\k15}~{\k237}~
+Comment: 1,0:01:07.82,0:01:11.24,Default,,0,0,0,karaoke,{\k37}They {\k22}say {\k41}your{\k7}~ {\k49}head {\k22}can {\k56}be {\k18}a {\k22}pris{\k52}on
+Comment: 1,0:01:11.63,0:01:14.41,Default,,0,0,0,karaoke,{\k37}Then {\k11}these{\k30}~ {\k18}are {\k37}just {\k26}con{\k18}ju{\k18}gal {\k18}vis{\k49}its
+Comment: 1,0:01:15.40,0:01:17.84,Default,,0,0,0,karaoke,{\k41}Peo{\k7}ple{\k33}~ {\k7}will{\k33}~ {\k37}dis{\k41}sect {\k30}us
+Comment: 1,0:01:17.81,0:01:20.78,Default,,0,0,0,karaoke,{\k11}’Till{\k30}~ {\k37}this {\k18}does{\k22}n’t {\k18}mean {\k22}a {\k18}thing {\k18}an{\k22}y{\k64}more
+Comment: 1,0:01:20.83,0:01:21.76,Default,,0,0,0,karaoke,{\k37}Ugh, {\k45}ugh
+Comment: 1,0:01:21.81,0:01:26.28,Default,,0,0,0,karaoke,{\k41}Don’t {\k7}pre{\k30}~{\k41}tend {\k7}you{\k7}~{\k26}~ {\k18}ev{\k18}er {\k22}for{\k37}get {\k11}’bout{\k30}~ {\k18}me{\k116}~
+Comment: 1,0:01:28.22,0:01:31.22,Default,,0,0,0,karaoke,{\k41}Don’t {\k7}pre{\k30}~{\k41}tend {\k15}you{\k26}~ {\k18}ev{\k18}er {\k18}for{\k41}get {\k11}’bout{\k18}~
+Comment: 1,0:01:31.20,0:01:33.26,Default,,0,0,0,karaoke,{\k49}Me{\k7}~{\k11}~{\k7}~{\k15}~{\k11}~{\k22}~{\k15}~{\k22}~{\k33}~
+Comment: 1,0:01:33.24,0:01:35.79,Default,,0,0,0,karaoke,{\k15}Would{\k22}n’t {\k18}you {\k22}rath{\k18}er {\k22}be {\k18}a {\k7}wid{\k33}~{\k64}ow
+Comment: 1,0:01:35.80,0:01:37.63,Default,,0,0,0,karaoke,{\k22}Than {\k18}a {\k41}di{\k7}vor{\k30}~{\k52}cee
+Comment: 1,0:01:37.61,0:01:40.08,Default,,0,0,0,karaoke,{\k41}Style {\k22}your {\k18}wake {\k18}for {\k22}fash{\k15}ion{\k22}~ {\k18}mag{\k18}a{\k11}zines{\k26}~
+Comment: 1,0:01:40.06,0:01:42.20,Default,,0,0,0,karaoke,{\k7}Oh{\k11}~{\k11}~{\k11}~{\k22}~{\k15}~{\k18}~, {\k11}wid{\k30}~{\k64}ow
+Comment: 1,0:01:42.25,0:01:44.20,Default,,0,0,0,karaoke,{\k18}Or {\k18}a {\k41}di{\k15}vor{\k22}~{\k67}cee
+Comment: 1,0:01:44.25,0:01:47.06,Default,,0,0,0,karaoke,{\k41}Don’t {\k18}pre{\k37}tend{\k18}~, {\k22}d= {\k18}d= {\k22}d=, {\k37}don’t {\k18}pre{\k22}tend{\k11}~
+Comment: 1,0:01:47.04,0:01:50.15,Default,,0,0,0,karaoke,{\k41}We {\k7}do{\k52}~ {\k18}it {\k56}in {\k18}the {\k56}dark{\k49}~
+Comment: 1,0:01:50.20,0:01:53.21,Default,,0,0,0,karaoke,{\k37}With {\k15}smiles{\k45}~{\k26}~ {\k60}on {\k22}our {\k15}fac{\k18}~{\k49}es
+Comment: 1,0:01:53.18,0:01:56.41,Default,,0,0,0,karaoke,{\k26}Oh {\k37}we’re {\k15}dropped{\k41}~ {\k26}and {\k56}well {\k22}con{\k86}cealed
+Comment: 1,0:01:56.65,0:01:58.79,Default,,0,0,0,karaoke,{\k37}In {\k37}se{\k41}cret {\k33}plac{\k52}es
+Comment: 1,0:01:58.80,0:02:02.90,Default,,0,0,0,karaoke,{\k18}Whoa{\k41}~{\k45}~, {\k37}we {\k11}do{\k49}~ {\k18}it {\k64}in {\k18}the {\k52}dark{\k41}~
+Comment: 1,0:02:03.06,0:02:06.18,Default,,0,0,0,karaoke,{\k37}With {\k15}smiles{\k49}~{\k18}~ {\k56}on {\k22}our {\k15}fac{\k22}~{\k64}es
+Comment: 1,0:02:06.23,0:02:09.23,Default,,0,0,0,karaoke,{\k37}We’re {\k7}dropped{\k49}~ {\k30}and {\k52}well {\k22}con{\k90}cealed
+Comment: 1,0:02:09.40,0:02:11.65,Default,,0,0,0,karaoke,{\k41}In {\k45}se{\k33}cret {\k37}plac{\k56}es
+Comment: 1,0:02:11.66,0:02:13.83,Default,,0,0,0,karaoke,{\k22}We {\k33}don’t {\k41}fight {\k22}fair{\k86}~
+Comment: 1,0:02:14.83,0:02:17.42,Default,,0,0,0,karaoke,{\k22}We {\k37}don’t {\k37}fight {\k45}fair{\k105}~
+Comment: 1,0:02:17.99,0:02:21.00,Default,,0,0,0,karaoke,{\k22}We {\k41}don’t {\k41}fight {\k75}fair{\k109}~
+Comment: 1,0:02:21.24,0:02:23.56,Default,,0,0,0,karaoke,{\k22}We {\k37}don’t {\k37}fight {\k41}fair{\k82}~
+Comment: 1,0:02:24.44,0:02:40.53,Default,,0,0,0,karaoke,{\k22}We {\k37}don’t {\k41}fight {\k37}fair{\k11}~{\k1244}~{\k203}~
+Comment: 1,0:02:51.03,0:02:54.18,Default,,0,0,0,karaoke,{\k41}We {\k11}do{\k52}~ {\k18}it {\k56}in {\k22}the {\k52}dark{\k49}~
+Comment: 1,0:02:54.23,0:02:57.42,Default,,0,0,0,karaoke,{\k41}With {\k11}smiles{\k49}~{\k22}~ {\k60}on {\k22}our {\k15}fac{\k22}~{\k64}es
+Comment: 1,0:02:57.47,0:03:00.48,Default,,0,0,0,karaoke,{\k33}We’re {\k18}dropped{\k41}~ {\k26}and {\k56}well {\k22}con{\k90}cealed
+Comment: 1,0:03:00.68,0:03:02.81,Default,,0,0,0,karaoke,{\k37}In {\k37}se{\k41}cret {\k37}plac{\k49}es
+Comment: 1,0:03:02.83,0:03:07.04,Default,,0,0,0,karaoke,{\k22}Oh {\k41}whoa{\k41}~, {\k37}we {\k15}do{\k45}~ {\k18}it {\k64}in {\k18}the {\k15}dark{\k22}~{\k67}~
+Comment: 1,0:03:07.09,0:03:10.17,Default,,0,0,0,karaoke,{\k41}With {\k11}smiles{\k41}~{\k26}~ {\k56}on {\k22}our {\k18}fac{\k18}~{\k60}es
+Comment: 1,0:03:10.22,0:03:13.30,Default,,0,0,0,karaoke,{\k45}We’re {\k7}dropped{\k52}~ {\k22}and {\k52}well {\k26}con{\k90}cealed
+Comment: 1,0:03:13.46,0:03:15.67,Default,,0,0,0,karaoke,{\k37}In {\k45}se{\k33}cret {\k37}plac{\k56}es
+Comment: 1,0:03:15.69,0:03:19.82,Default,,0,0,0,karaoke,{\k18}We {\k41}don’t {\k37}fight {\k41}fair{\k11}~{\k252}~
+Comment: 1,0:03:19.87,0:03:23.03,Default,,0,0,0,karaoke,{\k37}With {\k11}smiles{\k49}~{\k26}~ {\k52}on {\k26}our {\k15}fac{\k22}~{\k64}es
+Comment: 1,0:03:23.08,0:03:26.08,Default,,0,0,0,karaoke,{\k37}We’re {\k7}dropped{\k49}~ {\k30}and {\k52}well {\k26}con{\k86}cealed
+Comment: 1,0:03:26.28,0:03:29.93,Default,,0,0,0,karaoke,{\k37}In {\k45}se{\k33}cret {\k37}plac{\k64}es {\k22}we {\k37}don’t {\k41}fight {\k33}fair
+Comment: 1,0:03:29.90,0:03:32.94,Default,,0,0,0,karaoke,{\k41}Don’t {\k15}pre{\k26}~{\k37}tend {\k18}you{\k26}~ {\k15}ev{\k22}er {\k18}for{\k37}get {\k33}’bout
+Comment: 1,0:03:32.92,0:03:36.30,Default,,0,0,0,karaoke,{\k30}Me{\k15}~{\k15}~{\k15}~{\k15}~{\k11}~{\k18}~{\k15}~{\k26}~{\k33}~ {\k26}we {\k33}don’t {\k41}fight {\k30}fair
+Comment: 1,0:03:36.27,0:03:39.32,Default,,0,0,0,karaoke,{\k45}Don’t {\k15}pre{\k26}~{\k37}tend {\k18}you{\k22}~ {\k18}ev{\k22}er {\k18}for{\k37}get {\k30}’bout
+Comment: 1,0:03:39.29,0:03:42.97,Default,,0,0,0,karaoke,{\k37}Me{\k15}~{\k15}~{\k11}~{\k15}~{\k11}~{\k18}~{\k15}~{\k22}~{\k33}~ {\k26}we {\k37}don’t {\k37}fight {\k60}fair
+Dialogue: 1,0:00:22.28,0:00:26.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Mmm, {\k22}ba{\k37}by {\k60}sea{\k22}sons {\k60}change {\k18}but {\k41}peo{\k37}ple {\k33}don’t
+Dialogue: 1,0:00:25.89,0:00:28.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k37}I’ll {\k7}al{\k15}~{\k18}ways {\k22}be {\k15}wait{\k11}ing
+Dialogue: 1,0:00:27.67,0:00:29.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}In {\k18}the {\k22}back{\k18}~ {\k15}room{\k33}~
+Dialogue: 1,0:00:29.06,0:00:33.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}I’m {\k11}bor{\k30}~{\k37}ing {\k18}but {\k22}o{\k33}ver{\k45}com{\k37}pen{\k33}sate
+Dialogue: 1,0:00:32.31,0:00:35.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}With {\k11}head{\k30}~{\k7}lines{\k11}~{\k22}~ {\k18}and {\k41}flash, {\k37}flash, {\k49}flash
+Dialogue: 1,0:00:35.10,0:00:36.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Pho{\k22}tog{\k18}ra{\k11}phy
+Dialogue: 1,0:00:35.89,0:00:38.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k41}don’t {\k11}pre{\k26}~{\k41}tend {\k7}you{\k7}~{\k18}~
+Dialogue: 1,0:00:37.70,0:00:41.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ev{\k18}er {\k22}for{\k37}get {\k11}’bout{\k30}~ {\k18}me{\k113}~
+Dialogue: 1,0:00:42.49,0:00:46.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Don’t {\k7}pre{\k30}~{\k41}tend {\k7}you{\k7}~{\k26}~ {\k18}ev{\k22}er {\k15}for{\k33}get
+Dialogue: 1,0:00:45.09,0:00:48.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Bout{\k26}~ {\k45}me{\k15}~{\k11}~{\k7}~{\k11}~{\k15}~{\k18}~{\k15}~{\k22}~{\k33}~
+Dialogue: 1,0:00:47.50,0:00:50.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Would{\k18}n’t {\k22}you {\k18}rath{\k22}er {\k18}be {\k18}a {\k11}wid{\k30}~{\k67}ow?
+Dialogue: 1,0:00:50.10,0:00:52.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Than {\k18}a {\k41}di{\k7}vor{\k33}~{\k52}cee
+Dialogue: 1,0:00:51.91,0:00:56.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Style {\k22}you {\k18}wake {\k18}for {\k22}fash{\k18}ion {\k18}in {\k37}mag{\k15}a{\k22}~{\k22}zines{\k67}~
+Dialogue: 1,0:00:55.31,0:00:59.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Wid{\k30}~{\k79}ow {\k18}or {\k18}a {\k41}di{\k15}vor{\k22}~{\k49}cee
+Dialogue: 1,0:00:58.29,0:01:01.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k37}don’t {\k18}pre{\k41}tend{\k22}~, {\k18}d= {\k18}d= {\k11}d=
+Dialogue: 1,0:01:00.28,0:01:05.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Don’t {\k18}pre{\k22}tend{\k22}~{\k15}~{\k15}~{\k237}~
+Dialogue: 1,0:01:06.92,0:01:11.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}They {\k22}say {\k41}your{\k7}~ {\k49}head {\k22}can {\k56}be {\k18}a {\k22}pris{\k52}on
+Dialogue: 1,0:01:10.73,0:01:14.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Then {\k11}these{\k30}~ {\k18}are {\k37}just {\k26}con{\k18}ju{\k18}gal {\k18}vis{\k49}its
+Dialogue: 1,0:01:14.50,0:01:17.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Peo{\k7}ple{\k33}~ {\k7}will{\k33}~ {\k37}dis{\k41}sect {\k30}us
+Dialogue: 1,0:01:16.91,0:01:20.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Till{\k30}~ {\k37}this {\k18}does{\k22}n’t {\k18}mean {\k22}a {\k18}thing {\k18}an{\k22}y{\k64}more
+Dialogue: 1,0:01:19.93,0:01:21.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Ugh, {\k45}ugh
+Dialogue: 1,0:01:20.91,0:01:26.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Don’t {\k7}pre{\k30}~{\k41}tend {\k7}you{\k7}~{\k26}~ {\k18}ev{\k18}er {\k22}for{\k37}get {\k11}’bout{\k30}~ {\k18}me{\k116}~
+Dialogue: 1,0:01:27.32,0:01:31.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Don’t {\k7}pre{\k30}~{\k41}tend {\k15}you{\k26}~ {\k18}ev{\k18}er {\k18}for{\k41}get {\k11}’bout{\k18}~
+Dialogue: 1,0:01:30.30,0:01:33.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Me{\k7}~{\k11}~{\k7}~{\k15}~{\k11}~{\k22}~{\k15}~{\k22}~{\k33}~
+Dialogue: 1,0:01:32.34,0:01:35.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Would{\k22}n’t {\k18}you {\k22}rath{\k18}er {\k22}be {\k18}a {\k7}wid{\k33}~{\k64}ow
+Dialogue: 1,0:01:34.90,0:01:37.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Than {\k18}a {\k41}di{\k7}vor{\k30}~{\k52}cee
+Dialogue: 1,0:01:36.71,0:01:40.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Style {\k22}your {\k18}wake {\k18}for {\k22}fash{\k15}ion{\k22}~ {\k18}mag{\k18}a{\k11}zines{\k26}~
+Dialogue: 1,0:01:39.16,0:01:42.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Oh{\k11}~{\k11}~{\k11}~{\k22}~{\k15}~{\k18}~, {\k11}wid{\k30}~{\k64}ow
+Dialogue: 1,0:01:41.35,0:01:44.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Or {\k18}a {\k41}di{\k15}vor{\k22}~{\k67}cee
+Dialogue: 1,0:01:43.35,0:01:47.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Don’t {\k18}pre{\k37}tend{\k18}~, {\k22}d= {\k18}d= {\k22}d=, {\k37}don’t {\k18}pre{\k22}tend{\k11}~
+Dialogue: 1,0:01:46.14,0:01:50.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}We {\k7}do{\k52}~ {\k18}it {\k56}in {\k18}the {\k56}dark{\k49}~
+Dialogue: 1,0:01:49.30,0:01:53.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}With {\k15}smiles{\k45}~{\k26}~ {\k60}on {\k22}our {\k15}fac{\k18}~{\k49}es
+Dialogue: 1,0:01:52.28,0:01:56.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Oh {\k37}we’re {\k15}dropped{\k41}~ {\k26}and {\k56}well {\k22}con{\k86}cealed
+Dialogue: 1,0:01:55.75,0:01:58.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}In {\k37}se{\k41}cret {\k33}plac{\k52}es
+Dialogue: 1,0:01:57.90,0:02:02.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Whoa{\k41}~{\k45}~, {\k37}we {\k11}do{\k49}~ {\k18}it {\k64}in {\k18}the {\k52}dark{\k41}~
+Dialogue: 1,0:02:02.16,0:02:06.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}With {\k15}smiles{\k49}~{\k18}~ {\k56}on {\k22}our {\k15}fac{\k22}~{\k64}es
+Dialogue: 1,0:02:05.33,0:02:09.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}We’re {\k7}dropped{\k49}~ {\k30}and {\k52}well {\k22}con{\k90}cealed
+Dialogue: 1,0:02:08.50,0:02:11.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}In {\k45}se{\k33}cret {\k37}plac{\k56}es
+Dialogue: 1,0:02:10.76,0:02:13.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We {\k33}don’t {\k41}fight {\k22}fair{\k86}~
+Dialogue: 1,0:02:13.93,0:02:17.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We {\k37}don’t {\k37}fight {\k45}fair{\k105}~
+Dialogue: 1,0:02:17.09,0:02:21.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We {\k41}don’t {\k41}fight {\k75}fair{\k109}~
+Dialogue: 1,0:02:20.34,0:02:23.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We {\k37}don’t {\k37}fight {\k41}fair{\k82}~
+Dialogue: 1,0:02:23.54,0:02:40.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}We {\k37}don’t {\k41}fight {\k37}fair{\k11}~{\k1244}~{\k203}~
+Dialogue: 1,0:02:50.13,0:02:54.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}We {\k11}do{\k52}~ {\k18}it {\k56}in {\k22}the {\k52}dark{\k49}~
+Dialogue: 1,0:02:53.33,0:02:57.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}With {\k11}smiles{\k49}~{\k22}~ {\k60}on {\k22}our {\k15}fac{\k22}~{\k64}es
+Dialogue: 1,0:02:56.57,0:03:00.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}We’re {\k18}dropped{\k41}~ {\k26}and {\k56}well {\k22}con{\k90}cealed
+Dialogue: 1,0:02:59.78,0:03:02.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}In {\k37}se{\k41}cret {\k37}plac{\k49}es
+Dialogue: 1,0:03:01.93,0:03:07.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh {\k41}whoa{\k41}~, {\k37}we {\k15}do{\k45}~ {\k18}it {\k64}in {\k18}the {\k15}dark{\k22}~{\k67}~
+Dialogue: 1,0:03:06.19,0:03:10.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}With {\k11}smiles{\k41}~{\k26}~ {\k56}on {\k22}our {\k18}fac{\k18}~{\k60}es
+Dialogue: 1,0:03:09.32,0:03:13.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}We’re {\k7}dropped{\k52}~ {\k22}and {\k52}well {\k26}con{\k90}cealed
+Dialogue: 1,0:03:12.56,0:03:15.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}In {\k45}se{\k33}cret {\k37}plac{\k56}es
+Dialogue: 1,0:03:14.79,0:03:19.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}We {\k41}don’t {\k37}fight {\k41}fair{\k11}~{\k252}~
+Dialogue: 1,0:03:18.97,0:03:23.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}With {\k11}smiles{\k49}~{\k26}~ {\k52}on {\k26}our {\k15}fac{\k22}~{\k64}es
+Dialogue: 1,0:03:22.18,0:03:26.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}We’re {\k7}dropped{\k49}~ {\k30}and {\k52}well {\k26}con{\k86}cealed
+Dialogue: 1,0:03:25.38,0:03:29.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}In {\k45}se{\k33}cret {\k37}plac{\k64}es {\k22}we {\k37}don’t {\k41}fight {\k33}fair
+Dialogue: 1,0:03:29.00,0:03:32.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Don’t {\k15}pre{\k26}~{\k37}tend {\k18}you{\k26}~ {\k15}ev{\k22}er {\k18}for{\k37}get {\k33}’bout
+Dialogue: 1,0:03:32.02,0:03:36.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Me{\k15}~{\k15}~{\k15}~{\k15}~{\k11}~{\k18}~{\k15}~{\k26}~{\k33}~ {\k26}we {\k33}don’t {\k41}fight {\k30}fair
+Dialogue: 1,0:03:35.37,0:03:39.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Don’t {\k15}pre{\k26}~{\k37}tend {\k18}you{\k22}~ {\k18}ev{\k22}er {\k18}for{\k37}get {\k30}’bout
+Dialogue: 1,0:03:38.39,0:03:42.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Me{\k15}~{\k15}~{\k11}~{\k15}~{\k11}~{\k18}~{\k15}~{\k22}~{\k33}~ {\k26}we {\k37}don’t {\k37}fight {\k60}fair

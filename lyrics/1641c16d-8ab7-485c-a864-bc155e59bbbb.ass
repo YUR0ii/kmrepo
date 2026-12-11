@@ -1,0 +1,118 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Have It All
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:41.55,0:00:45.72,Default,,0,0,0,karaoke,{\k18}You’re {\k36}my {\k36}size {\k36}I {\k54}need {\k18}to {\k54}try {\k18}you {\k132}on
+Comment: 1,0:00:47.40,0:00:51.57,Default,,0,0,0,karaoke,{\k18}Some{\k36}one {\k36}in {\k36}be{\k54}tween {\k18}the {\k54}right {\k18}and {\k132}wrong
+Comment: 1,0:00:52.89,0:00:54.18,Default,,0,0,0,karaoke,{\k18}Through {\k54}ev{\k18}ery{\k27}thing
+Comment: 1,0:00:54.17,0:00:57.43,Default,,0,0,0,karaoke,{\k36}You {\k36}kept {\k18}your {\k18}~ {\k54}wings {\k18}a{\k132}part
+Comment: 1,0:00:58.75,0:01:00.04,Default,,0,0,0,karaoke,{\k18}Through {\k54}ev{\k18}ery{\k27}thing
+Comment: 1,0:01:00.03,0:01:03.28,Default,,0,0,0,karaoke,{\k36}You {\k36}stayed {\k36}the {\k36}same, {\k36}hold {\k132}on
+Comment: 1,0:01:04.24,0:01:07.54,Default,,0,0,0,karaoke,{\k18}And {\k36}when {\k18}I’ve {\k109}had {\k18}e{\k54}nough{\k18}~{\k45}~
+Comment: 1,0:01:07.53,0:01:09.92,Default,,0,0,0,karaoke,{\k36}She {\k91}drains {\k36}~ {\k64}me
+Comment: 1,0:01:09.91,0:01:13.12,Default,,0,0,0,karaoke,{\k36}When {\k36}I’m {\k109}emp{\k36}~{\k91}ty
+Comment: 1,0:01:13.20,0:01:16.14,Default,,0,0,0,karaoke,{\k36}She {\k128}helps {\k18}her{\k100}self
+Comment: 1,0:01:16.13,0:01:19.34,Default,,0,0,0,karaoke,{\k36}She {\k109}takes {\k36}it {\k18}all {\k18}~ {\k91}~
+Comment: 1,0:01:19.42,0:01:21.95,Default,,0,0,0,karaoke,{\k109}In {\k36}too {\k96}deep
+Comment: 1,0:01:21.99,0:01:24.83,Default,,0,0,0,karaoke,{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Comment: 1,0:01:25.46,0:01:27.85,Default,,0,0,0,karaoke,{\k91}In {\k36}too {\k18}deep {\k18}~ {\k64}~
+Comment: 1,0:01:27.84,0:01:30.55,Default,,0,0,0,karaoke,{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k77}me
+Comment: 1,0:01:30.59,0:01:37.05,Default,,0,0,0,karaoke,{\k18}Don’t {\k36}wan{\k18}na {\k256}have {\k18}it {\k36}all {\k18}~ {\k233}~
+Comment: 1,0:01:45.96,0:01:50.13,Default,,0,0,0,karaoke,{\k18}Run{\k36}ning {\k36}through {\k36}this {\k54}maze {\k18}you {\k54}hold {\k18}me {\k132}in
+Comment: 1,0:01:51.81,0:01:55.99,Default,,0,0,0,karaoke,{\k18}Search{\k36}ing {\k36}all {\k36}these {\k54}days {\k18}to {\k54}find {\k18}me {\k132}in
+Comment: 1,0:01:57.30,0:01:58.59,Default,,0,0,0,karaoke,{\k18}You’re {\k54}ev{\k18}ery{\k27}thing
+Comment: 1,0:01:58.59,0:02:01.84,Default,,0,0,0,karaoke,{\k36}You’re {\k36}ev{\k36}ery{\k36}thing {\k36}I’m {\k132}not
+Comment: 1,0:02:02.98,0:02:04.45,Default,,0,0,0,karaoke,{\k18}Well {\k18}I’m {\k54}a{\k18}ny{\k27}thing
+Comment: 1,0:02:04.44,0:02:07.70,Default,,0,0,0,karaoke,{\k36}I’m {\k36}a{\k36}ny{\k36}one {\k36}you {\k132}want
+Comment: 1,0:02:08.65,0:02:11.95,Default,,0,0,0,karaoke,{\k18}And {\k36}when {\k18}I’ve {\k109}had {\k18}e{\k54}nough {\k18}~ {\k45}~
+Comment: 1,0:02:11.94,0:02:14.33,Default,,0,0,0,karaoke,{\k36}She {\k91}drains {\k36}~ {\k64}me
+Comment: 1,0:02:14.32,0:02:17.53,Default,,0,0,0,karaoke,{\k36}When {\k36}I’m {\k109}emp{\k36}~{\k91}ty
+Comment: 1,0:02:17.62,0:02:20.55,Default,,0,0,0,karaoke,{\k36}She {\k128}helps {\k18}her{\k100}self
+Comment: 1,0:02:20.54,0:02:23.76,Default,,0,0,0,karaoke,{\k36}She {\k109}takes {\k36}it {\k18}all {\k18}~ {\k91}~
+Comment: 1,0:02:23.84,0:02:26.36,Default,,0,0,0,karaoke,{\k109}In {\k36}too {\k96}deep
+Comment: 1,0:02:26.40,0:02:29.25,Default,,0,0,0,karaoke,{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Comment: 1,0:02:29.88,0:02:32.26,Default,,0,0,0,karaoke,{\k91}In {\k36}too {\k18}deep {\k18}~ {\k64}~
+Comment: 1,0:02:32.26,0:02:34.96,Default,,0,0,0,karaoke,{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k77}me
+Comment: 1,0:02:35.00,0:02:40.45,Default,,0,0,0,karaoke,{\k18}Don’t {\k36}wan{\k18}na {\k256}have {\k18}it {\k36}all {\k18}~ {\k132}~
+Comment: 1,0:02:41.59,0:02:46.22,Default,,0,0,0,karaoke,{\k256}Have {\k18}it {\k178}all
+Comment: 1,0:02:47.44,0:02:55.92,Default,,0,0,0,karaoke,{\k18}Have{\k530}~ {\k18}it {\k36}all {\k18}~{\k215}~
+Comment: 1,0:03:04.65,0:03:05.94,Default,,0,0,0,karaoke,{\k18}You’re {\k54}ev{\k18}ery{\k27}thing
+Comment: 1,0:03:05.93,0:03:09.18,Default,,0,0,0,karaoke,{\k36}You’re {\k36}ev{\k36}ery{\k36}thing {\k36}I’m {\k132}not
+Comment: 1,0:03:10.32,0:03:11.79,Default,,0,0,0,karaoke,{\k18}Well {\k18}I’m {\k54}a{\k18}ny{\k27}thing
+Comment: 1,0:03:11.78,0:03:16.05,Default,,0,0,0,karaoke,{\k36}I’m {\k36}a{\k36}ny{\k36}one {\k36}you {\k233}want
+Comment: 1,0:03:19.29,0:03:21.67,Default,,0,0,0,karaoke,{\k36}She {\k91}drains {\k36}~ {\k64}me
+Comment: 1,0:03:21.66,0:03:24.88,Default,,0,0,0,karaoke,{\k36}When {\k36}I’m {\k109}emp{\k36}~{\k91}ty
+Comment: 1,0:03:24.96,0:03:27.89,Default,,0,0,0,karaoke,{\k36}She {\k128}helps {\k18}her{\k100}self
+Comment: 1,0:03:27.89,0:03:31.10,Default,,0,0,0,karaoke,{\k36}She {\k109}takes {\k36}it {\k18}all {\k18}~ {\k91}~
+Comment: 1,0:03:31.18,0:03:33.70,Default,,0,0,0,karaoke,{\k109}In {\k36}too {\k96}deep
+Comment: 1,0:03:33.74,0:03:36.59,Default,,0,0,0,karaoke,{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Comment: 1,0:03:37.22,0:03:39.61,Default,,0,0,0,karaoke,{\k91}In {\k36}too {\k18}deep {\k18}~ {\k64}~
+Comment: 1,0:03:39.60,0:03:42.44,Default,,0,0,0,karaoke,{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Comment: 1,0:03:43.07,0:03:45.42,Default,,0,0,0,karaoke,{\k91}In {\k36}too {\k96}deep
+Comment: 1,0:03:45.45,0:03:48.30,Default,,0,0,0,karaoke,{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Comment: 1,0:03:48.93,0:03:51.32,Default,,0,0,0,karaoke,{\k91}In {\k36}too {\k18}deep {\k18}~ {\k64}~
+Comment: 1,0:03:51.31,0:03:54.15,Default,,0,0,0,karaoke,{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Comment: 1,0:03:54.79,0:04:01.29,Default,,0,0,0,karaoke,{\k18}Have{\k530}~ {\k18}it {\k36}all {\k18}~{\k18}~
+Dialogue: 1,0:00:40.65,0:00:45.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You’re {\k36}my {\k36}size {\k36}I {\k54}need {\k18}to {\k54}try {\k18}you {\k132}on
+Dialogue: 1,0:00:46.50,0:00:51.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Some{\k36}one {\k36}in {\k36}be{\k54}tween {\k18}the {\k54}right {\k18}and {\k132}wrong
+Dialogue: 1,0:00:51.99,0:00:54.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Through {\k54}ev{\k18}ery{\k27}thing
+Dialogue: 1,0:00:53.27,0:00:57.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You {\k36}kept {\k18}your {\k18}~ {\k54}wings {\k18}a{\k132}part
+Dialogue: 1,0:00:57.85,0:01:00.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Through {\k54}ev{\k18}ery{\k27}thing
+Dialogue: 1,0:00:59.13,0:01:03.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You {\k36}stayed {\k36}the {\k36}same, {\k36}hold {\k132}on
+Dialogue: 1,0:01:03.34,0:01:07.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k36}when {\k18}I’ve {\k109}had {\k18}e{\k54}nough{\k18}~{\k45}~
+Dialogue: 1,0:01:06.63,0:01:09.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She {\k91}drains {\k36}~ {\k64}me
+Dialogue: 1,0:01:09.01,0:01:13.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}When {\k36}I’m {\k109}emp{\k36}~{\k91}ty
+Dialogue: 1,0:01:12.30,0:01:16.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She {\k128}helps {\k18}her{\k100}self
+Dialogue: 1,0:01:15.23,0:01:19.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She {\k109}takes {\k36}it {\k18}all {\k18}~ {\k91}~
+Dialogue: 1,0:01:18.52,0:01:21.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k109}In {\k36}too {\k96}deep
+Dialogue: 1,0:01:21.09,0:01:24.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Dialogue: 1,0:01:24.56,0:01:27.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}In {\k36}too {\k18}deep {\k18}~ {\k64}~
+Dialogue: 1,0:01:26.94,0:01:30.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k77}me
+Dialogue: 1,0:01:29.69,0:01:37.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Don’t {\k36}wan{\k18}na {\k256}have {\k18}it {\k36}all {\k18}~ {\k233}~
+Dialogue: 1,0:01:45.06,0:01:50.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Run{\k36}ning {\k36}through {\k36}this {\k54}maze {\k18}you {\k54}hold {\k18}me {\k132}in
+Dialogue: 1,0:01:50.91,0:01:55.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Search{\k36}ing {\k36}all {\k36}these {\k54}days {\k18}to {\k54}find {\k18}me {\k132}in
+Dialogue: 1,0:01:56.40,0:01:58.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You’re {\k54}ev{\k18}ery{\k27}thing
+Dialogue: 1,0:01:57.69,0:02:01.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You’re {\k36}ev{\k36}ery{\k36}thing {\k36}I’m {\k132}not
+Dialogue: 1,0:02:02.08,0:02:04.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Well {\k18}I’m {\k54}a{\k18}ny{\k27}thing
+Dialogue: 1,0:02:03.54,0:02:07.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’m {\k36}a{\k36}ny{\k36}one {\k36}you {\k132}want
+Dialogue: 1,0:02:07.75,0:02:11.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k36}when {\k18}I’ve {\k109}had {\k18}e{\k54}nough {\k18}~ {\k45}~
+Dialogue: 1,0:02:11.04,0:02:14.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She {\k91}drains {\k36}~ {\k64}me
+Dialogue: 1,0:02:13.42,0:02:17.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}When {\k36}I’m {\k109}emp{\k36}~{\k91}ty
+Dialogue: 1,0:02:16.72,0:02:20.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She {\k128}helps {\k18}her{\k100}self
+Dialogue: 1,0:02:19.64,0:02:23.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She {\k109}takes {\k36}it {\k18}all {\k18}~ {\k91}~
+Dialogue: 1,0:02:22.94,0:02:26.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k109}In {\k36}too {\k96}deep
+Dialogue: 1,0:02:25.50,0:02:29.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Dialogue: 1,0:02:28.98,0:02:32.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}In {\k36}too {\k18}deep {\k18}~ {\k64}~
+Dialogue: 1,0:02:31.36,0:02:34.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k77}me
+Dialogue: 1,0:02:34.10,0:02:40.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Don’t {\k36}wan{\k18}na {\k256}have {\k18}it {\k36}all {\k18}~ {\k132}~
+Dialogue: 1,0:02:40.69,0:02:46.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k256}Have {\k18}it {\k178}all
+Dialogue: 1,0:02:46.54,0:02:55.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Have{\k530}~ {\k18}it {\k36}all {\k18}~{\k215}~
+Dialogue: 1,0:03:03.75,0:03:05.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You’re {\k54}ev{\k18}ery{\k27}thing
+Dialogue: 1,0:03:05.03,0:03:09.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}You’re {\k36}ev{\k36}ery{\k36}thing {\k36}I’m {\k132}not
+Dialogue: 1,0:03:09.42,0:03:11.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Well {\k18}I’m {\k54}a{\k18}ny{\k27}thing
+Dialogue: 1,0:03:10.88,0:03:16.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}I’m {\k36}a{\k36}ny{\k36}one {\k36}you {\k233}want
+Dialogue: 1,0:03:18.39,0:03:21.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She {\k91}drains {\k36}~ {\k64}me
+Dialogue: 1,0:03:20.76,0:03:24.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}When {\k36}I’m {\k109}emp{\k36}~{\k91}ty
+Dialogue: 1,0:03:24.06,0:03:27.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She {\k128}helps {\k18}her{\k100}self
+Dialogue: 1,0:03:26.99,0:03:31.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She {\k109}takes {\k36}it {\k18}all {\k18}~ {\k91}~
+Dialogue: 1,0:03:30.28,0:03:33.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k109}In {\k36}too {\k96}deep
+Dialogue: 1,0:03:32.84,0:03:36.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Dialogue: 1,0:03:36.32,0:03:39.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}In {\k36}too {\k18}deep {\k18}~ {\k64}~
+Dialogue: 1,0:03:38.70,0:03:42.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Dialogue: 1,0:03:42.17,0:03:45.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}In {\k36}too {\k96}deep
+Dialogue: 1,0:03:44.55,0:03:48.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Dialogue: 1,0:03:48.03,0:03:51.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}In {\k36}too {\k18}deep {\k18}~ {\k64}~
+Dialogue: 1,0:03:50.41,0:03:54.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}She’s {\k36}spill{\k36}ing {\k36}ov{\k18}er {\k18}~ {\k91}me
+Dialogue: 1,0:03:53.89,0:04:01.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Have{\k530}~ {\k18}it {\k36}all {\k18}~{\k18}~

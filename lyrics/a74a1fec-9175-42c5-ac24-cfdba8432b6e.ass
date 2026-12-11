@@ -1,0 +1,112 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: See The Light
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.60,0:00:16.48,Default,,0,0,0,karaoke,{\k23}Well {\k23}I {\k46}crossed {\k19}the {\k46}ri{\k27}ver{\k92}~
+Comment: 1,0:00:17.15,0:00:19.84,Default,,0,0,0,karaoke,{\k23}Fell {\k23}in{\k27}to{\k15}~ {\k23}the {\k146}sea
+Comment: 1,0:00:20.67,0:00:23.44,Default,,0,0,0,karaoke,{\k23}Where {\k19}the {\k42}non{\k23}be{\k42}lie{\k23}vers{\k92}~
+Comment: 1,0:00:24.11,0:00:26.72,Default,,0,0,0,karaoke,{\k27}Go {\k23}be{\k23}yond{\k19}~ {\k23}be{\k135}lief
+Comment: 1,0:00:27.63,0:00:30.32,Default,,0,0,0,karaoke,{\k23}Then {\k23}I {\k42}scratched {\k23}the {\k42}sur{\k27}face{\k77}~
+Comment: 1,0:00:31.10,0:00:33.76,Default,,0,0,0,karaoke,{\k23}In {\k23}the {\k23}mouth{\k19}~ {\k19}of {\k146}Hell
+Comment: 1,0:00:34.58,0:00:37.31,Default,,0,0,0,karaoke,{\k27}Run{\k23}nin’ {\k38}out {\k23}of {\k42}ser{\k27}vice{\k81}~
+Comment: 1,0:00:38.06,0:00:40.67,Default,,0,0,0,karaoke,{\k23}In {\k23}the {\k42}blood {\k19}I {\k143}fell
+Comment: 1,0:00:41.50,0:00:43.03,Default,,0,0,0,karaoke,{\k27}Well {\k7}I{\k30}~{\k19}~{\k57}~
+Comment: 1,0:00:43.01,0:00:47.05,Default,,0,0,0,karaoke,{\k23}I {\k19}just {\k11}wan{\k34}~{\k38}na {\k11}see{\k30}~ {\k38}the {\k46}light{\k139}~
+Comment: 1,0:00:48.23,0:00:49.76,Default,,0,0,0,karaoke,{\k27}And {\k11}I{\k30}~{\k15}~{\k57}~
+Comment: 1,0:00:49.73,0:00:53.78,Default,,0,0,0,karaoke,{\k19}I {\k27}don’t {\k7}wan{\k34}~{\k42}na {\k42}lose {\k38}my {\k42}sight{\k139}~
+Comment: 1,0:00:55.03,0:00:56.52,Default,,0,0,0,karaoke,{\k23}Well {\k11}I{\k30}~{\k19}~{\k54}~
+Comment: 1,0:00:56.50,0:01:00.54,Default,,0,0,0,karaoke,{\k23}I {\k19}just {\k15}wan{\k30}~{\k42}na {\k11}see{\k30}~ {\k38}the {\k38}light{\k143}~
+Comment: 1,0:01:01.79,0:01:03.29,Default,,0,0,0,karaoke,{\k23}And {\k11}I{\k27}~{\k19}~{\k57}~
+Comment: 1,0:01:03.30,0:01:08.70,Default,,0,0,0,karaoke,{\k23}Need {\k15}to {\k42}know {\k42}what’s {\k46}worth {\k38}the {\k320}fight
+Comment: 1,0:01:08.75,0:01:11.29,Default,,0,0,0,karaoke,{\k19}Well {\k42}I’ve {\k23}been {\k46}was{\k27}ted{\k85}~
+Comment: 1,0:01:12.00,0:01:14.69,Default,,0,0,0,karaoke,{\k27}Pills {\k19}and {\k19}al{\k23}~{\k19}co{\k150}hol
+Comment: 1,0:01:15.67,0:01:18.32,Default,,0,0,0,karaoke,{\k19}And {\k42}I’ve {\k27}been {\k42}chas{\k23}in’{\k100}~
+Comment: 1,0:01:18.92,0:01:21.34,Default,,0,0,0,karaoke,{\k23}Down {\k23}the {\k42}pool{\k15}~ {\k127}halls
+Comment: 1,0:01:22.36,0:01:25.24,Default,,0,0,0,karaoke,{\k23}Then {\k23}I {\k38}drank {\k23}the {\k46}wa{\k19}ter{\k104}~
+Comment: 1,0:01:25.80,0:01:28.37,Default,,0,0,0,karaoke,{\k27}From {\k19}a {\k42}hur{\k19}ri{\k139}cane
+Comment: 1,0:01:29.24,0:01:32.12,Default,,0,0,0,karaoke,{\k23}And {\k23}I {\k42}set {\k23}a {\k42}fire{\k19}~{\k104}~
+Comment: 1,0:01:32.72,0:01:35.17,Default,,0,0,0,karaoke,{\k23}Just {\k23}to {\k42}see {\k19}the {\k127}flame
+Comment: 1,0:01:36.04,0:01:37.61,Default,,0,0,0,karaoke,{\k27}Well {\k11}I{\k27}~{\k19}~{\k61}~
+Comment: 1,0:01:37.59,0:01:41.59,Default,,0,0,0,karaoke,{\k19}I {\k23}just {\k11}wan{\k30}~{\k42}na {\k11}see{\k27}~ {\k42}the {\k42}light{\k139}~
+Comment: 1,0:01:42.84,0:01:44.33,Default,,0,0,0,karaoke,{\k23}And {\k11}I{\k27}~{\k19}~{\k57}~
+Comment: 1,0:01:44.31,0:01:48.31,Default,,0,0,0,karaoke,{\k23}I {\k19}don’t {\k11}wan{\k34}~{\k42}na {\k42}lose {\k38}my {\k42}sight{\k135}~
+Comment: 1,0:01:49.61,0:01:51.10,Default,,0,0,0,karaoke,{\k23}Well {\k11}I{\k27}~{\k23}~{\k54}~
+Comment: 1,0:01:51.07,0:01:55.12,Default,,0,0,0,karaoke,{\k23}I {\k19}just {\k11}wan{\k34}~{\k38}na {\k11}see{\k30}~ {\k38}the {\k42}light{\k143}~
+Comment: 1,0:01:56.37,0:01:57.86,Default,,0,0,0,karaoke,{\k19}And {\k15}I{\k27}~{\k15}~{\k61}~
+Comment: 1,0:01:57.88,0:02:05.28,Default,,0,0,0,karaoke,{\k19}Need {\k19}to {\k42}know {\k42}what’s {\k46}worth {\k38}the {\k23}fight{\k498}~
+Comment: 1,0:02:36.92,0:02:39.61,Default,,0,0,0,karaoke,{\k27}Well {\k19}I {\k38}crossed {\k23}the {\k46}de{\k19}sert{\k85}~
+Comment: 1,0:02:40.36,0:02:42.85,Default,,0,0,0,karaoke,{\k27}Rea{\k15}chin’ {\k46}hi{\k19}gher {\k131}ground
+Comment: 1,0:02:43.80,0:02:46.56,Default,,0,0,0,karaoke,{\k23}Then {\k23}I {\k38}pound {\k23}the {\k46}pave{\k19}ment{\k92}~
+Comment: 1,0:02:47.00,0:02:49.69,Default,,0,0,0,karaoke,{\k23}To {\k23}take {\k19}the {\k42}li{\k23}ars {\k127}down
+Comment: 1,0:02:50.68,0:02:53.52,Default,,0,0,0,karaoke,{\k23}But {\k19}it’s {\k42}gone {\k23}for{\k42}e{\k19}ver{\k104}~
+Comment: 1,0:02:54.08,0:02:56.61,Default,,0,0,0,karaoke,{\k23}Ne{\k23}ver {\k42}too{\k19}~ {\k135}late
+Comment: 1,0:02:57.52,0:03:00.40,Default,,0,0,0,karaoke,{\k23}Where {\k23}the {\k38}e{\k27}ver {\k42}af{\k19}ter{\k104}~
+Comment: 1,0:03:00.73,0:03:03.49,Default,,0,0,0,karaoke,{\k23}Is {\k23}in {\k19}the {\k23}hands{\k19}~ {\k23}of {\k135}fate
+Comment: 1,0:03:04.28,0:03:05.81,Default,,0,0,0,karaoke,{\k27}Well {\k7}I{\k34}~{\k19}~{\k54}~
+Comment: 1,0:03:05.79,0:03:09.87,Default,,0,0,0,karaoke,{\k23}I {\k19}just {\k7}wan{\k38}~{\k38}na {\k11}see{\k30}~ {\k42}the {\k42}light{\k143}~
+Comment: 1,0:03:11.08,0:03:12.54,Default,,0,0,0,karaoke,{\k23}And {\k7}I{\k30}~{\k15}~{\k57}~
+Comment: 1,0:03:12.51,0:03:16.60,Default,,0,0,0,karaoke,{\k23}I {\k23}don’t {\k11}wan{\k34}~{\k42}na {\k38}lose {\k42}my {\k42}sight{\k139}~
+Comment: 1,0:03:17.85,0:03:19.30,Default,,0,0,0,karaoke,{\k23}Well {\k7}I{\k30}~{\k19}~{\k54}~
+Comment: 1,0:03:19.28,0:03:23.36,Default,,0,0,0,karaoke,{\k27}I {\k19}just {\k11}wan{\k34}~{\k38}na {\k11}see{\k30}~ {\k38}the {\k42}light{\k143}~
+Comment: 1,0:03:24.61,0:03:26.10,Default,,0,0,0,karaoke,{\k23}And {\k11}I{\k23}~{\k19}~{\k61}~
+Comment: 1,0:03:26.08,0:03:31.40,Default,,0,0,0,karaoke,{\k23}Need {\k19}to {\k42}know {\k42}what’s {\k42}worth {\k38}the {\k313}fight
+Dialogue: 1,0:00:12.70,0:00:16.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Well {\k23}I {\k46}crossed {\k19}the {\k46}ri{\k27}ver{\k92}~
+Dialogue: 1,0:00:16.25,0:00:19.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Fell {\k23}in{\k27}to{\k15}~ {\k23}the {\k146}sea
+Dialogue: 1,0:00:19.77,0:00:23.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Where {\k19}the {\k42}non{\k23}be{\k42}lie{\k23}vers{\k92}~
+Dialogue: 1,0:00:23.21,0:00:26.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Go {\k23}be{\k23}yond{\k19}~ {\k23}be{\k135}lief
+Dialogue: 1,0:00:26.73,0:00:30.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Then {\k23}I {\k42}scratched {\k23}the {\k42}sur{\k27}face{\k77}~
+Dialogue: 1,0:00:30.20,0:00:33.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}the {\k23}mouth{\k19}~ {\k19}of {\k146}Hell
+Dialogue: 1,0:00:33.68,0:00:37.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Run{\k23}nin’ {\k38}out {\k23}of {\k42}ser{\k27}vice{\k81}~
+Dialogue: 1,0:00:37.16,0:00:40.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}the {\k42}blood {\k19}I {\k143}fell
+Dialogue: 1,0:00:40.60,0:00:43.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Well {\k7}I{\k30}~{\k19}~{\k57}~
+Dialogue: 1,0:00:42.11,0:00:47.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k19}just {\k11}wan{\k34}~{\k38}na {\k11}see{\k30}~ {\k38}the {\k46}light{\k139}~
+Dialogue: 1,0:00:47.33,0:00:49.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k11}I{\k30}~{\k15}~{\k57}~
+Dialogue: 1,0:00:48.83,0:00:53.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k27}don’t {\k7}wan{\k34}~{\k42}na {\k42}lose {\k38}my {\k42}sight{\k139}~
+Dialogue: 1,0:00:54.13,0:00:56.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Well {\k11}I{\k30}~{\k19}~{\k54}~
+Dialogue: 1,0:00:55.60,0:01:00.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k19}just {\k15}wan{\k30}~{\k42}na {\k11}see{\k30}~ {\k38}the {\k38}light{\k143}~
+Dialogue: 1,0:01:00.89,0:01:03.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k11}I{\k27}~{\k19}~{\k57}~
+Dialogue: 1,0:01:02.40,0:01:08.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Need {\k15}to {\k42}know {\k42}what’s {\k46}worth {\k38}the {\k320}fight
+Dialogue: 1,0:01:07.85,0:01:11.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Well {\k42}I’ve {\k23}been {\k46}was{\k27}ted{\k85}~
+Dialogue: 1,0:01:11.10,0:01:14.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Pills {\k19}and {\k19}al{\k23}~{\k19}co{\k150}hol
+Dialogue: 1,0:01:14.77,0:01:18.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k42}I’ve {\k27}been {\k42}chas{\k23}in’{\k100}~
+Dialogue: 1,0:01:18.02,0:01:21.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Down {\k23}the {\k42}pool{\k15}~ {\k127}halls
+Dialogue: 1,0:01:21.46,0:01:25.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Then {\k23}I {\k38}drank {\k23}the {\k46}wa{\k19}ter{\k104}~
+Dialogue: 1,0:01:24.90,0:01:28.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}From {\k19}a {\k42}hur{\k19}ri{\k139}cane
+Dialogue: 1,0:01:28.34,0:01:32.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I {\k42}set {\k23}a {\k42}fire{\k19}~{\k104}~
+Dialogue: 1,0:01:31.82,0:01:35.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Just {\k23}to {\k42}see {\k19}the {\k127}flame
+Dialogue: 1,0:01:35.14,0:01:37.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Well {\k11}I{\k27}~{\k19}~{\k61}~
+Dialogue: 1,0:01:36.69,0:01:41.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k23}just {\k11}wan{\k30}~{\k42}na {\k11}see{\k27}~ {\k42}the {\k42}light{\k139}~
+Dialogue: 1,0:01:41.94,0:01:44.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k11}I{\k27}~{\k19}~{\k57}~
+Dialogue: 1,0:01:43.41,0:01:48.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k19}don’t {\k11}wan{\k34}~{\k42}na {\k42}lose {\k38}my {\k42}sight{\k135}~
+Dialogue: 1,0:01:48.71,0:01:51.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Well {\k11}I{\k27}~{\k23}~{\k54}~
+Dialogue: 1,0:01:50.17,0:01:55.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k19}just {\k11}wan{\k34}~{\k38}na {\k11}see{\k30}~ {\k38}the {\k42}light{\k143}~
+Dialogue: 1,0:01:55.47,0:01:57.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k15}I{\k27}~{\k15}~{\k61}~
+Dialogue: 1,0:01:56.98,0:02:05.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Need {\k19}to {\k42}know {\k42}what’s {\k46}worth {\k38}the {\k23}fight{\k498}~
+Dialogue: 1,0:02:36.02,0:02:39.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Well {\k19}I {\k38}crossed {\k23}the {\k46}de{\k19}sert{\k85}~
+Dialogue: 1,0:02:39.46,0:02:42.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Rea{\k15}chin’ {\k46}hi{\k19}gher {\k131}ground
+Dialogue: 1,0:02:42.90,0:02:46.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Then {\k23}I {\k38}pound {\k23}the {\k46}pave{\k19}ment{\k92}~
+Dialogue: 1,0:02:46.10,0:02:49.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k23}take {\k19}the {\k42}li{\k23}ars {\k127}down
+Dialogue: 1,0:02:49.78,0:02:53.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k19}it’s {\k42}gone {\k23}for{\k42}e{\k19}ver{\k104}~
+Dialogue: 1,0:02:53.18,0:02:56.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ne{\k23}ver {\k42}too{\k19}~ {\k135}late
+Dialogue: 1,0:02:56.62,0:03:00.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Where {\k23}the {\k38}e{\k27}ver {\k42}af{\k19}ter{\k104}~
+Dialogue: 1,0:02:59.83,0:03:03.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Is {\k23}in {\k19}the {\k23}hands{\k19}~ {\k23}of {\k135}fate
+Dialogue: 1,0:03:03.38,0:03:05.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Well {\k7}I{\k34}~{\k19}~{\k54}~
+Dialogue: 1,0:03:04.89,0:03:09.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k19}just {\k7}wan{\k38}~{\k38}na {\k11}see{\k30}~ {\k42}the {\k42}light{\k143}~
+Dialogue: 1,0:03:10.18,0:03:12.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k7}I{\k30}~{\k15}~{\k57}~
+Dialogue: 1,0:03:11.61,0:03:16.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}don’t {\k11}wan{\k34}~{\k42}na {\k38}lose {\k42}my {\k42}sight{\k139}~
+Dialogue: 1,0:03:16.95,0:03:19.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Well {\k7}I{\k30}~{\k19}~{\k54}~
+Dialogue: 1,0:03:18.38,0:03:23.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k19}just {\k11}wan{\k34}~{\k38}na {\k11}see{\k30}~ {\k38}the {\k42}light{\k143}~
+Dialogue: 1,0:03:23.71,0:03:26.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k11}I{\k23}~{\k19}~{\k61}~
+Dialogue: 1,0:03:25.18,0:03:31.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Need {\k19}to {\k42}know {\k42}what’s {\k42}worth {\k38}the {\k313}fight

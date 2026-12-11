@@ -1,0 +1,136 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Fooled Me Again (Honest Eyes)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:10.07,0:00:11.22,Default,,0,0,0,karaoke,{\k37}It’s {\k67}been
+Comment: 1,0:00:11.67,0:00:13.62,Default,,0,0,0,karaoke,{\k42}Hard {\k143}day
+Comment: 1,0:00:14.74,0:00:16.27,Default,,0,0,0,karaoke,{\k25}Hard{\k21}er {\k96}night
+Comment: 1,0:00:17.52,0:00:21.16,Default,,0,0,0,karaoke,{\k21}The {\k42}rock{\k96}star’s {\k37}girl{\k155}friend
+Comment: 1,0:00:22.41,0:00:24.87,Default,,0,0,0,karaoke,{\k33}She {\k33}lost {\k25}the {\k143}fight
+Comment: 1,0:00:26.62,0:00:28.40,Default,,0,0,0,karaoke,{\k12}Oh {\k29}it’s {\k29}al{\k37}right {\k33}ba{\k25}by
+Comment: 1,0:00:28.39,0:00:30.38,Default,,0,0,0,karaoke,{\k29}I’m {\k33}no{\k25}bo{\k33}dy’s {\k33}moth{\k33}er
+Comment: 1,0:00:30.37,0:00:35.44,Default,,0,0,0,karaoke,{\k16}When {\k16}you {\k29}don’t {\k33}want {\k33}the {\k46}last {\k25}ci{\k25}ga{\k42}rette {\k25}to {\k37}be {\k16}o{\k21}~{\k126}ver
+Comment: 1,0:00:35.51,0:00:37.63,Default,,0,0,0,karaoke,{\k21}You {\k29}fooled {\k29}me {\k21}a{\k101}gain
+Comment: 1,0:00:37.65,0:00:39.61,Default,,0,0,0,karaoke,{\k37}Fooled {\k33}me {\k21}a{\k92}gain
+Comment: 1,0:00:39.59,0:00:42.72,Default,,0,0,0,karaoke,{\k29}With {\k80}your {\k37}hon{\k63}est, {\k37}hon{\k54}est
+Comment: 1,0:00:42.75,0:00:44.32,Default,,0,0,0,karaoke,{\k33}Hon{\k29}est {\k84}eyes
+Comment: 1,0:00:44.31,0:00:47.69,Default,,0,0,0,karaoke,{\k25}A{\k117}gain, {\k33}fooled {\k33}me {\k21}a{\k96}gain
+Comment: 1,0:00:47.72,0:00:50.05,Default,,0,0,0,karaoke,{\k33}With {\k63}your {\k29}dir{\k29}ty {\k67}mouth
+Comment: 1,0:00:50.04,0:00:52.66,Default,,0,0,0,karaoke,{\k33}Full {\k33}of {\k29}hon{\k33}est {\k122}lies.
+Comment: 1,0:00:53.37,0:00:57.38,Default,,0,0,0,karaoke,{\k37}A{\k37}gain, {\k33}oh{\k21}~ {\k75}when, {\k33}you {\k42}fooled {\k16}me{\k8}~ {\k25}a{\k58}gain
+Comment: 1,0:00:57.32,0:00:59.49,Default,,0,0,0,karaoke,{\k71}Oh {\k134}yeah!
+Comment: 1,0:01:00.02,0:01:02.90,Default,,0,0,0,karaoke,{\k42}You’re {\k63}so {\k33}hon{\k138}est
+Comment: 1,0:01:04.06,0:01:06.94,Default,,0,0,0,karaoke,{\k29}Full {\k71}of {\k33}hon{\k143}est
+Comment: 1,0:01:08.02,0:01:11.20,Default,,0,0,0,karaoke,{\k21}Eyes{\k21}~{\k265}~
+Comment: 1,0:01:16.03,0:01:17.18,Default,,0,0,0,karaoke,{\k37}It’s {\k67}been
+Comment: 1,0:01:17.75,0:01:19.03,Default,,0,0,0,karaoke,{\k29}Two {\k88}days
+Comment: 1,0:01:20.41,0:01:22.99,Default,,0,0,0,karaoke,{\k37}Since {\k21}he {\k42}left {\k147}home
+Comment: 1,0:01:24.53,0:01:26.53,Default,,0,0,0,karaoke,{\k21}She {\k37}dried {\k16}her {\k113}eyes
+Comment: 1,0:01:27.74,0:01:30.99,Default,,0,0,0,karaoke,{\k33}Picked {\k33}up {\k37}her {\k25}mi{\k25}cro{\k160}phone
+Comment: 1,0:01:32.03,0:01:34.45,Default,,0,0,0,karaoke,{\k33}She {\k37}say {\k37}“It’s {\k33}al{\k33}right {\k33}ba{\k21}by
+Comment: 1,0:01:34.39,0:01:36.34,Default,,0,0,0,karaoke,{\k33}I’m {\k33}no{\k16}bo{\k46}dy’s {\k25}moth{\k29}er
+Comment: 1,0:01:36.33,0:01:41.40,Default,,0,0,0,karaoke,{\k16}But {\k21}I {\k33}don’t {\k25}want {\k33}this {\k46}last {\k29}cig{\k25}a{\k42}rette {\k21}to {\k37}be {\k21}o{\k21}~{\k122}ver
+Comment: 1,0:01:41.47,0:01:43.63,Default,,0,0,0,karaoke,{\k25}You {\k37}fooled {\k25}me {\k29}a{\k88}gain
+Comment: 1,0:01:43.66,0:01:45.69,Default,,0,0,0,karaoke,{\k37}Fooled {\k33}me {\k25}a{\k96}gain
+Comment: 1,0:01:45.68,0:01:48.77,Default,,0,0,0,karaoke,{\k33}With {\k67}your {\k37}hon{\k67}est, {\k37}hon{\k54}est
+Comment: 1,0:01:48.75,0:01:50.33,Default,,0,0,0,karaoke,{\k33}Hon{\k33}est {\k80}eyes
+Comment: 1,0:01:50.35,0:01:53.70,Default,,0,0,0,karaoke,{\k25}A{\k109}gain, {\k37}fooled {\k29}me {\k21}a{\k101}gain
+Comment: 1,0:01:53.72,0:01:56.06,Default,,0,0,0,karaoke,{\k33}With {\k67}your {\k25}dir{\k29}ty {\k67}mouth
+Comment: 1,0:01:56.04,0:01:59.00,Default,,0,0,0,karaoke,{\k25}Full {\k46}of {\k29}hon{\k33}est {\k151}lies
+Comment: 1,0:01:59.33,0:02:03.39,Default,,0,0,0,karaoke,{\k42}A{\k37}gain, {\k42}oh{\k21}~ {\k67}when {\k33}you {\k42}fooled {\k21}me {\k25}a{\k63}gain
+Comment: 1,0:02:03.37,0:02:05.53,Default,,0,0,0,karaoke,{\k71}Oh {\k134}yeah
+Comment: 1,0:02:05.98,0:02:08.82,Default,,0,0,0,karaoke,{\k50}You’re {\k58}so {\k33}hon{\k130}est
+Comment: 1,0:02:10.07,0:02:12.95,Default,,0,0,0,karaoke,{\k25}Full {\k71}of {\k37}hon{\k143}est
+Comment: 1,0:02:14.03,0:02:18.17,Default,,0,0,0,karaoke,{\k21}Eyes{\k25}~{\k358}~
+Comment: 1,0:02:21.44,0:02:23.65,Default,,0,0,0,karaoke,{\k25}You {\k29}fooled {\k33}me {\k21}a{\k54}gain{\k46}~
+Comment: 1,0:02:23.67,0:02:25.62,Default,,0,0,0,karaoke,{\k37}Fooled {\k33}me {\k21}a{\k92}gain
+Comment: 1,0:02:25.61,0:02:28.74,Default,,0,0,0,karaoke,{\k29}With {\k80}your {\k37}hon{\k67}est, {\k37}hon{\k50}est
+Comment: 1,0:02:28.77,0:02:30.30,Default,,0,0,0,karaoke,{\k29}Hon{\k29}est {\k84}eyes
+Comment: 1,0:02:30.33,0:02:33.67,Default,,0,0,0,karaoke,{\k25}A{\k113}gain, {\k33}fooled {\k33}me {\k21}a{\k96}gain
+Comment: 1,0:02:33.70,0:02:36.03,Default,,0,0,0,karaoke,{\k33}With {\k67}your {\k29}dir{\k29}ty {\k63}mouth
+Comment: 1,0:02:36.01,0:02:38.51,Default,,0,0,0,karaoke,{\k25}Full {\k42}of {\k29}hon{\k33}est {\k109}lies.
+Comment: 1,0:02:39.34,0:02:43.36,Default,,0,0,0,karaoke,{\k37}A{\k37}gain, {\k33}oh{\k29}~ {\k71}when, {\k29}you {\k42}fooled {\k21}me{\k12}~ {\k29}a{\k46}gain
+Comment: 1,0:02:43.34,0:02:45.42,Default,,0,0,0,karaoke,{\k75}Oh {\k122}yeah!
+Comment: 1,0:02:46.00,0:02:48.79,Default,,0,0,0,karaoke,{\k50}You’re {\k54}so {\k46}full {\k37}a {\k80}bit
+Comment: 1,0:02:50.04,0:02:53.13,Default,,0,0,0,karaoke,{\k29}Full {\k101}of {\k50}sh* {\k42}hon{\k75}est
+Comment: 1,0:02:54.00,0:02:57.72,Default,,0,0,0,karaoke,{\k25}Eyes{\k50}~{\k105}~{\k92}~{\k88}~
+Comment: 1,0:02:57.75,0:03:00.00,Default,,0,0,0,karaoke,{\k29}Eyes{\k33}~{\k33}~{\k29}~{\k29}~{\k42}~{\k16}~
+Comment: 1,0:02:59.98,0:03:02.02,Default,,0,0,0,karaoke,{\k54}Eyes{\k138}~
+Comment: 1,0:03:03.69,0:03:05.64,Default,,0,0,0,karaoke,{\k37}Hon{\k71}est {\k33}hon{\k42}est
+Comment: 1,0:03:05.62,0:03:09.68,Default,,0,0,0,karaoke,{\k58}So {\k37}freak{\k33}ing {\k33}hon{\k231}est
+Comment: 1,0:03:11.77,0:03:18.02,Default,,0,0,0,karaoke,{\k29}Na {\k29}na {\k16}na {\k117}na {\k92}na {\k105}na {\k37}na {\k29}na {\k29}na {\k37}na{\k33}~ {\k54}na
+Comment: 1,0:03:18.01,0:03:20.97,Default,,0,0,0,karaoke,{\k54}You’re {\k67}so {\k50}full {\k33}a {\k80}bit
+Comment: 1,0:03:21.88,0:03:25.06,Default,,0,0,0,karaoke,{\k29}At {\k46}least {\k54}your {\k33}hon{\k143}est
+Comment: 1,0:03:26.09,0:03:27.29,Default,,0,0,0,karaoke,{\k16}Eyes{\k21}~{\k71}~
+Dialogue: 1,0:00:09.17,0:00:11.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}It’s {\k67}been
+Dialogue: 1,0:00:10.77,0:00:13.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Hard {\k143}day
+Dialogue: 1,0:00:13.84,0:00:16.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Hard{\k21}er {\k96}night
+Dialogue: 1,0:00:16.62,0:00:21.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}The {\k42}rock{\k96}star’s {\k37}girl{\k155}friend
+Dialogue: 1,0:00:21.51,0:00:24.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}She {\k33}lost {\k25}the {\k143}fight
+Dialogue: 1,0:00:25.72,0:00:28.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Oh {\k29}it’s {\k29}al{\k37}right {\k33}ba{\k25}by
+Dialogue: 1,0:00:27.49,0:00:30.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}I’m {\k33}no{\k25}bo{\k33}dy’s {\k33}moth{\k33}er
+Dialogue: 1,0:00:29.47,0:00:35.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}When {\k16}you {\k29}don’t {\k33}want {\k33}the {\k46}last {\k25}ci{\k25}ga{\k42}rette {\k25}to {\k37}be {\k16}o{\k21}~{\k126}ver
+Dialogue: 1,0:00:34.61,0:00:37.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}You {\k29}fooled {\k29}me {\k21}a{\k101}gain
+Dialogue: 1,0:00:36.75,0:00:39.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Fooled {\k33}me {\k21}a{\k92}gain
+Dialogue: 1,0:00:38.69,0:00:42.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}With {\k80}your {\k37}hon{\k63}est, {\k37}hon{\k54}est
+Dialogue: 1,0:00:41.85,0:00:44.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Hon{\k29}est {\k84}eyes
+Dialogue: 1,0:00:43.41,0:00:47.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A{\k117}gain, {\k33}fooled {\k33}me {\k21}a{\k96}gain
+Dialogue: 1,0:00:46.82,0:00:50.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}With {\k63}your {\k29}dir{\k29}ty {\k67}mouth
+Dialogue: 1,0:00:49.14,0:00:52.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Full {\k33}of {\k29}hon{\k33}est {\k122}lies.
+Dialogue: 1,0:00:52.47,0:00:57.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}A{\k37}gain, {\k33}oh{\k21}~ {\k75}when, {\k33}you {\k42}fooled {\k16}me{\k8}~ {\k25}a{\k58}gain
+Dialogue: 1,0:00:56.42,0:00:59.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Oh {\k134}yeah!
+Dialogue: 1,0:00:59.12,0:01:02.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You’re {\k63}so {\k33}hon{\k138}est
+Dialogue: 1,0:01:03.16,0:01:06.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Full {\k71}of {\k33}hon{\k143}est
+Dialogue: 1,0:01:07.12,0:01:11.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Eyes{\k21}~{\k265}~
+Dialogue: 1,0:01:15.13,0:01:17.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}It’s {\k67}been
+Dialogue: 1,0:01:16.85,0:01:19.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Two {\k88}days
+Dialogue: 1,0:01:19.51,0:01:22.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Since {\k21}he {\k42}left {\k147}home
+Dialogue: 1,0:01:23.63,0:01:26.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}She {\k37}dried {\k16}her {\k113}eyes
+Dialogue: 1,0:01:26.84,0:01:30.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Picked {\k33}up {\k37}her {\k25}mi{\k25}cro{\k160}phone
+Dialogue: 1,0:01:31.13,0:01:34.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}She {\k37}say {\k37}“It’s {\k33}al{\k33}right {\k33}ba{\k21}by
+Dialogue: 1,0:01:33.49,0:01:36.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I’m {\k33}no{\k16}bo{\k46}dy’s {\k25}moth{\k29}er
+Dialogue: 1,0:01:35.43,0:01:41.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}But {\k21}I {\k33}don’t {\k25}want {\k33}this {\k46}last {\k29}cig{\k25}a{\k42}rette {\k21}to {\k37}be {\k21}o{\k21}~{\k122}ver
+Dialogue: 1,0:01:40.57,0:01:43.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k37}fooled {\k25}me {\k29}a{\k88}gain
+Dialogue: 1,0:01:42.76,0:01:45.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Fooled {\k33}me {\k25}a{\k96}gain
+Dialogue: 1,0:01:44.78,0:01:48.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}With {\k67}your {\k37}hon{\k67}est, {\k37}hon{\k54}est
+Dialogue: 1,0:01:47.85,0:01:50.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Hon{\k33}est {\k80}eyes
+Dialogue: 1,0:01:49.45,0:01:53.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A{\k109}gain, {\k37}fooled {\k29}me {\k21}a{\k101}gain
+Dialogue: 1,0:01:52.82,0:01:56.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}With {\k67}your {\k25}dir{\k29}ty {\k67}mouth
+Dialogue: 1,0:01:55.14,0:01:59.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Full {\k46}of {\k29}hon{\k33}est {\k151}lies
+Dialogue: 1,0:01:58.43,0:02:03.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}A{\k37}gain, {\k42}oh{\k21}~ {\k67}when {\k33}you {\k42}fooled {\k21}me {\k25}a{\k63}gain
+Dialogue: 1,0:02:02.47,0:02:05.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Oh {\k134}yeah
+Dialogue: 1,0:02:05.08,0:02:08.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}You’re {\k58}so {\k33}hon{\k130}est
+Dialogue: 1,0:02:09.17,0:02:12.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Full {\k71}of {\k37}hon{\k143}est
+Dialogue: 1,0:02:13.13,0:02:18.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Eyes{\k25}~{\k358}~
+Dialogue: 1,0:02:20.54,0:02:23.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k29}fooled {\k33}me {\k21}a{\k54}gain{\k46}~
+Dialogue: 1,0:02:22.77,0:02:25.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Fooled {\k33}me {\k21}a{\k92}gain
+Dialogue: 1,0:02:24.71,0:02:28.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}With {\k80}your {\k37}hon{\k67}est, {\k37}hon{\k50}est
+Dialogue: 1,0:02:27.87,0:02:30.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Hon{\k29}est {\k84}eyes
+Dialogue: 1,0:02:29.43,0:02:33.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A{\k113}gain, {\k33}fooled {\k33}me {\k21}a{\k96}gain
+Dialogue: 1,0:02:32.80,0:02:36.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}With {\k67}your {\k29}dir{\k29}ty {\k63}mouth
+Dialogue: 1,0:02:35.11,0:02:38.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Full {\k42}of {\k29}hon{\k33}est {\k109}lies.
+Dialogue: 1,0:02:38.44,0:02:43.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}A{\k37}gain, {\k33}oh{\k29}~ {\k71}when, {\k29}you {\k42}fooled {\k21}me{\k12}~ {\k29}a{\k46}gain
+Dialogue: 1,0:02:42.44,0:02:45.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Oh {\k122}yeah!
+Dialogue: 1,0:02:45.10,0:02:48.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}You’re {\k54}so {\k46}full {\k37}a {\k80}bit
+Dialogue: 1,0:02:49.14,0:02:53.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Full {\k101}of {\k50}sh* {\k42}hon{\k75}est
+Dialogue: 1,0:02:53.10,0:02:57.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Eyes{\k50}~{\k105}~{\k92}~{\k88}~
+Dialogue: 1,0:02:56.85,0:03:00.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Eyes{\k33}~{\k33}~{\k29}~{\k29}~{\k42}~{\k16}~
+Dialogue: 1,0:02:59.08,0:03:02.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Eyes{\k138}~
+Dialogue: 1,0:03:02.79,0:03:05.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Hon{\k71}est {\k33}hon{\k42}est
+Dialogue: 1,0:03:04.72,0:03:09.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k58}So {\k37}freak{\k33}ing {\k33}hon{\k231}est
+Dialogue: 1,0:03:10.87,0:03:18.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Na {\k29}na {\k16}na {\k117}na {\k92}na {\k105}na {\k37}na {\k29}na {\k29}na {\k37}na{\k33}~ {\k54}na
+Dialogue: 1,0:03:17.11,0:03:20.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}You’re {\k67}so {\k50}full {\k33}a {\k80}bit
+Dialogue: 1,0:03:20.98,0:03:25.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}At {\k46}least {\k54}your {\k33}hon{\k143}est
+Dialogue: 1,0:03:25.19,0:03:27.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Eyes{\k21}~{\k71}~

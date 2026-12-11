@@ -1,0 +1,124 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Peacemaker
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.67,0:00:19.35,Default,,0,0,0,karaoke,{\k30}Well, {\k30}I’ve {\k15}got {\k15}a {\k30}fe{\k37}ver
+Comment: 1,0:00:19.32,0:00:20.40,Default,,0,0,0,karaoke,{\k15}A {\k15}non{\k15}be{\k30}liev{\k22}er
+Comment: 1,0:00:20.38,0:00:22.48,Default,,0,0,0,karaoke,{\k30}I’m {\k15}in {\k15}a {\k30}state {\k30}of {\k79}grace
+Comment: 1,0:00:22.49,0:00:24.17,Default,,0,0,0,karaoke,{\k30}For {\k30}I {\k15}am {\k15}the {\k30}Cae{\k37}sar
+Comment: 1,0:00:24.15,0:00:26.51,Default,,0,0,0,karaoke,{\k15}I’m {\k15}gon{\k15}na {\k30}seize {\k30}the {\k37}d{\k22}a{\k60}y
+Comment: 1,0:00:27.31,0:00:30.05,Default,,0,0,0,karaoke,{\k30}Well, {\k30}call {\k15}of {\k15}the {\k30}ban{\k60}shee {\k30}hey {\k52}hey
+Comment: 1,0:00:30.03,0:00:32.12,Default,,0,0,0,karaoke,{\k30}Hey {\k30}hey {\k30}hey {\k30}hey {\k79}hey
+Comment: 1,0:00:32.14,0:00:33.56,Default,,0,0,0,karaoke,{\k30}As {\k30}God {\k15}as {\k15}my {\k30}wit{\k11}ness
+Comment: 1,0:00:33.49,0:00:36.16,Default,,0,0,0,karaoke,{\k15}The {\k15}in{\k15}fi{\k15}dels {\k15}are {\k30}gon{\k15}na {\k45}p{\k90}ay
+Comment: 1,0:00:36.96,0:00:38.76,Default,,0,0,0,karaoke,{\k30}Well, {\k30}call {\k15}the {\k15}as{\k30}sas{\k48}sin
+Comment: 1,0:00:38.77,0:00:39.70,Default,,0,0,0,karaoke,{\k15}The {\k15}or{\k30}ga{\k22}sm
+Comment: 1,0:00:39.68,0:00:41.77,Default,,0,0,0,karaoke,{\k15}A {\k15}spas{\k15}m {\k15}of {\k30}love {\k30}and {\k79}hate
+Comment: 1,0:00:41.79,0:00:43.47,Default,,0,0,0,karaoke,{\k30}For {\k30}what {\k15}will {\k15}di{\k30}vide {\k37}us?
+Comment: 1,0:00:43.44,0:00:45.73,Default,,0,0,0,karaoke,{\k15}The {\k15}righ{\k15}teous {\k30}and {\k30}the {\k45}m{\k15}e{\k52}ek
+Comment: 1,0:00:46.61,0:00:49.35,Default,,0,0,0,karaoke,{\k30}Well, {\k30}call {\k15}of {\k15}the {\k30}wild{\k60}~ {\k30}hey {\k52}hey
+Comment: 1,0:00:49.32,0:00:51.42,Default,,0,0,0,karaoke,{\k30}Hey {\k30}hey {\k30}hey {\k30}hey {\k79}hey
+Comment: 1,0:00:51.43,0:00:52.66,Default,,0,0,0,karaoke,{\k30}Well, {\k30}death {\k15}to {\k15}the {\k22}girl
+Comment: 1,0:00:52.64,0:00:55.45,Default,,0,0,0,karaoke,{\k15}At {\k15}the {\k30}end {\k15}of {\k15}the {\k30}ser{\k15}e{\k45}na{\k90}de
+Comment: 1,0:00:56.26,0:01:00.58,Default,,0,0,0,karaoke,{\k30}Ven{\k60}det{\k120}ta, {\k30}sweet {\k30}ven{\k60}det{\k90}ta
+Comment: 1,0:01:00.78,0:01:05.70,Default,,0,0,0,karaoke,{\k30}This {\k30}Be{\k60}ret{\k120}ta {\k30}of {\k30}the {\k180}night
+Comment: 1,0:01:05.91,0:01:10.23,Default,,0,0,0,karaoke,{\k30}This {\k60}fi{\k90}re {\k30}and {\k30}the {\k30}de{\k60}si{\k90}re
+Comment: 1,0:01:10.73,0:01:14.75,Default,,0,0,0,karaoke,{\k30}Well, {\k30}shots {\k15}ring{\k15}ing {\k30}out {\k15}on {\k15}a {\k30}ho{\k30}ly {\k30}par{\k15}a{\k45}si{\k90}te
+Comment: 1,0:01:15.55,0:01:18.18,Default,,0,0,0,karaoke,{\k30}Well, {\k30}I {\k15}am {\k15}a {\k30}kill{\k60}joy {\k37}from {\k22}De{\k11}troit
+Comment: 1,0:01:18.12,0:01:20.37,Default,,0,0,0,karaoke,{\k15}I {\k22}drink {\k22}from {\k22}a {\k22}well {\k30}of {\k79}rage
+Comment: 1,0:01:20.38,0:01:24.32,Default,,0,0,0,karaoke,{\k30}I {\k30}feed {\k15}off {\k15}the {\k30}weak{\k45}ness {\k30}with {\k45}all {\k30}my {\k45}l{\k15}o{\k52}ve
+Comment: 1,0:01:25.20,0:01:27.94,Default,,0,0,0,karaoke,{\k30}Well, {\k30}call {\k15}up {\k15}the {\k30}cap{\k60}tain {\k30}hey {\k52}hey
+Comment: 1,0:01:27.92,0:01:30.01,Default,,0,0,0,karaoke,{\k30}Hey {\k30}hey {\k30}hey {\k30}hey {\k79}hey
+Comment: 1,0:01:30.03,0:01:33.90,Default,,0,0,0,karaoke,{\k30}Well, {\k30}death {\k15}to {\k15}the {\k30}lo{\k15}ver {\k15}that {\k45}you {\k15}were {\k30}dream{\k22}ing {\k22}o{\k90}f
+Comment: 1,0:01:34.85,0:01:36.65,Default,,0,0,0,karaoke,{\k30}Well, {\k30}this {\k15}is {\k15}a {\k30}stand {\k48}off
+Comment: 1,0:01:36.66,0:01:38.23,Default,,0,0,0,karaoke,{\k22}A {\k15}Mo{\k22}lo{\k30}tov {\k30}cock{\k26}tail’s
+Comment: 1,0:01:38.17,0:01:39.66,Default,,0,0,0,karaoke,{\k22}On {\k22}the {\k94}house
+Comment: 1,0:01:39.68,0:01:41.36,Default,,0,0,0,karaoke,{\k30}You {\k15}thought {\k15}I {\k15}was {\k15}a {\k30}write {\k37}off
+Comment: 1,0:01:41.33,0:01:43.62,Default,,0,0,0,karaoke,{\k15}You {\k15}bet{\k15}ter {\k30}think {\k30}a{\k45}ga{\k15}i{\k52}n
+Comment: 1,0:01:44.50,0:01:47.24,Default,,0,0,0,karaoke,{\k30}Well, {\k30}call {\k15}the {\k15}peace{\k30}mak{\k60}er {\k30}hey {\k52}hey
+Comment: 1,0:01:47.21,0:01:49.31,Default,,0,0,0,karaoke,{\k30}Hey {\k30}hey {\k30}hey {\k30}hey {\k79}hey
+Comment: 1,0:01:49.32,0:01:51.16,Default,,0,0,0,karaoke,{\k30}I’m {\k15}gon{\k15}na {\k15}send {\k15}you {\k30}back {\k15}to {\k15}the {\k22}place
+Comment: 1,0:01:51.13,0:01:53.34,Default,,0,0,0,karaoke,{\k15}Where {\k15}it {\k30}all {\k15}be{\k45}ga{\k90}n
+Comment: 1,0:01:54.15,0:01:58.47,Default,,0,0,0,karaoke,{\k30}Ven{\k60}det{\k120}ta, {\k30}sweet {\k30}ven{\k60}det{\k90}ta
+Comment: 1,0:01:58.67,0:02:03.59,Default,,0,0,0,karaoke,{\k30}This {\k30}Ber{\k60}et{\k120}ta {\k30}of {\k30}the {\k180}night
+Comment: 1,0:02:03.80,0:02:08.12,Default,,0,0,0,karaoke,{\k30}This {\k60}fi{\k90}re {\k30}and {\k30}the {\k30}de{\k60}si{\k90}re
+Comment: 1,0:02:08.62,0:02:14.26,Default,,0,0,0,karaoke,{\k30}Well, {\k30}shots {\k15}ring{\k15}ing {\k30}out {\k15}on {\k15}a {\k30}ho{\k30}ly {\k30}par{\k15}a{\k45}si{\k252}te
+Comment: 1,0:02:35.30,0:02:38.00,Default,,0,0,0,karaoke,{\k30}Well {\k15}now {\k15}the {\k30}care{\k30}ta{\k45}ker’s {\k15}the {\k15}un{\k15}der{\k30}ta{\k18}ker
+Comment: 1,0:02:37.94,0:02:40.53,Default,,0,0,0,karaoke,{\k30}Now {\k15}I’m {\k15}gon{\k30}na {\k15}go {\k15}out {\k15}and {\k15}get {\k15}the {\k30}peace{\k15}mak{\k37}er
+Comment: 1,0:02:40.50,0:02:44.07,Default,,0,0,0,karaoke,{\k22}This {\k15}is {\k15}the {\k15}ne{\k15}o {\k30}St. {\k30}Va{\k15}len{\k15}tines {\k30}Mas{\k30}sac{\k45}r{\k15}e{\k52}~
+Comment: 1,0:02:44.95,0:02:47.69,Default,,0,0,0,karaoke,{\k30}Well {\k30}call {\k15}up {\k15}the {\k30}Ga{\k60}za {\k30}hey {\k52}hey
+Comment: 1,0:02:47.67,0:02:49.76,Default,,0,0,0,karaoke,{\k30}Hey {\k30}hey {\k30}hey {\k30}hey {\k79}hey
+Comment: 1,0:02:49.78,0:02:51.01,Default,,0,0,0,karaoke,{\k30}And, {\k30}death {\k15}to {\k15}the {\k22}ones
+Comment: 1,0:02:50.98,0:02:53.80,Default,,0,0,0,karaoke,{\k15}At {\k15}the {\k30}end {\k15}of {\k15}the {\k30}ser{\k15}e{\k45}na{\k90}de
+Comment: 1,0:02:54.60,0:02:55.83,Default,,0,0,0,karaoke,{\k30}Well, {\k30}death {\k15}to {\k15}the {\k22}ones
+Comment: 1,0:02:55.81,0:02:58.62,Default,,0,0,0,karaoke,{\k15}At {\k15}the {\k30}end {\k15}of {\k15}the {\k30}ser{\k15}e{\k45}na{\k90}de
+Comment: 1,0:02:59.42,0:03:00.65,Default,,0,0,0,karaoke,{\k30}Well, {\k30}death {\k15}to {\k15}the {\k22}ones
+Comment: 1,0:03:00.63,0:03:03.44,Default,,0,0,0,karaoke,{\k15}At {\k15}the {\k30}end {\k15}of {\k15}the {\k30}ser{\k15}e{\k45}na{\k90}de
+Comment: 1,0:03:04.25,0:03:06.46,Default,,0,0,0,karaoke,{\k37}Well, {\k60}death {\k15}to {\k15}the {\k82}ones
+Comment: 1,0:03:06.51,0:03:14.37,Default,,0,0,0,karaoke,{\k30}At {\k37}the {\k60}end {\k30}of {\k37}the {\k67}ser{\k60}e{\k241}~{\k211}nade
+Dialogue: 1,0:00:16.77,0:00:19.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}I’ve {\k15}got {\k15}a {\k30}fe{\k37}ver
+Dialogue: 1,0:00:18.42,0:00:20.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A {\k15}non{\k15}be{\k30}liev{\k22}er
+Dialogue: 1,0:00:19.48,0:00:22.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k15}in {\k15}a {\k30}state {\k30}of {\k79}grace
+Dialogue: 1,0:00:21.59,0:00:24.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}For {\k30}I {\k15}am {\k15}the {\k30}Cae{\k37}sar
+Dialogue: 1,0:00:23.25,0:00:26.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k15}gon{\k15}na {\k30}seize {\k30}the {\k37}d{\k22}a{\k60}y
+Dialogue: 1,0:00:26.41,0:00:30.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}call {\k15}of {\k15}the {\k30}ban{\k60}shee {\k30}hey {\k52}hey
+Dialogue: 1,0:00:29.13,0:00:32.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Hey {\k30}hey {\k30}hey {\k30}hey {\k79}hey
+Dialogue: 1,0:00:31.24,0:00:33.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}As {\k30}God {\k15}as {\k15}my {\k30}wit{\k11}ness
+Dialogue: 1,0:00:32.59,0:00:36.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k15}in{\k15}fi{\k15}dels {\k15}are {\k30}gon{\k15}na {\k45}p{\k90}ay
+Dialogue: 1,0:00:36.06,0:00:38.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}call {\k15}the {\k15}as{\k30}sas{\k48}sin
+Dialogue: 1,0:00:37.87,0:00:39.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k15}or{\k30}ga{\k22}sm
+Dialogue: 1,0:00:38.78,0:00:41.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A {\k15}spas{\k15}m {\k15}of {\k30}love {\k30}and {\k79}hate
+Dialogue: 1,0:00:40.89,0:00:43.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}For {\k30}what {\k15}will {\k15}di{\k30}vide {\k37}us?
+Dialogue: 1,0:00:42.54,0:00:45.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k15}righ{\k15}teous {\k30}and {\k30}the {\k45}m{\k15}e{\k52}ek
+Dialogue: 1,0:00:45.71,0:00:49.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}call {\k15}of {\k15}the {\k30}wild{\k60}~ {\k30}hey {\k52}hey
+Dialogue: 1,0:00:48.42,0:00:51.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Hey {\k30}hey {\k30}hey {\k30}hey {\k79}hey
+Dialogue: 1,0:00:50.53,0:00:52.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}death {\k15}to {\k15}the {\k22}girl
+Dialogue: 1,0:00:51.74,0:00:55.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}At {\k15}the {\k30}end {\k15}of {\k15}the {\k30}ser{\k15}e{\k45}na{\k90}de
+Dialogue: 1,0:00:55.36,0:01:00.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ven{\k60}det{\k120}ta, {\k30}sweet {\k30}ven{\k60}det{\k90}ta
+Dialogue: 1,0:00:59.88,0:01:05.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}This {\k30}Be{\k60}ret{\k120}ta {\k30}of {\k30}the {\k180}night
+Dialogue: 1,0:01:05.01,0:01:10.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}This {\k60}fi{\k90}re {\k30}and {\k30}the {\k30}de{\k60}si{\k90}re
+Dialogue: 1,0:01:09.83,0:01:14.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}shots {\k15}ring{\k15}ing {\k30}out {\k15}on {\k15}a {\k30}ho{\k30}ly {\k30}par{\k15}a{\k45}si{\k90}te
+Dialogue: 1,0:01:14.65,0:01:18.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}I {\k15}am {\k15}a {\k30}kill{\k60}joy {\k37}from {\k22}De{\k11}troit
+Dialogue: 1,0:01:17.22,0:01:20.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k22}drink {\k22}from {\k22}a {\k22}well {\k30}of {\k79}rage
+Dialogue: 1,0:01:19.48,0:01:24.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k30}feed {\k15}off {\k15}the {\k30}weak{\k45}ness {\k30}with {\k45}all {\k30}my {\k45}l{\k15}o{\k52}ve
+Dialogue: 1,0:01:24.30,0:01:27.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}call {\k15}up {\k15}the {\k30}cap{\k60}tain {\k30}hey {\k52}hey
+Dialogue: 1,0:01:27.02,0:01:30.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Hey {\k30}hey {\k30}hey {\k30}hey {\k79}hey
+Dialogue: 1,0:01:29.13,0:01:33.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}death {\k15}to {\k15}the {\k30}lo{\k15}ver {\k15}that {\k45}you {\k15}were {\k30}dream{\k22}ing {\k22}o{\k90}f
+Dialogue: 1,0:01:33.95,0:01:36.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}this {\k15}is {\k15}a {\k30}stand {\k48}off
+Dialogue: 1,0:01:35.76,0:01:38.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k15}Mo{\k22}lo{\k30}tov {\k30}cock{\k26}tail’s
+Dialogue: 1,0:01:37.27,0:01:39.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}On {\k22}the {\k94}house
+Dialogue: 1,0:01:38.78,0:01:41.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}You {\k15}thought {\k15}I {\k15}was {\k15}a {\k30}write {\k37}off
+Dialogue: 1,0:01:40.43,0:01:43.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k15}bet{\k15}ter {\k30}think {\k30}a{\k45}ga{\k15}i{\k52}n
+Dialogue: 1,0:01:43.60,0:01:47.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}call {\k15}the {\k15}peace{\k30}mak{\k60}er {\k30}hey {\k52}hey
+Dialogue: 1,0:01:46.31,0:01:49.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Hey {\k30}hey {\k30}hey {\k30}hey {\k79}hey
+Dialogue: 1,0:01:48.42,0:01:51.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I’m {\k15}gon{\k15}na {\k15}send {\k15}you {\k30}back {\k15}to {\k15}the {\k22}place
+Dialogue: 1,0:01:50.23,0:01:53.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Where {\k15}it {\k30}all {\k15}be{\k45}ga{\k90}n
+Dialogue: 1,0:01:53.25,0:01:58.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ven{\k60}det{\k120}ta, {\k30}sweet {\k30}ven{\k60}det{\k90}ta
+Dialogue: 1,0:01:57.77,0:02:03.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}This {\k30}Ber{\k60}et{\k120}ta {\k30}of {\k30}the {\k180}night
+Dialogue: 1,0:02:02.90,0:02:08.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}This {\k60}fi{\k90}re {\k30}and {\k30}the {\k30}de{\k60}si{\k90}re
+Dialogue: 1,0:02:07.72,0:02:14.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}shots {\k15}ring{\k15}ing {\k30}out {\k15}on {\k15}a {\k30}ho{\k30}ly {\k30}par{\k15}a{\k45}si{\k252}te
+Dialogue: 1,0:02:34.40,0:02:38.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well {\k15}now {\k15}the {\k30}care{\k30}ta{\k45}ker’s {\k15}the {\k15}un{\k15}der{\k30}ta{\k18}ker
+Dialogue: 1,0:02:37.04,0:02:40.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Now {\k15}I’m {\k15}gon{\k30}na {\k15}go {\k15}out {\k15}and {\k15}get {\k15}the {\k30}peace{\k15}mak{\k37}er
+Dialogue: 1,0:02:39.60,0:02:44.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}This {\k15}is {\k15}the {\k15}ne{\k15}o {\k30}St. {\k30}Va{\k15}len{\k15}tines {\k30}Mas{\k30}sac{\k45}r{\k15}e{\k52}~
+Dialogue: 1,0:02:44.05,0:02:47.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well {\k30}call {\k15}up {\k15}the {\k30}Ga{\k60}za {\k30}hey {\k52}hey
+Dialogue: 1,0:02:46.77,0:02:49.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Hey {\k30}hey {\k30}hey {\k30}hey {\k79}hey
+Dialogue: 1,0:02:48.88,0:02:51.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And, {\k30}death {\k15}to {\k15}the {\k22}ones
+Dialogue: 1,0:02:50.08,0:02:53.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}At {\k15}the {\k30}end {\k15}of {\k15}the {\k30}ser{\k15}e{\k45}na{\k90}de
+Dialogue: 1,0:02:53.70,0:02:55.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}death {\k15}to {\k15}the {\k22}ones
+Dialogue: 1,0:02:54.91,0:02:58.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}At {\k15}the {\k30}end {\k15}of {\k15}the {\k30}ser{\k15}e{\k45}na{\k90}de
+Dialogue: 1,0:02:58.52,0:03:00.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well, {\k30}death {\k15}to {\k15}the {\k22}ones
+Dialogue: 1,0:02:59.73,0:03:03.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}At {\k15}the {\k30}end {\k15}of {\k15}the {\k30}ser{\k15}e{\k45}na{\k90}de
+Dialogue: 1,0:03:03.35,0:03:06.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Well, {\k60}death {\k15}to {\k15}the {\k82}ones
+Dialogue: 1,0:03:05.61,0:03:14.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}At {\k37}the {\k60}end {\k30}of {\k37}the {\k67}ser{\k60}e{\k241}~{\k211}nade

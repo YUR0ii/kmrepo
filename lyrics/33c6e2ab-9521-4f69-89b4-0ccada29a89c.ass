@@ -1,0 +1,162 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: I Love Rock-n-Roll
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:43.26,0:00:44.70,Default,,0,0,0,karaoke,{\k23}I {\k31}saw {\k31}him {\k31}dan{\k15}cin’
+Comment: 1,0:00:44.68,0:00:47.14,Default,,0,0,0,karaoke,{\k39}There {\k15}by {\k15}the {\k15}re{\k15}cord {\k23}ma{\k110}chine
+Comment: 1,0:00:48.31,0:00:49.91,Default,,0,0,0,karaoke,{\k15}I {\k31}knew {\k31}he {\k39}mus{\k15}ta {\k15}been
+Comment: 1,0:00:49.89,0:00:52.04,Default,,0,0,0,karaoke,{\k15}A{\k31}bout {\k23}se{\k39}ven{\k94}teen
+Comment: 1,0:00:53.36,0:00:55.59,Default,,0,0,0,karaoke,{\k15}The {\k31}beat {\k23}was {\k15}go{\k31}in’ {\k94}strong
+Comment: 1,0:00:55.97,0:00:58.75,Default,,0,0,0,karaoke,{\k15}Play{\k15}in’ {\k31}my {\k31}favo{\k31}rite {\k142}song
+Comment: 1,0:00:59.36,0:01:01.75,Default,,0,0,0,karaoke,{\k15}An’ {\k15}I {\k15}could {\k31}tell {\k39}it {\k15}woul{\k15}dn’t {\k15}be {\k63}long
+Comment: 1,0:01:01.73,0:01:03.09,Default,,0,0,0,karaoke,{\k7}Till {\k15}he {\k15}was {\k31}with {\k55}me,
+Comment: 1,0:01:03.07,0:01:04.59,Default,,0,0,0,karaoke,{\k63}Yeah {\k78}me
+Comment: 1,0:01:04.57,0:01:06.80,Default,,0,0,0,karaoke,{\k7}An’ {\k15}I {\k15}could {\k31}tell {\k39}it {\k15}woul{\k15}dn’t {\k15}be {\k55}long
+Comment: 1,0:01:06.78,0:01:08.14,Default,,0,0,0,karaoke,{\k7}Till {\k15}he {\k23}was {\k23}with {\k55}me,
+Comment: 1,0:01:08.12,0:01:10.12,Default,,0,0,0,karaoke,{\k71}Yeah {\k63}me, {\k15}sing{\k39}in’
+Comment: 1,0:01:10.10,0:01:12.49,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Comment: 1,0:01:12.47,0:01:13.59,Default,,0,0,0,karaoke,{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Comment: 1,0:01:13.57,0:01:15.17,Default,,0,0,0,karaoke,{\k15}In {\k15}the {\k15}juke{\k39}box, {\k23}ba{\k39}by
+Comment: 1,0:01:15.15,0:01:17.46,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k47}roll
+Comment: 1,0:01:17.44,0:01:18.57,Default,,0,0,0,karaoke,{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Comment: 1,0:01:18.54,0:01:21.88,Default,,0,0,0,karaoke,{\k31}An’ {\k31}dance {\k31}with {\k228}me
+Comment: 1,0:01:24.31,0:01:26.38,Default,,0,0,0,karaoke,{\k31}He {\k31}smiled {\k31}so {\k39}I {\k15}got {\k47}up
+Comment: 1,0:01:26.36,0:01:28.20,Default,,0,0,0,karaoke,{\k15}An’ {\k31}asked {\k7}for {\k23}his {\k94}name
+Comment: 1,0:01:29.68,0:01:31.28,Default,,0,0,0,karaoke,{\k31}That {\k31}don’t {\k23}mat{\k15}ter, {\k23}he {\k23}said,
+Comment: 1,0:01:31.26,0:01:33.17,Default,,0,0,0,karaoke,{\k15}’Cause {\k15}it’s {\k31}all {\k31}the {\k86}same
+Comment: 1,0:01:34.49,0:01:36.92,Default,,0,0,0,karaoke,{\k15}I {\k31}said {\k15}can {\k23}I {\k31}take {\k15}you {\k98}home,
+Comment: 1,0:01:36.94,0:01:40.04,Default,,0,0,0,karaoke,{\k31}Where {\k31}we {\k31}can {\k39}be {\k23}a{\k142}lone?
+Comment: 1,0:01:41.04,0:01:43.20,Default,,0,0,0,karaoke,{\k15}An’ {\k23}next {\k15}we {\k15}were {\k39}mo{\k15}vin’ {\k78}on
+Comment: 1,0:01:43.18,0:01:44.42,Default,,0,0,0,karaoke,{\k15}He {\k15}was {\k23}with {\k59}me,
+Comment: 1,0:01:44.44,0:01:46.04,Default,,0,0,0,karaoke,{\k63}Yeah {\k86}me
+Comment: 1,0:01:46.41,0:01:48.41,Default,,0,0,0,karaoke,{\k31}Next {\k15}we {\k15}were {\k31}mo{\k15}vin’ {\k78}on
+Comment: 1,0:01:48.39,0:01:49.67,Default,,0,0,0,karaoke,{\k15}He {\k15}was {\k31}with {\k55}me,
+Comment: 1,0:01:49.65,0:01:51.57,Default,,0,0,0,karaoke,{\k63}Yeah {\k63}me, {\k15}sing{\k39}in’
+Comment: 1,0:01:51.54,0:01:53.93,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Comment: 1,0:01:53.91,0:01:55.04,Default,,0,0,0,karaoke,{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Comment: 1,0:01:55.02,0:01:56.62,Default,,0,0,0,karaoke,{\k15}In {\k15}the {\k15}juke{\k39}box, {\k23}ba{\k39}by
+Comment: 1,0:01:56.60,0:01:58.91,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k47}roll
+Comment: 1,0:01:58.89,0:02:00.01,Default,,0,0,0,karaoke,{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Comment: 1,0:01:59.99,0:02:03.49,Default,,0,0,0,karaoke,{\k31}An’ {\k31}dance {\k31}with {\k244}me
+Comment: 1,0:02:15.94,0:02:18.29,Default,,0,0,0,karaoke,{\k15}I {\k31}said {\k15}can {\k23}I {\k23}take {\k23}you {\k90}home
+Comment: 1,0:02:18.31,0:02:21.33,Default,,0,0,0,karaoke,{\k31}Where {\k31}we {\k31}can {\k31}be {\k31}a{\k134}lone?
+Comment: 1,0:02:22.41,0:02:24.49,Default,,0,0,0,karaoke,{\k15}An {\k31}next {\k15}we {\k15}were {\k31}mo{\k15}vin’ {\k71}on
+Comment: 1,0:02:24.47,0:02:25.83,Default,,0,0,0,karaoke,{\k15}Till {\k15}he {\k15}was {\k23}with {\k55}me,
+Comment: 1,0:02:25.81,0:02:27.29,Default,,0,0,0,karaoke,{\k63}Yeah {\k75}me
+Comment: 1,0:02:27.31,0:02:28.91,Default,,0,0,0,karaoke,{\k15}An {\k15}we’ll {\k15}be {\k31}mo{\k15}vin’ {\k15}o{\k39}~n
+Comment: 1,0:02:28.89,0:02:31.28,Default,,0,0,0,karaoke,{\k15}An’ {\k15}sing{\k23}in’ {\k23}that {\k23}same {\k47}old {\k78}song
+Comment: 1,0:02:32.28,0:02:35.30,Default,,0,0,0,karaoke,{\k15}Sing{\k47}in’ {\k63}I {\k63}love {\k31}rock {\k23}’n’ {\k47}roll
+Comment: 1,0:02:35.28,0:02:36.49,Default,,0,0,0,karaoke,{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k31}dime
+Comment: 1,0:02:36.47,0:02:38.07,Default,,0,0,0,karaoke,{\k15}In {\k15}the {\k15}juke{\k31}box, {\k31}ba{\k39}by
+Comment: 1,0:02:38.04,0:02:40.51,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k23}’n’ {\k55}roll
+Comment: 1,0:02:40.49,0:02:41.62,Default,,0,0,0,karaoke,{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Comment: 1,0:02:41.60,0:02:43.24,Default,,0,0,0,karaoke,{\k31}An’ {\k31}dance {\k31}with {\k59}me
+Comment: 1,0:02:43.26,0:02:45.64,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Comment: 1,0:02:45.62,0:02:46.75,Default,,0,0,0,karaoke,{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Comment: 1,0:02:46.73,0:02:48.25,Default,,0,0,0,karaoke,{\k15}In {\k15}the {\k15}juke{\k31}box, {\k31}ba{\k31}by
+Comment: 1,0:02:48.23,0:02:50.62,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Comment: 1,0:02:50.60,0:02:51.72,Default,,0,0,0,karaoke,{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Comment: 1,0:02:51.70,0:02:52.59,Default,,0,0,0,karaoke,{\k31}An’ {\k31}dance {\k15}with …
+Comment: 1,0:02:52.57,0:02:54.96,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Comment: 1,0:02:54.94,0:02:56.07,Default,,0,0,0,karaoke,{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Comment: 1,0:02:56.04,0:02:57.57,Default,,0,0,0,karaoke,{\k15}In {\k15}the {\k15}juke{\k31}box, {\k31}ba{\k31}by
+Comment: 1,0:02:57.54,0:02:59.86,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k47}roll
+Comment: 1,0:02:59.83,0:03:00.96,Default,,0,0,0,karaoke,{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Comment: 1,0:03:00.94,0:03:01.91,Default,,0,0,0,karaoke,{\k31}An’ {\k31}dance {\k23}with …
+Comment: 1,0:03:01.89,0:03:04.20,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k47}roll
+Comment: 1,0:03:04.18,0:03:05.30,Default,,0,0,0,karaoke,{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Comment: 1,0:03:05.28,0:03:06.80,Default,,0,0,0,karaoke,{\k15}In {\k15}the {\k15}juke{\k31}box, {\k31}ba{\k31}by
+Comment: 1,0:03:06.78,0:03:09.13,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k51}roll
+Comment: 1,0:03:09.15,0:03:10.28,Default,,0,0,0,karaoke,{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Comment: 1,0:03:10.26,0:03:11.22,Default,,0,0,0,karaoke,{\k31}An’ {\k31}dance {\k23}with …
+Comment: 1,0:03:11.20,0:03:13.51,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k47}roll
+Comment: 1,0:03:13.49,0:03:14.62,Default,,0,0,0,karaoke,{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Comment: 1,0:03:14.60,0:03:16.12,Default,,0,0,0,karaoke,{\k15}In {\k15}the {\k15}juke{\k31}box, {\k31}ba{\k31}by
+Comment: 1,0:03:16.10,0:03:18.49,Default,,0,0,0,karaoke,{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Comment: 1,0:03:18.47,0:03:19.59,Default,,0,0,0,karaoke,{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Comment: 1,0:03:19.57,0:03:20.85,Default,,0,0,0,karaoke,{\k23}An’ {\k31}dance {\k31}with {\k31}me
+Dialogue: 1,0:00:42.36,0:00:44.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k31}saw {\k31}him {\k31}dan{\k15}cin’
+Dialogue: 1,0:00:43.78,0:00:47.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}There {\k15}by {\k15}the {\k15}re{\k15}cord {\k23}ma{\k110}chine
+Dialogue: 1,0:00:47.41,0:00:49.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k31}knew {\k31}he {\k39}mus{\k15}ta {\k15}been
+Dialogue: 1,0:00:48.99,0:00:52.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A{\k31}bout {\k23}se{\k39}ven{\k94}teen
+Dialogue: 1,0:00:52.46,0:00:55.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k31}beat {\k23}was {\k15}go{\k31}in’ {\k94}strong
+Dialogue: 1,0:00:55.07,0:00:58.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Play{\k15}in’ {\k31}my {\k31}favo{\k31}rite {\k142}song
+Dialogue: 1,0:00:58.46,0:01:01.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}An’ {\k15}I {\k15}could {\k31}tell {\k39}it {\k15}woul{\k15}dn’t {\k15}be {\k63}long
+Dialogue: 1,0:01:00.83,0:01:03.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Till {\k15}he {\k15}was {\k31}with {\k55}me,
+Dialogue: 1,0:01:02.17,0:01:04.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Yeah {\k78}me
+Dialogue: 1,0:01:03.67,0:01:06.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}An’ {\k15}I {\k15}could {\k31}tell {\k39}it {\k15}woul{\k15}dn’t {\k15}be {\k55}long
+Dialogue: 1,0:01:05.88,0:01:08.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Till {\k15}he {\k23}was {\k23}with {\k55}me,
+Dialogue: 1,0:01:07.22,0:01:10.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Yeah {\k63}me, {\k15}sing{\k39}in’
+Dialogue: 1,0:01:09.20,0:01:12.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Dialogue: 1,0:01:11.57,0:01:13.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Dialogue: 1,0:01:12.67,0:01:15.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In {\k15}the {\k15}juke{\k39}box, {\k23}ba{\k39}by
+Dialogue: 1,0:01:14.25,0:01:17.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k47}roll
+Dialogue: 1,0:01:16.54,0:01:18.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Dialogue: 1,0:01:17.64,0:01:21.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}An’ {\k31}dance {\k31}with {\k228}me
+Dialogue: 1,0:01:23.41,0:01:26.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}He {\k31}smiled {\k31}so {\k39}I {\k15}got {\k47}up
+Dialogue: 1,0:01:25.46,0:01:28.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}An’ {\k31}asked {\k7}for {\k23}his {\k94}name
+Dialogue: 1,0:01:28.78,0:01:31.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}That {\k31}don’t {\k23}mat{\k15}ter, {\k23}he {\k23}said,
+Dialogue: 1,0:01:30.36,0:01:33.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cause {\k15}it’s {\k31}all {\k31}the {\k86}same
+Dialogue: 1,0:01:33.59,0:01:36.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k31}said {\k15}can {\k23}I {\k31}take {\k15}you {\k98}home,
+Dialogue: 1,0:01:36.04,0:01:40.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Where {\k31}we {\k31}can {\k39}be {\k23}a{\k142}lone?
+Dialogue: 1,0:01:40.14,0:01:43.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}An’ {\k23}next {\k15}we {\k15}were {\k39}mo{\k15}vin’ {\k78}on
+Dialogue: 1,0:01:42.28,0:01:44.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}He {\k15}was {\k23}with {\k59}me,
+Dialogue: 1,0:01:43.54,0:01:46.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Yeah {\k86}me
+Dialogue: 1,0:01:45.51,0:01:48.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Next {\k15}we {\k15}were {\k31}mo{\k15}vin’ {\k78}on
+Dialogue: 1,0:01:47.49,0:01:49.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}He {\k15}was {\k31}with {\k55}me,
+Dialogue: 1,0:01:48.75,0:01:51.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Yeah {\k63}me, {\k15}sing{\k39}in’
+Dialogue: 1,0:01:50.64,0:01:53.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Dialogue: 1,0:01:53.01,0:01:55.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Dialogue: 1,0:01:54.12,0:01:56.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In {\k15}the {\k15}juke{\k39}box, {\k23}ba{\k39}by
+Dialogue: 1,0:01:55.70,0:01:58.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k47}roll
+Dialogue: 1,0:01:57.99,0:02:00.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Dialogue: 1,0:01:59.09,0:02:03.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}An’ {\k31}dance {\k31}with {\k244}me
+Dialogue: 1,0:02:15.04,0:02:18.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k31}said {\k15}can {\k23}I {\k23}take {\k23}you {\k90}home
+Dialogue: 1,0:02:17.41,0:02:21.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Where {\k31}we {\k31}can {\k31}be {\k31}a{\k134}lone?
+Dialogue: 1,0:02:21.51,0:02:24.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}An {\k31}next {\k15}we {\k15}were {\k31}mo{\k15}vin’ {\k71}on
+Dialogue: 1,0:02:23.57,0:02:25.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Till {\k15}he {\k15}was {\k23}with {\k55}me,
+Dialogue: 1,0:02:24.91,0:02:27.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Yeah {\k75}me
+Dialogue: 1,0:02:26.41,0:02:28.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}An {\k15}we’ll {\k15}be {\k31}mo{\k15}vin’ {\k15}o{\k39}~n
+Dialogue: 1,0:02:27.99,0:02:31.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}An’ {\k15}sing{\k23}in’ {\k23}that {\k23}same {\k47}old {\k78}song
+Dialogue: 1,0:02:31.38,0:02:35.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Sing{\k47}in’ {\k63}I {\k63}love {\k31}rock {\k23}’n’ {\k47}roll
+Dialogue: 1,0:02:34.38,0:02:36.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k31}dime
+Dialogue: 1,0:02:35.57,0:02:38.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In {\k15}the {\k15}juke{\k31}box, {\k31}ba{\k39}by
+Dialogue: 1,0:02:37.14,0:02:40.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k23}’n’ {\k55}roll
+Dialogue: 1,0:02:39.59,0:02:41.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Dialogue: 1,0:02:40.70,0:02:43.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}An’ {\k31}dance {\k31}with {\k59}me
+Dialogue: 1,0:02:42.36,0:02:45.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Dialogue: 1,0:02:44.72,0:02:46.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Dialogue: 1,0:02:45.83,0:02:48.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In {\k15}the {\k15}juke{\k31}box, {\k31}ba{\k31}by
+Dialogue: 1,0:02:47.33,0:02:50.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Dialogue: 1,0:02:49.70,0:02:51.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Dialogue: 1,0:02:50.80,0:02:52.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}An’ {\k31}dance {\k15}with …
+Dialogue: 1,0:02:51.67,0:02:54.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Dialogue: 1,0:02:54.04,0:02:56.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Dialogue: 1,0:02:55.14,0:02:57.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In {\k15}the {\k15}juke{\k31}box, {\k31}ba{\k31}by
+Dialogue: 1,0:02:56.64,0:02:59.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k47}roll
+Dialogue: 1,0:02:58.93,0:03:00.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Dialogue: 1,0:03:00.04,0:03:01.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}An’ {\k31}dance {\k23}with …
+Dialogue: 1,0:03:00.99,0:03:04.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k47}roll
+Dialogue: 1,0:03:03.28,0:03:05.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Dialogue: 1,0:03:04.38,0:03:06.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In {\k15}the {\k15}juke{\k31}box, {\k31}ba{\k31}by
+Dialogue: 1,0:03:05.88,0:03:09.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k51}roll
+Dialogue: 1,0:03:08.25,0:03:10.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Dialogue: 1,0:03:09.36,0:03:11.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}An’ {\k31}dance {\k23}with …
+Dialogue: 1,0:03:10.30,0:03:13.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k47}roll
+Dialogue: 1,0:03:12.59,0:03:14.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}put {\k15}a{\k15}no{\k15}ther {\k23}dime
+Dialogue: 1,0:03:13.70,0:03:16.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In {\k15}the {\k15}juke{\k31}box, {\k31}ba{\k31}by
+Dialogue: 1,0:03:15.20,0:03:18.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}I {\k63}love {\k31}rock {\k15}’n’ {\k55}roll
+Dialogue: 1,0:03:17.57,0:03:19.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}come {\k15}an’ {\k15}take {\k15}your {\k23}time
+Dialogue: 1,0:03:18.67,0:03:20.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}An’ {\k31}dance {\k31}with {\k31}me

@@ -1,0 +1,406 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Rap God
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.14,0:00:01.79,Default,,0,0,0,karaoke,{\k55}Look,
+Comment: 1,0:00:02.31,0:00:04.81,Default,,0,0,0,karaoke,{\k7}I {\k10}was {\k10}gon{\k10}na {\k15}go {\k7}ea{\k15}sy {\k15}on {\k25}you {\k15}not {\k12}to {\k12}hurt {\k12}your {\k12}fee{\k60}lings
+Comment: 1,0:00:04.81,0:00:08.69,Default,,0,0,0,karaoke,{\k32}But {\k65}I’m {\k27}on{\k30}ly {\k10}go{\k15}ing {\k15}to {\k32}get {\k45}this {\k37}one {\k67}chance
+Comment: 1,0:00:09.31,0:00:11.59,Default,,0,0,0,karaoke,{\k42}Some{\k32}thing’s {\k55}wrong, {\k22}I {\k15}can {\k25}feel {\k25}it
+Comment: 1,0:00:11.54,0:00:13.91,Default,,0,0,0,karaoke,{\k120}Just {\k10}a {\k12}fee{\k17}ling {\k22}I’ve {\k45}got,
+Comment: 1,0:00:14.34,0:00:15.86,Default,,0,0,0,karaoke,{\k12}Like {\k17}some{\k30}thing’s {\k5}a{\k17}bout {\k7}to {\k15}hap{\k37}pen
+Comment: 1,0:00:16.24,0:00:17.54,Default,,0,0,0,karaoke,{\k10}But {\k17}I {\k17}don’t {\k27}know {\k47}what
+Comment: 1,0:00:17.79,0:00:19.41,Default,,0,0,0,karaoke,{\k12}If {\k15}that {\k30}means {\k10}what {\k12}I {\k17}think {\k12}it {\k42}means
+Comment: 1,0:00:19.36,0:00:21.19,Default,,0,0,0,karaoke,{\k17}We’re {\k17}in {\k12}trou{\k60}ble, {\k30}big {\k15}trou{\k20}ble
+Comment: 1,0:00:21.14,0:00:22.94,Default,,0,0,0,karaoke,{\k10}And {\k10}if {\k17}he {\k10}is {\k5}as {\k12}ba{\k15}na{\k17}nas {\k12}as {\k15}you {\k45}say,
+Comment: 1,0:00:23.01,0:00:24.54,Default,,0,0,0,karaoke,{\k17}I’m {\k17}not {\k15}ta{\k12}king {\k10}a{\k10}ny {\k20}chan{\k40}ces
+Comment: 1,0:00:26.06,0:00:29.31,Default,,0,0,0,karaoke,{\k12}I’m {\k17}be{\k22}gin{\k22}ning {\k12}to {\k25}feel {\k20}like {\k17}a {\k35}Rap {\k45}God, {\k40}Rap {\k45}God
+Comment: 1,0:00:29.29,0:00:32.36,Default,,0,0,0,karaoke,{\k15}All {\k12}my {\k22}peo{\k20}ple {\k12}from {\k7}the {\k30}front {\k17}to {\k17}the {\k35}back {\k45}nod, {\k32}back {\k30}nod
+Comment: 1,0:00:32.31,0:00:35.59,Default,,0,0,0,karaoke,{\k15}Now {\k12}who {\k30}thinks {\k15}their {\k27}arms {\k12}are {\k15}long {\k10}e{\k20}nough {\k17}to {\k37}slap{\k37}box, {\k40}slap{\k27}box
+Comment: 1,0:00:35.51,0:00:38.04,Default,,0,0,0,karaoke,{\k15}They {\k15}said {\k10}I {\k20}rap {\k12}like {\k7}a {\k20}ro{\k20}bot, {\k17}so {\k25}call {\k15}me {\k35}rap{\k30}bot
+Comment: 1,0:00:37.99,0:00:40.39,Default,,0,0,0,karaoke,{\k7}But {\k10}for {\k10}me {\k7}to {\k15}rap {\k15}like {\k10}a {\k20}com{\k17}pu{\k12}ter {\k15}must {\k12}be {\k5}in {\k20}my {\k52}genes
+Comment: 1,0:00:40.34,0:00:42.14,Default,,0,0,0,karaoke,{\k7}I {\k10}got {\k10}a {\k22}lap{\k27}top {\k10}in {\k15}my {\k32}back {\k17}po{\k17}cket
+Comment: 1,0:00:42.09,0:00:43.71,Default,,0,0,0,karaoke,{\k10}My {\k10}pen{\k12}’ll {\k15}go {\k17}off {\k12}when {\k17}I {\k25}half{\k20}cock {\k12}it
+Comment: 1,0:00:43.64,0:00:45.31,Default,,0,0,0,karaoke,{\k7}Got {\k7}a {\k30}fat {\k22}knot {\k12}from {\k20}that {\k30}rap {\k12}pro{\k15}fit
+Comment: 1,0:00:45.24,0:00:46.56,Default,,0,0,0,karaoke,{\k12}Made {\k10}a {\k7}li{\k12}ving {\k10}and {\k5}a {\k15}kil{\k10}ling {\k20}off {\k20}it
+Comment: 1,0:00:46.51,0:00:48.16,Default,,0,0,0,karaoke,{\k5}E{\k7}ver {\k20}since {\k20}Bill {\k17}Clin{\k15}ton {\k12}was {\k12}still {\k10}in {\k20}of{\k15}fice
+Comment: 1,0:00:48.11,0:00:50.21,Default,,0,0,0,karaoke,{\k15}With {\k12}Mo{\k10}ni{\k10}ca {\k10}Le{\k12}win{\k25}sky {\k10}fee{\k15}ling {\k15}on {\k20}his {\k20}nut{\k25}sack
+Comment: 1,0:00:50.16,0:00:51.36,Default,,0,0,0,karaoke,{\k7}I’m {\k10}an {\k12}M{\k20}C {\k20}still {\k10}as {\k12}ho{\k17}nest
+Comment: 1,0:00:51.31,0:00:52.99,Default,,0,0,0,karaoke,{\k10}But {\k7}as {\k25}rude {\k12}and {\k7}as {\k15}in{\k15}de{\k20}cent {\k12}as {\k17}all {\k15}hell
+Comment: 1,0:00:52.94,0:00:54.29,Default,,0,0,0,karaoke,{\k10}Syl{\k12}lab{\k22}les, {\k7}skill{\k12}-a-{\k17}ho{\k42}lic
+Comment: 1,0:00:54.64,0:00:56.06,Default,,0,0,0,karaoke,{\k17}This {\k7}flip{\k5}pit{\k17}y {\k5}dip{\k5}pi{\k20}ty {\k5}hip{\k5}pi{\k10}ty {\k10}hip-{\k25}hop
+Comment: 1,0:00:56.01,0:00:57.49,Default,,0,0,0,karaoke,{\k7}You {\k10}don’t {\k7}real{\k10}ly {\k12}wan{\k10}na {\k10}get {\k7}in{\k10}to {\k10}a {\k12}pis{\k12}sing {\k17}match
+Comment: 1,0:00:57.41,0:00:58.29,Default,,0,0,0,karaoke,{\k10}With {\k12}this {\k15}rap{\k10}pi{\k12}dy-{\k17}brat
+Comment: 1,0:00:58.21,0:00:59.76,Default,,0,0,0,karaoke,{\k25}Pack{\k7}in’ {\k7}a {\k25}Mac {\k7}in {\k10}the {\k20}back {\k10}of {\k10}the {\k22}Ac
+Comment: 1,0:00:59.71,0:01:01.54,Default,,0,0,0,karaoke,{\k12}Back{\k20}pack {\k20}rap {\k20}crap, {\k22}yep, {\k17}yep, {\k20}yac{\k10}ki{\k12}ty-{\k17}yak
+Comment: 1,0:01:01.49,0:01:02.61,Default,,0,0,0,karaoke,{\k7}Now {\k12}at {\k10}the {\k10}ex{\k15}act {\k22}same {\k25}time
+Comment: 1,0:01:02.56,0:01:03.96,Default,,0,0,0,karaoke,{\k10}I {\k10}at{\k10}tempt {\k12}these {\k7}ly{\k7}ri{\k12}cal {\k10}ac{\k10}ro{\k15}bat {\k25}stunts
+Comment: 1,0:01:03.91,0:01:04.51,Default,,0,0,0,karaoke,{\k7}While {\k10}I’m {\k12}prac{\k12}ti{\k7}cing
+Comment: 1,0:01:04.44,0:01:06.14,Default,,0,0,0,karaoke,{\k17}That {\k7}I’ll {\k12}still {\k15}be {\k12}a{\k10}ble {\k7}to {\k12}break {\k5}a {\k10}mo{\k7}ther{\k10}fu{\k10}ckin’ {\k20}ta{\k2}ble
+Comment: 1,0:01:06.06,0:01:08.04,Default,,0,0,0,karaoke,{\k5}O{\k7}ver {\k12}the {\k20}back {\k10}of {\k10}a {\k10}cou{\k10}ple {\k7}of {\k15}fag{\k15}gots {\k12}and {\k17}crack {\k7}it {\k7}in {\k20}half
+Comment: 1,0:01:07.99,0:01:09.46,Default,,0,0,0,karaoke,{\k10}On{\k7}ly {\k12}re{\k10}a{\k17}lized {\k12}it {\k12}was {\k15}i{\k20}ro{\k20}nic
+Comment: 1,0:01:09.41,0:01:11.64,Default,,0,0,0,karaoke,{\k7}I {\k7}was {\k25}signed {\k15}to {\k22}Af{\k12}ter{\k32}math {\k20}af{\k7}ter {\k10}the {\k52}fact
+Comment: 1,0:01:11.61,0:01:12.49,Default,,0,0,0,karaoke,{\k10}How {\k15}could {\k10}I {\k15}not {\k27}blow,
+Comment: 1,0:01:12.44,0:01:14.54,Default,,0,0,0,karaoke,{\k10}All {\k7}I {\k12}do {\k10}is {\k22}drop {\k17}F-{\k37}bombs, {\k12}feel {\k10}my {\k20}wrath {\k7}of {\k7}at{\k25}tack
+Comment: 1,0:01:14.49,0:01:16.11,Default,,0,0,0,karaoke,{\k15}Rap{\k15}pers {\k7}are {\k17}ha{\k10}ving {\k7}a {\k25}rough {\k20}time {\k10}pe{\k12}ri{\k12}od,
+Comment: 1,0:01:16.06,0:01:17.11,Default,,0,0,0,karaoke,{\k15}Here’s {\k10}a {\k15}ma{\k22}xi {\k32}pad
+Comment: 1,0:01:17.06,0:01:18.96,Default,,0,0,0,karaoke,{\k12}It’s {\k12}ac{\k12}tual{\k12}ly {\k10}di{\k17}sa{\k12}strou{\k15}sly {\k42}bad {\k7}for {\k7}the {\k17}wack
+Comment: 1,0:01:18.89,0:01:21.14,Default,,0,0,0,karaoke,{\k15}While {\k12}I’m {\k12}mas{\k12}ter{\k10}ful{\k7}ly {\k10}con{\k20}struc{\k25}ting {\k15}this {\k20}mas{\k12}ter{\k42}piece
+Comment: 1,0:01:21.09,0:01:24.44,Default,,0,0,0,karaoke,{\k12}Cause {\k15}I’m {\k10}be{\k22}gin{\k25}ning {\k10}to {\k22}feel {\k27}like {\k20}a {\k35}Rap {\k42}God, {\k40}Rap {\k42}God
+Comment: 1,0:01:24.39,0:01:27.54,Default,,0,0,0,karaoke,{\k12}All {\k17}my {\k22}peo{\k20}ple {\k15}from {\k10}the {\k27}front {\k20}to {\k12}the {\k40}back {\k42}nod, {\k35}back {\k30}nod
+Comment: 1,0:01:27.49,0:01:30.71,Default,,0,0,0,karaoke,{\k12}Now {\k10}who {\k25}thinks {\k15}their {\k37}arms {\k12}are {\k17}long {\k5}e{\k17}nough {\k12}to {\k45}slap{\k40}box, {\k35}slap{\k27}box
+Comment: 1,0:01:30.66,0:01:33.96,Default,,0,0,0,karaoke,{\k10}Let {\k7}me {\k15}show {\k12}you {\k22}main{\k25}tai{\k25}ning {\k17}this {\k22}shit {\k22}ain’t {\k32}that {\k50}hard, {\k35}That {\k22}hard
+Comment: 1,0:01:33.89,0:01:36.31,Default,,0,0,0,karaoke,{\k10}Ev{\k10}’ry{\k7}bo{\k10}dy {\k12}want {\k10}the {\k22}key {\k10}and {\k7}the {\k17}se{\k15}cret {\k12}to {\k17}rap {\k10}im{\k10}mor{\k17}ta{\k12}li{\k20}ty
+Comment: 1,0:01:36.26,0:01:37.16,Default,,0,0,0,karaoke,{\k12}Like {\k12}I {\k37}have {\k17}got
+Comment: 1,0:01:37.09,0:01:38.29,Default,,0,0,0,karaoke,{\k10}Well, {\k7}to {\k7}be {\k25}truth{\k10}ful {\k10}the {\k15}blue{\k25}print’s
+Comment: 1,0:01:38.24,0:01:40.06,Default,,0,0,0,karaoke,{\k17}Sim{\k15}ply {\k25}rage {\k17}and {\k20}youth{\k12}ful {\k12}ex{\k17}u{\k35}berance
+Comment: 1,0:01:40.01,0:01:41.51,Default,,0,0,0,karaoke,{\k7}E{\k7}very{\k10}bo{\k7}dy {\k20}loves {\k10}to {\k17}root {\k10}for {\k7}a {\k17}nui{\k25}sance
+Comment: 1,0:01:41.46,0:01:42.51,Default,,0,0,0,karaoke,{\k7}Hit {\k7}the {\k17}earth {\k15}like {\k12}an {\k17}as{\k17}teroid
+Comment: 1,0:01:42.46,0:01:44.19,Default,,0,0,0,karaoke,{\k12}Did {\k15}no{\k12}thing {\k10}but {\k27}shoot {\k10}for {\k7}the {\k15}moon {\k52}since
+Comment: 1,0:01:44.44,0:01:46.31,Default,,0,0,0,karaoke,{\k17}M{\k25}C’s {\k15}get {\k15}ta{\k15}ken {\k7}to {\k25}school {\k10}with {\k15}this {\k12}mu{\k20}sic
+Comment: 1,0:01:46.26,0:01:48.16,Default,,0,0,0,karaoke,{\k12}Cause {\k10}I {\k17}use {\k17}it {\k15}as {\k10}a {\k10}ve{\k10}hi{\k10}cle {\k10}to {\k25}’bus {\k10}the {\k22}rhyme’
+Comment: 1,0:01:48.11,0:01:49.89,Default,,0,0,0,karaoke,{\k10}Now {\k10}I {\k10}lead {\k7}a {\k15}new {\k22}school {\k15}full {\k7}of {\k20}stu{\k50}dents
+Comment: 1,0:01:49.89,0:01:52.91,Default,,0,0,0,karaoke,{\k20}Me, {\k12}I’m {\k7}a {\k25}pro{\k15}duct {\k10}of {\k15}Ra{\k35}kim, {\k20}La{\k17}kim {\k20}Sha{\k30}bazz, {\k12}2{\k27}Pac, {\k25}N-
+Comment: 1,0:01:52.86,0:01:56.24,Default,,0,0,0,karaoke,{\k15}Dou{\k12}ble{\k20}U{\k20}.A, {\k22}Cube, {\k15}Hey {\k25}Doc, {\k17}Ren {\k12}Yel{\k10}la, {\k15}Ea{\k22}zy, {\k27}thank {\k20}you, {\k12}they {\k17}got {\k42}Slim
+Comment: 1,0:01:56.21,0:01:57.84,Default,,0,0,0,karaoke,{\k15}In{\k12}spi{\k15}red {\k10}e{\k22}nough {\k12}to {\k12}one {\k12}day {\k27}grow {\k12}up,
+Comment: 1,0:01:57.79,0:01:59.36,Default,,0,0,0,karaoke,{\k22}Blow {\k17}up {\k20}and {\k15}be {\k10}in {\k10}a {\k5}po{\k10}si{\k37}tion
+Comment: 1,0:01:59.31,0:02:00.99,Default,,0,0,0,karaoke,{\k12}To {\k20}meet {\k20}Run {\k10}D{\k7}M{\k27}C, {\k10}in{\k30}duct {\k20}him
+Comment: 1,0:02:00.91,0:02:02.76,Default,,0,0,0,karaoke,{\k15}In{\k10}to {\k7}the {\k15}mo{\k15}ther{\k27}fuc{\k27}kin’ {\k17}Rock {\k40}n’
+Comment: 1,0:02:02.71,0:02:03.61,Default,,0,0,0,karaoke,{\k17}Roll {\k22}Hall {\k15}of {\k25}Fame
+Comment: 1,0:02:03.56,0:02:06.01,Default,,0,0,0,karaoke,{\k7}E{\k12}ven {\k15}though {\k17}I’ll {\k22}walk {\k10}in {\k12}the {\k22}church {\k15}and {\k22}burst {\k7}in {\k7}a {\k22}ball {\k20}of {\k20}flames
+Comment: 1,0:02:05.94,0:02:08.86,Default,,0,0,0,karaoke,{\k7}The {\k5}on{\k10}ly {\k20}Hall {\k15}of {\k25}Fame {\k15}I’ll {\k15}be {\k10}in{\k15}duc{\k12}ted {\k17}in {\k10}is {\k7}the {\k17}al{\k17}co{\k25}hol {\k15}of {\k22}fame
+Comment: 1,0:02:08.79,0:02:10.04,Default,,0,0,0,karaoke,{\k10}On {\k7}the {\k22}wall {\k12}of {\k62}shame
+Comment: 1,0:02:09.99,0:02:11.61,Default,,0,0,0,karaoke,{\k10}You {\k35}fags {\k7}think {\k10}it’s {\k22}all {\k15}a {\k52}game
+Comment: 1,0:02:11.56,0:02:13.36,Default,,0,0,0,karaoke,{\k15}’Til {\k12}I {\k20}walk {\k10}a {\k30}flock {\k12}of {\k70}flames
+Comment: 1,0:02:13.51,0:02:16.14,Default,,0,0,0,karaoke,{\k12}Off {\k10}a {\k32}plank, {\k30}and {\k17}tell {\k15}me {\k7}what {\k7}in {\k12}the {\k15}fuck {\k15}are {\k17}you {\k27}thin{\k32}king
+Comment: 1,0:02:16.09,0:02:17.14,Default,,0,0,0,karaoke,{\k7}Lit{\k10}tle {\k22}gay {\k10}loo{\k12}kin’ {\k32}boy
+Comment: 1,0:02:17.09,0:02:17.54,Default,,0,0,0,karaoke,{\k20}So {\k15}gay
+Comment: 1,0:02:17.46,0:02:19.46,Default,,0,0,0,karaoke,{\k10}I {\k10}can {\k20}bare{\k17}ly {\k12}say {\k12}it {\k7}with {\k5}a {\k27}straight {\k22}face {\k12}loo{\k10}king, {\k22}boy
+Comment: 1,0:02:19.41,0:02:20.61,Default,,0,0,0,karaoke,{\k12}You {\k7}wit{\k10}nes{\k12}sing {\k7}a {\k17}mas{\k22}sa{\k20}cre
+Comment: 1,0:02:20.56,0:02:21.09,Default,,0,0,0,karaoke,{\k7}Like {\k7}you {\k20}wat{\k7}ching
+Comment: 1,0:02:21.01,0:02:22.91,Default,,0,0,0,karaoke,{\k10}A {\k22}church {\k20}ga{\k12}the{\k10}ring {\k25}take {\k20}place, {\k10}loo{\k10}king {\k40}boy
+Comment: 1,0:02:23.24,0:02:25.99,Default,,0,0,0,karaoke,{\k22}Oy {\k30}vey, {\k15}that {\k40}boy’s {\k27}gay, {\k20}that’s {\k15}all {\k12}they {\k25}say {\k12}loo{\k12}king, {\k32}boy
+Comment: 1,0:02:25.94,0:02:27.31,Default,,0,0,0,karaoke,{\k7}You {\k10}get {\k7}a {\k22}thumbs {\k15}up, {\k25}pat {\k7}on {\k7}the {\k25}back
+Comment: 1,0:02:27.24,0:02:29.29,Default,,0,0,0,karaoke,{\k7}And {\k7}a {\k15}way {\k7}to {\k12}go {\k12}from {\k10}your {\k17}la{\k10}bel {\k5}e{\k15}very{\k17}day {\k12}loo{\k12}king, {\k32}boy
+Comment: 1,0:02:29.24,0:02:30.84,Default,,0,0,0,karaoke,{\k17}Hey, {\k10}loo{\k10}kin’ {\k22}boy, {\k12}what {\k7}you {\k20}say {\k12}loo{\k10}king {\k27}boy
+Comment: 1,0:02:30.79,0:02:32.59,Default,,0,0,0,karaoke,{\k7}I {\k10}get {\k7}a {\k15}“hell {\k22}yeah” {\k20}from {\k25}Dre {\k10}loo{\k12}king, {\k40}boy
+Comment: 1,0:02:32.54,0:02:33.79,Default,,0,0,0,karaoke,{\k15}I’ma {\k20}work {\k12}for {\k17}e{\k10}very{\k15}thing {\k7}I {\k17}have
+Comment: 1,0:02:33.74,0:02:35.79,Default,,0,0,0,karaoke,{\k5}Ne{\k10}ver {\k20}ask {\k10}no{\k10}bo{\k10}dy {\k7}for {\k15}shit, {\k12}get {\k5}out{\k5}ta {\k10}my {\k20}face {\k10}loo{\k10}king {\k35}boy
+Comment: 1,0:02:35.74,0:02:37.39,Default,,0,0,0,karaoke,{\k10}Ba{\k10}si{\k17}cally {\k27}boy {\k10}you’re {\k5}ne{\k10}ver {\k5}gon{\k10}na {\k10}be {\k20}ca{\k10}pa{\k10}ble
+Comment: 1,0:02:37.34,0:02:38.94,Default,,0,0,0,karaoke,{\k10}To {\k10}kee{\k12}ping {\k10}up {\k12}with {\k7}the {\k17}same {\k25}pace {\k10}loo{\k10}king, {\k25}boy
+Comment: 1,0:02:38.89,0:02:42.29,Default,,0,0,0,karaoke,{\k10}’Cause {\k17}I’m {\k17}be{\k22}gin{\k22}ning {\k12}to {\k25}feel {\k22}like {\k17}a {\k37}Rap {\k37}God, {\k45}Rap {\k42}God
+Comment: 1,0:02:42.24,0:02:45.29,Default,,0,0,0,karaoke,{\k12}All {\k20}my {\k22}peo{\k15}ple {\k15}from {\k10}the {\k27}front {\k17}to {\k17}the {\k42}back {\k45}nod, {\k30}back {\k20}nod
+Comment: 1,0:02:45.21,0:02:48.56,Default,,0,0,0,karaoke,{\k10}The {\k20}way {\k15}I’m {\k12}ra{\k15}cing {\k5}a{\k27}round {\k12}the {\k30}track, {\k17}call {\k12}me {\k42}Nas{\k37}car, {\k45}Nas{\k22}car
+Comment: 1,0:02:48.49,0:02:51.19,Default,,0,0,0,karaoke,{\k25}Dale {\k10}Earn{\k15}hardt {\k12}of {\k15}the {\k27}trai{\k20}ler {\k22}park, {\k12}the {\k20}White {\k45}Trash {\k35}God
+Comment: 1,0:02:51.14,0:02:53.46,Default,,0,0,0,karaoke,{\k20}Kneel {\k17}be{\k20}fore {\k15}Ge{\k7}ne{\k15}ral {\k30}Zod {\k15}this {\k22}pla{\k17}net’s {\k20}Kryp{\k22}ton,
+Comment: 1,0:02:53.39,0:02:55.04,Default,,0,0,0,karaoke,{\k20}No {\k40}As{\k40}gard, {\k35}As{\k20}gard
+Comment: 1,0:02:54.96,0:02:57.06,Default,,0,0,0,karaoke,{\k15}So {\k25}you {\k15}be {\k35}Thor {\k17}and {\k20}I’ll {\k12}be {\k27}O{\k32}din,
+Comment: 1,0:02:56.99,0:02:58.74,Default,,0,0,0,karaoke,{\k5}You {\k15}ro{\k15}dent, {\k27}I’m {\k22}om{\k12}ni{\k25}po{\k42}tent
+Comment: 1,0:02:58.71,0:03:00.11,Default,,0,0,0,karaoke,{\k15}Let {\k22}off {\k17}then {\k17}I’m {\k15}re{\k32}loa{\k10}d’n
+Comment: 1,0:03:00.04,0:03:02.06,Default,,0,0,0,karaoke,{\k15}Im{\k12}me{\k5}di{\k7}ate{\k17}ly {\k12}with {\k7}these {\k32}bombs {\k15}I’m {\k22}to{\k45}t’n
+Comment: 1,0:03:02.06,0:03:03.51,Default,,0,0,0,karaoke,{\k7}And {\k12}I {\k20}should {\k27}not {\k15}be {\k22}wo{\k30}ken,
+Comment: 1,0:03:03.46,0:03:05.64,Default,,0,0,0,karaoke,{\k12}I’m {\k12}the {\k20}wal{\k17}king {\k25}dead, {\k7}but {\k12}I’m {\k20}just {\k15}a {\k22}tal{\k17}king {\k25}head
+Comment: 1,0:03:05.59,0:03:06.81,Default,,0,0,0,karaoke,{\k10}A {\k30}zom{\k12}bie {\k27}floa{\k32}t’n,
+Comment: 1,0:03:06.79,0:03:08.44,Default,,0,0,0,karaoke,{\k7}But {\k10}I {\k20}got {\k17}your {\k22}mom {\k17}deep {\k30}throa{\k30}t’n
+Comment: 1,0:03:08.41,0:03:09.84,Default,,0,0,0,karaoke,{\k15}I’m {\k22}out {\k17}my {\k25}ra{\k17}men {\k25}noo{\k10}dle,
+Comment: 1,0:03:09.79,0:03:11.51,Default,,0,0,0,karaoke,{\k12}We {\k15}have {\k20}no{\k15}thing {\k10}in {\k30}com{\k12}mon, {\k30}poo{\k17}dle
+Comment: 1,0:03:11.46,0:03:13.54,Default,,0,0,0,karaoke,{\k7}I’m {\k12}a {\k17}do{\k17}ber{\k17}man, {\k25}pinch {\k12}your{\k27}self {\k25}in {\k15}the {\k20}arm
+Comment: 1,0:03:13.46,0:03:14.89,Default,,0,0,0,karaoke,{\k22}And {\k15}pay {\k27}ho{\k17}mage, {\k27}pu{\k22}pil
+Comment: 1,0:03:14.84,0:03:15.71,Default,,0,0,0,karaoke,{\k20}It’s {\k57}me,
+Comment: 1,0:03:16.14,0:03:17.36,Default,,0,0,0,karaoke,{\k27}My {\k12}ho{\k15}nes{\k17}ty’s {\k25}bru{\k15}tal
+Comment: 1,0:03:17.29,0:03:20.54,Default,,0,0,0,karaoke,{\k10}But {\k15}it’s {\k22}ho{\k12}nes{\k15}tly {\k30}fu{\k20}tile {\k20}if {\k17}I {\k15}don’t {\k15}u{\k12}ti{\k37}lize {\k22}what {\k15}I {\k20}do {\k15}though
+Comment: 1,0:03:20.49,0:03:21.79,Default,,0,0,0,karaoke,{\k17}For {\k17}good {\k10}at {\k20}least {\k20}once {\k7}in {\k7}a {\k20}while
+Comment: 1,0:03:21.74,0:03:22.86,Default,,0,0,0,karaoke,{\k10}So {\k12}I {\k7}wan{\k7}na {\k17}make {\k17}sure {\k20}some{\k10}where
+Comment: 1,0:03:22.79,0:03:24.36,Default,,0,0,0,karaoke,{\k7}In {\k10}this {\k10}chi{\k12}cken {\k22}scratch {\k10}I {\k15}scrib{\k15}ble {\k17}and {\k20}doo{\k7}dle
+Comment: 1,0:03:24.31,0:03:25.34,Default,,0,0,0,karaoke,{\k10}E{\k22}nough {\k40}rhymes {\k20}to
+Comment: 1,0:03:25.29,0:03:27.64,Default,,0,0,0,karaoke,{\k20}May{\k10}be {\k10}try {\k7}to {\k20}help {\k12}get {\k25}some {\k15}peo{\k7}ple {\k22}through {\k27}tough {\k47}times
+Comment: 1,0:03:27.61,0:03:29.06,Default,,0,0,0,karaoke,{\k10}But {\k10}I {\k10}got{\k10}ta {\k12}keep {\k5}a {\k22}few {\k30}punch{\k25}lines
+Comment: 1,0:03:28.99,0:03:30.74,Default,,0,0,0,karaoke,{\k27}Just {\k10}in {\k25}case {\k12}cause {\k7}e{\k7}ven {\k10}you {\k25}un{\k40}signed
+Comment: 1,0:03:30.66,0:03:33.09,Default,,0,0,0,karaoke,{\k17}Rap{\k12}pers {\k12}are {\k17}hun{\k17}gry {\k7}loo{\k15}king {\k15}at {\k22}me {\k25}like {\k17}it’s {\k25}lunch{\k27}time
+Comment: 1,0:03:33.01,0:03:34.81,Default,,0,0,0,karaoke,{\k10}I {\k20}know {\k12}there {\k12}was {\k10}a {\k25}time {\k22}where {\k35}once {\k22}I
+Comment: 1,0:03:34.76,0:03:35.81,Default,,0,0,0,karaoke,{\k12}Was {\k25}king {\k10}of {\k10}the {\k7}un{\k10}der{\k20}ground
+Comment: 1,0:03:35.76,0:03:37.94,Default,,0,0,0,karaoke,{\k7}But {\k10}I {\k12}still {\k27}rap {\k10}like {\k10}I’m {\k15}on {\k15}my {\k25}Pha{\k22}roahe {\k25}Monch {\k27}grind
+Comment: 1,0:03:37.86,0:03:38.86,Default,,0,0,0,karaoke,{\k10}So {\k17}I {\k30}crunch {\k32}rhymes,
+Comment: 1,0:03:38.79,0:03:40.41,Default,,0,0,0,karaoke,{\k12}But {\k25}some{\k32}times {\k12}when {\k15}you {\k25}com{\k30}bine
+Comment: 1,0:03:40.34,0:03:41.96,Default,,0,0,0,karaoke,{\k27}Ap{\k17}peal {\k10}with {\k7}the {\k22}skin {\k15}co{\k10}lor {\k17}of {\k25}mine
+Comment: 1,0:03:41.89,0:03:44.29,Default,,0,0,0,karaoke,{\k15}You {\k12}get {\k17}too {\k32}big {\k17}and {\k10}here {\k7}they {\k25}come {\k35}trying {\k22}to {\k15}cen{\k10}sor {\k10}you
+Comment: 1,0:03:44.24,0:03:45.51,Default,,0,0,0,karaoke,{\k20}Like {\k22}that {\k22}one {\k20}line {\k10}I {\k22}said
+Comment: 1,0:03:45.46,0:03:47.14,Default,,0,0,0,karaoke,{\k25}On {\k12}“I’m {\k20}Back” {\k15}from {\k10}the {\k22}Ma{\k17}thers {\k17}L{\k17}P
+Comment: 1,0:03:47.09,0:03:48.26,Default,,0,0,0,karaoke,{\k20}One {\k12}when {\k17}I {\k30}tried {\k10}to {\k17}say
+Comment: 1,0:03:48.19,0:03:50.21,Default,,0,0,0,karaoke,{\k10}I {\k17}take {\k20}se{\k17}ven {\k25}kids {\k17}from {\k27}Co{\k22}lum{\k35}bine
+Comment: 1,0:03:50.14,0:03:52.19,Default,,0,0,0,karaoke,{\k12}Put {\k10}’em {\k20}all {\k7}in {\k10}a {\k25}line, {\k10}add {\k10}an {\k12}A{\k20}K-{\k12}Four{\k10}ty{\k17}se{\k17}ven,
+Comment: 1,0:03:52.14,0:03:53.74,Default,,0,0,0,karaoke,{\k7}A {\k12}re{\k25}vol{\k12}ver {\k10}and {\k15}a {\k67}nine
+Comment: 1,0:03:53.74,0:03:56.34,Default,,0,0,0,karaoke,{\k17}See {\k12}if {\k12}I {\k12}get {\k7}a{\k25}way {\k10}with {\k7}it {\k25}now {\k7}that {\k10}I {\k20}ain’t {\k17}as {\k15}big {\k12}as {\k15}I {\k22}was
+Comment: 1,0:03:56.26,0:03:59.69,Default,,0,0,0,karaoke,{\k15}But {\k82}I’m {\k25}mor{\k22}phin’ {\k10}in{\k10}to {\k12}an {\k12}im{\k25}mor{\k17}tal {\k12}co{\k12}min’ {\k17}through {\k20}the {\k22}por{\k15}tal
+Comment: 1,0:03:59.64,0:04:01.91,Default,,0,0,0,karaoke,{\k17}You’re {\k25}stuck {\k10}in {\k7}a {\k15}time {\k37}warp {\k7}from {\k20}two{\k22}thou{\k20}sand{\k22}four {\k12}though
+Comment: 1,0:04:01.84,0:04:04.04,Default,,0,0,0,karaoke,{\k12}And {\k10}I {\k22}don’t {\k20}know {\k15}what {\k12}the {\k42}fuck {\k10}that {\k17}you {\k25}rhyme {\k22}for
+Comment: 1,0:04:03.99,0:04:06.69,Default,,0,0,0,karaoke,{\k10}You’re {\k22}point{\k20}less {\k10}as {\k15}Ra{\k17}pun{\k22}zel {\k17}with {\k20}fu{\k47}ckin’ {\k32}corn{\k25}rows
+Comment: 1,0:04:06.61,0:04:08.61,Default,,0,0,0,karaoke,{\k12}You {\k20}write {\k25}nor{\k15}mal, {\k22}fuck {\k17}be{\k15}ing {\k25}nor{\k37}mal
+Comment: 1,0:04:08.59,0:04:10.41,Default,,0,0,0,karaoke,{\k7}And {\k7}I {\k15}just {\k20}bought {\k7}a {\k20}new {\k20}ray {\k20}gun {\k12}from {\k7}the {\k20}fu{\k15}ture
+Comment: 1,0:04:10.34,0:04:12.99,Default,,0,0,0,karaoke,{\k15}Just {\k10}to {\k12}come {\k10}and {\k20}shoot {\k22}ya {\k17}like {\k17}when {\k17}Fa{\k12}bo{\k15}lous {\k17}made {\k20}Ray {\k20}J {\k27}mad
+Comment: 1,0:04:12.91,0:04:14.71,Default,,0,0,0,karaoke,{\k10}Cause {\k20}Fab {\k15}said {\k7}he {\k10}looked {\k10}like {\k5}a {\k27}fag {\k7}at {\k17}May{\k12}wea{\k10}ther’s {\k17}pad
+Comment: 1,0:04:14.64,0:04:16.54,Default,,0,0,0,karaoke,{\k10}Sin{\k12}ging {\k7}to {\k12}a {\k20}man {\k10}while {\k10}they {\k22}played {\k20}pi{\k15}a{\k40}no
+Comment: 1,0:04:16.54,0:04:18.56,Default,,0,0,0,karaoke,{\k17}Man {\k15}oh {\k25}man, {\k15}that {\k12}was {\k10}a {\k12}twen{\k7}ty{\k15}four{\k12}/se{\k10}ven {\k20}spe{\k20}cial
+Comment: 1,0:04:18.49,0:04:19.56,Default,,0,0,0,karaoke,{\k10}On {\k10}the {\k17}ca{\k15}ble {\k17}chan{\k27}nel
+Comment: 1,0:04:19.54,0:04:22.14,Default,,0,0,0,karaoke,{\k17}So {\k17}Ray {\k20}J {\k15}went {\k25}straight {\k10}to {\k10}the {\k12}ra{\k10}di{\k12}o {\k17}sta{\k17}tion {\k10}the {\k10}ve{\k10}ry {\k20}next {\k15}day
+Comment: 1,0:04:22.09,0:04:23.51,Default,,0,0,0,karaoke,{\k17}“Hey {\k42}Fab, {\k5}I’m{\k7}ma {\k30}kill {\k30}you”
+Comment: 1,0:04:23.44,0:04:25.49,Default,,0,0,0,karaoke,{\k15}Ly{\k15}rics {\k7}co{\k12}ming {\k17}at {\k10}you {\k10}at {\k10}su{\k12}per{\k22}so{\k10}nic {\k52}speed
+Comment: 1,0:04:25.49,0:04:26.81,Default,,0,0,0,karaoke,{\k37}Uh, {\k17}sum{\k12}ma-{\k10}lum{\k10}ma, {\k10}doo{\k10}ma-{\k7}lum{\k7}ma,
+Comment: 1,0:04:26.74,0:04:27.64,Default,,0,0,0,karaoke,{\k15}You {\k10}as{\k10}su{\k12}ming {\k10}I’m {\k7}a {\k7}hu{\k7}man
+Comment: 1,0:04:27.56,0:04:29.34,Default,,0,0,0,karaoke,{\k12}What {\k15}I {\k7}got{\k12}ta {\k10}do {\k10}to {\k7}get {\k10}it {\k12}through {\k7}to {\k10}you {\k10}I’m {\k10}su{\k7}per{\k15}hu{\k10}man
+Comment: 1,0:04:29.26,0:04:30.29,Default,,0,0,0,karaoke,{\k10}In{\k7}no{\k12}va{\k12}tive {\k10}and {\k5}I’m {\k10}made {\k7}of {\k12}rub{\k5}ber
+Comment: 1,0:04:30.21,0:04:31.86,Default,,0,0,0,karaoke,{\k12}So {\k10}that {\k7}a{\k7}ny{\k12}thing {\k12}you {\k12}say {\k10}is {\k10}ri{\k5}co{\k15}che{\k10}ting {\k12}off {\k7}of {\k10}me
+Comment: 1,0:04:31.79,0:04:32.46,Default,,0,0,0,karaoke,{\k12}And {\k15}it’ll {\k12}glue {\k12}to {\k5}you
+Comment: 1,0:04:32.39,0:04:33.79,Default,,0,0,0,karaoke,{\k7}I’m {\k7}de{\k7}va{\k17}sta{\k10}ting, {\k12}more {\k7}than {\k10}e{\k7}ver {\k10}de{\k10}mon{\k15}stra{\k7}ting
+Comment: 1,0:04:33.71,0:04:35.79,Default,,0,0,0,karaoke,{\k10}How {\k7}to {\k10}give {\k10}a {\k12}mo{\k7}ther{\k10}fu{\k12}ckin’ {\k10}au{\k7}di{\k10}ence {\k10}a {\k12}fee{\k12}ling {\k7}like {\k7}it’s {\k10}le{\k10}vi{\k10}ta{\k10}ting
+Comment: 1,0:04:35.74,0:04:37.39,Default,,0,0,0,karaoke,{\k10}Ne{\k7}ver {\k15}fa{\k10}ding, {\k10}and {\k5}I {\k10}know {\k10}the {\k15}ha{\k15}ters {\k7}are {\k10}for{\k5}e{\k5}ver {\k15}wai{\k5}ting
+Comment: 1,0:04:37.31,0:04:38.99,Default,,0,0,0,karaoke,{\k10}For {\k10}the {\k10}day {\k10}that {\k12}they {\k7}can {\k10}say {\k10}I {\k15}fell {\k7}off, {\k10}they’ll {\k7}be {\k10}ce{\k10}le{\k10}bra{\k7}ting
+Comment: 1,0:04:38.91,0:04:40.24,Default,,0,0,0,karaoke,{\k12}Cause {\k7}I {\k12}know {\k7}the {\k12}way {\k7}to {\k12}get {\k12}’em {\k5}mo{\k10}ti{\k10}va{\k12}ted
+Comment: 1,0:04:40.19,0:04:42.36,Default,,0,0,0,karaoke,{\k7}I {\k12}make {\k5}e{\k10}le{\k10}va{\k12}ting {\k20}mu{\k20}sic, {\k10}you {\k12}make {\k10}e{\k7}le{\k12}va{\k10}tor {\k15}mu{\k32}sic
+Comment: 1,0:04:42.31,0:04:43.59,Default,,0,0,0,karaoke,{\k27}Oh, {\k20}he’s {\k17}too {\k25}main{\k27}stream
+Comment: 1,0:04:43.51,0:04:45.74,Default,,0,0,0,karaoke,{\k12}Well, {\k22}that’s {\k17}what {\k17}they {\k12}do {\k12}when {\k7}they {\k12}get {\k10}jea{\k10}lous, {\k7}they {\k12}con{\k22}fuse {\k35}it
+Comment: 1,0:04:45.71,0:04:47.36,Default,,0,0,0,karaoke,{\k15}It’s {\k37}not {\k17}hip-{\k20}hop, {\k22}it’s {\k42}pop
+Comment: 1,0:04:47.29,0:04:48.86,Default,,0,0,0,karaoke,{\k10}Cause {\k12}I {\k20}found {\k7}a {\k17}hel{\k12}la {\k10}way {\k5}to {\k25}fuse {\k27}it
+Comment: 1,0:04:48.84,0:04:50.49,Default,,0,0,0,karaoke,{\k25}With {\k40}rock, {\k20}shock {\k17}rap {\k15}with {\k37}Doc
+Comment: 1,0:04:50.44,0:04:52.14,Default,,0,0,0,karaoke,{\k12}Throw {\k10}on {\k25}Lose {\k12}Your{\k20}self {\k10}and {\k10}make {\k7}’em {\k22}lose {\k30}it
+Comment: 1,0:04:52.09,0:04:53.84,Default,,0,0,0,karaoke,{\k15}“I {\k12}don’t {\k17}know {\k7}how {\k10}to {\k22}make {\k25}songs {\k17}like {\k37}that
+Comment: 1,0:04:53.79,0:04:55.24,Default,,0,0,0,karaoke,{\k7}I {\k12}don’t {\k12}know {\k20}what {\k35}words {\k7}to {\k40}use”
+Comment: 1,0:04:55.19,0:04:56.44,Default,,0,0,0,karaoke,{\k10}Let {\k10}me {\k12}know {\k17}when {\k10}it {\k7}oc{\k22}curs {\k7}to {\k17}you
+Comment: 1,0:04:56.39,0:04:57.61,Default,,0,0,0,karaoke,{\k12}While {\k10}I’m {\k10}rip{\k10}ping {\k5}a{\k10}ny {\k12}one {\k5}of {\k17}these {\k10}ver{\k10}ses,
+Comment: 1,0:04:57.56,0:04:58.31,Default,,0,0,0,karaoke,{\k12}That {\k12}ver{\k17}sus {\k22}you
+Comment: 1,0:04:58.24,0:04:59.99,Default,,0,0,0,karaoke,{\k7}It’s {\k22}cur{\k15}tains, {\k5}I’m {\k10}in{\k10}ad{\k17}ver{\k7}ten{\k7}tly {\k22}hur{\k15}tin’ {\k25}you
+Comment: 1,0:04:59.96,0:05:01.69,Default,,0,0,0,karaoke,{\k12}How {\k5}ma{\k10}ny {\k17}ver{\k12}ses {\k10}I {\k10}got{\k15}ta {\k20}mur{\k17}der {\k32}to
+Comment: 1,0:05:01.69,0:05:02.99,Default,,0,0,0,karaoke,{\k22}Prove {\k7}That {\k10}if {\k7}you {\k12}were {\k25}half {\k12}as {\k22}nice,
+Comment: 1,0:05:02.91,0:05:05.01,Default,,0,0,0,karaoke,{\k15}Your {\k25}songs {\k10}you {\k7}can {\k17}sa{\k15}cri{\k30}fice {\k22}vir{\k20}gins {\k37}to
+Comment: 1,0:05:05.11,0:05:07.26,Default,,0,0,0,karaoke,{\k52}School {\k32}flun{\k35}kie, {\k35}pill {\k27}jun{\k22}ky
+Comment: 1,0:05:07.19,0:05:09.61,Default,,0,0,0,karaoke,{\k17}But {\k17}look {\k10}at {\k15}the {\k22}ac{\k17}co{\k22}lades {\k12}these {\k40}skills {\k25}brung {\k32}me
+Comment: 1,0:05:09.59,0:05:11.69,Default,,0,0,0,karaoke,{\k15}Full {\k7}of {\k15}my{\k47}self, {\k10}but {\k42}still {\k30}hung{\k32}ry
+Comment: 1,0:05:11.64,0:05:14.41,Default,,0,0,0,karaoke,{\k12}I {\k15}bul{\k10}ly {\k12}my{\k30}self {\k10}cause {\k7}I {\k20}make {\k17}me {\k17}do {\k15}what {\k12}I {\k15}put {\k15}my {\k40}mind {\k17}to
+Comment: 1,0:05:14.36,0:05:16.64,Default,,0,0,0,karaoke,{\k10}And {\k17}I’m {\k42}a {\k22}mil{\k35}lion {\k27}leagues {\k7}a{\k25}bove {\k30}you,
+Comment: 1,0:05:16.61,0:05:18.04,Default,,0,0,0,karaoke,{\k35}Ill {\k12}when {\k12}I {\k27}speak {\k12}in {\k32}tongues
+Comment: 1,0:05:17.96,0:05:19.81,Default,,0,0,0,karaoke,{\k7}But {\k22}it’s {\k40}still {\k25}tongue {\k12}in {\k25}cheek, {\k27}fuck {\k15}you
+Comment: 1,0:05:19.76,0:05:21.94,Default,,0,0,0,karaoke,{\k15}I’m {\k25}drunk {\k17}so {\k22}Sa{\k15}tan {\k25}take {\k10}the {\k30}fuc{\k22}king {\k25}wheel
+Comment: 1,0:05:21.86,0:05:23.06,Default,,0,0,0,karaoke,{\k10}I’m {\k12}a{\k25}sleep {\k7}in {\k10}the {\k20}front {\k25}seat
+Comment: 1,0:05:22.99,0:05:26.46,Default,,0,0,0,karaoke,{\k17}Bum{\k20}ping {\k12}Hea{\k12}vy {\k15}D {\k22}and {\k15}the {\k52}Boys, {\k45}still {\k27}chun{\k20}ky {\k10}but {\k27}fun{\k40}ky
+Comment: 1,0:05:26.46,0:05:29.64,Default,,0,0,0,karaoke,{\k15}But {\k10}in {\k10}my {\k22}head {\k22}there’s {\k17}some{\k17}thing {\k15}I {\k15}can {\k37}feel {\k32}tug{\k20}ging {\k10}and {\k30}strug{\k32}gling
+Comment: 1,0:05:29.59,0:05:32.96,Default,,0,0,0,karaoke,{\k25}An{\k17}gels {\k22}fight {\k20}with {\k20}de{\k25}vils {\k32}and {\k40}here’s {\k17}what {\k20}they {\k25}want {\k25}from {\k37}me
+Comment: 1,0:05:33.19,0:05:35.09,Default,,0,0,0,karaoke,{\k12}They’re {\k20}as{\k12}king {\k10}me {\k7}to {\k7}e{\k10}li{\k10}mi{\k22}nate {\k12}some {\k7}of {\k10}the {\k10}wo{\k12}men {\k15}hate
+Comment: 1,0:05:35.01,0:05:37.24,Default,,0,0,0,karaoke,{\k5}But {\k10}if {\k10}you {\k22}take {\k5}in{\k10}to {\k7}con{\k12}si{\k10}de{\k15}ra{\k15}tion {\k10}the {\k10}bit{\k7}ter {\k17}ha{\k15}tred {\k10}I {\k20}had
+Comment: 1,0:05:37.16,0:05:39.96,Default,,0,0,0,karaoke,{\k12}Then {\k7}you {\k15}may {\k10}be {\k10}a {\k10}lit{\k7}tle {\k20}pa{\k22}tient {\k10}and {\k10}more {\k12}sym{\k12}pa{\k22}the{\k15}tic {\k10}to {\k7}the {\k10}si{\k10}tu{\k17}a{\k17}tion
+Comment: 1,0:05:39.89,0:05:41.39,Default,,0,0,0,karaoke,{\k7}And {\k10}un{\k12}der{\k25}stand {\k7}the {\k7}dis{\k7}cri{\k10}mi{\k15}na{\k37}tion
+Comment: 1,0:05:42.04,0:05:42.81,Default,,0,0,0,karaoke,{\k12}But {\k15}fuck {\k40}it,
+Comment: 1,0:05:42.81,0:05:44.99,Default,,0,0,0,karaoke,{\k22}Life’s {\k22}han{\k10}ding {\k10}you {\k10}le{\k32}mons, {\k17}make {\k10}le{\k10}mo{\k20}nade {\k42}then
+Comment: 1,0:05:44.96,0:05:46.31,Default,,0,0,0,karaoke,{\k12}But {\k7}if {\k10}I {\k22}can’t {\k17}bat{\k10}ter {\k10}the {\k10}wo{\k25}men
+Comment: 1,0:05:46.26,0:05:48.19,Default,,0,0,0,karaoke,{\k10}How {\k10}the {\k22}fuck {\k5}am {\k7}I {\k7}sup{\k12}posed {\k7}to {\k20}bake {\k7}them {\k7}a {\k25}cake {\k40}then
+Comment: 1,0:05:48.46,0:05:49.56,Default,,0,0,0,karaoke,{\k12}Don’t {\k12}mis{\k20}take {\k10}him {\k7}for {\k12}Sa{\k25}tan
+Comment: 1,0:05:49.51,0:05:51.81,Default,,0,0,0,karaoke,{\k12}It’s {\k10}a {\k15}fa{\k10}tal {\k15}mis{\k20}take {\k10}if {\k10}you {\k10}think {\k10}I {\k10}need {\k7}to {\k20}be {\k17}o{\k17}ver{\k25}seas
+Comment: 1,0:05:51.76,0:05:53.79,Default,,0,0,0,karaoke,{\k15}And {\k22}take {\k7}a {\k10}va{\k20}ca{\k45}tion {\k10}to {\k15}trip {\k15}a{\k32}broad
+Comment: 1,0:05:53.74,0:05:56.39,Default,,0,0,0,karaoke,{\k20}And {\k22}make {\k15}her {\k27}fall {\k7}on {\k10}her {\k27}face {\k30}and {\k25}don’t {\k10}be {\k10}a {\k15}re{\k35}tard!
+Comment: 1,0:05:56.31,0:05:57.99,Default,,0,0,0,karaoke,{\k22}Be {\k10}a {\k52}king? {\k25}Think {\k47}not?
+Comment: 1,0:05:57.94,0:06:00.61,Default,,0,0,0,karaoke,{\k20}Why {\k12}be {\k15}a {\k85}king {\k15}when {\k10}you {\k10}can {\k15}be {\k12}a {\k62}god
+Dialogue: 1,0:00:00.24,0:00:01.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Look,
+Dialogue: 1,0:00:01.41,0:00:04.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I {\k10}was {\k10}gon{\k10}na {\k15}go {\k7}ea{\k15}sy {\k15}on {\k25}you {\k15}not {\k12}to {\k12}hurt {\k12}your {\k12}fee{\k60}lings
+Dialogue: 1,0:00:03.91,0:00:08.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}But {\k65}I’m {\k27}on{\k30}ly {\k10}go{\k15}ing {\k15}to {\k32}get {\k45}this {\k37}one {\k67}chance
+Dialogue: 1,0:00:08.41,0:00:11.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Some{\k32}thing’s {\k55}wrong, {\k22}I {\k15}can {\k25}feel {\k25}it
+Dialogue: 1,0:00:10.64,0:00:13.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}Just {\k10}a {\k12}fee{\k17}ling {\k22}I’ve {\k45}got,
+Dialogue: 1,0:00:13.44,0:00:15.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Like {\k17}some{\k30}thing’s {\k5}a{\k17}bout {\k7}to {\k15}hap{\k37}pen
+Dialogue: 1,0:00:15.34,0:00:17.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}But {\k17}I {\k17}don’t {\k27}know {\k47}what
+Dialogue: 1,0:00:16.89,0:00:19.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If {\k15}that {\k30}means {\k10}what {\k12}I {\k17}think {\k12}it {\k42}means
+Dialogue: 1,0:00:18.46,0:00:21.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}We’re {\k17}in {\k12}trou{\k60}ble, {\k30}big {\k15}trou{\k20}ble
+Dialogue: 1,0:00:20.24,0:00:22.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}And {\k10}if {\k17}he {\k10}is {\k5}as {\k12}ba{\k15}na{\k17}nas {\k12}as {\k15}you {\k45}say,
+Dialogue: 1,0:00:22.11,0:00:24.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m {\k17}not {\k15}ta{\k12}king {\k10}a{\k10}ny {\k20}chan{\k40}ces
+Dialogue: 1,0:00:25.16,0:00:29.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m {\k17}be{\k22}gin{\k22}ning {\k12}to {\k25}feel {\k20}like {\k17}a {\k35}Rap {\k45}God, {\k40}Rap {\k45}God
+Dialogue: 1,0:00:28.39,0:00:32.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}All {\k12}my {\k22}peo{\k20}ple {\k12}from {\k7}the {\k30}front {\k17}to {\k17}the {\k35}back {\k45}nod, {\k32}back {\k30}nod
+Dialogue: 1,0:00:31.41,0:00:35.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Now {\k12}who {\k30}thinks {\k15}their {\k27}arms {\k12}are {\k15}long {\k10}e{\k20}nough {\k17}to {\k37}slap{\k37}box, {\k40}slap{\k27}box
+Dialogue: 1,0:00:34.61,0:00:38.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}They {\k15}said {\k10}I {\k20}rap {\k12}like {\k7}a {\k20}ro{\k20}bot, {\k17}so {\k25}call {\k15}me {\k35}rap{\k30}bot
+Dialogue: 1,0:00:37.09,0:00:40.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}But {\k10}for {\k10}me {\k7}to {\k15}rap {\k15}like {\k10}a {\k20}com{\k17}pu{\k12}ter {\k15}must {\k12}be {\k5}in {\k20}my {\k52}genes
+Dialogue: 1,0:00:39.44,0:00:42.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I {\k10}got {\k10}a {\k22}lap{\k27}top {\k10}in {\k15}my {\k32}back {\k17}po{\k17}cket
+Dialogue: 1,0:00:41.19,0:00:43.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}My {\k10}pen{\k12}’ll {\k15}go {\k17}off {\k12}when {\k17}I {\k25}half{\k20}cock {\k12}it
+Dialogue: 1,0:00:42.74,0:00:45.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Got {\k7}a {\k30}fat {\k22}knot {\k12}from {\k20}that {\k30}rap {\k12}pro{\k15}fit
+Dialogue: 1,0:00:44.34,0:00:46.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Made {\k10}a {\k7}li{\k12}ving {\k10}and {\k5}a {\k15}kil{\k10}ling {\k20}off {\k20}it
+Dialogue: 1,0:00:45.61,0:00:48.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k5}E{\k7}ver {\k20}since {\k20}Bill {\k17}Clin{\k15}ton {\k12}was {\k12}still {\k10}in {\k20}of{\k15}fice
+Dialogue: 1,0:00:47.21,0:00:50.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With {\k12}Mo{\k10}ni{\k10}ca {\k10}Le{\k12}win{\k25}sky {\k10}fee{\k15}ling {\k15}on {\k20}his {\k20}nut{\k25}sack
+Dialogue: 1,0:00:49.26,0:00:51.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I’m {\k10}an {\k12}M{\k20}C {\k20}still {\k10}as {\k12}ho{\k17}nest
+Dialogue: 1,0:00:50.41,0:00:52.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}But {\k7}as {\k25}rude {\k12}and {\k7}as {\k15}in{\k15}de{\k20}cent {\k12}as {\k17}all {\k15}hell
+Dialogue: 1,0:00:52.04,0:00:54.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Syl{\k12}lab{\k22}les, {\k7}skill{\k12}-a-{\k17}ho{\k42}lic
+Dialogue: 1,0:00:53.74,0:00:56.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}This {\k7}flip{\k5}pit{\k17}y {\k5}dip{\k5}pi{\k20}ty {\k5}hip{\k5}pi{\k10}ty {\k10}hip-{\k25}hop
+Dialogue: 1,0:00:55.11,0:00:57.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}You {\k10}don’t {\k7}real{\k10}ly {\k12}wan{\k10}na {\k10}get {\k7}in{\k10}to {\k10}a {\k12}pis{\k12}sing {\k17}match
+Dialogue: 1,0:00:56.51,0:00:58.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}With {\k12}this {\k15}rap{\k10}pi{\k12}dy-{\k17}brat
+Dialogue: 1,0:00:57.31,0:00:59.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Pack{\k7}in’ {\k7}a {\k25}Mac {\k7}in {\k10}the {\k20}back {\k10}of {\k10}the {\k22}Ac
+Dialogue: 1,0:00:58.81,0:01:01.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Back{\k20}pack {\k20}rap {\k20}crap, {\k22}yep, {\k17}yep, {\k20}yac{\k10}ki{\k12}ty-{\k17}yak
+Dialogue: 1,0:01:00.59,0:01:02.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Now {\k12}at {\k10}the {\k10}ex{\k15}act {\k22}same {\k25}time
+Dialogue: 1,0:01:01.66,0:01:03.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I {\k10}at{\k10}tempt {\k12}these {\k7}ly{\k7}ri{\k12}cal {\k10}ac{\k10}ro{\k15}bat {\k25}stunts
+Dialogue: 1,0:01:03.01,0:01:04.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}While {\k10}I’m {\k12}prac{\k12}ti{\k7}cing
+Dialogue: 1,0:01:03.54,0:01:06.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}That {\k7}I’ll {\k12}still {\k15}be {\k12}a{\k10}ble {\k7}to {\k12}break {\k5}a {\k10}mo{\k7}ther{\k10}fu{\k10}ckin’ {\k20}ta{\k2}ble
+Dialogue: 1,0:01:05.16,0:01:08.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k5}O{\k7}ver {\k12}the {\k20}back {\k10}of {\k10}a {\k10}cou{\k10}ple {\k7}of {\k15}fag{\k15}gots {\k12}and {\k17}crack {\k7}it {\k7}in {\k20}half
+Dialogue: 1,0:01:07.09,0:01:09.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}On{\k7}ly {\k12}re{\k10}a{\k17}lized {\k12}it {\k12}was {\k15}i{\k20}ro{\k20}nic
+Dialogue: 1,0:01:08.51,0:01:11.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I {\k7}was {\k25}signed {\k15}to {\k22}Af{\k12}ter{\k32}math {\k20}af{\k7}ter {\k10}the {\k52}fact
+Dialogue: 1,0:01:10.71,0:01:12.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}How {\k15}could {\k10}I {\k15}not {\k27}blow,
+Dialogue: 1,0:01:11.54,0:01:14.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}All {\k7}I {\k12}do {\k10}is {\k22}drop {\k17}F-{\k37}bombs, {\k12}feel {\k10}my {\k20}wrath {\k7}of {\k7}at{\k25}tack
+Dialogue: 1,0:01:13.59,0:01:16.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Rap{\k15}pers {\k7}are {\k17}ha{\k10}ving {\k7}a {\k25}rough {\k20}time {\k10}pe{\k12}ri{\k12}od,
+Dialogue: 1,0:01:15.16,0:01:17.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Here’s {\k10}a {\k15}ma{\k22}xi {\k32}pad
+Dialogue: 1,0:01:16.16,0:01:18.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}It’s {\k12}ac{\k12}tual{\k12}ly {\k10}di{\k17}sa{\k12}strou{\k15}sly {\k42}bad {\k7}for {\k7}the {\k17}wack
+Dialogue: 1,0:01:17.99,0:01:21.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}While {\k12}I’m {\k12}mas{\k12}ter{\k10}ful{\k7}ly {\k10}con{\k20}struc{\k25}ting {\k15}this {\k20}mas{\k12}ter{\k42}piece
+Dialogue: 1,0:01:20.19,0:01:24.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Cause {\k15}I’m {\k10}be{\k22}gin{\k25}ning {\k10}to {\k22}feel {\k27}like {\k20}a {\k35}Rap {\k42}God, {\k40}Rap {\k42}God
+Dialogue: 1,0:01:23.49,0:01:27.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}All {\k17}my {\k22}peo{\k20}ple {\k15}from {\k10}the {\k27}front {\k20}to {\k12}the {\k40}back {\k42}nod, {\k35}back {\k30}nod
+Dialogue: 1,0:01:26.59,0:01:30.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Now {\k10}who {\k25}thinks {\k15}their {\k37}arms {\k12}are {\k17}long {\k5}e{\k17}nough {\k12}to {\k45}slap{\k40}box, {\k35}slap{\k27}box
+Dialogue: 1,0:01:29.76,0:01:33.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Let {\k7}me {\k15}show {\k12}you {\k22}main{\k25}tai{\k25}ning {\k17}this {\k22}shit {\k22}ain’t {\k32}that {\k50}hard, {\k35}That {\k22}hard
+Dialogue: 1,0:01:32.99,0:01:36.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Ev{\k10}’ry{\k7}bo{\k10}dy {\k12}want {\k10}the {\k22}key {\k10}and {\k7}the {\k17}se{\k15}cret {\k12}to {\k17}rap {\k10}im{\k10}mor{\k17}ta{\k12}li{\k20}ty
+Dialogue: 1,0:01:35.36,0:01:37.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Like {\k12}I {\k37}have {\k17}got
+Dialogue: 1,0:01:36.19,0:01:38.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Well, {\k7}to {\k7}be {\k25}truth{\k10}ful {\k10}the {\k15}blue{\k25}print’s
+Dialogue: 1,0:01:37.34,0:01:40.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Sim{\k15}ply {\k25}rage {\k17}and {\k20}youth{\k12}ful {\k12}ex{\k17}u{\k35}berance
+Dialogue: 1,0:01:39.11,0:01:41.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}E{\k7}very{\k10}bo{\k7}dy {\k20}loves {\k10}to {\k17}root {\k10}for {\k7}a {\k17}nui{\k25}sance
+Dialogue: 1,0:01:40.56,0:01:42.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Hit {\k7}the {\k17}earth {\k15}like {\k12}an {\k17}as{\k17}teroid
+Dialogue: 1,0:01:41.56,0:01:44.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Did {\k15}no{\k12}thing {\k10}but {\k27}shoot {\k10}for {\k7}the {\k15}moon {\k52}since
+Dialogue: 1,0:01:43.54,0:01:46.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}M{\k25}C’s {\k15}get {\k15}ta{\k15}ken {\k7}to {\k25}school {\k10}with {\k15}this {\k12}mu{\k20}sic
+Dialogue: 1,0:01:45.36,0:01:48.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Cause {\k10}I {\k17}use {\k17}it {\k15}as {\k10}a {\k10}ve{\k10}hi{\k10}cle {\k10}to {\k25}’bus {\k10}the {\k22}rhyme’
+Dialogue: 1,0:01:47.21,0:01:49.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Now {\k10}I {\k10}lead {\k7}a {\k15}new {\k22}school {\k15}full {\k7}of {\k20}stu{\k50}dents
+Dialogue: 1,0:01:48.99,0:01:52.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Me, {\k12}I’m {\k7}a {\k25}pro{\k15}duct {\k10}of {\k15}Ra{\k35}kim, {\k20}La{\k17}kim {\k20}Sha{\k30}bazz, {\k12}2{\k27}Pac, {\k25}N-
+Dialogue: 1,0:01:51.96,0:01:56.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Dou{\k12}ble{\k20}U{\k20}.A, {\k22}Cube, {\k15}Hey {\k25}Doc, {\k17}Ren {\k12}Yel{\k10}la, {\k15}Ea{\k22}zy, {\k27}thank {\k20}you, {\k12}they {\k17}got {\k42}Slim
+Dialogue: 1,0:01:55.31,0:01:57.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In{\k12}spi{\k15}red {\k10}e{\k22}nough {\k12}to {\k12}one {\k12}day {\k27}grow {\k12}up,
+Dialogue: 1,0:01:56.89,0:01:59.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Blow {\k17}up {\k20}and {\k15}be {\k10}in {\k10}a {\k5}po{\k10}si{\k37}tion
+Dialogue: 1,0:01:58.41,0:02:00.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}To {\k20}meet {\k20}Run {\k10}D{\k7}M{\k27}C, {\k10}in{\k30}duct {\k20}him
+Dialogue: 1,0:02:00.01,0:02:02.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In{\k10}to {\k7}the {\k15}mo{\k15}ther{\k27}fuc{\k27}kin’ {\k17}Rock {\k40}n’
+Dialogue: 1,0:02:01.81,0:02:03.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Roll {\k22}Hall {\k15}of {\k25}Fame
+Dialogue: 1,0:02:02.66,0:02:06.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}E{\k12}ven {\k15}though {\k17}I’ll {\k22}walk {\k10}in {\k12}the {\k22}church {\k15}and {\k22}burst {\k7}in {\k7}a {\k22}ball {\k20}of {\k20}flames
+Dialogue: 1,0:02:05.04,0:02:08.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}The {\k5}on{\k10}ly {\k20}Hall {\k15}of {\k25}Fame {\k15}I’ll {\k15}be {\k10}in{\k15}duc{\k12}ted {\k17}in {\k10}is {\k7}the {\k17}al{\k17}co{\k25}hol {\k15}of {\k22}fame
+Dialogue: 1,0:02:07.89,0:02:10.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}On {\k7}the {\k22}wall {\k12}of {\k62}shame
+Dialogue: 1,0:02:09.09,0:02:11.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}You {\k35}fags {\k7}think {\k10}it’s {\k22}all {\k15}a {\k52}game
+Dialogue: 1,0:02:10.66,0:02:13.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Til {\k12}I {\k20}walk {\k10}a {\k30}flock {\k12}of {\k70}flames
+Dialogue: 1,0:02:12.61,0:02:16.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Off {\k10}a {\k32}plank, {\k30}and {\k17}tell {\k15}me {\k7}what {\k7}in {\k12}the {\k15}fuck {\k15}are {\k17}you {\k27}thin{\k32}king
+Dialogue: 1,0:02:15.19,0:02:17.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Lit{\k10}tle {\k22}gay {\k10}loo{\k12}kin’ {\k32}boy
+Dialogue: 1,0:02:16.19,0:02:17.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}So {\k15}gay
+Dialogue: 1,0:02:16.56,0:02:19.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I {\k10}can {\k20}bare{\k17}ly {\k12}say {\k12}it {\k7}with {\k5}a {\k27}straight {\k22}face {\k12}loo{\k10}king, {\k22}boy
+Dialogue: 1,0:02:18.51,0:02:20.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k7}wit{\k10}nes{\k12}sing {\k7}a {\k17}mas{\k22}sa{\k20}cre
+Dialogue: 1,0:02:19.66,0:02:21.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Like {\k7}you {\k20}wat{\k7}ching
+Dialogue: 1,0:02:20.11,0:02:22.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}A {\k22}church {\k20}ga{\k12}the{\k10}ring {\k25}take {\k20}place, {\k10}loo{\k10}king {\k40}boy
+Dialogue: 1,0:02:22.34,0:02:25.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oy {\k30}vey, {\k15}that {\k40}boy’s {\k27}gay, {\k20}that’s {\k15}all {\k12}they {\k25}say {\k12}loo{\k12}king, {\k32}boy
+Dialogue: 1,0:02:25.04,0:02:27.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}You {\k10}get {\k7}a {\k22}thumbs {\k15}up, {\k25}pat {\k7}on {\k7}the {\k25}back
+Dialogue: 1,0:02:26.34,0:02:29.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And {\k7}a {\k15}way {\k7}to {\k12}go {\k12}from {\k10}your {\k17}la{\k10}bel {\k5}e{\k15}very{\k17}day {\k12}loo{\k12}king, {\k32}boy
+Dialogue: 1,0:02:28.34,0:02:30.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Hey, {\k10}loo{\k10}kin’ {\k22}boy, {\k12}what {\k7}you {\k20}say {\k12}loo{\k10}king {\k27}boy
+Dialogue: 1,0:02:29.89,0:02:32.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I {\k10}get {\k7}a {\k15}“hell {\k22}yeah” {\k20}from {\k25}Dre {\k10}loo{\k12}king, {\k40}boy
+Dialogue: 1,0:02:31.64,0:02:33.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’ma {\k20}work {\k12}for {\k17}e{\k10}very{\k15}thing {\k7}I {\k17}have
+Dialogue: 1,0:02:32.84,0:02:35.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k5}Ne{\k10}ver {\k20}ask {\k10}no{\k10}bo{\k10}dy {\k7}for {\k15}shit, {\k12}get {\k5}out{\k5}ta {\k10}my {\k20}face {\k10}loo{\k10}king {\k35}boy
+Dialogue: 1,0:02:34.84,0:02:37.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Ba{\k10}si{\k17}cally {\k27}boy {\k10}you’re {\k5}ne{\k10}ver {\k5}gon{\k10}na {\k10}be {\k20}ca{\k10}pa{\k10}ble
+Dialogue: 1,0:02:36.44,0:02:38.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}To {\k10}kee{\k12}ping {\k10}up {\k12}with {\k7}the {\k17}same {\k25}pace {\k10}loo{\k10}king, {\k25}boy
+Dialogue: 1,0:02:37.99,0:02:42.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}’Cause {\k17}I’m {\k17}be{\k22}gin{\k22}ning {\k12}to {\k25}feel {\k22}like {\k17}a {\k37}Rap {\k37}God, {\k45}Rap {\k42}God
+Dialogue: 1,0:02:41.34,0:02:45.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}All {\k20}my {\k22}peo{\k15}ple {\k15}from {\k10}the {\k27}front {\k17}to {\k17}the {\k42}back {\k45}nod, {\k30}back {\k20}nod
+Dialogue: 1,0:02:44.31,0:02:48.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}The {\k20}way {\k15}I’m {\k12}ra{\k15}cing {\k5}a{\k27}round {\k12}the {\k30}track, {\k17}call {\k12}me {\k42}Nas{\k37}car, {\k45}Nas{\k22}car
+Dialogue: 1,0:02:47.59,0:02:51.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Dale {\k10}Earn{\k15}hardt {\k12}of {\k15}the {\k27}trai{\k20}ler {\k22}park, {\k12}the {\k20}White {\k45}Trash {\k35}God
+Dialogue: 1,0:02:50.24,0:02:53.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Kneel {\k17}be{\k20}fore {\k15}Ge{\k7}ne{\k15}ral {\k30}Zod {\k15}this {\k22}pla{\k17}net’s {\k20}Kryp{\k22}ton,
+Dialogue: 1,0:02:52.49,0:02:55.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}No {\k40}As{\k40}gard, {\k35}As{\k20}gard
+Dialogue: 1,0:02:54.06,0:02:57.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k25}you {\k15}be {\k35}Thor {\k17}and {\k20}I’ll {\k12}be {\k27}O{\k32}din,
+Dialogue: 1,0:02:56.09,0:02:58.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k5}You {\k15}ro{\k15}dent, {\k27}I’m {\k22}om{\k12}ni{\k25}po{\k42}tent
+Dialogue: 1,0:02:57.81,0:03:00.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Let {\k22}off {\k17}then {\k17}I’m {\k15}re{\k32}loa{\k10}d’n
+Dialogue: 1,0:02:59.14,0:03:02.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Im{\k12}me{\k5}di{\k7}ate{\k17}ly {\k12}with {\k7}these {\k32}bombs {\k15}I’m {\k22}to{\k45}t’n
+Dialogue: 1,0:03:01.16,0:03:03.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And {\k12}I {\k20}should {\k27}not {\k15}be {\k22}wo{\k30}ken,
+Dialogue: 1,0:03:02.56,0:03:05.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m {\k12}the {\k20}wal{\k17}king {\k25}dead, {\k7}but {\k12}I’m {\k20}just {\k15}a {\k22}tal{\k17}king {\k25}head
+Dialogue: 1,0:03:04.69,0:03:06.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}A {\k30}zom{\k12}bie {\k27}floa{\k32}t’n,
+Dialogue: 1,0:03:05.89,0:03:08.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}But {\k10}I {\k20}got {\k17}your {\k22}mom {\k17}deep {\k30}throa{\k30}t’n
+Dialogue: 1,0:03:07.51,0:03:09.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k22}out {\k17}my {\k25}ra{\k17}men {\k25}noo{\k10}dle,
+Dialogue: 1,0:03:08.89,0:03:11.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We {\k15}have {\k20}no{\k15}thing {\k10}in {\k30}com{\k12}mon, {\k30}poo{\k17}dle
+Dialogue: 1,0:03:10.56,0:03:13.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I’m {\k12}a {\k17}do{\k17}ber{\k17}man, {\k25}pinch {\k12}your{\k27}self {\k25}in {\k15}the {\k20}arm
+Dialogue: 1,0:03:12.56,0:03:14.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k15}pay {\k27}ho{\k17}mage, {\k27}pu{\k22}pil
+Dialogue: 1,0:03:13.94,0:03:15.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k57}me,
+Dialogue: 1,0:03:15.24,0:03:17.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}My {\k12}ho{\k15}nes{\k17}ty’s {\k25}bru{\k15}tal
+Dialogue: 1,0:03:16.39,0:03:20.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}But {\k15}it’s {\k22}ho{\k12}nes{\k15}tly {\k30}fu{\k20}tile {\k20}if {\k17}I {\k15}don’t {\k15}u{\k12}ti{\k37}lize {\k22}what {\k15}I {\k20}do {\k15}though
+Dialogue: 1,0:03:19.59,0:03:21.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}For {\k17}good {\k10}at {\k20}least {\k20}once {\k7}in {\k7}a {\k20}while
+Dialogue: 1,0:03:20.84,0:03:22.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}So {\k12}I {\k7}wan{\k7}na {\k17}make {\k17}sure {\k20}some{\k10}where
+Dialogue: 1,0:03:21.89,0:03:24.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}In {\k10}this {\k10}chi{\k12}cken {\k22}scratch {\k10}I {\k15}scrib{\k15}ble {\k17}and {\k20}doo{\k7}dle
+Dialogue: 1,0:03:23.41,0:03:25.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}E{\k22}nough {\k40}rhymes {\k20}to
+Dialogue: 1,0:03:24.39,0:03:27.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}May{\k10}be {\k10}try {\k7}to {\k20}help {\k12}get {\k25}some {\k15}peo{\k7}ple {\k22}through {\k27}tough {\k47}times
+Dialogue: 1,0:03:26.71,0:03:29.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}But {\k10}I {\k10}got{\k10}ta {\k12}keep {\k5}a {\k22}few {\k30}punch{\k25}lines
+Dialogue: 1,0:03:28.09,0:03:30.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Just {\k10}in {\k25}case {\k12}cause {\k7}e{\k7}ven {\k10}you {\k25}un{\k40}signed
+Dialogue: 1,0:03:29.76,0:03:33.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Rap{\k12}pers {\k12}are {\k17}hun{\k17}gry {\k7}loo{\k15}king {\k15}at {\k22}me {\k25}like {\k17}it’s {\k25}lunch{\k27}time
+Dialogue: 1,0:03:32.11,0:03:34.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I {\k20}know {\k12}there {\k12}was {\k10}a {\k25}time {\k22}where {\k35}once {\k22}I
+Dialogue: 1,0:03:33.86,0:03:35.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Was {\k25}king {\k10}of {\k10}the {\k7}un{\k10}der{\k20}ground
+Dialogue: 1,0:03:34.86,0:03:37.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}But {\k10}I {\k12}still {\k27}rap {\k10}like {\k10}I’m {\k15}on {\k15}my {\k25}Pha{\k22}roahe {\k25}Monch {\k27}grind
+Dialogue: 1,0:03:36.96,0:03:38.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}So {\k17}I {\k30}crunch {\k32}rhymes,
+Dialogue: 1,0:03:37.89,0:03:40.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k25}some{\k32}times {\k12}when {\k15}you {\k25}com{\k30}bine
+Dialogue: 1,0:03:39.44,0:03:41.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ap{\k17}peal {\k10}with {\k7}the {\k22}skin {\k15}co{\k10}lor {\k17}of {\k25}mine
+Dialogue: 1,0:03:40.99,0:03:44.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k12}get {\k17}too {\k32}big {\k17}and {\k10}here {\k7}they {\k25}come {\k35}trying {\k22}to {\k15}cen{\k10}sor {\k10}you
+Dialogue: 1,0:03:43.34,0:03:45.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Like {\k22}that {\k22}one {\k20}line {\k10}I {\k22}said
+Dialogue: 1,0:03:44.56,0:03:47.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}On {\k12}“I’m {\k20}Back” {\k15}from {\k10}the {\k22}Ma{\k17}thers {\k17}L{\k17}P
+Dialogue: 1,0:03:46.19,0:03:48.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}One {\k12}when {\k17}I {\k30}tried {\k10}to {\k17}say
+Dialogue: 1,0:03:47.29,0:03:50.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I {\k17}take {\k20}se{\k17}ven {\k25}kids {\k17}from {\k27}Co{\k22}lum{\k35}bine
+Dialogue: 1,0:03:49.24,0:03:52.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Put {\k10}’em {\k20}all {\k7}in {\k10}a {\k25}line, {\k10}add {\k10}an {\k12}A{\k20}K-{\k12}Four{\k10}ty{\k17}se{\k17}ven,
+Dialogue: 1,0:03:51.24,0:03:53.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}A {\k12}re{\k25}vol{\k12}ver {\k10}and {\k15}a {\k67}nine
+Dialogue: 1,0:03:52.84,0:03:56.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}See {\k12}if {\k12}I {\k12}get {\k7}a{\k25}way {\k10}with {\k7}it {\k25}now {\k7}that {\k10}I {\k20}ain’t {\k17}as {\k15}big {\k12}as {\k15}I {\k22}was
+Dialogue: 1,0:03:55.36,0:03:59.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k82}I’m {\k25}mor{\k22}phin’ {\k10}in{\k10}to {\k12}an {\k12}im{\k25}mor{\k17}tal {\k12}co{\k12}min’ {\k17}through {\k20}the {\k22}por{\k15}tal
+Dialogue: 1,0:03:58.74,0:04:01.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You’re {\k25}stuck {\k10}in {\k7}a {\k15}time {\k37}warp {\k7}from {\k20}two{\k22}thou{\k20}sand{\k22}four {\k12}though
+Dialogue: 1,0:04:00.94,0:04:04.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k10}I {\k22}don’t {\k20}know {\k15}what {\k12}the {\k42}fuck {\k10}that {\k17}you {\k25}rhyme {\k22}for
+Dialogue: 1,0:04:03.09,0:04:06.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}You’re {\k22}point{\k20}less {\k10}as {\k15}Ra{\k17}pun{\k22}zel {\k17}with {\k20}fu{\k47}ckin’ {\k32}corn{\k25}rows
+Dialogue: 1,0:04:05.71,0:04:08.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k20}write {\k25}nor{\k15}mal, {\k22}fuck {\k17}be{\k15}ing {\k25}nor{\k37}mal
+Dialogue: 1,0:04:07.69,0:04:10.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And {\k7}I {\k15}just {\k20}bought {\k7}a {\k20}new {\k20}ray {\k20}gun {\k12}from {\k7}the {\k20}fu{\k15}ture
+Dialogue: 1,0:04:09.44,0:04:12.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Just {\k10}to {\k12}come {\k10}and {\k20}shoot {\k22}ya {\k17}like {\k17}when {\k17}Fa{\k12}bo{\k15}lous {\k17}made {\k20}Ray {\k20}J {\k27}mad
+Dialogue: 1,0:04:12.01,0:04:14.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Cause {\k20}Fab {\k15}said {\k7}he {\k10}looked {\k10}like {\k5}a {\k27}fag {\k7}at {\k17}May{\k12}wea{\k10}ther’s {\k17}pad
+Dialogue: 1,0:04:13.74,0:04:16.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Sin{\k12}ging {\k7}to {\k12}a {\k20}man {\k10}while {\k10}they {\k22}played {\k20}pi{\k15}a{\k40}no
+Dialogue: 1,0:04:15.64,0:04:18.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Man {\k15}oh {\k25}man, {\k15}that {\k12}was {\k10}a {\k12}twen{\k7}ty{\k15}four{\k12}/se{\k10}ven {\k20}spe{\k20}cial
+Dialogue: 1,0:04:17.59,0:04:19.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}On {\k10}the {\k17}ca{\k15}ble {\k17}chan{\k27}nel
+Dialogue: 1,0:04:18.64,0:04:22.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}So {\k17}Ray {\k20}J {\k15}went {\k25}straight {\k10}to {\k10}the {\k12}ra{\k10}di{\k12}o {\k17}sta{\k17}tion {\k10}the {\k10}ve{\k10}ry {\k20}next {\k15}day
+Dialogue: 1,0:04:21.19,0:04:23.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}“Hey {\k42}Fab, {\k5}I’m{\k7}ma {\k30}kill {\k30}you”
+Dialogue: 1,0:04:22.54,0:04:25.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ly{\k15}rics {\k7}co{\k12}ming {\k17}at {\k10}you {\k10}at {\k10}su{\k12}per{\k22}so{\k10}nic {\k52}speed
+Dialogue: 1,0:04:24.59,0:04:26.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Uh, {\k17}sum{\k12}ma-{\k10}lum{\k10}ma, {\k10}doo{\k10}ma-{\k7}lum{\k7}ma,
+Dialogue: 1,0:04:25.84,0:04:27.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k10}as{\k10}su{\k12}ming {\k10}I’m {\k7}a {\k7}hu{\k7}man
+Dialogue: 1,0:04:26.66,0:04:29.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}What {\k15}I {\k7}got{\k12}ta {\k10}do {\k10}to {\k7}get {\k10}it {\k12}through {\k7}to {\k10}you {\k10}I’m {\k10}su{\k7}per{\k15}hu{\k10}man
+Dialogue: 1,0:04:28.36,0:04:30.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}In{\k7}no{\k12}va{\k12}tive {\k10}and {\k5}I’m {\k10}made {\k7}of {\k12}rub{\k5}ber
+Dialogue: 1,0:04:29.31,0:04:31.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}So {\k10}that {\k7}a{\k7}ny{\k12}thing {\k12}you {\k12}say {\k10}is {\k10}ri{\k5}co{\k15}che{\k10}ting {\k12}off {\k7}of {\k10}me
+Dialogue: 1,0:04:30.89,0:04:32.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k15}it’ll {\k12}glue {\k12}to {\k5}you
+Dialogue: 1,0:04:31.49,0:04:33.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I’m {\k7}de{\k7}va{\k17}sta{\k10}ting, {\k12}more {\k7}than {\k10}e{\k7}ver {\k10}de{\k10}mon{\k15}stra{\k7}ting
+Dialogue: 1,0:04:32.81,0:04:35.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}How {\k7}to {\k10}give {\k10}a {\k12}mo{\k7}ther{\k10}fu{\k12}ckin’ {\k10}au{\k7}di{\k10}ence {\k10}a {\k12}fee{\k12}ling {\k7}like {\k7}it’s {\k10}le{\k10}vi{\k10}ta{\k10}ting
+Dialogue: 1,0:04:34.84,0:04:37.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Ne{\k7}ver {\k15}fa{\k10}ding, {\k10}and {\k5}I {\k10}know {\k10}the {\k15}ha{\k15}ters {\k7}are {\k10}for{\k5}e{\k5}ver {\k15}wai{\k5}ting
+Dialogue: 1,0:04:36.41,0:04:38.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}For {\k10}the {\k10}day {\k10}that {\k12}they {\k7}can {\k10}say {\k10}I {\k15}fell {\k7}off, {\k10}they’ll {\k7}be {\k10}ce{\k10}le{\k10}bra{\k7}ting
+Dialogue: 1,0:04:38.01,0:04:40.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Cause {\k7}I {\k12}know {\k7}the {\k12}way {\k7}to {\k12}get {\k12}’em {\k5}mo{\k10}ti{\k10}va{\k12}ted
+Dialogue: 1,0:04:39.29,0:04:42.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I {\k12}make {\k5}e{\k10}le{\k10}va{\k12}ting {\k20}mu{\k20}sic, {\k10}you {\k12}make {\k10}e{\k7}le{\k12}va{\k10}tor {\k15}mu{\k32}sic
+Dialogue: 1,0:04:41.41,0:04:43.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Oh, {\k20}he’s {\k17}too {\k25}main{\k27}stream
+Dialogue: 1,0:04:42.61,0:04:45.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Well, {\k22}that’s {\k17}what {\k17}they {\k12}do {\k12}when {\k7}they {\k12}get {\k10}jea{\k10}lous, {\k7}they {\k12}con{\k22}fuse {\k35}it
+Dialogue: 1,0:04:44.81,0:04:47.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It’s {\k37}not {\k17}hip-{\k20}hop, {\k22}it’s {\k42}pop
+Dialogue: 1,0:04:46.39,0:04:48.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Cause {\k12}I {\k20}found {\k7}a {\k17}hel{\k12}la {\k10}way {\k5}to {\k25}fuse {\k27}it
+Dialogue: 1,0:04:47.94,0:04:50.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}With {\k40}rock, {\k20}shock {\k17}rap {\k15}with {\k37}Doc
+Dialogue: 1,0:04:49.54,0:04:52.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Throw {\k10}on {\k25}Lose {\k12}Your{\k20}self {\k10}and {\k10}make {\k7}’em {\k22}lose {\k30}it
+Dialogue: 1,0:04:51.19,0:04:53.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}“I {\k12}don’t {\k17}know {\k7}how {\k10}to {\k22}make {\k25}songs {\k17}like {\k37}that
+Dialogue: 1,0:04:52.89,0:04:55.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I {\k12}don’t {\k12}know {\k20}what {\k35}words {\k7}to {\k40}use”
+Dialogue: 1,0:04:54.29,0:04:56.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}Let {\k10}me {\k12}know {\k17}when {\k10}it {\k7}oc{\k22}curs {\k7}to {\k17}you
+Dialogue: 1,0:04:55.49,0:04:57.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}While {\k10}I’m {\k10}rip{\k10}ping {\k5}a{\k10}ny {\k12}one {\k5}of {\k17}these {\k10}ver{\k10}ses,
+Dialogue: 1,0:04:56.66,0:04:58.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}That {\k12}ver{\k17}sus {\k22}you
+Dialogue: 1,0:04:57.34,0:04:59.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}It’s {\k22}cur{\k15}tains, {\k5}I’m {\k10}in{\k10}ad{\k17}ver{\k7}ten{\k7}tly {\k22}hur{\k15}tin’ {\k25}you
+Dialogue: 1,0:04:59.06,0:05:01.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}How {\k5}ma{\k10}ny {\k17}ver{\k12}ses {\k10}I {\k10}got{\k15}ta {\k20}mur{\k17}der {\k32}to
+Dialogue: 1,0:05:00.79,0:05:02.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Prove {\k7}That {\k10}if {\k7}you {\k12}were {\k25}half {\k12}as {\k22}nice,
+Dialogue: 1,0:05:02.01,0:05:05.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Your {\k25}songs {\k10}you {\k7}can {\k17}sa{\k15}cri{\k30}fice {\k22}vir{\k20}gins {\k37}to
+Dialogue: 1,0:05:04.21,0:05:07.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}School {\k32}flun{\k35}kie, {\k35}pill {\k27}jun{\k22}ky
+Dialogue: 1,0:05:06.29,0:05:09.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}But {\k17}look {\k10}at {\k15}the {\k22}ac{\k17}co{\k22}lades {\k12}these {\k40}skills {\k25}brung {\k32}me
+Dialogue: 1,0:05:08.69,0:05:11.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Full {\k7}of {\k15}my{\k47}self, {\k10}but {\k42}still {\k30}hung{\k32}ry
+Dialogue: 1,0:05:10.74,0:05:14.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k15}bul{\k10}ly {\k12}my{\k30}self {\k10}cause {\k7}I {\k20}make {\k17}me {\k17}do {\k15}what {\k12}I {\k15}put {\k15}my {\k40}mind {\k17}to
+Dialogue: 1,0:05:13.46,0:05:16.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}And {\k17}I’m {\k42}a {\k22}mil{\k35}lion {\k27}leagues {\k7}a{\k25}bove {\k30}you,
+Dialogue: 1,0:05:15.71,0:05:18.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Ill {\k12}when {\k12}I {\k27}speak {\k12}in {\k32}tongues
+Dialogue: 1,0:05:17.06,0:05:19.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}But {\k22}it’s {\k40}still {\k25}tongue {\k12}in {\k25}cheek, {\k27}fuck {\k15}you
+Dialogue: 1,0:05:18.86,0:05:21.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k25}drunk {\k17}so {\k22}Sa{\k15}tan {\k25}take {\k10}the {\k30}fuc{\k22}king {\k25}wheel
+Dialogue: 1,0:05:20.96,0:05:23.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}I’m {\k12}a{\k25}sleep {\k7}in {\k10}the {\k20}front {\k25}seat
+Dialogue: 1,0:05:22.09,0:05:26.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Bum{\k20}ping {\k12}Hea{\k12}vy {\k15}D {\k22}and {\k15}the {\k52}Boys, {\k45}still {\k27}chun{\k20}ky {\k10}but {\k27}fun{\k40}ky
+Dialogue: 1,0:05:25.56,0:05:29.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k10}in {\k10}my {\k22}head {\k22}there’s {\k17}some{\k17}thing {\k15}I {\k15}can {\k37}feel {\k32}tug{\k20}ging {\k10}and {\k30}strug{\k32}gling
+Dialogue: 1,0:05:28.69,0:05:32.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}An{\k17}gels {\k22}fight {\k20}with {\k20}de{\k25}vils {\k32}and {\k40}here’s {\k17}what {\k20}they {\k25}want {\k25}from {\k37}me
+Dialogue: 1,0:05:32.29,0:05:35.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}They’re {\k20}as{\k12}king {\k10}me {\k7}to {\k7}e{\k10}li{\k10}mi{\k22}nate {\k12}some {\k7}of {\k10}the {\k10}wo{\k12}men {\k15}hate
+Dialogue: 1,0:05:34.11,0:05:37.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k5}But {\k10}if {\k10}you {\k22}take {\k5}in{\k10}to {\k7}con{\k12}si{\k10}de{\k15}ra{\k15}tion {\k10}the {\k10}bit{\k7}ter {\k17}ha{\k15}tred {\k10}I {\k20}had
+Dialogue: 1,0:05:36.26,0:05:39.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Then {\k7}you {\k15}may {\k10}be {\k10}a {\k10}lit{\k7}tle {\k20}pa{\k22}tient {\k10}and {\k10}more {\k12}sym{\k12}pa{\k22}the{\k15}tic {\k10}to {\k7}the {\k10}si{\k10}tu{\k17}a{\k17}tion
+Dialogue: 1,0:05:38.99,0:05:41.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And {\k10}un{\k12}der{\k25}stand {\k7}the {\k7}dis{\k7}cri{\k10}mi{\k15}na{\k37}tion
+Dialogue: 1,0:05:41.14,0:05:42.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k15}fuck {\k40}it,
+Dialogue: 1,0:05:41.91,0:05:44.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Life’s {\k22}han{\k10}ding {\k10}you {\k10}le{\k32}mons, {\k17}make {\k10}le{\k10}mo{\k20}nade {\k42}then
+Dialogue: 1,0:05:44.06,0:05:46.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k7}if {\k10}I {\k22}can’t {\k17}bat{\k10}ter {\k10}the {\k10}wo{\k25}men
+Dialogue: 1,0:05:45.36,0:05:48.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}How {\k10}the {\k22}fuck {\k5}am {\k7}I {\k7}sup{\k12}posed {\k7}to {\k20}bake {\k7}them {\k7}a {\k25}cake {\k40}then
+Dialogue: 1,0:05:47.56,0:05:49.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Don’t {\k12}mis{\k20}take {\k10}him {\k7}for {\k12}Sa{\k25}tan
+Dialogue: 1,0:05:48.61,0:05:51.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}It’s {\k10}a {\k15}fa{\k10}tal {\k15}mis{\k20}take {\k10}if {\k10}you {\k10}think {\k10}I {\k10}need {\k7}to {\k20}be {\k17}o{\k17}ver{\k25}seas
+Dialogue: 1,0:05:50.86,0:05:53.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k22}take {\k7}a {\k10}va{\k20}ca{\k45}tion {\k10}to {\k15}trip {\k15}a{\k32}broad
+Dialogue: 1,0:05:52.84,0:05:56.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k22}make {\k15}her {\k27}fall {\k7}on {\k10}her {\k27}face {\k30}and {\k25}don’t {\k10}be {\k10}a {\k15}re{\k35}tard!
+Dialogue: 1,0:05:55.41,0:05:57.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be {\k10}a {\k52}king? {\k25}Think {\k47}not?
+Dialogue: 1,0:05:57.04,0:06:00.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Why {\k12}be {\k15}a {\k85}king {\k15}when {\k10}you {\k10}can {\k15}be {\k12}a {\k62}god

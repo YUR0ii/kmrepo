@@ -1,0 +1,110 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Infinite Dreams (Birmingham NEC 1988)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:35.90,0:00:40.79,Default,,0,0,0,karaoke,{\k31}In{\k15}fi{\k31}nite {\k110}dreams {\k31}I {\k63}can’t {\k31}de{\k63}ny {\k98}them
+Comment: 1,0:00:40.80,0:00:45.38,Default,,0,0,0,karaoke,{\k15}In{\k31}fi{\k15}ni{\k47}ty {\k31}is {\k31}hard {\k31}to {\k31}com{\k47}pre{\k162}hend
+Comment: 1,0:00:45.40,0:00:48.58,Default,,0,0,0,karaoke,{\k31}I {\k15}could{\k31}n’t {\k47}hear {\k47}those {\k134}screams
+Comment: 1,0:00:48.56,0:00:53.77,Default,,0,0,0,karaoke,{\k15}E{\k47}ven {\k31}in {\k31}my {\k63}wild{\k31}est {\k63}dre{\k225}ams
+Comment: 1,0:00:54.90,0:00:58.88,Default,,0,0,0,karaoke,{\k31}Suf{\k15}fo{\k31}ca{\k47}tion {\k31}wak{\k31}ing {\k31}in {\k31}a {\k134}sweat
+Comment: 1,0:00:59.49,0:01:02.84,Default,,0,0,0,karaoke,{\k47}Scared {\k31}to {\k79}fall {\k31}a{\k31}sleep {\k47}a{\k55}gain
+Comment: 1,0:01:02.82,0:01:09.33,Default,,0,0,0,karaoke,{\k31}In {\k31}case {\k31}the {\k63}dream {\k31}be{\k31}gins {\k15}a{\k403}gain
+Comment: 1,0:01:13.59,0:01:17.41,Default,,0,0,0,karaoke,{\k31}Some{\k31}one {\k31}chas{\k47}ing {\k31}I {\k47}can’t {\k150}move
+Comment: 1,0:01:18.18,0:01:22.71,Default,,0,0,0,karaoke,{\k31}Stand{\k31}ing {\k31}rig{\k47}id {\k31}a {\k47}night{\k47}mare’s {\k47}stat{\k126}ue
+Comment: 1,0:01:22.77,0:01:26.43,Default,,0,0,0,karaoke,{\k31}What {\k15}a {\k110}dream {\k31}when {\k31}will {\k15}it {\k118}end
+Comment: 1,0:01:26.41,0:01:30.04,Default,,0,0,0,karaoke,{\k15}And {\k31}will {\k31}I {\k47}tran{\k225}scend?
+Comment: 1,0:01:31.95,0:01:36.33,Default,,0,0,0,karaoke,{\k31}Rest{\k31}less {\k95}sleep {\k31}the {\k63}minds {\k15}in {\k31}tur{\k126}moil
+Comment: 1,0:01:36.39,0:01:41.00,Default,,0,0,0,karaoke,{\k31}One {\k31}night{\k31}mare {\k79}ends {\k31}a{\k79}nother {\k47}fer{\k118}tile
+Comment: 1,0:01:41.30,0:01:45.28,Default,,0,0,0,karaoke,{\k15}Get{\k15}ting {\k15}to {\k95}me {\k31}so {\k63}scared {\k31}to {\k118}sleep
+Comment: 1,0:01:45.73,0:01:49.87,Default,,0,0,0,karaoke,{\k31}But {\k47}scared {\k15}to {\k15}wake {\k95}now, {\k47}in {\k31}too {\k118}deep
+Comment: 1,0:01:50.17,0:01:52.60,Default,,0,0,0,karaoke,{\k15}E{\k47}ven {\k47}though {\k15}its {\k47}reached {\k31}new {\k27}heights
+Comment: 1,0:01:52.54,0:01:55.57,Default,,0,0,0,karaoke,{\k31}I {\k31}rath{\k31}er {\k63}like {\k15}the {\k31}rest{\k31}less {\k55}nights
+Comment: 1,0:01:55.55,0:01:58.11,Default,,0,0,0,karaoke,{\k15}It {\k31}makes {\k15}me {\k31}won{\k47}der {\k15}it {\k31}makes {\k15}me {\k39}think
+Comment: 1,0:01:58.08,0:02:00.96,Default,,0,0,0,karaoke,{\k31}There’s {\k31}more {\k15}to {\k79}this {\k15}I’m {\k15}on {\k15}the {\k71}brink
+Comment: 1,0:02:00.94,0:02:03.33,Default,,0,0,0,karaoke,{\k15}It’s {\k31}not {\k15}the {\k31}fear {\k31}of {\k47}what’s {\k15}be{\k39}yond
+Comment: 1,0:02:03.31,0:02:06.18,Default,,0,0,0,karaoke,{\k31}It’s {\k31}just {\k31}that {\k15}I {\k47}might {\k31}not {\k47}res{\k39}pond
+Comment: 1,0:02:06.16,0:02:08.91,Default,,0,0,0,karaoke,{\k15}I {\k47}have {\k15}an {\k15}in{\k63}terest {\k31}al{\k31}most {\k31}cra{\k11}ving
+Comment: 1,0:02:08.85,0:02:11.57,Default,,0,0,0,karaoke,{\k15}But {\k15}would {\k31}I {\k31}like {\k15}to {\k31}get {\k47}too {\k31}far {\k39}in
+Comment: 1,0:02:11.55,0:02:13.94,Default,,0,0,0,karaoke,{\k15}It {\k15}can’t {\k15}be {\k47}all {\k31}co{\k31}in{\k31}ci{\k39}dence
+Comment: 1,0:02:13.92,0:02:16.63,Default,,0,0,0,karaoke,{\k31}Too {\k15}ma{\k15}ny {\k79}things {\k15}are {\k15}ev{\k15}i{\k71}dent
+Comment: 1,0:02:16.61,0:02:19.33,Default,,0,0,0,karaoke,{\k31}You {\k31}tell {\k31}me {\k47}you’re {\k15}an {\k15}un{\k15}bel{\k71}iever
+Comment: 1,0:02:19.31,0:02:22.02,Default,,0,0,0,karaoke,{\k31}Spi{\k15}ri{\k15}tua{\k63}list? {\k15}Well {\k31}me {\k31}I’m {\k31}neith{\k23}er
+Comment: 1,0:02:22.00,0:02:24.55,Default,,0,0,0,karaoke,{\k15}But {\k15}would{\k15}n’t {\k15}you {\k31}like {\k31}to {\k47}know {\k15}the {\k55}truth
+Comment: 1,0:02:24.53,0:02:27.24,Default,,0,0,0,karaoke,{\k15}Of {\k47}what’s {\k31}out {\k47}there {\k15}to {\k31}have {\k15}the {\k55}proof
+Comment: 1,0:02:27.22,0:02:29.78,Default,,0,0,0,karaoke,{\k15}And {\k31}find {\k47}out {\k15}just {\k31}which {\k47}side {\k15}you’re {\k39}on
+Comment: 1,0:02:29.76,0:02:32.47,Default,,0,0,0,karaoke,{\k31}Where {\k15}would {\k15}you {\k79}end {\k15}in {\k15}Heav{\k47}en {\k39}or
+Comment: 1,0:02:32.45,0:02:45.30,Default,,0,0,0,karaoke,{\k15}In {\k190}Hell{\k47}~{\k31}~{\k253}~{\k31}~{\k205}~{\k47}~{\k63}~{\k126}~{\k261}~
+Comment: 1,0:03:13.94,0:03:22.99,Default,,0,0,0,karaoke,{\k300}Yeah!{\k205}~{\k110}~{\k277}~
+Comment: 1,0:04:22.99,0:04:24.43,Default,,0,0,0,karaoke,{\k63}Help {\k71}me
+Comment: 1,0:04:24.41,0:04:26.37,Default,,0,0,0,karaoke,{\k31}Help {\k31}me {\k31}to {\k15}find {\k31}my {\k15}true {\k27}self
+Comment: 1,0:04:26.31,0:04:28.79,Default,,0,0,0,karaoke,{\k15}With{\k31}out {\k15}see{\k15}ing {\k15}the {\k31}fu{\k110}ture
+Comment: 1,0:04:28.84,0:04:30.45,Default,,0,0,0,karaoke,{\k79}Save {\k71}me
+Comment: 1,0:04:30.43,0:04:32.23,Default,,0,0,0,karaoke,{\k31}Save {\k15}me {\k31}from {\k15}tor{\k15}tur{\k15}ing {\k15}my{\k27}self
+Comment: 1,0:04:32.17,0:04:37.89,Default,,0,0,0,karaoke,{\k15}E{\k31}ven {\k15}with{\k31}in {\k31}my {\k435}dreams
+Comment: 1,0:05:22.53,0:05:26.19,Default,,0,0,0,karaoke,{\k31}There’s {\k15}got {\k31}to {\k79}be {\k47}more {\k31}to {\k15}it {\k31}than {\k71}this
+Comment: 1,0:05:26.17,0:05:28.88,Default,,0,0,0,karaoke,{\k47}Tell {\k15}me {\k47}why {\k31}do {\k15}we {\k31}ex{\k71}ist
+Comment: 1,0:05:28.86,0:05:31.58,Default,,0,0,0,karaoke,{\k15}I’d {\k31}like {\k15}to {\k63}think {\k15}that {\k31}when {\k47}I {\k39}die
+Comment: 1,0:05:31.56,0:05:33.83,Default,,0,0,0,karaoke,{\k15}I’d {\k15}get {\k15}a {\k79}chance {\k15}a{\k47}nother {\k27}time
+Comment: 1,0:05:33.77,0:05:36.96,Default,,0,0,0,karaoke,{\k47}And {\k31}to {\k31}re{\k47}turn {\k31}and {\k31}live {\k15}a{\k71}gain
+Comment: 1,0:05:36.94,0:05:40.29,Default,,0,0,0,karaoke,{\k15}Re{\k31}in{\k31}car{\k63}nate, {\k47}play {\k31}the {\k102}game
+Comment: 1,0:05:40.27,0:05:45.00,Default,,0,0,0,karaoke,{\k31}A{\k95}gain {\k15}and {\k15}a{\k126}gain {\k15}and {\k15}a{\k146}gain
+Comment: 1,0:05:45.02,0:05:50.82,Default,,0,0,0,karaoke,{\k31}And {\k31}a{\k174}gain{\k110}~{\k221}~
+Dialogue: 1,0:00:35.00,0:00:40.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}In{\k15}fi{\k31}nite {\k110}dreams {\k31}I {\k63}can’t {\k31}de{\k63}ny {\k98}them
+Dialogue: 1,0:00:39.90,0:00:45.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In{\k31}fi{\k15}ni{\k47}ty {\k31}is {\k31}hard {\k31}to {\k31}com{\k47}pre{\k162}hend
+Dialogue: 1,0:00:44.50,0:00:48.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k15}could{\k31}n’t {\k47}hear {\k47}those {\k134}screams
+Dialogue: 1,0:00:47.66,0:00:53.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}E{\k47}ven {\k31}in {\k31}my {\k63}wild{\k31}est {\k63}dre{\k225}ams
+Dialogue: 1,0:00:54.00,0:00:58.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Suf{\k15}fo{\k31}ca{\k47}tion {\k31}wak{\k31}ing {\k31}in {\k31}a {\k134}sweat
+Dialogue: 1,0:00:58.59,0:01:02.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Scared {\k31}to {\k79}fall {\k31}a{\k31}sleep {\k47}a{\k55}gain
+Dialogue: 1,0:01:01.92,0:01:09.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}In {\k31}case {\k31}the {\k63}dream {\k31}be{\k31}gins {\k15}a{\k403}gain
+Dialogue: 1,0:01:12.69,0:01:17.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Some{\k31}one {\k31}chas{\k47}ing {\k31}I {\k47}can’t {\k150}move
+Dialogue: 1,0:01:17.28,0:01:22.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Stand{\k31}ing {\k31}rig{\k47}id {\k31}a {\k47}night{\k47}mare’s {\k47}stat{\k126}ue
+Dialogue: 1,0:01:21.87,0:01:26.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}What {\k15}a {\k110}dream {\k31}when {\k31}will {\k15}it {\k118}end
+Dialogue: 1,0:01:25.51,0:01:30.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k31}will {\k31}I {\k47}tran{\k225}scend?
+Dialogue: 1,0:01:31.05,0:01:36.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Rest{\k31}less {\k95}sleep {\k31}the {\k63}minds {\k15}in {\k31}tur{\k126}moil
+Dialogue: 1,0:01:35.49,0:01:41.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}One {\k31}night{\k31}mare {\k79}ends {\k31}a{\k79}nother {\k47}fer{\k118}tile
+Dialogue: 1,0:01:40.40,0:01:45.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Get{\k15}ting {\k15}to {\k95}me {\k31}so {\k63}scared {\k31}to {\k118}sleep
+Dialogue: 1,0:01:44.83,0:01:49.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}But {\k47}scared {\k15}to {\k15}wake {\k95}now, {\k47}in {\k31}too {\k118}deep
+Dialogue: 1,0:01:49.27,0:01:52.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}E{\k47}ven {\k47}though {\k15}its {\k47}reached {\k31}new {\k27}heights
+Dialogue: 1,0:01:51.64,0:01:55.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}rath{\k31}er {\k63}like {\k15}the {\k31}rest{\k31}less {\k55}nights
+Dialogue: 1,0:01:54.65,0:01:58.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It {\k31}makes {\k15}me {\k31}won{\k47}der {\k15}it {\k31}makes {\k15}me {\k39}think
+Dialogue: 1,0:01:57.18,0:02:00.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}There’s {\k31}more {\k15}to {\k79}this {\k15}I’m {\k15}on {\k15}the {\k71}brink
+Dialogue: 1,0:02:00.04,0:02:03.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It’s {\k31}not {\k15}the {\k31}fear {\k31}of {\k47}what’s {\k15}be{\k39}yond
+Dialogue: 1,0:02:02.41,0:02:06.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}It’s {\k31}just {\k31}that {\k15}I {\k47}might {\k31}not {\k47}res{\k39}pond
+Dialogue: 1,0:02:05.26,0:02:08.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k47}have {\k15}an {\k15}in{\k63}terest {\k31}al{\k31}most {\k31}cra{\k11}ving
+Dialogue: 1,0:02:07.95,0:02:11.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}would {\k31}I {\k31}like {\k15}to {\k31}get {\k47}too {\k31}far {\k39}in
+Dialogue: 1,0:02:10.65,0:02:13.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It {\k15}can’t {\k15}be {\k47}all {\k31}co{\k31}in{\k31}ci{\k39}dence
+Dialogue: 1,0:02:13.02,0:02:16.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Too {\k15}ma{\k15}ny {\k79}things {\k15}are {\k15}ev{\k15}i{\k71}dent
+Dialogue: 1,0:02:15.71,0:02:19.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You {\k31}tell {\k31}me {\k47}you’re {\k15}an {\k15}un{\k15}bel{\k71}iever
+Dialogue: 1,0:02:18.41,0:02:22.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Spi{\k15}ri{\k15}tua{\k63}list? {\k15}Well {\k31}me {\k31}I’m {\k31}neith{\k23}er
+Dialogue: 1,0:02:21.10,0:02:24.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}But {\k15}would{\k15}n’t {\k15}you {\k31}like {\k31}to {\k47}know {\k15}the {\k55}truth
+Dialogue: 1,0:02:23.63,0:02:27.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Of {\k47}what’s {\k31}out {\k47}there {\k15}to {\k31}have {\k15}the {\k55}proof
+Dialogue: 1,0:02:26.32,0:02:29.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k31}find {\k47}out {\k15}just {\k31}which {\k47}side {\k15}you’re {\k39}on
+Dialogue: 1,0:02:28.86,0:02:32.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Where {\k15}would {\k15}you {\k79}end {\k15}in {\k15}Heav{\k47}en {\k39}or
+Dialogue: 1,0:02:31.55,0:02:45.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In {\k190}Hell{\k47}~{\k31}~{\k253}~{\k31}~{\k205}~{\k47}~{\k63}~{\k126}~{\k261}~
+Dialogue: 1,0:03:13.04,0:03:22.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k300}Yeah!{\k205}~{\k110}~{\k277}~
+Dialogue: 1,0:04:22.09,0:04:24.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Help {\k71}me
+Dialogue: 1,0:04:23.51,0:04:26.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Help {\k31}me {\k31}to {\k15}find {\k31}my {\k15}true {\k27}self
+Dialogue: 1,0:04:25.41,0:04:28.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With{\k31}out {\k15}see{\k15}ing {\k15}the {\k31}fu{\k110}ture
+Dialogue: 1,0:04:27.94,0:04:30.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Save {\k71}me
+Dialogue: 1,0:04:29.53,0:04:32.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Save {\k15}me {\k31}from {\k15}tor{\k15}tur{\k15}ing {\k15}my{\k27}self
+Dialogue: 1,0:04:31.27,0:04:37.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}E{\k31}ven {\k15}with{\k31}in {\k31}my {\k435}dreams
+Dialogue: 1,0:05:21.63,0:05:26.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}There’s {\k15}got {\k31}to {\k79}be {\k47}more {\k31}to {\k15}it {\k31}than {\k71}this
+Dialogue: 1,0:05:25.27,0:05:28.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Tell {\k15}me {\k47}why {\k31}do {\k15}we {\k31}ex{\k71}ist
+Dialogue: 1,0:05:27.96,0:05:31.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’d {\k31}like {\k15}to {\k63}think {\k15}that {\k31}when {\k47}I {\k39}die
+Dialogue: 1,0:05:30.66,0:05:33.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’d {\k15}get {\k15}a {\k79}chance {\k15}a{\k47}nother {\k27}time
+Dialogue: 1,0:05:32.87,0:05:36.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}And {\k31}to {\k31}re{\k47}turn {\k31}and {\k31}live {\k15}a{\k71}gain
+Dialogue: 1,0:05:36.04,0:05:40.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Re{\k31}in{\k31}car{\k63}nate, {\k47}play {\k31}the {\k102}game
+Dialogue: 1,0:05:39.37,0:05:45.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}A{\k95}gain {\k15}and {\k15}a{\k126}gain {\k15}and {\k15}a{\k146}gain
+Dialogue: 1,0:05:44.12,0:05:50.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k31}a{\k174}gain{\k110}~{\k221}~

@@ -1,0 +1,84 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Hitchin’ A Ride
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:12.36,0:00:15.13,Default,,0,0,0,karaoke,{\k41}Hey {\k33}mis{\k33}ter {\k37}where {\k26}you {\k33}head{\k60}ed?
+Comment: 1,0:00:15.29,0:00:17.38,Default,,0,0,0,karaoke,{\k26}Are {\k11}you {\k15}in{\k26}~ {\k15}a {\k37}hur{\k67}ry?
+Comment: 1,0:00:18.30,0:00:20.47,Default,,0,0,0,karaoke,{\k18}Need {\k15}a {\k30}lift {\k37}to {\k33}hap{\k26}py {\k33}ho{\k11}ur
+Comment: 1,0:00:20.44,0:00:22.73,Default,,0,0,0,karaoke,{\k33}Say {\k18}oh{\k60}~ {\k105}no
+Comment: 1,0:00:24.09,0:00:26.83,Default,,0,0,0,karaoke,{\k18}Do {\k18}you {\k33}brake {\k26}for {\k37}dis{\k33}tilled {\k37}spi{\k56}rits?
+Comment: 1,0:00:26.88,0:00:29.24,Default,,0,0,0,karaoke,{\k15}I {\k18}need {\k18}a {\k11}break{\k30}~ {\k22}as {\k33}well{\k75}~
+Comment: 1,0:00:29.93,0:00:32.59,Default,,0,0,0,karaoke,{\k41}The {\k37}well {\k22}that {\k11}in{\k30}e{\k33}bri{\k26}ates {\k18}the {\k33}guilt
+Comment: 1,0:00:32.56,0:00:33.38,Default,,0,0,0,karaoke,{\k41}One{\k30}~
+Comment: 1,0:00:33.35,0:00:37.55,Default,,0,0,0,karaoke,{\k45}Two{\k15}~ {\k41}one {\k41}two {\k37}three {\k229}four
+Comment: 1,0:00:47.61,0:00:50.31,Default,,0,0,0,karaoke,{\k41}Cold {\k30}tur{\k37}key’s {\k26}get{\k37}tin’ {\k30}stale{\k56}~
+Comment: 1,0:00:50.36,0:00:52.60,Default,,0,0,0,karaoke,{\k15}To{\k22}night {\k15}I’m {\k11}eat{\k26}~{\k26}ing {\k30}crow{\k67}~
+Comment: 1,0:00:53.48,0:00:55.69,Default,,0,0,0,karaoke,{\k33}Fer{\k41}ment{\k26}ed {\k37}sal{\k30}mo{\k33}nel{\k7}la
+Comment: 1,0:00:55.66,0:00:57.80,Default,,0,0,0,karaoke,{\k26}Poi{\k11}son {\k18}oak{\k56}~ {\k90}no
+Comment: 1,0:00:59.31,0:01:02.09,Default,,0,0,0,karaoke,{\k22}There’s {\k18}a {\k33}drought {\k22}at {\k15}the {\k22}Foun{\k15}tain {\k22}of {\k33}Youth{\k60}~
+Comment: 1,0:01:02.25,0:01:04.38,Default,,0,0,0,karaoke,{\k11}Now {\k26}I’m {\k15}de{\k22}~{\k26}hy{\k33}dra{\k67}tin’
+Comment: 1,0:01:05.18,0:01:07.80,Default,,0,0,0,karaoke,{\k37}My {\k41}tongue {\k37}is {\k30}swel{\k26}lin’ {\k33}up {\k18}I {\k26}say
+Comment: 1,0:01:07.78,0:01:12.85,Default,,0,0,0,karaoke,{\k48}One{\k30}~ {\k45}two{\k22}~ {\k18}one{\k18}~ {\k37}two {\k37}three {\k237}four
+Comment: 1,0:01:23.21,0:01:24.74,Default,,0,0,0,karaoke,{\k22}Trou{\k33}bled {\k86}times
+Comment: 1,0:01:24.94,0:01:28.50,Default,,0,0,0,karaoke,{\k33}You {\k15}know{\k26}~ {\k37}I {\k33}can{\k37}not {\k26}lie{\k135}~
+Comment: 1,0:01:28.66,0:01:34.11,Default,,0,0,0,karaoke,{\k18}I’m {\k22}off {\k11}the {\k26}wa{\k11}gon {\k22}and {\k11}I’m {\k79}hi{\k37}tchin’ {\k26}a {\k267}ride
+Comment: 1,0:01:37.73,0:01:40.50,Default,,0,0,0,karaoke,{\k22}There’s {\k15}a {\k33}drought {\k22}at {\k18}the {\k22}Foun{\k15}tain {\k18}of {\k33}Youth{\k63}~
+Comment: 1,0:01:40.67,0:01:42.84,Default,,0,0,0,karaoke,{\k11}Now {\k26}I’m {\k11}de{\k30}~{\k18}hy{\k33}dra{\k75}tin’
+Comment: 1,0:01:43.60,0:01:47.16,Default,,0,0,0,karaoke,{\k41}My {\k22}tongue{\k11}~ {\k37}is {\k33}swel{\k30}lin’ {\k30}up {\k18}I {\k120}said
+Comment: 1,0:01:49.06,0:01:52.02,Default,,0,0,0,karaoke,{\k285}Shay!
+Comment: 1,0:02:12.76,0:02:14.25,Default,,0,0,0,karaoke,{\k26}Trou{\k30}bled {\k82}times
+Comment: 1,0:02:14.45,0:02:17.94,Default,,0,0,0,karaoke,{\k37}You {\k15}know{\k26}~ {\k33}I {\k33}can{\k37}not {\k22}lie{\k131}~
+Comment: 1,0:02:18.14,0:02:21.85,Default,,0,0,0,karaoke,{\k15}I’m {\k22}off {\k15}the {\k22}wa{\k15}gon {\k18}and {\k15}I’m {\k71}hi{\k33}tchin’ {\k26}a {\k105}ride
+Comment: 1,0:02:22.51,0:02:24.64,Default,,0,0,0,karaoke,{\k41}Hi{\k33}tchin’ {\k18}a {\k109}ride
+Comment: 1,0:02:25.33,0:02:27.46,Default,,0,0,0,karaoke,{\k41}Hi{\k33}tchin’ {\k22}a {\k105}ride
+Comment: 1,0:02:28.19,0:02:30.32,Default,,0,0,0,karaoke,{\k37}Hi{\k33}tchin’ {\k26}a {\k105}ride
+Comment: 1,0:02:30.82,0:02:33.07,Default,,0,0,0,karaoke,{\k52}Hi{\k41}tchin’ {\k15}a {\k105}ride
+Comment: 1,0:02:33.79,0:02:35.93,Default,,0,0,0,karaoke,{\k37}Hi{\k37}tchin’ {\k22}a {\k105}ride
+Comment: 1,0:02:36.58,0:02:38.75,Default,,0,0,0,karaoke,{\k45}Hi{\k37}tchin’ {\k18}a {\k105}ride
+Comment: 1,0:02:39.44,0:02:42.74,Default,,0,0,0,karaoke,{\k41}Hi{\k33}tchin’ {\k18}a {\k48}ride {\k37}say {\k37}birth{\k33}day {\k37}boys {\k30}hey
+Dialogue: 1,0:00:11.46,0:00:15.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Hey {\k33}mis{\k33}ter {\k37}where {\k26}you {\k33}head{\k60}ed?
+Dialogue: 1,0:00:14.39,0:00:17.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k11}you {\k15}in{\k26}~ {\k15}a {\k37}hur{\k67}ry?
+Dialogue: 1,0:00:17.40,0:00:20.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Need {\k15}a {\k30}lift {\k37}to {\k33}hap{\k26}py {\k33}ho{\k11}ur
+Dialogue: 1,0:00:19.54,0:00:22.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Say {\k18}oh{\k60}~ {\k105}no
+Dialogue: 1,0:00:23.19,0:00:26.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Do {\k18}you {\k33}brake {\k26}for {\k37}dis{\k33}tilled {\k37}spi{\k56}rits?
+Dialogue: 1,0:00:25.98,0:00:29.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k18}need {\k18}a {\k11}break{\k30}~ {\k22}as {\k33}well{\k75}~
+Dialogue: 1,0:00:29.03,0:00:32.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}The {\k37}well {\k22}that {\k11}in{\k30}e{\k33}bri{\k26}ates {\k18}the {\k33}guilt
+Dialogue: 1,0:00:31.66,0:00:33.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}One{\k30}~
+Dialogue: 1,0:00:32.45,0:00:37.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Two{\k15}~ {\k41}one {\k41}two {\k37}three {\k229}four
+Dialogue: 1,0:00:46.71,0:00:50.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Cold {\k30}tur{\k37}key’s {\k26}get{\k37}tin’ {\k30}stale{\k56}~
+Dialogue: 1,0:00:49.46,0:00:52.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}To{\k22}night {\k15}I’m {\k11}eat{\k26}~{\k26}ing {\k30}crow{\k67}~
+Dialogue: 1,0:00:52.58,0:00:55.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Fer{\k41}ment{\k26}ed {\k37}sal{\k30}mo{\k33}nel{\k7}la
+Dialogue: 1,0:00:54.76,0:00:57.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Poi{\k11}son {\k18}oak{\k56}~ {\k90}no
+Dialogue: 1,0:00:58.41,0:01:02.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}There’s {\k18}a {\k33}drought {\k22}at {\k15}the {\k22}Foun{\k15}tain {\k22}of {\k33}Youth{\k60}~
+Dialogue: 1,0:01:01.35,0:01:04.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Now {\k26}I’m {\k15}de{\k22}~{\k26}hy{\k33}dra{\k67}tin’
+Dialogue: 1,0:01:04.28,0:01:07.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}My {\k41}tongue {\k37}is {\k30}swel{\k26}lin’ {\k33}up {\k18}I {\k26}say
+Dialogue: 1,0:01:06.88,0:01:12.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}One{\k30}~ {\k45}two{\k22}~ {\k18}one{\k18}~ {\k37}two {\k37}three {\k237}four
+Dialogue: 1,0:01:22.31,0:01:24.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Trou{\k33}bled {\k86}times
+Dialogue: 1,0:01:24.04,0:01:28.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}You {\k15}know{\k26}~ {\k37}I {\k33}can{\k37}not {\k26}lie{\k135}~
+Dialogue: 1,0:01:27.76,0:01:34.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k22}off {\k11}the {\k26}wa{\k11}gon {\k22}and {\k11}I’m {\k79}hi{\k37}tchin’ {\k26}a {\k267}ride
+Dialogue: 1,0:01:36.83,0:01:40.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}There’s {\k15}a {\k33}drought {\k22}at {\k18}the {\k22}Foun{\k15}tain {\k18}of {\k33}Youth{\k63}~
+Dialogue: 1,0:01:39.77,0:01:42.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Now {\k26}I’m {\k11}de{\k30}~{\k18}hy{\k33}dra{\k75}tin’
+Dialogue: 1,0:01:42.70,0:01:47.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}My {\k22}tongue{\k11}~ {\k37}is {\k33}swel{\k30}lin’ {\k30}up {\k18}I {\k120}said
+Dialogue: 1,0:01:48.16,0:01:52.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k285}Shay!
+Dialogue: 1,0:02:11.86,0:02:14.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Trou{\k30}bled {\k82}times
+Dialogue: 1,0:02:13.55,0:02:17.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}You {\k15}know{\k26}~ {\k33}I {\k33}can{\k37}not {\k22}lie{\k131}~
+Dialogue: 1,0:02:17.24,0:02:21.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’m {\k22}off {\k15}the {\k22}wa{\k15}gon {\k18}and {\k15}I’m {\k71}hi{\k33}tchin’ {\k26}a {\k105}ride
+Dialogue: 1,0:02:21.61,0:02:24.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Hi{\k33}tchin’ {\k18}a {\k109}ride
+Dialogue: 1,0:02:24.43,0:02:27.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Hi{\k33}tchin’ {\k22}a {\k105}ride
+Dialogue: 1,0:02:27.29,0:02:30.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Hi{\k33}tchin’ {\k26}a {\k105}ride
+Dialogue: 1,0:02:29.92,0:02:33.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Hi{\k41}tchin’ {\k15}a {\k105}ride
+Dialogue: 1,0:02:32.89,0:02:35.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Hi{\k37}tchin’ {\k22}a {\k105}ride
+Dialogue: 1,0:02:35.68,0:02:38.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Hi{\k37}tchin’ {\k18}a {\k105}ride
+Dialogue: 1,0:02:38.54,0:02:42.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Hi{\k33}tchin’ {\k18}a {\k48}ride {\k37}say {\k37}birth{\k33}day {\k37}boys {\k30}hey

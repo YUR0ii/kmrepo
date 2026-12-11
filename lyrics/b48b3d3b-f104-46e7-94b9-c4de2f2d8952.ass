@@ -1,0 +1,80 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Everlong
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:34.48,0:00:36.59,Default,,0,0,0,karaoke,{\k15}He{\k41}~{\k18}~l{\k125}lo
+Comment: 1,0:00:36.91,0:00:40.16,Default,,0,0,0,karaoke,{\k56}I’ve {\k37}wai{\k18}ted {\k41}here {\k37}for {\k121}you
+Comment: 1,0:00:41.28,0:00:44.07,Default,,0,0,0,karaoke,{\k60}E{\k56}ver{\k151}long
+Comment: 1,0:00:45.07,0:00:50.95,Default,,0,0,0,karaoke,{\k11}To{\k41}~{\k22}~{\k170}night {\k56}I {\k37}throw {\k37}my{\k22}self {\k37}in{\k11}to{\k22}~{\k15}~{\k87}~
+Comment: 1,0:00:51.72,0:00:57.71,Default,,0,0,0,karaoke,{\k18}And {\k18}out {\k18}of {\k18}the {\k94}red {\k18}out {\k18}of {\k18}her {\k37}head {\k37}she {\k22}sa{\k262}~ng
+Comment: 1,0:01:06.31,0:01:11.88,Default,,0,0,0,karaoke,{\k22}Co{\k34}~{\k26}~me {\k167}down {\k53}and {\k37}waste {\k22}a{\k34}way {\k41}with {\k106}me
+Comment: 1,0:01:13.15,0:01:15.76,Default,,0,0,0,karaoke,{\k68}Down {\k45}with {\k136}me
+Comment: 1,0:01:16.98,0:01:22.82,Default,,0,0,0,karaoke,{\k15}Slo{\k37}~{\k22}~w {\k170}how {\k53}you {\k41}wan{\k18}ted {\k34}it {\k37}to {\k11}be{\k26}~{\k15}~{\k87}~
+Comment: 1,0:01:23.59,0:01:28.71,Default,,0,0,0,karaoke,{\k18}I’m {\k18}o{\k18}ver {\k15}my {\k94}head {\k22}out {\k18}of {\k18}her {\k37}head {\k37}she {\k22}sa{\k174}~ng
+Comment: 1,0:01:31.53,0:01:34.29,Default,,0,0,0,karaoke,{\k41}And {\k22}I{\k56}~ {\k34}won{\k110}der
+Comment: 1,0:01:35.75,0:01:38.51,Default,,0,0,0,karaoke,{\k15}When {\k26}I {\k15}sing {\k18}a{\k37}long {\k34}with {\k18}you{\k98}~
+Comment: 1,0:01:39.89,0:01:44.59,Default,,0,0,0,karaoke,{\k18}If {\k18}eve{\k22}ry{\k15}thing {\k22}could {\k18}e{\k22}ver {\k22}feel {\k34}this {\k34}real {\k37}for{\k37}e{\k151}ver
+Comment: 1,0:01:45.97,0:01:50.59,Default,,0,0,0,karaoke,{\k15}If {\k18}a{\k22}ny{\k18}thing {\k18}could {\k18}e{\k22}ver {\k22}be {\k30}this {\k37}good {\k72}a{\k151}gain
+Comment: 1,0:01:52.05,0:01:54.92,Default,,0,0,0,karaoke,{\k18}The {\k22}on{\k18}ly {\k15}thing {\k18}I’ll {\k22}e{\k15}ver {\k30}ask {\k30}of {\k15}you{\k68}~
+Comment: 1,0:01:55.09,0:01:59.56,Default,,0,0,0,karaoke,{\k18}You {\k22}got{\k18}ta {\k18}pro{\k18}mise {\k18}not {\k15}to {\k34}stop {\k22}when {\k37}I {\k11}say{\k60}~{\k41}~ {\k94}when
+Comment: 1,0:02:00.06,0:02:03.17,Default,,0,0,0,karaoke,{\k37}She {\k22}sa{\k239}~ng
+Comment: 1,0:02:11.61,0:02:17.03,Default,,0,0,0,karaoke,{\k11}Brea{\k49}~{\k18}~the {\k167}out {\k53}so {\k37}I {\k26}can {\k34}breathe {\k37}you {\k94}in
+Comment: 1,0:02:18.45,0:02:21.17,Default,,0,0,0,karaoke,{\k64}Hold {\k49}you {\k148}in
+Comment: 1,0:02:22.21,0:02:28.16,Default,,0,0,0,karaoke,{\k15}A{\k45}~{\k22}~nd {\k163}now {\k56}I {\k41}know {\k34}you’ve {\k26}al{\k34}ways {\k7}bee{\k34}~{\k15}~{\k87}~n
+Comment: 1,0:02:29.05,0:02:34.89,Default,,0,0,0,karaoke,{\k22}Out {\k15}of {\k26}your {\k91}head {\k18}out {\k15}of {\k22}my {\k37}head {\k37}I {\k18}sa{\k265}~ng
+Comment: 1,0:02:36.84,0:02:39.52,Default,,0,0,0,karaoke,{\k37}And {\k18}I{\k64}~ {\k34}won{\k102}der
+Comment: 1,0:02:41.02,0:02:43.93,Default,,0,0,0,karaoke,{\k18}When {\k18}I {\k18}sing {\k18}a{\k37}long {\k34}with {\k22}you{\k110}~
+Comment: 1,0:02:45.20,0:02:49.89,Default,,0,0,0,karaoke,{\k15}If {\k18}eve{\k22}ry{\k18}thing {\k18}could {\k18}e{\k18}ver {\k26}feel {\k30}this {\k34}real {\k41}for{\k37}e{\k155}ver
+Comment: 1,0:02:51.24,0:02:56.27,Default,,0,0,0,karaoke,{\k15}If {\k22}a{\k18}ny{\k18}thing {\k18}could {\k18}e{\k22}ver {\k22}be {\k30}this {\k37}good {\k64}a{\k15}~{\k26}~{\k159}gain
+Comment: 1,0:02:57.31,0:03:00.34,Default,,0,0,0,karaoke,{\k18}The {\k22}on{\k18}ly {\k18}thing {\k18}I’ll {\k18}e{\k18}ver {\k22}ask {\k37}of {\k11}you{\k83}~
+Comment: 1,0:03:00.39,0:03:04.86,Default,,0,0,0,karaoke,{\k11}You {\k26}got{\k18}ta {\k18}pro{\k18}mise {\k18}not {\k18}to {\k26}stop {\k30}when {\k37}I {\k72}say{\k34}~ {\k102}when
+Comment: 1,0:03:05.29,0:03:08.43,Default,,0,0,0,karaoke,{\k37}She {\k26}sa{\k239}~ng
+Comment: 1,0:03:32.57,0:03:35.63,Default,,0,0,0,karaoke,{\k45}And {\k15}I{\k94}~ {\k34}won{\k106}der
+Comment: 1,0:03:36.78,0:03:41.44,Default,,0,0,0,karaoke,{\k18}If {\k22}eve{\k18}ry{\k15}thing {\k22}could {\k18}e{\k22}ver {\k22}feel {\k30}this {\k34}real {\k45}for{\k34}e{\k148}ver
+Comment: 1,0:03:42.86,0:03:47.94,Default,,0,0,0,karaoke,{\k18}If {\k18}a{\k18}ny{\k18}thing {\k18}could {\k18}e{\k22}ver {\k22}be {\k30}this {\k37}good {\k64}a{\k15}~{\k26}~{\k163}gain
+Comment: 1,0:03:48.90,0:03:51.78,Default,,0,0,0,karaoke,{\k18}The {\k22}on{\k18}ly {\k18}thing {\k18}I’ll {\k22}e{\k15}ver {\k30}ask {\k26}of {\k7}you{\k75}~
+Comment: 1,0:03:51.98,0:03:56.07,Default,,0,0,0,karaoke,{\k18}You {\k22}got{\k18}ta {\k18}pro{\k18}mise {\k18}not {\k18}to {\k26}stop {\k26}when {\k37}I {\k75}say{\k37}~ {\k56}when
+Dialogue: 1,0:00:33.58,0:00:36.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}He{\k41}~{\k18}~l{\k125}lo
+Dialogue: 1,0:00:36.01,0:00:40.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}I’ve {\k37}wai{\k18}ted {\k41}here {\k37}for {\k121}you
+Dialogue: 1,0:00:40.38,0:00:44.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}E{\k56}ver{\k151}long
+Dialogue: 1,0:00:44.17,0:00:50.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}To{\k41}~{\k22}~{\k170}night {\k56}I {\k37}throw {\k37}my{\k22}self {\k37}in{\k11}to{\k22}~{\k15}~{\k87}~
+Dialogue: 1,0:00:50.82,0:00:57.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}out {\k18}of {\k18}the {\k94}red {\k18}out {\k18}of {\k18}her {\k37}head {\k37}she {\k22}sa{\k262}~ng
+Dialogue: 1,0:01:05.41,0:01:11.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Co{\k34}~{\k26}~me {\k167}down {\k53}and {\k37}waste {\k22}a{\k34}way {\k41}with {\k106}me
+Dialogue: 1,0:01:12.25,0:01:15.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Down {\k45}with {\k136}me
+Dialogue: 1,0:01:16.08,0:01:22.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Slo{\k37}~{\k22}~w {\k170}how {\k53}you {\k41}wan{\k18}ted {\k34}it {\k37}to {\k11}be{\k26}~{\k15}~{\k87}~
+Dialogue: 1,0:01:22.69,0:01:28.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}o{\k18}ver {\k15}my {\k94}head {\k22}out {\k18}of {\k18}her {\k37}head {\k37}she {\k22}sa{\k174}~ng
+Dialogue: 1,0:01:30.63,0:01:34.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k22}I{\k56}~ {\k34}won{\k110}der
+Dialogue: 1,0:01:34.85,0:01:38.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}When {\k26}I {\k15}sing {\k18}a{\k37}long {\k34}with {\k18}you{\k98}~
+Dialogue: 1,0:01:38.99,0:01:44.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k18}eve{\k22}ry{\k15}thing {\k22}could {\k18}e{\k22}ver {\k22}feel {\k34}this {\k34}real {\k37}for{\k37}e{\k151}ver
+Dialogue: 1,0:01:45.07,0:01:50.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}If {\k18}a{\k22}ny{\k18}thing {\k18}could {\k18}e{\k22}ver {\k22}be {\k30}this {\k37}good {\k72}a{\k151}gain
+Dialogue: 1,0:01:51.15,0:01:54.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k22}on{\k18}ly {\k15}thing {\k18}I’ll {\k22}e{\k15}ver {\k30}ask {\k30}of {\k15}you{\k68}~
+Dialogue: 1,0:01:54.19,0:01:59.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k22}got{\k18}ta {\k18}pro{\k18}mise {\k18}not {\k15}to {\k34}stop {\k22}when {\k37}I {\k11}say{\k60}~{\k41}~ {\k94}when
+Dialogue: 1,0:01:59.16,0:02:03.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}She {\k22}sa{\k239}~ng
+Dialogue: 1,0:02:10.71,0:02:17.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Brea{\k49}~{\k18}~the {\k167}out {\k53}so {\k37}I {\k26}can {\k34}breathe {\k37}you {\k94}in
+Dialogue: 1,0:02:17.55,0:02:21.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Hold {\k49}you {\k148}in
+Dialogue: 1,0:02:21.31,0:02:28.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A{\k45}~{\k22}~nd {\k163}now {\k56}I {\k41}know {\k34}you’ve {\k26}al{\k34}ways {\k7}bee{\k34}~{\k15}~{\k87}~n
+Dialogue: 1,0:02:28.15,0:02:34.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Out {\k15}of {\k26}your {\k91}head {\k18}out {\k15}of {\k22}my {\k37}head {\k37}I {\k18}sa{\k265}~ng
+Dialogue: 1,0:02:35.94,0:02:39.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k18}I{\k64}~ {\k34}won{\k102}der
+Dialogue: 1,0:02:40.12,0:02:43.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}When {\k18}I {\k18}sing {\k18}a{\k37}long {\k34}with {\k22}you{\k110}~
+Dialogue: 1,0:02:44.30,0:02:49.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}If {\k18}eve{\k22}ry{\k18}thing {\k18}could {\k18}e{\k18}ver {\k26}feel {\k30}this {\k34}real {\k41}for{\k37}e{\k155}ver
+Dialogue: 1,0:02:50.34,0:02:56.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}If {\k22}a{\k18}ny{\k18}thing {\k18}could {\k18}e{\k22}ver {\k22}be {\k30}this {\k37}good {\k64}a{\k15}~{\k26}~{\k159}gain
+Dialogue: 1,0:02:56.41,0:03:00.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k22}on{\k18}ly {\k18}thing {\k18}I’ll {\k18}e{\k18}ver {\k22}ask {\k37}of {\k11}you{\k83}~
+Dialogue: 1,0:02:59.49,0:03:04.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You {\k26}got{\k18}ta {\k18}pro{\k18}mise {\k18}not {\k18}to {\k26}stop {\k30}when {\k37}I {\k72}say{\k34}~ {\k102}when
+Dialogue: 1,0:03:04.39,0:03:08.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}She {\k26}sa{\k239}~ng
+Dialogue: 1,0:03:31.67,0:03:35.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}And {\k15}I{\k94}~ {\k34}won{\k106}der
+Dialogue: 1,0:03:35.88,0:03:41.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k22}eve{\k18}ry{\k15}thing {\k22}could {\k18}e{\k22}ver {\k22}feel {\k30}this {\k34}real {\k45}for{\k34}e{\k148}ver
+Dialogue: 1,0:03:41.96,0:03:47.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}If {\k18}a{\k18}ny{\k18}thing {\k18}could {\k18}e{\k22}ver {\k22}be {\k30}this {\k37}good {\k64}a{\k15}~{\k26}~{\k163}gain
+Dialogue: 1,0:03:48.00,0:03:51.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k22}on{\k18}ly {\k18}thing {\k18}I’ll {\k22}e{\k15}ver {\k30}ask {\k26}of {\k7}you{\k75}~
+Dialogue: 1,0:03:51.08,0:03:56.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k22}got{\k18}ta {\k18}pro{\k18}mise {\k18}not {\k18}to {\k26}stop {\k26}when {\k37}I {\k75}say{\k37}~ {\k56}when

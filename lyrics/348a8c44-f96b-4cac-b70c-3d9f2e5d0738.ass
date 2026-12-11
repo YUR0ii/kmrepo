@@ -1,0 +1,98 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Smoke On The Water
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:57.62,0:01:01.40,Default,,0,0,0,karaoke,{\k19}We {\k59}all {\k49}came {\k49}out {\k29}to {\k49}Mon{\k109}treux
+Comment: 1,0:01:01.50,0:01:05.44,Default,,0,0,0,karaoke,{\k24}On {\k29}the {\k14}La{\k39}~ke {\k24}Ge{\k74}ne{\k29}va {\k14}sho{\k34}~re{\k94}line
+Comment: 1,0:01:06.54,0:01:10.47,Default,,0,0,0,karaoke,{\k24}To {\k54}make {\k24}re{\k34}cords {\k19}with {\k24}a {\k49}mo{\k149}bile
+Comment: 1,0:01:11.82,0:01:14.36,Default,,0,0,0,karaoke,{\k24}We {\k24}did{\k24}n’t {\k29}have {\k44}much {\k14}ti{\k79}~me
+Comment: 1,0:01:15.01,0:01:18.55,Default,,0,0,0,karaoke,{\k24}Oh {\k49}Frank {\k24}Zap{\k29}pa {\k24}and {\k24}the {\k54}Mo{\k109}thers
+Comment: 1,0:01:18.60,0:01:22.33,Default,,0,0,0,karaoke,{\k29}Were {\k24}at {\k24}the {\k49}best {\k54}place {\k29}a{\k9}rou{\k9}~{\k129}~nd
+Comment: 1,0:01:23.38,0:01:26.62,Default,,0,0,0,karaoke,{\k24}But {\k54}some {\k24}stu{\k24}pid {\k29}with {\k24}a {\k49}flare {\k79}gun
+Comment: 1,0:01:27.37,0:01:28.41,Default,,0,0,0,karaoke,{\k24}Burned {\k24}the {\k9}pla{\k34}~ce
+Comment: 1,0:01:28.41,0:01:30.21,Default,,0,0,0,karaoke,{\k24}To {\k14}the{\k34}~ {\k9}grou{\k84}~nd
+Comment: 1,0:01:31.45,0:01:35.79,Default,,0,0,0,karaoke,{\k174}Smoke {\k24}on {\k24}the {\k89}wa{\k109}ter
+Comment: 1,0:01:36.09,0:01:38.93,Default,,0,0,0,karaoke,{\k29}A {\k24}fi{\k24}re {\k29}in {\k29}the {\k19}sky{\k114}~
+Comment: 1,0:01:40.02,0:01:45.95,Default,,0,0,0,karaoke,{\k159}Smoke {\k29}on {\k24}the {\k104}wa{\k264}ter
+Comment: 1,0:02:01.35,0:02:04.94,Default,,0,0,0,karaoke,{\k29}It {\k49}burned {\k49}down {\k24}the {\k79}gam{\k29}bling {\k29}hou{\k54}~se
+Comment: 1,0:02:05.04,0:02:08.58,Default,,0,0,0,karaoke,{\k24}It {\k49}died {\k24}with {\k29}an {\k29}aw{\k39}ful {\k14}sou{\k129}~nd
+Comment: 1,0:02:09.82,0:02:11.37,Default,,0,0,0,karaoke,{\k24}Ah {\k24}Fun{\k24}ky {\k69}Claude
+Comment: 1,0:02:11.32,0:02:14.26,Default,,0,0,0,karaoke,{\k29}Was {\k24}run{\k29}ning {\k24}in {\k24}and {\k29}ou{\k119}~t
+Comment: 1,0:02:15.36,0:02:17.75,Default,,0,0,0,karaoke,{\k19}Pul{\k24}ling {\k29}kids {\k24}out {\k24}the {\k9}grou{\k94}~nd
+Comment: 1,0:02:18.45,0:02:21.49,Default,,0,0,0,karaoke,{\k24}When {\k29}it {\k49}all {\k24}was {\k74}o{\k14}ve{\k9}~{\k64}~r
+Comment: 1,0:02:21.88,0:02:25.32,Default,,0,0,0,karaoke,{\k24}We {\k29}had {\k19}to {\k24}find {\k29}a{\k24}no{\k24}ther {\k14}pla{\k19}~{\k119}~ce
+Comment: 1,0:02:26.57,0:02:29.81,Default,,0,0,0,karaoke,{\k24}But {\k49}Swiss {\k79}time {\k24}was {\k29}run{\k24}ning {\k79}out
+Comment: 1,0:02:30.21,0:02:33.45,Default,,0,0,0,karaoke,{\k24}It {\k29}seemed {\k24}that {\k24}we {\k29}would {\k54}lose {\k24}the {\k9}ra{\k89}~ce
+Comment: 1,0:02:34.64,0:02:39.03,Default,,0,0,0,karaoke,{\k159}Smoke {\k24}on {\k29}the {\k104}wa{\k109}ter
+Comment: 1,0:02:39.13,0:02:42.07,Default,,0,0,0,karaoke,{\k29}A {\k24}fi{\k24}re {\k29}in {\k29}the {\k19}sky{\k124}~
+Comment: 1,0:02:43.11,0:02:49.09,Default,,0,0,0,karaoke,{\k164}Smoke {\k29}on {\k24}the {\k104}wa{\k264}ter
+Comment: 1,0:04:02.20,0:04:03.79,Default,,0,0,0,karaoke,{\k24}We {\k24}en{\k24}ded {\k29}up {\k24}at {\k19}the
+Comment: 1,0:04:03.79,0:04:06.24,Default,,0,0,0,karaoke,{\k19}Grand {\k24}Ho{\k19}te{\k9}~{\k24}~{\k44}~{\k14}~{\k74}~l
+Comment: 1,0:04:06.59,0:04:08.13,Default,,0,0,0,karaoke,{\k24}It {\k29}was {\k9}e{\k39}~mp{\k39}ty
+Comment: 1,0:04:08.13,0:04:09.43,Default,,0,0,0,karaoke,{\k24}Co{\k29}~ld {\k24}and {\k39}bare
+Comment: 1,0:04:09.43,0:04:12.32,Default,,0,0,0,karaoke,{\k29}But {\k29}with {\k19}the {\k29}rol{\k24}ling {\k49}truck {\k54}stones {\k39}thing
+Comment: 1,0:04:12.32,0:04:14.61,Default,,0,0,0,karaoke,{\k54}Just {\k44}out{\k49}si{\k69}~de
+Comment: 1,0:04:14.96,0:04:17.95,Default,,0,0,0,karaoke,{\k69}Hah, {\k29}ma{\k24}king {\k24}our {\k29}mu{\k39}sic {\k14}the{\k54}~re
+Comment: 1,0:04:17.95,0:04:20.19,Default,,0,0,0,karaoke,{\k24}With {\k24}a {\k29}few {\k49}red {\k84}lights
+Comment: 1,0:04:20.29,0:04:22.23,Default,,0,0,0,karaoke,{\k24}A {\k24}few {\k49}old {\k84}beds
+Comment: 1,0:04:22.93,0:04:25.97,Default,,0,0,0,karaoke,{\k24}We {\k19}made {\k29}a {\k49}place {\k24}to {\k19}swea{\k9}~{\k114}~t
+Comment: 1,0:04:27.02,0:04:28.51,Default,,0,0,0,karaoke,{\k29}No {\k24}mat{\k24}ter {\k59}what
+Comment: 1,0:04:28.61,0:04:30.46,Default,,0,0,0,karaoke,{\k29}We {\k24}get {\k24}out {\k24}of {\k69}this
+Comment: 1,0:04:31.20,0:04:32.25,Default,,0,0,0,karaoke,{\k24}I {\k19}kno{\k49}~w
+Comment: 1,0:04:32.30,0:04:34.69,Default,,0,0,0,karaoke,{\k24}I {\k24}know {\k24}we’ll {\k24}ne{\k24}ver {\k24}for{\k79}get
+Comment: 1,0:04:35.09,0:04:39.48,Default,,0,0,0,karaoke,{\k159}Smoke {\k24}on {\k29}the {\k104}wa{\k109}ter
+Comment: 1,0:04:39.58,0:04:42.47,Default,,0,0,0,karaoke,{\k24}A {\k29}fi{\k24}re {\k24}in {\k24}the {\k24}sky{\k124}~
+Comment: 1,0:04:43.46,0:04:47.35,Default,,0,0,0,karaoke,{\k154}Smoke {\k29}on {\k24}the {\k104}wa{\k64}ter
+Dialogue: 1,0:00:56.72,0:01:01.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}We {\k59}all {\k49}came {\k49}out {\k29}to {\k49}Mon{\k109}treux
+Dialogue: 1,0:01:00.60,0:01:05.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}On {\k29}the {\k14}La{\k39}~ke {\k24}Ge{\k74}ne{\k29}va {\k14}sho{\k34}~re{\k94}line
+Dialogue: 1,0:01:05.64,0:01:10.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k54}make {\k24}re{\k34}cords {\k19}with {\k24}a {\k49}mo{\k149}bile
+Dialogue: 1,0:01:10.92,0:01:14.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k24}did{\k24}n’t {\k29}have {\k44}much {\k14}ti{\k79}~me
+Dialogue: 1,0:01:14.11,0:01:18.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Oh {\k49}Frank {\k24}Zap{\k29}pa {\k24}and {\k24}the {\k54}Mo{\k109}thers
+Dialogue: 1,0:01:17.70,0:01:22.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Were {\k24}at {\k24}the {\k49}best {\k54}place {\k29}a{\k9}rou{\k9}~{\k129}~nd
+Dialogue: 1,0:01:22.48,0:01:26.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k54}some {\k24}stu{\k24}pid {\k29}with {\k24}a {\k49}flare {\k79}gun
+Dialogue: 1,0:01:26.47,0:01:28.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Burned {\k24}the {\k9}pla{\k34}~ce
+Dialogue: 1,0:01:27.51,0:01:30.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}To {\k14}the{\k34}~ {\k9}grou{\k84}~nd
+Dialogue: 1,0:01:30.55,0:01:35.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k174}Smoke {\k24}on {\k24}the {\k89}wa{\k109}ter
+Dialogue: 1,0:01:35.19,0:01:38.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}A {\k24}fi{\k24}re {\k29}in {\k29}the {\k19}sky{\k114}~
+Dialogue: 1,0:01:39.12,0:01:45.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k159}Smoke {\k29}on {\k24}the {\k104}wa{\k264}ter
+Dialogue: 1,0:02:00.45,0:02:04.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}It {\k49}burned {\k49}down {\k24}the {\k79}gam{\k29}bling {\k29}hou{\k54}~se
+Dialogue: 1,0:02:04.14,0:02:08.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}It {\k49}died {\k24}with {\k29}an {\k29}aw{\k39}ful {\k14}sou{\k129}~nd
+Dialogue: 1,0:02:08.92,0:02:11.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Ah {\k24}Fun{\k24}ky {\k69}Claude
+Dialogue: 1,0:02:10.42,0:02:14.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Was {\k24}run{\k29}ning {\k24}in {\k24}and {\k29}ou{\k119}~t
+Dialogue: 1,0:02:14.46,0:02:17.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Pul{\k24}ling {\k29}kids {\k24}out {\k24}the {\k9}grou{\k94}~nd
+Dialogue: 1,0:02:17.55,0:02:21.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}When {\k29}it {\k49}all {\k24}was {\k74}o{\k14}ve{\k9}~{\k64}~r
+Dialogue: 1,0:02:20.98,0:02:25.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k29}had {\k19}to {\k24}find {\k29}a{\k24}no{\k24}ther {\k14}pla{\k19}~{\k119}~ce
+Dialogue: 1,0:02:25.67,0:02:29.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k49}Swiss {\k79}time {\k24}was {\k29}run{\k24}ning {\k79}out
+Dialogue: 1,0:02:29.31,0:02:33.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}It {\k29}seemed {\k24}that {\k24}we {\k29}would {\k54}lose {\k24}the {\k9}ra{\k89}~ce
+Dialogue: 1,0:02:33.74,0:02:39.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k159}Smoke {\k24}on {\k29}the {\k104}wa{\k109}ter
+Dialogue: 1,0:02:38.23,0:02:42.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}A {\k24}fi{\k24}re {\k29}in {\k29}the {\k19}sky{\k124}~
+Dialogue: 1,0:02:42.21,0:02:49.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k164}Smoke {\k29}on {\k24}the {\k104}wa{\k264}ter
+Dialogue: 1,0:04:01.30,0:04:03.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k24}en{\k24}ded {\k29}up {\k24}at {\k19}the
+Dialogue: 1,0:04:02.89,0:04:06.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Grand {\k24}Ho{\k19}te{\k9}~{\k24}~{\k44}~{\k14}~{\k74}~l
+Dialogue: 1,0:04:05.69,0:04:08.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}It {\k29}was {\k9}e{\k39}~mp{\k39}ty
+Dialogue: 1,0:04:07.23,0:04:09.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Co{\k29}~ld {\k24}and {\k39}bare
+Dialogue: 1,0:04:08.53,0:04:12.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}But {\k29}with {\k19}the {\k29}rol{\k24}ling {\k49}truck {\k54}stones {\k39}thing
+Dialogue: 1,0:04:11.42,0:04:14.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Just {\k44}out{\k49}si{\k69}~de
+Dialogue: 1,0:04:14.06,0:04:17.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Hah, {\k29}ma{\k24}king {\k24}our {\k29}mu{\k39}sic {\k14}the{\k54}~re
+Dialogue: 1,0:04:17.05,0:04:20.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}With {\k24}a {\k29}few {\k49}red {\k84}lights
+Dialogue: 1,0:04:19.39,0:04:22.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}A {\k24}few {\k49}old {\k84}beds
+Dialogue: 1,0:04:22.03,0:04:25.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k19}made {\k29}a {\k49}place {\k24}to {\k19}swea{\k9}~{\k114}~t
+Dialogue: 1,0:04:26.12,0:04:28.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}No {\k24}mat{\k24}ter {\k59}what
+Dialogue: 1,0:04:27.71,0:04:30.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}We {\k24}get {\k24}out {\k24}of {\k69}this
+Dialogue: 1,0:04:30.30,0:04:32.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k19}kno{\k49}~w
+Dialogue: 1,0:04:31.40,0:04:34.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}know {\k24}we’ll {\k24}ne{\k24}ver {\k24}for{\k79}get
+Dialogue: 1,0:04:34.19,0:04:39.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k159}Smoke {\k24}on {\k29}the {\k104}wa{\k109}ter
+Dialogue: 1,0:04:38.68,0:04:42.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}A {\k29}fi{\k24}re {\k24}in {\k24}the {\k24}sky{\k124}~
+Dialogue: 1,0:04:42.56,0:04:47.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k154}Smoke {\k29}on {\k24}the {\k104}wa{\k64}ter

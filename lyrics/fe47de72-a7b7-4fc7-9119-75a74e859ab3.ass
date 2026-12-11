@@ -1,0 +1,98 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Are We The Waiting
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:17.38,0:00:19.48,Default,,0,0,0,karaoke,{\k26}Star{\k53}ry {\k26}ni{\k93}~ghts
+Comment: 1,0:00:19.52,0:00:20.89,Default,,0,0,0,karaoke,{\k26}Ci{\k26}ty {\k26}of {\k46}lights,
+Comment: 1,0:00:20.86,0:00:25.11,Default,,0,0,0,karaoke,{\k53}Co{\k26}min’ {\k80}down {\k53}o{\k53}ver {\k147}me
+Comment: 1,0:00:25.94,0:00:29.46,Default,,0,0,0,karaoke,{\k26}Sky{\k53}scra{\k26}pe{\k107}~rs, {\k26}star{\k53}ga{\k46}zers,
+Comment: 1,0:00:29.43,0:00:32.81,Default,,0,0,0,karaoke,{\k53}In {\k26}my {\k247}head
+Comment: 1,0:00:34.78,0:00:36.89,Default,,0,0,0,karaoke,{\k26}Are {\k26}we, {\k26}we {\k26}a{\k93}~re,
+Comment: 1,0:00:36.93,0:00:42.65,Default,,0,0,0,karaoke,{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k53}tin’, {\k53}un{\k53}kno{\k133}~wn,
+Comment: 1,0:00:42.82,0:00:44.93,Default,,0,0,0,karaoke,{\k26}This {\k26}dir{\k53}ty {\k26}to{\k66}~wn
+Comment: 1,0:00:44.96,0:00:48.94,Default,,0,0,0,karaoke,{\k26}Was {\k26}bur{\k53}nin’ {\k53}down {\k53}in {\k26}my {\k147}dreams,
+Comment: 1,0:00:51.65,0:00:53.76,Default,,0,0,0,karaoke,{\k26}Lost {\k53}and {\k26}fou{\k93}~nd
+Comment: 1,0:00:53.80,0:00:57.51,Default,,0,0,0,karaoke,{\k26}Ci{\k40}ty {\k66}bound {\k53}in {\k26}my {\k147}dreams
+Comment: 1,0:00:58.62,0:01:00.26,Default,,0,0,0,karaoke,{\k53}And {\k53}screa{\k46}min’
+Comment: 1,0:01:00.22,0:01:02.60,Default,,0,0,0,karaoke,{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Comment: 1,0:01:02.63,0:01:07.15,Default,,0,0,0,karaoke,{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k174}tin’,
+Comment: 1,0:01:07.19,0:01:08.83,Default,,0,0,0,karaoke,{\k53}And {\k53}screa{\k46}min’
+Comment: 1,0:01:08.79,0:01:11.17,Default,,0,0,0,karaoke,{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Comment: 1,0:01:11.20,0:01:15.99,Default,,0,0,0,karaoke,{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k200}tin’
+Comment: 1,0:01:17.10,0:01:19.47,Default,,0,0,0,karaoke,{\k26}For{\k26}get {\k53}me {\k26}no{\k93}~ts,
+Comment: 1,0:01:19.51,0:01:20.88,Default,,0,0,0,karaoke,{\k26}Se{\k53}cond {\k46}thoughts,
+Comment: 1,0:01:20.85,0:01:25.10,Default,,0,0,0,karaoke,{\k53}Live {\k26}in {\k80}i{\k53}so{\k53}la{\k147}tion,
+Comment: 1,0:01:25.93,0:01:28.04,Default,,0,0,0,karaoke,{\k26}Heads {\k53}or {\k26}tai{\k93}~ls
+Comment: 1,0:01:28.08,0:01:32.80,Default,,0,0,0,karaoke,{\k26}Fai{\k53}ry{\k53}tales {\k53}in {\k26}my {\k247}mind,
+Comment: 1,0:01:34.77,0:01:36.88,Default,,0,0,0,karaoke,{\k26}Are {\k26}we, {\k26}we {\k26}a{\k93}~re,
+Comment: 1,0:01:36.91,0:01:42.64,Default,,0,0,0,karaoke,{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k53}tin’ {\k53}un{\k53}kno{\k133}~wn,
+Comment: 1,0:01:42.81,0:01:44.91,Default,,0,0,0,karaoke,{\k26}The {\k26}rage {\k53}and {\k26}lo{\k66}~ve,
+Comment: 1,0:01:44.95,0:01:48.93,Default,,0,0,0,karaoke,{\k26}The {\k26}sto{\k53}ry {\k53}of {\k53}my {\k26}li{\k147}~fe,
+Comment: 1,0:01:51.38,0:01:53.48,Default,,0,0,0,karaoke,{\k26}The {\k26}Je{\k53}sus {\k26}o{\k66}~f
+Comment: 1,0:01:53.52,0:01:57.50,Default,,0,0,0,karaoke,{\k26}Sub{\k26}ur{\k26}bi{\k26}~{\k53}a {\k53}is {\k26}a {\k147}lie
+Comment: 1,0:01:58.61,0:02:00.25,Default,,0,0,0,karaoke,{\k53}And {\k53}screa{\k46}min’
+Comment: 1,0:02:00.21,0:02:02.59,Default,,0,0,0,karaoke,{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Comment: 1,0:02:02.62,0:02:07.14,Default,,0,0,0,karaoke,{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k174}tin’,
+Comment: 1,0:02:07.18,0:02:08.82,Default,,0,0,0,karaoke,{\k53}And {\k53}screa{\k46}min’
+Comment: 1,0:02:08.78,0:02:11.16,Default,,0,0,0,karaoke,{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Comment: 1,0:02:11.19,0:02:16.78,Default,,0,0,0,karaoke,{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k53}tin’, {\k53}un{\k53}kno{\k120}~wn,
+Comment: 1,0:02:17.35,0:02:19.73,Default,,0,0,0,karaoke,{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Comment: 1,0:02:19.76,0:02:24.28,Default,,0,0,0,karaoke,{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k174}tin’,
+Comment: 1,0:02:24.32,0:02:25.96,Default,,0,0,0,karaoke,{\k53}And {\k53}screa{\k46}min’
+Comment: 1,0:02:25.92,0:02:28.30,Default,,0,0,0,karaoke,{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Comment: 1,0:02:28.33,0:02:33.92,Default,,0,0,0,karaoke,{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k53}tin’, {\k53}un{\k53}kno{\k120}~wn,
+Comment: 1,0:02:34.49,0:02:36.87,Default,,0,0,0,karaoke,{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Comment: 1,0:02:36.90,0:02:41.82,Default,,0,0,0,karaoke,{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k53}tin’, {\k53}un{\k53}kno{\k53}~wn.
+Dialogue: 1,0:00:16.48,0:00:19.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Star{\k53}ry {\k26}ni{\k93}~ghts
+Dialogue: 1,0:00:18.62,0:00:20.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ci{\k26}ty {\k26}of {\k46}lights,
+Dialogue: 1,0:00:19.96,0:00:25.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Co{\k26}min’ {\k80}down {\k53}o{\k53}ver {\k147}me
+Dialogue: 1,0:00:25.04,0:00:29.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Sky{\k53}scra{\k26}pe{\k107}~rs, {\k26}star{\k53}ga{\k46}zers,
+Dialogue: 1,0:00:28.53,0:00:32.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}In {\k26}my {\k247}head
+Dialogue: 1,0:00:33.88,0:00:36.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we, {\k26}we {\k26}a{\k93}~re,
+Dialogue: 1,0:00:36.03,0:00:42.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k53}tin’, {\k53}un{\k53}kno{\k133}~wn,
+Dialogue: 1,0:00:41.92,0:00:44.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}This {\k26}dir{\k53}ty {\k26}to{\k66}~wn
+Dialogue: 1,0:00:44.06,0:00:48.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Was {\k26}bur{\k53}nin’ {\k53}down {\k53}in {\k26}my {\k147}dreams,
+Dialogue: 1,0:00:50.75,0:00:53.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Lost {\k53}and {\k26}fou{\k93}~nd
+Dialogue: 1,0:00:52.90,0:00:57.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ci{\k40}ty {\k66}bound {\k53}in {\k26}my {\k147}dreams
+Dialogue: 1,0:00:57.72,0:01:00.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}And {\k53}screa{\k46}min’
+Dialogue: 1,0:00:59.32,0:01:02.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Dialogue: 1,0:01:01.73,0:01:07.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k174}tin’,
+Dialogue: 1,0:01:06.29,0:01:08.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}And {\k53}screa{\k46}min’
+Dialogue: 1,0:01:07.89,0:01:11.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Dialogue: 1,0:01:10.30,0:01:15.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k200}tin’
+Dialogue: 1,0:01:16.20,0:01:19.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}For{\k26}get {\k53}me {\k26}no{\k93}~ts,
+Dialogue: 1,0:01:18.61,0:01:20.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Se{\k53}cond {\k46}thoughts,
+Dialogue: 1,0:01:19.95,0:01:25.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Live {\k26}in {\k80}i{\k53}so{\k53}la{\k147}tion,
+Dialogue: 1,0:01:25.03,0:01:28.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Heads {\k53}or {\k26}tai{\k93}~ls
+Dialogue: 1,0:01:27.18,0:01:32.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Fai{\k53}ry{\k53}tales {\k53}in {\k26}my {\k247}mind,
+Dialogue: 1,0:01:33.87,0:01:36.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we, {\k26}we {\k26}a{\k93}~re,
+Dialogue: 1,0:01:36.01,0:01:42.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k53}tin’ {\k53}un{\k53}kno{\k133}~wn,
+Dialogue: 1,0:01:41.91,0:01:44.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k26}rage {\k53}and {\k26}lo{\k66}~ve,
+Dialogue: 1,0:01:44.05,0:01:48.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k26}sto{\k53}ry {\k53}of {\k53}my {\k26}li{\k147}~fe,
+Dialogue: 1,0:01:50.48,0:01:53.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}The {\k26}Je{\k53}sus {\k26}o{\k66}~f
+Dialogue: 1,0:01:52.62,0:01:57.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Sub{\k26}ur{\k26}bi{\k26}~{\k53}a {\k53}is {\k26}a {\k147}lie
+Dialogue: 1,0:01:57.71,0:02:00.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}And {\k53}screa{\k46}min’
+Dialogue: 1,0:01:59.31,0:02:02.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Dialogue: 1,0:02:01.72,0:02:07.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k174}tin’,
+Dialogue: 1,0:02:06.28,0:02:08.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}And {\k53}screa{\k46}min’
+Dialogue: 1,0:02:07.88,0:02:11.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Dialogue: 1,0:02:10.29,0:02:16.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k53}tin’, {\k53}un{\k53}kno{\k120}~wn,
+Dialogue: 1,0:02:16.45,0:02:19.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Dialogue: 1,0:02:18.86,0:02:24.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k174}tin’,
+Dialogue: 1,0:02:23.42,0:02:25.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}And {\k53}screa{\k46}min’
+Dialogue: 1,0:02:25.02,0:02:28.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Dialogue: 1,0:02:27.43,0:02:33.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k53}tin’, {\k53}un{\k53}kno{\k120}~wn,
+Dialogue: 1,0:02:33.59,0:02:36.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k53}we, {\k26}we {\k26}a{\k93}~re,
+Dialogue: 1,0:02:36.00,0:02:41.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Are {\k26}we, {\k26}we {\k26}a{\k26}~re {\k53}the {\k80}wai{\k53}tin’, {\k53}un{\k53}kno{\k53}~wn.

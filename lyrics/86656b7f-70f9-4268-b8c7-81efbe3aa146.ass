@@ -1,0 +1,98 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Carry On Wayward Son
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.60,0:00:04.33,Default,,0,0,0,karaoke,{\k26}Car{\k26}ry {\k30}on {\k45}my {\k26}way{\k22}~{\k49}ward {\k49}son{\k11}~{\k11}~{\k61}~
+Comment: 1,0:00:04.66,0:00:08.01,Default,,0,0,0,karaoke,{\k26}There’ll {\k26}be {\k38}peace {\k42}when {\k22}you{\k22}~ {\k49}are {\k26}done{\k68}~
+Comment: 1,0:00:08.83,0:00:12.61,Default,,0,0,0,karaoke,{\k22}Lay {\k30}your {\k30}wea{\k49}ry {\k49}head {\k53}to {\k49}rest{\k7}~{\k15}~{\k57}~
+Comment: 1,0:00:12.97,0:00:17.51,Default,,0,0,0,karaoke,{\k22}Don’t {\k26}you {\k53}cry {\k19}no{\k30}~ {\k291}more
+Comment: 1,0:01:03.97,0:01:07.67,Default,,0,0,0,karaoke,{\k191}Ah{\k168}~
+Comment: 1,0:01:08.68,0:01:12.73,Default,,0,0,0,karaoke,{\k26}Once {\k22}I {\k26}rose {\k22}a{\k26}bove {\k22}the {\k53}noise {\k26}and {\k22}con{\k57}fu{\k15}sion{\k68}~
+Comment: 1,0:01:12.78,0:01:16.67,Default,,0,0,0,karaoke,{\k22}Just {\k22}to {\k26}get {\k22}a {\k30}glimpse {\k19}be{\k49}yond {\k26}this {\k26}il{\k49}lu{\k11}sion{\k68}~
+Comment: 1,0:01:16.73,0:01:20.27,Default,,0,0,0,karaoke,{\k26}I {\k22}was {\k26}soar{\k30}ing {\k22}e{\k26}ver {\k30}high{\k19}~{\k137}er
+Comment: 1,0:01:20.82,0:01:23.76,Default,,0,0,0,karaoke,{\k22}But {\k30}I {\k49}flew {\k19}too{\k30}~ {\k130}high
+Comment: 1,0:01:24.73,0:01:26.21,Default,,0,0,0,karaoke,{\k22}Though {\k26}my {\k26}eyes {\k19}could {\k22}see {\k19}I
+Comment: 1,0:01:26.19,0:01:28.47,Default,,0,0,0,karaoke,{\k45}Still {\k22}was {\k22}a {\k45}blind {\k15}man{\k65}~
+Comment: 1,0:01:28.53,0:01:30.01,Default,,0,0,0,karaoke,{\k22}Though {\k22}my {\k26}mind {\k22}could {\k22}think {\k19}I
+Comment: 1,0:01:29.98,0:01:32.11,Default,,0,0,0,karaoke,{\k42}Still {\k30}was {\k19}a {\k45}mad {\k11}man{\k53}~
+Comment: 1,0:01:32.09,0:01:35.41,Default,,0,0,0,karaoke,{\k22}I {\k22}hear {\k11}the {\k34}voi{\k22}ces {\k22}when {\k26}I’m {\k30}dream{\k22}~{\k103}ing
+Comment: 1,0:01:36.07,0:01:38.93,Default,,0,0,0,karaoke,{\k22}I {\k30}can {\k42}hear {\k11}them{\k38}~ {\k130}say
+Comment: 1,0:01:39.87,0:01:43.34,Default,,0,0,0,karaoke,{\k22}Car{\k22}ry {\k26}on {\k49}my {\k15}way{\k26}~{\k45}ward {\k45}son{\k15}~{\k7}~{\k57}~
+Comment: 1,0:01:43.62,0:01:46.79,Default,,0,0,0,karaoke,{\k26}There’ll {\k22}be {\k34}peace {\k38}when {\k19}you{\k26}~ {\k42}are {\k30}done{\k65}~
+Comment: 1,0:01:47.38,0:01:50.92,Default,,0,0,0,karaoke,{\k22}Lay {\k26}your {\k26}wea{\k45}ry {\k42}head {\k49}to {\k45}rest{\k11}~{\k11}~{\k61}~
+Comment: 1,0:01:51.09,0:01:55.60,Default,,0,0,0,karaoke,{\k26}Don’t {\k22}you {\k49}cry {\k22}no{\k26}~ {\k291}more
+Comment: 1,0:02:04.54,0:02:08.32,Default,,0,0,0,karaoke,{\k26}Mas{\k22}que{\k22}rad{\k22}ing {\k26}as {\k22}a {\k49}man {\k22}with {\k30}a {\k42}rea{\k19}son{\k57}~
+Comment: 1,0:02:08.37,0:02:11.88,Default,,0,0,0,karaoke,{\k22}My {\k22}cha{\k22}rade {\k26}is {\k22}the {\k26}e{\k38}vent {\k30}of {\k19}the {\k49}sea{\k57}son
+Comment: 1,0:02:11.90,0:02:15.68,Default,,0,0,0,karaoke,{\k22}And {\k15}if {\k34}I {\k34}claim {\k15}to {\k22}be {\k22}a {\k49}wise {\k91}man, {\k57}well
+Comment: 1,0:02:15.69,0:02:18.82,Default,,0,0,0,karaoke,{\k26}It {\k19}sure{\k11}ly {\k38}means {\k11}that {\k26}I {\k34}don’t {\k134}know
+Comment: 1,0:02:19.64,0:02:23.38,Default,,0,0,0,karaoke,{\k22}On {\k22}a {\k26}stor{\k22}my {\k22}sea {\k26}of {\k45}mov{\k26}ing {\k19}e{\k49}mo{\k22}tion{\k53}~
+Comment: 1,0:02:23.43,0:02:26.94,Default,,0,0,0,karaoke,{\k22}Tossed {\k22}a{\k26}bout {\k22}I’m {\k22}like {\k26}a {\k42}ship {\k30}on {\k19}the {\k45}o{\k57}cean
+Comment: 1,0:02:26.96,0:02:30.54,Default,,0,0,0,karaoke,{\k26}I {\k15}set {\k19}a {\k34}course {\k22}for {\k22}winds {\k22}of {\k49}for{\k134}tune
+Comment: 1,0:02:30.98,0:02:33.57,Default,,0,0,0,karaoke,{\k22}But {\k26}I {\k19}hear {\k11}the {\k30}voi{\k26}ces {\k111}say
+Comment: 1,0:02:34.69,0:02:38.20,Default,,0,0,0,karaoke,{\k22}Car{\k22}ry {\k30}on {\k45}my {\k22}way{\k22}~{\k42}ward {\k45}son{\k7}~{\k15}~{\k61}~
+Comment: 1,0:02:38.41,0:02:41.54,Default,,0,0,0,karaoke,{\k26}There’ll {\k26}be {\k34}peace {\k34}when {\k19}you{\k22}~ {\k45}are {\k34}done{\k57}~
+Comment: 1,0:02:42.13,0:02:45.60,Default,,0,0,0,karaoke,{\k22}Lay {\k26}your {\k22}wea{\k45}ry {\k45}head {\k45}to {\k49}rest{\k7}~{\k11}~{\k57}~
+Comment: 1,0:02:45.84,0:02:50.08,Default,,0,0,0,karaoke,{\k26}Don’t {\k22}you {\k45}cry {\k22}no{\k26}~ {\k42}more, {\k226}no
+Comment: 1,0:03:45.31,0:03:49.09,Default,,0,0,0,karaoke,{\k26}Car{\k19}ry {\k49}on {\k22}you {\k26}will {\k45}al{\k22}ways {\k22}re{\k45}mem{\k11}ber{\k15}~{\k57}~
+Comment: 1,0:03:49.10,0:03:52.84,Default,,0,0,0,karaoke,{\k26}Car{\k22}ry {\k45}on {\k26}none {\k22}can {\k42}e{\k26}qual {\k22}the {\k42}splen{\k84}dor
+Comment: 1,0:03:52.86,0:03:56.40,Default,,0,0,0,karaoke,{\k19}Now {\k15}your {\k34}life’s {\k19}no {\k26}long{\k22}er {\k42}emp{\k11}~{\k26}~{\k126}ty
+Comment: 1,0:03:56.65,0:04:00.01,Default,,0,0,0,karaoke,{\k22}Sure{\k22}ly {\k15}hea{\k19}ven {\k34}waits {\k34}for{\k30}~ {\k145}you
+Comment: 1,0:04:00.33,0:04:03.91,Default,,0,0,0,karaoke,{\k26}Car{\k22}ry {\k30}on {\k45}my {\k22}way{\k22}~{\k42}ward {\k49}son{\k7}~{\k15}~{\k61}~
+Comment: 1,0:04:04.08,0:04:07.29,Default,,0,0,0,karaoke,{\k26}There’ll {\k22}be {\k30}peace {\k42}when {\k22}you{\k19}~ {\k45}are {\k30}done{\k68}~
+Comment: 1,0:04:07.84,0:04:11.38,Default,,0,0,0,karaoke,{\k22}Lay {\k26}your {\k26}wea{\k49}ry {\k42}head {\k45}to {\k49}rest{\k11}~{\k11}~{\k57}~
+Comment: 1,0:04:11.63,0:04:13.65,Default,,0,0,0,karaoke,{\k26}Don’t {\k22}you {\k53}cry, {\k26}don’t {\k19}you {\k42}cry
+Comment: 1,0:04:13.62,0:04:23.30,Default,,0,0,0,karaoke,{\k49}No {\k38}more{\k7}~{\k360}~{\k7}~{\k22}~{\k7}~{\k7}~{\k15}~{\k19}~{\k15}~{\k22}~{\k7}~{\k375}~
+Comment: 1,0:04:43.01,0:04:47.86,Default,,0,0,0,karaoke,{\k34}No {\k325}more{\k7}~{\k19}~{\k7}~{\k22}~{\k7}~{\k19}~{\k7}~{\k22}~
+Dialogue: 1,0:00:00.00,0:00:04.33,Default,,0,0,0,fx,{\k30\fad(300,200)}{\k26}Car{\k26}ry {\k30}on {\k45}my {\k26}way{\k22}~{\k49}ward {\k49}son{\k11}~{\k11}~{\k61}~
+Dialogue: 1,0:00:03.76,0:00:08.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}There’ll {\k26}be {\k38}peace {\k42}when {\k22}you{\k22}~ {\k49}are {\k26}done{\k68}~
+Dialogue: 1,0:00:07.93,0:00:12.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lay {\k30}your {\k30}wea{\k49}ry {\k49}head {\k53}to {\k49}rest{\k7}~{\k15}~{\k57}~
+Dialogue: 1,0:00:12.07,0:00:17.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Don’t {\k26}you {\k53}cry {\k19}no{\k30}~ {\k291}more
+Dialogue: 1,0:01:03.07,0:01:07.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k191}Ah{\k168}~
+Dialogue: 1,0:01:07.78,0:01:12.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Once {\k22}I {\k26}rose {\k22}a{\k26}bove {\k22}the {\k53}noise {\k26}and {\k22}con{\k57}fu{\k15}sion{\k68}~
+Dialogue: 1,0:01:11.88,0:01:16.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Just {\k22}to {\k26}get {\k22}a {\k30}glimpse {\k19}be{\k49}yond {\k26}this {\k26}il{\k49}lu{\k11}sion{\k68}~
+Dialogue: 1,0:01:15.83,0:01:20.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k22}was {\k26}soar{\k30}ing {\k22}e{\k26}ver {\k30}high{\k19}~{\k137}er
+Dialogue: 1,0:01:19.92,0:01:23.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k30}I {\k49}flew {\k19}too{\k30}~ {\k130}high
+Dialogue: 1,0:01:23.83,0:01:26.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Though {\k26}my {\k26}eyes {\k19}could {\k22}see {\k19}I
+Dialogue: 1,0:01:25.29,0:01:28.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Still {\k22}was {\k22}a {\k45}blind {\k15}man{\k65}~
+Dialogue: 1,0:01:27.63,0:01:30.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Though {\k22}my {\k26}mind {\k22}could {\k22}think {\k19}I
+Dialogue: 1,0:01:29.08,0:01:32.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Still {\k30}was {\k19}a {\k45}mad {\k11}man{\k53}~
+Dialogue: 1,0:01:31.19,0:01:35.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}hear {\k11}the {\k34}voi{\k22}ces {\k22}when {\k26}I’m {\k30}dream{\k22}~{\k103}ing
+Dialogue: 1,0:01:35.17,0:01:38.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k30}can {\k42}hear {\k11}them{\k38}~ {\k130}say
+Dialogue: 1,0:01:38.97,0:01:43.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Car{\k22}ry {\k26}on {\k49}my {\k15}way{\k26}~{\k45}ward {\k45}son{\k15}~{\k7}~{\k57}~
+Dialogue: 1,0:01:42.72,0:01:46.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}There’ll {\k22}be {\k34}peace {\k38}when {\k19}you{\k26}~ {\k42}are {\k30}done{\k65}~
+Dialogue: 1,0:01:46.48,0:01:50.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lay {\k26}your {\k26}wea{\k45}ry {\k42}head {\k49}to {\k45}rest{\k11}~{\k11}~{\k61}~
+Dialogue: 1,0:01:50.19,0:01:55.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Don’t {\k22}you {\k49}cry {\k22}no{\k26}~ {\k291}more
+Dialogue: 1,0:02:03.64,0:02:08.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Mas{\k22}que{\k22}rad{\k22}ing {\k26}as {\k22}a {\k49}man {\k22}with {\k30}a {\k42}rea{\k19}son{\k57}~
+Dialogue: 1,0:02:07.47,0:02:11.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}My {\k22}cha{\k22}rade {\k26}is {\k22}the {\k26}e{\k38}vent {\k30}of {\k19}the {\k49}sea{\k57}son
+Dialogue: 1,0:02:11.00,0:02:15.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k15}if {\k34}I {\k34}claim {\k15}to {\k22}be {\k22}a {\k49}wise {\k91}man, {\k57}well
+Dialogue: 1,0:02:14.79,0:02:18.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It {\k19}sure{\k11}ly {\k38}means {\k11}that {\k26}I {\k34}don’t {\k134}know
+Dialogue: 1,0:02:18.74,0:02:23.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}On {\k22}a {\k26}stor{\k22}my {\k22}sea {\k26}of {\k45}mov{\k26}ing {\k19}e{\k49}mo{\k22}tion{\k53}~
+Dialogue: 1,0:02:22.53,0:02:26.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Tossed {\k22}a{\k26}bout {\k22}I’m {\k22}like {\k26}a {\k42}ship {\k30}on {\k19}the {\k45}o{\k57}cean
+Dialogue: 1,0:02:26.06,0:02:30.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k15}set {\k19}a {\k34}course {\k22}for {\k22}winds {\k22}of {\k49}for{\k134}tune
+Dialogue: 1,0:02:30.08,0:02:33.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k26}I {\k19}hear {\k11}the {\k30}voi{\k26}ces {\k111}say
+Dialogue: 1,0:02:33.79,0:02:38.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Car{\k22}ry {\k30}on {\k45}my {\k22}way{\k22}~{\k42}ward {\k45}son{\k7}~{\k15}~{\k61}~
+Dialogue: 1,0:02:37.51,0:02:41.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}There’ll {\k26}be {\k34}peace {\k34}when {\k19}you{\k22}~ {\k45}are {\k34}done{\k57}~
+Dialogue: 1,0:02:41.23,0:02:45.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lay {\k26}your {\k22}wea{\k45}ry {\k45}head {\k45}to {\k49}rest{\k7}~{\k11}~{\k57}~
+Dialogue: 1,0:02:44.94,0:02:50.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Don’t {\k22}you {\k45}cry {\k22}no{\k26}~ {\k42}more, {\k226}no
+Dialogue: 1,0:03:44.41,0:03:49.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Car{\k19}ry {\k49}on {\k22}you {\k26}will {\k45}al{\k22}ways {\k22}re{\k45}mem{\k11}ber{\k15}~{\k57}~
+Dialogue: 1,0:03:48.20,0:03:52.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Car{\k22}ry {\k45}on {\k26}none {\k22}can {\k42}e{\k26}qual {\k22}the {\k42}splen{\k84}dor
+Dialogue: 1,0:03:51.96,0:03:56.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Now {\k15}your {\k34}life’s {\k19}no {\k26}long{\k22}er {\k42}emp{\k11}~{\k26}~{\k126}ty
+Dialogue: 1,0:03:55.75,0:04:00.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Sure{\k22}ly {\k15}hea{\k19}ven {\k34}waits {\k34}for{\k30}~ {\k145}you
+Dialogue: 1,0:03:59.43,0:04:03.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Car{\k22}ry {\k30}on {\k45}my {\k22}way{\k22}~{\k42}ward {\k49}son{\k7}~{\k15}~{\k61}~
+Dialogue: 1,0:04:03.18,0:04:07.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}There’ll {\k22}be {\k30}peace {\k42}when {\k22}you{\k19}~ {\k45}are {\k30}done{\k68}~
+Dialogue: 1,0:04:06.94,0:04:11.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lay {\k26}your {\k26}wea{\k49}ry {\k42}head {\k45}to {\k49}rest{\k11}~{\k11}~{\k57}~
+Dialogue: 1,0:04:10.73,0:04:13.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Don’t {\k22}you {\k53}cry, {\k26}don’t {\k19}you {\k42}cry
+Dialogue: 1,0:04:12.72,0:04:23.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}No {\k38}more{\k7}~{\k360}~{\k7}~{\k22}~{\k7}~{\k7}~{\k15}~{\k19}~{\k15}~{\k22}~{\k7}~{\k375}~
+Dialogue: 1,0:04:42.11,0:04:47.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No {\k325}more{\k7}~{\k19}~{\k7}~{\k22}~{\k7}~{\k19}~{\k7}~{\k22}~

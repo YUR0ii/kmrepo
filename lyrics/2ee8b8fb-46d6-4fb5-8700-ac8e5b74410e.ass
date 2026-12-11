@@ -1,0 +1,102 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Neon Knights
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.85,0:00:16.20,Default,,0,0,0,karaoke,{\k105}Oh {\k120}no
+Comment: 1,0:00:16.25,0:00:18.61,Default,,0,0,0,karaoke,{\k30}Here {\k30}it {\k30}comes {\k15}a{\k120}gain
+Comment: 1,0:00:18.66,0:00:20.34,Default,,0,0,0,karaoke,{\k30}Can’t {\k15}re{\k30}mem{\k30}ber {\k52}when
+Comment: 1,0:00:20.32,0:00:25.46,Default,,0,0,0,karaoke,{\k15}We {\k30}came {\k30}so {\k60}close {\k60}to {\k105}love {\k30}be{\k173}fore
+Comment: 1,0:00:26.64,0:00:30.80,Default,,0,0,0,karaoke,{\k60}Hold {\k120}on, {\k30}good {\k30}things {\k15}nev{\k30}er {\k120}last
+Comment: 1,0:00:30.85,0:00:32.53,Default,,0,0,0,karaoke,{\k30}Noth{\k45}ing’s {\k15}in {\k30}the {\k37}past
+Comment: 1,0:00:32.50,0:00:37.19,Default,,0,0,0,karaoke,{\k30}It {\k30}al{\k30}ways {\k60}seems {\k45}to {\k75}come {\k60}a{\k127}gain
+Comment: 1,0:00:37.92,0:00:40.39,Default,,0,0,0,karaoke,{\k30}A{\k60}gain {\k30}and {\k30}a{\k86}gain
+Comment: 1,0:00:40.33,0:00:42.95,Default,,0,0,0,karaoke,{\k30}A{\k75}gain {\k30}and {\k30}a{\k86}gain
+Comment: 1,0:00:42.89,0:00:46.98,Default,,0,0,0,karaoke,{\k90}A{\k45}gain{\k45}~{\k60}~ {\k158}oh
+Comment: 1,0:00:48.00,0:00:52.81,Default,,0,0,0,karaoke,{\k120}Cry {\k90}out {\k30}to {\k30}leg{\k45}ions {\k15}of {\k30}the {\k109}brave
+Comment: 1,0:00:52.82,0:00:54.69,Default,,0,0,0,karaoke,{\k45}Time {\k15}a{\k30}gain {\k30}to {\k30}save {\k26}us
+Comment: 1,0:00:54.63,0:00:58.11,Default,,0,0,0,karaoke,{\k45}From {\k30}the {\k30}jack{\k30}als {\k30}of {\k30}the {\k30}stre{\k30}e{\k82}ts
+Comment: 1,0:00:58.39,0:00:59.92,Default,,0,0,0,karaoke,{\k45}Ride {\k97}out
+Comment: 1,0:00:59.89,0:01:02.32,Default,,0,0,0,karaoke,{\k30}Pro{\k30}tec{\k45}tors {\k15}of {\k15}the {\k97}realm
+Comment: 1,0:01:02.60,0:01:04.43,Default,,0,0,0,karaoke,{\k30}Cap{\k45}tain’s {\k15}at {\k15}the {\k67}helm
+Comment: 1,0:01:04.41,0:01:09.40,Default,,0,0,0,karaoke,{\k60}Sail {\k15}a{\k60}cross {\k60}the {\k60}sea {\k60}of {\k60}ligh{\k30}~{\k15}~{\k67}t
+Comment: 1,0:01:09.82,0:01:12.37,Default,,0,0,0,karaoke,{\k60}Cir{\k30}cles {\k30}and {\k124}rings
+Comment: 1,0:01:12.38,0:01:14.66,Default,,0,0,0,karaoke,{\k45}Dra{\k45}gons {\k30}and {\k97}Kings
+Comment: 1,0:01:14.64,0:01:19.03,Default,,0,0,0,karaoke,{\k75}Weav{\k15}ing {\k30}a {\k90}charm {\k15}and {\k30}a {\k173}spell
+Comment: 1,0:01:20.06,0:01:21.81,Default,,0,0,0,karaoke,{\k30}Blessed {\k15}by {\k30}the {\k90}night
+Comment: 1,0:01:21.86,0:01:24.26,Default,,0,0,0,karaoke,{\k45}Ho{\k45}ly {\k30}and {\k109}bright
+Comment: 1,0:01:24.27,0:01:28.51,Default,,0,0,0,karaoke,{\k60}Called {\k45}by {\k30}the {\k45}toll {\k45}of {\k15}the {\k173}bell
+Comment: 1,0:01:29.09,0:01:31.82,Default,,0,0,0,karaoke,{\k30}Blood{\k30}ied {\k30}Ang{\k30}els {\k30}fast {\k15}de{\k30}send{\k67}ing
+Comment: 1,0:01:31.79,0:01:37.24,Default,,0,0,0,karaoke,{\k15}Mov{\k30}ing {\k15}on {\k15}a {\k30}nev{\k30}er {\k45}bend{\k15}ing {\k338}light
+Comment: 1,0:01:38.72,0:01:41.45,Default,,0,0,0,karaoke,{\k30}Phan{\k30}tom {\k30}fig{\k30}ures {\k30}free {\k15}for{\k30}ev{\k67}er
+Comment: 1,0:01:41.43,0:01:46.72,Default,,0,0,0,karaoke,{\k15}Out {\k15}of {\k15}shad{\k45}ows, {\k45}shin{\k15}ing {\k30}ever {\k150}bright{\k188}~
+Comment: 1,0:01:47.75,0:01:52.13,Default,,0,0,0,karaoke,{\k30}Ne{\k30}on {\k368}Knights!
+Comment: 1,0:01:52.56,0:01:57.93,Default,,0,0,0,karaoke,{\k30}Ne{\k30}on {\k45}Knight{\k30}~{\k105}~{\k60}~{\k225}s!
+Comment: 1,0:01:57.98,0:02:01.13,Default,,0,0,0,karaoke,{\k30}All {\k274}right!
+Comment: 1,0:02:41.47,0:02:46.23,Default,,0,0,0,karaoke,{\k120}Cry {\k90}out {\k30}to {\k30}leg{\k30}ions {\k30}of {\k15}the {\k120}brave
+Comment: 1,0:02:46.28,0:02:48.11,Default,,0,0,0,karaoke,{\k30}Time {\k15}a{\k30}gain {\k30}to {\k30}save {\k37}us
+Comment: 1,0:02:48.09,0:02:53.49,Default,,0,0,0,karaoke,{\k30}From {\k30}the {\k75}jack{\k45}als {\k60}of {\k60}the {\k30}stree{\k30}~{\k45}~{\k124}ts
+Comment: 1,0:02:53.51,0:02:58.27,Default,,0,0,0,karaoke,{\k120}Ride {\k90}out {\k30}pro{\k30}tec{\k45}tors {\k15}of {\k15}the {\k120}realm
+Comment: 1,0:02:58.32,0:03:00.15,Default,,0,0,0,karaoke,{\k30}Cap{\k30}tain’s {\k30}at {\k15}the {\k67}helm
+Comment: 1,0:03:00.13,0:03:05.23,Default,,0,0,0,karaoke,{\k30}Sail {\k30}a{\k75}cross {\k45}the {\k75}sea {\k45}of {\k90}ligh{\k15}~{\k30}~{\k63}t
+Comment: 1,0:03:05.24,0:03:07.68,Default,,0,0,0,karaoke,{\k30}A{\k60}gain {\k30}and {\k30}a{\k82}gain
+Comment: 1,0:03:07.65,0:03:09.93,Default,,0,0,0,karaoke,{\k30}A{\k60}gain {\k30}and {\k30}a{\k67}gain
+Comment: 1,0:03:09.91,0:03:14.15,Default,,0,0,0,karaoke,{\k30}And {\k15}a{\k368}gain
+Comment: 1,0:03:14.57,0:03:16.25,Default,,0,0,0,karaoke,{\k30}Ne{\k30}on {\k97}Knights!
+Comment: 1,0:03:16.98,0:03:18.81,Default,,0,0,0,karaoke,{\k30}Ne{\k30}on {\k112}Knights!
+Comment: 1,0:03:19.39,0:03:21.22,Default,,0,0,0,karaoke,{\k30}Ne{\k30}on {\k112}Knights!
+Comment: 1,0:03:21.95,0:03:25.36,Default,,0,0,0,karaoke,{\k60}All {\k270}right!
+Dialogue: 1,0:00:12.95,0:00:16.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k105}Oh {\k120}no
+Dialogue: 1,0:00:15.35,0:00:18.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Here {\k30}it {\k30}comes {\k15}a{\k120}gain
+Dialogue: 1,0:00:17.76,0:00:20.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Can’t {\k15}re{\k30}mem{\k30}ber {\k52}when
+Dialogue: 1,0:00:19.42,0:00:25.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}We {\k30}came {\k30}so {\k60}close {\k60}to {\k105}love {\k30}be{\k173}fore
+Dialogue: 1,0:00:25.74,0:00:30.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Hold {\k120}on, {\k30}good {\k30}things {\k15}nev{\k30}er {\k120}last
+Dialogue: 1,0:00:29.95,0:00:32.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Noth{\k45}ing’s {\k15}in {\k30}the {\k37}past
+Dialogue: 1,0:00:31.60,0:00:37.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It {\k30}al{\k30}ways {\k60}seems {\k45}to {\k75}come {\k60}a{\k127}gain
+Dialogue: 1,0:00:37.02,0:00:40.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A{\k60}gain {\k30}and {\k30}a{\k86}gain
+Dialogue: 1,0:00:39.43,0:00:42.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A{\k75}gain {\k30}and {\k30}a{\k86}gain
+Dialogue: 1,0:00:41.99,0:00:46.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}A{\k45}gain{\k45}~{\k60}~ {\k158}oh
+Dialogue: 1,0:00:47.10,0:00:52.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}Cry {\k90}out {\k30}to {\k30}leg{\k45}ions {\k15}of {\k30}the {\k109}brave
+Dialogue: 1,0:00:51.92,0:00:54.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Time {\k15}a{\k30}gain {\k30}to {\k30}save {\k26}us
+Dialogue: 1,0:00:53.73,0:00:58.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}From {\k30}the {\k30}jack{\k30}als {\k30}of {\k30}the {\k30}stre{\k30}e{\k82}ts
+Dialogue: 1,0:00:57.49,0:00:59.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ride {\k97}out
+Dialogue: 1,0:00:58.99,0:01:02.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Pro{\k30}tec{\k45}tors {\k15}of {\k15}the {\k97}realm
+Dialogue: 1,0:01:01.70,0:01:04.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Cap{\k45}tain’s {\k15}at {\k15}the {\k67}helm
+Dialogue: 1,0:01:03.51,0:01:09.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Sail {\k15}a{\k60}cross {\k60}the {\k60}sea {\k60}of {\k60}ligh{\k30}~{\k15}~{\k67}t
+Dialogue: 1,0:01:08.92,0:01:12.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Cir{\k30}cles {\k30}and {\k124}rings
+Dialogue: 1,0:01:11.48,0:01:14.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Dra{\k45}gons {\k30}and {\k97}Kings
+Dialogue: 1,0:01:13.74,0:01:19.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Weav{\k15}ing {\k30}a {\k90}charm {\k15}and {\k30}a {\k173}spell
+Dialogue: 1,0:01:19.16,0:01:21.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Blessed {\k15}by {\k30}the {\k90}night
+Dialogue: 1,0:01:20.96,0:01:24.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Ho{\k45}ly {\k30}and {\k109}bright
+Dialogue: 1,0:01:23.37,0:01:28.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Called {\k45}by {\k30}the {\k45}toll {\k45}of {\k15}the {\k173}bell
+Dialogue: 1,0:01:28.19,0:01:31.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Blood{\k30}ied {\k30}Ang{\k30}els {\k30}fast {\k15}de{\k30}send{\k67}ing
+Dialogue: 1,0:01:30.89,0:01:37.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Mov{\k30}ing {\k15}on {\k15}a {\k30}nev{\k30}er {\k45}bend{\k15}ing {\k338}light
+Dialogue: 1,0:01:37.82,0:01:41.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Phan{\k30}tom {\k30}fig{\k30}ures {\k30}free {\k15}for{\k30}ev{\k67}er
+Dialogue: 1,0:01:40.53,0:01:46.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Out {\k15}of {\k15}shad{\k45}ows, {\k45}shin{\k15}ing {\k30}ever {\k150}bright{\k188}~
+Dialogue: 1,0:01:46.85,0:01:52.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ne{\k30}on {\k368}Knights!
+Dialogue: 1,0:01:51.66,0:01:57.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ne{\k30}on {\k45}Knight{\k30}~{\k105}~{\k60}~{\k225}s!
+Dialogue: 1,0:01:57.08,0:02:01.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}All {\k274}right!
+Dialogue: 1,0:02:40.57,0:02:46.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}Cry {\k90}out {\k30}to {\k30}leg{\k30}ions {\k30}of {\k15}the {\k120}brave
+Dialogue: 1,0:02:45.38,0:02:48.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Time {\k15}a{\k30}gain {\k30}to {\k30}save {\k37}us
+Dialogue: 1,0:02:47.19,0:02:53.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}From {\k30}the {\k75}jack{\k45}als {\k60}of {\k60}the {\k30}stree{\k30}~{\k45}~{\k124}ts
+Dialogue: 1,0:02:52.61,0:02:58.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k120}Ride {\k90}out {\k30}pro{\k30}tec{\k45}tors {\k15}of {\k15}the {\k120}realm
+Dialogue: 1,0:02:57.42,0:03:00.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Cap{\k30}tain’s {\k30}at {\k15}the {\k67}helm
+Dialogue: 1,0:02:59.23,0:03:05.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Sail {\k30}a{\k75}cross {\k45}the {\k75}sea {\k45}of {\k90}ligh{\k15}~{\k30}~{\k63}t
+Dialogue: 1,0:03:04.34,0:03:07.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A{\k60}gain {\k30}and {\k30}a{\k82}gain
+Dialogue: 1,0:03:06.75,0:03:09.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A{\k60}gain {\k30}and {\k30}a{\k67}gain
+Dialogue: 1,0:03:09.01,0:03:14.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}And {\k15}a{\k368}gain
+Dialogue: 1,0:03:13.67,0:03:16.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ne{\k30}on {\k97}Knights!
+Dialogue: 1,0:03:16.08,0:03:18.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ne{\k30}on {\k112}Knights!
+Dialogue: 1,0:03:18.49,0:03:21.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ne{\k30}on {\k112}Knights!
+Dialogue: 1,0:03:21.05,0:03:25.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}All {\k270}right!

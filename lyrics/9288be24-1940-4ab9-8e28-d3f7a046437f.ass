@@ -1,0 +1,110 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Wild West Hero
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:04.21,0:00:08.16,Default,,0,0,0,karaoke,{\k64}Wish {\k64}I {\k257}was
+Comment: 1,0:00:08.28,0:00:09.98,Default,,0,0,0,karaoke,{\k42}Ye{\k21}~{\k96}ah
+Comment: 1,0:00:10.42,0:00:16.63,Default,,0,0,0,karaoke,{\k42}A {\k85}wild {\k42}west {\k192}he{\k21}~{\k21}~{\k42}~{\k160}ro
+Comment: 1,0:00:19.21,0:00:23.48,Default,,0,0,0,karaoke,{\k85}Some{\k85}times {\k64}I {\k42}look {\k85}up {\k53}high
+Comment: 1,0:00:23.49,0:00:27.13,Default,,0,0,0,karaoke,{\k42}And {\k42}then {\k21}I {\k42}think {\k85}there {\k117}might
+Comment: 1,0:00:27.56,0:00:30.77,Default,,0,0,0,karaoke,{\k21}Just {\k64}be {\k21}a {\k21}bet{\k42}ter {\k42}li{\k96}fe
+Comment: 1,0:00:31.63,0:00:35.91,Default,,0,0,0,karaoke,{\k85}A{\k64}way {\k85}from {\k42}all {\k42}we {\k96}know
+Comment: 1,0:00:35.92,0:00:38.70,Default,,0,0,0,karaoke,{\k42}That’s {\k21}where {\k42}I {\k21}wan{\k42}na {\k96}go
+Comment: 1,0:00:39.56,0:00:42.88,Default,,0,0,0,karaoke,{\k42}Out {\k42}on {\k21}the {\k21}wi{\k64}ld {\k21}si{\k107}de
+Comment: 1,0:00:42.99,0:00:46.20,Default,,0,0,0,karaoke,{\k21}And {\k21}I {\k42}wish {\k85}I {\k139}was
+Comment: 1,0:00:47.28,0:00:59.27,Default,,0,0,0,karaoke,{\k42}O-{\k128}oo-{\k21}o-{\k128}oh {\k21}a {\k107}wi{\k42}ld {\k171}west {\k278}he{\k150}~{\k96}ro
+Comment: 1,0:01:00.35,0:01:03.56,Default,,0,0,0,karaoke,{\k64}Ride {\k21}the {\k21}ra{\k64}nge {\k21}all {\k21}the {\k96}day
+Comment: 1,0:01:03.56,0:01:06.56,Default,,0,0,0,karaoke,{\k42}Till {\k21}the {\k64}first {\k42}fad{\k21}ing {\k21}li{\k75}ght
+Comment: 1,0:01:06.56,0:01:09.56,Default,,0,0,0,karaoke,{\k21}Be {\k42}with {\k42}my{\k42}~ {\k42}west{\k21}ern {\k75}girl
+Comment: 1,0:01:09.56,0:01:12.13,Default,,0,0,0,karaoke,{\k21}Round {\k21}the {\k64}fi{\k42}re {\k21}oh {\k21}so {\k53}bright
+Comment: 1,0:01:12.13,0:01:15.56,Default,,0,0,0,karaoke,{\k42}I’d {\k42}be {\k21}the {\k64}In{\k21}~{\k42}dian’s {\k21}fri{\k75}end
+Comment: 1,0:01:15.56,0:01:18.34,Default,,0,0,0,karaoke,{\k21}Let {\k42}them {\k85}live {\k21}to {\k21}be {\k21}free{\k53}~
+Comment: 1,0:01:18.35,0:01:21.98,Default,,0,0,0,karaoke,{\k42}Ri{\k42}din’ {\k64}in {\k42}to {\k21}the {\k42}sun{\k42}~{\k53}set
+Comment: 1,0:01:21.99,0:01:26.64,Default,,0,0,0,karaoke,{\k42}I {\k64}wish {\k64}I {\k21}could {\k262}be
+Comment: 1,0:01:50.06,0:01:53.91,Default,,0,0,0,karaoke,{\k64}I’d {\k64}ride {\k64}the {\k42}des{\k64}ert {\k75}sands
+Comment: 1,0:01:53.92,0:01:57.56,Default,,0,0,0,karaoke,{\k42}And {\k42}through {\k42}the {\k42}prai{\k64}rie {\k117}lands
+Comment: 1,0:01:58.21,0:02:01.20,Default,,0,0,0,karaoke,{\k21}Try{\k21}’n {\k21}to {\k21}do {\k42}what’s {\k21}ri{\k139}ght
+Comment: 1,0:02:02.28,0:02:06.13,Default,,0,0,0,karaoke,{\k64}The {\k64}folks {\k85}would {\k42}come {\k64}to {\k53}me
+Comment: 1,0:02:06.13,0:02:09.88,Default,,0,0,0,karaoke,{\k42}They’d {\k42}say {\k42}we {\k42}need {\k64}you {\k128}here
+Comment: 1,0:02:09.99,0:02:13.41,Default,,0,0,0,karaoke,{\k42}I’d {\k42}stay {\k42}there {\k42}for {\k21}the {\k139}night
+Comment: 1,0:02:15.35,0:02:17.70,Default,,0,0,0,karaoke,{\k21}Oh {\k21}I {\k21}wish {\k42}I {\k21}was{\k21}~{\k75}~
+Comment: 1,0:02:17.71,0:02:24.23,Default,,0,0,0,karaoke,{\k42}O-{\k107}oo-{\k21}o-{\k150}oh {\k21}a {\k107}wi{\k42}ld {\k150}west
+Comment: 1,0:02:24.35,0:02:29.91,Default,,0,0,0,karaoke,{\k278}He{\k150}~{\k117}ro
+Comment: 1,0:02:30.99,0:02:33.77,Default,,0,0,0,karaoke,{\k42}Ride {\k21}the {\k21}ra{\k42}nge {\k42}all {\k21}the {\k75}day
+Comment: 1,0:02:33.78,0:02:36.98,Default,,0,0,0,karaoke,{\k42}Till {\k21}the {\k85}first {\k42}fad{\k42}ing {\k75}light
+Comment: 1,0:02:36.99,0:02:39.98,Default,,0,0,0,karaoke,{\k21}Be {\k42}with {\k42}my{\k42}~ {\k21}west{\k42}ern {\k75}girl
+Comment: 1,0:02:39.99,0:02:42.56,Default,,0,0,0,karaoke,{\k21}Round {\k21}the {\k21}fi{\k42}~{\k21}re {\k42}oh {\k21}so {\k53}bright
+Comment: 1,0:02:42.56,0:02:45.93,Default,,0,0,0,karaoke,{\k21}I’d {\k42}be {\k21}the {\k85}In{\k42}dian’s{\k21}~ {\k91}friend
+Comment: 1,0:02:45.99,0:02:48.98,Default,,0,0,0,karaoke,{\k21}Let {\k42}them {\k64}live {\k42}to {\k21}be {\k96}free
+Comment: 1,0:02:48.99,0:02:52.41,Default,,0,0,0,karaoke,{\k21}Rid{\k42}in’ {\k64}in {\k21}to{\k21}~ {\k21}the {\k85}sun{\k53}set
+Comment: 1,0:02:52.42,0:02:56.86,Default,,0,0,0,karaoke,{\k21}I {\k21}wi{\k64}sh {\k42}I {\k42}could {\k241}be
+Comment: 1,0:03:18.78,0:03:21.93,Default,,0,0,0,karaoke,{\k21}Oh {\k21}I {\k42}wish {\k64}I {\k42}was{\k112}~
+Comment: 1,0:03:21.99,0:03:30.61,Default,,0,0,0,karaoke,{\k21}O-{\k128}oo-{\k21}o-{\k128}oh {\k21}a {\k107}wi{\k42}ld {\k150}west {\k128}he{\k101}ro
+Comment: 1,0:03:30.56,0:03:33.50,Default,,0,0,0,karaoke,{\k21}Oh {\k21}I {\k42}wish {\k85}I {\k112}was
+Comment: 1,0:03:33.56,0:03:42.34,Default,,0,0,0,karaoke,{\k42}O-{\k107}oo-{\k21}o-{\k128}oh {\k42}a {\k107}wi{\k42}ld {\k150}west {\k128}he{\k96}ro
+Comment: 1,0:03:42.35,0:03:45.13,Default,,0,0,0,karaoke,{\k21}Oh {\k21}I {\k42}wish {\k64}I {\k117}was
+Comment: 1,0:03:45.13,0:03:54.07,Default,,0,0,0,karaoke,{\k42}O-{\k107}oo-{\k42}o-{\k128}oh {\k21}a {\k107}wi{\k42}ld {\k128}west {\k150}he{\k112}ro
+Comment: 1,0:03:54.13,0:03:56.86,Default,,0,0,0,karaoke,{\k21}Wi{\k21}sh {\k42}I{\k21}~ {\k21}was{\k21}~{\k112}~
+Comment: 1,0:03:56.92,0:04:03.02,Default,,0,0,0,karaoke,{\k21}O-{\k107}oo-{\k21}o-{\k128}oh {\k21}a {\k107}wi{\k42}ld {\k150}west
+Comment: 1,0:04:03.13,0:04:10.41,Default,,0,0,0,karaoke,{\k257}He{\k171}ro {\k64}wish {\k64}I {\k160}was
+Comment: 1,0:04:11.28,0:04:13.41,Default,,0,0,0,karaoke,{\k42}Ye{\k21}~{\k42}~{\k21}~{\k21}~{\k53}ah
+Comment: 1,0:04:13.42,0:04:19.52,Default,,0,0,0,karaoke,{\k64}A {\k42}wild {\k64}west {\k85}he{\k42}~{\k21}~{\k21}~{\k42}~{\k107}~{\k21}ro{\k21}~{\k64}~
+Dialogue: 1,0:00:03.31,0:00:08.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Wish {\k64}I {\k257}was
+Dialogue: 1,0:00:07.38,0:00:09.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Ye{\k21}~{\k96}ah
+Dialogue: 1,0:00:09.52,0:00:16.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}A {\k85}wild {\k42}west {\k192}he{\k21}~{\k21}~{\k42}~{\k160}ro
+Dialogue: 1,0:00:18.31,0:00:23.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Some{\k85}times {\k64}I {\k42}look {\k85}up {\k53}high
+Dialogue: 1,0:00:22.59,0:00:27.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}And {\k42}then {\k21}I {\k42}think {\k85}there {\k117}might
+Dialogue: 1,0:00:26.66,0:00:30.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Just {\k64}be {\k21}a {\k21}bet{\k42}ter {\k42}li{\k96}fe
+Dialogue: 1,0:00:30.73,0:00:35.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}A{\k64}way {\k85}from {\k42}all {\k42}we {\k96}know
+Dialogue: 1,0:00:35.02,0:00:38.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}That’s {\k21}where {\k42}I {\k21}wan{\k42}na {\k96}go
+Dialogue: 1,0:00:38.66,0:00:42.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Out {\k42}on {\k21}the {\k21}wi{\k64}ld {\k21}si{\k107}de
+Dialogue: 1,0:00:42.09,0:00:46.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k21}I {\k42}wish {\k85}I {\k139}was
+Dialogue: 1,0:00:46.38,0:00:59.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}O-{\k128}oo-{\k21}o-{\k128}oh {\k21}a {\k107}wi{\k42}ld {\k171}west {\k278}he{\k150}~{\k96}ro
+Dialogue: 1,0:00:59.45,0:01:03.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Ride {\k21}the {\k21}ra{\k64}nge {\k21}all {\k21}the {\k96}day
+Dialogue: 1,0:01:02.66,0:01:06.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Till {\k21}the {\k64}first {\k42}fad{\k21}ing {\k21}li{\k75}ght
+Dialogue: 1,0:01:05.66,0:01:09.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Be {\k42}with {\k42}my{\k42}~ {\k42}west{\k21}ern {\k75}girl
+Dialogue: 1,0:01:08.66,0:01:12.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Round {\k21}the {\k64}fi{\k42}re {\k21}oh {\k21}so {\k53}bright
+Dialogue: 1,0:01:11.23,0:01:15.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I’d {\k42}be {\k21}the {\k64}In{\k21}~{\k42}dian’s {\k21}fri{\k75}end
+Dialogue: 1,0:01:14.66,0:01:18.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Let {\k42}them {\k85}live {\k21}to {\k21}be {\k21}free{\k53}~
+Dialogue: 1,0:01:17.45,0:01:21.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Ri{\k42}din’ {\k64}in {\k42}to {\k21}the {\k42}sun{\k42}~{\k53}set
+Dialogue: 1,0:01:21.09,0:01:26.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I {\k64}wish {\k64}I {\k21}could {\k262}be
+Dialogue: 1,0:01:49.16,0:01:53.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}I’d {\k64}ride {\k64}the {\k42}des{\k64}ert {\k75}sands
+Dialogue: 1,0:01:53.02,0:01:57.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}And {\k42}through {\k42}the {\k42}prai{\k64}rie {\k117}lands
+Dialogue: 1,0:01:57.31,0:02:01.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Try{\k21}’n {\k21}to {\k21}do {\k42}what’s {\k21}ri{\k139}ght
+Dialogue: 1,0:02:01.38,0:02:06.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}The {\k64}folks {\k85}would {\k42}come {\k64}to {\k53}me
+Dialogue: 1,0:02:05.23,0:02:09.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}They’d {\k42}say {\k42}we {\k42}need {\k64}you {\k128}here
+Dialogue: 1,0:02:09.09,0:02:13.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}I’d {\k42}stay {\k42}there {\k42}for {\k21}the {\k139}night
+Dialogue: 1,0:02:14.45,0:02:17.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k21}I {\k21}wish {\k42}I {\k21}was{\k21}~{\k75}~
+Dialogue: 1,0:02:16.81,0:02:24.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}O-{\k107}oo-{\k21}o-{\k150}oh {\k21}a {\k107}wi{\k42}ld {\k150}west
+Dialogue: 1,0:02:23.45,0:02:29.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k278}He{\k150}~{\k117}ro
+Dialogue: 1,0:02:30.09,0:02:33.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Ride {\k21}the {\k21}ra{\k42}nge {\k42}all {\k21}the {\k75}day
+Dialogue: 1,0:02:32.88,0:02:36.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Till {\k21}the {\k85}first {\k42}fad{\k42}ing {\k75}light
+Dialogue: 1,0:02:36.09,0:02:39.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Be {\k42}with {\k42}my{\k42}~ {\k21}west{\k42}ern {\k75}girl
+Dialogue: 1,0:02:39.09,0:02:42.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Round {\k21}the {\k21}fi{\k42}~{\k21}re {\k42}oh {\k21}so {\k53}bright
+Dialogue: 1,0:02:41.66,0:02:45.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I’d {\k42}be {\k21}the {\k85}In{\k42}dian’s{\k21}~ {\k91}friend
+Dialogue: 1,0:02:45.09,0:02:48.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Let {\k42}them {\k64}live {\k42}to {\k21}be {\k96}free
+Dialogue: 1,0:02:48.09,0:02:52.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Rid{\k42}in’ {\k64}in {\k21}to{\k21}~ {\k21}the {\k85}sun{\k53}set
+Dialogue: 1,0:02:51.52,0:02:56.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}I {\k21}wi{\k64}sh {\k42}I {\k42}could {\k241}be
+Dialogue: 1,0:03:17.88,0:03:21.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k21}I {\k42}wish {\k64}I {\k42}was{\k112}~
+Dialogue: 1,0:03:21.09,0:03:30.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}O-{\k128}oo-{\k21}o-{\k128}oh {\k21}a {\k107}wi{\k42}ld {\k150}west {\k128}he{\k101}ro
+Dialogue: 1,0:03:29.66,0:03:33.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k21}I {\k42}wish {\k85}I {\k112}was
+Dialogue: 1,0:03:32.66,0:03:42.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}O-{\k107}oo-{\k21}o-{\k128}oh {\k42}a {\k107}wi{\k42}ld {\k150}west {\k128}he{\k96}ro
+Dialogue: 1,0:03:41.45,0:03:45.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Oh {\k21}I {\k42}wish {\k64}I {\k117}was
+Dialogue: 1,0:03:44.23,0:03:54.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}O-{\k107}oo-{\k42}o-{\k128}oh {\k21}a {\k107}wi{\k42}ld {\k128}west {\k150}he{\k112}ro
+Dialogue: 1,0:03:53.23,0:03:56.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Wi{\k21}sh {\k42}I{\k21}~ {\k21}was{\k21}~{\k112}~
+Dialogue: 1,0:03:56.02,0:04:03.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}O-{\k107}oo-{\k21}o-{\k128}oh {\k21}a {\k107}wi{\k42}ld {\k150}west
+Dialogue: 1,0:04:02.23,0:04:10.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k257}He{\k171}ro {\k64}wish {\k64}I {\k160}was
+Dialogue: 1,0:04:10.38,0:04:13.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Ye{\k21}~{\k42}~{\k21}~{\k21}~{\k53}ah
+Dialogue: 1,0:04:12.52,0:04:19.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}A {\k42}wild {\k64}west {\k85}he{\k42}~{\k21}~{\k21}~{\k42}~{\k107}~{\k21}ro{\k21}~{\k64}~

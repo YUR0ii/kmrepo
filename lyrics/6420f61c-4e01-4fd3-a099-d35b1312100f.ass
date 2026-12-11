@@ -1,0 +1,227 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: American Boy [DUET]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.71,0:00:10.47,Default,,0,0,0,karaoke,{\k12}Just {\k12}a{\k12}no{\k19}ther {\k19}one {\k25}cham{\k12}pi{\k19}on {\k32}sound
+Comment: 1,0:00:10.50,0:00:12.78,Default,,0,0,0,karaoke,{\k25}Yeah {\k19}Es{\k19}telle {\k25}we {\k19}’bout {\k19}to {\k25}get {\k64}down
+Comment: 1,0:00:12.81,0:00:14.51,Default,,0,0,0,karaoke,{\k12}Who {\k12}the {\k12}hot{\k12}test {\k12}in {\k12}the {\k25}world {\k32}right {\k25}now
+Comment: 1,0:00:14.54,0:00:17.07,Default,,0,0,0,karaoke,{\k25}Just {\k25}touched {\k32}down {\k19}in {\k19}Lon{\k38}don {\k83}town
+Comment: 1,0:00:17.17,0:00:18.61,Default,,0,0,0,karaoke,{\k32}Bet {\k12}they {\k19}give {\k12}me {\k12}a {\k44}pound
+Comment: 1,0:00:18.64,0:00:20.60,Default,,0,0,0,karaoke,{\k12}Tell {\k12}them {\k12}put {\k12}the {\k12}mo{\k12}ney {\k12}in {\k12}my {\k25}hand {\k25}right {\k32}now
+Comment: 1,0:00:20.63,0:00:22.59,Default,,0,0,0,karaoke,{\k12}Tell {\k12}the {\k12}pro{\k19}mo{\k19}ter {\k12}we {\k19}need {\k44}more {\k32}seats,
+Comment: 1,0:00:22.62,0:00:26.69,Default,,0,0,0,karaoke,{\k12}We {\k19}just {\k25}sold {\k19}out {\k25}all {\k19}the {\k38}floor {\k237}seats
+Comment: 1,0:00:24.79,0:00:25.86,Default2,,0,0,0,karaoke,{\k25}Take {\k19}me {\k25}on {\k12}a {\k12}trip,
+Comment: 1,0:00:25.88,0:00:28.74,Default2,,0,0,0,karaoke,{\k32}I’d {\k25}like {\k25}to {\k38}go {\k38}some {\k115}day
+Comment: 1,0:00:28.77,0:00:29.89,Default2,,0,0,0,karaoke,{\k25}Take {\k25}me {\k25}to {\k12}New {\k12}York,
+Comment: 1,0:00:29.92,0:00:32.27,Default2,,0,0,0,karaoke,{\k32}I’d {\k25}love {\k19}to {\k12}see{\k32}~ {\k38}L{\k64}A
+Comment: 1,0:00:32.29,0:00:36.82,Default2,,0,0,0,karaoke,{\k57}I {\k25}real{\k25}ly {\k25}want {\k102}to {\k25}come {\k25}kick {\k19}it {\k25}with {\k108}you
+Comment: 1,0:00:36.85,0:00:40.15,Default2,,0,0,0,karaoke,{\k25}You’ll {\k25}be {\k25}my {\k25}A{\k25}me{\k19}ri{\k32}can {\k141}Boy
+Comment: 1,0:00:41.21,0:00:43.74,Default2,,0,0,0,karaoke,{\k25}He {\k96}said, {\k44}Hey {\k25}Sis{\k51}ter
+Comment: 1,0:00:43.77,0:00:45.86,Default2,,0,0,0,karaoke,{\k25}It’s {\k12}real{\k12}ly {\k12}real{\k12}ly {\k19}nice {\k12}to {\k25}meet {\k64}ya
+Comment: 1,0:00:45.88,0:00:47.46,Default2,,0,0,0,karaoke,{\k25}I {\k32}just {\k25}met {\k19}this {\k25}five {\k19}foot
+Comment: 1,0:00:47.49,0:00:50.09,Default2,,0,0,0,karaoke,{\k19}Se{\k32}ven {\k25}guy {\k25}who’s {\k25}just {\k25}my {\k96}type
+Comment: 1,0:00:50.12,0:00:52.01,Default2,,0,0,0,karaoke,{\k25}Like {\k19}the {\k19}way {\k19}he’s {\k25}spea{\k70}king,
+Comment: 1,0:00:52.04,0:00:53.93,Default2,,0,0,0,karaoke,{\k19}His {\k19}con{\k12}fi{\k32}dence {\k19}is {\k19}peak{\k57}ing
+Comment: 1,0:00:53.96,0:00:55.41,Default2,,0,0,0,karaoke,{\k12}Don’t {\k25}like {\k19}his {\k32}bag{\k25}gy {\k19}jeans
+Comment: 1,0:00:55.37,0:00:58.04,Default2,,0,0,0,karaoke,{\k19}But {\k25}I’m-{\k25}a {\k25}like {\k32}what’s {\k25}un{\k25}der{\k32}neath {\k44}them
+Comment: 1,0:00:58.06,0:01:01.18,Default2,,0,0,0,karaoke,{\k19}And {\k57}no {\k32}I {\k19}ain’t {\k19}been {\k12}to {\k25}M{\k25}I{\k89}A
+Comment: 1,0:01:01.21,0:01:03.04,Default2,,0,0,0,karaoke,{\k12}I {\k25}heard {\k12}that {\k25}Ca{\k25}li {\k19}ne{\k32}ver {\k19}rains
+Comment: 1,0:01:03.06,0:01:05.34,Default2,,0,0,0,karaoke,{\k19}And {\k19}New {\k32}York’s {\k25}wide {\k25}a{\k96}wake
+Comment: 1,0:01:05.37,0:01:07.20,Default2,,0,0,0,karaoke,{\k25}First {\k25}let’s {\k25}see {\k12}the {\k32}west {\k51}end
+Comment: 1,0:01:07.23,0:01:09.25,Default2,,0,0,0,karaoke,{\k12}I’ll {\k32}show {\k19}you {\k25}to {\k19}my {\k25}bre{\k57}drin
+Comment: 1,0:01:09.28,0:01:12.07,Default2,,0,0,0,karaoke,{\k12}I’m {\k32}lik{\k25}in’ {\k25}this {\k19}A{\k25}me{\k12}ri{\k38}can {\k76}Boy
+Comment: 1,0:01:12.10,0:01:13.55,Default2,,0,0,0,karaoke,{\k32}A{\k25}me{\k25}ri{\k25}can {\k25}Boy
+Comment: 1,0:01:13.51,0:01:14.70,Default2,,0,0,0,karaoke,{\k32}Take {\k19}me {\k25}on {\k12}a {\k19}trip,
+Comment: 1,0:01:14.73,0:01:17.52,Default2,,0,0,0,karaoke,{\k25}I’d {\k25}like {\k25}to {\k38}go {\k38}some {\k115}day
+Comment: 1,0:01:17.55,0:01:18.81,Default2,,0,0,0,karaoke,{\k25}Take {\k25}me {\k25}to {\k12}New {\k25}York,
+Comment: 1,0:01:18.83,0:01:21.05,Default2,,0,0,0,karaoke,{\k19}I’d {\k25}love {\k19}to {\k12}see{\k32}~ {\k38}L{\k64}A
+Comment: 1,0:01:21.08,0:01:25.66,Default2,,0,0,0,karaoke,{\k57}I {\k25}real{\k25}ly {\k25}want {\k102}to {\k25}come {\k25}kick {\k19}it {\k25}with {\k115}you
+Comment: 1,0:01:25.69,0:01:29.32,Default2,,0,0,0,karaoke,{\k25}You’ll {\k32}be {\k25}my {\k19}A{\k25}me{\k12}ri{\k38}can {\k173}Boy
+Comment: 1,0:01:30.82,0:01:32.72,Default2,,0,0,0,karaoke,{\k12}Can {\k12}we {\k12}get {\k12}a{\k19}way {\k19}this {\k19}week{\k70}end
+Comment: 1,0:01:32.74,0:01:34.70,Default2,,0,0,0,karaoke,{\k19}Take {\k25}me {\k12}to {\k25}Broad{\k102}way
+Comment: 1,0:01:34.73,0:01:38.87,Default2,,0,0,0,karaoke,{\k25}Let’s {\k19}go {\k25}shop{\k32}ping {\k25}ba{\k25}by {\k25}then {\k19}we’ll {\k32}go {\k25}to {\k19}a {\k32}Ca{\k96}fé
+Comment: 1,0:01:38.90,0:01:40.86,Default2,,0,0,0,karaoke,{\k32}Let’s {\k25}go {\k19}on {\k12}the {\k25}sub{\k70}way
+Comment: 1,0:01:40.88,0:01:42.84,Default2,,0,0,0,karaoke,{\k19}Take {\k25}me {\k12}to {\k25}your {\k102}hood
+Comment: 1,0:01:42.87,0:01:44.45,Default2,,0,0,0,karaoke,{\k12}I {\k19}ne{\k19}va {\k19}been {\k25}to {\k25}Brook{\k25}lyn
+Comment: 1,0:01:44.41,0:01:47.01,Default2,,0,0,0,karaoke,{\k19}And {\k25}I’d {\k25}like {\k19}to {\k25}see {\k32}what’s {\k102}good
+Comment: 1,0:01:47.04,0:01:50.09,Default2,,0,0,0,karaoke,{\k57}Dress {\k44}in {\k25}all {\k19}your {\k19}fan{\k32}cy {\k96}clothes
+Comment: 1,0:01:50.12,0:01:51.82,Default2,,0,0,0,karaoke,{\k19}Snea{\k25}ker’s {\k19}loo{\k19}king {\k32}Fresh {\k19}to {\k25}Def
+Comment: 1,0:01:51.78,0:01:54.19,Default2,,0,0,0,karaoke,{\k19}I’m {\k25}lo{\k25}vin {\k32}those {\k32}Shell {\k96}Toes
+Comment: 1,0:01:54.22,0:01:56.11,Default2,,0,0,0,karaoke,{\k38}Wal{\k38}kin {\k38}that {\k64}walk
+Comment: 1,0:01:56.14,0:01:58.04,Default2,,0,0,0,karaoke,{\k38}Talk {\k32}that {\k38}slick {\k70}talk
+Comment: 1,0:01:58.06,0:02:00.98,Default2,,0,0,0,karaoke,{\k12}I’m {\k32}li{\k25}kin’ {\k25}this {\k19}A{\k25}me{\k12}ri{\k38}can {\k89}Boy
+Comment: 1,0:02:01.01,0:02:02.39,Default2,,0,0,0,karaoke,{\k25}A{\k32}me{\k19}ri{\k32}can {\k19}Boy
+Comment: 1,0:02:02.36,0:02:03.55,Default2,,0,0,0,karaoke,{\k25}Take {\k25}me {\k19}on {\k19}a {\k19}trip,
+Comment: 1,0:02:03.51,0:02:06.37,Default2,,0,0,0,karaoke,{\k32}I’d {\k25}like {\k25}to {\k38}go {\k38}some {\k115}day
+Comment: 1,0:02:06.40,0:02:07.59,Default2,,0,0,0,karaoke,{\k25}Take {\k25}me {\k25}to {\k12}New {\k19}York,
+Comment: 1,0:02:07.55,0:02:10.15,Default2,,0,0,0,karaoke,{\k32}I’d {\k25}love {\k12}to {\k19}see{\k38}~ {\k32}L{\k89}A
+Comment: 1,0:02:10.18,0:02:14.51,Default2,,0,0,0,karaoke,{\k32}I {\k19}real{\k25}ly {\k32}want {\k96}to {\k25}come {\k25}kick {\k25}it {\k25}with {\k115}you
+Comment: 1,0:02:14.54,0:02:17.46,Default2,,0,0,0,karaoke,{\k25}You’ll {\k25}be {\k25}my {\k19}A{\k25}me{\k12}ri{\k38}can {\k108}Boy
+Comment: 1,0:02:17.49,0:02:20.54,Default2,,0,0,0,karaoke,{\k19}Tell {\k19}em {\k19}wah{\k19}gwan {\k217}blud
+Comment: 1,0:02:18.58,0:02:20.60,Default,,0,0,0,karaoke,{\k19}Who {\k12}kil{\k19}lin’ {\k25}em {\k12}in {\k12}the {\k44}U {\k44}K
+Comment: 1,0:02:20.63,0:02:23.04,Default,,0,0,0,karaoke,{\k12}E{\k12}very{\k12}bo{\k12}dy {\k12}gon{\k12}na {\k25}say {\k51}YOU {\k76}K,
+Comment: 1,0:02:23.06,0:02:24.00,Default,,0,0,0,karaoke,{\k12}Re{\k25}luc{\k19}tan{\k25}tly,
+Comment: 1,0:02:23.96,0:02:25.98,Default,,0,0,0,karaoke,{\k19}Cuz {\k19}most {\k19}of {\k12}this {\k19}press {\k32}don’t {\k19}fuck {\k19}wit {\k32}me
+Comment: 1,0:02:25.95,0:02:28.81,Default,,0,0,0,karaoke,{\k19}Es{\k25}telle {\k25}once {\k25}said {\k12}to {\k12}me {\k57}’cool {\k44}down, {\k51}down,
+Comment: 1,0:02:27.17,0:02:28.81,Default2,,0,0,0,karaoke,{\k57}’Cool {\k44}down, {\k51}down,
+Comment: 1,0:02:28.83,0:02:30.66,Default,,0,0,0,karaoke,{\k19}Don’t {\k12}act {\k12}a {\k51}fool {\k44}now, {\k32}now’
+Comment: 1,0:02:28.83,0:02:32.52,Default2,,0,0,0,karaoke,{\k19}Don’t {\k12}act {\k12}a {\k51}fool {\k44}now, {\k217}now’
+Comment: 1,0:02:30.69,0:02:32.84,Default,,0,0,0,karaoke,{\k12}I {\k12}a{\k12}lways {\k12}act {\k12}a {\k44}fool {\k51}oww, {\k44}oww
+Comment: 1,0:02:32.81,0:02:35.09,Default,,0,0,0,karaoke,{\k25}Aint {\k12}no{\k12}thing {\k51}new, {\k44}now {\k70}now
+Comment: 1,0:02:35.12,0:02:37.07,Default,,0,0,0,karaoke,{\k19}He {\k25}cra{\k19}zy, {\k12}I {\k19}know {\k12}what {\k19}ya {\k25}thin{\k32}kin’
+Comment: 1,0:02:37.10,0:02:39.13,Default,,0,0,0,karaoke,{\k25}Ri{\k25}be{\k12}na {\k19}I {\k19}know {\k12}what {\k12}you’re {\k25}drin{\k38}kin’
+Comment: 1,0:02:39.15,0:02:41.05,Default,,0,0,0,karaoke,{\k19}Rap {\k38}sin{\k44}ger, {\k25}Chain {\k25}Blin{\k25}ger
+Comment: 1,0:02:41.01,0:02:43.23,Default,,0,0,0,karaoke,{\k12}Hol{\k12}la {\k12}at {\k12}the {\k19}next {\k25}chick {\k25}soon {\k12}as {\k19}you’re {\k19}blin{\k38}kin’
+Comment: 1,0:02:43.26,0:02:44.89,Default,,0,0,0,karaoke,{\k19}What’s {\k25}your {\k25}per{\k57}so~{\k25}na
+Comment: 1,0:02:43.71,0:02:45.28,Default2,,0,0,0,karaoke,{\k25}Per{\k57}so~{\k64}na
+Comment: 1,0:02:44.92,0:02:47.59,Default,,0,0,0,karaoke,{\k12}A{\k19}bout {\k12}this {\k12}A{\k25}me{\k19}ri{\k57}ca~{\k32}na {\k38}rhy{\k25}mer
+Comment: 1,0:02:45.37,0:02:48.87,Default2,,0,0,0,karaoke,{\k12}A{\k25}me{\k19}ri{\k57}ca~{\k224}na
+Comment: 1,0:02:47.62,0:02:49.00,Default,,0,0,0,karaoke,{\k19}Am {\k19}I {\k57}shal~{\k32}low
+Comment: 1,0:02:49.03,0:02:51.37,Default,,0,0,0,karaoke,{\k12}Cuz {\k19}all {\k19}my {\k32}clothes {\k19}de{\k57}si~{\k64}gner
+Comment: 1,0:02:51.40,0:02:53.04,Default,,0,0,0,karaoke,{\k19}Dressed {\k32}smart {\k12}like {\k12}a {\k19}Lon{\k25}don {\k32}Bloke
+Comment: 1,0:02:53.00,0:02:55.22,Default,,0,0,0,karaoke,{\k19}Be{\k25}fore {\k19}he {\k25}speak {\k19}his {\k32}suit {\k19}be{\k51}spoke
+Comment: 1,0:02:55.24,0:02:57.01,Default,,0,0,0,karaoke,{\k19}And {\k19}you {\k25}thought {\k12}he {\k19}was {\k32}cute {\k25}be{\k12}fore,
+Comment: 1,0:02:56.97,0:02:59.51,Default,,0,0,0,karaoke,{\k12}Look {\k12}at {\k32}this {\k19}pea {\k25}coat {\k25}tell {\k25}me {\k25}he’s {\k64}broke
+Comment: 1,0:02:59.54,0:03:01.18,Default,,0,0,0,karaoke,{\k12}And {\k12}I {\k12}know {\k19}you {\k19}ain’t {\k12}in{\k12}to {\k25}all {\k25}that
+Comment: 1,0:03:01.21,0:03:02.14,Default,,0,0,0,karaoke,{\k12}I {\k19}heard {\k19}your {\k19}ly{\k12}rics
+Comment: 1,0:03:02.17,0:03:03.36,Default,,0,0,0,karaoke,{\k12}I {\k25}feel {\k32}your {\k19}spi{\k19}rit
+Comment: 1,0:03:03.32,0:03:05.34,Default,,0,0,0,karaoke,{\k12}But {\k12}I {\k19}still {\k25}talk {\k32}that {\k25}CA-{\k25}A-{\k38}ASH
+Comment: 1,0:03:04.35,0:03:07.33,Default2,,0,0,0,karaoke,{\k25}CA-{\k25}A-{\k237}ASH
+Comment: 1,0:03:05.31,0:03:07.59,Default,,0,0,0,karaoke,{\k19}Cuz {\k12}a {\k12}lot {\k19}of {\k44}WAGS {\k25}wan{\k19}na {\k32}hear {\k32}it
+Comment: 1,0:03:07.62,0:03:10.15,Default,,0,0,0,karaoke,{\k12}And {\k12}I’m {\k12}fee{\k12}lin {\k25}like {\k25}Mike {\k12}at {\k19}his {\k51}Bad{\k57}dest
+Comment: 1,0:03:10.18,0:03:11.75,Default,,0,0,0,karaoke,{\k12}Like {\k12}the {\k25}Pips {\k12}at {\k19}they {\k44}glad{\k19}dest
+Comment: 1,0:03:11.72,0:03:13.23,Default,,0,0,0,karaoke,{\k12}And {\k12}I {\k25}know {\k25}they {\k57}love {\k6}it
+Comment: 1,0:03:13.19,0:03:15.98,Default,,0,0,0,karaoke,{\k12}So {\k12}to {\k32}hell {\k25}with {\k19}all {\k25}that {\k64}rub{\k76}bish
+Comment: 1,0:03:16.53,0:03:18.55,Default2,,0,0,0,karaoke,{\k19}Would {\k25}you {\k25}be {\k51}my {\k70}love,
+Comment: 1,0:03:18.58,0:03:20.47,Default2,,0,0,0,karaoke,{\k32}Would {\k25}you {\k19}be {\k102}mine
+Comment: 1,0:03:20.63,0:03:22.72,Default2,,0,0,0,karaoke,{\k25}Would {\k25}you {\k25}be {\k51}my {\k70}love,
+Comment: 1,0:03:22.74,0:03:24.64,Default2,,0,0,0,karaoke,{\k19}Would {\k25}you {\k25}be {\k108}mine
+Comment: 1,0:03:24.67,0:03:27.46,Default2,,0,0,0,karaoke,{\k32}Could {\k19}you {\k25}be {\k44}my {\k57}love, {\k51}my {\k38}love
+Comment: 1,0:03:27.42,0:03:30.54,Default2,,0,0,0,karaoke,{\k19}Would {\k32}you {\k25}be {\k32}my {\k19}A{\k32}me{\k12}ri{\k32}can {\k96}Boy
+Comment: 1,0:03:30.56,0:03:31.82,Default2,,0,0,0,karaoke,{\k25}A{\k19}me{\k25}ri{\k25}can {\k19}Boy
+Comment: 1,0:03:31.78,0:03:32.97,Default2,,0,0,0,karaoke,{\k25}Take {\k25}me {\k25}on {\k12}a {\k19}trip,
+Comment: 1,0:03:32.94,0:03:35.73,Default2,,0,0,0,karaoke,{\k32}I’d {\k32}like {\k19}to {\k38}go {\k38}some {\k108}day
+Comment: 1,0:03:35.82,0:03:39.38,Default2,,0,0,0,karaoke,{\k32}Take {\k25}me {\k19}to {\k19}Chi{\k25}ca{\k25}go, {\k32}San {\k19}Fran{\k44}cis{\k38}co {\k64}Bay
+Comment: 1,0:03:39.41,0:03:43.87,Default2,,0,0,0,karaoke,{\k51}I {\k32}real{\k19}ly {\k25}want {\k96}to {\k32}come {\k19}kick {\k25}it {\k25}with {\k108}you
+Comment: 1,0:03:43.90,0:03:46.82,Default2,,0,0,0,karaoke,{\k32}You’ll {\k25}be {\k25}my {\k19}A{\k32}me{\k12}ri{\k38}can {\k96}Boy
+Comment: 1,0:03:46.85,0:03:49.06,Default2,,0,0,0,karaoke,{\k25}A{\k25}me{\k25}ri{\k25}can {\k108}Boy
+Comment: 1,0:03:49.09,0:03:53.10,Default2,,0,0,0,karaoke,{\k51}La {\k25}la {\k76}la {\k25}la {\k76}la {\k25}la {\k108}la
+Comment: 1,0:03:53.13,0:03:56.75,Default2,,0,0,0,karaoke,{\k51}La {\k25}la {\k76}la {\k25}la {\k76}la {\k25}la {\k70}la
+Dialogue: 1,0:00:07.81,0:00:10.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Just {\k12}a{\k12}no{\k19}ther {\k19}one {\k25}cham{\k12}pi{\k19}on {\k32}sound
+Dialogue: 1,0:00:09.60,0:00:12.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Yeah {\k19}Es{\k19}telle {\k25}we {\k19}’bout {\k19}to {\k25}get {\k64}down
+Dialogue: 1,0:00:11.91,0:00:14.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Who {\k12}the {\k12}hot{\k12}test {\k12}in {\k12}the {\k25}world {\k32}right {\k25}now
+Dialogue: 1,0:00:13.64,0:00:17.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Just {\k25}touched {\k32}down {\k19}in {\k19}Lon{\k38}don {\k83}town
+Dialogue: 1,0:00:16.27,0:00:18.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Bet {\k12}they {\k19}give {\k12}me {\k12}a {\k44}pound
+Dialogue: 1,0:00:17.74,0:00:20.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Tell {\k12}them {\k12}put {\k12}the {\k12}mo{\k12}ney {\k12}in {\k12}my {\k25}hand {\k25}right {\k32}now
+Dialogue: 1,0:00:19.73,0:00:22.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Tell {\k12}the {\k12}pro{\k19}mo{\k19}ter {\k12}we {\k19}need {\k44}more {\k32}seats,
+Dialogue: 1,0:00:21.72,0:00:26.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}We {\k19}just {\k25}sold {\k19}out {\k25}all {\k19}the {\k38}floor {\k237}seats
+Dialogue: 1,0:00:23.89,0:00:25.86,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Take {\k19}me {\k25}on {\k12}a {\k12}trip,
+Dialogue: 1,0:00:24.98,0:00:28.74,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k25}like {\k25}to {\k38}go {\k38}some {\k115}day
+Dialogue: 1,0:00:27.87,0:00:29.89,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Take {\k25}me {\k25}to {\k12}New {\k12}York,
+Dialogue: 1,0:00:29.02,0:00:32.27,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k25}love {\k19}to {\k12}see{\k32}~ {\k38}L{\k64}A
+Dialogue: 1,0:00:31.39,0:00:36.82,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k25}real{\k25}ly {\k25}want {\k102}to {\k25}come {\k25}kick {\k19}it {\k25}with {\k108}you
+Dialogue: 1,0:00:35.95,0:00:40.15,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’ll {\k25}be {\k25}my {\k25}A{\k25}me{\k19}ri{\k32}can {\k141}Boy
+Dialogue: 1,0:00:40.31,0:00:43.74,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}He {\k96}said, {\k44}Hey {\k25}Sis{\k51}ter
+Dialogue: 1,0:00:42.87,0:00:45.86,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It’s {\k12}real{\k12}ly {\k12}real{\k12}ly {\k19}nice {\k12}to {\k25}meet {\k64}ya
+Dialogue: 1,0:00:44.98,0:00:47.46,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k32}just {\k25}met {\k19}this {\k25}five {\k19}foot
+Dialogue: 1,0:00:46.59,0:00:50.09,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Se{\k32}ven {\k25}guy {\k25}who’s {\k25}just {\k25}my {\k96}type
+Dialogue: 1,0:00:49.22,0:00:52.01,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Like {\k19}the {\k19}way {\k19}he’s {\k25}spea{\k70}king,
+Dialogue: 1,0:00:51.14,0:00:53.93,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}His {\k19}con{\k12}fi{\k32}dence {\k19}is {\k19}peak{\k57}ing
+Dialogue: 1,0:00:53.06,0:00:55.41,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Don’t {\k25}like {\k19}his {\k32}bag{\k25}gy {\k19}jeans
+Dialogue: 1,0:00:54.47,0:00:58.04,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}But {\k25}I’m-{\k25}a {\k25}like {\k32}what’s {\k25}un{\k25}der{\k32}neath {\k44}them
+Dialogue: 1,0:00:57.16,0:01:01.18,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k57}no {\k32}I {\k19}ain’t {\k19}been {\k12}to {\k25}M{\k25}I{\k89}A
+Dialogue: 1,0:01:00.31,0:01:03.04,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k25}heard {\k12}that {\k25}Ca{\k25}li {\k19}ne{\k32}ver {\k19}rains
+Dialogue: 1,0:01:02.16,0:01:05.34,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k19}New {\k32}York’s {\k25}wide {\k25}a{\k96}wake
+Dialogue: 1,0:01:04.47,0:01:07.20,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}First {\k25}let’s {\k25}see {\k12}the {\k32}west {\k51}end
+Dialogue: 1,0:01:06.33,0:01:09.25,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’ll {\k32}show {\k19}you {\k25}to {\k19}my {\k25}bre{\k57}drin
+Dialogue: 1,0:01:08.38,0:01:12.07,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m {\k32}lik{\k25}in’ {\k25}this {\k19}A{\k25}me{\k12}ri{\k38}can {\k76}Boy
+Dialogue: 1,0:01:11.20,0:01:13.55,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}A{\k25}me{\k25}ri{\k25}can {\k25}Boy
+Dialogue: 1,0:01:12.61,0:01:14.70,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Take {\k19}me {\k25}on {\k12}a {\k19}trip,
+Dialogue: 1,0:01:13.83,0:01:17.52,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’d {\k25}like {\k25}to {\k38}go {\k38}some {\k115}day
+Dialogue: 1,0:01:16.65,0:01:18.81,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Take {\k25}me {\k25}to {\k12}New {\k25}York,
+Dialogue: 1,0:01:17.93,0:01:21.05,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’d {\k25}love {\k19}to {\k12}see{\k32}~ {\k38}L{\k64}A
+Dialogue: 1,0:01:20.18,0:01:25.66,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k57}I {\k25}real{\k25}ly {\k25}want {\k102}to {\k25}come {\k25}kick {\k19}it {\k25}with {\k115}you
+Dialogue: 1,0:01:24.79,0:01:29.32,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’ll {\k32}be {\k25}my {\k19}A{\k25}me{\k12}ri{\k38}can {\k173}Boy
+Dialogue: 1,0:01:29.92,0:01:32.72,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Can {\k12}we {\k12}get {\k12}a{\k19}way {\k19}this {\k19}week{\k70}end
+Dialogue: 1,0:01:31.84,0:01:34.70,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Take {\k25}me {\k12}to {\k25}Broad{\k102}way
+Dialogue: 1,0:01:33.83,0:01:38.87,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Let’s {\k19}go {\k25}shop{\k32}ping {\k25}ba{\k25}by {\k25}then {\k19}we’ll {\k32}go {\k25}to {\k19}a {\k32}Ca{\k96}fé
+Dialogue: 1,0:01:38.00,0:01:40.86,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Let’s {\k25}go {\k19}on {\k12}the {\k25}sub{\k70}way
+Dialogue: 1,0:01:39.98,0:01:42.84,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Take {\k25}me {\k12}to {\k25}your {\k102}hood
+Dialogue: 1,0:01:41.97,0:01:44.45,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k19}ne{\k19}va {\k19}been {\k25}to {\k25}Brook{\k25}lyn
+Dialogue: 1,0:01:43.51,0:01:47.01,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k25}I’d {\k25}like {\k19}to {\k25}see {\k32}what’s {\k102}good
+Dialogue: 1,0:01:46.14,0:01:50.09,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Dress {\k44}in {\k25}all {\k19}your {\k19}fan{\k32}cy {\k96}clothes
+Dialogue: 1,0:01:49.22,0:01:51.82,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Snea{\k25}ker’s {\k19}loo{\k19}king {\k32}Fresh {\k19}to {\k25}Def
+Dialogue: 1,0:01:50.88,0:01:54.19,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’m {\k25}lo{\k25}vin {\k32}those {\k32}Shell {\k96}Toes
+Dialogue: 1,0:01:53.32,0:01:56.11,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Wal{\k38}kin {\k38}that {\k64}walk
+Dialogue: 1,0:01:55.24,0:01:58.04,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Talk {\k32}that {\k38}slick {\k70}talk
+Dialogue: 1,0:01:57.16,0:02:00.98,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I’m {\k32}li{\k25}kin’ {\k25}this {\k19}A{\k25}me{\k12}ri{\k38}can {\k89}Boy
+Dialogue: 1,0:02:00.11,0:02:02.39,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A{\k32}me{\k19}ri{\k32}can {\k19}Boy
+Dialogue: 1,0:02:01.46,0:02:03.55,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Take {\k25}me {\k19}on {\k19}a {\k19}trip,
+Dialogue: 1,0:02:02.61,0:02:06.37,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k25}like {\k25}to {\k38}go {\k38}some {\k115}day
+Dialogue: 1,0:02:05.50,0:02:07.59,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Take {\k25}me {\k25}to {\k12}New {\k19}York,
+Dialogue: 1,0:02:06.65,0:02:10.15,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k25}love {\k12}to {\k19}see{\k38}~ {\k32}L{\k89}A
+Dialogue: 1,0:02:09.28,0:02:14.51,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I {\k19}real{\k25}ly {\k32}want {\k96}to {\k25}come {\k25}kick {\k25}it {\k25}with {\k115}you
+Dialogue: 1,0:02:13.64,0:02:17.46,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You’ll {\k25}be {\k25}my {\k19}A{\k25}me{\k12}ri{\k38}can {\k108}Boy
+Dialogue: 1,0:02:16.59,0:02:20.54,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Tell {\k19}em {\k19}wah{\k19}gwan {\k217}blud
+Dialogue: 1,0:02:17.68,0:02:20.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Who {\k12}kil{\k19}lin’ {\k25}em {\k12}in {\k12}the {\k44}U {\k44}K
+Dialogue: 1,0:02:19.73,0:02:23.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}E{\k12}very{\k12}bo{\k12}dy {\k12}gon{\k12}na {\k25}say {\k51}YOU {\k76}K,
+Dialogue: 1,0:02:22.16,0:02:24.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Re{\k25}luc{\k19}tan{\k25}tly,
+Dialogue: 1,0:02:23.06,0:02:25.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Cuz {\k19}most {\k19}of {\k12}this {\k19}press {\k32}don’t {\k19}fuck {\k19}wit {\k32}me
+Dialogue: 1,0:02:25.05,0:02:28.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Es{\k25}telle {\k25}once {\k25}said {\k12}to {\k12}me {\k57}’cool {\k44}down, {\k51}down,
+Dialogue: 1,0:02:26.27,0:02:28.81,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k57}’Cool {\k44}down, {\k51}down,
+Dialogue: 1,0:02:27.93,0:02:30.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Don’t {\k12}act {\k12}a {\k51}fool {\k44}now, {\k32}now’
+Dialogue: 1,0:02:27.93,0:02:32.52,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Don’t {\k12}act {\k12}a {\k51}fool {\k44}now, {\k217}now’
+Dialogue: 1,0:02:29.79,0:02:32.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k12}a{\k12}lways {\k12}act {\k12}a {\k44}fool {\k51}oww, {\k44}oww
+Dialogue: 1,0:02:31.91,0:02:35.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Aint {\k12}no{\k12}thing {\k51}new, {\k44}now {\k70}now
+Dialogue: 1,0:02:34.22,0:02:37.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}He {\k25}cra{\k19}zy, {\k12}I {\k19}know {\k12}what {\k19}ya {\k25}thin{\k32}kin’
+Dialogue: 1,0:02:36.20,0:02:39.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Ri{\k25}be{\k12}na {\k19}I {\k19}know {\k12}what {\k12}you’re {\k25}drin{\k38}kin’
+Dialogue: 1,0:02:38.25,0:02:41.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Rap {\k38}sin{\k44}ger, {\k25}Chain {\k25}Blin{\k25}ger
+Dialogue: 1,0:02:40.11,0:02:43.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Hol{\k12}la {\k12}at {\k12}the {\k19}next {\k25}chick {\k25}soon {\k12}as {\k19}you’re {\k19}blin{\k38}kin’
+Dialogue: 1,0:02:42.36,0:02:44.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}What’s {\k25}your {\k25}per{\k57}so~{\k25}na
+Dialogue: 1,0:02:42.81,0:02:45.28,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Per{\k57}so~{\k64}na
+Dialogue: 1,0:02:44.02,0:02:47.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}A{\k19}bout {\k12}this {\k12}A{\k25}me{\k19}ri{\k57}ca~{\k32}na {\k38}rhy{\k25}mer
+Dialogue: 1,0:02:44.47,0:02:48.87,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k12}A{\k25}me{\k19}ri{\k57}ca~{\k224}na
+Dialogue: 1,0:02:46.72,0:02:49.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Am {\k19}I {\k57}shal~{\k32}low
+Dialogue: 1,0:02:48.13,0:02:51.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Cuz {\k19}all {\k19}my {\k32}clothes {\k19}de{\k57}si~{\k64}gner
+Dialogue: 1,0:02:50.50,0:02:53.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Dressed {\k32}smart {\k12}like {\k12}a {\k19}Lon{\k25}don {\k32}Bloke
+Dialogue: 1,0:02:52.10,0:02:55.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Be{\k25}fore {\k19}he {\k25}speak {\k19}his {\k32}suit {\k19}be{\k51}spoke
+Dialogue: 1,0:02:54.34,0:02:57.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k19}you {\k25}thought {\k12}he {\k19}was {\k32}cute {\k25}be{\k12}fore,
+Dialogue: 1,0:02:56.07,0:02:59.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Look {\k12}at {\k32}this {\k19}pea {\k25}coat {\k25}tell {\k25}me {\k25}he’s {\k64}broke
+Dialogue: 1,0:02:58.64,0:03:01.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I {\k12}know {\k19}you {\k19}ain’t {\k12}in{\k12}to {\k25}all {\k25}that
+Dialogue: 1,0:03:00.31,0:03:02.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k19}heard {\k19}your {\k19}ly{\k12}rics
+Dialogue: 1,0:03:01.27,0:03:03.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k25}feel {\k32}your {\k19}spi{\k19}rit
+Dialogue: 1,0:03:02.42,0:03:05.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}But {\k12}I {\k19}still {\k25}talk {\k32}that {\k25}CA-{\k25}A-{\k38}ASH
+Dialogue: 1,0:03:03.45,0:03:07.33,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}CA-{\k25}A-{\k237}ASH
+Dialogue: 1,0:03:04.41,0:03:07.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Cuz {\k12}a {\k12}lot {\k19}of {\k44}WAGS {\k25}wan{\k19}na {\k32}hear {\k32}it
+Dialogue: 1,0:03:06.72,0:03:10.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I’m {\k12}fee{\k12}lin {\k25}like {\k25}Mike {\k12}at {\k19}his {\k51}Bad{\k57}dest
+Dialogue: 1,0:03:09.28,0:03:11.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Like {\k12}the {\k25}Pips {\k12}at {\k19}they {\k44}glad{\k19}dest
+Dialogue: 1,0:03:10.82,0:03:13.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k12}I {\k25}know {\k25}they {\k57}love {\k6}it
+Dialogue: 1,0:03:12.29,0:03:15.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}So {\k12}to {\k32}hell {\k25}with {\k19}all {\k25}that {\k64}rub{\k76}bish
+Dialogue: 1,0:03:15.63,0:03:18.55,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Would {\k25}you {\k25}be {\k51}my {\k70}love,
+Dialogue: 1,0:03:17.68,0:03:20.47,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Would {\k25}you {\k19}be {\k102}mine
+Dialogue: 1,0:03:19.73,0:03:22.72,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Would {\k25}you {\k25}be {\k51}my {\k70}love,
+Dialogue: 1,0:03:21.84,0:03:24.64,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Would {\k25}you {\k25}be {\k108}mine
+Dialogue: 1,0:03:23.77,0:03:27.46,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Could {\k19}you {\k25}be {\k44}my {\k57}love, {\k51}my {\k38}love
+Dialogue: 1,0:03:26.52,0:03:30.54,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Would {\k32}you {\k25}be {\k32}my {\k19}A{\k32}me{\k12}ri{\k32}can {\k96}Boy
+Dialogue: 1,0:03:29.66,0:03:31.82,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A{\k19}me{\k25}ri{\k25}can {\k19}Boy
+Dialogue: 1,0:03:30.88,0:03:32.97,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Take {\k25}me {\k25}on {\k12}a {\k19}trip,
+Dialogue: 1,0:03:32.04,0:03:35.73,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}I’d {\k32}like {\k19}to {\k38}go {\k38}some {\k108}day
+Dialogue: 1,0:03:34.92,0:03:39.38,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}Take {\k25}me {\k19}to {\k19}Chi{\k25}ca{\k25}go, {\k32}San {\k19}Fran{\k44}cis{\k38}co {\k64}Bay
+Dialogue: 1,0:03:38.51,0:03:43.87,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k51}I {\k32}real{\k19}ly {\k25}want {\k96}to {\k32}come {\k19}kick {\k25}it {\k25}with {\k108}you
+Dialogue: 1,0:03:43.00,0:03:46.82,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k32}You’ll {\k25}be {\k25}my {\k19}A{\k32}me{\k12}ri{\k38}can {\k96}Boy
+Dialogue: 1,0:03:45.95,0:03:49.06,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A{\k25}me{\k25}ri{\k25}can {\k108}Boy
+Dialogue: 1,0:03:48.19,0:03:53.10,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k51}La {\k25}la {\k76}la {\k25}la {\k76}la {\k25}la {\k108}la
+Dialogue: 1,0:03:52.23,0:03:56.75,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k51}La {\k25}la {\k76}la {\k25}la {\k76}la {\k25}la {\k70}la

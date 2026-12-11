@@ -1,0 +1,126 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Roll Over Beethoven
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:34.45,0:00:35.82,Default,,0,0,0,karaoke,{\k16}Gon{\k16}na {\k21}write {\k12}a {\k12}lit{\k16}tle {\k16}let{\k12}ter
+Comment: 1,0:00:35.80,0:00:38.70,Default,,0,0,0,karaoke,{\k12}Gon{\k12}na {\k12}mail{\k8}~ {\k21}it {\k12}to {\k16}my {\k16}lo{\k16}cal {\k16}D.{\k21}J.{\k110}~
+Comment: 1,0:00:39.66,0:00:41.24,Default,,0,0,0,karaoke,{\k12}And {\k16}it’s {\k21}a {\k21}jump{\k16}in’ {\k16}lit{\k12}tle {\k21}re{\k8}cord
+Comment: 1,0:00:41.22,0:00:43.74,Default,,0,0,0,karaoke,{\k16}I {\k33}want {\k33}my {\k16}jock{\k21}~{\k12}ey {\k25}to {\k21}play{\k59}~
+Comment: 1,0:00:45.08,0:00:46.92,Default,,0,0,0,karaoke,{\k16}Oh, {\k16}Roll {\k21}O{\k12}~{\k12}ver {\k8}Bee{\k12}~{\k21}tho{\k8}~{\k42}ven
+Comment: 1,0:00:46.95,0:00:49.08,Default,,0,0,0,karaoke,{\k16}Got{\k12}ta {\k12}hear {\k12}it {\k12}a{\k38}gain {\k16}to{\k80}day
+Comment: 1,0:00:50.50,0:00:52.38,Default,,0,0,0,karaoke,{\k12}You {\k16}know {\k21}my {\k16}tem{\k8}per{\k8}a{\k16}ture’s {\k12}ris{\k25}~{\k38}in’
+Comment: 1,0:00:52.41,0:00:54.42,Default,,0,0,0,karaoke,{\k12}Need {\k16}a {\k21}shot {\k12}of {\k16}rhythm{\k16}~ {\k21}and {\k12}blues{\k59}~
+Comment: 1,0:00:55.89,0:00:57.60,Default,,0,0,0,karaoke,{\k16}Well{\k16}~, {\k16}my {\k33}heart’s {\k16}beat{\k8}in’ {\k12}a {\k16}rhythm{\k21}~
+Comment: 1,0:00:57.58,0:00:59.93,Default,,0,0,0,karaoke,{\k21}And {\k16}sing{\k16}in’ {\k16}out {\k16}of {\k16}rhythm{\k16}~ {\k16}and {\k25}blues{\k59}~
+Comment: 1,0:01:00.33,0:01:01.20,Default,,0,0,0,karaoke,{\k76}Ooh!
+Comment: 1,0:01:01.48,0:01:03.15,Default,,0,0,0,karaoke,{\k21}Roll {\k12}O{\k12}~{\k16}ver {\k12}Bee{\k8}~{\k16}tho{\k12}~{\k42}ven
+Comment: 1,0:01:03.17,0:01:05.27,Default,,0,0,0,karaoke,{\k21}Rock{\k12}in’ {\k33}in {\k21}two {\k16}by{\k16}~ {\k21}two{\k55}~
+Comment: 1,0:01:06.22,0:01:08.78,Default,,0,0,0,karaoke,{\k67}Well, {\k16}if {\k16}you {\k38}feel {\k12}you{\k21}~ {\k33}like {\k8}it{\k29}~
+Comment: 1,0:01:08.77,0:01:11.66,Default,,0,0,0,karaoke,{\k12}Go {\k21}get {\k21}your {\k16}lov{\k16}er {\k33}and {\k33}reel {\k12}and{\k21}~ {\k33}rock {\k12}it{\k42}~
+Comment: 1,0:01:11.69,0:01:14.33,Default,,0,0,0,karaoke,{\k21}Roll {\k12}it {\k16}ov{\k16}er {\k29}and {\k16}move {\k29}on {\k12}up{\k29}~ {\k16}now{\k50}~
+Comment: 1,0:01:14.40,0:01:17.00,Default,,0,0,0,karaoke,{\k12}Go {\k21}for {\k16}cov{\k16}er {\k29}and {\k33}reel {\k12}and{\k21}~ {\k33}rock {\k12}it{\k38}~
+Comment: 1,0:01:17.03,0:01:19.29,Default,,0,0,0,karaoke,{\k16}Roll {\k16}it {\k12}o{\k8}~{\k12}ver, {\k16}Roll {\k29}O{\k21}ver {\k12}Bee{\k12}tho{\k12}~{\k42}ven
+Comment: 1,0:01:19.32,0:01:22.05,Default,,0,0,0,karaoke,{\k25}Tell {\k29}Tchai{\k33}kov{\k12}sky {\k16}the {\k25}news{\k118}~
+Comment: 1,0:01:22.11,0:01:25.39,Default,,0,0,0,karaoke,{\k12}Ooh{\k8}~{\k67}~! {\k12}he{\k8}~{\k207}~!
+Comment: 1,0:02:28.94,0:02:31.41,Default,,0,0,0,karaoke,{\k16}Ear{\k16}ly {\k16}in {\k16}the {\k21}morn{\k12}in’ {\k21}I’m {\k12}a {\k21}giv{\k16}in’ {\k16}you {\k16}the {\k12}warn{\k8}~{\k8}in’
+Comment: 1,0:02:31.39,0:02:33.53,Default,,0,0,0,karaoke,{\k12}Don’t {\k16}you {\k16}step {\k16}on {\k16}my {\k8}blue{\k21}~ {\k25}suede {\k12}shoes{\k55}~
+Comment: 1,0:02:33.98,0:02:35.52,Default,,0,0,0,karaoke,{\k16}Oh{\k21}~ {\k16}hey{\k29}~, {\k16}did{\k16}dle {\k16}did{\k8}dle
+Comment: 1,0:02:35.50,0:02:37.30,Default,,0,0,0,karaoke,{\k16}Gon{\k21}na {\k12}play {\k33}my {\k21}fid{\k8}dle{\k55}~
+Comment: 1,0:02:37.37,0:02:39.25,Default,,0,0,0,karaoke,{\k8}I{\k12}~ {\k12}ain’t {\k16}got {\k21}noth{\k16}ing {\k16}to {\k16}lose{\k55}~
+Comment: 1,0:02:39.61,0:02:41.32,Default,,0,0,0,karaoke,{\k16}Roll {\k21}O{\k12}~{\k16}ver {\k16}Bee{\k12}tho{\k12}~{\k50}ven
+Comment: 1,0:02:41.35,0:02:44.67,Default,,0,0,0,karaoke,{\k16}Tell {\k8}Tchai{\k25}~{\k38}kov{\k12}sky {\k16}the {\k16}news{\k12}~{\k88}~, {\k84}eh!
+Comment: 1,0:02:44.91,0:02:46.71,Default,,0,0,0,karaoke,{\k33}Well, {\k16}she {\k21}wig{\k12}gles {\k16}like {\k16}a {\k21}glow{\k12}worm{\k16}~
+Comment: 1,0:02:46.69,0:02:48.87,Default,,0,0,0,karaoke,{\k12}She {\k12}dances{\k25}~ {\k21}like {\k12}a {\k12}spin{\k38}ning {\k16}top{\k55}~
+Comment: 1,0:02:50.00,0:02:52.34,Default,,0,0,0,karaoke,{\k12}Hey{\k12}~{\k29}~, {\k12}she {\k12}got {\k21}a {\k12}cra{\k21}~{\k16}zy {\k33}part{\k38}ner
+Comment: 1,0:02:52.37,0:02:54.42,Default,,0,0,0,karaoke,{\k16}You {\k16}should’ve {\k21}seen {\k12}her {\k16}reel{\k16}~ {\k21}and {\k16}rock{\k55}~
+Comment: 1,0:02:54.95,0:02:55.90,Default,,0,0,0,karaoke,{\k84}Ooh!
+Comment: 1,0:02:55.97,0:02:57.64,Default,,0,0,0,karaoke,{\k21}Long {\k16}as {\k16}she {\k21}got {\k12}a {\k21}dime{\k46}~
+Comment: 1,0:02:57.71,0:03:01.83,Default,,0,0,0,karaoke,{\k16}The {\k16}mu{\k16}sic {\k16}will {\k16}nev{\k21}er {\k25}stop{\k8}~{\k12}~{\k25}~{\k224}~
+Comment: 1,0:03:26.86,0:03:29.04,Default,,0,0,0,karaoke,{\k16}Roll {\k33}O{\k16}ver {\k12}Bee{\k21}~{\k38}tho{\k16}ven{\k50}~
+Comment: 1,0:03:29.66,0:03:31.83,Default,,0,0,0,karaoke,{\k21}Roll {\k12}O{\k21}~{\k16}ver {\k12}Bee{\k21}~{\k33}tho{\k12}ven{\k55}~
+Comment: 1,0:03:32.41,0:03:34.46,Default,,0,0,0,karaoke,{\k21}Roll {\k12}O{\k21}~{\k16}ver {\k12}Bee{\k16}~{\k33}tho{\k12}ven{\k46}~
+Comment: 1,0:03:34.49,0:03:35.22,Default,,0,0,0,karaoke,{\k63}Ooh!
+Comment: 1,0:03:35.21,0:03:37.30,Default,,0,0,0,karaoke,{\k16}Roll {\k12}O{\k16}~{\k16}ver {\k12}Bee{\k21}~{\k33}tho{\k12}ven{\k55}~
+Comment: 1,0:03:37.96,0:03:40.01,Default,,0,0,0,karaoke,{\k16}Roll {\k33}O{\k16}ver {\k12}Bee{\k21}~{\k12}tho{\k16}~{\k63}ven
+Comment: 1,0:03:40.38,0:03:43.49,Default,,0,0,0,karaoke,{\k29}Dig {\k42}these {\k16}rhythm{\k12}~ {\k21}and {\k12}blues{\k165}~?
+Comment: 1,0:03:43.47,0:03:45.52,Default,,0,0,0,karaoke,{\k21}Roll {\k12}O{\k16}~{\k16}ver {\k12}Bee{\k16}~{\k29}tho{\k12}ven{\k55}~
+Comment: 1,0:03:46.27,0:03:48.36,Default,,0,0,0,karaoke,{\k16}Roll {\k29}O{\k21}ver {\k12}Bee{\k16}~{\k33}tho{\k16}ven{\k50}~
+Comment: 1,0:03:49.02,0:03:50.99,Default,,0,0,0,karaoke,{\k16}Roll {\k33}O{\k21}ver {\k12}Bee{\k16}~{\k33}tho{\k16}ven{\k33}~
+Comment: 1,0:03:51.01,0:03:51.79,Default,,0,0,0,karaoke,{\k67}Ooh!
+Comment: 1,0:03:51.78,0:03:53.87,Default,,0,0,0,karaoke,{\k16}Roll {\k29}O{\k21}ver {\k12}Bee{\k21}~{\k29}tho{\k16}ven{\k50}~
+Comment: 1,0:03:54.53,0:03:56.54,Default,,0,0,0,karaoke,{\k16}Roll {\k33}O{\k16}ver {\k8}Bee{\k16}~{\k16}tho{\k21}~{\k59}ven
+Comment: 1,0:03:56.90,0:04:00.01,Default,,0,0,0,karaoke,{\k38}Dig {\k33}these {\k21}rhythm{\k12}~ {\k21}and {\k25}blues{\k16}~{\k16}~{\k12}~{\k21}~{\k8}~{\k12}~{\k12}~{\k46}~?
+Comment: 1,0:04:00.04,0:04:02.21,Default,,0,0,0,karaoke,{\k16}Roll {\k38}O{\k12}ver {\k16}Bee{\k16}~{\k38}tho{\k16}ven{\k50}~
+Comment: 1,0:04:02.83,0:04:04.93,Default,,0,0,0,karaoke,{\k16}Roll {\k33}O{\k12}ver {\k16}Bee{\k12}~{\k38}tho{\k16}ven{\k50}~
+Comment: 1,0:04:05.50,0:04:08.19,Default,,0,0,0,karaoke,{\k16}Roll {\k33}O{\k12}ver {\k12}Bee{\k29}~{\k12}tho{\k33}~{\k21}~{\k84}ven
+Comment: 1,0:04:08.26,0:04:10.39,Default,,0,0,0,karaoke,{\k16}Roll {\k33}O{\k16}ver {\k12}Bee{\k12}~{\k42}tho{\k12}ven{\k55}~
+Comment: 1,0:04:10.97,0:04:13.40,Default,,0,0,0,karaoke,{\k21}Roll {\k25}O{\k16}ver {\k38}Bee{\k33}tho{\k12}ven{\k84}~
+Comment: 1,0:04:13.68,0:04:15.77,Default,,0,0,0,karaoke,{\k16}Roll {\k33}O{\k16}ver {\k12}Bee{\k16}~{\k38}tho{\k12}ven{\k50}~
+Comment: 1,0:04:16.35,0:04:18.27,Default,,0,0,0,karaoke,{\k21}Roll {\k33}O{\k16}ver {\k12}Bee{\k25}~{\k33}tho{\k25}ven{\k12}~
+Dialogue: 1,0:00:33.55,0:00:35.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Gon{\k16}na {\k21}write {\k12}a {\k12}lit{\k16}tle {\k16}let{\k12}ter
+Dialogue: 1,0:00:34.90,0:00:38.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Gon{\k12}na {\k12}mail{\k8}~ {\k21}it {\k12}to {\k16}my {\k16}lo{\k16}cal {\k16}D.{\k21}J.{\k110}~
+Dialogue: 1,0:00:38.76,0:00:41.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k16}it’s {\k21}a {\k21}jump{\k16}in’ {\k16}lit{\k12}tle {\k21}re{\k8}cord
+Dialogue: 1,0:00:40.32,0:00:43.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k33}want {\k33}my {\k16}jock{\k21}~{\k12}ey {\k25}to {\k21}play{\k59}~
+Dialogue: 1,0:00:44.18,0:00:46.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Oh, {\k16}Roll {\k21}O{\k12}~{\k12}ver {\k8}Bee{\k12}~{\k21}tho{\k8}~{\k42}ven
+Dialogue: 1,0:00:46.05,0:00:49.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Got{\k12}ta {\k12}hear {\k12}it {\k12}a{\k38}gain {\k16}to{\k80}day
+Dialogue: 1,0:00:49.60,0:00:52.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k16}know {\k21}my {\k16}tem{\k8}per{\k8}a{\k16}ture’s {\k12}ris{\k25}~{\k38}in’
+Dialogue: 1,0:00:51.51,0:00:54.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Need {\k16}a {\k21}shot {\k12}of {\k16}rhythm{\k16}~ {\k21}and {\k12}blues{\k59}~
+Dialogue: 1,0:00:54.99,0:00:57.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Well{\k16}~, {\k16}my {\k33}heart’s {\k16}beat{\k8}in’ {\k12}a {\k16}rhythm{\k21}~
+Dialogue: 1,0:00:56.68,0:00:59.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k16}sing{\k16}in’ {\k16}out {\k16}of {\k16}rhythm{\k16}~ {\k16}and {\k25}blues{\k59}~
+Dialogue: 1,0:00:59.43,0:01:01.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k76}Ooh!
+Dialogue: 1,0:01:00.58,0:01:03.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Roll {\k12}O{\k12}~{\k16}ver {\k12}Bee{\k8}~{\k16}tho{\k12}~{\k42}ven
+Dialogue: 1,0:01:02.27,0:01:05.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Rock{\k12}in’ {\k33}in {\k21}two {\k16}by{\k16}~ {\k21}two{\k55}~
+Dialogue: 1,0:01:05.32,0:01:08.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Well, {\k16}if {\k16}you {\k38}feel {\k12}you{\k21}~ {\k33}like {\k8}it{\k29}~
+Dialogue: 1,0:01:07.87,0:01:11.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Go {\k21}get {\k21}your {\k16}lov{\k16}er {\k33}and {\k33}reel {\k12}and{\k21}~ {\k33}rock {\k12}it{\k42}~
+Dialogue: 1,0:01:10.79,0:01:14.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Roll {\k12}it {\k16}ov{\k16}er {\k29}and {\k16}move {\k29}on {\k12}up{\k29}~ {\k16}now{\k50}~
+Dialogue: 1,0:01:13.50,0:01:17.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Go {\k21}for {\k16}cov{\k16}er {\k29}and {\k33}reel {\k12}and{\k21}~ {\k33}rock {\k12}it{\k38}~
+Dialogue: 1,0:01:16.13,0:01:19.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k16}it {\k12}o{\k8}~{\k12}ver, {\k16}Roll {\k29}O{\k21}ver {\k12}Bee{\k12}tho{\k12}~{\k42}ven
+Dialogue: 1,0:01:18.42,0:01:22.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Tell {\k29}Tchai{\k33}kov{\k12}sky {\k16}the {\k25}news{\k118}~
+Dialogue: 1,0:01:21.21,0:01:25.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Ooh{\k8}~{\k67}~! {\k12}he{\k8}~{\k207}~!
+Dialogue: 1,0:02:28.04,0:02:31.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Ear{\k16}ly {\k16}in {\k16}the {\k21}morn{\k12}in’ {\k21}I’m {\k12}a {\k21}giv{\k16}in’ {\k16}you {\k16}the {\k12}warn{\k8}~{\k8}in’
+Dialogue: 1,0:02:30.49,0:02:33.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Don’t {\k16}you {\k16}step {\k16}on {\k16}my {\k8}blue{\k21}~ {\k25}suede {\k12}shoes{\k55}~
+Dialogue: 1,0:02:33.08,0:02:35.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Oh{\k21}~ {\k16}hey{\k29}~, {\k16}did{\k16}dle {\k16}did{\k8}dle
+Dialogue: 1,0:02:34.60,0:02:37.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Gon{\k21}na {\k12}play {\k33}my {\k21}fid{\k8}dle{\k55}~
+Dialogue: 1,0:02:36.47,0:02:39.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}I{\k12}~ {\k12}ain’t {\k16}got {\k21}noth{\k16}ing {\k16}to {\k16}lose{\k55}~
+Dialogue: 1,0:02:38.71,0:02:41.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k21}O{\k12}~{\k16}ver {\k16}Bee{\k12}tho{\k12}~{\k50}ven
+Dialogue: 1,0:02:40.45,0:02:44.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Tell {\k8}Tchai{\k25}~{\k38}kov{\k12}sky {\k16}the {\k16}news{\k12}~{\k88}~, {\k84}eh!
+Dialogue: 1,0:02:44.01,0:02:46.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Well, {\k16}she {\k21}wig{\k12}gles {\k16}like {\k16}a {\k21}glow{\k12}worm{\k16}~
+Dialogue: 1,0:02:45.79,0:02:48.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k12}dances{\k25}~ {\k21}like {\k12}a {\k12}spin{\k38}ning {\k16}top{\k55}~
+Dialogue: 1,0:02:49.10,0:02:52.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Hey{\k12}~{\k29}~, {\k12}she {\k12}got {\k21}a {\k12}cra{\k21}~{\k16}zy {\k33}part{\k38}ner
+Dialogue: 1,0:02:51.47,0:02:54.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You {\k16}should’ve {\k21}seen {\k12}her {\k16}reel{\k16}~ {\k21}and {\k16}rock{\k55}~
+Dialogue: 1,0:02:54.05,0:02:55.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k84}Ooh!
+Dialogue: 1,0:02:55.07,0:02:57.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Long {\k16}as {\k16}she {\k21}got {\k12}a {\k21}dime{\k46}~
+Dialogue: 1,0:02:56.81,0:03:01.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}The {\k16}mu{\k16}sic {\k16}will {\k16}nev{\k21}er {\k25}stop{\k8}~{\k12}~{\k25}~{\k224}~
+Dialogue: 1,0:03:25.96,0:03:29.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k33}O{\k16}ver {\k12}Bee{\k21}~{\k38}tho{\k16}ven{\k50}~
+Dialogue: 1,0:03:28.76,0:03:31.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Roll {\k12}O{\k21}~{\k16}ver {\k12}Bee{\k21}~{\k33}tho{\k12}ven{\k55}~
+Dialogue: 1,0:03:31.51,0:03:34.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Roll {\k12}O{\k21}~{\k16}ver {\k12}Bee{\k16}~{\k33}tho{\k12}ven{\k46}~
+Dialogue: 1,0:03:33.59,0:03:35.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Ooh!
+Dialogue: 1,0:03:34.31,0:03:37.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k12}O{\k16}~{\k16}ver {\k12}Bee{\k21}~{\k33}tho{\k12}ven{\k55}~
+Dialogue: 1,0:03:37.06,0:03:40.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k33}O{\k16}ver {\k12}Bee{\k21}~{\k12}tho{\k16}~{\k63}ven
+Dialogue: 1,0:03:39.48,0:03:43.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k29}Dig {\k42}these {\k16}rhythm{\k12}~ {\k21}and {\k12}blues{\k165}~?
+Dialogue: 1,0:03:42.57,0:03:45.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Roll {\k12}O{\k16}~{\k16}ver {\k12}Bee{\k16}~{\k29}tho{\k12}ven{\k55}~
+Dialogue: 1,0:03:45.37,0:03:48.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k29}O{\k21}ver {\k12}Bee{\k16}~{\k33}tho{\k16}ven{\k50}~
+Dialogue: 1,0:03:48.12,0:03:50.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k33}O{\k21}ver {\k12}Bee{\k16}~{\k33}tho{\k16}ven{\k33}~
+Dialogue: 1,0:03:50.11,0:03:51.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k67}Ooh!
+Dialogue: 1,0:03:50.88,0:03:53.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k29}O{\k21}ver {\k12}Bee{\k21}~{\k29}tho{\k16}ven{\k50}~
+Dialogue: 1,0:03:53.63,0:03:56.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k33}O{\k16}ver {\k8}Bee{\k16}~{\k16}tho{\k21}~{\k59}ven
+Dialogue: 1,0:03:56.00,0:04:00.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Dig {\k33}these {\k21}rhythm{\k12}~ {\k21}and {\k25}blues{\k16}~{\k16}~{\k12}~{\k21}~{\k8}~{\k12}~{\k12}~{\k46}~?
+Dialogue: 1,0:03:59.14,0:04:02.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k38}O{\k12}ver {\k16}Bee{\k16}~{\k38}tho{\k16}ven{\k50}~
+Dialogue: 1,0:04:01.93,0:04:04.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k33}O{\k12}ver {\k16}Bee{\k12}~{\k38}tho{\k16}ven{\k50}~
+Dialogue: 1,0:04:04.60,0:04:08.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k33}O{\k12}ver {\k12}Bee{\k29}~{\k12}tho{\k33}~{\k21}~{\k84}ven
+Dialogue: 1,0:04:07.36,0:04:10.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k33}O{\k16}ver {\k12}Bee{\k12}~{\k42}tho{\k12}ven{\k55}~
+Dialogue: 1,0:04:10.07,0:04:13.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Roll {\k25}O{\k16}ver {\k38}Bee{\k33}tho{\k12}ven{\k84}~
+Dialogue: 1,0:04:12.78,0:04:15.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Roll {\k33}O{\k16}ver {\k12}Bee{\k16}~{\k38}tho{\k12}ven{\k50}~
+Dialogue: 1,0:04:15.45,0:04:18.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Roll {\k33}O{\k16}ver {\k12}Bee{\k25}~{\k33}tho{\k25}ven{\k12}~

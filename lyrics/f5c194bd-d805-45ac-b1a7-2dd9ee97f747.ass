@@ -1,0 +1,118 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Don’t Let The Sun Go Down On Me
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.80,0:00:17.50,Default,,0,0,0,karaoke,{\k26}I {\k56}can’t {\k22}li{\k155}~ght
+Comment: 1,0:00:19.18,0:00:25.59,Default,,0,0,0,karaoke,{\k26}No {\k52}more {\k11}o{\k30}~f {\k26}your {\k18}da{\k18}~{\k83}~{\k11}~{\k11}~{\k26}~rk{\k15}ne{\k22}~{\k275}~ss
+Comment: 1,0:00:28.52,0:00:31.30,Default,,0,0,0,karaoke,{\k41}All {\k37}my {\k45}pic{\k18}tu{\k34}~{\k15}~{\k75}~res
+Comment: 1,0:00:31.88,0:00:37.05,Default,,0,0,0,karaoke,{\k22}See{\k15}~m {\k26}to {\k52}fade {\k26}to {\k41}black {\k22}and {\k18}whi{\k279}~te
+Comment: 1,0:00:41.75,0:00:45.10,Default,,0,0,0,karaoke,{\k15}I{\k49}~’m {\k22}grow{\k41}ing {\k22}ti{\k60}~{\k113}~red
+Comment: 1,0:00:46.06,0:00:52.78,Default,,0,0,0,karaoke,{\k37}And {\k45}time {\k41}stands {\k11}sti{\k30}~ll {\k22}be{\k22}fo{\k15}~{\k83}~{\k11}~{\k11}~{\k26}~re {\k15}me{\k22}~{\k264}~
+Comment: 1,0:00:55.78,0:00:58.30,Default,,0,0,0,karaoke,{\k41}Fro{\k26}zen {\k15}he{\k158}~re
+Comment: 1,0:00:59.22,0:01:04.65,Default,,0,0,0,karaoke,{\k41}On {\k26}the {\k41}lad{\k37}der {\k49}of {\k22}my{\k37}~ {\k15}li{\k260}~fe
+Comment: 1,0:01:09.46,0:01:11.42,Default,,0,0,0,karaoke,{\k41}Too {\k18}la{\k124}~te
+Comment: 1,0:01:13.36,0:01:20.15,Default,,0,0,0,karaoke,{\k26}To {\k15}sa{\k45}~ve {\k37}my{\k11}se{\k34}~lf {\k41}from {\k22}fa{\k11}~{\k79}~{\k7}~{\k11}~{\k26}~l{\k11}li{\k11}~{\k275}~ng
+Comment: 1,0:01:22.73,0:01:25.56,Default,,0,0,0,karaoke,{\k11}I{\k52}~ {\k22}took {\k18}a {\k18}cha{\k147}~nce
+Comment: 1,0:01:27.04,0:01:31.87,Default,,0,0,0,karaoke,{\k45}And {\k49}changed {\k18}your {\k41}way {\k22}of {\k11}li{\k283}~fe
+Comment: 1,0:01:36.53,0:01:39.51,Default,,0,0,0,karaoke,{\k11}Bu{\k30}~t {\k41}you {\k41}mis{\k15}rea{\k147}~d
+Comment: 1,0:01:40.77,0:01:47.33,Default,,0,0,0,karaoke,{\k41}My {\k11}mea{\k37}~{\k41}ning {\k18}when {\k11}I{\k52}~ {\k22}me{\k11}~{\k71}~{\k7}~{\k11}~{\k26}~t {\k279}you
+Comment: 1,0:01:50.60,0:01:53.00,Default,,0,0,0,karaoke,{\k18}Clo{\k41}~sed {\k26}the {\k143}door
+Comment: 1,0:01:54.42,0:01:57.92,Default,,0,0,0,karaoke,{\k41}And {\k37}left {\k86}me {\k15}bli{\k109}~n{\k49}ded
+Comment: 1,0:01:58.61,0:02:02.00,Default,,0,0,0,karaoke,{\k86}By {\k18}the {\k30}li{\k11}~{\k181}~ght
+Comment: 1,0:02:03.68,0:02:09.34,Default,,0,0,0,karaoke,{\k45}Don’t {\k45}let {\k41}the {\k45}su{\k37}~{\k11}~{\k37}~n {\k45}go {\k37}down {\k49}on {\k11}me{\k26}~{\k11}~{\k109}~
+Comment: 1,0:02:10.56,0:02:13.12,Default,,0,0,0,karaoke,{\k34}Al{\k22}though {\k30}I {\k11}sea{\k34}~rch {\k34}my{\k79}self
+Comment: 1,0:02:13.13,0:02:17.16,Default,,0,0,0,karaoke,{\k22}It’s {\k30}al{\k41}ways {\k34}some{\k26}one {\k11}e{\k37}~lse {\k37}I {\k11}see{\k26}~{\k11}~{\k11}~{\k90}~
+Comment: 1,0:02:17.52,0:02:21.81,Default,,0,0,0,karaoke,{\k22}I’d {\k37}just {\k26}al{\k22}low {\k45}a {\k30}frag{\k22}ment {\k11}o{\k37}~f {\k11}you{\k37}~r {\k22}li{\k90}~fe
+Comment: 1,0:02:23.19,0:02:29.60,Default,,0,0,0,karaoke,{\k22}To {\k37}wan{\k30}der {\k18}free{\k328}~{\k18}~{\k15}~{\k158}~
+Comment: 1,0:02:30.86,0:02:33.80,Default,,0,0,0,karaoke,{\k49}But {\k34}lo{\k22}sing {\k41}eve{\k26}ry{\k11}thi{\k15}~{\k11}~{\k71}~ng
+Comment: 1,0:02:33.85,0:02:37.28,Default,,0,0,0,karaoke,{\k26}Is {\k37}like {\k18}the {\k18}su{\k68}~n {\k11}go{\k34}~{\k11}i{\k30}~ng {\k75}down
+Comment: 1,0:02:37.29,0:02:41.55,Default,,0,0,0,karaoke,{\k11}O{\k18}~{\k15}~{\k41}~n {\k11}me{\k317}~
+Comment: 1,0:02:52.72,0:02:55.61,Default,,0,0,0,karaoke,{\k34}I {\k60}can’t {\k15}fi{\k170}~nd
+Comment: 1,0:02:56.95,0:03:02.31,Default,,0,0,0,karaoke,{\k15}Oh{\k45}~ {\k22}the {\k41}right {\k11}ro{\k52}~{\k22}man{\k15}tic {\k15}li{\k18}~{\k15}~{\k249}~ne
+Comment: 1,0:03:06.06,0:03:08.92,Default,,0,0,0,karaoke,{\k37}But {\k18}see {\k22}me {\k196}once
+Comment: 1,0:03:10.26,0:03:15.46,Default,,0,0,0,karaoke,{\k45}And {\k37}see {\k22}the {\k37}way {\k34}I {\k18}fee{\k313}~l
+Comment: 1,0:03:20.13,0:03:23.06,Default,,0,0,0,karaoke,{\k15}Do{\k26}~n’t {\k45}dis{\k15}ca{\k30}~rd {\k151}me
+Comment: 1,0:03:24.36,0:03:25.86,Default,,0,0,0,karaoke,{\k22}Ju{\k26}~st {\k18}be{\k41}cause {\k30}you
+Comment: 1,0:03:25.83,0:03:30.28,Default,,0,0,0,karaoke,{\k26}Think {\k41}I {\k18}mea{\k18}~n {\k26}you {\k15}ha{\k11}~{\k11}~{\k264}~rm
+Comment: 1,0:03:33.21,0:03:36.86,Default,,0,0,0,karaoke,{\k41}But {\k49}these {\k71}cuts {\k18}I{\k56}~ {\k11}ha{\k15}~{\k11}~{\k79}~ve
+Comment: 1,0:03:38.31,0:03:41.66,Default,,0,0,0,karaoke,{\k49}Oh {\k22}they {\k64}need {\k15}lo{\k173}~ve
+Comment: 1,0:03:41.83,0:03:45.10,Default,,0,0,0,karaoke,{\k18}To {\k11}he{\k37}~lp {\k37}them {\k15}hea{\k26}~{\k170}~l
+Comment: 1,0:03:46.89,0:03:52.48,Default,,0,0,0,karaoke,{\k15}Do{\k30}~n’t {\k41}let {\k45}the {\k11}su{\k34}~{\k45}~{\k11}~{\k30}~n {\k45}go {\k11}do{\k34}~wn {\k45}on {\k11}me{\k26}~{\k11}~{\k98}~
+Comment: 1,0:03:53.85,0:03:56.45,Default,,0,0,0,karaoke,{\k34}Al{\k15}though {\k37}I {\k11}sea{\k41}~rch {\k30}my{\k79}self
+Comment: 1,0:03:56.46,0:04:00.11,Default,,0,0,0,karaoke,{\k22}It’s {\k26}al{\k45}ways {\k26}some{\k22}one {\k11}e{\k37}~lse {\k34}I {\k11}see{\k15}~{\k102}~
+Comment: 1,0:04:00.88,0:04:05.33,Default,,0,0,0,karaoke,{\k18}I’d {\k41}just {\k26}al{\k22}low {\k45}a {\k30}frag{\k11}me{\k45}~nt {\k11}o{\k15}~f {\k11}you{\k45}~r {\k11}li{\k98}~fe
+Comment: 1,0:04:06.63,0:04:13.31,Default,,0,0,0,karaoke,{\k22}To {\k37}wan{\k26}der {\k22}free{\k336}~{\k18}~{\k15}~{\k177}~
+Comment: 1,0:04:14.42,0:04:17.24,Default,,0,0,0,karaoke,{\k45}But {\k37}lo{\k26}sing {\k37}eve{\k26}ry{\k22}thi{\k11}~{\k64}~ng
+Comment: 1,0:04:17.44,0:04:20.87,Default,,0,0,0,karaoke,{\k26}Is {\k34}like {\k26}the {\k15}su{\k71}~n {\k11}go{\k34}~{\k7}i{\k34}~ng {\k71}down
+Comment: 1,0:04:20.92,0:04:25.10,Default,,0,0,0,karaoke,{\k22}O{\k15}~{\k49}~n {\k11}me{\k310}~
+Comment: 1,0:04:36.27,0:04:39.17,Default,,0,0,0,karaoke,{\k18}Do{\k26}~n’t {\k45}let {\k49}the {\k22}su{\k11}~{\k105}~n
+Comment: 1,0:04:39.45,0:04:42.95,Default,,0,0,0,karaoke,{\k11}Go{\k34}~ {\k15}do{\k30}~wn {\k41}on {\k11}me{\k56}~{\k11}~{\k15}~{\k11}~{\k102}~
+Comment: 1,0:04:43.30,0:04:45.82,Default,,0,0,0,karaoke,{\k34}Al{\k15}though {\k37}I {\k11}sea{\k34}~rch {\k34}my{\k75}self
+Comment: 1,0:04:45.83,0:04:49.56,Default,,0,0,0,karaoke,{\k26}It’s {\k34}al{\k37}ways {\k26}some{\k26}one {\k11}e{\k34}~lse {\k34}I {\k11}see{\k26}~{\k94}~
+Comment: 1,0:04:50.22,0:04:54.78,Default,,0,0,0,karaoke,{\k26}I’d {\k26}just {\k34}al{\k22}low {\k30}a {\k41}frag{\k7}me{\k30}~nt {\k7}o{\k41}~f {\k7}you{\k49}~r {\k18}li{\k102}~fe
+Comment: 1,0:04:55.85,0:05:02.49,Default,,0,0,0,karaoke,{\k22}To {\k37}wan{\k26}der {\k34}free{\k332}~, {\k11}yeah{\k45}~{\k7}~{\k22}~{\k11}~{\k102}~
+Comment: 1,0:05:03.42,0:05:05.90,Default,,0,0,0,karaoke,{\k41}But {\k11}lo{\k34}~{\k22}sing {\k15}eve{\k22}ry{\k90}thing
+Comment: 1,0:05:06.40,0:05:12.40,Default,,0,0,0,karaoke,{\k30}Is {\k34}like {\k26}the {\k11}su{\k75}~n {\k11}go{\k34}~{\k11}i{\k34}~ng {\k86}down {\k22}o{\k15}~{\k52}~n {\k7}me{\k136}~
+Dialogue: 1,0:00:13.90,0:00:17.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k56}can’t {\k22}li{\k155}~ght
+Dialogue: 1,0:00:18.28,0:00:25.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}No {\k52}more {\k11}o{\k30}~f {\k26}your {\k18}da{\k18}~{\k83}~{\k11}~{\k11}~{\k26}~rk{\k15}ne{\k22}~{\k275}~ss
+Dialogue: 1,0:00:27.62,0:00:31.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}All {\k37}my {\k45}pic{\k18}tu{\k34}~{\k15}~{\k75}~res
+Dialogue: 1,0:00:30.98,0:00:37.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}See{\k15}~m {\k26}to {\k52}fade {\k26}to {\k41}black {\k22}and {\k18}whi{\k279}~te
+Dialogue: 1,0:00:40.85,0:00:45.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I{\k49}~’m {\k22}grow{\k41}ing {\k22}ti{\k60}~{\k113}~red
+Dialogue: 1,0:00:45.16,0:00:52.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}And {\k45}time {\k41}stands {\k11}sti{\k30}~ll {\k22}be{\k22}fo{\k15}~{\k83}~{\k11}~{\k11}~{\k26}~re {\k15}me{\k22}~{\k264}~
+Dialogue: 1,0:00:54.88,0:00:58.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Fro{\k26}zen {\k15}he{\k158}~re
+Dialogue: 1,0:00:58.32,0:01:04.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}On {\k26}the {\k41}lad{\k37}der {\k49}of {\k22}my{\k37}~ {\k15}li{\k260}~fe
+Dialogue: 1,0:01:08.56,0:01:11.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Too {\k18}la{\k124}~te
+Dialogue: 1,0:01:12.46,0:01:20.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}To {\k15}sa{\k45}~ve {\k37}my{\k11}se{\k34}~lf {\k41}from {\k22}fa{\k11}~{\k79}~{\k7}~{\k11}~{\k26}~l{\k11}li{\k11}~{\k275}~ng
+Dialogue: 1,0:01:21.83,0:01:25.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I{\k52}~ {\k22}took {\k18}a {\k18}cha{\k147}~nce
+Dialogue: 1,0:01:26.14,0:01:31.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}And {\k49}changed {\k18}your {\k41}way {\k22}of {\k11}li{\k283}~fe
+Dialogue: 1,0:01:35.63,0:01:39.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Bu{\k30}~t {\k41}you {\k41}mis{\k15}rea{\k147}~d
+Dialogue: 1,0:01:39.87,0:01:47.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}My {\k11}mea{\k37}~{\k41}ning {\k18}when {\k11}I{\k52}~ {\k22}me{\k11}~{\k71}~{\k7}~{\k11}~{\k26}~t {\k279}you
+Dialogue: 1,0:01:49.70,0:01:53.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Clo{\k41}~sed {\k26}the {\k143}door
+Dialogue: 1,0:01:53.52,0:01:57.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}And {\k37}left {\k86}me {\k15}bli{\k109}~n{\k49}ded
+Dialogue: 1,0:01:57.71,0:02:02.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}By {\k18}the {\k30}li{\k11}~{\k181}~ght
+Dialogue: 1,0:02:02.78,0:02:09.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Don’t {\k45}let {\k41}the {\k45}su{\k37}~{\k11}~{\k37}~n {\k45}go {\k37}down {\k49}on {\k11}me{\k26}~{\k11}~{\k109}~
+Dialogue: 1,0:02:09.66,0:02:13.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Al{\k22}though {\k30}I {\k11}sea{\k34}~rch {\k34}my{\k79}self
+Dialogue: 1,0:02:12.23,0:02:17.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It’s {\k30}al{\k41}ways {\k34}some{\k26}one {\k11}e{\k37}~lse {\k37}I {\k11}see{\k26}~{\k11}~{\k11}~{\k90}~
+Dialogue: 1,0:02:16.62,0:02:21.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’d {\k37}just {\k26}al{\k22}low {\k45}a {\k30}frag{\k22}ment {\k11}o{\k37}~f {\k11}you{\k37}~r {\k22}li{\k90}~fe
+Dialogue: 1,0:02:22.29,0:02:29.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k37}wan{\k30}der {\k18}free{\k328}~{\k18}~{\k15}~{\k158}~
+Dialogue: 1,0:02:29.96,0:02:33.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}But {\k34}lo{\k22}sing {\k41}eve{\k26}ry{\k11}thi{\k15}~{\k11}~{\k71}~ng
+Dialogue: 1,0:02:32.95,0:02:37.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Is {\k37}like {\k18}the {\k18}su{\k68}~n {\k11}go{\k34}~{\k11}i{\k30}~ng {\k75}down
+Dialogue: 1,0:02:36.39,0:02:41.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}O{\k18}~{\k15}~{\k41}~n {\k11}me{\k317}~
+Dialogue: 1,0:02:51.82,0:02:55.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k60}can’t {\k15}fi{\k170}~nd
+Dialogue: 1,0:02:56.05,0:03:02.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Oh{\k45}~ {\k22}the {\k41}right {\k11}ro{\k52}~{\k22}man{\k15}tic {\k15}li{\k18}~{\k15}~{\k249}~ne
+Dialogue: 1,0:03:05.16,0:03:08.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}But {\k18}see {\k22}me {\k196}once
+Dialogue: 1,0:03:09.36,0:03:15.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}And {\k37}see {\k22}the {\k37}way {\k34}I {\k18}fee{\k313}~l
+Dialogue: 1,0:03:19.23,0:03:23.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Do{\k26}~n’t {\k45}dis{\k15}ca{\k30}~rd {\k151}me
+Dialogue: 1,0:03:23.46,0:03:25.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ju{\k26}~st {\k18}be{\k41}cause {\k30}you
+Dialogue: 1,0:03:24.93,0:03:30.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Think {\k41}I {\k18}mea{\k18}~n {\k26}you {\k15}ha{\k11}~{\k11}~{\k264}~rm
+Dialogue: 1,0:03:32.31,0:03:36.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}But {\k49}these {\k71}cuts {\k18}I{\k56}~ {\k11}ha{\k15}~{\k11}~{\k79}~ve
+Dialogue: 1,0:03:37.41,0:03:41.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Oh {\k22}they {\k64}need {\k15}lo{\k173}~ve
+Dialogue: 1,0:03:40.93,0:03:45.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k11}he{\k37}~lp {\k37}them {\k15}hea{\k26}~{\k170}~l
+Dialogue: 1,0:03:45.99,0:03:52.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Do{\k30}~n’t {\k41}let {\k45}the {\k11}su{\k34}~{\k45}~{\k11}~{\k30}~n {\k45}go {\k11}do{\k34}~wn {\k45}on {\k11}me{\k26}~{\k11}~{\k98}~
+Dialogue: 1,0:03:52.95,0:03:56.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Al{\k15}though {\k37}I {\k11}sea{\k41}~rch {\k30}my{\k79}self
+Dialogue: 1,0:03:55.56,0:04:00.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It’s {\k26}al{\k45}ways {\k26}some{\k22}one {\k11}e{\k37}~lse {\k34}I {\k11}see{\k15}~{\k102}~
+Dialogue: 1,0:03:59.98,0:04:05.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’d {\k41}just {\k26}al{\k22}low {\k45}a {\k30}frag{\k11}me{\k45}~nt {\k11}o{\k15}~f {\k11}you{\k45}~r {\k11}li{\k98}~fe
+Dialogue: 1,0:04:05.73,0:04:13.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k37}wan{\k26}der {\k22}free{\k336}~{\k18}~{\k15}~{\k177}~
+Dialogue: 1,0:04:13.52,0:04:17.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}But {\k37}lo{\k26}sing {\k37}eve{\k26}ry{\k22}thi{\k11}~{\k64}~ng
+Dialogue: 1,0:04:16.54,0:04:20.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Is {\k34}like {\k26}the {\k15}su{\k71}~n {\k11}go{\k34}~{\k7}i{\k34}~ng {\k71}down
+Dialogue: 1,0:04:20.02,0:04:25.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}O{\k15}~{\k49}~n {\k11}me{\k310}~
+Dialogue: 1,0:04:35.37,0:04:39.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Do{\k26}~n’t {\k45}let {\k49}the {\k22}su{\k11}~{\k105}~n
+Dialogue: 1,0:04:38.55,0:04:42.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Go{\k34}~ {\k15}do{\k30}~wn {\k41}on {\k11}me{\k56}~{\k11}~{\k15}~{\k11}~{\k102}~
+Dialogue: 1,0:04:42.40,0:04:45.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Al{\k15}though {\k37}I {\k11}sea{\k34}~rch {\k34}my{\k75}self
+Dialogue: 1,0:04:44.93,0:04:49.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}It’s {\k34}al{\k37}ways {\k26}some{\k26}one {\k11}e{\k34}~lse {\k34}I {\k11}see{\k26}~{\k94}~
+Dialogue: 1,0:04:49.32,0:04:54.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I’d {\k26}just {\k34}al{\k22}low {\k30}a {\k41}frag{\k7}me{\k30}~nt {\k7}o{\k41}~f {\k7}you{\k49}~r {\k18}li{\k102}~fe
+Dialogue: 1,0:04:54.95,0:05:02.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k37}wan{\k26}der {\k34}free{\k332}~, {\k11}yeah{\k45}~{\k7}~{\k22}~{\k11}~{\k102}~
+Dialogue: 1,0:05:02.52,0:05:05.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}But {\k11}lo{\k34}~{\k22}sing {\k15}eve{\k22}ry{\k90}thing
+Dialogue: 1,0:05:05.50,0:05:12.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Is {\k34}like {\k26}the {\k11}su{\k75}~n {\k11}go{\k34}~{\k11}i{\k34}~ng {\k86}down {\k22}o{\k15}~{\k52}~n {\k7}me{\k136}~
