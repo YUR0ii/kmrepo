@@ -1,0 +1,136 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Before He Cheats
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.92,0:00:16.01,Default,,0,0,0,karaoke,{\k40}Right {\k36}now{\k22}~
+Comment: 1,0:00:16.00,0:00:17.45,Default,,0,0,0,karaoke,{\k18}He’s {\k22}prob{\k18}ably {\k36}slow {\k31}danc{\k9}in’
+Comment: 1,0:00:17.39,0:00:18.98,Default,,0,0,0,karaoke,{\k22}With {\k18}a {\k13}bleach-{\k22}~{\k40}blonde {\k31}tramp
+Comment: 1,0:00:18.97,0:00:21.37,Default,,0,0,0,karaoke,{\k22}And {\k18}she’s {\k27}prob{\k13}ably {\k9}get{\k18}~{\k13}tin’ {\k18}frisk{\k22}~{\k67}y
+Comment: 1,0:00:21.40,0:00:22.49,Default,,0,0,0,karaoke,{\k40}Right {\k31}now{\k27}~
+Comment: 1,0:00:22.48,0:00:23.89,Default,,0,0,0,karaoke,{\k13}He’s {\k27}prob{\k13}ably {\k27}buy{\k13}in’ {\k13}her{\k22}~
+Comment: 1,0:00:23.88,0:00:25.46,Default,,0,0,0,karaoke,{\k13}Some{\k27}~ {\k22}fruit{\k18}y {\k22}lit{\k13}tle {\k22}drink{\k9}~
+Comment: 1,0:00:25.45,0:00:27.85,Default,,0,0,0,karaoke,{\k27}’Cause {\k13}she {\k13}can’t{\k31}~ {\k36}shoot {\k18}whis{\k22}~{\k67}key
+Comment: 1,0:00:27.89,0:00:28.93,Default,,0,0,0,karaoke,{\k40}Right {\k27}now{\k27}~
+Comment: 1,0:00:28.92,0:00:30.37,Default,,0,0,0,karaoke,{\k18}He’s {\k27}prob{\k18}ably {\k22}up {\k13}be{\k27}hind {\k9}her
+Comment: 1,0:00:30.32,0:00:32.36,Default,,0,0,0,karaoke,{\k9}With{\k18}~ {\k13}a {\k18}pool{\k27}~ {\k36}stick {\k27}show{\k13}in’ {\k31}her
+Comment: 1,0:00:32.35,0:00:34.92,Default,,0,0,0,karaoke,{\k27}How {\k18}to {\k22}shoot {\k13}a {\k22}com{\k18}~{\k126}bo
+Comment: 1,0:00:36.17,0:00:39.70,Default,,0,0,0,karaoke,{\k22}And {\k27}he {\k18}don’t{\k22}~ {\k13}know{\k13}~{\k225}~
+Comment: 1,0:00:40.05,0:00:43.17,Default,,0,0,0,karaoke,{\k40}I {\k13}dug{\k31}~ {\k36}my {\k40}key {\k40}in{\k13}to{\k31}~ {\k22}the {\k31}side
+Comment: 1,0:00:43.16,0:00:45.33,Default,,0,0,0,karaoke,{\k18}Of {\k36}his {\k22}pret{\k18}ty {\k9}lit{\k13}~{\k22}tle {\k36}souped-{\k31}up
+Comment: 1,0:00:45.32,0:00:46.90,Default,,0,0,0,karaoke,{\k13}Four-{\k27}~{\k18}wheel{\k22}~ {\k13}drive{\k13}~{\k40}~
+Comment: 1,0:00:46.94,0:00:52.85,Default,,0,0,0,karaoke,{\k40}Carved {\k27}my{\k13}~ {\k40}name {\k40}in{\k18}to{\k22}~ {\k40}his {\k22}leath{\k18}er {\k27}seats{\k270}~
+Comment: 1,0:00:52.89,0:00:54.70,Default,,0,0,0,karaoke,{\k18}I {\k22}took {\k13}a {\k27}Lou{\k13}is{\k40}ville {\k27}Slug{\k9}ger
+Comment: 1,0:00:54.69,0:00:56.63,Default,,0,0,0,karaoke,{\k18}To {\k18}both{\k22}~ {\k13}head{\k13}~{\k18}~{\k13}lights{\k9}~{\k58}~
+Comment: 1,0:00:56.71,0:00:59.79,Default,,0,0,0,karaoke,{\k36}Slashed {\k31}a {\k36}hole {\k36}in {\k27}all{\k18}~ {\k18}four{\k22}~ {\k36}tires{\k36}~
+Comment: 1,0:00:59.78,0:01:02.04,Default,,0,0,0,karaoke,{\k13}And {\k27}may{\k18}be {\k36}next {\k13}time{\k18}~{\k13}~ {\k27}he’ll {\k31}think{\k18}~
+Comment: 1,0:01:02.03,0:01:07.44,Default,,0,0,0,karaoke,{\k22}Be{\k36}fore {\k27}he{\k18}~{\k40}~ {\k18}cheats{\k369}~
+Comment: 1,0:01:10.05,0:01:11.09,Default,,0,0,0,karaoke,{\k40}Right {\k31}now{\k22}~
+Comment: 1,0:01:11.08,0:01:12.89,Default,,0,0,0,karaoke,{\k18}She’s {\k27}prob{\k13}ably {\k40}up {\k18}sing{\k27}in’ {\k13}some{\k13}~
+Comment: 1,0:01:12.88,0:01:16.50,Default,,0,0,0,karaoke,{\k22}White{\k18}~ {\k40}trash {\k9}ver{\k18}~{\k13}sion {\k27}of {\k13}Shan{\k27}i{\k13}a {\k27}ka{\k13}ra{\k13}o{\k27}~{\k67}ke
+Comment: 1,0:01:16.53,0:01:17.58,Default,,0,0,0,karaoke,{\k40}Right {\k31}now{\k22}~
+Comment: 1,0:01:17.57,0:01:19.65,Default,,0,0,0,karaoke,{\k18}She’s {\k27}prob{\k13}ably {\k27}say{\k13}in’ {\k22}“I’m{\k18}~ {\k27}drunk{\k31}~”
+Comment: 1,0:01:19.64,0:01:20.87,Default,,0,0,0,karaoke,{\k18}And {\k22}he’s {\k13}a-{\k27}think{\k13}in’ {\k18}that
+Comment: 1,0:01:20.86,0:01:22.98,Default,,0,0,0,karaoke,{\k13}He’s {\k27}gon{\k13}na {\k40}get {\k22}luck{\k18}~{\k67}y
+Comment: 1,0:01:23.02,0:01:24.06,Default,,0,0,0,karaoke,{\k40}Right {\k27}now{\k27}~
+Comment: 1,0:01:24.05,0:01:26.95,Default,,0,0,0,karaoke,{\k18}He’s {\k27}prob{\k13}ably {\k27}dab{\k13}bin’ {\k40}on {\k40}three {\k18}dol{\k18}~{\k31}lars {\k31}worth
+Comment: 1,0:01:26.94,0:01:31.00,Default,,0,0,0,karaoke,{\k13}Of {\k40}that {\k18}bath{\k22}~{\k40}room {\k18}Po{\k22}~{\k220}lo
+Comment: 1,0:01:31.04,0:01:35.01,Default,,0,0,0,karaoke,{\k13}Oh{\k22}~ {\k13}and {\k13}he{\k18}~ {\k13}don’t{\k22}~ {\k13}know{\k31}~{\k135}~ {\k54}oh{\k36}~
+Comment: 1,0:01:35.00,0:01:38.30,Default,,0,0,0,karaoke,{\k18}That {\k36}I {\k18}dug{\k27}~ {\k36}my {\k40}key {\k40}in{\k18}to{\k31}~ {\k22}the {\k31}side
+Comment: 1,0:01:38.29,0:01:40.46,Default,,0,0,0,karaoke,{\k18}Of {\k36}his {\k22}pret{\k18}ty {\k9}lit{\k13}~{\k22}tle {\k36}souped-{\k31}up
+Comment: 1,0:01:40.45,0:01:42.04,Default,,0,0,0,karaoke,{\k13}Four-{\k27}~{\k18}wheel{\k22}~ {\k13}drive{\k13}~{\k40}~
+Comment: 1,0:01:42.07,0:01:47.98,Default,,0,0,0,karaoke,{\k40}Carved {\k27}my{\k13}~ {\k40}name {\k40}in{\k18}to{\k22}~ {\k40}his {\k22}leath{\k22}er {\k22}seats{\k270}~
+Comment: 1,0:01:48.02,0:01:49.83,Default,,0,0,0,karaoke,{\k18}I {\k22}took {\k13}a {\k27}Lou{\k13}is{\k40}ville {\k27}Slug{\k9}ger
+Comment: 1,0:01:49.82,0:01:51.59,Default,,0,0,0,karaoke,{\k18}To {\k18}both{\k22}~ {\k13}head{\k13}~{\k18}~{\k13}lights{\k9}~{\k40}~
+Comment: 1,0:01:51.58,0:01:54.92,Default,,0,0,0,karaoke,{\k27}I {\k36}slashed {\k31}a {\k36}hole {\k40}in {\k22}all{\k18}~ {\k18}four{\k22}~ {\k36}tires{\k36}~
+Comment: 1,0:01:54.91,0:01:57.17,Default,,0,0,0,karaoke,{\k13}And {\k27}may{\k18}be {\k36}next {\k13}time{\k18}~{\k13}~ {\k22}he’ll {\k36}think{\k18}~
+Comment: 1,0:01:57.12,0:02:01.22,Default,,0,0,0,karaoke,{\k22}Be{\k36}fore {\k22}he{\k31}~{\k40}~ {\k247}cheats
+Comment: 1,0:02:02.61,0:02:04.42,Default,,0,0,0,karaoke,{\k13}I {\k27}might {\k18}have {\k22}saved {\k13}a {\k27}lit{\k13}tle {\k27}trou{\k9}ble
+Comment: 1,0:02:04.37,0:02:06.81,Default,,0,0,0,karaoke,{\k9}For{\k18}~ {\k13}the {\k13}next{\k27}~ {\k67}girl{\k85}~
+Comment: 1,0:02:07.61,0:02:11.72,Default,,0,0,0,karaoke,{\k27}’Cause {\k13}the {\k40}next {\k45}time {\k13}that{\k13}~ {\k13}he{\k22}~ {\k18}cheats{\k22}~{\k171}~
+Comment: 1,0:02:11.71,0:02:17.17,Default,,0,0,0,karaoke,{\k36}Oh{\k40}~ {\k27}you {\k18}know{\k27}~ {\k18}it {\k18}won’t{\k27}~ {\k22}be {\k13}on{\k63}~ {\k13}me{\k13}~{\k198}~
+Comment: 1,0:02:18.83,0:02:24.24,Default,,0,0,0,karaoke,{\k9}No{\k18}~{\k18}~{\k27}~{\k72}~ {\k27}not {\k18}on{\k67}~ {\k27}me{\k22}~{\k225}~
+Comment: 1,0:02:26.89,0:02:30.19,Default,,0,0,0,karaoke,{\k22}’Cause {\k36}I {\k45}dug {\k40}my {\k40}key {\k36}in{\k13}to{\k31}~ {\k22}the {\k31}side
+Comment: 1,0:02:30.18,0:02:32.35,Default,,0,0,0,karaoke,{\k18}Of {\k36}his {\k22}pret{\k18}ty {\k9}lit{\k13}~{\k22}tle {\k36}souped-{\k31}up
+Comment: 1,0:02:32.34,0:02:33.93,Default,,0,0,0,karaoke,{\k13}Four-{\k27}~{\k18}wheel{\k22}~ {\k13}drive{\k13}~{\k40}~
+Comment: 1,0:02:33.96,0:02:36.00,Default,,0,0,0,karaoke,{\k40}Carved {\k27}my{\k13}~ {\k40}name {\k40}in{\k18}to{\k13}~
+Comment: 1,0:02:35.99,0:02:39.87,Default,,0,0,0,karaoke,{\k40}His {\k22}leath{\k18}er {\k27}seats{\k139}~{\k22}~{\k13}~{\k9}~{\k85}~
+Comment: 1,0:02:39.86,0:02:41.72,Default,,0,0,0,karaoke,{\k18}I {\k22}took {\k18}a {\k27}Lou{\k13}is{\k40}ville {\k27}Slug{\k9}ger
+Comment: 1,0:02:41.66,0:02:43.61,Default,,0,0,0,karaoke,{\k22}To {\k18}both{\k22}~ {\k22}head{\k18}~{\k13}lights{\k13}~{\k54}~
+Comment: 1,0:02:43.69,0:02:46.81,Default,,0,0,0,karaoke,{\k45}Slashed {\k27}a {\k36}hole {\k36}in {\k22}all{\k22}~ {\k36}four {\k40}tires{\k36}~
+Comment: 1,0:02:46.80,0:02:49.01,Default,,0,0,0,karaoke,{\k13}And {\k27}may{\k13}be {\k40}next {\k40}time {\k27}he’ll {\k18}think{\k22}~{\k9}~
+Comment: 1,0:02:48.96,0:02:53.43,Default,,0,0,0,karaoke,{\k22}Be{\k49}fore {\k13}he{\k31}~{\k49}~ {\k18}cheats{\k13}~{\k171}~ {\k49}oh{\k18}~
+Comment: 1,0:02:53.42,0:02:57.21,Default,,0,0,0,karaoke,{\k31}May{\k13}be {\k36}next {\k13}time{\k13}~{\k18}~ {\k31}he’ll {\k36}think{\k175}~
+Comment: 1,0:02:57.29,0:03:01.40,Default,,0,0,0,karaoke,{\k27}Be{\k36}fore {\k22}he{\k49}~ {\k27}cheats{\k22}~{\k216}~
+Comment: 1,0:03:02.74,0:03:12.75,Default,,0,0,0,karaoke,{\k45}Oh{\k22}~{\k22}~ {\k22}be{\k49}fore {\k13}he{\k36}~{\k36}~ {\k400}cheats {\k13}oh{\k18}~{\k36}~{\k40}~{\k234}~
+Dialogue: 1,0:00:14.02,0:00:16.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Right {\k36}now{\k22}~
+Dialogue: 1,0:00:15.10,0:00:17.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}He’s {\k22}prob{\k18}ably {\k36}slow {\k31}danc{\k9}in’
+Dialogue: 1,0:00:16.49,0:00:18.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}With {\k18}a {\k13}bleach-{\k22}~{\k40}blonde {\k31}tramp
+Dialogue: 1,0:00:18.07,0:00:21.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k18}she’s {\k27}prob{\k13}ably {\k9}get{\k18}~{\k13}tin’ {\k18}frisk{\k22}~{\k67}y
+Dialogue: 1,0:00:20.50,0:00:22.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Right {\k31}now{\k27}~
+Dialogue: 1,0:00:21.58,0:00:23.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}He’s {\k27}prob{\k13}ably {\k27}buy{\k13}in’ {\k13}her{\k22}~
+Dialogue: 1,0:00:22.98,0:00:25.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Some{\k27}~ {\k22}fruit{\k18}y {\k22}lit{\k13}tle {\k22}drink{\k9}~
+Dialogue: 1,0:00:24.55,0:00:27.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}’Cause {\k13}she {\k13}can’t{\k31}~ {\k36}shoot {\k18}whis{\k22}~{\k67}key
+Dialogue: 1,0:00:26.99,0:00:28.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Right {\k27}now{\k27}~
+Dialogue: 1,0:00:28.02,0:00:30.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}He’s {\k27}prob{\k18}ably {\k22}up {\k13}be{\k27}hind {\k9}her
+Dialogue: 1,0:00:29.42,0:00:32.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}With{\k18}~ {\k13}a {\k18}pool{\k27}~ {\k36}stick {\k27}show{\k13}in’ {\k31}her
+Dialogue: 1,0:00:31.45,0:00:34.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}How {\k18}to {\k22}shoot {\k13}a {\k22}com{\k18}~{\k126}bo
+Dialogue: 1,0:00:35.27,0:00:39.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k27}he {\k18}don’t{\k22}~ {\k13}know{\k13}~{\k225}~
+Dialogue: 1,0:00:39.15,0:00:43.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}I {\k13}dug{\k31}~ {\k36}my {\k40}key {\k40}in{\k13}to{\k31}~ {\k22}the {\k31}side
+Dialogue: 1,0:00:42.26,0:00:45.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Of {\k36}his {\k22}pret{\k18}ty {\k9}lit{\k13}~{\k22}tle {\k36}souped-{\k31}up
+Dialogue: 1,0:00:44.42,0:00:46.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Four-{\k27}~{\k18}wheel{\k22}~ {\k13}drive{\k13}~{\k40}~
+Dialogue: 1,0:00:46.04,0:00:52.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Carved {\k27}my{\k13}~ {\k40}name {\k40}in{\k18}to{\k22}~ {\k40}his {\k22}leath{\k18}er {\k27}seats{\k270}~
+Dialogue: 1,0:00:51.99,0:00:54.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k22}took {\k13}a {\k27}Lou{\k13}is{\k40}ville {\k27}Slug{\k9}ger
+Dialogue: 1,0:00:53.79,0:00:56.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k18}both{\k22}~ {\k13}head{\k13}~{\k18}~{\k13}lights{\k9}~{\k58}~
+Dialogue: 1,0:00:55.81,0:00:59.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Slashed {\k31}a {\k36}hole {\k36}in {\k27}all{\k18}~ {\k18}four{\k22}~ {\k36}tires{\k36}~
+Dialogue: 1,0:00:58.88,0:01:02.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k27}may{\k18}be {\k36}next {\k13}time{\k18}~{\k13}~ {\k27}he’ll {\k31}think{\k18}~
+Dialogue: 1,0:01:01.13,0:01:07.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be{\k36}fore {\k27}he{\k18}~{\k40}~ {\k18}cheats{\k369}~
+Dialogue: 1,0:01:09.15,0:01:11.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Right {\k31}now{\k22}~
+Dialogue: 1,0:01:10.18,0:01:12.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She’s {\k27}prob{\k13}ably {\k40}up {\k18}sing{\k27}in’ {\k13}some{\k13}~
+Dialogue: 1,0:01:11.98,0:01:16.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}White{\k18}~ {\k40}trash {\k9}ver{\k18}~{\k13}sion {\k27}of {\k13}Shan{\k27}i{\k13}a {\k27}ka{\k13}ra{\k13}o{\k27}~{\k67}ke
+Dialogue: 1,0:01:15.63,0:01:17.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Right {\k31}now{\k22}~
+Dialogue: 1,0:01:16.67,0:01:19.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She’s {\k27}prob{\k13}ably {\k27}say{\k13}in’ {\k22}“I’m{\k18}~ {\k27}drunk{\k31}~”
+Dialogue: 1,0:01:18.74,0:01:20.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k22}he’s {\k13}a-{\k27}think{\k13}in’ {\k18}that
+Dialogue: 1,0:01:19.96,0:01:22.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}He’s {\k27}gon{\k13}na {\k40}get {\k22}luck{\k18}~{\k67}y
+Dialogue: 1,0:01:22.12,0:01:24.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Right {\k27}now{\k27}~
+Dialogue: 1,0:01:23.15,0:01:26.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}He’s {\k27}prob{\k13}ably {\k27}dab{\k13}bin’ {\k40}on {\k40}three {\k18}dol{\k18}~{\k31}lars {\k31}worth
+Dialogue: 1,0:01:26.04,0:01:31.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Of {\k40}that {\k18}bath{\k22}~{\k40}room {\k18}Po{\k22}~{\k220}lo
+Dialogue: 1,0:01:30.14,0:01:35.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Oh{\k22}~ {\k13}and {\k13}he{\k18}~ {\k13}don’t{\k22}~ {\k13}know{\k31}~{\k135}~ {\k54}oh{\k36}~
+Dialogue: 1,0:01:34.10,0:01:38.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}That {\k36}I {\k18}dug{\k27}~ {\k36}my {\k40}key {\k40}in{\k18}to{\k31}~ {\k22}the {\k31}side
+Dialogue: 1,0:01:37.39,0:01:40.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Of {\k36}his {\k22}pret{\k18}ty {\k9}lit{\k13}~{\k22}tle {\k36}souped-{\k31}up
+Dialogue: 1,0:01:39.55,0:01:42.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Four-{\k27}~{\k18}wheel{\k22}~ {\k13}drive{\k13}~{\k40}~
+Dialogue: 1,0:01:41.17,0:01:47.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Carved {\k27}my{\k13}~ {\k40}name {\k40}in{\k18}to{\k22}~ {\k40}his {\k22}leath{\k22}er {\k22}seats{\k270}~
+Dialogue: 1,0:01:47.12,0:01:49.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k22}took {\k13}a {\k27}Lou{\k13}is{\k40}ville {\k27}Slug{\k9}ger
+Dialogue: 1,0:01:48.92,0:01:51.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}To {\k18}both{\k22}~ {\k13}head{\k13}~{\k18}~{\k13}lights{\k9}~{\k40}~
+Dialogue: 1,0:01:50.68,0:01:54.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k36}slashed {\k31}a {\k36}hole {\k40}in {\k22}all{\k18}~ {\k18}four{\k22}~ {\k36}tires{\k36}~
+Dialogue: 1,0:01:54.01,0:01:57.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k27}may{\k18}be {\k36}next {\k13}time{\k18}~{\k13}~ {\k22}he’ll {\k36}think{\k18}~
+Dialogue: 1,0:01:56.22,0:02:01.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be{\k36}fore {\k22}he{\k31}~{\k40}~ {\k247}cheats
+Dialogue: 1,0:02:01.71,0:02:04.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k27}might {\k18}have {\k22}saved {\k13}a {\k27}lit{\k13}tle {\k27}trou{\k9}ble
+Dialogue: 1,0:02:03.47,0:02:06.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}For{\k18}~ {\k13}the {\k13}next{\k27}~ {\k67}girl{\k85}~
+Dialogue: 1,0:02:06.71,0:02:11.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}’Cause {\k13}the {\k40}next {\k45}time {\k13}that{\k13}~ {\k13}he{\k22}~ {\k18}cheats{\k22}~{\k171}~
+Dialogue: 1,0:02:10.81,0:02:17.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Oh{\k40}~ {\k27}you {\k18}know{\k27}~ {\k18}it {\k18}won’t{\k27}~ {\k22}be {\k13}on{\k63}~ {\k13}me{\k13}~{\k198}~
+Dialogue: 1,0:02:17.93,0:02:24.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k9}No{\k18}~{\k18}~{\k27}~{\k72}~ {\k27}not {\k18}on{\k67}~ {\k27}me{\k22}~{\k225}~
+Dialogue: 1,0:02:25.99,0:02:30.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k36}I {\k45}dug {\k40}my {\k40}key {\k36}in{\k13}to{\k31}~ {\k22}the {\k31}side
+Dialogue: 1,0:02:29.28,0:02:32.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Of {\k36}his {\k22}pret{\k18}ty {\k9}lit{\k13}~{\k22}tle {\k36}souped-{\k31}up
+Dialogue: 1,0:02:31.44,0:02:33.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Four-{\k27}~{\k18}wheel{\k22}~ {\k13}drive{\k13}~{\k40}~
+Dialogue: 1,0:02:33.06,0:02:36.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Carved {\k27}my{\k13}~ {\k40}name {\k40}in{\k18}to{\k13}~
+Dialogue: 1,0:02:35.09,0:02:39.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}His {\k22}leath{\k18}er {\k27}seats{\k139}~{\k22}~{\k13}~{\k9}~{\k85}~
+Dialogue: 1,0:02:38.96,0:02:41.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k22}took {\k18}a {\k27}Lou{\k13}is{\k40}ville {\k27}Slug{\k9}ger
+Dialogue: 1,0:02:40.76,0:02:43.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}To {\k18}both{\k22}~ {\k22}head{\k18}~{\k13}lights{\k13}~{\k54}~
+Dialogue: 1,0:02:42.79,0:02:46.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Slashed {\k27}a {\k36}hole {\k36}in {\k22}all{\k22}~ {\k36}four {\k40}tires{\k36}~
+Dialogue: 1,0:02:45.90,0:02:49.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k27}may{\k13}be {\k40}next {\k40}time {\k27}he’ll {\k18}think{\k22}~{\k9}~
+Dialogue: 1,0:02:48.06,0:02:53.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Be{\k49}fore {\k13}he{\k31}~{\k49}~ {\k18}cheats{\k13}~{\k171}~ {\k49}oh{\k18}~
+Dialogue: 1,0:02:52.52,0:02:57.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}May{\k13}be {\k36}next {\k13}time{\k13}~{\k18}~ {\k31}he’ll {\k36}think{\k175}~
+Dialogue: 1,0:02:56.39,0:03:01.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Be{\k36}fore {\k22}he{\k49}~ {\k27}cheats{\k22}~{\k216}~
+Dialogue: 1,0:03:01.84,0:03:12.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Oh{\k22}~{\k22}~ {\k22}be{\k49}fore {\k13}he{\k36}~{\k36}~ {\k400}cheats {\k13}oh{\k18}~{\k36}~{\k40}~{\k234}~

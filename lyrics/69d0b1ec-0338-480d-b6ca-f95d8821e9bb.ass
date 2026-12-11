@@ -1,0 +1,186 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Someone Like You
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.22,0:00:17.15,Default,,0,0,0,karaoke,{\k16}I{\k116}~ {\k150}heard
+Comment: 1,0:00:17.77,0:00:19.48,Default,,0,0,0,karaoke,{\k27}That {\k61}you{\k72}~’re
+Comment: 1,0:00:19.60,0:00:22.98,Default,,0,0,0,karaoke,{\k16}Set{\k44}tled {\k111}down, {\k33}that {\k55}you{\k66}~
+Comment: 1,0:00:23.10,0:00:26.54,Default,,0,0,0,karaoke,{\k44}Found {\k22}a {\k116}girl {\k16}and {\k66}you{\k66}~’re
+Comment: 1,0:00:26.60,0:00:29.98,Default,,0,0,0,karaoke,{\k27}Mar{\k38}ried {\k94}no{\k88}~{\k77}~w
+Comment: 1,0:00:29.99,0:00:35.65,Default,,0,0,0,karaoke,{\k88}I {\k111}heard {\k33}that {\k61}your {\k38}drea{\k44}~ms {\k27}ca{\k61}~me {\k88}true
+Comment: 1,0:00:35.77,0:00:38.76,Default,,0,0,0,karaoke,{\k38}Guess {\k27}she {\k44}gave {\k22}you {\k66}thi{\k88}~ngs
+Comment: 1,0:00:39.27,0:00:42.93,Default,,0,0,0,karaoke,{\k27}I {\k16}di{\k22}dn’t {\k38}give {\k16}to {\k66}you{\k22}~{\k16}~{\k127}~
+Comment: 1,0:00:43.22,0:00:45.93,Default,,0,0,0,karaoke,{\k33}O{\k88}~ld {\k72}frie{\k66}~nd
+Comment: 1,0:00:45.99,0:00:49.59,Default,,0,0,0,karaoke,{\k11}Why{\k33}~ {\k11}are {\k33}you {\k83}so {\k22}shy{\k22}~{\k44}~{\k11}~{\k77}~?
+Comment: 1,0:00:49.66,0:00:53.20,Default,,0,0,0,karaoke,{\k33}Ain’t {\k16}li{\k50}~ke {\k38}you {\k27}to {\k88}hold {\k88}back
+Comment: 1,0:00:53.55,0:00:57.43,Default,,0,0,0,karaoke,{\k22}O{\k44}~r {\k16}hi{\k16}~{\k77}~de {\k16}from {\k22}the {\k16}li{\k55}~{\k88}~ght
+Comment: 1,0:00:57.55,0:01:00.93,Default,,0,0,0,karaoke,{\k16}I {\k27}hate {\k22}to {\k27}turn {\k44}up {\k16}out {\k22}of {\k22}the {\k50}blue {\k16}un{\k22}in{\k22}vi{\k16}ted
+Comment: 1,0:01:00.94,0:01:03.32,Default,,0,0,0,karaoke,{\k11}But {\k66}I {\k16}coul{\k27}dn’t {\k27}stay {\k22}a{\k55}way
+Comment: 1,0:01:03.33,0:01:04.48,Default,,0,0,0,karaoke,{\k22}I {\k11}coul{\k33}dn’t {\k22}fight {\k16}it
+Comment: 1,0:01:04.49,0:01:06.43,Default,,0,0,0,karaoke,{\k16}I {\k16}had {\k22}hoped {\k22}you’d {\k16}see {\k27}my {\k61}face
+Comment: 1,0:01:06.44,0:01:09.54,Default,,0,0,0,karaoke,{\k22}And {\k22}that {\k16}you’d {\k22}be {\k22}re{\k22}min{\k22}ded {\k22}that {\k27}for {\k100}me
+Comment: 1,0:01:09.55,0:01:13.48,Default,,0,0,0,karaoke,{\k22}It {\k16}is{\k27}n’t {\k83}o{\k22}ve{\k211}~r
+Comment: 1,0:01:13.99,0:01:16.37,Default,,0,0,0,karaoke,{\k22}Ne{\k22}ver {\k50}mind, {\k16}I{\k22}~’ll {\k44}fi{\k50}~nd
+Comment: 1,0:01:16.44,0:01:20.15,Default,,0,0,0,karaoke,{\k33}Some{\k27}one {\k22}li{\k33}~ke {\k144}you{\k11}~{\k88}~
+Comment: 1,0:01:20.16,0:01:23.65,Default,,0,0,0,karaoke,{\k27}I {\k44}wish {\k33}no{\k33}thing {\k44}but {\k16}the{\k27}~ {\k50}be{\k61}~st
+Comment: 1,0:01:23.72,0:01:27.09,Default,,0,0,0,karaoke,{\k16}Fo{\k16}~{\k27}~r {\k188}you {\k77}too
+Comment: 1,0:01:27.10,0:01:29.09,Default,,0,0,0,karaoke,{\k50}Don’t {\k38}for{\k16}ge{\k16}~t {\k27}me{\k38}~
+Comment: 1,0:01:29.10,0:01:30.65,Default,,0,0,0,karaoke,{\k44}I {\k50}be{\k50}~g
+Comment: 1,0:01:30.66,0:01:34.20,Default,,0,0,0,karaoke,{\k16}I{\k27}~ {\k16}re{\k22}~{\k33}mem{\k16}be{\k61}~r {\k16}you{\k33}~ {\k11}sai{\k11}~{\k77}~d
+Comment: 1,0:01:34.22,0:01:36.59,Default,,0,0,0,karaoke,{\k22}“Some{\k38}times {\k22}it {\k72}lasts {\k16}in {\k55}love
+Comment: 1,0:01:36.60,0:01:41.26,Default,,0,0,0,karaoke,{\k22}But {\k27}some{\k44}times {\k11}it {\k16}hu{\k61}~rts {\k11}i{\k33}~n{\k11}stea{\k127}~{\k16}~{\k72}~d”
+Comment: 1,0:01:41.33,0:01:43.70,Default,,0,0,0,karaoke,{\k27}Some{\k38}times {\k16}it {\k72}lasts {\k22}in {\k50}love
+Comment: 1,0:01:43.72,0:01:47.54,Default,,0,0,0,karaoke,{\k22}But {\k33}some{\k16}ti{\k27}~mes {\k11}it {\k16}hu{\k27}~{\k33}~rts {\k38}in{\k144}stead
+Comment: 1,0:01:47.55,0:01:49.43,Default,,0,0,0,karaoke,{\k16}Yeah{\k161}~
+Comment: 1,0:01:51.77,0:01:55.20,Default,,0,0,0,karaoke,{\k16}You{\k38}~{\k27}~’d {\k111}know {\k16}ho{\k16}~w {\k105}the
+Comment: 1,0:01:55.33,0:01:57.37,Default,,0,0,0,karaoke,{\k22}Ti{\k66}~me {\k105}flies
+Comment: 1,0:01:57.38,0:01:58.76,Default,,0,0,0,karaoke,{\k16}On{\k22}ly{\k88}~
+Comment: 1,0:01:59.10,0:02:00.82,Default,,0,0,0,karaoke,{\k44}Yes{\k27}ter{\k88}day
+Comment: 1,0:02:00.83,0:02:04.43,Default,,0,0,0,karaoke,{\k27}Was {\k66}the {\k88}time {\k27}of {\k38}our {\k22}li{\k77}~ves
+Comment: 1,0:02:04.44,0:02:08.09,Default,,0,0,0,karaoke,{\k16}We{\k27}~ {\k38}were {\k72}born {\k50}and {\k83}rai{\k66}~sed
+Comment: 1,0:02:08.16,0:02:09.48,Default,,0,0,0,karaoke,{\k27}In {\k94}a
+Comment: 1,0:02:09.55,0:02:11.48,Default,,0,0,0,karaoke,{\k27}Sum{\k55}mer {\k100}haze
+Comment: 1,0:02:11.49,0:02:15.04,Default,,0,0,0,karaoke,{\k88}Bound {\k77}by {\k33}the {\k16}sur{\k66}pri{\k61}~se
+Comment: 1,0:02:15.10,0:02:19.32,Default,,0,0,0,karaoke,{\k44}Of {\k38}our {\k94}glo{\k61}ry{\k27}~ {\k144}days
+Comment: 1,0:02:19.33,0:02:22.70,Default,,0,0,0,karaoke,{\k16}I {\k27}hate {\k16}to {\k38}turn {\k33}up {\k27}out {\k16}of {\k22}the {\k50}blue {\k16}un{\k22}in{\k22}vi{\k16}ted
+Comment: 1,0:02:22.72,0:02:25.15,Default,,0,0,0,karaoke,{\k11}But {\k72}I {\k11}coul{\k27}dn’t {\k33}stay {\k16}a{\k61}way
+Comment: 1,0:02:25.16,0:02:26.32,Default,,0,0,0,karaoke,{\k16}I {\k11}coul{\k27}dn’t {\k27}fight {\k22}it
+Comment: 1,0:02:26.33,0:02:28.20,Default,,0,0,0,karaoke,{\k16}I {\k16}had {\k22}hoped {\k16}you’d {\k22}see {\k27}my {\k55}face
+Comment: 1,0:02:28.22,0:02:31.26,Default,,0,0,0,karaoke,{\k22}And {\k22}that {\k22}you’d {\k22}be {\k22}re{\k22}min{\k22}ded {\k22}that {\k22}for {\k94}me
+Comment: 1,0:02:31.33,0:02:35.93,Default,,0,0,0,karaoke,{\k22}It {\k22}is{\k27}n’t {\k77}o{\k27}ve{\k272}~r
+Comment: 1,0:02:37.55,0:02:39.98,Default,,0,0,0,karaoke,{\k22}Ne{\k22}ver {\k44}mind {\k16}I{\k27}~’ll {\k44}fi{\k55}~nd
+Comment: 1,0:02:39.99,0:02:43.59,Default,,0,0,0,karaoke,{\k33}Some{\k27}one {\k27}li{\k27}~ke {\k144}you{\k11}~{\k77}~
+Comment: 1,0:02:43.60,0:02:47.20,Default,,0,0,0,karaoke,{\k38}I {\k38}wish {\k38}no{\k38}thing {\k38}but {\k16}the{\k27}~ {\k44}be{\k66}~st
+Comment: 1,0:02:47.27,0:02:50.59,Default,,0,0,0,karaoke,{\k22}Fo{\k22}~{\k22}~r {\k183}you, {\k72}too
+Comment: 1,0:02:50.60,0:02:52.59,Default,,0,0,0,karaoke,{\k50}“Don’t {\k38}for{\k16}ge{\k16}~t {\k16}me{\k50}~”
+Comment: 1,0:02:52.60,0:02:54.09,Default,,0,0,0,karaoke,{\k44}I {\k44}be{\k50}~gged
+Comment: 1,0:02:54.16,0:02:57.76,Default,,0,0,0,karaoke,{\k22}I{\k27}~ {\k16}re{\k22}~{\k38}mem{\k16}be{\k66}~r {\k16}you{\k22}~ {\k11}sai{\k11}~{\k77}~d
+Comment: 1,0:02:57.77,0:03:00.15,Default,,0,0,0,karaoke,{\k27}“Some{\k38}times {\k22}it {\k72}lasts {\k22}in {\k44}love
+Comment: 1,0:03:00.16,0:03:03.98,Default,,0,0,0,karaoke,{\k22}But {\k27}some{\k50}times {\k16}it {\k16}hu{\k50}~rts {\k11}i{\k33}~n{\k144}stead”
+Comment: 1,0:03:03.99,0:03:05.59,Default,,0,0,0,karaoke,{\k22}Yay{\k127}~!
+Comment: 1,0:03:05.72,0:03:07.09,Default,,0,0,0,karaoke,{\k33}No{\k27}thing {\k27}com{\k22}pa{\k16}~res
+Comment: 1,0:03:07.10,0:03:09.09,Default,,0,0,0,karaoke,{\k38}No {\k27}wor{\k38}ries {\k27}or {\k55}cares
+Comment: 1,0:03:09.10,0:03:10.65,Default,,0,0,0,karaoke,{\k22}Re{\k38}grets {\k22}and {\k27}mis{\k33}takes
+Comment: 1,0:03:10.66,0:03:12.87,Default,,0,0,0,karaoke,{\k27}They {\k16}are {\k33}me{\k27}mo{\k27}ries {\k77}made
+Comment: 1,0:03:12.94,0:03:15.43,Default,,0,0,0,karaoke,{\k27}Who {\k27}would {\k27}have {\k22}kno{\k22}~wn {\k111}how
+Comment: 1,0:03:15.55,0:03:19.04,Default,,0,0,0,karaoke,{\k22}Bit{\k66}ter{\k88}swee{\k88}~t {\k72}this
+Comment: 1,0:03:19.10,0:03:22.65,Default,,0,0,0,karaoke,{\k88}Would {\k255}taste?
+Comment: 1,0:03:24.44,0:03:26.87,Default,,0,0,0,karaoke,{\k27}Ne{\k22}ver {\k44}mind {\k16}I{\k27}~’ll {\k44}fi{\k50}~nd
+Comment: 1,0:03:26.88,0:03:30.48,Default,,0,0,0,karaoke,{\k27}Some{\k27}one {\k16}li{\k38}~ke {\k155}you{\k11}~{\k72}~
+Comment: 1,0:03:30.49,0:03:34.09,Default,,0,0,0,karaoke,{\k33}I {\k44}wish {\k33}no{\k44}thing {\k33}but {\k16}the{\k33}~ {\k44}be{\k66}~st
+Comment: 1,0:03:34.16,0:03:37.48,Default,,0,0,0,karaoke,{\k22}Fo{\k16}~{\k33}~r {\k177}you{\k72}~
+Comment: 1,0:03:37.49,0:03:39.54,Default,,0,0,0,karaoke,{\k50}Don’t {\k38}for{\k38}get {\k66}me
+Comment: 1,0:03:39.55,0:03:41.04,Default,,0,0,0,karaoke,{\k38}I {\k50}be{\k50}~g
+Comment: 1,0:03:41.05,0:03:44.59,Default,,0,0,0,karaoke,{\k22}I{\k27}~ {\k16}re{\k22}~{\k33}mem{\k16}be{\k61}~r {\k16}you{\k33}~ {\k11}sai{\k11}~{\k72}~d
+Comment: 1,0:03:44.60,0:03:46.98,Default,,0,0,0,karaoke,{\k27}“Some{\k38}times {\k16}it {\k77}lasts {\k16}in {\k50}love
+Comment: 1,0:03:46.99,0:03:48.37,Default,,0,0,0,karaoke,{\k22}But {\k33}some{\k38}times {\k33}it
+Comment: 1,0:03:48.38,0:03:52.37,Default,,0,0,0,karaoke,{\k11}Hu{\k38}~rts {\k11}i{\k33}~n{\k22}stea{\k88}~{\k16}~{\k166}~d”
+Comment: 1,0:03:52.83,0:03:55.26,Default,,0,0,0,karaoke,{\k22}Ne{\k22}ver {\k50}mind {\k16}I{\k22}~’ll {\k44}fi{\k55}~nd
+Comment: 1,0:03:55.33,0:03:58.93,Default,,0,0,0,karaoke,{\k27}Some{\k33}one {\k22}li{\k33}~ke {\k150}you{\k11}~{\k72}~
+Comment: 1,0:03:58.94,0:04:02.54,Default,,0,0,0,karaoke,{\k33}I {\k44}wish {\k33}no{\k38}thing {\k44}but {\k16}the{\k27}~ {\k44}be{\k66}~st
+Comment: 1,0:04:02.60,0:04:05.93,Default,,0,0,0,karaoke,{\k22}Fo{\k16}~{\k33}~r {\k177}you, {\k72}too
+Comment: 1,0:04:05.94,0:04:07.93,Default,,0,0,0,karaoke,{\k44}Don’t {\k44}for{\k27}get {\k22}me{\k50}~
+Comment: 1,0:04:07.94,0:04:09.48,Default,,0,0,0,karaoke,{\k38}I {\k44}be{\k61}~g
+Comment: 1,0:04:09.55,0:04:13.04,Default,,0,0,0,karaoke,{\k22}I{\k22}~ {\k22}re{\k22}~{\k27}mem{\k16}be{\k66}~r {\k16}you{\k27}~ {\k11}sai{\k11}~{\k72}~d
+Comment: 1,0:04:13.05,0:04:15.43,Default,,0,0,0,karaoke,{\k27}“Some{\k44}times {\k22}it {\k66}lasts {\k22}in {\k44}love
+Comment: 1,0:04:15.44,0:04:20.15,Default,,0,0,0,karaoke,{\k22}But {\k27}some{\k50}times {\k11}it {\k33}hu{\k38}~rts {\k11}i{\k27}~n{\k22}stea{\k144}~{\k16}~{\k55}~d”
+Comment: 1,0:04:20.16,0:04:22.54,Default,,0,0,0,karaoke,{\k27}Some{\k44}times {\k16}it {\k72}lasts {\k16}in {\k50}love
+Comment: 1,0:04:22.55,0:04:26.43,Default,,0,0,0,karaoke,{\k22}But {\k33}some{\k16}ti{\k50}~mes {\k16}it {\k55}hurts {\k33}in{\k150}stead
+Comment: 1,0:04:26.44,0:04:28.59,Default,,0,0,0,karaoke,{\k16}Yeah{\k94}~, {\k22}yeah{\k72}~
+Dialogue: 1,0:00:13.32,0:00:17.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I{\k116}~ {\k150}heard
+Dialogue: 1,0:00:16.87,0:00:19.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}That {\k61}you{\k72}~’re
+Dialogue: 1,0:00:18.70,0:00:22.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Set{\k44}tled {\k111}down, {\k33}that {\k55}you{\k66}~
+Dialogue: 1,0:00:22.20,0:00:26.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Found {\k22}a {\k116}girl {\k16}and {\k66}you{\k66}~’re
+Dialogue: 1,0:00:25.70,0:00:29.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Mar{\k38}ried {\k94}no{\k88}~{\k77}~w
+Dialogue: 1,0:00:29.09,0:00:35.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k88}I {\k111}heard {\k33}that {\k61}your {\k38}drea{\k44}~ms {\k27}ca{\k61}~me {\k88}true
+Dialogue: 1,0:00:34.87,0:00:38.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Guess {\k27}she {\k44}gave {\k22}you {\k66}thi{\k88}~ngs
+Dialogue: 1,0:00:38.37,0:00:42.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k16}di{\k22}dn’t {\k38}give {\k16}to {\k66}you{\k22}~{\k16}~{\k127}~
+Dialogue: 1,0:00:42.32,0:00:45.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}O{\k88}~ld {\k72}frie{\k66}~nd
+Dialogue: 1,0:00:45.09,0:00:49.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Why{\k33}~ {\k11}are {\k33}you {\k83}so {\k22}shy{\k22}~{\k44}~{\k11}~{\k77}~?
+Dialogue: 1,0:00:48.76,0:00:53.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Ain’t {\k16}li{\k50}~ke {\k38}you {\k27}to {\k88}hold {\k88}back
+Dialogue: 1,0:00:52.65,0:00:57.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}O{\k44}~r {\k16}hi{\k16}~{\k77}~de {\k16}from {\k22}the {\k16}li{\k55}~{\k88}~ght
+Dialogue: 1,0:00:56.65,0:01:00.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k27}hate {\k22}to {\k27}turn {\k44}up {\k16}out {\k22}of {\k22}the {\k50}blue {\k16}un{\k22}in{\k22}vi{\k16}ted
+Dialogue: 1,0:01:00.04,0:01:03.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k66}I {\k16}coul{\k27}dn’t {\k27}stay {\k22}a{\k55}way
+Dialogue: 1,0:01:02.43,0:01:04.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k11}coul{\k33}dn’t {\k22}fight {\k16}it
+Dialogue: 1,0:01:03.59,0:01:06.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k16}had {\k22}hoped {\k22}you’d {\k16}see {\k27}my {\k61}face
+Dialogue: 1,0:01:05.54,0:01:09.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}that {\k16}you’d {\k22}be {\k22}re{\k22}min{\k22}ded {\k22}that {\k27}for {\k100}me
+Dialogue: 1,0:01:08.65,0:01:13.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It {\k16}is{\k27}n’t {\k83}o{\k22}ve{\k211}~r
+Dialogue: 1,0:01:13.09,0:01:16.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ne{\k22}ver {\k50}mind, {\k16}I{\k22}~’ll {\k44}fi{\k50}~nd
+Dialogue: 1,0:01:15.54,0:01:20.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Some{\k27}one {\k22}li{\k33}~ke {\k144}you{\k11}~{\k88}~
+Dialogue: 1,0:01:19.26,0:01:23.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}I {\k44}wish {\k33}no{\k33}thing {\k44}but {\k16}the{\k27}~ {\k50}be{\k61}~st
+Dialogue: 1,0:01:22.82,0:01:27.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Fo{\k16}~{\k27}~r {\k188}you {\k77}too
+Dialogue: 1,0:01:26.20,0:01:29.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Don’t {\k38}for{\k16}ge{\k16}~t {\k27}me{\k38}~
+Dialogue: 1,0:01:28.20,0:01:30.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}I {\k50}be{\k50}~g
+Dialogue: 1,0:01:29.76,0:01:34.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I{\k27}~ {\k16}re{\k22}~{\k33}mem{\k16}be{\k61}~r {\k16}you{\k33}~ {\k11}sai{\k11}~{\k77}~d
+Dialogue: 1,0:01:33.32,0:01:36.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}“Some{\k38}times {\k22}it {\k72}lasts {\k16}in {\k55}love
+Dialogue: 1,0:01:35.70,0:01:41.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k27}some{\k44}times {\k11}it {\k16}hu{\k61}~rts {\k11}i{\k33}~n{\k11}stea{\k127}~{\k16}~{\k72}~d”
+Dialogue: 1,0:01:40.43,0:01:43.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Some{\k38}times {\k16}it {\k72}lasts {\k22}in {\k50}love
+Dialogue: 1,0:01:42.82,0:01:47.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k33}some{\k16}ti{\k27}~mes {\k11}it {\k16}hu{\k27}~{\k33}~rts {\k38}in{\k144}stead
+Dialogue: 1,0:01:46.65,0:01:49.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Yeah{\k161}~
+Dialogue: 1,0:01:50.87,0:01:55.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}You{\k38}~{\k27}~’d {\k111}know {\k16}ho{\k16}~w {\k105}the
+Dialogue: 1,0:01:54.43,0:01:57.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ti{\k66}~me {\k105}flies
+Dialogue: 1,0:01:56.48,0:01:58.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}On{\k22}ly{\k88}~
+Dialogue: 1,0:01:58.20,0:02:00.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Yes{\k27}ter{\k88}day
+Dialogue: 1,0:01:59.93,0:02:04.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Was {\k66}the {\k88}time {\k27}of {\k38}our {\k22}li{\k77}~ves
+Dialogue: 1,0:02:03.54,0:02:08.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}We{\k27}~ {\k38}were {\k72}born {\k50}and {\k83}rai{\k66}~sed
+Dialogue: 1,0:02:07.26,0:02:09.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}In {\k94}a
+Dialogue: 1,0:02:08.65,0:02:11.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Sum{\k55}mer {\k100}haze
+Dialogue: 1,0:02:10.59,0:02:15.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k88}Bound {\k77}by {\k33}the {\k16}sur{\k66}pri{\k61}~se
+Dialogue: 1,0:02:14.20,0:02:19.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Of {\k38}our {\k94}glo{\k61}ry{\k27}~ {\k144}days
+Dialogue: 1,0:02:18.43,0:02:22.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k27}hate {\k16}to {\k38}turn {\k33}up {\k27}out {\k16}of {\k22}the {\k50}blue {\k16}un{\k22}in{\k22}vi{\k16}ted
+Dialogue: 1,0:02:21.82,0:02:25.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k72}I {\k11}coul{\k27}dn’t {\k33}stay {\k16}a{\k61}way
+Dialogue: 1,0:02:24.26,0:02:26.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k11}coul{\k27}dn’t {\k27}fight {\k22}it
+Dialogue: 1,0:02:25.43,0:02:28.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}I {\k16}had {\k22}hoped {\k16}you’d {\k22}see {\k27}my {\k55}face
+Dialogue: 1,0:02:27.32,0:02:31.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}And {\k22}that {\k22}you’d {\k22}be {\k22}re{\k22}min{\k22}ded {\k22}that {\k22}for {\k94}me
+Dialogue: 1,0:02:30.43,0:02:35.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}It {\k22}is{\k27}n’t {\k77}o{\k27}ve{\k272}~r
+Dialogue: 1,0:02:36.65,0:02:39.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ne{\k22}ver {\k44}mind {\k16}I{\k27}~’ll {\k44}fi{\k55}~nd
+Dialogue: 1,0:02:39.09,0:02:43.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Some{\k27}one {\k27}li{\k27}~ke {\k144}you{\k11}~{\k77}~
+Dialogue: 1,0:02:42.70,0:02:47.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k38}wish {\k38}no{\k38}thing {\k38}but {\k16}the{\k27}~ {\k44}be{\k66}~st
+Dialogue: 1,0:02:46.37,0:02:50.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fo{\k22}~{\k22}~r {\k183}you, {\k72}too
+Dialogue: 1,0:02:49.70,0:02:52.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}“Don’t {\k38}for{\k16}ge{\k16}~t {\k16}me{\k50}~”
+Dialogue: 1,0:02:51.70,0:02:54.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}I {\k44}be{\k50}~gged
+Dialogue: 1,0:02:53.26,0:02:57.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I{\k27}~ {\k16}re{\k22}~{\k38}mem{\k16}be{\k66}~r {\k16}you{\k22}~ {\k11}sai{\k11}~{\k77}~d
+Dialogue: 1,0:02:56.87,0:03:00.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}“Some{\k38}times {\k22}it {\k72}lasts {\k22}in {\k44}love
+Dialogue: 1,0:02:59.26,0:03:03.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k27}some{\k50}times {\k16}it {\k16}hu{\k50}~rts {\k11}i{\k33}~n{\k144}stead”
+Dialogue: 1,0:03:03.09,0:03:05.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Yay{\k127}~!
+Dialogue: 1,0:03:04.82,0:03:07.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}No{\k27}thing {\k27}com{\k22}pa{\k16}~res
+Dialogue: 1,0:03:06.20,0:03:09.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}No {\k27}wor{\k38}ries {\k27}or {\k55}cares
+Dialogue: 1,0:03:08.20,0:03:10.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Re{\k38}grets {\k22}and {\k27}mis{\k33}takes
+Dialogue: 1,0:03:09.76,0:03:12.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}They {\k16}are {\k33}me{\k27}mo{\k27}ries {\k77}made
+Dialogue: 1,0:03:12.04,0:03:15.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Who {\k27}would {\k27}have {\k22}kno{\k22}~wn {\k111}how
+Dialogue: 1,0:03:14.65,0:03:19.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Bit{\k66}ter{\k88}swee{\k88}~t {\k72}this
+Dialogue: 1,0:03:18.20,0:03:22.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k88}Would {\k255}taste?
+Dialogue: 1,0:03:23.54,0:03:26.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Ne{\k22}ver {\k44}mind {\k16}I{\k27}~’ll {\k44}fi{\k50}~nd
+Dialogue: 1,0:03:25.98,0:03:30.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Some{\k27}one {\k16}li{\k38}~ke {\k155}you{\k11}~{\k72}~
+Dialogue: 1,0:03:29.59,0:03:34.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k44}wish {\k33}no{\k44}thing {\k33}but {\k16}the{\k33}~ {\k44}be{\k66}~st
+Dialogue: 1,0:03:33.26,0:03:37.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fo{\k16}~{\k33}~r {\k177}you{\k72}~
+Dialogue: 1,0:03:36.59,0:03:39.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Don’t {\k38}for{\k38}get {\k66}me
+Dialogue: 1,0:03:38.65,0:03:41.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k50}be{\k50}~g
+Dialogue: 1,0:03:40.15,0:03:44.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I{\k27}~ {\k16}re{\k22}~{\k33}mem{\k16}be{\k61}~r {\k16}you{\k33}~ {\k11}sai{\k11}~{\k72}~d
+Dialogue: 1,0:03:43.70,0:03:46.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}“Some{\k38}times {\k16}it {\k77}lasts {\k16}in {\k50}love
+Dialogue: 1,0:03:46.09,0:03:48.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k33}some{\k38}times {\k33}it
+Dialogue: 1,0:03:47.48,0:03:52.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Hu{\k38}~rts {\k11}i{\k33}~n{\k22}stea{\k88}~{\k16}~{\k166}~d”
+Dialogue: 1,0:03:51.93,0:03:55.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ne{\k22}ver {\k50}mind {\k16}I{\k22}~’ll {\k44}fi{\k55}~nd
+Dialogue: 1,0:03:54.43,0:03:58.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Some{\k33}one {\k22}li{\k33}~ke {\k150}you{\k11}~{\k72}~
+Dialogue: 1,0:03:58.04,0:04:02.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k44}wish {\k33}no{\k38}thing {\k44}but {\k16}the{\k27}~ {\k44}be{\k66}~st
+Dialogue: 1,0:04:01.70,0:04:05.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Fo{\k16}~{\k33}~r {\k177}you, {\k72}too
+Dialogue: 1,0:04:05.04,0:04:07.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Don’t {\k44}for{\k27}get {\k22}me{\k50}~
+Dialogue: 1,0:04:07.04,0:04:09.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I {\k44}be{\k61}~g
+Dialogue: 1,0:04:08.65,0:04:13.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I{\k22}~ {\k22}re{\k22}~{\k27}mem{\k16}be{\k66}~r {\k16}you{\k27}~ {\k11}sai{\k11}~{\k72}~d
+Dialogue: 1,0:04:12.15,0:04:15.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}“Some{\k44}times {\k22}it {\k66}lasts {\k22}in {\k44}love
+Dialogue: 1,0:04:14.54,0:04:20.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k27}some{\k50}times {\k11}it {\k33}hu{\k38}~rts {\k11}i{\k27}~n{\k22}stea{\k144}~{\k16}~{\k55}~d”
+Dialogue: 1,0:04:19.26,0:04:22.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Some{\k44}times {\k16}it {\k72}lasts {\k16}in {\k50}love
+Dialogue: 1,0:04:21.65,0:04:26.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}But {\k33}some{\k16}ti{\k50}~mes {\k16}it {\k55}hurts {\k33}in{\k150}stead
+Dialogue: 1,0:04:25.54,0:04:28.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}Yeah{\k94}~, {\k22}yeah{\k72}~

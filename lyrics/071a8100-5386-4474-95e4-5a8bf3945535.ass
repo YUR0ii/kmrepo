@@ -1,0 +1,72 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Burnin’ For You
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:25.78,0:00:32.01,Default,,0,0,0,karaoke,{\k38}Home {\k22}in {\k22}the {\k22}val{\k265}ley, {\k30}home {\k13}in {\k19}the {\k27}ci{\k151}ty
+Comment: 1,0:00:33.07,0:00:38.94,Default,,0,0,0,karaoke,{\k27}Home {\k15}is{\k34}n’t {\k16}pret{\k220}ty, {\k16}ain’t {\k22}no {\k40}home {\k23}for {\k24}me{\k135}~
+Comment: 1,0:00:40.14,0:00:46.31,Default,,0,0,0,karaoke,{\k27}Home {\k22}in {\k20}the {\k34}dark{\k254}ness, {\k22}home {\k27}on {\k22}the {\k31}high{\k145}way
+Comment: 1,0:00:47.32,0:00:52.47,Default,,0,0,0,karaoke,{\k26}Home {\k16}is{\k29}n’t {\k34}my {\k207}way, {\k26}home {\k22}I’ll {\k16}ne{\k24}ver {\k22}be{\k80}~
+Comment: 1,0:00:54.00,0:00:55.90,Default,,0,0,0,karaoke,{\k46}Burn {\k35}out {\k27}the {\k69}day
+Comment: 1,0:00:57.54,0:00:59.77,Default,,0,0,0,karaoke,{\k44}Burn {\k49}out {\k22}the {\k24}ni{\k71}~ght
+Comment: 1,0:01:00.94,0:01:05.87,Default,,0,0,0,karaoke,{\k19}I {\k45}can’t {\k48}see {\k35}no {\k24}rea{\k33}son {\k38}to {\k27}put {\k22}up {\k17}a {\k169}fight
+Comment: 1,0:01:08.37,0:01:13.00,Default,,0,0,0,karaoke,{\k40}I’m {\k15}li{\k29}vin’ {\k31}for {\k26}gi{\k29}vin’ {\k33}the {\k30}de{\k30}vil {\k38}his {\k149}due
+Comment: 1,0:01:15.23,0:01:20.12,Default,,0,0,0,karaoke,{\k26}An’ {\k44}I’m {\k20}bur{\k29}nin’, {\k12}I’m{\k19}~ {\k34}bur{\k33}nin’, {\k27}I’m {\k24}bur{\k24}nin’ {\k23}for {\k158}you
+Comment: 1,0:01:22.67,0:01:28.30,Default,,0,0,0,karaoke,{\k44}I’m {\k22}bur{\k33}nin’, {\k11}I’m{\k22}~ {\k26}bur{\k23}nin’, {\k35}I’m {\k24}bur{\k24}nin’ {\k27}for {\k256}you!
+Comment: 1,0:01:47.53,0:01:53.02,Default,,0,0,0,karaoke,{\k31}Time {\k23}is {\k27}the {\k22}es{\k254}sence, {\k27}time {\k13}is {\k13}the {\k44}sea{\k80}son
+Comment: 1,0:01:54.72,0:02:00.16,Default,,0,0,0,karaoke,{\k30}Time {\k22}ain’t {\k30}no {\k19}rea{\k207}son, {\k27}got {\k22}no {\k35}time {\k15}to {\k37}slo{\k87}~w
+Comment: 1,0:02:01.79,0:02:07.99,Default,,0,0,0,karaoke,{\k38}Time {\k12}e{\k22}ver{\k37}las{\k248}ting, {\k30}time {\k30}to {\k38}play {\k38}B{\k113}-sides
+Comment: 1,0:02:08.97,0:02:14.40,Default,,0,0,0,karaoke,{\k30}Time {\k19}ain’t {\k22}on {\k34}my {\k208}side, {\k27}time {\k19}I’ll {\k16}ne{\k24}ver {\k26}kno{\k103}~w
+Comment: 1,0:02:15.65,0:02:17.71,Default,,0,0,0,karaoke,{\k53}Burn {\k37}out {\k22}the {\k82}day
+Comment: 1,0:02:19.27,0:02:21.75,Default,,0,0,0,karaoke,{\k46}Burn {\k44}out {\k22}the {\k24}ni{\k99}~ght
+Comment: 1,0:02:22.67,0:02:27.80,Default,,0,0,0,karaoke,{\k17}I’m {\k24}not {\k23}the {\k44}one {\k22}to {\k38}tell {\k22}you {\k44}what’s {\k31}wrong {\k17}or {\k44}what’s {\k171}right
+Comment: 1,0:02:29.82,0:02:34.92,Default,,0,0,0,karaoke,{\k19}I’ve {\k44}seen {\k27}suns {\k13}that {\k49}were {\k20}free{\k37}zing {\k38}and {\k26}lives {\k19}that {\k42}were {\k160}through
+Comment: 1,0:02:36.98,0:02:41.66,Default,,0,0,0,karaoke,{\k16}And {\k38}I’m {\k23}bur{\k31}nin’, {\k8}I’m{\k19}~ {\k37}bur{\k29}nin’, {\k33}I’m {\k27}bur{\k22}nin’ {\k22}for {\k149}you
+Comment: 1,0:02:44.38,0:02:49.95,Default,,0,0,0,karaoke,{\k38}I’m {\k22}bur{\k27}nin’, {\k16}I’m{\k22}~ {\k26}bur{\k19}nin’, {\k42}I’m {\k22}bur{\k24}nin’ {\k24}for {\k259}you!
+Comment: 1,0:03:23.32,0:03:25.30,Default,,0,0,0,karaoke,{\k49}Burn {\k38}out {\k23}the {\k75}day
+Comment: 1,0:03:26.92,0:03:29.14,Default,,0,0,0,karaoke,{\k49}Burn {\k44}out {\k22}the {\k17}ni{\k78}~ght
+Comment: 1,0:03:30.24,0:03:35.25,Default,,0,0,0,karaoke,{\k15}I {\k49}can’t {\k49}see {\k38}no {\k27}rea{\k27}son {\k38}to {\k27}put {\k22}up {\k17}a {\k175}fight
+Comment: 1,0:03:37.63,0:03:42.59,Default,,0,0,0,karaoke,{\k41}I’m {\k16}li{\k31}vin’ {\k48}for {\k15}gi{\k26}vin’ {\k41}the {\k20}de{\k29}vil {\k37}his {\k178}due
+Comment: 1,0:03:44.68,0:03:49.39,Default,,0,0,0,karaoke,{\k15}An’ {\k31}I’m {\k27}bur{\k27}nin’, {\k12}I’m{\k20}~ {\k27}bur{\k22}nin’, {\k38}I’m {\k26}bur{\k19}nin’ {\k24}for {\k167}you
+Comment: 1,0:03:51.88,0:03:56.68,Default,,0,0,0,karaoke,{\k44}I’m {\k20}bur{\k29}nin’, {\k16}I’m{\k24}~ {\k30}bur{\k16}nin’, {\k44}I’m {\k16}bur{\k27}nin’ {\k27}for {\k171}you
+Comment: 1,0:03:59.07,0:04:03.70,Default,,0,0,0,karaoke,{\k38}I’m {\k22}bur{\k33}nin’, {\k11}I’m{\k23}~ {\k23}bur{\k30}nin’, {\k38}I’m {\k22}bur{\k23}nin’ {\k27}for {\k158}you
+Comment: 1,0:04:06.19,0:04:11.84,Default,,0,0,0,karaoke,{\k38}I’m {\k22}bur{\k27}nin’, {\k16}I’m{\k27}~ {\k22}bur{\k27}nin’, {\k38}I’m {\k19}bur{\k24}nin’ {\k30}for {\k259}you!
+Dialogue: 1,0:00:24.88,0:00:32.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Home {\k22}in {\k22}the {\k22}val{\k265}ley, {\k30}home {\k13}in {\k19}the {\k27}ci{\k151}ty
+Dialogue: 1,0:00:32.17,0:00:38.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Home {\k15}is{\k34}n’t {\k16}pret{\k220}ty, {\k16}ain’t {\k22}no {\k40}home {\k23}for {\k24}me{\k135}~
+Dialogue: 1,0:00:39.24,0:00:46.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Home {\k22}in {\k20}the {\k34}dark{\k254}ness, {\k22}home {\k27}on {\k22}the {\k31}high{\k145}way
+Dialogue: 1,0:00:46.42,0:00:52.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Home {\k16}is{\k29}n’t {\k34}my {\k207}way, {\k26}home {\k22}I’ll {\k16}ne{\k24}ver {\k22}be{\k80}~
+Dialogue: 1,0:00:53.10,0:00:55.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Burn {\k35}out {\k27}the {\k69}day
+Dialogue: 1,0:00:56.64,0:00:59.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Burn {\k49}out {\k22}the {\k24}ni{\k71}~ght
+Dialogue: 1,0:01:00.04,0:01:05.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I {\k45}can’t {\k48}see {\k35}no {\k24}rea{\k33}son {\k38}to {\k27}put {\k22}up {\k17}a {\k169}fight
+Dialogue: 1,0:01:07.47,0:01:13.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}I’m {\k15}li{\k29}vin’ {\k31}for {\k26}gi{\k29}vin’ {\k33}the {\k30}de{\k30}vil {\k38}his {\k149}due
+Dialogue: 1,0:01:14.33,0:01:20.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}An’ {\k44}I’m {\k20}bur{\k29}nin’, {\k12}I’m{\k19}~ {\k34}bur{\k33}nin’, {\k27}I’m {\k24}bur{\k24}nin’ {\k23}for {\k158}you
+Dialogue: 1,0:01:21.77,0:01:28.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}I’m {\k22}bur{\k33}nin’, {\k11}I’m{\k22}~ {\k26}bur{\k23}nin’, {\k35}I’m {\k24}bur{\k24}nin’ {\k27}for {\k256}you!
+Dialogue: 1,0:01:46.63,0:01:53.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Time {\k23}is {\k27}the {\k22}es{\k254}sence, {\k27}time {\k13}is {\k13}the {\k44}sea{\k80}son
+Dialogue: 1,0:01:53.82,0:02:00.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Time {\k22}ain’t {\k30}no {\k19}rea{\k207}son, {\k27}got {\k22}no {\k35}time {\k15}to {\k37}slo{\k87}~w
+Dialogue: 1,0:02:00.89,0:02:07.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Time {\k12}e{\k22}ver{\k37}las{\k248}ting, {\k30}time {\k30}to {\k38}play {\k38}B{\k113}-sides
+Dialogue: 1,0:02:08.07,0:02:14.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Time {\k19}ain’t {\k22}on {\k34}my {\k208}side, {\k27}time {\k19}I’ll {\k16}ne{\k24}ver {\k26}kno{\k103}~w
+Dialogue: 1,0:02:14.75,0:02:17.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Burn {\k37}out {\k22}the {\k82}day
+Dialogue: 1,0:02:18.37,0:02:21.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Burn {\k44}out {\k22}the {\k24}ni{\k99}~ght
+Dialogue: 1,0:02:21.77,0:02:27.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m {\k24}not {\k23}the {\k44}one {\k22}to {\k38}tell {\k22}you {\k44}what’s {\k31}wrong {\k17}or {\k44}what’s {\k171}right
+Dialogue: 1,0:02:28.92,0:02:34.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}I’ve {\k44}seen {\k27}suns {\k13}that {\k49}were {\k20}free{\k37}zing {\k38}and {\k26}lives {\k19}that {\k42}were {\k160}through
+Dialogue: 1,0:02:36.08,0:02:41.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k16}And {\k38}I’m {\k23}bur{\k31}nin’, {\k8}I’m{\k19}~ {\k37}bur{\k29}nin’, {\k33}I’m {\k27}bur{\k22}nin’ {\k22}for {\k149}you
+Dialogue: 1,0:02:43.48,0:02:49.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k22}bur{\k27}nin’, {\k16}I’m{\k22}~ {\k26}bur{\k19}nin’, {\k42}I’m {\k22}bur{\k24}nin’ {\k24}for {\k259}you!
+Dialogue: 1,0:03:22.42,0:03:25.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Burn {\k38}out {\k23}the {\k75}day
+Dialogue: 1,0:03:26.02,0:03:29.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Burn {\k44}out {\k22}the {\k17}ni{\k78}~ght
+Dialogue: 1,0:03:29.34,0:03:35.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k49}can’t {\k49}see {\k38}no {\k27}rea{\k27}son {\k38}to {\k27}put {\k22}up {\k17}a {\k175}fight
+Dialogue: 1,0:03:36.73,0:03:42.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}I’m {\k16}li{\k31}vin’ {\k48}for {\k15}gi{\k26}vin’ {\k41}the {\k20}de{\k29}vil {\k37}his {\k178}due
+Dialogue: 1,0:03:43.78,0:03:49.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}An’ {\k31}I’m {\k27}bur{\k27}nin’, {\k12}I’m{\k20}~ {\k27}bur{\k22}nin’, {\k38}I’m {\k26}bur{\k19}nin’ {\k24}for {\k167}you
+Dialogue: 1,0:03:50.98,0:03:56.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}I’m {\k20}bur{\k29}nin’, {\k16}I’m{\k24}~ {\k30}bur{\k16}nin’, {\k44}I’m {\k16}bur{\k27}nin’ {\k27}for {\k171}you
+Dialogue: 1,0:03:58.17,0:04:03.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k22}bur{\k33}nin’, {\k11}I’m{\k23}~ {\k23}bur{\k30}nin’, {\k38}I’m {\k22}bur{\k23}nin’ {\k27}for {\k158}you
+Dialogue: 1,0:04:05.29,0:04:11.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}I’m {\k22}bur{\k27}nin’, {\k16}I’m{\k27}~ {\k22}bur{\k27}nin’, {\k38}I’m {\k19}bur{\k24}nin’ {\k30}for {\k259}you!

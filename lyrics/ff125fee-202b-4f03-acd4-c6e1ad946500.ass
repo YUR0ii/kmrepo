@@ -1,0 +1,242 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Give Me Everything
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.81,0:00:02.36,Default,,0,0,0,karaoke,{\k23}Me {\k23}not {\k23}wor{\k11}king {\k63}hard
+Comment: 1,0:00:02.43,0:00:04.28,Default,,0,0,0,karaoke,{\k23}Yeah {\k23}right, {\k11}pic{\k11}ture {\k23}that {\k11}with {\k11}a {\k23}ko{\k34}dak
+Comment: 1,0:00:04.29,0:00:05.91,Default,,0,0,0,karaoke,{\k11}And {\k11}better {\k46}yet, {\k11}go {\k11}to {\k34}times {\k23}square
+Comment: 1,0:00:05.92,0:00:08.00,Default,,0,0,0,karaoke,{\k11}Take {\k11}a {\k23}pic{\k23}ture {\k23}of {\k23}me {\k11}with {\k11}a {\k23}ko{\k34}dak
+Comment: 1,0:00:08.01,0:00:09.86,Default,,0,0,0,karaoke,{\k11}Took {\k11}my {\k23}life {\k23}from {\k11}ne{\k11}ga{\k23}tive {\k11}to {\k11}a {\k11}po{\k11}si{\k11}tive
+Comment: 1,0:00:09.87,0:00:11.25,Default,,0,0,0,karaoke,{\k11}I {\k11}just {\k23}want {\k11}y’all {\k11}to {\k23}know {\k34}that
+Comment: 1,0:00:11.27,0:00:13.11,Default,,0,0,0,karaoke,{\k11}And {\k11}to{\k34}night, {\k23}let’s {\k11}en{\k29}joy {\k52}life
+Comment: 1,0:00:13.13,0:00:14.74,Default,,0,0,0,karaoke,{\k23}Pit{\k23}bull, {\k23}Na{\k40}yer, {\k17}Ne-{\k23}Yo
+Comment: 1,0:00:14.76,0:00:16.25,Default,,0,0,0,karaoke,{\k23}To{\k116}night
+Comment: 1,0:00:16.39,0:00:19.97,Default,,0,0,0,karaoke,{\k23}I {\k23}will {\k69}love, {\k46}love {\k46}you {\k23}to{\k116}night
+Comment: 1,0:00:20.11,0:00:23.93,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k23}ni{\k23}~{\k93}~ght
+Comment: 1,0:00:24.29,0:00:26.08,Default,,0,0,0,karaoke,{\k23}For {\k23}all {\k46}we {\k75}know
+Comment: 1,0:00:26.15,0:00:28.93,Default,,0,0,0,karaoke,{\k23}We {\k46}might {\k46}not {\k46}get {\k23}to{\k46}mor{\k34}row
+Comment: 1,0:00:28.94,0:00:30.09,Default,,0,0,0,karaoke,{\k23}Let’s {\k23}do {\k23}it {\k23}to{\k11}night
+Comment: 1,0:00:30.11,0:00:31.95,Default,,0,0,0,karaoke,{\k34}Don’t {\k34}care {\k34}what {\k34}they {\k34}say
+Comment: 1,0:00:31.97,0:00:33.81,Default,,0,0,0,karaoke,{\k34}All {\k34}my {\k34}girls {\k34}they {\k34}play
+Comment: 1,0:00:33.83,0:00:35.67,Default,,0,0,0,karaoke,{\k34}No{\k34}thing {\k34}is {\k34}e{\k34}nough
+Comment: 1,0:00:35.69,0:00:37.53,Default,,0,0,0,karaoke,{\k34}’Till {\k34}they {\k34}han{\k34}dle {\k34}love
+Comment: 1,0:00:37.55,0:00:39.39,Default,,0,0,0,karaoke,{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Comment: 1,0:00:39.41,0:00:41.25,Default,,0,0,0,karaoke,{\k34}I {\k34}want {\k34}you {\k34}to {\k34}stay
+Comment: 1,0:00:41.27,0:00:43.11,Default,,0,0,0,karaoke,{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Comment: 1,0:00:43.13,0:00:46.02,Default,,0,0,0,karaoke,{\k23}Grab {\k23}some{\k23}bo{\k23}dy {\k23}se{\k23}xy, {\k23}tell {\k23}’em {\k93}hey
+Comment: 1,0:00:46.15,0:00:49.74,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Comment: 1,0:00:49.87,0:00:53.46,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Comment: 1,0:00:53.60,0:00:57.18,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Comment: 1,0:00:57.32,0:01:00.91,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Comment: 1,0:01:01.04,0:01:02.42,Default,,0,0,0,karaoke,{\k11}… ’Cause {\k11}to {\k23}more {\k11}and {\k23}more {\k11}to {\k23}do {\k11}bad
+Comment: 1,0:01:02.43,0:01:03.81,Default,,0,0,0,karaoke,{\k11}And {\k11}per{\k23}form {\k11}for {\k11}a {\k34}prin{\k23}cess
+Comment: 1,0:01:03.83,0:01:05.67,Default,,0,0,0,karaoke,{\k11}But {\k11}to{\k69}night {\k11}I {\k11}can {\k11}make {\k11}you {\k23}my {\k11}queen
+Comment: 1,0:01:05.69,0:01:07.36,Default,,0,0,0,karaoke,{\k23}And {\k46}make {\k23}love {\k11}to {\k11}you {\k34}end{\k5}less
+Comment: 1,0:01:07.32,0:01:09.04,Default,,0,0,0,karaoke,{\k11}This {\k11}is {\k23}in{\k23}sane, {\k11}the {\k23}way {\k11}the {\k23}name {\k11}grow{\k11}in’
+Comment: 1,0:01:09.06,0:01:10.03,Default,,0,0,0,karaoke,{\k11}Mo{\k23}ney {\k23}keep {\k23}flow{\k5}in’
+Comment: 1,0:01:09.99,0:01:12.18,Default,,0,0,0,karaoke,{\k11}Hust{\k23}lers {\k11}move {\k11}a{\k34}side, {\k11}so {\k23}I’m {\k23}tip-{\k23}toe{\k34}in’
+Comment: 1,0:01:12.20,0:01:12.82,Default,,0,0,0,karaoke,{\k23}Keep {\k23}blow{\k5}in’
+Comment: 1,0:01:12.78,0:01:15.15,Default,,0,0,0,karaoke,{\k11}I {\k11}got{\k11}ta {\k23}locked {\k34}up {\k23}like {\k11}Lind{\k23}say {\k23}Lo{\k52}han
+Comment: 1,0:01:15.22,0:01:16.95,Default,,0,0,0,karaoke,{\k11}Put {\k11}it {\k11}on {\k11}my {\k46}life, {\k23}ba{\k46}by
+Comment: 1,0:01:16.97,0:01:18.70,Default,,0,0,0,karaoke,{\k11}I {\k11}make {\k11}you {\k23}feel {\k46}right, {\k23}ba{\k34}by
+Comment: 1,0:01:18.71,0:01:20.09,Default,,0,0,0,karaoke,{\k23}Can’t {\k11}pro{\k23}mise {\k11}to{\k11}mor{\k46}row
+Comment: 1,0:01:20.11,0:01:21.84,Default,,0,0,0,karaoke,{\k11}But {\k11}I {\k11}pro{\k23}mise {\k11}to{\k93}night
+Comment: 1,0:01:21.97,0:01:23.93,Default,,0,0,0,karaoke,{\k23}Ex{\k46}cuse {\k23}me, {\k23}ex{\k46}cuse {\k23}me
+Comment: 1,0:01:23.94,0:01:26.60,Default,,0,0,0,karaoke,{\k11}And {\k23}I {\k23}might {\k23}drink {\k11}a {\k23}lit{\k23}tle {\k23}more {\k11}than {\k23}I {\k58}should
+Comment: 1,0:01:26.62,0:01:27.59,Default,,0,0,0,karaoke,{\k23}To{\k63}night
+Comment: 1,0:01:27.67,0:01:30.32,Default,,0,0,0,karaoke,{\k11}And {\k23}I {\k23}might {\k23}take {\k11}you {\k23}home {\k23}with {\k23}me {\k11}if {\k23}I {\k58}could
+Comment: 1,0:01:30.34,0:01:31.31,Default,,0,0,0,karaoke,{\k23}To{\k63}night
+Comment: 1,0:01:31.39,0:01:34.04,Default,,0,0,0,karaoke,{\k11}And {\k23}may{\k23}be {\k23}I’m{\k11}ma {\k23}make {\k23}you {\k34}feel {\k23}so {\k58}good
+Comment: 1,0:01:34.06,0:01:34.97,Default,,0,0,0,karaoke,{\k23}To{\k58}night
+Comment: 1,0:01:34.99,0:01:36.60,Default,,0,0,0,karaoke,{\k11}’Cause {\k11}we {\k23}might {\k23}not {\k23}get {\k11}to{\k23}mor{\k23}row
+Comment: 1,0:01:36.62,0:01:38.11,Default,,0,0,0,karaoke,{\k23}To{\k116}night
+Comment: 1,0:01:38.25,0:01:41.84,Default,,0,0,0,karaoke,{\k23}I {\k23}will {\k69}love, {\k46}love {\k46}you {\k23}to{\k116}night
+Comment: 1,0:01:41.97,0:01:46.02,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k23}ni{\k23}~{\k116}~ght
+Comment: 1,0:01:46.15,0:01:47.94,Default,,0,0,0,karaoke,{\k23}For {\k23}all {\k46}we {\k75}know
+Comment: 1,0:01:48.01,0:01:50.79,Default,,0,0,0,karaoke,{\k23}We {\k46}might {\k46}not {\k46}get {\k23}to{\k46}mor{\k34}row
+Comment: 1,0:01:50.81,0:01:51.95,Default,,0,0,0,karaoke,{\k23}Let’s {\k23}do {\k23}it {\k23}to{\k11}night
+Comment: 1,0:01:51.97,0:01:53.81,Default,,0,0,0,karaoke,{\k34}Don’t {\k34}care {\k34}what {\k34}they {\k34}say
+Comment: 1,0:01:53.83,0:01:55.67,Default,,0,0,0,karaoke,{\k34}All {\k34}my {\k34}girls {\k34}they {\k34}play
+Comment: 1,0:01:55.69,0:01:57.53,Default,,0,0,0,karaoke,{\k34}No{\k34}thing {\k34}is {\k34}e{\k34}nough
+Comment: 1,0:01:57.55,0:01:59.39,Default,,0,0,0,karaoke,{\k34}’Till {\k34}they {\k34}han{\k34}dle {\k34}love
+Comment: 1,0:01:59.41,0:02:01.25,Default,,0,0,0,karaoke,{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Comment: 1,0:02:01.27,0:02:03.11,Default,,0,0,0,karaoke,{\k34}I {\k34}want {\k34}you {\k34}to {\k34}stay
+Comment: 1,0:02:03.13,0:02:04.97,Default,,0,0,0,karaoke,{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Comment: 1,0:02:04.99,0:02:07.88,Default,,0,0,0,karaoke,{\k23}Grab {\k23}some{\k23}bo{\k23}dy {\k23}se{\k23}xy, {\k23}tell {\k23}’em {\k93}hey
+Comment: 1,0:02:08.01,0:02:11.60,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Comment: 1,0:02:11.74,0:02:15.32,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Comment: 1,0:02:15.46,0:02:19.04,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Comment: 1,0:02:19.18,0:02:22.65,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k104}night
+Comment: 1,0:02:23.01,0:02:23.99,Default,,0,0,0,karaoke,{\k11}… And {\k11}if {\k11}you {\k23}don’t {\k23}grab {\k5}’em
+Comment: 1,0:02:23.94,0:02:25.44,Default,,0,0,0,karaoke,{\k11}At {\k23}least {\k11}you’re {\k11}on {\k23}top {\k11}of {\k11}the {\k34}world
+Comment: 1,0:02:25.46,0:02:26.25,Default,,0,0,0,karaoke,{\k11}Think {\k11}a{\k23}bout {\k23}it
+Comment: 1,0:02:26.27,0:02:27.18,Default,,0,0,0,karaoke,{\k11}’Cause {\k23}if {\k23}you {\k23}slip
+Comment: 1,0:02:27.20,0:02:29.16,Default,,0,0,0,karaoke,{\k11}I’m {\k11}gon{\k11}na {\k11}fall {\k11}on {\k11}top {\k11}of {\k23}you {\k81}girl
+Comment: 1,0:02:29.29,0:02:29.86,Default,,0,0,0,karaoke,{\k11}When {\k11}I’m {\k11}in{\k11}volved
+Comment: 1,0:02:29.87,0:02:31.78,Default,,0,0,0,karaoke,{\k11}When {\k11}they {\k11}slee{\k11}pin’ {\k11}in {\k11}the {\k23}Ma{\k23}cy’s, {\k23}ba{\k11}by, {\k23}ba{\k5}by
+Comment: 1,0:02:31.74,0:02:33.23,Default,,0,0,0,karaoke,{\k11}And {\k11}it {\k23}ain’t {\k23}no {\k34}sec{\k34}ret
+Comment: 1,0:02:33.25,0:02:35.21,Default,,0,0,0,karaoke,{\k11}My {\k11}gran{\k23}ny’s {\k11}from {\k23}Cu{\k11}ba {\k11}but {\k11}I’m {\k23}an {\k11}A{\k11}me{\k11}ri{\k11}can
+Comment: 1,0:02:35.22,0:02:37.07,Default,,0,0,0,karaoke,{\k11}Tied {\k11}o{\k11}ver {\k11}your {\k11}mo{\k11}ney {\k23}like {\k34}Sea{\k46}crest
+Comment: 1,0:02:37.08,0:02:38.81,Default,,0,0,0,karaoke,{\k11}Put {\k11}it {\k11}on {\k11}my {\k46}life, {\k23}ba{\k46}by
+Comment: 1,0:02:38.83,0:02:40.56,Default,,0,0,0,karaoke,{\k11}I {\k11}make {\k11}you {\k23}feel {\k46}right, {\k23}ba{\k34}by
+Comment: 1,0:02:40.57,0:02:41.95,Default,,0,0,0,karaoke,{\k23}Can’t {\k11}pro{\k23}mise {\k11}to{\k11}mor{\k46}row
+Comment: 1,0:02:41.97,0:02:43.70,Default,,0,0,0,karaoke,{\k11}But {\k11}I {\k11}pro{\k23}mise {\k11}to{\k93}night
+Comment: 1,0:02:43.83,0:02:45.79,Default,,0,0,0,karaoke,{\k23}Ex{\k46}cuse {\k23}me, {\k23}ex{\k46}cuse {\k23}me
+Comment: 1,0:02:45.81,0:02:48.46,Default,,0,0,0,karaoke,{\k11}And {\k23}I {\k23}might {\k23}drink {\k11}a {\k23}lit{\k23}tle {\k23}more {\k11}than {\k23}I {\k58}should
+Comment: 1,0:02:48.48,0:02:49.45,Default,,0,0,0,karaoke,{\k23}To{\k63}night
+Comment: 1,0:02:49.53,0:02:52.18,Default,,0,0,0,karaoke,{\k11}And {\k23}I {\k23}might {\k23}take {\k11}you {\k23}home {\k23}with {\k23}me {\k11}if {\k23}I {\k58}could
+Comment: 1,0:02:52.20,0:02:53.17,Default,,0,0,0,karaoke,{\k23}To{\k63}night
+Comment: 1,0:02:53.25,0:02:55.91,Default,,0,0,0,karaoke,{\k11}And {\k23}may{\k23}be {\k23}I’m{\k11}ma {\k23}make {\k23}you {\k34}feel {\k23}so {\k58}good
+Comment: 1,0:02:55.92,0:02:56.84,Default,,0,0,0,karaoke,{\k23}To{\k58}night
+Comment: 1,0:02:56.85,0:02:58.46,Default,,0,0,0,karaoke,{\k11}’Cause {\k11}we {\k23}might {\k23}not {\k23}get {\k11}to{\k23}mor{\k23}row
+Comment: 1,0:02:58.48,0:02:59.97,Default,,0,0,0,karaoke,{\k23}To{\k116}night
+Comment: 1,0:03:00.11,0:03:03.70,Default,,0,0,0,karaoke,{\k23}I {\k23}will {\k69}love, {\k46}love {\k46}you {\k23}to{\k116}night
+Comment: 1,0:03:03.83,0:03:07.88,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k23}ni{\k23}~{\k116}~ght
+Comment: 1,0:03:08.01,0:03:09.80,Default,,0,0,0,karaoke,{\k23}For {\k23}all {\k46}we {\k75}know
+Comment: 1,0:03:09.87,0:03:12.65,Default,,0,0,0,karaoke,{\k23}We {\k46}might {\k46}not {\k46}get {\k23}to{\k46}mor{\k34}row
+Comment: 1,0:03:12.67,0:03:13.81,Default,,0,0,0,karaoke,{\k23}Let’s {\k23}do {\k23}it {\k23}to{\k11}night
+Comment: 1,0:03:13.83,0:03:15.67,Default,,0,0,0,karaoke,{\k34}Don’t {\k34}care {\k34}what {\k34}they {\k34}say
+Comment: 1,0:03:15.69,0:03:17.53,Default,,0,0,0,karaoke,{\k34}All {\k34}my {\k34}girls {\k34}they {\k34}play
+Comment: 1,0:03:17.55,0:03:19.39,Default,,0,0,0,karaoke,{\k34}No{\k34}thing {\k34}is {\k34}e{\k34}nough
+Comment: 1,0:03:19.41,0:03:21.25,Default,,0,0,0,karaoke,{\k34}’Till {\k34}they {\k34}han{\k34}dle {\k34}love
+Comment: 1,0:03:21.27,0:03:23.11,Default,,0,0,0,karaoke,{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Comment: 1,0:03:23.13,0:03:24.97,Default,,0,0,0,karaoke,{\k34}I {\k34}want {\k34}you {\k34}to {\k34}stay
+Comment: 1,0:03:24.99,0:03:26.84,Default,,0,0,0,karaoke,{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Comment: 1,0:03:26.85,0:03:29.74,Default,,0,0,0,karaoke,{\k23}Grab {\k23}some{\k23}bo{\k23}dy {\k23}se{\k23}xy, {\k23}tell {\k23}’em {\k93}hey
+Comment: 1,0:03:29.87,0:03:33.46,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Comment: 1,0:03:33.60,0:03:37.18,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Comment: 1,0:03:37.32,0:03:40.91,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Comment: 1,0:03:41.04,0:03:44.28,Default,,0,0,0,karaoke,{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k81}night
+Comment: 1,0:03:44.29,0:03:45.32,Default,,0,0,0,karaoke,{\k23}… Ex{\k46}cuse {\k23}me
+Comment: 1,0:03:45.34,0:03:48.00,Default,,0,0,0,karaoke,{\k11}And {\k23}I {\k23}might {\k23}drink {\k11}a {\k23}lit{\k23}tle {\k23}more {\k11}than {\k23}I {\k58}should
+Comment: 1,0:03:48.01,0:03:48.99,Default,,0,0,0,karaoke,{\k23}To{\k63}night
+Comment: 1,0:03:49.06,0:03:51.72,Default,,0,0,0,karaoke,{\k11}And {\k23}I {\k23}might {\k23}take {\k11}you {\k23}home {\k23}with {\k23}me {\k11}if {\k23}I {\k58}could
+Comment: 1,0:03:51.74,0:03:52.71,Default,,0,0,0,karaoke,{\k23}To{\k63}night
+Comment: 1,0:03:52.78,0:03:55.44,Default,,0,0,0,karaoke,{\k11}And {\k23}may{\k23}be {\k23}I’m{\k11}ma {\k23}make {\k23}you {\k34}feel {\k23}so {\k58}good
+Comment: 1,0:03:55.46,0:03:56.37,Default,,0,0,0,karaoke,{\k23}To{\k58}night
+Comment: 1,0:03:56.39,0:03:57.88,Default,,0,0,0,karaoke,{\k11}’Cause {\k11}we {\k23}might {\k23}not {\k23}get {\k11}to{\k23}mor{\k11}row
+Dialogue: 1,0:00:00.00,0:00:02.36,Default,,0,0,0,fx,{\k9\fad(300,200)}{\k23}Me {\k23}not {\k23}wor{\k11}king {\k63}hard
+Dialogue: 1,0:00:01.53,0:00:04.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Yeah {\k23}right, {\k11}pic{\k11}ture {\k23}that {\k11}with {\k11}a {\k23}ko{\k34}dak
+Dialogue: 1,0:00:03.39,0:00:05.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}better {\k46}yet, {\k11}go {\k11}to {\k34}times {\k23}square
+Dialogue: 1,0:00:05.02,0:00:08.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Take {\k11}a {\k23}pic{\k23}ture {\k23}of {\k23}me {\k11}with {\k11}a {\k23}ko{\k34}dak
+Dialogue: 1,0:00:07.11,0:00:09.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Took {\k11}my {\k23}life {\k23}from {\k11}ne{\k11}ga{\k23}tive {\k11}to {\k11}a {\k11}po{\k11}si{\k11}tive
+Dialogue: 1,0:00:08.97,0:00:11.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I {\k11}just {\k23}want {\k11}y’all {\k11}to {\k23}know {\k34}that
+Dialogue: 1,0:00:10.37,0:00:13.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}to{\k34}night, {\k23}let’s {\k11}en{\k29}joy {\k52}life
+Dialogue: 1,0:00:12.23,0:00:14.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Pit{\k23}bull, {\k23}Na{\k40}yer, {\k17}Ne-{\k23}Yo
+Dialogue: 1,0:00:13.86,0:00:16.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k116}night
+Dialogue: 1,0:00:15.49,0:00:19.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}will {\k69}love, {\k46}love {\k46}you {\k23}to{\k116}night
+Dialogue: 1,0:00:19.21,0:00:23.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k23}ni{\k23}~{\k93}~ght
+Dialogue: 1,0:00:23.39,0:00:26.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}For {\k23}all {\k46}we {\k75}know
+Dialogue: 1,0:00:25.25,0:00:28.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k46}might {\k46}not {\k46}get {\k23}to{\k46}mor{\k34}row
+Dialogue: 1,0:00:28.04,0:00:30.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Let’s {\k23}do {\k23}it {\k23}to{\k11}night
+Dialogue: 1,0:00:29.21,0:00:31.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Don’t {\k34}care {\k34}what {\k34}they {\k34}say
+Dialogue: 1,0:00:31.07,0:00:33.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}All {\k34}my {\k34}girls {\k34}they {\k34}play
+Dialogue: 1,0:00:32.93,0:00:35.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No{\k34}thing {\k34}is {\k34}e{\k34}nough
+Dialogue: 1,0:00:34.79,0:00:37.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Till {\k34}they {\k34}han{\k34}dle {\k34}love
+Dialogue: 1,0:00:36.65,0:00:39.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Dialogue: 1,0:00:38.51,0:00:41.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k34}want {\k34}you {\k34}to {\k34}stay
+Dialogue: 1,0:00:40.37,0:00:43.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Dialogue: 1,0:00:42.23,0:00:46.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Grab {\k23}some{\k23}bo{\k23}dy {\k23}se{\k23}xy, {\k23}tell {\k23}’em {\k93}hey
+Dialogue: 1,0:00:45.25,0:00:49.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Dialogue: 1,0:00:48.97,0:00:53.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Dialogue: 1,0:00:52.70,0:00:57.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Dialogue: 1,0:00:56.42,0:01:00.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Dialogue: 1,0:01:00.14,0:01:02.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}… ’Cause {\k11}to {\k23}more {\k11}and {\k23}more {\k11}to {\k23}do {\k11}bad
+Dialogue: 1,0:01:01.53,0:01:03.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}per{\k23}form {\k11}for {\k11}a {\k34}prin{\k23}cess
+Dialogue: 1,0:01:02.93,0:01:05.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k11}to{\k69}night {\k11}I {\k11}can {\k11}make {\k11}you {\k23}my {\k11}queen
+Dialogue: 1,0:01:04.79,0:01:07.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k46}make {\k23}love {\k11}to {\k11}you {\k34}end{\k5}less
+Dialogue: 1,0:01:06.42,0:01:09.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}This {\k11}is {\k23}in{\k23}sane, {\k11}the {\k23}way {\k11}the {\k23}name {\k11}grow{\k11}in’
+Dialogue: 1,0:01:08.16,0:01:10.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Mo{\k23}ney {\k23}keep {\k23}flow{\k5}in’
+Dialogue: 1,0:01:09.09,0:01:12.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Hust{\k23}lers {\k11}move {\k11}a{\k34}side, {\k11}so {\k23}I’m {\k23}tip-{\k23}toe{\k34}in’
+Dialogue: 1,0:01:11.30,0:01:12.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Keep {\k23}blow{\k5}in’
+Dialogue: 1,0:01:11.88,0:01:15.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I {\k11}got{\k11}ta {\k23}locked {\k34}up {\k23}like {\k11}Lind{\k23}say {\k23}Lo{\k52}han
+Dialogue: 1,0:01:14.32,0:01:16.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Put {\k11}it {\k11}on {\k11}my {\k46}life, {\k23}ba{\k46}by
+Dialogue: 1,0:01:16.07,0:01:18.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I {\k11}make {\k11}you {\k23}feel {\k46}right, {\k23}ba{\k34}by
+Dialogue: 1,0:01:17.81,0:01:20.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Can’t {\k11}pro{\k23}mise {\k11}to{\k11}mor{\k46}row
+Dialogue: 1,0:01:19.21,0:01:21.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k11}I {\k11}pro{\k23}mise {\k11}to{\k93}night
+Dialogue: 1,0:01:21.07,0:01:23.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ex{\k46}cuse {\k23}me, {\k23}ex{\k46}cuse {\k23}me
+Dialogue: 1,0:01:23.04,0:01:26.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k23}I {\k23}might {\k23}drink {\k11}a {\k23}lit{\k23}tle {\k23}more {\k11}than {\k23}I {\k58}should
+Dialogue: 1,0:01:25.72,0:01:27.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k63}night
+Dialogue: 1,0:01:26.77,0:01:30.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k23}I {\k23}might {\k23}take {\k11}you {\k23}home {\k23}with {\k23}me {\k11}if {\k23}I {\k58}could
+Dialogue: 1,0:01:29.44,0:01:31.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k63}night
+Dialogue: 1,0:01:30.49,0:01:34.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k23}may{\k23}be {\k23}I’m{\k11}ma {\k23}make {\k23}you {\k34}feel {\k23}so {\k58}good
+Dialogue: 1,0:01:33.16,0:01:34.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k58}night
+Dialogue: 1,0:01:34.09,0:01:36.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Cause {\k11}we {\k23}might {\k23}not {\k23}get {\k11}to{\k23}mor{\k23}row
+Dialogue: 1,0:01:35.72,0:01:38.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k116}night
+Dialogue: 1,0:01:37.35,0:01:41.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}will {\k69}love, {\k46}love {\k46}you {\k23}to{\k116}night
+Dialogue: 1,0:01:41.07,0:01:46.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k23}ni{\k23}~{\k116}~ght
+Dialogue: 1,0:01:45.25,0:01:47.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}For {\k23}all {\k46}we {\k75}know
+Dialogue: 1,0:01:47.11,0:01:50.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k46}might {\k46}not {\k46}get {\k23}to{\k46}mor{\k34}row
+Dialogue: 1,0:01:49.91,0:01:51.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Let’s {\k23}do {\k23}it {\k23}to{\k11}night
+Dialogue: 1,0:01:51.07,0:01:53.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Don’t {\k34}care {\k34}what {\k34}they {\k34}say
+Dialogue: 1,0:01:52.93,0:01:55.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}All {\k34}my {\k34}girls {\k34}they {\k34}play
+Dialogue: 1,0:01:54.79,0:01:57.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No{\k34}thing {\k34}is {\k34}e{\k34}nough
+Dialogue: 1,0:01:56.65,0:01:59.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Till {\k34}they {\k34}han{\k34}dle {\k34}love
+Dialogue: 1,0:01:58.51,0:02:01.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Dialogue: 1,0:02:00.37,0:02:03.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k34}want {\k34}you {\k34}to {\k34}stay
+Dialogue: 1,0:02:02.23,0:02:04.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Dialogue: 1,0:02:04.09,0:02:07.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Grab {\k23}some{\k23}bo{\k23}dy {\k23}se{\k23}xy, {\k23}tell {\k23}’em {\k93}hey
+Dialogue: 1,0:02:07.11,0:02:11.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Dialogue: 1,0:02:10.84,0:02:15.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Dialogue: 1,0:02:14.56,0:02:19.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Dialogue: 1,0:02:18.28,0:02:22.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k104}night
+Dialogue: 1,0:02:22.11,0:02:23.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}… And {\k11}if {\k11}you {\k23}don’t {\k23}grab {\k5}’em
+Dialogue: 1,0:02:23.04,0:02:25.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}At {\k23}least {\k11}you’re {\k11}on {\k23}top {\k11}of {\k11}the {\k34}world
+Dialogue: 1,0:02:24.56,0:02:26.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Think {\k11}a{\k23}bout {\k23}it
+Dialogue: 1,0:02:25.37,0:02:27.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Cause {\k23}if {\k23}you {\k23}slip
+Dialogue: 1,0:02:26.30,0:02:29.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I’m {\k11}gon{\k11}na {\k11}fall {\k11}on {\k11}top {\k11}of {\k23}you {\k81}girl
+Dialogue: 1,0:02:28.39,0:02:29.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}When {\k11}I’m {\k11}in{\k11}volved
+Dialogue: 1,0:02:28.97,0:02:31.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}When {\k11}they {\k11}slee{\k11}pin’ {\k11}in {\k11}the {\k23}Ma{\k23}cy’s, {\k23}ba{\k11}by, {\k23}ba{\k5}by
+Dialogue: 1,0:02:30.84,0:02:33.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k11}it {\k23}ain’t {\k23}no {\k34}sec{\k34}ret
+Dialogue: 1,0:02:32.35,0:02:35.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}My {\k11}gran{\k23}ny’s {\k11}from {\k23}Cu{\k11}ba {\k11}but {\k11}I’m {\k23}an {\k11}A{\k11}me{\k11}ri{\k11}can
+Dialogue: 1,0:02:34.32,0:02:37.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Tied {\k11}o{\k11}ver {\k11}your {\k11}mo{\k11}ney {\k23}like {\k34}Sea{\k46}crest
+Dialogue: 1,0:02:36.18,0:02:38.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Put {\k11}it {\k11}on {\k11}my {\k46}life, {\k23}ba{\k46}by
+Dialogue: 1,0:02:37.93,0:02:40.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}I {\k11}make {\k11}you {\k23}feel {\k46}right, {\k23}ba{\k34}by
+Dialogue: 1,0:02:39.67,0:02:41.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Can’t {\k11}pro{\k23}mise {\k11}to{\k11}mor{\k46}row
+Dialogue: 1,0:02:41.07,0:02:43.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k11}I {\k11}pro{\k23}mise {\k11}to{\k93}night
+Dialogue: 1,0:02:42.93,0:02:45.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ex{\k46}cuse {\k23}me, {\k23}ex{\k46}cuse {\k23}me
+Dialogue: 1,0:02:44.91,0:02:48.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k23}I {\k23}might {\k23}drink {\k11}a {\k23}lit{\k23}tle {\k23}more {\k11}than {\k23}I {\k58}should
+Dialogue: 1,0:02:47.58,0:02:49.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k63}night
+Dialogue: 1,0:02:48.63,0:02:52.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k23}I {\k23}might {\k23}take {\k11}you {\k23}home {\k23}with {\k23}me {\k11}if {\k23}I {\k58}could
+Dialogue: 1,0:02:51.30,0:02:53.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k63}night
+Dialogue: 1,0:02:52.35,0:02:55.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k23}may{\k23}be {\k23}I’m{\k11}ma {\k23}make {\k23}you {\k34}feel {\k23}so {\k58}good
+Dialogue: 1,0:02:55.02,0:02:56.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k58}night
+Dialogue: 1,0:02:55.95,0:02:58.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Cause {\k11}we {\k23}might {\k23}not {\k23}get {\k11}to{\k23}mor{\k23}row
+Dialogue: 1,0:02:57.58,0:02:59.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k116}night
+Dialogue: 1,0:02:59.21,0:03:03.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}will {\k69}love, {\k46}love {\k46}you {\k23}to{\k116}night
+Dialogue: 1,0:03:02.93,0:03:07.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k23}ni{\k23}~{\k116}~ght
+Dialogue: 1,0:03:07.11,0:03:09.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}For {\k23}all {\k46}we {\k75}know
+Dialogue: 1,0:03:08.97,0:03:12.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We {\k46}might {\k46}not {\k46}get {\k23}to{\k46}mor{\k34}row
+Dialogue: 1,0:03:11.77,0:03:13.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Let’s {\k23}do {\k23}it {\k23}to{\k11}night
+Dialogue: 1,0:03:12.93,0:03:15.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Don’t {\k34}care {\k34}what {\k34}they {\k34}say
+Dialogue: 1,0:03:14.79,0:03:17.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}All {\k34}my {\k34}girls {\k34}they {\k34}play
+Dialogue: 1,0:03:16.65,0:03:19.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}No{\k34}thing {\k34}is {\k34}e{\k34}nough
+Dialogue: 1,0:03:18.51,0:03:21.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}’Till {\k34}they {\k34}han{\k34}dle {\k34}love
+Dialogue: 1,0:03:20.37,0:03:23.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Dialogue: 1,0:03:22.23,0:03:24.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k34}want {\k34}you {\k34}to {\k34}stay
+Dialogue: 1,0:03:24.09,0:03:26.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}I {\k34}want {\k34}you {\k34}to{\k34}night
+Dialogue: 1,0:03:25.95,0:03:29.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Grab {\k23}some{\k23}bo{\k23}dy {\k23}se{\k23}xy, {\k23}tell {\k23}’em {\k93}hey
+Dialogue: 1,0:03:28.97,0:03:33.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Dialogue: 1,0:03:32.70,0:03:37.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Dialogue: 1,0:03:36.42,0:03:40.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k116}night
+Dialogue: 1,0:03:40.14,0:03:44.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Give {\k23}me {\k69}eve{\k46}ry{\k46}thing {\k23}to{\k81}night
+Dialogue: 1,0:03:43.39,0:03:45.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}… Ex{\k46}cuse {\k23}me
+Dialogue: 1,0:03:44.44,0:03:48.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k23}I {\k23}might {\k23}drink {\k11}a {\k23}lit{\k23}tle {\k23}more {\k11}than {\k23}I {\k58}should
+Dialogue: 1,0:03:47.11,0:03:48.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k63}night
+Dialogue: 1,0:03:48.16,0:03:51.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k23}I {\k23}might {\k23}take {\k11}you {\k23}home {\k23}with {\k23}me {\k11}if {\k23}I {\k58}could
+Dialogue: 1,0:03:50.84,0:03:52.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k63}night
+Dialogue: 1,0:03:51.88,0:03:55.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k23}may{\k23}be {\k23}I’m{\k11}ma {\k23}make {\k23}you {\k34}feel {\k23}so {\k58}good
+Dialogue: 1,0:03:54.56,0:03:56.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To{\k58}night
+Dialogue: 1,0:03:55.49,0:03:57.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Cause {\k11}we {\k23}might {\k23}not {\k23}get {\k11}to{\k23}mor{\k11}row

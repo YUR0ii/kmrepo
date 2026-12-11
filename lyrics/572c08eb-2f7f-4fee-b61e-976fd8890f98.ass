@@ -1,0 +1,164 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Hallo Spaceboy (Pet Shop Boys Remix)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:07.09,0:00:09.04,Default,,0,0,0,karaoke,{\k40}If {\k75}I {\k69}fall,
+Comment: 1,0:00:10.09,0:00:13.84,Default,,0,0,0,karaoke,{\k69}Moon{\k156}dust {\k46}will {\k23}cov{\k17}er {\k52}me,
+Comment: 1,0:00:13.80,0:00:19.31,Default,,0,0,0,karaoke,{\k69}Moon{\k156}dust {\k46}will {\k17}cov{\k28}er {\k222}me...
+Comment: 1,0:00:21.84,0:00:23.85,Default,,0,0,0,karaoke,{\k52}If {\k63}I {\k75}fall,
+Comment: 1,0:00:24.85,0:00:28.60,Default,,0,0,0,karaoke,{\k75}Moon{\k150}dust {\k52}will {\k17}cov{\k28}er {\k40}me
+Comment: 1,0:00:28.55,0:00:30.68,Default,,0,0,0,karaoke,{\k69}If {\k69}I {\k63}fall,
+Comment: 1,0:00:32.26,0:00:36.00,Default,,0,0,0,karaoke,{\k75}Moon{\k162}dust {\k40}will {\k17}cov{\k28}er {\k40}me
+Comment: 1,0:00:35.96,0:00:37.36,Default,,0,0,0,karaoke,{\k23}Space{\k46}~{\k60}boy,
+Comment: 1,0:00:37.35,0:00:40.40,Default,,0,0,0,karaoke,{\k46}You’re {\k46}slee{\k23}py {\k179}now
+Comment: 1,0:00:41.98,0:00:43.87,Default,,0,0,0,karaoke,{\k46}Your {\k23}sil{\k28}hou{\k46}ette {\k34}is
+Comment: 1,0:00:43.83,0:00:46.65,Default,,0,0,0,karaoke,{\k52}So {\k46}sta{\k23}tion{\k28}a{\k121}ry
+Comment: 1,0:00:49.39,0:00:50.35,Default,,0,0,0,karaoke,{\k17}You’re {\k28}re{\k40}leased,
+Comment: 1,0:00:50.31,0:00:54.49,Default,,0,0,0,karaoke,{\k34}But {\k34}your {\k40}cus{\k17}to{\k28}dy {\k251}calls
+Comment: 1,0:00:56.79,0:00:59.12,Default,,0,0,0,karaoke,{\k23}And {\k23}I {\k23}wan{\k28}na {\k37}be {\k86}free
+Comment: 1,0:01:00.47,0:01:03.26,Default,,0,0,0,karaoke,{\k26}Don’t {\k20}you {\k23}wan{\k26}na {\k81}be {\k92}free?
+Comment: 1,0:01:04.23,0:01:07.28,Default,,0,0,0,karaoke,{\k14}Do {\k26}you {\k37}like {\k37}girls {\k28}or {\k150}boys?
+Comment: 1,0:01:08.60,0:01:11.39,Default,,0,0,0,karaoke,{\k40}It’s {\k31}con{\k43}fus{\k34}ing {\k46}these {\k72}days
+Comment: 1,0:01:12.53,0:01:16.40,Default,,0,0,0,karaoke,{\k46}But {\k26}moon{\k46}~{\k63}dust {\k49}will {\k28}cov{\k34}er {\k81}you
+Comment: 1,0:01:16.70,0:01:18.02,Default,,0,0,0,karaoke,{\k34}Cov{\k34}er {\k52}you
+Comment: 1,0:01:19.02,0:01:21.69,Default,,0,0,0,karaoke,{\k43}So {\k28}bye {\k43}bye {\k141}love
+Comment: 1,0:01:22.72,0:01:25.31,Default,,0,0,0,karaoke,{\k46}Yeah, {\k23}bye {\k46}bye {\k133}love
+Comment: 1,0:01:26.89,0:01:29.07,Default,,0,0,0,karaoke,{\k26}Hal{\k52}lo {\k49}space{\k81}boy
+Comment: 1,0:01:30.15,0:01:33.29,Default,,0,0,0,karaoke,{\k43}This {\k40}cha{\k34}os {\k40}is {\k34}kill{\k46}ing {\k63}me
+Comment: 1,0:01:34.29,0:01:35.98,Default,,0,0,0,karaoke,{\k14}Hal{\k78}lo {\k46}space{\k20}boy
+Comment: 1,0:01:35.91,0:01:37.81,Default,,0,0,0,karaoke,{\k46}Space{\k46}boy, {\k43}space{\k43}boy,
+Comment: 1,0:01:37.76,0:01:39.02,Default,,0,0,0,karaoke,{\k43}Space{\k28}boy, {\k23}hal{\k20}lo
+Comment: 1,0:01:38.95,0:01:42.87,Default,,0,0,0,karaoke,{\k69}Moon{\k156}dust {\k46}will {\k23}cov{\k26}er {\k60}me
+Comment: 1,0:01:43.55,0:01:47.53,Default,,0,0,0,karaoke,{\k43}Ground {\k26}to {\k43}Ma{\k63}jor, {\k31}bye {\k60}bye {\k118}Tom
+Comment: 1,0:01:48.70,0:01:51.06,Default,,0,0,0,karaoke,{\k43}This {\k20}cha{\k43}os {\k43}is {\k23}kill{\k43}ing {\k8}me
+Comment: 1,0:01:50.99,0:01:52.71,Default,,0,0,0,karaoke,{\k40}Death {\k23}is {\k43}suc{\k54}coured,
+Comment: 1,0:01:52.72,0:01:55.02,Default,,0,0,0,karaoke,{\k34}Count{\k54}down {\k130}from
+Comment: 1,0:01:56.11,0:01:58.41,Default,,0,0,0,karaoke,{\k34}This {\k34}cha{\k34}os {\k34}is {\k28}kill{\k34}ing {\k17}me
+Comment: 1,0:01:58.34,0:02:01.68,Default,,0,0,0,karaoke,{\k26}Pla{\k37}net {\k72}Earth, {\k43}is {\k31}con{\k60}trol {\k52}on?
+Comment: 1,0:02:01.61,0:02:03.53,Default,,0,0,0,karaoke,{\k78}So {\k43}slee{\k40}py {\k20}now
+Comment: 1,0:02:03.46,0:02:05.81,Default,,0,0,0,karaoke,{\k20}Do {\k20}you {\k26}wan{\k23}na {\k49}be {\k86}free?
+Comment: 1,0:02:07.05,0:02:09.69,Default,,0,0,0,karaoke,{\k31}Don’t {\k20}you {\k26}wan{\k26}na {\k46}be {\k104}free?
+Comment: 1,0:02:10.86,0:02:14.23,Default,,0,0,0,karaoke,{\k23}Do {\k20}you {\k37}like {\k37}girls {\k34}or {\k173}boys?
+Comment: 1,0:02:15.26,0:02:18.08,Default,,0,0,0,karaoke,{\k34}It’s {\k37}con{\k37}fu{\k31}sing {\k46}these {\k83}days
+Comment: 1,0:02:19.20,0:02:23.09,Default,,0,0,0,karaoke,{\k49}But {\k28}moon{\k40}~{\k66}dust {\k46}will {\k31}cov{\k37}er {\k78}you
+Comment: 1,0:02:23.36,0:02:24.80,Default,,0,0,0,karaoke,{\k31}Cov{\k34}er {\k66}you
+Comment: 1,0:02:25.68,0:02:28.41,Default,,0,0,0,karaoke,{\k46}So {\k26}bye {\k43}bye {\k147}love
+Comment: 1,0:02:29.38,0:02:31.97,Default,,0,0,0,karaoke,{\k46}Yeah, {\k23}bye {\k46}bye {\k133}love
+Comment: 1,0:02:33.58,0:02:35.18,Default,,0,0,0,karaoke,{\k26}Hal{\k52}lo {\k49}space{\k23}boy
+Comment: 1,0:02:35.11,0:02:37.01,Default,,0,0,0,karaoke,{\k49}Space{\k46}boy, {\k49}space{\k34}boy,
+Comment: 1,0:02:36.96,0:02:40.01,Default,,0,0,0,karaoke,{\k46}Space{\k28}boy, {\k34}hal{\k185}lo
+Comment: 1,0:02:40.96,0:02:43.72,Default,,0,0,0,karaoke,{\k31}Hal{\k43}lo {\k43}space{\k147}boy
+Comment: 1,0:02:45.33,0:02:47.07,Default,,0,0,0,karaoke,{\k34}You’re {\k46}slee{\k20}py {\k63}now
+Comment: 1,0:02:48.02,0:02:52.86,Default,,0,0,0,karaoke,{\k37}This {\k31}cha{\k40}os {\k40}is {\k40}kill{\k46}ing {\k237}me
+Comment: 1,0:02:55.28,0:02:59.98,Default,,0,0,0,karaoke,{\k49}This {\k40}cha{\k34}os {\k28}is {\k34}kill{\k37}ing {\k234}me
+Comment: 1,0:03:02.69,0:03:03.19,Default,,0,0,0,karaoke,{\k14}So{\k26}~
+Comment: 1,0:03:03.15,0:03:05.27,Default,,0,0,0,karaoke,{\k26}Bye {\k49}bye {\k127}love
+Comment: 1,0:03:06.45,0:03:06.89,Default,,0,0,0,karaoke,{\k34}Yeah,
+Comment: 1,0:03:06.85,0:03:09.93,Default,,0,0,0,karaoke,{\k26}Bye {\k43}bye {\k228}love
+Comment: 1,0:03:17.50,0:03:19.89,Default,,0,0,0,karaoke,{\k23}Do {\k26}you {\k23}wan{\k20}na {\k52}be {\k83}free?
+Comment: 1,0:03:21.20,0:03:24.28,Default,,0,0,0,karaoke,{\k28}Yes, {\k20}I {\k26}wan{\k23}na {\k43}be {\k156}free
+Comment: 1,0:03:25.40,0:03:28.28,Default,,0,0,0,karaoke,{\k31}Hal{\k43}lo {\k52}space{\k150}boy
+Comment: 1,0:03:29.57,0:03:31.66,Default,,0,0,0,karaoke,{\k43}You’re {\k43}slee{\k37}py {\k75}now
+Comment: 1,0:03:32.23,0:03:35.19,Default,,0,0,0,karaoke,{\k20}Do {\k34}you {\k31}like {\k49}girls {\k37}or {\k112}boys?
+Comment: 1,0:03:36.77,0:03:39.59,Default,,0,0,0,karaoke,{\k40}It’s {\k31}con{\k40}fus{\k46}ing {\k49}these {\k63}days
+Comment: 1,0:03:40.71,0:03:44.54,Default,,0,0,0,karaoke,{\k46}But {\k69}moon{\k60}dust {\k49}will {\k31}cov{\k37}er {\k78}you
+Comment: 1,0:03:44.84,0:03:46.33,Default,,0,0,0,karaoke,{\k31}Cov{\k40}er {\k66}you
+Comment: 1,0:03:47.13,0:03:49.31,Default,,0,0,0,karaoke,{\k46}So {\k26}bye {\k49}bye {\k86}love
+Comment: 1,0:03:50.86,0:03:53.45,Default,,0,0,0,karaoke,{\k43}Yeah, {\k26}bye {\k46}bye {\k133}love
+Comment: 1,0:03:55.03,0:03:56.81,Default,,0,0,0,karaoke,{\k26}Hal{\k46}lo {\k46}space{\k49}boy
+Comment: 1,0:03:56.73,0:03:58.48,Default,,0,0,0,karaoke,{\k37}Space{\k43}boy, {\k46}space{\k37}boy,
+Comment: 1,0:03:58.44,0:04:00.94,Default,,0,0,0,karaoke,{\k46}Space{\k28}boy, {\k34}hal{\k130}lo
+Comment: 1,0:04:02.43,0:04:05.28,Default,,0,0,0,karaoke,{\k23}Hal{\k46}lo {\k52}space{\k153}boy
+Comment: 1,0:04:06.60,0:04:08.44,Default,,0,0,0,karaoke,{\k43}You’re {\k34}slee{\k37}py {\k57}now
+Comment: 1,0:04:09.87,0:04:11.45,Default,,0,0,0,karaoke,{\k23}Hal{\k46}lo {\k54}space{\k23}boy
+Comment: 1,0:04:11.38,0:04:13.36,Default,,0,0,0,karaoke,{\k49}Space{\k46}boy, {\k46}space{\k46}boy,
+Comment: 1,0:04:13.31,0:04:15.21,Default,,0,0,0,karaoke,{\k43}Space{\k31}boy, {\k28}hal{\k75}lo
+Comment: 1,0:04:16.79,0:04:18.91,Default,,0,0,0,karaoke,{\k23}Hal{\k66}lo, {\k26}hal{\k86}lo
+Comment: 1,0:04:18.90,0:04:20.97,Default,,0,0,0,karaoke,{\k46}If {\k75}I {\k75}fall,
+Comment: 1,0:04:21.91,0:04:25.57,Default,,0,0,0,karaoke,{\k72}Moon{\k159}dust {\k43}will {\k17}cov{\k20}er {\k43}me
+Dialogue: 1,0:00:06.19,0:00:09.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}If {\k75}I {\k69}fall,
+Dialogue: 1,0:00:09.19,0:00:13.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Moon{\k156}dust {\k46}will {\k23}cov{\k17}er {\k52}me,
+Dialogue: 1,0:00:12.90,0:00:19.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Moon{\k156}dust {\k46}will {\k17}cov{\k28}er {\k222}me...
+Dialogue: 1,0:00:20.94,0:00:23.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}If {\k63}I {\k75}fall,
+Dialogue: 1,0:00:23.95,0:00:28.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Moon{\k150}dust {\k52}will {\k17}cov{\k28}er {\k40}me
+Dialogue: 1,0:00:27.65,0:00:30.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}If {\k69}I {\k63}fall,
+Dialogue: 1,0:00:31.36,0:00:36.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Moon{\k162}dust {\k40}will {\k17}cov{\k28}er {\k40}me
+Dialogue: 1,0:00:35.06,0:00:37.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Space{\k46}~{\k60}boy,
+Dialogue: 1,0:00:36.45,0:00:40.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}You’re {\k46}slee{\k23}py {\k179}now
+Dialogue: 1,0:00:41.08,0:00:43.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Your {\k23}sil{\k28}hou{\k46}ette {\k34}is
+Dialogue: 1,0:00:42.93,0:00:46.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}So {\k46}sta{\k23}tion{\k28}a{\k121}ry
+Dialogue: 1,0:00:48.49,0:00:50.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}You’re {\k28}re{\k40}leased,
+Dialogue: 1,0:00:49.41,0:00:54.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}But {\k34}your {\k40}cus{\k17}to{\k28}dy {\k251}calls
+Dialogue: 1,0:00:55.89,0:00:59.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}I {\k23}wan{\k28}na {\k37}be {\k86}free
+Dialogue: 1,0:00:59.57,0:01:03.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Don’t {\k20}you {\k23}wan{\k26}na {\k81}be {\k92}free?
+Dialogue: 1,0:01:03.33,0:01:07.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Do {\k26}you {\k37}like {\k37}girls {\k28}or {\k150}boys?
+Dialogue: 1,0:01:07.70,0:01:11.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}It’s {\k31}con{\k43}fus{\k34}ing {\k46}these {\k72}days
+Dialogue: 1,0:01:11.63,0:01:16.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}But {\k26}moon{\k46}~{\k63}dust {\k49}will {\k28}cov{\k34}er {\k81}you
+Dialogue: 1,0:01:15.80,0:01:18.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Cov{\k34}er {\k52}you
+Dialogue: 1,0:01:18.12,0:01:21.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}So {\k28}bye {\k43}bye {\k141}love
+Dialogue: 1,0:01:21.82,0:01:25.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Yeah, {\k23}bye {\k46}bye {\k133}love
+Dialogue: 1,0:01:25.99,0:01:29.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hal{\k52}lo {\k49}space{\k81}boy
+Dialogue: 1,0:01:29.25,0:01:33.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}This {\k40}cha{\k34}os {\k40}is {\k34}kill{\k46}ing {\k63}me
+Dialogue: 1,0:01:33.39,0:01:35.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Hal{\k78}lo {\k46}space{\k20}boy
+Dialogue: 1,0:01:35.01,0:01:37.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Space{\k46}boy, {\k43}space{\k43}boy,
+Dialogue: 1,0:01:36.86,0:01:39.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Space{\k28}boy, {\k23}hal{\k20}lo
+Dialogue: 1,0:01:38.05,0:01:42.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k69}Moon{\k156}dust {\k46}will {\k23}cov{\k26}er {\k60}me
+Dialogue: 1,0:01:42.65,0:01:47.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Ground {\k26}to {\k43}Ma{\k63}jor, {\k31}bye {\k60}bye {\k118}Tom
+Dialogue: 1,0:01:47.80,0:01:51.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}This {\k20}cha{\k43}os {\k43}is {\k23}kill{\k43}ing {\k8}me
+Dialogue: 1,0:01:50.09,0:01:52.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Death {\k23}is {\k43}suc{\k54}coured,
+Dialogue: 1,0:01:51.82,0:01:55.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Count{\k54}down {\k130}from
+Dialogue: 1,0:01:55.21,0:01:58.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}This {\k34}cha{\k34}os {\k34}is {\k28}kill{\k34}ing {\k17}me
+Dialogue: 1,0:01:57.44,0:02:01.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Pla{\k37}net {\k72}Earth, {\k43}is {\k31}con{\k60}trol {\k52}on?
+Dialogue: 1,0:02:00.71,0:02:03.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}So {\k43}slee{\k40}py {\k20}now
+Dialogue: 1,0:02:02.56,0:02:05.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Do {\k20}you {\k26}wan{\k23}na {\k49}be {\k86}free?
+Dialogue: 1,0:02:06.15,0:02:09.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Don’t {\k20}you {\k26}wan{\k26}na {\k46}be {\k104}free?
+Dialogue: 1,0:02:09.96,0:02:14.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Do {\k20}you {\k37}like {\k37}girls {\k34}or {\k173}boys?
+Dialogue: 1,0:02:14.36,0:02:18.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}It’s {\k37}con{\k37}fu{\k31}sing {\k46}these {\k83}days
+Dialogue: 1,0:02:18.30,0:02:23.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}But {\k28}moon{\k40}~{\k66}dust {\k46}will {\k31}cov{\k37}er {\k78}you
+Dialogue: 1,0:02:22.46,0:02:24.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Cov{\k34}er {\k66}you
+Dialogue: 1,0:02:24.78,0:02:28.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}So {\k26}bye {\k43}bye {\k147}love
+Dialogue: 1,0:02:28.48,0:02:31.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Yeah, {\k23}bye {\k46}bye {\k133}love
+Dialogue: 1,0:02:32.68,0:02:35.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hal{\k52}lo {\k49}space{\k23}boy
+Dialogue: 1,0:02:34.21,0:02:37.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Space{\k46}boy, {\k49}space{\k34}boy,
+Dialogue: 1,0:02:36.06,0:02:40.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Space{\k28}boy, {\k34}hal{\k185}lo
+Dialogue: 1,0:02:40.06,0:02:43.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Hal{\k43}lo {\k43}space{\k147}boy
+Dialogue: 1,0:02:44.43,0:02:47.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}You’re {\k46}slee{\k20}py {\k63}now
+Dialogue: 1,0:02:47.12,0:02:52.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}This {\k31}cha{\k40}os {\k40}is {\k40}kill{\k46}ing {\k237}me
+Dialogue: 1,0:02:54.38,0:02:59.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}This {\k40}cha{\k34}os {\k28}is {\k34}kill{\k37}ing {\k234}me
+Dialogue: 1,0:03:01.79,0:03:03.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}So{\k26}~
+Dialogue: 1,0:03:02.25,0:03:05.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Bye {\k49}bye {\k127}love
+Dialogue: 1,0:03:05.55,0:03:06.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Yeah,
+Dialogue: 1,0:03:05.95,0:03:09.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Bye {\k43}bye {\k228}love
+Dialogue: 1,0:03:16.60,0:03:19.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Do {\k26}you {\k23}wan{\k20}na {\k52}be {\k83}free?
+Dialogue: 1,0:03:20.30,0:03:24.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Yes, {\k20}I {\k26}wan{\k23}na {\k43}be {\k156}free
+Dialogue: 1,0:03:24.50,0:03:28.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Hal{\k43}lo {\k52}space{\k150}boy
+Dialogue: 1,0:03:28.67,0:03:31.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}You’re {\k43}slee{\k37}py {\k75}now
+Dialogue: 1,0:03:31.33,0:03:35.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Do {\k34}you {\k31}like {\k49}girls {\k37}or {\k112}boys?
+Dialogue: 1,0:03:35.87,0:03:39.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}It’s {\k31}con{\k40}fus{\k46}ing {\k49}these {\k63}days
+Dialogue: 1,0:03:39.81,0:03:44.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}But {\k69}moon{\k60}dust {\k49}will {\k31}cov{\k37}er {\k78}you
+Dialogue: 1,0:03:43.94,0:03:46.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Cov{\k40}er {\k66}you
+Dialogue: 1,0:03:46.23,0:03:49.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}So {\k26}bye {\k49}bye {\k86}love
+Dialogue: 1,0:03:49.96,0:03:53.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Yeah, {\k26}bye {\k46}bye {\k133}love
+Dialogue: 1,0:03:54.13,0:03:56.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Hal{\k46}lo {\k46}space{\k49}boy
+Dialogue: 1,0:03:55.83,0:03:58.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Space{\k43}boy, {\k46}space{\k37}boy,
+Dialogue: 1,0:03:57.54,0:04:00.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Space{\k28}boy, {\k34}hal{\k130}lo
+Dialogue: 1,0:04:01.53,0:04:05.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hal{\k46}lo {\k52}space{\k153}boy
+Dialogue: 1,0:04:05.70,0:04:08.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}You’re {\k34}slee{\k37}py {\k57}now
+Dialogue: 1,0:04:08.97,0:04:11.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hal{\k46}lo {\k54}space{\k23}boy
+Dialogue: 1,0:04:10.48,0:04:13.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k49}Space{\k46}boy, {\k46}space{\k46}boy,
+Dialogue: 1,0:04:12.41,0:04:15.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}Space{\k31}boy, {\k28}hal{\k75}lo
+Dialogue: 1,0:04:15.89,0:04:18.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hal{\k66}lo, {\k26}hal{\k86}lo
+Dialogue: 1,0:04:18.00,0:04:20.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}If {\k75}I {\k75}fall,
+Dialogue: 1,0:04:21.01,0:04:25.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k72}Moon{\k159}dust {\k43}will {\k17}cov{\k20}er {\k43}me

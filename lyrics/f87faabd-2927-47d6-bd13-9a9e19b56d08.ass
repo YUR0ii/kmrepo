@@ -1,0 +1,129 @@
+[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:31.48,0:00:34.94,Default,,0,0,0,karaoke,{\k24}You’ve {\k24}got {\k24}your {\k72}mother {\k24}in {\k48}a {\k120}whirl 
+Comment: 1,0:00:35.08,0:00:38.72,Default,,0,0,0,karaoke,{\k24}She’s {\k36}not {\k42}sure {\k24}if {\k24}you’re {\k24}a {\k24}boy {\k24}or {\k24}a {\k108}girl 
+Comment: 1,0:00:39.16,0:00:42.62,Default,,0,0,0,karaoke,{\k48}Hey {\k60}babe, {\k24}your {\k24}hair’{\k24}s {\k48}al{\k108}right 
+Comment: 1,0:00:43.00,0:00:46.46,Default,,0,0,0,karaoke,{\k48}Hey {\k72}babe, {\k24}let’s {\k24}go {\k24}out {\k24}to{\k120}night 
+Comment: 1,0:00:46.60,0:00:50.30,Default,,0,0,0,karaoke,{\k24}You {\k48}like {\k48}me, {\k24}and {\k24}I {\k24}like {\k48}it {\k120}all 
+Comment: 1,0:00:50.44,0:00:54.14,Default,,0,0,0,karaoke,{\k24}We {\k48}like {\k24}dan{\k24}cing {\k24}and {\k24}we {\k24}look {\k48}d{\k24}i{\k96}vine 
+Comment: 1,0:00:54.28,0:00:57.98,Default,,0,0,0,karaoke,{\k24}You {\k48}love {\k24}bands {\k24}when {\k24}they’re {\k24}pla{\k24}y{\k48}ing {\k120}hard 
+Comment: 1,0:00:58.12,0:01:01.82,Default,,0,0,0,karaoke,{\k24}You {\k48}want {\k48}more {\k24}and {\k24}you {\k24}want {\k18}i{\k24}t {\k126}fast 
+Comment: 1,0:01:01.96,0:01:05.30,Default,,0,0,0,karaoke,{\k24}They {\k24}put you {\k96}down, {\k24}they {\k24}say {\k24}I’m {\k108}wrong 
+Comment: 1,0:01:05.80,0:01:09.50,Default,,0,0,0,karaoke,{\k24}You {\k24}ta{\k24}cky {\k72}thing, {\k24}you {\k24}put {\k48}them {\k120}on 
+Comment: 1,0:01:09.64,0:01:13.10,Default,,0,0,0,karaoke,{\k24}Re{\k24}bel {\k24}Re{\k60}bel, {\k24}you’ve {\k24}torn {\k48}your {\k108}dress 
+Comment: 1,0:01:13.48,0:01:16.76,Default,,0,0,0,karaoke,{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}your {\k24}face {\k24}is {\k24}a {\k102}mess 
+Comment: 1,0:01:17.32,0:01:20.60,Default,,0,0,0,karaoke,{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}how {\k24}could {\k48}they {\k102}know? 
+Comment: 1,0:01:20.98,0:01:22.34,Default,,0,0,0,karaoke,{\k48}Hot {\k78}tramp, 
+Comment: 1,0:01:22.42,0:01:25.94,Default,,0,0,0,karaoke,{\k24}I {\k24}love {\k48}you {\k246}so! 
+Comment: 1,0:01:40.06,0:01:43.82,Default,,0,0,0,karaoke,{\k24}You’ve {\k24}got {\k24}your {\k72}mother {\k24}in {\k48}a {\k66}whirl {\k24}’cause {\k60}she’s 
+Comment: 1,0:01:43.84,0:01:47.18,Default,,0,0,0,karaoke,{\k48}Not {\k24}sure {\k24}if {\k24}you’re {\k24}a {\k24}boy {\k24}or {\k24}a {\k108}girl 
+Comment: 1,0:01:47.62,0:01:51.14,Default,,0,0,0,karaoke,{\k48}Hey {\k60}babe, {\k30}your {\k24}hair’{\k24}s {\k48}a{\k108}lright 
+Comment: 1,0:01:51.46,0:01:54.68,Default,,0,0,0,karaoke,{\k48}Hey {\k48}babe, {\k24}let’s {\k24}stay {\k24}out {\k30}to{\k114}night 
+Comment: 1,0:01:54.82,0:01:58.52,Default,,0,0,0,karaoke,{\k24}You {\k48}like {\k48}me, {\k24}and {\k24}I {\k24}like {\k48}it {\k120}all 
+Comment: 1,0:01:58.66,0:02:02.42,Default,,0,0,0,karaoke,{\k24}We {\k48}like {\k24}dan{\k24}cing {\k24}and {\k24}we {\k24}look {\k48}d{\k24}i{\k102}vine 
+Comment: 1,0:02:02.56,0:02:06.26,Default,,0,0,0,karaoke,{\k24}You {\k48}love {\k24}bands {\k24}when {\k24}they’re {\k30}pla{\k24}y{\k42}ing {\k120}hard 
+Comment: 1,0:02:06.40,0:02:09.98,Default,,0,0,0,karaoke,{\k24}You {\k48}want {\k48}more {\k24}and {\k24}you {\k24}want {\k48}it {\k108}fast 
+Comment: 1,0:02:10.30,0:02:13.76,Default,,0,0,0,karaoke,{\k24}They {\k24}put you {\k72}down, {\k24}they {\k24}say {\k48}I’m {\k120}wrong 
+Comment: 1,0:02:13.90,0:02:17.48,Default,,0,0,0,karaoke,{\k24}You {\k24}ta{\k24}cky {\k72}thing, {\k24}you {\k24}put {\k48}them {\k108}on 
+Comment: 1,0:02:17.62,0:02:20.96,Default,,0,0,0,karaoke,{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}you’ve {\k24}torn {\k48}your {\k108}dress 
+Comment: 1,0:02:21.46,0:02:24.80,Default,,0,0,0,karaoke,{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}your {\k24}face {\k24}is {\k24}a {\k108}mess 
+Comment: 1,0:02:25.30,0:02:28.64,Default,,0,0,0,karaoke,{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}how {\k24}could {\k48}they {\k108}know? 
+Comment: 1,0:02:29.32,0:02:30.50,Default,,0,0,0,karaoke,{\k48}Hot {\k60}tramp, 
+Comment: 1,0:02:30.52,0:02:34.04,Default,,0,0,0,karaoke,{\k24}I {\k24}love {\k48}you {\k246}so! 
+Comment: 1,0:02:48.04,0:02:51.32,Default,,0,0,0,karaoke,{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}you’ve {\k24}torn {\k48}your {\k102}dress 
+Comment: 1,0:02:51.88,0:02:55.16,Default,,0,0,0,karaoke,{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}your {\k24}face {\k24}is {\k24}a {\k102}mess 
+Comment: 1,0:02:55.72,0:02:59.00,Default,,0,0,0,karaoke,{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}how {\k24}could {\k48}they {\k102}know? 
+Comment: 1,0:02:59.68,0:03:00.92,Default,,0,0,0,karaoke,{\k48}Hot {\k66}tramp, 
+Comment: 1,0:03:00.94,0:03:04.46,Default,,0,0,0,karaoke,{\k24}I {\k24}love {\k48}you {\k246}so! 
+Comment: 1,0:03:10.48,0:03:14.24,Default,,0,0,0,karaoke,{\k24}You’ve {\k48}torn {\k24}your {\k96}dress, {\k24}your {\k24}face {\k24}is {\k24}a {\k78}mess 
+Comment: 1,0:03:14.32,0:03:15.98,Default,,0,0,0,karaoke,{\k24}You {\k48}can’t {\k24}get {\k24}e{\k36}nough, 
+Comment: 1,0:03:16.00,0:03:18.32,Default,,0,0,0,karaoke,{\k24}But {\k24}e{\k24}nough {\k24}ain’t {\k24}the {\k102}test 
+Comment: 1,0:03:18.70,0:03:21.38,Default,,0,0,0,karaoke,{\k24}Trans{\k24}mis{\k72}sion {\k48}and {\k24}your {\k24}live {\k42}wire 
+Comment: 1,0:03:21.40,0:03:25.10,Default,,0,0,0,karaoke,{\k24}You {\k30}got {\k66}your {\k24}cue {\k24}line {\k24}and {\k24}a {\k48}hand{\k24}ful {\k24}of {\k48}ludes 
+Comment: 1,0:03:25.06,0:03:27.44,Default,,0,0,0,karaoke,{\k18}You {\k24}wan{\k78}na {\k30}be {\k78}there 
+Comment: 1,0:03:27.46,0:03:29.12,Default,,0,0,0,karaoke,{\k24}When {\k24}they {\k24}count {\k30}up {\k24}the {\k30}dudes 
+Comment: 1,0:03:29.08,0:03:31.76,Default,,0,0,0,karaoke,{\k24}And {\k24}I {\k72}love {\k24}your {\k114}dress 
+Comment: 1,0:03:33.04,0:03:35.54,Default,,0,0,0,karaoke,{\k24}You’re’{\k36}ju{\k54}venile {\k126}success 
+Comment: 1,0:03:36.52,0:03:40.64,Default,,0,0,0,karaoke,{\k36}’Cause {\k24}your {\k48}face {\k24}is {\k24}a {\k246}mess 
+Comment: 1,0:03:47.86,0:03:50.06,Default,,0,0,0,karaoke,{\k24}So {\k24}what {\k24}you {\k24}wanna {\k114}know 
+Comment: 1,0:03:50.20,0:03:52.04,Default,,0,0,0,karaoke,{\k48}Ca{\k24}la{\k24}mity’s {\k78}child, 
+Comment: 1,0:03:52.90,0:03:55.22,Default,,0,0,0,karaoke,{\k24}Where’d {\k48}you {\k48}wanna {\k102}go? 
+Comment: 1,0:03:55.60,0:03:57.32,Default,,0,0,0,karaoke,{\k24}What {\k36}can {\k30}I {\k30}do {\k24}for {\k18}you? 
+Comment: 1,0:03:57.34,0:03:59.48,Default,,0,0,0,karaoke,{\k24}Looks {\k24}like {\k24}you’ve {\k48}been {\k24}there {\k60}too 
+Comment: 1,0:03:59.50,0:04:01.82,Default,,0,0,0,karaoke,{\k48}’Cause {\k24}you’ve {\k24}torn {\k24}your {\k102}dress 
+Comment: 1,0:04:03.10,0:04:05.90,Default,,0,0,0,karaoke,{\k36}And {\k24}your {\k24}face {\k48}is {\k24}a {\k114}mess 
+Comment: 1,0:04:07.12,0:04:09.14,Default,,0,0,0,karaoke,{\k42}Your {\k24}face {\k24}is {\k24}a {\k78}mess 
+Comment: 1,0:04:10.06,0:04:11.00,Default,,0,0,0,karaoke,{\k36}Ooo, {\k48}ooo, 
+Comment: 1,0:04:11.02,0:04:13.40,Default,,0,0,0,karaoke,{\k24}So {\k48}how {\k24}could {\k24}they {\k108}know? 
+Comment: 1,0:04:14.02,0:04:15.02,Default,,0,0,0,karaoke,{\k24}Eh, {\k66}eh, 
+Comment: 1,0:04:15.10,0:04:16.16,Default,,0,0,0,karaoke,{\k24}How {\k24}could {\k24}they {\k24}know? 
+Dialogue: 1,0:00:30.58,0:00:34.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’ve {\k24}got {\k24}your {\k72}mother {\k24}in {\k48}a {\k120}whirl 
+Dialogue: 1,0:00:34.18,0:00:38.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She’s {\k36}not {\k42}sure {\k24}if {\k24}you’re {\k24}a {\k24}boy {\k24}or {\k24}a {\k108}girl 
+Dialogue: 1,0:00:38.26,0:00:42.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hey {\k60}babe, {\k24}your {\k24}hair’{\k24}s {\k48}al{\k108}right 
+Dialogue: 1,0:00:42.10,0:00:46.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hey {\k72}babe, {\k24}let’s {\k24}go {\k24}out {\k24}to{\k120}night 
+Dialogue: 1,0:00:45.70,0:00:50.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k48}like {\k48}me, {\k24}and {\k24}I {\k24}like {\k48}it {\k120}all 
+Dialogue: 1,0:00:49.54,0:00:54.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k48}like {\k24}dan{\k24}cing {\k24}and {\k24}we {\k24}look {\k48}d{\k24}i{\k96}vine 
+Dialogue: 1,0:00:53.38,0:00:57.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k48}love {\k24}bands {\k24}when {\k24}they’re {\k24}pla{\k24}y{\k48}ing {\k120}hard 
+Dialogue: 1,0:00:57.22,0:01:01.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k48}want {\k48}more {\k24}and {\k24}you {\k24}want {\k18}i{\k24}t {\k126}fast 
+Dialogue: 1,0:01:01.06,0:01:05.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}They {\k24}put you {\k96}down, {\k24}they {\k24}say {\k24}I’m {\k108}wrong 
+Dialogue: 1,0:01:04.90,0:01:09.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}ta{\k24}cky {\k72}thing, {\k24}you {\k24}put {\k48}them {\k120}on 
+Dialogue: 1,0:01:08.74,0:01:13.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Re{\k24}bel {\k24}Re{\k60}bel, {\k24}you’ve {\k24}torn {\k48}your {\k108}dress 
+Dialogue: 1,0:01:12.58,0:01:16.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}your {\k24}face {\k24}is {\k24}a {\k102}mess 
+Dialogue: 1,0:01:16.42,0:01:20.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}how {\k24}could {\k48}they {\k102}know? 
+Dialogue: 1,0:01:20.08,0:01:22.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hot {\k78}tramp, 
+Dialogue: 1,0:01:21.52,0:01:25.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}love {\k48}you {\k246}so! 
+Dialogue: 1,0:01:39.16,0:01:43.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’ve {\k24}got {\k24}your {\k72}mother {\k24}in {\k48}a {\k66}whirl {\k24}’cause {\k60}she’s 
+Dialogue: 1,0:01:42.94,0:01:47.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Not {\k24}sure {\k24}if {\k24}you’re {\k24}a {\k24}boy {\k24}or {\k24}a {\k108}girl 
+Dialogue: 1,0:01:46.72,0:01:51.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hey {\k60}babe, {\k30}your {\k24}hair’{\k24}s {\k48}a{\k108}lright 
+Dialogue: 1,0:01:50.56,0:01:54.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hey {\k48}babe, {\k24}let’s {\k24}stay {\k24}out {\k30}to{\k114}night 
+Dialogue: 1,0:01:53.92,0:01:58.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k48}like {\k48}me, {\k24}and {\k24}I {\k24}like {\k48}it {\k120}all 
+Dialogue: 1,0:01:57.76,0:02:02.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k48}like {\k24}dan{\k24}cing {\k24}and {\k24}we {\k24}look {\k48}d{\k24}i{\k102}vine 
+Dialogue: 1,0:02:01.66,0:02:06.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k48}love {\k24}bands {\k24}when {\k24}they’re {\k30}pla{\k24}y{\k42}ing {\k120}hard 
+Dialogue: 1,0:02:05.50,0:02:09.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k48}want {\k48}more {\k24}and {\k24}you {\k24}want {\k48}it {\k108}fast 
+Dialogue: 1,0:02:09.40,0:02:13.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}They {\k24}put you {\k72}down, {\k24}they {\k24}say {\k48}I’m {\k120}wrong 
+Dialogue: 1,0:02:13.00,0:02:17.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}ta{\k24}cky {\k72}thing, {\k24}you {\k24}put {\k48}them {\k108}on 
+Dialogue: 1,0:02:16.72,0:02:20.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}you’ve {\k24}torn {\k48}your {\k108}dress 
+Dialogue: 1,0:02:20.56,0:02:24.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}your {\k24}face {\k24}is {\k24}a {\k108}mess 
+Dialogue: 1,0:02:24.40,0:02:28.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}how {\k24}could {\k48}they {\k108}know? 
+Dialogue: 1,0:02:28.42,0:02:30.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hot {\k60}tramp, 
+Dialogue: 1,0:02:29.62,0:02:34.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}love {\k48}you {\k246}so! 
+Dialogue: 1,0:02:47.14,0:02:51.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}you’ve {\k24}torn {\k48}your {\k102}dress 
+Dialogue: 1,0:02:50.98,0:02:55.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}your {\k24}face {\k24}is {\k24}a {\k102}mess 
+Dialogue: 1,0:02:54.82,0:02:59.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Re{\k24}bel {\k24}Re{\k48}bel, {\k24}how {\k24}could {\k48}they {\k102}know? 
+Dialogue: 1,0:02:58.78,0:03:00.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Hot {\k66}tramp, 
+Dialogue: 1,0:03:00.04,0:03:04.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}love {\k48}you {\k246}so! 
+Dialogue: 1,0:03:09.58,0:03:14.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’ve {\k48}torn {\k24}your {\k96}dress, {\k24}your {\k24}face {\k24}is {\k24}a {\k78}mess 
+Dialogue: 1,0:03:13.42,0:03:15.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k48}can’t {\k24}get {\k24}e{\k36}nough, 
+Dialogue: 1,0:03:15.10,0:03:18.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}But {\k24}e{\k24}nough {\k24}ain’t {\k24}the {\k102}test 
+Dialogue: 1,0:03:17.80,0:03:21.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Trans{\k24}mis{\k72}sion {\k48}and {\k24}your {\k24}live {\k42}wire 
+Dialogue: 1,0:03:20.50,0:03:25.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k30}got {\k66}your {\k24}cue {\k24}line {\k24}and {\k24}a {\k48}hand{\k24}ful {\k24}of {\k48}ludes 
+Dialogue: 1,0:03:24.16,0:03:27.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}You {\k24}wan{\k78}na {\k30}be {\k78}there 
+Dialogue: 1,0:03:26.56,0:03:29.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}When {\k24}they {\k24}count {\k30}up {\k24}the {\k30}dudes 
+Dialogue: 1,0:03:28.18,0:03:31.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}I {\k72}love {\k24}your {\k114}dress 
+Dialogue: 1,0:03:32.14,0:03:35.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’re’{\k36}ju{\k54}venile {\k126}success 
+Dialogue: 1,0:03:35.62,0:03:40.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}’Cause {\k24}your {\k48}face {\k24}is {\k24}a {\k246}mess 
+Dialogue: 1,0:03:46.96,0:03:50.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k24}what {\k24}you {\k24}wanna {\k114}know 
+Dialogue: 1,0:03:49.30,0:03:52.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Ca{\k24}la{\k24}mity’s {\k78}child, 
+Dialogue: 1,0:03:52.00,0:03:55.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Where’d {\k48}you {\k48}wanna {\k102}go? 
+Dialogue: 1,0:03:54.70,0:03:57.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}What {\k36}can {\k30}I {\k30}do {\k24}for {\k18}you? 
+Dialogue: 1,0:03:56.44,0:03:59.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Looks {\k24}like {\k24}you’ve {\k48}been {\k24}there {\k60}too 
+Dialogue: 1,0:03:58.60,0:04:01.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}’Cause {\k24}you’ve {\k24}torn {\k24}your {\k102}dress 
+Dialogue: 1,0:04:02.20,0:04:05.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}And {\k24}your {\k24}face {\k48}is {\k24}a {\k114}mess 
+Dialogue: 1,0:04:06.22,0:04:09.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Your {\k24}face {\k24}is {\k24}a {\k78}mess 
+Dialogue: 1,0:04:09.16,0:04:11.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Ooo, {\k48}ooo, 
+Dialogue: 1,0:04:10.12,0:04:13.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k48}how {\k24}could {\k24}they {\k108}know? 
+Dialogue: 1,0:04:13.12,0:04:15.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Eh, {\k66}eh, 
+Dialogue: 1,0:04:14.20,0:04:16.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}How {\k24}could {\k24}they {\k24}know? 

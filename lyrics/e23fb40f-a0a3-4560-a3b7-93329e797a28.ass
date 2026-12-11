@@ -1,0 +1,50 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: The Rumbling (TV)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:00.23,0:00:03.58,Default,,0,0,0,karaoke,{\k36}Rum{\k93}bling, {\k31}Rum{\k72}bling, {\k20}it’s {\k41}co{\k31}ming!
+Comment: 1,0:00:03.59,0:00:06.01,Default,,0,0,0,karaoke,{\k31}Rum{\k87}bling, {\k36}Rum{\k77}bling!
+Comment: 1,0:00:06.27,0:00:10.20,Default,,0,0,0,karaoke,{\k51}Be{\k222}wa{\k108}~re!
+Comment: 1,0:00:12.69,0:00:17.44,Default,,0,0,0,karaoke,{\k31}Co{\k25}ming {\k25}for {\k175}yo{\k206}u!
+Comment: 1,0:00:20.13,0:00:23.54,Default,,0,0,0,karaoke,{\k15}All {\k20}I {\k15}e{\k25}ver {\k20}wan{\k20}ted {\k25}to {\k36}do {\k20}was {\k41}do {\k36}right {\k51}things
+Comment: 1,0:00:23.60,0:00:28.87,Default,,0,0,0,karaoke,{\k20}I {\k20}ne{\k20}ver {\k20}wan{\k20}ted {\k20}to {\k41}be {\k15}the {\k87}king, {\k36}I {\k129}swear{\k10}~{\k72}~
+Comment: 1,0:00:30.06,0:00:33.57,Default,,0,0,0,karaoke,{\k20}All {\k15}I {\k20}e{\k20}ver {\k15}wan{\k25}ted {\k20}to {\k41}do {\k25}was {\k31}save {\k41}your {\k46}li{\k10}~{\k5}~fe
+Comment: 1,0:00:33.58,0:00:39.36,Default,,0,0,0,karaoke,{\k20}I {\k15}ne{\k20}ver {\k25}wan{\k15}ted {\k20}to {\k46}grab {\k20}a {\k72}knife, {\k46}I {\k263}swear
+Comment: 1,0:00:40.40,0:00:47.07,Default,,0,0,0,karaoke,{\k46}I’m {\k31}tear{\k87}less, {\k36}I’m {\k36}fear{\k87}less{\k36}I’m {\k36}bur{\k93}ning, {\k31}I’m {\k41}bur{\k93}ning
+Comment: 1,0:00:47.12,0:00:50.22,Default,,0,0,0,karaoke,{\k25}You {\k36}tell {\k46}me {\k20}what {\k25}have {\k36}I {\k108}missed?
+Comment: 1,0:00:50.28,0:00:54.36,Default,,0,0,0,karaoke,{\k46}Still {\k20}wan{\k20}de{\k41}ring {\k20}in {\k20}the {\k41}deep {\k186}mist
+Comment: 1,0:00:56.12,0:01:02.63,Default,,0,0,0,karaoke,{\k20}If {\k20}I {\k10}lo{\k31}~se {\k20}it {\k87}all, {\k25}slip {\k46}and {\k25}fa{\k82}~ll{\k20}I {\k20}will {\k20}ne{\k20}ver {\k20}look {\k20}a{\k103}wa{\k41}y
+Comment: 1,0:01:02.69,0:01:08.89,Default,,0,0,0,karaoke,{\k25}If {\k20}I {\k10}lo{\k31}~se {\k15}it {\k103}all, {\k41}lose {\k20}it {\k103}all, {\k36}lose {\k25}it {\k175}all
+Comment: 1,0:01:09.36,0:01:12.56,Default,,0,0,0,karaoke,{\k15}If {\k20}I {\k10}lo{\k31}~se {\k20}it {\k67}all {\k41}out{\k31}side {\k20}the {\k25}wa{\k25}~ll
+Comment: 1,0:01:12.56,0:01:16.13,Default,,0,0,0,karaoke,{\k31}Live {\k20}to {\k62}die {\k20}a{\k15}no{\k25}ther {\k108}da{\k62}y
+Comment: 1,0:01:16.24,0:01:21.97,Default,,0,0,0,karaoke,{\k15}I {\k25}don’t {\k51}want {\k15}a{\k25}ny{\k20}thi{\k41}~ng, {\k20}I’m {\k41}just {\k46}here {\k258}to...
+Comment: 1,0:01:22.60,0:01:25.54,Default,,0,0,0,karaoke,{\k41}Be-{\k237}wa{\k5}~re!
+Dialogue: 1,0:00:00.00,0:00:03.58,Default,,0,0,0,fx,{\k67\fad(300,200)}{\k36}Rum{\k93}bling, {\k31}Rum{\k72}bling, {\k20}it’s {\k41}co{\k31}ming!
+Dialogue: 1,0:00:02.69,0:00:06.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Rum{\k87}bling, {\k36}Rum{\k77}bling!
+Dialogue: 1,0:00:05.37,0:00:10.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Be{\k222}wa{\k108}~re!
+Dialogue: 1,0:00:11.79,0:00:17.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Co{\k25}ming {\k25}for {\k175}yo{\k206}u!
+Dialogue: 1,0:00:19.23,0:00:23.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}All {\k20}I {\k15}e{\k25}ver {\k20}wan{\k20}ted {\k25}to {\k36}do {\k20}was {\k41}do {\k36}right {\k51}things
+Dialogue: 1,0:00:22.70,0:00:28.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}ne{\k20}ver {\k20}wan{\k20}ted {\k20}to {\k41}be {\k15}the {\k87}king, {\k36}I {\k129}swear{\k10}~{\k72}~
+Dialogue: 1,0:00:29.16,0:00:33.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}All {\k15}I {\k20}e{\k20}ver {\k15}wan{\k25}ted {\k20}to {\k41}do {\k25}was {\k31}save {\k41}your {\k46}li{\k10}~{\k5}~fe
+Dialogue: 1,0:00:32.68,0:00:39.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k15}ne{\k20}ver {\k25}wan{\k15}ted {\k20}to {\k46}grab {\k20}a {\k72}knife, {\k46}I {\k263}swear
+Dialogue: 1,0:00:39.50,0:00:47.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’m {\k31}tear{\k87}less, {\k36}I’m {\k36}fear{\k87}less{\k36}I’m {\k36}bur{\k93}ning, {\k31}I’m {\k41}bur{\k93}ning
+Dialogue: 1,0:00:46.22,0:00:50.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k36}tell {\k46}me {\k20}what {\k25}have {\k36}I {\k108}missed?
+Dialogue: 1,0:00:49.38,0:00:54.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Still {\k20}wan{\k20}de{\k41}ring {\k20}in {\k20}the {\k41}deep {\k186}mist
+Dialogue: 1,0:00:55.22,0:01:02.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}If {\k20}I {\k10}lo{\k31}~se {\k20}it {\k87}all, {\k25}slip {\k46}and {\k25}fa{\k82}~ll{\k20}I {\k20}will {\k20}ne{\k20}ver {\k20}look {\k20}a{\k103}wa{\k41}y
+Dialogue: 1,0:01:01.79,0:01:08.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}If {\k20}I {\k10}lo{\k31}~se {\k15}it {\k103}all, {\k41}lose {\k20}it {\k103}all, {\k36}lose {\k25}it {\k175}all
+Dialogue: 1,0:01:08.46,0:01:12.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}If {\k20}I {\k10}lo{\k31}~se {\k20}it {\k67}all {\k41}out{\k31}side {\k20}the {\k25}wa{\k25}~ll
+Dialogue: 1,0:01:11.66,0:01:16.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Live {\k20}to {\k62}die {\k20}a{\k15}no{\k25}ther {\k108}da{\k62}y
+Dialogue: 1,0:01:15.34,0:01:21.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k25}don’t {\k51}want {\k15}a{\k25}ny{\k20}thi{\k41}~ng, {\k20}I’m {\k41}just {\k46}here {\k258}to...
+Dialogue: 1,0:01:21.70,0:01:25.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Be-{\k237}wa{\k5}~re!

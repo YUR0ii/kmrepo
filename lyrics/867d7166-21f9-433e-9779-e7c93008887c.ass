@@ -1,0 +1,76 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Remember Me
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:02.58,0:00:06.25,Default,,0,0,0,karaoke,{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k83}me
+Comment: 1,0:00:06.24,0:00:09.92,Default,,0,0,0,karaoke,{\k22}I’m {\k34}on {\k34}my {\k85}own, {\k28}re{\k34}mem{\k34}ber {\k83}me
+Comment: 1,0:00:09.90,0:00:13.52,Default,,0,0,0,karaoke,{\k22}I’m {\k34}too {\k34}far {\k91}gone, {\k22}I {\k34}couldn’t{\k34}~ {\k77}see
+Comment: 1,0:00:13.51,0:00:17.27,Default,,0,0,0,karaoke,{\k28}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k85}me
+Comment: 1,0:00:17.46,0:00:20.94,Default,,0,0,0,karaoke,{\k34}All {\k34}the {\k45}times{\k45}~ {\k22}I {\k34}cut {\k34}so {\k85}deep
+Comment: 1,0:00:21.12,0:00:24.57,Default,,0,0,0,karaoke,{\k34}All {\k34}my {\k91}life {\k22}I {\k34}couldn’t{\k34}~ {\k83}breathe
+Comment: 1,0:00:24.56,0:00:28.24,Default,,0,0,0,karaoke,{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k83}me
+Comment: 1,0:00:28.22,0:00:32.16,Default,,0,0,0,karaoke,{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k22}mem{\k22}~{\k22}ber{\k22}~ {\k85}me
+Comment: 1,0:00:32.12,0:00:37.60,Default,,0,0,0,karaoke,{\k91}Oh{\k91}~{\k68}~{\k91}~{\k114}~{\k80}~
+Comment: 1,0:00:37.61,0:00:42.24,Default,,0,0,0,karaoke,{\k68}Oh{\k114}~ {\k62}Oh{\k120}~{\k85}~
+Comment: 1,0:00:42.19,0:00:46.82,Default,,0,0,0,karaoke,{\k91}Oh{\k68}~{\k91}~ {\k45}Oh{\k22}~{\k22}~{\k22}~{\k85}~
+Comment: 1,0:00:46.77,0:00:50.42,Default,,0,0,0,karaoke,{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k91}liе, {\k45}that’s {\k45}not {\k80}me
+Comment: 1,0:00:50.44,0:00:54.14,Default,,0,0,0,karaoke,{\k22}I {\k22}just {\k22}wan{\k22}na {\k22}be {\k22}more {\k22}than {\k22}a {\k45}mе{\k45}mo{\k22}ry{\k62}~
+Comment: 1,0:00:54.10,0:00:57.58,Default,,0,0,0,karaoke,{\k22}If {\k22}you {\k22}dream {\k22}a{\k22}bout {\k22}me {\k22}when {\k22}you {\k45}fall {\k45}a{\k62}sleep
+Comment: 1,0:00:57.54,0:01:01.01,Default,,0,0,0,karaoke,{\k22}I {\k45}hope {\k68}you, {\k22}I {\k45}hope {\k22}you{\k22}~{\k22}~{\k62}~
+Comment: 1,0:01:00.97,0:01:04.45,Default,,0,0,0,karaoke,{\k11}Nev{\k34}er {\k11}find {\k34}some{\k11}one {\k34}to {\k11}hold {\k34}you {\k11}like {\k34}I {\k45}held {\k62}you
+Comment: 1,0:01:04.64,0:01:08.11,Default,,0,0,0,karaoke,{\k11}All {\k34}I {\k11}want {\k34}is {\k11}peace {\k34}of {\k11}mind{\k34}~, {\k11}can {\k34}I {\k45}tell {\k62}you?
+Comment: 1,0:01:08.30,0:01:11.78,Default,,0,0,0,karaoke,{\k11}When {\k34}you {\k11}tell {\k34}me {\k11}that {\k34}you {\k11}love {\k34}me, {\k11}guess {\k34}it {\k11}wasn’t{\k34}~ {\k62}true
+Comment: 1,0:01:11.96,0:01:15.33,Default,,0,0,0,karaoke,{\k11}But {\k34}I {\k45}hope {\k45}you{\k45}~{\k11}~{\k11}~{\k22}~{\k22}~{\k22}~{\k51}~
+Comment: 1,0:01:15.86,0:01:19.54,Default,,0,0,0,karaoke,{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k83}me
+Comment: 1,0:01:19.52,0:01:23.20,Default,,0,0,0,karaoke,{\k22}I’m {\k34}on {\k34}my {\k85}own, {\k28}re{\k34}mem{\k34}ber {\k83}me
+Comment: 1,0:01:23.19,0:01:26.81,Default,,0,0,0,karaoke,{\k22}I’m {\k34}too {\k34}far {\k91}gone, {\k22}I {\k34}couldn’t{\k34}~ {\k77}see
+Comment: 1,0:01:26.79,0:01:30.56,Default,,0,0,0,karaoke,{\k28}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k85}me
+Comment: 1,0:01:30.74,0:01:34.22,Default,,0,0,0,karaoke,{\k34}All {\k34}the {\k45}times{\k45}~ {\k22}I {\k34}cut {\k34}so {\k85}deep
+Comment: 1,0:01:34.41,0:01:37.86,Default,,0,0,0,karaoke,{\k34}All {\k34}my {\k91}life {\k22}I {\k34}couldn’t{\k34}~ {\k83}breathe
+Comment: 1,0:01:37.84,0:01:41.52,Default,,0,0,0,karaoke,{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k83}me
+Comment: 1,0:01:41.51,0:01:45.44,Default,,0,0,0,karaoke,{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k22}mem{\k22}~{\k22}ber{\k22}~ {\k85}me
+Comment: 1,0:01:45.40,0:01:50.88,Default,,0,0,0,karaoke,{\k91}Oh{\k91}~{\k68}~{\k91}~{\k114}~{\k80}~
+Comment: 1,0:01:50.90,0:01:55.52,Default,,0,0,0,karaoke,{\k68}Oh{\k114}~ {\k62}Oh{\k120}~{\k85}~
+Comment: 1,0:01:55.48,0:01:59.93,Default,,0,0,0,karaoke,{\k91}Oh{\k68}~{\k91}~ {\k45}Oh{\k22}~{\k22}~{\k22}~{\k68}~
+Dialogue: 1,0:00:01.68,0:00:06.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k83}me
+Dialogue: 1,0:00:05.34,0:00:09.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k34}on {\k34}my {\k85}own, {\k28}re{\k34}mem{\k34}ber {\k83}me
+Dialogue: 1,0:00:09.00,0:00:13.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k34}too {\k34}far {\k91}gone, {\k22}I {\k34}couldn’t{\k34}~ {\k77}see
+Dialogue: 1,0:00:12.61,0:00:17.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k85}me
+Dialogue: 1,0:00:16.56,0:00:20.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}All {\k34}the {\k45}times{\k45}~ {\k22}I {\k34}cut {\k34}so {\k85}deep
+Dialogue: 1,0:00:20.22,0:00:24.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}All {\k34}my {\k91}life {\k22}I {\k34}couldn’t{\k34}~ {\k83}breathe
+Dialogue: 1,0:00:23.66,0:00:28.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k83}me
+Dialogue: 1,0:00:27.32,0:00:32.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k22}mem{\k22}~{\k22}ber{\k22}~ {\k85}me
+Dialogue: 1,0:00:31.22,0:00:37.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}Oh{\k91}~{\k68}~{\k91}~{\k114}~{\k80}~
+Dialogue: 1,0:00:36.71,0:00:42.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Oh{\k114}~ {\k62}Oh{\k120}~{\k85}~
+Dialogue: 1,0:00:41.29,0:00:46.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}Oh{\k68}~{\k91}~ {\k45}Oh{\k22}~{\k22}~{\k22}~{\k85}~
+Dialogue: 1,0:00:45.87,0:00:50.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}don’t {\k22}wan{\k22}na {\k91}liе, {\k45}that’s {\k45}not {\k80}me
+Dialogue: 1,0:00:49.54,0:00:54.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k22}just {\k22}wan{\k22}na {\k22}be {\k22}more {\k22}than {\k22}a {\k45}mе{\k45}mo{\k22}ry{\k62}~
+Dialogue: 1,0:00:53.20,0:00:57.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}If {\k22}you {\k22}dream {\k22}a{\k22}bout {\k22}me {\k22}when {\k22}you {\k45}fall {\k45}a{\k62}sleep
+Dialogue: 1,0:00:56.64,0:01:01.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k45}hope {\k68}you, {\k22}I {\k45}hope {\k22}you{\k22}~{\k22}~{\k62}~
+Dialogue: 1,0:01:00.07,0:01:04.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Nev{\k34}er {\k11}find {\k34}some{\k11}one {\k34}to {\k11}hold {\k34}you {\k11}like {\k34}I {\k45}held {\k62}you
+Dialogue: 1,0:01:03.74,0:01:08.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}All {\k34}I {\k11}want {\k34}is {\k11}peace {\k34}of {\k11}mind{\k34}~, {\k11}can {\k34}I {\k45}tell {\k62}you?
+Dialogue: 1,0:01:07.40,0:01:11.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}When {\k34}you {\k11}tell {\k34}me {\k11}that {\k34}you {\k11}love {\k34}me, {\k11}guess {\k34}it {\k11}wasn’t{\k34}~ {\k62}true
+Dialogue: 1,0:01:11.06,0:01:15.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}But {\k34}I {\k45}hope {\k45}you{\k45}~{\k11}~{\k11}~{\k22}~{\k22}~{\k22}~{\k51}~
+Dialogue: 1,0:01:14.96,0:01:19.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k83}me
+Dialogue: 1,0:01:18.62,0:01:23.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k34}on {\k34}my {\k85}own, {\k28}re{\k34}mem{\k34}ber {\k83}me
+Dialogue: 1,0:01:22.29,0:01:26.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I’m {\k34}too {\k34}far {\k91}gone, {\k22}I {\k34}couldn’t{\k34}~ {\k77}see
+Dialogue: 1,0:01:25.89,0:01:30.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k85}me
+Dialogue: 1,0:01:29.84,0:01:34.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}All {\k34}the {\k45}times{\k45}~ {\k22}I {\k34}cut {\k34}so {\k85}deep
+Dialogue: 1,0:01:33.51,0:01:37.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}All {\k34}my {\k91}life {\k22}I {\k34}couldn’t{\k34}~ {\k83}breathe
+Dialogue: 1,0:01:36.94,0:01:41.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k34}mem{\k34}ber {\k83}me
+Dialogue: 1,0:01:40.61,0:01:45.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Re{\k34}mem{\k34}ber {\k91}me, {\k22}re{\k22}mem{\k22}~{\k22}ber{\k22}~ {\k85}me
+Dialogue: 1,0:01:44.50,0:01:50.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}Oh{\k91}~{\k68}~{\k91}~{\k114}~{\k80}~
+Dialogue: 1,0:01:50.00,0:01:55.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Oh{\k114}~ {\k62}Oh{\k120}~{\k85}~
+Dialogue: 1,0:01:54.58,0:01:59.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k91}Oh{\k68}~{\k91}~ {\k45}Oh{\k22}~{\k22}~{\k22}~{\k68}~

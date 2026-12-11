@@ -1,0 +1,162 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Welcome To The Family
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:06.80,0:00:08.05,Default,,0,0,0,karaoke,{\k31}Hey {\k83}kid,
+Comment: 1,0:00:08.07,0:00:10.01,Default,,0,0,0,karaoke,{\k23}Do {\k15}I {\k23}have {\k23}your {\k15}at{\k31}ten{\k47}tion?
+Comment: 1,0:00:09.99,0:00:12.24,Default,,0,0,0,karaoke,{\k23}I {\k31}know {\k23}the {\k23}way {\k23}you’ve {\k31}been {\k23}li{\k31}ving.
+Comment: 1,0:00:12.22,0:00:14.79,Default,,0,0,0,karaoke,{\k31}Life’s {\k31}so {\k31}reck{\k15}less, {\k31}tra{\k15}ge{\k31}dy {\k31}end{\k23}less
+Comment: 1,0:00:14.77,0:00:17.27,Default,,0,0,0,karaoke,{\k31}Wel{\k31}come {\k31}to {\k23}the {\k47}fa{\k47}mi{\k23}ly.
+Comment: 1,0:00:17.25,0:00:20.06,Default,,0,0,0,karaoke,{\k87}Hey, {\k31}there’s {\k31}some{\k31}thing {\k23}mis{\k63}sing
+Comment: 1,0:00:20.04,0:00:22.29,Default,,0,0,0,karaoke,{\k15}On{\k15}ly {\k31}time {\k23}will {\k31}al{\k15}ter {\k31}your {\k15}vi{\k31}sion.
+Comment: 1,0:00:22.27,0:00:24.85,Default,,0,0,0,karaoke,{\k23}Ne{\k15}ver {\k23}in {\k31}quest{\k15}ion, {\k31}le{\k23}thal {\k23}in{\k31}jec{\k23}tion
+Comment: 1,0:00:24.83,0:00:27.64,Default,,0,0,0,karaoke,{\k31}Wel{\k31}come {\k31}to {\k31}the {\k39}fa{\k47}mi{\k55}ly.
+Comment: 1,0:00:27.62,0:00:29.63,Default,,0,0,0,karaoke,{\k39}Not {\k31}long {\k15}a{\k47}go {\k39}you {\k15}find
+Comment: 1,0:00:29.61,0:00:32.71,Default,,0,0,0,karaoke,{\k31}The {\k23}an{\k31}swers {\k31}were {\k31}so {\k31}cry{\k31}stal {\k83}clear.
+Comment: 1,0:00:32.73,0:00:35.38,Default,,0,0,0,karaoke,{\k31}With{\k31}in {\k15}a {\k47}day {\k31}you {\k31}find {\k31}your{\k31}self
+Comment: 1,0:00:35.36,0:00:38.33,Default,,0,0,0,karaoke,{\k31}Li{\k23}ving {\k31}in {\k31}cons{\k31}tant {\k31}fe{\k103}ar.
+Comment: 1,0:00:38.39,0:00:40.84,Default,,0,0,0,karaoke,{\k15}Can {\k15}you {\k23}look {\k15}at {\k15}your{\k39}self {\k107}now?
+Comment: 1,0:00:40.86,0:00:42.56,Default,,0,0,0,karaoke,{\k23}Can {\k15}you {\k15}look {\k15}at {\k15}your{\k71}self?
+Comment: 1,0:00:42.54,0:00:45.67,Default,,0,0,0,karaoke,{\k63}You {\k63}can’t {\k63}win {\k55}this {\k55}fight
+Comment: 1,0:00:45.65,0:00:49.42,Default,,0,0,0,karaoke,{\k23}In {\k23}a {\k47}way {\k15}it {\k39}seems {\k23}the{\k15}re’s {\k47}no {\k47}one {\k31}to {\k47}call.
+Comment: 1,0:00:49.40,0:00:51.74,Default,,0,0,0,karaoke,{\k39}When {\k15}o{\k15}ur {\k23}thou{\k31}ghts {\k31}are {\k23}so {\k39}numb
+Comment: 1,0:00:51.72,0:00:55.41,Default,,0,0,0,karaoke,{\k55}And {\k23}our {\k39}feel{\k47}ings {\k39}un{\k151}sure.
+Comment: 1,0:00:55.39,0:00:57.96,Default,,0,0,0,karaoke,{\k39}We {\k39}all {\k23}have {\k31}emp{\k23}ti{\k31}ness {\k23}in{\k31}side,
+Comment: 1,0:00:57.94,0:01:01.95,Default,,0,0,0,karaoke,{\k31}We {\k23}all {\k47}have {\k39}an{\k47}swers {\k15}t{\k23}o {\k31}fi{\k127}nd,
+Comment: 1,0:01:02.33,0:01:05.58,Default,,0,0,0,karaoke,{\k39}But {\k55}you {\k63}can’t {\k71}win {\k55}this {\k27}fight.
+Comment: 1,0:01:05.52,0:01:06.18,Default,,0,0,0,karaoke,{\k55}Hey
+Comment: 1,0:01:06.16,0:01:08.09,Default,,0,0,0,karaoke,{\k39}I {\k23}have {\k31}to {\k23}quest{\k63}ion:
+Comment: 1,0:01:08.07,0:01:10.33,Default,,0,0,0,karaoke,{\k31}What’s {\k31}with {\k23}the {\k23}vio{\k23}lent {\k31}ag{\k23}gres{\k23}sion?
+Comment: 1,0:01:10.31,0:01:12.80,Default,,0,0,0,karaoke,{\k31}De{\k31}tails {\k31}blur{\k23}ry, {\k23}lost {\k15}him {\k31}too {\k31}ear{\k15}ly
+Comment: 1,0:01:12.78,0:01:15.35,Default,,0,0,0,karaoke,{\k31}Wel{\k31}come {\k31}to {\k31}the {\k47}fa{\k47}mi{\k23}ly.
+Comment: 1,0:01:15.33,0:01:18.18,Default,,0,0,0,karaoke,{\k95}Hey, {\k31}why {\k31}won’t {\k31}you {\k23}lis{\k59}ten?
+Comment: 1,0:01:18.20,0:01:20.46,Default,,0,0,0,karaoke,{\k23}Can’t {\k31}help {\k31}the {\k23}peop{\k15}le {\k31}you’re {\k31}mis{\k23}sing.
+Comment: 1,0:01:20.44,0:01:23.01,Default,,0,0,0,karaoke,{\k31}It’s {\k31}been {\k31}done, {\k15}a {\k31}cas{\k15}ual{\k23}ty {\k31}re{\k31}run
+Comment: 1,0:01:22.99,0:01:25.88,Default,,0,0,0,karaoke,{\k31}Wel{\k31}come {\k31}to {\k31}the {\k47}fa{\k47}mi{\k55}ly.
+Comment: 1,0:01:25.86,0:01:28.36,Default,,0,0,0,karaoke,{\k15}I’II {\k39}try {\k23}and {\k31}help {\k31}you {\k31}with {\k31}the {\k31}things
+Comment: 1,0:01:28.34,0:01:30.79,Default,,0,0,0,karaoke,{\k31}That {\k31}can’t {\k31}be {\k31}just{\k31}i{\k75}fied.
+Comment: 1,0:01:30.81,0:01:33.07,Default,,0,0,0,karaoke,{\k31}I {\k31}need {\k23}to {\k31}warn {\k39}you {\k31}that {\k23}there
+Comment: 1,0:01:33.05,0:01:36.38,Default,,0,0,0,karaoke,{\k31}Is {\k31}no {\k31}way {\k31}to {\k31}ra{\k31}tiona{\k31}li{\k99}ze.
+Comment: 1,0:01:36.40,0:01:38.93,Default,,0,0,0,karaoke,{\k15}So {\k15}have {\k15}you {\k15}fi{\k15}gured {\k15}it {\k39}out {\k107}now?
+Comment: 1,0:01:38.95,0:01:40.65,Default,,0,0,0,karaoke,{\k15}So {\k15}have {\k15}you {\k15}fi{\k15}gured {\k15}it {\k63}out?
+Comment: 1,0:01:40.62,0:01:43.84,Default,,0,0,0,karaoke,{\k63}You {\k63}can’t {\k63}win {\k63}this {\k55}fight.
+Comment: 1,0:01:43.82,0:01:47.51,Default,,0,0,0,karaoke,{\k15}In {\k31}a {\k39}way {\k23}it {\k39}seems {\k15}the{\k23}re’s {\k39}no {\k39}one {\k31}to {\k55}call.
+Comment: 1,0:01:47.49,0:01:49.90,Default,,0,0,0,karaoke,{\k39}When {\k15}o{\k15}ur {\k23}thou{\k31}ghts {\k31}are {\k31}so {\k39}numb
+Comment: 1,0:01:49.88,0:01:53.53,Default,,0,0,0,karaoke,{\k55}And {\k23}our {\k39}feel{\k47}ings {\k31}un{\k155}sure.
+Comment: 1,0:01:53.55,0:01:56.04,Default,,0,0,0,karaoke,{\k39}We {\k23}all {\k31}have {\k31}emp{\k15}ti{\k39}ness {\k31}in{\k23}side,
+Comment: 1,0:01:56.02,0:01:59.47,Default,,0,0,0,karaoke,{\k31}We {\k31}all {\k39}have {\k39}an{\k47}swers {\k15}t{\k23}o {\k31}fi{\k71}nd,
+Comment: 1,0:02:00.49,0:02:03.66,Default,,0,0,0,karaoke,{\k39}But {\k47}you {\k71}can’t {\k63}win {\k55}this {\k27}fight.
+Comment: 1,0:02:03.60,0:02:06.82,Default,,0,0,0,karaoke,{\k31}Here {\k31}for {\k63}you {\k31}and {\k31}all {\k31}man{\k87}kind
+Comment: 1,0:02:06.80,0:02:08.73,Default,,0,0,0,karaoke,{\k31}I’ve {\k31}lost {\k31}my {\k87}mind.
+Comment: 1,0:02:08.71,0:02:11.84,Default,,0,0,0,karaoke,{\k31}Psy{\k31}cho{\k63}tic {\k31}rounds {\k23}in{\k15}to {\k23}de{\k31}men{\k47}tia
+Comment: 1,0:02:11.82,0:02:15.67,Default,,0,0,0,karaoke,{\k31}I {\k31}won’t {\k39}be {\k271}fine.
+Comment: 1,0:02:44.37,0:02:47.51,Default,,0,0,0,karaoke,{\k39}I{\k31}~ {\k119}see {\k39}you’re {\k23}a {\k47}king
+Comment: 1,0:02:47.49,0:02:51.18,Default,,0,0,0,karaoke,{\k39}Who’s {\k39}been {\k39}de{\k55}thron{\k183}ed.
+Comment: 1,0:02:51.72,0:02:55.09,Default,,0,0,0,karaoke,{\k71}Ca{\k31}st {\k127}out {\k23}in {\k23}a {\k47}world
+Comment: 1,0:02:55.07,0:02:59.16,Default,,0,0,0,karaoke,{\k31}You’ll {\k55}ne{\k39}ver {\k47}kn{\k23}o{\k199}w.
+Comment: 1,0:02:59.22,0:03:01.79,Default,,0,0,0,karaoke,{\k71}Sta{\k31}nd {\k119}there, {\k23}place
+Comment: 1,0:03:01.77,0:03:06.50,Default,,0,0,0,karaoke,{\k23}Your {\k55}wea{\k39}pons {\k55}by {\k47}your {\k39}si{\k199}de.
+Comment: 1,0:03:06.56,0:03:08.97,Default,,0,0,0,karaoke,{\k39}It’s {\k63}a{\k23}~ {\k103}war
+Comment: 1,0:03:08.95,0:03:11.52,Default,,0,0,0,karaoke,{\k39}In {\k39}the {\k47}end {\k31}we’ll {\k55}sure{\k31}ly
+Comment: 1,0:03:11.50,0:03:14.32,Default,,0,0,0,karaoke,{\k55}Lose {\k39}but {\k63}that’s {\k31}al{\k31}r{\k23}i{\k23}ght.
+Comment: 1,0:03:14.30,0:03:16.75,Default,,0,0,0,karaoke,{\k15}So {\k15}have {\k15}you {\k15}fi{\k15}gured {\k23}it {\k39}out {\k91}now?
+Comment: 1,0:03:16.77,0:03:18.86,Default,,0,0,0,karaoke,{\k23}So {\k15}have {\k15}you {\k15}fi{\k15}gured {\k15}it {\k95}out?
+Comment: 1,0:03:18.84,0:03:22.85,Default,,0,0,0,karaoke,{\k31}And {\k15}in {\k39}a {\k39}way {\k23}it {\k23}seems {\k15}the{\k23}re’s {\k47}no {\k47}one {\k31}to {\k47}call.
+Comment: 1,0:03:22.83,0:03:25.25,Default,,0,0,0,karaoke,{\k39}When {\k15}o{\k23}ur {\k23}thou{\k23}ghts {\k39}are {\k23}so {\k39}numb
+Comment: 1,0:03:25.23,0:03:28.96,Default,,0,0,0,karaoke,{\k55}And {\k23}our {\k39}feel{\k47}ings {\k47}un{\k147}sure.
+Comment: 1,0:03:28.98,0:03:31.47,Default,,0,0,0,karaoke,{\k39}We {\k23}all {\k31}have {\k31}emp{\k15}ti{\k31}ness {\k31}in{\k31}side,
+Comment: 1,0:03:31.45,0:03:35.82,Default,,0,0,0,karaoke,{\k31}We {\k31}all {\k31}have {\k47}an{\k47}swers {\k15}t{\k23}o {\k31}fi{\k163}nd,
+Comment: 1,0:03:35.84,0:03:40.92,Default,,0,0,0,karaoke,{\k39}But {\k87}you {\k95}can’t {\k95}win {\k87}this {\k91}fight.
+Comment: 1,0:03:40.94,0:03:43.44,Default,,0,0,0,karaoke,{\k47}... {\k39}where {\k31}no{\k31}thing’s {\k87}fine
+Comment: 1,0:03:43.42,0:03:45.27,Default,,0,0,0,karaoke,{\k31}I’ve {\k39}lost {\k31}my {\k71}mind.
+Comment: 1,0:03:45.25,0:03:49.02,Default,,0,0,0,karaoke,{\k31}You’re {\k39}not {\k31}in{\k87}vited, {\k39}so {\k31}step {\k31}a{\k71}side
+Comment: 1,0:03:49.08,0:03:50.14,Default,,0,0,0,karaoke,{\k39}I {\k31}lost {\k23}my...
+Comment: 1,0:03:50.12,0:03:53.57,Default,,0,0,0,karaoke,{\k31}Deep {\k23}in{\k95}side, {\k31}where {\k31}no{\k31}thing’s {\k87}fine
+Comment: 1,0:03:53.55,0:03:55.41,Default,,0,0,0,karaoke,{\k31}I’ve {\k31}lost {\k23}my {\k87}mind.
+Comment: 1,0:03:55.39,0:03:59.24,Default,,0,0,0,karaoke,{\k31}You’re {\k39}not {\k31}in{\k87}vited, {\k31}so {\k31}step {\k31}a{\k87}side
+Comment: 1,0:03:59.22,0:04:00.51,Default,,0,0,0,karaoke,{\k31}I {\k23}lost {\k63}my...
+Dialogue: 1,0:00:05.90,0:00:08.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Hey {\k83}kid,
+Dialogue: 1,0:00:07.17,0:00:10.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Do {\k15}I {\k23}have {\k23}your {\k15}at{\k31}ten{\k47}tion?
+Dialogue: 1,0:00:09.09,0:00:12.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k31}know {\k23}the {\k23}way {\k23}you’ve {\k31}been {\k23}li{\k31}ving.
+Dialogue: 1,0:00:11.32,0:00:14.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Life’s {\k31}so {\k31}reck{\k15}less, {\k31}tra{\k15}ge{\k31}dy {\k31}end{\k23}less
+Dialogue: 1,0:00:13.87,0:00:17.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Wel{\k31}come {\k31}to {\k23}the {\k47}fa{\k47}mi{\k23}ly.
+Dialogue: 1,0:00:16.35,0:00:20.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}Hey, {\k31}there’s {\k31}some{\k31}thing {\k23}mis{\k63}sing
+Dialogue: 1,0:00:19.14,0:00:22.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}On{\k15}ly {\k31}time {\k23}will {\k31}al{\k15}ter {\k31}your {\k15}vi{\k31}sion.
+Dialogue: 1,0:00:21.37,0:00:24.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Ne{\k15}ver {\k23}in {\k31}quest{\k15}ion, {\k31}le{\k23}thal {\k23}in{\k31}jec{\k23}tion
+Dialogue: 1,0:00:23.93,0:00:27.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Wel{\k31}come {\k31}to {\k31}the {\k39}fa{\k47}mi{\k55}ly.
+Dialogue: 1,0:00:26.72,0:00:29.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Not {\k31}long {\k15}a{\k47}go {\k39}you {\k15}find
+Dialogue: 1,0:00:28.71,0:00:32.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}The {\k23}an{\k31}swers {\k31}were {\k31}so {\k31}cry{\k31}stal {\k83}clear.
+Dialogue: 1,0:00:31.83,0:00:35.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}With{\k31}in {\k15}a {\k47}day {\k31}you {\k31}find {\k31}your{\k31}self
+Dialogue: 1,0:00:34.46,0:00:38.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Li{\k23}ving {\k31}in {\k31}cons{\k31}tant {\k31}fe{\k103}ar.
+Dialogue: 1,0:00:37.49,0:00:40.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Can {\k15}you {\k23}look {\k15}at {\k15}your{\k39}self {\k107}now?
+Dialogue: 1,0:00:39.96,0:00:42.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Can {\k15}you {\k15}look {\k15}at {\k15}your{\k71}self?
+Dialogue: 1,0:00:41.64,0:00:45.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}You {\k63}can’t {\k63}win {\k55}this {\k55}fight
+Dialogue: 1,0:00:44.75,0:00:49.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}In {\k23}a {\k47}way {\k15}it {\k39}seems {\k23}the{\k15}re’s {\k47}no {\k47}one {\k31}to {\k47}call.
+Dialogue: 1,0:00:48.50,0:00:51.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}When {\k15}o{\k15}ur {\k23}thou{\k31}ghts {\k31}are {\k23}so {\k39}numb
+Dialogue: 1,0:00:50.82,0:00:55.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}And {\k23}our {\k39}feel{\k47}ings {\k39}un{\k151}sure.
+Dialogue: 1,0:00:54.49,0:00:57.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}We {\k39}all {\k23}have {\k31}emp{\k23}ti{\k31}ness {\k23}in{\k31}side,
+Dialogue: 1,0:00:57.04,0:01:01.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}We {\k23}all {\k47}have {\k39}an{\k47}swers {\k15}t{\k23}o {\k31}fi{\k127}nd,
+Dialogue: 1,0:01:01.43,0:01:05.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}But {\k55}you {\k63}can’t {\k71}win {\k55}this {\k27}fight.
+Dialogue: 1,0:01:04.62,0:01:06.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Hey
+Dialogue: 1,0:01:05.26,0:01:08.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I {\k23}have {\k31}to {\k23}quest{\k63}ion:
+Dialogue: 1,0:01:07.17,0:01:10.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}What’s {\k31}with {\k23}the {\k23}vio{\k23}lent {\k31}ag{\k23}gres{\k23}sion?
+Dialogue: 1,0:01:09.41,0:01:12.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}De{\k31}tails {\k31}blur{\k23}ry, {\k23}lost {\k15}him {\k31}too {\k31}ear{\k15}ly
+Dialogue: 1,0:01:11.88,0:01:15.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Wel{\k31}come {\k31}to {\k31}the {\k47}fa{\k47}mi{\k23}ly.
+Dialogue: 1,0:01:14.43,0:01:18.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k95}Hey, {\k31}why {\k31}won’t {\k31}you {\k23}lis{\k59}ten?
+Dialogue: 1,0:01:17.30,0:01:20.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Can’t {\k31}help {\k31}the {\k23}peop{\k15}le {\k31}you’re {\k31}mis{\k23}sing.
+Dialogue: 1,0:01:19.54,0:01:23.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}It’s {\k31}been {\k31}done, {\k15}a {\k31}cas{\k15}ual{\k23}ty {\k31}re{\k31}run
+Dialogue: 1,0:01:22.09,0:01:25.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Wel{\k31}come {\k31}to {\k31}the {\k47}fa{\k47}mi{\k55}ly.
+Dialogue: 1,0:01:24.96,0:01:28.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I’II {\k39}try {\k23}and {\k31}help {\k31}you {\k31}with {\k31}the {\k31}things
+Dialogue: 1,0:01:27.44,0:01:30.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}That {\k31}can’t {\k31}be {\k31}just{\k31}i{\k75}fied.
+Dialogue: 1,0:01:29.91,0:01:33.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}need {\k23}to {\k31}warn {\k39}you {\k31}that {\k23}there
+Dialogue: 1,0:01:32.15,0:01:36.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Is {\k31}no {\k31}way {\k31}to {\k31}ra{\k31}tiona{\k31}li{\k99}ze.
+Dialogue: 1,0:01:35.50,0:01:38.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}have {\k15}you {\k15}fi{\k15}gured {\k15}it {\k39}out {\k107}now?
+Dialogue: 1,0:01:38.05,0:01:40.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}have {\k15}you {\k15}fi{\k15}gured {\k15}it {\k63}out?
+Dialogue: 1,0:01:39.72,0:01:43.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}You {\k63}can’t {\k63}win {\k63}this {\k55}fight.
+Dialogue: 1,0:01:42.92,0:01:47.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}In {\k31}a {\k39}way {\k23}it {\k39}seems {\k15}the{\k23}re’s {\k39}no {\k39}one {\k31}to {\k55}call.
+Dialogue: 1,0:01:46.59,0:01:49.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}When {\k15}o{\k15}ur {\k23}thou{\k31}ghts {\k31}are {\k31}so {\k39}numb
+Dialogue: 1,0:01:48.98,0:01:53.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}And {\k23}our {\k39}feel{\k47}ings {\k31}un{\k155}sure.
+Dialogue: 1,0:01:52.65,0:01:56.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}We {\k23}all {\k31}have {\k31}emp{\k15}ti{\k39}ness {\k31}in{\k23}side,
+Dialogue: 1,0:01:55.12,0:01:59.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}We {\k31}all {\k39}have {\k39}an{\k47}swers {\k15}t{\k23}o {\k31}fi{\k71}nd,
+Dialogue: 1,0:01:59.59,0:02:03.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}But {\k47}you {\k71}can’t {\k63}win {\k55}this {\k27}fight.
+Dialogue: 1,0:02:02.70,0:02:06.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Here {\k31}for {\k63}you {\k31}and {\k31}all {\k31}man{\k87}kind
+Dialogue: 1,0:02:05.90,0:02:08.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I’ve {\k31}lost {\k31}my {\k87}mind.
+Dialogue: 1,0:02:07.81,0:02:11.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Psy{\k31}cho{\k63}tic {\k31}rounds {\k23}in{\k15}to {\k23}de{\k31}men{\k47}tia
+Dialogue: 1,0:02:10.92,0:02:15.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k31}won’t {\k39}be {\k271}fine.
+Dialogue: 1,0:02:43.47,0:02:47.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I{\k31}~ {\k119}see {\k39}you’re {\k23}a {\k47}king
+Dialogue: 1,0:02:46.59,0:02:51.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Who’s {\k39}been {\k39}de{\k55}thron{\k183}ed.
+Dialogue: 1,0:02:50.82,0:02:55.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Ca{\k31}st {\k127}out {\k23}in {\k23}a {\k47}world
+Dialogue: 1,0:02:54.17,0:02:59.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You’ll {\k55}ne{\k39}ver {\k47}kn{\k23}o{\k199}w.
+Dialogue: 1,0:02:58.32,0:03:01.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Sta{\k31}nd {\k119}there, {\k23}place
+Dialogue: 1,0:03:00.87,0:03:06.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Your {\k55}wea{\k39}pons {\k55}by {\k47}your {\k39}si{\k199}de.
+Dialogue: 1,0:03:05.66,0:03:08.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}It’s {\k63}a{\k23}~ {\k103}war
+Dialogue: 1,0:03:08.05,0:03:11.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}In {\k39}the {\k47}end {\k31}we’ll {\k55}sure{\k31}ly
+Dialogue: 1,0:03:10.60,0:03:14.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Lose {\k39}but {\k63}that’s {\k31}al{\k31}r{\k23}i{\k23}ght.
+Dialogue: 1,0:03:13.40,0:03:16.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k15}have {\k15}you {\k15}fi{\k15}gured {\k23}it {\k39}out {\k91}now?
+Dialogue: 1,0:03:15.87,0:03:18.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}So {\k15}have {\k15}you {\k15}fi{\k15}gured {\k15}it {\k95}out?
+Dialogue: 1,0:03:17.94,0:03:22.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k15}in {\k39}a {\k39}way {\k23}it {\k23}seems {\k15}the{\k23}re’s {\k47}no {\k47}one {\k31}to {\k47}call.
+Dialogue: 1,0:03:21.93,0:03:25.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}When {\k15}o{\k23}ur {\k23}thou{\k23}ghts {\k39}are {\k23}so {\k39}numb
+Dialogue: 1,0:03:24.33,0:03:28.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}And {\k23}our {\k39}feel{\k47}ings {\k47}un{\k147}sure.
+Dialogue: 1,0:03:28.08,0:03:31.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}We {\k23}all {\k31}have {\k31}emp{\k15}ti{\k31}ness {\k31}in{\k31}side,
+Dialogue: 1,0:03:30.55,0:03:35.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}We {\k31}all {\k31}have {\k47}an{\k47}swers {\k15}t{\k23}o {\k31}fi{\k163}nd,
+Dialogue: 1,0:03:34.94,0:03:40.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}But {\k87}you {\k95}can’t {\k95}win {\k87}this {\k91}fight.
+Dialogue: 1,0:03:40.04,0:03:43.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}... {\k39}where {\k31}no{\k31}thing’s {\k87}fine
+Dialogue: 1,0:03:42.52,0:03:45.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I’ve {\k39}lost {\k31}my {\k71}mind.
+Dialogue: 1,0:03:44.35,0:03:49.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You’re {\k39}not {\k31}in{\k87}vited, {\k39}so {\k31}step {\k31}a{\k71}side
+Dialogue: 1,0:03:48.18,0:03:50.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}I {\k31}lost {\k23}my...
+Dialogue: 1,0:03:49.22,0:03:53.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Deep {\k23}in{\k95}side, {\k31}where {\k31}no{\k31}thing’s {\k87}fine
+Dialogue: 1,0:03:52.65,0:03:55.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I’ve {\k31}lost {\k23}my {\k87}mind.
+Dialogue: 1,0:03:54.49,0:03:59.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You’re {\k39}not {\k31}in{\k87}vited, {\k31}so {\k31}step {\k31}a{\k87}side
+Dialogue: 1,0:03:58.32,0:04:00.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k23}lost {\k63}my...

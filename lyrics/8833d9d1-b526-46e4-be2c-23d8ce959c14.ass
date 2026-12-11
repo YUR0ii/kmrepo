@@ -1,0 +1,112 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Crying Lightning
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:18.37,0:00:21.98,Default,,0,0,0,karaoke,{\k28}Out{\k28}side {\k28}the {\k28}ca{\k28}fe {\k28}by {\k28}the {\k28}crack{\k28}er {\k28}fac{\k28}to{\k42}ry
+Comment: 1,0:00:22.03,0:00:25.57,Default,,0,0,0,karaoke,{\k28}You {\k35}were {\k28}prac{\k28}ti{\k28}cing {\k28}a {\k28}ma{\k49}gic {\k91}trick
+Comment: 1,0:00:26.25,0:00:31.14,Default,,0,0,0,karaoke,{\k56}And {\k28}my {\k56}thoughts {\k56}got {\k56}rude {\k28}as {\k28}you {\k56}talked {\k56}and {\k56}chewed
+Comment: 1,0:00:31.18,0:00:34.65,Default,,0,0,0,karaoke,{\k21}On {\k28}the {\k56}last {\k28}of {\k28}your {\k28}pick {\k49}and {\k98}mix
+Comment: 1,0:00:35.19,0:00:36.77,Default,,0,0,0,karaoke,{\k21}Said {\k14}you’re {\k14}mis{\k14}ta{\k14}ken {\k14}if {\k14}you’re {\k28}think{\k14}ing
+Comment: 1,0:00:36.81,0:00:40.00,Default,,0,0,0,karaoke,{\k28}That {\k28}I {\k21}ha{\k21}ven’t {\k21}been {\k21}caught {\k49}cold {\k21}be{\k98}fore
+Comment: 1,0:00:40.12,0:00:43.59,Default,,0,0,0,karaoke,{\k28}As {\k28}you {\k35}bit {\k21}in{\k21}to{\k21}your {\k42}straw{\k28}ber{\k28}ry {\k84}lace
+Comment: 1,0:00:44.20,0:00:48.73,Default,,0,0,0,karaoke,{\k14}And {\k14}then {\k14}a {\k14}flip {\k14}in {\k14}your {\k14}at{\k28}ten{\k28}tion {\k28}in {\k28}the {\k56}form {\k28}of {\k28}a {\k35}gob{\k28}stop{\k56}per
+Comment: 1,0:00:48.77,0:00:53.03,Default,,0,0,0,karaoke,{\k21}Is {\k28}all {\k21}you {\k28}have {\k42}left {\k14}and {\k28}it {\k28}was {\k28}go{\k28}ing {\k35}to {\k112}waste
+Comment: 1,0:00:54.47,0:00:58.45,Default,,0,0,0,karaoke,{\k28}Your {\k56}past {\k84}times {\k28}con{\k28}sis{\k28}ted {\k28}of {\k28}the {\k77}strange
+Comment: 1,0:00:58.49,0:01:00.35,Default,,0,0,0,karaoke,{\k21}And {\k28}twis{\k28}ted {\k28}and {\k28}de{\k42}ranged
+Comment: 1,0:01:00.39,0:01:04.15,Default,,0,0,0,karaoke,{\k28}And {\k28}I {\k28}love {\k28}that {\k28}lit{\k28}tle {\k42}game {\k21}you {\k21}had {\k112}called
+Comment: 1,0:01:04.33,0:01:06.26,Default,,0,0,0,karaoke,{\k28}Cry{\k56}ing {\k56}Light{\k28}ning{\k14}~
+Comment: 1,0:01:06.30,0:01:09.64,Default,,0,0,0,karaoke,{\k28}And {\k28}how {\k28}you {\k28}like {\k28}to {\k28}ag{\k28}gra{\k28}vate {\k28}the {\k28}ice{\k28}cream {\k14}man
+Comment: 1,0:01:09.68,0:01:13.72,Default,,0,0,0,karaoke,{\k28}On {\k28}rai{\k28}ny {\k28}af{\k28}ter{\k28}noons{\k225}~
+Comment: 1,0:01:19.53,0:01:22.59,Default,,0,0,0,karaoke,{\k28}The {\k28}next {\k28}time {\k28}that {\k28}I {\k28}caught {\k28}my {\k28}own {\k28}re{\k28}flec{\k14}tion
+Comment: 1,0:01:22.63,0:01:25.41,Default,,0,0,0,karaoke,{\k28}It {\k28}was {\k28}on {\k28}its {\k28}way {\k28}to {\k28}meet {\k70}you
+Comment: 1,0:01:25.45,0:01:28.92,Default,,0,0,0,karaoke,{\k28}Think{\k28}ing {\k28}of {\k28}ex{\k28}cus{\k28}es {\k28}to {\k56}post{\k84}pone
+Comment: 1,0:01:28.97,0:01:31.53,Default,,0,0,0,karaoke,{\k14}You {\k14}ne{\k14}ver {\k21}look {\k28}like {\k28}your{\k28}self {\k28}from {\k21}the {\k49}side
+Comment: 1,0:01:31.57,0:01:33.64,Default,,0,0,0,karaoke,{\k28}But {\k28}your {\k28}pro{\k28}file {\k28}could {\k28}not {\k28}hide
+Comment: 1,0:01:33.68,0:01:37.86,Default,,0,0,0,karaoke,{\k14}The {\k28}fact {\k42}you {\k28}knew {\k14}I {\k28}was {\k28}ap{\k42}proa{\k42}ching {\k42}your {\k98}throne
+Comment: 1,0:01:37.98,0:01:39.27,Default,,0,0,0,karaoke,{\k28}With {\k28}fol{\k14}ded {\k49}arms
+Comment: 1,0:01:39.31,0:01:42.16,Default,,0,0,0,karaoke,{\k14}You {\k21}oc{\k28}cu{\k42}py {\k14}the {\k28}bench {\k28}like {\k42}tooth{\k56}ache
+Comment: 1,0:01:42.20,0:01:47.01,Default,,0,0,0,karaoke,{\k28}Saw {\k28}them, {\k28}puff {\k28}your {\k28}chest {\k28}out {\k28}like {\k28}you {\k28}ne{\k35}ver {\k35}lost {\k21}a {\k28}war{\k98}~
+Comment: 1,0:01:47.13,0:01:48.07,Default,,0,0,0,karaoke,{\k28}And {\k28}though {\k14}I {\k14}try
+Comment: 1,0:01:48.11,0:01:50.68,Default,,0,0,0,karaoke,{\k28}So {\k28}not {\k28}to {\k28}suf{\k28}fer {\k28}the {\k28}in{\k14}dig{\k28}ni{\k7}ty
+Comment: 1,0:01:50.72,0:01:52.08,Default,,0,0,0,karaoke,{\k14}Of {\k21}a {\k21}re{\k28}act{\k42}ion
+Comment: 1,0:01:52.12,0:01:55.81,Default,,0,0,0,karaoke,{\k21}There {\k28}was {\k21}no {\k42}cracks {\k21}to {\k28}grasp {\k28}or {\k35}gaps {\k42}to {\k91}claw
+Comment: 1,0:01:55.92,0:02:01.16,Default,,0,0,0,karaoke,{\k28}And {\k28}your {\k91}~{\k56}past {\k42}times {\k49}~{\k28}con{\k28}sis{\k28}ted {\k21}of {\k21}the {\k91}strange
+Comment: 1,0:02:01.20,0:02:03.35,Default,,0,0,0,karaoke,{\k28}And {\k28}twis{\k28}ted {\k28}and {\k28}de{\k63}ranged
+Comment: 1,0:02:03.39,0:02:06.94,Default,,0,0,0,karaoke,{\k21}And {\k14}I {\k21}hate {\k28}that {\k35}lit{\k28}tle {\k42}game {\k14}you {\k28}had {\k112}called
+Comment: 1,0:02:07.05,0:02:09.12,Default,,0,0,0,karaoke,{\k28}Cry{\k56}ing {\k70}Light{\k14}ning{\k28}~
+Comment: 1,0:02:09.16,0:02:15.31,Default,,0,0,0,karaoke,{\k28}And {\k28}how {\k28}you {\k28}like {\k28}to {\k28}ag{\k28}gra{\k28}vate {\k28}the {\k28}ick{\k28}y {\k28}man {\k28}on {\k21}rai{\k35}ny {\k35}af{\k21}ter{\k28}noons{\k98}~
+Comment: 1,0:02:16.20,0:02:19.25,Default,,0,0,0,karaoke,{\k42}Un{\k42}in{\k56}vi{\k42}ting{\k112}~
+Comment: 1,0:02:19.43,0:02:23.48,Default,,0,0,0,karaoke,{\k28}But {\k28}not {\k28}half {\k28}as {\k28}im{\k28}pos{\k28}si{\k28}ble {\k28}as {\k28}e{\k28}very{\k28}one {\k28}as{\k28}sumes
+Comment: 1,0:02:23.52,0:02:25.10,Default,,0,0,0,karaoke,{\k42}You {\k28}are{\k77}~
+Comment: 1,0:02:25.21,0:02:29.39,Default,,0,0,0,karaoke,{\k28}Cry{\k56}ing {\k70}Light{\k28}ning{\k225}~
+Comment: 1,0:02:54.84,0:02:59.09,Default,,0,0,0,karaoke,{\k35}Your {\k56}past{\k91}times, {\k35}con{\k28}sis{\k28}ted {\k28}of {\k28}the {\k28}strange{\k56}~
+Comment: 1,0:02:59.13,0:03:01.35,Default,,0,0,0,karaoke,{\k28}And {\k28}twis{\k28}ted {\k28}and {\k28}de{\k21}ranged{\k49}~
+Comment: 1,0:03:01.39,0:03:04.87,Default,,0,0,0,karaoke,{\k14}And {\k14}I {\k42}hate {\k28}that {\k28}lit{\k14}tle {\k42}game {\k14}you {\k28}had {\k14}cal{\k98}led
+Comment: 1,0:03:05.05,0:03:08.24,Default,,0,0,0,karaoke,{\k35}Cry{\k56}ing {\k63}Light{\k28}ning{\k126}~
+Comment: 1,0:03:09.62,0:03:13.10,Default,,0,0,0,karaoke,{\k28}Cry{\k63}ing {\k84}Light{\k35}ning{\k126}~
+Comment: 1,0:03:14.20,0:03:17.40,Default,,0,0,0,karaoke,{\k42}Cry{\k56}ing {\k56}Light{\k154}ning
+Comment: 1,0:03:18.84,0:03:21.55,Default,,0,0,0,karaoke,{\k42}Cry{\k42}ing {\k56}Light{\k28}ning {\k91}~
+Comment: 1,0:03:21.66,0:03:26.40,Default,,0,0,0,karaoke,{\k14}Your {\k14}~{\k77}~{\k56}past {\k98}times {\k28}con{\k28}sis{\k28}ted {\k21}of {\k28}the {\k70}strange
+Comment: 1,0:03:26.45,0:03:28.66,Default,,0,0,0,karaoke,{\k28}And {\k28}twis{\k42}ted {\k28}and {\k28}de{\k56}ranged
+Comment: 1,0:03:28.70,0:03:32.39,Default,,0,0,0,karaoke,{\k14}And {\k28}I {\k28}hate {\k28}that {\k28}lit{\k28}tle {\k42}game {\k28}you {\k28}had {\k105}called
+Comment: 1,0:03:32.57,0:03:36.19,Default,,0,0,0,karaoke,{\k42}Cry{\k98}ing {\k14}~{\k197}~
+Dialogue: 1,0:00:17.47,0:00:21.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Out{\k28}side {\k28}the {\k28}ca{\k28}fe {\k28}by {\k28}the {\k28}crack{\k28}er {\k28}fac{\k28}to{\k42}ry
+Dialogue: 1,0:00:21.13,0:00:25.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You {\k35}were {\k28}prac{\k28}ti{\k28}cing {\k28}a {\k28}ma{\k49}gic {\k91}trick
+Dialogue: 1,0:00:25.35,0:00:31.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}And {\k28}my {\k56}thoughts {\k56}got {\k56}rude {\k28}as {\k28}you {\k56}talked {\k56}and {\k56}chewed
+Dialogue: 1,0:00:30.28,0:00:34.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}On {\k28}the {\k56}last {\k28}of {\k28}your {\k28}pick {\k49}and {\k98}mix
+Dialogue: 1,0:00:34.29,0:00:36.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Said {\k14}you’re {\k14}mis{\k14}ta{\k14}ken {\k14}if {\k14}you’re {\k28}think{\k14}ing
+Dialogue: 1,0:00:35.91,0:00:40.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}That {\k28}I {\k21}ha{\k21}ven’t {\k21}been {\k21}caught {\k49}cold {\k21}be{\k98}fore
+Dialogue: 1,0:00:39.22,0:00:43.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}As {\k28}you {\k35}bit {\k21}in{\k21}to{\k21}your {\k42}straw{\k28}ber{\k28}ry {\k84}lace
+Dialogue: 1,0:00:43.30,0:00:48.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k14}then {\k14}a {\k14}flip {\k14}in {\k14}your {\k14}at{\k28}ten{\k28}tion {\k28}in {\k28}the {\k56}form {\k28}of {\k28}a {\k35}gob{\k28}stop{\k56}per
+Dialogue: 1,0:00:47.87,0:00:53.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Is {\k28}all {\k21}you {\k28}have {\k42}left {\k14}and {\k28}it {\k28}was {\k28}go{\k28}ing {\k35}to {\k112}waste
+Dialogue: 1,0:00:53.57,0:00:58.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Your {\k56}past {\k84}times {\k28}con{\k28}sis{\k28}ted {\k28}of {\k28}the {\k77}strange
+Dialogue: 1,0:00:57.59,0:01:00.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k28}twis{\k28}ted {\k28}and {\k28}de{\k42}ranged
+Dialogue: 1,0:00:59.49,0:01:04.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}I {\k28}love {\k28}that {\k28}lit{\k28}tle {\k42}game {\k21}you {\k21}had {\k112}called
+Dialogue: 1,0:01:03.43,0:01:06.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Cry{\k56}ing {\k56}Light{\k28}ning{\k14}~
+Dialogue: 1,0:01:05.40,0:01:09.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}how {\k28}you {\k28}like {\k28}to {\k28}ag{\k28}gra{\k28}vate {\k28}the {\k28}ice{\k28}cream {\k14}man
+Dialogue: 1,0:01:08.78,0:01:13.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}On {\k28}rai{\k28}ny {\k28}af{\k28}ter{\k28}noons{\k225}~
+Dialogue: 1,0:01:18.63,0:01:22.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}The {\k28}next {\k28}time {\k28}that {\k28}I {\k28}caught {\k28}my {\k28}own {\k28}re{\k28}flec{\k14}tion
+Dialogue: 1,0:01:21.73,0:01:25.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}It {\k28}was {\k28}on {\k28}its {\k28}way {\k28}to {\k28}meet {\k70}you
+Dialogue: 1,0:01:24.55,0:01:28.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Think{\k28}ing {\k28}of {\k28}ex{\k28}cus{\k28}es {\k28}to {\k56}post{\k84}pone
+Dialogue: 1,0:01:28.07,0:01:31.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}You {\k14}ne{\k14}ver {\k21}look {\k28}like {\k28}your{\k28}self {\k28}from {\k21}the {\k49}side
+Dialogue: 1,0:01:30.67,0:01:33.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}But {\k28}your {\k28}pro{\k28}file {\k28}could {\k28}not {\k28}hide
+Dialogue: 1,0:01:32.78,0:01:37.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}The {\k28}fact {\k42}you {\k28}knew {\k14}I {\k28}was {\k28}ap{\k42}proa{\k42}ching {\k42}your {\k98}throne
+Dialogue: 1,0:01:37.08,0:01:39.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}With {\k28}fol{\k14}ded {\k49}arms
+Dialogue: 1,0:01:38.41,0:01:42.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}You {\k21}oc{\k28}cu{\k42}py {\k14}the {\k28}bench {\k28}like {\k42}tooth{\k56}ache
+Dialogue: 1,0:01:41.30,0:01:47.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Saw {\k28}them, {\k28}puff {\k28}your {\k28}chest {\k28}out {\k28}like {\k28}you {\k28}ne{\k35}ver {\k35}lost {\k21}a {\k28}war{\k98}~
+Dialogue: 1,0:01:46.23,0:01:48.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}though {\k14}I {\k14}try
+Dialogue: 1,0:01:47.21,0:01:50.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}So {\k28}not {\k28}to {\k28}suf{\k28}fer {\k28}the {\k28}in{\k14}dig{\k28}ni{\k7}ty
+Dialogue: 1,0:01:49.82,0:01:52.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Of {\k21}a {\k21}re{\k28}act{\k42}ion
+Dialogue: 1,0:01:51.22,0:01:55.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}There {\k28}was {\k21}no {\k42}cracks {\k21}to {\k28}grasp {\k28}or {\k35}gaps {\k42}to {\k91}claw
+Dialogue: 1,0:01:55.02,0:02:01.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}your {\k91}~{\k56}past {\k42}times {\k49}~{\k28}con{\k28}sis{\k28}ted {\k21}of {\k21}the {\k91}strange
+Dialogue: 1,0:02:00.30,0:02:03.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}twis{\k28}ted {\k28}and {\k28}de{\k63}ranged
+Dialogue: 1,0:02:02.49,0:02:06.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}And {\k14}I {\k21}hate {\k28}that {\k35}lit{\k28}tle {\k42}game {\k14}you {\k28}had {\k112}called
+Dialogue: 1,0:02:06.15,0:02:09.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Cry{\k56}ing {\k70}Light{\k14}ning{\k28}~
+Dialogue: 1,0:02:08.26,0:02:15.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}how {\k28}you {\k28}like {\k28}to {\k28}ag{\k28}gra{\k28}vate {\k28}the {\k28}ick{\k28}y {\k28}man {\k28}on {\k21}rai{\k35}ny {\k35}af{\k21}ter{\k28}noons{\k98}~
+Dialogue: 1,0:02:15.30,0:02:19.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Un{\k42}in{\k56}vi{\k42}ting{\k112}~
+Dialogue: 1,0:02:18.53,0:02:23.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}But {\k28}not {\k28}half {\k28}as {\k28}im{\k28}pos{\k28}si{\k28}ble {\k28}as {\k28}e{\k28}very{\k28}one {\k28}as{\k28}sumes
+Dialogue: 1,0:02:22.62,0:02:25.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}You {\k28}are{\k77}~
+Dialogue: 1,0:02:24.31,0:02:29.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Cry{\k56}ing {\k70}Light{\k28}ning{\k225}~
+Dialogue: 1,0:02:53.94,0:02:59.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Your {\k56}past{\k91}times, {\k35}con{\k28}sis{\k28}ted {\k28}of {\k28}the {\k28}strange{\k56}~
+Dialogue: 1,0:02:58.23,0:03:01.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}twis{\k28}ted {\k28}and {\k28}de{\k21}ranged{\k49}~
+Dialogue: 1,0:03:00.49,0:03:04.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k14}I {\k42}hate {\k28}that {\k28}lit{\k14}tle {\k42}game {\k14}you {\k28}had {\k14}cal{\k98}led
+Dialogue: 1,0:03:04.15,0:03:08.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Cry{\k56}ing {\k63}Light{\k28}ning{\k126}~
+Dialogue: 1,0:03:08.72,0:03:13.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Cry{\k63}ing {\k84}Light{\k35}ning{\k126}~
+Dialogue: 1,0:03:13.30,0:03:17.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Cry{\k56}ing {\k56}Light{\k154}ning
+Dialogue: 1,0:03:17.94,0:03:21.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Cry{\k42}ing {\k56}Light{\k28}ning {\k91}~
+Dialogue: 1,0:03:20.76,0:03:26.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}Your {\k14}~{\k77}~{\k56}past {\k98}times {\k28}con{\k28}sis{\k28}ted {\k21}of {\k28}the {\k70}strange
+Dialogue: 1,0:03:25.55,0:03:28.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}twis{\k42}ted {\k28}and {\k28}de{\k56}ranged
+Dialogue: 1,0:03:27.80,0:03:32.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}And {\k28}I {\k28}hate {\k28}that {\k28}lit{\k28}tle {\k42}game {\k28}you {\k28}had {\k105}called
+Dialogue: 1,0:03:31.67,0:03:36.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Cry{\k98}ing {\k14}~{\k197}~

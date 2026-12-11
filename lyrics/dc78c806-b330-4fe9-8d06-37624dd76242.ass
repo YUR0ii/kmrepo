@@ -1,0 +1,104 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Travelin’ Band
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:05.73,0:00:08.09,Default,,0,0,0,karaoke,{\k18}Se{\k18}ven {\k18}Thir{\k18}ty {\k18}Se{\k18}ven {\k18}co{\k18}min’ {\k18}out {\k18}of {\k18}the {\k27}sky.
+Comment: 1,0:00:08.08,0:00:09.73,Default,,0,0,0,karaoke,{\k18}Oh! {\k18}Won’t {\k18}you {\k18}take {\k18}me {\k18}down {\k18}to {\k18}Mem{\k9}phis
+Comment: 1,0:00:09.72,0:00:11.04,Default,,0,0,0,karaoke,{\k18}On {\k18}a {\k36}mid{\k36}night {\k13}ride,
+Comment: 1,0:00:10.99,0:00:12.54,Default,,0,0,0,karaoke,{\k18}I {\k18}wan{\k18}na {\k18}move.{\k72}~
+Comment: 1,0:00:12.80,0:00:15.49,Default,,0,0,0,karaoke,{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k36}Band. {\k18}Yeah!{\k58}~
+Comment: 1,0:00:15.53,0:00:16.53,Default,,0,0,0,karaoke,{\k18}Ye{\k72}ah
+Comment: 1,0:00:16.80,0:00:18.57,Default,,0,0,0,karaoke,{\k18}I’m {\k18}fly{\k36}in’ {\k18}a{\k18}cross {\k18}the {\k40}land,
+Comment: 1,0:00:18.61,0:00:20.07,Default,,0,0,0,karaoke,{\k36}Try’{\k18}in’ {\k18}get {\k18}a {\k45}hand,
+Comment: 1,0:00:20.06,0:00:22.70,Default,,0,0,0,karaoke,{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k36}Band.{\k18}~{\k54}~
+Comment: 1,0:00:23.15,0:00:26.06,Default,,0,0,0,karaoke,{\k18}Take {\k18}me {\k18}to {\k18}the {\k36}ho{\k36}tel, {\k18}Bag{\k18}gage {\k36}gone, {\k36}oh, {\k27}well.
+Comment: 1,0:00:26.05,0:00:27.15,Default,,0,0,0,karaoke,{\k18}Come {\k36}on, {\k18}come {\k27}on,
+Comment: 1,0:00:27.14,0:00:28.47,Default,,0,0,0,karaoke,{\k18}Won’t {\k18}you {\k18}get {\k18}me {\k18}to {\k18}my {\k13}room,
+Comment: 1,0:00:28.41,0:00:29.96,Default,,0,0,0,karaoke,{\k18}I {\k18}wan{\k18}na {\k18}move.{\k72}~
+Comment: 1,0:00:30.23,0:00:32.91,Default,,0,0,0,karaoke,{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k36}Band. {\k18}Yeah!{\k58}~
+Comment: 1,0:00:32.95,0:00:33.96,Default,,0,0,0,karaoke,{\k18}Ye{\k72}ah
+Comment: 1,0:00:34.22,0:00:36.00,Default,,0,0,0,karaoke,{\k18}I’m {\k18}fly{\k36}in’ {\k18}a{\k18}cross {\k18}the {\k40}land,
+Comment: 1,0:00:36.03,0:00:37.49,Default,,0,0,0,karaoke,{\k36}Try’{\k18}in’ {\k18}get {\k18}a {\k45}hand,
+Comment: 1,0:00:37.49,0:00:40.04,Default,,0,0,0,karaoke,{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k99}Band.
+Comment: 1,0:00:40.57,0:00:42.03,Default,,0,0,0,karaoke,{\k18}Lis{\k18}ten {\k18}to {\k18}the {\k18}ra{\k18}di{\k27}o,
+Comment: 1,0:00:42.02,0:00:43.48,Default,,0,0,0,karaoke,{\k18}Talk{\k18}in’ {\k18}’bout {\k18}the {\k36}last {\k27}show.
+Comment: 1,0:00:43.47,0:00:44.57,Default,,0,0,0,karaoke,{\k18}Some{\k18}one {\k18}got {\k18}ex{\k18}cit{\k9}ed,
+Comment: 1,0:00:44.56,0:00:46.02,Default,,0,0,0,karaoke,{\k18}Had {\k18}to {\k18}call {\k18}the {\k18}State {\k18}Mi{\k18}li{\k9}tia,
+Comment: 1,0:00:46.02,0:00:47.39,Default,,0,0,0,karaoke,{\k18}Wan{\k18}na {\k18}move.{\k72}~
+Comment: 1,0:00:47.65,0:00:50.33,Default,,0,0,0,karaoke,{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k36}Band. {\k18}Yeah!{\k58}~
+Comment: 1,0:00:50.37,0:00:51.38,Default,,0,0,0,karaoke,{\k18}Ye{\k72}ah
+Comment: 1,0:00:51.64,0:00:53.42,Default,,0,0,0,karaoke,{\k18}I’m {\k18}fly{\k36}in’ {\k18}a{\k18}cross {\k18}the {\k40}land,
+Comment: 1,0:00:53.46,0:00:54.92,Default,,0,0,0,karaoke,{\k36}Try’{\k18}in’ {\k18}get {\k18}a {\k45}hand,
+Comment: 1,0:00:54.91,0:01:00.09,Default,,0,0,0,karaoke,{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k54}Band.{\k308}WOW!
+Comment: 1,0:01:09.61,0:01:12.16,Default,,0,0,0,karaoke,{\k18}Here {\k18}we {\k18}come {\k18}a{\k36}gain {\k18}on {\k18}a {\k18}Sat{\k18}ur{\k18}day {\k45}night
+Comment: 1,0:01:12.15,0:01:13.61,Default,,0,0,0,karaoke,{\k18}With {\k18}your {\k18}fuss{\k18}in’ {\k18}and {\k18}a {\k18}fight{\k9}in’
+Comment: 1,0:01:13.60,0:01:14.93,Default,,0,0,0,karaoke,{\k18}Won’t {\k18}you {\k18}get {\k18}me {\k18}to {\k18}the {\k13}rhyme,
+Comment: 1,0:01:14.87,0:01:16.33,Default,,0,0,0,karaoke,{\k18}I {\k18}wan{\k18}na {\k18}move.{\k63}~
+Comment: 1,0:01:16.69,0:01:19.37,Default,,0,0,0,karaoke,{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k36}Band. {\k18}Yeah!{\k58}~
+Comment: 1,0:01:19.41,0:01:20.42,Default,,0,0,0,karaoke,{\k18}Ye{\k72}ah
+Comment: 1,0:01:20.68,0:01:22.46,Default,,0,0,0,karaoke,{\k18}I’m {\k18}fly{\k36}in’ {\k18}a{\k18}cross {\k18}the {\k40}land,
+Comment: 1,0:01:22.49,0:01:23.96,Default,,0,0,0,karaoke,{\k36}Try’{\k18}in’ {\k18}get {\k18}a {\k45}hand,
+Comment: 1,0:01:23.95,0:01:29.13,Default,,0,0,0,karaoke,{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k54}Band.{\k308}WOW!
+Comment: 1,0:01:37.74,0:01:40.92,Default,,0,0,0,karaoke,{\k36}Oh! {\k36}I’m {\k36}play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k90}Band;
+Comment: 1,0:01:41.37,0:01:43.83,Default,,0,0,0,karaoke,{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k90}Band.
+Comment: 1,0:01:44.27,0:01:46.73,Default,,0,0,0,karaoke,{\k36}Won’t {\k18}you {\k18}get {\k18}me,{\k18}~ {\k18}take {\k18}my {\k90}hand
+Comment: 1,0:01:46.81,0:01:49.64,Default,,0,0,0,karaoke,{\k18}Well, {\k18}I’m {\k36}play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k90}Band,
+Comment: 1,0:01:49.72,0:01:51.54,Default,,0,0,0,karaoke,{\k18}I’m {\k18}fly{\k36}in’ {\k18}a{\k18}cross {\k18}the {\k45}land.
+Comment: 1,0:01:51.53,0:01:52.99,Default,,0,0,0,karaoke,{\k36}Try{\k18}in’ {\k18}get {\k18}a {\k45}hand,
+Comment: 1,0:01:52.98,0:01:56.17,Default,,0,0,0,karaoke,{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k54}Band{\k108}WOW!
+Dialogue: 1,0:00:04.83,0:00:08.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Se{\k18}ven {\k18}Thir{\k18}ty {\k18}Se{\k18}ven {\k18}co{\k18}min’ {\k18}out {\k18}of {\k18}the {\k27}sky.
+Dialogue: 1,0:00:07.18,0:00:09.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Oh! {\k18}Won’t {\k18}you {\k18}take {\k18}me {\k18}down {\k18}to {\k18}Mem{\k9}phis
+Dialogue: 1,0:00:08.82,0:00:11.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}On {\k18}a {\k36}mid{\k36}night {\k13}ride,
+Dialogue: 1,0:00:10.09,0:00:12.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}wan{\k18}na {\k18}move.{\k72}~
+Dialogue: 1,0:00:11.90,0:00:15.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k36}Band. {\k18}Yeah!{\k58}~
+Dialogue: 1,0:00:14.63,0:00:16.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ye{\k72}ah
+Dialogue: 1,0:00:15.90,0:00:18.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}fly{\k36}in’ {\k18}a{\k18}cross {\k18}the {\k40}land,
+Dialogue: 1,0:00:17.71,0:00:20.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Try’{\k18}in’ {\k18}get {\k18}a {\k45}hand,
+Dialogue: 1,0:00:19.16,0:00:22.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k36}Band.{\k18}~{\k54}~
+Dialogue: 1,0:00:22.25,0:00:26.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Take {\k18}me {\k18}to {\k18}the {\k36}ho{\k36}tel, {\k18}Bag{\k18}gage {\k36}gone, {\k36}oh, {\k27}well.
+Dialogue: 1,0:00:25.15,0:00:27.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Come {\k36}on, {\k18}come {\k27}on,
+Dialogue: 1,0:00:26.24,0:00:28.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Won’t {\k18}you {\k18}get {\k18}me {\k18}to {\k18}my {\k13}room,
+Dialogue: 1,0:00:27.51,0:00:29.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}wan{\k18}na {\k18}move.{\k72}~
+Dialogue: 1,0:00:29.33,0:00:32.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k36}Band. {\k18}Yeah!{\k58}~
+Dialogue: 1,0:00:32.05,0:00:33.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ye{\k72}ah
+Dialogue: 1,0:00:33.32,0:00:36.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}fly{\k36}in’ {\k18}a{\k18}cross {\k18}the {\k40}land,
+Dialogue: 1,0:00:35.13,0:00:37.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Try’{\k18}in’ {\k18}get {\k18}a {\k45}hand,
+Dialogue: 1,0:00:36.59,0:00:40.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k99}Band.
+Dialogue: 1,0:00:39.67,0:00:42.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Lis{\k18}ten {\k18}to {\k18}the {\k18}ra{\k18}di{\k27}o,
+Dialogue: 1,0:00:41.12,0:00:43.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Talk{\k18}in’ {\k18}’bout {\k18}the {\k36}last {\k27}show.
+Dialogue: 1,0:00:42.57,0:00:44.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Some{\k18}one {\k18}got {\k18}ex{\k18}cit{\k9}ed,
+Dialogue: 1,0:00:43.66,0:00:46.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Had {\k18}to {\k18}call {\k18}the {\k18}State {\k18}Mi{\k18}li{\k9}tia,
+Dialogue: 1,0:00:45.12,0:00:47.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Wan{\k18}na {\k18}move.{\k72}~
+Dialogue: 1,0:00:46.75,0:00:50.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k36}Band. {\k18}Yeah!{\k58}~
+Dialogue: 1,0:00:49.47,0:00:51.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ye{\k72}ah
+Dialogue: 1,0:00:50.74,0:00:53.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}fly{\k36}in’ {\k18}a{\k18}cross {\k18}the {\k40}land,
+Dialogue: 1,0:00:52.56,0:00:54.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Try’{\k18}in’ {\k18}get {\k18}a {\k45}hand,
+Dialogue: 1,0:00:54.01,0:01:00.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k54}Band.{\k308}WOW!
+Dialogue: 1,0:01:08.71,0:01:12.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Here {\k18}we {\k18}come {\k18}a{\k36}gain {\k18}on {\k18}a {\k18}Sat{\k18}ur{\k18}day {\k45}night
+Dialogue: 1,0:01:11.25,0:01:13.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}With {\k18}your {\k18}fuss{\k18}in’ {\k18}and {\k18}a {\k18}fight{\k9}in’
+Dialogue: 1,0:01:12.70,0:01:14.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Won’t {\k18}you {\k18}get {\k18}me {\k18}to {\k18}the {\k13}rhyme,
+Dialogue: 1,0:01:13.97,0:01:16.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I {\k18}wan{\k18}na {\k18}move.{\k63}~
+Dialogue: 1,0:01:15.79,0:01:19.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k36}Band. {\k18}Yeah!{\k58}~
+Dialogue: 1,0:01:18.51,0:01:20.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Ye{\k72}ah
+Dialogue: 1,0:01:19.78,0:01:22.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}fly{\k36}in’ {\k18}a{\k18}cross {\k18}the {\k40}land,
+Dialogue: 1,0:01:21.59,0:01:23.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Try’{\k18}in’ {\k18}get {\k18}a {\k45}hand,
+Dialogue: 1,0:01:23.05,0:01:29.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k54}Band.{\k308}WOW!
+Dialogue: 1,0:01:36.84,0:01:40.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Oh! {\k36}I’m {\k36}play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k90}Band;
+Dialogue: 1,0:01:40.47,0:01:43.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k90}Band.
+Dialogue: 1,0:01:43.37,0:01:46.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Won’t {\k18}you {\k18}get {\k18}me,{\k18}~ {\k18}take {\k18}my {\k90}hand
+Dialogue: 1,0:01:45.91,0:01:49.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Well, {\k18}I’m {\k36}play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k90}Band,
+Dialogue: 1,0:01:48.82,0:01:51.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I’m {\k18}fly{\k36}in’ {\k18}a{\k18}cross {\k18}the {\k45}land.
+Dialogue: 1,0:01:50.63,0:01:52.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Try{\k18}in’ {\k18}get {\k18}a {\k45}hand,
+Dialogue: 1,0:01:52.08,0:01:56.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k36}Play{\k18}in’ {\k18}in {\k18}a {\k18}Trav{\k18}e{\k18}lin’ {\k54}Band{\k108}WOW!

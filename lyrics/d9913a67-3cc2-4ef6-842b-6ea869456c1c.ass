@@ -1,0 +1,140 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Walk This Way
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.64,0:00:15.65,Default,,0,0,0,karaoke,{\k26}Back{\k18}stro{\k11}~ke {\k18}lo{\k7}ver {\k18}al{\k15}ways {\k15}hi{\k11}din’ {\k15}’neath {\k15}the {\k11}co{\k7}vers
+Comment: 1,0:00:15.62,0:00:17.56,Default,,0,0,0,karaoke,{\k11}’Til {\k11}I {\k26}talked {\k18}to {\k15}my {\k15}dad{\k7}dy {\k18}he {\k60}say
+Comment: 1,0:00:17.61,0:00:18.95,Default,,0,0,0,karaoke,{\k15}He {\k18}said {\k11}y’ai{\k11}~{\k18}~n’t {\k15}see{\k11}~n {\k15}no{\k7}thin’
+Comment: 1,0:00:18.93,0:00:20.08,Default,,0,0,0,karaoke,{\k11}’Til {\k15}you’re {\k26}down {\k18}on {\k11}a {\k15}muf{\k7}fin
+Comment: 1,0:00:20.05,0:00:22.11,Default,,0,0,0,karaoke,{\k11}Then {\k15}you’re {\k15}sure {\k11}to {\k11}be {\k15}a-{\k15}chan{\k11}gin’ {\k18}your {\k11}way{\k60}~s
+Comment: 1,0:00:22.16,0:00:23.38,Default,,0,0,0,karaoke,{\k7}I {\k15}met {\k15}a {\k26}chee{\k18}~r{\k15}lea{\k7}~{\k7}der
+Comment: 1,0:00:23.36,0:00:24.55,Default,,0,0,0,karaoke,{\k15}Was {\k11}a {\k15}rea{\k15}~l {\k26}young {\k18}blee{\k7}der
+Comment: 1,0:00:24.52,0:00:26.42,Default,,0,0,0,karaoke,{\k11}All {\k11}the {\k11}ti{\k18}~mes {\k11}I {\k11}can {\k15}re{\k26}mi{\k63}nisce
+Comment: 1,0:00:26.66,0:00:27.77,Default,,0,0,0,karaoke,{\k15}’Cause {\k11}the {\k26}best {\k18}things {\k11}of {\k15}lo{\k3}vin’
+Comment: 1,0:00:27.75,0:00:28.90,Default,,0,0,0,karaoke,{\k15}With {\k11}her {\k18}sis{\k11}ter {\k15}and {\k15}her {\k15}cou{\k3}sin
+Comment: 1,0:00:28.84,0:00:30.36,Default,,0,0,0,karaoke,{\k15}On{\k15}ly {\k18}star{\k7}ted {\k15}with {\k11}a {\k18}lit{\k26}tle {\k11}ki{\k3}~ss
+Comment: 1,0:00:30.34,0:00:33.07,Default,,0,0,0,karaoke,{\k11}Ah, {\k30}like {\k221}this
+Comment: 1,0:00:40.06,0:00:42.04,Default,,0,0,0,karaoke,{\k30}See{\k30}saw {\k11}swing{\k15}in’ {\k15}with {\k11}the {\k26}boys {\k15}in {\k15}the {\k11}schoo{\k7}~l
+Comment: 1,0:00:42.01,0:00:44.14,Default,,0,0,0,karaoke,{\k11}And {\k18}your {\k26}feet {\k11}fly{\k18}in’ {\k15}up {\k11}in {\k15}the {\k26}ai{\k22}~{\k26}~r
+Comment: 1,0:00:44.12,0:00:46.47,Default,,0,0,0,karaoke,{\k11}A-{\k26}sing {\k30}hey {\k15}did{\k15}dle-{\k15}did{\k11}dle {\k11}with {\k15}your {\k15}kit{\k11}ty {\k18}in {\k11}the {\k15}mid{\k3}dle
+Comment: 1,0:00:46.44,0:00:48.57,Default,,0,0,0,karaoke,{\k15}At {\k11}the {\k22}swing {\k22}like {\k11}you {\k11}did{\k26}n’t {\k11}ca{\k71}~re
+Comment: 1,0:00:48.62,0:00:49.73,Default,,0,0,0,karaoke,{\k11}So {\k15}I {\k15}took {\k11}a {\k30}big {\k15}cha{\k3}~nce
+Comment: 1,0:00:49.71,0:00:50.86,Default,,0,0,0,karaoke,{\k15}At {\k11}the {\k30}high {\k11}schoo{\k15}~l {\k15}da{\k7}~nce
+Comment: 1,0:00:50.83,0:00:53.04,Default,,0,0,0,karaoke,{\k15}With {\k11}a {\k15}mis{\k11}sy {\k15}who {\k15}was {\k11}rea{\k15}dy {\k15}to {\k22}play{\k33}~{\k30}~
+Comment: 1,0:00:53.01,0:00:54.16,Default,,0,0,0,karaoke,{\k18}Was {\k11}it {\k26}me {\k7}she {\k22}was {\k15}foo{\k3}lin’?
+Comment: 1,0:00:54.14,0:00:55.29,Default,,0,0,0,karaoke,{\k22}’Cause {\k7}she {\k11}knew {\k11}what {\k15}she {\k15}was {\k15}do{\k7}in’
+Comment: 1,0:00:55.26,0:00:56.87,Default,,0,0,0,karaoke,{\k11}Then {\k15}I {\k30}knowed {\k15}love {\k11}was {\k26}here {\k15}to {\k11}stay{\k15}~
+Comment: 1,0:00:56.84,0:00:57.73,Default,,0,0,0,karaoke,{\k11}When {\k15}she {\k11}told {\k18}me {\k22}to
+Comment: 1,0:00:57.70,0:00:59.72,Default,,0,0,0,karaoke,{\k7}Wa{\k37}~lk {\k7}thi{\k30}~s {\k67}way{\k41}~
+Comment: 1,0:00:59.92,0:01:01.86,Default,,0,0,0,karaoke,{\k45}Walk {\k7}thi{\k26}~s {\k56}way{\k48}~
+Comment: 1,0:01:02.13,0:01:04.11,Default,,0,0,0,karaoke,{\k45}Walk {\k7}thi{\k30}~s {\k56}way{\k48}~
+Comment: 1,0:01:04.39,0:01:06.33,Default,,0,0,0,karaoke,{\k41}Walk {\k7}thi{\k33}~s {\k11}way{\k45}~{\k45}~
+Comment: 1,0:01:06.60,0:01:08.50,Default,,0,0,0,karaoke,{\k41}Walk {\k7}thi{\k30}~s {\k7}way{\k48}~{\k45}~
+Comment: 1,0:01:08.78,0:01:10.64,Default,,0,0,0,karaoke,{\k45}Walk {\k7}thi{\k33}~s {\k37}way{\k52}~
+Comment: 1,0:01:10.99,0:01:12.97,Default,,0,0,0,karaoke,{\k41}Walk {\k48}this {\k45}way{\k52}~
+Comment: 1,0:01:13.21,0:01:17.77,Default,,0,0,0,karaoke,{\k45}Walk {\k41}this {\k30}way, {\k15}ah, {\k26}just {\k15}give {\k11}me {\k22}a {\k240}kiss
+Comment: 1,0:01:23.15,0:01:25.88,Default,,0,0,0,karaoke,{\k11}Ah, {\k30}like {\k221}this
+Comment: 1,0:01:27.96,0:01:31.63,Default,,0,0,0,karaoke,{\k217}Ooh, {\k138}uh
+Comment: 1,0:01:32.91,0:01:34.59,Default,,0,0,0,karaoke,{\k26}School {\k30}girl {\k15}swee{\k11}tie {\k15}with {\k11}her {\k18}clas{\k11}sy {\k15}kind {\k3}of
+Comment: 1,0:01:34.57,0:01:36.92,Default,,0,0,0,karaoke,{\k18}Sas{\k11}sy {\k11}lit{\k15}tle {\k26}skirts {\k15}clim{\k11}bin’ {\k15}way {\k15}up {\k15}the {\k37}knee{\k33}~
+Comment: 1,0:01:36.93,0:01:38.23,Default,,0,0,0,karaoke,{\k11}There {\k33}was {\k22}three {\k15}you{\k15}~ng {\k15}la{\k7}dies
+Comment: 1,0:01:38.21,0:01:39.32,Default,,0,0,0,karaoke,{\k7}In {\k18}a {\k26}school {\k26}gym {\k18}loc{\k3}ker
+Comment: 1,0:01:39.30,0:01:41.31,Default,,0,0,0,karaoke,{\k11}When {\k15}I {\k15}no{\k15}ticed {\k15}they {\k11}was {\k15}loo{\k11}kin’ {\k15}at {\k15}me{\k52}~
+Comment: 1,0:01:41.36,0:01:42.66,Default,,0,0,0,karaoke,{\k15}I {\k15}was {\k15}a {\k26}high {\k26}school {\k15}lo{\k7}ser
+Comment: 1,0:01:42.64,0:01:43.75,Default,,0,0,0,karaoke,{\k11}Ne{\k15}ver {\k15}made {\k11}it {\k11}with {\k15}a {\k15}la{\k7}dy
+Comment: 1,0:01:43.73,0:01:45.74,Default,,0,0,0,karaoke,{\k15}’Til {\k11}the {\k30}boys {\k15}told {\k11}me {\k15}some{\k15}thing {\k15}I {\k18}mi{\k45}~ssed
+Comment: 1,0:01:45.79,0:01:48.18,Default,,0,0,0,karaoke,{\k11}A-{\k18}then {\k11}my {\k26}next {\k30}door {\k18}neigh{\k7}bor {\k11}with {\k15}a {\k18}daugh{\k11}ter {\k11}had {\k15}a {\k18}fa{\k3}vor
+Comment: 1,0:01:48.15,0:01:52.42,Default,,0,0,0,karaoke,{\k15}So {\k11}I {\k15}gave {\k11}her {\k18}just {\k11}a {\k11}lit{\k26}tle {\k15}ki{\k15}~ss, {\k11}ah, {\k26}like {\k228}this
+Comment: 1,0:01:59.34,0:02:01.39,Default,,0,0,0,karaoke,{\k37}See{\k26}saw {\k18}swing{\k11}in’ {\k15}with {\k7}the {\k30}boys {\k11}in {\k18}the {\k15}schoo{\k3}~l
+Comment: 1,0:02:01.37,0:02:03.46,Default,,0,0,0,karaoke,{\k11}And {\k15}your {\k30}feet {\k15}fly{\k11}in’ {\k15}up {\k15}in {\k11}the {\k7}ai{\k67}~r
+Comment: 1,0:02:03.43,0:02:05.86,Default,,0,0,0,karaoke,{\k15}A-{\k26}sing {\k30}hey {\k15}did{\k15}dle-{\k15}did{\k11}dle {\k11}with {\k15}your {\k15}kit{\k15}ty {\k11}in {\k15}the {\k15}mid{\k7}dle
+Comment: 1,0:02:05.83,0:02:08.00,Default,,0,0,0,karaoke,{\k11}Of {\k15}a {\k26}swing {\k18}like {\k11}you {\k18}did{\k26}n’t {\k26}ca{\k7}~{\k45}~re
+Comment: 1,0:02:08.05,0:02:10.29,Default,,0,0,0,karaoke,{\k15}So {\k11}I {\k15}took {\k15}a {\k26}big {\k18}cha{\k11}~nce {\k11}at {\k11}the {\k7}hi{\k26}~gh {\k26}school {\k15}da{\k3}~nce
+Comment: 1,0:02:10.26,0:02:12.43,Default,,0,0,0,karaoke,{\k11}With {\k15}a {\k18}mis{\k11}sy {\k15}who {\k15}was {\k11}rea{\k11}dy {\k18}to {\k37}play{\k41}~
+Comment: 1,0:02:12.44,0:02:13.67,Default,,0,0,0,karaoke,{\k22}Was {\k11}it {\k26}me {\k15}she {\k15}was {\k18}foo{\k3}lin’?
+Comment: 1,0:02:13.64,0:02:14.76,Default,,0,0,0,karaoke,{\k15}’Cause {\k11}she {\k15}knew {\k11}what {\k15}she {\k11}was {\k18}do{\k3}in’
+Comment: 1,0:02:14.73,0:02:16.33,Default,,0,0,0,karaoke,{\k11}When {\k15}she {\k18}told {\k11}me {\k15}how {\k11}to {\k26}walk {\k15}this {\k26}way
+Comment: 1,0:02:16.31,0:02:17.20,Default,,0,0,0,karaoke,{\k18}She {\k11}to{\k15}~ld {\k15}me {\k7}to{\k11}~
+Comment: 1,0:02:17.17,0:02:19.41,Default,,0,0,0,karaoke,{\k7}Wa{\k37}~lk {\k41}this {\k127}way
+Comment: 1,0:02:19.46,0:02:21.44,Default,,0,0,0,karaoke,{\k41}Talk {\k37}this {\k11}way{\k48}~{\k48}~
+Comment: 1,0:02:21.68,0:02:23.65,Default,,0,0,0,karaoke,{\k45}Walk {\k37}this {\k11}way{\k45}~{\k48}~
+Comment: 1,0:02:23.93,0:02:25.79,Default,,0,0,0,karaoke,{\k41}Walk {\k11}thi{\k26}~s {\k11}way{\k37}~{\k48}~
+Comment: 1,0:02:26.10,0:02:28.01,Default,,0,0,0,karaoke,{\k11}Wa{\k33}~lk {\k7}thi{\k30}~s {\k7}way{\k41}~{\k48}~
+Comment: 1,0:02:28.32,0:02:30.33,Default,,0,0,0,karaoke,{\k48}Walk {\k7}thi{\k26}~s {\k7}way{\k45}~{\k56}~
+Comment: 1,0:02:30.53,0:02:32.51,Default,,0,0,0,karaoke,{\k45}Walk {\k7}thi{\k30}~s {\k7}way{\k48}~{\k48}~
+Comment: 1,0:02:32.75,0:02:37.35,Default,,0,0,0,karaoke,{\k45}Talk {\k37}this {\k11}way{\k26}~, {\k15}ah, {\k26}just {\k15}give {\k11}me {\k18}a {\k243}kiss
+Comment: 1,0:02:42.85,0:02:43.58,Default,,0,0,0,karaoke,{\k11}Ah, {\k26}like {\k26}this
+Dialogue: 1,0:00:12.74,0:00:15.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Back{\k18}stro{\k11}~ke {\k18}lo{\k7}ver {\k18}al{\k15}ways {\k15}hi{\k11}din’ {\k15}’neath {\k15}the {\k11}co{\k7}vers
+Dialogue: 1,0:00:14.72,0:00:17.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Til {\k11}I {\k26}talked {\k18}to {\k15}my {\k15}dad{\k7}dy {\k18}he {\k60}say
+Dialogue: 1,0:00:16.71,0:00:18.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}He {\k18}said {\k11}y’ai{\k11}~{\k18}~n’t {\k15}see{\k11}~n {\k15}no{\k7}thin’
+Dialogue: 1,0:00:18.03,0:00:20.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}’Til {\k15}you’re {\k26}down {\k18}on {\k11}a {\k15}muf{\k7}fin
+Dialogue: 1,0:00:19.15,0:00:22.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Then {\k15}you’re {\k15}sure {\k11}to {\k11}be {\k15}a-{\k15}chan{\k11}gin’ {\k18}your {\k11}way{\k60}~s
+Dialogue: 1,0:00:21.26,0:00:23.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}I {\k15}met {\k15}a {\k26}chee{\k18}~r{\k15}lea{\k7}~{\k7}der
+Dialogue: 1,0:00:22.46,0:00:24.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Was {\k11}a {\k15}rea{\k15}~l {\k26}young {\k18}blee{\k7}der
+Dialogue: 1,0:00:23.62,0:00:26.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}All {\k11}the {\k11}ti{\k18}~mes {\k11}I {\k11}can {\k15}re{\k26}mi{\k63}nisce
+Dialogue: 1,0:00:25.76,0:00:27.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cause {\k11}the {\k26}best {\k18}things {\k11}of {\k15}lo{\k3}vin’
+Dialogue: 1,0:00:26.85,0:00:28.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With {\k11}her {\k18}sis{\k11}ter {\k15}and {\k15}her {\k15}cou{\k3}sin
+Dialogue: 1,0:00:27.94,0:00:30.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}On{\k15}ly {\k18}star{\k7}ted {\k15}with {\k11}a {\k18}lit{\k26}tle {\k11}ki{\k3}~ss
+Dialogue: 1,0:00:29.44,0:00:33.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ah, {\k30}like {\k221}this
+Dialogue: 1,0:00:39.16,0:00:42.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}See{\k30}saw {\k11}swing{\k15}in’ {\k15}with {\k11}the {\k26}boys {\k15}in {\k15}the {\k11}schoo{\k7}~l
+Dialogue: 1,0:00:41.11,0:00:44.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k18}your {\k26}feet {\k11}fly{\k18}in’ {\k15}up {\k11}in {\k15}the {\k26}ai{\k22}~{\k26}~r
+Dialogue: 1,0:00:43.22,0:00:46.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A-{\k26}sing {\k30}hey {\k15}did{\k15}dle-{\k15}did{\k11}dle {\k11}with {\k15}your {\k15}kit{\k11}ty {\k18}in {\k11}the {\k15}mid{\k3}dle
+Dialogue: 1,0:00:45.54,0:00:48.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}At {\k11}the {\k22}swing {\k22}like {\k11}you {\k11}did{\k26}n’t {\k11}ca{\k71}~re
+Dialogue: 1,0:00:47.72,0:00:49.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}So {\k15}I {\k15}took {\k11}a {\k30}big {\k15}cha{\k3}~nce
+Dialogue: 1,0:00:48.81,0:00:50.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}At {\k11}the {\k30}high {\k11}schoo{\k15}~l {\k15}da{\k7}~nce
+Dialogue: 1,0:00:49.93,0:00:53.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With {\k11}a {\k15}mis{\k11}sy {\k15}who {\k15}was {\k11}rea{\k15}dy {\k15}to {\k22}play{\k33}~{\k30}~
+Dialogue: 1,0:00:52.11,0:00:54.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Was {\k11}it {\k26}me {\k7}she {\k22}was {\k15}foo{\k3}lin’?
+Dialogue: 1,0:00:53.24,0:00:55.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}’Cause {\k7}she {\k11}knew {\k11}what {\k15}she {\k15}was {\k15}do{\k7}in’
+Dialogue: 1,0:00:54.36,0:00:56.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Then {\k15}I {\k30}knowed {\k15}love {\k11}was {\k26}here {\k15}to {\k11}stay{\k15}~
+Dialogue: 1,0:00:55.94,0:00:57.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}When {\k15}she {\k11}told {\k18}me {\k22}to
+Dialogue: 1,0:00:56.80,0:00:59.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Wa{\k37}~lk {\k7}thi{\k30}~s {\k67}way{\k41}~
+Dialogue: 1,0:00:59.02,0:01:01.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Walk {\k7}thi{\k26}~s {\k56}way{\k48}~
+Dialogue: 1,0:01:01.23,0:01:04.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Walk {\k7}thi{\k30}~s {\k56}way{\k48}~
+Dialogue: 1,0:01:03.49,0:01:06.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Walk {\k7}thi{\k33}~s {\k11}way{\k45}~{\k45}~
+Dialogue: 1,0:01:05.70,0:01:08.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Walk {\k7}thi{\k30}~s {\k7}way{\k48}~{\k45}~
+Dialogue: 1,0:01:07.88,0:01:10.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Walk {\k7}thi{\k33}~s {\k37}way{\k52}~
+Dialogue: 1,0:01:10.09,0:01:12.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Walk {\k48}this {\k45}way{\k52}~
+Dialogue: 1,0:01:12.31,0:01:17.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Walk {\k41}this {\k30}way, {\k15}ah, {\k26}just {\k15}give {\k11}me {\k22}a {\k240}kiss
+Dialogue: 1,0:01:22.25,0:01:25.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ah, {\k30}like {\k221}this
+Dialogue: 1,0:01:27.06,0:01:31.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k217}Ooh, {\k138}uh
+Dialogue: 1,0:01:32.01,0:01:34.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}School {\k30}girl {\k15}swee{\k11}tie {\k15}with {\k11}her {\k18}clas{\k11}sy {\k15}kind {\k3}of
+Dialogue: 1,0:01:33.67,0:01:36.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Sas{\k11}sy {\k11}lit{\k15}tle {\k26}skirts {\k15}clim{\k11}bin’ {\k15}way {\k15}up {\k15}the {\k37}knee{\k33}~
+Dialogue: 1,0:01:36.03,0:01:38.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}There {\k33}was {\k22}three {\k15}you{\k15}~ng {\k15}la{\k7}dies
+Dialogue: 1,0:01:37.31,0:01:39.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}In {\k18}a {\k26}school {\k26}gym {\k18}loc{\k3}ker
+Dialogue: 1,0:01:38.40,0:01:41.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}When {\k15}I {\k15}no{\k15}ticed {\k15}they {\k11}was {\k15}loo{\k11}kin’ {\k15}at {\k15}me{\k52}~
+Dialogue: 1,0:01:40.46,0:01:42.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}I {\k15}was {\k15}a {\k26}high {\k26}school {\k15}lo{\k7}ser
+Dialogue: 1,0:01:41.74,0:01:43.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ne{\k15}ver {\k15}made {\k11}it {\k11}with {\k15}a {\k15}la{\k7}dy
+Dialogue: 1,0:01:42.83,0:01:45.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Til {\k11}the {\k30}boys {\k15}told {\k11}me {\k15}some{\k15}thing {\k15}I {\k18}mi{\k45}~ssed
+Dialogue: 1,0:01:44.89,0:01:48.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}A-{\k18}then {\k11}my {\k26}next {\k30}door {\k18}neigh{\k7}bor {\k11}with {\k15}a {\k18}daugh{\k11}ter {\k11}had {\k15}a {\k18}fa{\k3}vor
+Dialogue: 1,0:01:47.25,0:01:52.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k11}I {\k15}gave {\k11}her {\k18}just {\k11}a {\k11}lit{\k26}tle {\k15}ki{\k15}~ss, {\k11}ah, {\k26}like {\k228}this
+Dialogue: 1,0:01:58.44,0:02:01.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}See{\k26}saw {\k18}swing{\k11}in’ {\k15}with {\k7}the {\k30}boys {\k11}in {\k18}the {\k15}schoo{\k3}~l
+Dialogue: 1,0:02:00.47,0:02:03.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k15}your {\k30}feet {\k15}fly{\k11}in’ {\k15}up {\k15}in {\k11}the {\k7}ai{\k67}~r
+Dialogue: 1,0:02:02.53,0:02:05.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A-{\k26}sing {\k30}hey {\k15}did{\k15}dle-{\k15}did{\k11}dle {\k11}with {\k15}your {\k15}kit{\k15}ty {\k11}in {\k15}the {\k15}mid{\k7}dle
+Dialogue: 1,0:02:04.93,0:02:08.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Of {\k15}a {\k26}swing {\k18}like {\k11}you {\k18}did{\k26}n’t {\k26}ca{\k7}~{\k45}~re
+Dialogue: 1,0:02:07.15,0:02:10.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}So {\k11}I {\k15}took {\k15}a {\k26}big {\k18}cha{\k11}~nce {\k11}at {\k11}the {\k7}hi{\k26}~gh {\k26}school {\k15}da{\k3}~nce
+Dialogue: 1,0:02:09.36,0:02:12.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}With {\k15}a {\k18}mis{\k11}sy {\k15}who {\k15}was {\k11}rea{\k11}dy {\k18}to {\k37}play{\k41}~
+Dialogue: 1,0:02:11.54,0:02:13.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Was {\k11}it {\k26}me {\k15}she {\k15}was {\k18}foo{\k3}lin’?
+Dialogue: 1,0:02:12.74,0:02:14.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}’Cause {\k11}she {\k15}knew {\k11}what {\k15}she {\k11}was {\k18}do{\k3}in’
+Dialogue: 1,0:02:13.83,0:02:16.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}When {\k15}she {\k18}told {\k11}me {\k15}how {\k11}to {\k26}walk {\k15}this {\k26}way
+Dialogue: 1,0:02:15.41,0:02:17.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}She {\k11}to{\k15}~ld {\k15}me {\k7}to{\k11}~
+Dialogue: 1,0:02:16.27,0:02:19.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}Wa{\k37}~lk {\k41}this {\k127}way
+Dialogue: 1,0:02:18.56,0:02:21.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Talk {\k37}this {\k11}way{\k48}~{\k48}~
+Dialogue: 1,0:02:20.78,0:02:23.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Walk {\k37}this {\k11}way{\k45}~{\k48}~
+Dialogue: 1,0:02:23.03,0:02:25.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Walk {\k11}thi{\k26}~s {\k11}way{\k37}~{\k48}~
+Dialogue: 1,0:02:25.20,0:02:28.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Wa{\k33}~lk {\k7}thi{\k30}~s {\k7}way{\k41}~{\k48}~
+Dialogue: 1,0:02:27.42,0:02:30.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Walk {\k7}thi{\k26}~s {\k7}way{\k45}~{\k56}~
+Dialogue: 1,0:02:29.63,0:02:32.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Walk {\k7}thi{\k30}~s {\k7}way{\k48}~{\k48}~
+Dialogue: 1,0:02:31.85,0:02:37.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Talk {\k37}this {\k11}way{\k26}~, {\k15}ah, {\k26}just {\k15}give {\k11}me {\k18}a {\k243}kiss
+Dialogue: 1,0:02:41.95,0:02:43.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Ah, {\k26}like {\k26}this

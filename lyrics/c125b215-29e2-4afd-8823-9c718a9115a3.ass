@@ -1,0 +1,94 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Let There Be Rock
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:20.80,0:00:22.55,Default,,0,0,0,karaoke,{\k22}In {\k22}the {\k22}be{\k18}gin{\k11}ning{\k67}~
+Comment: 1,0:00:23.73,0:00:26.09,Default,,0,0,0,karaoke,{\k18}Back {\k15}in {\k33}nine{\k33}teen {\k30}fif{\k18}ty {\k22}fi{\k52}~ve
+Comment: 1,0:00:26.55,0:00:31.39,Default,,0,0,0,karaoke,{\k30}Man {\k15}di{\k15}dn’t {\k33}know {\k18}’bout {\k18}a {\k15}rock {\k15}’n’ {\k30}roll {\k52}sho{\k75}~w {\k7}and {\k30}all {\k30}that {\k86}jive
+Comment: 1,0:00:31.74,0:00:33.76,Default,,0,0,0,karaoke,{\k15}The {\k30}white {\k30}man {\k41}had {\k18}the {\k56}schmaltz
+Comment: 1,0:00:34.34,0:00:36.55,Default,,0,0,0,karaoke,{\k18}The {\k15}black {\k41}man {\k37}had {\k18}the {\k79}blues
+Comment: 1,0:00:37.12,0:00:39.25,Default,,0,0,0,karaoke,{\k18}No {\k30}one {\k33}knew {\k11}what {\k18}they {\k18}was {\k30}gon{\k15}na {\k26}do
+Comment: 1,0:00:39.19,0:00:41.70,Default,,0,0,0,karaoke,{\k18}But {\k18}Tschai{\k30}kov{\k26}sky {\k41}had {\k15}the {\k30}news {\k18}he {\k41}said
+Comment: 1,0:00:41.67,0:00:43.17,Default,,0,0,0,karaoke,{\k15}Let {\k15}there {\k18}be {\k41}sound{\k48}~
+Comment: 1,0:00:44.27,0:00:45.61,Default,,0,0,0,karaoke,{\k18}There {\k33}was {\k71}sound
+Comment: 1,0:00:46.94,0:00:48.66,Default,,0,0,0,karaoke,{\k11}Let {\k18}there {\k18}be {\k112}light
+Comment: 1,0:00:49.73,0:00:50.95,Default,,0,0,0,karaoke,{\k18}There {\k30}was {\k63}light
+Comment: 1,0:00:52.17,0:00:54.00,Default,,0,0,0,karaoke,{\k15}Let {\k15}there {\k22}be {\k120}drums
+Comment: 1,0:00:55.03,0:00:56.18,Default,,0,0,0,karaoke,{\k22}There {\k26}was {\k56}drums
+Comment: 1,0:00:57.48,0:00:59.23,Default,,0,0,0,karaoke,{\k18}Let {\k11}there {\k18}be {\k22}gui{\k94}tar
+Comment: 1,0:01:00.26,0:01:01.86,Default,,0,0,0,karaoke,{\k18}There {\k18}was {\k22}gui{\k90}tar
+Comment: 1,0:01:02.07,0:01:05.51,Default,,0,0,0,karaoke,{\k63}Ohhh {\k15}let {\k18}there {\k15}be {\k221}rock
+Comment: 1,0:01:24.15,0:01:27.18,Default,,0,0,0,karaoke,{\k293}Whoa
+Comment: 1,0:02:08.47,0:02:10.03,Default,,0,0,0,karaoke,{\k15}And {\k15}it {\k33}came {\k15}to {\k22}pass{\k45}~
+Comment: 1,0:02:10.76,0:02:12.93,Default,,0,0,0,karaoke,{\k15}That {\k18}rock {\k33}’n’ {\k30}roll {\k18}was {\k41}born{\k48}~
+Comment: 1,0:02:13.21,0:02:16.05,Default,,0,0,0,karaoke,{\k7}And {\k18}all {\k11}a{\k33}cross {\k15}the {\k52}land {\k15}ev{\k15}ery {\k18}rock{\k30}in’ {\k56}band
+Comment: 1,0:02:16.07,0:02:18.01,Default,,0,0,0,karaoke,{\k15}Was {\k18}blow{\k30}in’ {\k18}up {\k18}a {\k37}storm{\k45}~
+Comment: 1,0:02:18.55,0:02:20.83,Default,,0,0,0,karaoke,{\k15}And {\k15}the {\k18}gui{\k30}tar {\k33}man {\k33}got {\k22}fa{\k48}mous
+Comment: 1,0:02:21.37,0:02:23.24,Default,,0,0,0,karaoke,{\k15}The {\k15}busi{\k22}ness{\k11}~ {\k30}man {\k18}got{\k15}~ {\k48}rich
+Comment: 1,0:02:23.82,0:02:26.74,Default,,0,0,0,karaoke,{\k15}And {\k15}in {\k15}ev{\k37}ery {\k33}bar {\k15}there {\k15}was {\k15}a {\k15}su{\k18}per{\k37}star{\k48}~
+Comment: 1,0:02:27.13,0:02:28.54,Default,,0,0,0,karaoke,{\k11}With {\k18}a {\k7}sev{\k11}en {\k30}year {\k52}itch
+Comment: 1,0:02:29.08,0:02:31.63,Default,,0,0,0,karaoke,{\k15}There {\k22}were {\k30}fif{\k30}teen {\k15}mil{\k15}lion{\k26}~ {\k30}fin{\k15}gers{\k45}~
+Comment: 1,0:02:32.06,0:02:33.89,Default,,0,0,0,karaoke,{\k15}Learn{\k30}in’ {\k37}how {\k18}to {\k71}play
+Comment: 1,0:02:34.24,0:02:36.67,Default,,0,0,0,karaoke,{\k11}And {\k15}you {\k18}could {\k37}hear {\k18}the {\k22}fin{\k33}gers {\k26}pick{\k48}in’
+Comment: 1,0:02:37.21,0:02:39.27,Default,,0,0,0,karaoke,{\k11}And {\k15}this {\k15}is {\k22}what {\k30}they {\k18}had {\k18}to {\k63}say
+Comment: 1,0:02:39.32,0:02:41.11,Default,,0,0,0,karaoke,{\k18}Let {\k15}there {\k18}be {\k116}light
+Comment: 1,0:02:42.63,0:02:44.23,Default,,0,0,0,karaoke,{\k150}Sound
+Comment: 1,0:02:45.30,0:02:46.34,Default,,0,0,0,karaoke,{\k94}Drums
+Comment: 1,0:02:47.86,0:02:49.05,Default,,0,0,0,karaoke,{\k18}Gui{\k90}tar
+Comment: 1,0:02:49.10,0:02:52.81,Default,,0,0,0,karaoke,{\k82}Ohhh {\k15}let {\k11}there {\k18}be {\k233}rock
+Comment: 1,0:03:54.94,0:03:58.65,Default,,0,0,0,karaoke,{\k30}One {\k7}night{\k30}~ {\k15}in {\k15}the {\k33}club {\k18}called {\k15}the {\k15}Shak{\k30}in’ {\k150}Hand
+Comment: 1,0:04:00.09,0:04:03.76,Default,,0,0,0,karaoke,{\k15}There {\k18}was {\k15}a {\k15}for{\k18}ty {\k7}two{\k22}~ {\k18}dec{\k15}i{\k11}bel{\k22}~ {\k18}rock{\k30}in’ {\k127}band
+Comment: 1,0:04:05.39,0:04:09.33,Default,,0,0,0,karaoke,{\k15}And {\k15}the {\k7}mu{\k22}~ {\k15}sic {\k26}was {\k7}good{\k18}~ {\k15}and {\k15}the {\k33}mu{\k15}sic {\k7}was{\k15}~ {\k30}loud{\k124}~
+Comment: 1,0:04:10.81,0:04:14.60,Default,,0,0,0,karaoke,{\k15}And {\k18}the {\k15}sing{\k33}er {\k33}turned {\k11}and {\k18}he {\k33}said {\k11}to {\k22}the {\k154}crowd
+Comment: 1,0:04:15.70,0:04:20.99,Default,,0,0,0,karaoke,{\k15}Let {\k15}there {\k18}be {\k331}ro{\k18}~{\k82}~{\k37}~ck
+Dialogue: 1,0:00:19.90,0:00:22.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}In {\k22}the {\k22}be{\k18}gin{\k11}ning{\k67}~
+Dialogue: 1,0:00:22.83,0:00:26.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Back {\k15}in {\k33}nine{\k33}teen {\k30}fif{\k18}ty {\k22}fi{\k52}~ve
+Dialogue: 1,0:00:25.65,0:00:31.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Man {\k15}di{\k15}dn’t {\k33}know {\k18}’bout {\k18}a {\k15}rock {\k15}’n’ {\k30}roll {\k52}sho{\k75}~w {\k7}and {\k30}all {\k30}that {\k86}jive
+Dialogue: 1,0:00:30.84,0:00:33.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k30}white {\k30}man {\k41}had {\k18}the {\k56}schmaltz
+Dialogue: 1,0:00:33.44,0:00:36.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}The {\k15}black {\k41}man {\k37}had {\k18}the {\k79}blues
+Dialogue: 1,0:00:36.22,0:00:39.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}No {\k30}one {\k33}knew {\k11}what {\k18}they {\k18}was {\k30}gon{\k15}na {\k26}do
+Dialogue: 1,0:00:38.29,0:00:41.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k18}Tschai{\k30}kov{\k26}sky {\k41}had {\k15}the {\k30}news {\k18}he {\k41}said
+Dialogue: 1,0:00:40.77,0:00:43.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Let {\k15}there {\k18}be {\k41}sound{\k48}~
+Dialogue: 1,0:00:43.37,0:00:45.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}There {\k33}was {\k71}sound
+Dialogue: 1,0:00:46.04,0:00:48.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}Let {\k18}there {\k18}be {\k112}light
+Dialogue: 1,0:00:48.83,0:00:50.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}There {\k30}was {\k63}light
+Dialogue: 1,0:00:51.27,0:00:54.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Let {\k15}there {\k22}be {\k120}drums
+Dialogue: 1,0:00:54.13,0:00:56.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}There {\k26}was {\k56}drums
+Dialogue: 1,0:00:56.58,0:00:59.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Let {\k11}there {\k18}be {\k22}gui{\k94}tar
+Dialogue: 1,0:00:59.36,0:01:01.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}There {\k18}was {\k22}gui{\k90}tar
+Dialogue: 1,0:01:01.17,0:01:05.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k63}Ohhh {\k15}let {\k18}there {\k15}be {\k221}rock
+Dialogue: 1,0:01:23.25,0:01:27.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k293}Whoa
+Dialogue: 1,0:02:07.57,0:02:10.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}it {\k33}came {\k15}to {\k22}pass{\k45}~
+Dialogue: 1,0:02:09.86,0:02:12.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}That {\k18}rock {\k33}’n’ {\k30}roll {\k18}was {\k41}born{\k48}~
+Dialogue: 1,0:02:12.31,0:02:16.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k7}And {\k18}all {\k11}a{\k33}cross {\k15}the {\k52}land {\k15}ev{\k15}ery {\k18}rock{\k30}in’ {\k56}band
+Dialogue: 1,0:02:15.17,0:02:18.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Was {\k18}blow{\k30}in’ {\k18}up {\k18}a {\k37}storm{\k45}~
+Dialogue: 1,0:02:17.65,0:02:20.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}the {\k18}gui{\k30}tar {\k33}man {\k33}got {\k22}fa{\k48}mous
+Dialogue: 1,0:02:20.47,0:02:23.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}The {\k15}busi{\k22}ness{\k11}~ {\k30}man {\k18}got{\k15}~ {\k48}rich
+Dialogue: 1,0:02:22.92,0:02:26.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}in {\k15}ev{\k37}ery {\k33}bar {\k15}there {\k15}was {\k15}a {\k15}su{\k18}per{\k37}star{\k48}~
+Dialogue: 1,0:02:26.23,0:02:28.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}With {\k18}a {\k7}sev{\k11}en {\k30}year {\k52}itch
+Dialogue: 1,0:02:28.18,0:02:31.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}There {\k22}were {\k30}fif{\k30}teen {\k15}mil{\k15}lion{\k26}~ {\k30}fin{\k15}gers{\k45}~
+Dialogue: 1,0:02:31.16,0:02:33.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Learn{\k30}in’ {\k37}how {\k18}to {\k71}play
+Dialogue: 1,0:02:33.34,0:02:36.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k15}you {\k18}could {\k37}hear {\k18}the {\k22}fin{\k33}gers {\k26}pick{\k48}in’
+Dialogue: 1,0:02:36.31,0:02:39.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k15}this {\k15}is {\k22}what {\k30}they {\k18}had {\k18}to {\k63}say
+Dialogue: 1,0:02:38.42,0:02:41.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Let {\k15}there {\k18}be {\k116}light
+Dialogue: 1,0:02:41.73,0:02:44.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k150}Sound
+Dialogue: 1,0:02:44.40,0:02:46.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k94}Drums
+Dialogue: 1,0:02:46.96,0:02:49.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Gui{\k90}tar
+Dialogue: 1,0:02:48.20,0:02:52.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Ohhh {\k15}let {\k11}there {\k18}be {\k233}rock
+Dialogue: 1,0:03:54.04,0:03:58.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}One {\k7}night{\k30}~ {\k15}in {\k15}the {\k33}club {\k18}called {\k15}the {\k15}Shak{\k30}in’ {\k150}Hand
+Dialogue: 1,0:03:59.19,0:04:03.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}There {\k18}was {\k15}a {\k15}for{\k18}ty {\k7}two{\k22}~ {\k18}dec{\k15}i{\k11}bel{\k22}~ {\k18}rock{\k30}in’ {\k127}band
+Dialogue: 1,0:04:04.49,0:04:09.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k15}the {\k7}mu{\k22}~ {\k15}sic {\k26}was {\k7}good{\k18}~ {\k15}and {\k15}the {\k33}mu{\k15}sic {\k7}was{\k15}~ {\k30}loud{\k124}~
+Dialogue: 1,0:04:09.91,0:04:14.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}And {\k18}the {\k15}sing{\k33}er {\k33}turned {\k11}and {\k18}he {\k33}said {\k11}to {\k22}the {\k154}crowd
+Dialogue: 1,0:04:14.80,0:04:20.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Let {\k15}there {\k18}be {\k331}ro{\k18}~{\k82}~{\k37}~ck

@@ -1,0 +1,118 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Rock N Roll Train
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:29.46,0:00:32.29,Default,,0,0,0,karaoke,{\k57}One {\k50}heart {\k50}An{\k114}gel
+Comment: 1,0:00:33.58,0:00:36.41,Default,,0,0,0,karaoke,{\k50}One {\k50}cool {\k50}De{\k120}vil
+Comment: 1,0:00:37.39,0:00:40.48,Default,,0,0,0,karaoke,{\k25}Your {\k50}mind {\k25}on {\k25}the {\k25}Fan{\k25}ta{\k120}sy
+Comment: 1,0:00:41.71,0:00:43.71,Default,,0,0,0,karaoke,{\k19}Li{\k31}vin {\k25}on {\k31}the {\k25}ecs{\k19}ta{\k38}sy
+Comment: 1,0:00:43.74,0:00:45.68,Default,,0,0,0,karaoke,{\k25}Give {\k31}it {\k44}all {\k25}give {\k57}it
+Comment: 1,0:00:45.77,0:00:48.03,Default,,0,0,0,karaoke,{\k25}Give {\k25}it {\k25}what {\k25}you {\k114}got
+Comment: 1,0:00:49.07,0:00:51.71,Default,,0,0,0,karaoke,{\k25}Come {\k25}on {\k44}give {\k25}it {\k25}all {\k25}a {\k82}lot
+Comment: 1,0:00:51.87,0:00:53.56,Default,,0,0,0,karaoke,{\k25}Pick {\k25}it {\k44}up {\k25}move {\k38}it
+Comment: 1,0:00:53.58,0:00:56.09,Default,,0,0,0,karaoke,{\k31}Give {\k19}e{\k25}ver {\k19}to {\k19}the {\k126}Spot
+Comment: 1,0:00:57.52,0:00:59.84,Default,,0,0,0,karaoke,{\k31}Your {\k57}mind {\k25}on {\k25}the {\k25}Fan{\k19}ta{\k38}sy
+Comment: 1,0:00:59.87,0:01:01.87,Default,,0,0,0,karaoke,{\k25}Li{\k31}vin {\k50}on {\k25}Ecs{\k19}ta{\k38}sy
+Comment: 1,0:01:01.90,0:01:05.36,Default,,0,0,0,karaoke,{\k25}Run{\k25}a{\k25}way {\k260}Train
+Comment: 1,0:01:07.99,0:01:11.59,Default,,0,0,0,karaoke,{\k25}Run{\k25}a{\k25}way {\k273}Train
+Comment: 1,0:01:14.22,0:01:16.79,Default,,0,0,0,karaoke,{\k25}Run{\k25}a{\k38}way {\k158}Train
+Comment: 1,0:01:19.68,0:01:23.78,Default,,0,0,0,karaoke,{\k31}Yeah {\k19}the{\k31}Run{\k19}a{\k57}way {\k241}Train
+Comment: 1,0:01:32.57,0:01:35.46,Default,,0,0,0,karaoke,{\k44}One {\k50}hot {\k25}rin{\k25}gin’ {\k133}Bell
+Comment: 1,0:01:36.69,0:01:39.46,Default,,0,0,0,karaoke,{\k31}Old {\k57}School {\k57}Re{\k120}bel
+Comment: 1,0:01:40.44,0:01:43.59,Default,,0,0,0,karaoke,{\k19}A {\k50}ten {\k31}for {\k19}the {\k31}re{\k25}vel{\k126}ry
+Comment: 1,0:01:44.76,0:01:46.76,Default,,0,0,0,karaoke,{\k25}Dia{\k31}mond {\k19}of {\k31}the {\k25}A{\k19}gen{\k38}cy
+Comment: 1,0:01:46.79,0:01:48.60,Default,,0,0,0,karaoke,{\k31}Shake {\k69}it {\k31}Take {\k38}it
+Comment: 1,0:01:48.63,0:01:51.08,Default,,0,0,0,karaoke,{\k44}Take {\k25}it {\k25}to {\k19}the {\k120}Spot
+Comment: 1,0:01:52.06,0:01:54.76,Default,,0,0,0,karaoke,{\k25}You {\k25}know {\k25}she {\k25}make {\k31}it {\k19}real{\k25}ly {\k82}hot
+Comment: 1,0:01:54.85,0:01:56.79,Default,,0,0,0,karaoke,{\k19}Get {\k31}it {\k50}on {\k19}get {\k31}it {\k31}up
+Comment: 1,0:01:56.82,0:01:59.52,Default,,0,0,0,karaoke,{\k25}Come {\k25}on {\k25}give {\k25}it {\k25}all {\k31}you {\k101}got
+Comment: 1,0:02:00.63,0:02:02.89,Default,,0,0,0,karaoke,{\k25}Your {\k50}mind {\k50}on {\k25}Fan{\k19}ta{\k44}sy
+Comment: 1,0:02:02.92,0:02:04.92,Default,,0,0,0,karaoke,{\k19}Li{\k25}vin {\k25}on {\k25}the {\k25}Ecs{\k25}ta{\k44}sy
+Comment: 1,0:02:04.95,0:02:08.41,Default,,0,0,0,karaoke,{\k19}Run{\k25}a{\k31}way {\k260}Train
+Comment: 1,0:02:10.41,0:02:14.00,Default,,0,0,0,karaoke,{\k25}Yeah {\k25}the {\k25}Run{\k25}a{\k50}way {\k57}Train {\k139}yeah
+Comment: 1,0:02:16.57,0:02:20.98,Default,,0,0,0,karaoke,{\k25}On {\k25}the {\k25}Run{\k25}a{\k44}way {\k285}Train
+Comment: 1,0:02:23.11,0:02:26.70,Default,,0,0,0,karaoke,{\k25}Run{\k25}a{\k38}way {\k260}Train
+Comment: 1,0:02:51.23,0:02:54.25,Default,,0,0,0,karaoke,{\k50}One {\k44}hot {\k31}sou{\k31}thern {\k133}Belle
+Comment: 1,0:02:55.23,0:02:57.87,Default,,0,0,0,karaoke,{\k57}Son {\k25}of {\k25}a {\k50}De{\k95}vil
+Comment: 1,0:02:59.11,0:03:02.00,Default,,0,0,0,karaoke,{\k19}A {\k57}School {\k44}Boy {\k25}spel{\k31}ling {\k101}Bee
+Comment: 1,0:03:03.17,0:03:06.44,Default,,0,0,0,karaoke,{\k19}A {\k25}School {\k31}Girl {\k25}with {\k25}a {\k25}Fan{\k25}ta{\k139}sy
+Comment: 1,0:03:07.49,0:03:10.32,Default,,0,0,0,karaoke,{\k38}One {\k50}hot {\k25}rin{\k25}gin’ {\k133}Bell
+Comment: 1,0:03:11.55,0:03:14.00,Default,,0,0,0,karaoke,{\k31}Old {\k57}School {\k25}Re{\k120}bel
+Comment: 1,0:03:15.30,0:03:18.19,Default,,0,0,0,karaoke,{\k19}A {\k44}ten {\k25}for {\k25}the {\k25}re{\k19}vel{\k120}ry
+Comment: 1,0:03:19.49,0:03:21.36,Default,,0,0,0,karaoke,{\k25}Dia{\k25}mond {\k25}of {\k25}the {\k31}A{\k25}gen{\k19}cy
+Comment: 1,0:03:21.39,0:03:23.33,Default,,0,0,0,karaoke,{\k31}Shake {\k69}it {\k31}Take {\k50}it
+Comment: 1,0:03:23.36,0:03:25.68,Default,,0,0,0,karaoke,{\k25}Take {\k25}it {\k25}to {\k25}the {\k120}Spot
+Comment: 1,0:03:26.66,0:03:29.36,Default,,0,0,0,karaoke,{\k25}You {\k25}know {\k25}She {\k25}make {\k25}it {\k25}real{\k25}ly {\k50}hot {\k31}Yeah
+Comment: 1,0:03:29.39,0:03:31.33,Default,,0,0,0,karaoke,{\k25}Get {\k25}it {\k50}on {\k25}get {\k19}it {\k38}up
+Comment: 1,0:03:31.36,0:03:33.87,Default,,0,0,0,karaoke,{\k25}Come {\k25}on {\k25}give {\k25}it {\k25}what {\k25}you {\k88}got
+Comment: 1,0:03:35.11,0:03:37.36,Default,,0,0,0,karaoke,{\k25}You {\k25}know {\k25}she’s {\k44}just {\k57}like {\k38}a
+Comment: 1,0:03:37.39,0:03:39.52,Default,,0,0,0,karaoke,{\k25}Run{\k25}a{\k25}way {\k126}Train
+Comment: 1,0:03:40.69,0:03:43.46,Default,,0,0,0,karaoke,{\k25}She’s {\k25}com{\k25}ing {\k44}off {\k31}the {\k114}Track
+Comment: 1,0:03:43.49,0:03:47.08,Default,,0,0,0,karaoke,{\k25}Run{\k25}a{\k44}way {\k253}Train
+Comment: 1,0:03:49.58,0:03:51.59,Default,,0,0,0,karaoke,{\k25}Get {\k25}it {\k50}on {\k25}get {\k25}it {\k38}up
+Comment: 1,0:03:51.61,0:03:53.56,Default,,0,0,0,karaoke,{\k19}Come {\k25}on {\k25}give {\k25}it {\k25}all {\k31}you {\k31}got
+Comment: 1,0:03:53.58,0:03:57.05,Default,,0,0,0,karaoke,{\k25}Run{\k19}a{\k25}way {\k266}Train
+Comment: 1,0:04:01.58,0:04:03.27,Default,,0,0,0,karaoke,{\k25}Run{\k25}a{\k44}way {\k38}Train{\k25}~
+Dialogue: 1,0:00:28.56,0:00:32.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}One {\k50}heart {\k50}An{\k114}gel
+Dialogue: 1,0:00:32.68,0:00:36.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k50}cool {\k50}De{\k120}vil
+Dialogue: 1,0:00:36.49,0:00:40.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Your {\k50}mind {\k25}on {\k25}the {\k25}Fan{\k25}ta{\k120}sy
+Dialogue: 1,0:00:40.81,0:00:43.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Li{\k31}vin {\k25}on {\k31}the {\k25}ecs{\k19}ta{\k38}sy
+Dialogue: 1,0:00:42.84,0:00:45.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Give {\k31}it {\k44}all {\k25}give {\k57}it
+Dialogue: 1,0:00:44.87,0:00:48.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Give {\k25}it {\k25}what {\k25}you {\k114}got
+Dialogue: 1,0:00:48.17,0:00:51.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Come {\k25}on {\k44}give {\k25}it {\k25}all {\k25}a {\k82}lot
+Dialogue: 1,0:00:50.97,0:00:53.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Pick {\k25}it {\k44}up {\k25}move {\k38}it
+Dialogue: 1,0:00:52.68,0:00:56.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Give {\k19}e{\k25}ver {\k19}to {\k19}the {\k126}Spot
+Dialogue: 1,0:00:56.62,0:00:59.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Your {\k57}mind {\k25}on {\k25}the {\k25}Fan{\k19}ta{\k38}sy
+Dialogue: 1,0:00:58.97,0:01:01.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Li{\k31}vin {\k50}on {\k25}Ecs{\k19}ta{\k38}sy
+Dialogue: 1,0:01:01.00,0:01:05.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Run{\k25}a{\k25}way {\k260}Train
+Dialogue: 1,0:01:07.09,0:01:11.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Run{\k25}a{\k25}way {\k273}Train
+Dialogue: 1,0:01:13.32,0:01:16.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Run{\k25}a{\k38}way {\k158}Train
+Dialogue: 1,0:01:18.78,0:01:23.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Yeah {\k19}the{\k31}Run{\k19}a{\k57}way {\k241}Train
+Dialogue: 1,0:01:31.67,0:01:35.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}One {\k50}hot {\k25}rin{\k25}gin’ {\k133}Bell
+Dialogue: 1,0:01:35.79,0:01:39.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Old {\k57}School {\k57}Re{\k120}bel
+Dialogue: 1,0:01:39.54,0:01:43.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}A {\k50}ten {\k31}for {\k19}the {\k31}re{\k25}vel{\k126}ry
+Dialogue: 1,0:01:43.86,0:01:46.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Dia{\k31}mond {\k19}of {\k31}the {\k25}A{\k19}gen{\k38}cy
+Dialogue: 1,0:01:45.89,0:01:48.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Shake {\k69}it {\k31}Take {\k38}it
+Dialogue: 1,0:01:47.73,0:01:51.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Take {\k25}it {\k25}to {\k19}the {\k120}Spot
+Dialogue: 1,0:01:51.16,0:01:54.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k25}know {\k25}she {\k25}make {\k31}it {\k19}real{\k25}ly {\k82}hot
+Dialogue: 1,0:01:53.95,0:01:56.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Get {\k31}it {\k50}on {\k19}get {\k31}it {\k31}up
+Dialogue: 1,0:01:55.92,0:01:59.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Come {\k25}on {\k25}give {\k25}it {\k25}all {\k31}you {\k101}got
+Dialogue: 1,0:01:59.73,0:02:02.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Your {\k50}mind {\k50}on {\k25}Fan{\k19}ta{\k44}sy
+Dialogue: 1,0:02:02.02,0:02:04.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Li{\k25}vin {\k25}on {\k25}the {\k25}Ecs{\k25}ta{\k44}sy
+Dialogue: 1,0:02:04.05,0:02:08.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Run{\k25}a{\k31}way {\k260}Train
+Dialogue: 1,0:02:09.51,0:02:14.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Yeah {\k25}the {\k25}Run{\k25}a{\k50}way {\k57}Train {\k139}yeah
+Dialogue: 1,0:02:15.67,0:02:20.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}On {\k25}the {\k25}Run{\k25}a{\k44}way {\k285}Train
+Dialogue: 1,0:02:22.21,0:02:26.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Run{\k25}a{\k38}way {\k260}Train
+Dialogue: 1,0:02:50.33,0:02:54.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}One {\k44}hot {\k31}sou{\k31}thern {\k133}Belle
+Dialogue: 1,0:02:54.33,0:02:57.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k57}Son {\k25}of {\k25}a {\k50}De{\k95}vil
+Dialogue: 1,0:02:58.21,0:03:02.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}A {\k57}School {\k44}Boy {\k25}spel{\k31}ling {\k101}Bee
+Dialogue: 1,0:03:02.27,0:03:06.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}A {\k25}School {\k31}Girl {\k25}with {\k25}a {\k25}Fan{\k25}ta{\k139}sy
+Dialogue: 1,0:03:06.59,0:03:10.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}One {\k50}hot {\k25}rin{\k25}gin’ {\k133}Bell
+Dialogue: 1,0:03:10.65,0:03:14.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Old {\k57}School {\k25}Re{\k120}bel
+Dialogue: 1,0:03:14.40,0:03:18.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}A {\k44}ten {\k25}for {\k25}the {\k25}re{\k19}vel{\k120}ry
+Dialogue: 1,0:03:18.59,0:03:21.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Dia{\k25}mond {\k25}of {\k25}the {\k31}A{\k25}gen{\k19}cy
+Dialogue: 1,0:03:20.49,0:03:23.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Shake {\k69}it {\k31}Take {\k50}it
+Dialogue: 1,0:03:22.46,0:03:25.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Take {\k25}it {\k25}to {\k25}the {\k120}Spot
+Dialogue: 1,0:03:25.76,0:03:29.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k25}know {\k25}She {\k25}make {\k25}it {\k25}real{\k25}ly {\k50}hot {\k31}Yeah
+Dialogue: 1,0:03:28.49,0:03:31.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Get {\k25}it {\k50}on {\k25}get {\k19}it {\k38}up
+Dialogue: 1,0:03:30.46,0:03:33.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Come {\k25}on {\k25}give {\k25}it {\k25}what {\k25}you {\k88}got
+Dialogue: 1,0:03:34.21,0:03:37.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k25}know {\k25}she’s {\k44}just {\k57}like {\k38}a
+Dialogue: 1,0:03:36.49,0:03:39.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Run{\k25}a{\k25}way {\k126}Train
+Dialogue: 1,0:03:39.79,0:03:43.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}She’s {\k25}com{\k25}ing {\k44}off {\k31}the {\k114}Track
+Dialogue: 1,0:03:42.59,0:03:47.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Run{\k25}a{\k44}way {\k253}Train
+Dialogue: 1,0:03:48.68,0:03:51.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Get {\k25}it {\k50}on {\k25}get {\k25}it {\k38}up
+Dialogue: 1,0:03:50.71,0:03:53.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Come {\k25}on {\k25}give {\k25}it {\k25}all {\k31}you {\k31}got
+Dialogue: 1,0:03:52.68,0:03:57.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Run{\k19}a{\k25}way {\k266}Train
+Dialogue: 1,0:04:00.68,0:04:03.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Run{\k25}a{\k44}way {\k38}Train{\k25}~

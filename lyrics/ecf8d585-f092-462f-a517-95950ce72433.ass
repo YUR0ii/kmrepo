@@ -1,0 +1,84 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Up Around The Bend
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:15.34,0:00:18.83,Default,,0,0,0,karaoke,{\k23}There’s {\k23}a {\k46}place {\k23}up {\k23}a{\k46}head {\k19}and {\k30}I’m {\k42}go{\k61}in’
+Comment: 1,0:00:19.07,0:00:22.14,Default,,0,0,0,karaoke,{\k23}Just {\k19}as {\k46}fast {\k15}as {\k34}my {\k42}feet {\k46}can {\k69}fly
+Comment: 1,0:00:22.77,0:00:26.23,Default,,0,0,0,karaoke,{\k19}Come {\k23}a{\k50}way, {\k23}come {\k19}a{\k50}way {\k19}if {\k26}you’re {\k46}go{\k57}in’
+Comment: 1,0:00:26.47,0:00:29.54,Default,,0,0,0,karaoke,{\k23}Leave {\k19}the {\k50}sin{\k38}king {\k50}ship {\k42}be{\k73}hind
+Comment: 1,0:00:29.87,0:00:32.62,Default,,0,0,0,karaoke,{\k26}Come {\k46}on {\k19}the {\k46}ri{\k26}sin’ {\k100}wind
+Comment: 1,0:00:33.33,0:00:37.02,Default,,0,0,0,karaoke,{\k23}We’re {\k19}go{\k11}in’ {\k42}up {\k19}a{\k46}round {\k26}the {\k169}bend
+Comment: 1,0:00:37.07,0:00:38.48,Default,,0,0,0,karaoke,{\k131}Ooh!
+Comment: 1,0:00:39.35,0:00:42.80,Default,,0,0,0,karaoke,{\k19}Bring {\k19}a {\k50}song {\k23}and {\k15}a {\k53}smile {\k19}for {\k26}the {\k38}ban{\k69}jo
+Comment: 1,0:00:42.97,0:00:46.08,Default,,0,0,0,karaoke,{\k23}Bet{\k26}ter {\k42}get {\k46}while {\k23}the {\k26}get{\k46}tin’s {\k65}good
+Comment: 1,0:00:46.67,0:00:50.32,Default,,0,0,0,karaoke,{\k23}Hitch {\k23}a {\k46}ride {\k19}to {\k26}the {\k46}end {\k26}of {\k19}the {\k46}high{\k77}way
+Comment: 1,0:00:50.37,0:00:53.59,Default,,0,0,0,karaoke,{\k23}Where {\k23}the {\k42}ne{\k69}ons {\k42}turn {\k30}to {\k80}wood
+Comment: 1,0:00:53.76,0:00:56.52,Default,,0,0,0,karaoke,{\k23}Come {\k50}on {\k15}the {\k50}ri{\k26}sin’ {\k100}wind
+Comment: 1,0:00:57.23,0:01:00.95,Default,,0,0,0,karaoke,{\k23}We’re {\k19}go{\k11}in’ {\k42}up {\k19}a{\k50}round {\k23}the {\k173}bend
+Comment: 1,0:01:00.97,0:01:02.49,Default,,0,0,0,karaoke,{\k142}Ooh!
+Comment: 1,0:01:03.24,0:01:06.70,Default,,0,0,0,karaoke,{\k15}You {\k26}can {\k46}pon{\k23}der {\k26}per{\k42}pe{\k23}tu{\k23}al {\k38}mo{\k69}tion
+Comment: 1,0:01:06.90,0:01:10.01,Default,,0,0,0,karaoke,{\k23}Fix {\k23}your {\k42}mind {\k30}on {\k19}a {\k46}crys{\k42}tal {\k73}day
+Comment: 1,0:01:10.60,0:01:14.10,Default,,0,0,0,karaoke,{\k23}Al{\k19}ways {\k69}time {\k26}for {\k46}good {\k23}con{\k19}ver{\k38}sa{\k73}tion
+Comment: 1,0:01:14.27,0:01:17.41,Default,,0,0,0,karaoke,{\k26}There’s {\k19}an {\k42}ear {\k73}for {\k23}what {\k42}you {\k77}say
+Comment: 1,0:01:17.73,0:01:20.42,Default,,0,0,0,karaoke,{\k23}Come {\k46}on {\k19}the {\k50}ri{\k26}sin’ {\k92}wind
+Comment: 1,0:01:21.20,0:01:24.69,Default,,0,0,0,karaoke,{\k19}We’re {\k19}go{\k11}in’ {\k42}up {\k23}a{\k46}round {\k26}the {\k150}bend
+Comment: 1,0:01:25.10,0:01:28.20,Default,,0,0,0,karaoke,{\k300}Yeah!
+Comment: 1,0:01:48.88,0:01:50.32,Default,,0,0,0,karaoke,{\k134}Ooh!
+Comment: 1,0:01:51.15,0:01:54.56,Default,,0,0,0,karaoke,{\k23}Catch {\k19}a {\k50}ride {\k23}to {\k19}the {\k46}end {\k23}of {\k19}the {\k46}high{\k61}way
+Comment: 1,0:01:54.81,0:01:57.92,Default,,0,0,0,karaoke,{\k19}And {\k26}we’ll {\k42}meet {\k50}by {\k23}the {\k23}big {\k42}red {\k73}tree
+Comment: 1,0:01:58.47,0:02:01.96,Default,,0,0,0,karaoke,{\k23}There’s {\k23}a {\k50}place {\k19}up {\k23}a{\k46}head {\k19}and {\k30}I’m {\k38}go{\k65}in’
+Comment: 1,0:02:02.17,0:02:05.28,Default,,0,0,0,karaoke,{\k19}Come {\k23}a{\k50}long, {\k23}come {\k23}a{\k46}long {\k42}with {\k73}me
+Comment: 1,0:02:05.60,0:02:08.36,Default,,0,0,0,karaoke,{\k23}Come {\k50}on {\k15}the {\k50}ri{\k26}sin’ {\k100}wind
+Comment: 1,0:02:09.07,0:02:12.72,Default,,0,0,0,karaoke,{\k19}We’re {\k19}go{\k11}in’ {\k42}up {\k19}a{\k50}round {\k26}the {\k165}bend
+Comment: 1,0:02:13.00,0:02:15.07,Default,,0,0,0,karaoke,{\k196}Yeah!
+Comment: 1,0:02:16.43,0:02:19.08,Default,,0,0,0,karaoke,{\k42}Doo, {\k46}Doo, {\k46}doo, {\k119}doo
+Comment: 1,0:02:20.09,0:02:23.08,Default,,0,0,0,karaoke,{\k42}Doo, {\k46}Doo, {\k50}doo, {\k42}doo, {\k107}doo
+Comment: 1,0:02:24.26,0:02:26.40,Default,,0,0,0,karaoke,{\k46}Doo, {\k46}doo, {\k111}doo
+Comment: 1,0:02:27.49,0:02:30.18,Default,,0,0,0,karaoke,{\k46}Doo, {\k42}Doo, {\k46}doo, {\k42}doo, {\k80}yeah
+Comment: 1,0:02:31.16,0:02:32.80,Default,,0,0,0,karaoke,{\k50}Doo, {\k46}Doo, {\k42}doo, {\k15}doo
+Dialogue: 1,0:00:14.44,0:00:18.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}There’s {\k23}a {\k46}place {\k23}up {\k23}a{\k46}head {\k19}and {\k30}I’m {\k42}go{\k61}in’
+Dialogue: 1,0:00:18.17,0:00:22.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Just {\k19}as {\k46}fast {\k15}as {\k34}my {\k42}feet {\k46}can {\k69}fly
+Dialogue: 1,0:00:21.87,0:00:26.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Come {\k23}a{\k50}way, {\k23}come {\k19}a{\k50}way {\k19}if {\k26}you’re {\k46}go{\k57}in’
+Dialogue: 1,0:00:25.57,0:00:29.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Leave {\k19}the {\k50}sin{\k38}king {\k50}ship {\k42}be{\k73}hind
+Dialogue: 1,0:00:28.97,0:00:32.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Come {\k46}on {\k19}the {\k46}ri{\k26}sin’ {\k100}wind
+Dialogue: 1,0:00:32.43,0:00:37.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We’re {\k19}go{\k11}in’ {\k42}up {\k19}a{\k46}round {\k26}the {\k169}bend
+Dialogue: 1,0:00:36.17,0:00:38.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k131}Ooh!
+Dialogue: 1,0:00:38.45,0:00:42.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Bring {\k19}a {\k50}song {\k23}and {\k15}a {\k53}smile {\k19}for {\k26}the {\k38}ban{\k69}jo
+Dialogue: 1,0:00:42.07,0:00:46.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Bet{\k26}ter {\k42}get {\k46}while {\k23}the {\k26}get{\k46}tin’s {\k65}good
+Dialogue: 1,0:00:45.77,0:00:50.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Hitch {\k23}a {\k46}ride {\k19}to {\k26}the {\k46}end {\k26}of {\k19}the {\k46}high{\k77}way
+Dialogue: 1,0:00:49.47,0:00:53.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Where {\k23}the {\k42}ne{\k69}ons {\k42}turn {\k30}to {\k80}wood
+Dialogue: 1,0:00:52.86,0:00:56.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Come {\k50}on {\k15}the {\k50}ri{\k26}sin’ {\k100}wind
+Dialogue: 1,0:00:56.33,0:01:00.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}We’re {\k19}go{\k11}in’ {\k42}up {\k19}a{\k50}round {\k23}the {\k173}bend
+Dialogue: 1,0:01:00.07,0:01:02.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k142}Ooh!
+Dialogue: 1,0:01:02.34,0:01:06.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k26}can {\k46}pon{\k23}der {\k26}per{\k42}pe{\k23}tu{\k23}al {\k38}mo{\k69}tion
+Dialogue: 1,0:01:06.00,0:01:10.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Fix {\k23}your {\k42}mind {\k30}on {\k19}a {\k46}crys{\k42}tal {\k73}day
+Dialogue: 1,0:01:09.70,0:01:14.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Al{\k19}ways {\k69}time {\k26}for {\k46}good {\k23}con{\k19}ver{\k38}sa{\k73}tion
+Dialogue: 1,0:01:13.37,0:01:17.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}There’s {\k19}an {\k42}ear {\k73}for {\k23}what {\k42}you {\k77}say
+Dialogue: 1,0:01:16.83,0:01:20.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Come {\k46}on {\k19}the {\k50}ri{\k26}sin’ {\k92}wind
+Dialogue: 1,0:01:20.30,0:01:24.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}We’re {\k19}go{\k11}in’ {\k42}up {\k23}a{\k46}round {\k26}the {\k150}bend
+Dialogue: 1,0:01:24.20,0:01:28.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k300}Yeah!
+Dialogue: 1,0:01:47.98,0:01:50.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k134}Ooh!
+Dialogue: 1,0:01:50.25,0:01:54.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Catch {\k19}a {\k50}ride {\k23}to {\k19}the {\k46}end {\k23}of {\k19}the {\k46}high{\k61}way
+Dialogue: 1,0:01:53.91,0:01:57.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}And {\k26}we’ll {\k42}meet {\k50}by {\k23}the {\k23}big {\k42}red {\k73}tree
+Dialogue: 1,0:01:57.57,0:02:01.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}There’s {\k23}a {\k50}place {\k19}up {\k23}a{\k46}head {\k19}and {\k30}I’m {\k38}go{\k65}in’
+Dialogue: 1,0:02:01.27,0:02:05.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Come {\k23}a{\k50}long, {\k23}come {\k23}a{\k46}long {\k42}with {\k73}me
+Dialogue: 1,0:02:04.70,0:02:08.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Come {\k50}on {\k15}the {\k50}ri{\k26}sin’ {\k100}wind
+Dialogue: 1,0:02:08.17,0:02:12.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}We’re {\k19}go{\k11}in’ {\k42}up {\k19}a{\k50}round {\k26}the {\k165}bend
+Dialogue: 1,0:02:12.10,0:02:15.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k196}Yeah!
+Dialogue: 1,0:02:15.53,0:02:19.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Doo, {\k46}Doo, {\k46}doo, {\k119}doo
+Dialogue: 1,0:02:19.19,0:02:23.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}Doo, {\k46}Doo, {\k50}doo, {\k42}doo, {\k107}doo
+Dialogue: 1,0:02:23.36,0:02:26.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doo, {\k46}doo, {\k111}doo
+Dialogue: 1,0:02:26.59,0:02:30.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Doo, {\k42}Doo, {\k46}doo, {\k42}doo, {\k80}yeah
+Dialogue: 1,0:02:30.26,0:02:32.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Doo, {\k46}Doo, {\k42}doo, {\k15}doo

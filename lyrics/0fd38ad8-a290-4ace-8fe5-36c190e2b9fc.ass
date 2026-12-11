@@ -1,0 +1,92 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Ave Maria
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.99,0:00:16.15,Default,,0,0,0,karaoke,{\k35}She {\k28}was {\k142}lost
+Comment: 1,0:00:16.55,0:00:20.00,Default,,0,0,0,karaoke,{\k28}In {\k28}~ {\k35}so {\k56}ma{\k28}ny {\k21}dif{\k28}fer{\k28}ent {\k78}ways
+Comment: 1,0:00:20.04,0:00:23.42,Default,,0,0,0,karaoke,{\k28}Out {\k28}in {\k28}the {\k85}dark{\k92}ness {\k64}with
+Comment: 1,0:00:23.46,0:00:27.19,Default,,0,0,0,karaoke,{\k85}No {\k113}guide {\k28}~ {\k28}~ {\k106}~
+Comment: 1,0:00:27.38,0:00:30.11,Default,,0,0,0,karaoke,{\k35}I {\k28}know {\k28}the {\k170}cost
+Comment: 1,0:00:30.30,0:00:33.46,Default,,0,0,0,karaoke,{\k28}Of {\k28}~ {\k28}a {\k85}los{\k42}ing {\k14}~ {\k28}~ {\k49}hand
+Comment: 1,0:00:33.50,0:00:35.38,Default,,0,0,0,karaoke,{\k21}Ne{\k28}ver {\k28}thought {\k28}the {\k71}grace
+Comment: 1,0:00:35.43,0:00:37.09,Default,,0,0,0,karaoke,{\k56}Of {\k28}~ {\k71}God
+Comment: 1,0:00:37.14,0:00:40.58,Default,,0,0,0,karaoke,{\k85}So {\k121}high {\k21}~ {\k28}~ {\k78}~
+Comment: 1,0:00:40.63,0:00:44.00,Default,,0,0,0,karaoke,{\k28}I {\k21}found {\k35}~ {\k56}hea{\k28}ven {\k64}on {\k21}~ {\k71}earth
+Comment: 1,0:00:44.04,0:00:47.42,Default,,0,0,0,karaoke,{\k28}You {\k28}are {\k28}my {\k78}last {\k28}my {\k28}~ {\k28}~ {\k78}first
+Comment: 1,0:00:47.46,0:00:54.12,Default,,0,0,0,karaoke,{\k28}And {\k28}then {\k28}I {\k85}hear {\k49}this {\k35}~ {\k49}voice {\k35}~ {\k28}in {\k28}~ {\k28}side {\k227}~
+Comment: 1,0:00:55.16,0:01:06.23,Default,,0,0,0,karaoke,{\k263}A{\k56}ve {\k28}Ma{\k306}ria {\k28}~ {\k413}~
+Comment: 1,0:01:15.74,0:01:18.12,Default,,0,0,0,karaoke,{\k28}I’ve {\k28}been {\k28}a{\k142}lone
+Comment: 1,0:01:18.31,0:01:21.68,Default,,0,0,0,karaoke,{\k28}When {\k28}I’m {\k28}sur{\k85}round{\k28}ed {\k28}~ {\k28}by {\k71}friends
+Comment: 1,0:01:21.73,0:01:25.10,Default,,0,0,0,karaoke,{\k35}How {\k21}could {\k28}the {\k85}sil{\k49}ence {\k35}~ {\k71}be
+Comment: 1,0:01:25.22,0:01:29.02,Default,,0,0,0,karaoke,{\k85}So {\k113}loud {\k21}~ {\k42}~ {\k106}~
+Comment: 1,0:01:29.13,0:01:31.37,Default,,0,0,0,karaoke,{\k14}But {\k14}I {\k35}still {\k21}go {\k128}home
+Comment: 1,0:01:31.98,0:01:35.43,Default,,0,0,0,karaoke,{\k35}Know{\k28}ing {\k28}that {\k78}I’ve {\k35}got {\k14}~ {\k42}~ {\k71}you
+Comment: 1,0:01:35.47,0:01:37.14,Default,,0,0,0,karaoke,{\k28}There’s {\k28}on{\k28}ly {\k71}us
+Comment: 1,0:01:37.18,0:01:42.27,Default,,0,0,0,karaoke,{\k56}When {\k28}the {\k28}lights {\k56}~ {\k85}go {\k113}down {\k28}~ {\k28}~ {\k71}~
+Comment: 1,0:01:42.31,0:01:45.69,Default,,0,0,0,karaoke,{\k28}You {\k28}are {\k28}my {\k56}hea{\k28}ven {\k71}on {\k14}~ {\k71}earth
+Comment: 1,0:01:45.73,0:01:49.11,Default,,0,0,0,karaoke,{\k28}You {\k28}are {\k28}my {\k64}hun{\k28}ger {\k49}my {\k28}~ {\k71}thirst
+Comment: 1,0:01:49.15,0:01:55.88,Default,,0,0,0,karaoke,{\k28}I {\k28}al{\k28}ways {\k85}hear {\k56}this {\k28}~ {\k56}voice {\k28}~ {\k28}in {\k28}~ {\k35}side {\k227}~
+Comment: 1,0:01:55.99,0:01:56.94,Default,,0,0,0,karaoke,{\k35}Say{\k21}ing {\k28}~
+Comment: 1,0:01:56.99,0:02:07.56,Default,,0,0,0,karaoke,{\k249}A{\k56}ve {\k35}Ma{\k306}ria {\k28}~ {\k370}~
+Comment: 1,0:02:18.28,0:02:24.01,Default,,0,0,0,karaoke,{\k56}Some{\k28}times {\k64}love {\k28}can {\k49}come {\k28}and {\k85}pass {\k56}you {\k21}by {\k14}~ {\k128}~
+Comment: 1,0:02:25.12,0:02:30.64,Default,,0,0,0,karaoke,{\k56}While {\k28}you’re {\k56}bu{\k28}sy {\k28}mak{\k28}ing {\k28}p{\k284}lans
+Comment: 1,0:02:31.75,0:02:33.41,Default,,0,0,0,karaoke,{\k28}It {\k28}sud{\k28}den{\k28}ly {\k28}hits {\k14}you
+Comment: 1,0:02:33.46,0:02:36.98,Default,,0,0,0,karaoke,{\k28}And {\k28}then {\k28}~ {\k28}you {\k85}re{\k56}a{\k14}lize {\k14}~ {\k56}~
+Comment: 1,0:02:37.02,0:02:39.83,Default,,0,0,0,karaoke,{\k14}It’s {\k28}out {\k28}of {\k28}your {\k35}hands {\k28}~ {\k106}~
+Comment: 1,0:02:40.58,0:02:43.96,Default,,0,0,0,karaoke,{\k35}Ba{\k14}by {\k35}you {\k56}got {\k28}to {\k35}un{\k28}der{\k92}stand
+Comment: 1,0:02:44.00,0:02:47.38,Default,,0,0,0,karaoke,{\k28}You {\k28}are {\k28}my {\k56}hea{\k28}ven {\k85}on {\k71}earth
+Comment: 1,0:02:47.42,0:02:50.80,Default,,0,0,0,karaoke,{\k28}You {\k28}are {\k28}my {\k85}last {\k28}my {\k28}~ {\k28}~ {\k71}first
+Comment: 1,0:02:50.84,0:02:57.56,Default,,0,0,0,karaoke,{\k35}And {\k21}then {\k28}I {\k92}hear {\k56}this {\k28}~ {\k28}voice {\k56}~ {\k28}in {\k28}~ {\k28}side {\k227}~
+Comment: 1,0:02:58.60,0:03:09.32,Default,,0,0,0,karaoke,{\k256}A{\k56}ve {\k35}Mar{\k306}ia {\k35}~ {\k370}~
+Comment: 1,0:03:12.35,0:03:23.06,Default,,0,0,0,karaoke,{\k256}A{\k56}ve {\k35}Mar{\k306}ia {\k35}~ {\k370}~
+Comment: 1,0:03:26.10,0:03:35.10,Default,,0,0,0,karaoke,{\k256}A{\k56}ve {\k35}Mar{\k313}ia {\k14}~ {\k42}~ {\k170}~
+Dialogue: 1,0:00:13.09,0:00:16.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}She {\k28}was {\k142}lost
+Dialogue: 1,0:00:15.65,0:00:20.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}In {\k28}~ {\k35}so {\k56}ma{\k28}ny {\k21}dif{\k28}fer{\k28}ent {\k78}ways
+Dialogue: 1,0:00:19.14,0:00:23.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Out {\k28}in {\k28}the {\k85}dark{\k92}ness {\k64}with
+Dialogue: 1,0:00:22.56,0:00:27.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}No {\k113}guide {\k28}~ {\k28}~ {\k106}~
+Dialogue: 1,0:00:26.48,0:00:30.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}I {\k28}know {\k28}the {\k170}cost
+Dialogue: 1,0:00:29.40,0:00:33.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}Of {\k28}~ {\k28}a {\k85}los{\k42}ing {\k14}~ {\k28}~ {\k49}hand
+Dialogue: 1,0:00:32.60,0:00:35.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k21}Ne{\k28}ver {\k28}thought {\k28}the {\k71}grace
+Dialogue: 1,0:00:34.53,0:00:37.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Of {\k28}~ {\k71}God
+Dialogue: 1,0:00:36.24,0:00:40.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}So {\k121}high {\k21}~ {\k28}~ {\k78}~
+Dialogue: 1,0:00:39.73,0:00:44.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k21}found {\k35}~ {\k56}hea{\k28}ven {\k64}on {\k21}~ {\k71}earth
+Dialogue: 1,0:00:43.14,0:00:47.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You {\k28}are {\k28}my {\k78}last {\k28}my {\k28}~ {\k28}~ {\k78}first
+Dialogue: 1,0:00:46.56,0:00:54.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}then {\k28}I {\k85}hear {\k49}this {\k35}~ {\k49}voice {\k35}~ {\k28}in {\k28}~ {\k28}side {\k227}~
+Dialogue: 1,0:00:54.26,0:01:06.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k263}A{\k56}ve {\k28}Ma{\k306}ria {\k28}~ {\k413}~
+Dialogue: 1,0:01:14.84,0:01:18.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I’ve {\k28}been {\k28}a{\k142}lone
+Dialogue: 1,0:01:17.41,0:01:21.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}When {\k28}I’m {\k28}sur{\k85}round{\k28}ed {\k28}~ {\k28}by {\k71}friends
+Dialogue: 1,0:01:20.83,0:01:25.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}How {\k21}could {\k28}the {\k85}sil{\k49}ence {\k35}~ {\k71}be
+Dialogue: 1,0:01:24.32,0:01:29.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}So {\k113}loud {\k21}~ {\k42}~ {\k106}~
+Dialogue: 1,0:01:28.23,0:01:31.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}But {\k14}I {\k35}still {\k21}go {\k128}home
+Dialogue: 1,0:01:31.08,0:01:35.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Know{\k28}ing {\k28}that {\k78}I’ve {\k35}got {\k14}~ {\k42}~ {\k71}you
+Dialogue: 1,0:01:34.57,0:01:37.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}There’s {\k28}on{\k28}ly {\k71}us
+Dialogue: 1,0:01:36.28,0:01:42.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}When {\k28}the {\k28}lights {\k56}~ {\k85}go {\k113}down {\k28}~ {\k28}~ {\k71}~
+Dialogue: 1,0:01:41.41,0:01:45.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You {\k28}are {\k28}my {\k56}hea{\k28}ven {\k71}on {\k14}~ {\k71}earth
+Dialogue: 1,0:01:44.83,0:01:49.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You {\k28}are {\k28}my {\k64}hun{\k28}ger {\k49}my {\k28}~ {\k71}thirst
+Dialogue: 1,0:01:48.25,0:01:55.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}I {\k28}al{\k28}ways {\k85}hear {\k56}this {\k28}~ {\k56}voice {\k28}~ {\k28}in {\k28}~ {\k35}side {\k227}~
+Dialogue: 1,0:01:55.09,0:01:56.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Say{\k21}ing {\k28}~
+Dialogue: 1,0:01:56.09,0:02:07.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k249}A{\k56}ve {\k35}Ma{\k306}ria {\k28}~ {\k370}~
+Dialogue: 1,0:02:17.38,0:02:24.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}Some{\k28}times {\k64}love {\k28}can {\k49}come {\k28}and {\k85}pass {\k56}you {\k21}by {\k14}~ {\k128}~
+Dialogue: 1,0:02:24.22,0:02:30.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k56}While {\k28}you’re {\k56}bu{\k28}sy {\k28}mak{\k28}ing {\k28}p{\k284}lans
+Dialogue: 1,0:02:30.85,0:02:33.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}It {\k28}sud{\k28}den{\k28}ly {\k28}hits {\k14}you
+Dialogue: 1,0:02:32.56,0:02:36.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}And {\k28}then {\k28}~ {\k28}you {\k85}re{\k56}a{\k14}lize {\k14}~ {\k56}~
+Dialogue: 1,0:02:36.12,0:02:39.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k14}It’s {\k28}out {\k28}of {\k28}your {\k35}hands {\k28}~ {\k106}~
+Dialogue: 1,0:02:39.68,0:02:43.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Ba{\k14}by {\k35}you {\k56}got {\k28}to {\k35}un{\k28}der{\k92}stand
+Dialogue: 1,0:02:43.10,0:02:47.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You {\k28}are {\k28}my {\k56}hea{\k28}ven {\k85}on {\k71}earth
+Dialogue: 1,0:02:46.52,0:02:50.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k28}You {\k28}are {\k28}my {\k85}last {\k28}my {\k28}~ {\k28}~ {\k71}first
+Dialogue: 1,0:02:49.94,0:02:57.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}And {\k21}then {\k28}I {\k92}hear {\k56}this {\k28}~ {\k28}voice {\k56}~ {\k28}in {\k28}~ {\k28}side {\k227}~
+Dialogue: 1,0:02:57.70,0:03:09.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k256}A{\k56}ve {\k35}Mar{\k306}ia {\k35}~ {\k370}~
+Dialogue: 1,0:03:11.45,0:03:23.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k256}A{\k56}ve {\k35}Mar{\k306}ia {\k35}~ {\k370}~
+Dialogue: 1,0:03:25.20,0:03:35.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k256}A{\k56}ve {\k35}Mar{\k313}ia {\k14}~ {\k42}~ {\k170}~

@@ -1,0 +1,78 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Rock Or Bust
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:20.81,0:00:24.27,Default,,0,0,0,karaoke,{\k53}Hey {\k283}yeah!
+Comment: 1,0:00:26.93,0:00:28.94,Default,,0,0,0,karaoke,{\k15}Are {\k15}you {\k30}rea{\k130}dy?
+Comment: 1,0:00:29.99,0:00:32.42,Default,,0,0,0,karaoke,{\k30}We {\k30}be {\k30}a {\k30}gui{\k30}tar {\k80}band
+Comment: 1,0:00:32.44,0:00:34.91,Default,,0,0,0,karaoke,{\k30}We {\k30}play {\k30}a{\k30}cross {\k30}the {\k84}land
+Comment: 1,0:00:35.19,0:00:37.32,Default,,0,0,0,karaoke,{\k30}Shoo{\k30}tin’ {\k30}out {\k30}to{\k80}night
+Comment: 1,0:00:37.34,0:00:39.73,Default,,0,0,0,karaoke,{\k30}Gonn’ {\k30}keep {\k30}you {\k30}up {\k30}al{\k76}right
+Comment: 1,0:00:39.78,0:00:42.26,Default,,0,0,0,karaoke,{\k30}You {\k30}hear {\k30}the {\k30}gui{\k30}tar {\k84}sound
+Comment: 1,0:00:42.54,0:00:44.40,Default,,0,0,0,karaoke,{\k30}Play{\k30}in’ {\k30}nice {\k30}and {\k53}loud
+Comment: 1,0:00:44.38,0:00:46.50,Default,,0,0,0,karaoke,{\k30}Rock {\k30}you {\k30}to {\k30}your {\k80}knees
+Comment: 1,0:00:46.52,0:00:48.92,Default,,0,0,0,karaoke,{\k15}Gon{\k15}na {\k30}make {\k30}your {\k30}des{\k30}ti{\k76}ny
+Comment: 1,0:00:48.97,0:00:53.58,Default,,0,0,0,karaoke,{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k84}Bust
+Comment: 1,0:00:53.87,0:00:58.56,Default,,0,0,0,karaoke,{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k91}Bust
+Comment: 1,0:00:58.76,0:01:03.38,Default,,0,0,0,karaoke,{\k30}In {\k30}what {\k45}we {\k137}trust, {\k30}it’s {\k30}Rock {\k61}or {\k84}Bust
+Comment: 1,0:01:03.66,0:01:09.88,Default,,0,0,0,karaoke,{\k30}In {\k30}Rock{\k30}’n {\k30}Roll {\k30}we {\k91}trust, {\k30}it’s {\k30}Rock {\k61}or {\k244}Bust
+Comment: 1,0:01:18.97,0:01:21.40,Default,,0,0,0,karaoke,{\k30}We {\k30}hear {\k30}the {\k30}si{\k30}ren {\k80}scream
+Comment: 1,0:01:21.42,0:01:23.81,Default,,0,0,0,karaoke,{\k30}It {\k30}sounds {\k30}so {\k30}lean {\k30}and {\k76}mean
+Comment: 1,0:01:23.87,0:01:26.30,Default,,0,0,0,karaoke,{\k30}We {\k30}love {\k30}to {\k30}shake {\k30}it {\k30}do{\k49}~wn
+Comment: 1,0:01:26.32,0:01:28.75,Default,,0,0,0,karaoke,{\k30}Know {\k30}what {\k30}we’re {\k30}talk{\k30}in’ {\k80}’bout
+Comment: 1,0:01:28.76,0:01:31.20,Default,,0,0,0,karaoke,{\k30}We {\k30}turn {\k30}the {\k30}amps {\k30}up {\k80}high
+Comment: 1,0:01:31.21,0:01:33.07,Default,,0,0,0,karaoke,{\k30}The {\k30}crowd’s {\k15}gon{\k15}na {\k30}hit {\k30}the {\k22}sky
+Comment: 1,0:01:33.05,0:01:34.91,Default,,0,0,0,karaoke,{\k30}We {\k30}play {\k30}it {\k30}fast {\k30}and {\k22}loose
+Comment: 1,0:01:34.89,0:01:37.97,Default,,0,0,0,karaoke,{\k30}Be{\k30}cause {\k30}this {\k30}night {\k30}we’re {\k30}gon{\k30}na {\k30}burn {\k30}the {\k22}fuse
+Comment: 1,0:01:37.95,0:01:42.56,Default,,0,0,0,karaoke,{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k84}Bust
+Comment: 1,0:01:42.85,0:01:47.38,Default,,0,0,0,karaoke,{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k76}Bust
+Comment: 1,0:01:47.74,0:01:52.59,Default,,0,0,0,karaoke,{\k30}In {\k38}what {\k38}we {\k137}trust, {\k30}it’s {\k30}Rock {\k61}or {\k107}Bust
+Comment: 1,0:01:52.64,0:01:58.79,Default,,0,0,0,karaoke,{\k30}In {\k30}Rock{\k30}’n {\k30}Roll {\k30}we {\k91}trust, {\k30}it’s {\k30}Rock {\k61}or {\k237}Bust
+Comment: 1,0:02:15.29,0:02:17.00,Default,,0,0,0,karaoke,{\k30}Well {\k30}it’s {\k30}your {\k68}turn
+Comment: 1,0:02:17.06,0:02:21.67,Default,,0,0,0,karaoke,{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k84}Bust
+Comment: 1,0:02:21.95,0:02:26.57,Default,,0,0,0,karaoke,{\k30}In {\k53}Rock {\k38}we {\k122}trust, {\k30}it’s {\k38}Rock {\k53}or {\k84}Bust
+Comment: 1,0:02:26.93,0:02:31.70,Default,,0,0,0,karaoke,{\k30}In {\k30}what {\k45}we {\k53}tru{\k84}~st, {\k30}it’s {\k30}Rock {\k61}or {\k99}Bust
+Comment: 1,0:02:31.75,0:02:35.90,Default,,0,0,0,karaoke,{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k38}Bust
+Dialogue: 1,0:00:19.91,0:00:24.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k53}Hey {\k283}yeah!
+Dialogue: 1,0:00:26.03,0:00:28.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Are {\k15}you {\k30}rea{\k130}dy?
+Dialogue: 1,0:00:29.09,0:00:32.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We {\k30}be {\k30}a {\k30}gui{\k30}tar {\k80}band
+Dialogue: 1,0:00:31.54,0:00:34.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We {\k30}play {\k30}a{\k30}cross {\k30}the {\k84}land
+Dialogue: 1,0:00:34.29,0:00:37.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Shoo{\k30}tin’ {\k30}out {\k30}to{\k80}night
+Dialogue: 1,0:00:36.44,0:00:39.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Gonn’ {\k30}keep {\k30}you {\k30}up {\k30}al{\k76}right
+Dialogue: 1,0:00:38.88,0:00:42.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}You {\k30}hear {\k30}the {\k30}gui{\k30}tar {\k84}sound
+Dialogue: 1,0:00:41.64,0:00:44.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Play{\k30}in’ {\k30}nice {\k30}and {\k53}loud
+Dialogue: 1,0:00:43.48,0:00:46.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Rock {\k30}you {\k30}to {\k30}your {\k80}knees
+Dialogue: 1,0:00:45.62,0:00:48.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Gon{\k15}na {\k30}make {\k30}your {\k30}des{\k30}ti{\k76}ny
+Dialogue: 1,0:00:48.07,0:00:53.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k84}Bust
+Dialogue: 1,0:00:52.97,0:00:58.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k91}Bust
+Dialogue: 1,0:00:57.86,0:01:03.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k30}what {\k45}we {\k137}trust, {\k30}it’s {\k30}Rock {\k61}or {\k84}Bust
+Dialogue: 1,0:01:02.76,0:01:09.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k30}Rock{\k30}’n {\k30}Roll {\k30}we {\k91}trust, {\k30}it’s {\k30}Rock {\k61}or {\k244}Bust
+Dialogue: 1,0:01:18.07,0:01:21.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We {\k30}hear {\k30}the {\k30}si{\k30}ren {\k80}scream
+Dialogue: 1,0:01:20.52,0:01:23.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}It {\k30}sounds {\k30}so {\k30}lean {\k30}and {\k76}mean
+Dialogue: 1,0:01:22.97,0:01:26.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We {\k30}love {\k30}to {\k30}shake {\k30}it {\k30}do{\k49}~wn
+Dialogue: 1,0:01:25.42,0:01:28.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Know {\k30}what {\k30}we’re {\k30}talk{\k30}in’ {\k80}’bout
+Dialogue: 1,0:01:27.86,0:01:31.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We {\k30}turn {\k30}the {\k30}amps {\k30}up {\k80}high
+Dialogue: 1,0:01:30.31,0:01:33.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}The {\k30}crowd’s {\k15}gon{\k15}na {\k30}hit {\k30}the {\k22}sky
+Dialogue: 1,0:01:32.15,0:01:34.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}We {\k30}play {\k30}it {\k30}fast {\k30}and {\k22}loose
+Dialogue: 1,0:01:33.99,0:01:37.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Be{\k30}cause {\k30}this {\k30}night {\k30}we’re {\k30}gon{\k30}na {\k30}burn {\k30}the {\k22}fuse
+Dialogue: 1,0:01:37.05,0:01:42.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k84}Bust
+Dialogue: 1,0:01:41.95,0:01:47.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k76}Bust
+Dialogue: 1,0:01:46.84,0:01:52.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k38}what {\k38}we {\k137}trust, {\k30}it’s {\k30}Rock {\k61}or {\k107}Bust
+Dialogue: 1,0:01:51.74,0:01:58.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k30}Rock{\k30}’n {\k30}Roll {\k30}we {\k91}trust, {\k30}it’s {\k30}Rock {\k61}or {\k237}Bust
+Dialogue: 1,0:02:14.39,0:02:17.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Well {\k30}it’s {\k30}your {\k68}turn
+Dialogue: 1,0:02:16.16,0:02:21.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k84}Bust
+Dialogue: 1,0:02:21.05,0:02:26.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k53}Rock {\k38}we {\k122}trust, {\k30}it’s {\k38}Rock {\k53}or {\k84}Bust
+Dialogue: 1,0:02:26.03,0:02:31.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k30}what {\k45}we {\k53}tru{\k84}~st, {\k30}it’s {\k30}Rock {\k61}or {\k99}Bust
+Dialogue: 1,0:02:30.85,0:02:35.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}In {\k61}Rock {\k30}we {\k122}trust, {\k30}it’s {\k30}Rock {\k61}or {\k38}Bust

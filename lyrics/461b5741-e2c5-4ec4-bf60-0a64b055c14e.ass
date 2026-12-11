@@ -1,0 +1,163 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Borne On The FM Waves Of The Heart [DUET]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Default2,Arial,24,&H000088EF,&H000F4BE1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.20,0:00:20.60,Default,,0,0,0,karaoke,{\k260}No, {\k24}it’s {\k36}not {\k30}what {\k30}we {\k72}meant {\k42}to {\k133}say
+Comment: 1,0:00:14.80,0:00:21.63,Default2,,0,0,0,karaoke,{\k387}No, {\k48}not {\k48}what {\k24}we {\k18}meant{\k54}~ {\k48}to {\k42}say
+Comment: 1,0:00:21.65,0:00:27.02,Default,,0,0,0,karaoke,{\k24}We {\k90}don’t {\k24}real{\k72}ly {\k145}love {\k24}each {\k24}o{\k121}ther
+Comment: 1,0:00:21.65,0:00:28.05,Default2,,0,0,0,karaoke,{\k24}We {\k90}don’t {\k24}real{\k72}ly {\k145}love {\k24}each {\k24}o{\k224}ther
+Comment: 1,0:00:28.38,0:00:33.26,Default,,0,0,0,karaoke,{\k24}What {\k24}hap{\k24}pens {\k24}when {\k24}the {\k24}sum{\k48}mer’s {\k48}o{\k236}ver?
+Comment: 1,0:00:32.26,0:00:36.72,Default2,,0,0,0,karaoke,{\k24}How {\k24}long {\k24}be{\k48}fore {\k24}dis{\k72}tance {\k24}be{\k42}comes {\k30}a {\k12}chore{\k109}~?
+Comment: 1,0:00:36.86,0:00:42.11,Default,,0,0,0,karaoke,{\k24}I’m {\k24}ap{\k24}proa{\k66}ching {\k96}with {\k121}great {\k24}tre{\k24}pi{\k24}da{\k84}tion
+Comment: 1,0:00:36.86,0:00:42.11,Default2,,0,0,0,karaoke,{\k24}I’m {\k24}ap{\k24}proa{\k66}ching {\k145}with {\k72}great {\k24}tre{\k24}pi{\k24}da{\k84}tion
+Comment: 1,0:00:42.86,0:00:47.14,Default,,0,0,0,karaoke,{\k24}I {\k24}hope {\k48}you’ll {\k48}un{\k24}der{\k248}stand
+Comment: 1,0:00:42.86,0:00:47.14,Default2,,0,0,0,karaoke,{\k24}I {\k24}hope {\k48}you’ll {\k48}un{\k24}der{\k248}stand
+Comment: 1,0:00:59.71,0:01:02.36,Default,,0,0,0,karaoke,{\k24}Be{\k24}fore {\k72}you {\k18}speak{\k115}~
+Comment: 1,0:01:01.65,0:01:04.23,Default2,,0,0,0,karaoke,{\k24}Be{\k24}fore {\k66}you {\k18}speak{\k115}~
+Comment: 1,0:01:02.86,0:01:06.72,Default,,0,0,0,karaoke,{\k24}Think {\k24}a{\k30}bout {\k36}what {\k30}you’re {\k24}try{\k48}ing {\k48}to {\k109}say
+Comment: 1,0:01:04.74,0:01:07.81,Default2,,0,0,0,karaoke,{\k24}Think {\k24}a{\k30}bout {\k36}what {\k30}you’re {\k24}try{\k48}ing {\k48}to {\k30}say
+Comment: 1,0:01:07.83,0:01:13.63,Default,,0,0,0,karaoke,{\k24}Who {\k72}else {\k24}is {\k24}there {\k72}to {\k72}blame {\k24}for {\k24}mis{\k24}com{\k24}mu{\k24}ni{\k24}ca{\k133}tion?
+Comment: 1,0:01:07.83,0:01:14.66,Default2,,0,0,0,karaoke,{\k24}Who {\k72}else {\k24}is {\k24}there {\k72}to {\k72}blame {\k24}for {\k24}mis{\k24}com{\k24}mu{\k24}ni{\k24}ca{\k236}tion?
+Comment: 1,0:01:15.10,0:01:20.42,Default,,0,0,0,karaoke,{\k24}You’re {\k24}get{\k24}ting {\k24}caught {\k48}up {\k48}in {\k24}the {\k24}ex{\k42}cite{\k236}ment
+Comment: 1,0:01:18.92,0:01:22.66,Default2,,0,0,0,karaoke,{\k24}You {\k24}ma{\k24}king {\k24}pro{\k42}mi{\k48}ses {\k24}you {\k48}can’t {\k18}keep{\k84}~
+Comment: 1,0:01:22.74,0:01:29.08,Default,,0,0,0,karaoke,{\k24}You {\k24}need {\k24}to {\k96}leave {\k48}all {\k24}your {\k48}op{\k169}tions {\k24}o{\k139}pen
+Comment: 1,0:01:22.74,0:01:29.08,Default2,,0,0,0,karaoke,{\k24}You {\k24}need {\k24}to {\k96}leave {\k48}all {\k24}your {\k48}op{\k169}tions {\k24}o{\k139}pen
+Comment: 1,0:01:30.44,0:01:32.84,Default,,0,0,0,karaoke,{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Comment: 1,0:01:30.44,0:01:32.84,Default2,,0,0,0,karaoke,{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Comment: 1,0:01:33.77,0:01:37.99,Default,,0,0,0,karaoke,{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k109}plode
+Comment: 1,0:01:33.77,0:01:37.99,Default2,,0,0,0,karaoke,{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k109}plode
+Comment: 1,0:01:38.07,0:01:40.48,Default,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k133}gles
+Comment: 1,0:01:38.07,0:01:40.48,Default2,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k133}gles
+Comment: 1,0:01:41.41,0:01:45.57,Default,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Comment: 1,0:01:41.41,0:01:45.57,Default2,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Comment: 1,0:01:45.65,0:01:48.05,Default,,0,0,0,karaoke,{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k133}nal
+Comment: 1,0:01:45.65,0:01:48.05,Default2,,0,0,0,karaoke,{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k133}nal
+Comment: 1,0:01:49.04,0:01:52.05,Default,,0,0,0,karaoke,{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k145}work
+Comment: 1,0:01:49.04,0:01:52.05,Default2,,0,0,0,karaoke,{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k145}work
+Comment: 1,0:01:53.29,0:01:59.26,Default,,0,0,0,karaoke,{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k48}trol {\k24}of {\k24}the {\k18}si{\k24}~{\k24}tu{\k24}a{\k133}tion
+Comment: 1,0:01:53.29,0:02:00.30,Default2,,0,0,0,karaoke,{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k48}trol {\k24}of {\k24}the {\k18}si{\k24}~{\k24}tu{\k24}a{\k236}tion
+Comment: 1,0:02:01.41,0:02:07.45,Default,,0,0,0,karaoke,{\k24}An{\k24}xi{\k24}e{\k24}ty, {\k24}an{\k24}xi{\k24}e{\k109}ty, {\k24}you {\k36}give {\k36}me {\k24}no {\k36}mer{\k157}cy
+Comment: 1,0:02:08.68,0:02:14.66,Default,,0,0,0,karaoke,{\k24}Grind {\k24}my {\k96}teeth {\k48}smooth {\k48}and {\k72}flat {\k24}and {\k48}in {\k42}my {\k157}sleep
+Comment: 1,0:02:15.95,0:02:21.08,Default,,0,0,0,karaoke,{\k24}We {\k24}took {\k24}some {\k48}pills {\k48}to {\k24}calm {\k48}us {\k260}down
+Comment: 1,0:02:19.83,0:02:23.33,Default2,,0,0,0,karaoke,{\k24}We {\k24}nee{\k24}ded {\k42}help {\k42}to {\k24}come {\k48}back {\k109}up
+Comment: 1,0:02:23.71,0:02:29.51,Default,,0,0,0,karaoke,{\k48}Just {\k24}try{\k60}ing {\k24}to {\k24}stay {\k36}in {\k30}con{\k42}trol {\k24}of {\k24}the {\k24}si{\k24}~{\k24}tu{\k24}a{\k133}tion
+Comment: 1,0:02:23.71,0:02:29.51,Default2,,0,0,0,karaoke,{\k48}Just {\k24}try{\k60}ing {\k24}to {\k24}stay {\k36}in {\k30}con{\k42}trol {\k24}of {\k24}the {\k24}si{\k24}~{\k24}tu{\k24}a{\k133}tion
+Comment: 1,0:02:31.10,0:02:33.51,Default,,0,0,0,karaoke,{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Comment: 1,0:02:31.10,0:02:33.51,Default2,,0,0,0,karaoke,{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Comment: 1,0:02:34.50,0:02:38.66,Default,,0,0,0,karaoke,{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k103}plode
+Comment: 1,0:02:34.50,0:02:38.66,Default2,,0,0,0,karaoke,{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k103}plode
+Comment: 1,0:02:38.74,0:02:40.78,Default,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k96}gles
+Comment: 1,0:02:38.74,0:02:40.78,Default2,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k96}gles
+Comment: 1,0:02:42.01,0:02:46.17,Default,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Comment: 1,0:02:42.01,0:02:46.17,Default2,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Comment: 1,0:02:46.26,0:02:48.30,Default,,0,0,0,karaoke,{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k96}nal
+Comment: 1,0:02:46.26,0:02:48.30,Default2,,0,0,0,karaoke,{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k96}nal
+Comment: 1,0:02:49.53,0:02:52.54,Default,,0,0,0,karaoke,{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k145}work
+Comment: 1,0:02:49.53,0:02:53.57,Default2,,0,0,0,karaoke,{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k248}work
+Comment: 1,0:02:53.77,0:02:59.39,Default,,0,0,0,karaoke,{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k48}trol {\k24}of {\k24}the {\k24}si{\k24}~{\k24}tu{\k24}a{\k90}tion
+Comment: 1,0:02:59.53,0:03:04.72,Default,,0,0,0,karaoke,{\k24}And {\k24}we {\k24}fall{\k24}~ {\k18}a{\k24}part {\k24}so {\k24}ea{\k24}si{\k296}ly
+Comment: 1,0:02:59.53,0:03:04.72,Default2,,0,0,0,karaoke,{\k24}And {\k24}we {\k24}fall{\k24}~ {\k18}a{\k24}part {\k24}so {\k24}ea{\k24}si{\k296}ly
+Comment: 1,0:03:31.59,0:03:33.99,Default,,0,0,0,karaoke,{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Comment: 1,0:03:31.59,0:03:33.99,Default2,,0,0,0,karaoke,{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Comment: 1,0:03:34.98,0:03:39.14,Default,,0,0,0,karaoke,{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k103}plode
+Comment: 1,0:03:34.98,0:03:39.14,Default2,,0,0,0,karaoke,{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k103}plode
+Comment: 1,0:03:39.23,0:03:41.26,Default,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k96}gles
+Comment: 1,0:03:39.23,0:03:41.26,Default2,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k96}gles
+Comment: 1,0:03:42.50,0:03:46.66,Default,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Comment: 1,0:03:42.50,0:03:46.66,Default2,,0,0,0,karaoke,{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Comment: 1,0:03:46.74,0:03:48.78,Default,,0,0,0,karaoke,{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k96}nal
+Comment: 1,0:03:46.74,0:03:48.78,Default2,,0,0,0,karaoke,{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k96}nal
+Comment: 1,0:03:50.01,0:03:53.02,Default,,0,0,0,karaoke,{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k145}work
+Comment: 1,0:03:50.01,0:03:53.02,Default2,,0,0,0,karaoke,{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k145}work
+Comment: 1,0:03:54.26,0:03:57.93,Default,,0,0,0,karaoke,{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k90}trol
+Comment: 1,0:03:54.26,0:03:57.93,Default2,,0,0,0,karaoke,{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k90}trol
+Comment: 1,0:03:58.07,0:04:01.14,Default,,0,0,0,karaoke,{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k30}trol
+Comment: 1,0:03:58.07,0:04:01.14,Default2,,0,0,0,karaoke,{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k30}trol
+Comment: 1,0:04:01.16,0:04:07.26,Default,,0,0,0,karaoke,{\k42}No, {\k24}You {\k24}don’t {\k24}have {\k24}to {\k48}fight {\k48}to {\k24}stay {\k48}in {\k24}con{\k60}trol {\k24}of {\k24}the {\k24}si{\k24}~{\k24}tu{\k24}a{\k60}tion
+Comment: 1,0:04:01.16,0:04:07.26,Default2,,0,0,0,karaoke,{\k42}No, {\k24}You {\k24}don’t {\k24}have {\k24}to {\k48}fight {\k48}to {\k24}stay {\k48}in {\k24}con{\k60}trol {\k24}of {\k24}the {\k24}si{\k24}~{\k24}tu{\k24}a{\k60}tion
+Dialogue: 1,0:00:13.30,0:00:20.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k260}No, {\k24}it’s {\k36}not {\k30}what {\k30}we {\k72}meant {\k42}to {\k133}say
+Dialogue: 1,0:00:13.90,0:00:21.63,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k387}No, {\k48}not {\k48}what {\k24}we {\k18}meant{\k54}~ {\k48}to {\k42}say
+Dialogue: 1,0:00:20.75,0:00:27.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k90}don’t {\k24}real{\k72}ly {\k145}love {\k24}each {\k24}o{\k121}ther
+Dialogue: 1,0:00:20.75,0:00:28.05,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k90}don’t {\k24}real{\k72}ly {\k145}love {\k24}each {\k24}o{\k224}ther
+Dialogue: 1,0:00:27.48,0:00:33.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}What {\k24}hap{\k24}pens {\k24}when {\k24}the {\k24}sum{\k48}mer’s {\k48}o{\k236}ver?
+Dialogue: 1,0:00:31.36,0:00:36.72,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}How {\k24}long {\k24}be{\k48}fore {\k24}dis{\k72}tance {\k24}be{\k42}comes {\k30}a {\k12}chore{\k109}~?
+Dialogue: 1,0:00:35.96,0:00:42.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}ap{\k24}proa{\k66}ching {\k96}with {\k121}great {\k24}tre{\k24}pi{\k24}da{\k84}tion
+Dialogue: 1,0:00:35.96,0:00:42.11,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I’m {\k24}ap{\k24}proa{\k66}ching {\k145}with {\k72}great {\k24}tre{\k24}pi{\k24}da{\k84}tion
+Dialogue: 1,0:00:41.96,0:00:47.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}hope {\k48}you’ll {\k48}un{\k24}der{\k248}stand
+Dialogue: 1,0:00:41.96,0:00:47.14,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}I {\k24}hope {\k48}you’ll {\k48}un{\k24}der{\k248}stand
+Dialogue: 1,0:00:58.81,0:01:02.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Be{\k24}fore {\k72}you {\k18}speak{\k115}~
+Dialogue: 1,0:01:00.75,0:01:04.23,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Be{\k24}fore {\k66}you {\k18}speak{\k115}~
+Dialogue: 1,0:01:01.96,0:01:06.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Think {\k24}a{\k30}bout {\k36}what {\k30}you’re {\k24}try{\k48}ing {\k48}to {\k109}say
+Dialogue: 1,0:01:03.84,0:01:07.81,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Think {\k24}a{\k30}bout {\k36}what {\k30}you’re {\k24}try{\k48}ing {\k48}to {\k30}say
+Dialogue: 1,0:01:06.93,0:01:13.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Who {\k72}else {\k24}is {\k24}there {\k72}to {\k72}blame {\k24}for {\k24}mis{\k24}com{\k24}mu{\k24}ni{\k24}ca{\k133}tion?
+Dialogue: 1,0:01:06.93,0:01:14.66,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Who {\k72}else {\k24}is {\k24}there {\k72}to {\k72}blame {\k24}for {\k24}mis{\k24}com{\k24}mu{\k24}ni{\k24}ca{\k236}tion?
+Dialogue: 1,0:01:14.20,0:01:20.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’re {\k24}get{\k24}ting {\k24}caught {\k48}up {\k48}in {\k24}the {\k24}ex{\k42}cite{\k236}ment
+Dialogue: 1,0:01:18.02,0:01:22.66,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}ma{\k24}king {\k24}pro{\k42}mi{\k48}ses {\k24}you {\k48}can’t {\k18}keep{\k84}~
+Dialogue: 1,0:01:21.84,0:01:29.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}need {\k24}to {\k96}leave {\k48}all {\k24}your {\k48}op{\k169}tions {\k24}o{\k139}pen
+Dialogue: 1,0:01:21.84,0:01:29.08,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}need {\k24}to {\k96}leave {\k48}all {\k24}your {\k48}op{\k169}tions {\k24}o{\k139}pen
+Dialogue: 1,0:01:29.54,0:01:32.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Dialogue: 1,0:01:29.54,0:01:32.84,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Dialogue: 1,0:01:32.87,0:01:37.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k109}plode
+Dialogue: 1,0:01:32.87,0:01:37.99,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k109}plode
+Dialogue: 1,0:01:37.17,0:01:40.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k133}gles
+Dialogue: 1,0:01:37.17,0:01:40.48,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k133}gles
+Dialogue: 1,0:01:40.51,0:01:45.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Dialogue: 1,0:01:40.51,0:01:45.57,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Dialogue: 1,0:01:44.75,0:01:48.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k133}nal
+Dialogue: 1,0:01:44.75,0:01:48.05,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k133}nal
+Dialogue: 1,0:01:48.14,0:01:52.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k145}work
+Dialogue: 1,0:01:48.14,0:01:52.05,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k145}work
+Dialogue: 1,0:01:52.39,0:01:59.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k48}trol {\k24}of {\k24}the {\k18}si{\k24}~{\k24}tu{\k24}a{\k133}tion
+Dialogue: 1,0:01:52.39,0:02:00.30,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k48}trol {\k24}of {\k24}the {\k18}si{\k24}~{\k24}tu{\k24}a{\k236}tion
+Dialogue: 1,0:02:00.51,0:02:07.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}An{\k24}xi{\k24}e{\k24}ty, {\k24}an{\k24}xi{\k24}e{\k109}ty, {\k24}you {\k36}give {\k36}me {\k24}no {\k36}mer{\k157}cy
+Dialogue: 1,0:02:07.78,0:02:14.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Grind {\k24}my {\k96}teeth {\k48}smooth {\k48}and {\k72}flat {\k24}and {\k48}in {\k42}my {\k157}sleep
+Dialogue: 1,0:02:15.05,0:02:21.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k24}took {\k24}some {\k48}pills {\k48}to {\k24}calm {\k48}us {\k260}down
+Dialogue: 1,0:02:18.93,0:02:23.33,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}We {\k24}nee{\k24}ded {\k42}help {\k42}to {\k24}come {\k48}back {\k109}up
+Dialogue: 1,0:02:22.81,0:02:29.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Just {\k24}try{\k60}ing {\k24}to {\k24}stay {\k36}in {\k30}con{\k42}trol {\k24}of {\k24}the {\k24}si{\k24}~{\k24}tu{\k24}a{\k133}tion
+Dialogue: 1,0:02:22.81,0:02:29.51,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Just {\k24}try{\k60}ing {\k24}to {\k24}stay {\k36}in {\k30}con{\k42}trol {\k24}of {\k24}the {\k24}si{\k24}~{\k24}tu{\k24}a{\k133}tion
+Dialogue: 1,0:02:30.20,0:02:33.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Dialogue: 1,0:02:30.20,0:02:33.51,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Dialogue: 1,0:02:33.60,0:02:38.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k103}plode
+Dialogue: 1,0:02:33.60,0:02:38.66,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k103}plode
+Dialogue: 1,0:02:37.84,0:02:40.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k96}gles
+Dialogue: 1,0:02:37.84,0:02:40.78,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k96}gles
+Dialogue: 1,0:02:41.11,0:02:46.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Dialogue: 1,0:02:41.11,0:02:46.17,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Dialogue: 1,0:02:45.36,0:02:48.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k96}nal
+Dialogue: 1,0:02:45.36,0:02:48.30,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k96}nal
+Dialogue: 1,0:02:48.63,0:02:52.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k145}work
+Dialogue: 1,0:02:48.63,0:02:53.57,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k248}work
+Dialogue: 1,0:02:52.87,0:02:59.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k48}trol {\k24}of {\k24}the {\k24}si{\k24}~{\k24}tu{\k24}a{\k90}tion
+Dialogue: 1,0:02:58.63,0:03:04.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}we {\k24}fall{\k24}~ {\k18}a{\k24}part {\k24}so {\k24}ea{\k24}si{\k296}ly
+Dialogue: 1,0:02:58.63,0:03:04.72,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}we {\k24}fall{\k24}~ {\k18}a{\k24}part {\k24}so {\k24}ea{\k24}si{\k296}ly
+Dialogue: 1,0:03:30.69,0:03:33.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Dialogue: 1,0:03:30.69,0:03:33.99,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}much {\k24}mo{\k24}men{\k133}tum
+Dialogue: 1,0:03:34.08,0:03:39.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k103}plode
+Dialogue: 1,0:03:34.08,0:03:39.14,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}This {\k24}room {\k24}feels {\k24}like {\k24}it’s {\k24}go{\k84}ing {\k24}to {\k48}ex{\k103}plode
+Dialogue: 1,0:03:38.33,0:03:41.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k96}gles
+Dialogue: 1,0:03:38.33,0:03:41.26,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k24}an{\k96}gles
+Dialogue: 1,0:03:41.60,0:03:46.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Dialogue: 1,0:03:41.60,0:03:46.66,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Too {\k24}ma{\k24}ny {\k48}fac{\k133}tors {\k24}to {\k24}co{\k103}ver
+Dialogue: 1,0:03:45.84,0:03:48.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k96}nal
+Dialogue: 1,0:03:45.84,0:03:48.78,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Wai{\k24}ting {\k24}for {\k24}sig{\k96}nal
+Dialogue: 1,0:03:49.11,0:03:53.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k145}work
+Dialogue: 1,0:03:49.11,0:03:53.02,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You’re {\k24}sear{\k24}ching {\k24}for {\k24}a {\k24}net{\k145}work
+Dialogue: 1,0:03:53.36,0:03:57.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k90}trol
+Dialogue: 1,0:03:53.36,0:03:57.93,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k90}trol
+Dialogue: 1,0:03:57.17,0:04:01.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k30}trol
+Dialogue: 1,0:03:57.17,0:04:01.14,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}have {\k24}to {\k96}fight {\k24}to {\k24}stay {\k24}in {\k24}con{\k30}trol
+Dialogue: 1,0:04:00.26,0:04:07.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k42}No, {\k24}You {\k24}don’t {\k24}have {\k24}to {\k48}fight {\k48}to {\k24}stay {\k48}in {\k24}con{\k60}trol {\k24}of {\k24}the {\k24}si{\k24}~{\k24}tu{\k24}a{\k60}tion
+Dialogue: 1,0:04:00.26,0:04:07.26,Default2,,0,0,0,fx,{\k100\fad(300,200)}{\k42}No, {\k24}You {\k24}don’t {\k24}have {\k24}to {\k48}fight {\k48}to {\k24}stay {\k48}in {\k24}con{\k60}trol {\k24}of {\k24}the {\k24}si{\k24}~{\k24}tu{\k24}a{\k60}tion

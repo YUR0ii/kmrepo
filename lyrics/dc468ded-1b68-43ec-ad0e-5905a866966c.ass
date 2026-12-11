@@ -1,0 +1,116 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Magic Dance
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:30.23,0:00:32.02,Default,,0,0,0,karaoke,{\k13}You {\k27}Remind {\k13}Me {\k13}Of {\k20}The {\k13}Ba{\k67}be
+Comment: 1,0:00:32.13,0:00:33.65,Default,,0,0,0,karaoke,{\k27}Babe {\k13}With {\k13}The {\k88}Power
+Comment: 1,0:00:33.76,0:00:35.28,Default,,0,0,0,karaoke,{\k27}Power {\k27}Of {\k20}Voo{\k67}doo
+Comment: 1,0:00:35.39,0:00:36.37,Default,,0,0,0,karaoke,{\k27}You {\k61}Do
+Comment: 1,0:00:36.48,0:00:38.07,Default,,0,0,0,karaoke,{\k13}Re{\k13}mind {\k13}Me {\k13}Of {\k13}The {\k81}Babe
+Comment: 1,0:00:39.12,0:00:40.38,Default,,0,0,0,karaoke,{\k20}Qui{\k95}et!
+Comment: 1,0:00:40.55,0:00:43.44,Default,,0,0,0,karaoke,{\k13}A {\k20}Gob{\k27}lin {\k217}Babe
+Comment: 1,0:00:45.65,0:00:48.12,Default,,0,0,0,karaoke,{\k237}Well?
+Comment: 1,0:00:50.88,0:00:53.22,Default,,0,0,0,karaoke,{\k33}I {\k27}Saw {\k33}My {\k40}Ba{\k88}by
+Comment: 1,0:00:53.32,0:00:57.16,Default,,0,0,0,karaoke,{\k33}Cry{\k33}ing {\k47}Hard {\k54}As {\k54}Babe {\k47}Could {\k101}Cry
+Comment: 1,0:00:57.33,0:00:59.40,Default,,0,0,0,karaoke,{\k33}What {\k20}Could {\k27}I {\k115}Do?
+Comment: 1,0:00:59.57,0:01:02.25,Default,,0,0,0,karaoke,{\k27}My {\k20}Ba{\k33}by’s {\k54}Love {\k33}Had {\k33}Go{\k54}ne
+Comment: 1,0:01:02.29,0:01:05.92,Default,,0,0,0,karaoke,{\k27}And {\k54}Left {\k54}My {\k47}Ba{\k54}by {\k67}Blu{\k47}e
+Comment: 1,0:01:05.96,0:01:08.44,Default,,0,0,0,karaoke,{\k47}No{\k40}bo{\k47}dy {\k101}Knew
+Comment: 1,0:01:09.02,0:01:13.26,Default,,0,0,0,karaoke,{\k54}What {\k27}Kind {\k27}Of {\k54}Ma{\k61}gic {\k54}Spell {\k47}To {\k88}Use?
+Comment: 1,0:01:13.36,0:01:15.37,Default,,0,0,0,karaoke,{\k54}Slime {\k54}And {\k81}Snails
+Comment: 1,0:01:15.40,0:01:17.68,Default,,0,0,0,karaoke,{\k33}Or {\k13}Pup{\k20}py {\k54}Dogs’ {\k95}Tails
+Comment: 1,0:01:17.78,0:01:19.65,Default,,0,0,0,karaoke,{\k27}Thun{\k27}der {\k47}Or {\k33}Light{\k40}ning
+Comment: 1,0:01:19.68,0:01:21.75,Default,,0,0,0,karaoke,{\k27}Then {\k27}Ba{\k27}by {\k115}Said
+Comment: 1,0:01:23.08,0:01:25.22,Default,,0,0,0,karaoke,{\k61}Dance {\k20}Mag{\k27}ic {\k95}Dance
+Comment: 1,0:01:25.32,0:01:28.88,Default,,0,0,0,karaoke,{\k54}Dance {\k20}Mag{\k33}ic {\k237}Dance
+Comment: 1,0:01:31.91,0:01:34.05,Default,,0,0,0,karaoke,{\k47}Jump {\k27}Mag{\k27}ic {\k101}Jump
+Comment: 1,0:01:34.15,0:01:36.22,Default,,0,0,0,karaoke,{\k40}Jump {\k27}Mag{\k33}ic {\k95}Jump
+Comment: 1,0:01:37.21,0:01:38.33,Default,,0,0,0,karaoke,{\k33}Slap {\k33}That {\k20}Ba{\k13}by
+Comment: 1,0:01:38.36,0:01:40.09,Default,,0,0,0,karaoke,{\k13}Make {\k27}Him {\k122}Free
+Comment: 1,0:01:41.35,0:01:43.69,Default,,0,0,0,karaoke,{\k20}In {\k20}Nine {\k33}Hours {\k20}And {\k20}Twenty {\k20}Three {\k88}Minutes
+Comment: 1,0:01:43.87,0:01:46.75,Default,,0,0,0,karaoke,{\k27}You’ll {\k27}Be {\k224}Mine
+Comment: 1,0:01:51.75,0:01:54.02,Default,,0,0,0,karaoke,{\k33}I {\k20}Saw {\k33}My {\k40}Ba{\k88}by
+Comment: 1,0:01:54.19,0:01:58.10,Default,,0,0,0,karaoke,{\k33}Try{\k33}ing {\k40}Hard {\k54}As {\k54}Babe {\k54}Could {\k108}Try
+Comment: 1,0:01:58.27,0:02:00.27,Default,,0,0,0,karaoke,{\k27}What {\k20}Could {\k27}I {\k115}Do?
+Comment: 1,0:02:00.44,0:02:03.19,Default,,0,0,0,karaoke,{\k27}My {\k20}Ba{\k33}by’s {\k54}Fun {\k54}Had {\k27}Gon{\k47}e
+Comment: 1,0:02:03.23,0:02:06.86,Default,,0,0,0,karaoke,{\k27}And {\k47}Left {\k61}My {\k54}Ba{\k54}by {\k47}Blu{\k61}e
+Comment: 1,0:02:06.90,0:02:09.44,Default,,0,0,0,karaoke,{\k33}No{\k40}bo{\k61}dy {\k108}Knew
+Comment: 1,0:02:10.02,0:02:14.27,Default,,0,0,0,karaoke,{\k47}What {\k33}Kind {\k20}Of {\k54}Ma{\k61}gic {\k54}Spell {\k47}To {\k95}Use?
+Comment: 1,0:02:14.37,0:02:16.37,Default,,0,0,0,karaoke,{\k47}Slime {\k47}And {\k95}Snails
+Comment: 1,0:02:16.48,0:02:18.61,Default,,0,0,0,karaoke,{\k27}Pup{\k27}py {\k47}Dogs’ {\k101}Tails
+Comment: 1,0:02:18.72,0:02:20.58,Default,,0,0,0,karaoke,{\k27}Thun{\k33}der {\k40}Or {\k27}Light{\k47}ning
+Comment: 1,0:02:20.62,0:02:22.76,Default,,0,0,0,karaoke,{\k27}Then {\k20}Ba{\k27}by {\k129}Said
+Comment: 1,0:02:24.08,0:02:26.15,Default,,0,0,0,karaoke,{\k54}Dance {\k27}Mag{\k33}ic {\k81}Dance
+Comment: 1,0:02:26.26,0:02:29.82,Default,,0,0,0,karaoke,{\k54}Dance {\k20}Mag{\k33}ic {\k237}Dance
+Comment: 1,0:02:32.85,0:02:34.85,Default,,0,0,0,karaoke,{\k47}Jump {\k27}Mag{\k27}ic {\k88}Jump
+Comment: 1,0:02:34.95,0:02:37.16,Default,,0,0,0,karaoke,{\k54}Jump {\k27}Mag{\k27}ic {\k101}Jump
+Comment: 1,0:02:38.15,0:02:39.27,Default,,0,0,0,karaoke,{\k33}Slap {\k27}That {\k27}Ba{\k13}by
+Comment: 1,0:02:39.23,0:02:40.76,Default,,0,0,0,karaoke,{\k20}Make {\k27}Him {\k95}Free
+Comment: 1,0:02:41.68,0:02:43.48,Default,,0,0,0,karaoke,{\k33}Dance {\k20}Mag{\k33}ic {\k81}Dance
+Comment: 1,0:02:43.51,0:02:45.79,Default,,0,0,0,karaoke,{\k61}Dance {\k33}Mag{\k27}ic {\k95}Dance
+Comment: 1,0:02:45.89,0:02:47.96,Default,,0,0,0,karaoke,{\k47}Dance {\k33}Mag{\k20}ic {\k95}Dance
+Comment: 1,0:02:48.06,0:02:50.07,Default,,0,0,0,karaoke,{\k47}Dance {\k20}Mag{\k33}ic {\k88}Dance
+Comment: 1,0:02:50.17,0:02:52.31,Default,,0,0,0,karaoke,{\k47}Jump {\k33}Mag{\k27}ic {\k95}Jump
+Comment: 1,0:02:52.41,0:02:53.87,Default,,0,0,0,karaoke,{\k40}Jump {\k33}Mag{\k27}ic {\k33}Jump
+Dialogue: 1,0:00:29.33,0:00:32.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}You {\k27}Remind {\k13}Me {\k13}Of {\k20}The {\k13}Ba{\k67}be
+Dialogue: 1,0:00:31.23,0:00:33.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Babe {\k13}With {\k13}The {\k88}Power
+Dialogue: 1,0:00:32.86,0:00:35.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Power {\k27}Of {\k20}Voo{\k67}doo
+Dialogue: 1,0:00:34.49,0:00:36.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You {\k61}Do
+Dialogue: 1,0:00:35.58,0:00:38.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Re{\k13}mind {\k13}Me {\k13}Of {\k13}The {\k81}Babe
+Dialogue: 1,0:00:38.22,0:00:40.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Qui{\k95}et!
+Dialogue: 1,0:00:39.65,0:00:43.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}A {\k20}Gob{\k27}lin {\k217}Babe
+Dialogue: 1,0:00:44.75,0:00:48.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k237}Well?
+Dialogue: 1,0:00:49.98,0:00:53.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k27}Saw {\k33}My {\k40}Ba{\k88}by
+Dialogue: 1,0:00:52.42,0:00:57.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Cry{\k33}ing {\k47}Hard {\k54}As {\k54}Babe {\k47}Could {\k101}Cry
+Dialogue: 1,0:00:56.43,0:00:59.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}What {\k20}Could {\k27}I {\k115}Do?
+Dialogue: 1,0:00:58.67,0:01:02.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}My {\k20}Ba{\k33}by’s {\k54}Love {\k33}Had {\k33}Go{\k54}ne
+Dialogue: 1,0:01:01.39,0:01:05.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k54}Left {\k54}My {\k47}Ba{\k54}by {\k67}Blu{\k47}e
+Dialogue: 1,0:01:05.06,0:01:08.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}No{\k40}bo{\k47}dy {\k101}Knew
+Dialogue: 1,0:01:08.12,0:01:13.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}What {\k27}Kind {\k27}Of {\k54}Ma{\k61}gic {\k54}Spell {\k47}To {\k88}Use?
+Dialogue: 1,0:01:12.46,0:01:15.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Slime {\k54}And {\k81}Snails
+Dialogue: 1,0:01:14.50,0:01:17.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Or {\k13}Pup{\k20}py {\k54}Dogs’ {\k95}Tails
+Dialogue: 1,0:01:16.88,0:01:19.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Thun{\k27}der {\k47}Or {\k33}Light{\k40}ning
+Dialogue: 1,0:01:18.78,0:01:21.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Then {\k27}Ba{\k27}by {\k115}Said
+Dialogue: 1,0:01:22.18,0:01:25.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Dance {\k20}Mag{\k27}ic {\k95}Dance
+Dialogue: 1,0:01:24.42,0:01:28.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Dance {\k20}Mag{\k33}ic {\k237}Dance
+Dialogue: 1,0:01:31.01,0:01:34.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Jump {\k27}Mag{\k27}ic {\k101}Jump
+Dialogue: 1,0:01:33.25,0:01:36.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Jump {\k27}Mag{\k33}ic {\k95}Jump
+Dialogue: 1,0:01:36.31,0:01:38.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Slap {\k33}That {\k20}Ba{\k13}by
+Dialogue: 1,0:01:37.46,0:01:40.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}Make {\k27}Him {\k122}Free
+Dialogue: 1,0:01:40.45,0:01:43.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}In {\k20}Nine {\k33}Hours {\k20}And {\k20}Twenty {\k20}Three {\k88}Minutes
+Dialogue: 1,0:01:42.97,0:01:46.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You’ll {\k27}Be {\k224}Mine
+Dialogue: 1,0:01:50.85,0:01:54.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}I {\k20}Saw {\k33}My {\k40}Ba{\k88}by
+Dialogue: 1,0:01:53.29,0:01:58.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Try{\k33}ing {\k40}Hard {\k54}As {\k54}Babe {\k54}Could {\k108}Try
+Dialogue: 1,0:01:57.37,0:02:00.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}What {\k20}Could {\k27}I {\k115}Do?
+Dialogue: 1,0:01:59.54,0:02:03.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}My {\k20}Ba{\k33}by’s {\k54}Fun {\k54}Had {\k27}Gon{\k47}e
+Dialogue: 1,0:02:02.33,0:02:06.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}And {\k47}Left {\k61}My {\k54}Ba{\k54}by {\k47}Blu{\k61}e
+Dialogue: 1,0:02:06.00,0:02:09.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}No{\k40}bo{\k61}dy {\k108}Knew
+Dialogue: 1,0:02:09.12,0:02:14.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}What {\k33}Kind {\k20}Of {\k54}Ma{\k61}gic {\k54}Spell {\k47}To {\k95}Use?
+Dialogue: 1,0:02:13.47,0:02:16.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Slime {\k47}And {\k95}Snails
+Dialogue: 1,0:02:15.58,0:02:18.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Pup{\k27}py {\k47}Dogs’ {\k101}Tails
+Dialogue: 1,0:02:17.82,0:02:20.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Thun{\k33}der {\k40}Or {\k27}Light{\k47}ning
+Dialogue: 1,0:02:19.72,0:02:22.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Then {\k20}Ba{\k27}by {\k129}Said
+Dialogue: 1,0:02:23.18,0:02:26.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Dance {\k27}Mag{\k33}ic {\k81}Dance
+Dialogue: 1,0:02:25.36,0:02:29.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Dance {\k20}Mag{\k33}ic {\k237}Dance
+Dialogue: 1,0:02:31.95,0:02:34.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Jump {\k27}Mag{\k27}ic {\k88}Jump
+Dialogue: 1,0:02:34.05,0:02:37.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}Jump {\k27}Mag{\k27}ic {\k101}Jump
+Dialogue: 1,0:02:37.25,0:02:39.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Slap {\k27}That {\k27}Ba{\k13}by
+Dialogue: 1,0:02:38.33,0:02:40.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Make {\k27}Him {\k95}Free
+Dialogue: 1,0:02:40.78,0:02:43.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Dance {\k20}Mag{\k33}ic {\k81}Dance
+Dialogue: 1,0:02:42.61,0:02:45.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k61}Dance {\k33}Mag{\k27}ic {\k95}Dance
+Dialogue: 1,0:02:44.99,0:02:47.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Dance {\k33}Mag{\k20}ic {\k95}Dance
+Dialogue: 1,0:02:47.16,0:02:50.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Dance {\k20}Mag{\k33}ic {\k88}Dance
+Dialogue: 1,0:02:49.27,0:02:52.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}Jump {\k33}Mag{\k27}ic {\k95}Jump
+Dialogue: 1,0:02:51.51,0:02:53.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Jump {\k33}Mag{\k27}ic {\k33}Jump

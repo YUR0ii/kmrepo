@@ -1,0 +1,74 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: My Heart Will Go On
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:20.49,0:00:24.73,Default,,0,0,0,karaoke,{\k85}Eve{\k31}ry {\k70}night {\k62}in {\k54}my {\k109}dreams,
+Comment: 1,0:00:24.78,0:00:30.12,Default,,0,0,0,karaoke,{\k54}I {\k62}see {\k140}you, {\k46}I {\k78}fee{\k31}~l {\k109}you
+Comment: 1,0:00:30.33,0:00:34.45,Default,,0,0,0,karaoke,{\k78}That {\k31}is {\k62}how {\k62}I {\k62}know {\k105}you
+Comment: 1,0:00:34.47,0:00:37.97,Default,,0,0,0,karaoke,{\k31}Go{\k31}~ {\k277}on
+Comment: 1,0:00:40.02,0:00:44.10,Default,,0,0,0,karaoke,{\k85}Far {\k23}a{\k62}cross {\k54}the {\k62}dis{\k109}tance
+Comment: 1,0:00:44.31,0:00:49.49,Default,,0,0,0,karaoke,{\k54}And {\k54}spa{\k117}ces {\k54}be{\k85}twee{\k31}~n {\k109}us
+Comment: 1,0:00:49.70,0:00:57.97,Default,,0,0,0,karaoke,{\k78}You {\k31}have {\k54}come {\k70}to {\k62}show {\k156}you {\k31}go {\k332}on
+Comment: 1,0:00:59.39,0:01:07.77,Default,,0,0,0,karaoke,{\k234}Near, {\k187}far, {\k62}wher{\k109}e{\k62}ver {\k31}you {\k140}are
+Comment: 1,0:01:07.83,0:01:17.93,Default,,0,0,0,karaoke,{\k78}I {\k39}be{\k117}lieve {\k85}that {\k39}the {\k62}heart {\k125}does {\k62}go {\k242}o{\k148}~n
+Comment: 1,0:01:18.77,0:01:27.07,Default,,0,0,0,karaoke,{\k234}Once {\k187}more, {\k62}you {\k117}o{\k62}pened {\k31}the {\k125}door
+Comment: 1,0:01:27.28,0:01:31.44,Default,,0,0,0,karaoke,{\k54}And {\k62}you’re {\k109}here {\k62}in {\k62}my {\k54}heart
+Comment: 1,0:01:31.42,0:01:41.80,Default,,0,0,0,karaoke,{\k125}And {\k54}my {\k62}heart {\k117}will {\k62}go {\k125}on {\k54}a{\k70}~nd {\k355}on
+Comment: 1,0:01:47.91,0:01:52.15,Default,,0,0,0,karaoke,{\k78}Love {\k31}can {\k62}touch {\k54}us {\k62}one {\k125}time
+Comment: 1,0:01:52.20,0:01:57.38,Default,,0,0,0,karaoke,{\k46}And {\k62}last {\k117}for {\k54}a {\k125}life{\k101}time
+Comment: 1,0:01:57.83,0:02:05.16,Default,,0,0,0,karaoke,{\k62}And {\k31}ne{\k54}ver {\k54}let {\k62}go {\k140}till {\k46}we’re {\k269}gone
+Comment: 1,0:02:07.28,0:02:11.41,Default,,0,0,0,karaoke,{\k85}Love {\k31}was {\k54}when {\k62}I {\k54}loved {\k113}you
+Comment: 1,0:02:11.42,0:02:16.99,Default,,0,0,0,karaoke,{\k62}One {\k62}true {\k125}time {\k62}I {\k109}hold {\k125}to
+Comment: 1,0:02:17.05,0:02:25.78,Default,,0,0,0,karaoke,{\k78}In {\k31}my {\k54}life {\k62}we’ll {\k62}al{\k117}ways {\k31}go{\k39}~ {\k386}on
+Comment: 1,0:02:26.74,0:02:35.00,Default,,0,0,0,karaoke,{\k234}Near, {\k171}far, {\k62}wher{\k117}e{\k62}ver {\k31}you {\k31}a{\k105}~re
+Comment: 1,0:02:35.02,0:02:45.51,Default,,0,0,0,karaoke,{\k93}I {\k39}be{\k117}lieve {\k85}that {\k31}the {\k62}heart {\k156}does {\k31}go {\k226}o{\k195}~n
+Comment: 1,0:02:46.11,0:02:54.53,Default,,0,0,0,karaoke,{\k234}Once {\k171}more {\k62}you {\k125}o{\k62}pened {\k31}the {\k144}door
+Comment: 1,0:02:54.55,0:02:58.79,Default,,0,0,0,karaoke,{\k54}And {\k54}you’re {\k125}here {\k62}in {\k62}my {\k54}heart
+Comment: 1,0:02:58.77,0:03:10.55,Default,,0,0,0,karaoke,{\k125}And {\k46}my {\k62}heart {\k117}will {\k70}go {\k125}on {\k54}a{\k101}~nd {\k464}on
+Comment: 1,0:03:24.70,0:03:33.24,Default,,0,0,0,karaoke,{\k250}You’re {\k179}here, {\k62}there’s {\k117}no{\k62}thing {\k39}I {\k132}fear
+Comment: 1,0:03:33.45,0:03:43.24,Default,,0,0,0,karaoke,{\k31}And {\k39}I {\k148}know {\k54}that {\k46}my {\k78}heart {\k140}will {\k54}go {\k226}o{\k148}~n
+Comment: 1,0:03:44.39,0:03:52.66,Default,,0,0,0,karaoke,{\k218}We’ll {\k179}stay {\k54}for{\k125}e{\k62}ver {\k31}this {\k144}way
+Comment: 1,0:03:52.67,0:03:57.07,Default,,0,0,0,karaoke,{\k62}You {\k54}are {\k117}safe {\k62}in {\k62}my {\k70}heart
+Comment: 1,0:03:57.05,0:04:09.84,Default,,0,0,0,karaoke,{\k109}And {\k54}my {\k62}heart {\k117}will {\k46}go {\k132}on {\k132}and {\k613}on
+Comment: 1,0:04:12.67,0:04:30.59,Default,,0,0,0,karaoke,{\k85}Hm{\k15}~{\k39}~{\k773}~ {\k304}hmm {\k562}hmm
+Dialogue: 1,0:00:19.59,0:00:24.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Eve{\k31}ry {\k70}night {\k62}in {\k54}my {\k109}dreams,
+Dialogue: 1,0:00:23.88,0:00:30.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}I {\k62}see {\k140}you, {\k46}I {\k78}fee{\k31}~l {\k109}you
+Dialogue: 1,0:00:29.43,0:00:34.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}That {\k31}is {\k62}how {\k62}I {\k62}know {\k105}you
+Dialogue: 1,0:00:33.57,0:00:37.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Go{\k31}~ {\k277}on
+Dialogue: 1,0:00:39.12,0:00:44.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Far {\k23}a{\k62}cross {\k54}the {\k62}dis{\k109}tance
+Dialogue: 1,0:00:43.41,0:00:49.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}And {\k54}spa{\k117}ces {\k54}be{\k85}twee{\k31}~n {\k109}us
+Dialogue: 1,0:00:48.80,0:00:57.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}You {\k31}have {\k54}come {\k70}to {\k62}show {\k156}you {\k31}go {\k332}on
+Dialogue: 1,0:00:58.49,0:01:07.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k234}Near, {\k187}far, {\k62}wher{\k109}e{\k62}ver {\k31}you {\k140}are
+Dialogue: 1,0:01:06.93,0:01:17.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}I {\k39}be{\k117}lieve {\k85}that {\k39}the {\k62}heart {\k125}does {\k62}go {\k242}o{\k148}~n
+Dialogue: 1,0:01:17.87,0:01:27.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k234}Once {\k187}more, {\k62}you {\k117}o{\k62}pened {\k31}the {\k125}door
+Dialogue: 1,0:01:26.38,0:01:31.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}And {\k62}you’re {\k109}here {\k62}in {\k62}my {\k54}heart
+Dialogue: 1,0:01:30.52,0:01:41.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k125}And {\k54}my {\k62}heart {\k117}will {\k62}go {\k125}on {\k54}a{\k70}~nd {\k355}on
+Dialogue: 1,0:01:47.01,0:01:52.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}Love {\k31}can {\k62}touch {\k54}us {\k62}one {\k125}time
+Dialogue: 1,0:01:51.30,0:01:57.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}And {\k62}last {\k117}for {\k54}a {\k125}life{\k101}time
+Dialogue: 1,0:01:56.93,0:02:05.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}And {\k31}ne{\k54}ver {\k54}let {\k62}go {\k140}till {\k46}we’re {\k269}gone
+Dialogue: 1,0:02:06.38,0:02:11.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Love {\k31}was {\k54}when {\k62}I {\k54}loved {\k113}you
+Dialogue: 1,0:02:10.52,0:02:16.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}One {\k62}true {\k125}time {\k62}I {\k109}hold {\k125}to
+Dialogue: 1,0:02:16.15,0:02:25.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k78}In {\k31}my {\k54}life {\k62}we’ll {\k62}al{\k117}ways {\k31}go{\k39}~ {\k386}on
+Dialogue: 1,0:02:25.84,0:02:35.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k234}Near, {\k171}far, {\k62}wher{\k117}e{\k62}ver {\k31}you {\k31}a{\k105}~re
+Dialogue: 1,0:02:34.12,0:02:45.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k93}I {\k39}be{\k117}lieve {\k85}that {\k31}the {\k62}heart {\k156}does {\k31}go {\k226}o{\k195}~n
+Dialogue: 1,0:02:45.21,0:02:54.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k234}Once {\k171}more {\k62}you {\k125}o{\k62}pened {\k31}the {\k144}door
+Dialogue: 1,0:02:53.65,0:02:58.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k54}And {\k54}you’re {\k125}here {\k62}in {\k62}my {\k54}heart
+Dialogue: 1,0:02:57.87,0:03:10.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k125}And {\k46}my {\k62}heart {\k117}will {\k70}go {\k125}on {\k54}a{\k101}~nd {\k464}on
+Dialogue: 1,0:03:23.80,0:03:33.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k250}You’re {\k179}here, {\k62}there’s {\k117}no{\k62}thing {\k39}I {\k132}fear
+Dialogue: 1,0:03:32.55,0:03:43.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k39}I {\k148}know {\k54}that {\k46}my {\k78}heart {\k140}will {\k54}go {\k226}o{\k148}~n
+Dialogue: 1,0:03:43.49,0:03:52.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k218}We’ll {\k179}stay {\k54}for{\k125}e{\k62}ver {\k31}this {\k144}way
+Dialogue: 1,0:03:51.77,0:03:57.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}You {\k54}are {\k117}safe {\k62}in {\k62}my {\k70}heart
+Dialogue: 1,0:03:56.15,0:04:09.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k109}And {\k54}my {\k62}heart {\k117}will {\k46}go {\k132}on {\k132}and {\k613}on
+Dialogue: 1,0:04:11.77,0:04:30.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k85}Hm{\k15}~{\k39}~{\k773}~ {\k304}hmm {\k562}hmm

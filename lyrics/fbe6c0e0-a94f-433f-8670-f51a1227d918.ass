@@ -1,0 +1,90 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Proud Mary
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:12.72,0:00:15.71,Default,,0,0,0,karaoke,{\k25}Loo{\k25}kin’ {\k18}for {\k12}a {\k50}job {\k25}in {\k18}the {\k31}ci{\k81}ty
+Comment: 1,0:00:16.81,0:00:20.76,Default,,0,0,0,karaoke,{\k31}Wor{\k25}kin’ {\k25}for {\k18}the {\k31}ma{\k25}~n {\k25}eve{\k25}ry {\k31}night {\k44}and {\k100}day
+Comment: 1,0:00:20.91,0:00:24.98,Default,,0,0,0,karaoke,{\k31}And {\k25}I {\k25}ne{\k25}ver {\k18}lo{\k31}~st {\k25}a {\k31}mi{\k37}nute {\k31}of {\k44}slee{\k69}pin’
+Comment: 1,0:00:25.00,0:00:28.89,Default,,0,0,0,karaoke,{\k25}Worry{\k18}in’ {\k12}a{\k25}bout {\k25}the {\k25}way{\k25}~ {\k50}things {\k37}might {\k37}have {\k94}been
+Comment: 1,0:00:29.04,0:00:32.29,Default,,0,0,0,karaoke,{\k31}Big {\k50}wheel {\k25}don’t {\k31}keep {\k44}on {\k50}tur{\k81}nin’
+Comment: 1,0:00:32.82,0:00:36.26,Default,,0,0,0,karaoke,{\k75}Proud {\k25}Ma{\k25}ry {\k25}keeps {\k50}on {\k50}bur{\k81}nin’
+Comment: 1,0:00:36.92,0:00:38.40,Default,,0,0,0,karaoke,{\k50}Rol{\k88}lin’
+Comment: 1,0:00:38.93,0:00:40.36,Default,,0,0,0,karaoke,{\k44}Rol{\k88}lin’
+Comment: 1,0:00:40.89,0:00:43.95,Default,,0,0,0,karaoke,{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k113}ver
+Comment: 1,0:00:45.24,0:00:48.42,Default,,0,0,0,karaoke,{\k25}Been {\k25}a {\k25}lot {\k25}of {\k50}place {\k25}in {\k44}Mem{\k88}phis
+Comment: 1,0:00:49.27,0:00:53.15,Default,,0,0,0,karaoke,{\k25}Pumped {\k25}a {\k31}lot {\k25}of {\k18}pai{\k25}~n {\k31}down {\k25}in {\k25}New {\k44}Or{\k100}leans
+Comment: 1,0:00:53.30,0:00:57.37,Default,,0,0,0,karaoke,{\k31}But {\k25}I {\k25}ne{\k25}ver {\k18}sa{\k31}~w {\k25}a {\k44}good {\k37}side {\k18}of {\k25}a {\k31}ci{\k56}ty
+Comment: 1,0:00:57.40,0:01:01.34,Default,,0,0,0,karaoke,{\k25}Till {\k25}I {\k25}hitched {\k25}a {\k25}ri{\k25}~de {\k31}on {\k18}a {\k18}ri{\k25}ver {\k56}boat {\k81}Queen
+Comment: 1,0:01:01.43,0:01:04.68,Default,,0,0,0,karaoke,{\k31}Big {\k50}wheel {\k25}don’t {\k31}keep {\k44}on {\k50}tur{\k81}nin’
+Comment: 1,0:01:05.15,0:01:08.59,Default,,0,0,0,karaoke,{\k75}Proud {\k25}Ma{\k25}ry {\k25}keeps {\k50}on {\k50}bur{\k81}nin’
+Comment: 1,0:01:09.19,0:01:10.67,Default,,0,0,0,karaoke,{\k50}Rol{\k88}lin’
+Comment: 1,0:01:11.20,0:01:12.63,Default,,0,0,0,karaoke,{\k44}Rol{\k88}lin’
+Comment: 1,0:01:13.16,0:01:17.23,Default,,0,0,0,karaoke,{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k214}ver
+Comment: 1,0:01:53.30,0:01:54.79,Default,,0,0,0,karaoke,{\k50}Rol{\k88}lin’
+Comment: 1,0:01:55.32,0:01:56.74,Default,,0,0,0,karaoke,{\k44}Rol{\k88}lin’
+Comment: 1,0:01:57.27,0:02:01.34,Default,,0,0,0,karaoke,{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k214}ver
+Comment: 1,0:02:13.72,0:02:16.85,Default,,0,0,0,karaoke,{\k25}If {\k25}you {\k25}come {\k50}down {\k25}to {\k25}the {\k44}ri{\k81}ver
+Comment: 1,0:02:17.76,0:02:21.64,Default,,0,0,0,karaoke,{\k25}Bet {\k25}you {\k25}gon{\k25}na {\k25}fi{\k25}~nd {\k25}some {\k50}peo{\k25}ple {\k25}who {\k100}live
+Comment: 1,0:02:21.79,0:02:23.53,Default,,0,0,0,karaoke,{\k25}You {\k25}don’t {\k25}have {\k25}to {\k31}wor{\k31}ry
+Comment: 1,0:02:23.56,0:02:25.80,Default,,0,0,0,karaoke,{\k50}If {\k25}you {\k25}have {\k25}no {\k31}mo{\k56}ney
+Comment: 1,0:02:25.89,0:02:29.77,Default,,0,0,0,karaoke,{\k25}Peo{\k31}ple {\k25}on {\k25}the {\k25}ri{\k37}ver {\k18}are {\k44}hap{\k25}py {\k25}to {\k94}give
+Comment: 1,0:02:29.92,0:02:33.17,Default,,0,0,0,karaoke,{\k31}Big {\k50}wheel {\k25}don’t {\k31}keep {\k44}on {\k50}tur{\k81}nin’
+Comment: 1,0:02:33.64,0:02:37.08,Default,,0,0,0,karaoke,{\k75}Proud {\k25}Ma{\k25}ry {\k25}keeps {\k50}on {\k50}bur{\k81}nin’
+Comment: 1,0:02:37.67,0:02:39.16,Default,,0,0,0,karaoke,{\k50}Rol{\k88}lin’
+Comment: 1,0:02:39.69,0:02:41.11,Default,,0,0,0,karaoke,{\k44}Rol{\k88}lin’
+Comment: 1,0:02:41.64,0:02:44.39,Default,,0,0,0,karaoke,{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k81}ver
+Comment: 1,0:02:45.61,0:02:47.10,Default,,0,0,0,karaoke,{\k50}Rol{\k88}lin’
+Comment: 1,0:02:47.63,0:02:49.05,Default,,0,0,0,karaoke,{\k44}Rol{\k88}lin’
+Comment: 1,0:02:49.58,0:02:52.65,Default,,0,0,0,karaoke,{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k113}ver
+Comment: 1,0:02:53.68,0:02:55.17,Default,,0,0,0,karaoke,{\k50}Rol{\k88}lin’
+Comment: 1,0:02:55.70,0:02:57.12,Default,,0,0,0,karaoke,{\k44}Rol{\k88}lin’
+Comment: 1,0:02:57.65,0:02:59.77,Default,,0,0,0,karaoke,{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k18}ver
+Dialogue: 1,0:00:11.82,0:00:15.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Loo{\k25}kin’ {\k18}for {\k12}a {\k50}job {\k25}in {\k18}the {\k31}ci{\k81}ty
+Dialogue: 1,0:00:15.91,0:00:20.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Wor{\k25}kin’ {\k25}for {\k18}the {\k31}ma{\k25}~n {\k25}eve{\k25}ry {\k31}night {\k44}and {\k100}day
+Dialogue: 1,0:00:20.01,0:00:24.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}And {\k25}I {\k25}ne{\k25}ver {\k18}lo{\k31}~st {\k25}a {\k31}mi{\k37}nute {\k31}of {\k44}slee{\k69}pin’
+Dialogue: 1,0:00:24.10,0:00:28.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Worry{\k18}in’ {\k12}a{\k25}bout {\k25}the {\k25}way{\k25}~ {\k50}things {\k37}might {\k37}have {\k94}been
+Dialogue: 1,0:00:28.14,0:00:32.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Big {\k50}wheel {\k25}don’t {\k31}keep {\k44}on {\k50}tur{\k81}nin’
+Dialogue: 1,0:00:31.92,0:00:36.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Proud {\k25}Ma{\k25}ry {\k25}keeps {\k50}on {\k50}bur{\k81}nin’
+Dialogue: 1,0:00:36.02,0:00:38.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Rol{\k88}lin’
+Dialogue: 1,0:00:38.03,0:00:40.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k88}lin’
+Dialogue: 1,0:00:39.99,0:00:43.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k113}ver
+Dialogue: 1,0:00:44.34,0:00:48.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Been {\k25}a {\k25}lot {\k25}of {\k50}place {\k25}in {\k44}Mem{\k88}phis
+Dialogue: 1,0:00:48.37,0:00:53.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Pumped {\k25}a {\k31}lot {\k25}of {\k18}pai{\k25}~n {\k31}down {\k25}in {\k25}New {\k44}Or{\k100}leans
+Dialogue: 1,0:00:52.40,0:00:57.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}But {\k25}I {\k25}ne{\k25}ver {\k18}sa{\k31}~w {\k25}a {\k44}good {\k37}side {\k18}of {\k25}a {\k31}ci{\k56}ty
+Dialogue: 1,0:00:56.50,0:01:01.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Till {\k25}I {\k25}hitched {\k25}a {\k25}ri{\k25}~de {\k31}on {\k18}a {\k18}ri{\k25}ver {\k56}boat {\k81}Queen
+Dialogue: 1,0:01:00.53,0:01:04.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Big {\k50}wheel {\k25}don’t {\k31}keep {\k44}on {\k50}tur{\k81}nin’
+Dialogue: 1,0:01:04.25,0:01:08.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Proud {\k25}Ma{\k25}ry {\k25}keeps {\k50}on {\k50}bur{\k81}nin’
+Dialogue: 1,0:01:08.29,0:01:10.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Rol{\k88}lin’
+Dialogue: 1,0:01:10.30,0:01:12.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k88}lin’
+Dialogue: 1,0:01:12.26,0:01:17.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k214}ver
+Dialogue: 1,0:01:52.40,0:01:54.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Rol{\k88}lin’
+Dialogue: 1,0:01:54.42,0:01:56.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k88}lin’
+Dialogue: 1,0:01:56.37,0:02:01.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k214}ver
+Dialogue: 1,0:02:12.82,0:02:16.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}If {\k25}you {\k25}come {\k50}down {\k25}to {\k25}the {\k44}ri{\k81}ver
+Dialogue: 1,0:02:16.86,0:02:21.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Bet {\k25}you {\k25}gon{\k25}na {\k25}fi{\k25}~nd {\k25}some {\k50}peo{\k25}ple {\k25}who {\k100}live
+Dialogue: 1,0:02:20.89,0:02:23.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k25}don’t {\k25}have {\k25}to {\k31}wor{\k31}ry
+Dialogue: 1,0:02:22.66,0:02:25.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}If {\k25}you {\k25}have {\k25}no {\k31}mo{\k56}ney
+Dialogue: 1,0:02:24.99,0:02:29.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Peo{\k31}ple {\k25}on {\k25}the {\k25}ri{\k37}ver {\k18}are {\k44}hap{\k25}py {\k25}to {\k94}give
+Dialogue: 1,0:02:29.02,0:02:33.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Big {\k50}wheel {\k25}don’t {\k31}keep {\k44}on {\k50}tur{\k81}nin’
+Dialogue: 1,0:02:32.74,0:02:37.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Proud {\k25}Ma{\k25}ry {\k25}keeps {\k50}on {\k50}bur{\k81}nin’
+Dialogue: 1,0:02:36.77,0:02:39.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Rol{\k88}lin’
+Dialogue: 1,0:02:38.79,0:02:41.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k88}lin’
+Dialogue: 1,0:02:40.74,0:02:44.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k81}ver
+Dialogue: 1,0:02:44.71,0:02:47.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Rol{\k88}lin’
+Dialogue: 1,0:02:46.73,0:02:49.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k88}lin’
+Dialogue: 1,0:02:48.68,0:02:52.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k113}ver
+Dialogue: 1,0:02:52.78,0:02:55.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Rol{\k88}lin’
+Dialogue: 1,0:02:54.80,0:02:57.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k88}lin’
+Dialogue: 1,0:02:56.75,0:02:59.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k44}Rol{\k37}lin’ {\k25}on {\k25}a {\k50}ri{\k18}ver

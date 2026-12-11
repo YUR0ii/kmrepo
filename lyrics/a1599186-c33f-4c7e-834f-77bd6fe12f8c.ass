@@ -1,0 +1,132 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Skyfall
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:33.55,0:00:36.60,Default,,0,0,0,karaoke,{\k40}This {\k40}is {\k20}the {\k80}e{\k10}~{\k105}~nd
+Comment: 1,0:00:38.55,0:00:43.80,Default,,0,0,0,karaoke,{\k40}Hold {\k40}your {\k40}breath {\k40}and {\k120}cou{\k60}~nt {\k20}to {\k155}ten
+Comment: 1,0:00:44.95,0:00:50.71,Default,,0,0,0,karaoke,{\k40}Fe{\k25}~el {\k40}the {\k55}earth {\k100}mo{\k40}~ve {\k20}and {\k180}the{\k65}~n
+Comment: 1,0:00:51.46,0:00:55.71,Default,,0,0,0,karaoke,{\k20}Hea{\k30}~r {\k45}my {\k60}heart {\k190}bu{\k70}~rst
+Comment: 1,0:00:55.81,0:00:58.82,Default,,0,0,0,karaoke,{\k20}A{\k40}gai{\k85}~{\k15}~{\k15}~{\k115}~n
+Comment: 1,0:00:58.87,0:01:01.97,Default,,0,0,0,karaoke,{\k30}For {\k30}this {\k40}is {\k30}the {\k45}e{\k15}~{\k110}~nd
+Comment: 1,0:01:03.77,0:01:09.37,Default,,0,0,0,karaoke,{\k40}I’ve {\k40}drowned {\k40}and {\k70}dreamt {\k30}this {\k115}mo{\k215}ment
+Comment: 1,0:01:10.23,0:01:16.08,Default,,0,0,0,karaoke,{\k40}So {\k40}o{\k20}ver{\k60}due, {\k40}I {\k120}owe {\k20}the{\k20}~{\k20}~{\k20}~{\k175}~m
+Comment: 1,0:01:17.03,0:01:24.19,Default,,0,0,0,karaoke,{\k40}Swept {\k20}a{\k40}way, {\k60}I’m {\k280}sto{\k120}le{\k20}~{\k20}~{\k105}~n
+Comment: 1,0:01:24.24,0:01:27.04,Default,,0,0,0,karaoke,{\k40}Let {\k40}the {\k55}sky {\k20}fa{\k115}~ll
+Comment: 1,0:01:27.44,0:01:30.64,Default,,0,0,0,karaoke,{\k40}When {\k40}it {\k55}crum{\k20}ble{\k155}~s
+Comment: 1,0:01:30.69,0:01:33.90,Default,,0,0,0,karaoke,{\k40}We {\k40}will {\k50}stand {\k60}ta{\k20}~{\k100}~ll
+Comment: 1,0:01:33.90,0:01:36.00,Default,,0,0,0,karaoke,{\k40}Face {\k20}it {\k20}a{\k120}~ll
+Comment: 1,0:01:36.05,0:01:37.10,Default,,0,0,0,karaoke,{\k20}To{\k25}ge{\k50}ther
+Comment: 1,0:01:37.10,0:01:39.85,Default,,0,0,0,karaoke,{\k35}Let {\k40}the {\k60}sky {\k20}fa{\k110}~ll
+Comment: 1,0:01:40.30,0:01:43.45,Default,,0,0,0,karaoke,{\k35}When {\k45}it {\k50}crum{\k20}ble{\k155}~s
+Comment: 1,0:01:43.50,0:01:46.71,Default,,0,0,0,karaoke,{\k35}We {\k40}will {\k60}stand {\k60}ta{\k20}~{\k95}~ll
+Comment: 1,0:01:46.71,0:01:49.16,Default,,0,0,0,karaoke,{\k35}Face {\k20}it {\k20}a{\k60}~ll {\k25}to{\k20}ge{\k55}ther
+Comment: 1,0:01:49.16,0:01:52.81,Default,,0,0,0,karaoke,{\k70}At {\k40}sky{\k45}~{\k200}fall
+Comment: 1,0:01:55.51,0:01:59.42,Default,,0,0,0,karaoke,{\k80}At {\k40}sky{\k40}~{\k220}fall
+Comment: 1,0:02:02.27,0:02:07.27,Default,,0,0,0,karaoke,{\k40}Sky{\k40}fall {\k25}is {\k55}where {\k45}we {\k285}start
+Comment: 1,0:02:08.02,0:02:13.63,Default,,0,0,0,karaoke,{\k25}A {\k40}thou{\k25}sand {\k60}miles {\k35}and {\k45}poles {\k25}a{\k225}pa{\k70}~rt
+Comment: 1,0:02:14.33,0:02:18.43,Default,,0,0,0,karaoke,{\k35}Where {\k45}worlds {\k20}co{\k60}llide, {\k35}and {\k45}days {\k25}are {\k135}dark
+Comment: 1,0:02:18.43,0:02:20.73,Default,,0,0,0,karaoke,{\k25}You {\k25}may {\k30}have {\k25}my {\k45}num{\k70}ber
+Comment: 1,0:02:20.73,0:02:23.24,Default,,0,0,0,karaoke,{\k15}You {\k20}can {\k40}take {\k20}my{\k25}~ {\k120}name
+Comment: 1,0:02:23.89,0:02:28.29,Default,,0,0,0,karaoke,{\k20}But {\k20}you’ll {\k35}ne{\k25}ver {\k35}have {\k30}my {\k155}hea{\k20}~{\k90}~rt
+Comment: 1,0:02:28.29,0:02:31.04,Default,,0,0,0,karaoke,{\k40}Let {\k40}the {\k55}sky {\k20}fa{\k110}~ll
+Comment: 1,0:02:31.49,0:02:34.70,Default,,0,0,0,karaoke,{\k40}When {\k40}it {\k55}crum{\k20}ble{\k155}~s
+Comment: 1,0:02:34.75,0:02:37.95,Default,,0,0,0,karaoke,{\k40}We {\k35}will {\k55}stand {\k60}ta{\k20}~{\k100}~ll
+Comment: 1,0:02:37.95,0:02:40.05,Default,,0,0,0,karaoke,{\k40}Face {\k20}it {\k20}a{\k120}~ll
+Comment: 1,0:02:40.10,0:02:41.15,Default,,0,0,0,karaoke,{\k20}To{\k25}ge{\k50}ther
+Comment: 1,0:02:41.15,0:02:43.90,Default,,0,0,0,karaoke,{\k35}Let {\k45}the {\k55}sky {\k20}fa{\k110}~ll
+Comment: 1,0:02:44.35,0:02:47.46,Default,,0,0,0,karaoke,{\k35}When {\k40}it {\k60}crum{\k20}ble{\k145}~s
+Comment: 1,0:02:47.51,0:02:50.71,Default,,0,0,0,karaoke,{\k40}We {\k40}will {\k60}stand {\k60}ta{\k20}~{\k90}~ll
+Comment: 1,0:02:50.71,0:02:53.21,Default,,0,0,0,karaoke,{\k40}Face {\k20}it {\k20}a{\k65}~ll {\k20}to{\k20}ge{\k55}ther
+Comment: 1,0:02:53.26,0:02:57.87,Default,,0,0,0,karaoke,{\k65}At {\k35}sky{\k50}~{\k300}fall
+Comment: 1,0:03:19.33,0:03:22.44,Default,,0,0,0,karaoke,{\k25}Where {\k40}you {\k40}go {\k40}I {\k155}go
+Comment: 1,0:03:22.49,0:03:25.74,Default,,0,0,0,karaoke,{\k25}What {\k40}you {\k40}see {\k50}I {\k160}see
+Comment: 1,0:03:25.74,0:03:28.89,Default,,0,0,0,karaoke,{\k20}I {\k35}know {\k45}I’ll {\k25}ne{\k20}ver {\k65}be{\k15}~{\k80}~
+Comment: 1,0:03:28.89,0:03:32.04,Default,,0,0,0,karaoke,{\k25}With{\k25}out {\k25}the {\k25}se{\k40}cu{\k25}ri{\k140}ty
+Comment: 1,0:03:32.29,0:03:35.45,Default,,0,0,0,karaoke,{\k35}Are {\k45}your {\k30}lo{\k40}ving {\k155}arms
+Comment: 1,0:03:35.50,0:03:38.55,Default,,0,0,0,karaoke,{\k35}Kee{\k35}ping {\k35}me {\k30}from {\k160}harm
+Comment: 1,0:03:38.60,0:03:41.75,Default,,0,0,0,karaoke,{\k25}Put {\k30}your {\k100}hand {\k20}in {\k40}my {\k90}hand
+Comment: 1,0:03:41.75,0:03:44.85,Default,,0,0,0,karaoke,{\k25}And {\k55}we’ll {\k20}sta{\k20}~{\k75}~{\k105}~nd
+Comment: 1,0:03:44.90,0:03:47.91,Default,,0,0,0,karaoke,{\k35}Let {\k40}the {\k50}sky {\k20}fa{\k145}~ll
+Comment: 1,0:03:48.01,0:03:51.11,Default,,0,0,0,karaoke,{\k40}When {\k40}it {\k55}crum{\k20}ble{\k145}~s
+Comment: 1,0:03:51.16,0:03:54.21,Default,,0,0,0,karaoke,{\k35}We {\k40}will {\k50}stand {\k60}ta{\k20}~{\k90}~ll
+Comment: 1,0:03:54.21,0:03:56.31,Default,,0,0,0,karaoke,{\k35}Face {\k20}it {\k20}a{\k125}~ll
+Comment: 1,0:03:56.36,0:03:57.36,Default,,0,0,0,karaoke,{\k20}To{\k20}ge{\k50}ther
+Comment: 1,0:03:57.36,0:04:00.37,Default,,0,0,0,karaoke,{\k35}Let {\k45}the {\k55}sky {\k20}fa{\k135}~ll
+Comment: 1,0:04:00.47,0:04:03.52,Default,,0,0,0,karaoke,{\k40}When {\k35}it {\k55}crum{\k20}ble{\k145}~s
+Comment: 1,0:04:03.57,0:04:06.72,Default,,0,0,0,karaoke,{\k35}We {\k35}will {\k65}stand {\k60}ta{\k20}~{\k90}~ll
+Comment: 1,0:04:06.72,0:04:09.07,Default,,0,0,0,karaoke,{\k35}Face {\k25}it {\k20}a{\k60}~ll {\k20}to{\k20}ge{\k45}ther
+Comment: 1,0:04:09.07,0:04:11.68,Default,,0,0,0,karaoke,{\k70}At {\k40}sky{\k50}~{\k90}fall
+Comment: 1,0:04:11.78,0:04:15.43,Default,,0,0,0,karaoke,{\k20}Let {\k20}the {\k40}sky {\k60}fa{\k20}~{\k195}~ll
+Comment: 1,0:04:17.98,0:04:21.53,Default,,0,0,0,karaoke,{\k20}We {\k20}will {\k40}stand {\k60}ta{\k20}~{\k20}~{\k20}~{\k20}~{\k20}~{\k40}~{\k65}~ll
+Comment: 1,0:04:21.53,0:04:32.74,Default,,0,0,0,karaoke,{\k80}At {\k75}sky{\k250}fa{\k20}~{\k20}~{\k20}~{\k235}~{\k20}~{\k20}~{\k20}~{\k25}~{\k325}~ll
+Comment: 1,0:04:34.70,0:04:43.70,Default,,0,0,0,karaoke,{\k55}Ooh{\k115}~{\k15}~{\k15}~{\k20}~{\k20}~{\k30}~{\k130}~{\k85}~{\k100}~{\k140}~{\k165}~
+Dialogue: 1,0:00:32.65,0:00:36.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}This {\k40}is {\k20}the {\k80}e{\k10}~{\k105}~nd
+Dialogue: 1,0:00:37.65,0:00:43.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Hold {\k40}your {\k40}breath {\k40}and {\k120}cou{\k60}~nt {\k20}to {\k155}ten
+Dialogue: 1,0:00:44.05,0:00:50.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Fe{\k25}~el {\k40}the {\k55}earth {\k100}mo{\k40}~ve {\k20}and {\k180}the{\k65}~n
+Dialogue: 1,0:00:50.56,0:00:55.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Hea{\k30}~r {\k45}my {\k60}heart {\k190}bu{\k70}~rst
+Dialogue: 1,0:00:54.91,0:00:58.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A{\k40}gai{\k85}~{\k15}~{\k15}~{\k115}~n
+Dialogue: 1,0:00:57.97,0:01:01.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}For {\k30}this {\k40}is {\k30}the {\k45}e{\k15}~{\k110}~nd
+Dialogue: 1,0:01:02.87,0:01:09.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}I’ve {\k40}drowned {\k40}and {\k70}dreamt {\k30}this {\k115}mo{\k215}ment
+Dialogue: 1,0:01:09.33,0:01:16.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}So {\k40}o{\k20}ver{\k60}due, {\k40}I {\k120}owe {\k20}the{\k20}~{\k20}~{\k20}~{\k175}~m
+Dialogue: 1,0:01:16.13,0:01:24.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Swept {\k20}a{\k40}way, {\k60}I’m {\k280}sto{\k120}le{\k20}~{\k20}~{\k105}~n
+Dialogue: 1,0:01:23.34,0:01:27.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Let {\k40}the {\k55}sky {\k20}fa{\k115}~ll
+Dialogue: 1,0:01:26.54,0:01:30.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}When {\k40}it {\k55}crum{\k20}ble{\k155}~s
+Dialogue: 1,0:01:29.79,0:01:33.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}We {\k40}will {\k50}stand {\k60}ta{\k20}~{\k100}~ll
+Dialogue: 1,0:01:33.00,0:01:36.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Face {\k20}it {\k20}a{\k120}~ll
+Dialogue: 1,0:01:35.15,0:01:37.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To{\k25}ge{\k50}ther
+Dialogue: 1,0:01:36.20,0:01:39.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Let {\k40}the {\k60}sky {\k20}fa{\k110}~ll
+Dialogue: 1,0:01:39.40,0:01:43.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}When {\k45}it {\k50}crum{\k20}ble{\k155}~s
+Dialogue: 1,0:01:42.60,0:01:46.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}We {\k40}will {\k60}stand {\k60}ta{\k20}~{\k95}~ll
+Dialogue: 1,0:01:45.81,0:01:49.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Face {\k20}it {\k20}a{\k60}~ll {\k25}to{\k20}ge{\k55}ther
+Dialogue: 1,0:01:48.26,0:01:52.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}At {\k40}sky{\k45}~{\k200}fall
+Dialogue: 1,0:01:54.61,0:01:59.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}At {\k40}sky{\k40}~{\k220}fall
+Dialogue: 1,0:02:01.37,0:02:07.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Sky{\k40}fall {\k25}is {\k55}where {\k45}we {\k285}start
+Dialogue: 1,0:02:07.12,0:02:13.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}A {\k40}thou{\k25}sand {\k60}miles {\k35}and {\k45}poles {\k25}a{\k225}pa{\k70}~rt
+Dialogue: 1,0:02:13.43,0:02:18.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Where {\k45}worlds {\k20}co{\k60}llide, {\k35}and {\k45}days {\k25}are {\k135}dark
+Dialogue: 1,0:02:17.53,0:02:20.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}You {\k25}may {\k30}have {\k25}my {\k45}num{\k70}ber
+Dialogue: 1,0:02:19.83,0:02:23.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}You {\k20}can {\k40}take {\k20}my{\k25}~ {\k120}name
+Dialogue: 1,0:02:22.99,0:02:28.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}But {\k20}you’ll {\k35}ne{\k25}ver {\k35}have {\k30}my {\k155}hea{\k20}~{\k90}~rt
+Dialogue: 1,0:02:27.39,0:02:31.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Let {\k40}the {\k55}sky {\k20}fa{\k110}~ll
+Dialogue: 1,0:02:30.59,0:02:34.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}When {\k40}it {\k55}crum{\k20}ble{\k155}~s
+Dialogue: 1,0:02:33.85,0:02:37.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}We {\k35}will {\k55}stand {\k60}ta{\k20}~{\k100}~ll
+Dialogue: 1,0:02:37.05,0:02:40.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Face {\k20}it {\k20}a{\k120}~ll
+Dialogue: 1,0:02:39.20,0:02:41.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To{\k25}ge{\k50}ther
+Dialogue: 1,0:02:40.25,0:02:43.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Let {\k45}the {\k55}sky {\k20}fa{\k110}~ll
+Dialogue: 1,0:02:43.45,0:02:47.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}When {\k40}it {\k60}crum{\k20}ble{\k145}~s
+Dialogue: 1,0:02:46.61,0:02:50.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}We {\k40}will {\k60}stand {\k60}ta{\k20}~{\k90}~ll
+Dialogue: 1,0:02:49.81,0:02:53.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Face {\k20}it {\k20}a{\k65}~ll {\k20}to{\k20}ge{\k55}ther
+Dialogue: 1,0:02:52.36,0:02:57.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k65}At {\k35}sky{\k50}~{\k300}fall
+Dialogue: 1,0:03:18.43,0:03:22.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Where {\k40}you {\k40}go {\k40}I {\k155}go
+Dialogue: 1,0:03:21.59,0:03:25.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}What {\k40}you {\k40}see {\k50}I {\k160}see
+Dialogue: 1,0:03:24.84,0:03:28.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k35}know {\k45}I’ll {\k25}ne{\k20}ver {\k65}be{\k15}~{\k80}~
+Dialogue: 1,0:03:27.99,0:03:32.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}With{\k25}out {\k25}the {\k25}se{\k40}cu{\k25}ri{\k140}ty
+Dialogue: 1,0:03:31.39,0:03:35.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Are {\k45}your {\k30}lo{\k40}ving {\k155}arms
+Dialogue: 1,0:03:34.60,0:03:38.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Kee{\k35}ping {\k35}me {\k30}from {\k160}harm
+Dialogue: 1,0:03:37.70,0:03:41.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Put {\k30}your {\k100}hand {\k20}in {\k40}my {\k90}hand
+Dialogue: 1,0:03:40.85,0:03:44.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k55}we’ll {\k20}sta{\k20}~{\k75}~{\k105}~nd
+Dialogue: 1,0:03:44.00,0:03:47.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Let {\k40}the {\k50}sky {\k20}fa{\k145}~ll
+Dialogue: 1,0:03:47.11,0:03:51.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}When {\k40}it {\k55}crum{\k20}ble{\k145}~s
+Dialogue: 1,0:03:50.26,0:03:54.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}We {\k40}will {\k50}stand {\k60}ta{\k20}~{\k90}~ll
+Dialogue: 1,0:03:53.31,0:03:56.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Face {\k20}it {\k20}a{\k125}~ll
+Dialogue: 1,0:03:55.46,0:03:57.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To{\k20}ge{\k50}ther
+Dialogue: 1,0:03:56.46,0:04:00.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Let {\k45}the {\k55}sky {\k20}fa{\k135}~ll
+Dialogue: 1,0:03:59.57,0:04:03.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}When {\k35}it {\k55}crum{\k20}ble{\k145}~s
+Dialogue: 1,0:04:02.67,0:04:06.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}We {\k35}will {\k65}stand {\k60}ta{\k20}~{\k90}~ll
+Dialogue: 1,0:04:05.82,0:04:09.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Face {\k25}it {\k20}a{\k60}~ll {\k20}to{\k20}ge{\k45}ther
+Dialogue: 1,0:04:08.17,0:04:11.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k70}At {\k40}sky{\k50}~{\k90}fall
+Dialogue: 1,0:04:10.88,0:04:15.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Let {\k20}the {\k40}sky {\k60}fa{\k20}~{\k195}~ll
+Dialogue: 1,0:04:17.08,0:04:21.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}We {\k20}will {\k40}stand {\k60}ta{\k20}~{\k20}~{\k20}~{\k20}~{\k20}~{\k40}~{\k65}~ll
+Dialogue: 1,0:04:20.63,0:04:32.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k80}At {\k75}sky{\k250}fa{\k20}~{\k20}~{\k20}~{\k235}~{\k20}~{\k20}~{\k20}~{\k25}~{\k325}~ll
+Dialogue: 1,0:04:33.80,0:04:43.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k55}Ooh{\k115}~{\k15}~{\k15}~{\k20}~{\k20}~{\k30}~{\k130}~{\k85}~{\k100}~{\k140}~{\k165}~

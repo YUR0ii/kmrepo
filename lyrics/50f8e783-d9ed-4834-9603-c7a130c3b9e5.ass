@@ -1,0 +1,98 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Fortunate Son
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:18.90,0:00:20.24,Default,,0,0,0,karaoke,{\k22}Some {\k22}folks {\k11}are {\k67}born
+Comment: 1,0:00:20.25,0:00:22.61,Default,,0,0,0,karaoke,{\k86}Made {\k11}to {\k49}wave {\k11}the {\k15}flag{\k11}~{\k41}~
+Comment: 1,0:00:22.63,0:00:25.03,Default,,0,0,0,karaoke,{\k15}Ooh{\k15}~ {\k15}they{\k15}’re {\k30}red {\k45}white {\k15}and {\k22}blue{\k11}~{\k45}~
+Comment: 1,0:00:26.29,0:00:27.55,Default,,0,0,0,karaoke,{\k11}And {\k15}when {\k15}the {\k37}band {\k37}plays
+Comment: 1,0:00:27.53,0:00:29.59,Default,,0,0,0,karaoke,{\k82}Hail {\k15}to {\k26}the {\k26}chief{\k45}~
+Comment: 1,0:00:29.83,0:00:32.83,Default,,0,0,0,karaoke,{\k15}Ooh{\k11}~ {\k18}they {\k18}point {\k18}the {\k26}can{\k18}non {\k22}at {\k67}you {\k71}Lord
+Comment: 1,0:00:33.60,0:00:34.91,Default,,0,0,0,karaoke,{\k11}It {\k18}ain’t {\k45}me{\k45}~
+Comment: 1,0:00:35.45,0:00:37.02,Default,,0,0,0,karaoke,{\k11}It {\k22}ain’t {\k33}me{\k41}~{\k37}~
+Comment: 1,0:00:37.03,0:00:40.07,Default,,0,0,0,karaoke,{\k22}I {\k11}ain’t {\k22}no {\k15}sen{\k18}a{\k26}tor’s {\k113}son {\k64}son
+Comment: 1,0:00:40.80,0:00:42.15,Default,,0,0,0,karaoke,{\k11}It {\k15}ain’t {\k41}me{\k56}~
+Comment: 1,0:00:42.58,0:00:44.26,Default,,0,0,0,karaoke,{\k15}It {\k30}ain’t {\k33}me{\k45}~{\k33}~
+Comment: 1,0:00:44.23,0:00:46.67,Default,,0,0,0,karaoke,{\k22}I {\k15}ain’t {\k30}no {\k18}for{\k18}tu{\k26}nate {\k101}one
+Comment: 1,0:00:47.82,0:00:49.16,Default,,0,0,0,karaoke,{\k22}Some {\k22}folks {\k11}are {\k22}born{\k15}~{\k30}~
+Comment: 1,0:00:49.17,0:00:51.20,Default,,0,0,0,karaoke,{\k45}Sil{\k18}ver {\k41}spoon {\k15}in {\k71}hand
+Comment: 1,0:00:51.47,0:00:54.40,Default,,0,0,0,karaoke,{\k22}Lord{\k15}~ {\k22}don’t {\k18}they {\k26}help {\k26}them{\k90}selves {\k60}yaw
+Comment: 1,0:00:55.06,0:00:58.44,Default,,0,0,0,karaoke,{\k18}But {\k18}when {\k15}the {\k37}tax{\k49}man {\k82}comes {\k15}to {\k15}the {\k18}door{\k11}~{\k45}~
+Comment: 1,0:00:58.71,0:01:00.51,Default,,0,0,0,karaoke,{\k18}Lord{\k11}~ {\k15}the {\k22}house {\k15}looks {\k11}a {\k18}like {\k15}a {\k18}rum{\k22}mage
+Comment: 1,0:01:00.49,0:01:02.13,Default,,0,0,0,karaoke,{\k64}Sale {\k30}yeah {\k60}Lord
+Comment: 1,0:01:02.56,0:01:03.83,Default,,0,0,0,karaoke,{\k11}It {\k18}ain’t {\k41}me{\k45}~
+Comment: 1,0:01:04.37,0:01:05.90,Default,,0,0,0,karaoke,{\k11}It {\k22}ain’t {\k33}me{\k37}~{\k37}~
+Comment: 1,0:01:05.92,0:01:08.54,Default,,0,0,0,karaoke,{\k26}I {\k11}ain’t {\k30}no {\k26}mil{\k11}lion{\k30}aire’s {\k116}son
+Comment: 1,0:01:09.72,0:01:11.03,Default,,0,0,0,karaoke,{\k11}It {\k22}ain’t {\k37}me{\k49}~
+Comment: 1,0:01:11.50,0:01:13.18,Default,,0,0,0,karaoke,{\k11}It {\k45}ain’t {\k33}me{\k33}~{\k33}~
+Comment: 1,0:01:13.16,0:01:17.86,Default,,0,0,0,karaoke,{\k26}I {\k11}ain’t {\k26}no {\k26}for{\k11}tu{\k30}nate {\k90}one {\k237}no
+Comment: 1,0:01:30.09,0:01:31.43,Default,,0,0,0,karaoke,{\k90}Yeah {\k33}yeah
+Comment: 1,0:01:31.41,0:01:32.75,Default,,0,0,0,karaoke,{\k22}Some {\k26}folks {\k11}in{\k22}her{\k41}it
+Comment: 1,0:01:32.76,0:01:35.01,Default,,0,0,0,karaoke,{\k71}Star {\k41}span{\k15}gled {\k18}eyes{\k15}~{\k52}~
+Comment: 1,0:01:35.06,0:01:36.45,Default,,0,0,0,karaoke,{\k30}Ooh{\k11}~ {\k15}they {\k30}send {\k11}you {\k30}down
+Comment: 1,0:01:36.42,0:01:37.54,Default,,0,0,0,karaoke,{\k15}To {\k30}war{\k11}~{\k45}~
+Comment: 1,0:01:38.72,0:01:40.07,Default,,0,0,0,karaoke,{\k18}And {\k18}when {\k15}you {\k37}ask {\k33}’em
+Comment: 1,0:01:40.04,0:01:42.18,Default,,0,0,0,karaoke,{\k41}How {\k33}much {\k30}should {\k18}we {\k22}give{\k11}~{\k45}~
+Comment: 1,0:01:42.38,0:01:43.72,Default,,0,0,0,karaoke,{\k33}Ooh {\k11}they {\k26}on{\k18}ly {\k15}an{\k18}swer
+Comment: 1,0:01:43.70,0:01:44.40,Default,,0,0,0,karaoke,{\k60}More!
+Comment: 1,0:01:44.38,0:01:45.08,Default,,0,0,0,karaoke,{\k60}More!
+Comment: 1,0:01:45.06,0:01:46.17,Default,,0,0,0,karaoke,{\k101}More!
+Comment: 1,0:01:46.23,0:01:47.49,Default,,0,0,0,karaoke,{\k11}It {\k18}ain’t {\k37}me{\k49}~
+Comment: 1,0:01:48.00,0:01:49.57,Default,,0,0,0,karaoke,{\k11}It {\k26}ain’t {\k33}me{\k37}~{\k37}~
+Comment: 1,0:01:49.58,0:01:52.28,Default,,0,0,0,karaoke,{\k22}I {\k15}ain’t {\k26}no {\k30}mili{\k15}tar{\k15}y {\k135}son
+Comment: 1,0:01:53.43,0:01:54.70,Default,,0,0,0,karaoke,{\k11}It {\k22}ain’t {\k37}me{\k45}~
+Comment: 1,0:01:55.20,0:01:56.77,Default,,0,0,0,karaoke,{\k11}It {\k41}ain’t {\k22}me{\k37}~{\k33}~
+Comment: 1,0:01:56.78,0:01:58.77,Default,,0,0,0,karaoke,{\k22}I {\k18}ain’t {\k30}no {\k22}for{\k15}tu{\k26}nate {\k52}one
+Dialogue: 1,0:00:18.00,0:00:20.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Some {\k22}folks {\k11}are {\k67}born
+Dialogue: 1,0:00:19.35,0:00:22.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}Made {\k11}to {\k49}wave {\k11}the {\k15}flag{\k11}~{\k41}~
+Dialogue: 1,0:00:21.73,0:00:25.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh{\k15}~ {\k15}they{\k15}’re {\k30}red {\k45}white {\k15}and {\k22}blue{\k11}~{\k45}~
+Dialogue: 1,0:00:25.39,0:00:27.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}And {\k15}when {\k15}the {\k37}band {\k37}plays
+Dialogue: 1,0:00:26.63,0:00:29.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Hail {\k15}to {\k26}the {\k26}chief{\k45}~
+Dialogue: 1,0:00:28.93,0:00:32.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Ooh{\k11}~ {\k18}they {\k18}point {\k18}the {\k26}can{\k18}non {\k22}at {\k67}you {\k71}Lord
+Dialogue: 1,0:00:32.70,0:00:34.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k18}ain’t {\k45}me{\k45}~
+Dialogue: 1,0:00:34.55,0:00:37.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k22}ain’t {\k33}me{\k41}~{\k37}~
+Dialogue: 1,0:00:36.13,0:00:40.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k11}ain’t {\k22}no {\k15}sen{\k18}a{\k26}tor’s {\k113}son {\k64}son
+Dialogue: 1,0:00:39.90,0:00:42.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k15}ain’t {\k41}me{\k56}~
+Dialogue: 1,0:00:41.68,0:00:44.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}It {\k30}ain’t {\k33}me{\k45}~{\k33}~
+Dialogue: 1,0:00:43.33,0:00:46.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k15}ain’t {\k30}no {\k18}for{\k18}tu{\k26}nate {\k101}one
+Dialogue: 1,0:00:46.92,0:00:49.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Some {\k22}folks {\k11}are {\k22}born{\k15}~{\k30}~
+Dialogue: 1,0:00:48.27,0:00:51.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Sil{\k18}ver {\k41}spoon {\k15}in {\k71}hand
+Dialogue: 1,0:00:50.57,0:00:54.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Lord{\k15}~ {\k22}don’t {\k18}they {\k26}help {\k26}them{\k90}selves {\k60}yaw
+Dialogue: 1,0:00:54.16,0:00:58.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}But {\k18}when {\k15}the {\k37}tax{\k49}man {\k82}comes {\k15}to {\k15}the {\k18}door{\k11}~{\k45}~
+Dialogue: 1,0:00:57.81,0:01:00.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Lord{\k11}~ {\k15}the {\k22}house {\k15}looks {\k11}a {\k18}like {\k15}a {\k18}rum{\k22}mage
+Dialogue: 1,0:00:59.59,0:01:02.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k64}Sale {\k30}yeah {\k60}Lord
+Dialogue: 1,0:01:01.66,0:01:03.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k18}ain’t {\k41}me{\k45}~
+Dialogue: 1,0:01:03.47,0:01:05.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k22}ain’t {\k33}me{\k37}~{\k37}~
+Dialogue: 1,0:01:05.02,0:01:08.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k11}ain’t {\k30}no {\k26}mil{\k11}lion{\k30}aire’s {\k116}son
+Dialogue: 1,0:01:08.82,0:01:11.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k22}ain’t {\k37}me{\k49}~
+Dialogue: 1,0:01:10.60,0:01:13.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k45}ain’t {\k33}me{\k33}~{\k33}~
+Dialogue: 1,0:01:12.26,0:01:17.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k11}ain’t {\k26}no {\k26}for{\k11}tu{\k30}nate {\k90}one {\k237}no
+Dialogue: 1,0:01:29.19,0:01:31.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Yeah {\k33}yeah
+Dialogue: 1,0:01:30.51,0:01:32.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Some {\k26}folks {\k11}in{\k22}her{\k41}it
+Dialogue: 1,0:01:31.86,0:01:35.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Star {\k41}span{\k15}gled {\k18}eyes{\k15}~{\k52}~
+Dialogue: 1,0:01:34.16,0:01:36.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Ooh{\k11}~ {\k15}they {\k30}send {\k11}you {\k30}down
+Dialogue: 1,0:01:35.52,0:01:37.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}To {\k30}war{\k11}~{\k45}~
+Dialogue: 1,0:01:37.82,0:01:40.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}And {\k18}when {\k15}you {\k37}ask {\k33}’em
+Dialogue: 1,0:01:39.14,0:01:42.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}How {\k33}much {\k30}should {\k18}we {\k22}give{\k11}~{\k45}~
+Dialogue: 1,0:01:41.48,0:01:43.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Ooh {\k11}they {\k26}on{\k18}ly {\k15}an{\k18}swer
+Dialogue: 1,0:01:42.80,0:01:44.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}More!
+Dialogue: 1,0:01:43.48,0:01:45.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}More!
+Dialogue: 1,0:01:44.16,0:01:46.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k101}More!
+Dialogue: 1,0:01:45.33,0:01:47.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k18}ain’t {\k37}me{\k49}~
+Dialogue: 1,0:01:47.10,0:01:49.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k26}ain’t {\k33}me{\k37}~{\k37}~
+Dialogue: 1,0:01:48.68,0:01:52.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k15}ain’t {\k26}no {\k30}mili{\k15}tar{\k15}y {\k135}son
+Dialogue: 1,0:01:52.53,0:01:54.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k22}ain’t {\k37}me{\k45}~
+Dialogue: 1,0:01:54.30,0:01:56.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}It {\k41}ain’t {\k22}me{\k37}~{\k33}~
+Dialogue: 1,0:01:55.88,0:01:58.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}I {\k18}ain’t {\k30}no {\k22}for{\k15}tu{\k26}nate {\k52}one

@@ -1,0 +1,86 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Sink The Pink
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:40.06,0:00:43.10,Default,,0,0,0,karaoke,{\k24}Put {\k24}your {\k72}gear {\k24}in{\k24}to {\k24}fi{\k102}re
+Comment: 1,0:00:43.90,0:00:46.70,Default,,0,0,0,karaoke,{\k24}Lay {\k24}your {\k48}bu{\k24}llets {\k24}on {\k24}the {\k102}ground
+Comment: 1,0:00:47.74,0:00:50.78,Default,,0,0,0,karaoke,{\k24}Turn {\k24}your {\k72}head {\k24}to {\k24}de{\k24}si{\k102}re
+Comment: 1,0:00:51.58,0:00:54.38,Default,,0,0,0,karaoke,{\k24}There’s {\k24}a {\k48}wo{\k24}man {\k24}go{\k24}ing {\k102}down
+Comment: 1,0:00:55.42,0:00:59.12,Default,,0,0,0,karaoke,{\k24}She {\k24}said {\k24}she’ll {\k24}rough {\k24}you {\k72}up, {\k48}all {\k24}the {\k96}way
+Comment: 1,0:00:59.26,0:01:03.14,Default,,0,0,0,karaoke,{\k24}And {\k24}she {\k24}go{\k24}nna {\k24}spit {\k24}you {\k72}out, {\k48}count {\k24}your {\k90}days
+Comment: 1,0:01:03.22,0:01:07.58,Default,,0,0,0,karaoke,{\k12}She {\k96}says {\k36}choice {\k36}is {\k120}yours, {\k24}ca{\k24}sua{\k78}lly
+Comment: 1,0:01:07.66,0:01:11.66,Default,,0,0,0,karaoke,{\k24}So {\k48}why {\k24}don’t {\k24}you {\k24}do {\k24}what {\k48}comes {\k24}na{\k24}tu{\k24}ra{\k102}lly
+Comment: 1,0:01:12.94,0:01:19.22,Default,,0,0,0,karaoke,{\k24}Sink {\k24}the {\k288}pink, {\k24}it’s {\k48}all {\k24}the {\k48}fa{\k138}shion
+Comment: 1,0:01:20.38,0:01:26.90,Default,,0,0,0,karaoke,{\k48}Drink {\k24}the {\k336}drink, {\k24}it’s {\k72}old {\k138}fashioned
+Comment: 1,0:01:28.30,0:01:31.82,Default,,0,0,0,karaoke,{\k24}Gi{\k24}mme {\k144}water, {\k24}gi{\k24}mme {\k102}wine
+Comment: 1,0:01:32.14,0:01:35.78,Default,,0,0,0,karaoke,{\k24}Go{\k24}nna {\k48}show {\k96}you {\k24}a {\k48}good {\k90}time
+Comment: 1,0:01:35.86,0:01:38.06,Default,,0,0,0,karaoke,{\k48}Sink {\k24}the {\k138}pink
+Comment: 1,0:01:39.70,0:01:43.16,Default,,0,0,0,karaoke,{\k48}Sink {\k24}the {\k24}pin{\k240}k
+Comment: 1,0:01:46.90,0:01:49.70,Default,,0,0,0,karaoke,{\k24}Got {\k24}a {\k48}fe{\k24}ver {\k24}ru{\k24}nnin’ {\k102}high
+Comment: 1,0:01:50.74,0:01:53.54,Default,,0,0,0,karaoke,{\k24}Give {\k24}you {\k48}wings {\k24}to {\k24}make {\k24}you {\k102}fly
+Comment: 1,0:01:54.82,0:01:57.62,Default,,0,0,0,karaoke,{\k24}She {\k48}school {\k24}you {\k24}like {\k24}a {\k24}foo{\k102}l
+Comment: 1,0:01:58.66,0:02:01.22,Default,,0,0,0,karaoke,{\k24}She {\k48}make {\k24}you {\k24}break {\k24}the {\k102}rules
+Comment: 1,0:02:02.26,0:02:05.78,Default,,0,0,0,karaoke,{\k24}She {\k24}wanna {\k24}give {\k24}it {\k24}a {\k72}shot, {\k36}hit {\k36}the {\k78}spot
+Comment: 1,0:02:05.86,0:02:09.80,Default,,0,0,0,karaoke,{\k24}Then {\k24}I’m {\k24}go{\k24}nna {\k24}rack {\k24}’em {\k72}up, {\k36}get {\k36}that {\k96}hot
+Comment: 1,0:02:09.94,0:02:14.42,Default,,0,0,0,karaoke,{\k24}She {\k72}said {\k24}“ {\k24}make {\k24}it {\k120}good, {\k24}sa{\k24}tis{\k102}fy”
+Comment: 1,0:02:14.74,0:02:18.26,Default,,0,0,0,karaoke,{\k24}You {\k24}know {\k24}that {\k24}wo{\k24}man {\k72}got {\k24}Da{\k24}llas {\k102}eyes
+Comment: 1,0:02:19.54,0:02:25.82,Default,,0,0,0,karaoke,{\k24}Sink {\k24}the {\k288}pink, {\k24}it’s {\k48}all {\k24}the {\k48}fa{\k138}shion
+Comment: 1,0:02:26.98,0:02:33.50,Default,,0,0,0,karaoke,{\k48}Drink {\k24}the {\k336}drink, {\k24}it’s {\k72}old {\k138}fashioned
+Comment: 1,0:02:34.90,0:02:38.48,Default,,0,0,0,karaoke,{\k24}Gimme {\k24}wa{\k144}ter, {\k24}gi{\k24}mme {\k108}wine
+Comment: 1,0:02:38.62,0:02:42.20,Default,,0,0,0,karaoke,{\k24}Go{\k24}nna {\k48}show {\k108}you {\k24}a {\k48}good {\k72}time
+Comment: 1,0:02:42.22,0:02:44.42,Default,,0,0,0,karaoke,{\k48}Sink {\k24}the {\k138}pink
+Comment: 1,0:02:45.70,0:02:49.16,Default,,0,0,0,karaoke,{\k48}Sink {\k24}the {\k24}pin{\k240}k
+Comment: 1,0:03:32.98,0:03:39.26,Default,,0,0,0,karaoke,{\k24}Sink {\k24}the {\k144}pink, {\k24}sink {\k24}the {\k96}pink, {\k24}it’s {\k48}all {\k24}the {\k48}fa{\k138}shion
+Comment: 1,0:03:40.42,0:03:44.18,Default,,0,0,0,karaoke,{\k48}Drink {\k24}the {\k144}drink, {\k24}it’s {\k24}old{\k102}fashioned
+Comment: 1,0:03:44.50,0:03:50.30,Default,,0,0,0,karaoke,{\k24}Gi{\k48}mme {\k24}wa{\k288}ter, {\k24}gi{\k24}mme {\k138}wine
+Comment: 1,0:03:51.94,0:03:55.46,Default,,0,0,0,karaoke,{\k24}Go{\k24}nna {\k48}show {\k96}you {\k24}a {\k48}good {\k78}time
+Comment: 1,0:03:55.54,0:03:59.24,Default,,0,0,0,karaoke,{\k48}Sink {\k24}the {\k48}pink {\k24}(sink {\k24}the {\k48}pink, {\k24}sink {\k24}the {\k96}pink)
+Comment: 1,0:03:59.38,0:04:01.58,Default,,0,0,0,karaoke,{\k48}Sink {\k24}the {\k138}pink
+Comment: 1,0:04:02.98,0:04:05.90,Default,,0,0,0,karaoke,{\k192}Ooh {\k90}Ooh
+Dialogue: 1,0:00:39.16,0:00:43.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Put {\k24}your {\k72}gear {\k24}in{\k24}to {\k24}fi{\k102}re
+Dialogue: 1,0:00:43.00,0:00:46.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Lay {\k24}your {\k48}bu{\k24}llets {\k24}on {\k24}the {\k102}ground
+Dialogue: 1,0:00:46.84,0:00:50.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Turn {\k24}your {\k72}head {\k24}to {\k24}de{\k24}si{\k102}re
+Dialogue: 1,0:00:50.68,0:00:54.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}There’s {\k24}a {\k48}wo{\k24}man {\k24}go{\k24}ing {\k102}down
+Dialogue: 1,0:00:54.52,0:00:59.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k24}said {\k24}she’ll {\k24}rough {\k24}you {\k72}up, {\k48}all {\k24}the {\k96}way
+Dialogue: 1,0:00:58.36,0:01:03.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}And {\k24}she {\k24}go{\k24}nna {\k24}spit {\k24}you {\k72}out, {\k48}count {\k24}your {\k90}days
+Dialogue: 1,0:01:02.32,0:01:07.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}She {\k96}says {\k36}choice {\k36}is {\k120}yours, {\k24}ca{\k24}sua{\k78}lly
+Dialogue: 1,0:01:06.76,0:01:11.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}So {\k48}why {\k24}don’t {\k24}you {\k24}do {\k24}what {\k48}comes {\k24}na{\k24}tu{\k24}ra{\k102}lly
+Dialogue: 1,0:01:12.04,0:01:19.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Sink {\k24}the {\k288}pink, {\k24}it’s {\k48}all {\k24}the {\k48}fa{\k138}shion
+Dialogue: 1,0:01:19.48,0:01:26.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Drink {\k24}the {\k336}drink, {\k24}it’s {\k72}old {\k138}fashioned
+Dialogue: 1,0:01:27.40,0:01:31.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Gi{\k24}mme {\k144}water, {\k24}gi{\k24}mme {\k102}wine
+Dialogue: 1,0:01:31.24,0:01:35.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Go{\k24}nna {\k48}show {\k96}you {\k24}a {\k48}good {\k90}time
+Dialogue: 1,0:01:34.96,0:01:38.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Sink {\k24}the {\k138}pink
+Dialogue: 1,0:01:38.80,0:01:43.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Sink {\k24}the {\k24}pin{\k240}k
+Dialogue: 1,0:01:46.00,0:01:49.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Got {\k24}a {\k48}fe{\k24}ver {\k24}ru{\k24}nnin’ {\k102}high
+Dialogue: 1,0:01:49.84,0:01:53.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Give {\k24}you {\k48}wings {\k24}to {\k24}make {\k24}you {\k102}fly
+Dialogue: 1,0:01:53.92,0:01:57.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k48}school {\k24}you {\k24}like {\k24}a {\k24}foo{\k102}l
+Dialogue: 1,0:01:57.76,0:02:01.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k48}make {\k24}you {\k24}break {\k24}the {\k102}rules
+Dialogue: 1,0:02:01.36,0:02:05.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k24}wanna {\k24}give {\k24}it {\k24}a {\k72}shot, {\k36}hit {\k36}the {\k78}spot
+Dialogue: 1,0:02:04.96,0:02:09.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Then {\k24}I’m {\k24}go{\k24}nna {\k24}rack {\k24}’em {\k72}up, {\k36}get {\k36}that {\k96}hot
+Dialogue: 1,0:02:09.04,0:02:14.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}She {\k72}said {\k24}“ {\k24}make {\k24}it {\k120}good, {\k24}sa{\k24}tis{\k102}fy”
+Dialogue: 1,0:02:13.84,0:02:18.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}You {\k24}know {\k24}that {\k24}wo{\k24}man {\k72}got {\k24}Da{\k24}llas {\k102}eyes
+Dialogue: 1,0:02:18.64,0:02:25.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Sink {\k24}the {\k288}pink, {\k24}it’s {\k48}all {\k24}the {\k48}fa{\k138}shion
+Dialogue: 1,0:02:26.08,0:02:33.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Drink {\k24}the {\k336}drink, {\k24}it’s {\k72}old {\k138}fashioned
+Dialogue: 1,0:02:34.00,0:02:38.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Gimme {\k24}wa{\k144}ter, {\k24}gi{\k24}mme {\k108}wine
+Dialogue: 1,0:02:37.72,0:02:42.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Go{\k24}nna {\k48}show {\k108}you {\k24}a {\k48}good {\k72}time
+Dialogue: 1,0:02:41.32,0:02:44.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Sink {\k24}the {\k138}pink
+Dialogue: 1,0:02:44.80,0:02:49.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Sink {\k24}the {\k24}pin{\k240}k
+Dialogue: 1,0:03:32.08,0:03:39.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Sink {\k24}the {\k144}pink, {\k24}sink {\k24}the {\k96}pink, {\k24}it’s {\k48}all {\k24}the {\k48}fa{\k138}shion
+Dialogue: 1,0:03:39.52,0:03:44.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Drink {\k24}the {\k144}drink, {\k24}it’s {\k24}old{\k102}fashioned
+Dialogue: 1,0:03:43.60,0:03:50.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Gi{\k48}mme {\k24}wa{\k288}ter, {\k24}gi{\k24}mme {\k138}wine
+Dialogue: 1,0:03:51.04,0:03:55.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k24}Go{\k24}nna {\k48}show {\k96}you {\k24}a {\k48}good {\k78}time
+Dialogue: 1,0:03:54.64,0:03:59.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Sink {\k24}the {\k48}pink {\k24}(sink {\k24}the {\k48}pink, {\k24}sink {\k24}the {\k96}pink)
+Dialogue: 1,0:03:58.48,0:04:01.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Sink {\k24}the {\k138}pink
+Dialogue: 1,0:04:02.08,0:04:05.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k192}Ooh {\k90}Ooh

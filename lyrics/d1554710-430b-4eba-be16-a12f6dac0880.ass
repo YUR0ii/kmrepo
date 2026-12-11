@@ -1,0 +1,144 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: When The Sun Goes Down
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:09.63,0:00:12.01,Default,,0,0,0,karaoke,{\k17}So {\k26}who’s {\k30}that {\k48}girl {\k105}there?
+Comment: 1,0:00:12.40,0:00:13.73,Default,,0,0,0,karaoke,{\k17}I {\k17}won{\k17}der {\k17}what {\k17}went {\k35}wrong
+Comment: 1,0:00:13.72,0:00:16.06,Default,,0,0,0,karaoke,{\k17}So {\k17}that {\k17}she {\k26}had {\k17}to {\k30}roam {\k26}the {\k70}streets
+Comment: 1,0:00:16.10,0:00:18.00,Default,,0,0,0,karaoke,{\k17}She {\k17}don’t {\k26}do {\k26}ma{\k17}jor {\k22}cre{\k17}dit {\k35}cards
+Comment: 1,0:00:17.99,0:00:19.54,Default,,0,0,0,karaoke,{\k17}I {\k22}doubt {\k22}she {\k22}does {\k26}re{\k35}ceipts
+Comment: 1,0:00:19.53,0:00:22.80,Default,,0,0,0,karaoke,{\k17}It’s {\k17}all {\k22}not {\k35}quite {\k26}le{\k22}gi{\k17}ti{\k158}mate
+Comment: 1,0:00:24.95,0:00:27.25,Default,,0,0,0,karaoke,{\k17}And {\k22}what {\k39}a {\k30}scum{\k22}my {\k88}man
+Comment: 1,0:00:27.98,0:00:29.40,Default,,0,0,0,karaoke,{\k17}Just {\k17}give {\k17}him {\k30}half {\k17}a {\k30}chance
+Comment: 1,0:00:29.39,0:00:31.56,Default,,0,0,0,karaoke,{\k13}I {\k13}bet {\k26}he’ll {\k30}rob {\k17}you {\k17}if {\k17}he {\k70}can
+Comment: 1,0:00:31.64,0:00:33.32,Default,,0,0,0,karaoke,{\k17}Can {\k22}see {\k22}it {\k17}in {\k17}his {\k35}eyes, {\k26}yeah
+Comment: 1,0:00:33.31,0:00:34.91,Default,,0,0,0,karaoke,{\k13}That {\k17}he’s {\k17}got {\k17}a {\k39}dri{\k26}ving {\k17}ban
+Comment: 1,0:00:34.90,0:00:37.90,Default,,0,0,0,karaoke,{\k8}A{\k26}mongst {\k26}some {\k17}o{\k17}ther {\k17}of{\k39}fen{\k136}ces
+Comment: 1,0:00:40.13,0:00:43.40,Default,,0,0,0,karaoke,{\k13}And {\k22}I’ve {\k44}seen {\k30}him {\k22}with {\k52}girls {\k22}of {\k22}the {\k88}night
+Comment: 1,0:00:43.48,0:00:47.32,Default,,0,0,0,karaoke,{\k26}He {\k39}told {\k22}Ro{\k52}xanne {\k17}to {\k30}put {\k22}on {\k39}her {\k30}red {\k92}light
+Comment: 1,0:00:47.75,0:00:50.58,Default,,0,0,0,karaoke,{\k17}They’re {\k22}all {\k26}in{\k30}fec{\k26}ted {\k22}but {\k39}he’ll {\k22}be {\k30}al{\k35}right
+Comment: 1,0:00:50.57,0:00:54.85,Default,,0,0,0,karaoke,{\k17}Cause {\k13}he’s {\k26}a {\k35}scum{\k39}bag, {\k26}don’t {\k17}you {\k242}know
+Comment: 1,0:00:57.39,0:01:01.15,Default,,0,0,0,karaoke,{\k8}I {\k8}said {\k8}he’s {\k17}a {\k35}scum{\k30}bag, {\k17}don’t {\k17}you {\k220}know!
+Comment: 1,0:01:23.19,0:01:25.93,Default,,0,0,0,karaoke,{\k17}Al{\k17}though {\k17}you’re {\k26}try{\k26}ing {\k26}not {\k26}to {\k26}lis{\k79}ten
+Comment: 1,0:01:26.01,0:01:28.80,Default,,0,0,0,karaoke,{\k17}I {\k17}bet {\k17}your {\k26}eyes {\k22}are {\k30}sta{\k17}ring {\k22}at {\k22}the {\k74}ground
+Comment: 1,0:01:28.83,0:01:31.57,Default,,0,0,0,karaoke,{\k17}She {\k17}makes {\k17}a {\k17}sub{\k30}tle {\k26}pro{\k26}po{\k35}si{\k74}tion
+Comment: 1,0:01:31.60,0:01:34.47,Default,,0,0,0,karaoke,{\k17}I’m {\k26}so{\k22}rry {\k17}love {\k17}I’ll {\k17}have {\k17}to {\k35}turn {\k30}you {\k74}down
+Comment: 1,0:01:34.51,0:01:37.03,Default,,0,0,0,karaoke,{\k17}And {\k17}oh {\k17}he {\k22}must {\k17}be {\k17}up {\k35}to {\k30}some{\k66}thing
+Comment: 1,0:01:37.37,0:01:38.52,Default,,0,0,0,karaoke,{\k17}What {\k17}are {\k17}the {\k17}chan{\k17}ces {\k17}sure
+Comment: 1,0:01:38.51,0:01:40.20,Default,,0,0,0,karaoke,{\k17}It’s {\k26}more {\k26}than {\k39}like{\k48}ly
+Comment: 1,0:01:40.23,0:01:42.80,Default,,0,0,0,karaoke,{\k17}I’ve {\k13}got {\k13}a {\k22}fee{\k22}ling {\k17}in {\k39}my {\k35}sto{\k66}mach
+Comment: 1,0:01:43.00,0:01:45.26,Default,,0,0,0,karaoke,{\k17}I {\k17}start {\k17}to {\k17}won{\k17}der {\k17}what {\k17}his {\k30}sto{\k22}ry {\k30}might {\k8}be
+Comment: 1,0:01:45.25,0:01:46.93,Default,,0,0,0,karaoke,{\k17}What {\k17}his {\k35}sto{\k17}ry {\k35}might {\k35}be
+Comment: 1,0:01:46.97,0:01:48.12,Default,,0,0,0,karaoke,{\k30}They {\k22}said {\k22}it {\k22}chan{\k8}ges
+Comment: 1,0:01:48.07,0:01:49.71,Default,,0,0,0,karaoke,{\k17}When {\k17}the {\k26}sun {\k30}goes {\k61}down
+Comment: 1,0:01:49.74,0:01:51.03,Default,,0,0,0,karaoke,{\k17}And {\k26}they {\k22}said {\k22}it {\k22}chan{\k8}ges
+Comment: 1,0:01:50.97,0:01:52.61,Default,,0,0,0,karaoke,{\k17}When {\k17}the {\k26}sun {\k30}goes {\k61}down
+Comment: 1,0:01:52.65,0:01:53.93,Default,,0,0,0,karaoke,{\k17}And {\k26}they {\k22}said {\k22}it {\k22}chan{\k8}ges
+Comment: 1,0:01:53.88,0:01:55.17,Default,,0,0,0,karaoke,{\k17}When {\k17}the {\k26}sun {\k30}goes {\k26}down
+Comment: 1,0:01:55.15,0:01:57.28,Default,,0,0,0,karaoke,{\k26}A{\k66}round {\k26}here{\k83}~
+Comment: 1,0:01:58.06,0:02:03.09,Default,,0,0,0,karaoke,{\k17}A{\k35}round{\k149}~ {\k26}here{\k264}~
+Comment: 1,0:02:11.40,0:02:14.19,Default,,0,0,0,karaoke,{\k17}And {\k17}look {\k17}here {\k30}comes {\k17}a {\k44}Ford {\k44}Mon{\k30}de{\k48}o
+Comment: 1,0:02:14.22,0:02:16.96,Default,,0,0,0,karaoke,{\k17}Is{\k17}n’t {\k17}he {\k22}Mis{\k17}ter {\k22}In{\k35}cons{\k35}pi{\k30}cu{\k48}ous
+Comment: 1,0:02:16.99,0:02:19.69,Default,,0,0,0,karaoke,{\k17}And {\k17}he {\k17}don’t {\k17}e{\k17}ven {\k26}have {\k35}to {\k39}say {\k70}’owt
+Comment: 1,0:02:19.77,0:02:22.55,Default,,0,0,0,karaoke,{\k17}She’s {\k17}in {\k17}the {\k22}stance {\k13}rea{\k17}dy {\k22}to {\k30}get {\k52}picked {\k57}up
+Comment: 1,0:02:22.58,0:02:25.46,Default,,0,0,0,karaoke,{\k17}And {\k17}she’s {\k17}de{\k26}ligh{\k26}ted {\k26}when {\k22}she {\k52}sees {\k70}him
+Comment: 1,0:02:25.53,0:02:28.10,Default,,0,0,0,karaoke,{\k17}Pul{\k17}ling {\k17}in {\k17}and {\k17}giv{\k22}ing {\k30}her {\k26}the {\k79}eye
+Comment: 1,0:02:28.17,0:02:30.87,Default,,0,0,0,karaoke,{\k17}Be{\k17}cause {\k17}she {\k17}must {\k17}be {\k17}fu{\k44}cking {\k44}free{\k66}zing
+Comment: 1,0:02:30.95,0:02:33.34,Default,,0,0,0,karaoke,{\k17}Scan{\k17}ti{\k17}ly {\k17}clad {\k17}be{\k17}neath {\k17}the {\k30}clear {\k44}night {\k30}sky
+Comment: 1,0:02:33.32,0:02:34.92,Default,,0,0,0,karaoke,{\k17}She {\k17}don’t {\k17}stop {\k17}in {\k17}the {\k17}win{\k17}ter {\k17}no {\k8}and...
+Comment: 1,0:02:34.87,0:02:36.02,Default,,0,0,0,karaoke,{\k30}They {\k22}said {\k22}it {\k22}chan{\k8}ges
+Comment: 1,0:02:35.97,0:02:37.61,Default,,0,0,0,karaoke,{\k17}When {\k17}the {\k26}sun {\k30}goes {\k61}down
+Comment: 1,0:02:37.64,0:02:38.93,Default,,0,0,0,karaoke,{\k17}And {\k26}they {\k22}said {\k22}it {\k22}chan{\k8}ges
+Comment: 1,0:02:38.87,0:02:40.51,Default,,0,0,0,karaoke,{\k17}When {\k17}the {\k26}sun {\k30}goes {\k61}down
+Comment: 1,0:02:40.55,0:02:41.83,Default,,0,0,0,karaoke,{\k17}And {\k26}they {\k22}said {\k22}it {\k22}chan{\k8}ges
+Comment: 1,0:02:41.78,0:02:43.15,Default,,0,0,0,karaoke,{\k17}When {\k17}the {\k26}sun {\k30}goes {\k35}down
+Comment: 1,0:02:43.14,0:02:45.36,Default,,0,0,0,karaoke,{\k17}A{\k74}round {\k17}here{\k101}~
+Comment: 1,0:02:46.49,0:02:47.65,Default,,0,0,0,karaoke,{\k30}They {\k22}said {\k22}it {\k22}chan{\k8}ges
+Comment: 1,0:02:47.59,0:02:49.32,Default,,0,0,0,karaoke,{\k17}When {\k17}the {\k26}sun {\k26}goes {\k74}down
+Comment: 1,0:02:49.35,0:02:52.09,Default,,0,0,0,karaoke,{\k39}O{\k17}ver {\k17}the {\k17}ri{\k17}ver {\k17}go{\k17}ing {\k26}out {\k26}of {\k66}town
+Comment: 1,0:02:52.08,0:02:53.37,Default,,0,0,0,karaoke,{\k17}And {\k26}they {\k22}said {\k22}it {\k22}chan{\k8}ges
+Comment: 1,0:02:53.31,0:02:54.65,Default,,0,0,0,karaoke,{\k17}When {\k17}the {\k30}sun {\k30}goes {\k26}down
+Comment: 1,0:02:54.63,0:02:56.80,Default,,0,0,0,karaoke,{\k17}A{\k66}round {\k26}here{\k96}~
+Comment: 1,0:02:57.54,0:03:01.03,Default,,0,0,0,karaoke,{\k17}A{\k35}round{\k149}~ {\k26}here{\k110}~
+Comment: 1,0:03:02.29,0:03:04.51,Default,,0,0,0,karaoke,{\k17}And {\k17}what {\k35}a {\k30}scum{\k22}my {\k88}man
+Comment: 1,0:03:05.24,0:03:06.66,Default,,0,0,0,karaoke,{\k22}Just {\k17}give {\k17}him {\k26}half {\k13}a {\k35}chance
+Comment: 1,0:03:06.65,0:03:08.78,Default,,0,0,0,karaoke,{\k8}I {\k13}bet {\k22}he’ll {\k35}rob {\k17}you {\k17}if {\k17}he {\k70}can
+Comment: 1,0:03:08.85,0:03:10.45,Default,,0,0,0,karaoke,{\k17}Can {\k30}see {\k17}it {\k17}in {\k17}his {\k48}eyes
+Comment: 1,0:03:10.48,0:03:12.17,Default,,0,0,0,karaoke,{\k17}That {\k26}he’s {\k17}got {\k17}a {\k30}nas{\k26}ty {\k22}plan
+Comment: 1,0:03:12.16,0:03:14.90,Default,,0,0,0,karaoke,{\k17}I {\k17}hope {\k26}you’re {\k26}not {\k30}in{\k48}volved {\k26}at {\k70}all
+Dialogue: 1,0:00:08.73,0:00:12.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}So {\k26}who’s {\k30}that {\k48}girl {\k105}there?
+Dialogue: 1,0:00:11.50,0:00:13.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k17}won{\k17}der {\k17}what {\k17}went {\k35}wrong
+Dialogue: 1,0:00:12.82,0:00:16.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}So {\k17}that {\k17}she {\k26}had {\k17}to {\k30}roam {\k26}the {\k70}streets
+Dialogue: 1,0:00:15.20,0:00:18.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}She {\k17}don’t {\k26}do {\k26}ma{\k17}jor {\k22}cre{\k17}dit {\k35}cards
+Dialogue: 1,0:00:17.09,0:00:19.54,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k22}doubt {\k22}she {\k22}does {\k26}re{\k35}ceipts
+Dialogue: 1,0:00:18.63,0:00:22.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k17}all {\k22}not {\k35}quite {\k26}le{\k22}gi{\k17}ti{\k158}mate
+Dialogue: 1,0:00:24.05,0:00:27.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k22}what {\k39}a {\k30}scum{\k22}my {\k88}man
+Dialogue: 1,0:00:27.08,0:00:29.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Just {\k17}give {\k17}him {\k30}half {\k17}a {\k30}chance
+Dialogue: 1,0:00:28.49,0:00:31.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}I {\k13}bet {\k26}he’ll {\k30}rob {\k17}you {\k17}if {\k17}he {\k70}can
+Dialogue: 1,0:00:30.74,0:00:33.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Can {\k22}see {\k22}it {\k17}in {\k17}his {\k35}eyes, {\k26}yeah
+Dialogue: 1,0:00:32.41,0:00:34.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}That {\k17}he’s {\k17}got {\k17}a {\k39}dri{\k26}ving {\k17}ban
+Dialogue: 1,0:00:34.00,0:00:37.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}A{\k26}mongst {\k26}some {\k17}o{\k17}ther {\k17}of{\k39}fen{\k136}ces
+Dialogue: 1,0:00:39.23,0:00:43.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k13}And {\k22}I’ve {\k44}seen {\k30}him {\k22}with {\k52}girls {\k22}of {\k22}the {\k88}night
+Dialogue: 1,0:00:42.58,0:00:47.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}He {\k39}told {\k22}Ro{\k52}xanne {\k17}to {\k30}put {\k22}on {\k39}her {\k30}red {\k92}light
+Dialogue: 1,0:00:46.85,0:00:50.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}They’re {\k22}all {\k26}in{\k30}fec{\k26}ted {\k22}but {\k39}he’ll {\k22}be {\k30}al{\k35}right
+Dialogue: 1,0:00:49.67,0:00:54.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Cause {\k13}he’s {\k26}a {\k35}scum{\k39}bag, {\k26}don’t {\k17}you {\k242}know
+Dialogue: 1,0:00:56.49,0:01:01.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}I {\k8}said {\k8}he’s {\k17}a {\k35}scum{\k30}bag, {\k17}don’t {\k17}you {\k220}know!
+Dialogue: 1,0:01:22.29,0:01:25.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Al{\k17}though {\k17}you’re {\k26}try{\k26}ing {\k26}not {\k26}to {\k26}lis{\k79}ten
+Dialogue: 1,0:01:25.11,0:01:28.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k17}bet {\k17}your {\k26}eyes {\k22}are {\k30}sta{\k17}ring {\k22}at {\k22}the {\k74}ground
+Dialogue: 1,0:01:27.93,0:01:31.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}She {\k17}makes {\k17}a {\k17}sub{\k30}tle {\k26}pro{\k26}po{\k35}si{\k74}tion
+Dialogue: 1,0:01:30.70,0:01:34.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’m {\k26}so{\k22}rry {\k17}love {\k17}I’ll {\k17}have {\k17}to {\k35}turn {\k30}you {\k74}down
+Dialogue: 1,0:01:33.61,0:01:37.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}oh {\k17}he {\k22}must {\k17}be {\k17}up {\k35}to {\k30}some{\k66}thing
+Dialogue: 1,0:01:36.47,0:01:38.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}What {\k17}are {\k17}the {\k17}chan{\k17}ces {\k17}sure
+Dialogue: 1,0:01:37.61,0:01:40.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}It’s {\k26}more {\k26}than {\k39}like{\k48}ly
+Dialogue: 1,0:01:39.33,0:01:42.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I’ve {\k13}got {\k13}a {\k22}fee{\k22}ling {\k17}in {\k39}my {\k35}sto{\k66}mach
+Dialogue: 1,0:01:42.10,0:01:45.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k17}start {\k17}to {\k17}won{\k17}der {\k17}what {\k17}his {\k30}sto{\k22}ry {\k30}might {\k8}be
+Dialogue: 1,0:01:44.35,0:01:46.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}What {\k17}his {\k35}sto{\k17}ry {\k35}might {\k35}be
+Dialogue: 1,0:01:46.07,0:01:48.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}They {\k22}said {\k22}it {\k22}chan{\k8}ges
+Dialogue: 1,0:01:47.17,0:01:49.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k17}the {\k26}sun {\k30}goes {\k61}down
+Dialogue: 1,0:01:48.84,0:01:51.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k26}they {\k22}said {\k22}it {\k22}chan{\k8}ges
+Dialogue: 1,0:01:50.07,0:01:52.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k17}the {\k26}sun {\k30}goes {\k61}down
+Dialogue: 1,0:01:51.75,0:01:53.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k26}they {\k22}said {\k22}it {\k22}chan{\k8}ges
+Dialogue: 1,0:01:52.98,0:01:55.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k17}the {\k26}sun {\k30}goes {\k26}down
+Dialogue: 1,0:01:54.25,0:01:57.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}A{\k66}round {\k26}here{\k83}~
+Dialogue: 1,0:01:57.16,0:02:03.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A{\k35}round{\k149}~ {\k26}here{\k264}~
+Dialogue: 1,0:02:10.50,0:02:14.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}look {\k17}here {\k30}comes {\k17}a {\k44}Ford {\k44}Mon{\k30}de{\k48}o
+Dialogue: 1,0:02:13.32,0:02:16.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Is{\k17}n’t {\k17}he {\k22}Mis{\k17}ter {\k22}In{\k35}cons{\k35}pi{\k30}cu{\k48}ous
+Dialogue: 1,0:02:16.09,0:02:19.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}he {\k17}don’t {\k17}e{\k17}ven {\k26}have {\k35}to {\k39}say {\k70}’owt
+Dialogue: 1,0:02:18.87,0:02:22.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}She’s {\k17}in {\k17}the {\k22}stance {\k13}rea{\k17}dy {\k22}to {\k30}get {\k52}picked {\k57}up
+Dialogue: 1,0:02:21.68,0:02:25.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}she’s {\k17}de{\k26}ligh{\k26}ted {\k26}when {\k22}she {\k52}sees {\k70}him
+Dialogue: 1,0:02:24.63,0:02:28.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Pul{\k17}ling {\k17}in {\k17}and {\k17}giv{\k22}ing {\k30}her {\k26}the {\k79}eye
+Dialogue: 1,0:02:27.27,0:02:30.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Be{\k17}cause {\k17}she {\k17}must {\k17}be {\k17}fu{\k44}cking {\k44}free{\k66}zing
+Dialogue: 1,0:02:30.05,0:02:33.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Scan{\k17}ti{\k17}ly {\k17}clad {\k17}be{\k17}neath {\k17}the {\k30}clear {\k44}night {\k30}sky
+Dialogue: 1,0:02:32.42,0:02:34.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}She {\k17}don’t {\k17}stop {\k17}in {\k17}the {\k17}win{\k17}ter {\k17}no {\k8}and...
+Dialogue: 1,0:02:33.97,0:02:36.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}They {\k22}said {\k22}it {\k22}chan{\k8}ges
+Dialogue: 1,0:02:35.07,0:02:37.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k17}the {\k26}sun {\k30}goes {\k61}down
+Dialogue: 1,0:02:36.74,0:02:38.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k26}they {\k22}said {\k22}it {\k22}chan{\k8}ges
+Dialogue: 1,0:02:37.97,0:02:40.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k17}the {\k26}sun {\k30}goes {\k61}down
+Dialogue: 1,0:02:39.65,0:02:41.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k26}they {\k22}said {\k22}it {\k22}chan{\k8}ges
+Dialogue: 1,0:02:40.88,0:02:43.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k17}the {\k26}sun {\k30}goes {\k35}down
+Dialogue: 1,0:02:42.24,0:02:45.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A{\k74}round {\k17}here{\k101}~
+Dialogue: 1,0:02:45.59,0:02:47.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}They {\k22}said {\k22}it {\k22}chan{\k8}ges
+Dialogue: 1,0:02:46.69,0:02:49.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k17}the {\k26}sun {\k26}goes {\k74}down
+Dialogue: 1,0:02:48.45,0:02:52.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}O{\k17}ver {\k17}the {\k17}ri{\k17}ver {\k17}go{\k17}ing {\k26}out {\k26}of {\k66}town
+Dialogue: 1,0:02:51.18,0:02:53.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k26}they {\k22}said {\k22}it {\k22}chan{\k8}ges
+Dialogue: 1,0:02:52.41,0:02:54.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}When {\k17}the {\k30}sun {\k30}goes {\k26}down
+Dialogue: 1,0:02:53.73,0:02:56.80,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A{\k66}round {\k26}here{\k96}~
+Dialogue: 1,0:02:56.64,0:03:01.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}A{\k35}round{\k149}~ {\k26}here{\k110}~
+Dialogue: 1,0:03:01.39,0:03:04.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}And {\k17}what {\k35}a {\k30}scum{\k22}my {\k88}man
+Dialogue: 1,0:03:04.34,0:03:06.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Just {\k17}give {\k17}him {\k26}half {\k13}a {\k35}chance
+Dialogue: 1,0:03:05.75,0:03:08.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k8}I {\k13}bet {\k22}he’ll {\k35}rob {\k17}you {\k17}if {\k17}he {\k70}can
+Dialogue: 1,0:03:07.95,0:03:10.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}Can {\k30}see {\k17}it {\k17}in {\k17}his {\k48}eyes
+Dialogue: 1,0:03:09.58,0:03:12.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}That {\k26}he’s {\k17}got {\k17}a {\k30}nas{\k26}ty {\k22}plan
+Dialogue: 1,0:03:11.26,0:03:14.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k17}I {\k17}hope {\k26}you’re {\k26}not {\k30}in{\k48}volved {\k26}at {\k70}all

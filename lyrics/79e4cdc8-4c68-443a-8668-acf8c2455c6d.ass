@@ -1,0 +1,114 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: P.A.T.T
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:01.91,0:00:03.69,Default,,0,0,0,karaoke,{\k25}If {\k25}love {\k25}is {\k90}blind
+Comment: 1,0:00:03.72,0:00:06.85,Default,,0,0,0,karaoke,{\k25}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k12}be {\k103}pretty {\k51}all {\k38}the {\k6}time?
+Comment: 1,0:00:06.82,0:00:10.28,Default,,0,0,0,karaoke,{\k232}(Girls, {\k103}girls)
+Comment: 1,0:00:10.96,0:00:12.87,Default,,0,0,0,karaoke,{\k12}You {\k12}tell {\k25}me {\k12}I {\k51}never {\k64}smile
+Comment: 1,0:00:12.90,0:00:14.94,Default,,0,0,0,karaoke,{\k12}You {\k25}tell {\k25}me {\k12}I {\k25}talk {\k25}too {\k64}much
+Comment: 1,0:00:14.97,0:00:17.01,Default,,0,0,0,karaoke,{\k12}It {\k25}feels {\k25}like {\k12}I’m {\k25}u{\k25}nder {\k64}fire
+Comment: 1,0:00:17.03,0:00:19.07,Default,,0,0,0,karaoke,{\k12}It {\k25}feels {\k25}like {\k12}I’m {\k25}not {\k90}enough
+Comment: 1,0:00:19.10,0:00:23.08,Default,,0,0,0,karaoke,{\k25}I {\k25}won’t {\k25}let {\k25}you {\k25}bring {\k25}me {\k232}down
+Comment: 1,0:00:23.24,0:00:27.22,Default,,0,0,0,karaoke,{\k51}Gotta {\k25}let {\k25}all {\k25}of {\k25}me {\k232}out
+Comment: 1,0:00:27.38,0:00:29.42,Default,,0,0,0,karaoke,{\k12}I {\k25}don’t {\k25}need {\k12}to {\k25}look {\k25}so {\k25}per{\k38}fect
+Comment: 1,0:00:29.45,0:00:33.56,Default,,0,0,0,karaoke,{\k12}To {\k25}make {\k25}me {\k25}feel {\k25}like {\k12}I’m {\k25}worth {\k77}it {\k168}now
+Comment: 1,0:00:34.75,0:00:36.40,Default,,0,0,0,karaoke,{\k12}If {\k25}love {\k25}is {\k90}blind
+Comment: 1,0:00:36.43,0:00:40.41,Default,,0,0,0,karaoke,{\k12}Why {\k12}do {\k25}we {\k12}got {\k25}to {\k12}be {\k103}pretty {\k51}all {\k38}the {\k90}time?
+Comment: 1,0:00:40.44,0:00:42.87,Default,,0,0,0,karaoke,{\k168}(Girls, {\k64}girls)
+Comment: 1,0:00:42.90,0:00:44.55,Default,,0,0,0,karaoke,{\k12}If {\k12}love {\k38}is {\k90}blind
+Comment: 1,0:00:44.58,0:00:48.04,Default,,0,0,0,karaoke,{\k12}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k12}be {\k103}pretty {\k51}all {\k38}the {\k51}time?
+Comment: 1,0:00:48.07,0:00:51.66,Default,,0,0,0,karaoke,{\k245}(Girls, {\k103}girls)
+Comment: 1,0:00:52.21,0:00:54.12,Default,,0,0,0,karaoke,{\k12}Don’t {\k25}tell {\k25}me {\k12}that {\k25}I {\k25}look {\k51}tired
+Comment: 1,0:00:54.15,0:00:56.19,Default,,0,0,0,karaoke,{\k25}I’m {\k64}already {\k25}in {\k12}my {\k64}head
+Comment: 1,0:00:56.22,0:00:58.13,Default,,0,0,0,karaoke,{\k25}Don’t {\k25}tell {\k25}me {\k12}that {\k25}I {\k25}look {\k38}better
+Comment: 1,0:00:58.16,0:01:00.32,Default,,0,0,0,karaoke,{\k25}With {\k12}my {\k25}hair {\k25}up, {\k25}dressed {\k25}up {\k12}and {\k51}make-up
+Comment: 1,0:01:00.35,0:01:04.20,Default,,0,0,0,karaoke,{\k38}Don’t {\k25}need {\k12}you {\k64}telling {\k25}me {\k103}ho{\k103}w
+Comment: 1,0:01:04.62,0:01:08.73,Default,,0,0,0,karaoke,{\k12}I {\k38}could {\k25}look {\k77}beautiful {\k245}now
+Comment: 1,0:01:08.76,0:01:10.93,Default,,0,0,0,karaoke,{\k12}If {\k25}I {\k25}live {\k25}up {\k25}to {\k12}your {\k25}stan{\k51}dards
+Comment: 1,0:01:10.96,0:01:15.97,Default,,0,0,0,karaoke,{\k25}I’ll {\k25}break {\k51}under {\k12}the {\k90}pressure {\k219}now {\k64}(Girls)
+Comment: 1,0:01:16.00,0:01:17.65,Default,,0,0,0,karaoke,{\k12}If {\k25}love {\k38}is {\k77}blind
+Comment: 1,0:01:17.68,0:01:21.40,Default,,0,0,0,karaoke,{\k25}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k12}be {\k103}pretty {\k51}all {\k51}the {\k51}time?
+Comment: 1,0:01:21.43,0:01:24.25,Default,,0,0,0,karaoke,{\k219}(Girls, {\k51}girls)
+Comment: 1,0:01:24.28,0:01:26.06,Default,,0,0,0,karaoke,{\k12}If {\k25}love {\k38}is {\k90}blind
+Comment: 1,0:01:26.09,0:01:29.55,Default,,0,0,0,karaoke,{\k12}Why {\k12}do {\k12}we {\k12}got {\k12}to {\k25}be {\k103}pretty {\k51}all {\k51}the {\k38}time?
+Comment: 1,0:01:29.58,0:01:33.17,Default,,0,0,0,karaoke,{\k232}(Girls, {\k116}girls)
+Comment: 1,0:01:33.33,0:01:37.18,Default,,0,0,0,karaoke,{\k12}You {\k25}just {\k25}got {\k12}to {\k25}be {\k12}who {\k38}you {\k51}are, {\k12}that’s {\k25}all {\k25}you {\k12}be {\k90}can
+Comment: 1,0:01:37.34,0:01:41.32,Default,,0,0,0,karaoke,{\k12}You {\k25}just {\k25}got {\k12}to {\k25}be {\k25}who {\k25}you {\k51}are, {\k12}that’s {\k25}all {\k25}you {\k12}can {\k103}be
+Comment: 1,0:01:41.47,0:01:45.52,Default,,0,0,0,karaoke,{\k12}You {\k25}just {\k25}got {\k12}to {\k25}be {\k12}who {\k25}you {\k64}are, {\k12}that’s {\k25}all {\k25}you {\k12}can {\k109}be
+Comment: 1,0:01:45.61,0:01:48.94,Default,,0,0,0,karaoke,{\k12}You {\k25}just {\k25}got {\k12}to {\k25}be {\k12}who {\k25}you {\k64}are, {\k12}that’s {\k25}all {\k12}you {\k25}can {\k38}be
+Comment: 1,0:01:48.97,0:01:50.76,Default,,0,0,0,karaoke,{\k12}If {\k25}love {\k38}is {\k90}blind
+Comment: 1,0:01:50.78,0:01:54.38,Default,,0,0,0,karaoke,{\k12}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k12}be {\k103}pretty {\k51}all {\k51}the {\k51}time?
+Comment: 1,0:01:54.41,0:01:57.22,Default,,0,0,0,karaoke,{\k206}(Girls, {\k64}girls)
+Comment: 1,0:01:57.25,0:01:59.03,Default,,0,0,0,karaoke,{\k12}If {\k25}love {\k38}is {\k90}blind
+Comment: 1,0:01:59.06,0:02:02.59,Default,,0,0,0,karaoke,{\k12}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k25}be {\k90}pretty {\k51}all {\k51}the {\k45}time?
+Comment: 1,0:02:02.55,0:02:05.50,Default,,0,0,0,karaoke,{\k219}(Girls, {\k64}girls)
+Comment: 1,0:02:05.53,0:02:07.31,Default,,0,0,0,karaoke,{\k12}If {\k25}love {\k38}is {\k90}blind
+Comment: 1,0:02:07.34,0:02:10.93,Default,,0,0,0,karaoke,{\k12}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k12}be {\k103}pretty {\k51}all {\k51}the {\k51}time?
+Comment: 1,0:02:10.96,0:02:13.77,Default,,0,0,0,karaoke,{\k206}(Girls, {\k64}girls)
+Comment: 1,0:02:13.80,0:02:15.58,Default,,0,0,0,karaoke,{\k12}If {\k25}love {\k38}is {\k90}blind
+Comment: 1,0:02:15.61,0:02:19.20,Default,,0,0,0,karaoke,{\k12}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k25}be {\k90}pretty {\k51}all {\k51}the {\k51}time?
+Comment: 1,0:02:19.23,0:02:22.76,Default,,0,0,0,karaoke,{\k206}(Girls, {\k135}girls)
+Comment: 1,0:02:25.18,0:02:27.61,Default,,0,0,0,karaoke,{\k90}Pretty {\k51}all {\k38}the {\k51}time
+Comment: 1,0:02:27.64,0:02:28.25,Default,,0,0,0,karaoke,{\k51}(Girls)
+Dialogue: 1,0:00:01.01,0:00:03.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}If {\k25}love {\k25}is {\k90}blind
+Dialogue: 1,0:00:02.82,0:00:06.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k12}be {\k103}pretty {\k51}all {\k38}the {\k6}time?
+Dialogue: 1,0:00:05.92,0:00:10.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k232}(Girls, {\k103}girls)
+Dialogue: 1,0:00:10.06,0:00:12.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k12}tell {\k25}me {\k12}I {\k51}never {\k64}smile
+Dialogue: 1,0:00:12.00,0:00:14.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k25}tell {\k25}me {\k12}I {\k25}talk {\k25}too {\k64}much
+Dialogue: 1,0:00:14.07,0:00:17.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}It {\k25}feels {\k25}like {\k12}I’m {\k25}u{\k25}nder {\k64}fire
+Dialogue: 1,0:00:16.13,0:00:19.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}It {\k25}feels {\k25}like {\k12}I’m {\k25}not {\k90}enough
+Dialogue: 1,0:00:18.20,0:00:23.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k25}won’t {\k25}let {\k25}you {\k25}bring {\k25}me {\k232}down
+Dialogue: 1,0:00:22.34,0:00:27.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Gotta {\k25}let {\k25}all {\k25}of {\k25}me {\k232}out
+Dialogue: 1,0:00:26.48,0:00:29.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k25}don’t {\k25}need {\k12}to {\k25}look {\k25}so {\k25}per{\k38}fect
+Dialogue: 1,0:00:28.55,0:00:33.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}To {\k25}make {\k25}me {\k25}feel {\k25}like {\k12}I’m {\k25}worth {\k77}it {\k168}now
+Dialogue: 1,0:00:33.85,0:00:36.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If {\k25}love {\k25}is {\k90}blind
+Dialogue: 1,0:00:35.53,0:00:40.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Why {\k12}do {\k25}we {\k12}got {\k25}to {\k12}be {\k103}pretty {\k51}all {\k38}the {\k90}time?
+Dialogue: 1,0:00:39.54,0:00:42.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k168}(Girls, {\k64}girls)
+Dialogue: 1,0:00:42.00,0:00:44.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If {\k12}love {\k38}is {\k90}blind
+Dialogue: 1,0:00:43.68,0:00:48.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k12}be {\k103}pretty {\k51}all {\k38}the {\k51}time?
+Dialogue: 1,0:00:47.17,0:00:51.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k245}(Girls, {\k103}girls)
+Dialogue: 1,0:00:51.31,0:00:54.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Don’t {\k25}tell {\k25}me {\k12}that {\k25}I {\k25}look {\k51}tired
+Dialogue: 1,0:00:53.25,0:00:56.19,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’m {\k64}already {\k25}in {\k12}my {\k64}head
+Dialogue: 1,0:00:55.32,0:00:58.13,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Don’t {\k25}tell {\k25}me {\k12}that {\k25}I {\k25}look {\k38}better
+Dialogue: 1,0:00:57.26,0:01:00.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}With {\k12}my {\k25}hair {\k25}up, {\k25}dressed {\k25}up {\k12}and {\k51}make-up
+Dialogue: 1,0:00:59.45,0:01:04.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k38}Don’t {\k25}need {\k12}you {\k64}telling {\k25}me {\k103}ho{\k103}w
+Dialogue: 1,0:01:03.72,0:01:08.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k38}could {\k25}look {\k77}beautiful {\k245}now
+Dialogue: 1,0:01:07.86,0:01:10.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If {\k25}I {\k25}live {\k25}up {\k25}to {\k12}your {\k25}stan{\k51}dards
+Dialogue: 1,0:01:10.06,0:01:15.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I’ll {\k25}break {\k51}under {\k12}the {\k90}pressure {\k219}now {\k64}(Girls)
+Dialogue: 1,0:01:15.10,0:01:17.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If {\k25}love {\k38}is {\k77}blind
+Dialogue: 1,0:01:16.78,0:01:21.40,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k12}be {\k103}pretty {\k51}all {\k51}the {\k51}time?
+Dialogue: 1,0:01:20.53,0:01:24.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k219}(Girls, {\k51}girls)
+Dialogue: 1,0:01:23.38,0:01:26.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If {\k25}love {\k38}is {\k90}blind
+Dialogue: 1,0:01:25.19,0:01:29.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Why {\k12}do {\k12}we {\k12}got {\k12}to {\k25}be {\k103}pretty {\k51}all {\k51}the {\k38}time?
+Dialogue: 1,0:01:28.68,0:01:33.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k232}(Girls, {\k116}girls)
+Dialogue: 1,0:01:32.43,0:01:37.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k25}just {\k25}got {\k12}to {\k25}be {\k12}who {\k38}you {\k51}are, {\k12}that’s {\k25}all {\k25}you {\k12}be {\k90}can
+Dialogue: 1,0:01:36.44,0:01:41.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k25}just {\k25}got {\k12}to {\k25}be {\k25}who {\k25}you {\k51}are, {\k12}that’s {\k25}all {\k25}you {\k12}can {\k103}be
+Dialogue: 1,0:01:40.57,0:01:45.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k25}just {\k25}got {\k12}to {\k25}be {\k12}who {\k25}you {\k64}are, {\k12}that’s {\k25}all {\k25}you {\k12}can {\k109}be
+Dialogue: 1,0:01:44.71,0:01:48.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}You {\k25}just {\k25}got {\k12}to {\k25}be {\k12}who {\k25}you {\k64}are, {\k12}that’s {\k25}all {\k12}you {\k25}can {\k38}be
+Dialogue: 1,0:01:48.07,0:01:50.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If {\k25}love {\k38}is {\k90}blind
+Dialogue: 1,0:01:49.88,0:01:54.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k12}be {\k103}pretty {\k51}all {\k51}the {\k51}time?
+Dialogue: 1,0:01:53.51,0:01:57.22,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k206}(Girls, {\k64}girls)
+Dialogue: 1,0:01:56.35,0:01:59.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If {\k25}love {\k38}is {\k90}blind
+Dialogue: 1,0:01:58.16,0:02:02.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k25}be {\k90}pretty {\k51}all {\k51}the {\k45}time?
+Dialogue: 1,0:02:01.65,0:02:05.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k219}(Girls, {\k64}girls)
+Dialogue: 1,0:02:04.63,0:02:07.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If {\k25}love {\k38}is {\k90}blind
+Dialogue: 1,0:02:06.44,0:02:10.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k12}be {\k103}pretty {\k51}all {\k51}the {\k51}time?
+Dialogue: 1,0:02:10.06,0:02:13.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k206}(Girls, {\k64}girls)
+Dialogue: 1,0:02:12.90,0:02:15.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If {\k25}love {\k38}is {\k90}blind
+Dialogue: 1,0:02:14.71,0:02:19.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}Why {\k12}do {\k12}we {\k25}got {\k12}to {\k25}be {\k90}pretty {\k51}all {\k51}the {\k51}time?
+Dialogue: 1,0:02:18.33,0:02:22.76,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k206}(Girls, {\k135}girls)
+Dialogue: 1,0:02:24.28,0:02:27.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k90}Pretty {\k51}all {\k38}the {\k51}time
+Dialogue: 1,0:02:26.74,0:02:28.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}(Girls)

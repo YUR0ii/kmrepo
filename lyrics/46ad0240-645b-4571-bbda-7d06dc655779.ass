@@ -1,0 +1,74 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Iron Man
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:11.15,0:00:17.00,Default,,0,0,0,karaoke,{\k62}I {\k75}am {\k100}Iron {\k337}Man
+Comment: 1,0:00:41.65,0:00:45.00,Default,,0,0,0,karaoke,{\k100}Has {\k62}he {\k37}lost {\k37}his {\k87}mind?
+Comment: 1,0:00:44.96,0:00:48.12,Default,,0,0,0,karaoke,{\k18}Can{\k18}~ {\k18}he{\k18}~ {\k18}see{\k25}~ {\k43}or {\k43}is {\k43}he {\k56}blind?
+Comment: 1,0:00:48.15,0:00:51.37,Default,,0,0,0,karaoke,{\k81}Can {\k75}he {\k50}walk {\k43}at {\k62}all,
+Comment: 1,0:00:51.40,0:00:56.62,Default,,0,0,0,karaoke,{\k18}Or{\k18}~ {\k18}if {\k18}he {\k18}moves{\k18}~{\k50}~ {\k31}will {\k43}he {\k275}fall?
+Comment: 1,0:01:01.15,0:01:04.37,Default,,0,0,0,karaoke,{\k75}Is {\k75}he {\k50}alive {\k37}or {\k75}dead?
+Comment: 1,0:01:04.40,0:01:07.62,Default,,0,0,0,karaoke,{\k18}Has{\k18}~ {\k18}he{\k18}~ {\k18}thoughts{\k31}~ {\k37}with{\k37}in {\k43}his {\k68}head?
+Comment: 1,0:01:07.65,0:01:10.81,Default,,0,0,0,karaoke,{\k75}Well {\k87}just {\k37}pass {\k37}him {\k68}there
+Comment: 1,0:01:10.77,0:01:16.00,Default,,0,0,0,karaoke,{\k18}Why{\k25}~ {\k18}should{\k25}~ {\k18}we{\k18}~{\k31}~ {\k50}e{\k43}ven {\k262}care?
+Comment: 1,0:01:45.15,0:01:48.37,Default,,0,0,0,karaoke,{\k87}He {\k75}was {\k37}turned {\k37}to {\k75}steel
+Comment: 1,0:01:48.33,0:01:51.50,Default,,0,0,0,karaoke,{\k18}In{\k18}~ {\k18}the{\k18}~ {\k18}great{\k25}~ {\k37}mag{\k37}ne{\k43}tic {\k68}field
+Comment: 1,0:01:51.52,0:01:54.68,Default,,0,0,0,karaoke,{\k75}Where {\k62}he {\k50}tra{\k37}vel {\k81}time
+Comment: 1,0:01:54.65,0:01:58.43,Default,,0,0,0,karaoke,{\k18}For{\k18}~ {\k18}the{\k18}~ {\k18}fu{\k18}~{\k43}ture {\k37}of {\k37}man{\k137}kind
+Comment: 1,0:01:59.27,0:02:01.50,Default,,0,0,0,karaoke,{\k25}No{\k12}bo{\k25}dy {\k37}wants {\k18}him{\k93}~
+Comment: 1,0:02:02.15,0:02:06.68,Default,,0,0,0,karaoke,{\k25}He {\k43}just {\k43}stares {\k18}at {\k18}the {\k293}world
+Comment: 1,0:02:11.27,0:02:13.75,Default,,0,0,0,karaoke,{\k25}Plann{\k25}ing {\k25}his {\k37}ven{\k25}ge{\k100}ance
+Comment: 1,0:02:14.40,0:02:18.75,Default,,0,0,0,karaoke,{\k25}That {\k25}he {\k37}will {\k31}soon {\k37}un{\k268}fold
+Comment: 1,0:02:34.65,0:02:37.62,Default,,0,0,0,karaoke,{\k62}Now {\k75}the {\k50}time {\k37}is {\k62}here
+Comment: 1,0:02:37.65,0:02:40.75,Default,,0,0,0,karaoke,{\k18}For{\k18}~ {\k18}iron{\k18}~ {\k18}man{\k18}~{\k37}~ {\k37}to {\k43}spread {\k68}fear
+Comment: 1,0:02:40.77,0:02:43.87,Default,,0,0,0,karaoke,{\k68}Ven{\k81}geance {\k37}from {\k37}the {\k75}grave
+Comment: 1,0:02:43.90,0:02:47.68,Default,,0,0,0,karaoke,{\k18}Kills{\k18}~ {\k18}the{\k18}~ {\k18}peo{\k18}~{\k37}ple {\k37}he {\k43}once {\k137}saved
+Comment: 1,0:02:48.58,0:02:50.81,Default,,0,0,0,karaoke,{\k18}No{\k18}bo{\k18}dy {\k43}wants {\k18}him{\k93}~
+Comment: 1,0:02:51.52,0:02:56.00,Default,,0,0,0,karaoke,{\k37}They {\k37}just {\k25}turn{\k25}~ {\k37}their {\k275}heads
+Comment: 1,0:03:00.77,0:03:03.00,Default,,0,0,0,karaoke,{\k12}No{\k18}bo{\k18}dy {\k50}helps {\k18}him{\k93}~
+Comment: 1,0:03:03.90,0:03:08.37,Default,,0,0,0,karaoke,{\k18}Now {\k31}he {\k37}has {\k25}his {\k25}re{\k300}venge
+Comment: 1,0:04:10.15,0:04:13.00,Default,,0,0,0,karaoke,{\k62}He{\k62}avy {\k43}boots {\k31}of {\k75}lead
+Comment: 1,0:04:12.96,0:04:16.00,Default,,0,0,0,karaoke,{\k18}Fills{\k18}~ {\k18}his{\k18}~ {\k18}vic{\k18}~{\k43}tims {\k43}full {\k31}of {\k62}dread
+Comment: 1,0:04:16.02,0:04:19.06,Default,,0,0,0,karaoke,{\k75}Runn{\k56}ing {\k25}as {\k25}fast {\k18}as {\k31}they {\k62}can
+Comment: 1,0:04:19.08,0:04:25.00,Default,,0,0,0,karaoke,{\k18}I{\k18}r{\k18}o{\k18}n {\k18}m{\k18}a{\k43}n {\k37}lives {\k37}a{\k350}gain!
+Dialogue: 1,0:00:10.25,0:00:17.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}I {\k75}am {\k100}Iron {\k337}Man
+Dialogue: 1,0:00:40.75,0:00:45.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k100}Has {\k62}he {\k37}lost {\k37}his {\k87}mind?
+Dialogue: 1,0:00:44.06,0:00:48.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Can{\k18}~ {\k18}he{\k18}~ {\k18}see{\k25}~ {\k43}or {\k43}is {\k43}he {\k56}blind?
+Dialogue: 1,0:00:47.25,0:00:51.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k81}Can {\k75}he {\k50}walk {\k43}at {\k62}all,
+Dialogue: 1,0:00:50.50,0:00:56.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Or{\k18}~ {\k18}if {\k18}he {\k18}moves{\k18}~{\k50}~ {\k31}will {\k43}he {\k275}fall?
+Dialogue: 1,0:01:00.25,0:01:04.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Is {\k75}he {\k50}alive {\k37}or {\k75}dead?
+Dialogue: 1,0:01:03.50,0:01:07.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Has{\k18}~ {\k18}he{\k18}~ {\k18}thoughts{\k31}~ {\k37}with{\k37}in {\k43}his {\k68}head?
+Dialogue: 1,0:01:06.75,0:01:10.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Well {\k87}just {\k37}pass {\k37}him {\k68}there
+Dialogue: 1,0:01:09.87,0:01:16.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Why{\k25}~ {\k18}should{\k25}~ {\k18}we{\k18}~{\k31}~ {\k50}e{\k43}ven {\k262}care?
+Dialogue: 1,0:01:44.25,0:01:48.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}He {\k75}was {\k37}turned {\k37}to {\k75}steel
+Dialogue: 1,0:01:47.43,0:01:51.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}In{\k18}~ {\k18}the{\k18}~ {\k18}great{\k25}~ {\k37}mag{\k37}ne{\k43}tic {\k68}field
+Dialogue: 1,0:01:50.62,0:01:54.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Where {\k62}he {\k50}tra{\k37}vel {\k81}time
+Dialogue: 1,0:01:53.75,0:01:58.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}For{\k18}~ {\k18}the{\k18}~ {\k18}fu{\k18}~{\k43}ture {\k37}of {\k37}man{\k137}kind
+Dialogue: 1,0:01:58.37,0:02:01.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}No{\k12}bo{\k25}dy {\k37}wants {\k18}him{\k93}~
+Dialogue: 1,0:02:01.25,0:02:06.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}He {\k43}just {\k43}stares {\k18}at {\k18}the {\k293}world
+Dialogue: 1,0:02:10.37,0:02:13.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Plann{\k25}ing {\k25}his {\k37}ven{\k25}ge{\k100}ance
+Dialogue: 1,0:02:13.50,0:02:18.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}That {\k25}he {\k37}will {\k31}soon {\k37}un{\k268}fold
+Dialogue: 1,0:02:33.75,0:02:37.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}Now {\k75}the {\k50}time {\k37}is {\k62}here
+Dialogue: 1,0:02:36.75,0:02:40.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}For{\k18}~ {\k18}iron{\k18}~ {\k18}man{\k18}~{\k37}~ {\k37}to {\k43}spread {\k68}fear
+Dialogue: 1,0:02:39.87,0:02:43.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k68}Ven{\k81}geance {\k37}from {\k37}the {\k75}grave
+Dialogue: 1,0:02:43.00,0:02:47.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Kills{\k18}~ {\k18}the{\k18}~ {\k18}peo{\k18}~{\k37}ple {\k37}he {\k43}once {\k137}saved
+Dialogue: 1,0:02:47.68,0:02:50.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}No{\k18}bo{\k18}dy {\k43}wants {\k18}him{\k93}~
+Dialogue: 1,0:02:50.62,0:02:56.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}They {\k37}just {\k25}turn{\k25}~ {\k37}their {\k275}heads
+Dialogue: 1,0:02:59.87,0:03:03.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}No{\k18}bo{\k18}dy {\k50}helps {\k18}him{\k93}~
+Dialogue: 1,0:03:03.00,0:03:08.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Now {\k31}he {\k37}has {\k25}his {\k25}re{\k300}venge
+Dialogue: 1,0:04:09.25,0:04:13.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}He{\k62}avy {\k43}boots {\k31}of {\k75}lead
+Dialogue: 1,0:04:12.06,0:04:16.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Fills{\k18}~ {\k18}his{\k18}~ {\k18}vic{\k18}~{\k43}tims {\k43}full {\k31}of {\k62}dread
+Dialogue: 1,0:04:15.12,0:04:19.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Runn{\k56}ing {\k25}as {\k25}fast {\k18}as {\k31}they {\k62}can
+Dialogue: 1,0:04:18.18,0:04:25.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}I{\k18}r{\k18}o{\k18}n {\k18}m{\k18}a{\k43}n {\k37}lives {\k37}a{\k350}gain!

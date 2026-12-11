@@ -1,0 +1,120 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Three Little Birds
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.41,0:00:16.02,Default,,0,0,0,karaoke,{\k40}Don’t {\k40}wor{\k70}ry
+Comment: 1,0:00:17.08,0:00:19.46,Default,,0,0,0,karaoke,{\k20}A{\k40}bout {\k20}a {\k146}thing
+Comment: 1,0:00:20.98,0:00:23.15,Default,,0,0,0,karaoke,{\k40}’Cause {\k20}eve{\k20}ry {\k15}lit{\k25}tle {\k85}thing
+Comment: 1,0:00:23.40,0:00:25.78,Default,,0,0,0,karaoke,{\k20}Gon{\k20}na {\k25}be {\k35}all {\k126}right.
+Comment: 1,0:00:27.04,0:00:29.17,Default,,0,0,0,karaoke,{\k20}Sing{\k25}in’: {\k35}Don’t {\k40}wor{\k80}ry
+Comment: 1,0:00:30.18,0:00:32.45,Default,,0,0,0,karaoke,{\k15}A{\k40}bout {\k25}a {\k136}thing
+Comment: 1,0:00:33.87,0:00:36.09,Default,,0,0,0,karaoke,{\k45}’Cause {\k20}eve{\k15}ry {\k20}lit{\k20}tle {\k91}thing
+Comment: 1,0:00:36.35,0:00:38.67,Default,,0,0,0,karaoke,{\k20}Gon{\k20}na {\k25}be {\k30}all {\k126}right!
+Comment: 1,0:00:40.09,0:00:42.11,Default,,0,0,0,karaoke,{\k25}Rise {\k25}up {\k25}this {\k35}mor{\k80}nin’
+Comment: 1,0:00:42.97,0:00:45.70,Default,,0,0,0,karaoke,{\k50}Smiled {\k30}with {\k20}the {\k35}ri{\k40}sin’ {\k85}sun
+Comment: 1,0:00:46.26,0:00:48.12,Default,,0,0,0,karaoke,{\k35}Three {\k20}lit{\k25}tle {\k96}birds
+Comment: 1,0:00:49.44,0:00:51.71,Default,,0,0,0,karaoke,{\k20}Pitch {\k40}by {\k35}my {\k35}door{\k85}step
+Comment: 1,0:00:52.88,0:00:54.95,Default,,0,0,0,karaoke,{\k25}Sing{\k30}in’ {\k45}sweet {\k96}songs
+Comment: 1,0:00:55.96,0:00:58.74,Default,,0,0,0,karaoke,{\k15}Of {\k20}me{\k20}lo{\k40}dies {\k45}pure {\k35}and {\k91}true
+Comment: 1,0:00:59.40,0:01:00.46,Default,,0,0,0,karaoke,{\k25}Say{\k70}in’
+Comment: 1,0:01:00.56,0:01:05.06,Default,,0,0,0,karaoke,{\k45}This {\k35}is {\k35}my {\k45}mes{\k40}sage {\k30}to {\k50}you{\k45}~{\k111}~:
+Comment: 1,0:01:05.77,0:01:07.84,Default,,0,0,0,karaoke,{\k20}Sing{\k20}in’: {\k40}Don’t {\k35}wor{\k80}ry
+Comment: 1,0:01:08.85,0:01:11.08,Default,,0,0,0,karaoke,{\k20}A{\k35}bout {\k15}a {\k141}thing
+Comment: 1,0:01:12.60,0:01:14.82,Default,,0,0,0,karaoke,{\k40}’Cause {\k20}eve{\k20}ry {\k20}lit{\k20}tle {\k91}thing
+Comment: 1,0:01:15.07,0:01:17.55,Default,,0,0,0,karaoke,{\k20}Gon{\k20}na {\k25}be {\k30}all {\k141}right.
+Comment: 1,0:01:18.66,0:01:20.63,Default,,0,0,0,karaoke,{\k20}Sing{\k25}in’: {\k35}Don’t {\k40}wor{\k65}ry
+Comment: 1,0:01:21.85,0:01:24.02,Default,,0,0,0,karaoke,{\k45}Bout {\k20}a {\k141}thing
+Comment: 1,0:01:25.49,0:01:27.66,Default,,0,0,0,karaoke,{\k40}’Cause {\k25}eve{\k20}ry {\k15}lit{\k15}tle {\k91}thing
+Comment: 1,0:01:27.96,0:01:30.44,Default,,0,0,0,karaoke,{\k15}Gon{\k20}na {\k30}be {\k35}all {\k136}right!
+Comment: 1,0:01:31.50,0:01:33.57,Default,,0,0,0,karaoke,{\k40}Rise {\k25}up {\k30}this {\k30}mor{\k70}nin’
+Comment: 1,0:01:34.59,0:01:37.32,Default,,0,0,0,karaoke,{\k60}Smiled {\k25}with {\k15}the {\k35}ri{\k40}sin’ {\k85}sun
+Comment: 1,0:01:37.82,0:01:39.94,Default,,0,0,0,karaoke,{\k35}Three {\k20}lit{\k25}tle {\k121}birds
+Comment: 1,0:01:41.06,0:01:43.38,Default,,0,0,0,karaoke,{\k25}Pitch {\k35}by {\k35}my {\k35}door{\k91}step
+Comment: 1,0:01:44.39,0:01:46.42,Default,,0,0,0,karaoke,{\k30}Sing{\k40}in’ {\k35}sweet {\k85}songs
+Comment: 1,0:01:47.48,0:01:50.31,Default,,0,0,0,karaoke,{\k25}Of {\k15}me{\k20}lo{\k40}dies {\k45}pure {\k35}and {\k91}true
+Comment: 1,0:01:50.87,0:01:52.03,Default,,0,0,0,karaoke,{\k25}Say{\k80}in’
+Comment: 1,0:01:52.08,0:01:56.83,Default,,0,0,0,karaoke,{\k45}This {\k35}is {\k40}my {\k35}mes{\k45}sage {\k35}to {\k40}you{\k50}~{\k136}~:
+Comment: 1,0:01:57.24,0:01:59.26,Default,,0,0,0,karaoke,{\k25}Sing{\k20}in’: {\k30}Don’t {\k45}wor{\k70}ry
+Comment: 1,0:02:00.32,0:02:02.14,Default,,0,0,0,karaoke,{\k15}A{\k45}bout {\k15}a {\k96}thing
+Comment: 1,0:02:02.90,0:02:04.46,Default,,0,0,0,karaoke,{\k20}Wor{\k15}ry {\k15}a{\k20}bout {\k15}a {\k60}thing
+Comment: 1,0:02:04.47,0:02:06.23,Default,,0,0,0,karaoke,{\k25}Eve{\k20}ry {\k20}lit{\k20}tle {\k80}thing
+Comment: 1,0:02:06.49,0:02:08.56,Default,,0,0,0,karaoke,{\k25}Gon{\k15}na {\k30}be {\k30}all {\k96}right.
+Comment: 1,0:02:08.66,0:02:09.92,Default,,0,0,0,karaoke,{\k30}Don’t {\k20}wor{\k65}ry!
+Comment: 1,0:02:10.03,0:02:12.15,Default,,0,0,0,karaoke,{\k25}Sing{\k25}in’: {\k35}Don’t {\k45}wor{\k70}ry
+Comment: 1,0:02:13.11,0:02:14.93,Default,,0,0,0,karaoke,{\k15}A{\k45}bout {\k20}a {\k91}thing
+Comment: 1,0:02:15.23,0:02:16.85,Default,,0,0,0,karaoke,{\k30}I {\k25}won’t {\k25}wor{\k70}ry!
+Comment: 1,0:02:16.95,0:02:19.23,Default,,0,0,0,karaoke,{\k40}’Cause {\k20}eve{\k20}ry {\k20}lit{\k15}tle {\k101}thing
+Comment: 1,0:02:19.33,0:02:21.75,Default,,0,0,0,karaoke,{\k20}Gon{\k20}na {\k30}be {\k30}all {\k131}right.
+Comment: 1,0:02:22.97,0:02:24.99,Default,,0,0,0,karaoke,{\k20}Sing{\k20}in’: {\k35}Don’t {\k45}wor{\k70}ry
+Comment: 1,0:02:26.10,0:02:28.23,Default,,0,0,0,karaoke,{\k15}A{\k35}bout {\k20}a {\k131}thing
+Comment: 1,0:02:29.84,0:02:31.97,Default,,0,0,0,karaoke,{\k45}’Cause {\k20}eve{\k15}ry {\k15}lit{\k20}tle {\k85}thing
+Comment: 1,0:02:32.27,0:02:34.44,Default,,0,0,0,karaoke,{\k20}Gon{\k20}na {\k25}be {\k35}all {\k106}right
+Comment: 1,0:02:34.55,0:02:35.86,Default,,0,0,0,karaoke,{\k30}I {\k30}won’t {\k30}wor{\k30}ry!
+Comment: 1,0:02:35.86,0:02:37.93,Default,,0,0,0,karaoke,{\k25}Sing{\k20}in’: {\k35}Don’t {\k45}wor{\k70}ry
+Comment: 1,0:02:38.94,0:02:41.12,Default,,0,0,0,karaoke,{\k15}A{\k40}bout {\k20}a {\k131}thing
+Comment: 1,0:02:42.69,0:02:44.91,Default,,0,0,0,karaoke,{\k45}’Cause {\k15}eve{\k20}ry {\k15}lit{\k25}tle {\k91}thing
+Comment: 1,0:02:45.21,0:02:46.68,Default,,0,0,0,karaoke,{\k15}Gon{\k20}na {\k25}be {\k35}all {\k40}right.
+Dialogue: 1,0:00:13.51,0:00:16.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Don’t {\k40}wor{\k70}ry
+Dialogue: 1,0:00:16.18,0:00:19.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A{\k40}bout {\k20}a {\k146}thing
+Dialogue: 1,0:00:20.08,0:00:23.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}’Cause {\k20}eve{\k20}ry {\k15}lit{\k25}tle {\k85}thing
+Dialogue: 1,0:00:22.50,0:00:25.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Gon{\k20}na {\k25}be {\k35}all {\k126}right.
+Dialogue: 1,0:00:26.14,0:00:29.17,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Sing{\k25}in’: {\k35}Don’t {\k40}wor{\k80}ry
+Dialogue: 1,0:00:29.28,0:00:32.45,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A{\k40}bout {\k25}a {\k136}thing
+Dialogue: 1,0:00:32.97,0:00:36.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}’Cause {\k20}eve{\k15}ry {\k20}lit{\k20}tle {\k91}thing
+Dialogue: 1,0:00:35.45,0:00:38.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Gon{\k20}na {\k25}be {\k30}all {\k126}right!
+Dialogue: 1,0:00:39.19,0:00:42.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Rise {\k25}up {\k25}this {\k35}mor{\k80}nin’
+Dialogue: 1,0:00:42.07,0:00:45.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Smiled {\k30}with {\k20}the {\k35}ri{\k40}sin’ {\k85}sun
+Dialogue: 1,0:00:45.36,0:00:48.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Three {\k20}lit{\k25}tle {\k96}birds
+Dialogue: 1,0:00:48.54,0:00:51.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Pitch {\k40}by {\k35}my {\k35}door{\k85}step
+Dialogue: 1,0:00:51.98,0:00:54.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Sing{\k30}in’ {\k45}sweet {\k96}songs
+Dialogue: 1,0:00:55.06,0:00:58.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Of {\k20}me{\k20}lo{\k40}dies {\k45}pure {\k35}and {\k91}true
+Dialogue: 1,0:00:58.50,0:01:00.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Say{\k70}in’
+Dialogue: 1,0:00:59.66,0:01:05.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}This {\k35}is {\k35}my {\k45}mes{\k40}sage {\k30}to {\k50}you{\k45}~{\k111}~:
+Dialogue: 1,0:01:04.87,0:01:07.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Sing{\k20}in’: {\k40}Don’t {\k35}wor{\k80}ry
+Dialogue: 1,0:01:07.95,0:01:11.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A{\k35}bout {\k15}a {\k141}thing
+Dialogue: 1,0:01:11.70,0:01:14.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}’Cause {\k20}eve{\k20}ry {\k20}lit{\k20}tle {\k91}thing
+Dialogue: 1,0:01:14.17,0:01:17.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Gon{\k20}na {\k25}be {\k30}all {\k141}right.
+Dialogue: 1,0:01:17.76,0:01:20.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Sing{\k25}in’: {\k35}Don’t {\k40}wor{\k65}ry
+Dialogue: 1,0:01:20.95,0:01:24.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}Bout {\k20}a {\k141}thing
+Dialogue: 1,0:01:24.59,0:01:27.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}’Cause {\k25}eve{\k20}ry {\k15}lit{\k15}tle {\k91}thing
+Dialogue: 1,0:01:27.06,0:01:30.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Gon{\k20}na {\k30}be {\k35}all {\k136}right!
+Dialogue: 1,0:01:30.60,0:01:33.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}Rise {\k25}up {\k30}this {\k30}mor{\k70}nin’
+Dialogue: 1,0:01:33.69,0:01:37.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k60}Smiled {\k25}with {\k15}the {\k35}ri{\k40}sin’ {\k85}sun
+Dialogue: 1,0:01:36.92,0:01:39.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Three {\k20}lit{\k25}tle {\k121}birds
+Dialogue: 1,0:01:40.16,0:01:43.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Pitch {\k35}by {\k35}my {\k35}door{\k91}step
+Dialogue: 1,0:01:43.49,0:01:46.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Sing{\k40}in’ {\k35}sweet {\k85}songs
+Dialogue: 1,0:01:46.58,0:01:50.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Of {\k15}me{\k20}lo{\k40}dies {\k45}pure {\k35}and {\k91}true
+Dialogue: 1,0:01:49.97,0:01:52.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Say{\k80}in’
+Dialogue: 1,0:01:51.18,0:01:56.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}This {\k35}is {\k40}my {\k35}mes{\k45}sage {\k35}to {\k40}you{\k50}~{\k136}~:
+Dialogue: 1,0:01:56.34,0:01:59.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Sing{\k20}in’: {\k30}Don’t {\k45}wor{\k70}ry
+Dialogue: 1,0:01:59.42,0:02:02.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A{\k45}bout {\k15}a {\k96}thing
+Dialogue: 1,0:02:02.00,0:02:04.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Wor{\k15}ry {\k15}a{\k20}bout {\k15}a {\k60}thing
+Dialogue: 1,0:02:03.57,0:02:06.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Eve{\k20}ry {\k20}lit{\k20}tle {\k80}thing
+Dialogue: 1,0:02:05.59,0:02:08.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Gon{\k15}na {\k30}be {\k30}all {\k96}right.
+Dialogue: 1,0:02:07.76,0:02:09.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Don’t {\k20}wor{\k65}ry!
+Dialogue: 1,0:02:09.13,0:02:12.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Sing{\k25}in’: {\k35}Don’t {\k45}wor{\k70}ry
+Dialogue: 1,0:02:12.21,0:02:14.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A{\k45}bout {\k20}a {\k91}thing
+Dialogue: 1,0:02:14.33,0:02:16.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k25}won’t {\k25}wor{\k70}ry!
+Dialogue: 1,0:02:16.05,0:02:19.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k40}’Cause {\k20}eve{\k20}ry {\k20}lit{\k15}tle {\k101}thing
+Dialogue: 1,0:02:18.43,0:02:21.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Gon{\k20}na {\k30}be {\k30}all {\k131}right.
+Dialogue: 1,0:02:22.07,0:02:24.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Sing{\k20}in’: {\k35}Don’t {\k45}wor{\k70}ry
+Dialogue: 1,0:02:25.20,0:02:28.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A{\k35}bout {\k20}a {\k131}thing
+Dialogue: 1,0:02:28.94,0:02:31.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}’Cause {\k20}eve{\k15}ry {\k15}lit{\k20}tle {\k85}thing
+Dialogue: 1,0:02:31.37,0:02:34.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Gon{\k20}na {\k25}be {\k35}all {\k106}right
+Dialogue: 1,0:02:33.65,0:02:35.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}I {\k30}won’t {\k30}wor{\k30}ry!
+Dialogue: 1,0:02:34.96,0:02:37.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Sing{\k20}in’: {\k35}Don’t {\k45}wor{\k70}ry
+Dialogue: 1,0:02:38.04,0:02:41.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}A{\k40}bout {\k20}a {\k131}thing
+Dialogue: 1,0:02:41.79,0:02:44.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k45}’Cause {\k15}eve{\k20}ry {\k15}lit{\k25}tle {\k91}thing
+Dialogue: 1,0:02:44.31,0:02:46.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Gon{\k20}na {\k25}be {\k35}all {\k40}right.

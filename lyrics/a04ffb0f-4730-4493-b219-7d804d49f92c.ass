@@ -1,0 +1,128 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Toxic
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:14.38,0:00:16.15,Default,,0,0,0,karaoke,{\k20}Ba{\k20}by, {\k20}can’t {\k20}you {\k83}see
+Comment: 1,0:00:16.26,0:00:17.88,Default,,0,0,0,karaoke,{\k20}I’m {\k20}ca{\k20}~l{\k89}ling
+Comment: 1,0:00:17.94,0:00:19.20,Default,,0,0,0,karaoke,{\k20}A {\k20}guy {\k20}like {\k52}you
+Comment: 1,0:00:19.20,0:00:21.24,Default,,0,0,0,karaoke,{\k20}Should {\k20}wear {\k20}a {\k20}wa{\k20}~r{\k89}ning
+Comment: 1,0:00:21.30,0:00:22.87,Default,,0,0,0,karaoke,{\k20}It’s {\k20}dan{\k20}ge{\k83}rous
+Comment: 1,0:00:22.98,0:00:25.23,Default,,0,0,0,karaoke,{\k20}I’m {\k20}fa{\k20}~l{\k152}lin’
+Comment: 1,0:00:28.01,0:00:29.58,Default,,0,0,0,karaoke,{\k20}There’s {\k20}no {\k20}es{\k83}cape
+Comment: 1,0:00:29.69,0:00:31.31,Default,,0,0,0,karaoke,{\k20}I {\k41}can’t {\k89}wait
+Comment: 1,0:00:31.37,0:00:32.78,Default,,0,0,0,karaoke,{\k20}I {\k20}need {\k20}a {\k68}hit
+Comment: 1,0:00:32.84,0:00:34.67,Default,,0,0,0,karaoke,{\k20}Ba{\k20}by, {\k20}give {\k20}me {\k89}it
+Comment: 1,0:00:34.72,0:00:36.29,Default,,0,0,0,karaoke,{\k20}You’re {\k20}dan{\k20}ge{\k83}rous
+Comment: 1,0:00:36.40,0:00:38.65,Default,,0,0,0,karaoke,{\k20}I’m {\k20}lo{\k20}vin’ {\k152}it
+Comment: 1,0:00:41.23,0:00:44.37,Default,,0,0,0,karaoke,{\k41}Too {\k83}high, {\k41}can’t {\k41}come {\k20}do{\k20}~{\k52}~wn
+Comment: 1,0:00:44.38,0:00:48.51,Default,,0,0,0,karaoke,{\k20}Lo{\k20}sing {\k20}my {\k41}head {\k20}spin{\k20}nin’ {\k41}’round {\k41}and {\k20}’rou{\k20}~{\k131}~nd
+Comment: 1,0:00:49.62,0:00:53.08,Default,,0,0,0,karaoke,{\k20}Do {\k20}you {\k20}feel {\k20}me {\k251}now?
+Comment: 1,0:00:57.17,0:01:01.26,Default,,0,0,0,karaoke,{\k20}With {\k20}a {\k41}taste {\k20}of {\k20}your {\k41}lips {\k41}I’m {\k20}on {\k20}a {\k146}ride
+Comment: 1,0:01:01.37,0:01:03.99,Default,,0,0,0,karaoke,{\k41}You’re {\k41}to{\k41}xic {\k41}I’m {\k20}slip{\k31}pin’ {\k26}un{\k5}der
+Comment: 1,0:01:03.94,0:01:07.24,Default,,0,0,0,karaoke,{\k15}With {\k20}a {\k41}taste {\k20}of {\k20}a {\k41}poi{\k41}son {\k20}pa{\k20}ra{\k73}dise
+Comment: 1,0:01:07.24,0:01:08.92,Default,,0,0,0,karaoke,{\k20}I’m {\k20}ad{\k41}dic{\k20}ted {\k20}to {\k31}you
+Comment: 1,0:01:08.92,0:01:12.01,Default,,0,0,0,karaoke,{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k131}xic
+Comment: 1,0:01:13.96,0:01:15.63,Default,,0,0,0,karaoke,{\k20}And {\k20}I {\k41}love {\k20}what {\k20}you {\k31}do
+Comment: 1,0:01:15.63,0:01:19.72,Default,,0,0,0,karaoke,{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k230}xic
+Comment: 1,0:01:25.07,0:01:26.64,Default,,0,0,0,karaoke,{\k20}It’s {\k20}get{\k20}tin’ {\k83}late
+Comment: 1,0:01:26.75,0:01:28.37,Default,,0,0,0,karaoke,{\k20}To {\k20}give {\k20}it {\k89}up
+Comment: 1,0:01:28.43,0:01:30.00,Default,,0,0,0,karaoke,{\k20}I {\k20}took {\k20}a {\k83}sip
+Comment: 1,0:01:30.11,0:01:31.73,Default,,0,0,0,karaoke,{\k20}From {\k20}de{\k20}vil’s {\k89}cup
+Comment: 1,0:01:31.79,0:01:33.04,Default,,0,0,0,karaoke,{\k20}Slo{\k20}~{\k20}~w{\k52}ly
+Comment: 1,0:01:33.05,0:01:35.72,Default,,0,0,0,karaoke,{\k20}It’s {\k20}ta{\k20}kin’ {\k20}o{\k20}ver {\k152}me
+Comment: 1,0:01:38.29,0:01:41.43,Default,,0,0,0,karaoke,{\k41}Too {\k83}high, {\k41}can’t {\k41}come {\k20}do{\k20}~{\k52}~wn
+Comment: 1,0:01:41.44,0:01:45.58,Default,,0,0,0,karaoke,{\k20}It’s {\k20}in {\k20}the {\k41}air {\k20}and {\k20}it’s {\k41}all {\k41}a{\k20}rou{\k20}~{\k131}~nd
+Comment: 1,0:01:46.68,0:01:50.14,Default,,0,0,0,karaoke,{\k20}Do {\k20}you {\k20}feel {\k20}me {\k251}now?
+Comment: 1,0:01:54.24,0:01:58.32,Default,,0,0,0,karaoke,{\k20}With {\k20}a {\k41}taste {\k20}of {\k20}your {\k41}lips {\k41}I’m {\k20}on {\k20}a {\k146}ride
+Comment: 1,0:01:58.43,0:02:01.10,Default,,0,0,0,karaoke,{\k41}You’re {\k41}to{\k41}xic {\k41}I’m {\k20}slip{\k31}pin’ {\k31}un{\k5}der
+Comment: 1,0:02:01.05,0:02:04.30,Default,,0,0,0,karaoke,{\k10}With {\k20}a {\k41}taste {\k20}of {\k20}a {\k41}poi{\k41}son {\k20}pa{\k20}ra{\k73}dise
+Comment: 1,0:02:04.31,0:02:05.98,Default,,0,0,0,karaoke,{\k20}I’m {\k20}ad{\k41}dic{\k20}ted {\k20}to {\k31}you
+Comment: 1,0:02:05.98,0:02:09.07,Default,,0,0,0,karaoke,{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k131}xic
+Comment: 1,0:02:11.02,0:02:12.69,Default,,0,0,0,karaoke,{\k20}And {\k20}I {\k41}love {\k20}what {\k20}you {\k31}do
+Comment: 1,0:02:12.70,0:02:16.78,Default,,0,0,0,karaoke,{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k230}xic
+Comment: 1,0:02:19.41,0:02:23.50,Default,,0,0,0,karaoke,{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k230}xic
+Comment: 1,0:02:38.29,0:02:41.96,Default,,0,0,0,karaoke,{\k41}Taste {\k20}of {\k20}your {\k41}lips {\k41}I’m {\k20}on {\k20}a {\k146}ride
+Comment: 1,0:02:42.07,0:02:44.74,Default,,0,0,0,karaoke,{\k41}You’re {\k41}to{\k41}xic, {\k41}I’m {\k20}slip{\k31}pin’ {\k31}un{\k5}der
+Comment: 1,0:02:44.69,0:02:47.94,Default,,0,0,0,karaoke,{\k10}With {\k20}a {\k41}taste {\k20}of {\k20}a {\k41}poi{\k41}son {\k20}pa{\k20}ra{\k73}dise
+Comment: 1,0:02:47.94,0:02:49.61,Default,,0,0,0,karaoke,{\k20}I’m {\k20}ad{\k41}dic{\k20}ted {\k20}to {\k31}you
+Comment: 1,0:02:49.62,0:02:51.71,Default,,0,0,0,karaoke,{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k31}xic
+Comment: 1,0:02:51.72,0:02:55.38,Default,,0,0,0,karaoke,{\k41}Taste {\k20}of {\k20}your {\k41}lips {\k41}I’m {\k20}on {\k20}a {\k146}ride
+Comment: 1,0:02:55.49,0:02:58.16,Default,,0,0,0,karaoke,{\k41}You’re {\k41}to{\k41}xic {\k41}I’m {\k20}slip{\k31}pin’ {\k31}un{\k5}der
+Comment: 1,0:02:58.12,0:03:01.36,Default,,0,0,0,karaoke,{\k10}With {\k20}a {\k41}taste {\k20}of {\k20}a {\k41}poi{\k41}son {\k20}pa{\k20}ra{\k73}dise
+Comment: 1,0:03:01.37,0:03:03.04,Default,,0,0,0,karaoke,{\k20}I’m {\k20}ad{\k41}dic{\k20}ted {\k20}to {\k31}you
+Comment: 1,0:03:03.05,0:03:05.14,Default,,0,0,0,karaoke,{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k31}xic
+Comment: 1,0:03:05.14,0:03:07.34,Default,,0,0,0,karaoke,{\k20}I’m {\k20}in{\k20}to{\k20}xi{\k20}ca{\k20}ted {\k83}now
+Comment: 1,0:03:07.45,0:03:08.71,Default,,0,0,0,karaoke,{\k20}You’ll {\k20}love {\k20}it {\k52}now
+Comment: 1,0:03:08.71,0:03:10.38,Default,,0,0,0,karaoke,{\k20}I {\k20}think {\k20}I’m {\k20}rea{\k20}dy {\k52}now
+Comment: 1,0:03:10.39,0:03:11.85,Default,,0,0,0,karaoke,{\k20}I {\k20}think {\k20}I’m {\k20}rea{\k20}dy {\k31}now
+Comment: 1,0:03:11.86,0:03:14.06,Default,,0,0,0,karaoke,{\k20}I’m {\k20}in{\k20}to{\k20}xi{\k20}ca{\k20}ted {\k83}now
+Comment: 1,0:03:14.17,0:03:15.42,Default,,0,0,0,karaoke,{\k20}You’ll {\k20}love {\k20}it {\k52}now
+Comment: 1,0:03:15.42,0:03:17.10,Default,,0,0,0,karaoke,{\k20}I {\k20}think {\k20}I’m {\k20}rea{\k20}dy {\k52}now
+Dialogue: 1,0:00:13.48,0:00:16.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ba{\k20}by, {\k20}can’t {\k20}you {\k83}see
+Dialogue: 1,0:00:15.36,0:00:17.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}ca{\k20}~l{\k89}ling
+Dialogue: 1,0:00:17.04,0:00:19.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}A {\k20}guy {\k20}like {\k52}you
+Dialogue: 1,0:00:18.30,0:00:21.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Should {\k20}wear {\k20}a {\k20}wa{\k20}~r{\k89}ning
+Dialogue: 1,0:00:20.40,0:00:22.87,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}dan{\k20}ge{\k83}rous
+Dialogue: 1,0:00:22.08,0:00:25.23,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}fa{\k20}~l{\k152}lin’
+Dialogue: 1,0:00:27.11,0:00:29.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}There’s {\k20}no {\k20}es{\k83}cape
+Dialogue: 1,0:00:28.79,0:00:31.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k41}can’t {\k89}wait
+Dialogue: 1,0:00:30.47,0:00:32.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}need {\k20}a {\k68}hit
+Dialogue: 1,0:00:31.94,0:00:34.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Ba{\k20}by, {\k20}give {\k20}me {\k89}it
+Dialogue: 1,0:00:33.82,0:00:36.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You’re {\k20}dan{\k20}ge{\k83}rous
+Dialogue: 1,0:00:35.50,0:00:38.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}lo{\k20}vin’ {\k152}it
+Dialogue: 1,0:00:40.33,0:00:44.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Too {\k83}high, {\k41}can’t {\k41}come {\k20}do{\k20}~{\k52}~wn
+Dialogue: 1,0:00:43.48,0:00:48.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Lo{\k20}sing {\k20}my {\k41}head {\k20}spin{\k20}nin’ {\k41}’round {\k41}and {\k20}’rou{\k20}~{\k131}~nd
+Dialogue: 1,0:00:48.72,0:00:53.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Do {\k20}you {\k20}feel {\k20}me {\k251}now?
+Dialogue: 1,0:00:56.27,0:01:01.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}With {\k20}a {\k41}taste {\k20}of {\k20}your {\k41}lips {\k41}I’m {\k20}on {\k20}a {\k146}ride
+Dialogue: 1,0:01:00.47,0:01:03.99,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You’re {\k41}to{\k41}xic {\k41}I’m {\k20}slip{\k31}pin’ {\k26}un{\k5}der
+Dialogue: 1,0:01:03.04,0:01:07.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}With {\k20}a {\k41}taste {\k20}of {\k20}a {\k41}poi{\k41}son {\k20}pa{\k20}ra{\k73}dise
+Dialogue: 1,0:01:06.34,0:01:08.92,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}ad{\k41}dic{\k20}ted {\k20}to {\k31}you
+Dialogue: 1,0:01:08.02,0:01:12.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k131}xic
+Dialogue: 1,0:01:13.06,0:01:15.63,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}I {\k41}love {\k20}what {\k20}you {\k31}do
+Dialogue: 1,0:01:14.73,0:01:19.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k230}xic
+Dialogue: 1,0:01:24.17,0:01:26.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}get{\k20}tin’ {\k83}late
+Dialogue: 1,0:01:25.85,0:01:28.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}To {\k20}give {\k20}it {\k89}up
+Dialogue: 1,0:01:27.53,0:01:30.00,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}took {\k20}a {\k83}sip
+Dialogue: 1,0:01:29.21,0:01:31.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}From {\k20}de{\k20}vil’s {\k89}cup
+Dialogue: 1,0:01:30.89,0:01:33.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Slo{\k20}~{\k20}~w{\k52}ly
+Dialogue: 1,0:01:32.15,0:01:35.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}ta{\k20}kin’ {\k20}o{\k20}ver {\k152}me
+Dialogue: 1,0:01:37.39,0:01:41.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Too {\k83}high, {\k41}can’t {\k41}come {\k20}do{\k20}~{\k52}~wn
+Dialogue: 1,0:01:40.54,0:01:45.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}It’s {\k20}in {\k20}the {\k41}air {\k20}and {\k20}it’s {\k41}all {\k41}a{\k20}rou{\k20}~{\k131}~nd
+Dialogue: 1,0:01:45.78,0:01:50.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Do {\k20}you {\k20}feel {\k20}me {\k251}now?
+Dialogue: 1,0:01:53.34,0:01:58.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}With {\k20}a {\k41}taste {\k20}of {\k20}your {\k41}lips {\k41}I’m {\k20}on {\k20}a {\k146}ride
+Dialogue: 1,0:01:57.53,0:02:01.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You’re {\k41}to{\k41}xic {\k41}I’m {\k20}slip{\k31}pin’ {\k31}un{\k5}der
+Dialogue: 1,0:02:00.15,0:02:04.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}With {\k20}a {\k41}taste {\k20}of {\k20}a {\k41}poi{\k41}son {\k20}pa{\k20}ra{\k73}dise
+Dialogue: 1,0:02:03.41,0:02:05.98,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}ad{\k41}dic{\k20}ted {\k20}to {\k31}you
+Dialogue: 1,0:02:05.08,0:02:09.07,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k131}xic
+Dialogue: 1,0:02:10.12,0:02:12.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}And {\k20}I {\k41}love {\k20}what {\k20}you {\k31}do
+Dialogue: 1,0:02:11.80,0:02:16.78,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k230}xic
+Dialogue: 1,0:02:18.51,0:02:23.50,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k230}xic
+Dialogue: 1,0:02:37.39,0:02:41.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Taste {\k20}of {\k20}your {\k41}lips {\k41}I’m {\k20}on {\k20}a {\k146}ride
+Dialogue: 1,0:02:41.17,0:02:44.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You’re {\k41}to{\k41}xic, {\k41}I’m {\k20}slip{\k31}pin’ {\k31}un{\k5}der
+Dialogue: 1,0:02:43.79,0:02:47.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}With {\k20}a {\k41}taste {\k20}of {\k20}a {\k41}poi{\k41}son {\k20}pa{\k20}ra{\k73}dise
+Dialogue: 1,0:02:47.04,0:02:49.61,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}ad{\k41}dic{\k20}ted {\k20}to {\k31}you
+Dialogue: 1,0:02:48.72,0:02:51.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k31}xic
+Dialogue: 1,0:02:50.82,0:02:55.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}Taste {\k20}of {\k20}your {\k41}lips {\k41}I’m {\k20}on {\k20}a {\k146}ride
+Dialogue: 1,0:02:54.59,0:02:58.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k41}You’re {\k41}to{\k41}xic {\k41}I’m {\k20}slip{\k31}pin’ {\k31}un{\k5}der
+Dialogue: 1,0:02:57.22,0:03:01.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k10}With {\k20}a {\k41}taste {\k20}of {\k20}a {\k41}poi{\k41}son {\k20}pa{\k20}ra{\k73}dise
+Dialogue: 1,0:03:00.47,0:03:03.04,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}ad{\k41}dic{\k20}ted {\k20}to {\k31}you
+Dialogue: 1,0:03:02.15,0:03:05.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}Don’t {\k20}you {\k41}know {\k20}that {\k20}you’re {\k41}to{\k31}xic
+Dialogue: 1,0:03:04.24,0:03:07.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}in{\k20}to{\k20}xi{\k20}ca{\k20}ted {\k83}now
+Dialogue: 1,0:03:06.55,0:03:08.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You’ll {\k20}love {\k20}it {\k52}now
+Dialogue: 1,0:03:07.81,0:03:10.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}think {\k20}I’m {\k20}rea{\k20}dy {\k52}now
+Dialogue: 1,0:03:09.49,0:03:11.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}think {\k20}I’m {\k20}rea{\k20}dy {\k31}now
+Dialogue: 1,0:03:10.96,0:03:14.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I’m {\k20}in{\k20}to{\k20}xi{\k20}ca{\k20}ted {\k83}now
+Dialogue: 1,0:03:13.27,0:03:15.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}You’ll {\k20}love {\k20}it {\k52}now
+Dialogue: 1,0:03:14.52,0:03:17.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k20}I {\k20}think {\k20}I’m {\k20}rea{\k20}dy {\k52}now

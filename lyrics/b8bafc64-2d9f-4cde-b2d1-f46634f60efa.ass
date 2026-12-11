@@ -1,0 +1,96 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Check My Brain
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:34.69,0:00:38.85,Default,,0,0,0,karaoke,{\k30}So {\k48}I {\k11}found{\k67}~ {\k30}my{\k48}self {\k22}in {\k30}the {\k26}sun{\k11}~{\k79}~
+Comment: 1,0:00:39.13,0:00:41.86,Default,,0,0,0,karaoke,{\k22}Oh{\k33}~ {\k41}yeah{\k165}~
+Comment: 1,0:00:42.85,0:00:47.35,Default,,0,0,0,karaoke,{\k22}A {\k30}hell {\k26}of {\k26}a {\k79}place {\k26}to {\k22}end{\k26}~{\k30}~ {\k26}a {\k26}run{\k11}~{\k86}~
+Comment: 1,0:00:47.59,0:00:50.33,Default,,0,0,0,karaoke,{\k18}Oh{\k30}~ {\k48}yeah{\k165}~
+Comment: 1,0:00:51.50,0:00:56.01,Default,,0,0,0,karaoke,{\k33}Cal{\k48}i{\k79}for{\k11}nia{\k15}~{\k48}~ {\k52}I’m {\k56}fine{\k94}~
+Comment: 1,0:00:56.51,0:00:59.88,Default,,0,0,0,karaoke,{\k15}Some{\k37}~{\k26}bod{\k26}y {\k52}check {\k22}my{\k30}~ {\k30}brain{\k86}~
+Comment: 1,0:00:59.93,0:01:04.55,Default,,0,0,0,karaoke,{\k33}Cal{\k45}i{\k79}for{\k15}nia’s{\k18}~{\k48}~ {\k52}all {\k52}right{\k105}~
+Comment: 1,0:01:04.94,0:01:08.91,Default,,0,0,0,karaoke,{\k22}Some{\k30}~{\k26}bod{\k26}y {\k52}check {\k22}my{\k30}~ {\k22}brain{\k154}~
+Comment: 1,0:01:10.21,0:01:14.18,Default,,0,0,0,karaoke,{\k48}Check {\k52}my {\k285}brain
+Comment: 1,0:01:24.92,0:01:29.38,Default,,0,0,0,karaoke,{\k26}I {\k30}walk {\k52}these {\k79}streets {\k26}I {\k48}creep {\k30}in {\k26}a {\k26}fog{\k11}~{\k79}~
+Comment: 1,0:01:29.70,0:01:32.36,Default,,0,0,0,karaoke,{\k18}Oh{\k33}~ {\k41}yeah{\k161}~
+Comment: 1,0:01:33.54,0:01:37.77,Default,,0,0,0,karaoke,{\k37}When {\k52}she {\k75}sang {\k30}I {\k18}an{\k33}~{\k26}swered {\k22}the {\k26}call{\k11}~{\k79}~
+Comment: 1,0:01:38.09,0:01:40.71,Default,,0,0,0,karaoke,{\k22}Oh{\k30}~ {\k33}yeah{\k165}~
+Comment: 1,0:01:42.04,0:01:46.58,Default,,0,0,0,karaoke,{\k30}Cal{\k52}i{\k79}for{\k11}nia{\k15}~{\k48}~ {\k48}I’m {\k60}fine{\k97}~
+Comment: 1,0:01:47.04,0:01:50.42,Default,,0,0,0,karaoke,{\k18}Some{\k33}~{\k26}bod{\k30}y {\k45}check {\k22}my{\k33}~ {\k22}brain{\k94}~
+Comment: 1,0:01:50.47,0:01:55.05,Default,,0,0,0,karaoke,{\k30}Cal{\k48}i{\k75}for{\k15}nia’s{\k15}~{\k52}~ {\k52}all {\k56}right{\k101}~
+Comment: 1,0:01:55.51,0:01:58.85,Default,,0,0,0,karaoke,{\k18}Some{\k30}~{\k26}bod{\k30}y {\k45}check {\k18}my{\k33}~ {\k22}brain{\k97}~
+Comment: 1,0:01:59.69,0:02:03.96,Default,,0,0,0,karaoke,{\k79}Ah{\k105}~{\k26}~{\k206}~
+Comment: 1,0:02:03.94,0:02:07.91,Default,,0,0,0,karaoke,{\k75}Tears {\k26}have {\k52}filled {\k22}my{\k30}~ {\k15}bones{\k165}~
+Comment: 1,0:02:08.08,0:02:12.39,Default,,0,0,0,karaoke,{\k22}Ah{\k60}~{\k105}~{\k22}~{\k210}~
+Comment: 1,0:02:12.40,0:02:18.11,Default,,0,0,0,karaoke,{\k71}Years {\k30}ex{\k45}pend{\k26}ed{\k26}~ {\k361}gone
+Comment: 1,0:02:32.31,0:02:36.89,Default,,0,0,0,karaoke,{\k26}I {\k22}hung{\k33}~ {\k26}my {\k79}guns {\k22}and {\k52}put {\k26}’em {\k26}a{\k26}way{\k15}~{\k90}~
+Comment: 1,0:02:37.05,0:02:39.15,Default,,0,0,0,karaoke,{\k26}Oh{\k26}~ {\k37}yeah{\k109}~
+Comment: 1,0:02:40.66,0:02:45.24,Default,,0,0,0,karaoke,{\k30}A {\k26}trick {\k30}of {\k26}the {\k75}trade {\k30}and {\k22}by{\k22}~{\k37}~ {\k26}the {\k22}way{\k11}~{\k86}~
+Comment: 1,0:02:45.44,0:02:48.29,Default,,0,0,0,karaoke,{\k18}Oh{\k37}~ {\k33}yeah{\k184}~
+Comment: 1,0:02:49.39,0:02:53.90,Default,,0,0,0,karaoke,{\k33}Cal{\k45}i{\k82}for{\k11}nia{\k18}~{\k48}~ {\k48}I’m {\k52}fine{\k97}~
+Comment: 1,0:02:54.36,0:02:57.77,Default,,0,0,0,karaoke,{\k18}Some{\k33}~{\k26}bod{\k33}y {\k45}check {\k22}my{\k37}~ {\k18}brain{\k94}~
+Comment: 1,0:02:57.82,0:03:02.32,Default,,0,0,0,karaoke,{\k30}Cal{\k48}i{\k82}for{\k15}nia’s{\k15}~{\k48}~ {\k48}all {\k52}right{\k97}~
+Comment: 1,0:03:02.86,0:03:06.28,Default,,0,0,0,karaoke,{\k22}Some{\k26}~{\k26}bod{\k26}y {\k52}check {\k22}my{\k30}~ {\k26}brain{\k97}~
+Comment: 1,0:03:07.04,0:03:11.35,Default,,0,0,0,karaoke,{\k82}Ah{\k101}~{\k30}~{\k206}~
+Comment: 1,0:03:11.33,0:03:15.42,Default,,0,0,0,karaoke,{\k75}Tears {\k26}have {\k52}filled {\k15}my{\k37}~ {\k191}bones
+Comment: 1,0:03:15.43,0:03:19.71,Default,,0,0,0,karaoke,{\k26}Ah{\k56}~{\k105}~{\k26}~{\k203}~
+Comment: 1,0:03:19.72,0:03:23.88,Default,,0,0,0,karaoke,{\k79}Years {\k30}ex{\k48}pend{\k18}ed{\k30}~ {\k199}gone
+Comment: 1,0:03:23.94,0:03:28.14,Default,,0,0,0,karaoke,{\k22}Ah{\k52}~{\k105}~{\k26}~{\k203}~
+Comment: 1,0:03:28.15,0:03:32.28,Default,,0,0,0,karaoke,{\k79}Tears {\k22}have {\k52}filled {\k22}my{\k30}~ {\k18}bones{\k176}~
+Comment: 1,0:03:32.29,0:03:36.57,Default,,0,0,0,karaoke,{\k22}Ah{\k56}~{\k109}~{\k26}~{\k203}~
+Comment: 1,0:03:36.54,0:03:41.01,Default,,0,0,0,karaoke,{\k79}Years {\k26}ex{\k52}pend{\k22}ed{\k30}~ {\k225}gone
+Comment: 1,0:03:41.81,0:03:44.73,Default,,0,0,0,karaoke,{\k52}Check {\k48}my {\k180}brain
+Comment: 1,0:03:46.02,0:03:48.91,Default,,0,0,0,karaoke,{\k48}Check {\k48}my {\k180}brain
+Comment: 1,0:03:50.24,0:03:52.14,Default,,0,0,0,karaoke,{\k48}Check {\k48}my {\k82}brain
+Dialogue: 1,0:00:33.79,0:00:38.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}So {\k48}I {\k11}found{\k67}~ {\k30}my{\k48}self {\k22}in {\k30}the {\k26}sun{\k11}~{\k79}~
+Dialogue: 1,0:00:38.23,0:00:41.86,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh{\k33}~ {\k41}yeah{\k165}~
+Dialogue: 1,0:00:41.95,0:00:47.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}A {\k30}hell {\k26}of {\k26}a {\k79}place {\k26}to {\k22}end{\k26}~{\k30}~ {\k26}a {\k26}run{\k11}~{\k86}~
+Dialogue: 1,0:00:46.69,0:00:50.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Oh{\k30}~ {\k48}yeah{\k165}~
+Dialogue: 1,0:00:50.60,0:00:56.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Cal{\k48}i{\k79}for{\k11}nia{\k15}~{\k48}~ {\k52}I’m {\k56}fine{\k94}~
+Dialogue: 1,0:00:55.61,0:00:59.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Some{\k37}~{\k26}bod{\k26}y {\k52}check {\k22}my{\k30}~ {\k30}brain{\k86}~
+Dialogue: 1,0:00:59.03,0:01:04.55,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Cal{\k45}i{\k79}for{\k15}nia’s{\k18}~{\k48}~ {\k52}all {\k52}right{\k105}~
+Dialogue: 1,0:01:04.04,0:01:08.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Some{\k30}~{\k26}bod{\k26}y {\k52}check {\k22}my{\k30}~ {\k22}brain{\k154}~
+Dialogue: 1,0:01:09.31,0:01:14.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Check {\k52}my {\k285}brain
+Dialogue: 1,0:01:24.02,0:01:29.38,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k30}walk {\k52}these {\k79}streets {\k26}I {\k48}creep {\k30}in {\k26}a {\k26}fog{\k11}~{\k79}~
+Dialogue: 1,0:01:28.80,0:01:32.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Oh{\k33}~ {\k41}yeah{\k161}~
+Dialogue: 1,0:01:32.64,0:01:37.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}When {\k52}she {\k75}sang {\k30}I {\k18}an{\k33}~{\k26}swered {\k22}the {\k26}call{\k11}~{\k79}~
+Dialogue: 1,0:01:37.19,0:01:40.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Oh{\k30}~ {\k33}yeah{\k165}~
+Dialogue: 1,0:01:41.14,0:01:46.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Cal{\k52}i{\k79}for{\k11}nia{\k15}~{\k48}~ {\k48}I’m {\k60}fine{\k97}~
+Dialogue: 1,0:01:46.14,0:01:50.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Some{\k33}~{\k26}bod{\k30}y {\k45}check {\k22}my{\k33}~ {\k22}brain{\k94}~
+Dialogue: 1,0:01:49.57,0:01:55.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Cal{\k48}i{\k75}for{\k15}nia’s{\k15}~{\k52}~ {\k52}all {\k56}right{\k101}~
+Dialogue: 1,0:01:54.61,0:01:58.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Some{\k30}~{\k26}bod{\k30}y {\k45}check {\k18}my{\k33}~ {\k22}brain{\k97}~
+Dialogue: 1,0:01:58.79,0:02:03.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Ah{\k105}~{\k26}~{\k206}~
+Dialogue: 1,0:02:03.04,0:02:07.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Tears {\k26}have {\k52}filled {\k22}my{\k30}~ {\k15}bones{\k165}~
+Dialogue: 1,0:02:07.18,0:02:12.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ah{\k60}~{\k105}~{\k22}~{\k210}~
+Dialogue: 1,0:02:11.50,0:02:18.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k71}Years {\k30}ex{\k45}pend{\k26}ed{\k26}~ {\k361}gone
+Dialogue: 1,0:02:31.41,0:02:36.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}I {\k22}hung{\k33}~ {\k26}my {\k79}guns {\k22}and {\k52}put {\k26}’em {\k26}a{\k26}way{\k15}~{\k90}~
+Dialogue: 1,0:02:36.15,0:02:39.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Oh{\k26}~ {\k37}yeah{\k109}~
+Dialogue: 1,0:02:39.76,0:02:45.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}A {\k26}trick {\k30}of {\k26}the {\k75}trade {\k30}and {\k22}by{\k22}~{\k37}~ {\k26}the {\k22}way{\k11}~{\k86}~
+Dialogue: 1,0:02:44.54,0:02:48.29,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Oh{\k37}~ {\k33}yeah{\k184}~
+Dialogue: 1,0:02:48.49,0:02:53.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k33}Cal{\k45}i{\k82}for{\k11}nia{\k18}~{\k48}~ {\k48}I’m {\k52}fine{\k97}~
+Dialogue: 1,0:02:53.46,0:02:57.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k18}Some{\k33}~{\k26}bod{\k33}y {\k45}check {\k22}my{\k37}~ {\k18}brain{\k94}~
+Dialogue: 1,0:02:56.92,0:03:02.32,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k30}Cal{\k48}i{\k82}for{\k15}nia’s{\k15}~{\k48}~ {\k48}all {\k52}right{\k97}~
+Dialogue: 1,0:03:01.96,0:03:06.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Some{\k26}~{\k26}bod{\k26}y {\k52}check {\k22}my{\k30}~ {\k26}brain{\k97}~
+Dialogue: 1,0:03:06.14,0:03:11.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k82}Ah{\k101}~{\k30}~{\k206}~
+Dialogue: 1,0:03:10.43,0:03:15.42,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k75}Tears {\k26}have {\k52}filled {\k15}my{\k37}~ {\k191}bones
+Dialogue: 1,0:03:14.53,0:03:19.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k26}Ah{\k56}~{\k105}~{\k26}~{\k203}~
+Dialogue: 1,0:03:18.82,0:03:23.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Years {\k30}ex{\k48}pend{\k18}ed{\k30}~ {\k199}gone
+Dialogue: 1,0:03:23.04,0:03:28.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ah{\k52}~{\k105}~{\k26}~{\k203}~
+Dialogue: 1,0:03:27.25,0:03:32.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Tears {\k22}have {\k52}filled {\k22}my{\k30}~ {\k18}bones{\k176}~
+Dialogue: 1,0:03:31.39,0:03:36.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k22}Ah{\k56}~{\k109}~{\k26}~{\k203}~
+Dialogue: 1,0:03:35.64,0:03:41.01,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k79}Years {\k26}ex{\k52}pend{\k22}ed{\k30}~ {\k225}gone
+Dialogue: 1,0:03:40.91,0:03:44.73,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k52}Check {\k48}my {\k180}brain
+Dialogue: 1,0:03:45.12,0:03:48.91,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Check {\k48}my {\k180}brain
+Dialogue: 1,0:03:49.34,0:03:52.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k48}Check {\k48}my {\k82}brain

@@ -1,0 +1,102 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: All I Ask
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:13.74,0:00:19.84,Default,,0,0,0,karaoke,{\k37}I {\k25}will {\k187}leave {\k25}my {\k62}heart {\k37}at {\k25}the {\k200}door
+Comment: 1,0:00:19.86,0:00:23.46,Default,,0,0,0,karaoke,{\k25}I {\k50}won’t {\k37}say {\k12}a {\k225}word
+Comment: 1,0:00:23.61,0:00:27.21,Default,,0,0,0,karaoke,{\k25}They’ve {\k37}all {\k37}been {\k50}said {\k50}be{\k37}fore {\k25}you {\k37}know{\k50}~
+Comment: 1,0:00:27.24,0:00:32.90,Default,,0,0,0,karaoke,{\k25}So {\k25}why {\k25}don’t {\k225}we {\k25}just {\k50}play {\k25}pre{\k156}tend
+Comment: 1,0:00:32.99,0:00:36.96,Default,,0,0,0,karaoke,{\k37}Like {\k25}we’re {\k25}not {\k50}scared {\k25}of {\k87}what {\k12}is {\k25}com{\k25}ing {\k75}next
+Comment: 1,0:00:36.99,0:00:40.34,Default,,0,0,0,karaoke,{\k37}Or {\k37}scared {\k37}of {\k62}hav{\k37}ing {\k50}noth{\k37}ing {\k25}left
+Comment: 1,0:00:40.36,0:00:43.46,Default,,0,0,0,karaoke,{\k37}Look {\k175}don’t {\k37}get {\k37}me {\k12}wrong
+Comment: 1,0:00:43.49,0:00:50.77,Default,,0,0,0,karaoke,{\k62}I {\k150}know {\k25}there {\k37}is {\k50}no {\k37}to{\k50}mor{\k162}row{\k75}~{\k68}~
+Comment: 1,0:00:50.86,0:00:54.34,Default,,0,0,0,karaoke,{\k87}All {\k87}I {\k87}ask {\k25}is{\k12}~{\k25}~{\k12}~
+Comment: 1,0:00:54.36,0:01:03.34,Default,,0,0,0,karaoke,{\k25}If{\k225}~ {\k25}this {\k37}is {\k37}my {\k137}last {\k87}night {\k87}with {\k225}you
+Comment: 1,0:01:04.36,0:01:10.34,Default,,0,0,0,karaoke,{\k50}Hold {\k25}me {\k62}like {\k25}I’m {\k50}more {\k50}than {\k62}just {\k37}a {\k225}friend
+Comment: 1,0:01:10.49,0:01:17.21,Default,,0,0,0,karaoke,{\k25}Give {\k25}me {\k37}a {\k112}mem{\k75}ory {\k62}I {\k62}can {\k262}use
+Comment: 1,0:01:17.99,0:01:24.71,Default,,0,0,0,karaoke,{\k37}Take {\k25}me {\k75}by {\k25}the {\k75}hand {\k62}while {\k37}we {\k112}do {\k50}what {\k125}lo{\k37}vers
+Comment: 1,0:01:24.74,0:01:26.21,Default,,0,0,0,karaoke,{\k137}Do
+Comment: 1,0:01:26.24,0:01:30.46,Default,,0,0,0,karaoke,{\k25}It {\k37}mat{\k25}ters {\k37}how {\k62}this {\k225}ends
+Comment: 1,0:01:31.24,0:01:38.34,Default,,0,0,0,karaoke,{\k25}Cause {\k25}what {\k25}if {\k37}I {\k12}nev{\k12}er {\k175}love {\k37}a{\k350}gain
+Comment: 1,0:01:48.36,0:01:53.96,Default,,0,0,0,karaoke,{\k37}I {\k25}don’t {\k225}need {\k25}your {\k62}hon{\k25}es{\k150}ty
+Comment: 1,0:01:53.99,0:01:57.96,Default,,0,0,0,karaoke,{\k25}It’s {\k25}al{\k25}rea{\k25}dy {\k37}in {\k12}your{\k25}~ {\k212}eyes
+Comment: 1,0:01:58.11,0:02:01.96,Default,,0,0,0,karaoke,{\k12}And {\k25}I’m {\k37}sure {\k50}my {\k37}eyes {\k37}they {\k50}speak {\k25}for {\k37}me{\k62}~
+Comment: 1,0:02:01.99,0:02:07.46,Default,,0,0,0,karaoke,{\k37}No {\k37}one {\k200}knows {\k25}me {\k50}like {\k50}you {\k137}do
+Comment: 1,0:02:07.49,0:02:11.34,Default,,0,0,0,karaoke,{\k25}And {\k25}since {\k37}you’re {\k12}the {\k62}on{\k37}ly {\k50}one {\k37}that {\k25}mat{\k62}ters
+Comment: 1,0:02:11.36,0:02:15.21,Default,,0,0,0,karaoke,{\k25}Tell {\k12}me {\k75}who {\k25}do {\k37}I {\k62}run {\k87}to{\k50}~
+Comment: 1,0:02:15.24,0:02:18.21,Default,,0,0,0,karaoke,{\k25}Look {\k25}don{\k25}~{\k112}’t {\k25}get {\k62}me {\k12}wrong
+Comment: 1,0:02:18.24,0:02:25.52,Default,,0,0,0,karaoke,{\k62}I {\k137}know {\k25}there {\k37}is {\k37}no {\k50}to{\k37}mor{\k87}row{\k87}~{\k156}~
+Comment: 1,0:02:25.61,0:02:28.96,Default,,0,0,0,karaoke,{\k87}All {\k87}I {\k75}ask {\k25}is{\k12}~{\k25}~{\k12}~
+Comment: 1,0:02:28.99,0:02:38.09,Default,,0,0,0,karaoke,{\k25}If{\k87}~{\k37}~{\k100}~ {\k25}this {\k37}is {\k25}my {\k150}last {\k87}night {\k100}with {\k37}you{\k187}~
+Comment: 1,0:02:38.99,0:02:44.96,Default,,0,0,0,karaoke,{\k50}Hold {\k25}me {\k62}like {\k25}I’m {\k50}more {\k50}than {\k62}just {\k37}a {\k225}friend
+Comment: 1,0:02:45.11,0:02:51.46,Default,,0,0,0,karaoke,{\k25}Give {\k25}me {\k37}a {\k112}mem{\k75}ory {\k62}I {\k62}can {\k225}use
+Comment: 1,0:02:52.61,0:03:00.84,Default,,0,0,0,karaoke,{\k37}Take {\k25}me {\k75}by {\k25}the {\k75}hand {\k62}while {\k37}we {\k112}do {\k50}what {\k125}lo{\k50}vers {\k137}do
+Comment: 1,0:03:00.86,0:03:05.09,Default,,0,0,0,karaoke,{\k25}It {\k37}mat{\k25}ters {\k37}how {\k62}this {\k225}ends
+Comment: 1,0:03:05.86,0:03:11.59,Default,,0,0,0,karaoke,{\k25}Cause {\k25}what {\k25}if {\k25}I {\k25}nev{\k12}er {\k175}love {\k37}a{\k212}gain
+Comment: 1,0:03:11.74,0:03:18.52,Default,,0,0,0,karaoke,{\k25}Let {\k37}this {\k25}be {\k25}our {\k125}les{\k125}son {\k87}in {\k25}lo{\k25}~{\k168}ve
+Comment: 1,0:03:18.61,0:03:25.21,Default,,0,0,0,karaoke,{\k25}Let {\k25}this {\k25}be {\k25}the {\k125}way {\k37}we{\k62}~ {\k37}re{\k50}mem{\k50}ber {\k187}us
+Comment: 1,0:03:25.24,0:03:32.09,Default,,0,0,0,karaoke,{\k12}I {\k12}don’t {\k25}wan{\k25}na {\k50}be {\k150}cruel {\k150}or {\k50}vi{\k200}cious
+Comment: 1,0:03:32.49,0:03:36.52,Default,,0,0,0,karaoke,{\k25}And {\k12}I {\k25}ain’t {\k37}ask{\k50}ing {\k50}for {\k25}for{\k37}give{\k131}ness
+Comment: 1,0:03:36.61,0:03:40.09,Default,,0,0,0,karaoke,{\k87}All {\k87}I {\k100}ask {\k25}is{\k25}~{\k12}~
+Comment: 1,0:03:40.11,0:03:49.09,Default,,0,0,0,karaoke,{\k12}If{\k225}~ {\k25}this {\k25}is {\k37}my {\k162}last {\k87}night {\k87}with {\k225}you
+Comment: 1,0:03:50.11,0:03:55.90,Default,,0,0,0,karaoke,{\k37}Hold {\k37}me {\k50}like {\k25}I’m {\k62}more {\k37}than {\k62}just {\k37}a {\k218}friend
+Comment: 1,0:03:55.99,0:04:02.84,Default,,0,0,0,karaoke,{\k25}Give {\k37}me {\k25}a {\k137}mem{\k75}ory {\k50}I {\k62}can {\k262}use
+Comment: 1,0:04:03.61,0:04:11.84,Default,,0,0,0,karaoke,{\k50}Take {\k25}me {\k50}by {\k37}the {\k75}hand {\k50}while {\k50}we {\k125}do {\k50}what {\k100}lo{\k75}vers {\k125}do
+Comment: 1,0:04:11.86,0:04:16.09,Default,,0,0,0,karaoke,{\k25}It {\k37}mat{\k25}ters {\k37}how{\k62}this {\k225}ends
+Comment: 1,0:04:16.86,0:04:23.46,Default,,0,0,0,karaoke,{\k37}Cause {\k12}what {\k12}if {\k50}I {\k25}nev{\k12}er {\k500}love
+Comment: 1,0:04:23.49,0:04:25.46,Default,,0,0,0,karaoke,{\k37}A{\k150}gain
+Dialogue: 1,0:00:12.84,0:00:19.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k25}will {\k187}leave {\k25}my {\k62}heart {\k37}at {\k25}the {\k200}door
+Dialogue: 1,0:00:18.96,0:00:23.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}I {\k50}won’t {\k37}say {\k12}a {\k225}word
+Dialogue: 1,0:00:22.71,0:00:27.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}They’ve {\k37}all {\k37}been {\k50}said {\k50}be{\k37}fore {\k25}you {\k37}know{\k50}~
+Dialogue: 1,0:00:26.34,0:00:32.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}So {\k25}why {\k25}don’t {\k225}we {\k25}just {\k50}play {\k25}pre{\k156}tend
+Dialogue: 1,0:00:32.09,0:00:36.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Like {\k25}we’re {\k25}not {\k50}scared {\k25}of {\k87}what {\k12}is {\k25}com{\k25}ing {\k75}next
+Dialogue: 1,0:00:36.09,0:00:40.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Or {\k37}scared {\k37}of {\k62}hav{\k37}ing {\k50}noth{\k37}ing {\k25}left
+Dialogue: 1,0:00:39.46,0:00:43.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Look {\k175}don’t {\k37}get {\k37}me {\k12}wrong
+Dialogue: 1,0:00:42.59,0:00:50.77,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}I {\k150}know {\k25}there {\k37}is {\k50}no {\k37}to{\k50}mor{\k162}row{\k75}~{\k68}~
+Dialogue: 1,0:00:49.96,0:00:54.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}All {\k87}I {\k87}ask {\k25}is{\k12}~{\k25}~{\k12}~
+Dialogue: 1,0:00:53.46,0:01:03.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}If{\k225}~ {\k25}this {\k37}is {\k37}my {\k137}last {\k87}night {\k87}with {\k225}you
+Dialogue: 1,0:01:03.46,0:01:10.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Hold {\k25}me {\k62}like {\k25}I’m {\k50}more {\k50}than {\k62}just {\k37}a {\k225}friend
+Dialogue: 1,0:01:09.59,0:01:17.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Give {\k25}me {\k37}a {\k112}mem{\k75}ory {\k62}I {\k62}can {\k262}use
+Dialogue: 1,0:01:17.09,0:01:24.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Take {\k25}me {\k75}by {\k25}the {\k75}hand {\k62}while {\k37}we {\k112}do {\k50}what {\k125}lo{\k37}vers
+Dialogue: 1,0:01:23.84,0:01:26.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k137}Do
+Dialogue: 1,0:01:25.34,0:01:30.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k37}mat{\k25}ters {\k37}how {\k62}this {\k225}ends
+Dialogue: 1,0:01:30.34,0:01:38.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Cause {\k25}what {\k25}if {\k37}I {\k12}nev{\k12}er {\k175}love {\k37}a{\k350}gain
+Dialogue: 1,0:01:47.46,0:01:53.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}I {\k25}don’t {\k225}need {\k25}your {\k62}hon{\k25}es{\k150}ty
+Dialogue: 1,0:01:53.09,0:01:57.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It’s {\k25}al{\k25}rea{\k25}dy {\k37}in {\k12}your{\k25}~ {\k212}eyes
+Dialogue: 1,0:01:57.21,0:02:01.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}And {\k25}I’m {\k37}sure {\k50}my {\k37}eyes {\k37}they {\k50}speak {\k25}for {\k37}me{\k62}~
+Dialogue: 1,0:02:01.09,0:02:07.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}No {\k37}one {\k200}knows {\k25}me {\k50}like {\k50}you {\k137}do
+Dialogue: 1,0:02:06.59,0:02:11.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k25}since {\k37}you’re {\k12}the {\k62}on{\k37}ly {\k50}one {\k37}that {\k25}mat{\k62}ters
+Dialogue: 1,0:02:10.46,0:02:15.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Tell {\k12}me {\k75}who {\k25}do {\k37}I {\k62}run {\k87}to{\k50}~
+Dialogue: 1,0:02:14.34,0:02:18.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Look {\k25}don{\k25}~{\k112}’t {\k25}get {\k62}me {\k12}wrong
+Dialogue: 1,0:02:17.34,0:02:25.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k62}I {\k137}know {\k25}there {\k37}is {\k37}no {\k50}to{\k37}mor{\k87}row{\k87}~{\k156}~
+Dialogue: 1,0:02:24.71,0:02:28.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}All {\k87}I {\k75}ask {\k25}is{\k12}~{\k25}~{\k12}~
+Dialogue: 1,0:02:28.09,0:02:38.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}If{\k87}~{\k37}~{\k100}~ {\k25}this {\k37}is {\k25}my {\k150}last {\k87}night {\k100}with {\k37}you{\k187}~
+Dialogue: 1,0:02:38.09,0:02:44.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Hold {\k25}me {\k62}like {\k25}I’m {\k50}more {\k50}than {\k62}just {\k37}a {\k225}friend
+Dialogue: 1,0:02:44.21,0:02:51.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Give {\k25}me {\k37}a {\k112}mem{\k75}ory {\k62}I {\k62}can {\k225}use
+Dialogue: 1,0:02:51.71,0:03:00.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Take {\k25}me {\k75}by {\k25}the {\k75}hand {\k62}while {\k37}we {\k112}do {\k50}what {\k125}lo{\k50}vers {\k137}do
+Dialogue: 1,0:02:59.96,0:03:05.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k37}mat{\k25}ters {\k37}how {\k62}this {\k225}ends
+Dialogue: 1,0:03:04.96,0:03:11.59,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Cause {\k25}what {\k25}if {\k25}I {\k25}nev{\k12}er {\k175}love {\k37}a{\k212}gain
+Dialogue: 1,0:03:10.84,0:03:18.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Let {\k37}this {\k25}be {\k25}our {\k125}les{\k125}son {\k87}in {\k25}lo{\k25}~{\k168}ve
+Dialogue: 1,0:03:17.71,0:03:25.21,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Let {\k25}this {\k25}be {\k25}the {\k125}way {\k37}we{\k62}~ {\k37}re{\k50}mem{\k50}ber {\k187}us
+Dialogue: 1,0:03:24.34,0:03:32.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}I {\k12}don’t {\k25}wan{\k25}na {\k50}be {\k150}cruel {\k150}or {\k50}vi{\k200}cious
+Dialogue: 1,0:03:31.59,0:03:36.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}And {\k12}I {\k25}ain’t {\k37}ask{\k50}ing {\k50}for {\k25}for{\k37}give{\k131}ness
+Dialogue: 1,0:03:35.71,0:03:40.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k87}All {\k87}I {\k100}ask {\k25}is{\k25}~{\k12}~
+Dialogue: 1,0:03:39.21,0:03:49.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k12}If{\k225}~ {\k25}this {\k25}is {\k37}my {\k162}last {\k87}night {\k87}with {\k225}you
+Dialogue: 1,0:03:49.21,0:03:55.90,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Hold {\k37}me {\k50}like {\k25}I’m {\k62}more {\k37}than {\k62}just {\k37}a {\k218}friend
+Dialogue: 1,0:03:55.09,0:04:02.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}Give {\k37}me {\k25}a {\k137}mem{\k75}ory {\k50}I {\k62}can {\k262}use
+Dialogue: 1,0:04:02.71,0:04:11.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k50}Take {\k25}me {\k50}by {\k37}the {\k75}hand {\k50}while {\k50}we {\k125}do {\k50}what {\k100}lo{\k75}vers {\k125}do
+Dialogue: 1,0:04:10.96,0:04:16.09,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k25}It {\k37}mat{\k25}ters {\k37}how{\k62}this {\k225}ends
+Dialogue: 1,0:04:15.96,0:04:23.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}Cause {\k12}what {\k12}if {\k50}I {\k25}nev{\k12}er {\k500}love
+Dialogue: 1,0:04:22.59,0:04:25.46,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k37}A{\k150}gain

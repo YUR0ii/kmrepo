@@ -1,0 +1,132 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Water Under The Bridge
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:09.94,0:00:13.47,Default,,0,0,0,karaoke,{\k35}If {\k67}you’re {\k23}not {\k27}the {\k74}one {\k31}for {\k19}me{\k63}~
+Comment: 1,0:00:14.67,0:00:17.34,Default,,0,0,0,karaoke,{\k27}Then {\k31}how {\k71}come {\k31}I {\k27}can {\k39}bring {\k27}you
+Comment: 1,0:00:17.32,0:00:20.06,Default,,0,0,0,karaoke,{\k23}To {\k31}your {\k59}knee{\k27}~{\k71}~{\k51}~s?
+Comment: 1,0:00:20.08,0:00:23.57,Default,,0,0,0,karaoke,{\k23}If {\k74}you’re {\k27}not {\k31}the {\k67}one {\k31}for {\k23}me{\k59}~
+Comment: 1,0:00:24.58,0:00:29.41,Default,,0,0,0,karaoke,{\k27}Why {\k23}do {\k31}I {\k59}hate {\k47}the {\k67}idea {\k35}of {\k27}be{\k31}ing {\k43}free{\k78}~?
+Comment: 1,0:00:30.06,0:00:33.71,Default,,0,0,0,karaoke,{\k23}And {\k23}if {\k59}I’m {\k31}not {\k27}the {\k71}one {\k31}for {\k15}you{\k71}~
+Comment: 1,0:00:34.68,0:00:39.36,Default,,0,0,0,karaoke,{\k27}You’ve {\k27}gotta {\k43}stop {\k51}hold{\k43}ing {\k35}me {\k23}the {\k39}way {\k27}you {\k55}do{\k82}~
+Comment: 1,0:00:39.81,0:00:43.74,Default,,0,0,0,karaoke,{\k19}Oh {\k31}honey {\k35}if {\k59}I’m {\k31}not {\k23}the {\k67}one {\k27}for {\k23}you{\k63}~
+Comment: 1,0:00:44.74,0:00:47.25,Default,,0,0,0,karaoke,{\k31}Why {\k31}have {\k35}we {\k59}been {\k31}through {\k27}what {\k23}we
+Comment: 1,0:00:47.23,0:00:49.82,Default,,0,0,0,karaoke,{\k27}Have {\k31}been {\k71}throu{\k19}~{\k39}~{\k59}~gh?
+Comment: 1,0:00:49.80,0:00:54.51,Default,,0,0,0,karaoke,{\k27}It’s {\k59}so {\k35}co{\k35}~{\k35}~{\k27}~{\k51}~ld {\k63}out {\k126}here
+Comment: 1,0:00:54.93,0:00:59.88,Default,,0,0,0,karaoke,{\k47}In {\k39}your {\k31}wi{\k27}~{\k15}~{\k35}~l{\k55}der{\k71}~{\k71}ne{\k90}~ss
+Comment: 1,0:00:59.94,0:01:05.48,Default,,0,0,0,karaoke,{\k31}I {\k39}want {\k47}you{\k27}~{\k19}~{\k27}~ {\k27}to {\k31}be {\k31}my {\k31}kee{\k31}~p{\k59}er{\k19}~{\k15}~{\k19}~{\k11}~{\k71}~
+Comment: 1,0:01:05.50,0:01:09.94,Default,,0,0,0,karaoke,{\k23}But {\k51}not {\k27}if {\k27}you {\k27}are {\k63}so {\k31}reck{\k122}le{\k59}~ss
+Comment: 1,0:01:10.24,0:01:12.15,Default,,0,0,0,karaoke,{\k23}If {\k19}you’re {\k23}gonna {\k27}let {\k27}me {\k59}down
+Comment: 1,0:01:12.09,0:01:14.68,Default,,0,0,0,karaoke,{\k23}Let {\k19}me {\k35}down {\k35}gent{\k27}ly {\k23}don’t {\k23}pre{\k59}tend
+Comment: 1,0:01:14.66,0:01:16.18,Default,,0,0,0,karaoke,{\k23}That {\k19}you {\k27}don’t {\k27}want {\k43}me
+Comment: 1,0:01:16.16,0:01:20.05,Default,,0,0,0,karaoke,{\k19}Our {\k31}love {\k23}ain’t {\k35}wa{\k31}ter {\k27}un{\k31}der {\k27}the {\k59}bri{\k15}~{\k74}~dge
+Comment: 1,0:01:20.30,0:01:22.14,Default,,0,0,0,karaoke,{\k27}If {\k15}you’re {\k27}gonna {\k27}let {\k23}me {\k51}down
+Comment: 1,0:01:22.12,0:01:24.74,Default,,0,0,0,karaoke,{\k19}Let {\k27}me {\k27}down {\k31}gent{\k31}ly {\k39}don’t {\k19}pre{\k23}te{\k31}~nd
+Comment: 1,0:01:24.72,0:01:26.20,Default,,0,0,0,karaoke,{\k23}That {\k15}you {\k23}don’t {\k35}want {\k39}me
+Comment: 1,0:01:26.18,0:01:30.11,Default,,0,0,0,karaoke,{\k19}Our {\k35}love {\k31}ain’t {\k31}wa{\k35}ter {\k23}un{\k27}der {\k31}the {\k59}bri{\k19}~{\k67}~dge
+Comment: 1,0:01:30.44,0:01:34.37,Default,,0,0,0,karaoke,{\k39}Wo{\k27}~{\k74}~{\k19}~{\k31}~{\k67}~{\k35}~{\k86}~ah
+Comment: 1,0:01:35.61,0:01:40.65,Default,,0,0,0,karaoke,{\k35}Say {\k27}that {\k27}our {\k31}love {\k31}ain’t {\k31}wa{\k31}ter {\k27}un{\k31}der {\k27}the {\k102}bri{\k86}~dge
+Comment: 1,0:01:41.06,0:01:44.44,Default,,0,0,0,karaoke,{\k86}What {\k27}are {\k31}you {\k59}wait{\k35}ing {\k23}for{\k63}~?
+Comment: 1,0:01:45.36,0:01:47.71,Default,,0,0,0,karaoke,{\k31}You {\k31}nev{\k31}er {\k67}seem {\k35}to {\k27}make
+Comment: 1,0:01:47.69,0:01:50.83,Default,,0,0,0,karaoke,{\k23}It {\k35}through {\k23}the {\k55}door{\k78}~{\k15}~{\k71}~
+Comment: 1,0:01:51.05,0:01:54.70,Default,,0,0,0,karaoke,{\k43}And {\k55}who {\k23}are {\k39}you {\k59}hid{\k31}ing {\k102}from?
+Comment: 1,0:01:55.43,0:02:00.89,Default,,0,0,0,karaoke,{\k43}It {\k27}ain’t {\k31}no {\k63}life {\k31}to {\k27}live {\k35}like {\k31}you’re {\k31}on {\k31}the {\k94}ru{\k86}~n
+Comment: 1,0:02:01.27,0:02:04.72,Default,,0,0,0,karaoke,{\k23}Have {\k67}I {\k23}ev{\k23}er {\k71}asked {\k27}for {\k31}mu{\k67}~ch?
+Comment: 1,0:02:05.69,0:02:10.96,Default,,0,0,0,karaoke,{\k27}The {\k51}only {\k67}thing {\k39}that {\k19}I {\k39}want {\k27}is {\k27}your {\k63}lo{\k71}~{\k47}~{\k35}~ve
+Comment: 1,0:02:10.94,0:02:12.65,Default,,0,0,0,karaoke,{\k15}If {\k19}you’re {\k23}gonna {\k23}let {\k35}me {\k43}down
+Comment: 1,0:02:12.63,0:02:15.30,Default,,0,0,0,karaoke,{\k23}Let {\k19}me {\k39}down {\k31}gent{\k35}ly {\k27}don’t {\k15}pre{\k35}te{\k27}~nd
+Comment: 1,0:02:15.28,0:02:16.72,Default,,0,0,0,karaoke,{\k19}That {\k19}you {\k23}don’t {\k35}want {\k35}me
+Comment: 1,0:02:16.70,0:02:20.67,Default,,0,0,0,karaoke,{\k19}Our {\k39}love {\k23}ain’t {\k31}wa{\k35}ter {\k27}un{\k35}der {\k27}the {\k59}bri{\k23}~{\k63}~dge
+Comment: 1,0:02:20.92,0:02:22.84,Default,,0,0,0,karaoke,{\k27}If {\k23}you’re {\k27}gonna {\k23}let {\k27}me {\k51}down
+Comment: 1,0:02:22.81,0:02:25.44,Default,,0,0,0,karaoke,{\k23}Let {\k23}me {\k31}down {\k23}gent{\k35}ly {\k27}don’t {\k19}pre{\k35}te{\k31}~nd
+Comment: 1,0:02:25.42,0:02:26.82,Default,,0,0,0,karaoke,{\k19}That {\k19}you {\k19}don’t {\k35}want {\k35}me
+Comment: 1,0:02:26.80,0:02:30.69,Default,,0,0,0,karaoke,{\k23}Our {\k35}love {\k27}ain’t {\k27}wa{\k39}ter {\k23}un{\k31}der {\k19}the {\k59}bri{\k23}~{\k67}~dge
+Comment: 1,0:02:31.02,0:02:35.03,Default,,0,0,0,karaoke,{\k39}Wo{\k31}~{\k71}~{\k35}~{\k23}~{\k67}~{\k35}~{\k86}~ah
+Comment: 1,0:02:36.27,0:02:40.95,Default,,0,0,0,karaoke,{\k23}Say {\k27}that {\k31}our {\k35}love {\k27}ain’t {\k27}wa{\k39}ter {\k27}un{\k31}der {\k31}the {\k98}bri{\k55}~dge
+Comment: 1,0:02:40.93,0:02:44.58,Default,,0,0,0,karaoke,{\k31}It’s {\k59}so {\k31}co{\k31}~{\k27}~{\k47}~ld{\k39}~{\k31}~{\k55}~
+Comment: 1,0:02:46.02,0:02:50.62,Default,,0,0,0,karaoke,{\k47}In {\k35}your {\k39}wi{\k31}~{\k23}~{\k31}~l{\k47}der{\k23}~{\k43}~{\k43}ne{\k82}~ss
+Comment: 1,0:02:50.99,0:02:55.28,Default,,0,0,0,karaoke,{\k31}I {\k47}want {\k43}you{\k15}~{\k19}~{\k35}~ {\k27}to {\k27}be {\k35}my {\k39}kee{\k19}~p{\k74}er
+Comment: 1,0:02:56.72,0:03:01.39,Default,,0,0,0,karaoke,{\k27}But {\k35}not {\k31}if {\k35}you {\k23}are {\k59}so {\k47}reck{\k126}le{\k71}~ss
+Comment: 1,0:03:02.56,0:03:04.47,Default,,0,0,0,karaoke,{\k27}If {\k19}you’re {\k27}gonna {\k23}let {\k27}me {\k55}down
+Comment: 1,0:03:04.45,0:03:07.08,Default,,0,0,0,karaoke,{\k23}Let {\k23}me {\k35}down {\k31}gent{\k27}ly {\k27}don’t {\k23}pre{\k35}te{\k23}~nd
+Comment: 1,0:03:07.06,0:03:08.58,Default,,0,0,0,karaoke,{\k27}That {\k19}you {\k23}don’t {\k23}want {\k47}me
+Comment: 1,0:03:08.56,0:03:12.44,Default,,0,0,0,karaoke,{\k19}Our {\k35}love {\k23}ain’t {\k27}wa{\k35}ter {\k27}un{\k27}der {\k19}the {\k74}bri{\k23}~{\k63}~dge
+Comment: 1,0:03:12.66,0:03:14.69,Default,,0,0,0,karaoke,{\k31}If {\k19}you’re {\k27}gonna {\k27}let {\k27}me {\k31}do{\k27}~wn
+Comment: 1,0:03:14.67,0:03:17.14,Default,,0,0,0,karaoke,{\k15}Let {\k19}me {\k39}down {\k27}gent{\k27}ly {\k27}don’t {\k23}pre{\k31}te{\k23}~nd
+Comment: 1,0:03:17.12,0:03:18.64,Default,,0,0,0,karaoke,{\k23}That {\k19}you {\k27}don’t {\k35}want {\k35}me
+Comment: 1,0:03:18.62,0:03:22.51,Default,,0,0,0,karaoke,{\k19}Our {\k39}love {\k27}ain’t {\k27}wa{\k35}ter {\k27}un{\k31}der {\k27}the {\k55}bri{\k19}~{\k67}~dge
+Comment: 1,0:03:22.92,0:03:26.65,Default,,0,0,0,karaoke,{\k39}Wo{\k23}~{\k67}~{\k27}~{\k27}~{\k74}~{\k31}~{\k71}~ah
+Comment: 1,0:03:27.97,0:03:32.85,Default,,0,0,0,karaoke,{\k39}Say {\k27}that {\k23}our {\k43}love {\k27}ain’t {\k31}wa{\k35}ter {\k31}un{\k27}der {\k23}the {\k102}bri{\k63}~dge
+Comment: 1,0:03:33.02,0:03:36.75,Default,,0,0,0,karaoke,{\k35}Wo{\k23}~{\k74}~{\k23}~{\k23}~{\k78}~{\k35}~{\k67}~ah
+Comment: 1,0:03:38.11,0:03:44.53,Default,,0,0,0,karaoke,{\k35}Say {\k27}that {\k27}our {\k39}love {\k27}ain’t {\k27}wa{\k31}ter {\k31}un{\k27}der {\k23}the {\k114}bri{\k217}~dge
+Comment: 1,0:03:48.22,0:03:52.70,Default,,0,0,0,karaoke,{\k39}Say {\k27}that {\k27}our {\k39}love {\k27}ain’t {\k31}wa{\k27}ter {\k31}un{\k27}der {\k23}the {\k110}bri{\k23}~dge
+Dialogue: 1,0:00:09.04,0:00:13.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}If {\k67}you’re {\k23}not {\k27}the {\k74}one {\k31}for {\k19}me{\k63}~
+Dialogue: 1,0:00:13.77,0:00:17.34,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Then {\k31}how {\k71}come {\k31}I {\k27}can {\k39}bring {\k27}you
+Dialogue: 1,0:00:16.42,0:00:20.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}To {\k31}your {\k59}knee{\k27}~{\k71}~{\k51}~s?
+Dialogue: 1,0:00:19.18,0:00:23.57,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k74}you’re {\k27}not {\k31}the {\k67}one {\k31}for {\k23}me{\k59}~
+Dialogue: 1,0:00:23.68,0:00:29.41,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Why {\k23}do {\k31}I {\k59}hate {\k47}the {\k67}idea {\k35}of {\k27}be{\k31}ing {\k43}free{\k78}~?
+Dialogue: 1,0:00:29.16,0:00:33.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}And {\k23}if {\k59}I’m {\k31}not {\k27}the {\k71}one {\k31}for {\k15}you{\k71}~
+Dialogue: 1,0:00:33.78,0:00:39.36,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}You’ve {\k27}gotta {\k43}stop {\k51}hold{\k43}ing {\k35}me {\k23}the {\k39}way {\k27}you {\k55}do{\k82}~
+Dialogue: 1,0:00:38.91,0:00:43.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Oh {\k31}honey {\k35}if {\k59}I’m {\k31}not {\k23}the {\k67}one {\k27}for {\k23}you{\k63}~
+Dialogue: 1,0:00:43.84,0:00:47.25,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}Why {\k31}have {\k35}we {\k59}been {\k31}through {\k27}what {\k23}we
+Dialogue: 1,0:00:46.33,0:00:49.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}Have {\k31}been {\k71}throu{\k19}~{\k39}~{\k59}~gh?
+Dialogue: 1,0:00:48.90,0:00:54.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}It’s {\k59}so {\k35}co{\k35}~{\k35}~{\k27}~{\k51}~ld {\k63}out {\k126}here
+Dialogue: 1,0:00:54.03,0:00:59.88,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}In {\k39}your {\k31}wi{\k27}~{\k15}~{\k35}~l{\k55}der{\k71}~{\k71}ne{\k90}~ss
+Dialogue: 1,0:00:59.04,0:01:05.48,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k39}want {\k47}you{\k27}~{\k19}~{\k27}~ {\k27}to {\k31}be {\k31}my {\k31}kee{\k31}~p{\k59}er{\k19}~{\k15}~{\k19}~{\k11}~{\k71}~
+Dialogue: 1,0:01:04.60,0:01:09.94,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}But {\k51}not {\k27}if {\k27}you {\k27}are {\k63}so {\k31}reck{\k122}le{\k59}~ss
+Dialogue: 1,0:01:09.34,0:01:12.15,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}If {\k19}you’re {\k23}gonna {\k27}let {\k27}me {\k59}down
+Dialogue: 1,0:01:11.19,0:01:14.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Let {\k19}me {\k35}down {\k35}gent{\k27}ly {\k23}don’t {\k23}pre{\k59}tend
+Dialogue: 1,0:01:13.76,0:01:16.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That {\k19}you {\k27}don’t {\k27}want {\k43}me
+Dialogue: 1,0:01:15.26,0:01:20.05,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Our {\k31}love {\k23}ain’t {\k35}wa{\k31}ter {\k27}un{\k31}der {\k27}the {\k59}bri{\k15}~{\k74}~dge
+Dialogue: 1,0:01:19.40,0:01:22.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}If {\k15}you’re {\k27}gonna {\k27}let {\k23}me {\k51}down
+Dialogue: 1,0:01:21.22,0:01:24.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Let {\k27}me {\k27}down {\k31}gent{\k31}ly {\k39}don’t {\k19}pre{\k23}te{\k31}~nd
+Dialogue: 1,0:01:23.82,0:01:26.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That {\k15}you {\k23}don’t {\k35}want {\k39}me
+Dialogue: 1,0:01:25.28,0:01:30.11,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Our {\k35}love {\k31}ain’t {\k31}wa{\k35}ter {\k23}un{\k27}der {\k31}the {\k59}bri{\k19}~{\k67}~dge
+Dialogue: 1,0:01:29.54,0:01:34.37,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Wo{\k27}~{\k74}~{\k19}~{\k31}~{\k67}~{\k35}~{\k86}~ah
+Dialogue: 1,0:01:34.71,0:01:40.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Say {\k27}that {\k27}our {\k31}love {\k31}ain’t {\k31}wa{\k31}ter {\k27}un{\k31}der {\k27}the {\k102}bri{\k86}~dge
+Dialogue: 1,0:01:40.16,0:01:44.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k86}What {\k27}are {\k31}you {\k59}wait{\k35}ing {\k23}for{\k63}~?
+Dialogue: 1,0:01:44.46,0:01:47.71,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}You {\k31}nev{\k31}er {\k67}seem {\k35}to {\k27}make
+Dialogue: 1,0:01:46.79,0:01:50.83,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}It {\k35}through {\k23}the {\k55}door{\k78}~{\k15}~{\k71}~
+Dialogue: 1,0:01:50.15,0:01:54.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}And {\k55}who {\k23}are {\k39}you {\k59}hid{\k31}ing {\k102}from?
+Dialogue: 1,0:01:54.53,0:02:00.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k43}It {\k27}ain’t {\k31}no {\k63}life {\k31}to {\k27}live {\k35}like {\k31}you’re {\k31}on {\k31}the {\k94}ru{\k86}~n
+Dialogue: 1,0:02:00.37,0:02:04.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Have {\k67}I {\k23}ev{\k23}er {\k71}asked {\k27}for {\k31}mu{\k67}~ch?
+Dialogue: 1,0:02:04.79,0:02:10.96,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}The {\k51}only {\k67}thing {\k39}that {\k19}I {\k39}want {\k27}is {\k27}your {\k63}lo{\k71}~{\k47}~{\k35}~ve
+Dialogue: 1,0:02:10.04,0:02:12.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}If {\k19}you’re {\k23}gonna {\k23}let {\k35}me {\k43}down
+Dialogue: 1,0:02:11.73,0:02:15.30,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Let {\k19}me {\k39}down {\k31}gent{\k35}ly {\k27}don’t {\k15}pre{\k35}te{\k27}~nd
+Dialogue: 1,0:02:14.38,0:02:16.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}That {\k19}you {\k23}don’t {\k35}want {\k35}me
+Dialogue: 1,0:02:15.80,0:02:20.67,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Our {\k39}love {\k23}ain’t {\k31}wa{\k35}ter {\k27}un{\k35}der {\k27}the {\k59}bri{\k23}~{\k63}~dge
+Dialogue: 1,0:02:20.02,0:02:22.84,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}If {\k23}you’re {\k27}gonna {\k23}let {\k27}me {\k51}down
+Dialogue: 1,0:02:21.91,0:02:25.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Let {\k23}me {\k31}down {\k23}gent{\k35}ly {\k27}don’t {\k19}pre{\k35}te{\k31}~nd
+Dialogue: 1,0:02:24.52,0:02:26.82,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}That {\k19}you {\k19}don’t {\k35}want {\k35}me
+Dialogue: 1,0:02:25.90,0:02:30.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Our {\k35}love {\k27}ain’t {\k27}wa{\k39}ter {\k23}un{\k31}der {\k19}the {\k59}bri{\k23}~{\k67}~dge
+Dialogue: 1,0:02:30.12,0:02:35.03,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Wo{\k31}~{\k71}~{\k35}~{\k23}~{\k67}~{\k35}~{\k86}~ah
+Dialogue: 1,0:02:35.37,0:02:40.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Say {\k27}that {\k31}our {\k35}love {\k27}ain’t {\k27}wa{\k39}ter {\k27}un{\k31}der {\k31}the {\k98}bri{\k55}~dge
+Dialogue: 1,0:02:40.03,0:02:44.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}It’s {\k59}so {\k31}co{\k31}~{\k27}~{\k47}~ld{\k39}~{\k31}~{\k55}~
+Dialogue: 1,0:02:45.12,0:02:50.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k47}In {\k35}your {\k39}wi{\k31}~{\k23}~{\k31}~l{\k47}der{\k23}~{\k43}~{\k43}ne{\k82}~ss
+Dialogue: 1,0:02:50.09,0:02:55.28,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}I {\k47}want {\k43}you{\k15}~{\k19}~{\k35}~ {\k27}to {\k27}be {\k35}my {\k39}kee{\k19}~p{\k74}er
+Dialogue: 1,0:02:55.82,0:03:01.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}But {\k35}not {\k31}if {\k35}you {\k23}are {\k59}so {\k47}reck{\k126}le{\k71}~ss
+Dialogue: 1,0:03:01.66,0:03:04.47,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}If {\k19}you’re {\k27}gonna {\k23}let {\k27}me {\k55}down
+Dialogue: 1,0:03:03.55,0:03:07.08,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Let {\k23}me {\k35}down {\k31}gent{\k27}ly {\k27}don’t {\k23}pre{\k35}te{\k23}~nd
+Dialogue: 1,0:03:06.16,0:03:08.58,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k27}That {\k19}you {\k23}don’t {\k23}want {\k47}me
+Dialogue: 1,0:03:07.66,0:03:12.44,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Our {\k35}love {\k23}ain’t {\k27}wa{\k35}ter {\k27}un{\k27}der {\k19}the {\k74}bri{\k23}~{\k63}~dge
+Dialogue: 1,0:03:11.76,0:03:14.69,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k31}If {\k19}you’re {\k27}gonna {\k27}let {\k27}me {\k31}do{\k27}~wn
+Dialogue: 1,0:03:13.77,0:03:17.14,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k15}Let {\k19}me {\k39}down {\k27}gent{\k27}ly {\k27}don’t {\k23}pre{\k31}te{\k23}~nd
+Dialogue: 1,0:03:16.22,0:03:18.64,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}That {\k19}you {\k27}don’t {\k35}want {\k35}me
+Dialogue: 1,0:03:17.72,0:03:22.51,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k19}Our {\k39}love {\k27}ain’t {\k27}wa{\k35}ter {\k27}un{\k31}der {\k27}the {\k55}bri{\k19}~{\k67}~dge
+Dialogue: 1,0:03:22.02,0:03:26.65,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Wo{\k23}~{\k67}~{\k27}~{\k27}~{\k74}~{\k31}~{\k71}~ah
+Dialogue: 1,0:03:27.07,0:03:32.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Say {\k27}that {\k23}our {\k43}love {\k27}ain’t {\k31}wa{\k35}ter {\k31}un{\k27}der {\k23}the {\k102}bri{\k63}~dge
+Dialogue: 1,0:03:32.12,0:03:36.75,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Wo{\k23}~{\k74}~{\k23}~{\k23}~{\k78}~{\k35}~{\k67}~ah
+Dialogue: 1,0:03:37.21,0:03:44.53,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k35}Say {\k27}that {\k27}our {\k39}love {\k27}ain’t {\k27}wa{\k31}ter {\k31}un{\k27}der {\k23}the {\k114}bri{\k217}~dge
+Dialogue: 1,0:03:47.32,0:03:52.70,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k39}Say {\k27}that {\k27}our {\k39}love {\k27}ain’t {\k31}wa{\k27}ter {\k31}un{\k27}der {\k23}the {\k110}bri{\k23}~dge
