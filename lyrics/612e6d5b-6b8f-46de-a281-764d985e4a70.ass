@@ -1,0 +1,94 @@
+﻿[Script Info]
+;Converted using ultrastar2ass : https://lab.shelter.moe/axelterizaki/ultrastar2ass
+Title: Escape from the City
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+Original Timing: dogrose
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,00:00:00.00,00:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:02.41,0:00:04.06,Default,,0,0,0,karaoke,{\k155}Woo!
+Comment: 1,0:00:05.58,0:00:07.52,Default,,0,0,0,karaoke,{\k51}Oh, {\k132}yeah
+Comment: 1,0:00:09.96,0:00:13.24,Default,,0,0,0,karaoke,{\k23}Roll{\k23}ing {\k23}a{\k40}round {\k34}at {\k23}the {\k40}speed {\k28}of {\k34}sound{\k46}~
+Comment: 1,0:00:13.25,0:00:14.74,Default,,0,0,0,karaoke,{\k23}Got {\k34}pla{\k34}ces {\k23}to {\k23}go
+Comment: 1,0:00:14.75,0:00:17.39,Default,,0,0,0,karaoke,{\k34}Got{\k23}ta {\k34}fol{\k11}low{\k23}~ {\k23}my {\k46}rain{\k57}bow
+Comment: 1,0:00:17.41,0:00:20.62,Default,,0,0,0,karaoke,{\k23}Can’t {\k23}stick {\k23}a{\k23}round{\k11}~, {\k34}have {\k23}to {\k34}keep {\k34}mo{\k23}vin’ {\k23}on{\k34}~
+Comment: 1,0:00:20.64,0:00:22.12,Default,,0,0,0,karaoke,{\k23}Guess {\k34}what {\k34}lies {\k23}a{\k23}head
+Comment: 1,0:00:22.14,0:00:24.95,Default,,0,0,0,karaoke,{\k34}On{\k23}ly {\k34}one {\k28}way {\k23}to {\k51}find {\k75}out
+Comment: 1,0:00:25.02,0:00:28.35,Default,,0,0,0,karaoke,{\k46}Must {\k23}keep{\k23}~ {\k46}on {\k23}mo{\k23}vin’ {\k23}a{\k46}head{\k69}~
+Comment: 1,0:00:28.48,0:00:32.27,Default,,0,0,0,karaoke,{\k23}No {\k23}time {\k23}for {\k23}gues{\k23}sin’, {\k23}fol{\k23}low {\k23}my {\k23}plan {\k23}in{\k57}stead{\k80}~
+Comment: 1,0:00:32.41,0:00:35.56,Default,,0,0,0,karaoke,{\k46}Trus{\k46}ting {\k23}in{\k23}~ {\k23}what {\k23}you {\k28}can’t {\k34}see{\k57}~
+Comment: 1,0:00:35.64,0:00:39.26,Default,,0,0,0,karaoke,{\k46}Take {\k23}my{\k23}~ {\k46}lead, {\k46}I’ll {\k46}set {\k46}you {\k75}free
+Comment: 1,0:00:39.33,0:00:42.89,Default,,0,0,0,karaoke,{\k34}Fol{\k34}low {\k115}me, {\k34}set {\k34}me {\k92}free
+Comment: 1,0:00:43.02,0:00:47.10,Default,,0,0,0,karaoke,{\k34}Trust {\k23}me{\k11}~ {\k23}and {\k34}we {\k34}will {\k23}e{\k34}scape {\k34}from {\k23}the {\k46}ci{\k75}ty
+Comment: 1,0:00:47.17,0:00:50.39,Default,,0,0,0,karaoke,{\k46}I’ll {\k46}make {\k46}it {\k92}through, {\k46}fol{\k23}low{\k11}~...
+Comment: 1,0:00:50.41,0:00:53.97,Default,,0,0,0,karaoke,{\k34}Fol{\k34}low {\k34}me{\k11}~{\k69}~, {\k34}set {\k34}me {\k92}free
+Comment: 1,0:00:54.10,0:00:58.18,Default,,0,0,0,karaoke,{\k34}Trust {\k23}me{\k11}~ {\k23}and {\k34}we {\k34}will {\k23}e{\k34}scape {\k34}from {\k28}the {\k40}ci{\k75}ty
+Comment: 1,0:00:58.25,0:01:02.79,Default,,0,0,0,karaoke,{\k46}I’ll {\k46}make {\k46}it {\k46}through, {\k23}prove{\k23}~ {\k46}it {\k23}to{\k23}~ {\k121}you
+Comment: 1,0:01:02.87,0:01:04.93,Default,,0,0,0,karaoke,{\k23}Fol{\k23}low {\k150}me
+Comment: 1,0:01:06.79,0:01:08.68,Default,,0,0,0,karaoke,{\k23}Oh {\k23}yeah{\k132}~
+Comment: 1,0:01:10.94,0:01:14.33,Default,,0,0,0,karaoke,{\k23}Dan{\k23}ger {\k23}is {\k23}lur{\k23}king {\k23}a{\k23}round {\k34}eve{\k34}ry {\k34}turn{\k63}~
+Comment: 1,0:01:14.41,0:01:15.66,Default,,0,0,0,karaoke,{\k34}Trust {\k34}your {\k34}feel{\k11}ings
+Comment: 1,0:01:15.67,0:01:18.20,Default,,0,0,0,karaoke,{\k11}You’ve {\k23}got {\k23}to {\k34}live {\k34}and {\k46}learn{\k69}~
+Comment: 1,0:01:18.33,0:01:21.49,Default,,0,0,0,karaoke,{\k23}I {\k23}know {\k23}with {\k23}some {\k23}luck {\k23}that {\k23}I’ll {\k34}make {\k34}it {\k75}through
+Comment: 1,0:01:21.56,0:01:23.16,Default,,0,0,0,karaoke,{\k23}Got {\k34}no {\k34}o{\k23}ther {\k23}op{\k11}tions
+Comment: 1,0:01:23.17,0:01:25.81,Default,,0,0,0,karaoke,{\k23}On{\k28}ly {\k28}one {\k34}thing {\k23}to {\k28}do{\k86}~
+Comment: 1,0:01:25.94,0:01:29.27,Default,,0,0,0,karaoke,{\k23}I{\k23}~ {\k23}don’t{\k23}~ {\k23}care{\k23}~ {\k23}what {\k23}lies {\k23}a{\k46}head{\k69}~
+Comment: 1,0:01:29.41,0:01:32.97,Default,,0,0,0,karaoke,{\k23}No {\k23}time {\k23}for {\k23}gues{\k23}sin’, {\k23}foll{\k23}ow {\k23}my {\k23}plan {\k23}in{\k46}stead{\k69}~
+Comment: 1,0:01:33.10,0:01:36.43,Default,,0,0,0,karaoke,{\k23}Find {\k23}that {\k23}next {\k23}stage {\k23}no {\k23}mat{\k23}ter {\k23}what {\k23}that {\k23}may {\k92}be
+Comment: 1,0:01:36.56,0:01:40.18,Default,,0,0,0,karaoke,{\k46}Take {\k23}my{\k23}~ {\k46}lead, {\k46}I’ll {\k46}set {\k23}you{\k23}~ {\k75}free
+Comment: 1,0:01:40.25,0:01:43.81,Default,,0,0,0,karaoke,{\k34}Fol{\k34}low {\k115}me, {\k34}set {\k34}me {\k92}free
+Comment: 1,0:01:43.94,0:01:48.02,Default,,0,0,0,karaoke,{\k34}Trust {\k17}me{\k17}~ {\k23}and {\k34}we {\k34}will {\k23}e{\k34}scape {\k34}from {\k28}the {\k40}ci{\k75}ty
+Comment: 1,0:01:48.10,0:01:51.31,Default,,0,0,0,karaoke,{\k46}I’ll {\k46}make {\k46}it {\k40}through{\k51}~, {\k46}fol{\k23}low{\k11}~...
+Comment: 1,0:01:51.33,0:01:54.89,Default,,0,0,0,karaoke,{\k34}Fol{\k34}low {\k34}me{\k11}~{\k69}~, {\k34}set {\k34}me {\k92}free
+Comment: 1,0:01:55.02,0:01:59.10,Default,,0,0,0,karaoke,{\k34}Trust {\k11}me{\k23}~ {\k23}and {\k34}we {\k34}will {\k23}e{\k34}scape {\k34}from {\k28}the {\k40}ci{\k75}ty
+Comment: 1,0:01:59.17,0:02:03.72,Default,,0,0,0,karaoke,{\k46}I’ll {\k46}make {\k46}it {\k46}through, {\k23}prove{\k23}~ {\k46}it {\k23}to{\k23}~ {\k121}you
+Comment: 1,0:02:03.79,0:02:05.85,Default,,0,0,0,karaoke,{\k23}Fol{\k23}low {\k150}me
+Comment: 1,0:02:07.48,0:02:09.60,Default,,0,0,0,karaoke,{\k23}Fol{\k23}low {\k155}me
+Comment: 1,0:02:12.10,0:02:17.27,Default,,0,0,0,karaoke,{\k46}I’ll {\k51}make {\k40}it {\k138}through, {\k57}oh {\k63}yeah{\k109}~
+Dialogue: 1,0:00:01.51,0:00:04.06,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k155}Woo!
+Dialogue: 1,0:00:04.68,0:00:07.52,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k51}Oh, {\k132}yeah
+Dialogue: 1,0:00:09.06,0:00:13.24,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Roll{\k23}ing {\k23}a{\k40}round {\k34}at {\k23}the {\k40}speed {\k28}of {\k34}sound{\k46}~
+Dialogue: 1,0:00:12.35,0:00:14.74,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Got {\k34}pla{\k34}ces {\k23}to {\k23}go
+Dialogue: 1,0:00:13.85,0:00:17.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Got{\k23}ta {\k34}fol{\k11}low{\k23}~ {\k23}my {\k46}rain{\k57}bow
+Dialogue: 1,0:00:16.51,0:00:20.62,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Can’t {\k23}stick {\k23}a{\k23}round{\k11}~, {\k34}have {\k23}to {\k34}keep {\k34}mo{\k23}vin’ {\k23}on{\k34}~
+Dialogue: 1,0:00:19.74,0:00:22.12,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Guess {\k34}what {\k34}lies {\k23}a{\k23}head
+Dialogue: 1,0:00:21.24,0:00:24.95,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}On{\k23}ly {\k34}one {\k28}way {\k23}to {\k51}find {\k75}out
+Dialogue: 1,0:00:24.12,0:00:28.35,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Must {\k23}keep{\k23}~ {\k46}on {\k23}mo{\k23}vin’ {\k23}a{\k46}head{\k69}~
+Dialogue: 1,0:00:27.58,0:00:32.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}No {\k23}time {\k23}for {\k23}gues{\k23}sin’, {\k23}fol{\k23}low {\k23}my {\k23}plan {\k23}in{\k57}stead{\k80}~
+Dialogue: 1,0:00:31.51,0:00:35.56,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Trus{\k46}ting {\k23}in{\k23}~ {\k23}what {\k23}you {\k28}can’t {\k34}see{\k57}~
+Dialogue: 1,0:00:34.74,0:00:39.26,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Take {\k23}my{\k23}~ {\k46}lead, {\k46}I’ll {\k46}set {\k46}you {\k75}free
+Dialogue: 1,0:00:38.43,0:00:42.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fol{\k34}low {\k115}me, {\k34}set {\k34}me {\k92}free
+Dialogue: 1,0:00:42.12,0:00:47.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Trust {\k23}me{\k11}~ {\k23}and {\k34}we {\k34}will {\k23}e{\k34}scape {\k34}from {\k23}the {\k46}ci{\k75}ty
+Dialogue: 1,0:00:46.27,0:00:50.39,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’ll {\k46}make {\k46}it {\k92}through, {\k46}fol{\k23}low{\k11}~...
+Dialogue: 1,0:00:49.51,0:00:53.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fol{\k34}low {\k34}me{\k11}~{\k69}~, {\k34}set {\k34}me {\k92}free
+Dialogue: 1,0:00:53.20,0:00:58.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Trust {\k23}me{\k11}~ {\k23}and {\k34}we {\k34}will {\k23}e{\k34}scape {\k34}from {\k28}the {\k40}ci{\k75}ty
+Dialogue: 1,0:00:57.35,0:01:02.79,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’ll {\k46}make {\k46}it {\k46}through, {\k23}prove{\k23}~ {\k46}it {\k23}to{\k23}~ {\k121}you
+Dialogue: 1,0:01:01.97,0:01:04.93,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Fol{\k23}low {\k150}me
+Dialogue: 1,0:01:05.89,0:01:08.68,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Oh {\k23}yeah{\k132}~
+Dialogue: 1,0:01:10.04,0:01:14.33,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Dan{\k23}ger {\k23}is {\k23}lur{\k23}king {\k23}a{\k23}round {\k34}eve{\k34}ry {\k34}turn{\k63}~
+Dialogue: 1,0:01:13.51,0:01:15.66,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Trust {\k34}your {\k34}feel{\k11}ings
+Dialogue: 1,0:01:14.77,0:01:18.20,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k11}You’ve {\k23}got {\k23}to {\k34}live {\k34}and {\k46}learn{\k69}~
+Dialogue: 1,0:01:17.43,0:01:21.49,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I {\k23}know {\k23}with {\k23}some {\k23}luck {\k23}that {\k23}I’ll {\k34}make {\k34}it {\k75}through
+Dialogue: 1,0:01:20.66,0:01:23.16,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Got {\k34}no {\k34}o{\k23}ther {\k23}op{\k11}tions
+Dialogue: 1,0:01:22.27,0:01:25.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}On{\k28}ly {\k28}one {\k34}thing {\k23}to {\k28}do{\k86}~
+Dialogue: 1,0:01:25.04,0:01:29.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}I{\k23}~ {\k23}don’t{\k23}~ {\k23}care{\k23}~ {\k23}what {\k23}lies {\k23}a{\k46}head{\k69}~
+Dialogue: 1,0:01:28.51,0:01:32.97,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}No {\k23}time {\k23}for {\k23}gues{\k23}sin’, {\k23}foll{\k23}ow {\k23}my {\k23}plan {\k23}in{\k46}stead{\k69}~
+Dialogue: 1,0:01:32.20,0:01:36.43,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Find {\k23}that {\k23}next {\k23}stage {\k23}no {\k23}mat{\k23}ter {\k23}what {\k23}that {\k23}may {\k92}be
+Dialogue: 1,0:01:35.66,0:01:40.18,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}Take {\k23}my{\k23}~ {\k46}lead, {\k46}I’ll {\k46}set {\k23}you{\k23}~ {\k75}free
+Dialogue: 1,0:01:39.35,0:01:43.81,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fol{\k34}low {\k115}me, {\k34}set {\k34}me {\k92}free
+Dialogue: 1,0:01:43.04,0:01:48.02,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Trust {\k17}me{\k17}~ {\k23}and {\k34}we {\k34}will {\k23}e{\k34}scape {\k34}from {\k28}the {\k40}ci{\k75}ty
+Dialogue: 1,0:01:47.20,0:01:51.31,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’ll {\k46}make {\k46}it {\k40}through{\k51}~, {\k46}fol{\k23}low{\k11}~...
+Dialogue: 1,0:01:50.43,0:01:54.89,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Fol{\k34}low {\k34}me{\k11}~{\k69}~, {\k34}set {\k34}me {\k92}free
+Dialogue: 1,0:01:54.12,0:01:59.10,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k34}Trust {\k11}me{\k23}~ {\k23}and {\k34}we {\k34}will {\k23}e{\k34}scape {\k34}from {\k28}the {\k40}ci{\k75}ty
+Dialogue: 1,0:01:58.27,0:02:03.72,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’ll {\k46}make {\k46}it {\k46}through, {\k23}prove{\k23}~ {\k46}it {\k23}to{\k23}~ {\k121}you
+Dialogue: 1,0:02:02.89,0:02:05.85,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Fol{\k23}low {\k150}me
+Dialogue: 1,0:02:06.58,0:02:09.60,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k23}Fol{\k23}low {\k155}me
+Dialogue: 1,0:02:11.20,0:02:17.27,Default,,0,0,0,fx,{\k100\fad(300,200)}{\k46}I’ll {\k51}make {\k40}it {\k138}through, {\k57}oh {\k63}yeah{\k109}~
